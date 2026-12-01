@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-chacha
 title: 使用ChaCha20对称密钥加解密(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用ChaCha20对称密钥加解密(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:29+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:378b61768fe5ebdf8eec3f675774206fb320e62f8d9fdf12710804bb830dea82
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:002ebf288e4849663394a009553da55b7566b8f16f4fdfd79d260502a4aac01a
 ---
 
 从API版本22开始，算法库支持该算法。
@@ -45,6 +45,7 @@ content_hash: sha256:378b61768fe5ebdf8eec3f675774206fb320e62f8d9fdf12710804bb830
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateRandom(len: number) {
     let rand = cryptoFramework.createRandom();
@@ -100,9 +101,12 @@ content_hash: sha256:378b61768fe5ebdf8eec3f675774206fb320e62f8d9fdf12710804bb830
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed.');
+        // ...
       }
     } catch (error) {
-      console.error(`decrypt failed: errCode: ${error.code}, message: ${error.message}`);
+      let e: BusinessError = error as BusinessError;
+      console.error(`decrypt failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -111,6 +115,7 @@ content_hash: sha256:378b61768fe5ebdf8eec3f675774206fb320e62f8d9fdf12710804bb830
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateRandom(len: number) {
     let rand = cryptoFramework.createRandom();
@@ -167,9 +172,12 @@ content_hash: sha256:378b61768fe5ebdf8eec3f675774206fb320e62f8d9fdf12710804bb830
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed.');
+        // ...
       }
     } catch (error) {
-      console.error(`decrypt failed: errCode: ${error.code}, message: ${error.message}`);
+      let e: BusinessError = error as BusinessError;
+      console.error(`decrypt failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -212,6 +220,7 @@ ChaCha20（Poly1305模式）解密失败返回错误码17630001可参考[使用C
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateRandom(len: number) {
     let rand = cryptoFramework.createRandom();
@@ -283,9 +292,12 @@ ChaCha20（Poly1305模式）解密失败返回错误码17630001可参考[使用C
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed.');
+        // ...
       }
     } catch (error) {
-      console.error(`decrypt failed: errCode: ${error.code}, message: ${error.message}`);
+      let e: BusinessError = error as BusinessError;
+      console.error(`decrypt failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -294,6 +306,7 @@ ChaCha20（Poly1305模式）解密失败返回错误码17630001可参考[使用C
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateRandom(len: number) {
     let rand = cryptoFramework.createRandom();
@@ -365,9 +378,12 @@ ChaCha20（Poly1305模式）解密失败返回错误码17630001可参考[使用C
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed.');
+        // ...
       }
     } catch (error) {
-      console.error(`decrypt failed: errCode: ${error.code}, message: ${error.message}`);
+      let e: BusinessError = error as BusinessError;
+      console.error(`decrypt failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

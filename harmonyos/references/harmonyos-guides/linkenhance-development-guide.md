@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/linkenhance-d
 title: 增强连接开发指导
 breadcrumb: 指南 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > 应用跨设备连接管理 > 增强连接开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:40+08:00
+scraped_at: 2026-12-01T17:19:50+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4850c856f04c8ec906849215153c13b14e617bc9eac40071ebdb6b230d016d8d
+content_hash: sha256:c9034abe38a622f862b48ac44a221c2b8bb1b3a9c307062f5fa922efb4728155
 ---
 
 ## 简介
@@ -20,7 +20,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
 
 两个设备的交互实现如下，在使用[linkEnhance](../harmonyos-references/js-apis-link-enhance.md)能力后，当两端同时发起连接时，会自动识别合并底层多余物理链路，减少实际物理链路的个数，减少蓝牙链路资源的消耗，增加可用连接数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/1UomNaryRUC5Oh18vplQ9w/zh-cn_image_0000002821757335.png?HW-CC-KV=V1&HW-CC-Date=20261121T011014Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFE384EF61E76D1E28F71253D6627A5AFD668FE0809E889C3FB64F19E0EE5E11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/wld35gK2TZCbJc2Zfk0HKg/zh-cn_image_0000002797992132.png?HW-CC-KV=V1&HW-CC-Date=20261201T091950Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8036156DACA18A4E7E17DA0B3D8F9BF98169DED7EEF26F8168A50217D1529B1)
 
 ### 约束与限制
 

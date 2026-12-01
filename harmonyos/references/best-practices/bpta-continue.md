@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue
 title: 社交通讯全场景协同
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 典型全场景协同开发案例 > 社交通讯全场景协同
 category: best-practices
-scraped_at: 2026-11-24T12:47:43+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72e268a
+scraped_at: 2026-12-01T17:26:58+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:883683af82ff3ffadec965d6e9e6d7a19f4fc8eaa6b9a2bfa0dd95437abf2159
 ---
 
 ## 概述
@@ -29,13 +29,13 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
 |  |  |
 | --- | --- |
 | 特性 | 体验视频 |
-| 跨设备互通 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/50/v3/SkwAMyvtSa-l9GwbLpdylQ/zh-cn_media_0000002623705755.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4B8257FB32CE409E81DC9F854D56F570A91FB90CAC06CF36F8CD5FDCA085722) |
-| 跨设备拖拽 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/95/v3/Fqgc_DDcQCKeg8VKWRWI6A/zh-cn_media_0000002623545867.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=58992A17E256C435D3023768AF1213A04C072AF8125039A57E411D26B7816E74) |
-| 跨设备剪贴 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/62/v3/OYtwiCnYTjuTK3b93yh6ow/zh-cn_media_0000002593106340.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=59A369523F6FFA6378BED3382008E15D91D418C73392A596A6447DE1A54F03C8) |
-| 跨设备应用接续 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/ef/v3/b7INunNOR3-p-T29IUBX0w/zh-cn_media_0000002593266262.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=0870F0AA042E8F07503209A066E07E47BE4898B9F0247C81EB1F4D73FC732D0F) |
-| 碰一碰插入图片 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/9a/v3/zTF-2cUYRnqoEtWkt-EmQw/zh-cn_media_0000002623705769.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=64FFE8D838659AA0B64CB86A56377796768E2AFC1529EB2B742C5426021BDAF2) |
-| 碰一碰分享页面 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/22/v3/azIXZIrDRkSXk7wp5eezvg/zh-cn_media_0000002623545883.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCC77B161F058F8D44794E691588AD81DB51E04653576E5D74B1C21E18DEA905) |
-| 隔空传送分享页面 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/79/v3/Vn2VhCTATcOaEvM5TRsVGA/zh-cn_media_0000002593106342.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4D95EC610733F8ECB4C722F60B726A3E8A5537677DC913B84400D5EA917B74) |
+| 跨设备互通 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/a1/v3/LkHa0npPRW-KF94acaPzgg/zh-cn_media_0000002623705755.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=D62E8DA70EC3E0E2EBE4E80EFD4BD7A03C3B8D9B657639CD5E00B905B74982FE) |
+| 跨设备拖拽 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/1e/v3/csIXaOWTRzWno7bcglrMeQ/zh-cn_media_0000002623545867.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D5203F83113552A999156CFB14C971C0F0009DB7FA4423883C9F204ECF11829) |
+| 跨设备剪贴 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/c6/v3/aYCxQMhWTm223w3ymYFGSQ/zh-cn_media_0000002593106340.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=F40F0DAE3407A8DDE1A8189DCE5D8528ECB282FC5CD06ABB0B17EE436B59F381) |
+| 跨设备应用接续 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/7f/v3/xilmH1iGQRuzf7uGz8cXWA/zh-cn_media_0000002593266262.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E68647AA5B497747A82D91AB76A294EE88CADA1004B894902A30629AB54791E) |
+| 碰一碰插入图片 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/f4/v3/bSWQ44G1Snakf0JOxB6pjQ/zh-cn_media_0000002623705769.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=79539D30768AD936441AFFEDF377313A232E9E8866AF13C45AF70658DB6D3AE6) |
+| 碰一碰分享页面 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/a5/v3/KZ9XV-IuQCa3H6hairCFdA/zh-cn_media_0000002623545883.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA2E3D6A271008AAD88993ABAB10AAA0E1BCA781C6F85A9D760C5DEB0772800) |
+| 隔空传送分享页面 | [视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/81/v3/oQ9HV72qRcm9fBkNiJ_0eg/zh-cn_media_0000002593106342.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAB718C7DAD83AAF8A6CCF0BCF0E0531C73668145F0C31D281922B34DD5C9042) |
 
 ### 使用限制
 
@@ -67,7 +67,7 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
 2. 系统将自动唤醒远端设备上的相机、图库或扫描，进入相应的界面。
 3. 使用远端设备完成拍照或选择图片/视频并确认，远端拍摄状态信息实时回传到本端，并将数据插入到本端设备的应用中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/QnneK8FlQGm_4OTsMdyqoQ/zh-cn_image_0000002593266264.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AF2C4E1E7CEBBB9294E4C1D5EB00D44045BF4BE7CF1A4715A611FD2A797BC20 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/XwC8QVnMTguD5eKmCTf2PQ/zh-cn_image_0000002593266264.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=F52E552F81DE6DEC0630810E98CE7E06FC1A9FECE99C2E9967C88A8BBF087E4B "点击放大")
 
 **关键技术**
 
@@ -182,7 +182,7 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
 2. 在此过程中，系统自动处理跨设备的数据传输，开发者无需介入。
 3. 当用户释放鼠标时，触发拖拽松手事件，远端应用处理接收到的拖拽数据，并将其写入远端编辑页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/eFRrBvVkSYGE6UX9awgtaQ/zh-cn_image_0000002623705771.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=333A50F143EB923779475368234E9B05EB84DCEE7FDC6A60BC9261BAAE101C5C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qvJvuXWdQTuHL1xOBgcNTQ/zh-cn_image_0000002623705771.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=03661532F096A982B56579249775503BD048D94D30FB25577FEB54F3A9E00E51 "点击放大")
 
 **关键技术**
 
@@ -200,7 +200,7 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
 
   将允许拖入的组件绑定[onDrop()](../harmonyos-references/ts-universal-events-drag-drop.md#ondrop)事件作为释放目标。当在该组件范围内停止拖拽操作时，将触发回调函数，实现图片的拖出和拖入页面的功能。
 
-  ```typescript
+  ```screen
   build() {
     Column() {
       // ...
@@ -211,7 +211,6 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
     .onDrop((dragEvent?: DragEvent) => {
       // The logic behind the image falling in, achieving image writing.
       // ...
-      })
     })
 
   }
@@ -306,7 +305,7 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
 
 3. 用户在远端读取系统剪贴板内容，粘贴来自本端的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/HAuHmiHIQrKSqnVzHUrk9g/zh-cn_image_0000002623545885.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAD14B02835B779E87F8F5D84FC9E7A020E9E139D7A099AC02E9140FE7FC4642 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/HPdXp572Qre83j3Rud5ugA/zh-cn_image_0000002623545885.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C104A610942AB1B945985C00A2D4A450C7BBB0852515A610F75ADCD9B2F3C17 "点击放大")
 
 **关键技术**
 
@@ -397,7 +396,7 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
 2. 用户点击远端设备Dock栏图标后，本端设备发起接续，数据进行传输。
 3. 远端设备接收接续数据并显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/4Nn9yV9FReCA6VtfU3RdeA/zh-cn_image_0000002593106346.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B69278056126DC4946505C1B3E35A80A8FB8C3A07C041AE87C5A92AB5FE529A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/5nbODJE0R1ySnG4kiVXDgw/zh-cn_image_0000002593106346.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=316D335F16045A9D211A2A3F6130BD38A6926BF306280543EFFE5F0B34D6E5F4 "点击放大")
 
 场景核心在于应用接续的过程中如何传递数据。对于文字信息可使用分布式数据对象保存，对于图片/视频可以拷贝到分布式文件目录下，使用分布式数据资产作为分布式数据对象的根属性保存。
 
@@ -686,7 +685,7 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
 2. 基于图库的碰一碰分享功能，手机顶端轻触电脑屏幕拉起碰一碰分享界面后分享图片。
 3. 电脑端接收到分享的图片后，插入到应用页面中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/22uXDya3SrOLJgAd5gGEiA/zh-cn_image_0000002593266266.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC846742CC3D53EA208E31FEE763B36AE96E2A17BD648343D5D9930F64169B4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/GLZ10k_RR-yoDKgAVeztDg/zh-cn_image_0000002593266266.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB47449FB1FFF781D152CBCF4F8600600EF88664CFDE96227F0DA471B87C0F1 "点击放大")
 
 具体流程可参考：手机与电脑碰一碰分享概述中[业务流程](../harmonyos-guides/knock-share-pc-phones-overview.md#业务流程)章节的“电脑设备作为数据接收端”部分。
 
@@ -813,7 +812,7 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
      }
    });
    ```
-3. 取消数据接收监听：离开可分享页面（包括应用退至后台等场景）时，取消隔空传送分享监听事件，释放资源。
+3. 取消数据接收监听：离开可分享页面（包括应用退至后台等场景）时，取消数据接收监听事件，释放资源。
 
    ```typescript
    /**
@@ -870,7 +869,7 @@ content_hash: sha256:eafb3091f6e3b08646d98fe2f486be7a7f895566ece7a1f4376d193ea72
 
 3.远端设备弹出接收面板，点击接收可以直达应用分享页面。若点击拒绝，则本端设备上会显示分享被拒绝的提示弹框。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/MFyxke2SR1eCL0vpdg3eig/zh-cn_image_0000002623705773.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA68A2EC310FA96E50A9AAAA74333BABC6A81400D4977088825A4E972098430E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/x_pxXx6QTP6px0Z8WmqMxw/zh-cn_image_0000002623705773.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4F842142C39760D612E02B5FAC345FD138CB8BA5875874C6C3D885C368833A "点击放大")
 
 **关键技术**
 
@@ -1117,7 +1116,7 @@ export function getValueFromWant(want: Want, key: string): string {
 
 3. 远端设备识别成功后，可以直达应用分享页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/CJqTP9ITTxe5vyBAl-5L0Q/zh-cn_image_0000002623545887.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=297909E42F37F695876FF54082F9819054DC19A7D9CC39A83089557251A51DFA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/OTVZjMTOTUCk0xG8L67_Wg/zh-cn_image_0000002623545887.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=7240C1F98877DBF67598CF253216F2E0D42D6E37FF41381BB17649A9E1AB2914 "点击放大")
 
 **关键技术**
 
@@ -1125,7 +1124,7 @@ export function getValueFromWant(want: Want, key: string): string {
 
 ### 实现方案
 
-1.配置App Linking服务。为了通过隔空传送分享实现直达应用的功能，应用需集成App Linking，以确保端到端体验的完整性。具体配置方式可参考[配置App Linking服务](bpta-application-gesture-share.md#section1685558173015)章节。
+1.配置App Linking服务。为了通过隔空传送分享实现直达应用的功能，应用需集成App Linking，以确保端到端体验的完整性。具体配置方式可参考[配置App Linking](bpta-application-gesture-share.md#section1685558173015)章节。
 
 ```json
 {

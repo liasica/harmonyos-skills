@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: picker-view
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 基础组件 > picker-view
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:25+08:00
+scraped_at: 2026-12-01T17:23:04+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:2638b774ec2aec66219b731e81305158a4aa8d358f5000fb25a432a0e119108a
+content_hash: sha256:edb98532bb0ede419e4b92d3129530a42ba6386b286f526e4991214fc03f0839
 ---
 
 嵌入页面的滑动选择器。
@@ -153,4 +153,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/l-4NGy1QSxSqUOd9Ou8-Jg/zh-cn_image_0000002793039692.png?HW-CC-KV=V1&HW-CC-Date=20261121T011424Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C937F982E200B45D8F0C41E73FB7F998FFBA6D20CB6D323BFCBE00C53E2E05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/dq2tIjdURS6wEDS0Qqc9-Q/zh-cn_image_0000002826634279.png?HW-CC-KV=V1&HW-CC-Date=20261201T092304Z&HW-CC-Expire=31536000000&HW-CC-Sign=031E21B36F3A9A448C5E61E1526CF3D3A16BFC628F5671547E166B71D6A3638D)

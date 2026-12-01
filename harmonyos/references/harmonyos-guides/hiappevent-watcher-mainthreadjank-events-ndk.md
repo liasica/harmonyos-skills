@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅主线程超时事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 主线程超时事件 > 订阅主线程超时事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:47+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:88d8a26a2c2e98aa06ad9cd4913f4b94176f2c54096f3ec103b7639e5fed0aef
+scraped_at: 2026-12-01T17:20:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:640b901e9939525a16eaf48f095c505277215d3cbe15392c3a0d11e766c3f2d2
 ---
 
 ## 简介
@@ -51,10 +51,7 @@ content_hash: sha256:88d8a26a2c2e98aa06ad9cd4913f4b94176f2c54096f3ec103b7639e5fe
    该示例工程中jsoncpp库文件对应的源码来自[三方开源库jsoncpp](https://codeload.github.com/open-source-parsers/jsoncpp/tar.gz/refs/tags/1.9.6)。
 3. 编辑工程中的“entry > src > main > cpp > CMakeLists.txt”文件，添加源文件及动态库。
 
-   ```cmake
-   add_library(entry SHARED napi_init.cpp)
-   # 新增动态库依赖libhiappevent_ndk.z.so和libhilog_ndk.z.so(日志输出)
-   target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhiappevent_ndk.z.so)
+   ```text
    set(GZ_FILE "${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/jsoncpp/src/jsoncpp-1.9.6.tar.gz")
    set(DEST_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../../build")
    # 检查是否存在entry/build目录
@@ -63,6 +60,9 @@ content_hash: sha256:88d8a26a2c2e98aa06ad9cd4913f4b94176f2c54096f3ec103b7639e5fe
    execute_process(COMMAND tar -xzf ${GZ_FILE} -C ${DEST_DIR}
        WORKING_DIRECTORY ${DEST_DIR})
 
+   add_library(entry SHARED napi_init.cpp)
+   # 新增动态库依赖libhiappevent_ndk.z.so和libhilog_ndk.z.so(日志输出)
+   target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhiappevent_ndk.z.so)
    # 新增三方库依赖libjsoncpp.so(解析订阅事件中的json字符串)
    target_link_libraries(entry PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/jsoncpp/${OHOS_ARCH}/lib/libjsoncpp.so)
    target_include_directories(entry PRIVATE ${DEST_DIR}/jsoncpp-1.9.6/include/json)
@@ -156,8 +156,17 @@ content_hash: sha256:88d8a26a2c2e98aa06ad9cd4913f4b94176f2c54096f3ec103b7639e5fe
    编辑工程中的“entry > src > main > cpp > napi\_init.cpp”文件，将RegisterMainThreadJankWatcher注册为ArkTS接口：
 
    ```
-   { "RegisterMainThreadJankWatcher", nullptr, RegisterMainThreadJankWatcher, nullptr, nullptr, nullptr,
-       napi_default, nullptr },
+   static napi_value Init(napi_env env, napi_value exports)
+   {
+       napi_property_descriptor desc[] = {
+           // ...
+           { "RegisterMainThreadJankWatcher", nullptr, RegisterMainThreadJankWatcher, nullptr, nullptr, nullptr,
+               napi_default, nullptr },
+           // ...
+       };
+       napi_define_properties(env, exports, sizeof(desc) / sizeof(desc[0]), desc);
+       return exports;
+   }
    ```
 
    编辑工程中的“entry > src > main > cpp > types > libentry > Index.d.ts”文件，定义ArkTS接口：

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_text_blob.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_text_blob.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8f7491f541aee54fb827b7ce63e44177ffc426ade095cd75dc2f25fc462d97d8
+scraped_at: 2026-12-01T17:25:57+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0221d8938b19b0ce3234df7afff3469b7e17bca04f3ec1ce5c794a8bde42fe4e
 ---
 
 ## 概述
@@ -346,6 +346,12 @@ textBlobBuilder、font任意一个为NULL或者count小于等于0时返回OH\_DR
 | const [OH\_Drawing\_Font](capi-drawing-oh-drawing-font.md)\* font | 指向字体对象OH\_Drawing\_Font的指针。 |
 | int32\_t count | 文字的数量。 |
 | const [OH\_Drawing\_Rect](capi-drawing-oh-drawing-rect.md)\* rect | 文本的边界框，为NULL表示不设置边界框。 |
+
+**返回：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [OH\_Drawing\_RunBuffer](capi-drawing-oh-drawing-runbuffer.md)\* | 返回一个指针，指针指向创建的文本位置信息。 |
 
 ### OH\_Drawing\_TextBlobBuilderMake()
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 应用终止事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用终止事件 > 应用终止事件介绍
 category: harmonyos-guides
-scraped_at: 2026-10-01T07:34:41+08:00
-doc_updated_at: 2026-09-30
-content_hash: sha256:6e6bdcf3d7b7fb5e1d470e4334605eb81e9b61b7d91fa531fef664b2789c7368
+scraped_at: 2026-12-01T17:20:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:697370933b3534f9e1567795527e05ab4f0d7a4f6d75250fe6f7356a59ac9f6f
 ---
 
 ## 概述
@@ -36,6 +36,8 @@ HiAppEvent提供接口用于订阅应用终止事件。
 | foreground | boolean | 应用是否处于前台状态。true表示应用处于前台；false表示应用处于后台。 |
 | app\_running\_unique\_id | string | 应用运行时唯一关联的id。  **说明**：从API version 24开始支持该参数。 |
 | bundle\_version | string | 应用版本信息。  **说明**：从API version 24开始支持该参数。 |
+| calling\_pid | string | 发起终止操作的进程ID。  **说明**：从API版本26.0.1开始支持该参数。 |
+| calling\_process\_name | string | 发起终止操作的进程名称。  **说明**：从API版本26.0.1开始支持该参数。 |
 | last\_exit\_detail\_info | string | 应用退出前的详细信息，详见[last\_exit\_detail\_info字段说明](hiappevent-watcher-app-killed-events.md#last_exit_detail_info字段说明)。  **说明**：从API版本26.0.0开始支持该参数。 |
 
 ### reason字段说明
@@ -70,6 +72,8 @@ HiAppEvent提供接口用于订阅应用终止事件。
 | Logout | 用户注销时，卸载应用沙箱。 |
 | PermissionUpdate | 应用权限更新。 |
 | aaForceStop | 通过aa命令强制停止应用。 |
+| signalKill | 应用收到SIGKILL等信号被终止。  **说明**：从API版本26.0.1开始支持该参数。 |
+| signalExit | 应用进程通过exit()系统调用主动退出。  **说明**：从API版本26.0.1开始支持该参数。 |
 | ThreadBlock6S | 应用主线程卡死超时。 |
 | AppInputBlock | 用户输入响应超时。 |
 | LifecycleTimeout | 应用生命周期超时。 |

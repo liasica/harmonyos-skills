@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-privac
 title: 拉起运动健康App隐私授权
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > Phone/Tablet应用开发 > 拉起运动健康App隐私授权
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:25+08:00
+scraped_at: 2026-12-01T17:20:35+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:5f2807439a46e1eeb22cc8ce7fe6d8530f80b2fa620224708c9eeaa6d6d3e8ef
+content_hash: sha256:823fd1de8bdd235fa18e9752b20f29f855613bf2a2b565b9b0a428ea625f0755
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:5f2807439a46e1eeb22cc8ce7fe6d8530f80b2fa620224708c9eeaa6d6d
 
 1. 在module.json5文件中增加querySchemes字段，并在列表中配置"huaweischeme"。"huaweischeme"为需要跳转到的运动健康App首页的scheme，页面参考如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Vodf0Oc3TO-SvDdnYEjRIw/zh-cn_image_0000002793037996.png?HW-CC-KV=V1&HW-CC-Date=20261121T011225Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D775D685527E67AF019D057D6F72DB567A4C9B7C92B141B9613DE1FA2F38EF3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/x052a9T6QA2WhA4cQDoVAQ/zh-cn_image_0000002826512659.png?HW-CC-KV=V1&HW-CC-Date=20261201T092035Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F993D108A6517A2117203B01F7BA58DDFFE44B2E4B4897DE4AA5200FC79567)
 2. 导入相关功能模块。
 
    ```typescript

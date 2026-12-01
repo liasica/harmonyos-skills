@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/app-compati
 title: 关于应用兼容性的介绍
 breadcrumb: 版本说明 > 应用升级适配与兼容性 > 应用兼容性说明 > 关于应用兼容性的介绍
 category: harmonyos-releases
-scraped_at: 2026-11-13T07:34:14+08:00
+scraped_at: 2026-12-01T17:18:54+08:00
 doc_updated_at: 2026-07-06
-content_hash: sha256:203839088bdadf959964c2946a65a2a5ab9a017e974447723941f57f1bac93bb
+content_hash: sha256:3e788b269256633b734e9089415692e2eec0ff0e8b5ac01ff468ecae113ff6f9
 ---
 
 HarmonyOS应用和元服务（为方便描述，下文简称为应用）的开发者通过开发套件所提供的HarmonyOS SDK进行功能开发，调用HarmonyOS SDK中的API来实现业务功能逻辑。终端用户从华为应用市场获取应用，并安装到终端设备的系统（即ROM）上，系统运行应用后将功能呈现给消费者。
@@ -30,7 +30,7 @@ HarmonyOS应用和元服务（为方便描述，下文简称为应用）的开�
 
 应用兼容性主要是通过API版本信息进行兼容性处理，下图简要说明API版本在各个环节的关键作用：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/H7I_bIxpTPCrS61rY9I6Lg/zh-cn_image_0000002592596724.png?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=F39D5FA7D10895A707396BEEAB0DAF5ACEFB5F13A376BA545C87676BA47DCED7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/YXsxy-q-SbOCkfgg4yBR5g/zh-cn_image_0000002592596724.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=C17D63981A38FC423ECCA0724ED5A0C511F01A970194DA14A38B03D3FB0C76B8 "点击放大")
 
 **说明** 
 
@@ -59,6 +59,6 @@ App2是基于SDK版本5.0.3(15）开发的应用，并且使用了新API D， �
 
 App3是基于SDK版本5.0.4(16）开发的应用，并且使用了API D和E ， 默认可以在API版本为5.0.4(16)的HarmonyOS现网设备正常运行；如果要在API版本为5.0.2(14)的HarmonyOS现网老设备正常运行，则开发者需对D和E进行条件判断保护；如果要在API版本为5.0.3(15)的HarmonyOS现网老设备正常运行，则开发者需对E进行条件判断保护。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/-KMkr_OEQh6ns-N49HZ-8g/zh-cn_image_0000002441209013.png?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3132A40159DD3B34D61D0A9F10F431EA6C67FD79C2E014E9E0EEB197A791CC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/lcyknOktTDWIhnoRfXBrxw/zh-cn_image_0000002441209013.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5293E62BD6A207FFF89765135D9D928A1EF4330614A2DA995B072A589BC1C2D "点击放大")
 
 本文旨在阐述应用兼容性的原理以及影响兼容性的因素，希望开发者在了解这些内容后能正确配置应用兼容性的参数，或者提前识别兼容性风险，保障终端用户的使用体验。

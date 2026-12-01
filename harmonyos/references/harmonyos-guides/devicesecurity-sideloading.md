@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 侧载安全管控
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 侧载安全管控
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:33+08:00
+scraped_at: 2026-12-01T17:19:44+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:830d121443aace01afdb3a23cb8cb71edd4b777583f529e2954fc65407f9cde7
+content_hash: sha256:62c851cd33fb8f027ef349d450882a8428e03aeb7c93edb0b1d2ea824c73073a
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:830d121443aace01afdb3a23cb8cb71edd4b777583f529e2954fc65407f
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/9k9j4lU1TA-xGi0XpZXvHQ/zh-cn_image_0000002821837305.png?HW-CC-KV=V1&HW-CC-Date=20261121T011133Z&HW-CC-Expire=31536000000&HW-CC-Sign=D05993D6197F3FEDD8A16DE5950D212E2DC493A51B3BA9F07EB28C50BC97A4D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/G7kpGZlDRPKkoWqcq2400A/zh-cn_image_0000002798152032.png?HW-CC-KV=V1&HW-CC-Date=20261201T091944Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C8259E69607628DBA4951E174DC53EC92BD09DBAA1BEE189E8105FC88984EC7)
 
 **流程说明：**
 
@@ -65,7 +65,7 @@ content_hash: sha256:830d121443aace01afdb3a23cb8cb71edd4b777583f529e2954fc65407f
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/oDbpw5pJT82dD1Rxod4XvQ/zh-cn_image_0000002821757307.png?HW-CC-KV=V1&HW-CC-Date=20261121T011133Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6EB59BB323ACDB9423F93BF0DA35FE5D0F4017E1513C190E86025EF3A287C18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/hbNGJaS_R42DplP9mL1FCw/zh-cn_image_0000002797992104.png?HW-CC-KV=V1&HW-CC-Date=20261201T091944Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB56453BDF8C20BEDEACCB0DB669F49BCBE754FD19F036EB4F220A8F345F45D7)
 
 **流程说明：**
 

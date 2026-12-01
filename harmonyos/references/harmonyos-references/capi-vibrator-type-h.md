@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-vibr
 title: vibrator_type.h
 breadcrumb: API参考 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > C API > 头文件 > vibrator_type.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:14+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:5358b916943099f721db413527f83f4cd22924bf1eb10f347f652f62ddc0bad5
+scraped_at: 2026-12-01T17:24:58+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:454c0447c0bb01069b07d9848e107991e594424c2d69f3f554297f53bff68a91
 ---
 
 ## 概述
@@ -82,3 +82,4 @@ enum Vibrator_Usage
 | VIBRATOR\_USAGE\_MEDIA = 6 | 媒体。用于音乐、视频等媒体应用场景，振动与媒体内容同步，增强沉浸体验。 |
 | VIBRATOR\_USAGE\_PHYSICAL\_FEEDBACK = 7 | 物理反馈。用于游戏、模拟等需要物理反馈的场景，提供物理按键反馈、触觉力反馈等物理交互体验，振动模式可自定义，模拟真实触感。 |
 | VIBRATOR\_USAGE\_SIMULATED\_REALITY = 8 | 模拟现实。用于VR/AR等沉浸式场景的触觉反馈，振动强度和模式精确可控，提供逼真的环境反馈。 |
+| VIBRATOR\_USAGE\_MAX | 最大值，无实际意义。 |

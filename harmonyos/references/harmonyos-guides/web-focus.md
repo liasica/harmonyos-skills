@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-focus
 title: Web组件焦点管理
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > Web组件焦点管理
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a2804372f16c25ba961ec2a8103cc7d0ebc55b95d16ba046c9ae85ab4cb1a1b0
+scraped_at: 2026-12-01T17:19:27+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:67a4070ba72df19981f142618de22950a0dee28ce91c2866407aa5845f9ad9c2
 ---
 
 开发者可利用Web组件的焦点管理功能，有效管理Web组件的获焦与失焦，同时利用H5端的W3C标准接口，管理网页界面上唯一可交互的元素获焦与失焦。
@@ -72,7 +72,7 @@ Web组件焦点、焦点链和走焦的详情说明请参考[ArkUI焦点基础�
 
 **示例：**
 
-1. requestFocus接口允许应用开发者主动控制让Web组件获焦。
+1. requestFocus()接口允许应用开发者主动控制让Web组件获焦。
 2. onFocus和onBlur两个接口通常成对使用，来监听组件的焦点变化。
 
 ```typescript
@@ -95,7 +95,7 @@ struct WebComponent {
             try {
               this.controller.requestFocus();
             } catch (error) {
-              console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
+              console.error(`ErrorCode: ${(error as BusinessError).code}, Message: ${(error as BusinessError).message}`);
             }
           });
         Button('web2 requestFocus')
@@ -103,7 +103,7 @@ struct WebComponent {
             try {
               this.controller2.requestFocus();
             } catch (error) {
-              console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
+              console.error(`ErrorCode: ${(error as BusinessError).code}, Message: ${(error as BusinessError).message}`);
             }
           });
       }
@@ -138,9 +138,9 @@ struct WebComponent {
 
 **示例图1** 组件获焦/失焦事件
 
-通过requestFocus接口主动请求获焦，并监听通用接口onFocus和onBlur事件，改变Web组件边框颜色。
+通过requestFocus()接口主动请求获焦，并监听通用接口onFocus和onBlur事件，改变Web组件边框颜色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/BzTgOx0KQJiiLfJVC0_d8w/zh-cn_image_0000002792877148.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C5030493F680D0C81D2A964B6F3658506301BCCAEF8D87B36595E9C64F2D2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/_InGvyp8SEy0AOmaXa7Z6w/zh-cn_image_0000002826511777.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D7BA50505D01C7291DA5A60486B3A4F387548DE843F294AB6B8F79B1A8FB02)
 
 ## Web组件内H5元素焦点控制
 
@@ -228,4 +228,4 @@ form.addEventListener(
 
 通过监听W3C接口focus和blur事件，改变输入背景色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Y4Vv3jT7Qlu8rZ06ovTt1A/zh-cn_image_0000002821837055.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CEA8221C134EF2D288D2D38A014B42BD5C5C18019737D71DE6D196005BED126)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/zcaGIDw6SQeV-dFRVTARlw/zh-cn_image_0000002798151778.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=49EEA57848004ECC8E125FA7B1838E682D0B6A8853BC691ABA9D29FC94BBC942)

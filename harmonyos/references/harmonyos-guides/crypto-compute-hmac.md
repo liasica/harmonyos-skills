@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-comput
 title: 消息认证码计算HMAC(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息认证码计算 > 消息认证码计算HMAC(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:578c952376666a211508fad179237bdf517f3a20257fbf80038dd71dc0749751
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0199c5544f6af9bf5c4e96d1a843c5972b5872435acdd4684fcfb18b7793b34e
 ---
 
 HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成固定长度的消息认证码，用于检验报文的完整性。HMAC在消息摘要算法基础上增加密钥输入，确保信息正确性。
@@ -14,7 +14,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
 
 在调用update接口传入数据时，可以[一次性传入所有数据](crypto-compute-hmac.md#hmac一次性传入)，也可以把数据人工分段，然后[分段update](crypto-compute-hmac.md#分段hmac)。对于同一段数据而言，是否分段，计算结果没有差异。对于数据量较大的数据，开发者可以根据实际需求选择是否分段传入。
 
-下面分别提供两种方式的示例代码。
+下面分别提供三种方式的示例代码。
 
 ### HMAC（一次性传入）
 
@@ -60,6 +60,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -74,7 +75,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
     let symKeyBlob: cryptoFramework.DataBlob = { data: symKeyData };
     let hmacGenerator = cryptoFramework.createSymKeyGenerator('HMAC');
     let symKey = hmacGenerator.convertKeySync(symKeyBlob);
-    console.info('[Sync]convertKey result: success.');
+    console.info('[Sync]convertKeySync result: success.');
     return symKey;
   }
 
@@ -96,6 +97,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -133,7 +135,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
       let key = await genSymKeyByData(keyData);
       let macAlgName = 'SHA256'; // 摘要算法名
       let mac = cryptoFramework.createMac(macAlgName);
-      // 假设信息总共43字节，根据utf-8解码后，也是43字节
+      // 假设信息总共43字节，根据utf-8编码后，也是43字节
       let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
       let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
       let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无要求
@@ -150,6 +152,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -164,7 +167,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
     let symKeyBlob: cryptoFramework.DataBlob = { data: symKeyData };
     let hmacGenerator = cryptoFramework.createSymKeyGenerator('HMAC');
     let symKey = hmacGenerator.convertKeySync(symKeyBlob);
-    console.info('[Sync]convertKey result: success.');
+    console.info('[Sync]convertKeySync result: success.');
     return symKey;
   }
 
@@ -175,7 +178,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
       let key = genSymKeyByData(keyData);
       let macAlgName = 'SHA256'; // 摘要算法名
       let mac = cryptoFramework.createMac(macAlgName);
-      // 假设信息总共43字节，根据utf-8解码后，也是43字节
+      // 假设信息总共43字节，根据utf-8编码后，也是43字节
       let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
       let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
       let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无要求
@@ -192,6 +195,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -242,6 +246,7 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-perceived-
 title: 感知流畅优化
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 感知流畅优化
 category: best-practices
-scraped_at: 2026-11-24T12:47:51+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:4781d3ad8b24d0a743eeddb0ffb474ea3c5a8c39a037dca53557aaa690b9902f
+scraped_at: 2026-12-01T17:27:07+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:2cbad5e3d1bd663af0645e5573da6ce93a48268a5eec39d92578e8556a1124e2
 ---
 
 在应用开发中，动画可以为用户界面增添生动、流畅的交互效果，提升用户对应用的好感度。然而，滥用动画也会导致应用性能下降，消耗过多的系统资源，甚至影响用户体验。关于感知流畅度优化方法，请参阅[提升动画感知流畅度](../harmonyos-guides/arkts-animation-usage-guide.md#提升动画感知流畅度)。
@@ -17,7 +17,7 @@ content_hash: sha256:4781d3ad8b24d0a743eeddb0ffb474ea3c5a8c39a037dca53557aaa690b
 开发者可以在用户交互动作开始时，添加动画元素，如单击效果、转场缩放、加载进度条和共享动画。这些动画可以告知用户当前状态已发生变化，应用程序正在快速运作。动画背后涉及数据计算、布局渲染和内容加载。当新界面渲染完成，动画元素可通过渐变消失或移出屏幕等友好的方式退出视觉区域。
 
 **图1** 应用响应的两个视角  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/wUeUMQbxTxWmIhEaiJJrkw/zh-cn_image_0000002194010988.png?HW-CC-KV=V1&HW-CC-Date=20261124T044751Z&HW-CC-Expire=31536000000&HW-CC-Sign=03BEFBCE9D89C646581D6CFC5A73CBBA17F44A65D47C509337AC48084651E581)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/b7pkmNMvTvOwvEh-bmEnsg/zh-cn_image_0000002194010988.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C8227EAC20EDA3A8C4283A9F17D89AC07444A64713239F8370631EF8555BAF3)
 
 ## 转场场景动效感知流畅
 
@@ -26,7 +26,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 转场动画主要包含如下几类：
 
 * [出现/消失转场](../harmonyos-guides/arkts-enter-exit-transition.md)：对新增、消失的控件实现动画效果，是通用的基础转场效果。
-* [组件导航(Navigation)](../harmonyos-guides/arkts-navigation-navigation.md)：页面的路由转场方式，对应一个界面消失，另外一个界面出现的动画效果，如设置应用一级菜单切换到二级界面。
+* [组件导航(Navigation) (推荐)](../harmonyos-guides/arkts-navigation-navigation.md)：页面的路由转场方式，对应一个界面消失，另外一个界面出现的动画效果，如设置应用一级菜单切换到二级界面。
 * [模态转场](../harmonyos-guides/arkts-modal-transition.md)：新的界面覆盖在旧的界面之上的动画，旧的界面不消失，新的界面出现，如弹框就是典型的模态转场动画。
 * [共享元素转场 (一镜到底)](../harmonyos-guides/arkts-shared-element-transition.md)：共享元素转场是一种界面切换时对相同或者相似的元素做的一种位置和大小匹配的过渡动画效果。
 * [旋转屏动画](../harmonyos-guides/arkts-rotation-transition-animation.md)：在原旋转屏动画基础上，可配置渐隐和渐现的转场效果。

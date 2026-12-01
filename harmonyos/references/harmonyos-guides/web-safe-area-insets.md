@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-safe-area
 title: 网页中安全区域计算和避让适配
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 处理网页内容 > 网页中安全区域计算和避让适配
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:19+08:00
+scraped_at: 2026-12-01T17:19:28+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:02bc5e121dd2670281fb29845524cbda31c9f1420f82a3259f7d25c70b2e42bc
+content_hash: sha256:e5b658e67cfaaaa2a686242a9a6c11c4ac34c4d59c5572337951c89692e3d4f1
 ---
 
 早期设备屏幕多为矩形，应用界面能够完整展示。随着全面屏、刘海屏等异形屏幕的普及，屏幕边缘可能出现圆角、摄像头或系统导航条，导致界面部分被遮挡。
@@ -130,7 +130,7 @@ safe-area-inset-\*是一组CSS环境变量，定义了安全区域与Web可视�
 
 **图1** safe-area-inset-\*示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/AXnCB-AsT824dWoZXAqKXw/zh-cn_image_0000002793037138.png?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0CFF97960A6E67AF3AE06DE7F21224CECBAD6BC796FE8B7DB784945B74C1BEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/TRsfH1VsTL-xZ8vCyF0O_g/zh-cn_image_0000002826631737.png?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9A2AFB5F8ECEA00653AE804F1B08383DFC0699C0FBA893D5CA48D265DB15709)
 
 当设置viewport-fit=cover时，ArkWeb内核将持续监测Web组件及系统非安全区域的位置与尺寸，根据两者的重叠部分计算网页在四个方向上需避让的具体距离，并设置给环境变量safe-area-inset-\*。在矩形显示器（如普通PC/2in1设备的屏幕）上，这些值为零。在非矩形显示器（如圆形表盘或移动设备屏幕）上，safe-area-inset-\*所界定的内矩形区域即为安全区域，网页内容在该区域内可完整显示，避免被非矩形显示区域裁剪。
 
@@ -166,7 +166,7 @@ Web组件启用沉浸式效果时，渲染内容可能与非安全区域重叠�
 
 **图2** Web组件开启沉浸式效果时网页元素被非安全区域遮挡
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/n_5O4Y3KRXqtEuThBTFsVA/zh-cn_image_0000002792877168.png?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF004D90E7973F9E24D1E2F19ABB0A8AC03F392CFF32816F416274EBE78803F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eVU01BCVRou4dHvwlT3ydw/zh-cn_image_0000002826511797.png?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93EF1321C41A05407D4693BBFB79F3124A05701F009E5D8EFFC44A8D4DF0EC7)
 
 ```html
 <!-- index.html -->
@@ -248,4 +248,4 @@ Web组件启用沉浸式效果时，渲染内容可能与非安全区域重叠�
 
 **图3** Web组件开启沉浸式效果时网页元素避让非安全区域
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/u3NAGfDNQuW94ch1D4_y6w/zh-cn_image_0000002821837075.png?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEEBFE7D5DD80D697AD2772EA238DF4EAB164CB0FC3B9B6B6BE7CCB937CEB184)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/wbF4GibPTO-_rYWvwTKppg/zh-cn_image_0000002798151800.png?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=2955DFD9DA0CA59AA071EAB436690CEA2832E0067AE72461EFE73872CECFF50E)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-depe
 title: ohpm dependency-check
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm dependency-check
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3e6b6e2f2351758e2584d156cab9b112d9d646d13ed5ed42c231f0a56c0f6b2c
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3241545c05cd00d0ac3743ee58e5bea4cd5d778d09f5de7451c030389588f29c
 ---
 
 从ohpm 6.1.1.830版本开始，ohpm命令支持查询三方库的版本更新信息。
@@ -37,7 +37,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### fetch\_timeout
 
 * 默认值：60000
-* 类型：Number
+* 类型：number
 * 别名：ft
 
 可以在 dependency-check 命令后面配置 --ft <number> 或者 --fetch\_timeout <number> 参数，用以设置查询操作的超时时间，单位为ms。如果不配置该参数，超时时间为60000ms。
@@ -45,7 +45,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### strict\_ssl
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 
 可以在dependency-check命令后面不配置参数、配置--strict\_ssl或--strict\_ssl true参数时，开启校验HTTPS证书。
 
@@ -54,7 +54,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### retry\_times
 
 * 默认值：1
-* 类型：Number
+* 类型：number
 * 别名：rt
 
 可以在 dependency-check 命令后面配置 --rt <number> 或者 --retry\_times <number> 参数，设置失败时的重试次数。如果不配置该参数，默认重试1次。
@@ -62,7 +62,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### retry\_interval
 
 * 默认值：1000
-* 类型：Number
+* 类型：number
 * 别名：ri
 
 可以在 dependency-check 命令后面配置 --ri <number> 或者 --retry\_interval <number> 参数，设置重试的间隔时间，单位为ms。如果不配置该参数，默认等待时间为1000ms。
@@ -70,7 +70,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### all-modules
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 * 别名：all
 
 可以在 dependency-check 命令后面配置 --all 或者 --all-modules 参数，获取所有模块（包括工程根目录）下的三方库版本的更新信息。
@@ -78,15 +78,15 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### modules
 
 * 默认值：""
-* 类型：String
+* 类型：string
 * 别名：m
 
-可以在 dependency-check 命令后面配置 -m <string> 或者 --modules<string> 参数，string可以是一个或多个模块名称，多个模块时使用英文逗号隔开，用来获取模块下三方库版本的更新信息。
+可以在 dependency-check 命令后面配置 -m <string> 或者 --modules <string> 参数，string可以是一个或多个模块名称，多个模块时使用英文逗号隔开，用来获取模块下三方库版本的更新信息。
 
 ### project
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 * 别名：p
 
 可以在 dependency-check 命令后面配置 -p 或者 --project 参数，获取工程级目录下三方库版本的更新信息。
@@ -94,7 +94,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### dev
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 * 别名：d
 
 可以在 dependency-check 命令后面配置 -d 或者 --dev 参数，获取 oh-package.json5 文件的 devDependencies 中的三方库更新版本的信息。默认获取 oh-package.json5 文件的 dependencies 中的三方库版本的更新信息。
@@ -102,7 +102,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### json
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 * 别名：j
 
 可以在 dependency-check 命令后面配置 -j 或者 --json 参数，获取的三方库版本更新信息以json格式输出在控制台，且会输出到工程级目录下的 dependency-check-output.json 文件中。不配置此参数时，以表格形式输出在控制台或者dependency-check-output.txt文件中。
@@ -110,7 +110,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### long
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 * 别名：l
 
 可以在 dependency-check 命令后面配置 -l 或者 --long 参数，获取三方库版本的详细更新信息。不配置此参数时，获取三方库版本的简要更新信息。详细更新信息和简要更新信息展示的内容可参考[示例](ide-ohpm-dependency-check.md#section1495275683016)。
@@ -118,7 +118,7 @@ ohpm dependency-check [options] [<@group>/<pkg>]
 ### console
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 * 别名：c
 
 可以在 dependency-check 命令后面配置 -c 或者 --console 参数，默认会将获取到的三方库更新信息输出到工程级目录下的 dependency-check-output.txt 文件中，配置此参数可以将获取到的三方库更新信息同时输出到控制台。

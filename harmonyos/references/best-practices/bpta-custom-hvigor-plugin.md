@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-custom-hvi
 title: 定制hvigor插件
 breadcrumb: 最佳实践 > 编译构建 > 定制hvigor插件
 category: best-practices
-scraped_at: 2026-11-24T12:47:59+08:00
+scraped_at: 2026-12-01T17:27:15+08:00
 doc_updated_at: 2026-11-24
-content_hash: sha256:79249532f3185ec18a3e10e91535a53c14e961f55860f3fdd0c858cc0c3e9177
+content_hash: sha256:31911fa92aef8b8ec91a0e4ecfdfe302f0e711025046f4c9210a474df604bc63
 ---
 
 ## 概述
@@ -41,7 +41,7 @@ content_hash: sha256:79249532f3185ec18a3e10e91535a53c14e961f55860f3fdd0c858cc0c3
 
 定制hvigor插件，就是在编译构建的过程中插入开发者需要的自定义任务，将这些自定义任务抽象后封装成可复用的部分，通过输出plugin插件的目标形式，实现编译构建个性化逻辑的复用和共享分发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/9zewm-0uRyuh8djnAHN_gg/zh-cn_image_0000002229335981.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=88CE1C0D90A035632C1C29006691E24A2715E3C831E4FE405DEABD650690F1BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/fGS10vxoTRu93ReOqCAa-w/zh-cn_image_0000002229335981.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9AD37BA671E31CD5E3E345BA744BFDF78A82E4636625F2B9A17F2A1825076BD "点击放大")
 
 如上图所示，hvigor插件的工作原理：
 
@@ -163,4 +163,4 @@ hvigor主要提供了两种方式以实现插件的开发：
    ```
 5. 执行Build -> Make Module编译，编译产物的文件名被修改为“name-version-author.har”的组成形式，同时生成路径从default目录改到了target目录下。结果如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/YZuy-stcQgOg5fJfEy0TXg/zh-cn_image_0000002229335985.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EDAE47ED37FC92D4D840045090C3D6C4FC7B95066B0C6096A7949FA3205947C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/v7ekj6-NR0qoTKZWwpGttw/zh-cn_image_0000002229335985.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF2D072EC485E5458D1798155EB929F911A4C14DCCBFE8923C4AAE3E29771319 "点击放大")

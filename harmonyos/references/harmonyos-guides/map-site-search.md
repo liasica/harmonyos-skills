@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-site-sear
 title: POI搜索
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 位置搜索 > POI搜索
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:29+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:20:41+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:00e35be22bfbc59056594714e5eb29337136c493f9043d128ce683aa11d1caab
 ---
 

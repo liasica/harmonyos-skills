@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device_notifi
 title: 穿戴设备模板化通知
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 穿戴设备模板化通知
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:50+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:f6054a53e1db1836e6cf0f4eb4e517b582281a56b0fc157ab527c63e022d3f10
+scraped_at: 2026-12-01T17:19:59+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fa80b5be73dc2e7c338a1c60e21083da2c84cc3d7081e98ba8799c3473258096
 ---
 
 手机侧应用向穿戴设备发送通知，并在穿戴设备上按模板显示，支持穿戴设备收到通知后同步振动或响铃（跟随穿戴设备系统设置）。执行成功后，穿戴设备上会显示下图所示通知界面。
 
 该接口无需用户授权，仅需要确保应用已申请消息通知权限（参见[申请接入Wear Engine服务](wearengine_apply.md)），否则接口将调用失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/FtYXZRYvS4CpNSBk508oaQ/zh-cn_image_0000002821757415.png?HW-CC-KV=V1&HW-CC-Date=20261121T011149Z&HW-CC-Expire=31536000000&HW-CC-Sign=14D1E3A1E4635418D84D3A96FA51DFB518501197805636A8F33CE92BADCE3E7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/bS_HZ3JHQO2b8-_cv5OaIg/zh-cn_image_0000002797992214.png?HW-CC-KV=V1&HW-CC-Date=20261201T091959Z&HW-CC-Expire=31536000000&HW-CC-Sign=15893B4E64C95B6BB553B6A7FFC38B59900641CE7DC06BE5B5ABAB9B3A164E42)
 
 **说明** 
 
@@ -41,6 +41,7 @@ content_hash: sha256:f6054a53e1db1836e6cf0f4eb4e517b582281a56b0fc157ab527c63e022
 5. 调用[notify](../harmonyos-references/wearengine_api.md#notify)方法，从手机上的应用发送通知到穿戴设备侧。
 
    ```typescript
+   // ...
    // 步骤3 获取NotifyClient对象
    let notifyClient: wearEngine.NotifyClient = wearEngine.getNotifyClient(this.getUIContext().getHostContext());
 
@@ -59,17 +60,22 @@ content_hash: sha256:f6054a53e1db1836e6cf0f4eb4e517b582281a56b0fc157ab527c63e022
      text: 'text',
      buttons: [button1]
    }
+   // ...
    let options: wearEngine.NotificationOptions = {
      notification: type1Notification,
      onAction: (feedback: wearEngine.NotificationFeedback) => {
+       // ...
+       // ...
        console.info(`one button notify get feedback is ${feedback.action ? feedback.action : feedback.errorCode}`);
      }
    }
 
    // 步骤5 发送模板化通知至设备侧
-   notifyClient.notify(targetDevice.randomId, options).then(result => {
+   notifyClient.notify(targetDevice.randomId, options).then(() => {
+     // ...
      console.info(`Succeeded in sending notification.`);
    }).catch((error: BusinessError) => {
+     // ...
      console.error(`Failed to send notification. Code is ${error.code}, message is ${error.message}`);
    })
    ```

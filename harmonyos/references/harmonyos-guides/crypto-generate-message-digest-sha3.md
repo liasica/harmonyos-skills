@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 消息摘要计算SHA3(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息摘要计算 > 消息摘要计算SHA3(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:30+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:4e8b4a7c971ea545b72ef0d8eb70d367b699788e13d9866f5eac7e1d4ce2212d
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e9e3f037acc3c7028e49c642cec1623dcb84a4413d8f74bb86c4e90da4dee4f4
 ---
 
 从API版本22开始，算法库支持使用该算法进行摘要计算操作。
@@ -46,6 +46,7 @@ content_hash: sha256:4e8b4a7c971ea545b72ef0d8eb70d367b699788e13d9866f5eac7e1d4ce
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -70,6 +71,7 @@ content_hash: sha256:4e8b4a7c971ea545b72ef0d8eb70d367b699788e13d9866f5eac7e1d4ce
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -92,7 +94,7 @@ content_hash: sha256:4e8b4a7c971ea545b72ef0d8eb70d367b699788e13d9866f5eac7e1d4ce
     try {
       let mdAlgName = 'SHA3-256'; // 摘要算法名。
       let md = cryptoFramework.createMd(mdAlgName);
-      // 假设信息总共43字节，根据utf-8解码后，也是43字节。
+      // 假设信息总共43字节，根据utf-8编码后，也是43字节。
       let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
       let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
       let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无要求。
@@ -108,6 +110,7 @@ content_hash: sha256:4e8b4a7c971ea545b72ef0d8eb70d367b699788e13d9866f5eac7e1d4ce
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -122,7 +125,7 @@ content_hash: sha256:4e8b4a7c971ea545b72ef0d8eb70d367b699788e13d9866f5eac7e1d4ce
     try {
       let mdAlgName = 'SHA3-256'; // 摘要算法名。
       let md = cryptoFramework.createMd(mdAlgName);
-      // 假设信息总共43字节，根据utf-8解码后，也是43字节。
+      // 假设信息总共43字节，根据utf-8编码后，也是43字节。
       let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
       let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
       let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无要求。
@@ -138,6 +141,7 @@ content_hash: sha256:4e8b4a7c971ea545b72ef0d8eb70d367b699788e13d9866f5eac7e1d4ce
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

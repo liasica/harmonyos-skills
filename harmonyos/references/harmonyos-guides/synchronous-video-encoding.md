@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/synchronous-v
 title: 视频编码同步模式
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 视频编码同步模式
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:58+08:00
+scraped_at: 2026-12-01T17:20:10+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:06081bf3f2979fbc2d9c145b053b871b71607dff3360d4a22d72cbfd8ec0b52f
+content_hash: sha256:b51ebc06b06dda458b000b22299afeecca4a5f4a42bf1cbd1bd9efe8142a9cd1
 ---
 
 从API version 20开始，支持视频编码同步模式。
@@ -26,7 +26,7 @@ content_hash: sha256:06081bf3f2979fbc2d9c145b053b871b71607dff3360d4a22d72cbfd8ec
 
 详细的API说明请参考[VideoEncoder](../harmonyos-references/capi-native-avcodec-videoencoder-h.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/0FJagOfbRVmyOWr4u45r2g/zh-cn_image_0000002821837485.png?HW-CC-KV=V1&HW-CC-Date=20261121T011033Z&HW-CC-Expire=31536000000&HW-CC-Sign=230CE3658EDA2D4327F38A011CBAB501E7132D4EB73A56106B840D06832A9206)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/xYB7T9W5R_mU0H8gP-NZ8A/zh-cn_image_0000002798152212.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=910C082FEDEE599BBBFD16D8C66301EE3854DE7BE9E8EB3498BEE9AA0D0BD613)
 
 ### 在CMake脚本中链接动态库
 

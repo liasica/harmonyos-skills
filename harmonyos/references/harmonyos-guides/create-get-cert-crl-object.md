@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-get-ce
 title: 证书集合及证书吊销列表集合对象的创建和获取
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书集合及证书吊销列表集合对象的创建和获取
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:f935ee70eba229a5345d51d3c11f83acf8d3db102ff922c9a445c903c4dca50b
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4548a481efece2b40acaeb5e75bacf899aca7de02f85087d4818e6fd8ee3e3d5
 ---
 
 从输入的证书集合和证书吊销列表集合中选择满足条件的证书或者证书吊销列表。
@@ -51,6 +51,7 @@ async function createX509CRL(): Promise<cert.X509CRL> {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`createX509CRL failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
   return x509CRL;
 }
@@ -79,6 +80,7 @@ async function createX509Cert(): Promise<cert.X509Cert> {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`createX509Cert failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
   return x509Cert;
 }
@@ -91,7 +93,9 @@ async function sample() {
     collection = cert.createCertCRLCollection([x509Cert], [x509CRL]);
     console.info('createCertCRLCollection result: success.');
   } catch (err) {
-    console.error(`createCertCRLCollection failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCertCRLCollection failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 
   const certParam: cert.X509CertMatchParameters = {
@@ -100,7 +104,9 @@ async function sample() {
   try {
     let certs: cert.X509Cert[] = await collection.selectCerts(certParam);
   } catch (err) {
-    console.error(`selectCerts failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`selectCerts failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 
   const crlParam: cert.X509CRLMatchParameters = {
@@ -110,7 +116,9 @@ async function sample() {
     let crls: cert.X509CRL[] = await collection.selectCRLs(crlParam);
     console.info('selectCRLs result: success.');
   } catch (err) {
-    console.error(`selectCRLs failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`selectCRLs failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

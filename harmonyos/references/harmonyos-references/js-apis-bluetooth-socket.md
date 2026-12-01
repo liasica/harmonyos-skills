@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetooth.socket (蓝牙socket模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.bluetooth.socket (蓝牙socket模块)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:38+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:ff4dea647a4d43b3c8d0db177593daec90cb131b066260f545dbfc794b558ea4
+scraped_at: 2026-12-01T17:24:10+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b7dc20b5d7c3cc5b18ef8d08d58eab0d059f284a9063dfba948296d94c773dc0
 ---
 
 本模块提供一种蓝牙套接字功能，可实现设备间连接和数据传输。当两个设备间进行蓝牙套接字通信交互时，依据设备功能的不同，可区分客户端与服务端。
@@ -203,7 +203,7 @@ sppConnect(deviceId: string, options: SppOptions, callback: AsyncCallback<number
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备地址，例如："11:22:33:44:55:66"。 |
 | options | [SppOptions](js-apis-bluetooth-socket.md#sppoptions) | 是 | 客户端套接字连接配置参数。 |
 | callback | AsyncCallback<number> | 是 | 回调函数。当客户端发起连接成功，err为undefined，data为当前客户端套接字的ID，有效值为非负值；否则为错误对象。 |
 
@@ -239,7 +239,7 @@ let clientSocket = (code: BusinessError, number: number) => {
 // 以RFCOMM链路类型套接字为例
 let sppOption:socket.SppOptions = {uuid: '00001810-0000-1000-8000-00805F9B34FB', secure: false, type: socket.SppType.SPP_RFCOMM};
 try {
-    socket.sppConnect('XX:XX:XX:XX:XX:XX', sppOption, clientSocket);
+    socket.sppConnect('11:22:33:44:55:66', sppOption, clientSocket);
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 网络场景识别
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 网络质量 > 网络场景识别
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:36+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:cbd9eb7094ab4128576e25868efc7d14e41ffa094fcf793c209620507e384420
+scraped_at: 2026-12-01T17:19:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b7cc7ec8075979aaf611154ead27c5d5c2cedbd5b5af97ab2e0554ceff695650
 ---
 
 ## 场景介绍
@@ -49,8 +49,10 @@ content_hash: sha256:cbd9eb7094ab4128576e25868efc7d14e41ffa094fcf793c209620507e3
          });
        }
      });
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```
 3. 当应用业务流程结束，取消订阅监听网络场景识别信息。
@@ -58,7 +60,9 @@ content_hash: sha256:cbd9eb7094ab4128576e25868efc7d14e41ffa094fcf793c209620507e3
    ```typescript
    try {
      netQuality.off('netSceneChange');
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```

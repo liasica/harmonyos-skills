@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: TextTimer
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > TextTimer
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:13+08:00
+scraped_at: 2026-12-01T17:22:47+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:dbefaf478feb37d72a24b28e47aca8f228db730bdbda6f6cf7186c6b19d43e64
+content_hash: sha256:8176e1f7bfb202748ebf288bff00d802a304423326275e7092725c548650ef93
 ---
 
 TextTimer是通过文本显示计时信息并控制其计时器状态的组件，支持正向计时与倒计时两种模式，可自定义显示格式，适用于秒表、活动倒计时等需要展示时间流逝的场景。常用于倒计时场景，如考试倒计时、限时活动、运动计时等。
@@ -347,7 +347,7 @@ struct TextTimerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/qEl52Pt1Se2sohYjI-L6QA/zh-cn_image_0000002821759105.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0F2E1C84B1BDF91CC9A68288941D70ACDD988A7B094737ECA7D3383F4B222E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/qDinhmXOQiOvhM2Jbu9drw/zh-cn_image_0000002797993894.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE451E3960D05D123FB2850CBF7D1C8ECF45FB1F02036F74B4857C5C9B1A9A51)
 
 ### 示例2（设定文本阴影样式）
 
@@ -393,7 +393,7 @@ struct TextTimerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/yi0KMyKQR2OWS9x0br6cdg/zh-cn_image_0000002793039172.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=29C3B460DCE954666C3D4FCA30BFB31DCDC20C15A098FD3D361F0850B71896BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/zCccQntJRwy-TFL-C45t-g/zh-cn_image_0000002826633765.png?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=93E003A80EB71A61ADE8EA46B1F2107461430877D64E5E0197BD869BD69DC1E0)
 
 ### 示例3（设定自定义内容区）
 
@@ -472,7 +472,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/pc_IVEFVTAyNpwIItCKq_A/zh-cn_image_0000002792879202.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD97ABB79D8210873EC88A9D6EA49FC62937A3983BF6248E3A1FBC215D25947)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/vsfB5-K1TPeVvDJGBTRHCA/zh-cn_image_0000002826513827.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B5D2DDDA337A0ED72F8C347B0966CCD62EB043DB0342A82106CBF0318944A73)
 
 ### 示例4（创建之后立即执行计时）
 
@@ -506,7 +506,7 @@ struct TextTimerStart {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/DfNQz9YfRA6HR22jpUsvvA/zh-cn_image_0000002821839105.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=318898394E1C487510816FE998C70D1CD54722385FA7953782674D9F333C67AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Tdjkf3g5QjinFes__gr8kQ/zh-cn_image_0000002798153830.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=2766D10B085B5F0BCE467531CE23D735D03192D00779A5B9BCFC95BAF2D082FE)
 
 ### 示例5（设置文本样式）
 
@@ -560,7 +560,7 @@ struct TextTimerDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ApUC49lqT-KmSal_ikaf4w/zh-cn_image_0000002821759107.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFDC69B5AB7870FE217138F3B8FCC71BD819857A5696FF266E65F045080198DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/8XQZ5l8pTp2k7-P9NRExjg/zh-cn_image_0000002797993896.png?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC83E7551E55B405220D23DA4D0808FF69993AC5A2FCA5A12738FBFC4C72AB9D)
 
 ### 示例6（设置初始计时时间）
 
@@ -601,4 +601,4 @@ struct TextTimerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/WLdzG7GWQ4CqvN_3zupiKQ/zh-cn_image_0000002793039174.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=E044675A8F0FA65D09324F041A11A878E2ECD03F7A60E362590D6A5E2E7F7E7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/2TnMGQfhQUKqiSNUFR-c1Q/zh-cn_image_0000002826633767.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E9F5D6FA3C6F5D48C29414DC84AE858CD15281C106D9A31C0BD4FCC3D3E9039)

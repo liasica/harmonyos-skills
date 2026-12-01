@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avme
 title: avmedia_source.h
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 头文件 > avmedia_source.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:36+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:b97370b3c2888f6451c4cefd276cf60b72ebbdf994be1010e8f3a71faa34c876
+scraped_at: 2026-12-01T17:25:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:740044da277201e30374af22ccf28aace793afc9c7d1d67ddb3f179fd16574df
 ---
 
 ## 概述
@@ -468,6 +468,12 @@ OH_AVMediaSourceLoader *OH_AVMediaSourceLoader_Create(void)
 创建一个OH\_AVMediaSourceLoader实例。成功时返回OH\_AVMediaSourceLoader指针，失败时返回空指针。
 
 **起始版本：** 23
+
+**返回：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [OH\_AVMediaSourceLoader](capi-avmedia-source-oh-avmediasourceloader.md) | 函数执行结果。  成功时返回OH\_AVMediaSourceLoader指针。  失败时返回空指针。 |
 
 ### OH\_AVMediaSourceLoader\_Destroy()
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-appear
 title: 控制窗口外观 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 其他开发场景 > 控制窗口外观 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:16+08:00
+scraped_at: 2026-12-01T17:19:26+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:c1beaaa30afd2fbcb3878a848c922d83622e027be83e1a801ee59308b466aa66
+content_hash: sha256:7a626a118811c449c89e37ff5b6df779fce253f3db885db4a5eb032d88063270
 ---
 
 ## 场景介绍
@@ -31,12 +31,12 @@ content_hash: sha256:c1beaaa30afd2fbcb3878a848c922d83622e027be83e1a801ee59308b46
 
   掩码仅支持取值为整数0和整数1的二维数组输入，数组行数对应窗口高度，列数对应窗口宽度。整数0代表对应像素透明且不可交互，整数1代表对应像素不透明且可交互。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/71Wh78QMQJm-3Bhh8n14yg/zh-cn_image_0000002793037100.png?HW-CC-KV=V1&HW-CC-Date=20261121T010952Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABC76076A0E6A57D65F243B7A901B5AAA42BE4DA567984C2E036F21F6DBB6DFE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Gqjude9CRf-u2rw8ShNYJg/zh-cn_image_0000002826631697.png?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=52639C20FEFE66771C2260F5D403AC42956F7F1E8DC3A406A63D8C405E3A099F)
 * 从API版本26.0.0开始，支持使用[setWindowMaskWithAlpha()](../harmonyos-references/arkts-apis-window-window.md#setwindowmaskwithalpha)接口设置异形窗口的掩码。
 
   掩码支持取值在[0, 255]范围的数组输入，数组长度等于窗口宽度乘以窗口高度。整数0代表对应像素透明且不可交互，整数255代表对应像素不透明且可交互，0~255之间代表对应像素部分透明且可交互。此接口性能优于[setWindowMask()](../harmonyos-references/arkts-apis-window-window.md#setwindowmask12)，推荐使用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/aMVTwhK3TnG9qABB-bWTZg/zh-cn_image_0000002792877130.png?HW-CC-KV=V1&HW-CC-Date=20261121T010952Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C070B07FE521E1ED7953010CBBFD25E3214AF1E2B247A05D22F4DB250819B95)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/rAtML0heSHaM5XE_yGldXg/zh-cn_image_0000002826511757.png?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=47D12DD80848721FC716414E5AC584154862C19835B3E318B5739CA3FFF91EB4)
 
 此处以设置子窗口的异形窗口为例。此例主要实现以下效果：
 
@@ -99,7 +99,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/VTfdvvtqT5SiU3wvZjBx5w/zh-cn_image_0000002821837037.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010952Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C5F339A303F7753683FD847E8EE26E7879925057298E02196CA51A2A9CE0181)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/2cS2zD6sTX-2MXNV6CxrBw/zh-cn_image_0000002798151760.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=F009C00B458A132BE6FF88239796B770DA4A47CC213EF7EB71A755D89FC85ABD)
 
 ## 窗口阴影
 
@@ -130,7 +130,7 @@ struct Index {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/aRfwzQAuTTq7zHp0wWO0Bg/zh-cn_image_0000002821757039.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010952Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B65655C6AF9E0947F42BFF5F0C6ECB7B77AFD2B3C91967548E15E7AF22772D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/08-EMLueTe-xDAnlvEcEWA/zh-cn_image_0000002797991830.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=32020E4383DD3C5F26B41297282FD6DC0E49B9322F6E736807F627D1F01E40B2)
 
 ## 设置窗口圆角
 
@@ -159,7 +159,7 @@ struct Index {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/xncFNqPLRO-7ATm5RjuJPA/zh-cn_image_0000002793037102.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010952Z&HW-CC-Expire=31536000000&HW-CC-Sign=96E10B609B6DC4291DAAB0BCFBB301BCCD3B1ACF979D619CDAB839E4E5495C51)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/gC6UW_RhTKubmSNg7Zntzw/zh-cn_image_0000002826631699.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=26AC17B6452F219492E4BB27974A88C5F24C5034B5F4E21DF8E83F73C4FC9F08)
 
 ## 窗口背景色
 
@@ -177,7 +177,7 @@ struct Index {
 * 未调用[setWindowContainerColor()](../harmonyos-references/arkts-apis-window-window.md#setwindowcontainercolor20)或[setWindowContainerModalColor()](../harmonyos-references/arkts-apis-window-window.md#setwindowcontainermodalcolor)接口设置窗口容器区域背景色时，容器区域背景色默认跟随系统颜色模式：浅色模式下为'#FFF0F0F0'，深色模式下为'#FF1A1A1A'。
 * 需要在[loadContent()](../harmonyos-references/arkts-apis-window-window.md#loadcontent9-1)或[setUIContent()](../harmonyos-references/arkts-apis-window-window.md#setuicontent9-1)调用生效后才能设置背景色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/GmCwXMYtQL27vmN1IquDXw/zh-cn_image_0000002792877132.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010952Z&HW-CC-Expire=31536000000&HW-CC-Sign=854C2B1B8D641AF2A24EF720AC757FF454CEB57EEF268D5CCE2E74BACE2A8D6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/1U5Q9kMzRqaFS9P3HhQI-w/zh-cn_image_0000002826511759.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A6E2D426AC3FCA859198F4B1104A43515F14863FDF600701F43DCD59025843)
 
 此处以使用[setWindowBackgroundColor()](../harmonyos-references/arkts-apis-window-window.md#setwindowbackgroundcolor9)设置窗口内容区域背景色为例：
 

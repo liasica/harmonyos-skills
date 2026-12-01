@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-pac
 title: pac.json5隐私清单文件
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 附录 > pac.json5隐私清单文件
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:42+08:00
+scraped_at: 2026-12-01T17:21:20+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:8e7baee15bbeed497e021bdfea958d2ae542e09f7603e6446f036bd7341de645
+content_hash: sha256:2f01074ffdfa174f9febcd10c14ee7bd5dc2f391b44c16aa4208231a917b50bd
 ---
 
 ## 概述
@@ -22,11 +22,11 @@ content_hash: sha256:8e7baee15bbeed497e021bdfea958d2ae542e09f7603e6446f036bd7341
 
 * 开发App情况下，选中AppScope目录新建pac.json5文件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/-SqOno-dT02kIAYirhLfeQ/zh-cn_image_0000002808766437.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E249215D377201138D6A45E79396BF53ECEF0EAEC5574E86CB81E40BD314513)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/9aOBXnb-T5SRneE889POKQ/zh-cn_image_0000002821742919.png?HW-CC-KV=V1&HW-CC-Date=20261201T092119Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E2A78C7FE4092E34EFBB9927795F08348C5E5A407FDAB66B881034299BFDCE)
 
 * 开发HSP或HAR情况下，选中HSP或HAR模块目录新建pac.json5文件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/QfsbYeeKSk-qMdPk_asNxw/zh-cn_image_0000002779406878.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C4E07C285BD1D2A6B5AB0D5573094478030E70B7EDDF71CD67CCE401EFC2FE9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/rS-Pz2BtSTGXSyw34gp25g/zh-cn_image_0000002821742921.png?HW-CC-KV=V1&HW-CC-Date=20261201T092119Z&HW-CC-Expire=31536000000&HW-CC-Sign=E20AD0AB67C8DBC6A75775FFD907517E121E6E80228E2AB3EA2CF9DFF155D2F7)
 
 ## 配置文件结构
 

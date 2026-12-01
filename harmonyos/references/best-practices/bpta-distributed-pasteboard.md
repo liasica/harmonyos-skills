@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distribute
 title: 跨设备剪贴板常见场景
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 跨设备剪贴板常见场景
 category: best-practices
-scraped_at: 2026-11-24T12:47:42+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:7cf04874e1fae038b11a0d39f4c8e898859e03552db5c8446b5f4b83744c3198
+scraped_at: 2026-12-01T17:26:57+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:c00249016b2a9362868827da430a4b25eb3b52e39d87ac570fb45aae7d5b2491
 ---
 
 ## 概述
@@ -43,7 +43,7 @@ content_hash: sha256:7cf04874e1fae038b11a0d39f4c8e898859e03552db5c8446b5f4b83744
 
 用户在任意应用（如短信、浏览器等）中复制包含特定标识的文本（如活动口令、订单号或链接等），随后打开目标应用（如商城应用、服务应用），应用能自动识别复制文本中预设的关键字或编码。应用在校验关键字格式、时效性或用户权限通过后，弹窗或直接跳转至关联的活动页面、订单详情页或其他特定功能模块。例如用户复制短信中的活动链接，打开商城应用后自动跳转至促销活动页，无需手动搜索或点击多级菜单。
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/9f/v3/e69CRXAFRze64Tc98pUFpQ/zh-cn_media_0000002429043485.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044741Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D5BE25797D059F0FBB9B4C5D10559CA1A1498B2420DF1F072448F90B497EAE)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/f8/v3/P4DzqkeCSnCfT2Nv9E4-Jg/zh-cn_media_0000002429043485.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092656Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C5B371453604FD7A5447FA1E6ECA56D5483A425B5008B6DBE62DF9F1433FAE)
 
 **构建****数据存入剪贴板**
 
@@ -61,7 +61,7 @@ await systemPasteboard.setData(pasteData);
 
 首先，应用在启动时或从后台进入前台时，在[onPageShow()](../harmonyos-references/ts-custom-component-lifecycle.md#onpageshow)生命周期中检查系统剪贴板中是否包含URI类型数据。URI类型数据存在时检查权限ohos.permission.READ\_PASTEBOARD是否已授权。确认权限授权后，使用[getData()](../harmonyos-references/js-apis-pasteboard.md#getdata9)方法获取系统剪贴板内的数据，并使用[getPrimaryUri()](../harmonyos-references/js-apis-pasteboard.md#getprimaryuri7)方法获取单URI类型的数据。校验数据格式正确后，拉起弹窗询问用户是否需要执行跳转。
 
-```typescript
+```screen
 onPageShow(): void {
   let systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
   try {
@@ -101,7 +101,7 @@ checkPermissionGrant(): void {
   if (hasPermission) {
     let systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
     systemPasteboard.getData().then((pasteData: pasteboard.PasteData) => {
-      this.uri = pasteData.getPrimaryUri();
+      this.uri = pasteData.getPrimaryUri().replace('scheme://', '');
       if (this.uri === 'PageABuilder' || this.uri === 'PageBBuilder') {
         this.dialogControllerImage.open();
       }
@@ -119,46 +119,51 @@ checkPermissionGrant(): void {
 
 随着富文本数据接入不同设备，为了使复制的数据能够被更多的设备B识别，设备A需要将同一份数据的多种样式存入剪贴板中。如设备A图文混排的富文本数据可以按[纯文本类型（'text/plain'）](../harmonyos-references/js-apis-pasteboard.md#常量)、包含文字样式及图片的[HTML类型（'text/html'）](../harmonyos-references/js-apis-pasteboard.md#常量)、[纯图片类型（'pixelMap'）](../harmonyos-references/js-apis-pasteboard.md#常量)等多种类型存入剪贴板。设备B选择需要的类型读取对应类型的数据，然后实现粘贴操作。剪贴板支持的数据类型请参考[@ohos.pasteboard (剪贴板)](../harmonyos-references/js-apis-pasteboard.md#常量)。
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/d8/v3/wNkQV6K0QeCpf-N5CTyhpw/zh-cn_media_0000002429163385.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044741Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B7AFCD0CB9BDD9B465A7AB917698B6E6779A22737431AD1D9FE87B1916D68B)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/1e/v3/vYQRcVfDRvuA2A7vIO_4Gw/zh-cn_media_0000002429163385.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092656Z&HW-CC-Expire=31536000000&HW-CC-Sign=D470024676D5DD0ECD8671C016F80D1BC5D097C7A267C411F15376A2F10C93FB)
 
 **构建数据存入剪贴板**
 
 创建[PasteData](../harmonyos-references/js-apis-pasteboard.md#pastedata)类型对象pasteData，通过PasteData.[getRecord()](../harmonyos-references/js-apis-pasteboard.md#getrecord9)方法获取数据条目[PasteDataRecord](../harmonyos-references/js-apis-pasteboard.md#pastedatarecord7)。本示例中使用[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)组件实现富文本数据的初始化，开发者可以选择其他富文本实现方案读取粘贴富文本数据。使用初始化RichEditor组件[RichEditorStyledStringController](../harmonyos-references/ts-basic-components-richeditor.md#richeditorstyledstringcontroller12)控制器的[getStyledString()](../harmonyos-references/ts-basic-components-richeditor.md#getstyledstring12)方法获取富文本框内的数据。根据需要的数据类型，使用PasteDataRecord.[addEntry()](../harmonyos-references/js-apis-pasteboard.md#addentry14)方法向条目中添加多种类型的数据。最后，调用[setData()](../harmonyos-references/js-apis-pasteboard.md#setdata9)方法将包含多样式数据的对象pasteData存入系统剪贴板。需要注意，PasteDataRecord 仅支持单个PixelMap数据传输，如需传输多个PixelMap，需要向PasteData中存入多个PasteDataRecord分别保存PixelMap。
 
-```typescript
-let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_TEXT_PLAIN, '');
-let record: pasteboard.PasteDataRecord = pasteData.getRecord(0);
+```screen
+try {
+  let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_TEXT_PLAIN, '');
+  let record: pasteboard.PasteDataRecord = pasteData.getRecord(0);
 
-let styledString: StyledString = this.editController.getStyledString();
-let html: string = StyledString.toHtml(styledString);
+  let styledString: StyledString = this.editController.getStyledString();
+  let html: string = StyledString.toHtml(styledString);
 
-record.addEntry(pasteboard.MIMETYPE_TEXT_HTML, html);
-record.addEntry(pasteboard.MIMETYPE_TEXT_PLAIN, styledString.getString());
-const htmlSpans = this.pastePixelMapController.fromStyledString(styledString);
-if (!htmlSpans || htmlSpans.length < 1) {
-  return;
-}
-for (let i = 0; i < htmlSpans.length; i++) {
-  const span = htmlSpans[i];
-  if (!!(span as RichEditorImageSpanResult)?.valuePixelMap) {
-    const pixelMap = (span as RichEditorImageSpanResult)?.valuePixelMap;
-    record.addEntry(pasteboard.MIMETYPE_PIXELMAP, pixelMap);
-    break;
+  record.addEntry(pasteboard.MIMETYPE_TEXT_HTML, html);
+  record.addEntry(pasteboard.MIMETYPE_TEXT_PLAIN, styledString.getString());
+  const htmlSpans = this.pastePixelMapController.fromStyledString(styledString);
+  if (!htmlSpans || htmlSpans.length < 1) {
+    return;
   }
-}
+  for (let i = 0; i < htmlSpans.length; i++) {
+    const span = htmlSpans[i];
+    if (!!(span as RichEditorImageSpanResult)?.valuePixelMap) {
+      const pixelMap = (span as RichEditorImageSpanResult)?.valuePixelMap;
+      record.addEntry(pasteboard.MIMETYPE_PIXELMAP, pixelMap);
+      break;
+    }
+  }
 
-let systemPasteBoard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
-await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
+  let systemPasteBoard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
+  await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
+    hilog.error(0x0000, '[PasteBoard]',
+      `Failed to set pastedata. Code: ${err.code}, message: ${err.message}`);
+  });
+} catch (error) {
   hilog.error(0x0000, '[PasteBoard]',
-    `Failed to set pastedata. Code: ${err.code}, message: ${err.message}`);
-});
+    `Failed to copy. Code: ${error.code}, message: ${error.message}`);
+}
 ```
 
 **实现多样式数据读取**
 
 1. 数据写入系统剪贴板后，[使用粘贴控件](../harmonyos-guides/pastebutton.md)获得临时授权读取剪贴板数据。直接点击粘贴按钮，使用[getData()](../harmonyos-references/js-apis-pasteboard.md#getdata9)方法，即可直接读取系统剪贴板的内容。
 
-   ```typescript
+   ```screen
    PasteButton()
    // ...
      .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {
@@ -166,7 +171,7 @@ await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
          try {
            // ...
            let systemPasteBoard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
-           let gettedData = await systemPasteBoard.getData();
+           let gotData = await systemPasteBoard.getData();
            // ...
          } catch {
            (err: BusinessError) => {
@@ -178,7 +183,7 @@ await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
    ```
 2. 对于存储在系统剪贴板中的多样式数据，使用PasteDataRecord.[getValidTypes()](../harmonyos-references/js-apis-pasteboard.md#getvalidtypes14)方法获取剪贴板中数据类型与传入参数类型的交集的数据类型数组，交集结果表示请求的类型在剪贴板中存在。遍历数据类型数组，使用PasteDataRecord.[getData()](../harmonyos-references/js-apis-pasteboard.md#getdata14)方法获取对应类型的数据，通过不同RichEditor组件的控制器，实现不同类型数据的粘贴。请注意若剪贴板中不存在请求的数据类型，则对应类型的粘贴操作无法执行，对应RichEditor组件中内容不做更新。
 
-   ```typescript
+   ```screen
    PasteButton()
    // ...
      .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {
@@ -186,14 +191,14 @@ await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
          try {
            // ...
            let systemPasteBoard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
-           let gettedData = await systemPasteBoard.getData();
-           if (gettedData.getRecordCount() <= 0) {
+           let gotData = await systemPasteBoard.getData();
+           if (gotData.getRecordCount() <= 0) {
              return;
            }
 
            let isPastedSuccess: boolean = false;
-           for (let i = 0; i < gettedData.getRecordCount(); i++) {
-             let record = gettedData.getRecord(i);
+           for (let i = 0; i < gotData.getRecordCount(); i++) {
+             let record = gotData.getRecord(i);
              let targetTypes: string[] = [
                pasteboard.MIMETYPE_TEXT_HTML,
                pasteboard.MIMETYPE_TEXT_PLAIN,
@@ -248,7 +253,7 @@ await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
 
 允许文件粘贴时，通常需要使用进度条将抽象进程转化为可视化的动态变化，帮助用户快速了解当前进展。
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/fa/v3/rC-JgcceSBeW9gbrQfyhfQ/zh-cn_media_0000002395443772.mp4?HW-CC-KV=V1&HW-CC-Date=20261124T044741Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4387FB2F265039004D4DCD3B6F7DD4E9BA472E9DEB6A1BBE5D950EAFC07ECC8)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/55/v3/9NkGMhzyTzCc8IkdT2Ie1Q/zh-cn_media_0000002395443772.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092656Z&HW-CC-Expire=31536000000&HW-CC-Sign=6333AEAF0616565A6AC0BBFA993F8F6A2AD92D6BCBD4D784AB33329A7150F428)
 
 **构建****数据存入剪贴板**
 
@@ -258,10 +263,15 @@ await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
 let filesDir = uiContext?.getHostContext()!.filesDir;
 let fileFullName = filesDir + '/test1.txt';
 hilog.info(0x0000, '[ProgressBar]', 'The fileFullName of str is:' + fileFullName);
-let file = fileIo.openSync(fileFullName, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
-let writeLen = fileIo.writeSync(file.fd, VALUE_TEST_STRING_ELEMENT);
-hilog.info(0x0000, '[ProgressBar]', 'The size of str is: ' + writeLen);
-fileIo.closeSync(file);
+try {
+  let file = fileIo.openSync(fileFullName, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
+  let writeLen = fileIo.writeSync(file.fd, VALUE_TEST_STRING_ELEMENT);
+  hilog.info(0x0000, '[ProgressBar]', 'The size of str is: ' + writeLen);
+  fileIo.closeSync(file);
+} catch (error) {
+  hilog.error(0x0000, '[ProgressBar]',
+    `Failed to oprate fileIo. Code: ${error.code}, message: ${error.message}`);
+}
 let pasteData =
   pasteboard.createData(pasteboard.MIMETYPE_TEXT_URI, fileUri.getUriFromPath(fileFullName));
 
@@ -279,7 +289,7 @@ await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
 ```screen
 PasteButton()
 // ...
-  .onClick(async (event: ClickEvent, result: PasteButtonOnClickResult) => {
+  .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {
     if (result === PasteButtonOnClickResult.SUCCESS) {
       let systemPasteboard = pasteboard.getSystemPasteboard();
       let ProgressListener = (progress: pasteboard.ProgressInfo) => {
@@ -295,11 +305,15 @@ PasteButton()
         progressListener: ProgressListener
       };
       try {
-        await systemPasteboard.getDataWithProgress(params).then((data) => {
+        await systemPasteboard.getDataWithProgress(params).then((_data) => {
           hilog.info(0x0000, '[ProgressBar]', 'getDataWithProgress success');
-          fileIo.unlink(dstUri);
+          fileIo.unlink(dstUri).catch((error: BusinessError) => {
+            hilog.error(0x0000, '[ProgressBar]',
+              `unlink failed, cause code: ${error.code}, message: ${error.message}`);
+          });
         }).catch((error: BusinessError) => {
-          hilog.error(0x0000, '[ProgressBar]', 'getDataWithProgress failed,error: ' + JSON.stringify(error));
+          hilog.error(0x0000, '[ProgressBar]',
+            `getDataWithProgress failed, cause code: ${error.code}, message: ${error.message}`);
         })
       } catch (err) {
         hilog.error(0x0000, '[ProgressBar]',

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-page-gene
 title: 页面生成
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 页面生成
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:47+08:00
+scraped_at: 2026-12-01T17:21:27+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:9b504d23ea782de67ce583d48377392343f5d80811e9996d8ed3a279310cd4b6
+content_hash: sha256:ef568f54143f6c1b9398d282848fb150727351ba9dd91ebff58e4f343e8e25fd
 ---
 
 CodeGenie当前支持生成美食、旅游、购物、新闻和教育五大垂域的页面。通过自由输入、快捷模板、上传页面参考图片的方式生成应用/元服务可用的页面代码，生成结果支持实时预览，帮助开发者快速完成页面搭建。
@@ -21,19 +21,19 @@ CodeGenie当前支持生成美食、旅游、购物、新闻和教育五大垂�
    * 在对话框左下角下拉框选择**Generate UI Code****。**DevEco Studio 6.0.1 Beta1版本新增。
    * 在模块右键选择**New > Page** **>** **Generate Pages with AI**。DevEco Studio 6.0.2 Beta1版本新增。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/mrQqMiFvTv2Gxb9dYMd4ig/zh-cn_image_0000002808767091.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=957A9490CF7EA855409492816D38ACEF3F0120E24EADC789EBE79535A3D159A4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/9-WLhCLtQvKQXU_DlM5fJA/zh-cn_image_0000002821743921.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=F07D828DD07A8B6830227AB21DB4532C9B82E44079A6BE58BA2BA86B32D6020F "点击放大")
 2. 可以通过如下方式生成页面：
-   * 在对话框输入页面主题要求，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/kvGUSM-jQFa3x1b2bucF8Q/zh-cn_image_0000002808767089.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7E7C6FD99382816E09ED188E4844373A3998CC2E60A9B2A4864BB905433021B)图标，等待生成页面；
+   * 在对话框输入页面主题要求，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/DmVcWO4oQR23hg7LdGF6vQ/zh-cn_image_0000002793023980.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5EE7308B332157751F6930BA87011D275A7E83D406D70053E08DC37C31714C5)图标，等待生成页面；
    * 勾选模板中的APP分类（APP Category）和功能模块（Feature Modules），点击**Generate Prompt**，根据提示信息生成页面；
    * 点击对话框中 **@Add Context** **> Add Image**，直接上传一张页面参考图片，等待生成页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/5XfuY-7_RGGQwiIlDHWJew/zh-cn_image_0000002808767093.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E7482E85295EF253C5C69D6CF9C0730B8766F45A99B8DEB695C984CCB65077 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/loEHpphHQWaFuMMG1xqdzQ/zh-cn_image_0000002821823925.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=6063FB96DFED548DF00D959F9375A5F2154CA2588C619D6A7437BA4A50EF8086 "点击放大")
 3. 对生成的页面进行预览，预览时支持切换亮色和暗色模式；点击历史对话中的**Back to Current Session**回退到之前的页面；点击**Generate** **UI files**查看生成的UI文件内容；新增和修改页面/页面中的关键信息，通过多轮对话完善页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/OHSM-kXbRtSy2tDWiV8OFw/zh-cn_image_0000002808887179.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A3F2C3476E2720DB22D0F6EE50F909C5781F501884314064FFE9ED9B0FC8E7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/cJ7ENZf_QCyHiaS07vWAzQ/zh-cn_image_0000002793023978.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=56ABA6F95A42CA0FED7E9B56A627510D61C58E3132E84CE389D97AABBF48EEA7 "点击放大")
 4. 点击**Save to Project**，在弹窗中设置页面名称及指定页面所保存的模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/zBU9MDTVSJaHmwM1uF__jw/zh-cn_image_0000002808887175.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=1539C52D38BA9B9775BE59AE64D90E01FC0900319CE2E97B13BB399C87EF3885)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/bUONegi5SjucTKfBuHmCbA/zh-cn_image_0000002792864018.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB3E03B26E7136409A806E22FF4222041C648DF37EBAAB91088AF167A16C3C26)
 5. 点击**Next**将生成的代码文件及资源保存至工程中。弹窗中绿色文件为新增，蓝色文件表示该文件存在更改，点击**Finish**完成添加。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/p6FeIIHkQlm-UX6DA6x1fA/zh-cn_image_0000002808887177.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=11674616D2D3133523F4AB6616DCF781D91FE3D076ACC593419E157753055441)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/DpT8KjpLS8aIf65lM2iJgQ/zh-cn_image_0000002821743923.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=20E8CA364C81DA4831D4C9E1DE6A224C3DC012A2B6FE56F393E40E9C8F92F4BC)

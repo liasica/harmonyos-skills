@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Navigator
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 已停止维护的组件与接口 > Navigator
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:20+08:00
+scraped_at: 2026-12-01T17:22:59+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:d0318089f3fa4f6b5b44f98dc70216aa7025bef35fc599ee3cf25b0568f718e2
+content_hash: sha256:f7eacdc030c61c196364f10c7455896e65435537bcf4c20025638c9502e39820
 ---
 
 路由容器组件，提供路由跳转能力。
@@ -232,4 +232,4 @@ struct BackExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/v6g5H9uNSrSTD9puK3aQdQ/zh-cn_image_0000002821839373.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011419Z&HW-CC-Expire=31536000000&HW-CC-Sign=1633A3E43EA957999EB651D3EC789DEF59763F57B735A89AED2D39BFB9C7F62A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/MdmvbB8KT3S92NiDyeG1Zw/zh-cn_image_0000002798154090.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092258Z&HW-CC-Expire=31536000000&HW-CC-Sign=612E0BF9410529A8234F826BCFA7C31D93DBC07C07B85ACD8A55B9D5994E5ADC)

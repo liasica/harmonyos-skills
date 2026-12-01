@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-send-ext
 title: 发送语音播报消息
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 推送场景化消息 > 推送语音播报消息 > 发送语音播报消息
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:20:46+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:5881c4260d54dda80af3ea6f61a0677f39bcf090d2a8dfc9452572f40c96fe93
 ---
 

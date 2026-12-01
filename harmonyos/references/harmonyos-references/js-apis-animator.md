@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.animator (动画)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.animator (动画)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:54+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:e7524a87a402fc391ff4fde803b4642e97cf4b446e79e64a239aced2d085b09f
+scraped_at: 2026-12-01T17:22:16+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:bf7a3fd8221cdadac623b8cdd93300d15d0bbd739779705becf3f86ac0741d6c
 ---
 
 本模块提供组件动画效果，包括定义动画、启动动画和以相反的顺序播放动画等。
@@ -881,89 +881,75 @@ struct AnimatorTest {
 </div>
 ```
 
-```ts
-import { Animator as animator, AnimatorResult, AnimatorOptions } from '@kit.ArkUI';
-import { BusinessError } from '@kit.BasicServicesKit';
+```js
+import animator from '@ohos.animator';
 
-let DataTmp: Record<string, Animator> = {
-  'divWidth': 200,
-  'divHeight': 200,
-  'animator': animator
-}
-
-class Tmp {
-  data: animator = DataTmp
-  onInit: Function = () => {
-  }
-  show: Function = () => {
-  }
+let DataTmp = {
+    'divWidth': 200,
+    'divHeight': 200
 }
 
 class AnimatorState {
-  divWidth: number = 0
-  divHeight: number = 0
-  animator: AnimatorResult | null = null
+    constructor() {
+        this.divWidth = 0;
+        this.divHeight = 0;
+        this.animator = null;
+    }
 }
 
-(Fn: (v: Tmp) => void) => {
-  Fn({
+export default {
     data: DataTmp,
+    animatorState: null,
     onInit() {
-      let options: AnimatorOptions = {
-        duration: 1500,
-        easing: "friction",
-        delay: 0,
-        fill: "forwards",
-        direction: "normal",
-        iterations: 2,
-        begin: 200.0,
-        end: 400.0
-      };
-      let animatorState: AnimatorState = {
-        divWidth: 200,
-        divHeight: 200,
-        animator: null
-      }
-      animatorState.animator = animator.create(options);
+        let options = {
+            duration: 1500,
+            easing: "friction",
+            delay: 0,
+            fill: "forwards",
+            direction: "normal",
+            iterations: 2,
+            begin: 200.0,
+            end: 400.0
+        };
+        this.animatorState = new AnimatorState();
+        this.animatorState.animator = animator.create(options);
     },
     show() {
-      let resetOptions: AnimatorOptions = {
-        duration: 1500,
-        easing: "friction",
-        delay: 0,
-        fill: "forwards",
-        direction: "normal",
-        iterations: 2,
-        begin: 0,
-        end: 400.0,
-      };
-      let animatorState: AnimatorState = {
-        divWidth: 200,
-        divHeight: 200,
-        animator: null
-      }
-      try {
-        animatorState.animator = animator.create(resetOptions);
-        animatorState.animator.reset(resetOptions);
-      } catch (error) {
-        let message = (error as BusinessError).message
-        let code = (error as BusinessError).code
-        console.error(`Animator reset failed. Code: ${code}, message: ${message}`);
-      }
-      let _this = animatorState;
-      if (animatorState.animator) {
-        animatorState.animator.onFrame = (value: number) => {
-          _this.divWidth = value;
-          _this.divHeight = value;
+        let resetOptions = {
+            duration: 1500,
+            easing: "friction",
+            delay: 0,
+            fill: "forwards",
+            direction: "normal",
+            iterations: 2,
+            begin: 0,
+            end: 400.0,
         };
-        animatorState.animator.play();
-      }
+        if (!this.animatorState) {
+            this.animatorState = new AnimatorState();
+        }
+        let animatorState = this.animatorState;
+        try {
+            animatorState.animator = animator.create(resetOptions);
+            animatorState.animator.reset(resetOptions);
+        } catch (error) {
+            let message = error.message;
+            let code = error.code;
+            console.error(`Animator reset failed. Code: ${code}, message: ${message}`);
+        }
+        let _this = this;
+        if (animatorState.animator) {
+            animatorState.animator.onframe = (value) => {
+                _this.divWidth = value;
+                _this.divHeight = value;
+            };
+            animatorState.animator.play();
+        }
     }
-  })
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Ege7SalfReug32OYNv5EJA/zh-cn_image_0000002821758485.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011353Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFEB52EE3E105483AA38B940396F7768A78D5709B57E631CE02B476B1023AAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/b10GJbPERlGdIy6MFk_rpQ/zh-cn_image_0000002797993288.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A1F7C30A6644259891D6291D3B065C1C197748C9DA5C903166EF05F8D2E9BC)
 
 ### 基于ArkTS扩展的声明式开发范式
 
@@ -1135,7 +1121,7 @@ struct AnimatorTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Em7DcdcFQAmoNrUTUmqhHw/zh-cn_image_0000002793038548.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011353Z&HW-CC-Expire=31536000000&HW-CC-Sign=431B4ED9FC077BCC85357060DA56E12E1419728405EAD7DA3A59F924F6BD501A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/vBKSKiMITvKN-Y-EQXNVlg/zh-cn_image_0000002826633159.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0584C6932990C2B831174F7E74B8B52D55FB41D13BA6194551697667331B06)
 
 ### 位移动画示例（简易入参）
 
@@ -1236,4 +1222,4 @@ struct AnimatorTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/UGKD6cxpTQOfEo8DJEyE3A/zh-cn_image_0000002792878578.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011353Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCA7B9B0CF49420CA987A250E04130161038F199906F227A1A2D64C223F3115D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/d3ghajvzSIOjdFmkWfLUvA/zh-cn_image_0000002826513217.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E9CC9C691F641AA83D4E4F3C8218369E6A978029DA10351DC25FC16EA9816E)

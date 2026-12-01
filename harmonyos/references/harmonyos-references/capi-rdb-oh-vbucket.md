@@ -3,13 +3,13 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb-
 title: OH_VBucket
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 结构体 > OH_VBucket
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:43+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:dd711b9d0e40c481e526f06403e4d7703fe04efc418fcdf9786a52618e5e5f7f
+scraped_at: 2026-12-01T17:22:07+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fd59f0372ad7fcedb1844f555a41c472f0ad164ccaf547f0f494ff099ccc0877
 ---
 
 ```c
-typedef struct {...} OH_VBucket
+typedef struct OH_VBucket {...} OH_VBucket
 ```
 
 ## 概述

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/accessory-dev
 title: 配件接入
 breadcrumb: 指南 > 系统 > 网络 > Accessory Kit（配件接入服务） > 配件接入
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:39+08:00
+scraped_at: 2026-12-01T17:19:49+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:7d02bc28fc18d6c739fa5067b1d8ed1a9d8da0a2a13e74ad5127d14c954a04b4
+content_hash: sha256:f017ace732a1776c11f6d157ae2cc8a6ecba1abbc6a945d1de600e9c27a4facf
 ---
 
 本文档旨在帮助开发者为华为生态合作设备及其生态应用提供关联唤醒、系统服务关联、按需调度和安全授信管理等能力。
@@ -416,7 +416,7 @@ let result: number = connectManager.disconnect(attachId);
 
 下图梳理了正常流程和异常流程的情况，其中绿色实线为正常流程，红色虚线为异常流程；[accessEvent](../harmonyos-references/accessory-accessoryaccessmanager.md#accessevent)参考[accessoryAccessManager (配件接入管理)](../harmonyos-references/accessory-accessoryaccessmanager.md)中相关说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/vXrDHIJ4T1a_3QMjaRDVJw/zh-cn_image_0000002821757327.png?HW-CC-KV=V1&HW-CC-Date=20261121T011013Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB65D418F845433AD7B80A3BDB2E6DD87681D188ECC6290FA3DC20DF2A15304C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/770bORO2TnSsMXyt4d7vQA/zh-cn_image_0000002797992124.png?HW-CC-KV=V1&HW-CC-Date=20261201T091949Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3C08C5B2E8B358DD6AB31BDA63244F5FFEBC4A60C4B9F2E694E16413B6CE7D)
 
 * [showAccessPicker](../harmonyos-references/accessory-accessoryaccessmanager.md#showaccesspicker)回调的[accessEvent](../harmonyos-references/accessory-accessoryaccessmanager.md#accessevent)为0时，代表弹窗弹出，数据结构如下：
 

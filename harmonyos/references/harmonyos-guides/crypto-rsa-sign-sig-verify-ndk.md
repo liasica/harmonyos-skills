@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-si
 title: 使用RSA密钥对签名验签(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签 > 使用RSA密钥对签名验签(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:04+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:1f698f1dcec42d9df42b2b39737b67fad26186e9cdc583670356fd26603b41ab
+scraped_at: 2026-12-01T17:19:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ce82e2ece0c610c345837afd41c02ab539ef3f7f8aa989070c6e6eed40f18945
 ---
 
 对应的算法规格请查看[签名验签算法规格：RSA](crypto-sign-sig-verify-overview.md#rsa)。
@@ -286,6 +286,9 @@ OH_Crypto_ErrCode DoTestRsaSignatureRecover()
     }
     Crypto_DataBlob rawSignData = {.data = nullptr, .len = 0};
     ret = OH_CryptoVerify_Recover(verify, (Crypto_DataBlob *)&signBlob, &rawSignData);
+    if (rawSignData.data != nullptr) {
+        OH_Crypto_FreeDataBlob(&rawSignData);
+    }
     CleanupRsaRecoverResources(keyCtx, keyPair, verify);
     return ret;
 }

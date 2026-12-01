@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: marquee开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > marquee开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:14+08:00
+scraped_at: 2026-12-01T17:19:24+08:00
 doc_updated_at: 2026-09-01
-content_hash: sha256:75ceab72716c401d37fc7a44f4fb66970877c49577d1a9a0e064e45183cae140
+content_hash: sha256:dad58b6c7775c6295b7e2294757d0818140553cd2039a07abc9014fc5e8e4b6c
 ---
 
 marquee为跑马灯组件，用于展示一段单行滚动的文字。具体用法请参考[marquee](../harmonyos-references/js-components-basic-marquee.md)。
@@ -33,7 +33,7 @@ marquee为跑马灯组件，用于展示一段单行滚动的文字。具体用�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Pw0BNV-jRBO6Vr9klFMxTQ/zh-cn_image_0000002821836949.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=B93719FDAC1443E7899C276A2ECFDF4DF501EB28FA0698424955DCCC0F55ED5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/iYdYf9XEQ_e008JBNFo7Bw/zh-cn_image_0000002798151668.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CCB40510D9FCCA69412FB39451A2C0EFC81202C33CC001452088C3F7207BEE8)
 
 ## 设置属性和样式
 
@@ -70,7 +70,7 @@ marquee通过color和font-weight属性设置跑马灯中文本的颜色和字体
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/tKPl7NC2TCGKylbCRrYbQg/zh-cn_image_0000002821756951.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=D715483D9075F214D135F5EB8530847D752BDF5F55206C9D5DBB2140F7228827)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/hRHY9hjBRC2FxUilgyhY6Q/zh-cn_image_0000002797991740.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=2100062E63E75BEE45F22358465E272994B871C120ADB828081BAAC40D2C61B2)
 
 通过scrollamount、loop和direction属性实现跑马灯滚动时的移动距离、滚动次数和文字滚动方向。
 
@@ -148,7 +148,7 @@ export default {
 
 当loop的值小于等于零时，跑马灯marquee将连续滚动。如果loop未指定，则默认为-1。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/GQADQRkUREeZPiyC65-owg/zh-cn_image_0000002793037014.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=53B305F780B8D977D63D0260CBF35B271E72D677E3BBC784756DC4DF460C462D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/c8yC5vlMTIyysFqasbGk8w/zh-cn_image_0000002826631609.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=B583473B18319E012F8617F56F959ACD55274A6877039C53DE9F9111A4478DA3)
 
 ## 场景示例
 
@@ -229,4 +229,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/SDlZ3C9HT16aU8V3CqBTyA/zh-cn_image_0000002792877044.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=33FB4E473219583D0D996C91F0CB919A5F5EF2FB5F3D8096EF1598C52C427854)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/UbJbmSvKQuqHhbH8g6jILA/zh-cn_image_0000002826511669.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=94F6ABC1CC63EE74893BAFCF10BB088E27569945E0594EBE7FE03955E5A28E96)

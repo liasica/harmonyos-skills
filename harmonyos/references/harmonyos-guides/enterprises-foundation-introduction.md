@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprises-f
 title: Enterprise Foundation Kit简介
 breadcrumb: 指南 > 系统 > 基础功能 > Enterprise Foundation Kit（企业办公开发服务） > Enterprise Foundation Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:117ec53da8e6ee08a999bd038c070ba0be38530e42f366c5a483277f1f3a0927
+scraped_at: 2026-12-01T17:19:55+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6e2f4098cd0837b637ffe8a601abf7613ed06af0ed1113ef5a54b3ba88d621e5
 ---
 
-从API版本26.0.1开始，新增Enterprise Foundation Kit（企业办公服务）。
+从API版本26.0.1开始，新增Enterprise Foundation Kit（企业办公开发服务）。
 
 Enterprise Foundation Kit面向企业应用，提供组织生产力开发能力，助力企业开发者高效构建安全合规的企业应用。
 

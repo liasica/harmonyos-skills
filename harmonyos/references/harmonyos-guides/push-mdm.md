@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-mdm
 title: 推送MDM消息
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 推送场景化消息 > 推送MDM消息
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:29+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-01T17:20:46+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:5bb2c3ed760756e8c46db8040b069f6fc4ed433b5e775675bd81c8adbfac6630
 ---
 

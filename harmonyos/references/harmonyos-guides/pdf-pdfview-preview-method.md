@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-pdfview-p
 title: 设置PDF文档预览效果
 breadcrumb: 指南 > 应用服务 > PDF Kit（PDF服务） > PdfView预览组件 > 设置PDF文档预览效果
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:35+08:00
+scraped_at: 2026-12-01T17:20:45+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:ef18af048c614495e7de8fff1cf796f91f9216da74e5cd3c86a25c3e799ae604
+content_hash: sha256:c7c811ae771f704c4f2f87e597c7dac9ff1a60c70173816477d7a5892ebad645
 ---
 
 pdfViewManager为PDF文档提供了丰富的预览特性。
@@ -16,7 +16,7 @@ pdfViewManager为PDF文档提供了丰富的预览特性。
 
 **图1**：提供了双页预览布局，页面宽度适配和连续滚动的预览方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/hNMMSYxSRROil0IksMXt2w/zh-cn_image_0000002821758137.png?HW-CC-KV=V1&HW-CC-Date=20261121T011107Z&HW-CC-Expire=31536000000&HW-CC-Sign=6678B55F186E9688266A77918C0BC4D89869AFBACCB18D98A4CF737542E8823E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/X4KEByOASo6Re9thxhAZ1Q/zh-cn_image_0000002826632805.png?HW-CC-KV=V1&HW-CC-Date=20261201T092045Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ACAF8C7C7B511F80EA6E3F5D39834F6BC015949FD4DA30F0734463C79A0921A)
 
 ## 接口说明
 

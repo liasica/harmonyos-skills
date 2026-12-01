@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-w
 title: 通过sysTransOrderNo查询订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 签约代扣 > 查询代扣订单 > 通过sysTransOrderNo查询订单信息
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:04+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:8e912c0edd17366219a0fdb65503fab54bf03498b51dc285f8f38f00cbe8126b
+scraped_at: 2026-12-01T17:26:33+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2de0f6437286e7349202d14602dc19395091291bf9d5357ec2d9e68decda7e2e
 ---
 
 ## 功能介绍
@@ -78,7 +78,7 @@ PayMercAuth:
 | mercNo | 否 | String | 商户号。 |
 | appId | 否 | String | 应用ID。获取方式请参见[AppID管理及关联](../pay-docs/hwzf-appidguanli-0000001757041165.md)。 |
 | sysTransOrderNo | 否 | String | 华为支付系统订单号。 |
-| mercOrderNo | 是 | String | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最大长度46。 |
+| mercOrderNo | 是 | String | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最大长度为46。 |
 | orderStatus | 是 | String | 订单状态。  - TRX\_SUCCESS：交易成功  - TRX\_FAILED：交易失败  - TRX\_APPLY：交易处理中 |
 | payload | 否 | String | 预留信息，如商户请求时传递该参数，此时会原样返回。 |
 | currency | 是 | String | 交易币种单位，最大长度为3。  CNY （默认，当前仅支持该币种单位） |

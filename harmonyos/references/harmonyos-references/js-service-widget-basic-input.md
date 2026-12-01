@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: input
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 基础组件 > input
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:26+08:00
+scraped_at: 2026-12-01T17:23:06+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:9865fc0c21f7e84efca290c8d93642584c7a6d37c6b63459f26e7cdb2c7ce9b6
+content_hash: sha256:a80ebe8b8087004d6797a1fa0097294a211cfb2741cd455a3fccb5d0353e4bd5
 ---
 
 交互式组件，提供单选框功能。
@@ -72,4 +72,4 @@ content_hash: sha256:9865fc0c21f7e84efca290c8d93642584c7a6d37c6b63459f26e7cdb2c7
 
 **4\*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/-itRejP1Qbityr3CFCgoDg/zh-cn_image_0000002792879740.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011324Z&HW-CC-Expire=31536000000&HW-CC-Sign=C72CB8E5E2DBEBD718C7822E7D7AEBE1DFE81590BAC9F0217014AC9047E34F3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/hnzCD8-7T82PUH8XjSnyMw/zh-cn_image_0000002826514361.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092305Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A0757614455FB3F04A29B8FDF3CC57D22AE43431DF566747B123E9F679DEF21)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-
 title: AREngine_ARSemanticDensePointData
 breadcrumb: API参考 > 图形 > AR Engine（AR引擎服务） > C API > 头文件和结构体 > 结构体 > AREngine_ARSemanticDensePointData
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:40+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:20e314021c6bb132f547bdda49b01664752a8575eba205556f966e6433950828
+scraped_at: 2026-12-01T17:25:47+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8b7222ff23c9c877e755a525a552aae731b07836e1a01377ab2613c7c7f0545b
 ---
 
 ## 概述
@@ -30,10 +30,10 @@ content_hash: sha256:20e314021c6bb132f547bdda49b01664752a8575eba205556f966e64339
 | float [x](arengine-struct-arsemanticdensepointdata.md#x) | 当前点的X坐标。 |
 | float [y](arengine-struct-arsemanticdensepointdata.md#y) | 当前点的Y坐标。 |
 | float [z](arengine-struct-arsemanticdensepointdata.md#z) | 当前点的Z坐标。 |
-| int32\_t [r](arengine-struct-arsemanticdensepointdata.md#r) | 当前点的颜色，RGBA表示，这里是R的值。 |
-| int32\_t [g](arengine-struct-arsemanticdensepointdata.md#g) | 当前点的颜色，RGBA表示，这里是G的值。 |
-| int32\_t [b](arengine-struct-arsemanticdensepointdata.md#b) | 当前点的颜色，RGBA表示，这里是B的值。 |
-| int32\_t [a](arengine-struct-arsemanticdensepointdata.md#a) | 当前点的颜色，RGBA表示，这里是A的值。 |
+| int32\_t [r](arengine-struct-arsemanticdensepointdata.md#r) | 当前点的颜色，RGBA表示，这里是R的值，值是0~255的整数。 |
+| int32\_t [g](arengine-struct-arsemanticdensepointdata.md#g) | 当前点的颜色，RGBA表示，这里是G的值，值是0~255的整数。 |
+| int32\_t [b](arengine-struct-arsemanticdensepointdata.md#b) | 当前点的颜色，RGBA表示，这里是B的值，值是0~255的整数。 |
+| int32\_t [a](arengine-struct-arsemanticdensepointdata.md#a) | 当前点的颜色，RGBA表示，这里是A的值，值是0~100的整数。 |
 | float [confidence](arengine-struct-arsemanticdensepointdata.md#confidence) | 当前点的置信度。 |
 
 ## 结构体成员变量说明

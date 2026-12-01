@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avcodec-kit-i
 title: AVCodec Kit简介
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > AVCodec Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:58+08:00
+scraped_at: 2026-12-01T17:20:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:44bfba89189d0f54dd4e0487e7eafeb5824af61cf9c3cb05b765cbce838786f6
+content_hash: sha256:3d4b91fa679a691e63479541705384c23fd6a7c78a9cf8870dda968bc12fc1f1
 ---
 
 AVCodec Kit（Audio & Video Codec Kit，音视频编解码，封装，解封装）是媒体系统中的音视频的编解码、媒体文件的封装、解封装、媒体数据输入等原子能力。
@@ -54,7 +54,7 @@ AVCodec Kit（Audio & Video Codec Kit，音视频编解码，封装，解封装�
 
   视频编解码的逻辑如图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/FTJCj1Q7SsSzLcb9E3jGnA/zh-cn_image_0000002821837477.png?HW-CC-KV=V1&HW-CC-Date=20261121T011158Z&HW-CC-Expire=31536000000&HW-CC-Sign=65C5589A7A6404445AED03897FD47FD4A3F5B2F27539BF36A6D1760D65D814A8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Rfeubv9ASQaT5toT7FDW4w/zh-cn_image_0000002798152204.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E2545E6900FA9865D637C145A7F05ECAC04E603FC519C7F6DEF3F4A903AA64)
 
   具体开发指导请参考[视频解码Surface模式](video-decoding.md#surface模式)、[视频编码Surface模式](video-encoding.md#surface模式)。
 * 音频编解码
@@ -65,7 +65,7 @@ AVCodec Kit（Audio & Video Codec Kit，音视频编解码，封装，解封装�
 
   音频编解码逻辑如图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/11p2rWroSveNdAUz189W5g/zh-cn_image_0000002821757479.png?HW-CC-KV=V1&HW-CC-Date=20261121T011158Z&HW-CC-Expire=31536000000&HW-CC-Sign=896341EA74DFFD5D3F1F7B2498BBE823C99B1ABFE73DF960FE0EDD823B48FFD9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XNRfiRLtQF6PNjpkUjIdjQ/zh-cn_image_0000002797992278.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=75A6C0726644C0DA5906D2772C3DF2644B77C68A0FCEC2B9C31F598E217C32A7)
 
   具体开发指导请参考[音频解码](audio-decoding.md)、[音频编码](audio-encoding.md)。
 * 文件封装与解封装
@@ -76,7 +76,7 @@ AVCodec Kit（Audio & Video Codec Kit，音视频编解码，封装，解封装�
 
   文件封装、解封装逻辑如图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/_248g9B5QkilDscN_HXi_Q/zh-cn_image_0000002793037542.png?HW-CC-KV=V1&HW-CC-Date=20261121T011158Z&HW-CC-Expire=31536000000&HW-CC-Sign=8444328F2CBD58FC13C012E6392EE90F6E0DFC8816156BE8966AF50F17118F76)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/3MnpvTVpRMew7vSL6JXSrQ/zh-cn_image_0000002826632145.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6DACED6EE7004F0F61736C69E446B0F2C5430E0735B996C65888F4404BA9783)
 
   具体开发指导请参考[媒体数据封装](audio-video-muxer.md)和[媒体数据解封装](audio-video-demuxer.md)。
 

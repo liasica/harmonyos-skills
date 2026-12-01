@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用冻屏事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用冻屏事件 > 订阅应用冻屏事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:46+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-01T17:20:02+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:1df045d507c0f96686d2b63c0ecb73316dd6241b01a65e4e18f7c763d39659a6
 ---
 

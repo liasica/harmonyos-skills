@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: input开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > input开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:14+08:00
+scraped_at: 2026-12-01T17:19:23+08:00
 doc_updated_at: 2026-04-13
-content_hash: sha256:07619235bee8f37c6536600cec2dc8016646737a90422d3076115c7aa562e222
+content_hash: sha256:4532f1bdfb032c0d6819b61e74ca1528eee8f973ab19f7eea548a080638ac15b
 ---
 
 input是交互式组件，用于接收用户数据。其类型可设置为日期、多选框和按钮等。具体用法请参考[input API](../harmonyos-references/js-components-basic-input.md)。
@@ -35,7 +35,7 @@ input是交互式组件，用于接收用户数据。其类型可设置为日期
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/_qAaK1HvSUKM5BtGLzOI1w/zh-cn_image_0000002792877020.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=35943F732318527EA171DB0E9BA8D38F4FF17C422FD1B89D5C244370BDC0E4E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/sjfFhIhoSvuKOFo35txgQQ/zh-cn_image_0000002826511645.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6E591A3E55A6DCA98023358F471FC17FCBA9C082EEA988D6FDED64CA1FF4040)
 
 ## 设置input类型
 
@@ -104,7 +104,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/IbSLSJQSQj-urj5xFe5hMA/zh-cn_image_0000002821836927.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=515AFDEA705351A69865DBF779C99AF3346EE59F9E20C95981BD64C6F5642BC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/CvxiG5I4QWeCgJSiGvVrDA/zh-cn_image_0000002798151646.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=18AC4B0CD2CAEFEAB565E47000E73DBEBAD2ACFA39766270F2DE3EBDBA661FF9)
 
 **说明** 
 
@@ -160,7 +160,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/4ujH0AU7T96t-HyQ0bC84A/zh-cn_image_0000002821756929.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=0534D8B0966B2FE6675F11BCF15F4F1FDD3EADDD12A08188D628A15E973E52E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/njlwD_XhShmxLXnxGRZEYQ/zh-cn_image_0000002797991716.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=592F7C76D1B1A0EE49E39EB79E5154283BAA2AFCC9AE18BAF9ACC695CB5A51B6)
 
 ## 设置输入提示
 
@@ -227,7 +227,7 @@ import promptAction from '@ohos.promptAction'
  }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/qqubSO5qSKm_k2tFgCC3tA/zh-cn_image_0000002793036992.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E097B3F1A860BCA90F1F44345475BA72CAFBD5FFE20457ABE49E60F1830813A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/16Gulu1uSmal9epEci72lw/zh-cn_image_0000002826631587.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E149020703CC76F20144DB6A58D5D82395E41B0FE29C6845C99B0E4231748F7)
 
 **说明** 
 
@@ -309,4 +309,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/G7ufvqmBRtm9_rAzo5PAiw/zh-cn_image_0000002792877022.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC05CE813B2E58C06B8A03C4AE1A510D9ABD665D8BD1578BBC168BF5B69FD969)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/U3LEfg6iSLytcDRC9fKn7g/zh-cn_image_0000002826511647.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=855EAC487B74A9396E6D6B46AD4F3BB36AE291377C9FF189A59373BCD4B2AD39)

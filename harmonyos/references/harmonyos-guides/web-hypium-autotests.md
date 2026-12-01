@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-hypium-au
 title: 使用Hypium实现ArkWeb自动化测试
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web调试维测 > 使用Hypium实现ArkWeb自动化测试
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:19+08:00
+scraped_at: 2026-12-01T17:19:29+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:03e7c4b70bc21d56ac5ae581d3300e52129cba1bad715b14aef8ea6c18248841
+content_hash: sha256:87ba7cc813ac9f4d75b80f09ef0a83bff92f9b63b58c58b43069bdd30c4fa635
 ---
 
 ## 概述
@@ -48,7 +48,7 @@ self.web_tools.set_chromedriver_exe_search_path(r"D:\WebAutoTest\resource\web_de
 
 * 使用set\_chromedriver\_exe\_search\_path方法指定chromedriver所在文件夹的路径时，下层文件夹命名规则为chromedriver\_版本号，参考下图。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/tTgRqUofSUuiZtzhzG6lvw/zh-cn_image_0000002793037164.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0EDB846EF84302E8DB3B709591CD6687838BA07F2A974094EB04033C0518CF0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/nSlS1s6PSQyHhD_mbMmp7Q/zh-cn_image_0000002826631765.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D7B09A05C15EF974352150786908EEACEAB7EF76F0447089D031516BD08AD57)
 
 ## 示例代码
 

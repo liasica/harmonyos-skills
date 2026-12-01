@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-c-ar
 title: 管理AR会话（C/C++）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 管理AR会话 > 管理AR会话（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:23:03+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:5611e5f7d15c7a4f81915a3966d78edb5fcdb0ded89fbe0df7704845482f4505
+scraped_at: 2026-12-01T17:20:19+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5b3184950aa1dd39bb4618fa5f0bb0e6f76583d4d7c72f34b686cc7d92ec0b92
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/harmonyos_samples/arengine_-sample-code_-clientdemo_cpp)。
@@ -60,7 +60,7 @@ HMS_AREngine_ARConfig_Destroy(arConfig);
 
 ## 销毁AR会话
 
-应用结束时，调用[HMS\_AREngine\_ARSession\_Destroy](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arsession_destroy)函数销毁当前的AR会话。
+应用结束前，调用[HMS\_AREngine\_ARSession\_Destroy](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_arsession_destroy)函数销毁当前的AR会话。
 
 ```
 HMS_AREngine_ARSession_Destroy(mArSession);

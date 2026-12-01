@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 小游戏支付
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 基础游戏服务（必选） > 小游戏 > 小游戏支付
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:23+08:00
+scraped_at: 2026-12-01T17:20:33+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:7c69c05427836cc76e73bcf22c94e935da14e6768b73bba8dc1933ef320af96e
+content_hash: sha256:ef316a4ba53dfdddc8efa46a5e68cfbd0052a8e062d42628961c0afaa1623e14
 ---
 
 小游戏接入基础游戏服务的小游戏支付API后，支持在小游戏内提供付费商品，玩家可以在小游戏内进行购买。
@@ -18,7 +18,7 @@ content_hash: sha256:7c69c05427836cc76e73bcf22c94e935da14e6768b73bba8dc1933ef320
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/DxcdoIHDQhSubA8GtK02rQ/zh-cn_image_0000002792878008.png?HW-CC-KV=V1&HW-CC-Date=20261121T011223Z&HW-CC-Expire=31536000000&HW-CC-Sign=2521A833CAD32E3E81F1EBDE9B60C9E7DFA88F4F5F0230C9ED3750F7829488A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/5zSictHxQI-bVFPHIBpUKA/zh-cn_image_0000002798152646.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0063C200CB2CBFD15057D2F93A6C3C19C211AC04C305131C413EA6F9D6375F2)
 
 1. 玩家在小游戏内购买商品。
 2. 小游戏调用[miniGamePay()](../harmonyos-references/gameservice-gameplayer.md#gameplayerminigamepay)向Game Service Kit发起支付请求。

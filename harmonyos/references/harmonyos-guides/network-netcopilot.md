@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/network-netco
 title: netcopilot工具
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > netcopilot工具
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:42+08:00
-doc_updated_at: 2026-04-20
-content_hash: sha256:14a206de86e2ddfa074190b49b8ba75d02808c73b1fd2cc17c65e4d7abe49eb4
+scraped_at: 2026-12-01T17:20:05+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:43a005fcd9929065a4bca111c2f1ce957bb21b3a17fa22e5db92d162c841a620
 ---
 
-netcopilot是一款帮助开发者进行网络模拟的工具，通过hdc命令行直接调用网络领航员接口，执行网络领航员请求，目前已支持预置场景场景调用和自定义场景调用。
+netcopilot是一款帮助开发者进行网络模拟的工具，通过hdc命令行直接调用网络领航员接口，执行网络领航员请求，目前已支持预置场景调用和自定义场景调用。
 
 **说明** 
 

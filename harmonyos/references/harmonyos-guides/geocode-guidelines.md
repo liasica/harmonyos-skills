@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/geocode-guide
 title: 正地理编码与逆地理编码开发指导
 breadcrumb: 指南 > 应用服务 > Location Kit（位置服务） > 正地理编码与逆地理编码开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:28+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f1a628c56d5fbb39edd164e1a6f84d865d77ed27ee2863c498ae388fc115daed
+scraped_at: 2026-12-01T17:20:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:918477cf41ecd2912b85e0fdd14b8b3bc422a7645109d1430ba2bb2e8e300a21
 ---
 
 ## 场景概述
@@ -35,60 +35,72 @@ content_hash: sha256:f1a628c56d5fbb39edd164e1a6f84d865d77ed27ee2863c498ae388fc11
 
 1. 导入geoLocationManager模块，所有与正地理编码和逆地理编码能力相关的功能API，都是通过该模块提供的。
 
-   ```ts
+   ```typescript
    import { geoLocationManager } from '@kit.LocationKit';
    ```
-2. 查询正地理编码与逆地理编码服务是否可用。
+2. 定义地理编码参数。
+
+   ```typescript
+   let latitude: number = 31.12;
+   let longitude: number = 121.11;
+   let description: string = '上海市浦东新区张江路';
+   ```
+3. 查询正地理编码与逆地理编码服务是否可用。
 
    * 调用isGeocoderAvailable查询正地理编码与逆地理编码服务是否可用，如果服务可用再继续进行步骤3。如果服务不可用，说明该设备不具备地理编码与逆地理编码能力，请勿使用相关接口。
 
-     ```ts
-     import { geoLocationManager } from '@kit.LocationKit';
+     ```typescript
      try {
-         let isAvailable = geoLocationManager.isGeocoderAvailable();
-         if (!isAvailable) {
-             console.error("current device do not support geocoder");
-         }
+       let isAvailable = geoLocationManager.isGeocoderAvailable();
+       if (!isAvailable) {
+           console.error('current device do not support geocoder');
+       }
+       // ...
      } catch (err) {
-         console.error("errCode:" + err.code + ", message:"  + err.message);
+       console.error('errCode:' + err.code + ', message:'  + err.message);
+       // ...
      }
      ```
-3. 获取转化结果。
+4. 获取转化结果。
 
-   * 调用getAddressesFromLocation，把经纬度坐标转化为地理编码（即位置信息）。应用可以获得与此坐标匹配的[GeoAddress](../harmonyos-references/js-apis-geolocationmanager.md#geoaddress)（地理编码地址信息）列表，应用可以根据实际使用需求，读取相应的参数数据。
+   * 调用getAddressesFromLocation，把经纬度坐标转化为与此坐标匹配的[GeoAddress](../harmonyos-references/js-apis-geolocationmanager.md#geoaddress)（地理编码地址信息）列表。
 
-     ```ts
-     let reverseGeocodeRequest:geoLocationManager.ReverseGeoCodeRequest = {"latitude": 31.12, "longitude": 121.11, "maxItems": 1};
+     ```typescript
+     let reverseGeocodeRequest: geoLocationManager.ReverseGeoCodeRequest = {'latitude': latitude, 'longitude': longitude, 'maxItems': 1};
      try {
-         if (geoLocationManager.isGeocoderAvailable()) {
-           geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, (err,data) => {
-             if (err) {
-               console.error("getAddressesFromLocation errCode:" + err.code + ", message:"  + err.message);
-             } else {
-               console.info('getAddressesFromLocation data: ' + JSON.stringify(data));
-             }
-           });
-         }
+       if (geoLocationManager.isGeocoderAvailable()) {
+         geoLocationManager.getAddressesFromLocation(reverseGeocodeRequest, (err,data) => {
+           if (err) {
+             console.error('getAddressesFromLocation errCode:' + err.code + ', message:'  + err.message);
+           } else {
+             console.info('getAddressesFromLocation data: ' + JSON.stringify(data));
+           }
+           // ...
+         });
+       }
      } catch (err) {
-         console.error("errCode:" + err.code + ", message:"  + err.message);
+       console.error('errCode:' + err.code + ', message:'  + err.message);
+       // ...
      }
      ```
    * 调用getAddressesFromLocationName把地理编码（即位置信息）转化为经纬度坐标。
 
-     ```ts
-     let geocodeRequest:geoLocationManager.GeoCodeRequest = {"description": "上海市浦东新区张江路", "maxItems": 1};
+     ```typescript
+     let geocodeRequest: geoLocationManager.GeoCodeRequest = {'description': description, 'maxItems': 1};
      try {
-         if (geoLocationManager.isGeocoderAvailable()) {
-           geoLocationManager.getAddressesFromLocationName(geocodeRequest, (err, data) => {
-             if (err) {
-               console.error("getAddressesFromLocationName errCode:" + err.code + ", message:"  + err.message);
-             } else {
-               console.info('getAddressesFromLocationName data: ' + JSON.stringify(data));
-             }
-           });
-         }
+       if (geoLocationManager.isGeocoderAvailable()) {
+         geoLocationManager.getAddressesFromLocationName(geocodeRequest, (err, data) => {
+           if (err) {
+             console.error('getAddressesFromLocationName errCode:' + err.code + ', message:'  + err.message);
+           } else {
+             console.info('getAddressesFromLocationName data: ' + JSON.stringify(data));
+           }
+           // ...
+         });
+       }
      } catch (err) {
-         console.error("errCode:" + err.code + ", message:"  + err.message);
+         console.error('errCode:' + err.code + ', message:'  + err.message);
+         // ...
      }
      ```
 

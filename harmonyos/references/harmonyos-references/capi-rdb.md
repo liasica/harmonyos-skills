@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb
 title: RDB
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 模块 > RDB
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:11+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:c2ad1617b273a79626c51cea3c473fac46da2b976d7ab910b5cd300ec8d8d193
+scraped_at: 2026-12-01T17:22:03+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:749d4b84076cfb55cee9a4f5bf66d65e5b54da307075517d00f6e2aae7a2d96c
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:c2ad1617b273a79626c51cea3c473fac46da2b976d7ab910b5cd300ec8d
 
 关系型数据库定义了一系列数据类型，可以对数据进行增删改查。
 
-**起始版本：** 11
+**起始版本：** 10
 
 ## 文件汇总
 

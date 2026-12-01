@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 开发准备
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏资源加速服务 > 资源包后台下载 > 开发准备
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:50:21+08:00
-doc_updated_at: 2026-07-28
+scraped_at: 2026-12-01T17:20:23+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:eb285dca8a28dabc8e344f7b4ec884225d098da8cebf199ca2bf8f71a89543d9
 ---
 

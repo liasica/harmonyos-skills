@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/hmaf-a2a-
 title: A2A (A2A协议)
 breadcrumb: API参考 > AI > Agent Framework Kit（智能体框架服务） > ArkTS API > A2A (A2A协议)
 category: harmonyos-references
-scraped_at: 2026-09-05T06:21:31+08:00
-doc_updated_at: 2026-09-04
-content_hash: sha256:7c7a07892554192228819d5385c7ced62041ca0873327dc9c591bf4658ca12eb
+scraped_at: 2026-12-01T17:26:44+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:bcde4a2562e99e5a6b57b8452fa554733ff845fdc206e571573dda19c2489256
 ---
 
 本模块提供A2A（Agent to Agent）协议的服务端实现能力，包括创建A2A Server实例、处理客户端请求、管理任务状态和Artifact（智能体执行任务的产物）等。
@@ -96,7 +96,7 @@ A2A Server收到客户端请求后，触发智能体执行的事件回调函数�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| method | string | 是 | 智能体操作类型。包括以下取值：  'Execute'：触发执行操作。小艺发送"对话交互"、"长任务陪伴"、"UI控制陪伴"或"原生控制"等消息时触发，此时客户端使用的方法为"SendMessage"或"SendStreamingMessage"。智能体应从context中读取必要信息，通过updateStatus更新任务状态，并通过addArtifact返回产物。一旦状态更新为非WORKING或非SUBMITTED状态，则认为本次执行完成。  'Cancel'：触发取消操作。当客户端发送"CancelTask"请求时触发。智能体应尝试停止context中指定的任务。  'PerceptionSuggest'：触发感知建议操作。小艺在初始化期间使用此方法获取智能体的感知建议chips。智能体应从context中读取必要信息，通过updateStatus更新任务状态，并通过addArtifact返回产物。一旦状态更新为非WORKING或非SUBMITTED状态，则认为本次执行完成。详见[感知建议chips](../service/agent2agent-chips-0000002660585431.md)。  'GetOpening'：获取应用开场白操作。小艺在初始化期间使用此方法从应用的智能体获取开场白。  其他A2A方法：有关支持的A2A消息指令完整列表，请参见[A2A消息指令定义](../service/agent2agent-message-0000002630186256.md)。 |
+| method | string | 是 | 智能体操作类型。包括以下取值：  'Execute'：触发执行操作。小艺发送"对话交互"、"长任务陪伴"、"UI控制陪伴"或"原生控制"等消息时触发，此时客户端使用的方法为"SendMessage"或"SendStreamingMessage"。智能体应从context中读取必要信息，通过updateStatus更新任务状态，并通过addArtifact返回产物。一旦状态更新为非WORKING或非SUBMITTED状态，则认为本次执行完成。  'Cancel'：触发取消操作。当客户端发送"CancelTask"请求时触发。智能体应尝试停止context中指定的任务。  'PerceptionSuggest'：触发感知建议操作。小艺在初始化期间使用此方法获取智能体的感知建议chips。智能体应从context中读取必要信息，通过updateStatus更新任务状态，并通过addArtifact返回产物。一旦状态更新为非WORKING或非SUBMITTED状态，则认为本次执行完成。详见[感知建议chips](../doccenter-celia/agent2agent-chips-0000002735604998.md)。  'GetOpening'：获取应用开场白操作。小艺在初始化期间使用此方法从应用的智能体获取开场白。  其他A2A方法：有关支持的A2A消息指令完整列表，请参见[A2A消息指令定义](../doccenter-celia/agent2agent-message-0000002735764872.md)。 |
 | context | [RequestContext](hmaf-a2a-protocol.md#requestcontext) | 是 | 请求上下文对象。 |
 
 ## ProxySender

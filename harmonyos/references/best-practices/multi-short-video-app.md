@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-short-vid
 title: 多设备短视频界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备短视频界面
 category: best-practices
-scraped_at: 2026-11-24T12:47:49+08:00
+scraped_at: 2026-12-01T17:27:03+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:6b155b466bb65c7f07aa4ee7ee6dafbe5e6dfa2de22bb08d25799d14eaddd3f7
+content_hash: sha256:5cc4122e75d0c36a66160fb1366f2da41c62692d512469da3d57a3fce3a1ce59
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:6b155b466bb65c7f07aa4ee7ee6dafbe5e6dfa2de22bb08d25799d14ead
 
 短视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[短视频](../design-guides/responsive-design-examples1-0000001957369849.md#section286164710457)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/YgfWbIm-TM-4e6vMy1mC3g/zh-cn_image_0000002622296745.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE3493C5696F10291E4E880FA119D0813B7EF06EF18F65B2A449D1B12BF87B0F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/b-UG97vwTMWdH3NqXcj2LA/zh-cn_image_0000002622296745.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=957AA0BC244B0D23D728F0F6D3602CC3F71CF128F69E075C45DF2F003D9E3B80 "点击放大")
 
 ## 工程管理
 
@@ -266,7 +266,7 @@ content_hash: sha256:6b155b466bb65c7f07aa4ee7ee6dafbe5e6dfa2de22bb08d25799d14ead
 
 短视频应用首页主要为推荐精品短视频。根据功能设计，将应用首页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/FwZjt14wTzWr-G-pFUb4yw/zh-cn_image_0000002591977212.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA44C91B0DAED3441F06E55D0544998BF26C2CEFDF2C88CD2A0DD7F20422430 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/GT1-yOisTQ2t6hzK-MD5kQ/zh-cn_image_0000002591977212.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=299C92FFD82438E93F016BA6A1F35292F50527BDDB4B414B3C1E6D437D7CA2B4 "点击放大")
 
 **界面开发**
 
@@ -294,7 +294,7 @@ content_hash: sha256:6b155b466bb65c7f07aa4ee7ee6dafbe5e6dfa2de22bb08d25799d14ead
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/DFZlJBXISaWJJxt5huQI-w/zh-cn_image_0000002622296757.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E43590B105C94495F1CC88A152E2CE6BC8054C9174D70F38FA0F8F3C1EB39E9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/RizCjiAvTnWJy0DAR_qhvw/zh-cn_image_0000002622296757.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A56E7D2598FA19A0ACF23975EE17FDDF696B5302894EFBF01E2179811E75CC "点击放大")
 
 **界面开发**
 
@@ -319,7 +319,7 @@ content_hash: sha256:6b155b466bb65c7f07aa4ee7ee6dafbe5e6dfa2de22bb08d25799d14ead
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/G3Tmr1npSKKdhvahR0woqA/zh-cn_image_0000002622336875.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=128C9E24C510C20D2F046D8AC9DFE69DEC1D811C8EF194C1CD9411B351D93B6E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/icqLShhpSwKH3kXfbIyUIw/zh-cn_image_0000002622336875.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC1F27E827AE32078C2BD3BE9285D97711D4DEC547FA0248D2B9C070A1747161 "点击放大")
 
 **界面开发**
 

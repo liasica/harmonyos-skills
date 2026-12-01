@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-desktop-sh
 title: 桌面快捷方式
 breadcrumb: 最佳实践 > 应用框架 > 程序包结构 > 桌面快捷方式
 category: best-practices
-scraped_at: 2026-11-24T12:47:44+08:00
+scraped_at: 2026-12-01T17:26:59+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:6f46efb28cde1a3f23062aaf2e7ae174f7b3d7afd5ef640c8aae7dfec6339528
+content_hash: sha256:986f798e2659750b7ce6182eee9b035ae80317adf4b7ffed99e39eab41cde3f4
 ---
 
 ## 概述
@@ -20,10 +20,10 @@ content_hash: sha256:6f46efb28cde1a3f23062aaf2e7ae174f7b3d7afd5ef640c8aae7dfec63
 
 * 点击快捷方式入口列表中的“回家”项，即可快速打开地图应用，开启从当前位置到家的导航路线选择。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Xuw2ikPKQdCdz6Pa54LeTg/zh-cn_image_0000002229451729.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=625581FFC27EB0F110476B223F28E821735406D82E76F2C7144A1F8A12907C63 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/PBQKHFwoRYKvP8AIQTT9iw/zh-cn_image_0000002229451729.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AE63CDCAF924B5AE11F68E1698750E3A56D1B97940BEADF9358779A1AC3ABF2 "点击放大")
 * 长按快捷方式入口列表中的“回家”项，可将其拖动至桌面，点击桌面对应图标，即可开启从当前位置到家的导航路线选择。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/Lj2Wq3oMQC6hTjWqgMEpvw/zh-cn_image_0000002229451733.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=607C914E5E3F8E682704C267CB89BBD2D7DA245E9C356B9B14E6CE736E233870 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/XVdHAZYYQ2mvKy8wiGkA9w/zh-cn_image_0000002229451733.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=8004B9BE55D0447FCBF59E5379A6E6CAB644E6BC7C906D596AE315C9580C7B0C "点击放大")
 
 **说明** 
 

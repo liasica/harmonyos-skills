@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: qrcode
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 基础组件 > qrcode
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:25+08:00
+scraped_at: 2026-12-01T17:23:05+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:8d4be4e33bc5d0e12c4734cb33cb5f43d84e777c9f570d2e6a05d0f6634c3bd3
+content_hash: sha256:79b7c27beccace7935f2fb18360d7d974fe7e2c9385ade7a94d3e496f0e948c9
 ---
 
 生成并显示二维码。
@@ -123,4 +123,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/7Akj6OqBQaSZJ3hmU2qPJQ/zh-cn_image_0000002821839625.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011323Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A6FBC7E2ACB8D67F403D6351F100F8B17D5FFBDAA5531158704736D6C3EE5CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/gqWWVKdeTFCmpT0otB6fVg/zh-cn_image_0000002798154342.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092304Z&HW-CC-Expire=31536000000&HW-CC-Sign=113BC3BC09298DE38F3C285066F3A86EFB314FF82605E7FEC0DF99BCE67CB476)

@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/dataguard-recoverykey
-title: recoveryKey（企业恢复密钥）
-breadcrumb: API参考 > 系统 > 安全 > Enterprise Data Guard Kit（企业数据保护服务） > ArkTS API > recoveryKey（企业恢复密钥）
+title: recoveryKey (企业恢复密钥)
+breadcrumb: API参考 > 系统 > 安全 > Enterprise Data Guard Kit（企业数据保护服务） > ArkTS API > recoveryKey (企业恢复密钥)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:23+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:24:02+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:b856f9520d5ac8e301c25e9be568ea1da222fa76530c6e3f99b2b9104a66d58f
 ---
 

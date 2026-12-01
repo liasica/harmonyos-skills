@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_pixel_map_mdk.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_pixel_map_mdk.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:41+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ed0d57e55281d78d55ac7006f996d7e1ffb2484611fce2ebc8d7c966e84430c8
+scraped_at: 2026-12-01T17:25:34+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4949f2a4f91a06e620300f89255262c5b13cabf9db69c3ae1ad050c04a1560d3
 ---
 
 ## 概述
@@ -186,6 +186,10 @@ int32_t OH_PixelMap_CreatePixelMapWithStride(napi_env env, OhosPixelMapCreateOps
 | 类型 | 说明 |
 | --- | --- |
 | int32\_t | [IRNdkErrCode](capi-image-mdk-common-h.md#irndkerrcode)：  IMAGE\_RESULT\_SUCCESS：操作成功。  IMAGE\_RESULT\_BAD\_PARAMETER：参数错误。  IMAGE\_RESULT\_JNI\_ENV\_ABNORMAL：JNI环境异常。  IMAGE\_RESULT\_GET\_DATA\_ABNORMAL：图像获取数据失败。  IMAGE\_RESULT\_CHECK\_FORMAT\_ERROR：检查格式失败。  IMAGE\_RESULT\_DATA\_ABNORMAL：图像输入数据失败。  IMAGE\_RESULT\_ERR\_SHAMEM\_DATA\_ABNORMAL：共享内存数据错误。  IMAGE\_RESULT\_DATA\_UNSUPPORT：属性无效或图像数据不支持。  IMAGE\_RESULT\_UNKNOWN\_FORMAT：图像格式未知。 |
+
+**参考：**
+
+[OH\_PixelMap\_CreatePixelMapWithStride()](capi-image-pixel-map-mdk-h.md#oh_pixelmap_createpixelmapwithstride)
 
 ### OH\_PixelMap\_CreateAlphaPixelMap()
 

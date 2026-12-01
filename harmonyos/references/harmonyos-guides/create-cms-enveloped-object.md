@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-cms-en
 title: 证书CMS封装
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书CMS封装
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:531cbdbca53945c7e68c4e9bec91d02f5877db5fb1fcc0436baac85885a1f519
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:416e80c9bd5a624c6efcc1bb5f3f03371b3c7f6adcb87737b0097dab8df6f7b8
 ---
 
-从API version 22开始，支持证书CMS封装。
+从API版本22开始，支持证书CMS封装。
 
 PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic Message Syntax，加密消息语法）作为PKCS #7的扩展，支持的数据类型包括数据、签名数据、封装数据、签名和封装数据、摘要数据以及加密数据。该标准常用于保护数据的完整性和机密性。
 
@@ -29,6 +29,7 @@ PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 let eccCertData = '-----BEGIN CERTIFICATE-----\n' +
   'MIICOjCCAd+gAwIBAgIGAXKnJjrAMAoGCCqGSM49BAMCMHkxCzAJBgNVBAYTAmNo\n' +
@@ -117,7 +118,9 @@ async function testGetEncryptedContentData() {
     let data = await cmsGenerator.getEncryptedContentData();
     console.info(`getEncryptedContentData result: success, data = %s`, data);
   } catch (err) {
-    console.error(`testGetEncryptedContentData failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`testGetEncryptedContentData failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

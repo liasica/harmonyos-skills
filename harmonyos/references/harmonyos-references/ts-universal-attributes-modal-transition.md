@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 全屏模态转场
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 模态转场设置 > 全屏模态转场
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:03+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:757430ce8cbf510f99cca016729454dd5448817f19ae5870ae0e0ced83062fa8
+scraped_at: 2026-12-01T17:22:33+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:05f79bcfb66f0c7f87c34e45087ebd2da17a98cbee7df30ec7b550cf9a2f5dcb
 ---
 
 通过bindContentCover属性为组件绑定全屏模态页面，在模态页面显示和隐藏时可通过设置转场参数（ModalTransition或TransitionEffect）显示过渡动效。
@@ -36,7 +36,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, type?: ModalTransition
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | isShow | boolean | 是 | 是否显示全屏模态页面。  -true：显示全屏模态页面。  -false：隐藏全屏模态页面。  从API version 10开始，该参数支持[$$](../harmonyos-guides/arkts-two-way-sync.md)双向绑定变量。  从API version 18开始，该参数支持[!!](../harmonyos-guides/arkts-new-binding.md#系统组件参数双向绑定)双向绑定变量。 |
-| builder | [CustomBuilder](ts-types.md#custombuilder8) | 是 | 配置全屏模态页面内容。builder中的根节点需唯一。  **说明**：在搭载HarmonyOS 7.0.0及以上版本，不管Builder是否有唯一根节点，都可以拉起全模态页面。针对低于该版本的设备，Builder需要有唯一的容器类根节点，如Column，才能拉起全模态页面。 |
+| builder | [CustomBuilder](ts-types.md#custombuilder8) | 是 | 配置全屏模态页面内容。  **说明**：在搭载HarmonyOS 7.0.0及以上版本，不管Builder是否有唯一根节点，都可以拉起全模态页面。针对低于该版本的设备，Builder需要有唯一的容器类根节点，如Column，才能拉起全模态页面。 |
 | type | [ModalTransition](ts-universal-attributes-sheet-transition.md#modaltransition) | 否 | 全屏模态页面的系统转场方式。  取值原则：DEFAULT-上下切换过渡，NONE-无动画过渡，ALPHA-透明渐变过渡。  默认值：ModalTransition.DEFAULT，即上下切换过渡。  **说明：**  与transition同时设置时，此属性不生效，仅transition生效。 |
 
 **返回值：**
@@ -64,7 +64,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, options?: ContentCover
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | isShow | boolean | 是 | 是否显示全屏模态页面。  -true：显示全屏模态页面。  -false：隐藏全屏模态页面。  从API version 10开始，该参数支持[$$](../harmonyos-guides/arkts-two-way-sync.md)双向绑定变量。  从API version 18开始，该参数支持[!!](../harmonyos-guides/arkts-new-binding.md#系统组件参数双向绑定)双向绑定变量。 |
-| builder | [CustomBuilder](ts-types.md#custombuilder8) | 是 | 配置全屏模态页面内容。 |
+| builder | [CustomBuilder](ts-types.md#custombuilder8) | 是 | 配置全屏模态页面内容。  **说明**：在搭载HarmonyOS 7.0.0及以上版本，不管Builder是否有唯一根节点，都可以拉起全模态页面。针对低于该版本的设备，Builder需要有唯一的容器类根节点，如Column，才能拉起全模态页面。 |
 | options | [ContentCoverOptions](ts-universal-attributes-modal-transition.md#contentcoveroptions) | 否 | 配置全屏模态页面的可选属性。不传入此参数时，各可选属性使用各自默认值。 |
 
 **返回值：**
@@ -197,7 +197,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gxsTL1-dR4O8zWTou5jcPA/zh-cn_image_0000002792878782.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=140E66C6A6063FDF67F42D6681FC142F06EF3B177CEBF32DC07AB097F1C0A356)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/sAHrrObERLCg8k0aFHDqFQ/zh-cn_image_0000002826513421.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=489422E8A108E2B146DBB2A3C92BA6EA402586DBC90EFD9D527672C0886D6D11)
 
 ### 示例2（自定义转场动画）
 
@@ -311,7 +311,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Hd9ohFsdRaq1z8m79tu8hw/zh-cn_image_0000002821838687.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=04BD33D729A9E7CEAD3651852AD80DA55C92C3B39EBA10528023A65100DA4B07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/AcHoSk0PQzC5anpiGSK1DA/zh-cn_image_0000002798153426.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=F75FCD2ED0E08963BB045A7BBAA9DAADE4CFF89CB1097B8D2A29C22BC31EA071)
 
 ### 示例3（上下切换转场）
 
@@ -409,7 +409,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4DVBz2nuTPSWno6_7opIug/zh-cn_image_0000002821758691.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=3800F874C08A96E8EAEF8E9BA6265E8B5E0927F4A0AEC12CDB6F314E50D8FE98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/2TI9sanAT1eL_20i59J9Fg/zh-cn_image_0000002797993492.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A83B2BF718493F0021C2FE2D1D5694B954D25DCD8DCDCDDE71B99F12A8A0E24E)
 
 ### 示例4（透明度渐变转场）
 
@@ -508,7 +508,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/iwWyhtLTTh-y-L8DSEc7Pg/zh-cn_image_0000002793038756.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6475BA369833BC66E7F757D33C815119205441CB4E98FF280BD97B14CF64F08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/w7f61jnrQge0mWAePmnhFQ/zh-cn_image_0000002826633363.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2C0369C9FC55B472CC7051EF8E06091FF3B468BFC3C319FE156FDACCCB29961)
 
 ### 示例5（设置不同效果的自定义转场）
 
@@ -626,7 +626,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/LV5GOKSlQKa14xlKX_p-Cw/zh-cn_image_0000002792878784.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF7D03F802678C657C3C3FB24DE997DE3FF6ADFFF0929DA89EBE5CB7938686FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/DpoHdnfCQm6uw5CUbA65Xg/zh-cn_image_0000002826513423.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DEDE3CD398534A5F2BC7197648CDC529787A6F4AACE12B5988B14AFDE8226E3)
 
 ### 示例6（设置全屏模态适配安全区）
 
@@ -689,4 +689,4 @@ struct SafeAreaController {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9P9X_LC4Ts-FeJoU-wYOdQ/zh-cn_image_0000002821838689.png?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=B24A014F3A264F0EDB5215838D41C93FAD994D6640BBB0AC2C33D414585D3EF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/-dJlAqMuTvivCrb-AEtQmQ/zh-cn_image_0000002798153428.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5F9E5693558EE88FB56A20266D323564950674169A66CB472829DAD2FCEE958)

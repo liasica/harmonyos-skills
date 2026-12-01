@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 多网建议监听
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网并发） > 多网建议监听
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:a2bf2228cc98ec51c14c09afc433fa99a04a9ee6f4807ab5a0bf98eb660781e1
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c6b7b31bdfc7ec64830ad5dcb15f09f0d962949e21426160dd14d408d6a1deba
 ---
 
 ## 场景介绍
@@ -35,10 +35,12 @@ content_hash: sha256:a2bf2228cc98ec51c14c09afc433fa99a04a9ee6f4807ab5a0bf98eb660
    try {
      netHandover.on('multiPathRecommendation', (data: netHandover.MultiPathRecommendationInfo) => {
        // 回调信息处理
-       console.info("on multiPathRecommendation: " + JSON.stringify(data));
+       console.info('on multiPathRecommendation: ' + JSON.stringify(data));
      });
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```
 3. 当应用业务流程结束，取消订阅系统多网建议变化信息。
@@ -46,7 +48,10 @@ content_hash: sha256:a2bf2228cc98ec51c14c09afc433fa99a04a9ee6f4807ab5a0bf98eb660
    ```typescript
    try {
      netHandover.off('multiPathRecommendation');
+     // ...
    } catch (err) {
-     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     const error: BusinessError = err as BusinessError;
+     console.error(`Failed to unregister multiPathRecommendation callback, code is ${error.code}, message is ${error.message}`);
+     // ...
    }
    ```

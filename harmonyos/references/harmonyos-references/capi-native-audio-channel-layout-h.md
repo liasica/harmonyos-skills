@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audio_channel_layout.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_audio_channel_layout.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:22+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:1e059e34131f0f574e0b1649305af4419bfca31fa400addc0a80b21095ee7213
+scraped_at: 2026-12-01T17:25:14+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ade8a86f4e15c511d96fd5771c486408c80ea62a64cdb46be5d798a3d51cb26a
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:1e059e34131f0f574e0b1649305af4419bfca31fa400addc0a80b21095e
 
 | 名称 | typedef关键字 | 描述 |
 | --- | --- | --- |
-| [OH\_AudioChannelSet](capi-native-audio-channel-layout-h.md#oh_audiochannelset) | OH\_AudioChannelSet | 音频声道集合。  将每一个声道映射为int64的变量。 |
+| [OH\_AudioChannelSet](capi-native-audio-channel-layout-h.md#oh_audiochannelset) | OH\_AudioChannelSet | 音频声道集合。  一个64位比特整型代表一个声道位置。 |
 | [OH\_AmbAttributeSet](capi-native-audio-channel-layout-h.md#oh_ambattributeset) | OH\_AmbAttributeSet | 高保真立体声混响设置。  用int64整数来表示高保真立体声混响属性。 |
 | [OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout) | OH\_AudioChannelLayout | 音频声道布局。  用int64整数来表示在录制或播放时扬声器的外观和顺序。 |
 
@@ -44,7 +44,7 @@ enum OH_AudioChannelSet
 
 音频声道集合。
 
-将每一个声道映射为int64的变量。
+一个64位比特整型代表一个声道位置。
 
 **系统能力：** SystemCapability.Multimedia.Media.Core
 

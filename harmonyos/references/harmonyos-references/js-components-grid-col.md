@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: grid-col
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 栅格组件 > grid-col
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:23+08:00
+scraped_at: 2026-12-01T17:23:02+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:8c32351b53f256bffca32ff350d9b5aabddf6f89173017a7cffe647d8c9a1647
+content_hash: sha256:81ee841a1ce6495ae99efcce2a17da4b00507f1746f18b519c24ff4164c7743f
 ---
 
 **说明** 
@@ -117,4 +117,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/zsE2YmN0TcCqjeoYsCsaAQ/zh-cn_image_0000002821839449.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011423Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEF4CE122246403BA5AFC0505C95CB0A8C8D254E3AA9CD324EAA5B42AEFF6239)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/bZPBapY1RaK8NfBz4vKMkw/zh-cn_image_0000002798154164.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092302Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEAF54924E108EEE81C0DB00E37E5BD985A3CE0165ED6AE38887EA5CE60C5E64)

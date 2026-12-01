@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-manage-
 title: 感知组件可见性
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI系统场景化能力 > 感知组件可见性
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:19+08:00
-doc_updated_at: 2026-07-28
-content_hash: sha256:d8c9d6a2f61018448bb3883e0bcc22ed8ffd51070f3862e6cee97b6a2d3474fd
+scraped_at: 2026-12-01T17:19:21+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a2e83230460250df94085721adf784d30ffb6fe830e44b1df62ce1bac8294555
 ---
 
 ## 概述
@@ -542,7 +542,7 @@ export function PageTwoBuilder(name: string) {
 }
 ```
 
-在resources/base/profile中创建route\_map.json文件，并添加以下配置信息。
+在resources/base/profile中创建router\_map.json文件，并添加以下配置信息。
 
 ```json
 {
@@ -559,10 +559,10 @@ export function PageTwoBuilder(name: string) {
 }
 ```
 
-在module.json5配置文件的module标签中定义routerMap字段，指向路由表配置文件route\_map.json。
+在module.json5配置文件的module标签中定义routerMap字段，指向路由表配置文件router\_map.json。
 
 ```json
-"routerMap": "$profile:route_map"
+"routerMap": "$profile:router_map"
 ```
 
 ## 常见问题

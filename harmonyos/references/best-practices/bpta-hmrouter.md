@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hmrouter
 title: 基于HMRouter的页面跳转
 breadcrumb: 最佳实践 > 手势与导航 > 基于HMRouter的页面跳转
 category: best-practices
-scraped_at: 2026-11-24T12:47:44+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:af7bc25b775f53a642eeb879a9c3c3b79a98cafcf95cc4e6b6b6abf4bcbc4e26
+scraped_at: 2026-12-01T17:26:59+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:53c1afadc63078e8cbf392b03a8aba86d568c26f44f9372a65e1efc26032d2d7
 ---
 
 ## 概述
 
-HMRouter是HarmonyOS上页面跳转的场景解决方案，主要解决页面间相互跳转的问题，开发者可以参考[HMRouter使用说明](https://gitcode.com/HarmonyOS_Samples/HMRouter/blob/master/README.md#hmrouter使用说明)进行安装配置与快速上手，本文主要以实际开发中的各项场景为例，介绍HMRouter路由框架的使用。HMRouter路由框架提供了下列功能特性：
+HMRouter是HarmonyOS上页面跳转的场景解决方案，主要解决页面间相互跳转的问题，开发者可以参考[基于HMRouter的页面跳转](https://gitcode.com/HarmonyOS_Samples/HMRouter)HMRouter使用说明章节进行安装配置与快速上手，本文主要以实际开发中的各项场景为例，介绍HMRouter路由框架的使用。HMRouter路由框架提供了下列功能特性：
 
 * 使用自定义注解实现路由跳转。
 * 支持HAR/HSP。
@@ -87,7 +87,7 @@ HMRouterMgr.to('MainPage')
 ```
 
 **图1** 返回指定页面示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/3ya_jCzWSTCoY4_c2W3f5g/zh-cn_image_0000002505304640.png?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D69A38A1BE157C550EEE7F4F2DFFFF5831F3B93DD7A734F54D44437D18C0969 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/T6TCLwNaTbS6OCCAX1hskg/zh-cn_image_0000002505304640.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=A351439A232F4648CCD3FC35C8B11F481E09C4BA893E40BDB0CDCA2742E3DEAD "点击放大")
 
 ### 应用未登录，点击跳转登录页的校验场景
 
@@ -124,7 +124,7 @@ HMRouterMgr.to('MainPage')
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/DskiohU_SvO11407T2Yx4Q/zh-cn_image_0000002229450657.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D1C1D73C1B588FFC59B941CFC3783952617189047096443A69E72747CB9F43 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/CxFSulrOSQOaERf1Fd-VsA/zh-cn_image_0000002229450657.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7646A4B8D8E5B6123603CA3531D229067D0678CC785D57A8481D260391017E0 "点击放大")
 
 ### 实现单例页面的跳转
 
@@ -234,7 +234,7 @@ export struct PrivacyDialogDetail {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/-Qss64lGQDq5hNXwb8xgiA/zh-cn_image_0000002193850796.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=20DCFCC9B90D1C77A04D392FDCAB2DFC17DB3685CEB9B356A08848464A241301 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/kB47P3pQQ3WQWdgJmZCn1g/zh-cn_image_0000002193850796.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=C00F0C6337DF855996224F82E42A24090F3F4D04E4ADF0F4C0AA0584F6A10BE9 "点击放大")
 
 ### 首页两次返回退出应用
 
@@ -270,7 +270,7 @@ export struct PrivacyDialogDetail {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/4yEQ-o0GTz2Y0o56Hsw27g/zh-cn_image_0000002193850804.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE02DDC1300B09585A3F5B279FB74EE5ED28CA55AF3741339C8C0571F2C4E12D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/MSlmZkqYRjWRj6c5aOKRxA/zh-cn_image_0000002193850804.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=37C85B165033C8064B1C408B8E134681EEC275C83CBFBAA0DB0E472B4386FE01 "点击放大")
 
 ## 转场动效场景
 
@@ -367,7 +367,7 @@ HMRouterMgr.to('ProductContent')
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ElygNaOYQQqpqIMH1qhnoA/zh-cn_image_0000002194010372.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA7D515DCD1932E900061336B3847FD36B7D60103934E2E450112305875FF30E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/meSaKnLcTHKeOnmhT-oZLQ/zh-cn_image_0000002194010372.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=75ABD63A63BA867E9E5C37FE648EF141864D77E673B79CE33DA35AC0C18DBD2F "点击放大")
 
 ### 根据条件呈现不同转场动效
 
@@ -463,7 +463,7 @@ export struct CommentInput {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/JfZ8cSRCT-CNn_bnG78d-Q/zh-cn_image_0000002194010392.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FCFEEEB96DEBBB26D048E56C60C6AB350526B4AB66957FFC557DBFF0A47A4C9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wSxP33I1SOG3CwXJd1C0eQ/zh-cn_image_0000002194010392.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA2F468B00F41F0807AC0A9C89AAC90227E0326FA68806DAACA09FB05A8FD81 "点击放大")
 
 ### 交互式转场
 
@@ -520,7 +520,7 @@ export class LiveInteractiveAnimator implements IHMAnimator {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/NBSJsPsyRl2NKnGXNsEFSw/zh-cn_image_0000002194010388.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=61FC8ED3FC063F44126AFEEAFEEBA04A084006262A5188844E8BC3F5361FC93C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Xnap-NHVTSCypfishbDrDw/zh-cn_image_0000002194010388.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9238BD4BA19006EF0C562EE2FA5EDAD49C8A97AD8E8145AA6EDD2B2DBC339D8 "点击放大")
 
 ## 数据加载场景
 
@@ -559,7 +559,7 @@ export class LiveInteractiveAnimator implements IHMAnimator {
 3. 关联生命周期与对应组件。将生命周期的lifecycleName作为@HMRouter注解的lifecycle参数进行传入完成关联。
 
 **图2** 数据请求预加载流程  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/h2hHX0LHStWEHIwBmSFxbA/zh-cn_image_0000002428190130.png?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA120F0428645E8A05E21B907C36954E0ACA5CAABE259EB74D9A3945C5509697 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/jkmPNoZpRJyukA9eZcO4vg/zh-cn_image_0000002428190130.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ABF61BB99D9A455483CA87B8D25A8B8E7B6359FA964B6058DCCE48CAFD0E2A4 "点击放大")
 
 ### 页面重开数据恢复
 
@@ -631,7 +631,7 @@ export class LiveInteractiveAnimator implements IHMAnimator {
    ```
 
 **图3** 页面重开数据恢复流程  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/tOqsnRVRSUiT74IPfF1Hfw/zh-cn_image_0000002461709833.png?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=845E3016CE9D100CF4D34E9093E4C636F6DF8DF5716D3C37BAEE403CE54A853B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/4MmfCbVPSTWO7N4V8FSBVA/zh-cn_image_0000002461709833.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBAD3845AEA7BFF931A8953903397FCC0E9864C136057CC4F05BD7ADFC8EE942 "点击放大")
 
 ## 维测场景
 
@@ -661,7 +661,7 @@ export class LiveInteractiveAnimator implements IHMAnimator {
 
 **图4** 页面埋点日志记录
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/DpCuoOBCQc2hND0A8yDBwg/zh-cn_image_0000002194010384.png?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=942B06D2958CB1CD4B0CF8439B10F2333E8E769B0195DB57AB8BED56A4F06E25 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/lr_fUBkdSviX-Z6qEWAxDA/zh-cn_image_0000002194010384.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=54248397E359EDB37FC0BFA6D01846DDC04BC9093A882C297ED61141BF9A51DB "点击放大")
 
 ## 示例代码
 

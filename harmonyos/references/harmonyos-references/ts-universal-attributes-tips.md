@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: Tips控制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 弹窗控制 > Tips控制
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:03+08:00
+scraped_at: 2026-12-01T17:22:32+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:a03d9f233328451dc0d2f866381c3f74c48a717e46156d0ac709a3d35de91dea
+content_hash: sha256:cbab51b42fb13c37dd0f52d5dc2711d5d0fd79cf9cbb078e58fbb95667206332
 ---
 
 为组件绑定Tips悬浮气泡，当鼠标悬浮在组件上时，自动显示提示信息；鼠标离开组件时，悬浮气泡自动隐藏。
@@ -106,7 +106,7 @@ struct TipsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/lKAqR28VSZK3o01bzSPIZg/zh-cn_image_0000002821838671.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=5197F79E44C6630DE05A4AFA88231598803E4C1AA24BD83D1D0EB115BC1C187B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/j6baEb_FQkOsv34Jm_Qhsg/zh-cn_image_0000002798153408.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=99617F1DBEFC0218767FD401E0506D855E5D1FEC350A463EAB1F71BC8CBCEFAB)
 
 ### 示例2（多个悬浮气泡的显示和消失）
 
@@ -145,7 +145,7 @@ struct TipsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/k2rTISnwTxWfH6Gw0RLpxw/zh-cn_image_0000002821758675.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=48CF08CC8A748D840B7B4ED6E45402B667A1FC2A0DE33B37FB080EB282F2C37C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/lrA-pfPPSFeBOSeIlpoYxA/zh-cn_image_0000002797993476.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=8769DF8EC6A4097A5CCF5D6CF5BD2E9A689E62B9A0D76390E9CC1FFB5D58DA1F)
 
 ### 示例3（设置悬浮气泡的沉浸光感视效）
 
@@ -182,8 +182,8 @@ struct TipsExample {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/kR8ufLJpReiY8W4vQP_JwA/zh-cn_image_0000002793038740.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=27367613B924FC4FD91EB7342CF76B027C7D2933F064A855E2F3F35656E9E5F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/SAKXOrLdTIKiJfGF_HTtmQ/zh-cn_image_0000002826633347.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=C821D147775AE9DA957ED9C027D99E660F4D4A9CE12592036D1C35E26E52D99E)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/XqGCJEWSQjKvCQMt_OXhgg/zh-cn_image_0000002792878766.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E7FC84B72C1954DCAB6ED4A7547F1FD65295877A8EB2AE4643E9FCD9F778577)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/0SXXrgWqQbO8RAiybcrzJA/zh-cn_image_0000002826513407.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=26601A72B4A3877A9FAC91029FDAE61081AF934DF5D04C6C4518795E8EFAE2A1)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 停止策略
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 守护策略管理 > 停止策略
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:39+08:00
+scraped_at: 2026-12-01T17:20:49+08:00
 doc_updated_at: 2026-09-24
-content_hash: sha256:da4940b429be53ff4f2082b56a79d54bfe694def4e0655c79fb9c5b9b55e5488
+content_hash: sha256:a5082a82e8bb425966a08876afb7f5bdcc88b7fcea5acb00e13a79824fdd83bd
 ---
 
 ## 场景介绍
@@ -14,11 +14,11 @@ content_hash: sha256:da4940b429be53ff4f2082b56a79d54bfe694def4e0655c79fb9c5b9b55
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/2VoxS7NkTmmdp06O-byYVQ/zh-cn_image_0000002821758211.png?HW-CC-KV=V1&HW-CC-Date=20261121T011111Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AF6670AACA11A9FC13EE034EAB28EF2AEC77CDC0858776FAFAA8E9AB41EB8F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/N_daWSaBQV2m6YLbK7F8-g/zh-cn_image_0000002826632879.png?HW-CC-KV=V1&HW-CC-Date=20261201T092048Z&HW-CC-Expire=31536000000&HW-CC-Sign=572865BFB0FEE5FE4EFBDABE969A4B78E3ADD45AD53C63FE54AFBBDBD42922E1)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/qtZFukOgQFapnf6zpqejFA/zh-cn_image_0000002793038274.png?HW-CC-KV=V1&HW-CC-Date=20261121T011111Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA598E9261600CD5514CAD901AED64433F490DDAAA71849524A6B1D6EB719D6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/yvMn3aPfSru40_vlFpznGg/zh-cn_image_0000002826512937.png?HW-CC-KV=V1&HW-CC-Date=20261201T092048Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9D89594C3BF5CB5E3192A42AFF1300F2B83C1739AF29728F811965A0AC39293)
 
 流程说明：
 

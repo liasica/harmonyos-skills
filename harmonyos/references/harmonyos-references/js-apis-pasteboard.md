@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.pasteboard (剪贴板)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 数据文件处理 > @ohos.pasteboard (剪贴板)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:53:58+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:61c0c77eff6189915a9d088235cd5bd1eb590aa56fa82a196a2c56dc2dcce6c0
+scraped_at: 2026-12-01T17:24:36+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0bff2f9c022e62cba60c4c8a77c411015d2f1517a5fdff4e73704cfdb97b0c2a
 ---
 
 本模块提供管理系统剪贴板的能力，支持系统复制、粘贴功能。系统剪贴板支持对文本、HTML、URI、Want、PixelMap等内容的操作。
@@ -117,7 +117,7 @@ createData(data: Record<string, ValueType>): PasteData
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| data | [Record](../harmonyos-guides/introduction-to-arkts.md#对象字面量)<string, [ValueType](js-apis-pasteboard.md#valuetype9)> | 是 | Record的key为剪贴板数据对应的MIME类型。可以是[常量](js-apis-pasteboard.md#常量)中已定义的类型，包括HTML类型，Want类型，纯文本类型，URI类型，PixelMap类型。也可以是自定义的MIME类型，可自定义此参数值，mimeType长度不能超过1024字节。  Record的value为key中指定MIME类型对应的数据。  Record中的首个key-value指定的MIME类型，会作为剪贴板内容对象中首个PasteDataRecord的默认MIME类型，非默认类型的数据在粘贴时只能使用[getData](js-apis-pasteboard.md#getdata14)接口读取。 |
+| data | [Record](../harmonyos-guides/arkts-language-guide-collection-types.md#recordk-v-类型)<string, [ValueType](js-apis-pasteboard.md#valuetype9)> | 是 | Record的key为剪贴板数据对应的MIME类型。可以是[常量](js-apis-pasteboard.md#常量)中已定义的类型，包括HTML类型，Want类型，纯文本类型，URI类型，PixelMap类型。也可以是自定义的MIME类型，可自定义此参数值，mimeType长度不能超过1024字节。  Record的value为key中指定MIME类型对应的数据。  Record中的首个key-value指定的MIME类型，会作为剪贴板内容对象中首个PasteDataRecord的默认MIME类型，非默认类型的数据在粘贴时只能使用[getData](js-apis-pasteboard.md#getdata14)接口读取。 |
 
 **返回值：**
 
@@ -1334,7 +1334,7 @@ let count: number = pasteData.getRecordCount();
 
 getTag(): string
 
-获取剪贴板内容中用户自定义的标签内容，如果没有设置用户自定义的标签内容将返回空。
+获取剪贴板内容中用户自定义的标签内容，如果没有设置用户自定义的标签内容将返回空字符串。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -1344,7 +1344,7 @@ getTag(): string
 
 | 类型 | 说明 |
 | --- | --- |
-| string | 返回用户自定义的标签内容，如果没有设置用户自定义的标签内容，将返回空。 |
+| string | 返回用户自定义的标签内容，如果没有设置用户自定义的标签内容，将返回空字符串。 |
 
 **示例：**
 
@@ -1413,7 +1413,7 @@ removeRecord(index: number): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 12900001 | The index is out of range. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
+| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **示例：**
 
@@ -1446,7 +1446,7 @@ replaceRecord(index: number, record: PasteDataRecord): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | 12900001 | The index is out of range. |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
+| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **示例：**
 
@@ -2077,7 +2077,7 @@ systemPasteboard.getData((err: BusinessError, pasteData: pasteboard.PasteData) =
 
 getData(): Promise<PasteData>
 
-读取系统剪贴板内容，将剪贴板数据封装为PasteData对象返回，使用Promise异步回调。适用于需要异步读取剪贴板内容的场景，如UI响应优先、避免阻塞主线程。适用于应用需要使用标准化数据结构[UnifiedData](js-apis-data-unifieddatachannel.md#unifieddata)读取剪贴板数据的场景。
+读取系统剪贴板内容，将剪贴板数据封装为PasteData对象返回，使用Promise异步回调。适用于需要异步读取剪贴板内容的场景，如UI响应优先、避免阻塞主线程。
 
 应用使用自定义控件访问剪贴板内容需[申请访问剪贴板权限](../harmonyos-guides/get-pastedata-permission-guidelines.md)。应用[使用粘贴控件](../harmonyos-guides/pastebutton.md)访问剪贴板内容，无需申请权限。
 
@@ -2984,7 +2984,6 @@ setAppShareOptions(shareOptions: ShareOption): void
 
 * 与removeAppShareOptions()方法（删除应用全局的可粘贴的范围）配合使用。
 * 需要删除已设置的分享范围时，调用removeAppShareOptions()。
-* 在何处设置就在何处删除，确保分享范围设置和删除的一致性。
 
 **需要权限：** ohos.permission.MANAGE\_PASTEBOARD\_APP\_SHARE\_OPTION
 
@@ -2994,7 +2993,7 @@ setAppShareOptions(shareOptions: ShareOption): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| shareOptions | [ShareOption](js-apis-pasteboard.md#shareoption9) | 是 | 可粘贴的范围，参数只允许pasteboard.ShareOption.INAPP。传入其他值时返回错误码401。 |
+| shareOptions | [ShareOption](js-apis-pasteboard.md#shareoption9) | 是 | 可粘贴的范围，参数只允许pasteboard.ShareOption中定义的枚举值。传入其他值时返回错误码401。 |
 
 **错误码：**
 
@@ -3092,7 +3091,7 @@ detectPatterns(patterns: Array<Pattern>): Promise<Array<Pattern>>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types. 3. Parameter verification failed. |
+| 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **示例：**
 
@@ -3268,7 +3267,7 @@ try {
 
 type UpdateCallback = () => void
 
-表示剪贴板内容变更的回调
+表示剪贴板内容变更的回调。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 

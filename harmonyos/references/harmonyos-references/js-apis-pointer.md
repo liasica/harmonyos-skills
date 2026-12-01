@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.multimodalInput.pointer (鼠标光标和光标类的外设)"
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > ArkTS API > @ohos.multimodalInput.pointer (鼠标光标和光标类的外设)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:03+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:51da3ca734270506b21806897cc03fdf5e23b8a697bb85cd0ee3e024e291ed54
+scraped_at: 2026-12-01T17:24:48+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:be73ea05364d78c4380b22c9b960b0d48fd6082d6e8a2794309a41f7edab4a9e
 ---
 
 本模块提供鼠标光标和光标类型外设的管理功能，用于查询和设置鼠标光标和光标类型外设的相关属性。
@@ -530,6 +530,7 @@ setPointerStyle(windowId: number, pointerStyle: PointerStyle, callback: AsyncCal
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| 202 | Permission verification failed. A non-system application calls a system API. |
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **示例**：
@@ -599,6 +600,7 @@ setPointerStyle(windowId: number, pointerStyle: PointerStyle): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| 202 | Permission verification failed. A non-system application calls a system API. |
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **示例**：
@@ -664,6 +666,7 @@ setPointerStyleSync(windowId: number, pointerStyle: PointerStyle): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| 202 | Permission verification failed. A non-system application calls a system API. |
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 
 **示例**：

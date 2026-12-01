@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-dataprotectionkit-26011
 title: Data Protection Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Data Protection Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Data Protection Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:53+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:41+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:e714a28f7305657c78cdf5740b30cb68270d8d67c16e1970ce2ad3db6c33d9a6
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 获取云侧文件下载地址
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云存储 > 获取云侧文件下载地址
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:23:14+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:2b6a52aa9a5d23e9965b7d379f40a5c71447db050828701b71c0fd66597fc772
+scraped_at: 2026-12-01T17:20:31+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:de1d288a712c9ad56e5caaa3ca1b70842e049fe0223bb9675a1c31a4fbbe4970
 ---
 
 文件上传至云侧后，开发者可以获取云侧文件的下载地址，将下载地址放到网站中提供文件下载的体验。
@@ -34,7 +34,7 @@ content_hash: sha256:2b6a52aa9a5d23e9965b7d379f40a5c71447db050828701b71c0fd66597
    ```typescript
    let bucket: cloudStorage.StorageBucket = cloudStorage.bucket();
    bucket.getDownloadURL(UI.uploadFileName).then((downloadURL: string) => {
-     hilog.info(0x0000, 'Storage', `Succeeded in getting dwonLoadURL: ${downloadURL}`);
+     hilog.info(0x0000, 'Storage', `Succeeded in getting downLoadURL: ${downloadURL}`);
    }).catch((err: BusinessError) => {
      hilog.info(0x0000, 'Storage', `Failed to get DownloadURL code: ${err.code}, message: ${err.message}`);
    });

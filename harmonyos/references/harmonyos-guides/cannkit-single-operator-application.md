@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-singl
 title: 单算子应用
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 单算子应用
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:44+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:27eaa224c45ba68f59de78c938c1653ca5d6c6f6a0867a367ce98eb54e6107c3
+scraped_at: 2026-12-01T17:20:54+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5fa62970a7484a4e341527f9085dea01af8c02bfbcbdeb434a75a06170a4db65
 ---
 
 ## 概述
 
 CANN Kit提供独立的算子创建和计算通路，三方框架可以在模型加载、推理过程中，将卷积、深度卷积等算子通过单算子对接的方式迁移至NPU，经过硬件平台的加速计算，与整网模式对比灵活度更高，相比于整网CPU计算性能更优。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/_7R8OU46T1iT8FFtkg0Pnw/zh-cn_image_0000002821758299.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011243Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA09A68C9D40996A03407E5CE96D51F0D9CA342BBDD08A074FD24212270BB9AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KT-vipkTTriQwyfUecC7Gw/zh-cn_image_0000002797993100.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=B37686AF516D09B46C7D67F788D65903E24F4467B51EA55AC0CA77FFCF89B5D9)
 
 以下为单算子Tensor创建，单算子执行器创建、加载、执行接口，接口使用请参见[开发步骤](cannkit-single-operator-application.md#开发步骤)。如要使用更丰富的设置和查询接口，请参见[API参考](../harmonyos-references/cannkit.md)。
 
@@ -111,7 +111,6 @@ HiAI_SingleOpFormat outputFormat = HIAI_SINGLEOP_FORMAT_NCHW;
 bool outputIsVirtual = false;
 
 // 创建单算子执行器
-options_ = HMS_HiAISingleOpOptions_Create();
 HiAISingleOpDescriptor_ConvolutionParam convOpDescCreateParam = {convMode, {0}, {0}, {0}, groups, padMode};
 memcpy(convOpDescCreateParam.strides, strides, opDescSize * sizeof(int64_t));
 memcpy(convOpDescCreateParam.dilations, dilations, opDescSize * sizeof(int64_t));
@@ -127,10 +126,11 @@ bias_ = HMS_HiAISingleOpTensor_CreateFromConst(biasDesc_, biasData, biasDataSize
 inputDesc_ = HMS_HiAISingleOpTensorDesc_Create(inputDims, tensorSize, inputDataType, inputFormat, inputIsVirtual);
 outputDesc_ = HMS_HiAISingleOpTensorDesc_Create(outputDims, tensorSize, outputDataType, outputFormat,
                                                 outputIsVirtual);
-// 构造单算子卷积 executor参数
-executorCreateParam_ = {options_, convOpDesc_, inputDesc_, outputDesc_, filter_, bias_};
 // ...
 // 创建卷积单算子executor
+// 构造单算子卷积 executor参数
+options_ = HMS_HiAISingleOpOptions_Create();
+executorCreateParam_ = {options_, convOpDesc_, inputDesc_, outputDesc_, filter_, bias_};
 executor_ = HMS_HiAISingleOpExecutor_CreateConvolution(executorCreateParam_);
 if (executor_ == nullptr) {
     OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp executor create failed");
@@ -141,16 +141,8 @@ HMS_HiAISingleOpTensorDesc_Destroy(&filterDesc_);
 HMS_HiAISingleOpTensorDesc_Destroy(&biasDesc_);
 HMS_HiAISingleOpOptions_Destroy(&options_);
 HMS_HiAISingleOpDescriptor_Destroy(&convOpDesc_);
-ret = HMS_HiAISingleOpTensor_Destroy(&filter_);
-if (ret != OH_NN_SUCCESS) {
-    OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp filter destroy failed");
-    // ...
-}
-ret = HMS_HiAISingleOpTensor_Destroy(&bias_);
-if (ret != OH_NN_SUCCESS) {
-    OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp bias destroy failed");
-    // ...
-}
+HMS_HiAISingleOpTensor_Destroy(&filter_);
+HMS_HiAISingleOpTensor_Destroy(&bias_);
 // ...
 // 统计算子构图耗时
 std::chrono::system_clock::time_point createTimeBegin = std::chrono::system_clock::now();
@@ -205,28 +197,36 @@ for (size_t i = 0; i < times; i++) {
 // 统计算子资源释放耗时
 std::chrono::system_clock::time_point destroyTimeBegin = std::chrono::system_clock::now();
 // 销毁输入Tensor，释放资源
-OH_NN_ReturnCode ret = HMS_HiAISingleOpTensor_Destroy(&input_);
-if (ret != OH_NN_SUCCESS) {
-    OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp input_ destroy failed");
-    // ...
+if (input_ != nullptr) {
+    OH_NN_ReturnCode ret = HMS_HiAISingleOpTensor_Destroy(&input_);
+    if (ret != OH_NN_SUCCESS) {
+        OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp input_ destroy failed");
+        // ...
+    }
 }
 // 销毁输出Tensor，释放资源
-ret = HMS_HiAISingleOpTensor_Destroy(&output_);
-if (ret != OH_NN_SUCCESS) {
-    OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp output_ destroy failed");
-    // ...
+if (output_ != nullptr) {
+    OH_NN_ReturnCode ret = HMS_HiAISingleOpTensor_Destroy(&output_);
+    if (ret != OH_NN_SUCCESS) {
+        OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp output_ destroy failed");
+        // ...
+    }
 }
 // 释放单算子Buffer对象
-ret = HMS_HiAISingleOpBuffer_Destroy(&workspaceBuffer_);
-if (ret != OH_NN_SUCCESS) {
-    OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp workspaceBuffer_ destroy failed");
-    // ...
+if (workspaceBuffer_ != nullptr) {
+    OH_NN_ReturnCode ret = HMS_HiAISingleOpBuffer_Destroy(&workspaceBuffer_);
+    if (ret != OH_NN_SUCCESS) {
+        OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp workspaceBuffer_ destroy failed");
+        // ...
+    }
 }
 // 销毁单算子执行器，释放执行器占用的内存
-ret = HMS_HiAISingleOpExecutor_Destroy(&executor_);
-if (ret != OH_NN_SUCCESS) {
-    OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp executor destroy failed");
-    // ...
+if (executor_ != nullptr) {
+    OH_NN_ReturnCode ret = HMS_HiAISingleOpExecutor_Destroy(&executor_);
+    if (ret != OH_NN_SUCCESS) {
+        OH_LOG_INFO(LOG_APP, "HMS_HiAISingleOp executor destroy failed");
+        // ...
+    }
 }
 std::chrono::system_clock::time_point destroyTimeEnd = std::chrono::system_clock::now();
 destroyTime = GetRunTime(destroyTimeBegin, destroyTimeEnd);

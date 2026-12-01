@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-faqs
 title: Node-API常见问题
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API常见问题汇总 > Node-API常见问题
 category: harmonyos-guides
-scraped_at: 2026-04-28T07:54:12+08:00
-doc_updated_at: 2026-03-09
-content_hash: sha256:081b288bc14bc01e1272154c5ac2c2360025dfbd960e4d518c15457d55ec8bbd
+scraped_at: 2026-12-01T17:21:01+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:68e112bb6bd8eb4f45e0c4bc7dcdda152a0d85d56f6e8895e477b044703ac5f6
 ---
 
 ## 稳定性
@@ -28,7 +28,7 @@ content_hash: sha256:081b288bc14bc01e1272154c5ac2c2360025dfbd960e4d518c15457d55e
 1. [模块加载失败，Error message: is not callable NativeModule调用报错？](napi-faq-about-common-basic.md)
 2. [是否有保序的线程通信推荐写法？](napi-faq-about-common-basic.md#在大量需要调用arkts方法进行通信的场景中如何保证异步任务的有序性)
 3. [是否存在便捷的NAPI回调ArkTS的方式？](napi-faq-about-common-basic.md#是否存在便捷的回调arkts的方式)
-4. [如何在C++调用从ArkTS传递过来的function？](../harmonyos-faqs/faqs-ndk-26.md)
+4. [如何在C++调用从ArkTS传递过来的function？](../doccenter-dev-faq/ndk-development-faq-0006.md)
 5. [如何在遵循 Node-API 单一返回值约束的前提下，安全、高效地将多个返回值（包括结构化数据和指针信息）传递给 ArkTS 运行时环境，并确保数据类型的正确映射与内存管理的安全性？](napi-faq-about-common-basic.md#如何确保数据类型的正确映射与内存管理的安全性)
 6. [Node-API调用三方so](../best-practices/bpta-dynamic-link-library.md)
 7. [napi\_get\_uv\_event\_loop接口错误码说明](napi-faq-about-common-basic.md#napi_get_uv_event_loop接口错误码说明)

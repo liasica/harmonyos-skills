@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 安全随机数生成(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 随机数 > 安全随机数生成(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:30+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:4fd277f76ba512512b4f4aeec61202014b12a21aa0a2e76ed9c21e648bd65767
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:683d3ac4d4d9f4a6d65213e967a6cbbc0bb1cf0057b6e9f43ea3ff45399c8237
 ---
 
 **说明** 
@@ -63,6 +63,7 @@ content_hash: sha256:4fd277f76ba512512b4f4aeec61202014b12a21aa0a2e76ed9c21e648bd
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -81,10 +82,12 @@ content_hash: sha256:4fd277f76ba512512b4f4aeec61202014b12a21aa0a2e76ed9c21e648bd
         console.info('[Sync]: rand result: ' + randData.data);
       } else {
         console.error('[Sync]: get rand result: fail!');
+        // ...
       }
     } catch (error) {
       let e: BusinessError = error as BusinessError;
       console.error(`do rand failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

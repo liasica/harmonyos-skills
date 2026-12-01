@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/aodnavigation
 title: 开发准备
 breadcrumb: 指南 > 系统 > 硬件 > AOD Navigation Kit（熄屏导航服务） > 开发准备
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:50+08:00
+scraped_at: 2026-12-01T17:20:00+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:c0c9fd7d3df5d9a8e6bc3e0a926d344081f2103d4c4200aded1c684d4bc1f538
+content_hash: sha256:717fdd49e8568b0df7d6636b8e8e39379130620cdb3b0423cae3403332f1a165
 ---
 
 ## 基本准备工作
@@ -18,19 +18,19 @@ content_hash: sha256:c0c9fd7d3df5d9a8e6bc3e0a926d344081f2103d4c4200aded1c684d4bc
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Ep3NUYQITfGyANZA-5H8Yw/zh-cn_image_0000002792877512.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=B58404BB6FC503EF6ACBF9C720252EA1A3352AA6FC2FAD361890243842255C80)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/zbUfT-dBTkOENUpH32VgIQ/zh-cn_image_0000002826512145.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5117B7A0EBECDC70C1EBB2AE6CF57351A17CFCDC0F6A7EDE2F386AA34FF964B)
 2. 在项目列表中找到需要开通服务的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/IE-LO3uURMek-freB-t2dg/zh-cn_image_0000002821837419.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA5EC90EF5546529CFE2892CD854749BA8E785058E322A245D91E4C60953D62)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/zwlOwI3oSie5VDVgb_FNxw/zh-cn_image_0000002798152146.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7F9692807ACE0EDB370C0E9424909ED34E88FFEB5A589113E5D60D6CED73779)
 3. 进入“开放能力管理”页签，找到“熄屏导航服务”，点击“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/00ZM8Cp4QMOz3AF88kIW1Q/zh-cn_image_0000002821757421.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A438C81EC8F5ECB0BD823CDDDD44839D6381EC8870D6FEA1ADF3AAB9577C0FE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7Kp1owYrQjevDwprn1erAA/zh-cn_image_0000002797992220.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=0422FC8827E781984D599BCEB9811CF428FE5D7148D67877D4241BCFED36D1E8)
 4. 确认您已满足开通熄屏导航服务的所有条件后，点击“下一步”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/hLEQIxobRU63Er--7qCuDg/zh-cn_image_0000002793037484.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=90537519642D2AB2EA7FE3DE401055CB1A311846063DF4CCC1FFFBED937DED0F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/TR-MW62IQ5iZtpEd--h7qw/zh-cn_image_0000002826632087.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=8047D7037F88DBAB85B75D1AD222B81CD5E4D711A7149402BB84F978BA4EF70D)
 5. 填写熄屏导航服务申请相关参数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/UuRZFtrmSF2i-DIQUr6xkw/zh-cn_image_0000002792877514.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=B197D9358D6605E4D83DF30F6B7CDECAFFBCF0948E30387E799D801FDAADC947)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/5qJSTpYESVG2XO3-t0T0GQ/zh-cn_image_0000002826512147.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DD7806D8975039CBDD6CD83338948DB4866BF76675AC2005428AE8202F5F925)
 
    **说明** 
 
@@ -42,4 +42,4 @@ content_hash: sha256:c0c9fd7d3df5d9a8e6bc3e0a926d344081f2103d4c4200aded1c684d4bc
    * **场景使用承诺：** 需补充填写以下承诺内容“承诺仅在获批场景内使用该能力，如超范围使用，华为有权收回该能力。"。
 6. 系统将推送消息到互动中心，请等待审核。3个工作日内审核结果会通过站内消息的形式发送到[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)，审核通过后，熄屏导航服务默认勾选生效。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/0NSGtil_Rvq1CcJr8fGUTA/zh-cn_image_0000002821837421.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=809B8CE0DB564D8A94BD47064FA37391A374904567EA722DA713C34C0FD1830D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/XtAUTkcHTLajm-3baivGLg/zh-cn_image_0000002798152148.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E610F0F8432A6925BEA9EF340E70C8213FB9A25E837C84FEBB4CDF613C991CC)

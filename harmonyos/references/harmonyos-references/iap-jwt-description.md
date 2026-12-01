@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-jwt-d
 title: 生成服务端请求的token
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 生成服务端请求的token
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9abcb47a074f9668fb6a7da3425ae72bdc76dde2720cde397ca01547eed3db77
+scraped_at: 2026-12-01T17:26:20+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5f91c07d017e73913657a44501b9d0115b71f58dd5be4d9d103708cd4cbc337c
 ---
 
 服务端API请求的Authorization标头中必须包含JWT格式的token用于鉴权。JSON Web Token（JWT）是一个开放标准（RFC 7519），定义了一种安全传输信息的方法，具体请参见[jwt.io](https://jwt.io/)。可以使用从[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)下载的私钥签名生成JWT。密钥的生成和下载请参见[配置密钥](../harmonyos-guides/iap-set-necessary-parameters.md#配置密钥)。创建JWT格式的token需要以下几步：
@@ -35,7 +35,7 @@ JWT负载包含访问服务端API的一些关键信息，例如密钥颁发者ID
 | iat | 是 | Long | JWT签发时间，UTC时间戳，以秒为单位。 |
 | exp | 是 | Long | JWT到期时间，UTC时间戳，以秒为单位。  JWT的有效期由exp（到期时间）与iat（签发时间）的差值决定，即有效期=exp - iat。该有效期不得超过1小时。 |
 | aid | 是 | String | APP ID，获取方式参见[配置应用身份信息](../harmonyos-guides/iap-config-app-identity-info.md)。 |
-| digest | 是 | String | Request Body（json字符串）的hash值，用于验证Request Body的完整性，算法为SHA-256。  **说明：** 如果Request Body为空，则传空字符串""的hash值。 |
+| digest | 是 | String | Request Body（JSON字符串）的hash值，用于验证Request Body的完整性，算法为SHA-256。  **说明：** 如果Request Body为空，则传空字符串""的hash值。 |
 
 ## 创建JWT格式的token
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-conf
 title: ohpm config
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm config
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:942d57b3e06b9206c39384d137fb9b7a0d84b328a0c46427a2a1d733c01ed304
+scraped_at: 2026-12-01T17:21:25+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:91cf086dd5d334c86004db657981325fbb717c48d59b34098640ba185dd76571
 ---
 
 设置ohpm用户级配置项。
@@ -197,7 +197,7 @@ ohpm config encrypt [options]
   2. 成功执行后，在指定路径生成新的加密组件，并对用户输入内容进行加密，其中用户输入内容不可见。
 
      ```screen
-     ohpm INFO: Attempted to create an crypto component at the "D:\path\to\empty_dir" path...
+     ohpm INFO: Attempted to create a crypto component at the "D:\path\to\empty_dir" path...
      ohpm INFO: The crypto component has been created successfully.
      Please enter the password to be encrypted:
      ohpm INFO: encrypted result:
@@ -237,7 +237,7 @@ ohpm config encrypt [options]
 ### json
 
 * 默认值：false
-* 类型： Boolean
+* 类型： boolean
 * 别名：j
 
 可以在 config list 命令后面配置 -j或者--json 参数，以 json 格式输出所有配置项及默认值。
@@ -295,6 +295,6 @@ security:01:61AE9D3219664B7B785XXXXX:201f713d625daddafcb12198ea9d5121xxxxxx
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。

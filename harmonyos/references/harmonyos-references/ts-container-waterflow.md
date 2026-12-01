@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: WaterFlow
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > WaterFlow
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:06+08:00
+scraped_at: 2026-12-01T17:22:37+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:d3fe8776e0bb768a7b3b2dbdf4c2b943da54f0424fd3b705a1021c45042210da
+content_hash: sha256:100df9ff74f9e13e1f1099deeb2489e786113d9def1048b73ce81221e47080d1
 ---
 
 瀑布流容器，由“行”和“列”分割的单元格所组成，通过容器自身的排列规则，将不同大小的“项目”自上而下，如瀑布般紧密布局。支持多列布局、分组混合布局、懒加载、自动计算列数和边缘渐隐等功能，适用于图片画廊、商品展示、内容信息流等需要展示不同尺寸内容的场景。
@@ -1058,7 +1058,7 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/xjFbtGV2R6SbLAnuYn2w_Q/zh-cn_image_0000002793038850.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB08E1F8EDA86B788E75DD20F45CFC3DF0F7BB0BA0064F04E93A93F2D5C84D2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/HfDMT9xITSGrIwcMTG3EfA/zh-cn_image_0000002826633453.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D8410AA15A57DE6D66270BB69C77634B6E0BC771063ED8556F04FC4379C7721)
 
 ### 示例2（自动计算列数）
 
@@ -1130,7 +1130,7 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/mpmCFeP2QRq3a9uE5MgZKg/zh-cn_image_0000002792878878.png?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DF4625E3BB4DCEA2B9C4D6F11EB410F72368AD63C6F7BAB1544AC1317438890)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/2mzjJhB1QsOxNEwYtTJpqg/zh-cn_image_0000002826513513.png?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BC08ECB4F34BEFAE2A9A63B620222ED32122EEFE937C489B7F3DD8EC58179ED)
 
 ### 示例3（使用分组）
 
@@ -1387,7 +1387,7 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/POoXDkChQieK6ySlMkjITQ/zh-cn_image_0000002821838783.png?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=A185DBDB892AD4ECAFFA9BC86E8E312B41AB5437787C900F2B8567CC02438C4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Y6kn9icZSByhTBbrwj91vg/zh-cn_image_0000002798153518.png?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3305B794EC310F1F9DF767327FD87C60FF9E08A887E29B6A695CACCF826883)
 
 ### 示例4（双指缩放改变列数）
 
@@ -1589,7 +1589,7 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ZjZnSwtOSiGQOt7L_Dhzjg/zh-cn_image_0000002821758783.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AC80FBB2060DA4C771E9FC106FD9EDA5AA2B03CBAA40E7E1A1BA19D9325E56D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7atd423cRYi4tsxtN4jGZg/zh-cn_image_0000002797993584.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=B78C10260C97363224F0D4E80F25AEB39F3D74B4FE1D3EA3B7760ADF1EA5547F)
 
 ### 示例5（设置边缘渐隐效果）
 
@@ -1662,7 +1662,7 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/zMqGrcEFQeGPz16pSBvkBA/zh-cn_image_0000002793038852.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=50305093D147F4C761081E45E043A4F8C010D6C7741FCF96792F72D12D5C4645)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/26UpG0GCRz2ywdgXViW7FA/zh-cn_image_0000002826633455.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C0C6DF19CEE25913BA95AE71AB4E65BFACD9196DC200687A6EF000931A1A16C)
 
 ### 示例6（单边边缘效果）
 
@@ -1735,7 +1735,7 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/k4K_0VfdR6e4uvVzH1OpsA/zh-cn_image_0000002792878880.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE7182A568B44E52AAB3996BCE53E1026AF38A52560DF9819E09A73A7BA8DCAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/QYrLacZnRsC2gFymnhljMA/zh-cn_image_0000002826513515.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=53FB1B6EFC7103509A9687ADD94AF15FAF416EEBC88B58B26847F312378D5D68)
 
 ### 示例7（WaterFlow组件设置和改变尾部组件）
 
@@ -1846,7 +1846,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/kmvydTkRQcG0cz6hQU1VOg/zh-cn_image_0000002821838785.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FDF6B00BA3C814BF939E44263C23438392819B99AF20EE4F3597085577029E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/orkxlsv1Riizoz-6tXrVOg/zh-cn_image_0000002798153520.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2D29ED86AFFD3CBED9DD6803E52675960FFEBBAACF18B8CA21C2DD9CF876B57)
 
 ### 示例8（WaterFlow组件实现下拉刷新）
 
@@ -1937,7 +1937,7 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/2v7ILmu0SBiujX3n7EWaqQ/zh-cn_image_0000002821758785.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=16357E02233B86ECC7AB3FE19ECA081F19477098E5A631DB85C3984F22CC5F89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/6etB2nqWQ5ueKDi4kCWzSg/zh-cn_image_0000002797993586.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=250E5DBC350CDCD98781CB0266A5A271B2D41DFAFD85F67F90A9B6AC755EFD29)
 
 ### 示例9（WaterFlow组件基于断点配置列数）
 
@@ -2009,15 +2009,15 @@ struct WaterFlowDemo {
 
 WaterFlow宽度属于sm及更小的断点区间时显示2列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/dGTz2fFmR6mkyuqxo4m8nA/zh-cn_image_0000002793038854.png?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A34900E5317430962E83FC1419058DAFACD5A2892192F8247064AF3BD27508E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/BfdPsVGWTbGZmQb_WJUazQ/zh-cn_image_0000002826633457.png?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C868324EA8F73BFBA6E11471E09B76CD9A5D2AEC8BAD9F97158846AD7991DFF)
 
 WaterFlow宽度属于md断点区间时显示3列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ZnvdrNU0TjKDtP8Q9UVV7w/zh-cn_image_0000002792878882.png?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=435A9FC0A05842B19D9B3FEF9F6A372B28FBF67D178E5F8F0D9F27BF499D7568)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/TOOhpVY3R8CybqgpdS1NKA/zh-cn_image_0000002826513517.png?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA7E1C5651403285DB1A3CD0AC0BDBE156A5B5402F4C7E0C62948EBA420BE47F)
 
 WaterFlow宽度属于lg及更大的断点区间时显示5列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/rgMshz-YTwO5mBDCu_BbnQ/zh-cn_image_0000002821838787.png?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5295657950B102859D992C9CDAE9E1953DE32A1E50193C9C4F7B7A6684E3255)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/odNzn8eTRw-5EtPg64H0gA/zh-cn_image_0000002798153522.png?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E3826674EDB26895912A022942DD94BA9DA75A7E9899B3F9B60181BC3858B91)
 
 ### 示例10（WaterFlow组件实现获取内容高度）
 
@@ -2122,7 +2122,7 @@ struct WaterFlowContentSizeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/vKyTNLFVQTGWrHantIQjSA/zh-cn_image_0000002821758787.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFAEA09318CAA4C625654C031A4726A8474D79F073FFB6F19374EC2F1CBE7ECB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ypo0aOiIQzqknu4K6EOKgQ/zh-cn_image_0000002797993588.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B1EB8CA50C1DC9FC99BC0055D49592DE5D93E6C76D3480A07EFB7907EE9B7A)
 
 ### 示例11（设置滚动事件）
 

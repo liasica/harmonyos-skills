@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-page-brigh
 title: 页面亮度设置
 breadcrumb: 最佳实践 > 主题与样式 > 页面亮度设置
 category: best-practices
-scraped_at: 2026-11-24T12:47:44+08:00
-doc_updated_at: 2026-03-12
-content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c8cd50
+scraped_at: 2026-12-01T17:26:59+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:e1b02fa29b4661b07f35d449296773930afd1068a1b530d076f44d0b8ad24e43
 ---
 
 ## 概述
@@ -14,9 +14,9 @@ content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c
 
 本文将这两种典型场景拆分为三个功能，帮助开发者掌握页面亮度设置的开发流程与细节。
 
-* [视频播放页面亮度调节](bpta-page-brightness-settings.md#section02121449165218)
-* [视频播放时页面常亮设置](bpta-page-brightness-settings.md#section13735111620212)
-* [付款码页面高亮设置](bpta-page-brightness-settings.md#section689872941418)
+* [视频播放页面亮度调节](bpta-page-brightness-settings.md#视频播放页面亮度调节)
+* [视频播放时页面常亮设置](bpta-page-brightness-settings.md#视频播放时页面常亮设置)
+* [付款码页面高亮设置](bpta-page-brightness-settings.md#付款码页面高亮设置)
 
 ## 实现原理
 
@@ -27,6 +27,10 @@ content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c
 * 监听机制：[uiObserver.on('navDestinationUpdate')](../harmonyos-references/js-apis-arkui-observer.md#uiobserveronnavdestinationupdate)
 * 亮度设置：[setWindowBrightness](../harmonyos-references/arkts-apis-window-window.md#setwindowbrightness9)
 * 屏幕常亮：[setWindowKeepScreenOn](../harmonyos-references/arkts-apis-window-window.md#setwindowkeepscreenon9)
+
+**说明** 
+
+[uiObserver.on('navDestinationUpdate')](../harmonyos-references/js-apis-arkui-observer.md#uiobserveronnavdestinationupdate)所属的[@ohos.arkui.observer](../harmonyos-references/js-apis-arkui-observer.md)（无感监听）模块接口当前未废弃，可正常使用，但官方文档已推荐使用[UIObserver](../harmonyos-references/arkts-apis-uicontext-uiobserver.md)进行组件监听，即先通过UIContext的getUIObserver()方法获取UIObserver实例，再调用其同名接口（例如this.getUIContext().getUIObserver().on('navDestinationUpdate', callback)）。本文示例基于uiObserver模块级接口实现，新开发场景推荐使用UIObserver。
 
 ## 视频播放页面亮度调节
 
@@ -49,49 +53,13 @@ content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c
 
    ```screen
    build() {
-     Stack({ alignContent: Alignment.Start }) {
-       Video({
-         src: $rawfile('video1.mp4'),
-         previewUri: $r('app.media.img_preview'),
-       })
-         .loop(true)
-         .width(Constants.FULL_PERCENT)
-         .height(Constants.FULL_PERCENT)
-         .onStart(() => {
-           this.brightnessViewModel.setWindowKeepScreenState(true);
-         })
-         .onPause(() => {
-           this.brightnessViewModel.setWindowKeepScreenState(false);
-         })
-       Slider({
-         value: this.currentBrightness,
-         min: 0,
-         max: 1,
-         step: 0.01,
-         style: SliderStyle.InSet,
-         direction: Axis.Vertical,
-         reverse: true
-       })
-         .trackColor('#66A0A0A4')
-         .blockColor(Color.Transparent)
-         .selectedColor(Color.White)
-         .height('80%')
-         .margin({ left: 24, bottom: 24 })
-         .onChange((value: number, mode: SliderChangeMode) => { // Slider onChange callback
-           if (mode === SliderChangeMode.Moving) {
-             this.sliderOpacity = 1;
-             this.brightnessViewModel.updateVideoBrightness(value);
-           } else if (mode === SliderChangeMode.End) {
-             this.sliderOpacity = 0;
-           }
-         })
-         .opacity(this.sliderOpacity)
-         .animation({
-           duration: 300
-         })
+     Stack({ alignContent: Alignment.BottomStart }) {
+       this.videoContent()
+       this.videoControlsBar()
      }
      .width(Constants.FULL_PERCENT)
-     .height(184)
+     .aspectRatio(this.isSideBySide ? Constants.VIDEO_ASPECT_RATIO : undefined)
+     .height(this.isSideBySide ? undefined : this.videoHeight)
    }
    ```
 3. 通过滑动组件调节屏幕亮度，并将调节的亮度值缓存。
@@ -118,6 +86,9 @@ content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c
          BrightnessUtil.setStateBarContentColor(info.name as string, '#FFFFFF');
          break;
        case uiObserver.NavDestinationState.ON_HIDDEN:
+         BrightnessUtil.setBrightness(Constants.NAV_DESTINATION_DEFAULT, Constants.SET_BRIGHTNESS_CLICK);
+         BrightnessUtil.setStateBarContentColor(info.name as string, '#000000');
+         break;
        case uiObserver.NavDestinationState.ON_BACKPRESS:
          BrightnessUtil.setBrightness(Constants.NAV_DESTINATION_DEFAULT, Constants.SET_BRIGHTNESS_CLICK);
          BrightnessUtil.setStateBarContentColor(info.name as string, '#000000');
@@ -136,11 +107,13 @@ content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c
    }
    ```
 
+注：上述uiObserver.on/off为@ohos.arkui.observer模块级接口，未废弃，但官方推荐使用[UIObserver](../harmonyos-references/arkts-apis-uicontext-uiobserver.md)进行组件监听，详见[实现原理](bpta-page-brightness-settings.md#实现原理)中的说明。
+
 ### 实现效果
 
-**图1** 视频播放页面
+**图1**视频播放页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/zdnSM-z8Q_uO_pPNkXhIbA/zh-cn_image_0000002229451573.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE7B1EA6A201D3B941EC720ED8673DA2C9965AB7CADEC3FE815D115E257E65A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/mqYJ4ALQTpm3XEeFDpBvEA/zh-cn_image_0000002826105673.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD2F314AEB9DE52E72284B0F22546D44238150F5D692C73FC6EE8F5AAFBC8D2)
 
 注：录屏无法录制亮度变化，以真机为准。
 
@@ -157,15 +130,40 @@ content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c
    ```screen
    Video({
      src: $rawfile('video1.mp4'),
-     previewUri: $r('app.media.img_preview'),
+     previewUri: $r('app.media.ic_actor2'),
+     controller: this.videoController
    })
+     .controls(false)
      .loop(true)
+     .objectFit(ImageFit.Cover)
      .width(Constants.FULL_PERCENT)
      .height(Constants.FULL_PERCENT)
+     .onPrepared((event: PreparedInfo) => {
+       this.videoDuration = event.duration;
+       if (VideoPlaybackSession.lastTimeMs > 0) {
+         this.currentVideoTime = VideoPlaybackSession.lastTimeMs;
+         this.seekProtectUntilMs = Date.now() + Constants.VIDEO_SEEK_PROTECT_DURATION_MS;
+         this.videoController.setCurrentTime(VideoPlaybackSession.lastTimeMs);
+       }
+       if (VideoPlaybackSession.wasPlaying) {
+         this.videoController.start();
+       }
+     })
+     .onUpdate((event: PlaybackInfo) => {
+       VideoPlaybackSession.lastTimeMs = event.time;
+       if (this.isDragging || Date.now() < this.seekProtectUntilMs) {
+         return;
+       }
+       this.currentVideoTime = event.time;
+     })
      .onStart(() => {
+       this.isPlaying = true;
+       VideoPlaybackSession.wasPlaying = true;
        this.brightnessViewModel.setWindowKeepScreenState(true);
      })
      .onPause(() => {
+       this.isPlaying = false;
+       VideoPlaybackSession.wasPlaying = false;
        this.brightnessViewModel.setWindowKeepScreenState(false);
      })
    ```
@@ -182,20 +180,20 @@ content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c
        BrightnessUtil.windowClass?.setWindowKeepScreenOn(isKeepOn, (err: BusinessError) => {
          const errCode: number = err.code;
          if (errCode) {
-           hilog.error(0x0000, TAG, `Failed set window keep screen state, errorCode: ${err.code}`);
+           Logger.error(TAG, `Failed set window keep screen state, errorCode: ${err.code}`);
            return;
          }
-         hilog.info(0x0000, TAG, `Success set window keep screen state`);
+         Logger.info(TAG, 'Success set window keep screen state');
        });
      } catch (err) {
-       hilog.error(0x0000, TAG, `Failed set window keep screen state, errorCode: ${err.code}`);
+       Logger.error(TAG, `Failed set window keep screen state, errorCode: ${err.code}`);
      }
    }
    ```
 
 ### 实现效果
 
-见图1 视频播放
+**见图1**视频播放页面
 
 注：录屏无法录制亮度变化，以真机为准。
 
@@ -225,6 +223,9 @@ content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c
          BrightnessUtil.setStateBarContentColor(info.name as string, '#FFFFFF');
          break;
        case uiObserver.NavDestinationState.ON_HIDDEN:
+         BrightnessUtil.setBrightness(Constants.NAV_DESTINATION_DEFAULT, Constants.SET_BRIGHTNESS_CLICK);
+         BrightnessUtil.setStateBarContentColor(info.name as string, '#000000');
+         break;
        case uiObserver.NavDestinationState.ON_BACKPRESS:
          BrightnessUtil.setBrightness(Constants.NAV_DESTINATION_DEFAULT, Constants.SET_BRIGHTNESS_CLICK);
          BrightnessUtil.setStateBarContentColor(info.name as string, '#000000');
@@ -243,11 +244,13 @@ content_hash: sha256:3a44eca6bd2ee291325d33fef83a8182a3c388b2010cd3a65234664f83c
    }
    ```
 
+注：上述uiObserver.on/off为@ohos.arkui.observer模块级接口，未废弃，但官方推荐使用[UIObserver](../harmonyos-references/arkts-apis-uicontext-uiobserver.md)进行组件监听，详见[实现原理](bpta-page-brightness-settings.md#实现原理)中的说明。
+
 ### 实现效果
 
-**图2** 付款码页面
+**图2**付款码页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/84RbqWzaQN2NPelPrYt6Ig/zh-cn_image_0000002193851700.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E557669C05B45E45CDDF55E168307FA97E58B63FEEE35E981EC6DEDC61A742A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/MreicAFTRPqahLqXte1SOA/zh-cn_image_0000002797745672.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=45E00489130C97C478674A7DCE316549E31FB6E06C76C2C029BC4E04C5EE5050)
 
 注：录屏无法录制亮度变化，以真机为准。
 

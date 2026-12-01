@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/network-packe
 title: 使用网络报文分析功能实现tcpdump抓包
 breadcrumb: 指南 > 系统 > 网络 > 网络调试调优 > 使用网络报文分析功能实现tcpdump抓包
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:44+08:00
+scraped_at: 2026-12-01T17:19:54+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:96a57fddc838f3bc08425117bb9c44a9b65917f576ac506bed6eb606792c6760
+content_hash: sha256:f2d424d4fd021f509e904662a35cfd0e580346c8e477b79d5f8e018aa1fc1502
 ---
 
 ## 网络报文分析简介
@@ -79,7 +79,7 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 2. 点击开关弹窗确认允许后将其开启。
 3. 开启后胶囊实况窗会提示"报文分析运行中"，设备网络报文会被抓取到Windows PC Wireshark。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/_rYlLrC4TA-NyCFlimpvMQ/zh-cn_image_0000002793037432.png?HW-CC-KV=V1&HW-CC-Date=20261121T011144Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA39929186A021FE3E8724247B810393FFC3E371E1133474B2A1D86A060AEE82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/NouBUGRCQW6bbGl7x-KUSQ/zh-cn_image_0000002826632035.png?HW-CC-KV=V1&HW-CC-Date=20261201T091953Z&HW-CC-Expire=31536000000&HW-CC-Sign=18FAFB99ECAD0E0DF810DF2C8474240B8C127741304A53A95A00B92A6EA48075)
 
 **说明** 
 
@@ -97,7 +97,7 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 2. 在网卡列表中查找功能开启后新增的以太网卡，通常显示为"以太网 x"（如"以太网 2"）。
 3. 记录该以太网卡的名称。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/2jzMlULCSbq6f7LWeRK55w/zh-cn_image_0000002792877462.png?HW-CC-KV=V1&HW-CC-Date=20261121T011144Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E263B9A930BC45AD76B5EABAF3B93D1045382365164EDE856F1D7A51D7CAF26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/aDtkABdwRGi84NSG90sMWg/zh-cn_image_0000002826512095.png?HW-CC-KV=V1&HW-CC-Date=20261201T091953Z&HW-CC-Expire=31536000000&HW-CC-Sign=2587E24DB0F50C926291899FBAA9E82228697824C47C87839005E357AA9066B7)
 
 **说明** 
 
@@ -112,7 +112,7 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 1. 在Wireshark网卡列表中，双击选中的以太网卡，开始抓包。
 2. 报文数据会显示在抓包窗口中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/WbWRFIvVToqUXaCddFUH0w/zh-cn_image_0000002821837369.png?HW-CC-KV=V1&HW-CC-Date=20261121T011144Z&HW-CC-Expire=31536000000&HW-CC-Sign=556EE206471C393D54B894EC897D7B581951C935091E2433B2413E254D2855C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/g6tDMXZaRAueBPewo-kyaA/zh-cn_image_0000002798152096.png?HW-CC-KV=V1&HW-CC-Date=20261201T091953Z&HW-CC-Expire=31536000000&HW-CC-Sign=2807712A737E506A343D35E22BEEE1BD4E4ECF2116E0129FDB87E0E604C8D488)
 
 步骤三：解读抓包结果
 
@@ -166,7 +166,7 @@ Wireshark通过颜色区分不同类型的报文：
 2. 使用Ctrl+Shift+S保存抓包文件。
 3. 选择保存路径和文件名。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/djSt2BG3SOuIY4lSxYBTcg/zh-cn_image_0000002821757371.png?HW-CC-KV=V1&HW-CC-Date=20261121T011144Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D0477F93F8578B0E172D8E58BD186FD7FC79CD64E070B2F313ECC9958B4742)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xwJfMOsAQTmyTtkfzX9IVw/zh-cn_image_0000002797992170.png?HW-CC-KV=V1&HW-CC-Date=20261201T091953Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE86B6328B058E21184032AE306A9C7B593737BD249D1FA60045CFB2EDAB8845)
 
 ### 关闭网络报文分析步骤
 
@@ -212,7 +212,7 @@ Phone或Tablet设备的网络报文分析功能已开启，但Wireshark网卡列
 * 重新开启Phone或Tablet的网络报文分析功能。
 * 重启Wireshark并在Wireshark中点击刷新网卡列表按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/heHj87ivQaGDiH60qd5Xeg/zh-cn_image_0000002793037434.png?HW-CC-KV=V1&HW-CC-Date=20261121T011144Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4B73950F39E066EB18084125DBD75A531ABFA5173DFBAF4B02DCD5802A4A75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/QBa4VstiT_-dyuVU15i2aA/zh-cn_image_0000002826632037.png?HW-CC-KV=V1&HW-CC-Date=20261201T091953Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA6E245F7A1182A3969D126AF11720665103A8D229C4DF8F1E21A72D404F85D)
 
 ### 抓包数据为空或很少
 
@@ -232,7 +232,7 @@ Wireshark过滤器设置过于严格，例如限制特定IP、端口等。
 * 检查Wireshark过滤器是否设置正确，尝试清除所有过滤器。
 * 确认以太网卡是否在接收数据（查看Wireshark底部状态栏的包统计）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/2HyXA1D9SjOv50uuxKTwOA/zh-cn_image_0000002792877464.png?HW-CC-KV=V1&HW-CC-Date=20261121T011144Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3643670910FD0D4FE439B191C87171C3B43152DE7CDA384BC37B694A89D5B5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ZYG-V1IjSkiF8siB5tRS0Q/zh-cn_image_0000002826512097.png?HW-CC-KV=V1&HW-CC-Date=20261201T091953Z&HW-CC-Expire=31536000000&HW-CC-Sign=39F6E3B5684E422941D82D418F4BC3957F4692B0D48A8D15C78AE7F594426043)
 
 ### 功能使用期间出现中断
 

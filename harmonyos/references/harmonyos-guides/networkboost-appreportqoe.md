@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 应用传输体验反馈
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 网络质量 > 应用传输体验反馈
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:3a70920e9e13b9a36e7c8e415d67d938187b367f82f8d90eaf79e75d4891755d
+scraped_at: 2026-12-01T17:19:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9a5c32728bb1d9d5dc7a31fe7099844a79b3d48d73ce8e072f6d30308f23a29d
 ---
 
 ## 场景介绍
@@ -41,7 +41,9 @@ content_hash: sha256:3a70920e9e13b9a36e7c8e415d67d938187b367f82f8d90eaf79e75d489
        qoeType
      };
      netQuality.reportQoe(appQoE);
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```

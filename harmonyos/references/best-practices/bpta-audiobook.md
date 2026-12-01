@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audiobook
 title: 听书解决方案
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 听书解决方案
 category: best-practices
-scraped_at: 2026-11-24T12:47:50+08:00
+scraped_at: 2026-12-01T17:27:05+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:38d31ec3aa049f40a1c4f42fa96a00041494a354d1252a7066f8c53952d24166
+content_hash: sha256:c1f9f423b690f1e560409cfd2e6355082af51beae21158fc4cabe1f7ea3d625c
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:38d31ec3aa049f40a1c4f42fa96a00041494a354d1252a7066f8c53952d
 
 应用采用分层架构设计，分为三层：UI层、业务逻辑层、原生播放层，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iefGyFLUSVWPRnf1vODcdg/zh-cn_image_0000002723216979.png?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF01E40E3696DF6867BD7C62D945F4707FBE85AE09E3FD6FC3E95A0E64CF740C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/xZbD7ADFSVG4ct-zpUT9tA/zh-cn_image_0000002723216979.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6FA0B49A3D42B8C8D65B9FB110B6EB582EF06305FF8CD85EE2F7B6981E06292 "点击放大")
 
 **UI层**：负责界面展示和用户交互，包括播放器页面、章节列表、歌词显示、控制按钮等组件。
 
@@ -37,7 +37,7 @@ content_hash: sha256:38d31ec3aa049f40a1c4f42fa96a00041494a354d1252a7066f8c53952d
 
 音频播放是听书场景的基础功能，支持播放控制、进度拖拽跳转、设置倍速等操作，播放效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/q-zMz4pcTYelNnKfssSpVg/zh-cn_image_0000002723336889.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB7A44AB881FAA102743928B8184433FD6518BFB78C912ED7690768110E3CE05 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/96fk36vRQlSUdUF5NnGMoQ/zh-cn_image_0000002723336889.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A78A5A51BCA88E2F0D0384113FFBD86F8785032F1C888C6E6267CCB8AF30C215 "点击放大")
 
 ### 实现原理
 
@@ -221,7 +221,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 在音频跳转时，需要同步刷新内容页面，使页面的内容与音频播放的内容保持一致，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/t_9fP1pjSDK7Ev0yCX-Vxg/zh-cn_image_0000002693697414.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=11E3E87262F1FB763DF731D33C0DA6B14B538A5803B8C2AB84A0859DD827E435 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/soBT7jx8T1KnTiFLABadGg/zh-cn_image_0000002693697414.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=74B2FAB256C415CCA220B54438FA5A465FCF34E52AA0782887DD7339D97A886C "点击放大")
 
 ### 实现原理
 
@@ -960,7 +960,7 @@ public async stopCasting(): Promise<void> {
 
 用户在应用内播放后，上滑结束应用进程，再进入播控中心，点击播放键正常拉起应用播放。冷启动效果如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/EnxMyJCtTb69dDI9S5hXQg/zh-cn_image_0000002693537546.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=81F01F0CC38DF15CD1CF10601250CCD4D4712F02B2216D28F0D093484088D26D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/I1IEMQPARkaZBrkAVSU4xw/zh-cn_image_0000002693537546.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C472A8BAE9997B339D1EFEBF5062A4C930D6BC4DF311EDFAFD8A84C6D8F8C86 "点击放大")
 
 ### 实现原理
 

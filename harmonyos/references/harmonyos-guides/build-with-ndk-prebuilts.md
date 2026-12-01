@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/build-with-nd
 title: 在NDK工程中使用预构建库
 breadcrumb: 指南 > NDK开发 > 构建NDK工程 > 在NDK工程中使用预构建库
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:49+08:00
+scraped_at: 2026-12-01T17:20:59+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:c5bb248484d48e8f09ecf199dbc4ce86945e59b6599e7e49db2a98f63c358cfb
+content_hash: sha256:4ff06e9acaeb71b864fb38e601e77f56f5d5f82fe931399e7cb5444f536f0677
 ---
 
 在NDK工程中，可以通过CMake语法规则引入并使用预构建库。在引用预构建库时，模块libs目录中的预构建库，以及在CMakeLists.txt编译脚本中声明的预构建库都会被打包。
@@ -19,7 +19,7 @@ content_hash: sha256:c5bb248484d48e8f09ecf199dbc4ce86945e59b6599e7e49db2a98f63c3
 
 可以通过直接将预构建的库文件复制到项目文件中，来使用预构建库。例如在项目中需要使用预构建库libavcodec\_ffmpeg.so，其开发态存放路径如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/DT68HdQ0RfWu8hulxprjsA/zh-cn_image_0000002793038474.png?HW-CC-KV=V1&HW-CC-Date=20261121T011249Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B86D39F9A2EA527DD13B37ABD12126B5732C6DD2B8BB04DA97A9D8CE882F10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/QrT_dH8AT4CefCAER0NXiQ/zh-cn_image_0000002826633083.png?HW-CC-KV=V1&HW-CC-Date=20261201T092058Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C8AD0164BD4BCBA78DE5EB9F69A19C8281178F926C466E45650B3F4FA995A28)
 
 在模块的CMakeLists.txt编译脚本中通过add\_library添加所需的预构建库，并声明预构建库路径等信息后，可以在target\_link\_libraries中声明链接该预构建库，脚本示例如下所示：
 
@@ -45,7 +45,7 @@ include_directories(
 
 当在HAR中使用预构建库时，当前编译的库和链接所需预构建库会打包到HAR中的libs目录下，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/C4_XYJR9TfaZ0Igj2FeHrQ/zh-cn_image_0000002792878504.png?HW-CC-KV=V1&HW-CC-Date=20261121T011249Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C381D5A94D1FECEEF5FC8EE8782197EC1394D5A88511FDE167E146D988EC7C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qtOgkhuhTvmQ_rckqbLa3g/zh-cn_image_0000002826513143.png?HW-CC-KV=V1&HW-CC-Date=20261201T092058Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E96AA2F85E45194604426F0D8666B0269BCDADBF0E9E9FCC32A4D17B62012BC)
 
 ### 预构建库的SONAME问题
 

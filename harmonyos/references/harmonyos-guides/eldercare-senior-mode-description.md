@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/eldercare-sen
 title: 应用内关怀模式与系统设置同步
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 应用长辈关怀功能体验 > 应用内关怀模式与系统设置同步
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:49:44+08:00
-doc_updated_at: 2026-06-12
+scraped_at: 2026-12-01T17:19:04+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:34605a37599895274b6761dca1a67eb24b7aeb2cb94a5591cefdb0a77b6d6372
 ---
 
@@ -61,39 +61,39 @@ content_hash: sha256:34605a37599895274b6761dca1a67eb24b7aeb2cb94a5591cefdb0a77b6
 3. 设置/查询设备“设置”中应用管理页面内关怀模式状态。
 
    ```typescript
-    @Entry
-    @Component
-    struct Index {
-      @State state: boolean = false;
+   @Entry
+   @Component
+   struct Index {
+     @State state: boolean = false;
 
-      async aboutToAppear(): Promise<void> {
-        console.info('aboutToAppear');
-        // 组件初始化时，获取长辈模式开关状态
-        this.state = await accessibility.getSeniorModeStateForSelf();
-      }
+     async aboutToAppear(): Promise<void> {
+       console.info('aboutToAppear');
+       // 组件初始化时，获取长辈模式开关状态
+       this.state = await accessibility.getSeniorModeStateForSelf();
+     }
 
-      aboutToDisappear(): void {
-        console.info('aboutToDisappear');
-      }
+     aboutToDisappear(): void {
+       console.info('aboutToDisappear');
+     }
 
-      build() {
-        Column() {
-          Row() {
-          Text(`${'senior mode: '} ${this.state ? 'open' : 'closed'}`)
-            .fontSize(18)
-          Toggle({ type: ToggleType.Switch, isOn: this.state })
-            .onChange(async (isOn: boolean) => {
-              console.info(`Toggle state changed to: ${isOn}`);
-              if (isOn !== this.state) {
-                this.state = isOn;
-                // 设置长辈模式状态
-                await accessibility.setSeniorModeStateForSelf(isOn);
-              }
-            })
+     build() {
+       Column() {
+         Row() {
+           Text(`${'senior mode: '} ${this.state ? 'open' : 'closed'}`)
+             .fontSize(18)
+           Toggle({ type: ToggleType.Switch, isOn: this.state })
+             .onChange(async (isOn: boolean) => {
+               console.info(`Toggle state changed to: ${isOn}`);
+               if (isOn !== this.state) {
+                 this.state = isOn;
+                 // 设置长辈模式状态
+                 await accessibility.setSeniorModeStateForSelf(isOn);
+               }
+             })
          }
-        }
-        .height('100%')
-        .width('100%')
-      }
-    }
+       }
+       .height('100%')
+       .width('100%')
+     }
+   }
    ```

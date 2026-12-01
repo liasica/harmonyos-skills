@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-date-
 title: 延迟订阅续订日期
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 延迟订阅续订日期
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:56+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:95b90b88ba0da57b329aebd589dcbeb1dda1bedfaaaf3bdccf3a0fae3c18721d
+scraped_at: 2026-12-01T17:26:20+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:201cd79619f660c35f88523deb2d1db47e2efba79d854b9770190a8a5d23c7e4
 ---
 
 ## 功能介绍
@@ -95,7 +95,7 @@ Accept: application/json
 | --- | --- | --- | --- |
 | responseCode | 是 | String | 返回码。  0：成功  其他：失败，具体请参见[错误码](iap-server-error-code.md) |
 | responseMessage | 否 | String | 响应描述。 |
-| newExpirationTime | 是 | Long | 延迟后的订阅有效期时间，标准时间戳，如：1737354632136。 |
+| newExpirationTime | 是 | Long | 延迟后的订阅有效期时间，标准时间戳（毫秒级），如：1737354632136。 |
 
 ## 响应示例
 

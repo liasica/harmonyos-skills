@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/aodnavigation
 title: 接入熄屏导航
 breadcrumb: 指南 > 系统 > 硬件 > AOD Navigation Kit（熄屏导航服务） > 接入熄屏导航
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:50+08:00
+scraped_at: 2026-12-01T17:20:00+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:fd946e7bcc9378987911f3940b01a25a0123273fa69c5fa4dd0f76ca3954525f
+content_hash: sha256:021413225723c357b89261bc8bff49b8e987000f00017ccedb88627e580aaa48
 ---
 
 ## 概述
@@ -16,11 +16,11 @@ content_hash: sha256:fd946e7bcc9378987911f3940b01a25a0123273fa69c5fa4dd0f76ca395
 
 接入熄屏导航能力的应用可在设备熄屏后，在设备熄屏界面实时展示行进路线、运动轨迹、里程及耗时等核心信息。应用可自定义显示的数据项，当前支持12种数据选项供灵活配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/XaoTyU2kTo2WrKXsdhD7ZQ/zh-cn_image_0000002821757423.png?HW-CC-KV=V1&HW-CC-Date=20261121T011150Z&HW-CC-Expire=31536000000&HW-CC-Sign=183400989B80C5955D08F48C59A10360735CBDB7C92595FA843ED2C79FE693A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/UIofuBycQ32UvIw56JkOyA/zh-cn_image_0000002797992222.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BBC9759AEBEC4B52E4CF532D8CEA3CA9A0052309B5033DEE01F744DC5C88AD8)
 
 ### 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/S9MavNtgQkGlsidgXay58Q/zh-cn_image_0000002793037486.png?HW-CC-KV=V1&HW-CC-Date=20261121T011150Z&HW-CC-Expire=31536000000&HW-CC-Sign=24FCB632D0AD095193E69DE00E21680D00416A8E3B670FE37F7812C67D45CD86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/olTPt7iiSiKypG4aFlSCaA/zh-cn_image_0000002826632089.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=5942D85F94E22C22387ACFD2C85DFB30E97BA8FC6D7B3AFD241062EC761C96B2)
 
 流程说明：
 

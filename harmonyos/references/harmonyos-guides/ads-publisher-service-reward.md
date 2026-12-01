@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ads-publisher
 title: 激励广告
 breadcrumb: 指南 > 应用服务 > Ads Kit（广告服务） > 流量变现服务开发 > 激励广告
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:18+08:00
-doc_updated_at: 2026-09-04
-content_hash: sha256:9cfd6f3a4cd338f8618f040de1f1586f21ba89f965de25caff01214a24f49734
+scraped_at: 2026-12-01T17:20:28+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:076576e24c9593105bddea037d8bae40ce37a59c5edbe97ca1dc455e874d5885
 ---
 
 ## 场景介绍
 
 激励广告是一种全屏幕的视频广告，用户可以选择点击观看，以换取相应奖励。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/N2l_IBTFTteM0WesyiuIGw/zh-cn_image_0000002792877870.png?HW-CC-KV=V1&HW-CC-Date=20261121T011217Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07D9DB441B468F31DF2F2C67B9BCD93A1F876325D1F4C5180D593027C7513FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/CvXljz1oTF20E8-_lMBCsA/zh-cn_image_0000002798152508.png?HW-CC-KV=V1&HW-CC-Date=20261201T092027Z&HW-CC-Expire=31536000000&HW-CC-Sign=91AC4BBE84F2CA3A477921F957BC956209B23218D91EA7EE67113C9A28379763)
 
 ## 约束与限制
 
 支持Phone、Tablet、PC/2in1设备。
 
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
 
 ## 接口说明
 
@@ -315,7 +315,7 @@ content_hash: sha256:9cfd6f3a4cd338f8618f040de1f1586f21ba89f965de25caff01214a24f
 
 服务端验证回调是指鲸鸿动能平台发送给媒体服务器的网址请求，其中带有特定的查询参数，用来通知媒体服务器某位用户因为与激励视频广告互动而应予以奖励，从而规避欺骗的行为。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/F3ed71VaSuibarVVm0BRdw/zh-cn_image_0000002821837777.png?HW-CC-KV=V1&HW-CC-Date=20261121T011217Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF9DCB30D59AEBFD4EEE7E5FD417D504A68B65F6630241297CE96548EED5F466)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/t83R4Zq4RbqMb26WQHiuyA/zh-cn_image_0000002797992578.png?HW-CC-KV=V1&HW-CC-Date=20261201T092027Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D5F4DCABEE28FCF95005F88B14E47B853C322981E2B3F0B9168D73AB22692CE)
 
 ### 奖励用户
 
@@ -332,7 +332,7 @@ App上架至华为应用市场（AppGallery）时间超过12小时才可以收�
 
    您在[鲸鸿动能媒体服务平台](https://developer.huawei.com/consumer/cn/service/ads/publisher/html/index.html?lang=zh)上申请激励视频广告位时选择“媒体管理（点击媒体名）> 新增展示位 > 选择激励视频（点击下一步，进入编辑页面）”，设置奖励类型和奖励数量，并点击“高级设置”，设置服务器端验证的URL。如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/LC5ERkBhSfG6EhVMBQHy1A/zh-cn_image_0000002821757779.png?HW-CC-KV=V1&HW-CC-Date=20261121T011217Z&HW-CC-Expire=31536000000&HW-CC-Sign=654B0C3919DA8F7A84D9D2351B7B17C5CA21AACFAD7C37B0E2AC8C4C7EE37B71)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/gNICanmWQdqhwYqvnEdTrg/zh-cn_image_0000002826632445.png?HW-CC-KV=V1&HW-CC-Date=20261201T092027Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4842E4637002E9DD45A3BA58372032433DCCEEBDAB5E5384E91757A425E253C)
 2. （可选）设置自定义数据customData和userId。
 
    您在[展示广告第2点](ads-publisher-service-reward.md#展示广告)之前可以设置自定义数据customData和userId。示例代码如下所示：
@@ -444,11 +444,11 @@ App上架至华为应用市场（AppGallery）时间超过12小时才可以收�
 
    a. 在[鲸鸿动能媒体服务平台](https://developer.huawei.com/consumer/cn/service/ads/publisher/html/index.html?lang=zh)上查看对应的账户信息时选择“账户”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/OsF66hjZQUGFXhjonuxZmA/zh-cn_image_0000002793037842.png?HW-CC-KV=V1&HW-CC-Date=20261121T011217Z&HW-CC-Expire=31536000000&HW-CC-Sign=D390745DF755D11AD50C01F6F7D81E771335462677EE6A547803AC39EEE6A545)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/N3NjNCRcQgKaMBxecQwn4w/zh-cn_image_0000002826512505.png?HW-CC-KV=V1&HW-CC-Date=20261201T092027Z&HW-CC-Expire=31536000000&HW-CC-Sign=963E3F30A2DC6DECA3A0409220E1FE74299FB90FCE772F634775742CA4E3F321)
 
    通过点击上图所示的“获取密钥”按钮弹出如下所示的弹框，获取“开发者ID”和“密钥”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/L3vzopy3SUySoWNhn_thYA/zh-cn_image_0000002792877872.png?HW-CC-KV=V1&HW-CC-Date=20261121T011217Z&HW-CC-Expire=31536000000&HW-CC-Sign=06AA63EB9B92464FE5652E5EE291A59F3990998970708B95D90991884E6C863D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/Gmqhw2RzT1GNa-FAKF0hHw/zh-cn_image_0000002798152510.png?HW-CC-KV=V1&HW-CC-Date=20261201T092027Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF35A02D5F3EB159DBA8C1FE2C3D44431B3B7AEAAAFD57FFF23D5B9F172E1706)
 
    b. 您根据应用分发区域不同，需要使用对应站点的接口URL去获取公钥列表，不同站点对应的接口URL如下所示：
 

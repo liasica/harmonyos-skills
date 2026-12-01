@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Font)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Font)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:56+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:92e7635c8a722baac2347976c2511076bc3b605c7f413a9803f94457062b18b8
+scraped_at: 2026-12-01T17:25:49+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:86da9e767159fe1321dbb7532f19ca243ab54eef50d2dbb763a6202612f2384a
 ---
 
 Font类用于描述字型绘制时所使用的属性（如大小、字体、粗细、倾斜、缩放等），并支持文本测量、字形转换、路径轮廓获取、主题字体跟随等能力。
@@ -1036,9 +1036,9 @@ let font: drawing.Font = new drawing.Font();
 let text: string = 'hello world';
 let glyphs: number[] = font.textToGlyphs(text);
 let fontWidths: Array<number> = font.getWidths(glyphs);
-for (let index = 0; index < fontWidths.length; index++) {
-  console.info("get fontWidths[", index, "]:", fontWidths[index]);
-}
+fontWidths.forEach((fontWidth, index) => {
+  console.info("get fontWidths[", index, "]:", fontWidth);
+});
 ```
 
 ## textToGlyphs12+
@@ -1130,16 +1130,16 @@ class DrawingRenderNode extends RenderNode {
     let infos : Array<drawing.TypefaceFallbackInfo> = font.textToGlyphsWithFallback(text);
     console.info("drawing textToGlyphsWithFallback infos length = " + infos.length );
     let offset = 0;
-    for (let run of infos) {
+    infos.forEach((run) => {
       font.setTypeface(run.typeface);
       let positions: Array<common2D.Point> = [];
       let glyphWidths = font.getWidths(run.glyphIds);
-      for (let j = 0; j < run.glyphIds.length; j++) {
+      glyphWidths.forEach((glyphWidth) => {
         positions.push({x: offset, y: 80});
-        offset += glyphWidths[j];
-      }
+        offset += glyphWidth;
+      });
       canvas.drawGlyphs(run.glyphIds, 0, positions, 0, run.glyphIds.length, font);
-    }
+    });
   }
 }
 ```
@@ -1175,10 +1175,10 @@ let font: drawing.Font = new drawing.Font();
 let text: string = 'hello world';
 let glyphs: number[] = font.textToGlyphs(text);
 let fontBounds: Array<common2D.Rect> = font.getBounds(glyphs);
-for (let index = 0; index < fontBounds.length; index++) {
-  console.info("get fontBounds[", index, "] left:", fontBounds[index].left, " top:", fontBounds[index].top,
-    " right:", fontBounds[index].right, " bottom:", fontBounds[index].bottom);
-}
+fontBounds.forEach((fontBound, index) => {
+  console.info("get fontBounds[", index, "] left:", fontBound.left, " top:", fontBound.top,
+    " right:", fontBound.right, " bottom:", fontBound.bottom);
+});
 ```
 
 ## getTextPath18+
@@ -1319,10 +1319,10 @@ class DrawingRenderNode extends RenderNode {
     font.setSize(50);
     let text: string = '你好';
     let glyphs: number[] = font.textToGlyphs(text);
-    for (let index = 0; index < glyphs.length; index++) {
-      let path: drawing.Path = font.createPathForGlyph(glyphs[index]);
+    glyphs.forEach((glyph) => {
+      let path: drawing.Path = font.createPathForGlyph(glyph);
       canvas.drawPath(path);
-    }
+    });
   }
 }
 ```
@@ -1361,7 +1361,7 @@ font.setThemeFontFollowed(true);
 console.info("font is theme font followed: " + font.isThemeFontFollowed());
 ```
 
-## isThemeFontFollowed()15+
+## isThemeFontFollowed15+
 
 isThemeFontFollowed(): boolean
 

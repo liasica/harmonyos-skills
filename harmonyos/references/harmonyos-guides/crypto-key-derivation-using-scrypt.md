@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-de
 title: 使用SCRYPT进行密钥派生(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥派生 > 使用SCRYPT进行密钥派生(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:f2f1efd676fb5305f652e87ebf8c1e67bb7b143d1c74fa553b4d01b3a6496237
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6a044e5b9de3d2ae82020f68773038921c5669a370774d7f53605224d7567841
 ---
 
 对应的算法规格请查看[密钥派生算法规格：SCRYPT](crypto-key-derivation-overview.md#scrypt算法)。
@@ -62,6 +62,7 @@ content_hash: sha256:f2f1efd676fb5305f652e87ebf8c1e67bb7b143d1c74fa553b4d01b3a64
     } catch(error) {
       let e: BusinessError = error as BusinessError;
       console.error('key derivation failed, errCode: ' + e.code + ', errMsg: ' + e.message);
+      // ...
     }
   }
   ```
@@ -72,24 +73,26 @@ content_hash: sha256:f2f1efd676fb5305f652e87ebf8c1e67bb7b143d1c74fa553b4d01b3a64
   import { BusinessError } from '@kit.BasicServicesKit';
   import { buffer } from '@kit.ArkTS';
 
-  function scryptPromise() {
-    let spec: cryptoFramework.ScryptSpec = {
-      algName: 'SCRYPT',
-      passphrase: '123456',
-      salt: new Uint8Array(16),
-      n:1024,
-      p:16,
-      r:8,
-      maxMemory:1024 * 16 * 8 * 10, //n * p * r * 10
-      keySize: 64
-    };
-    let kdf = cryptoFramework.createKdf('SCRYPT');
-    let kdfPromise = kdf.generateSecret(spec);
-    kdfPromise.then((secret) => {
+  async function scryptPromise() {
+    try {
+      let spec: cryptoFramework.ScryptSpec = {
+        algName: 'SCRYPT',
+        passphrase: '123456',
+        salt: new Uint8Array(16),
+        n:1024,
+        p:16,
+        r:8,
+        maxMemory:1024 * 16 * 8 * 10, //n * p * r * 10
+        keySize: 64
+      };
+      let kdf = cryptoFramework.createKdf('SCRYPT');
+      let secret = await kdf.generateSecret(spec);
       console.info('key derivation output: ' + secret.data);
-    }).catch((error: BusinessError) => {
-      console.error(`key derivation failed: errCode: ${error.code}, message: ${error.message}`);
-    });
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
+      console.error(`key derivation failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
+    }
   }
   ```
 * 通过同步方式返回结果：
@@ -114,9 +117,10 @@ content_hash: sha256:f2f1efd676fb5305f652e87ebf8c1e67bb7b143d1c74fa553b4d01b3a64
       let kdf = cryptoFramework.createKdf('SCRYPT');
       let secret = kdf.generateSecretSync(spec);
       console.info('[Sync]key derivation output: ' + secret.data);
-    } catch(error) {
+    } catch (error) {
       let e: BusinessError = error as BusinessError;
       console.error('key derivation failed, errCode: ' + e.code + ', errMsg: ' + e.message);
+      // ...
     }
   }
   ```

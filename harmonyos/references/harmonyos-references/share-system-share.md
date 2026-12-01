@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-sys
 title: systemShare（分享）
 breadcrumb: API参考 > 应用服务 > Share Kit（分享服务） > ArkTS API > systemShare（分享）
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:51+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:abae143980e703988d0ba5aff0b1dcde98f68cc1ead714c4dd22dd67c95ffca8
+scraped_at: 2026-12-01T17:26:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f9d7b7208d8d1eebdb72ab91aba7837213cec09725ffa30a8d80274e8556bcc0
 ---
 
 本模块提供分享数据创建及分享面板拉起的功能，提供多种系统标准分享服务，例如分享数据给其他应用、复制、打印等。
@@ -328,7 +328,7 @@ shareCompleted事件的返回值，用于获知用户分享渠道信息。
 
 **说明** 
 
-数据记录当前最大可支持500条，且需同时满足数据总大小不超过[IPC](../harmonyos-guides/ipc-rpc-overview.md#基本概念)传输上限200KB。
+数据记录当前最大可支持500条，且需同时满足最大数据不超过[Want字段的约束限制](../doccenter-references/api/js-apis-app-ability-want.md#约束限制)。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -391,7 +391,7 @@ addRecord(record: SharedRecord): void
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[分享服务错误码](share-error-code.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](share-error-code.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -535,7 +535,7 @@ show(context: common.UIAbilityContext, options: ShareControllerOptions): Promise
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[分享服务错误码](share-error-code.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](share-error-code.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -818,7 +818,7 @@ getSharedData(want: Want): Promise<SharedData>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[分享服务错误码](share-error-code.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](share-error-code.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -872,7 +872,7 @@ getContactInfo(want: Want): Promise<ContactInfo>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[分享服务错误码](share-error-code.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](share-error-code.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -922,7 +922,7 @@ getWant(data: SharedData, options?: ShareControllerOptions): Promise<Want>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[分享服务错误码](share-error-code.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](share-error-code.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |

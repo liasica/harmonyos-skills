@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-serv
 title: 创建服务卡片
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 工程创建 > 模块管理 > 创建服务卡片
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:50+08:00
+scraped_at: 2026-12-01T17:21:30+08:00
 doc_updated_at: 2026-11-06
-content_hash: sha256:4015530a375401b31fd964a8b9778f0c5830590f895d80f431a01abd3ed8dfd3
+content_hash: sha256:777af7ed7052532d6e040153e61b25dd80af45623fbb8a821d03847e5ec71133
 ---
 
 ## 概述
@@ -34,7 +34,7 @@ content_hash: sha256:4015530a375401b31fd964a8b9778f0c5830590f895d80f431a01abd3ed
    **Static** **Widget**：静态服务卡片。**form\_config.json**文件中**isDynamic**参数配置为"false"。静态卡片内存占用较小，有助实现整机内存优化，可实现静态信息展示、刷新和点击跳转。
 2. 选择卡片模板，单击**确认**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/4vEwaxnZQlW4bTamgjThYg/zh-cn_image_0000002792005748.png?HW-CC-KV=V1&HW-CC-Date=20261128T023449Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4BC17D889E858AAECE7BD16BD19401522EBA9743DA8407F363BE767A5E06811 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/AQ8846RKQo2e49xaxgHGPg/zh-cn_image_0000002792005748.png?HW-CC-KV=V1&HW-CC-Date=20261201T092130Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD473673A4B47C683D975FF6A965BD68FAE1E7359BAE415BE35701A312B2086 "点击放大")
 3. 在界面中配置卡片的基本信息，包括：
    * **服务卡片名**：卡片的名称，在同一个应用中，卡片名称不能重复，且只能包含大小写字母、数字和下划线。
    * **显示名**：卡片预览面板上显示的卡片名称。
@@ -45,6 +45,6 @@ content_hash: sha256:4015530a375401b31fd964a8b9778f0c5830590f895d80f431a01abd3ed
    * **Ability名称：**选择一个挂靠服务卡片的Form Ability，或者创建一个新的Form Ability。
    * **模块名：**卡片所属的模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/PZIwlyY3T8en7AcdMsEXsA/zh-cn_image_0000002820685769.png?HW-CC-KV=V1&HW-CC-Date=20261128T023449Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F38BFFA03C00D20D79599FAE756B8748E76CB41BE291A69EC76578990913CC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/WDY9FlvwSVSWYe0ej78Xlw/zh-cn_image_0000002820685769.png?HW-CC-KV=V1&HW-CC-Date=20261201T092130Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF40DAEC94FC174FC5CC2F2AA661A2478CE37EB1C1600F527F2F0C740BBF483D "点击放大")
 4. 单击**确认**完成卡片的创建。创建完成后，工具会自动创建出服务卡片的布局文件，并在form\_config.json文件中写入服务卡片的属性字段，关于各字段的说明请参考[配置文件说明](arkts-ui-widget-configuration.md)。
 5. 卡片创建完成后，请根据开发指导，完成服务卡片的开发，详情请参考[服务卡片开发指南](arkts-ui-widget.md)。

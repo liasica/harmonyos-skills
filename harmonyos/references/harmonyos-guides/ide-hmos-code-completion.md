@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-code
 title: 代码生成/补全
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 代码编辑 > 代码生成/补全
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:50+08:00
+scraped_at: 2026-12-01T17:21:30+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:d8c20fd71a7aee1d96956257e01f31af7ce96f80de3eae08c6572e12029bc71a
+content_hash: sha256:93333176007ac8f156580479bc547303024ff1bb82eef32f1925892944cbf4cd
 ---
 
 ## 代码自动补全
 
 提供代码的自动补全能力，编辑器工具会分析上下文，并根据输入的内容，提示可补全的类、方法、字段和关键字的名称等，支持模糊匹配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ofwyUI44S5yBJH_mktyiVg/zh-cn_image_0000002791841074.gif?HW-CC-KV=V1&HW-CC-Date=20261128T023449Z&HW-CC-Expire=31536000000&HW-CC-Sign=25AE8426AAAD53A6826D4E9A36FCFBA52596EC24541C18DE9ADE5F60681FBEDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/okB3aEiQSju6l5y2Od7ZVg/zh-cn_image_0000002791841074.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092130Z&HW-CC-Expire=31536000000&HW-CC-Sign=19A30AF0C40361651F18EDA78F3DA97C80B4A4A1866524E5BBD8E74C13950A38)
 
 ## 快速生成get/set方法
 
@@ -20,7 +20,7 @@ content_hash: sha256:d8c20fd71a7aee1d96956257e01f31af7ce96f80de3eae08c6572e12029
 
 将光标放置在当前类中，单击右键选择**生成...** **>** **Getter and Setter**，完成方法的快速生成。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/MPWw1R5UQNuWXTQRbBFMOQ/zh-cn_image_0000002820681011.gif?HW-CC-KV=V1&HW-CC-Date=20261128T023449Z&HW-CC-Expire=31536000000&HW-CC-Sign=88075A84223AC7ECA2BFA168B5A610F26C0EF7D5D4CFA0BF216B9E0B75E62ED1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/puAXaaO6RZq8KD6pKo_ZPQ/zh-cn_image_0000002820681011.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092130Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF59708FA44769EFE12A80EEDE810E97C74E751A80455D4FD957A7EDA70838F0)
 
 ## 代码后缀补全
 
@@ -30,18 +30,18 @@ content_hash: sha256:d8c20fd71a7aee1d96956257e01f31af7ce96f80de3eae08c6572e12029
 
 当前后缀补全支持arg、await、else、fori、forin、forof、forr、if、instanceof、itin、log、not、notnull、null、par、return、switch、throw、try、typeof、typeofif、undef的联想。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/HEMd1GMySXO8TjIYNxAXqg/zh-cn_image_0000002820721015.png?HW-CC-KV=V1&HW-CC-Date=20261128T023449Z&HW-CC-Expire=31536000000&HW-CC-Sign=21522EFCA59DF9DFB67FE90E3BB24F531EFFAD64B1806F44A3700B45F6483CD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ru20qF0ATHGnvqI5ZaUhAg/zh-cn_image_0000002820721015.png?HW-CC-KV=V1&HW-CC-Date=20261201T092130Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC4D4B8C507BC98512EC44718282E68E5E0389A8E7912B56AE739A818B46705F)
 
 例如在ArkTS代码的语句末尾输入.try并选择**try补全项**，可将语句自动添加到try代码块中，并生成catch代码块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/xcXtQv32QaKDnNh9os43zA/zh-cn_image_0000002792001050.gif?HW-CC-KV=V1&HW-CC-Date=20261128T023449Z&HW-CC-Expire=31536000000&HW-CC-Sign=829D41336475B4C05A493FA3728A1D991AF62FDEE7A820145F828FB310A92F4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/oYZjroXSRo2PyrmJvDv21Q/zh-cn_image_0000002792001050.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092130Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C529555155A25509279FB3FD41CB22786AF9092561E196F045440F40CE8751F)
 
 ## 生成版权
 
 编辑器支持为.ets文件快速添加版权信息。在文件任意位置单击右键并选择**生成...**，在弹窗中选择**版权**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/lfCgC8GDRFKtUvTeOOoroQ/zh-cn_image_0000002792001048.png?HW-CC-KV=V1&HW-CC-Date=20261128T023449Z&HW-CC-Expire=31536000000&HW-CC-Sign=62F3051FAB870B918D8774F4F1C916F9F4E0A76538E1590C8E84E5A1B8F2E93C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/z2qDdCw6QAWtqUJl7fvelQ/zh-cn_image_0000002792001048.png?HW-CC-KV=V1&HW-CC-Date=20261201T092130Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA193F9B820ED7B4548883F9BBCB74C441B7349649817981EA7E27C2A18440D)
 
 若未配置版权模板信息，请按照提示信息，在设置下的**编辑器 > 版权**面板中，勾选**版权文本**并填写版权信息，返回文件鼠标右键选择**生成 > 版权**，则会在当前文件上方生成版权信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/g6OHlVFoRBWSWan3OFcqtw/zh-cn_image_0000002820681009.png?HW-CC-KV=V1&HW-CC-Date=20261128T023449Z&HW-CC-Expire=31536000000&HW-CC-Sign=E33E5BEC6B8FD0288935CF56A1C73FCF2DAF3ACDA83CF8945E5E6D689F3FAF5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/2CdQICnuTzWVO8ZV4FsQ4A/zh-cn_image_0000002820681009.png?HW-CC-KV=V1&HW-CC-Date=20261201T092130Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCEC40BD8DFDE1421B0D67F872758CCD336FCDFB0B22ECA534299D6154B10DF5)

@@ -3,13 +3,13 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb-
 title: OH_Cursor
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 结构体 > OH_Cursor
 category: harmonyos-references
-scraped_at: 2026-09-18T06:47:46+08:00
-doc_updated_at: 2026-09-17
-content_hash: sha256:b034cd1c73552dcb3a928de5d68f276b268f0ffb5f21e3630cb5d5a0c4ee4b99
+scraped_at: 2026-12-01T17:22:05+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:961dcdc3e922a9f40bab3443349f9ce58e67de254cadc35e155e901b72faf9ea
 ---
 
 ```c
-typedef struct {...} OH_Cursor
+typedef struct OH_Cursor {...} OH_Cursor
 ```
 
 ## 概述

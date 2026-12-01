@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-screensho
 title: 地图截图
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 地图交互 > 地图截图
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:30+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:22b886ee8dd58fa8d957a342b6846ed5a27a3eb4ba4d1ff26cec834ba2ba726c
+scraped_at: 2026-12-01T17:20:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9d666f7c7956c6e931f920b3ed7a709bc179787782be9be91a442089a22c0d30
 ---
 
 本章节将向您介绍如何实现地图截图功能。
 
 地图截图指对当前屏幕显示区域进行截屏，支持对地图、覆盖物、Logo进行屏幕截图。地图截图功能适用于需要将当前地图状态保存为图片的场景，如分享当前位置、生成导航路线图、记录特定视角的地图内容等。该功能可以帮助开发者快速实现地图内容的可视化输出，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/rMMId_7zRL-cOYbGk_kwbw/zh-cn_image_0000002821758051.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011103Z&HW-CC-Expire=31536000000&HW-CC-Sign=F675BB3CC128F5A121D60496BA51ABA480E870AEEA80FBC6FC1CDB46E7253CEB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/JhjYgmS-QD2v49IHX5_Ujw/zh-cn_image_0000002826632719.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092040Z&HW-CC-Expire=31536000000&HW-CC-Sign=42884AF439CC1DA3D15E4B1559D5AD6941EA1965311B5F4C4683AC12BFD7B528 "点击放大")
 
 ## 接口说明
 

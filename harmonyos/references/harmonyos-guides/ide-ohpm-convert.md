@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-conv
 title: ohpm convert
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm convert
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:72edc32e8a074f08d1207a1033061ec1c30fef42df6aef092d8d0a164c35a509
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fbd25ec6cf339cf3a1c898543057303b6da8ed9ec88242719e87b3f578453d47
 ---
 
 将npm三方库转换为ohpm三方库。因为语法差异，转换时仅对文件进行格式转换，不修改原npm包的代码逻辑。若HAR包在转换后出现代码不兼容的报错，开发者需修改原npm包的代码做适配。
@@ -57,21 +57,21 @@ ohpm convert命令仅保留npm包中package.json配置文件中的name、version
 ### publish
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 可以在 convert命令后面配置 --publish 参数 ，若指定该参数，执行convert命令前请确认.ohpmrc推包相关配置无误，当所有包转换完成后将根据.ohpmrc中的配置依次进行推包。
 
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在convert命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
@@ -98,13 +98,13 @@ ohpm INFO: A total of 9 packets are converted successfully.
 ohpm INFO: Converted packages are saved to the "C:\Users\xxxxx\Desktop\convert_1712127991590" directory.
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/9v46U3JLRQSFqemOwBBQkQ/zh-cn_image_0000002808886923.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EC8A3C598B53C6BA72D55C6582B26C96194BE80523B0229F8D0509BFE15D764 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/5OWGh3WETc6oheA9rwNf-w/zh-cn_image_0000002821823867.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=311D340317E5D13C5D76D5F9F7759A620986F150229133900501017AB67387F3 "点击放大")
 
 **转换本地node\_modules目录中的包**
 
 执行npm install uuid后，转换本地node\_modules目录中的包，执行以下命令：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/8qrrvzDuS5KX3_Q6HkHGtQ/zh-cn_image_0000002808766845.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C5AD7A31047A32D28075F5E2FA8CE1E5038C54443DEC9CF807618D9EB2BC42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/QMnWuHWGQCimF1OYvDGolQ/zh-cn_image_0000002793023918.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=F041E706E19E6B68C5AE729569233DBB3671237521D12CB7DD8172D148241DA2)
 
 ```screen
 ohpm convert C:\Users\xxxxx\Desktop\uuidInstallDir\node_modules
@@ -120,4 +120,4 @@ ohpm INFO: A total of 1 package(s) are converted successfully.
 ohpm INFO: Converted packages are saved to the "C:\Users\xxxxx\Desktop\convert_1712128912583" directory.
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/WPxxkyrQSECfflTJmB98xg/zh-cn_image_0000002779407284.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=6087D4A32A4DB4DFFB27FD5E3EA135D2578B3BA5B83EE68426860196629F79AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/mu_AoiXbT2qSwGrvPX6PLA/zh-cn_image_0000002793023916.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F2DCDEAD8C03165754C15B1FB805758A9B7FA09128F07D4EDF0362A8AA9135)

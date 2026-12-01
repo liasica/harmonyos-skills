@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: Scene
 breadcrumb: API参考 > 图形 > ArkGraphics 3D（方舟3D图形） > ArkTS API > graphics3d > Scene
 category: harmonyos-references
-scraped_at: 2026-11-04T08:36:42+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:2bb80a81bb90eac0a5d5c66bb22aa79391baca6e3dfe0aff92f74f116fb583d7
+scraped_at: 2026-12-01T17:26:03+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d37799dc2aa051715fe7a96528cb02eda3e7e3682e5b4cbbb12b9bfd69a58d63
 ---
 
 本模块作为ArkGraphics 3D基础模块，提供SceneResourceParameters、SceneNodeParameters等通用数据类型。同时提供glTF模型加载，场景元素、资源创建等基础方法。
@@ -962,8 +962,8 @@ PCF（Percentage Closer Filtering，百分比邻近过滤）软阴影配置类�
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| shadowSampleRadius | number | undefined | 否 | 是 | 采样半径，决定了阴影边缘模糊的范围，半径越大，阴影边缘越柔和。采样半径过大会导致阴影过度模糊，失去阴影形状特征。  默认值为5.0。  取值范围：>= 0。  - 设置为0时，将不进行PCF采样，无阴影效果。  - 设置为undefined时，恢复默认值5.0进行渲染。 |
-| shadowSampleCount | number | undefined | 否 | 是 | 采样数量，决定了每个像素采样阴影图的次数，数量越多，阴影质量越高，但性能开销越大。  默认值为16。  取值范围：0 ~ 64。  - 超出此范围的值会被自动限制到最近的有效边界值（例如65实际按64处理）。  - 设置为0时，将不进行PCF采样，无阴影效果。  - 设置为undefined时，恢复默认值16进行渲染。 |
+| shadowSampleRadius | number | undefined | 否 | 是 | 采样半径，决定了阴影边缘模糊的范围，半径越大，阴影边缘越柔和。采样半径过大会导致阴影过度模糊，失去阴影形状特征。  默认值为5.0。  取值范围：>= 0。  - 设置为0时，不进行PCF采样，无阴影效果。  - 设置为负数时为无效赋值，本次设置不生效，属性保留当前值不变。  - 设置为undefined时，恢复默认值5.0进行渲染。 |
+| shadowSampleCount | number | undefined | 否 | 是 | 采样数量，决定了每个像素采样阴影图的次数，数量越多，阴影质量越高，但性能开销越大。  默认值为16。  取值范围：0 ~ 64。  - 设置为0时，不进行PCF采样，无阴影效果。  - 设置为负数时为无效赋值，本次设置不生效，属性保留当前值不变（例如传入-16，属性值和渲染效果仍保持设置前的状态）。  - 设置大于64的值不会被拒绝，属性按实际传入值保存（例如传入65可设置成功），但渲染时按上限64计算，阴影效果与设置为64时一致。  - 设置为undefined时，恢复默认值16进行渲染。 |
 
 ## RenderConfiguration23+
 

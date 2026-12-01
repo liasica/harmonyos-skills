@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ui-skip-an
 title: 应用UI进程空跑问题分析
 breadcrumb: 最佳实践 > 功耗 > 应用功耗分析 > 应用UI进程空跑问题分析
 category: best-practices
-scraped_at: 2026-11-24T12:47:53+08:00
+scraped_at: 2026-12-01T17:27:09+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:d14184e401bea4b283146cabd4f330dd74b755dac86a20f1808bc2309151ce7d
+content_hash: sha256:611aa8c321bf6af9cf1641e6381084ab4f660b653a5daaddbe93cabd3d552e95
 ---
 
 ## 应用UI进程空跑介绍
@@ -14,15 +14,15 @@ content_hash: sha256:d14184e401bea4b283146cabd4f330dd74b755dac86a20f1808bc230915
 
 如下图所示，为一个UI空跑的trace示例，图中应用主线程powerdemon以90Hz刷新，但在高亮框选区域，render\_service线程对应的帧未刷新，表明期间应用主线程powerdemon未递交有效绘制指令给render\_service进行绘制，产生空帧。这些空帧通常由应用注册帧回调但实际无节点脏区引起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/cmz9JhCtQkW-XIly_ETn7g/zh-cn_image_0000002555774310.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF115589A1AF685A1A2880EF64B8ED9074E8344744FDD2283AB64641B7CE6D2C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/0YVDqaGqTtyjh9qQICNYnA/zh-cn_image_0000002555774310.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA657497BFAF7D6901072648262C9865C65B0B18181F2DEC191E4ED09102D549 "点击放大")
 
 开发者可进一步在空跑帧中搜索“FlushMessages”，如下图所示，当“FlushMessages”下方存在“UI skip”时，表示该帧未递交任何绘制指令，属于UI空跑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/i3PIg3IgRx2aNnwnuNRq9A/zh-cn_image_0000002586294233.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEC4B3D6EFE0630656BB94785B77B9EE6C13F746DD85F0A499F4951FCE8AE029 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/C4nqfWxFRbecCFedc3l0xg/zh-cn_image_0000002586294233.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=62CBCF69933DFC63EBB54DB858D0BCA83C6B4E609D5A662F8A7E78FB20F6EC97 "点击放大")
 
 对比下图的非UI空跑场景，“FlushMessages”下方发现“H:MarshRSTransactionData cmdCount: 2, transactionFlag:[22766,879]”字样时，可确认该帧有绘制指令递交，将引起下一帧render\_service的RS树准备工作。其中22766表示下发绘制指令的线程ID，879表示帧数据的索引，“cmdCount:2”表示绘制指令数量为2，有两个arkui节点在该帧被触发脏区刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/C7UxaoHjSX2TBaXwX27isA/zh-cn_image_0000002555614690.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=724485B1FB116CFF07EFE04FDEFF1B5811E328911D978133A832EBFB35D31E77 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/miU2X3xhSJi8TCsVzoFLIQ/zh-cn_image_0000002555614690.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B059241CEAB1AA2E19148306A6ECFE56813FC8ADC11DC43A3E1E3A2D9CE4CF0 "点击放大")
 
 ## 分析思路
 
@@ -36,7 +36,7 @@ Type[0]：Animator
 
 Type[1]：Xcomponent
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/z1Tnw4D5SOq97UCtc10cSA/zh-cn_image_0000002586174287.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFD5C2AFE0870F084D885B04D8B6FE642DFB25DB1EA3FC6D72951EFF941344C7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/gPXlGlygQr2Y_9s8qXUpDw/zh-cn_image_0000002586174287.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E91FBA7F7F10749D2BF826DE3E94E7DD06A36310826AA360EFDA61FB1F9519C "点击放大")
 
 ### 使用Profiler的Energy工具分析（推荐）
 
@@ -51,13 +51,13 @@ Type[1]：Xcomponent
 
    图中① AnomalyType: 异常类型，② Anomaly Reason: 异常原因，③ Anomaly Count: 异常帧的数量，④ More: 异常帧。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/UFX_TIqzRr28LF3Gumh5UQ/zh-cn_image_0000002555774312.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=276E1A80397CA56D2CB1AF479BD44A1EF080CD417379A9149B8E5C0FF61135E2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Ixjzil_5QrincV0LXiLlzQ/zh-cn_image_0000002555774312.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=12B0F369D63D32CC53CD6CAFBE4D545C0A865684AC1B95115B758CEC284D1FAA "点击放大")
 
 3. 查看单帧详情信息
 
    在More栏，点击其中一帧，在应用的主线程泳道，查看H:DisplaySyncId关键字的Trace，依据Type确认根因类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/turB0DkARrKIuqw0ClV1ww/zh-cn_image_0000002586294237.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED3989C2CED6EDDDA1A3C76085850348CA4628AC257A8EE476ED9561AE762E71 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Oh98MjcnTQC6Ft49vkx-zw/zh-cn_image_0000002586294237.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF07DB11D7C36AB3A9CE4A5739ADB7EC24AB452B941CF886F856C15C5DBF7E70 "点击放大")
 
 ## 常见故障根因
 
@@ -65,7 +65,7 @@ Type[1]：Xcomponent
 
 Animator是一种依赖DisplaySync机制产生UI刷新的动画机制。如下图“1”处所示，“jsAnimator onframe, duration: 5000, curve: ease, id:1”表明，该动效持续时间为5000ms，动效曲线为ease，Animator的ID为1。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/dawOmP6IS0CTkhk6HFVOVQ/zh-cn_image_0000002555614692.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=9954AF8995177FB57DDCAB83A2E2F49732DE3FBE025200125CBBB177CB5D5C4A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/BUj5cYoFRKq3xT5rn4D65Q/zh-cn_image_0000002555614692.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=411DC10D2B25A3A34D4DDC07DBFFBBBF76AE55A995BF984FAA64DA945775F59C "点击放大")
 
 开启hdc shell param set persist.ace.debug.enabled 1开关后，如果该Animator导致实际的组件属性更新，下方会有打印信息如下：
 

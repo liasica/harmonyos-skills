@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-get-toke
 title: 获取Push Token
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 开发准备 > 获取Push Token
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:36+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-01T17:20:45+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:882bc8cda9033d12f46151227f4d9399cb2c441c7599c647f2ba55e7ff7aa0fe
 ---
 

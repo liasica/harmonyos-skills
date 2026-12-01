@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: 客户端应用开发
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > 客户端应用开发
 category: harmonyos-guides
-scraped_at: 2026-10-11T07:21:18+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:0eb3f4393de137c094a20e9adff49c4078929068f3ff5f02434b09d7d66fbf76
+scraped_at: 2026-12-01T17:19:30+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fe39d655640c6f667c42f1b889c52ff9f4297b7673985f6d0180ad48dc751b72
 ---
 
 ## 场景介绍
@@ -57,18 +57,19 @@ OE客户端应用指嵌入其他文档的应用，通过调用OE框架层[conten
 
 在Native工程的src/main/cpp/CMakeLists.txt，添加如下链接库：
 
-```txt
+```text
 target_link_libraries(entry PUBLIC
     libcontent_embed_ndk.so
     libhilog_ndk.z.so
     libace_napi.z.so
     libpixelmap.so
+    libohfileshare.so
 )
 ```
 
 ### 引用头文件
 
-```cpp
+```
 #include <string>
 #include <ContentEmbedKit/content_embed/content_embed_common.h>
 #include <ContentEmbedKit/content_embed/content_embed_document.h>
@@ -81,34 +82,50 @@ target_link_libraries(entry PUBLIC
 
 查询当前设备在指定语言下支持的所有可嵌入文档的信息。
 
-```cpp
-void QueryAllFormat(const std::string &locale)
+```
+ContentEmbed_Info* CreateContentEmbedInfoWithCount(
+    const std::string &locale, uint32_t& outCount, ContentEmbed_ErrorCode& outErr)
 {
-    ContentEmbed_Info* contentEmbedInfo = nullptr;
+    outCount = 0;
+    ContentEmbed_Info* info = nullptr;
     // 创建ContentEmbedInfo
-    ContentEmbed_ErrorCode errCode = OH_ContentEmbed_CreateContentEmbedInfo(&contentEmbedInfo);
-    if (errCode != CE_ERR_OK) {
-        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_CreateContentEmbedInfo failed, errCode: %{public}d.", errCode);
-        return;
+    ContentEmbed_ErrorCode err = OH_ContentEmbed_CreateContentEmbedInfo(&info);
+    if (err != CE_ERR_OK) {
+        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_CreateContentEmbedInfo failed, errCode: %{public}d.", err);
+        outErr = err;
+        return nullptr;
     }
     // 获取locale语言的ContentEmbedInfo信息
-    errCode = OH_ContentEmbed_GetContentEmbedInfo(locale.c_str(), contentEmbedInfo);
-    if (errCode != CE_ERR_OK) {
-        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetContentEmbedInfo failed, errCode: %{public}d.", errCode);
+    err = OH_ContentEmbed_GetContentEmbedInfo(locale.c_str(), info);
+    if (err != CE_ERR_OK) {
+        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetContentEmbedInfo failed, errCode: %{public}d.", err);
         // 查询失败销毁ContentEmbedInfo对象
-        OH_ContentEmbed_DestroyContentEmbedInfo(contentEmbedInfo);
-        return;
+        OH_ContentEmbed_DestroyContentEmbedInfo(info);
+        outErr = err;
+        return nullptr;
     }
-    uint32_t count = 0;
     // 获取ContentEmbedInfo对象Format对象数量
-    errCode = OH_ContentEmbed_GetFormatCountFromInfo(contentEmbedInfo, &count);
-    if (errCode != CE_ERR_OK) {
-        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetFormatCountFromInfo failed, errCode: %{public}d.", errCode);
+    err = OH_ContentEmbed_GetFormatCountFromInfo(info, &outCount);
+    if (err != CE_ERR_OK) {
+        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetFormatCountFromInfo failed, errCode: %{public}d.", err);
         // 查询失败销毁ContentEmbedInfo对象
-        OH_ContentEmbed_DestroyContentEmbedInfo(contentEmbedInfo);
-        return;
+        OH_ContentEmbed_DestroyContentEmbedInfo(info);
+        outErr = err;
+        return nullptr;
     }
-    for (int i = 0; i < count; i++) {
+    outErr = CE_ERR_OK;
+    return info;
+}
+
+ContentEmbed_ErrorCode QueryAllFormat(const std::string &locale)
+{
+    uint32_t count = 0;
+    ContentEmbed_ErrorCode errCode = CE_ERR_OK;
+    ContentEmbed_Info* contentEmbedInfo = CreateContentEmbedInfoWithCount(locale, count, errCode);
+    if (contentEmbedInfo == nullptr) {
+        return errCode;
+    }
+    for (uint32_t i = 0; i < count; i++) {
         ContentEmbed_Format* ceFormat = nullptr;
         // 从ContentEmbedInfo对象获取索引为i的ContentEmbed_Format信息
         errCode = OH_ContentEmbed_GetFormatFromInfo(contentEmbedInfo, i, &ceFormat);
@@ -128,7 +145,8 @@ void QueryAllFormat(const std::string &locale)
         // 获取名称和描述
         errCode = OH_ContentEmbed_GetNameAndDescriptionFromFormat(ceFormat, name, description);
         if (errCode != CE_ERR_OK) {
-            OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetNameAndDescriptionFromFormat failed, errCode: %{public}d.", errCode);
+            OH_LOG_ERROR(LOG_APP,
+                "OH_ContentEmbed_GetNameAndDescriptionFromFormat failed, errCode: %{public}d.", errCode);
             continue;
         }
         OH_PixelmapNative* pixelMap = nullptr;
@@ -138,37 +156,47 @@ void QueryAllFormat(const std::string &locale)
             OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetIconFromFormat failed, errCode: %{public}d.", errCode);
             continue;
         }
-        unsigned int count = 0;
+        // pixelMap不使用时需要释放掉
+        if (pixelMap != nullptr) {
+            OH_PixelmapNative_Destroy(&pixelMap);
+        }
+        unsigned int extensionCount = 0;
         // 获取文件后缀
-        char **fileNameExtensions = OH_ContentEmbed_GetFileNameExtensionsFromFormat(ceFormat, &count);
+        char **fileNameExtensions = OH_ContentEmbed_GetFileNameExtensionsFromFormat(ceFormat, &extensionCount);
         if (fileNameExtensions == nullptr) {
             OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetFileNameExtensionsFromFormat failed");
             continue;
         }
+        // ...
     }
     // 销毁ContentEmbedInfo对象
     OH_ContentEmbed_DestroyContentEmbedInfo(contentEmbedInfo);
+    return errCode;
 }
 ```
 
 ### 查询OEID对应的格式信息
 
-```cpp
-void QueryFormatByOEid(const std::string &oeid, const std::string &locale)
+```
+ContentEmbed_Format* QueryFormatByOEid(const std::string &oeid, const std::string &locale,
+    ContentEmbed_ErrorCode& outErr)
 {
     ContentEmbed_Format* ceFormat = nullptr;
     // 创建ContentEmbed_Format
     ContentEmbed_ErrorCode errCode = OH_ContentEmbed_CreateContentEmbedFormat(&ceFormat);
     if (errCode != CE_ERR_OK) {
         OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_CreateContentEmbedFormat failed, errCode: %{public}d.", errCode);
-        return;
+        outErr = errCode;
+        return nullptr;
     }
     errCode = OH_ContentEmbed_GetContentEmbedFormatByOEidAndLocale(oeid.c_str(), locale.c_str(), ceFormat);
     if (errCode != CE_ERR_OK) {
-        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetContentEmbedFormatByOEidAndLocale failed, errCode: %{public}d.", errCode);
+        OH_LOG_ERROR(LOG_APP,
+            "OH_ContentEmbed_GetContentEmbedFormatByOEidAndLocale failed, errCode: %{public}d.", errCode);
         // 查询失败销毁ContentEmbed_Format对象
         OH_ContentEmbed_DestroyContentEmbedFormat(ceFormat);
-        return;
+        outErr = errCode;
+        return nullptr;
     }
     char name[MAX_NAME_LENGTH];
     char description[MAX_DESCRIPTION_LENGTH];
@@ -176,57 +204,84 @@ void QueryFormatByOEid(const std::string &oeid, const std::string &locale)
     errCode = OH_ContentEmbed_GetNameAndDescriptionFromFormat(ceFormat, name, description);
     if (errCode != CE_ERR_OK) {
         OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetNameAndDescriptionFromFormat failed, errCode: %{public}d.", errCode);
-        return;
+        OH_ContentEmbed_DestroyContentEmbedFormat(ceFormat);
+        outErr = errCode;
+        return nullptr;
     }
     OH_PixelmapNative* pixelMap = nullptr;
     // 获取图标
     errCode = OH_ContentEmbed_GetIconFromFormat(ceFormat, &pixelMap);
     if (errCode != CE_ERR_OK) {
         OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetIconFromFormat failed, errCode: %{public}d.", errCode);
-        return;
+        OH_ContentEmbed_DestroyContentEmbedFormat(ceFormat);
+        outErr = errCode;
+        return nullptr;
+    }
+    if (pixelMap != nullptr) {
+        OH_PixelmapNative_Destroy(&pixelMap);
     }
     unsigned int count = 0;
     // 获取文件后缀
     char **fileNameExtensions = OH_ContentEmbed_GetFileNameExtensionsFromFormat(ceFormat, &count);
     if (fileNameExtensions == nullptr) {
         OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_GetFileNameExtensionsFromFormat failed");
-        return;
+        OH_ContentEmbed_DestroyContentEmbedFormat(ceFormat);
+        outErr = CE_ERR_NULL_POINTER;
+        return nullptr;
     }
+    outErr = CE_ERR_OK;
+    return ceFormat;
 }
 ```
 
 ### 创建OE文档
 
-1. 基于OEID创建OE文档
+1. 基于OEID创建OE文档。
 
-   ```cpp
-   void CreateDocumentByOEid(const std::string &oeid)
+   ```
+   ContentEmbed_Document* CreateDocumentByOEid(const std::string &oeid, ContentEmbed_ErrorCode& errCode)
    {
        ContentEmbed_Document* ceDocument = nullptr;
-       // 基于OEID创建OE文件
-       ContentEmbed_ErrorCode errCode = OH_ContentEmbed_CreateDocumentByOEid(oeid.c_str(), &ceDocument);
+       // 基于OEID创建OE文档
+       errCode = OH_ContentEmbed_CreateDocumentByOEid(oeid.c_str(), &ceDocument);
+       if (errCode != CE_ERR_OK) {
+           OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_CreateDocumentByOEid failed, errCode: %{public}d.", errCode);
+           return nullptr;
+       }
+       return ceDocument;
    }
    ```
-2. 基于文件创建OE文档
+2. 基于文件创建OE文档。
 
-   ```cpp
-   void CreateDocumentByFile(std::string filePath)
+   ```
+   // 是否以链接形式创建OE文档，当isLinking为true时，表示以链接方式创建OE文档；当isLinking为false时，表示以嵌入方式创建OE文档。
+   ContentEmbed_Document* CreateDocumentByFile(const std::string &filePath, bool isLinking,
+       ContentEmbed_ErrorCode& errCode)
    {
+       ContentEmbed_Document* ceDocument = nullptr;
        // 基于文件创建OE文档
-       ContentEmbed_Document *ceDocument = nullptr;
-       // 是否以链接形式创建OE文档，当isLinking为true时，表示以链接方式创建OE文档；当isLinking为false时，表示以嵌入方式创建OE文档。
-       bool isLinking = false;
-       ContentEmbed_ErrorCode ret = OH_ContentEmbed_CreateDocumentByFile(filePath.c_str(), filePath.size(), isLinking, &ceDocument);
+       errCode = OH_ContentEmbed_CreateDocumentByFile(filePath.c_str(), filePath.size(), isLinking, &ceDocument);
+       if (errCode != CE_ERR_OK) {
+           OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_CreateDocumentByFile failed, errCode: %{public}d.", errCode);
+           return nullptr;
+       }
+       return ceDocument;
    }
    ```
 3. 基于[OE格式文件](content-embed-kit-terminology.md#oe格式文件)加载OE文档，当OE格式文件为数据流存储时需先落盘至本地再使用此接口。
 
-   ```cpp
-   void LoadDocumentFromFile(std::string oeFormatFilePath)
+   ```
+   static ContentEmbed_Document* LoadDocumentFromFile(const std::string &oeFormatFilePath, ContentEmbed_ErrorCode& errCode)
    {
-       ContentEmbed_Document *ceDocument = nullptr;
-       // 基于OE格式文件
-       ContentEmbed_ErrorCode ret = OH_ContentEmbed_LoadDocumentFromFile(oeFormatFilePath.c_str(), oeFormatFilePath.size(), &ceDocument);
+       ContentEmbed_Document* ceDocument = nullptr;
+       // 基于OE格式文件加载OE文档
+       errCode = OH_ContentEmbed_LoadDocumentFromFile(oeFormatFilePath.c_str(),
+           oeFormatFilePath.size(), &ceDocument);
+       if (errCode != CE_ERR_OK) {
+           OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_LoadDocumentFromFile failed, errCode: %{public}d.", errCode);
+           return nullptr;
+       }
+       return ceDocument;
    }
    ```
 
@@ -234,7 +289,8 @@ void QueryFormatByOEid(const std::string &oeid, const std::string &locale)
 
 基于OE文档和当前上下文实例创建客户端OE对象，实现OE文档与客户端OE对象的关联，并用于与服务端通信。
 
-```cpp
+```
+constexpr size_t CHUNK_SIZE = 4 * 1024 * 1024;
 void ClientCallBack_OnUpdateFunc(ContentEmbed_ExtensionProxy *proxy)
 {
     OH_LOG_INFO(LOG_APP, "Enter ClientCallBack_OnUpdateFunc");
@@ -252,24 +308,23 @@ void ClientCallBack_OnUpdateFunc(ContentEmbed_ExtensionProxy *proxy)
         OH_LOG_INFO(LOG_APP, "linking document, No need to save to the sandbox");
         return;
     }
-    const size_t CHUNK_SIZE = 4096; // 分块大小
     uint8_t *buffer = new (std::nothrow) uint8_t[CHUNK_SIZE + 1];
-    if (!buffer)
+    if (!buffer) {
         return;
+    }
     size_t offset = 0;
     size_t actualRead = 0;
+
     do {
         // 读取OE文档内容
         ret = OH_ContentEmbed_Document_Read(buffer, CHUNK_SIZE, document, offset, &actualRead);
-
-        if (ret != CE_ERR_OK || actualRead == 0)
+        if (ret != CE_ERR_OK || actualRead == 0) {
             break;
-
+        }
         // 自行处理buffer数据流
         // ...
         offset += actualRead;
-    } while (true);
-
+    } while (ret == CE_ERR_OK && actualRead != 0);
     delete[] buffer;
 }
 
@@ -281,16 +336,7 @@ void ClientCallBack_OnErrorFunc(ContentEmbed_ExtensionProxy *proxy, ContentEmbed
 void ClientCallBack_OnEditingFinishedFunc(ContentEmbed_ExtensionProxy *proxy, bool dataModified)
 {
     OH_LOG_INFO(LOG_APP, "Enter ClientCallBack_OnEditingFinishedFunc, dataModified: %{public}d", dataModified);
-    // 建议此时销毁OE文档和客户端OE对象，释放资源。
-    ContentEmbed_Document *document = nullptr;
-    ContentEmbed_ErrorCode errCode = OH_ContentEmbed_Proxy_GetDocument(proxy, &document);
-    if (errCode != CE_ERR_OK) {
-        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_Proxy_GetDocument failed, errCode: %{public}d.", errCode);
-        return;
-    }
-    // 销毁OE文档
-    OH_ContentEmbed_DestroyDocument(document);
-    // 销毁客户端OE对象
+    // 编辑完成后，不需要使用时，可销毁客户端OE对象
     OH_ContentEmbed_DestroyExtensionProxy(proxy);
 }
 
@@ -303,14 +349,14 @@ void ClientCallBack_OnExtensionStoppedFunc(ContentEmbed_ExtensionProxy *proxy)
 // oeDocument: OE文档
 void CreateProxy(void* contextPtr, ContentEmbed_Document *oeDocument)
 {
-    ContentEmbed_ExtensionProxy* proxy;
+    ContentEmbed_ExtensionProxy* proxy = nullptr;
     // 创建客户端OE对象
     ContentEmbed_ErrorCode errCode = OH_ContentEmbed_CreateExtensionProxy(oeDocument, &proxy, contextPtr);
     if (errCode != CE_ERR_OK) {
         OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_CreateExtensionProxy failed, errCode: %{public}d.", errCode);
         return;
     }
-    // 注册回调：注册文档更新、错误、编辑结束等回调函数，回调函数注册顺序无要求，但不能遗漏。
+    // 注册回调：注册文档更新、错误、编辑结束等回调函数，回调函数注册顺序无要求，但不能遗漏
     // 注册OE文档更新回调
     errCode = OH_ContentEmbed_Proxy_RegisterOnUpdateFunc(proxy, ClientCallBack_OnUpdateFunc);
     if (errCode != CE_ERR_OK) {
@@ -326,13 +372,15 @@ void CreateProxy(void* contextPtr, ContentEmbed_Document *oeDocument)
     // 注册OE文档编辑结束回调
     errCode = OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc(proxy, ClientCallBack_OnEditingFinishedFunc);
     if (errCode != CE_ERR_OK) {
-        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc failed, errCode: %{public}d.", errCode);
+        OH_LOG_ERROR(LOG_APP,
+            "OH_ContentEmbed_Proxy_RegisterOnEditingFinishedFunc failed, errCode: %{public}d.", errCode);
         return;
     }
     // 注册Extension实例关闭回调
     errCode = OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc(proxy, ClientCallBack_OnExtensionStoppedFunc);
     if (errCode != CE_ERR_OK) {
-        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc failed, errCode: %{public}d.", errCode);
+        OH_LOG_ERROR(LOG_APP,
+            "OH_ContentEmbed_Proxy_RegisterOnExtensionStoppedFunc failed, errCode: %{public}d.", errCode);
         return;
     }
 }
@@ -340,15 +388,14 @@ void CreateProxy(void* contextPtr, ContentEmbed_Document *oeDocument)
 
 获取当前上下文实例。
 
-```ts
-// 获取UIAbility Context
-let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
-// 调用Native接口，将Context传到C++侧处理
-nativeModule.receiveContext(context);
+```typescript
+let context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
+testNapi.receiveContext(context);
 ```
 
-```cpp
-static napi_value ReceiveContext(napi_env env, napi_callback_info info) {
+```
+napi_value ReceiveContext(napi_env env, napi_callback_info info)
+{
     size_t argc = 1;
     napi_value argv[2] = {nullptr};
     napi_get_cb_info(env, info, &argc, argv, nullptr, nullptr);
@@ -361,7 +408,6 @@ static napi_value ReceiveContext(napi_env env, napi_callback_info info) {
     napi_create_reference(env, contextObj, 1, &tmp);
     // 把ArkTS对象解包为C++指针
     napi_status status = napi_unwrap(env, contextObj, &contextPtr);
-  
     if (status != napi_ok || contextPtr == nullptr) {
         // 错误处理
         napi_throw_error(env, nullptr, "Failed to unwrap context");
@@ -372,10 +418,11 @@ static napi_value ReceiveContext(napi_env env, napi_callback_info info) {
     return nullptr;
 }
 
-// napi注册
 EXTERN_C_START
-static napi_value Init(napi_env env, napi_value exports) {
+static napi_value Init(napi_env env, napi_value exports)
+{
     napi_property_descriptor desc[] = {
+        // ...
         {"receiveContext", nullptr, ReceiveContext, nullptr, nullptr, nullptr, napi_default, nullptr},
     };
     napi_define_properties(env, exports, sizeof(desc) / sizeof(desc[0]), desc);
@@ -392,8 +439,8 @@ EXTERN_C_END
 4. 查询OE文档编辑状态。
 5. 获取OE文档快照。
 
-```cpp
-void HandleProxy(ContentEmbed_ExtensionProxy* proxy)
+```
+static void HandleProxy(ContentEmbed_ExtensionProxy* proxy)
 {
     ContentEmbed_ErrorCode errCode = CE_ERR_OK;
     // 启动OE Extension组件
@@ -422,11 +469,17 @@ void HandleProxy(ContentEmbed_ExtensionProxy* proxy)
     bool isModified = false;
     // 查询被嵌入文档编辑状态
     errCode = OH_ContentEmbed_Proxy_GetEditStatus(proxy, &isEditing, &isModified);
+    if (errCode != CE_ERR_OK) {
+        OH_LOG_ERROR(LOG_APP, "OH_ContentEmbed_Proxy_GetEditStatus failed, errCode: %{public}d.", errCode);
+    }
     if ((bitmask & CE_CAPABILITY_SUPPORT_SNAPSHOT) != 0) {
         // 服务端支持获取OE快照能力时，从OE服务端获取OE文档快照
-        OH_PixelmapNative* pixelMap;
+        OH_PixelmapNative* pixelMap = nullptr;
         // 获取OE文档快照
         errCode = OH_ContentEmbed_Proxy_GetSnapshot(proxy, &pixelMap);
+        if (errCode == CE_ERR_OK && pixelMap != nullptr) {
+            OH_PixelmapNative_Release(pixelMap);
+        }
     }
     // 当proxy不需要和服务端交互时
     OH_ContentEmbed_Proxy_StopWork(proxy);

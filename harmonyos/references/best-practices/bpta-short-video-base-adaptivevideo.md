@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-short-vide
 title: 全屏短视频自适应缩放和沉浸
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 全屏短视频自适应缩放和沉浸
 category: best-practices
-scraped_at: 2026-11-25T11:33:30+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:58c36fc026dc60993866cb511d74ba42980456be02f9a5ad30d1ca8e0beb07c7
+scraped_at: 2026-12-01T17:27:05+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:36200d9a45f42edf39f934f802ead2cfd449aac3c7bf395415674c0688f2a212
 ---
 
 ## 概述
@@ -76,7 +76,7 @@ content_hash: sha256:58c36fc026dc60993866cb511d74ba42980456be02f9a5ad30d1ca8e0be
 
 按照上述沉浸规则进行适配后，视频的沉浸效果图如下（红色部分为视频可用区域）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Xv-5CEgCR6WyBzmKC10zaA/zh-cn_image_0000002724382497.png?HW-CC-KV=V1&HW-CC-Date=20261125T033329Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8E816AD097ECE4D0EB34C3BEC3EBE9B9A339D483B7BC41D1EAD2742A133C2C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/gST5AWjYSBCjJa6Fk9Bnkw/zh-cn_image_0000002724382497.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=2607B26D1D887DF077091B8F4A5F77677C7A581A71C9E7DD5E6C2B34798B66D2 "点击放大")
 
 ### 视频自适应层
 
@@ -108,7 +108,7 @@ OVERSCAN模式中采用了固定的宽度放大系数，使得视频在水平方
 
 视频宽高比处于9:16区间的短视频在不同可用宽高比区域的显示效果图如下（红色部分为视频显示区域，但超出可用区域即灰色区域时，会发生裁剪）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/vrljpyoMQmWMKZ1ngM8vuw/zh-cn_image_0000002724502423.png?HW-CC-KV=V1&HW-CC-Date=20261125T033329Z&HW-CC-Expire=31536000000&HW-CC-Sign=53F58D9049A80640F95348BC7A72B8347F2F6861B9EA5A944D710694BCDFEE7A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/RQgZcbABQEGzOkWWdV4l9w/zh-cn_image_0000002724502423.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=91F538C6468EEB761280A4152F793ED045C220EC06AB5C757C12C957751F7720 "点击放大")
 
 ## 短视频自适应旋转
 

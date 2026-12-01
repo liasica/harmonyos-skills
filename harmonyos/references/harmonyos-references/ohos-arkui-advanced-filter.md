@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: Filter
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > Filter
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:17+08:00
+scraped_at: 2026-12-01T17:22:54+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:435d1827a4ef9e00a21adc7ba30dfd6c0facee019b0369dafcd7681cb48638a4
+content_hash: sha256:4551321e3fa73f527dd3f86b52f1bc05335a8cfb3ad5792aca6a84e71f6cf249
 ---
 
 多条件筛选，帮助用户在大量信息中找到所需内容，应结合具体场景选择合适筛选方式。多条件筛选控件由筛选器与悬浮条构成，悬浮条可下拉展示悬浮筛选器。筛选器样式可分为多行可折叠类型与多行列表类型，并可以在筛选器最后一行附加快捷筛选器。
@@ -157,4 +157,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/-JzBcrJqQV2S5QQJR6mucg/zh-cn_image_0000002793039368.png?HW-CC-KV=V1&HW-CC-Date=20261121T011313Z&HW-CC-Expire=31536000000&HW-CC-Sign=3916839A6F69C20813C5A92BB3ECA982DABC763A52FD58BFD35C083CA08956EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/vR29IvWJRbeYZxF0yPYjjA/zh-cn_image_0000002826633955.png?HW-CC-KV=V1&HW-CC-Date=20261201T092253Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD4F291B5C9A285F2284681E67D318BDA44C31B933EF4956CC49F37815674BE)

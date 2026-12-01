@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch
 title: 智能穿戴应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 穿戴 > 智能穿戴应用开发
 category: best-practices
-scraped_at: 2026-11-24T12:47:49+08:00
+scraped_at: 2026-12-01T17:27:04+08:00
 doc_updated_at: 2026-11-24
-content_hash: sha256:e7c3486cefb343f8d3a3a10cd2d824c506778e0e18a8e37decb942de972cb5e8
+content_hash: sha256:8606aeac5e2d4400545f20b2110eb898776a9cb1b8ed0e985f727a97ec8937dc
 ---
 
 智能穿戴是一种腕部可穿戴设备，提供沟通功能和与移动设备的数据交互功能，包括成人智能表和儿童智能表。智能穿戴设备具有以下显著特点：
@@ -130,7 +130,7 @@ content_hash: sha256:e7c3486cefb343f8d3a3a10cd2d824c506778e0e18a8e37decb942de972
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/4NYZoAy8QvmH9wib1fj1Aw/zh-cn_image_0000002585606726.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=813421A9404FBD6E38FE528A9DEB58B79355889CEC537CB6A976D41955642F89 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/x43ih_mOQ8miT0V6J2VLFQ/zh-cn_image_0000002585606726.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=1037457B4ECB48ADC31E6B5898D33F6324A296675C3D15C4C02ADEE05EEF6D16 "点击放大")
 
 * 滑动切焦：切换当前焦点，以确认下一步操作，通过将拇指沿食指第二关节向指尖快速滑动两下切换焦点，后续再进行确认操作，可以用于切换到取消按钮，或切换到播放下一首按钮上，用于取消消息、切换歌曲等操作场景。
 
@@ -150,7 +150,7 @@ content_hash: sha256:e7c3486cefb343f8d3a3a10cd2d824c506778e0e18a8e37decb942de972
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Z0eYtjECS5iL8gNCgo297Q/zh-cn_image_0000002615966431.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A22FCC260676550FB099C81C0C55E996B994F6B23330E4F80173DB052CC9F95 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/k4ZCIDbiTW6Nd-wjMxu_VQ/zh-cn_image_0000002615966431.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7683F6B66CFF84A6AAD011DCF97C4EAAC470798D08592381B12539BF07612B2 "点击放大")
 
 智慧手势交互的前提是组件获焦。首先使用[activate()](../harmonyos-references/arkts-apis-uicontext-focuscontroller.md#activate14)激活当前界面的焦点激活态。
 
@@ -180,7 +180,7 @@ aboutToDisappear(): void {
 * 显示优化配置
   1. 默认启用深色主题模式降低显示能耗。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/U1-P3cAIQmmkFH3td0GqCw/zh-cn_image_0000002585446792.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F92B256FE6992608C5FEECF7D24328F428576BDAA7762F15A2522B26CE3950F "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/1C6JNgLeTk--w3F5QO5G6Q/zh-cn_image_0000002585446792.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=5635FA0AA86BFB9D2E2C2A07420B37190BA80DFAD2EFE66D111CD1A68A4F2255 "点击放大")
   2. 仅允许视频、游戏、导航等必要场景保持屏幕常亮。
 * 后台应用管理
   1. 关键服务类应用（闹钟、日程提醒、邮件、IM类应用）可依据实际需求启动。
@@ -586,14 +586,14 @@ aboutToDisappear(): void {
 
 1. 手表应用在发布时，仅可选择“手表”设备，无法对智能穿戴与轻量级智能穿戴做区分。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/yJELTP49Tc21BgyNyw6H-Q/zh-cn_image_0000002615886535.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9DFA86CADABF2DB5F3897A5EE5C4623A944B535C89CA645FF385EEE1A45E357 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/kSYU2rxJQN-J3M59ijpm7A/zh-cn_image_0000002615886535.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=68D81C322D2BDE2ABD5FDBEEF88687FADCB41617B584851F8F569EDEF06757BD "点击放大")
 2. 应用涉及两种穿戴设备时，应用发布是否需要上传两个对应的发布包。
 
 解决方案：
 
 1. 点击确认后跳转至发布页，可在发布页具体选择设备类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/vYWpji5USs-WMSaQSDmhfQ/zh-cn_image_0000002585606732.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=56BA95C4CB350F5D91AB0D0DFB913FCAF0A5B111DE7349FF100E368E43DB4E0D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JzKQhXxlTD6wUzrnImchFA/zh-cn_image_0000002585606732.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=55BE711EB97C029BEBE3D20A8F1622B717744876BE4D475158201965FEED17B4 "点击放大")
 2. 智能穿戴支持ArkTS与JS，轻量级智能穿戴仅支持JS，若应用发布包支持在智能穿戴与轻量级智能穿戴上运行，则无需对应用发布包做区分，若应用发布包仅支持某一种穿戴设备，则需要分别为智能穿戴设备与轻量级智能穿戴设备创建AppID，并上传其对应的发布包。
 3. APP创建流程可参考[创建HarmonyOS应用](../app/agc-help-create-app-0000002247955506.md)。
 
@@ -678,16 +678,16 @@ try {
 
    儿童智能表应用开发完成后，提交应用时选择智能手表选项，儿童智能表应用在智能手表选项下。发布应用的通用配置和流程可参考[发布HarmonyOS应用](../app/agc-help-release-app-0000002271695230.md)。在提交时，忽略以下弹窗，点击确认或关闭按钮以继续下一步操作：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/_DTLe24iQ6qkibD7m5Rw3g/zh-cn_image_0000002615966439.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=90663BD475A401FFCD11B7923E57AE35A10D97627A81E08E855B1DC629F7BCFC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/IZVDllILRzyw7SMSH2rJYg/zh-cn_image_0000002615966439.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A51725AE2B2A483FE899A093C5AC868CD7BE4AEDCCE28755F8E8C29738215C3)
 4. 选择应用分类标签。
 
    **应用分类**：根据应用特性选择相关分类（如音乐、休闲娱乐、儿童等），“应用/儿童”为非必选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/lpXOWASBQUe5gLYNiVgYaA/zh-cn_image_0000002585446802.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9309F48BE227F79AEB2F17115882D61F28C7DC8E72208206DD848366E50A37B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/0YrR8-K4TFCeo4h8ScPXWQ/zh-cn_image_0000002585446802.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B558BD21A52655E06980FFFEF6E35E1A5FF30BDA699B101CD9372A0D0C8F2E2)
 
    **应用标签**：至少选择一个标签作为应用主标签，同时可以再选择一个或多个其它标签作为补充（非必须）。根据应用特性选择标签，“儿童”为非必选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ndbmI1Z3REyRf8TQFScRvg/zh-cn_image_0000002615886547.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F090E4A6AA173A610781645AD0F7CC2FF27FBEF86EA3CCDA6BB5531F0F76475 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Am52gtLwTHmRr0GCevvakg/zh-cn_image_0000002615886547.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=A441ABA5B0C6DC57FE6A3B9E40CE61CFEEBB0F44A10FEE6B1B3E56F9C12FD000 "点击放大")
 
 ## FA工程迁移
 
@@ -697,45 +697,45 @@ try {
 
 1. 使用DevEco Studio创建项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/s394EOPERlqz3xIgEFZBJw/zh-cn_image_0000002585606740.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D13F2694A2289FEAB894B5D387EAE3DACAD2A5556088388E5B010D911766BAD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/d7iOgZ5VRBOtQfih6wshhg/zh-cn_image_0000002585606740.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF85E2495F57337BDEC840D427BDC5534C8704EF5D674092C10B9F5F3CC35B6 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/znPjaVqYRXmjeLweyj9qDQ/zh-cn_image_0000002615966443.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A332E1D895A6A457FBC888D677341841AEA2B70C576D33873FB48F3208F1BD4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ofnKyxGvQcWCoHPfKyJWTw/zh-cn_image_0000002615966443.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=03E83A8D685428DC453E11F542B484516829EA0976A5140D62E88EEA3BA0371F "点击放大")
 
    工程名目录右键选择“New”->“Module”创建模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/JJrwWECxTt61dlAAiVCHPw/zh-cn_image_0000002585446806.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFECE07FDCEBDB19D947CB850B582B0E46852BC2F16B049DDDA69D13FB9FFE00 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/IOkeTZqtQU6PR-eiFa8h0A/zh-cn_image_0000002585446806.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=F89516ECC487522B61101723632C5F8256C3251B8D012F3C614CBD3EFD08BFF2 "点击放大")
 
    选择“Empty Ability”，点击“Next”进入下一步。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Z-L-lNsTT-eIcUmx0fDqTQ/zh-cn_image_0000002615886549.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=44EEDB9606386275CD5DF089B2C5C7BA2D6748D94039DFA9446147C06FF0887A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/zmg-lgmBQ4yNuXUIg2zDQg/zh-cn_image_0000002615886549.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=7677F0452956E2702C6F7C130992FB5C4A3A22477E96EF2D10BA7B82030EF3AC "点击放大")
 
    默认配置无需修改，点击“Next”进入下一步。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Pc6eQPoxShOUmMriYfDj2A/zh-cn_image_0000002585606742.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1909987E12E80F5CD6D2D50D1A3975E435A6BE8A884EE2048E2705E9421BD99 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/mKXMptSxRMmVXakNlf-tYQ/zh-cn_image_0000002585606742.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8E801C876C0DD4693AA36248C007AFD8058EF99BAE487BD69EF1CDD0E79D4C0 "点击放大")
 
    为了兼容智能穿戴，需要修改Ability name为“HiWearMainAbility”。点击“Finish”完成智能穿戴兼容模块创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/1Ju9kcjpTne8ZUSpeGkWPA/zh-cn_image_0000002615966445.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC22D301A059CAF41D317DFD376BB88A667100C37DB8FC00B08F3797B84C776 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NFv63nHIQy2EeK8OLoGGLQ/zh-cn_image_0000002615966445.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A2126A829DC427781976067E33179EDEAEDA20FADB95B103EBB11500B6E14D6 "点击放大")
 
    删除工程默认创建的entry模块，此时实现轻量级智能穿戴项目迁移的基础框架创建完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/F3HhUrYMTkKxWLec_Uz1qQ/zh-cn_image_0000002585446808.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B3B8141408F1484F1D2C5EAFC8C9EC01E7D3222B3C1A164139D6E075592B98 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/OphYv2jRSf62jyKQNCAx7g/zh-cn_image_0000002585446808.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=A40AFAE4513DA7A09CE88605377433FC79CD2C40E4870340F0ED0E7BE7404B10 "点击放大")
 2. 将原轻量级智能穿戴项目/entry/src/main/js目录下的代码文件及资源文件按对应位置迁移至新工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/aGdRH431SgGz5I-diTX_hw/zh-cn_image_0000002615886553.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=544991022E019290C10996A6AB0D23F8E331C4B43DFD48D225BC59F601DF91F8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/wdvZ_XGmS6eN9sKOFJcJGQ/zh-cn_image_0000002615886553.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=994C6C964EA34CA886947DBE0E91A2F9873625B5FFAAE916B32B680FC80FE4D6 "点击放大")
 3. 修改适配智能穿戴所需的配置文件。
 
    迁移的文件后需要修改config.json。修改资源文件的引用；pages目录下如果有新页面文件需添加至config.json；修改页面设计基线宽度为466。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Yk1op2JBQ5Wa_bMR7f0pqg/zh-cn_image_0000002585606744.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CB5E836D4F83D3E4F8E06EC0417D08AEEDDD3540026C766262D966F93345DC0 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/8I5xoQX4SGK161nC60c6lQ/zh-cn_image_0000002585606744.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=7213033F1C963F90ADE9044FCD3F244E6BFE6444CE4D004E30BB7E9293B3D130 "点击放大")
 
    config.json文件中补充所需的权限。如果原项目中使用了震动功能，需添加震动权限。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/BDwntD5BQgibh5LV-nzeOA/zh-cn_image_0000002615966447.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=43C1E17F9FC0B6B6237B14401ACF6CDF920BF3316A5E900EC11A74E83C26F019 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/9s36cIvSRgicEOPTC1Gzog/zh-cn_image_0000002615966447.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DFDAACD8812322AC7E8D87B451BEA4B3E62276586328A7D8A2A1ED49B4A16ED "点击放大")
 
    如果项目中使用了[Wear Engine](../harmonyos-guides/we-business_introduction.md)，需要在config.json文件中“abilities”同级的位置补充metaData配置。Wear Engine接入准备可参考[申请接入Wear Engine服务](../harmonyos-guides/wearengine_apply.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/KKg9AaK6T2KClmess6s_PQ/zh-cn_image_0000002585446826.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=73385B416E24A7BD59728DFA6EFC6CA9FB2FFE21FFD53B7850060DC041BAAE77 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5IgSPnDaQOKJqTKpfaCZTg/zh-cn_image_0000002585446826.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD061C0E28D8930A24E96D32AE7F669A93B7FA2FA7448DCF34CF97F0FB308FA7 "点击放大")
 4. 代码适配。由于轻量级智能穿戴和智能穿戴的同步/异步机制不同，因此在迁移时，需要对相关接口进行修改。以Huks接口为例，说明如何进行这些修改。
 
    ```typescript

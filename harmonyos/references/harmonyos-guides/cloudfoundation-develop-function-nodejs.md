@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: Node.js
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云函数 > 开发云函数 > 开发函数 > Node.js
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:21+08:00
-doc_updated_at: 2026-09-01
-content_hash: sha256:42320f52fb4f045cb1e8392f1f3077ab60e1d07032be71623ec5d1b5c4685e29
+scraped_at: 2026-12-01T17:20:31+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d3d2e30f0e761ce977cd5e2ef21730d09bef563c9ddb2f5d179ee03fd1cd3f24
 ---
 
 ## 约束与限制
@@ -26,7 +26,7 @@ module.exports.myHandler = function(event, context, callback, logger)
 * callback：事件处理结果。
 * logger：记录日志。
 
-函数必须通过显式调用callback(object)将事件处理结果返回给AppGallery Connect（简称AGC），结果可以是任意对象，但必须与JSON.stringify兼容，AGC会将结果转换成JSON字符串后，返回给调用方。callback执行完成，函数即执行结束。
+函数必须通过显式调用callback(object)将事件处理结果返回给HarmonyOS 开发者中心，结果可以是任意对象，但必须与JSON.stringify兼容，HarmonyOS 开发者中心会将结果转换成JSON字符串后，返回给调用方。callback执行完成，函数即执行结束。
 
 完整的Node.js 20.x云函数示例代码请参考[函数示例](cloudfoundation-develop-function-nodejs.md#函数示例)。
 
@@ -49,7 +49,7 @@ let env1 = context.env.env1;
 
 若环境变量未配置，则会返回环境变量为undefined。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/YNuElWbxR0-5JzxshRqzTw/zh-cn_image_0000002792877950.png?HW-CC-KV=V1&HW-CC-Date=20261121T011220Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF4CCAE07CB42FA794683165BC7C1EB9FF0C985F90B1F6694C3340D581C3307)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/gNG6Yx8BRx-wGTfHXBTfOw/zh-cn_image_0000002797992658.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B649EA48122A09C51CD24A325B0EA28391E03A1542F81EEE8269D42A52AD6D61)
 
 ## 异常处理
 
@@ -142,4 +142,4 @@ my-function.zip
 
 可通过npm工具的相关命令，安装与管理依赖。例如npm install xxx命令（执行路径无限制）可将依赖xxx自动安装到根目录的node\_modules文件夹下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/WO6olVxoQSSYshlgJEAkOg/zh-cn_image_0000002821837857.png?HW-CC-KV=V1&HW-CC-Date=20261121T011220Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9E241BE1AEFCF827E82BAC156C3B02F84F0982F1937B538FF791B65AE279064)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/AJSzTfKYTsKtyBNY-gEF2g/zh-cn_image_0000002826632525.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1FA314361D09B743A02F62006B45C8CC874C3301437795AA440982C7920621D)

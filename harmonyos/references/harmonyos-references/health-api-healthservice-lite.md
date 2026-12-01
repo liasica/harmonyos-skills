@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: healthService (运动健康联动服务)(Lite)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > healthService (运动健康联动服务)(Lite)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:089d275d17d4cd2f64b90f5705bb97cf4065b20f39815cf92d4f3a9c7a283169
+scraped_at: 2026-12-01T17:26:19+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b9160b9bcfe5949e49e891a35b69d3953763d0ffd6e80ec4e3dd0bfbc2a52084
 ---
 
 本模块提供运动健康联动服务。
@@ -294,7 +294,6 @@ start(): StartResult
 
 ```javascript
 import healthService from '@hms.health.service';
-import healthStore from '@hms.health.store';
 
 try {
   healthService.workout.start();
@@ -863,7 +862,7 @@ try {
   healthService.workout.unload(path, (result) => {
     switch (result.operationCode) {
       case healthService.workout.DynamicLibErrorCode.OPERATION_SUCCESS:
-        // 加载成功处理流程
+        // 卸载成功处理流程
         break;
       case healthService.workout.DynamicLibErrorCode.FILE_NOT_FOUND:
         // so文件未找到处理流程

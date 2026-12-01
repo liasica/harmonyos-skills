@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-litewe
 title: 滑雪
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > LiteWearable应用开发 > 开放数据类型 > 锻炼记录数据 > 滑雪
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:21+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:c8f0f64d5240be6809e027261bed43b9f34baadbb0520239c77850d21b8ec3cc
+scraped_at: 2026-12-01T17:20:37+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1b668538210d60ac6e6ee1be3e03897f85ef2849cc5dcbe245df305c937a7fdf
 ---
 
 从API版本26.0.1开始，支持该数据类型开放。
@@ -100,12 +100,12 @@ content_hash: sha256:c8f0f64d5240be6809e027261bed43b9f34baadbb0520239c77850d21b8
 
 ## 关联的明细数据说明
 
-* 户外单板字段定义：[exerciseSequenceHelper.outdoorSnowboard.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#summaryfields-6)
-* 户外双板字段定义：[exerciseSequenceHelper.outdoorSkiing.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#summaryfields-7)
-* 室内单板字段定义：[exerciseSequenceHelper.indoorSnowboard.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#summaryfields-8)
-* 室内双板字段定义：[exerciseSequenceHelper.indoorSkiing.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#summaryfields-9)
-* 越野滑雪字段定义：[exerciseSequenceHelper.crossCountrySkiing.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#summaryfields-10)
-* 滑雪登山字段定义：[exerciseSequenceHelper.skiMountaineering.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#summaryfields-11)
+* 户外单板字段定义：[exerciseSequenceHelper.outdoorSnowboard.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#detailfields-6)
+* 户外双板字段定义：[exerciseSequenceHelper.outdoorSkiing.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#detailfields-7)
+* 室内单板字段定义：[exerciseSequenceHelper.indoorSnowboard.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#detailfields-8)
+* 室内双板字段定义：[exerciseSequenceHelper.indoorSkiing.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#detailfields-9)
+* 越野滑雪字段定义：[exerciseSequenceHelper.crossCountrySkiing.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#detailfields-10)
+* 滑雪登山字段定义：[exerciseSequenceHelper.skiMountaineering.DetailFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#detailfields-11)
 
   | **字段**列表 | 描述 | **类型** | 可选/必选 |
   | --- | --- | --- | --- |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-vibr
 title: vibrator.h
 breadcrumb: API参考 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > C API > 头文件 > vibrator.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:14+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:fd719dfae358f266efdb12a0da945d8729dd6e22a49060e892aa6312948ef686
+scraped_at: 2026-12-01T17:24:58+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:039cf126b8a2d7d33c506bca05b0b288504b8f59883208c57599298c1109c74d
 ---
 
 ## 概述
@@ -44,11 +44,6 @@ int32_t OH_Vibrator_PlayVibration(int32_t duration, Vibrator_Attribute attribute
 
 控制马达在指定时间内持续振动。调用成功后，马达立即开始振动，持续指定时间后自动停止。适用于需要固定时长振动的场景，如闹钟、计时提醒、游戏反馈、消息提醒等。
 
-**相关方法：**
-
-* OH\_Vibrator\_Cancel()：停止当前正在进行的振动
-* OH\_Vibrator\_PlayVibrationCustom()：播放自定义振动序列
-
 **需要权限：** ohos.permission.VIBRATE
 
 **起始版本：** 11
@@ -66,6 +61,12 @@ int32_t OH_Vibrator_PlayVibration(int32_t duration, Vibrator_Attribute attribute
 | --- | --- |
 | int32\_t | 如果操作成功，则返回0；否则返回 [Vibrator\_ErrorCode](capi-vibrator-type-h.md#vibrator_errorcode) 中的错误码。常见错误码：PERMISSION\_DENIED（201，权限校验失败）、PARAMETER\_ERROR（401，参数检查失败）、UNSUPPORTED（801，设备不支持）。 |
 
+**参考：**
+
+[OH\_Vibrator\_Cancel](capi-vibrator-h.md#oh_vibrator_cancel) 停止当前正在进行的振动。
+
+[OH\_Vibrator\_PlayVibrationCustom](capi-vibrator-h.md#oh_vibrator_playvibrationcustom) 播放自定义振动序列。
+
 ### OH\_Vibrator\_PlayVibrationCustom()
 
 ```c
@@ -75,10 +76,6 @@ int32_t OH_Vibrator_PlayVibrationCustom(Vibrator_FileDescription fileDescription
 **描述**
 
 播放自定义振动序列。调用成功后，系统按照自定义振动序列的配置播放振动效果。适用于通知提醒、游戏、触觉反馈等需要复杂振动模式的场景，帮助实现个性化振动体验，增强用户沉浸感。
-
-**相关方法：**
-
-* OH\_Vibrator\_Cancel()：停止当前正在进行的振动
 
 **需要权限：** ohos.permission.VIBRATE
 
@@ -96,6 +93,10 @@ int32_t OH_Vibrator_PlayVibrationCustom(Vibrator_FileDescription fileDescription
 | 类型 | 说明 |
 | --- | --- |
 | int32\_t | 如果操作成功，则返回0；否则返回 [Vibrator\_ErrorCode](capi-vibrator-type-h.md#vibrator_errorcode) 中的错误码。常见错误码包括：参数错误时请检查fileDescription和vibrateAttribute参数是否合法；设备不支持振动功能时请检查设备能力。详细错误码说明请参考 [Vibrator\_ErrorCode](capi-vibrator-type-h.md#vibrator_errorcode)。 |
+
+**参考：**
+
+[OH\_Vibrator\_Cancel](capi-vibrator-h.md#oh_vibrator_cancel) 停止当前正在进行的振动。
 
 ### OH\_Vibrator\_Cancel()
 

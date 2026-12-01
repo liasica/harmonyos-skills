@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-park-s
 title: 查看园区卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 园区卡 > 开发场景 > 查看园区卡
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:41+08:00
+scraped_at: 2026-12-01T17:20:50+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:e0381ca6acc95fffba02747ae7449e0749f6192afb3d1613092846548fb11224
+content_hash: sha256:3f2d067f8e813732e3a9d99e92760b0564a63f1203638a8c85d1068e3d4a3bbb
 ---
 
 查询已开通园区卡的状态并展示，用户可以点击跳转钱包园区卡详情页，查看和使用更多功能。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/9LZuYF-JR3CkR2WzZR2hCw/zh-cn_image_0000002793038318.png?HW-CC-KV=V1&HW-CC-Date=20261121T011241Z&HW-CC-Expire=31536000000&HW-CC-Sign=C02D9A83FB5F1F9595C106D3925986CBDD8BC58D61C488977FC593AEAA0B3001)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JZT2zP3iR-y6CZfCj_GJ5g/zh-cn_image_0000002826512983.png?HW-CC-KV=V1&HW-CC-Date=20261201T092050Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A8D9903D4FAACDCBB3EBF36EF280260F902334C58AD122FFF07C0504BAA9DC8)
 
 ## 客户端开发
 

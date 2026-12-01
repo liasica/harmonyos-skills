@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-build-ui-
 title: 基于NDK构建UI概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 基于NDK构建UI概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:11+08:00
+scraped_at: 2026-12-01T17:19:21+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:0afcce53772b5b1e6db0a087f6cc4f85cd4afa8454c0dbdbd96c5709f4a0b931
+content_hash: sha256:3d2fdcd32bc83097adca4baf2b9dd1c082e35132d1d82df045ab989a98f6c7cb
 ---
 
 ArkUI开发框架提供了一系列[NDK接口](ndk-development-overview.md)，能够在应用中使用C和C++代码构建UI界面，这些接口包括UI组件创建、UI树操作、属性设置和事件监听等。面向通用UI界面开发场景，建议使用ArkTS代码和ArkUI声明式开发框架。然而，如果需要实现以下一个或多个目标，那么ArkUI NDK接口就能派上用场：
@@ -35,11 +35,11 @@ ArkUI NDK接口能力主要包括：
 
 **图1** NDK接口和ArkTS声明式关系架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/RN_Y565vQPSd9q-6TGoE3w/zh-cn_image_0000002821756883.png?HW-CC-KV=V1&HW-CC-Date=20261121T010947Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCD7B099A2FE7F2218EC21252A03A2538799A013EA7884B0C0058C05E0C9A069)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/nQPT9-xkRaulr5xLb-tUmA/zh-cn_image_0000002797991670.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=9800267722EE5CF67BE5386D0ADBE12D6B1138CDD703379015B24A58B2944565)
 
 **图2** 通过NDK接口创建的组件挂载示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/BYhxLD3DSKO_75hlsqNaPw/zh-cn_image_0000002793036946.png?HW-CC-KV=V1&HW-CC-Date=20261121T010947Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDDBDEEB9D51E2756CD603BB4893FE88529D7EF4BC744C19EC4FCBA6AB035B7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yX0nlg-8TNmacEv1tze2Ug/zh-cn_image_0000002826631539.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=710E6654A8CD750DC16369BB86D8EAA60B03C32E5B9D7954E2036EB6BC2838C0)
 
 * ArkTS声明式UI前端和NDK接口都是针对ArkUI底层实现的接口暴露，NDK接口相比于ArkTS声明式UI前端，除了剥离状态管理等声明式UI语法外，还精简了组件能力，将ArkUI组件核心功能通过C接口进行封装暴露。
 * NDK创建的UI组件需要通过ArkTS层的占位组件进行挂载显示，挂载后，NDK创建的组件和ArkTS创建的组件位于同一个UI树上，相关布局渲染和事件处理遵循相同规则。

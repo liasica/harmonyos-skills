@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-har-impor
 title: 引用及管理共享包
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 开发发布和管理共享包 > 引用及管理共享包
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:27+08:00
+scraped_at: 2026-12-01T17:21:04+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:26ca1a96d22c1c4ce519dbdf8b3dfd485994270bbe25694eae476abeb73d84f7
+content_hash: sha256:51f055c14d333ebda32de6d95dc3bb2e59899416e2a6ef631954e2f0cd703102
 ---
 
 引用三方HAR/HSP包（以下简称三方包），包括从ohpm仓库进行安装、从本地文件夹和本地压缩包中进行安装三种方式。
@@ -127,14 +127,14 @@ ohpm install
 1. 在菜单栏点击**Tools >** **OHPM Index**，进入OpenHarmony三方库中心仓。
 2. 在左侧搜索框可查询三方包名称，或点击目录树，根据分类查看不同分类下推荐的依赖包信息。选定所需要安装的三方包，点击右上角蓝色按钮**Install**进行安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jidUmVnNTvCD8dW4-l9IQQ/zh-cn_image_0000002808886415.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=30D5B45B890128FB8E4F0E36D0F61F15A3B65171FC0D76A7C0F55EE1F46BC156)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/782GCeKWR3ecg75cJSSmUQ/zh-cn_image_0000002793022872.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC6AE76D61AEE253AB926C9039528F0DAA2584478E1E6948AAE77947FCC667E1)
 3. 安装过程中，如出现下方弹窗，点击**Add**按钮，将OpenHarmony三方库中心仓地址添加到.ohpmrc文件中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/qiKNhuD2SPmjU548X1CGDQ/zh-cn_image_0000002808886419.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8552DF13A472BB94C0B29CF2F145C4304C68338FA329A9B319870E8154D6B43)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/711JFX6_QRCj5S9TmsPihg/zh-cn_image_0000002821742817.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D684A765FF94DD7CD8EAA82A626C0F869627962F6550C70DC692C62B5D436C6)
 4. 三方包安装完成后，在工程级oh-package.json5文件中可以看到已安装的三方包名称及版本信息，oh\_modules中将同时添加该三方包。
-5. 点击页面左上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/3X355fyvSOKuNOSc9KGoLQ/zh-cn_image_0000002808766331.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE3C7B7F247DED173CCBDB296225D42973CF37BEAD3E6E8EA5187A9119710B9 "点击放大")图标，展示当前已安装的三方包信息。若当前三方包非最新版本，可以点击右上角**Update**按钮，更新至最新版本；点击**Delete**按钮，可以删除当前已安装的三方包。
+5. 点击页面左上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/UTHF54HvSCGo9_Ro2MFtbQ/zh-cn_image_0000002821822819.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=71FCA740DFC0DA5BAFF59C3217928A5EDC4183C0FECB16E84F7E4A28D2ADA5AA "点击放大")图标，展示当前已安装的三方包信息。若当前三方包非最新版本，可以点击右上角**Update**按钮，更新至最新版本；点击**Delete**按钮，可以删除当前已安装的三方包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/TDDaZOCFT3SvsGZDfkXvWQ/zh-cn_image_0000002779406774.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=E29D645647AE1508CB2C0DDEBBCE410E18186ED1FF87D52E12B74FF47E14BFEE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/7NwbUvXpTkmcw-4IUOn6_g/zh-cn_image_0000002821822825.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EECDB60F1ED0220D54677E2BF6561CD7F4C03E15D0E848A3233F63EB95C6845)
 6. 若对于已使用的三方包依赖存在推荐的同类三方包，可点击编辑界面中黄色灯泡图标，在弹框中选择**Replace selected with recommended library**，将当前依赖替换为推荐的三方包依赖；或选择**Replace all with recommended libraries**，一键替换当前文件中所有同类推荐三方包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Er0RNgVZS3emiQszzxNNcQ/zh-cn_image_0000002808766335.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DB6D96AC0EF51ECC202E11C6DAED1BFA3F8A9ACC1E4622FB3A04F8486D4E728)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/tHxbcUciT320j80hUszcLg/zh-cn_image_0000002793022876.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E79D642A1FE1B4499D37BE2EF5845018F951E01E0C17FD9D4CD0E1DD825640B1)

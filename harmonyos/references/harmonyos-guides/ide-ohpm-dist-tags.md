@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-dist
 title: ohpm dist-tags
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm dist-tags
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2a9fadb7011b9261aaab5eee24f139dfdcade8a35a8344ce374876aa84d8da5a
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:298ca8ef01a9cfb9cfb66c6415c753fabb57fa2c69faca6152d743b52f3ede4e
 ---
 
 tag可标记一个三方库的某个版本，在install时可用tag代替版本号安装包。
@@ -77,14 +77,14 @@ alias: rm
 ### publish\_id
 
 * 默认值：""
-* 类型：String
+* 类型：string
 
 可以在 dist-tags 命令后面配置 --publish\_id <id> 参数，指定发布码。
 
 ### key\_path
 
 * 默认值：""
-* 类型：String
+* 类型：string
 
 可以在 dist-tags 命令后面配置 --key\_path <p> 参数，指定ssh私钥路径。
 
@@ -105,7 +105,7 @@ alias: rm
 ### fetch\_timeout
 
 * 默认值：60000
-* 类型： Number
+* 类型： number
 * 别名：ft
 
 可以在 dist-tags 命令后面配置 --ft <number>或者 --fetch\_timeout <number> 参数，设置操作的超时时间，如果没有指定，默认超时时间为60000ms。
@@ -113,7 +113,7 @@ alias: rm
 ### strict\_ssl
 
 * 默认值：true
-* 类型： Boolean
+* 类型： boolean
 
 可以在dist-tags命令后面不配置参数、配置--strict\_ssl或--strict\_ssl true参数时，开启校验HTTPS证书。
 
@@ -122,14 +122,14 @@ alias: rm
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在 dist-tags 命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level。
 

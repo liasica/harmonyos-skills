@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-audioca
 title: 使用AudioCapturer开发音频录制功能(ArkTS)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频录制 > 开发麦克风录制(外录)功能 > 使用AudioCapturer开发音频录制功能(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:57+08:00
+scraped_at: 2026-12-01T17:20:08+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:45805ea9eb340854fc1990b16e5e7507c0597c9d15f810a8a84d783cb2aee2f1
+content_hash: sha256:33ca1684756a4bca2f9587f288125e32ab9d536fb51678ba4e0633d19e294910
 ---
 
 AudioCapturer是音频采集器，用于录制PCM（Pulse Code Modulation）音频数据，适合有音频开发经验的开发者实现更灵活的录制功能。
@@ -22,7 +22,7 @@ AudioCapturer是音频采集器，用于录制PCM（Pulse Code Modulation）音�
 
 **图1** AudioCapturer状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/chIrBOHJQQqyqtZHAPUvEQ/zh-cn_image_0000002821837467.png?HW-CC-KV=V1&HW-CC-Date=20261121T011157Z&HW-CC-Expire=31536000000&HW-CC-Sign=311B3E9271DD8F18496D6DCB16372BFCB786CBDD6DA60E7B9E55E769D1F2A619)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/P195M5P0SQmMaObr1vYs1w/zh-cn_image_0000002798152194.png?HW-CC-KV=V1&HW-CC-Date=20261201T092007Z&HW-CC-Expire=31536000000&HW-CC-Sign=91FBA1FC96C05076342688AD79ED6AE9694EF8F1928DFE9362B74A68C62E845F)
 
 ### 开发步骤及注意事项
 

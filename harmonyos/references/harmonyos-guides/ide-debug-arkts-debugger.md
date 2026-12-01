@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-ark
 title: 使用调试器
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > 使用调试器
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:39+08:00
+scraped_at: 2026-12-01T17:21:17+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7afa2e3c3bb0f302bdc5f3972fddd6a4324bbc05c60e9f5a22f0be901ab1f9c3
+content_hash: sha256:f781d6fdf87d7c6c936e44551fb04d86a0bab0cf816281c51a21ce387df9fa14
 ---
 
 Debug界面有三个tab页，分别是“entry”、“entry(PandaDebugger)”和“entry(Native)”。
 
 通常第一个tab页“entry”用于展示推包安装过程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/hRU3tB0gSWSh4qCPq0LXwQ/zh-cn_image_0000002808766907.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0ABD7FC645596F7FC9654137C7C162410999EC6607A8F9F5CB2F128E09CC430)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ER34KzVfToijhDcTTByKYw/zh-cn_image_0000002821743897.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F449E8CF1BAB85CC6D40A6B5E4AF27C2D22C03472E92E27EF77A3FE0BC1D23D)
 
 第二个tab页“entry(PandaDebugger)”和第三个tab页“entry(Native)”是调试器，用于调试Debugger功能，其中“entry(Native)”仅在涉及Native调试时才会拉起。调试器包含两个窗格，**[Debugger](ide-debug-arkts-debugger.md#section1437520119316)**和**[Console](ide-debug-arkts-debugger.md#section327153017314)**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/V5C_i4xvThaPM0LiEpC1gA/zh-cn_image_0000002808766901.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CFD5C874689188A63DA20C95839D10F20071C8F4BEFDFC655FC671465D9A241)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/jnjTerQKTdWgDxFmzBKx3g/zh-cn_image_0000002821823905.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B87EE9BB0F9C44393271F0BD4B5D6DD92CFFF70D408A4F8541634F4A5435EE04)
 
 ## Debugger窗格
 
@@ -25,7 +25,7 @@ Debugger显示两个独立的窗格：
 * 左侧区域是Frames，当应用调试到某个断点时，Frames区会显示当前代码所引用的代码位置。
 * 右侧区域是Variables，用于展示当前变量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/FTiAyfE0SdOxAghHhnBR5A/zh-cn_image_0000002808766903.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E0A5CC5DD1580B51C45EE91E57162B3804FAE18AF15F0C401AB98B2689DE24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/EEZT_zKkQTGJkENHRXEbig/zh-cn_image_0000002821823889.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD6A553A6DA435D83F50B2C068C13D7CA32CE6F058CB392716E6803A645DA910)
 
 Debugger窗格有多个按钮：
 
@@ -44,54 +44,54 @@ Debugger窗格有多个按钮：
 
 ### Resume Program
 
-点击Resume Program图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ryCB-jujQv2UkjZQIqefuQ/zh-cn_image_0000002779567326.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03752481846D015DA495110DA3E49245EA85DDA42C4A395E94D1A8060DBF529)，如果存在断点，命中下一个断点，并展示对应的Frames和Variables信息；如果不存在断点，设备上的应用正常运行，Frames和Variables信息会消失。
+点击Resume Program图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/RmfE2qgFS4yglvAD8wTsDA/zh-cn_image_0000002821823901.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D182FA40A968601AFD13BDC29159B54C6A9DFF9F5C27CFBE6E881099FE419D)，如果存在断点，命中下一个断点，并展示对应的Frames和Variables信息；如果不存在断点，设备上的应用正常运行，Frames和Variables信息会消失。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/1-tTgRqyThqkMvzosSsaZg/zh-cn_image_0000002808886985.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=A812967A23B713C78403CA488FA25AB92E56F98D322621A57E3ECB0B8E5AD2D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/um-8p_BTRciMXTe3ud4eDQ/zh-cn_image_0000002792863982.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=96156CCE7B72B4E91B730226453E7D09BC2DF36342421D3160B935235513A237)
 
 ### Pause Program
 
-点击Pause Program图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/7egESaG5Q8y88C68ArL7aw/zh-cn_image_0000002779567334.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=7169BC6D11758A724C30C24F385F06F6DE36A1D9C64CD914173EF255AF4CEB95)，存在对应源代码时，应用会暂停。
+点击Pause Program图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/mnbumkJWRpOZtH489zzgnQ/zh-cn_image_0000002792863990.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=80598182A5467349C35F29C9EAA4C43C96683E84F64003BD1557CBFE3D36E173)，存在对应源代码时，应用会暂停。
 
 ### Step Over
 
-点击Step Over![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/XfIPLOz0RQqHi2eqKAKNMA/zh-cn_image_0000002779407354.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=12E48BE8CC3A5CEC641F1972072332D0F6852F6AD134A742E74DDEC7DF7139D5)，当前代码执行到下一行代码。
+点击Step Over![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/DpJTW0BpQgC4VUYh1iRo-Q/zh-cn_image_0000002793023952.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=235D4D43C7092334771685A9D50A9400A3F364C340CF3947B498FC6B79768CA2)，当前代码执行到下一行代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/hVp399ReRZm-GpH--CSPgw/zh-cn_image_0000002779567324.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2FD1BAD979FB487F483BE53C605ADDCE97F93B689D4EC39559989240029F381)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/P9oyipP-Qb2VEkQYNiT1Ng/zh-cn_image_0000002793023954.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B49F3CAACCA410070B4529F3C19410A3C67EA9BB591BF281A6D65429EE08888A)
 
 ### Step Into
 
-点击Step Into![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/o2fR0IIiSKmnP5E2vjp-bw/zh-cn_image_0000002808886997.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=128B02648132304A2FE38CC3BDA7F0A1C8DA73868FB0E99ACCF43D9B37C89CB8)，当前代码进入到方法内部。
+点击Step Into![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/tTj5_2CyT2q27MvrgMM_8A/zh-cn_image_0000002821823907.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B6A25DF63F9339B06132696BE8FBE3A4AAED61F598D0A04220D1647F1F2C585)，当前代码进入到方法内部。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/TNaLsA1CTGiSGQf1q_rn6g/zh-cn_image_0000002808886987.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=939A3678F963DF622BA5B944489EB69FF6D7E37DB7B0B4360924E30C1A332E48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WBkRap3hSw-UOr_FIuhSMA/zh-cn_image_0000002821743887.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A159FCB99F03A7212E4DD42CBCC53285CD9F69EDA71B5351A9261B2D1F2B0FB)
 
 例如代码进入add方法的定义处。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/T9tz4DzDS-KFtSWMdn4hmw/zh-cn_image_0000002779567330.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5268CD445666FF38DE3A6D97EFD5D97D99A3877764BF2394D11EC1F045A54A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ftQXZsCbRHuRilOrgBLBPQ/zh-cn_image_0000002821823895.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B363AB44EDBC66A2CFD7F449D0C72D3CE8EC40F3E7EAA8CC890300E48AE02FD9)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/xB0ef9g2SvKBvaBMEs82WQ/zh-cn_image_0000002808766899.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=4467BA884B72166DC6F545F6E95E723E84D0D29CA4BB99F41E029DB4F79D8A72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/2YwNBrEZRI6uMBkxJwtb8g/zh-cn_image_0000002821823891.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F4294DD0A8A45E51574ED11BD578D53A725592724F750CB6AFC880B40F0EC97)
 
 ### Step Out
 
-点击Step Out![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/neTXZ2G7RCa5L-zgezQDdg/zh-cn_image_0000002779567328.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA9DDA93AA544CBD7E82F3616ED2FE0795BAEB975F8F7D77443B1A521BF00230)，代码会从方法内部回到调用处。
+点击Step Out![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/gOLNeeX0Sheh4yZ2iFQDkw/zh-cn_image_0000002793023946.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=20670168C86DBCAC2683971229F48994792E7162F3BA5EEBAE5186143F184A49)，代码会从方法内部回到调用处。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Zq1VZJYnR2ybnIepJaSiVw/zh-cn_image_0000002808887003.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A33CB6C1E528459E0AE16391169D46B1D24DC15E9F451F2AF355E55BE00EFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/uqSAW2j4RxabWjlQU35vWQ/zh-cn_image_0000002821743891.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=1070CF43B1AE3B06FDBF937C5F4C4A0B3B1DF5C9DB2ABA67BCCFB71410EE016A)
 
 ### Run to Cursor
 
-点击Run to Cursor![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/198k2xr4Sz2B4cVJUAyHaA/zh-cn_image_0000002779567316.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=02A1129EB8261F00E753591532646D0D14EE510DF12F5B011B52C710AB5CAA98)，代码停留在鼠标停留处。
+点击Run to Cursor![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yXTl-opiTmK8mtzza1ToFA/zh-cn_image_0000002793023948.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=882EEF3B652CE2BE0B3C0C80C50900D705BEC60F6A9DEEEFDFC15EDBDE89EE59)，代码停留在鼠标停留处。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/dg2EzvK0QHySD_kzj_IT0w/zh-cn_image_0000002808766919.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C0E54E41450CD473C7A2C287113F4A6599A7C8476685F2DA430AD8EE568FC6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/LUtyrbLOQBCUWwL6OYtkmw/zh-cn_image_0000002792863986.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=524804FA79E7803E2E8D73D20C95A0CAF3BC9D534089EFC8CE854821D909AA73)
 
 ### JSVM Debug Port
 
-点击JSVM Debug Port![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/6t6QO7qMSdK07djX_rEMcg/zh-cn_image_0000002808766917.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE08A7E5AEC5F3AFCF6674D511DBFD563C2BD9136AFF8934F761564D60C358AB)，弹出输入转发端口的面板，输入端口并点击**OK**后会开始转发，转发成功后会有弹窗提示，根据提示对JS代码进行调试。具体的调试方法请参考[JSVM-API调试&定位](jsvm-debugger-cpuprofiler-heapsnapshot.md)。
+点击JSVM Debug Port![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/gBmEryMiQ7CmjmdrgxN4iQ/zh-cn_image_0000002793023960.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=399CCE74A263ACE49DA94C92FCA5D8DF2D6A4B6B7BB9B179D279E2676BDEF887)，弹出输入转发端口的面板，输入端口并点击**OK**后会开始转发，转发成功后会有弹窗提示，根据提示对JS代码进行调试。具体的调试方法请参考[JSVM-API调试&定位](jsvm-debugger-cpuprofiler-heapsnapshot.md)。
 
 该功能从DevEco Studio 5.1.0 Release版本开始支持。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/dNpkdn13RqmIP0pz45SSKw/zh-cn_image_0000002808886979.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D1B991C5B82DCD5891D5CB4C5FE47EC2643CC1927143C5A46C12A21FA6D3F8) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/0SmvH1nESmSammPouF0_2Q/zh-cn_image_0000002779567340.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D581F17F42A81E611E857443F6EB1412AEFC332863F98A85835B4D420959227)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/m32EZQ8aSYeTatHRLQSnkg/zh-cn_image_0000002792863998.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED60153BDB84A51AF7646A243ACE7802DBD966DEE9EA54E8DCAA34CFF84D746E) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Wikm42xNTue0Pd1XS18gfA/zh-cn_image_0000002821743893.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=99168B68C3166AB61A6E8EA116F9A33800A0AC0431C23E8FCCB5D9E663FBF1AD)
 
 ## Console窗格
 
 Console窗格用于展示已加载的ets、js或so。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/gLQezkMdRzyJm6-S2m2RyQ/zh-cn_image_0000002808886999.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1390B4875082CEF48F5D5EB340DB0944AE929D6084CB173EFDB474D17B691C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ThKdCanuT1if3VrlfIxogQ/zh-cn_image_0000002821743889.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=8825734D32A0B3401FDDE2F7D4536108B72E7BAC70C4826E67E924449504D74E)

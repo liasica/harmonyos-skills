@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 初始化数据库访问
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云数据库 > 初始化数据库访问
 category: harmonyos-guides
-scraped_at: 2026-11-04T08:30:27+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:21570ea636badd292fbdf7a701ee4b45c0939d510a0474e60f058a90dcc33729
+scraped_at: 2026-12-01T17:20:31+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:912fe5dcb629ad87347d3191b914fc1edaf37aa83cb86a0f4d3d2fb325b5756a
 ---
 
 ## 约束与限制
@@ -39,7 +39,7 @@ content_hash: sha256:21570ea636badd292fbdf7a701ee4b45c0939d510a0474e60f058a90dcc
    import { cloudDatabase } from '@kit.CloudFoundationKit';
    import { BookInfo } from '../model/BookInfo';
    ```
-4. 在业务代码中，使用AGC开发平台上创建的存储区“QuickStartDemo”初始化DatabaseZone。
+4. 在业务代码中，使用HarmonyOS 开发者中心创建的存储区“QuickStartDemo”初始化DatabaseZone。
 
    ```typescript
    let databaseZone = cloudDatabase.zone('QuickStartDemo');

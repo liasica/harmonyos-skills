@@ -3,27 +3,27 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hmaf-function
 title: 通过Function组件拉起智能体
 breadcrumb: 指南 > AI > Agent Framework Kit（智能体框架服务） > 通过Function组件拉起智能体
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:42+08:00
-doc_updated_at: 2026-09-07
-content_hash: sha256:6705f82c1f21184c1f212e1b3ec8391b23cfc9dd9a2b41f1405bebb2f1727d38
+scraped_at: 2026-12-01T17:20:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:39bbb8708b00f677dca1593143ab659bda5f21d892be42cd415ea8c4a3b51b7f
 ---
 
 ## 场景介绍
 
 * Function组件分为图标组件和按钮组件，无标题时默认显示图标组件，有标题时默认显示按钮组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/MXeed7z8RISwhfrBj92UFA/zh-cn_image_0000002793038346.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADFFE68ADC816F8F7D2D110FCD2ACD134DE82877DB1C446EAA7B9B2EE31A867F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/IrKfN-erRCW5hejIlZFyng/zh-cn_image_0000002826513013.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0E2375DCEEBB30E736994F71C479FCFB1220EE4199EE6F8D5FAD9C4329F7337)
 * Function图标组件效果：综合型入口。不带用户意图，可作为应用内智能体主入口。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/aCdBdx-QQMCGWS9Q5Hy8UQ/zh-cn_image_0000002792878376.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA9D12A4239A8A59A6F1935E13816E08F4AD978CDE3EC353E5E39E6C87B1520)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/CVHQCszBQEujeEdgju7OzA/zh-cn_image_0000002798153014.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=077ED1E5ADC066F15FEC4D006137C257C801EEBF60EBB9D581AA8CEF8608446D)
 * Function按钮组件：允许应用自定义功能描述的组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/pbqPNWEuTvGdj9FJorz_-A/zh-cn_image_0000002821838283.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB14C71550A0810D3EEA84C8AF00F24FC1DB9010DFC7BA182513CF5EC9552047)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/oIRNH83hTRm9p2Wt77Ky7g/zh-cn_image_0000002797993086.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7794CAFBF7CDA500F0F2FB417D89972F8B00F8451FC0FED3349C7A6370DA41A)
 
 ## 开发前准备
 
-* 开发智能体，具体请参见[开发Agent](../service/developing-intelligent-agents-0000002435989592.md)。
-* 关联应用，具体请参见[关联应用](../service/related-applications-0000002437785706.md)。
+* 开发智能体，具体请参见[开发Agent](../doccenter-celia/quickstart-0000002762985731.md)。
+* 关联应用，具体请参见[关联应用](../doccenter-celia/related-applications-0000002735939528.md)。
 * 确保已在终端设备上登录华为账号，并且处于联网状态。
 
 ## 开发步骤

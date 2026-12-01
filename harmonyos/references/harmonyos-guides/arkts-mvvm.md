@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-mvvm
 title: MVVM模式（V1）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > MVVM模式（V1）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:02+08:00
+scraped_at: 2026-12-01T17:19:11+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:50735987981e84167ac4f653b20f2064fcef68166abfa1ccf014db6f0608293d
+content_hash: sha256:bb298210cf2bdea150f2e42ef143b15b90d0438817b637dd0887848a9a6771b1
 ---
 
 当开发者掌握了状态管理的基本概念后，通常会尝试开发自己的应用，在应用开发初期，如果未能精心规划项目结构，随着项目扩展和复杂化，状态变量的增多将导致组件间关系变得错综复杂。此时，开发新功能可能引起连锁反应，维护成本也会增加。为此，本文旨在介绍MVVM模式以及ArkUI的UI开发模式与MVVM的关系，指导开发者如何设计项目结构，以便在产品迭代和升级时能更轻松地开发和维护。
@@ -31,7 +31,7 @@ ArkUI的UI开发模式就属于MVVM模式，通过对MVVM概念的基本介绍�
 
 ArkUI的UI开发模式即是MVVM模式，而状态变量在MVVM模式中扮演着ViewModel的角色，向上刷新UI，向下更新数据，整体框架如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/rC9UG_rsQbiAGa5fxtUiaw/zh-cn_image_0000002793036238.png?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=095C757FACF7F080E463C2CC60A8CF0FA26F1D62B96B3098D8122FD4A6DA0DC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/0Hx85VhfRA-gdmAGIDK_uA/zh-cn_image_0000002826630831.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A14600118F6A55C5D0EE3E90E45188FB1B178E515E3C42DA6081951860F6443)
 
 ### 分层说明
 
@@ -142,7 +142,7 @@ struct StateIndex {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/F4_KX6K8Q9ePUV5PuHLCpQ/zh-cn_image_0000002792876270.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=59AC36BB848568F4ECAE9BEED54E5AFC7CAD0E4B5DB61456A0713B864309E2D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/8OIkDtzvRNavgkxhDQuHqA/zh-cn_image_0000002826510889.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACB67D215E1156CB31605B521D254D3DBBAECE603FD0517414F45CFEDE50DD3)
 
 ### @Prop、@Link的作用
 
@@ -282,7 +282,7 @@ struct PropLinkIndex {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/tTgZyMXxTvuH24mxf0BZ5A/zh-cn_image_0000002821836175.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEBF4A52F58DECB5C2E85ACA6E58C9D890A0CBDCCD674E60C495E8450EA6F052)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/TncDVPWVQv25gVAn_3TVog/zh-cn_image_0000002798150892.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68A80DAAA01A8CE9308DABB758F2A8B50E9728B69BF31AC4967DA3F4939840D)
 
 ### 循环渲染组件
 
@@ -416,7 +416,7 @@ struct ForEachIndex {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/C5dYK3UYQom78FGxha_0NA/zh-cn_image_0000002821756175.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=D76E36965F24E89E9B8C873EDF74677B253D407D0C4F895DF6A3B13532DE42FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/QZh1zqKZRQObrBXDDYE0Lg/zh-cn_image_0000002797990962.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A25586EEDCE568F104558D8CABB90F101C20C18075F58A176EAC1400C33400)
 
 ### @Builder方法
 
@@ -562,7 +562,7 @@ struct BuilderIndex {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/D_As081QR4eykAfefZdcWw/zh-cn_image_0000002793036240.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD343D6B94AF0C8C492166F8821B40B5E4BAF70320A1801A103791F26F3A0F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/5rf4eLyIRtqKVbcrdUk1ig/zh-cn_image_0000002826630833.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=32F6229FA94B4F1A57FB12612C87DBFE4B821C35F0B7BF05F869B2EE3035CD00)
 
 ### 总结
 
@@ -931,4 +931,4 @@ MVVM模式拆分后的代码结构更加清晰，模块职责更明确。新页�
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ApapQzUcQc2IJWGJdfsAPw/zh-cn_image_0000002792876272.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BCFC9915B6AF3C9DE15C39DB560C20596FDE949D917592C736B78D3F3D02FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/u-xw_GnTR5GeppDQW6OdCg/zh-cn_image_0000002826510891.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=356A2470F58CF98F729B6AAB1CC542809E1D18D9020393ED46644174E131AE2C)

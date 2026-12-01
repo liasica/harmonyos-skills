@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-sna
 title: 设置定时通知弹窗
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 即时操作 > 设置定时通知弹窗
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:25+08:00
+scraped_at: 2026-12-01T17:19:35+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:1882939a39499bb4bb4293bf47d96d5cccfda6aaf0d3b677c2c27ba086b42d55
+content_hash: sha256:a4f57c6ebdca7bd9860538bf3aac11b27c2fa2c6c0bf38b94f334cf031d6a4af
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:1882939a39499bb4bb4293bf47d96d5cccfda6aaf0d3b677c2c27ba086b
 
 [HdsSnackBar (即时操作)](../harmonyos-references/ui-design-hdssnackbar.md)支持定时通知弹窗。当应用开发者需要定时通知提醒弹窗时，可以通过HdsSnackBar的show方法显示HdsSnackBar弹窗，设置duration是大于0的时间表示弹窗是定时消失的，默认定时时间是5000ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ppZjM45cQEi84B3p7ngYFw/zh-cn_image_0000002793037302.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011000Z&HW-CC-Expire=31536000000&HW-CC-Sign=70F2B7176BF2ACBDB2CAF3842D0C3769565F9EF6B7A6B0E15AD89FF54215EA3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8ecwxvl9R0SjTP_kHQxf1A/zh-cn_image_0000002826631905.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=A826CCBC9293784726189EF8D024600A39BBAADE446F957933B4231175D69B76)
 
 ## 开发步骤
 

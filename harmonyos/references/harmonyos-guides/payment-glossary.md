@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-glossary
-title: Payment Kit术语表
-breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > Payment Kit术语表
+title: Payment Kit术语
+breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > Payment Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:50:30+08:00
-doc_updated_at: 2026-06-12
+scraped_at: 2026-12-01T17:20:44+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:75370f66d2a54bc8a351a5d877bf92a47bab36b83d58fa354962e66fc7318e1a
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-cach
 title: ohpm cache clean
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm cache clean
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:46+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8462716644139e36f6e2c88f4a67391ff32a38f51243f46a9d3a598c21fbc6ef
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:835354520d5d13dfd999ccaa306c5600ec314b122f9dfbad532a541bd2b0dd6d
 ---
 
 清理 ohpm 缓存文件夹。
@@ -30,21 +30,21 @@ ohpm cache clean  [<@group>/]<pkg> [options]
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### --v
 
 * 默认值：all
-* 类型：String
+* 类型：string
 
 从ohpm 26.0.0.410版本开始，可以在ohpm cache clean [<@group>/]<pkg> 命令后配置--v <string>参数，用于清除包下指定版本的元数据缓存文件。若未配置--v，则清除指定包全部的元数据缓存文件；若未设置具体版本，则清除指定包的all.json元数据缓存文件。
 
@@ -60,7 +60,7 @@ ohpm cache clean
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/kODe3YnZRXmfmyrMzD1kpQ/zh-cn_image_0000002808886825.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=D05EA73ADE54E6559B12C72734EBF25C2A2548A1C428EFF861A8ABE46451B6E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/3eGc-JX_Q0mX7fEyLrQ0iA/zh-cn_image_0000002821743325.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FBBA26AED4A3953A285033B8250EC15D0B122E7A877CBA6705E8473B2506185)
 
 **示例2**
 

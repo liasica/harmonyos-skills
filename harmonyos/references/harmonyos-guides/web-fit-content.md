@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-fit-conte
 title: Web组件大小自适应页面内容布局
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web渲染和布局 > Web组件大小自适应页面内容布局
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:22+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2a327cfb7603c3c56753eda33ff0f6c76d919a2b61c829d81a418a2319bd782e
+scraped_at: 2026-12-01T17:19:27+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f41e61d84266e4f3156d2060c47b409235ba94164521add2767bc6ea1d61d8a8
 ---
 
 使用Web组件大小自适应页面内容布局模式[layoutMode](../harmonyos-references/arkts-basic-components-web-attributes.md#layoutmode11)([WebLayoutMode](../harmonyos-references/arkts-basic-components-web-e.md#weblayoutmode11).FIT\_CONTENT)时，能使Web组件的大小根据页面内容自适应变化。
@@ -123,7 +123,7 @@ fit\_content.html页面代码如下：
             <li><p>维测能力：DevTools工具调试能力，使用crashpad收集Web组件崩溃信息。
             </p></li>
             <li><p>
-                其他高阶能力：与系统组件同层渲染、Web组件的网络托管、Web组件的媒体播放托管、Web组件输入框拉起自定义输入法、等。</p>
+                其他高阶能力：与系统组件同层渲染、Web组件的网络托管、Web组件的媒体播放托管、Web组件输入框拉起自定义输入法等。</p>
             </li>
         </ul>
     </div>

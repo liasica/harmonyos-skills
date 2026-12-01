@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-drag
 title: 使用Web组件的拖拽功能与网页交互
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > 使用Web组件的拖拽功能与网页交互
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:18+08:00
+scraped_at: 2026-12-01T17:19:28+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:dfac374697ba239c7ab9cbf9ec6db2d4768dd3eddd9dca3f0c1a807f9ab4554c
+content_hash: sha256:30021eab3b33e41eb14c3e2d878f983bfbecea44b63d40132bfd3b34444d7a76
 ---
 
 ArkWeb的拖拽功能使应用能够在网页中实现元素的拖放，用户可以长按可拖拽的元素，将其拖至可放置的元素上，然后松手完成放置。ArkWeb在网页内容中的拖拽功能满足H5标准。
@@ -207,11 +207,11 @@ H5示例:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qlsYL3vdSGuVfSNHiBJu7g/zh-cn_image_0000002792877152.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A7E6F2ABE82C77F184DECE9A161CB755141E11BE69ACF83E3B9108BCF362916)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/r92zfXoRTgWJZo_TkUJviA/zh-cn_image_0000002826511781.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=A35BED5495A3E972D40BBA2B61F961FE1E0017843EF6E9220500C9ABEB81091C)
 
 日志打印：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/fXZ4ueUmTnepmGHKz5Tj7Q/zh-cn_image_0000002821837059.png?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA301E00B85A7341AD94CBBA33262EB83120CD127323F25F22EA23C827057886)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/nDHdxq14TXaQaWljQxLXJA/zh-cn_image_0000002798151782.png?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEB42243EFC5BFBFF2EBCDCF4A29085EFA85E57329EA48487FBAE2F1AF2EA568)
 
 ## 常见问题
 
@@ -314,7 +314,7 @@ H5示例1:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/2IKIapudRVu2URAJtFgJXQ/zh-cn_image_0000002821757061.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=3157FFC6385711AA07BA18E77D6C30B55AC77FC359CA825952C0782D334C25FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/QFmJaTzMQDe-p2dxXmTg4g/zh-cn_image_0000002797991852.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D8BD6350EC8EB8278CD10911A4E7DA7596854AD3AF30C65869E3648D13A0B6)
 
 html示例2:
 
@@ -351,7 +351,7 @@ html示例2:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/_69fYusNTLup2iCsmUuRnA/zh-cn_image_0000002793037124.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B5DF555CF3B7E71B3820F3727792458584FBC840A2C26EA96AFB3D46AB7C615)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/CEKbLRN5SNWZNq2VOPEy9w/zh-cn_image_0000002826631723.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB162CEB34E97CF505E1F6FCAF6CB36F03642D5A438AEF6D740E3A442DF5343C)
 
 ArkTS示例:
 

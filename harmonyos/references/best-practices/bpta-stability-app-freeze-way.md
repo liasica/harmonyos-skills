@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用冻屏问题排查方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用冻屏类问题分析 > 应用冻屏问题排查方法
 category: best-practices
-scraped_at: 2026-11-24T12:47:58+08:00
+scraped_at: 2026-12-01T17:27:14+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:84018416ce5536c04ecd849d113c26fa05969841f2015fd6c655164c93fad69a
+content_hash: sha256:e8c78cf808d6c0ff04978c66f86818377e87a741e36ffa279e93d2e76daa4706
 ---
 
 **须知** 
@@ -380,11 +380,11 @@ DFX 相关打印：
 
    应用主线程日志完全无打应输出：卡死在最后日志打印的接口调用处
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/rEGq06d7QQmOaH0jvIXYJw/zh-cn_image_0000002404125181.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE60363A814DE9E1E004F2753506BC0D76A34DFBADBF86CEBCD860EB667C299)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/l8KPa99xSd2xGbuZj3rQog/zh-cn_image_0000002370405640.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27F6E848807D0365F9DB2E12D2C3FC7A59D806EA9021AA92AFFA0275BC03E95)例如示例：APP\_INPUT\_BLOCK 类型在07:24:08.167上报，应用主线程在07:24:01.581后就没有打印了，可排查是否为FormManagerService: [form\_mgr\_proxy.cpp(GetFormsInfoByApp:1128)]中的逻辑超时。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/a4Nm4rn2ShKzq8tMApUcsA/zh-cn_image_0000002404125181.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9D7CE0D78060C95E653CA3869A00C9AD8BDEBDA0966EF26D04AE0D116A15BD)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/AGL-ZokYQNyOPwY1f5-p5Q/zh-cn_image_0000002370405640.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DE70A9BF2BA045849E72200599C02D5279CF9FEC51DA8B8DF2DE421ED63170)例如示例：APP\_INPUT\_BLOCK 类型在07:24:08.167上报，应用主线程在07:24:01.581后就没有打印了，可排查是否为FormManagerService: [form\_mgr\_proxy.cpp(GetFormsInfoByApp:1128)]中的逻辑超时。
 
    应用高频打印输出同类日志：分析对应输出表示的场景及其合理性
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/JHd1zeWgQhC3IE4xFQQAsw/zh-cn_image_0000002404045345.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEC5F0FDE9EB011E7958013E4780715B37EF2A27FCCAE919F0B109F1AB4EECC9)例如示例：进程在被杀死前在大量输出，对应的ImageEffect领域需排查此日志是否正常，是否陷入死循环或频繁调用场景。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/qxfcmg6xS-q-FBCs4382dA/zh-cn_image_0000002404045345.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E6F3CD4CA752C48EE5F9C714D362B4D0DD4E42F5B3669FAC12DAD84F7CDEF3D)例如示例：进程在被杀死前在大量输出，对应的ImageEffect领域需排查此日志是否正常，是否陷入死循环或频繁调用场景。
 
 ### 结合trace信息
 
@@ -392,7 +392,7 @@ DFX 相关打印：
 
 1. 进程频繁执行密集任务超时
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/yJwlVgBLQmm9hfebjvTsRA/zh-cn_image_0000002370565524.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=D63E136391DC7310406A18EB6C167341158DA55E2F4BA32B14D3A763C0D84992 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/SVzb6WLqS72DbOT3N7i1tA/zh-cn_image_0000002404125185.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7A3649050D19F932C91F8CB5A1C65FE96B46A6A89F270617DE80602BFB8E8EC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/DAHCsBG9TJGpF_oTEbW_5g/zh-cn_image_0000002370565524.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FB4723446F0FB680D25B41AE9974C74EDDFA9F49D1139A18FE25EBCDFBFC739 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/qAWHzw8sQ46Tv2ZchMRJxQ/zh-cn_image_0000002404125185.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7A644C6EF8B600B9A5B3E5EA07D9224CC6A9B06F23B50173B8EB981FA1E550)
 
    示例为：PreviewArea::updateShotComponent（更新组件） -> ohos.animator （执行动画）-> 密集的动画执行过程达9.2s；
 
@@ -402,9 +402,9 @@ DFX 相关打印：
    2. 符合业务场景，分析每一小段业务是否耗时超过预期，性能为何不满足设计规格；
 2. 进程执行某一任务超时
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/e_8S1bEdSdKwt55VbuLdKw/zh-cn_image_0000002370405644.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=93A638E0CC6F71126852126F004FBAEB36BA8FCFB37694A24FEAFE24A248A784 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/BFg1W4QcSJCguiiC7Zw-5Q/zh-cn_image_0000002370405644.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=96BE85F916D062EA855BE1FCA434E3BD58811E6C06965BAB76712FD3BCB565AF "点击放大")
 
    示例为：OHOS::AppExecFwk::FormMgrAdapter::GetFormsInfoByApp接口执行时长达到8s。
 3. 进程多段任务累积超时
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/w8cTOa-JSCCvMPwbPgzLiw/zh-cn_image_0000002404045349.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D1A1E62CEAC898CA0AA9FFE9386C5DA835C1EBDCA864ED00320D9FD4A64A8AF "点击放大")示例中：三段任务累积到达6s超时，判断场景为屏幕旋转后页面动画超时。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/WfR4LrbcRfq11yX9x3p_0g/zh-cn_image_0000002404045349.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D4745B4FA4B8111BDE34FE4924B98372FABD4E360E2915B8C49EE71387865FD "点击放大")示例中：三段任务累积到达6s超时，判断场景为屏幕旋转后页面动画超时。

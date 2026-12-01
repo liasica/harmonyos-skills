@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-quick-res
 title: 滑动操作响应快
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 附录 > 体检规则 > 滑动操作响应快
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:40+08:00
+scraped_at: 2026-12-01T17:21:19+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:352ada322439bb7e8b9301fcdd4d03c486fed879027fc9101f90c73c1cc3248a
+content_hash: sha256:7e4bf21ea6f00802acf4d5b257efe7f812c4ae3a1a897f70cca94009f332d4d2
 ---
 
 ## 规则详情
@@ -26,7 +26,7 @@ content_hash: sha256:352ada322439bb7e8b9301fcdd4d03c486fed879027fc9101f90c73c1cc
   H:WEB\_LIST\_FLING
 * 备注：由于trace的响应时延小于用户实际感知的时延，所以目前滑动类算法会补偿30ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/0u-ZuW6mTsmRsJe9tEZ1nQ/zh-cn_image_0000002808886905.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C061B38F1CC1BB69B1DE80C9670C4B48BF7E90D62B9CF7A239708E3D58F190C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/tF521ZcjQfu8xQdE9hwz_g/zh-cn_image_0000002792863948.png?HW-CC-KV=V1&HW-CC-Date=20261201T092119Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEA3DB64001C5A6509E44DD804EC61F9643A47B2CF945365A85D8E73B2F36B0B)
 
 ## 计算逻辑
 

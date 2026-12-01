@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/background-ta
 title: Background Tasks Kit简介
 breadcrumb: 指南 > 应用框架 > Background Tasks Kit（后台任务开发服务） > Background Tasks Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:19+08:00
+scraped_at: 2026-12-01T17:19:29+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:33d2b6a9b5ee133dd4554b70344fb98d1f07c823ab30ca3fae65789b66d530ae
+content_hash: sha256:7b2802be382eae977229c01a079e241236537e9afb574af66fc36879962ad9e1
 ---
 
 ## 功能介绍
@@ -31,7 +31,7 @@ Background Tasks Kit提供了规范内受约束的后台任务，包括短时任
 
   **图1** 后台任务类型选择
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/h4GTyAjnQkuM4G236W55Gg/zh-cn_image_0000002792877194.png?HW-CC-KV=V1&HW-CC-Date=20261121T011119Z&HW-CC-Expire=31536000000&HW-CC-Sign=89CC09C18EA4DDC53300396990467D75D214CA98ECF9345816227B4D73843BA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/DKqyMCKNQ36oaFeqyRUYJw/zh-cn_image_0000002826511823.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E4373770BBACC65DCAE72D9B8B0DF8DC7D1ABA7AFDBDB7F601ED5D2F5C4EE03)
 
 **说明** 
 

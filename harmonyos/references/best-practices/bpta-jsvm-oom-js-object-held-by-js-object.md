@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-jsvm-oom-j
 title: JS对象长期被JS持有导致内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > JSVM OOM故障模式说明 > JS对象长期被JS持有导致内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-11-24T12:47:57+08:00
+scraped_at: 2026-12-01T17:27:13+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:b578c3e0c627e2de0d9ec1c163c7712d49fa1e871ed7d2a5d5d183cdb85e3632
+content_hash: sha256:f4299732c8d4d90e8a2a65b2c1085b5d9737b368fb82cd491d977c47d99d316f
 ---
 
 JS引擎通过GC机制在JS代码执行结束后释放JS对象所占内存，若想在JS代码执行期间及时释放内存，需由开发者管理JS对象的生命周期。本文通过两种场景分析JS对象内存占用过高导致引擎OOM的问题，并利用堆快照文件展示此类情况的堆内存特征。
@@ -105,15 +105,15 @@ heapMgmtTest()函数封装了OH\_JSVM\_TakeHeapSnapshot()的调用细节。首�
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Mbh9nZlkTZ-BKBaOtEK7nw/zh-cn_image_0000002707578265.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3E1FBEB271B8D0CB04505C81F9A9E851CABBE45B94976FA66B1DE5E216893A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Fr43zYWvTiiPwfFwl207SQ/zh-cn_image_0000002707578265.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBE9B201565C28732247DF7574FB3F484803D1132D46DDB6F3B7FE16EB96CEA1)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见100%的内存分布在Array对象中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/YeLcmBONTrWWAuotmh1vuQ/zh-cn_image_0000002677658554.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=295A01B0AC57B8F452364E0FAB65947541F6462ACBF0172EBC1143CB844143BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/LxN72iyeSq6n5ZlB-pqkrA/zh-cn_image_0000002677658554.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DFE1601EC820A70E79F1F5F0522EF676EAE82C98BB4371E627EC5D8DC39B6F0)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/G8noaStmQrOZGdbgO1BMCg/zh-cn_image_0000002707458415.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A582DC963F054AA8B8822EDA3FEE97A7A55C4D7BB842473663396E99714A580)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/aXFphgGRQTqqYmNs-Opx9g/zh-cn_image_0000002707458415.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC9DE4E515683EC52FCD0E656DBF1AAB6BD0D003004A03FF86F93FA8C43EBEA6)
 
 可见大量内存被Stack roots引用，表明当前内存分布主要集中在栈上局部变量。
 
@@ -208,15 +208,15 @@ heapMgmtTest()函数封装了OH\_JSVM\_TakeHeapSnapshot()的调用细节。foo()
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ZTjV69bMSXyFTCed5br1iA/zh-cn_image_0000002677818404.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=C37564478D8CF8F3234B388EA0E6E14970262C9EA278081598DD9376BF86AABB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/QK_nzbvESHylWpX6rL_eIQ/zh-cn_image_0000002677818404.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90486E24661539AD8259C688C33CC4267118A657A490B137F3FC7DD30342F24)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见98%的内存分布在bigObject对象中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/z05VQSogSAqdoTKjchK5dQ/zh-cn_image_0000002707578267.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=D47A60410A0E50DE34879AA30D50A0BC72CD4B5CB87C9928067633803DA3404E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/0S1cYJvPReeStYQzBlg_AA/zh-cn_image_0000002707578267.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FFD31C80AF14BC8F9FF244223CFAB5BEF8BEBC7A5FC7B52814D941479AAD060)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/O9VH2U1QQKiucmQOLMczAA/zh-cn_image_0000002677658556.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEDB90FD980B99EDEB0C80310E6BA25908F0DA9CF15C267D00AB8ACB9FE3C1AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/0V2Ckn7NSiCFRqlOTxaX1w/zh-cn_image_0000002677658556.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2262015E6250749A8D8FBA4FC58CF9261FFB3B8D233CE8C0A2D78767F47AC84A)
 
 可见大量内存被Micro tasks引用，表明当前内存分布集中在微任务所引用的变量。
 

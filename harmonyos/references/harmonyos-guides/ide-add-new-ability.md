@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-add-new-a
 title: 添加Ability
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 添加Ability
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:28+08:00
+scraped_at: 2026-12-01T17:21:06+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:a01c61b8e48a2f317b79311f54cf965e59a3670c9ec9e1097c26d566f4778c1a
+content_hash: sha256:932d78f66d4e26469582bd96302f540ac9d427c72fdb9a7ba4cdb0ead130ef1d
 ---
 
 Ability是应用/元服务所具备的能力的抽象，应用的一个Module可以包含一个或多个Ability，元服务仅包含一个Ability。应用/元服务先后提供了两种应用模型：
@@ -25,7 +25,7 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
 1. 选中对应的模块，单击鼠标右键，选择**New > Ability**。
 2. 设置Ability名称，选择是否在设备主屏幕上显示该功能的启动图标，单击**Finish**完成Ability创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/7NfGyqC1QLeYCRLvWQLiwQ/zh-cn_image_0000002779567354.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8284EA03C3544213FE6253953F7559A85B5520B9E3AA6B967CD3BE50DE78271)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/v4NT7nwzSgWkYvLjQ6ujcg/zh-cn_image_0000002792864004.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D6178973116221326CEDA95FEE92A036465D11BAD3503974E44A53B9E75EE2E)
 
 ### 在模块中添加Extension Ability
 
@@ -46,10 +46,10 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
      + **EmbeddedUIExtensionAbility**：用于提供[跨进程界面嵌入](embeddeduiextensionability.md)的能力。
      + **WorkScheduler**：用于提供[延迟任务](work-scheduler.md)的相关能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/CwfT5JRzSJaV7nohe-hyow/zh-cn_image_0000002779567356.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3ADF4E22D11A74690F0574090978A1F6B976F8B94379C04F0E46125342522C0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/sFI5OJE3SMaV5hAkbrVSJQ/zh-cn_image_0000002793023964.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAD73B6660BB17F941DB34EEC4ACBC72C1D140775A43EA4FB21011A14BF9C579)
 2. 设置Ability名称，单击Finish完成Extension Ability创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/PLEKOW55So2AJbo9o5ODRQ/zh-cn_image_0000002779567352.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=95E257C1F6CA5DDE32C8ED94D2D4237E36501244EC285C18C86BEBD1F8AF4DB6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/2p0u50S3TOmMVh4Hs-bFfw/zh-cn_image_0000002821743907.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=215E3ACBAAC45C759D1ED9A566D477D16ED9E8CD4EF1F16A6FA728A999E44CC8)
 
 ## FA模型添加Ability
 
@@ -57,7 +57,7 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
 
 1. 选中对应的模块，单击鼠标右键，选择**New > Ability** ，然后选择对应的Data Ability/Service Ability模板。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Qscdx_KHQ0K7tuDT_PRdfg/zh-cn_image_0000002779407374.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0CC0ACC3A68B9E69A8D2793285B0E3AE5F130416799F58A703DF42FA9413E4D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/2_kS1EMCQq2jait6_4OrCA/zh-cn_image_0000002821823911.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D059B3592016B9ABC7C81278AACD8EDF7769570709E7AD7B2564A2DC5BB57A)
 2. 根据选择的Ability模板，设置Ability的基本信息。
    * **Ability name**：Ability类名称，由大小写字母、数字和下划线组成。
    * **Language**：该Ability使用的开发语言。
@@ -67,7 +67,7 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
 
 1. 选中对应的模块，单击鼠标右键，选择**New > Ability** ，然后选择对应的Page Ability模板。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/z333QNLUT7qZrS17D2NP2Q/zh-cn_image_0000002779407376.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=63793C2036C47FA8F7783587BE96F6EC383D70EF2987DB1E1C8E5BE76FA92F86)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/b0As-QhESAChwxESg-FgRA/zh-cn_image_0000002821823909.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=75D40D97BC4AB93A363FC09E273F027CB4F5BDE325886F1DEA77C970D1D4C166)
 2. 根据选择的Ability模板，设置Ability的基本信息。
    * **Ability name**：Ability类名称，由大小写字母、数字和下划线组成。
    * **Launcher ability**：表示该Ability在终端桌面上是否有启动图标，一个HAP可以有多个启动图标，来启动不同的FA。

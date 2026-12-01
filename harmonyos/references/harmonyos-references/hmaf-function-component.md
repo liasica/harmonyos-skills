@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/hmaf-func
 title: FunctionComponent（功能组件）
 breadcrumb: API参考 > AI > Agent Framework Kit（智能体框架服务） > ArkTS组件 > FunctionComponent（功能组件）
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:09+08:00
-doc_updated_at: 2026-09-01
-content_hash: sha256:509bc128d71cc4ea4e3db43e9de3db723f65ab442c44f58a7dd39694f8cc35c8
+scraped_at: 2026-12-01T17:26:44+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ce2489d79e2c3e76605145668ade2bdff0258599c6f53f7d62d555a5e88fdac6
 ---
 
 Agent Framework Kit（智能体框架服务）提供了拉起指定智能体的能力。
 
-应用在[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html?isInFrame=true&lang=zh_CN#/)上线智能体后，向用户提供应用+智能体组合的服务，让用户可以在适当的场景下通过Agent Framework Kit的UI控件能力主动拉起智能体。配置智能体请参考[开发Agent](../service/developing-intelligent-agents-0000002435989592.md)。
+应用在[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html?isInFrame=true&lang=zh_CN#/)上线智能体后，向用户提供应用+智能体组合的服务，让用户可以在适当的场景下通过Agent Framework Kit的UI控件能力主动拉起智能体。配置智能体请参考[开发Agent](../doccenter-celia/quickstart-0000002762985731.md)。
 
 **起始版本：** 6.0.0(20)
 
@@ -38,7 +38,7 @@ Agent功能组件，可以实现拉起智能体功能。
 
 | 名称 | 类型 | 只读 | 必填 | 装饰器类型 | 说明 |
 | --- | --- | --- | --- | --- | --- |
-| agentId | string | 是 | 是 | - | Agent ID，Agent的唯一标识，[开发Agent](../service/developing-intelligent-agents-0000002435989592.md)时获取。智能体创建成功后，可在智能体配置页面的网址链接中获取。  长度限制：1~64个字符。 |
+| agentId | string | 是 | 是 | - | Agent ID，Agent的唯一标识，[开发Agent](../doccenter-celia/quickstart-0000002762985731.md)时获取。智能体创建成功后，可在智能体配置页面的网址链接中获取。  长度限制：1~64个字符。 |
 | onError | [ErrorCallback](js-apis-base.md#errorcallback) | 是 | 是 | - | 错误回调函数。返回的错误码及说明如下所示 |
 | options | [FunctionOptions](hmaf-function-component.md#functionoptions) | 是 | 否 | - | Function组件初始化可选参数。 |
 | controller | [FunctionController](hmaf-function-component.md#functioncontroller) | 是 | 否 | - | Function组件控制器。默认为undefined。 |
@@ -131,7 +131,7 @@ isAgentSupport(context: common.UIAbilityContext, agentId: string): Promise<boole
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | context | [common.UIAbilityContext](js-apis-app-ability-common.md#uiabilitycontext) | 是 | 当前上下文环境。 |
-| agentId | string | 是 | Agent ID，Agent的唯一标识，[开发Agent](../service/developing-intelligent-agents-0000002435989592.md)时获取。  长度限制：1~64个字符。 |
+| agentId | string | 是 | Agent ID，Agent的唯一标识，[开发Agent](../doccenter-celia/quickstart-0000002762985731.md)时获取。  长度限制：1~64个字符。 |
 
 **返回值：**
 

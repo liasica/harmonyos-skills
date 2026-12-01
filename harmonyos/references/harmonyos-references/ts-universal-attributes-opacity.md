@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 不透明度设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 不透明度设置
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:02+08:00
+scraped_at: 2026-12-01T17:22:30+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:5c6119fd634fa807b2621d071382bc5085def5461fa99b99fe23c83feb54274a
+content_hash: sha256:a23285bcfecb13836ab33f27333bfb77913bb39a84b67ae1d384711dcb1e9605
 ---
 
 设置组件的不透明度。
@@ -92,4 +92,4 @@ struct OpacityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yA4UsMNyTUOEw2NK0qqC4w/zh-cn_image_0000002821838621.png?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=7984F814C8E2F219C05FCE677D511A0B48748936EC65907C1269B260900AB4F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/abeRftBaQ4uJWzEnMQJSNw/zh-cn_image_0000002798153356.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD177BC6BEF39CA902AAC0751EC35DDD12910B55FD5D517A546D756B796DF45)

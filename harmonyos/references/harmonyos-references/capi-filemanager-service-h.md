@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-file
 title: filemanager_service.h
 breadcrumb: API参考 > 应用服务 > File Manager Service Kit（文件管理服务） > C API > 头文件和结构体 > 头文件 > filemanager_service.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9dc45dcfe1501a7dd68cbeb00611643cf9270db4e9fb5716eb5adbcd8875c186
+scraped_at: 2026-12-01T17:26:13+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:36de2a88f0483b9ff51110f2ac2614e1ce46487ceb16398d865bd1dda7422eca
 ---
 
 ## 概述
@@ -67,6 +67,7 @@ enum HMS_FileManagerService_ErrCode
 | HMS\_FILEMANAGERSERVICE\_ERRCODE\_URI\_NOT\_EXIST = 1014015027 | URI不存在。 |
 | HMS\_FILEMANAGERSERVICE\_ERRCODE\_SIDEBAR\_FOLDER\_ALREADY\_EXIST = 1014015028 | 侧边栏文件夹已存在。 |
 | HMS\_FILEMANAGERSERVICE\_ERRCODE\_SIDEBAR\_FOLDER\_NOT\_EXIST = 1014015029 | URI未位于侧边栏中。 |
+| HMS\_FILEMANAGERSERVICE\_ERRCODE\_NOT\_SYNC\_ROOT = 1014015030 | URI不是云盘同步根。 |
 
 ### HMS\_FileManagerService\_SupportFolderType
 
@@ -111,7 +112,7 @@ HMS_FileManagerService_ErrCode HMS_FileManagerService_AddToSidebar(HMS_FileManag
 
 | 类型 | 说明 |
 | --- | --- |
-| [HMS\_FileManagerService\_ErrCode](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) | 操作结果码。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SUCCESS](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 0 -执行成功。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_PERMISSION\_DENIED](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 201 -权限校验失败，应用无权限使用该API，需要申请权限。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SERVICE\_ERROR](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014000004 -服务错误。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_NOT\_SYNC\_FOLDER](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015024 -文件夹非云盘同步文件夹。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_URI\_NOT\_EXIST](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015027 -URI不存在。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SIDEBAR\_FOLDER\_ALREADY\_EXIST](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015028 -侧边栏文件夹已存在。 |
+| [HMS\_FileManagerService\_ErrCode](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) | 操作结果码。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SUCCESS](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 0 -执行成功。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_PERMISSION\_DENIED](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 201 -权限校验失败，应用无权限使用该API，需要申请权限。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SERVICE\_ERROR](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014000004 -服务错误。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_NOT\_SYNC\_ROOT](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015030 -URI不是云盘同步根。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_BUNDLE\_NAME\_MISMATCH](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015026 -不允许操作其它应用添加的内容。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_URI\_NOT\_EXIST](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015027 -URI不存在。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SIDEBAR\_FOLDER\_ALREADY\_EXIST](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015028 -侧边栏文件夹已存在。 |
 
 ### HMS\_FileManagerService\_RemoveFromSidebar()
 
@@ -138,7 +139,7 @@ HMS_FileManagerService_ErrCode HMS_FileManagerService_RemoveFromSidebar(HMS_File
 
 | 类型 | 说明 |
 | --- | --- |
-| [HMS\_FileManagerService\_ErrCode](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) | 操作结果码。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SUCCESS](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 0 -执行成功。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_PERMISSION\_DENIED](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 201 -权限校验失败，应用无权限使用该API，需要申请权限。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SERVICE\_ERROR](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014000004 -服务错误。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_NOT\_SYNC\_FOLDER](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015024 -文件夹非云盘同步文件夹。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_BUNDLE\_NAME\_MISMATCH](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015026 -不允许操作其它应用添加的内容。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_URI\_NOT\_EXIST](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015027 -URI不存在。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SIDEBAR\_FOLDER\_NOT\_EXIST](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015029 -URI未位于侧边栏中。 |
+| [HMS\_FileManagerService\_ErrCode](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) | 操作结果码。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SUCCESS](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 0 -执行成功。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_PERMISSION\_DENIED](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 201 -权限校验失败，应用无权限使用该API，需要申请权限。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SERVICE\_ERROR](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014000004 -服务错误。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_NOT\_SYNC\_ROOT](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015030 -URI不是云盘同步根。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_BUNDLE\_NAME\_MISMATCH](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015026 -不允许操作其它应用添加的内容。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_URI\_NOT\_EXIST](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015027 -URI不存在。  [HMS\_FILEMANAGERSERVICE\_ERRCODE\_SIDEBAR\_FOLDER\_NOT\_EXIST](capi-filemanager-service-h.md#hms_filemanagerservice_errcode) 1014015029 -URI未位于侧边栏中。 |
 
 ### HMS\_FileManagerService\_SetFolderIcon()
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-kit-int
 title: Audio Kit简介
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > Audio Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:56+08:00
+scraped_at: 2026-12-01T17:20:07+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:28b83cb5db61f0ff9afc9189edfd6b2c704f86c82c83d7bd4484f2814db5c87e
+content_hash: sha256:206fcd092b1a9595380d1fd0111155daa6008b908d609baa99f198a93c562409
 ---
 
 Audio Kit（音频服务）旨在提供场景化的音频播放和录制接口，助力开发者迅速构建音频高清采集及沉浸式播放能力。
@@ -28,7 +28,7 @@ Audio Kit（音频服务）旨在提供场景化的音频播放和录制接口�
 
 开发者可以利用Audio Kit的接口，使用音频系统提供的播放、录音及音频策略管理能力，进而访问相应的音频硬件。音频架构定义了系统如何封装和管理音频硬件能力。音频架构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/n_iKPpmGQhmjVIfbv9x6YQ/zh-cn_image_0000002793037526.png?HW-CC-KV=V1&HW-CC-Date=20261121T011156Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0A3C24455519284A39C5B612685035229A1D76347E0EC1C0524EFDEA964B8DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/0QU0ylRAT7WBAEmA5xBKYA/zh-cn_image_0000002826632129.png?HW-CC-KV=V1&HW-CC-Date=20261201T092007Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D27AFE64DA1A5A4AB89197D90688F756280ABF828D035DD91347803652D0DD4)
 
 **Application**
 

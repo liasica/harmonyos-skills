@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_interface.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_interface.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:15+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:56c084ee6698b0e2e705f026b3da2fdc3827456a4e33b6d4d7c33acddf918c3f
+scraped_at: 2026-12-01T17:23:07+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e203e270d64b52352cd5acd1bcb70ffe85093384da023930f0d9e58deb30e852
 ---
 
 ## 概述
@@ -94,6 +94,26 @@ void* OH_ArkUI_QueryModuleInterfaceByName(ArkUI_NativeAPIVariantKind type, const
 | --- | --- |
 | void\* | 返回Native接口抽象指针，在转换为具体类型后进行使用。 |
 
+### OH\_ArkUI\_NativeModule\_GetErrorMessage()
+
+```c
+const char* OH_ArkUI_NativeModule_GetErrorMessage()
+```
+
+**描述：**
+
+获取最新一次的报错信息，包括错误码、方法名称和错误原因。错误码相关信息请参考[ArkUI\_ErrorCode](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode)。当其他接口返回错误码时，会保存对应的报错信息，通过此接口可获取当前存储的报错信息。返回的字符串是由系统创建的线程局部全局字符串，不得修改其内容。如需任何编辑，请自行创建字符串内容的副本。该接口返回的信息可能随版本演进而变化，仅用于输出以辅助分析与故障排查，不应作为逻辑判断依据。返回的报错信息无需手动释放。
+
+**起始版本：** 26.0.0
+
+**返回：**
+
+| 类型 | 说明 |
+| --- | --- |
+| const char\* | 最新一次的报错信息，包括错误码、方法名称和错误原因。 |
+
+## 宏定义说明
+
 ### OH\_ArkUI\_GetModuleInterface()
 
 ```c
@@ -113,21 +133,3 @@ do {                                                                            
 适用于已确定Native接口集合类型和接口结构体类型，需要获取具体Native接口结构体指针以调用ArkUI Native C API的场景。此宏函数接收[ArkUI\_NativeAPIVariantKind](capi-native-interface-h.md#arkui_nativeapivariantkind)类型枚举参数nativeAPIVariantKind、结构体类型参数structType、结构体指针变量structPtr；structPtr需与structType类型匹配。该宏调用[OH\_ArkUI\_QueryModuleInterfaceByName](capi-native-interface-h.md#oh_arkui_querymoduleinterfacebyname)初始化C-API环境并获取Native接口抽象指针，转换为structType\*类型后赋值给structPtr。
 
 **起始版本：** 12
-
-### OH\_ArkUI\_NativeModule\_GetErrorMessage()
-
-```c
-const char* OH_ArkUI_NativeModule_GetErrorMessage()
-```
-
-**描述：**
-
-获取最新一次的报错信息，包括错误码、方法名称和错误原因。错误码相关信息请参考[ArkUI\_ErrorCode](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode)。当其他接口返回错误码时，会保存对应的报错信息，通过此接口可获取当前存储的报错信息。返回的字符串是由系统创建的线程局部全局字符串，不得修改其内容。如需任何编辑，请自行创建字符串内容的副本。该接口返回的信息可能随版本演进而变化，仅用于输出以辅助分析与故障排查，不应作为逻辑判断依据。返回的报错信息无需手动释放。
-
-**起始版本：** 26.0.0
-
-**返回：**
-
-| 类型 | 说明 |
-| --- | --- |
-| const char\* | 最新一次的报错信息，包括错误码、方法名称和错误原因。 |

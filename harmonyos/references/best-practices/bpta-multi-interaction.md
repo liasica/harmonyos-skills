@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-inte
 title: 多设备交互
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备交互 > 多设备交互
 category: best-practices
-scraped_at: 2026-11-24T12:47:47+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:023db563106b5c51578f887758859fe15285a07ab927477e52ce8cc10929e90b
+scraped_at: 2026-12-01T17:27:02+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:b76cebcddcc1aa89a37d1c850eccd9249acacf956e6ce7c37dd1263250c9d79a
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ content_hash: sha256:023db563106b5c51578f887758859fe15285a07ab927477e52ce8cc1092
 * 平板：单击屏幕、外接鼠标单击左键、外接键盘按下空格键。
 
   支持多模态输入，可响应触屏点击事件；当连接外接鼠标时，支持鼠标左键点击事件；连接外接键盘时，可通过监听键盘事件（如空格键）实现快捷控制。
-* 电脑：单击屏幕、外接鼠标单击左键、触控板按下或点击左键、外接键盘按下空格键。
+* 电脑：单击屏幕、外接鼠标单击左键、触控板点击、外接键盘按下空格键。
 
   支持多模态输入，可响应触屏点击事件；当连接外接鼠标时，支持鼠标左键点击事件；连接外接触控板时，支持触控板点击事件；连接外接键盘时，可通过监听键盘事件（如空格键）实现快捷控制。
 * 智慧屏：灵犀指向遥控单击OK键、灵犀悬浮触控单击触控板。
@@ -32,14 +32,14 @@ content_hash: sha256:023db563106b5c51578f887758859fe15285a07ab927477e52ce8cc1092
 
   通过触屏事件触发播放/暂停逻辑，主要依赖手指触碰触控屏输入。
 
-多设备交互开发需针对触屏、鼠标、键盘、遥控器等不同输入设备进行交互适配，在保证功能一致性的基础上，遵循各设备的交互规范，实现自然流畅的应用体验。
+多设备交互开发需针对触控屏、鼠标、键盘、遥控器等不同输入设备进行交互适配，在保证功能一致性的基础上，遵循各设备的交互规范，实现自然流畅的应用体验。
 
 ## 交互归一
 
-交互归一是一种面向多设备输入的响应框架，通过将不同输入设备的交互行为抽象为同一事件，来简化开发逻辑，例如：触屏点击、触控板点击、鼠标左键单击、遥控器OK键确认等统一抽象为点击事件；遥控器功能键、键盘快捷键抽象为按键事件。交互归一实现对多样化输入源的统一处理，确保组件在不同交互场景下具备一致的行为逻辑与用户体验。
+交互归一是一种面向多设备输入的响应框架，通过将不同输入设备的交互行为抽象为同一事件，来简化开发逻辑，例如：触控屏点击、触控板点击、鼠标左键单击、遥控器OK键确认等统一抽象为点击事件；遥控器功能键、键盘快捷键抽象为按键事件。交互归一实现对多样化输入源的统一处理，确保组件在不同交互场景下具备一致的行为逻辑与用户体验。
 
 **图1** 输入设备  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/w57w1GOmQd6C-9lELmWZHA/zh-cn_image_0000002499409917.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4DEF8DFF8EACC5E4D4CF95B56F55AD87FEFD017B05CA5AC1926DEBD5720D1EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/NWjqDdaiQWevs49XNEVHTQ/zh-cn_image_0000002499409917.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDFC3B2B8F8A17D5DC4F0711A0498063E3319FF930C26C63D955EB0B7C9BC74 "点击放大")
 
 交互归一并非将所有输入方式简单合并为单一事件或通过一个API处理，而是通过对不同设备的几十种底层交互事件进行语义抽象与归类，在保证交互差异可控的前提下，大幅减少事件类型数量。最终形成的是一组标准化的交互API集合，开发者仍需根据具体场景选择并适配相应的抽象事件，以实现跨设备的一致性与灵活性兼顾的交互体验。
 
@@ -57,7 +57,7 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 
   **图2** 手写笔套件效果图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/5I4z-QTpSCa42V9e0GT6ZA/zh-cn_image_0000002821317037.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=6948BC67229A896B5DA234148FB05C986C8EC2F997E4C314D67A2171AFE47CBA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/YH1annT0Qi-xfd2X37pYkg/zh-cn_image_0000002821317037.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA35CB6F95F4A739A2DD3F345DE241A69DB2CCA7625F7E449C80BF365C2037B6 "点击放大")
 
   手写笔套件的示例代码如下所示：
 
@@ -110,7 +110,7 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
   下图为常见基础输入事件，在不同输入设备上的触发方式。
 
   **图3** 输入设备基础输入事件触发方式一览表  
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/9_z1oCF_TG6agbpELpcEkA/zh-cn_image_0000002545929217.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A450AD04AA3D6F1A501B1E57AA40AA6F90D91E121BA4DD278CC2A86565581C12 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/OiOiBC1tSj2ZEayhGeEYaA/zh-cn_image_0000002545929217.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=60FA512F7BEEFB52BFD64BB42E74547C018C18AEFFC4470B812C5CB2F01D1252 "点击放大")
 
   **说明** 
 
@@ -131,7 +131,7 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 下图为常见手势事件在不同输入设备上的触发方式。
 
 **图4** 输入设备手势事件触发方式一览表  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-s_ogA1VQ1KS63Nbnb3JGw/zh-cn_image_0000002518761840.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC9D55AE15F794803EAFB3ADACED5A34E1490A462E50CDF4DE33B79E0D6B137 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/1vIpojJiR7CUr85BEiKxxw/zh-cn_image_0000002518761840.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE386E95385334B8BD5491339371D009C4BBF1894BEE6770EDC47393616C6716 "点击放大")
 
 如下是旋转手势的示例代码：
 
@@ -211,10 +211,10 @@ Grid() {
 * 走焦：触发走焦时，系统遍历组件树中可走焦的组件。当前焦点框架支持三种走焦算法：线性走焦，按照子节点在节点树中的挂载顺序进行焦点导航；投影走焦，适用于容器内子组件尺寸不一的场景，通过空间位置关系计算最佳焦点目标；此外，开发者还可通过 [tabIndex](../harmonyos-references/ts-universal-attributes-focus.md#tabindex9)和[nextFocus](../harmonyos-references/ts-universal-attributes-focus.md#nextfocus18)灵活自定义走焦逻辑，满足复杂交互需求。详情可参考[走焦规范](../harmonyos-guides/arkts-common-events-focus-event.md#走焦规范)和[走焦算法](../harmonyos-guides/arkts-common-events-focus-event.md#走焦算法)。
 
   **图5** 使用键盘走焦  
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/kxUn3P5NQ_C-Lbs5nBBVZw/zh-cn_image_0000002728977626.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E94E6EBB1031F4C25BD4F90234F1B0091974AEA6A6BF2338FB32BE0C0A40BD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/M0msRcYfQj6Sg-zdXRiEEg/zh-cn_image_0000002728977626.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FE910153A25554FCEDD684AC1E5016F05254A2B0055914525BA2B4C1BB2D1D6 "点击放大")
 
 **图6** 走焦样式指引案例  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7IRd1holR9StzHoj1ei86Q/zh-cn_image_0000002499449901.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CD37E8D4970B410C1A3EE89A34F43BEEB1876CDA43C0BAC76A7322B66256D3A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/bpPnNZRxR42JEk3SvtQukw/zh-cn_image_0000002499449901.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE8DDC0B87F354954DBEE256CE01B99108DD9BD817ABA4498FB17011EBD3CF6 "点击放大")
 
 更多焦点事件的能力和规范请参考[支持焦点处理](../harmonyos-guides/arkts-common-events-focus-event.md)。
 
@@ -231,7 +231,7 @@ Grid() {
 下图为不同输入设备上支持触发焦点事件的方式。
 
 **图7** 输入设备焦点事件触发方式一览表  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/0T7SxC77Q9CGNhDVIk5mgw/zh-cn_image_0000002545901089.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=8805EDC881FE8C913BF431701D0F4E75D9C34ECED8D68BA67BBC7833C6DB4019 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-mKo52O6SHSsVPZ6WDE4yg/zh-cn_image_0000002545901089.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=960A9F9B7EB3AFC12B28AD7606A19F9356BB2C9AC2D3AF51600F30F2AC0996DA "点击放大")
 
 ### 拖拽事件
 
@@ -257,7 +257,7 @@ Grid() {
 下图为不同输入设备上触发拖拽事件的方式。
 
 **图8** 输入设备拖拽事件触发方式一览表  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/AruFEphrQRmEL9k9XfheMQ/zh-cn_image_0000002545813259.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=26D38268159B19BF7668C47F7081DF3160B2848300DD08B50AB25907AB438254 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/dPbIgoJiTnK0xR-2oJ-BbQ/zh-cn_image_0000002545813259.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2C1B8507D7E95C7D7EAE7782489DE6CC6FD1254B51C553796EE656E0FA614BC "点击放大")
 
 如下是图片拖拽的示例代码：
 

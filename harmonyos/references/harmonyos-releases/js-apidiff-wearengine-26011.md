@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-wearengine-26011
 title: Wear Engine Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Wear Engine Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Wear Engine Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:55+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:43+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:76c7e4b8a2a95fe00e129fcfc6e53df9d652f25a22ad0de4ef0c14aac7391e3a
 ---
 

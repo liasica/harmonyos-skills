@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avtr
 title: AVTranscoder
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 模块 > AVTranscoder
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:59+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:d46ca01778732ac869091d483a08a45eec52cd898fceefcf64b05d496e58d32f
+scraped_at: 2026-12-01T17:25:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b6a374186fcc6d7b39bcec6343aab9823410c3b1561e75f485a49e6d59f6f95c
 ---
 
 ## 概述
 
 提供请求转码能力的API。
 
-根据实际的开发需求，参考对应的开发指南及样例[使用AVTranscoder实现视频转码](../harmonyos-guides/using-ndk-avtranscoder-for-transcodering.md)。
+根据实际的开发需求，参考对应的开发指南及样例[使用AVTranscoder实现视频转码](../harmonyos-guides/using-ndk-avtranscoder-for-transcoding.md)。
 
 **系统能力：** SystemCapability.Multimedia.Media.AVTranscoder
 

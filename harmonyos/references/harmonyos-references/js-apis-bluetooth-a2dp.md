@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetooth.a2dp (蓝牙a2dp模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.bluetooth.a2dp (蓝牙a2dp模块)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e2c30efe26c8a76dd1ea154dcef33bcb70299b79a45062e1ade06542c4f27688
+scraped_at: 2026-12-01T17:24:10+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1d515fc54a29b5c47fbda6cdb97c553315b067fe47f4561026e7f1ed77ef40e5
 ---
 
 本模块提供基于增强音频分发协议（Advanced Audio Distribution Profile，[A2DP](../harmonyos-guides/terminology.md#a2dp)）的蓝牙媒体音频能力，支持获取媒体播放状态和连接状态等方法。
@@ -129,7 +129,7 @@ getPlayingState(deviceId: string): PlayingState
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值：**
 
@@ -157,7 +157,7 @@ getPlayingState(deviceId: string): PlayingState
 import { BusinessError } from '@kit.BasicServicesKit';
 try {
     let a2dpSrc = a2dp.createA2dpSrcProfile();
-    let state = a2dpSrc.getPlayingState('XX:XX:XX:XX:XX:XX');
+    let state = a2dpSrc.getPlayingState('11:22:33:44:55:66');
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }

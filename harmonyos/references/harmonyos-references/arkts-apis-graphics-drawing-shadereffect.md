@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (ShaderEffect)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (ShaderEffect)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:23+08:00
+scraped_at: 2026-12-01T17:25:52+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a2fead7577ad2cbe43d02ac05208d884f6a884b6dc4b249aaa7a34abe2424317
+content_hash: sha256:35caf4f3cf734d2dafaf351332b66dc723aeadbe968d618fef5060670289b065
 ---
 
 着色器。画刷和画笔设置着色器后，会使用着色器效果而不是颜色属性去绘制，但此时画笔和画刷的透明度属性仍然生效。
@@ -190,7 +190,7 @@ static createLinearGradient(startPt: common2D.Point, endPt: common2D.Point, colo
 | pos | Array<number> |null | 否 | 表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在起点和终点之间。 |
 | matrix | [Matrix](arkts-apis-graphics-drawing-matrix.md) | null | 否 | 矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/JdkR07w6R5OdSwKMA2HvSw/zh-cn_image_0000002821759803.png?HW-CC-KV=V1&HW-CC-Date=20261121T011622Z&HW-CC-Expire=31536000000&HW-CC-Sign=6301FAB1D588EECA3899CB60ABAD77EFEE4C9D82D43047948144EE0671281E0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/0gMUjHJzQGe0JnoPQ7Itig/zh-cn_image_0000002797994592.png?HW-CC-KV=V1&HW-CC-Date=20261201T092551Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C6B38DA87AE663466F8D37945DEEFCE654CA6EBABBEA4C0D41E5CDE4425AC1)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0后的显示效果。三角下标表示对应颜色的起始点和终点之间的相对位置，颜色之间使用渐变填充。
 
@@ -237,7 +237,7 @@ static createRadialGradient(centerPt: common2D.Point, radius: number, colors: Ar
 | pos | Array<number> | null | 否 | 表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在圆心和圆边界之间。 |
 | matrix | [Matrix](arkts-apis-graphics-drawing-matrix.md) | null | 否 | 矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/LZ7l8vE8QxyIVs3x94sNtQ/zh-cn_image_0000002793039872.png?HW-CC-KV=V1&HW-CC-Date=20261121T011622Z&HW-CC-Expire=31536000000&HW-CC-Sign=92BA77A2E22AB2F2962ED164C312F71F79B3F86E6BCD8780B27FC0188881EB58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/izDsayWvRkuO4cVUGit70w/zh-cn_image_0000002826634459.png?HW-CC-KV=V1&HW-CC-Date=20261201T092551Z&HW-CC-Expire=31536000000&HW-CC-Sign=742F0A5B49BFD2BFE2467CEFFED6A424D4FA99205515EB80183F10ABC58DAC6C)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0后的显示效果。三角下标表示对应颜色所在圆心和圆边界之间的相对位置，颜色之间使用渐变填充。
 
@@ -284,7 +284,7 @@ static createSweepGradient(centerPt: common2D.Point, colors: Array<number>, mode
 | pos | Array<number> | null | 否 | 表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在起始角度和结束角度之间。 |
 | matrix | [Matrix](arkts-apis-graphics-drawing-matrix.md) | null | 否 | 矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/OFXM2vrATE-GhqUDS0IeKw/zh-cn_image_0000002792879898.png?HW-CC-KV=V1&HW-CC-Date=20261121T011622Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C6368ABDBAB1C451ACA56A194BEA164708B9273B1601205A6473C67264D8745)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/qYivQ_3uRhWf7WSluQT6Tg/zh-cn_image_0000002826514521.png?HW-CC-KV=V1&HW-CC-Date=20261201T092551Z&HW-CC-Expire=31536000000&HW-CC-Sign=24024E5CB5200794E88A3596FE70541229810AC77459438032B5956533DDE9D1)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0，起始角度设置为0度，结束角度设置为180度后的显示效果。0.0对应0度的位置，0.75对应135度的位置，1.0对应180度的位置，颜色之间使用渐变填充。
 
@@ -332,7 +332,7 @@ static createConicalGradient(startPt: common2D.Point, startRadius: number, endPt
 | pos | Array<number> | null | 否 | 表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在起始圆和结束圆之间。 |
 | matrix | [Matrix](arkts-apis-graphics-drawing-matrix.md) | null | 否 | 矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/1Qv9jaiIQoy8Y2LMpRfSQQ/zh-cn_image_0000002821839803.png?HW-CC-KV=V1&HW-CC-Date=20261121T011622Z&HW-CC-Expire=31536000000&HW-CC-Sign=784A329202C5E899D8610E0A95390DCE4D0C2167F49A725975E65E8F700061A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/kR22IRcoQCicbsfhTygxYQ/zh-cn_image_0000002798154526.png?HW-CC-KV=V1&HW-CC-Date=20261201T092551Z&HW-CC-Expire=31536000000&HW-CC-Sign=A708EABBDA4E6259FBC2F8714CE52DE1C727B1FA16AC6458C0FFF00E00FF1C68)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.5和1.0的绘制结果。左侧为起始圆不在结束圆内的绘制结果，右侧为起始圆在结束圆内的绘制结果。
 

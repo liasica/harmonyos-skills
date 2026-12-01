@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/reader-flip-p
 title: 手动触发翻页
 breadcrumb: 指南 > 应用服务 > Reader Kit（阅读服务） > 书籍内容交互 > 手动触发翻页
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:37+08:00
+scraped_at: 2026-12-01T17:20:47+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:3969a071ea35ffebc553cb19936f51809e5959d00a011cc0f5513b9f1efff73a
+content_hash: sha256:e938ed4e8b586c60b449670a5886ef1a8ac335394fa34958f62813db04860280
 ---
 
 Reader Kit的交互能力已经集成了手指点击和触摸滑动翻页，如果开发者需要增加其它翻页场景时（如：耳机播控翻页），可使用手动翻页接口实现自定义翻页场景。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/nThkY5Y6QHuRjSTugwBqfg/zh-cn_image_0000002821758183.png?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=42B26DEA4A12FB66FBBE436A0F439F9C78E6CEF6BB1F7AAA81C8FE41B9FCF778)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/984jNNi4SViDZ_MNHqwiXA/zh-cn_image_0000002826632851.png?HW-CC-KV=V1&HW-CC-Date=20261201T092047Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD128DA434CF25A26ECECD8366AC1E9177BB2A204B86CF0719B345DAA5CAF3CB)
 
 ## 接口说明
 

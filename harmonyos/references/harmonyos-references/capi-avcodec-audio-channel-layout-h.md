@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avco
 title: avcodec_audio_channel_layout.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 已停止维护的接口 > 头文件 > avcodec_audio_channel_layout.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:23+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:8d2db4af1f8435d810df7859351d505f52e10b98e119cfb7c273e4117d02d2ca
+scraped_at: 2026-12-01T17:25:16+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d0b766e9e9fab9d82eb5996ff7c0f3a0b923fc2d0e744cfd13a7c3e8f3258ff8
 ---
 
 ## 概述
@@ -154,7 +154,7 @@ enum AudioChannelLayout : uint64_t
 | CH\_7POINT1\_WIDE\_BACK = (CH\_5POINT1\_BACK | AudioChannelSet::FRONT\_LEFT\_OF\_CENTER | AudioChannelSet::FRONT\_RIGHT\_OF\_CENTER) | 7.1后置宽布局。 |
 | CH\_3POINT1POINT2 = (CH\_3POINT1 | AudioChannelSet::TOP\_FRONT\_LEFT | AudioChannelSet::TOP\_FRONT\_RIGHT) | 3.1.2布局。 |
 | CH\_5POINT1POINT2 = (CH\_5POINT1 | AudioChannelSet::TOP\_SIDE\_LEFT | AudioChannelSet::TOP\_SIDE\_RIGHT) | 5.1.2布局。 |
-| (CH\_5POINT1 | AudioChannelSet::TOP\_FRONT\_LEFT | AudioChannelSet::TOP\_FRONT\_RIGHT |AudioChannelSet::TOP\_BACK\_LEFT | AudioChannelSet::TOP\_BACK\_RIGHT) | 5.1.4布局。 |
+| CH\_5POINT1POINT4 = (CH\_5POINT1 | AudioChannelSet::TOP\_FRONT\_LEFT | AudioChannelSet::TOP\_FRONT\_RIGHT | AudioChannelSet::TOP\_BACK\_LEFT | AudioChannelSet::TOP\_BACK\_RIGHT) | 5.1.4布局。 |
 | CH\_7POINT1POINT2 = (CH\_7POINT1 | AudioChannelSet::TOP\_SIDE\_LEFT | AudioChannelSet::TOP\_SIDE\_RIGHT) | 7.1.2布局。 |
 | CH\_7POINT1POINT4 = (CH\_7POINT1 | AudioChannelSet::TOP\_FRONT\_LEFT | AudioChannelSet::TOP\_FRONT\_RIGHT | AudioChannelSet::TOP\_BACK\_LEFT | AudioChannelSet::TOP\_BACK\_RIGHT) | 7.1.4布局。 |
 | CH\_9POINT1POINT4 = (CH\_7POINT1POINT4 | AudioChannelSet::WIDE\_LEFT | AudioChannelSet::WIDE\_RIGHT) | 9.1.4布局。 |

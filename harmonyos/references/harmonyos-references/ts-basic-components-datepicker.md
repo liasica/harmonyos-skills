@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: DatePicker
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > DatePicker
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:08+08:00
+scraped_at: 2026-12-01T17:22:41+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:0d22a8a401f6db13c56c4100e9cf7cba93d35e3cd94176f345149fffcd53f6e6
+content_hash: sha256:91e8c3b0a1c253d2f18a1730865f99f1e0895701ab2af664a5cc0bad4796df1d
 ---
 
 DatePicker是滑动选择日期的组件，支持公历和农历切换，可配置日期范围、选择模式和文本样式。用于需要用户选择日期的应用场景，提供统一的日期选择交互体验，能够提升用户体验，减少开发工作量。
@@ -442,7 +442,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wXF0WlloTTSUfyxyr4tMaQ/zh-cn_image_0000002792878956.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011407Z&HW-CC-Expire=31536000000&HW-CC-Sign=78CDF674886EE36981155DB58E5A7DA0E18BA9D3735E901077243D9CDEFFA310)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/vPbbfb3pRtaz1UUzZ-Q9Lw/zh-cn_image_0000002826513587.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=36A43E8ADFC1D549A422BDF44BC685F87BE4D72D7B99740FA8C76C899C881259)
 
 ### 示例2（设置文本样式）
 
@@ -475,7 +475,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/_Zrd77phTy-Dv4B9oHEuLA/zh-cn_image_0000002821838859.png?HW-CC-KV=V1&HW-CC-Date=20261121T011407Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF45CB73E50F26E820147A4E33E4353DD530045AB63ADF621C6CA2D6E04103F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/NhHqag7gQTGXI3_K9fwjNQ/zh-cn_image_0000002798153592.png?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D8C981FC4F404EB9A55E0375AEC4256FACF4E4155E3827393F6A69CB9C66E3)
 
 ### 示例3（设置显示年、月和月、日列）
 
@@ -528,7 +528,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/gS12jyKhSG-gmt-p05d1gg/zh-cn_image_0000002821758861.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011407Z&HW-CC-Expire=31536000000&HW-CC-Sign=014AC1B75E391BFE45D678F375D51F283E5CD53704B828CB3D0F66ADE4BAA5A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/pbOfGzQFR7StkGENXMfXjw/zh-cn_image_0000002797993658.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=66411CE638086AEF34A79935810B5153B4403B8FBF0E6F84393320EDB6A51B72)
 
 ### 示例4（设置循环滚动）
 
@@ -566,4 +566,4 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/TT-aenRgSw6pFjx7WDZmVQ/zh-cn_image_0000002793038926.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011407Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA83FF721415CB279DE3DB58C47C496C48092CC683B69F6546A502E81F59A73C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/DChzGa0yTyqIFUENsFnZsw/zh-cn_image_0000002826633529.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=B309D98512FBB0A1EBF36F0AA639CF34DF61D254146D04654CBB27F675149BEF)

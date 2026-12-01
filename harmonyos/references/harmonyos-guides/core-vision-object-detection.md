@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/core-vision-o
 title: 多目标识别
 breadcrumb: 指南 > AI > Core Vision Kit（基础视觉服务） > 多目标识别
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:46+08:00
+scraped_at: 2026-12-01T17:20:56+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:c5c47ff773b57090d72e4ce09d96b1f6944c1e264e0017ef2af3d183095984b3
+content_hash: sha256:bc24f82ca876bd0d179df267e2f35d812e7dca746b3eb8b08e506791d444956f
 ---
 
 ## 适用场景
@@ -14,7 +14,7 @@ content_hash: sha256:c5c47ff773b57090d72e4ce09d96b1f6944c1e264e0017ef2af3d183095
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ca-9DMKLRlaHnEQNU3J0TA/zh-cn_image_0000002821838345.png?HW-CC-KV=V1&HW-CC-Date=20261121T011246Z&HW-CC-Expire=31536000000&HW-CC-Sign=298D2C39FB9F50A8155A40804DE91EFB6106BAF3D93E823AAA90AB10D1BF25B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/CV--GLa8RKewGz3vWEVBkQ/zh-cn_image_0000002798153076.png?HW-CC-KV=V1&HW-CC-Date=20261201T092056Z&HW-CC-Expire=31536000000&HW-CC-Sign=63D761A3D6F788988D805ECB491F3B73140720EC06C5DFF9A5601A26DB4482E8)
 
 ## 开发步骤
 

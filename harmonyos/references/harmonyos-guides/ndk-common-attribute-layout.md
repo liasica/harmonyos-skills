@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-common-at
 title: 设置通用布局属性
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 构建布局 > 设置通用布局属性
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:12+08:00
+scraped_at: 2026-12-01T17:19:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:bb209fe30fe438a27d00fb12dc5b051fbc5a36dbcd94c91186a8bbf31481244a
+content_hash: sha256:bd7bcab3add683745e86ffd809645f673810f2a9a7906a3df8f30bb6dad39632
 ---
 
 从API version 12开始，ArkUI在NDK中提供了一组通用布局属性，可以控制组件的尺寸、位置、边框等布局行为。
@@ -91,7 +91,7 @@ inline std::shared_ptr<ArkUITextNode> CreatePercentWidthItem()
 
 SetSize()同时写入宽和高，适合固定尺寸组件；SetPercentWidth()通过入参常量PERCENT\_WIDTH\_VALUE配置组件宽度为父容器宽度的30%；SetAspectRatio()通过配置固定宽高比，从显式设置的组件高度自动推导对应的宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/supfVwG0T1KL5Psuq6nAxw/zh-cn_image_0000002821756887.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T010948Z&HW-CC-Expire=31536000000&HW-CC-Sign=27CC0FEB940EB58AC3A2C72AF62E9B0837FACA9A5F26796BD3BD37F0A31850E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/GnLIePhqRWWG55TTxsdnjg/zh-cn_image_0000002797991674.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=085C14282476BD7FA46D60D21908E06CE879E460964AB8DA8EAD5CD48FB195B1)
 
 通常，还需要通过padding和margin控制内外边距、调节组件尺寸，以实现良好的间距效果。
 
@@ -177,7 +177,7 @@ inline std::shared_ptr<ArkUITextNode> CreateMarginItem(const std::string &text, 
 
 内边距padding用于控制组件内容区与边缘之间的留白，外边距margin用于控制组件与父容器边缘的留白间距。如果需要按父容器比例设置间距，则可使用[ArkUI\_NodeType](../harmonyos-references/capi-native-node-h.md#arkui_nodetype)中NODE\_PADDING\_PERCENT和NODE\_MARGIN\_PERCENT对应的方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/-p5lYqN5TXS6qq_-cyA5Ig/zh-cn_image_0000002793036950.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T010948Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D45F176845859D714DEEA70B09525262A09B9636999629BE78F53AFDDA6F629)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/pPtGtP5FTnqSNAsFhkGe8g/zh-cn_image_0000002826631543.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=766C1366CDB57958A70DB45EEBCE8200CB86E25D708724C9B82EE5558501AD11)
 
 ## 使用位置属性
 
@@ -222,7 +222,7 @@ inline std::shared_ptr<ArkUITextNode> CreateOffsetItem()
 
 可以看到两种效果：position直接给出目标位置，offset则保留原有占位关系，再向目标方向偏移。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/av332TAJQ9CUzwee7hR7Nw/zh-cn_image_0000002792876980.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T010948Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABA9D58612DA2F8A5BC64B8611634138C38FE40D32F92831F044F43503C92FFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/xDG7RkZhRlqQXPw0uHqoBA/zh-cn_image_0000002826511605.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7225332CDA75910995DDCD66DA93F3174D2EF995C410B95F6A3CD92976D6341)
 
 ## 使用边框属性
 
@@ -282,4 +282,4 @@ void SetBorderStyle(
 
 当组件已经具备尺寸和间距后，可以继续叠加这些边框属性，构建轮廓和视觉分隔的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/tK9PyAhbRMyvyZwVikfswA/zh-cn_image_0000002821836885.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T010948Z&HW-CC-Expire=31536000000&HW-CC-Sign=C965636D44BECE5FB2880EDE2F0B48118B10358E0A1B771051DFED72001F5A95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/BQkYPxTERJClNsLxAz5LWg/zh-cn_image_0000002798151604.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=00A41A62A10432F653EA928B676DFBAFED98E58436F63411F3AE7C4A8CEFFBAA)

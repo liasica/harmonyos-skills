@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-c
 title: oh_cloud_disk_manager.h
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > C API > 头文件 > oh_cloud_disk_manager.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c869f2c3ee5c859be642e26fadd1dbae6c33ac14dcd98145935215e280e14e3c
+scraped_at: 2026-12-01T17:23:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:df19763d8bdf4c75a70d779be1223044e03c45a8719295173f57ac810ef1eb18
 ---
 
 ## 概述
@@ -571,7 +571,7 @@ CloudDisk_ErrorCode OH_CloudDisk_CreatePlaceholder(const CloudDisk_SyncFolderPat
 
 **描述**
 
-在已注册的同步根路径下创建占位符文件。
+在已注册的同步根路径下创建占位符文件。创建时系统将本地文件大小设置为placeholderInfo中预设的logicalSize，系统不保障本地占位符文件与云端文件大小的一致性，应用需通过OH\_CloudDisk\_UpdatePlaceholder()接口保障本地占位符文件的元数据与云端文件元数据的一致性。
 
 **起始版本：** 26.0.1
 
@@ -752,7 +752,7 @@ CloudDisk_ErrorCode OH_CloudDisk_Execute(const OH_CloudDisk_CallbackReqHead reqH
 
 **描述**
 
-响应回调请求，将获取的数据块写入活跃的占位符水合任务。单个数据块不能超过128KiB。函数在返回前会拷贝所有输入字段和数据。
+响应回调请求，将获取的数据块写入活跃的占位符水合任务。单个数据块不能超过128KiB。函数在返回前会拷贝所有输入字段和数据。水合总量以首次回传的fetchData.totalSize为准，后续回传需保持一致。
 
 **起始版本：** 26.0.1
 
@@ -883,6 +883,10 @@ CloudDisk_ErrorCode OH_CloudDisk_RegisterCallbackTable(const CloudDisk_SyncFolde
 | 类型 | 说明 |
 | --- | --- |
 | [CloudDisk\_ErrorCode](capi-cloud-disk-error-code-h.md#clouddisk_errorcode) | 如果接口调用成功，则返回CLOUD\_DISK\_OK；否则返回云盘管理模块的错误码CloudDisk\_ErrorCode。 |
+
+**参考：**
+
+[OH\_CloudDisk\_UnregisterCallbackTable](capi-oh-cloud-disk-manager-h.md#oh_clouddisk_unregistercallbacktable)
 
 ### OH\_CloudDisk\_UnregisterCallbackTable()
 

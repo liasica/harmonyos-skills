@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-site-geoc
 title: 地理编码
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 位置搜索 > 地理编码
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:30+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:20:41+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:c79a8cddfdf47d54dad711690b581144a07636589ac970c08c36a2fa0b2b3de9
 ---
 

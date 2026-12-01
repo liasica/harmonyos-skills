@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ltpo-descr
 title: 基于LTPO的低功耗设计
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 基于LTPO的低功耗设计
 category: best-practices
-scraped_at: 2026-11-24T12:47:53+08:00
+scraped_at: 2026-12-01T17:27:09+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:753e5faa06ddb7279dec13deddb54f2476eacab50c886938dc18d79ced48a95c
+content_hash: sha256:19403035d41cf70745cac0eb023ecbf0c4cf7fe52f73ec334630a40a7818c101
 ---
 
 ## 概述
@@ -52,7 +52,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开开发者模式中的"显示刷新频率"开关。具体操作：设置中搜索"开发者" -> "显示刷新频率"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/4tGmu4R5RaO7PHdtf5iO4A/zh-cn_image_0000002194009772.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7F20189686BB7441EA44480B9CFD9456DEC1FE26AACBC8DF1DEC59DE74F67D3) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ORiJwUHcRhSKTajTAsmJ3A/zh-cn_image_0000002229335585.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A1CF57F7119E8D8670A9D3E86097FB1767B0EB99CF53DE3ECD2424F76B0C9C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/t_sh0tn-QnmQeTpqH0otPQ/zh-cn_image_0000002194009772.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF4DAE4FC57035BF97DE0163B6984FCD934E233A60C3B6F2167160D9E46D877) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/XdwWnMi_S7mqTKUJvvYPBw/zh-cn_image_0000002229335585.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF4A49CCF25810FC2BC982CDDD5FB83C477E749AA047D4D56C6C915CEE5FE16)
 
 ### Profiler工具测试手机功耗
 
@@ -60,7 +60,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 2. 打开工具Profiler，并按图示选择需要监控的设备、app、进程。未启动app会出现设备、app等选项为空的情况，此时不能进行Profiler性能分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/wzvydo8UQVGUBvAmUbpQKg/zh-cn_image_0000002229335569.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F017B3D4C5FC651CF3D607654D607DAAD5FF195F822188EBD40F122783B295 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/iVXiSwDAS4yRJXiSQffPdQ/zh-cn_image_0000002229335569.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E63F6F8F7FCC564A31E473104DF6A26E2EEEC913D0D94EA1A96DE72DF417FC9 "点击放大")
 
 图中的黄色折线展示整机的电量消耗，斜率为正表示设备耗电，斜率为负表示设备充电。
 
@@ -68,7 +68,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 4. 将鼠标悬浮在关注的泳道数据上时，界面上会显示当前时间点的时间标线和详细数据的Tooltips。当鼠标悬浮在时间轴上时，实时监控页面内的所有泳道均会以Tooltips显示该时刻的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/IzB1pVOhRj21NiXbr1YYQQ/zh-cn_image_0000002194009788.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE2E2401BD0FE114D577C592BE0369622BB30BF8D3D580A5F069F5801144232 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/DtRZabN_RwW278gPtx-H7w/zh-cn_image_0000002194009788.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA7DFC7F9CCA85976298B17D0970F39854EB7B1C23B3FA12C51950A659F6476 "点击放大")
 
 本文采用的测试方式是让应用运行30秒，每3秒记录一次功耗数据，取设备从第6秒到第21秒的5个节点的平均功耗。此时设备已平稳运行，功耗也趋于稳定。
 
@@ -96,7 +96,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zWB8DiVqQP24WAa5fFZCIQ/zh-cn_image_0000002229335581.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=25A867F7AFE89D1748EDEC3F90323AD609D835C1E0AEE27E9559F02C4B63D2C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5jAwkfKdSte3c62OD3pgSQ/zh-cn_image_0000002229335581.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEB6F694982127D340B666EF25DD41C51D4489073741B22C4601A889008F23C1)
 
 **功耗对比**
 
@@ -108,7 +108,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开手机屏幕刷新率设置，可以查看刷新率变化。使用Profiler工具，可以查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/TWkdJsdFTAOJzXbURUvPgg/zh-cn_image_0000002229450069.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=19BAAC019E3203C7AD118478E2BA8C76C3803520A3CC7E3BA8D7D092B1328341 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/RA8_hFYnRu20Gpyk49SYYw/zh-cn_image_0000002229450069.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B330D03420CDC0CCB26C7581082B6712E99CFBF880D20DDACD35D58CA566688 "点击放大")
 
 从图中可以发现，当屏幕刷新率降低时，功耗也会降低。
 
@@ -263,7 +263,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/IYCUZ-kzSMuE4NLKR1nM9Q/zh-cn_image_0000002193850184.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=D75B94E5E78123596E4D1B56BD1974DB291732E8AEAE1E9372CBDF7200BBE0FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ZHMwOPsAQOGhZXi_ISJJVg/zh-cn_image_0000002193850184.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=3348CD2DCB3B5A5D6B93BE9BDE3F0CBF56BD8E5954618A7D21AD8457FAEEF4DB)
 
 **功耗对比**
 
@@ -275,7 +275,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 开启手机帧率设置，查看帧率变化；使用Profiler工具，查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/6c2OmJFyRYe5XqlCSpJCHQ/zh-cn_image_0000002229450057.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=899386920552AC09D071EFE24BAB42C34470534812FCD4A8811F2247EFD6DFED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/3MBro4aAR6-ETt-ixDduTg/zh-cn_image_0000002229450057.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=A57933539012C7F510B5FFC0F59FCB0D4858FFDAEEEFBF83D8CDB1E671CAFC5A "点击放大")
 
 屏幕刷新率降低时，功耗也会降低。
 

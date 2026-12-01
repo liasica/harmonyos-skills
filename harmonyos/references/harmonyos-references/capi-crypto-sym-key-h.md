@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_sym_key.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_sym_key.h
 category: harmonyos-references
-scraped_at: 2026-09-05T06:18:32+08:00
-doc_updated_at: 2026-09-04
-content_hash: sha256:c4e5f0374b9d5c6c3371cde8fc77c52f68c879b07b8aabdf466885dcf0ff2ca9
+scraped_at: 2026-12-01T17:23:56+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:bd9b35a7a7af3a2181237d8055e6905dfecef35f0df804e93ffdcecd15200b31
 ---
 
 ## 概述
@@ -64,7 +64,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char *algoName, OH_Crypt
 
 | 参数项 | 描述 |
 | --- | --- |
-| const char \*algoName | [in] 对称密钥算法名称，不能为NULL。取值如下：  - 从API version 12开始支持"AES128"、"AES192"、"AES256"、"3DES192"、"HMAC|SHA1"、"HMAC|SHA224"、"HMAC|SHA256"、"HMAC|SHA384"、"HMAC|SHA512"、"HMAC|SM3"、"HMAC|MD5"。从API version 26.0.0开始支持"HMAC|SHA3-256"、"HMAC|SHA3-384"、"HMAC|SHA3-512"。  - 从API version 12开始支持"SM4\_128"。  - 从API version 20开始支持"DES64"。  - 从API version 22开始支持"ChaCha20"。  - 从API version 26.0.0开始支持"RC2"、"RC4"、"Blowfish"、"CAST"。注意仅支持将对称密钥数据转换为对称密钥，不支持随机生成。 |
+| const char \*algoName | [in] 对称密钥算法名称，不能为NULL。取值如下：  - 从API版本12开始支持"AES128"、"AES192"、"AES256"、"3DES192"、"HMAC|SHA1"、"HMAC|SHA224"、"HMAC|SHA256"、"HMAC|SHA384"、"HMAC|SHA512"、"HMAC|SM3"、"HMAC|MD5"。从API版本26.0.0开始支持"HMAC|SHA3-256"、"HMAC|SHA3-384"、"HMAC|SHA3-512"。  - 从API版本12开始支持"SM4\_128"。  - 从API版本20开始支持"DES64"。  - 从API版本22开始支持"ChaCha20"。  - 从API版本26.0.0开始支持"RC2"、"RC4"、"Blowfish"、"CAST"。注意仅支持将对称密钥数据转换为对称密钥，不支持随机生成。 |
 | [OH\_CryptoSymKeyGenerator](capi-cryptosymkeyapi-oh-cryptosymkeygenerator.md) \*\*ctx | [out] 指向对称密钥生成器指针的指针。ctx不能为NULL，\*ctx必须为NULL。 |
 
 **返回：**

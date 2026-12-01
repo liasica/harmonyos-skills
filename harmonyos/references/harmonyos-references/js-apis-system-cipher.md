@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@system.cipher (加密算法)"
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > ArkTS API > 已停止维护的接口 > @system.cipher (加密算法)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:21+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:dc9a64e3e1719b0fb9dc8483a04958cee09d09f508084cc0243637eb0d232e0e
+scraped_at: 2026-12-01T17:23:56+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c069bed2bf06b800d3684c3801555c21b381e5f352062821914225ba1d6af501
 ---
 
 **说明** 
 
-本模块首批接口从API version 3开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+本模块首批接口从API版本3开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
-从API version 9开始废弃，建议使用[@ohos.security.cryptoFramework的Cipher](js-apis-cryptoframework.md#cipher)替代。
+从API版本9开始废弃，建议使用[@ohos.security.cryptoFramework的Cipher](js-apis-cryptoframework.md#cipher)替代。
 
 ## 导入模块
 

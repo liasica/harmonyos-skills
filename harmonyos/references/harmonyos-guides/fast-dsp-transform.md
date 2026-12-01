@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-dsp-transform
 title: 使用DSP进行FFT变换
-breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 使用DSP进行FFT变换
+breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 数字信号处理 > 使用DSP进行FFT变换
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:41+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-01T17:19:56+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:b67f81dcd07ccc30552ab2f3a8393dfb90f9096552ccd010e4c0ce1e06abe2de
 ---
 
@@ -60,7 +60,6 @@ FFT与IFFT变换适用于以下典型场景：
        lib_fast_dsp
        NAMES fast_dsp
    )
-
    target_link_libraries(entry PRIVATE ${lib_fast_dsp})
    ```
 2. 调用HMS\_FAST\_FFT\_CreateConfig（单精度）或HMS\_FAST\_FFT\_CreateConfigD（双精度）创建FFT配置实例（FAST\_FFTConfig）。

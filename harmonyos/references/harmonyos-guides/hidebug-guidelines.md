@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hidebug-guide
 title: HiDebug能力概述
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 系统调试信息获取 > HiDebug能力概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:54+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:b2dc1b7cfca68a4d659777abd3b58a10f19774d3ee4b9eb67d6e0e370f42c06d
+scraped_at: 2026-12-01T17:20:04+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c04e500212b3fbd5b72bf597aa1f0d9b6298a01c87c455b625d4dabf366128a2
 ---
 
 HiDebug可用于获取系统或应用进程的内存、CPU和GPU等数据，以及开启进程Trace采集。
@@ -217,7 +217,7 @@ ARM64架构函数栈帧的结构如下图所示：
 
 **图1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9LdfC_uUQ4qZbp1Rg-tYjw/zh-cn_image_0000002793037498.png?HW-CC-KV=V1&HW-CC-Date=20261121T011153Z&HW-CC-Expire=31536000000&HW-CC-Sign=518D4B2EDDE9641EE64C74D01A12AD26929F4809131417D96CC49A5864A14515)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Zh9F9M7fQ6mSnAMXk7AIVw/zh-cn_image_0000002826632101.png?HW-CC-KV=V1&HW-CC-Date=20261201T092003Z&HW-CC-Expire=31536000000&HW-CC-Sign=52DA34050D6717772631ADE168FA76FE19BB0E4D0DCAB4142245AB5CA5E02E71)
 
 FP：栈顶指针，指向一个栈帧的顶部，当函数发生跳转时，会记录当时的栈的起始位置。
 
@@ -385,7 +385,7 @@ HiDebug提供修改转储堆快照级别的接口。
 
 ## 管理异步上下文
 
-从API版本26.0.0开始，HiDebug提供异步上下文管理接口，用于在自定义异步任务场景中建立和解除异步调用链关系。通过这些接口，开发者可以在异步任务提交和完成时分别压入和弹出异步上下文，仅支持[hiprofiler](hiprofiler.md#async_type参数介绍)调优组件追踪完整的异步调用栈。
+从API版本26.0.0开始，HiDebug提供异步上下文管理接口，用于在自定义异步任务场景中建立和解除异步调用链关系。通过这些接口，开发者可以在异步任务提交和完成时分别压入和弹出异步上下文，仅支持[hiprofiler](hiprofiler.md#async_type参数介绍)调优组件并参考[步骤二运行工程](hidebug-guidelines-ndk.md#步骤二运行工程)中使能配置参数来追踪完整的异步调用栈。
 
 **注意** 
 

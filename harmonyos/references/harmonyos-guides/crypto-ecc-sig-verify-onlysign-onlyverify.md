@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-ecc-si
 title: 使用ECC密钥对签名验签(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签 > 使用ECC密钥对签名验签(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:30+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:08854fc35d5fb888e734981a69b1afa4bb50388f8884b1b09767e898154fd187
+scraped_at: 2026-12-01T17:19:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:aa946a42c6b06c6fc53f8d0ab04088ce1a8b04813d2909f0b2c160d460f7df5e
 ---
 
 ## 使用ECC密钥对签名验签（OnlySign和OnlyVerify模式）
@@ -35,6 +35,7 @@ content_hash: sha256:08854fc35d5fb888e734981a69b1afa4bb50388f8884b1b09767e898154
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   async function signMessagePromise(priKey: cryptoFramework.PriKey, digestBlob: cryptoFramework.DataBlob) {
     let signAlg = 'ECC|SHA1|OnlySign';
@@ -55,21 +56,28 @@ content_hash: sha256:08854fc35d5fb888e734981a69b1afa4bb50388f8884b1b09767e898154
   }
 
   async function main() {
-    let messageData: cryptoFramework.DataBlob =
-      { data: new Uint8Array(buffer.from('This is ecc onlySign test', 'utf-8').buffer) };
-    // 先使用 Md 计算 SHA1 摘要（20字节）
-    let md = cryptoFramework.createMd('SHA1');
-    await md.update(messageData);
-    let digestBlob = await md.digest();
-    let keyGenAlg = 'ECC224';
-    let generator = cryptoFramework.createAsyKeyGenerator(keyGenAlg);
-    let keyPair = await generator.generateKeyPair();
-    let signData = await signMessagePromise(keyPair.priKey, digestBlob);
-    let verifyResult = await verifyMessagePromise(digestBlob, signData, keyPair.pubKey);
-    if (verifyResult === true) {
-      console.info('verify result: success.');
-    } else {
-      console.error('verify result: failed.');
+    try {
+      let messageData: cryptoFramework.DataBlob =
+        { data: new Uint8Array(buffer.from('This is ecc onlySign test', 'utf-8').buffer) };
+      // 先使用 Md 计算 SHA1 摘要（20字节）
+      let md = cryptoFramework.createMd('SHA1');
+      await md.update(messageData);
+      let digestBlob = await md.digest();
+      let keyGenAlg = 'ECC224';
+      let generator = cryptoFramework.createAsyKeyGenerator(keyGenAlg);
+      let keyPair = await generator.generateKeyPair();
+      let signData = await signMessagePromise(keyPair.priKey, digestBlob);
+      let verifyResult = await verifyMessagePromise(digestBlob, signData, keyPair.pubKey);
+      if (verifyResult === true) {
+        console.info('verify result: success.');
+      } else {
+        console.error('verify result: failed.');
+        // ...
+      }
+    } catch (error) {
+      let e: BusinessError = error as BusinessError;
+      console.error(`verify failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -78,6 +86,7 @@ content_hash: sha256:08854fc35d5fb888e734981a69b1afa4bb50388f8884b1b09767e898154
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function signMessageSync(priKey: cryptoFramework.PriKey, digestBlob: cryptoFramework.DataBlob) {
     let signAlg = 'ECC|SHA1|OnlySign';
@@ -98,20 +107,27 @@ content_hash: sha256:08854fc35d5fb888e734981a69b1afa4bb50388f8884b1b09767e898154
   }
 
   function main() {
-    let messageData: cryptoFramework.DataBlob =
-      { data: new Uint8Array(buffer.from('This is ecc onlySign test', 'utf-8').buffer) };
-    let md = cryptoFramework.createMd('SHA1');
-    md.updateSync(messageData);
-    let digestBlob = md.digestSync();
-    let keyGenAlg = 'ECC224';
-    let generator = cryptoFramework.createAsyKeyGenerator(keyGenAlg);
-    let keyPair = generator.generateKeyPairSync();
-    let signData = signMessageSync(keyPair.priKey, digestBlob);
-    let verifyResult = verifyMessageSync(digestBlob, signData, keyPair.pubKey);
-    if (verifyResult === true) {
-      console.info('verify result: success.');
-    } else {
-      console.error('verify result: failed.');
+    try {
+      let messageData: cryptoFramework.DataBlob =
+        { data: new Uint8Array(buffer.from('This is ecc onlySign test', 'utf-8').buffer) };
+      let md = cryptoFramework.createMd('SHA1');
+      md.updateSync(messageData);
+      let digestBlob = md.digestSync();
+      let keyGenAlg = 'ECC224';
+      let generator = cryptoFramework.createAsyKeyGenerator(keyGenAlg);
+      let keyPair = generator.generateKeyPairSync();
+      let signData = signMessageSync(keyPair.priKey, digestBlob);
+      let verifyResult = verifyMessageSync(digestBlob, signData, keyPair.pubKey);
+      if (verifyResult === true) {
+        console.info('verify result: success.');
+      } else {
+        console.error('verify result: failed.');
+        // ...
+      }
+    } catch (error) {
+      let e: BusinessError = error as BusinessError;
+      console.error(`verify failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

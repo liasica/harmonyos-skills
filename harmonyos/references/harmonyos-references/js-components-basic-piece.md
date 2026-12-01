@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: piece
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > piece
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:22+08:00
+scraped_at: 2026-12-01T17:23:01+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:ff6dbb97fd7cf8d3e3fcd9034f005fb1d83a786efcef720ae9c58dc70cd818c5
+content_hash: sha256:3c70cba7fc1c0ff54d5a536fc5510a3c94edfe01b32cdde8daf612412b3e4bbe
 ---
 
 一种块状的入口，可包含图片和文本，常用于展示收件人。例如，邮件收件人或信息收件人。
@@ -81,4 +81,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/PwgE_I_ARu-LocWfFa-Rxg/zh-cn_image_0000002792879500.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011321Z&HW-CC-Expire=31536000000&HW-CC-Sign=DABD35378908E49F3CBED408CEEC51C67FF4D7F4E2037476F42D26F52BC3A276)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7xFoAgsqR6eOY-zt8ZEChg/zh-cn_image_0000002826514121.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092301Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9C9BED7B26BF7145B8B480F3F79BE4D11C8EC41D89F2F627F5C950C18424924)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/filemanagerse
 title: 管理侧边栏文件夹（C/C++）
 breadcrumb: 指南 > 应用服务 > File Manager Service Kit（文件管理服务） > 管理侧边栏文件夹（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:23+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:da8e6712be3963c3a6c56ff8b70974f64bdfec164b092a2b5fa16f1f69266e7c
+scraped_at: 2026-12-01T17:20:32+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:054fa0e105eddec724f6f8d0f58a5abe8110c28a53bfebe0511d59e857eba258
 ---
 
 从26.0.1开始，新增支持将云盘同步文件夹添加到文件管理器侧边栏进行管理。
@@ -35,43 +35,66 @@ content_hash: sha256:da8e6712be3963c3a6c56ff8b70974f64bdfec164b092a2b5fa16f1f692
    ```cmake
    find_library(filemanager-service-lib libfilemanager_service_ndk.z.so)
    target_link_libraries(entry PUBLIC ${filemanager-service-lib})
+   target_link_libraries(entry PUBLIC libhilog_ndk.z.so)
    ```
 2. 引入头文件。
 
    ```
-   #include <filemanager_service.h>
+   #include "FileManagerServiceKit/filemanager_service.h"
+   #include <hilog/log.h>
    ```
 3. 申请权限。使用本接口前，需要在module.json5中声明所需的权限：ohos.permission.SYNC\_ROOT\_MANAGER。具体指导可见[声明权限](declare-permissions.md)。
 4. 当需要将同步文件夹展示到文件管理器侧边栏时，构造侧边栏文件夹信息，调用[HMS\_FileManagerService\_AddToSidebar](../harmonyos-references/capi-filemanager-service-h.md#hms_filemanagerservice_addtosidebar)将文件夹添加到侧边栏。
 
    ```
-   HMS_FileManagerService_SidebarFolder folder = {0};
+   HMS_FileManagerService_SidebarFolder folder{};
    folder.uri = "file://docs/storage/Users/currentUser/Documents/cloudFolder";
    folder.iconResId = "icon_cloud_folder";
    folder.displayNameResId = "str_cloud_folder_name";
    folder.alias = "cloudFolder";
 
-   HMS_FileManagerService_AddToSidebar(HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD, &folder);
+   HMS_FileManagerService_ErrCode ret = HMS_FileManagerService_AddToSidebar(
+       HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD, &folder);
+   if (ret != HMS_FILEMANAGERSERVICE_ERRCODE_SUCCESS) {
+       OH_LOG_ERROR(LOG_APP, "AddToSidebar failed, ret=%{public}d", static_cast<int32_t>(ret));
+       return ret;
+   }
+   OH_LOG_INFO(LOG_APP, "AddToSidebar success");
    ```
 5. 当需要为侧边栏文件夹设置自定义图标时，调用[HMS\_FileManagerService\_SetFolderIcon](../harmonyos-references/capi-filemanager-service-h.md#hms_filemanagerservice_setfoldericon)设置文件夹图标。
 
    ```
-   HMS_FileManagerService_SetFolderIcon(
+   HMS_FileManagerService_ErrCode ret = HMS_FileManagerService_SetFolderIcon(
        HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD,
        "file://docs/storage/Users/currentUser/Documents/cloudFolder",
        "icon_custom");
+   if (ret != HMS_FILEMANAGERSERVICE_ERRCODE_SUCCESS) {
+       OH_LOG_ERROR(LOG_APP, "SetFolderIcon failed, ret=%{public}d", static_cast<int32_t>(ret));
+       return ret;
+   }
+   OH_LOG_INFO(LOG_APP, "SetFolderIcon success");
    ```
 6. 当不再需要自定义图标时，调用[HMS\_FileManagerService\_UnSetFolderIcon](../harmonyos-references/capi-filemanager-service-h.md#hms_filemanagerservice_unsetfoldericon)取消设置文件夹图标。
 
    ```
-   HMS_FileManagerService_UnSetFolderIcon(
+   HMS_FileManagerService_ErrCode ret = HMS_FileManagerService_UnSetFolderIcon(
        HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD,
        "file://docs/storage/Users/currentUser/Documents/cloudFolder");
+   if (ret != HMS_FILEMANAGERSERVICE_ERRCODE_SUCCESS) {
+       OH_LOG_ERROR(LOG_APP, "UnSetFolderIcon failed, ret=%{public}d", static_cast<int32_t>(ret));
+       return ret;
+   }
+   OH_LOG_INFO(LOG_APP, "UnSetFolderIcon success");
    ```
 7. 当文件夹不再需要展示在侧边栏时，调用[HMS\_FileManagerService\_RemoveFromSidebar](../harmonyos-references/capi-filemanager-service-h.md#hms_filemanagerservice_removefromsidebar)从侧边栏删除文件夹。
 
    ```
-   HMS_FileManagerService_RemoveFromSidebar(
+   HMS_FileManagerService_ErrCode ret = HMS_FileManagerService_RemoveFromSidebar(
        HMS_FILEMANAGERSERVICE_FOLDER_TYPE_CLOUD,
        "file://docs/storage/Users/currentUser/Documents/cloudFolder");
+   if (ret != HMS_FILEMANAGERSERVICE_ERRCODE_SUCCESS) {
+       OH_LOG_ERROR(LOG_APP, "RemoveFromSidebar failed, ret=%{public}d", static_cast<int32_t>(ret));
+       return ret;
+   }
+   OH_LOG_INFO(LOG_APP, "RemoveFromSidebar success");
    ```

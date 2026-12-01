@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: GridCol
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 栅格与分栏 > GridCol
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:05+08:00
+scraped_at: 2026-12-01T17:22:35+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:07e890de0a6b71a25e94b10a75719c8d347bfe0a73900511b2d2d1e29c016df3
+content_hash: sha256:5badbfc7b887c2f9ae49a49bb48b7dfb3f6504d6c3306d6913eaf4f6381c7de5
 ---
 
 栅格布局系统中的列组件，必须作为栅格容器组件([GridRow](ts-container-gridrow.md))的子组件使用。适用于响应式布局、多设备适配等需要动态调整列宽的场景。支持响应式断点配置、跨列布局、偏移和排序功能。使用GridCol组件可以快速实现响应式布局，简化多设备适配的开发工作。
@@ -197,4 +197,4 @@ struct GridColExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Wu72GnvZR66zkywOZRaONQ/zh-cn_image_0000002821758735.png?HW-CC-KV=V1&HW-CC-Date=20261121T011254Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E4B1F70835F0208147440396BD0B933723EF729EFABD59EA0931C05BF722B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/fMNltLLuR8qYvqHqqXb9vQ/zh-cn_image_0000002797993536.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ECC3A533F1DF1485983EEBDDE4BB2ADD48DAE5B79A9DECAFCB6344F277D4854)

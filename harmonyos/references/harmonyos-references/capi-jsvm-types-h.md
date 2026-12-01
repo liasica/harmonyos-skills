@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: jsvm_types.h
 breadcrumb: API参考 > 公共基础能力 > C API > 头文件 > jsvm_types.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:29:55+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:b12788d3e51ac87890b45dc54803ac1bf0078eecda3adb9a633328757ebf2b70
+scraped_at: 2026-12-01T17:26:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4bf3530e681d419b21de563c12ca6678f7129403b5db6e59dc040a7b20a394aa
 ---
 
 ## 概述
@@ -665,6 +665,15 @@ GC回调的函数指针类型。
 
 **起始版本：** 18
 
+**参数：**
+
+| 参数项 | 描述 |
+| --- | --- |
+| [JSVM\_VM](capi-jsvm-jsvm-vm--8h.md) vm | [入参]调用JSVM-API的VM实例。 |
+| [JSVM\_GCType](capi-jsvm-types-h.md#jsvm_gctype) gcType | [入参]GC类型。 |
+| [JSVM\_GCCallbackFlags](capi-jsvm-types-h.md#jsvm_gccallbackflags) flags | [入参]GC回调标志。 |
+| void\* data | [入参]原生指针数据。 |
+
 ### JSVM\_HandlerForHeapThreshold()
 
 ```c
@@ -676,6 +685,14 @@ typedef void(JSVM_CDECL* JSVM_HandlerForHeapThreshold)(JSVM_VM vm, uint64_t thre
 堆内存阈值回调的函数指针类型。
 
 **起始版本：** 26.0.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| --- | --- |
+| [JSVM\_VM](capi-jsvm-jsvm-vm--8h.md) vm | [入参]堆使用量达到阈值的VM实例。 |
+| uint64\_t threshold | [入参]堆使用量阈值（以字节为单位）。 |
+| void\* data | [入参]原生指针数据。 |
 
 ### JSVM\_HandlerForOOMError()
 
@@ -689,6 +706,14 @@ OOM-Error回调的函数指针类型。
 
 **起始版本：** 18
 
+**参数：**
+
+| 参数项 | 描述 |
+| --- | --- |
+| const char\* location | [入参]OOM错误的位置信息。 |
+| const char\* detail | [入参]OOM错误的详细信息。 |
+| bool isHeapOOM | [入参]判断OOM类型是否为堆内存OOM。 |
+
 ### JSVM\_HandlerForFatalError()
 
 ```c
@@ -701,6 +726,13 @@ Fatal-Error回调的函数指针类型。
 
 **起始版本：** 18
 
+**参数：**
+
+| 参数项 | 描述 |
+| --- | --- |
+| const char\* location | [入参]Fatal错误的位置信息。 |
+| const char\* message | [入参]Fatal错误的信息。 |
+
 ### JSVM\_HandlerForPromiseReject()
 
 ```c
@@ -712,3 +744,11 @@ typedef void (JSVM_CDECL* JSVM_HandlerForPromiseReject)(JSVM_Env env, JSVM_Promi
 Promise-Reject回调的函数指针类型。
 
 **起始版本：** 18
+
+**参数：**
+
+| 参数项 | 描述 |
+| --- | --- |
+| [JSVM\_Env](capi-jsvm-jsvm-env--8h.md) env | [入参]调用该函数的环境。 |
+| [JSVM\_PromiseRejectEvent](capi-jsvm-types-h.md#jsvm_promiserejectevent) rejectEvent | [入参]promise-reject事件。 |
+| [JSVM\_Value](capi-jsvm-jsvm-value--8h.md) rejectInfo | [入参]包含promise和value两个属性的JS对象。  promise表示被拒绝的Promise对象的引用。  value表示与该Promise关联的拒绝原因。 |

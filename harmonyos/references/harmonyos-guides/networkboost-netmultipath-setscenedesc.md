@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 业务场景设置
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网并发） > 业务场景设置
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:afd6e7e1dfcc552ba584428534f15a02efb34f2760dc4be5b73710d3a3e3a4d3
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7723f1456637300e0f562030db03454a28cd5487eb20f38c154f36212f1c5520
 ---
 
 ## 场景介绍
@@ -38,7 +38,9 @@ content_hash: sha256:afd6e7e1dfcc552ba584428534f15a02efb34f2760dc4be5b73710d3a3e
        sceneEvent : netBoost.SceneEvent.SCENE_EVENT_ENTER
      }
      netBoost.setSceneDesc(sceneDesc);
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```

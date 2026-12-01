@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-faq-abou
 title: 常见基本功能问题汇总
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API常见问题汇总 > 常见基本功能问题汇总
 category: harmonyos-guides
-scraped_at: 2026-09-15T07:03:28+08:00
-doc_updated_at: 2026-09-14
-content_hash: sha256:451b795d00143b69b7edba4f2c249386052d486b5e8254cfc3544cfb3da51480
+scraped_at: 2026-12-01T17:21:01+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e7caa19cb42d2cd69fcb88e851430a43b3cf775ba4d3d4bbaf127214465e1232
 ---
 
 ## 模块加载失败，报错信息显示Error message: is not callable.
@@ -82,7 +82,7 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule()
 
 * 参考文档：
 
-[如何在C++调用从ArkTS传递过来的function](../harmonyos-faqs/faqs-ndk-26.md)
+[如何在C++调用从ArkTS传递过来的function](../doccenter-dev-faq/ndk-development-faq-0006.md)
 
 ## 如何确保数据类型的正确映射与内存管理的安全性
 

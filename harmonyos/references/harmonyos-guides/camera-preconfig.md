@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-precon
 title: 使用相机预配置(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 使用相机预配置(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:02+08:00
+scraped_at: 2026-12-01T17:20:13+08:00
 doc_updated_at: 2026-04-24
-content_hash: sha256:e14fef0ddc5188b37efbf8990b79c5e83496099c1700cdb88e0e9501bd76de8a
+content_hash: sha256:ddc2cee358a0f324c4e7ebcffccae9fe17e7000bb895e532c2001603c5371f24
 ---
 
 相机预配置（Preconfig），对常用的场景和分辨率进行了预配置集成，可简化开发相机应用流程，提高应用的开发效率。
@@ -16,7 +16,7 @@ content_hash: sha256:e14fef0ddc5188b37efbf8990b79c5e83496099c1700cdb88e0e9501bd7
 
 在开发相机应用时，需要先[申请相关权限](camera-preparation.md)。以拍照（PhotoSession）为例，相机预配置（Preconfig）开发流程与[通用流程](camera-shooting-case.md)开发，存在以下差异：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/kBW4IFWwTNGK2dDUSlQvUg/zh-cn_image_0000002792877642.png?HW-CC-KV=V1&HW-CC-Date=20261121T011201Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F646F172084C1BD6B7A88CE80B757F27708E0388BF690BAD0080D95FBA7BB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/STb2nDCwTIeYIvgI14N7qA/zh-cn_image_0000002826512275.png?HW-CC-KV=V1&HW-CC-Date=20261201T092013Z&HW-CC-Expire=31536000000&HW-CC-Sign=74AA9614A0533CD8BB9FADE6981F5E37773EB1EA66B2D6F3DFC3819C3C36E1FD)
 
 **其他相关能力：**
 

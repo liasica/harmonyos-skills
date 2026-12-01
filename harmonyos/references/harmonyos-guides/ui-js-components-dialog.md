@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: dialog开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 容器组件 > dialog开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:13+08:00
+scraped_at: 2026-12-01T17:19:23+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:39160fb2c886350091b07ae1b3aa40a5241fb5bd5d1dedd4fd12272e746e7365
+content_hash: sha256:36a696de925eefa869bceb04c8c07ab2941010da957d0d66e255971a9e1ba4d2
 ---
 
 dialog组件用于创建自定义弹窗，通常用来展示用户当前需要或用户必须关注的信息或操作。具体用法请参考[dialog API](../harmonyos-references/js-components-container-dialog.md)。
@@ -69,7 +69,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/og5bczZaS06cnAISpajdeQ/zh-cn_image_0000002821836913.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010949Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C409E38C3F256D85715418A3342DBE54A58D6B7304D2FD16E548E17D748FC1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/01w-4xVpRwygGGbcDE1p3g/zh-cn_image_0000002798151632.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDBF4BEB2F10B9F8CBD9F5ED44717B7E1249142779AD5F0F0578664DD7CF6166)
 
 ## 设置弹窗响应
 
@@ -145,7 +145,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/B7mU_arxQqm0g9BAt81_UA/zh-cn_image_0000002821756915.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010949Z&HW-CC-Expire=31536000000&HW-CC-Sign=A416886C9EC750BE7177C43A67E50735FF69A339DCDD071AE543E24CA44CE7FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/81ZqEK9FTa636CykH7YgwQ/zh-cn_image_0000002797991702.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D4274997ECDD00F690F1435703C4C9ECFE6C4844EEE4F58C06BEC6BC9858D3)
 
 **说明** 
 
@@ -308,4 +308,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/tfKBtxqrSO-SXJtipvN9mA/zh-cn_image_0000002793036978.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010949Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B029B1BE0482BE76D27C3F5296183346F229CECCF0E816AA0DAD0B25991A6E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Uyc072EiQ-Oj-nd_FzRSTg/zh-cn_image_0000002826631571.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C6C84BB206E2B6FC64AB3E854ABFDBCC15971B30583919AD0F98AF4FFA42810)

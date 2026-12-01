@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkweb-glossa
 title: ArkWeb术语
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > ArkWeb术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:24+08:00
-doc_updated_at: 2026-06-03
-content_hash: sha256:3062b83efeb4794a1aee9f24e50b739a38078f28113e052143ef5c9572f43a08
+scraped_at: 2026-12-01T17:19:29+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5925a0d59e3d15a57ceda51718df89d5d61a988861063c76180c74c113d9775d
 ---
 
 ## A
@@ -100,7 +100,7 @@ DOM内容加载完成事件，HTML文档完全加载和解析完成后触发的�
 
 ### File Descriptor；文件描述符
 
-用于传递PDF文件信息的文件标识符。
+用于传递PDF文件信息的文件描述符。
 
 ### Fit Content；适应内容
 
@@ -386,6 +386,10 @@ Web页面为避开软键盘显示区域而进行的布局调整。
 
 ## W
 
+### Waterfall Page；瀑布流页面
+
+采用瀑布流布局的网页类型。
+
 ### Web Dark Mode；Web深色模式类型
 
 定义Web组件深色模式状态的类型枚举。
@@ -405,10 +409,6 @@ Web渲染进程，用于渲染Web内容的进程。
 ### WebResourceResponse
 
 Web资源响应类，用于构造自定义资源响应的数据结构。
-
-### Waterfall Page；瀑布流页面
-
-采用瀑布流布局的网页类型。
 
 ### WebNativeMessagingExtensionAbility
 

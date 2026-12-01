@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-iapkit-26011
 title: IAP Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > IAP Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > IAP Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:53+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:41+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:74bb97e97e90dd269e91bdef6fba29d249b4c40b1cbd2dd5ef8deae2f63909fd
 ---
 

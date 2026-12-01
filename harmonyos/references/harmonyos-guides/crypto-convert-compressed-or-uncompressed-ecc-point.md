@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 使用ECC压缩/非压缩点格式转换(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用ECC压缩/非压缩点格式转换(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:28+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:eb168e74fcccbceb94d60bc3b0a4e5afe944d46fa8f33255fa8d8f7fa2ce5e39
+scraped_at: 2026-12-01T17:19:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8705e7c74cb13584a7bcce790a5bd2fbdae4542c2ade6fa469fde9a390b4677e
 ---
 
 支持将压缩/非压缩的点数据转换为Point对象，用于密钥对象生成；也支持将Point对象转换为压缩/非压缩的点数据。
@@ -36,6 +36,7 @@ function eccPointUncompressedToCompressed() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`eccPointUncompressedToCompressed failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -44,7 +45,7 @@ function eccPointUncompressedToCompressed() {
 
 1. 指定Uint8Array类型的ECC压缩点数据，调用[ECCKeyUtil.convertPoint](../harmonyos-references/js-apis-cryptoframework.md#convertpoint12)，得到[Point](../harmonyos-references/js-apis-cryptoframework.md#point10)对象，用于密钥对象生成。
 2. 调用[ECCKeyUtil.genECCCommonParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#genecccommonparamsspec11)，指定曲线名'NID\_brainpoolP256r1'，生成ECC的非对称公共密钥参数。
-3. 构造[ECCPubKeySpec](../harmonyos-references/js-apis-cryptoframework.md#eccpubkeyspec10)对象，用于指定ECC算法中公钥包含的参数。ECCPubKeySpec是AsyKeySpec的子类。需要通过参数algName指定算法'ECC'；指定密钥参数类型[AsyKeySpecType.PUBLIC\_KEY\_SPEC](../harmonyos-references/js-apis-cryptoframework.md#asykeyspectype10)，参数pk指定为得到的point对象。
+3. 构造[ECCPubKeySpec](../harmonyos-references/js-apis-cryptoframework.md#eccpubkeyspec10)对象，用于指定ECC算法中公钥包含的参数。ECCPubKeySpec是AsyKeySpec的子类。需要通过参数algName指定算法'ECC'；指定密钥参数类型[AsyKeySpecType.PUBLIC\_KEY\_SPEC](../harmonyos-references/js-apis-cryptoframework.md#asykeyspectype10)，参数pk指定为得到的Point对象。
 4. 通过得到的公钥参数，调用[createAsyKeyGeneratorBySpec](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygeneratorbyspec10)，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
 5. 调用[AsyKeyGeneratorBySpec.generatePubKey](../harmonyos-references/js-apis-cryptoframework.md#generatepubkey10)，得到指定的公钥。
 6. 调用[ECCKeyUtil.getEncodedPoint](../harmonyos-references/js-apis-cryptoframework.md#getencodedpoint12)，得到非压缩点数据。
@@ -78,6 +79,7 @@ async function eccPointCompressedToPoint() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`eccPointCompressedToPoint failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

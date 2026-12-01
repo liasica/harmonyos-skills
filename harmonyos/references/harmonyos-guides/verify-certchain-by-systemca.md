@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/verify-certch
 title: 使用系统预置CA证书校验证书链
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 使用系统预置CA证书校验证书链
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:9a40df7575a5276cc19f3d225443fa8ff171b66ea11c3a28c502fd06eb1f7565
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3f8c19dcecd975dc863e212660ea533c7381f1cd188c772ed18fa97f44e99be3
 ---
 
-从API version 20开始，支持使用系统预置CA证书校验证书链。
+从API版本20开始，支持使用系统预置CA证书校验证书链。
 
 以校验证书链为例，完成证书链对象的创建，使用系统预置CA证书对证书链进行校验。
 
@@ -41,6 +41,7 @@ async function sample() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`createX509CertChain failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 
   // 证书链校验数据，需业务自行赋值。
@@ -55,6 +56,7 @@ async function sample() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`X509CertChain validate failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

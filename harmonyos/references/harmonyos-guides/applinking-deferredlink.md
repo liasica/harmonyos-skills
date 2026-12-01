@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-de
 title: 通过延迟链接跳转至应用详情页
 breadcrumb: 指南 > 应用服务 > App Linking Kit（应用链接服务） > 通过延迟链接跳转至应用详情页
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:20+08:00
+scraped_at: 2026-12-01T17:20:30+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:dc38c7289359d9eb4e080b0b56ae4319ca6f09eac277567269085e512174cbf0
+content_hash: sha256:7e6eeb6502b781906be1f7900b9c45771124553f4c3873d8b68c5569ba7de2c2
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:dc38c7289359d9eb4e080b0b56ae4319ca6f09eac277567269085e51217
 
 例如：华为阅读结合App Linking Kit延迟链接能力，实现了即使用户未安装应用，点击链接完成下载并首次打开时，仍能直接跳转至预设页面（如书籍详情页）。与传统方式（需先打开APP再手动定位内容）相比，操作步骤减少了43%。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/pM5leQq2TDqlNqZBAB45Fw/zh-cn_image_0000002792877912.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=F59632E400D55784F839446DEA6F70F5F861A9D45F4FB49621035811AE0F3808)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/v8YK_6HsRMO0Xja4HHXW0w/zh-cn_image_0000002798152550.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092029Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CDAEEED1EC35FD7FD8E5F8A04C6C3C74B77BEFC1A52DAD67A9AEFA6F01C68C9)
 
 ## 原理机制
 

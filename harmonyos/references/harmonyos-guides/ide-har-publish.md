@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-har-publi
 title: 发布共享包
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 开发发布和管理共享包 > 发布共享包
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:26+08:00
+scraped_at: 2026-12-01T17:21:04+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:23b650df036d999666060c78d5a9abe35f85fa44542f43ad45cacde38f3c76f1
+content_hash: sha256:4584127010968b3a9e9c2c8260af7a4a1a8b3dabcac6176463a50964c46f0e07
 ---
 
 ## 发布HAR共享包
@@ -38,7 +38,7 @@ OpenHarmony三方库中心仓仅支持HAR共享包发布，不支持HSP共享包
    3. ohpm包管理器只支持加密密钥认证，请在生成公私钥时输入密码。
 4. 登录[OpenHarmony三方库中心仓](https://ohpm.openharmony.cn/#/cn/home)官网，单击主页右上角的**个人中心**，新增OHPM公钥，将公钥文件（mykey.pub）的内容粘贴到公钥输入框中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/3dAGtvaVRvGeP7ZKP9QeWw/zh-cn_image_0000002779406494.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=42DEBADCF7EE71FC594313382221A8F162F5F9BE77C0CEA58D48DB5CF669809E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/bkpYfrGOR3GP2jr1x7YN9Q/zh-cn_image_0000002821742451.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DC8404800337B30E719D8043FCB750F9672C8E7AE92DB7D923FC2B5D0056E19 "点击放大")
 5. 打开命令行工具，将对应私钥文件路径配置到 .ohpmrc 文件中 key\_path 字段上，可执行以下命令进行配置：
 
    ```screen
@@ -59,14 +59,14 @@ OpenHarmony三方库中心仓仅支持HAR共享包发布，不支持HSP共享包
 
 如需在应用内共享HSP，需编译生成\*.tgz包后，将HSP共享包上传至私仓。
 
-1. 点击工具栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/vgM7ezU1Tmed4DuQvsZflA/zh-cn_image_0000002808766049.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B6C2001C686BB4849AB0E719CEE262B3D26B822283954DEA3CB2387E9A9346)图标将编译模式切换成release模式。
+1. 点击工具栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Vtc1r0tnQty2yn42nHeeWw/zh-cn_image_0000002792862542.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DD65881BEA8781F3117CF771D6A82F342FDF29566C1E3763A81EFFA49CBB8E3)图标将编译模式切换成release模式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/mA0ADWncRcK5AY17gRHSJQ/zh-cn_image_0000002779566470.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D417419CC710BB4E241CE0D72EE2E3C73810EDF787F3F84E43D19A7CD2DE9C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/igIZlOFuQ6mz5x9pf3uRxQ/zh-cn_image_0000002821822441.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0226D8ADDCBA348F0937D6B47B1E5ED77F0F6D73213F3B138D1733EE84709DC1)
 2. 选中HSP模块的根目录，点击**Build > Make Module ${libraryName}**启动构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/l_Ei0Y6fRyiCbW461OUdPw/zh-cn_image_0000002779566464.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FE5C2ED332E26B9D1DE0BDBDE10E544AB8BD81620E9F05EBCEC161D35EDA513)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/WUlR3LfwT7OXkG8kfrGgdw/zh-cn_image_0000002793022506.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B099BEF4302321BF7EB1295A6289EE80EF0EDBC37260136C006F8F0F92A58C8)
 
    构建完成后，build目录下生成HSP包产物，其中.tgz用来上传至私仓。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wacIk4KLQn-Bl9BlvJX4qQ/zh-cn_image_0000002808886129.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C44846D9D79F84AC9B84C52DAE592411DF0230FEF57CE0E8651055315F33FA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/lKc0sjXaSqOr0HhTi3HxVA/zh-cn_image_0000002821742453.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCD0990E680BCC9F736BBF2D088023BC777987E5586E4AED25F820ECDB511D98)
 3. 将HSP共享包上传至私仓，具体参考[将三方库发布到 ohpm-repo](ide-ohpm-repo-quickstart.md#section1710514092415)。

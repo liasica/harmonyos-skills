@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebDownloadItem)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebDownloadItem)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:43+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:96850f27fc66b7a442e4a21cca40368e8027259274fdfb6ffd951ea5ee8561fd
+scraped_at: 2026-12-01T17:23:29+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:cc212521014b2490fd0b5ac99fdc503151c947325eeaeb72d4324c745af4116b
 ---
 
 WebDownloadItem是ArkWeb框架中用于表示和管理单个下载任务的类。通过[WebDownloadDelegate](arkts-apis-webview-webdownloaddelegate.md)的回调参数，应用可以获取到WebDownloadItem实例，进而对下载任务进行查询和控制，包括启动下载到指定路径、查询下载进度和状态、暂停/恢复/取消任务、序列化失败任务以便后续恢复等。
@@ -16,7 +16,7 @@ WebDownloadItem是ArkWeb框架中用于表示和管理单个下载任务的类�
 * 本Class首批接口从API version 11开始支持。
 * 示例效果请以真机运行为准。
 * 在下载过程中，下载的进度会通过WebDownloadDelegate通知给使用者，使用者可以通过参数WebDownloadItem来操作下载任务。
-* 当前WebDownloadItem支持的下载文件路径（包含文件名）最长长度为255字节。
+* 当前WebDownloadItem支持的下载文件路径（包含文件名）最长长度为255字节，详情请参考[系统文件管理器支持的最长文件名说明](../harmonyos-faqs/faqs-local-file-manager-10.md)。
 
 ## 导入模块
 

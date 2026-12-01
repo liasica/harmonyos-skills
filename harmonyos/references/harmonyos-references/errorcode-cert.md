@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 证书错误码
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 错误码 > 证书错误码
 category: harmonyos-references
-scraped_at: 2026-10-01T07:38:15+08:00
-doc_updated_at: 2026-09-30
-content_hash: sha256:d737bb54aa3b1ffb303f2da2ff8307ed619517e628ae5f704e1544369faa7ff9
+scraped_at: 2026-12-01T17:24:05+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2d5527cde3690d4090cdf7d6fc670fd17a39d4f3d7653ad0def0d7ad02581829
 ---
 
 **说明** 
@@ -202,7 +202,7 @@ The key cannot be used for digital signature.
 
 检查证书的正确性。
 
-## 19030008 私钥密码错误
+## 19030008 私钥密码可能不正确
 
 **错误信息**
 
@@ -210,11 +210,11 @@ Maybe wrong password.
 
 **错误描述**
 
-私钥密码错误。
+私钥密码可能不正确。
 
 **可能原因**
 
-私钥密码错误。
+私钥密码可能不正确。
 
 **处理步骤**
 
@@ -466,7 +466,7 @@ OCSP响应数据格式错误、无法解析或已过期。
 
 **处理步骤**
 
-1. 检查OCSP响应数据的正确性。
+检查OCSP响应数据的正确性。
 
 ## 19030022 OCSP签名验证失败
 

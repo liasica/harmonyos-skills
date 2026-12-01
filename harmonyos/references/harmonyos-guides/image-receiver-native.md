@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-receive
 title: 图片接收
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(依赖JS对象)(不再推荐) > 图片接收
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:59+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:0799b4e99f5a2e82c9cfad8deba05505fb21bc11db54656501fb93014826e187
+scraped_at: 2026-12-01T17:20:16+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4fe5aafc60600f643fec542ee2d740d8bce4c08127d0f42d70e9cb3764295ee5
 ---
 
 **说明** 
@@ -112,6 +112,10 @@ EXTERN_C_END
               img.release();
            })
 
+        })
+        .catch((error: BusinessError) => {
+        // 申请处理权限被拒绝。
+        console.error('Failed to request permission: code=${error.code}, msg=${error.msg}');
         });
      }
 

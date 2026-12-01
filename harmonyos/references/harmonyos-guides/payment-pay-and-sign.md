@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-pay-a
 title: 支付并签约场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 免密支付接入 > 支付并签约场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:33+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:3b9d3b11f1258ad53c17189b0dc1b647397ce2dae408689b08e1d1bc1217b4eb
+scraped_at: 2026-12-01T17:20:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b530f27354b3a8f121c76c7f4cda9a2d1c0e5fae14cd17b6b2750d1fe4b50453
 ---
 
 ## 场景介绍
@@ -18,13 +18,13 @@ content_hash: sha256:3b9d3b11f1258ad53c17189b0dc1b647397ce2dae408689b08e1d1bc121
 
 华为支付支付并签约页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MSnfv7b7RWOw4STtH9fwtQ/zh-cn_image_0000002792878212.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2A9509C513809CB0462B77E51C54E1FCAEA29DE9C986D4FB5BA18AB9F38B40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KV1YX0raSSmBqk43DA2Dpg/zh-cn_image_0000002798152850.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=F051FF6B47A04F68DF4EA88E97BC112D3A82E6A747C3765CF3CB70D152247A31)
 
 ## 业务流程
 
 开发者通过接入Payment Kit 提供的支付并签约能力，可以让用户在支付完成后快速与商户建立签约代扣的关系。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Xft4BxcPQcWYl49ao1fsnQ/zh-cn_image_0000002821838119.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=39F333C45CFFAD0676EC82E887288BC24FF11F6C05F5F7A2C48681773F2AE8FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/VYD6oBgkSP6zp7d0QZWlCA/zh-cn_image_0000002797992922.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE21CFCEE8B2349E0F008CD8FDC968736B0E07794370B4AF0F76B52D06BA0E3D)
 
 1. 商户客户端请求商户服务端创建商品订单。
 2. 商户服务端调用Payment Kit服务端[直连商户预下单](../harmonyos-references/payment-pas-prepay.md)或[服务商预下单](../harmonyos-references/payment-partner-pas-prepay.md)接口。
@@ -34,16 +34,16 @@ content_hash: sha256:3b9d3b11f1258ad53c17189b0dc1b647397ce2dae408689b08e1d1bc121
 6. Payment Kit客户端展示支付收银台。
 7. 用户通过收银台完成支付并签约。
 8. Payment Kit服务端处理支付并同步返回支付受理成功结果给Payment Kit客户端。
-9. Payment Kit异步处理支付完成并回调支付结果给商户服务端（支付失败场景不会有支付结果回调通知）。商户服务端需要使用[SM2验签方式](../harmonyos-references/payment-rest-overview.md#验签规则)对支付结果进行验签。
+9. Payment Kit异步处理支付完成并回调支付结果给商户服务端（支付失败场景不会有支付结果回调通知）。商户服务端需要使用[SM2验签](../harmonyos-references/payment-rest-overview.md#验签规则)方式对支付结果进行验签。
 10. Payment Kit服务端处理签约并同步返回签约受理成功结果给Payment Kit客户端。
-11. Payment Kit服务端异步处理签约完成后回调签约结果给商户服务端（取消签约和签约失败场景不会有回调结果通知）。商户服务端需要使用[SM2验签方式](../harmonyos-references/payment-rest-overview.md#验签规则)对签约结果进行验签。
+11. Payment Kit服务端异步处理签约完成后回调签约结果给商户服务端（取消签约和签约失败场景不会有回调结果通知）。商户服务端需要使用[SM2验签](../harmonyos-references/payment-rest-overview.md#验签规则)方式对签约结果进行验签。
 12. Payment Kit客户端展示结果页。
 13. 用户关闭结果页后Payment Kit客户端会返回支付状态给商户客户端。
 14. 商户客户端进行后续处理操作。
 
 ## 接口说明
 
-接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[接口文档](../harmonyos-references/payment-paymentservice.md)。
+接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[API参考](../harmonyos-references/payment-paymentservice.md)。
 
 | 接口名 | 描述 |
 | --- | --- |

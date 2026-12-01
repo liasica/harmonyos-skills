@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-3des-s
 title: 使用3DES对称密钥加解密(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用3DES对称密钥加解密(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:29+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:c28cf928133ea5b21d19fd42e000a32053d49d12e06aec4d406fc50cd2180b4e
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:40df3b6216e3904faea54eefa1de595e76030d21062d43cfb52c13fa08d676a6
 ---
 
 对应的算法规格请查看[对称密钥加解密算法规格：3DES](crypto-encryption-decryption.md#section3des)。
@@ -92,10 +92,12 @@ content_hash: sha256:c28cf928133ea5b21d19fd42e000a32053d49d12e06aec4d406fc50cd21
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed');
+        // ...
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -145,10 +147,12 @@ content_hash: sha256:c28cf928133ea5b21d19fd42e000a32053d49d12e06aec4d406fc50cd21
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed');
+        // ...
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

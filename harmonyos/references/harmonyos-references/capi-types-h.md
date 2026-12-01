@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-type
 title: types.h
 breadcrumb: API参考 > AI > MindSpore Lite Kit（昇思推理框架服务） > C API > 头文件 > types.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:46+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:00171a10a53a97281368906537185542d040cf4e66a806e2ecd071a88df8b412
+scraped_at: 2026-12-01T17:26:47+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9bba880c99c5550b6098555aedf8491aaac58fae7696c3cc22af70c3dd916c7a
 ---
 
 ## 概述
@@ -76,7 +76,7 @@ enum OH_AI_DeviceType
 | 枚举项 | 描述 |
 | --- | --- |
 | OH\_AI\_DEVICETYPE\_CPU = 0 | 设备类型是CPU。 |
-| OH\_AI\_DEVICETYPE\_GPU | Device type: GPU。预留选项，暂不支持。 |
+| OH\_AI\_DEVICETYPE\_GPU | 设备类型是GPU。预留选项，暂不支持。 |
 | OH\_AI\_DEVICETYPE\_KIRIN\_NPU | 设备类型是麒麟NPU。预留选项，暂不支持。 |
 | OH\_AI\_DEVICETYPE\_NNRT = 60 | 设备类型是NNRt。 |
 | OH\_AI\_DEVICETYPE\_INVALID = 100 | 设备类型无效。 |

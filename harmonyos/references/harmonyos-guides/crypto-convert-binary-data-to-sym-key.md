@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 指定二进制数据转换对称密钥(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定二进制数据转换对称密钥(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:28+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:1453178b6257962fb002258617f8760c87cf3a57a2e77609c78acdef405cb69d
+scraped_at: 2026-12-01T17:19:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4aa1fa09a6b30ed1a22dd93d079c91097bd0be4cd86fbb0d5f4ea1d37d820e34
 ---
 
 以3DES和HMAC为例，根据指定的对称密钥二进制数据，生成对称密钥对象（SymKey），即将外部或存储的二进制数据转换为算法库的密钥对象，该对象可用于后续的加解密等操作。
@@ -34,27 +34,32 @@ content_hash: sha256:1453178b6257962fb002258617f8760c87cf3a57a2e77609c78acdef405
     return { data: keyMaterial };
   }
 
-  function testConvertSymKey() {
-    // 创建SymKeyGenerator实例
-    let symKeyGenerator = cryptoFramework.createSymKeyGenerator('3DES192');
-    // 根据指定的数据生成对称密钥
-    let keyMaterialBlob = genKeyMaterialBlob();
-    try {
-      symKeyGenerator.convertKey(keyMaterialBlob, (error, key) => {
-        if (error) { // 如果业务逻辑执行失败，则callback的第一个参数返回错误信息，即异步抛出异常
-          let e: BusinessError = error as BusinessError;
-          console.error(`convertKey failed: errCode: ${e.code}, message: ${e.message}`);
-          return;
-        }
-        console.info('key algName: ' + key.algName);
-        console.info('key format: ' + key.format);
-        let encodedKey = key.getEncoded(); // 获取对称密钥的二进制数据，并以字节数组形式输出。长度为24字节
-        console.info('key getEncoded hex: ' + encodedKey.data);
-      })
-    } catch (error) { // 参数检查发现错误立即抛出异常
-      let e: BusinessError = error as BusinessError;
-      console.error(`convertKey failed: errCode: ${e.code}, message: ${e.message}`);
-    }
+  function testConvertSymKey(): Promise<void> {
+    return new Promise<void>((resolve, reject) => {
+      // 创建SymKeyGenerator实例
+      let symKeyGenerator = cryptoFramework.createSymKeyGenerator('3DES192');
+      // 根据指定的数据生成对称密钥
+      let keyMaterialBlob = genKeyMaterialBlob();
+      try {
+        symKeyGenerator.convertKey(keyMaterialBlob, (error, key) => {
+          if (error) { // 如果业务逻辑执行失败，则callback的第一个参数返回错误信息，即异步抛出异常
+            let e: BusinessError = error as BusinessError;
+            console.error(`convertKey failed: errCode: ${e.code}, message: ${e.message}`);
+            // ...
+            return;
+          }
+          console.info('key algName: ' + key.algName);
+          console.info('key format: ' + key.format);
+          let encodedKey = key.getEncoded(); // 获取对称密钥的二进制数据，并以字节数组形式输出。长度为24字节
+          console.info('key getEncoded hex: ' + encodedKey.data);
+          resolve();
+        })
+      } catch (error) { // 参数检查发现错误立即抛出异常
+        let e: BusinessError = error as BusinessError;
+        console.error(`convertKey failed: errCode: ${e.code}, message: ${e.message}`);
+        // ...
+      }
+    });
   }
   ```
 * 同步方法（调用方法[convertKeySync](../harmonyos-references/js-apis-cryptoframework.md#convertkeysync12)）：
@@ -73,11 +78,12 @@ content_hash: sha256:1453178b6257962fb002258617f8760c87cf3a57a2e77609c78acdef405
   }
 
   function testConvertSymKey() {
-    // 创建SymKeyGenerator实例
-    let symKeyGenerator = cryptoFramework.createSymKeyGenerator('3DES192');
-    // 根据指定的数据生成对称密钥
-    let keyMaterialBlob = genKeyMaterialBlob();
+
     try {
+      // 创建SymKeyGenerator实例
+      let symKeyGenerator = cryptoFramework.createSymKeyGenerator('3DES192');
+      // 根据指定的数据生成对称密钥
+      let keyMaterialBlob = genKeyMaterialBlob();
       let key = symKeyGenerator.convertKeySync(keyMaterialBlob);
       console.info('key algName: ' + key.algName);
       console.info('key format: ' + key.format);
@@ -86,6 +92,7 @@ content_hash: sha256:1453178b6257962fb002258617f8760c87cf3a57a2e77609c78acdef405
     } catch (error) { // 参数检查发现错误立即抛出异常
       let e: BusinessError = error as BusinessError;
       console.error(`convertKeySync failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -120,6 +127,7 @@ content_hash: sha256:1453178b6257962fb002258617f8760c87cf3a57a2e77609c78acdef405
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -144,6 +152,7 @@ content_hash: sha256:1453178b6257962fb002258617f8760c87cf3a57a2e77609c78acdef405
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-mem-leak-d
 title: 内存泄漏类问题检测方法概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 资源泄漏类问题检测 > 内存泄漏类问题检测方法 > 内存泄漏类问题检测方法概述
 category: best-practices
-scraped_at: 2026-10-29T08:03:24+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:1058c5fa97f448bdc80e238228541f830edf0c78b944a91c8ad5dd12fda8e598
+scraped_at: 2026-12-01T17:27:10+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:a1d517b205221b00bb96435edc5770426cc814d8ea5b95933411c93574bcc833
 ---
 
 ## 概述
@@ -78,13 +78,13 @@ content_hash: sha256:1058c5fa97f448bdc80e238228541f830edf0c78b944a91c8ad5dd12fda
 
    针对某些特定对象，如果生命周期结束后，理论上就能被GC，如果发现即使GC后该对象仍然存在这种情况，就可以判定为泄漏。这种泄漏检测方法比较精准，直接就能告知泄漏对象是谁，而无需像前面两种方法那样，需要从快照文件中自行分析泄漏对象是谁。
 
-   接口请参考：[@ohos.hiviewdfx.jsLeakWatcher (js泄露检测)](../harmonyos-references/js-apis-jsleakwatcher.md)，目前建议仅在开发态使用。
+   接口请参考：[@ohos.hiviewdfx.jsLeakWatcher (ArkTS泄漏检测)](../harmonyos-references/js-apis-jsleakwatcher.md)，目前建议仅在开发态使用。
 
 ### Native内存
 
 目前在开发过程中用于检测native内存泄漏的主要方法是使用DevEco Studio的Profiler插件，特别是其Allocation模板功能。该工具能够通过hook malloc、free、mmap等函数来分析内存占用等问题。对于能够稳定复现的问题，可以直接使用该工具连接终端设备，复现问题后抓取日志进行分析。
 
-业界也有类似[libmemunreachable方案](https://android.googlesource.com/platform/system/memory/libmemunreachable/+/main/README.md)，其检测原理主要基于可达性算法和标记 - 清除垃圾回收器思想，从定义的GC Root节点沿着内存中的引用关系进行遍历，如果能查找到，则认为根可达，即正在被使用；反之，如果堆中的某个内存块无法从 GC Root节点遍历到，那么该内存块就是不可达的，可能存在内存泄漏。这个方案往往要配合[malloc\_debug](https://android.googlesource.com/platform/bionic/+/master/libc/malloc_debug/README.md)一起使用。
+业界也有类似libmemunreachable方案，其检测原理主要基于可达性算法和标记 - 清除垃圾回收器思想，从定义的GC Root节点沿着内存中的引用关系进行遍历，如果能查找到，则认为根可达，即正在被使用；反之，如果堆中的某个内存块无法从 GC Root节点遍历到，那么该内存块就是不可达的，可能存在内存泄漏。这个方案往往要配合malloc\_debug一起使用。
 
 目前系统未采用此类方案，因为根据实际经验发现，此方法误报率比较高。
 

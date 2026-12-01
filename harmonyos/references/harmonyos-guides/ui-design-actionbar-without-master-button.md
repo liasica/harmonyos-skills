@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-act
 title: 设置无主按钮的组件
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 核心操作栏 > 设置无主按钮的组件
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:25+08:00
+scraped_at: 2026-12-01T17:19:35+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:c88be860b71e485584802702395e69ccfaab30966c8313770e243c13c4c3b2d3
+content_hash: sha256:5443bca69a821bfc5a5bafb6d022a8e7d09ae4baf08d67c7d19bb9d6595827f3
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:c88be860b71e485584802702395e69ccfaab30966c8313770e243c13c4c
 
 [HdsActionBar (操作栏)](../harmonyos-references/ui-design-hdsactionbar.md)组件支持多个按钮的样式。当应用开发者需要多个按钮并且没有主按钮，没有展开和收缩的动效时，可以通过设置左按钮和右按钮配置样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/UhvNqvVtS46kIQtkfU6ubg/zh-cn_image_0000002821837239.png?HW-CC-KV=V1&HW-CC-Date=20261121T011000Z&HW-CC-Expire=31536000000&HW-CC-Sign=04938A884CDB10121757168FC3CB4F524959A0A30F65D0A8869022E6A413A9BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ASw6AOECSTydlQvjo2HgZg/zh-cn_image_0000002798151966.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=A93AC3E8240272293D81E69D9B03DA8356AB4A49D4289BC27CA99C3817499DC7)
 
 ## 开发步骤
 

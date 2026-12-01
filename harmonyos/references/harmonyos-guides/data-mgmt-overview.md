@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-mgmt-ove
 title: ArkData简介
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > ArkData简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:55+08:00
+scraped_at: 2026-12-01T17:19:04+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:c2c1e683edd80ca9af39387d614666ce00514d4513c723ab059d43c4b2762cfc
+content_hash: sha256:55d6a6f30ba4458b9ea0029de2b7f8176d8fbba3e1763f3e9405e7735b0bc4eb
 ---
 
 ## 功能介绍
@@ -25,7 +25,7 @@ ArkData（方舟数据管理）为开发者提供数据存储、数据管理和�
 
 **图1** 数据管理架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/AoX7exAPRRieojfnwh0ETQ/zh-cn_image_0000002821836055.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T010931Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7536CF6A629E6EADEF6C6C450D1BA423AB2727F7CCBA8E2242BA63985DE1346)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/maFOb7_bTYeFuMj2oDJDZQ/zh-cn_image_0000002798150770.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091904Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AAA2D54B87EE9AB7D3F600FCA98166C9FCCE78E47D53790FDFC3345F65B51A3)
 
 * 用户首选项（Preferences）：提供了轻量级配置数据的持久化能力，并支持订阅数据变化的通知能力。不支持分布式同步，常用于保存应用配置信息、用户偏好设置等。
 * 键值型数据管理（KV-Store）：提供了键值型数据库的读写、加密、手动备份以及订阅通知能力。应用需要使用键值型数据库的分布式能力时，KV-Store会将同步请求发送给DatamgrService由其完成跨设备数据同步。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 创建ArkTS卡片
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > 创建ArkTS卡片
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:22+08:00
+scraped_at: 2026-12-01T17:19:32+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:700006c2ece6ca18783a97f0d0d9bb5c5ce4fb6708f62fdf244171fb56be6b10
+content_hash: sha256:be80a8926a7528e7cc4df2ca441608f93ece9c7d750964fc5010149ac521f59f
 ---
 
 ArkTS卡片有两种创建卡片包的方式。开发者在开发过程中任选其一即可。
@@ -24,7 +24,7 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
 
 在DevEco Studio中，选择创建Application或Atomic Service工程，这两种都支持创建卡片。工程创建指导具体请参考[创建一个新的工程](ide-create-new-project.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/EwJJtLUDStuJKhFzWjN2dw/zh-cn_image_0000002821757141.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB2642E913869E5A66A9138E7E9302A971A5012F1764F364B27BF0F5F4AE49D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/J7yXqm8CRVi8kqguoghj8A/zh-cn_image_0000002797991934.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=093B68DDBAA8D9425EF46C124E9D15783BE86473ADC5CCCA9614F16A5A1F426C)
 
 **说明** 
 
@@ -36,23 +36,23 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
 
 * 选中entry目录单击右键选择【New】->【Service Widget】->【Dynamic Widget】。在API 10及以上 Stage模型的工程中，开发者可通过Service Widget菜单直接选择创建动态卡片（Dynamic Widget）或静态卡片（Static Widget）。创建卡片后，也可在卡片的[form\_config.json配置文件](arkts-ui-widget-configuration.md#配置文件字段说明)中，通过isDynamic参数修改卡片类型：isDynamic置空或赋值为“true”，则该卡片为[动态卡片](arkts-form-overview.md#动态卡片)；isDynamic赋值为"false"，则该卡片为[静态卡片](arkts-form-overview.md#静态卡片)。静态卡片和动态卡片切换之后用户交互实现也需要修改，具体参考ArkTS卡片概述中的[动态卡片](arkts-form-overview.md#动态卡片)和[静态卡片](arkts-form-overview.md#静态卡片)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/8nNzsuB0TrKSpwv1Gl9hYg/zh-cn_image_0000002793037204.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D4A43B2E90F8EE68C7861BFC6A7AE8C9878E0409BEDCF8915911C3EB0CD203F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/yNntSaW9Q_K9WkvQvt2Bqw/zh-cn_image_0000002826631805.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=71ACD5A8CE2BC9440BCE7E2F89E5F556B009D06E3944914EC6DE1171FB9E561A)
 * 选择模板后，点击【Next】。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Uc42Ly6PQ0iFdOYnRWd8Nw/zh-cn_image_0000002792877234.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEE35E5B79657DB01198FA47D650CA165513D2F05C9E0A56D5A20A46D28F0ACA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/ZjOQ_3j8RKiD3LGUsB68JQ/zh-cn_image_0000002826511865.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=4535FAD0E3908F39F37878CD874FD1E6B704B86697A033FB46FEB6D06D3A9AD6)
 * 在选择卡片的开发语言类型（Language）时，选择ArkTS选项。选择卡片支持的外观规格（Support dimension）时，选择期望的卡片尺寸，然后选择默认的外观规格（Default dimension），最后点击“Finish”，即可完成ArkTS卡片创建。详细的卡片外观规格可参考[form\_config.json](arkts-ui-widget-configuration.md#配置文件字段说明)配置文件，后续也可以在form\_config.json配置文件中修改卡片规格。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Dq6GOAtpSLSz5TMnS92AZw/zh-cn_image_0000002821837141.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA31471D05F2BF651658064413AB731F344B88A112390AA222AC890FD7963C81)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/aIMjAm7uRCapxnlfrs3Cbw/zh-cn_image_0000002798151866.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66B4CC3CE793E660251E632A9F769A2AA985B0BB63E2376B6C2D6F5746757E2)
 
   建议根据实际使用场景命名卡片名称，ArkTS卡片创建完成后，工程中会新增如下卡片相关文件：卡片生命周期管理文件（EntryFormAbility.ets）、卡片页面文件（WidgetCard.ets）和卡片配置文件（form\_config.json）。填写卡片配置之后点击【Finish】。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/rwx_WXU9RwKAYo9MCiHpWQ/zh-cn_image_0000002821757143.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=204CED4CB7DF199D3A95991900DD0994CDC2F34C682F9650060879CA09663572)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/a3SiY2qpSKW9yvyt0OsmkA/zh-cn_image_0000002797991938.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5ECD82039289673579741D31B4B829DF284EEB2F465266F54E27A92D9F5459)
 
 ### 工程结构介绍
 
 **图1** ArkTS卡片工程目录、相关模块
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/A6yXrqvLSmuv60f9T1Ui9A/zh-cn_image_0000002793037206.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A0411A903B72EE5DD24D96B746B1EDCF238CD95389FC6673AC0CE57213C31C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/0Qcxsv8sQyiPQp9jjNfocQ/zh-cn_image_0000002826631807.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=99469C2464E3439339A06018A1140B3B207F66A0A2A4341693CFA77556E1514C)
 
 * [FormExtensionAbility](../harmonyos-references/js-apis-app-form-formextensionability.md)：卡片扩展模块，提供卡片创建、销毁、刷新等生命周期回调。
 * [FormExtensionContext](../harmonyos-references/js-apis-inner-application-formextensioncontext.md)：FormExtensionAbility的上下文环境，提供FormExtensionAbility具有的接口和能力。
@@ -76,7 +76,7 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
 
 在DevEco Studio中，选择创建Application或Atomic Service工程，这两种都支持创建卡片。工程创建指导具体请参考[创建一个新的工程](ide-create-new-project.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/5pIy3Qe-TxWrCO2ksWAyeA/zh-cn_image_0000002821757141.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=B131660E42E3151F2AD09B36E3F9E88BBFA3EF425B8E1A50299455153BDC991F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/_IuzkhdeQViMqgo09UjHrQ/zh-cn_image_0000002797991934.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=4203C641441DE934467D0D2B0E795384A3E4FAE4C484F81386469C3DA029076E)
 
 **说明** 
 
@@ -86,13 +86,13 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
 
 * 选中entry目录单击右键选择【New】->【Service Widget】->【Dynamic Widget(Standalone)】。在Service Widget菜单可直接选择创建独立包的动态卡片（Dynamic Widget(standalone)）或静态卡片（Static Widget(standalone)）。创建服务卡片后，也可以在卡片的[form\_config.json配置文件](arkts-ui-widget-configuration.md#配置文件字段说明)中，通过isDynamic参数修改卡片类型：isDynamic置空或赋值为“true”，则该卡片为[动态卡片](arkts-form-overview.md#动态卡片)；isDynamic赋值为"false"，则该卡片为[静态卡片](arkts-form-overview.md#静态卡片)。静态卡片和动态卡片切换之后用户交互实现也需要修改，具体参考ArkTS卡片概述中的[动态卡片](arkts-form-overview.md#动态卡片)和[静态卡片](arkts-form-overview.md#静态卡片)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Rdkp7m9DTNeKBkj2ACcZzQ/zh-cn_image_0000002792877236.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C21AE3097245BB69E309E18870B613EE43F8C427F09312E6456A5B4553399D0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/HyF7hwtWSI-oerqoRAHvDQ/zh-cn_image_0000002826511867.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=E966F12BF79577A9CF3A0EEDCF592A3827E1C1CC286FE37ACFB6E9F2CF379CFC)
 * 选择模板后，点击【Next】。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/pgjrtgvKRoK9yRNkpgr9jg/zh-cn_image_0000002792877234.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=0773A7A13C55E40BE9E264DE7BBF02240C8F65E48D5BCBEBFDCDE184E388962D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/cnbZhKy2QSeaccTgNmi9EA/zh-cn_image_0000002826511865.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=028E4158ABE0F153F7604132C8F041513CBAC91CFFDD36FC860FF61E37FA92F5)
 * 填写卡片配置之后点击【Finish】。卡片创建成功后，entry包中包含应用和卡片后端能力；library包中包含卡片UI侧能力。entry模块下的module.json5配置文件中的formWidgetModule字段需关联library模块，library模块下的module.json5配置文件中的formExtensionModule字段需关联entry模块，以实现卡片包和应用包相互关联。创建完成后，会自动生成配置文件并配置，后续也可以按照[卡片配置文件](arkts-ui-widget-configuration.md)修改配置。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/3Oq7QEoNTgaYiUj3dkeM5w/zh-cn_image_0000002821837143.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF577EAED66CDC686E6C68A5CCF98D5F71FEEBB04AF35B75A642C299E6C9BF49)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FpmVOMdNQMWnxmbVG4ZEag/zh-cn_image_0000002798151868.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=4102E050D5B711D05AA63B9A01325DC1EFF69199B005382E37A92C064AA249F4)
 
 ### 工程结构介绍
 
@@ -100,7 +100,7 @@ ArkTS卡片创建完成，在开发卡片过程中，支持对卡片进行[实�
 
 **图2** 独立卡片包工程目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/4i2ZgyBGSPqFcv5jyW5SMg/zh-cn_image_0000002821757145.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=99DCA11DD86EECD4F69E083F7820FE963DBD7B2B1EE30B4FF3EBCD863C056355)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/D09Fu6Q2QaWWvFe7teFpIw/zh-cn_image_0000002797991940.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A5A82671909759FF62485BCA3ACE2B62FC6D5D076769D6B0E542AEBCE92848)
 
 **说明** 
 

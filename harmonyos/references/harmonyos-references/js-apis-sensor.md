@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.sensor (传感器)"
 breadcrumb: API参考 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > ArkTS API > @ohos.sensor (传感器)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:13+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:805df19a25b73ae8d8e5df50cce371e1dfdef3b2c91989d798d070be532d7818
+scraped_at: 2026-12-01T17:25:01+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9e2fc06b7aca6c88c6b49ba67e38b01542e264302627e2e8cc1a905cc9b91a97
 ---
 
 @ohos.sensor 模块是鸿蒙操作系统提供的传感器服务模块，属于 SensorServiceKit。该模块为开发者提供了统一的传感器数据访问能力，涵盖设备上各类物理传感器的数据订阅、查询以及传感器算法计算。
@@ -6304,7 +6304,7 @@ try {
   }
 } catch(error) {
     let e: BusinessError = error as BusinessError;
-    console.error(`Failed to get singleSensor . Code: ${e.code}, message: ${e.message}`);
+    console.error(`Failed to get list of sensors. Code: ${e.code}, message: ${e.message}`);
 }
 ```
 
@@ -6331,7 +6331,7 @@ getSingleSensor(type: SensorId, callback: AsyncCallback<Sensor>): void
 | --- | --- |
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | 14500101 | Service exception.Possible causes:1. Sensor hdf service exception;2. Sensor service ipc exception;3. Sensor data channel exception. |
-| 14500102 | The sensor is not supported by the device. [since 12] |
+| 14500102 | The sensor is not supported by the device.  适用版本：12+ |
 
 **示例**：
 
@@ -6390,7 +6390,7 @@ getSingleSensor(type: SensorId): Promise<Sensor>
 | --- | --- |
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | 14500101 | Service exception.Possible causes:1. Sensor hdf service exception;2. Sensor service ipc exception;3. Sensor data channel exception. |
-| 14500102 | The sensor is not supported by the device. [since 12] |
+| 14500102 | The sensor is not supported by the device.  适用版本：12+ |
 
 **示例**：
 

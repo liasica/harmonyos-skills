@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 实现游戏伴随
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏伴随服务 > 实现游戏伴随
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:13+08:00
+scraped_at: 2026-12-01T17:20:24+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:0092d84edd207a8dc8b8a02957108b7978f16a7aa0952c36d7b46c70af6d35cd
+content_hash: sha256:023d127aa2e7e5939dc21b83f46da9c38661287d34deea2e0f5b32fc2f703dc1
 ---
 
 从API版本26.0.0开始，新增游戏伴随服务。游戏伴随服务为游戏陪玩类的应用提供游戏应用状态感知、游戏应用截图等基础能力。
@@ -20,7 +20,7 @@ content_hash: sha256:0092d84edd207a8dc8b8a02957108b7978f16a7aa0952c36d7b46c70af6
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/MiwR7zl7RXensYwt8F844w/zh-cn_image_0000002821837737.png?HW-CC-KV=V1&HW-CC-Date=20261121T011047Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C6CC4DCE7B426096408550F09F1F25A28897EC8840235DF739D0EF0249719CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/bv1OVmOEQpKA2Ozfh4ceqQ/zh-cn_image_0000002798152468.png?HW-CC-KV=V1&HW-CC-Date=20261201T092024Z&HW-CC-Expire=31536000000&HW-CC-Sign=6733A58ABFDCD8F178BB63BDC8BE351DFBE2632C0AB018594BF7AC78D0811B23)
 
 1. 用户启动游戏陪玩类应用。
 2. 用户启动游戏。

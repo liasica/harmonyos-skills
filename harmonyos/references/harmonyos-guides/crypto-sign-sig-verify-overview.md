@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sign-s
 title: 签名验签
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:26+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:3f45527c1c64d28c9b08f0027ff5c9c7415dda903d014a791eadb42072ba3ea3
+scraped_at: 2026-12-01T17:19:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6b4516c84784e90b40d780fa982e4477500914c50cc917e436c65f49be060f18
 ---
 
 当需要判断接收的数据是否被篡改、数据是否为指定对象发送的数据时，可以使用签名验签操作。
@@ -120,7 +120,7 @@ RSA签名验签时，摘要算法输出的长度，需要小于RSA的密钥长�
 
 ### 获取/设置PSS填充模式的参数
 
-当前支持RSA使用PSS填充模式时，获取、设置相关参数，“√”表示支持对获取或设置该参数。
+当前支持RSA使用PSS填充模式时，获取、设置相关参数，“√”表示支持获取或设置该参数。
 
 | PSS参数 | 枚举值 | 获取 | 设置 |
 | --- | --- | --- | --- |
@@ -146,10 +146,6 @@ RSA仅签名时，对待签名数据有长度要求：
 2. PKCS1填充模式，设置任意摘要算法，待签名的数据必须是对应的摘要数据。
 3. NoPadding不设置填充模式，NoHash不设置摘要算法，待签名的数据长度需要等于RSA密钥字节长度，且其数值小于RSA模数。
 
-**说明** 
-
-从API版本26.0.0开始，支持OnlyVerify模式。
-
 | 非对称密钥类型 | 填充模式 | 摘要算法 | 签名/验签模式 | API版本 |
 | --- | --- | --- | --- | --- |
 | RSA512 | PKCS1 | [NoHash|MD5|SHA1|SHA224|SHA256] | OnlySign/OnlyVerify | 12+ |
@@ -163,6 +159,10 @@ RSA仅签名时，对待签名数据有长度要求：
 | RSA | PKCS1 | 符合长度要求的摘要算法 | OnlySign/OnlyVerify | 12+ |
 
 如表中最后一行所示，为兼容由密钥参数生成的密钥，RSA签名/验签在输入密钥类型时可不指定位数（即使用RSA）。此时算法规格是否支持，以签名/验签初始化时传入密钥的实际位数为准。例如，使用RSA|PKCS1|SHA384时，若初始化传入的是RSA512密钥，则因不满足长度约束，不支持该规格。
+
+**说明** 
+
+从API版本26.0.0开始，支持OnlyVerify模式。
 
 ### PSS模式下的OnlySign/OnlyVerify
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: IFAA
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > ArkTS API错误码 > IFAA
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:44+08:00
-doc_updated_at: 2026-07-28
-content_hash: sha256:bc88325db342f68c206c2b9dd74e8f85e579296629e78394c485ad8c8398f2d1
+scraped_at: 2026-12-01T17:24:03+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:79a9469b440ccdf9080b67b13b9a3d76462f3b8bf059c62ef6338354c9c371f8
 ---
 
 **说明** 
@@ -30,6 +30,7 @@ System Interruption.
 
 1. 重启系统。
 2. 重试操作。
+3. 若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
 
 ## 1006100002 服务异常
 
@@ -47,6 +48,6 @@ IFAA服务异常。
 
 **处理步骤**
 
-1 重试操作。
-
-2 重启系统，重试操作。
+1. 重试操作。
+2. 若重试持续失败，重启设备后再次尝试。
+3. 若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/obtaining-tar
 title: 获取目标应用的URL信息
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定应用 > 获取目标应用的URL信息
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:53+08:00
+scraped_at: 2026-12-01T17:19:01+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e439969d16630fe52308cffafe7ad355d880cf9474e26bd5ebbb21272d30bf4e
+content_hash: sha256:fbedac9753874307e5c8f71d70faeeada6ecf4c9b01e7410d5a476edacbd8f45
 ---
 
 ## 场景介绍
@@ -188,4 +188,4 @@ content_hash: sha256:e439969d16630fe52308cffafe7ad355d880cf9474e26bd5ebbb21272d3
 
    **图1** 拉起目标应用演示
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7MfuD7mDT1SgMxD-SotXiQ/zh-cn_image_0000002793036092.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0FDFE5F2D3C1997729C05DD3113BADAA310ECC29C7F19D95CF60172E125F38D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/v0Gyd6g0SseExQWvNcnjDg/zh-cn_image_0000002826630683.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091900Z&HW-CC-Expire=31536000000&HW-CC-Sign=0788E6C6A2316CA12A7802D3F0C59C726CE27FD3BC75324587D4776FAB0FF484)

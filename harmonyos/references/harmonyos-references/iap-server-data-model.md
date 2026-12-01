@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-serve
 title: 数据类型说明
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 数据类型说明
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:22+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8afdd97364e8185e1ee33f98e87e9629e6eb0f69a3ec0e3fd0a85a69d36db15d
+scraped_at: 2026-12-01T17:26:20+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f776a5c7ab4ddf4c6feb49b623bc152cbce869188b9e8f67f4cc8dae0a9382ab
 ---
 
 ## PurchaseOrderPayload
@@ -20,7 +20,7 @@ content_hash: sha256:8afdd97364e8185e1ee33f98e87e9629e6eb0f69a3ec0e3fd0a85a69d36
 | applicationId | 是 | String | 应用ID，获取方式参见[配置应用身份信息](../harmonyos-guides/iap-config-app-identity-info.md)。 |
 | productId | 是 | String | 商品ID。 |
 | productType | 是 | String | 商品类型。具体取值如下：  0：消耗型商品  1：非消耗型商品  2：自动续期订阅商品  3：非续期订阅商品 |
-| quantity | 否 | Long | 购买的商品数量。仅适用于消耗型商品和非续期订阅型商品的批量购买场景。  一次请求数量不超过10个。  **说明：** 如果开发者使用了quantity参数以支持商品的批量购买，则需要在发货时校验下单的商品数量和最终发货商品数量是否一致，避免造成漏发、多发的情况。  **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。  **起始版本：** 5.0.3(15) |
+| quantity | 否 | Long | 购买的商品数量。仅适用于消耗型商品和非续期订阅型商品的批量购买场景。  一次请求数量范围为[1,10]。  **说明：** 如果开发者使用了quantity参数以支持商品的批量购买，则需要在发货时校验下单的商品数量和最终发货商品数量是否一致，避免造成漏发、多发的情况。  **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。  **起始版本：** 5.0.3(15) |
 | purchaseTime | 是 | Long | 购买时间，UTC时间戳，以毫秒为单位。  如果没有完成购买，则没有值。 |
 | finishStatus | 否 | String | 发货状态。具体取值如下：  1：已发货  2：未发货 |
 | needFinish | 否 | Boolean | 是否需要确认发货，完成购买。具体取值如下：  - true：必须确认发货，完成购买  - false：可选确认发货，完成购买 |

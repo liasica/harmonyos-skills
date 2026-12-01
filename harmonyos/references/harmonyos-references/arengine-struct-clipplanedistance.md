@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-
 title: AREngine_ClipPlaneDistance
 breadcrumb: API参考 > 图形 > AR Engine（AR引擎服务） > C API > 头文件和结构体 > 结构体 > AREngine_ClipPlaneDistance
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:40+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:1deda74297a6e1c3f76b773836f1f325010339d0e3cb3d05a2b11168830b8647
+scraped_at: 2026-12-01T17:25:47+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:989f90196c8b7be33e30d4b70d6f690051fd25c7bb99631e0a996c8b41902719
 ---
 
 ## 概述
@@ -26,8 +26,8 @@ content_hash: sha256:1deda74297a6e1c3f76b773836f1f325010339d0e3cb3d05a2b11168830
 
 | 名称 | 描述 |
 | --- | --- |
-| float [near](arengine-struct-clipplanedistance.md#near) | OpenGL近裁剪平面距离，以m为单位。 |
-| float [far](arengine-struct-clipplanedistance.md#far) | OpenGL远裁剪平面距离，以m为单位。 |
+| float [near](arengine-struct-clipplanedistance.md#near) | OpenGL近裁剪平面距离，单位为米（m）。 |
+| float [far](arengine-struct-clipplanedistance.md#far) | OpenGL远裁剪平面距离，单位为米（m）。 |
 
 ## 结构体成员变量说明
 
@@ -39,7 +39,7 @@ float AREngine_ClipPlaneDistance::far
 
 **描述**
 
-OpenGL远裁剪平面距离，以m为单位。
+OpenGL远裁剪平面距离，单位为米（m）。
 
 ### near
 
@@ -49,4 +49,4 @@ float AREngine_ClipPlaneDistance::near
 
 **描述**
 
-OpenGL近裁剪平面距离，以m为单位。
+OpenGL近裁剪平面距离，单位为米（m）。

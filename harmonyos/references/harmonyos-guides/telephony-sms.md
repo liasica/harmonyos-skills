@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/telephony-sms
 title: 短信服务
 breadcrumb: 指南 > 系统 > 网络 > Telephony Kit（蜂窝通信服务） > 短信服务
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:38+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:f2488a241fdb5232e363db507196d6efeaf1ffeb1db66d3977ec75d9acc266e4
+scraped_at: 2026-12-01T17:19:53+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4a2fe5e8e4474b6a3d4d24c2363bb5def4f9713e339c04c7c831523bbbb965f9
 ---
 
 ## 场景介绍
@@ -58,13 +58,12 @@ import { common, Want } from '@kit.AbilityKit';
 
 const MMS_BUNDLE_NAME = "com.ohos.mms";
 const MMS_ABILITY_NAME = "com.ohos.mms.MainAbility";
-const MMS_ENTITIES = "entity.system.home";
 
 export class Contact {
     contactsName: string;
-    telephone: number;
+    telephone: string;
 
-    constructor(contactsName: string, telephone: number) {
+    constructor(contactsName: string, telephone: string) {
         this.contactsName = contactsName;
         this.telephone = telephone;
     }
@@ -77,11 +76,11 @@ struct JumpMessage {
 
     startMMSAbilityExplicit() {
         // 这里完善联系人和号码；姓名主要是通过手机号来查询实际联系人名称，因此这种方式还是以手机号码为主。
-        let params: Array<Object> = [new Contact("张三", 133XXXXXXXX)];
+        let params: Array<Object> = [new Contact('张三', '13333333333')];
 
         let want: Want = {
-            bundleName: "com.ohos.mms",
-            abilityName: "com.ohos.mms.MainAbility",
+            bundleName: MMS_BUNDLE_NAME,
+            abilityName: MMS_ABILITY_NAME,
             parameters: {
                 contactObjects: JSON.stringify(params), // 开启混淆后，contactsName和telephone可能被混淆，建议在-keep-property-name保留属性名称
                 pageFlag: "conversation",

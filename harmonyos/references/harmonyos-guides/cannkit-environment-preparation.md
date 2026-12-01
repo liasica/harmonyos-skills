@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-envir
 title: 环境准备
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 环境准备
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:41+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b4c008b8f471cb7a6f4c8c4cacc6368b7c33bdc20aa269156753b29775590164
+scraped_at: 2026-12-01T17:20:54+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5ed355f358d98bb6460f6b814c14ff49ff257bbe04aaf620242ad74210518d2e
 ---
 
 进行环境准备前，你需要了解如下基本概念，以便更好的理解后续操作。
@@ -19,7 +19,7 @@ content_hash: sha256:b4c008b8f471cb7a6f4c8c4cacc6368b7c33bdc20aa269156753b297755
 
   开发运行环境需要满足以下要求：
 
-  + ubuntu版本不低于22.04，ubuntu架构为x86\_64， python版本不低于3.7，gcc/g++版本不低于7.3.0。
+  + ubuntu版本不低于22.04，ubuntu架构为x86\_64，python版本不低于3.7，gcc/g++版本不低于7.3.0。
   + 设备连接与调试参考[hdc](hdc.md)。
 
 进行自定义算子开发前，请参考完成[环境准备](https://gitcode.com/cann/cann-recipes-harmony-infer/blob/master/docs/quick_install.md)。

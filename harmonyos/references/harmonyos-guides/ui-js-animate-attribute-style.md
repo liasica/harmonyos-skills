@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-animate
 title: 属性样式动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 动效开发指导 > CSS动画 > 属性样式动画
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:14+08:00
+scraped_at: 2026-12-01T17:19:24+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:b8cdda653271b7bbcdcfdc1fb89c036feac72af48d6694fd969b670a30099a1d
+content_hash: sha256:80f284c738f62176ee9a2ba1a53972f111f1b2434355c6ee171245ba3bc48a6d
 ---
 
 在关键帧（Keyframes）中动态设置父组件的width和height，实现组件变大缩小。子组件设置scale属性使父子组件同时缩放，再设置opacity实现父子组件的显示与隐藏。
@@ -88,7 +88,7 @@ text {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LXcGkH4fTMSpJIOUrKR9Ow/zh-cn_image_0000002821836967.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D2994865BB09F146EA36DEE024AD0941C3E8997AC5B02F582E9711070B30EC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/mOhfjXS9Qw2NQqLD2IhTcg/zh-cn_image_0000002798151686.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=4236613FFE4D5413BD9E247841830371D087C84C1722252F9C74D162AD5AFA83)
 
 **说明** 
 

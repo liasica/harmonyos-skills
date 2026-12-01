@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 网络质量评估
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 网络质量 > 网络质量评估
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:36+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:5b3913e4c8c077323dec7d2e1f88f0d62757dd6330cfefcf53bfd75cca04de10
+scraped_at: 2026-12-01T17:19:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:be7a8d1a5d2d9936c0563eb80865be6c4a48e608ab70af16703207db6e078bdb
 ---
 
 ## 场景介绍
@@ -51,16 +51,21 @@ content_hash: sha256:5b3913e4c8c077323dec7d2e1f88f0d62757dd6330cfefcf53bfd75cca0
          });
        }
      });
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```
-3. 当应用业务流程结束，去订阅的方式取消监听网络质量评估信息。
+3. 当应用业务流程结束，取消订阅网络质量评估信息。
 
    ```typescript
    try {
      netQuality.off('netQosChange');
+     // ...
    } catch (err) {
-     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     const error: BusinessError = err as BusinessError;
+     console.error(`Failed to unregister netQosChange callback, code is ${error.code}, message is ${error.message}`);
+     // ...
    }
    ```

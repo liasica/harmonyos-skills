@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/os-new-feat
 title: OS新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 26.0.0 > OS平台能力 > OS新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:55+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a5c83e4f83ecb71be435e15675d35f4a0e919432e076bf553ef207bf674f8f6a
+scraped_at: 2026-12-01T17:17:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a545a4e8a816ca2dc8b1d8c0ae497453a9da95d03e86bc0322f299c12877823c
 ---
 
 ## 26.0.0 Release新增和增强特性
@@ -80,7 +80,7 @@ JS Crash检测新增支持NativeModuleErrorInfo，可记录最早的20条so加�
 
 ### AppGallery Kit
 
-* 新增支持暂停下载任务。（[指南-ArkTS](../harmonyos-guides/store-moduleinstall_arkts.md#暂停下载任务)、[ArkTS API参考](../harmonyos-references/store-moduleinstallmanager.md#moduleinstallmanagerpausetask)、[指南-C](../harmonyos-guides/store-moduleinstall_c.md#暂停下载任务)、[C API参考](../harmonyos-references/store-c-moduleinstall.md#hms_moduleinstall_pausetask)）
+* 新增支持暂停下载任务。（[指南-ArkTS](../harmonyos-guides/store-moduleinstall_arkts.md#暂停下载任务)、[ArkTS API参考](../harmonyos-references/store-moduleinstallmanager.md#moduleinstallmanagerpausetask)、[指南-C](../harmonyos-guides/store-moduleinstall_c.md#暂停下载任务)、[C API参考](../doccenter-references/api/store-c-moduleinstall.md#hms_moduleinstall_pausetaskdeprecated)）
 * 新增支持Car设备，涉及的能力包括：应用归因服务、隐私管理服务、图标管理服务、应用市场推荐、产品特性按需分发、生态查询、应用市场更新。（[指南](../harmonyos-guides/store-introduction.md#支持的设备)）
 
 ### ArkData
@@ -456,8 +456,8 @@ JSVM新增支持从外部内存创建ArrayBuffer对象。（[API参考](../harmo
 
 ### Scan Kit
 
-* 新增支持查询当前设备是否支持默认界面扫码。（[API参考](../harmonyos-references/scan-scancore.md#isdefaultscansupported)）
-* 新增支持查询当前设备是否支持自定义界面扫码。（[API参考](../harmonyos-references/scan-scancore.md#iscustomscansupported)）
+* 新增支持查询当前设备是否支持默认界面扫码。（[API参考](../doccenter-references/api/scan-scancore.md#scancoreisdefaultscansupported)）
+* 新增支持查询当前设备是否支持自定义界面扫码。（[API参考](../doccenter-references/api/scan-scancore.md#scancoreiscustomscansupported)）
 
 ### Scenario Fusion Kit
 

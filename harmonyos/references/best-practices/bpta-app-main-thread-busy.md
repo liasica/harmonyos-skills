@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-t
 title: 应用主线程繁忙故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 应用冻屏故障模式说明 > 应用主线程繁忙故障模式说明
 category: best-practices
-scraped_at: 2026-11-24T12:47:56+08:00
+scraped_at: 2026-12-01T17:27:12+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:9b9e1e6c02dd87bd5cb90afb46cadc7ac355b90f877bbc800db818bdd9d3f858
+content_hash: sha256:47668cd6c8e8d7ae59e77e212cbf286c74a4c6c30105d6190e5469f01a359f86
 ---
 
 ## 概述
@@ -123,7 +123,7 @@ ld-musl-aarch64.so.1
 
    证据3：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/CvRXOiLZS_WB13We7GN0CA/zh-cn_image_0000002673735603.png?HW-CC-KV=V1&HW-CC-Date=20261124T044755Z&HW-CC-Expire=31536000000&HW-CC-Sign=246A6402F25834FB518960CC67F6DAAB4A767A79D6EF74B4C2084BF1379B1E48 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/VoXYBuOCTDSUVeakwfH4Nw/zh-cn_image_0000002673735603.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=897748DEADDCB18F77243866D954A00C8DAD3F21169734268BACCDBC4D538265 "点击放大")
 
    代码中创建了多个子线程，并且子线程中循环竞争锁资源，导致主线程繁忙。
 
@@ -237,7 +237,7 @@ WriteBinder
 
    证据3：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1UwCAIBZQC2x3GvzTEzZww/zh-cn_image_0000002643575820.png?HW-CC-KV=V1&HW-CC-Date=20261124T044755Z&HW-CC-Expire=31536000000&HW-CC-Sign=A77B782792EE7FD7E0C5BAF4A58B98778CA599332A137B055833F7513EC03B09 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/35M4uTyUSCKAV_eJUQF2sQ/zh-cn_image_0000002643575820.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E44ABF4960ED56E0E5713723C9216EACCC883375447D7FCA2125BC951B1ADBB "点击放大")
 
    业务中循环调用系统音频服务接口导致主线程繁忙。
 
@@ -347,7 +347,7 @@ ld-musl-aarch64.so.1
 
    证据3：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/jEBiUlt6R2KLr532TzUIfg/zh-cn_image_0000002643415866.png?HW-CC-KV=V1&HW-CC-Date=20261124T044755Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D4EED22127B5E9083EA8D94DF42A3FC2CF7E949D1B9D63ECDD4B464DC5EA88B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/WEN8yywFQZ2ZQQqzgk48wA/zh-cn_image_0000002643415866.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=9339EB0211BAD2632C45DD954652DF51E70184F7FE3F3F8D416ACAB2F2CCB56D "点击放大")
 
    业务中循环进行文件读写操作导致主线程繁忙。
 
@@ -457,7 +457,7 @@ libace\_compatible.z.so
 
    证据3：故障栈帧关联的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/o7_41UqcTe67Zp6Q5uA_Fg/zh-cn_image_0000002673575733.png?HW-CC-KV=V1&HW-CC-Date=20261124T044755Z&HW-CC-Expire=31536000000&HW-CC-Sign=63BC92BECC33120CFDDC3DF815CE0C767DDFB121EACE77C40B5BD64E234BED50 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/VBqpzQcDT62McR5_0Ujw3g/zh-cn_image_0000002673575733.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=246C3EF019C5CF4C82C92189F4308B0B7E773E7BEA8E61537B96E7F419F05B8E "点击放大")
 
    业务中循环刷新Text组件导致主线程繁忙。
 
@@ -553,7 +553,7 @@ libace\_compatible.z.so
 
    证据3：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/NtnqKuyuSlOmfLYIQ2kFuw/zh-cn_image_0000002673735605.png?HW-CC-KV=V1&HW-CC-Date=20261124T044755Z&HW-CC-Expire=31536000000&HW-CC-Sign=C89295040B5AFD7684E4D9AF316D93BD0B845CB3F47749C36EE372E77D1211A2 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/zh8Fh1WMQjWHhnsTPWzXdQ/zh-cn_image_0000002673735605.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DBCA09F4CD17F8E2BD3939587C6388D6C684EEDA3CFF488F97B76E0D128D62 "点击放大")
 
    业务中循环处理计算任务导致主线程繁忙。
 
@@ -632,7 +632,7 @@ libace\_compatible.z.so
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/qEvy-8T2QEWdPQisomnyxQ/zh-cn_image_0000002643575824.png?HW-CC-KV=V1&HW-CC-Date=20261124T044755Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F848FF3CA4DD887523407D4E30B3ABB7A5C9E744513A1140B0CD6051027D3F0 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wgpXgn8LQFuVQPWkG6iaAQ/zh-cn_image_0000002643575824.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA0350A62EE3EF0A826802FBFE13EDA1888C662F99594719E22789965CF159A5 "点击放大")
 
    业务中循环处理多个不同类型的耗时子任务导致主线程繁忙。
 

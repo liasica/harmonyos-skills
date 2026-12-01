@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rc2-sy
 title: 使用RC2对称密钥（CBC模式）加解密(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用RC2对称密钥（CBC模式）加解密(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:29+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:a63845363f8e515b8c67e3fe5b955fae886cb9c8803b894f53efb151849e7c02
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c5a153ac7faa0db999d1d6d3eed5d9a6d931560d89db642753f921a114df054a
 ---
 
 从API版本26.0.0开始，算法库支持RC2对称密钥加解密。
@@ -32,6 +32,7 @@ content_hash: sha256:a63845363f8e515b8c67e3fe5b955fae886cb9c8803b894f53efb151849
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateRandom(len: number) {
     let rand = cryptoFramework.createRandom();
@@ -87,9 +88,12 @@ content_hash: sha256:a63845363f8e515b8c67e3fe5b955fae886cb9c8803b894f53efb151849
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed');
+        // ...
       }
     } catch (error) {
-      console.error(`RC2 CBC failed: errCode: ${error.code}, message: ${error.message}`);
+      let e: BusinessError = error as BusinessError;
+      console.error(`RC2 CBC failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -98,6 +102,7 @@ content_hash: sha256:a63845363f8e515b8c67e3fe5b955fae886cb9c8803b894f53efb151849
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateRandom(len: number) {
     let rand = cryptoFramework.createRandom();
@@ -153,9 +158,12 @@ content_hash: sha256:a63845363f8e515b8c67e3fe5b955fae886cb9c8803b894f53efb151849
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed.');
+        // ...
       }
     } catch (error) {
-      console.error(`RC2 CBC failed: errCode: ${error.code}, message: ${error.message}`);
+      let e: BusinessError = error as BusinessError;
+      console.error(`RC2 CBC failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

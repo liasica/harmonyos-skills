@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 通行密钥
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > ArkTS API错误码 > 通行密钥
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:52+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:291b2d410fb3d20315d771ad5363cafbf0ada6ddf988d9663bfa704873e5f7f6
+scraped_at: 2026-12-01T17:24:03+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:342e3de84c51b0b1be8cd9b4fad7754fb4d7420a17bda88904bfe7278f4e44bd
 ---
 
 **说明** 
@@ -138,6 +138,7 @@ Unknown error.
 
 1. 重试当前操作。
 2. 若重试持续失败，重启设备后再次尝试。
+3. 若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
 
 ## 1021300008 约束条件错误
 
@@ -409,3 +410,4 @@ Other error.
 
 1. 重试当前操作。
 2. 若重试持续失败，重启设备后再次尝试。
+3. 若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。

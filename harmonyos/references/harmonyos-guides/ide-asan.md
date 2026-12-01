@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-asan
 title: 使用ASan检测内存错误
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 日志与故障分析 > 故障分析 > 使用ASan检测内存错误
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:40+08:00
+scraped_at: 2026-12-01T17:21:18+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:8569a617f99b3751cd80c02cdd281c16ce8500ac906a2a526b3d16cef5edd859
+content_hash: sha256:a8e0674d523b72c1cdf90df91ea7f96a47ac3751f6a6647fdb693b6d87b7fffc
 ---
 
 为追求C/C++的极致性能，编译器和OS(Windows/Linux/Mac)运行框架不会对内存操作进行安全检测。针对该场景，DevEco Studio集成ASan（Address-Sanitizer）为开发者提供面向C/C++的地址越界检测能力，并通过FaultLog展示错误的堆栈详情及导致错误的代码行。关于ASan的检测原理请参考[ASan检测原理](../best-practices/bpta-stability-address-sanitizer-principle.md#section159561141247)。
@@ -23,10 +23,10 @@ content_hash: sha256:8569a617f99b3751cd80c02cdd281c16ce8500ac906a2a526b3d16cef5e
 
 1. 点击**Run > Edit Configurations >** **Diagnostics**，勾选**Address Sanitizer**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/PglQ9hiUSc-ra0mgoYqXAQ/zh-cn_image_0000002808766633.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=518D374649E1D905BEA7F89EA0CAF5707C25F85ACDE0E30FB9C02B07A3BC69B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/LeMZKiWvTM-xkGIlIkKBcQ/zh-cn_image_0000002821823221.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C8C6F7289A6FB0EEAD5B62A6B413560A843D3F3FC4AEAB6AC07647470016C0)
 2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS\_ENABLE\_ASAN=ON”，表示以ASan模式编译so文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/kUJFKd93Th-wCeGxVYOKFQ/zh-cn_image_0000002808766635.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5364BDBBE7DC1E9DB36995F6BD1525F6949D866134E411874DE7E8FD1E3A8E6C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/IppdRmhfSR6PL_2sUx1gWg/zh-cn_image_0000002793023276.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1E7E760916E5A419D503DF4888A1A34A0E007ED7998800D6D4F542B60C09EAB)
 
 ### 方式二
 
@@ -36,7 +36,7 @@ content_hash: sha256:8569a617f99b3751cd80c02cdd281c16ce8500ac906a2a526b3d16cef5e
     "asanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/nG1HNLMtQT2pYvdYLp90YA/zh-cn_image_0000002808886717.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D283834BCC9D5E73C0B5143C47378E568F871BD193B9E04FB27DE1C354870CA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/u6atWykYQ1y6kXnHKgX0ww/zh-cn_image_0000002792863318.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC8B42009E261ADEAB647B444FB76455B21022F29C282A1F4D3F08B679606FE7)
 2. 设置模块级构建ASan插桩。
 
    在需要开启ASan的模块中，通过添加构建参数开启ASan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
@@ -45,7 +45,7 @@ content_hash: sha256:8569a617f99b3751cd80c02cdd281c16ce8500ac906a2a526b3d16cef5e
    "arguments": "-DOHOS_ENABLE_ASAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/588enX1dRk2ivLPkDHyAPA/zh-cn_image_0000002808886715.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=89CCCB1672DB9A08571D0C0ECF2EF3537B51F34682C2389BD7164D51E950A350)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/q9RPM8DoSfGoOFW7dpcDZQ/zh-cn_image_0000002793023280.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EBA4D4C7DD3234680DF0BCD86910CE52DA5157EA4B2D686F2B24E24F3214FCF)
 
    **说明** 
 
@@ -60,4 +60,4 @@ ASAN\_OPTIONS用于在运行时配置ASan的行为，包括设置检测级别、
 1. 运行或调试当前应用。
 2. 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。日志中各字段的说明请参考[ASan日志规格](address-sanitizer-guidelines.md#asan日志规格)，异常检测类型请参考[ASan异常检测类型](../best-practices/bpta-stability-asan-detection.md#section12508111110451)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ftXXBFU0SleRLIhNITAnoA/zh-cn_image_0000002808886713.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=50418C334A0602E044835238DDCE26CF5D0269A3A727DD268C673C1C30E14538)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/eTWXZ58hS8eTxx3LWX3FaA/zh-cn_image_0000002821743223.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=143380A109AC55B6C44B8F109B835FE1DD771AC04A728CE30F9F459C2EFB8B43)

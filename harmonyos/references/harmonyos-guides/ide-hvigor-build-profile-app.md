@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-bu
 title: 工程级build-profile.json5文件
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 配置文件 > 工程级build-profile.json5文件
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bf82cada673b45bc6d5b76d4730966003438256bead3af91ee37baf777f382a3
+scraped_at: 2026-12-01T17:21:21+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1e5888ea609f1a2434cc13d7793bbf9bc8b0c3db4478130fc82881aad31e0230
 ---
 
 ## 配置文件结构
@@ -74,6 +74,7 @@ app
             └── workers
         └── nativeLib
             └── filter
+                └── include
                 └── excludes
                 └── pickFirsts
                 └── pickLasts

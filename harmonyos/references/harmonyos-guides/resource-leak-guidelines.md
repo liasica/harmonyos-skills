@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak
 title: Resource Leak（资源泄漏）检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > Resource Leak（资源泄漏）检测
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:52+08:00
-doc_updated_at: 2026-10-26
-content_hash: sha256:b887a63fc717a433a5035bf719616d8317d2375e67dea80136a09200d4065615
+scraped_at: 2026-12-01T17:20:01+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:50096f122cc533bc8bf3dee2011d56581afe58f27adc3b83d80d6c06269d8cff
 ---
 
 ## 简介
@@ -18,13 +18,13 @@ content_hash: sha256:b887a63fc717a433a5035bf719616d8317d2375e67dea80136a09200d40
 
 ## 实现原理
 
-资源泄漏具体检测方式如下：
+系统会周期性检测进程的资源使用情况，当某项资源用量超过对应阈值时，会生成相应的维测日志并落盘到data/log/reliability/resource\_leak/目录。开发者在开发过程中排查资源泄漏问题时，可在设备的该目录下查看是否存在对应进程的资源泄漏维测日志。资源泄漏具体检测方式如下：
 
 | 泄漏类型 | 检测机制 |
 | --- | --- |
-| 句柄泄漏（FD\_LEAK） | 每隔60s遍历一次进程，获取进程fd句柄总数，超过**阈值（5000个）** 时抓取详细句柄信息，同步上报泄漏。 |
-| 线程泄漏（THREAD\_LEAK） | 每隔60s遍历一次进程，获取进程的总线程数，超过**阈值（700个）** 时抓取详细线程名信息，同步上报泄漏。 |
-| 内存泄漏（MEMORY\_LEAK） - JS泄漏（JS\_LEAK） | 虚拟机内部进行插桩，当**堆内存的使用率超过85%**或者**触发OOM时**会抓取heapdump，同步上报该故障。 |
+| 句柄泄漏（FD\_LEAK） | 每隔60s遍历一次进程，获取进程fd句柄总数，超过**阈值（5000个）** 时抓取详细句柄信息。 |
+| 线程泄漏（THREAD\_LEAK） | 每隔60s遍历一次进程，获取进程的总线程数，超过**阈值（700个）** 时抓取详细线程名信息。 |
+| 内存泄漏（MEMORY\_LEAK） - JS泄漏（JS\_LEAK） | 虚拟机内部进行插桩，当**堆内存的使用率超过85%**或者**触发OOM时**会抓取heapdump。 |
 | 内存泄漏（MEMORY\_LEAK） - native内存泄漏（PSS\_MEMORY） | 以应用进程平均动态峰值内存作为基线，以200s作为基准，当**动态内存峰值超过基线值2倍时，判定泄漏，同时触发管控。** |
 | 内存泄漏（MEMORY\_LEAK） - ASHMEM/DMA（ION）/GPU等内存泄漏（KERNEL\_MEMORY） | 基于ASHMEM/DMA(ION)/GPU的基线值，超过基线值时会判定泄漏，同步抓取维测信息。 |
 
@@ -40,9 +40,23 @@ content_hash: sha256:b887a63fc717a433a5035bf719616d8317d2375e67dea80136a09200d40
 4. 管控是指当系统判定应用发生泄漏后，主动终止泄漏应用的行为。
 5. 在资源泄漏资料中，DMA、ION、dmaheap、dmabuf 可理解为同一种内存类型，不作强区分。本篇文档均采用DMA(ION)统一表达。
 
+如果开发者希望借助[事件订阅](../doccenter-capabilities/hiappevent.md)感知应用是否发生资源泄漏故障，可以订阅[资源泄漏事件](../doccenter-capabilities/resource-leak-events.md)。系统会在以下场景通过HiAppEvent通知应用：
+
+| 泄漏类型 | HiAppEvent触发条件 |
+| --- | --- |
+| 句柄泄漏（FD\_LEAK） | 应用进程申请句柄总数超过**20000个**。 |
+| 线程泄漏（THREAD\_LEAK） | 应用进程的线程总数超过**1000个**。 |
+| 内存泄漏（MEMORY\_LEAK） - JS泄漏（JS\_LEAK） | 应用进程**发生OOM**。 |
+| 内存泄漏（MEMORY\_LEAK） - native内存泄漏（PSS\_MEMORY） | 应用进程的**动态内存峰值超过基线值2倍**。 |
+| 内存泄漏（MEMORY\_LEAK） - ASHMEM/DMA（ION）/GPU等内存泄漏（KERNEL\_MEMORY） | 应用进程的ASHMEM/DMA（ION）/GPU内存占用**峰值超过系统基线**。 |
+
+**说明** 
+
+内存泄漏基线会随着应用和系统版本迭代变更，如果开发者希望主动构造内存泄漏场景以验证[资源泄漏事件](../doccenter-capabilities/resource-leak-events.md)订阅效果，推荐开发者注入对应内存至整机RAM的1/3。
+
 资源泄漏内核管控方式如下：
 
-从HarmonyOS 6.1.0开始，应用资源申请过快或前台泄漏导致整机资源不足，比如单应用快速申请（RSS、DMA（ION）、GPU内存）超过阈值，导致整机出现低内存，系统会对应用进行管控，同步提供部分基础的RESOURCE\_OVERLIMIT维测信息。
+从HarmonyOS 6.1.0开始，应用资源申请过快或前台泄漏导致整机资源不足，比如单应用快速申请（RSS、DMA（ION）、GPU内存）超过阈值，导致整机出现低内存，系统会对应用进行管控，同步通过[资源泄漏事件](../doccenter-capabilities/resource-leak-events.md)通知应用并提供部分基础的RESOURCE\_OVERLIMIT维测信息。
 
 **说明** 
 
@@ -78,7 +92,7 @@ content_hash: sha256:b887a63fc717a433a5035bf719616d8317d2375e67dea80136a09200d40
 
   DevEco Studio的profiler模块提供[Allocation](ide-insight-session-allocations-memory.md)（获取native调用栈profiler）和 **[Snapshot](ide-arkts-memory-leak-analysis.md)** （获取JS层heapdump）两种采集方式：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/w0ogp656SUmBBxaph21XZA/zh-cn_image_0000002792877518.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3923B2EE48D9EA30B3AE78BA90023C69307A4B467B96168307779B11906A7B9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/aNXcKcNGTb6ygCcc8cthaw/zh-cn_image_0000002826512151.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2B5ABC9C88FA3ECDE1E3AED6F6A4EDD8FF295EDFECE57157A0DE12362DD2F5C)
 * 方式三：通过HiAppEvent接口订阅。
 
   HiAppEvent对外提供故障订阅接口，可以订阅各类故障打点，详见[HiAppEvent介绍](hiappevent-intro.md)，其中资源泄漏的订阅方式详见[资源泄漏事件介绍](hiappevent-watcher-resourceleak-events.md)。资源泄漏故障日志存于/data/storage/el2/log/resourcelimit/路径，日志名统一为RESOURCE\_OVERLIMIT\_[TIMESTAMP]\_[PID].log，可根据日志内容区分文件类型。
@@ -386,6 +400,23 @@ summary: 879
 * 日志文件需要将后缀名修改为.rawheap文件，再通过[translator工具](rawheap-translator.md)转换为.heapsnapshot文件，通过DevEco Studio或浏览器打开展示，详情见[Snapshot离线导入](ide-snapshot-basic-operations.md#section6760173514388)。
 * API14后，需要将日志文件后缀名修改为.rawheap后，将其导入DevEco Studio并展示，详情见[Raw Heap离线导入](ide-snapshot-basic-operations.md#section6760173514388)。
 
+从API版本26.0.1开始，系统会根据商用版本中应用发生JS\_LEAK的概率，随机抓取JS内存泄漏日志。若开发者不希望系统自动抓取，可通过以下方式关闭：
+
+在AppScope/app.json5文件中配置如下环境变量
+
+```text
+"appEnvironments": [
+  {
+    "name": "DFX_ARKTS_SNAPSHOT",
+    "value": "disable"
+  },
+]
+```
+
+**说明** 
+
+此关闭方式仅影响系统侧的主动采集，不影响开发者通过hiappevent订阅JS内存泄漏日志，包括应用灰度等订阅方式。
+
 ### JS泄漏聚类规则
 
 应用程序在同一或不同版本上、不同时间产生的泄漏问题可能为同一原因，开发者可以从故障日志中提取故障特征，根据故障特征将多份故障日志进行聚类，以提高泄漏问题的分析效率。
@@ -595,7 +626,7 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
 * 检测到泄漏后抓取**15min内的进程内存trace**，可将日志如下图通过Open File加载到DevEco Studio进行解析。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/UIyxn0opRMGvSiVzYHs7cw/zh-cn_image_0000002821837425.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=6829EAE14423CB4DA23264195EC3531C8236F94B20E150841A6DF29840836F13)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/eDbeMLocRkmx1JyPbHp4hQ/zh-cn_image_0000002798152152.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=14A995790A32AFD6D7F0F85E86FC7BD73D4141FE8C4129F1CC2D6EC616C5C207)
 
   **注意** 
 
@@ -604,7 +635,7 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
   点击Call Trees可以查看抓取进程的调用栈，筛选“Created & Existing”，根据没有释放的内存占比排序，展开可查看详细进程调用信息，优先排查内存占用较高的堆栈。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/9amBQzOyRGW5ffJ31Q1caA/zh-cn_image_0000002821757427.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F3A843B0E0AC11CDE1400C7004A9CEF2613D61564DE8CB959A2ECAE0BF3F707)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/DgINwwfqQEOIWK0UaH3H_g/zh-cn_image_0000002797992226.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB8958ABF9566D802B9BA63FEEF8456953861801DEBE5594767F6CEA9150A1F)
 
   **说明** 
 
@@ -613,7 +644,7 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
   同样选择“Created & Existing”，表示在hook抓取内存申请未释放的。长度越长代表在剩余内存中占用越多，优先排查。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/aOPj3PoTQZKxW8foavsP5g/zh-cn_image_0000002793037490.png?HW-CC-KV=V1&HW-CC-Date=20261121T011023Z&HW-CC-Expire=31536000000&HW-CC-Sign=10AF7CDC0D37C36B4F21286ADAEF2DB0A470CC8FB68C121C69E7D9C60C244296)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/VqStUnvYQ1OkNePqLTEVUg/zh-cn_image_0000002826632093.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=C701E44E4799FEFBC300F62C31093244E53B9AD030950851A748901B2CE8A9D0)
 
 ### native泄漏聚类规则
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-display-o
 title: 设置地图元素压盖顺序
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 设置地图元素压盖顺序
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:59ba30e376730470e9e897e61feadbf9b91d6df9bd450c6a9b923a9f03a5efc6
+scraped_at: 2026-12-01T17:20:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:62b53c541531f91cf1b8fea110b7eae2f72826f48873d546c2a5010ae0c4b5e2
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:59ba30e376730470e9e897e61feadbf9b91d6df9bd450c6a9b923a9f03a
 
 设置地图元素的显示顺序，按照从低到高排列，即后面的地图元素会压盖前面的地图元素。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/UgcIH3-cTV2QE4dbMr1obw/zh-cn_image_0000002793038134.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011104Z&HW-CC-Expire=31536000000&HW-CC-Sign=83CAE1F0DE984BC821E41E2D71A9341785D00E98B603D67059CE8A6BB65C450F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/p-l0EdSgQ0KHssTyxXd4Kg/zh-cn_image_0000002826512797.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092041Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68F2FD304F79B3556245BEB910F56464C531A50615D14679CC5BA8868D9CFDB "点击放大")
 
 **表1** 地图元素类型压盖顺序
 

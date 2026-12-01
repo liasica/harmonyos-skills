@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_asym_key.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_asym_key.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5be8b4b51162502e44012fae4b8c47bb9c4a44674c35b70e7009f54e1c5f6ca6
+scraped_at: 2026-12-01T17:23:57+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:69efeb00d3acb23f6cb39faa33044376938c38b538b2b92d143ac30af2c52228
 ---
 
 ## 概述
@@ -202,7 +202,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char *algoName, OH_Cryp
 
 | 参数项 | 描述 |
 | --- | --- |
-| const char \*algoName | [in] 非对称密钥算法名称，不能为NULL。取值如下：  - 从API version 12开始支持RSA系列："RSA512"、"RSA768"、"RSA1024"、"RSA2048"、"RSA3072"、"RSA4096"、"RSA8192"。支持多素数格式，示例："RSA1024|PRIMES\_3"、"RSA4096|PRIMES\_4"、"RSA8192|PRIMES\_5"。  - 从API version 12开始支持ECC系列："ECC224"、"ECC256"、"ECC384"、"ECC521"。  - 从API version 12开始支持ECC BrainPool系列："ECC\_BrainPoolP160r1"、"ECC\_BrainPoolP160t1"、"ECC\_BrainPoolP192r1"、"ECC\_BrainPoolP192t1"、"ECC\_BrainPoolP224r1"、"ECC\_BrainPoolP224t1"、"ECC\_BrainPoolP256r1"、"ECC\_BrainPoolP256t1"、"ECC\_BrainPoolP320r1"、"ECC\_BrainPoolP320t1"、"ECC\_BrainPoolP384r1"、"ECC\_BrainPoolP384t1"、"ECC\_BrainPoolP512r1"、"ECC\_BrainPoolP512t1"。  - 从API version 12开始支持"SM2\_256"、"Ed25519"、"X25519"。  - 从API version 12开始支持DSA系列："DSA1024"、"DSA2048"、"DSA3072"。  - 从API version 12开始支持DH系列："DH\_modp1536"、"DH\_modp2048"、"DH\_modp3072"、"DH\_modp4096"、"DH\_modp6144"、"DH\_modp8192"、"DH\_ffdhe2048"、"DH\_ffdhe3072"、"DH\_ffdhe4096"、"DH\_ffdhe6144"、"DH\_ffdhe8192"。  - 从API version 14开始支持"ECC\_Secp256k1"。  - 从API版本26.0.0开始支持"ECC192"。 |
+| const char \*algoName | [in] 非对称密钥算法名称，不能为NULL。取值如下：  - 从API版本12开始支持RSA系列："RSA512"、"RSA768"、"RSA1024"、"RSA2048"、"RSA3072"、"RSA4096"、"RSA8192"。支持多素数格式，示例："RSA1024|PRIMES\_3"、"RSA4096|PRIMES\_4"、"RSA8192|PRIMES\_5"。  - 从API版本12开始支持ECC系列："ECC224"、"ECC256"、"ECC384"、"ECC521"。  - 从API版本12开始支持ECC BrainPool系列："ECC\_BrainPoolP160r1"、"ECC\_BrainPoolP160t1"、"ECC\_BrainPoolP192r1"、"ECC\_BrainPoolP192t1"、"ECC\_BrainPoolP224r1"、"ECC\_BrainPoolP224t1"、"ECC\_BrainPoolP256r1"、"ECC\_BrainPoolP256t1"、"ECC\_BrainPoolP320r1"、"ECC\_BrainPoolP320t1"、"ECC\_BrainPoolP384r1"、"ECC\_BrainPoolP384t1"、"ECC\_BrainPoolP512r1"、"ECC\_BrainPoolP512t1"。  - 从API版本12开始支持"SM2\_256"、"Ed25519"、"X25519"。  - 从API版本12开始支持DSA系列："DSA1024"、"DSA2048"、"DSA3072"。  - 从API版本12开始支持DH系列："DH\_modp1536"、"DH\_modp2048"、"DH\_modp3072"、"DH\_modp4096"、"DH\_modp6144"、"DH\_modp8192"、"DH\_ffdhe2048"、"DH\_ffdhe3072"、"DH\_ffdhe4096"、"DH\_ffdhe6144"、"DH\_ffdhe8192"。  - 从API版本14开始支持"ECC\_Secp256k1"。  - 从API版本26.0.0开始支持"ECC192"。 |
 | [OH\_CryptoAsymKeyGenerator](capi-cryptoasymkeyapi-oh-cryptoasymkeygenerator.md) \*\*ctx | [out] 指向非对称密钥生成器指针的指针。ctx不能为NULL，\*ctx必须为NULL。 |
 
 **返回：**
@@ -402,7 +402,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingTy
 | --- | --- |
 | [OH\_CryptoPubKey](capi-cryptoasymkeyapi-oh-cryptopubkey.md) \*key | [in] 公钥。不能为NULL。 |
 | [Crypto\_EncodingType](capi-crypto-asym-key-h.md#crypto_encodingtype) type | [in] 编码类型。 |
-| const char \*encodingStandard | [in] 编码标准，支持"X509"。不能为NULL。 |
+| const char \*encodingStandard | [in] 编码标准，支持"X509"或"PKCS1"。只有RSA密钥才支持"PKCS1"。 |
 | [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] 指向用于存储编码结果的Crypto\_DataBlob结构体的指针。不能为NULL。调用前需将out初始化为{0}，不要预分配out->data内存。 |
 
 **返回：**
@@ -670,7 +670,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_Create(const char *algoName, CryptoAsymKe
 
 | 参数项 | 描述 |
 | --- | --- |
-| const char \*algoName | [in] 非对称密钥规格算法名称，不能为NULL。取值如下：  - 从API version 20开始支持"RSA"、"ECC"、"DSA"、"SM2"、"Ed25519"、"X25519"、"DH"。 |
+| const char \*algoName | [in] 非对称密钥规格算法名称，不能为NULL。取值如下：  - 从API版本20开始支持"RSA"、"ECC"、"DSA"、"SM2"、"Ed25519"、"X25519"、"DH"。 |
 | [CryptoAsymKeySpec\_Type](capi-crypto-asym-key-h.md#cryptoasymkeyspec_type) type | [in] 非对称密钥规格类型。 |
 | [OH\_CryptoAsymKeySpec](capi-cryptoasymkeyapi-oh-cryptoasymkeyspec.md) \*\*spec | [out] 指向非对称密钥规格指针的指针。spec不能为NULL，\*spec必须为NULL。 |
 

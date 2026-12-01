@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-e
 title: "@ohos.enterprise.EnterpriseAdminExtensionAbility (企业设备管理扩展能力)"
 breadcrumb: API参考 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > ArkTS API > @ohos.enterprise.EnterpriseAdminExtensionAbility (企业设备管理扩展能力)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:07+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:666b810b88d61d50152ca6dcba642700c0d445e48115ec8c58134f66d3642d30
+scraped_at: 2026-12-01T17:24:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8454983ed7f85bb553ea3628cc96dcb137be10f09d3a2afed70d173609e6372c
 ---
 
 本模块提供[企业设备管理扩展能力](../harmonyos-guides/mdm-kit-term.md#enterpriseadminextensionability企业设备管理扩展能力)，是企业设备管理应用的核心组件。
@@ -1064,7 +1064,7 @@ export default class EnterpriseAdminAbility extends EnterpriseAdminExtensionAbil
 
 onUnmountExternalStorageDevice(deviceInfo: common.ExternalStorageDeviceInfo): void
 
-外置存储设备插入事件回调。通过[usbManager.setExternalStorageInterceptEnable](js-apis-enterprise-usbmanager.md#usbmanagersetexternalstorageinterceptenable)接口开启外置存储设备拦截后，当有外置存储设备插入时，系统会通过该回调将插入的外置存储设备信息上报给开启了该拦截的设备管理应用。仅当插入的外置存储设备类型为[DiskType](js-apis-enterprise-common.md#disktype)枚举所列的三种类型（SD卡、U盘、光盘）时，才会触发该回调进行上报。
+外置存储设备插入事件回调。无需注册，通过[usbManager.setExternalStorageInterceptEnable](js-apis-enterprise-usbmanager.md#usbmanagersetexternalstorageinterceptenable)接口开启外置存储设备拦截后，当有外置存储设备插入时，系统会通过该回调将插入的外置存储设备信息上报给开启了该拦截的设备管理应用。仅当插入的外置存储设备类型为[DiskType](js-apis-enterprise-common.md#disktype)枚举所列的三种类型（SD卡、U盘、光盘）时，才会触发该回调进行上报。
 
 **起始版本：** 26.0.1
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-voip
 title: 推送应用内通话消息
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 推送场景化消息 > 推送应用内通话消息
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:20:46+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:b51a8679eb6f35b8456cfe44afaeeaed4c1a28820c8c4a6b153865f8d6160e3f
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 资源泄漏事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 资源泄漏事件 > 资源泄漏事件介绍
 category: harmonyos-guides
-scraped_at: 2026-09-24T06:50:13+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:6ead78b973b2527eb4d8d7a98a31514133c606dfaf45867bad032d6a65df5dc8
+scraped_at: 2026-12-01T17:20:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:98ae4ed93101ff5865ba21054181e853cf8173e84047d8202e42215a4842897f
 ---
 
 ## 简介
@@ -31,7 +31,7 @@ content_hash: sha256:6ead78b973b2527eb4d8d7a98a31514133c606dfaf45867bad032d6a65d
 
 | 接口名 | 描述 |
 | --- | --- |
-| setEventConfig(name: string, config: Record<string, ParamType>): Promise<void> | 设置资源泄漏日志规格参数，name应为资源泄漏事件名称常量hiappevent.event.RESOURCE\_OVERLIMIT。**仅支持JS内存泄漏类型。**  **说明**：从API version 20开始，支持该接口。 |
+| setEventConfig(name: string, config: Record<string, ParamType>): Promise<void> | 设置资源泄漏日志规格参数，name应为资源泄漏事件名称常量hiAppEvent.event.RESOURCE\_OVERLIMIT。**仅支持JS内存泄漏类型。**  **说明**：从API version 20开始，支持该接口。 |
 
 ### setEventConfig接口参数设置说明
 
@@ -62,7 +62,7 @@ hiAppEvent.setEventConfig(hiAppEvent.event.RESOURCE_OVERLIMIT, configParams);
 
 在同一个应用生命周期内，可以多次调用setEventConfig，以最后一次成功调用的值为准。
 
-开发者在调试以及自测试过程中，单日内触发OOM次数过多，可能会遇到无法收到hiappevent回传JS内存泄漏事件的情况，可以通过将系统时间往后调一天进行规避。
+开发者在调试以及自测试过程中，单日内触发OOM次数过多，可能会遇到无法收到hiAppEvent回传JS内存泄漏事件的情况，可以通过将系统时间往后调一天进行规避。
 
 ### configEventPolicy接口说明
 
@@ -120,7 +120,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 | fd | object | （resource\_type为fd专有）文件描述符信息，详见[fd字段说明](hiappevent-watcher-resourceleak-events.md#fd字段说明)。 |
 | thread | object | （resource\_type为thread专有）线程信息，详见[thread字段说明](hiappevent-watcher-resourceleak-events.md#thread字段说明)。 |
 | external\_log | string[] | 故障日志文件路径。**为避免目录空间超限（限制参考log\_over\_limit），导致新生成的日志文件写入失败，请在日志文件处理完后及时删除。** |
-| log\_over\_limit | boolean | 生成的故障日志文件与已存在的日志文件总大小是否超过2GB上限。true表示超过上限，日志写入失败；false表示未超过上限。 |
+| log\_over\_limit | boolean | 生成的故障日志文件与已存在的日志文件总大小是否超过2GB上限。true表示超过上限，日志写入失败；false表示未超过上限。若该字段未展示，说明本次泄漏不生成故障日志。 |
 | page\_switch\_log | string | 页面切换日志路径，日志介绍详见[页面切换日志](pageswitch-log.md)。  **说明**：从API version 24开始支持。 |
 
 ### resource\_type字段说明
@@ -129,6 +129,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 | --- | --- |
 | pss\_memory | pss内存泄漏。 |
 | rss\_memory | rss内存泄漏。  **说明**：从API版本26.0.0开始，支持该字段。 |
+| ashmem\_memory | ashmem内存泄漏。  **说明**：从API版本26.0.0开始，支持该字段。 |
 | ion\_memory | ion内存泄漏。  **说明**：从API version 20开始，支持该字段。 |
 | gpu\_memory | gpu内存泄漏。  **说明**：从API version 20开始，支持该字段。 |
 | js\_heap | JS内存泄漏。 |
@@ -148,7 +149,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 | sys\_avail\_mem | number | （resource\_type为pss\_memory、ion\_memory、gpu\_memory专有）可用内存大小，单位：KB。 |
 | sys\_total\_mem | number | （resource\_type为pss\_memory、ion\_memory、gpu\_memory专有）总内存大小，单位：KB。 |
 | limit\_size | number | （resource\_type为js\_heap专有）基线大小，单位：KB。 |
-| live\_object\_size | number | （resource\_type为js\_heap专有）实际使用内存大小，单位：KB。 |
+| live\_object\_size | number | （resource\_type为js\_heap专有）实际使用内存大小，单位：B。 |
 | rss\_detail | object | （resource\_type为rss\_memory）RSS内存详细分布信息，详见[detail字段说明](hiappevent-watcher-resourceleak-events.md#detail字段说明)。  **说明**：从API版本26.0.0开始，支持该字段。 |
 | pss\_detail | object | （resource\_type为pss\_memory）PSS内存详细分布信息，详见[detail字段说明](hiappevent-watcher-resourceleak-events.md#detail字段说明)。  **说明**：从API版本26.0.0开始，支持该字段。 |
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: AI辅助多设备应用开发
 breadcrumb: 最佳实践 > 一次开发，多端部署 > AI辅助多设备应用开发
 category: best-practices
-scraped_at: 2026-11-24T12:47:48+08:00
+scraped_at: 2026-12-01T17:27:03+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:e30a481cd0e5d4218a197dfb44b433b86697062a15af301763963a28649a6957
+content_hash: sha256:4f334c0150a68bc88fd0d01a0ebc05526f3307391168a7583077dda3943bc7ca
 ---
 
 ## 概述
@@ -63,7 +63,7 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 
 1、使用DevEco Code作为AI工具，启动DevEco Code并选择[Agent模式](../doccenter-deveco-studio/ide-deveco-code-agent.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/V1Za_4aHTFSmvv6O04BMrA/zh-cn_image_0000002789073558.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A85D5AB3F03D3F2714664F1373855E9BCF36B8443A0663E1C6D206140FA19E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/sXuoE53oRtuSWdZcbKIjGg/zh-cn_image_0000002789073558.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=34C76F0B284899B7A3F332FCC40C2FADB47472A15DD49D6239C289C68D993049)
 
 对于刚接触多设备适配的开发者，建议选择Build模式，通过自然语言描述需求，由入口Skill自动路由到对应的场景Skill进行处理，快速完成适配。
 
@@ -80,7 +80,7 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 
 具体放置流程可参考[创建自定义Skill](../doccenter-deveco-studio/ide-deveco-code-common-configure.md#section4684243316)，通过在DevEco Code对话框输入\*\*/skills\*\*可查看所有Skill，下图为多设备Skill配置成功的效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/cK7EQQmESaqzHP0ryx3R9Q/zh-cn_image_0000002818072971.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4303CF9CBCB1816D7CC96CCC608CF325894F3D55F279E6407E12D6FCBD433C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/wSwGoGp3Qveju8TJw0CHqw/zh-cn_image_0000002818072971.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DF8ADF8CE1B3AA29D045D7F0B6758AA7310C0529F1C9420F62ED6C2ECCF0DF5)
 
 3、在DevEco Code中用自然语言描述多设备适配需求。
 
@@ -92,19 +92,19 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 * 所有设备应当实现窗口沉浸，并合理避让顶部状态栏和底部导航条。
 * 所有设备应当选择合理的窗口旋转策略。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/MsRaqI4sRXeZEcRbv3Ip7g/zh-cn_image_0000002788913630.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3823B809197B268099A11E945E60FD7D56D556500DD050B61591E7E982AED7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/sRQZfXx9T2Sdbs5xNhIjoQ/zh-cn_image_0000002788913630.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CE32825E152777245AEB6FFDC1996399E1D524455884392519E620CD794F83C)
 
 4、由AI自动完成多端适配代码的编写与修改。
 
 入口Skill自动分析需求，判定适配阶段，路由到对应的场景Skill，由场景Skill结合源码完成适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Ya9hbMjRQXiel1e5P0C15Q/zh-cn_image_0000002817953045.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CCD57117CBCBE62CDF3BDB20EE65867E8DA999165FE28C0BC881F147FA49D9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/RGYd1A65SoWGMsolk3OUfQ/zh-cn_image_0000002817953045.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=076885FB3C6B7F997C147B1DC085B4C4F4C114B7FEE8E00523F90257D2ECD9C0)
 
 5、由AI自动执行多端适配测试并预返工。
 
 多端批量检测布局适配问题、编译问题、开合问题等，提前修复。涉及折叠屏开合的内容，会连接至多设备验证指南，对折叠态、展开态、三屏态、悬停态进行额外的布局适配验证。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Um06MAg4SbCxFSF0uIrvAg/zh-cn_image_0000002789073560.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FE06F3C0FD216388A7BAEF2F92C437325082E0F56C0A273DA8FE3D6953DC35E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/6jm8j_XFQnejvk60iNvOAg/zh-cn_image_0000002789073560.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0AABF7659B86A36F9A1380E464DDD8A76D8744AF0CC575D563FDE488CFC3DC0)
 
 ## 示例代码
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-carkey
 title: 查看车钥匙
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 数字车钥匙 > 开发场景 > 查看车钥匙
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:40+08:00
+scraped_at: 2026-12-01T17:20:50+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5c7271c6649b389c472c9226bb66047f0fbffdf1a8d5aa77ef844f482185bb76
+content_hash: sha256:3971cd44d81404665fc48b1c08b16b9794bdebf70616efe7fb0228781c6b09fb
 ---
 
 查询已开通车钥匙的状态并展示，用户可以点击跳转钱包车钥匙详情页，查看和使用更多功能。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/M9R0n8YaQ9SqnJQDALL8sw/zh-cn_image_0000002793038306.png?HW-CC-KV=V1&HW-CC-Date=20261121T011112Z&HW-CC-Expire=31536000000&HW-CC-Sign=54E88E221917B2B855211A8B6B493F7701D98BB5816640A85FDB97CC538F923A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/zqMspSV_R8SIK_fU4e-tXw/zh-cn_image_0000002826512971.png?HW-CC-KV=V1&HW-CC-Date=20261201T092050Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F1A0260F28E0333070CAF799EC23F7D8244B26C064349171102091892D6ED8)
 
 ## 客户端开发
 

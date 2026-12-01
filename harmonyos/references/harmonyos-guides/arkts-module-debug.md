@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-module-
 title: 模块化调试工具
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS模块化 > 模块化调试工具
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:59+08:00
+scraped_at: 2026-12-01T17:19:08+08:00
 doc_updated_at: 2026-08-03
-content_hash: sha256:f3d145873012785adaf765f17aceaa618c56bcdf9d1b9b98ad615de6951308d7
+content_hash: sha256:c20f7cfee2c95b0fcf3d326496ec2c437ab3741232267ff05ef941232536edae
 ---
 
 ArkTS运行时提供了多种模块化调试工具，帮助开发者快速定位和解决模块化相关问题。
@@ -196,26 +196,26 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](../AppGallery-co
 
    打开HiSmartPerf工具，进入游戏性能分析的CPU Trace页面。虽然标题是游戏性能分析，但分析场景并不仅限于游戏场景。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Z9Cbh_iOTVGqRaE3TyNR6w/zh-cn_image_0000002792876180.png?HW-CC-KV=V1&HW-CC-Date=20261121T011059Z&HW-CC-Expire=31536000000&HW-CC-Sign=90FF19170E261C66B064D6576CAC0D50C539FD445D51BDDCD1829002D2AB232C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/jFzjPMDIQOuG0-y1m2zPag/zh-cn_image_0000002826510799.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C15C9890CF6CA8DA50315DC0C18B24E095F8325C09D0B9B8DFB8A9A68C0258)
 2. 配置采集时间并开始采集
 
    采集完成后将提示文件回传，当文件较大时请耐心等待。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/_hseuUS6QgqIs3F3RVjHZw/zh-cn_image_0000002821836085.png?HW-CC-KV=V1&HW-CC-Date=20261121T011059Z&HW-CC-Expire=31536000000&HW-CC-Sign=E44E49606B04F00161C67461F8F20AAE44E4706C5DD2F5C4213D035004692116)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/sCveTzgfSE22aBP6vev6uQ/zh-cn_image_0000002798150802.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=A18832302890BBC20DFC7612C0A268ADB47FA510F2BADE1EC158A111DF9C951C)
 3. 打开trace文件并选择需要查看的应用
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/91OnT2QSRR-UPYQi_HqeMQ/zh-cn_image_0000002821756085.png?HW-CC-KV=V1&HW-CC-Date=20261121T011059Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFDBDEC876C0B9EC4C44215B4FDB572F7EA0A6325AA5A6B229717C64686D95CB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/jZKhBB69RPWcAGxjWYPWzQ/zh-cn_image_0000002797990870.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC60647EB20CAC5A6F263DB94D87A68C9813B58DCAB9F1B6858158BCC0F77FDD)
 
 ### trace文件分析
 
 实例化的文件以及so在SourceTextModule::Instantiate下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/nUrjy42yRU6GeTRX1RW3JA/zh-cn_image_0000002793036150.png?HW-CC-KV=V1&HW-CC-Date=20261121T011059Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACE0FAC7A2A77E92BF36908CF9DFCB895FC978A3A21A1EAAC5D2E872D53EB0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/z4Qms4ESR--z7FGUMX2eQg/zh-cn_image_0000002826630743.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8CC9293A6E9EF753E37BD4E860313C509D7614BEAE821CE04A3E637C4E8721C)
 
 执行的文件以及so在SourceTextModule::Evaluate下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/GxGnIUwvTEKkQvCg-a4I_g/zh-cn_image_0000002792876182.png?HW-CC-KV=V1&HW-CC-Date=20261121T011059Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AFF2C7C4FE0DA91D420DCE246FC5C0E9B7617D8B3A2602CBA264BF5208684DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/6uiq63SdQ_aelB3d-3tSlQ/zh-cn_image_0000002826510801.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=229705A249D5E7E0708F5CA3B91531B02BD8EB89155FDA2F77CDAB590556985B)
 
 选中需要分析的区域，会在下方生成表格。可以根据表格数据对耗时长的文件进行性能优化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/mMEun8A-RhuqgqzwvVN3Tg/zh-cn_image_0000002821836087.png?HW-CC-KV=V1&HW-CC-Date=20261121T011059Z&HW-CC-Expire=31536000000&HW-CC-Sign=D205C21DB8792CF589DA1D43CA48A33EC99D5F34BA628FE14B2C81414CFD0D06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/y0DkIyQST12jaXDTqEBWWA/zh-cn_image_0000002798150804.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=388C59B240FFE0AC88F07B98058F933668640C5879FEBA36FBF92F541624D0B5)

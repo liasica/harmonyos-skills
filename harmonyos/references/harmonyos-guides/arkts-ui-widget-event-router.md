@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 卡片跳转到应用页面（router事件）
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片页面交互 > 卡片跳转到应用页面（router事件）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:22+08:00
+scraped_at: 2026-12-01T17:19:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:da2314bb4b0b12fb60cb1b7cddf67da2064a692701e1022d0ae99af286d6c77b
+content_hash: sha256:eafb2907b00789b12e339a8eedff7bf7adc39ebfeee1cffbc6966d03eca0f464
 ---
 
 在动态卡片中使用[postCardAction](../harmonyos-references/js-apis-postcardaction.md#postcardaction-1)接口的router能力，能够快速拉起动态卡片提供方应用的指定UIAbility(页面)，因此UIAbility较多的应用往往会通过卡片提供不同的跳转按钮，实现一键直达的效果。例如相机卡片，卡片上提供拍照、录像等按钮，点击不同按钮将拉起相机应用的不同UIAbility，从而提升用户的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/eZirpTkhTo6oTmN02OZoBQ/zh-cn_image_0000002793037214.png?HW-CC-KV=V1&HW-CC-Date=20261121T010958Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A2713744BD5317A4D93C3740E24A7BD5934108DECCE32C4BE99CC77712B6BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/7OVg-TL3TQiDqUUTt8Vr5g/zh-cn_image_0000002826631815.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=169739D7FFA1DE5E8B35CD458E46E317C2839336EC6DBC0A1BC8A8BD49D2B10E)
 
 **说明** 
 
@@ -293,4 +293,4 @@ content_hash: sha256:da2314bb4b0b12fb60cb1b7cddf67da2064a692701e1022d0ae99af286d
 
 ## 运行效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Etd2oT8QQe-Z6FeaRlYcgQ/zh-cn_image_0000002792877244.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010958Z&HW-CC-Expire=31536000000&HW-CC-Sign=98DD0BD9A1C70B3B0010B0F17CFEBD99D99A9726205D8341EA4B50A769D64809)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YQIOfC9tSGSMlKd9hgG1EA/zh-cn_image_0000002826511875.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A41A2B75AC7D67CCFF876E67AF5410474B8DACEC4F2A7521571FD4A7EF5D4E)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/request_user_
 title: 请求用户授权
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 请求用户授权
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:49+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:dec9b26890769aff5ddeafdb044c2231488cd9b5aba392d53f630d6bc6f2665d
+scraped_at: 2026-12-01T17:19:59+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f8340f7bb11393b90e493b853b1c69e24c16be8f966139c7dbfdacc1d9b31196
 ---
 
 为保护用户隐私，Wear Engine的API需要用户授权才可以正常访问。建议开发者在用户首次调用Wear Engine开放能力的时候执行本章节操作。
@@ -14,7 +14,7 @@ content_hash: sha256:dec9b26890769aff5ddeafdb044c2231488cd9b5aba392d53f630d6bc6f
 
 应用拉起华为账号登录和授权界面，由用户授权相应的数据访问权限。用户可以自主选择授权的数据类型，可以只授权部分数据权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/uNmeYfmhR26ueOFoewZ9Uw/zh-cn_image_0000002821837413.png?HW-CC-KV=V1&HW-CC-Date=20261121T011149Z&HW-CC-Expire=31536000000&HW-CC-Sign=E946B93919DDFB757D1312712979F2327510FAFFDDB5A5D27BB7AEE1C6485F98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/jX6qvvtvQtOxeP5i3cGuIQ/zh-cn_image_0000002798152140.png?HW-CC-KV=V1&HW-CC-Date=20261201T091959Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE308208DD87B1047487EA299E7051FFCEB221F053E1185CA50FF250AD1681D)
 
 1. 应用调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[getAuthClient](../harmonyos-references/wearengine_api.md#wearenginegetauthclient)方法，获取[AuthClient](../harmonyos-references/wearengine_api.md#authclient)对象。
 2. 定义需要用户授权的权限请求类[AuthorizationRequest](../harmonyos-references/wearengine_api.md#authorizationrequest)。
@@ -27,11 +27,8 @@ content_hash: sha256:dec9b26890769aff5ddeafdb044c2231488cd9b5aba392d53f630d6bc6f
    * 通过入参的[AuthorizationRequest](../harmonyos-references/wearengine_api.md#authorizationrequest)对象，获取应用需要的权限。参见步骤3中[权限说明](wearengine_apply.md)了解应用所需请求的权限类型。
    * 通过[AuthorizationResponse](../harmonyos-references/wearengine_api.md#authorizationresponse)对象，返回用户的授权结果。
 
-   ```ts
-   // 在使用Wear Engine服务前，请导入WearEngine与相关模块
-   import { wearEngine } from '@kit.WearEngine';
-   import { BusinessError } from '@kit.BasicServicesKit';
-
+   ```typescript
+   // ...
    // 步骤1：获取AuthClient对象
    let authClient: wearEngine.AuthClient = wearEngine.getAuthClient(this.getUIContext().getHostContext());
 
@@ -39,11 +36,14 @@ content_hash: sha256:dec9b26890769aff5ddeafdb044c2231488cd9b5aba392d53f630d6bc6f
    let request: wearEngine.AuthorizationRequest = {
      permissions: [wearEngine.Permission.USER_STATUS]
    }
+   // ...
 
    // 步骤3：请求用户授权
    authClient.requestAuthorization(request).then(result => {
+     // ...
      console.info(`Succeeded in requesting authorize, authorized permissions is ${result.permissions}`);
    }).catch((error: BusinessError) => {
+     // ...
      console.error(`Failed to request authorize. Code is ${error.code}, message is ${error.message}`);
    })
    ```
@@ -59,18 +59,16 @@ content_hash: sha256:dec9b26890769aff5ddeafdb044c2231488cd9b5aba392d53f630d6bc6f
 1. 应用调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[getAuthClient](../harmonyos-references/wearengine_api.md#wearenginegetauthclient)方法，获取[AuthClient](../harmonyos-references/wearengine_api.md#authclient)对象。
 2. 调用[getAuthorization](../harmonyos-references/wearengine_api.md#getauthorization)方法，查询用户已授权的权限。
 
-   ```ts
-   // 在使用Wear Engine服务前，请导入WearEngine与相关模块
-   import { wearEngine } from '@kit.WearEngine';
-   import { BusinessError } from '@kit.BasicServicesKit';
-
+   ```typescript
    // 步骤1：获取AuthClient对象
    let authClient: wearEngine.AuthClient = wearEngine.getAuthClient(this.getUIContext().getHostContext());
 
    // 步骤2：调用API查询已授权权限
    authClient.getAuthorization().then(result => {
+     // ...
      console.info(`Succeeded in getting authorized permissions, authorized permissions is ${result.permissions}`);
    }).catch((error: BusinessError) => {
+     // ...
      console.error(`Failed to get authorized permissions. Code is ${error.code}, message is ${error.message}`);
    })
    ```

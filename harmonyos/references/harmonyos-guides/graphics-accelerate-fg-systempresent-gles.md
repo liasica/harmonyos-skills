@@ -3,23 +3,23 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: OpenGL ES平台
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏渲染加速服务 > 超帧功能开发 > 系统送显模式 > OpenGL ES平台
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:12+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bea23aeaa084c10d6003457e05ea60dd8897a0ad7b54389330a6439779e0158c
+scraped_at: 2026-12-01T17:20:23+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d9f8a6533fec99c5dec7bf1bcaa074e99ae132f8331cafcfdf20762faaeab6b5
 ---
 
 ## 业务流程
 
 基于OpenGL ES图形API平台，系统送显模式的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/WPbWPAj4QG-aqH3SMd61_g/zh-cn_image_0000002793037780.png?HW-CC-KV=V1&HW-CC-Date=20261121T011212Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4C9CF60F9E2F9163E55D43C2F64E97E82E158D1A1DC5F484DF99C4B415F4E32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/YuTPc5yFTtaElSiV5CCnTw/zh-cn_image_0000002826632383.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DFCCF6922B8B4A204C6E4D1548D0918205DDB4E78144083DADB4D920E02FDC7)
 
 1. 用户进入超帧适用的游戏场景。
 2. 游戏应用调用[HMS\_FG\_CreateContext\_GLES](../harmonyos-references/_graphics_accelerate.md#hms_fg_createcontext_gles)接口创建超帧上下文实例。如超帧上下文实例创建失败，则无需在步骤6提供当前帧信息，只需逐帧对场景进行渲染送显即可。
 3. 游戏应用调用接口配置超帧实例属性。包括调用[HMS\_FG\_SetAlgorithmMode\_GLES](../harmonyos-references/_graphics_accelerate.md#hms_fg_setalgorithmmode_gles)（必选）设置超帧算法模式并选择内插模式；按需调用其他插帧相关配置接口。
 4. 设置系统侧的集成模式。
 
-   系统侧的集成模式默认选择游戏送显模式；若选择系统送显模式，开发者可以调用[HMS\_FG\_SetIntegrationMode\_GLES](../harmonyos-references/_graphics_accelerate.md#hms_fg_setintegrationmode_gles)，设置超帧预测的集成信息[FG\_IntegrationInfo](../harmonyos-references/_f_g___intergration_info.md)。送显模式参见[FG\_PresentMode](../harmonyos-references/_graphics_accelerate.md#fg_presentmode-1)。
+   系统侧的集成模式默认选择游戏送显模式；若选择系统送显模式，开发者可以调用[HMS\_FG\_SetIntegrationMode\_GLES](../harmonyos-references/_graphics_accelerate.md#hms_fg_setintegrationmode_gles)，设置超帧预测的集成信息[FG\_IntegrationInfo](../harmonyos-references/fg-integration-info.md)。送显模式参见[FG\_PresentMode](../harmonyos-references/_graphics_accelerate.md#fg_presentmode-1)。
 
    在系统送显模式下，开发者可以调用[HMS\_FG\_SetUiPredictionEnabled\_GLES](../harmonyos-references/_graphics_accelerate.md#hms_fg_setuipredictionenabled_gles)，启用UI预测功能；若不启用，预测帧会复用上一帧的UI进行展示。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用冻屏事件（ArkTS）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用冻屏事件 > 订阅应用冻屏事件（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:46+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:0e8a4ffb7e42840be1e6703828bc5c30e4647c956d6e4f68aa20d44ee52083cf
+scraped_at: 2026-12-01T17:20:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:453ba16b8408da9d65062c84c97006f143d5f64dbfa7577f967ac09b69988e4b
 ---
 
 ## 简介
@@ -27,9 +27,10 @@ content_hash: sha256:0e8a4ffb7e42840be1e6703828bc5c30e4647c956d6e4f68aa20d44ee52
 
 1. 在DevEco Studio中，新建一个ArkTS应用工程，编辑工程中的“entry > src > main > ets > entryability > EntryAbility.ets”文件，导入依赖模块，示例代码如下：
 
-   ```ts
-   import { BusinessError, deviceInfo } from '@kit.BasicServicesKit';
+   ```typescript
+   import { BusinessError } from '@kit.BasicServicesKit';
    import { hiAppEvent, hilog } from '@kit.PerformanceAnalysisKit';
+   import { deviceInfo } from '@kit.BasicServicesKit';
    ```
 2. 编辑工程中的“entry > src > main > ets > entryability > EntryAbility.ets”文件，在onCreate函数中设置事件的自定义参数，示例代码如下：
 

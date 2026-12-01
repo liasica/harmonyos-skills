@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: stepper开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 容器组件 > stepper开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:14+08:00
+scraped_at: 2026-12-01T17:19:23+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:6a5ad8adc5f1f47d6d644363bbb8870df6167701b341f8e60043073797723873
+content_hash: sha256:54ec43c0a6af2120cfd321ea409a1754f23a69f9c520a760ccd712d5a53e368c
 ---
 
 当一个任务需要多个步骤时，可以使用stepper组件展示当前进展。具体用法请参考[stepper API](../harmonyos-references/js-components-container-stepper.md)。
@@ -45,7 +45,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/uLIKk934RYOmI26KL_akzQ/zh-cn_image_0000002792877010.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010949Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6462943982B03DDB11AB05F3A1A6BB6BB83EF341E582CEF7AD42CA9CE6E516B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/UwJ0--88QoOfp_YBCQr1lA/zh-cn_image_0000002826511635.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=F615F65829119E4F03E3B840112F7166FE71E79789533407CABF1555AFFA312F)
 
 ## 设置index和label属性
 
@@ -83,7 +83,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/arm6RE-AQCGo6lHdCDC2EA/zh-cn_image_0000002821836917.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010949Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E25CE3F227F2DBA651C4C58316C956D04F0DECA4B34CA35E1983965C8BB3BCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/4rT-qQ10SZetFKjl23PvPA/zh-cn_image_0000002798151636.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AC81B56253F8EEEABE27E181BAE5DE82C5CBD8282E9CD04D81784FF69D3BE49)
 
 通过设置label属性，自定义stepper-item的提示按钮。
 
@@ -144,7 +144,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XmEA86rISF2TfPisXJ_U0Q/zh-cn_image_0000002821756919.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010949Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB5421BA1FB8725823E2732BE2279399AA4CF9EF80D240B3E02555D435923E19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/tnVqoFW0SCC3dNEZQdSirg/zh-cn_image_0000002797991706.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA1EB558A5FB1220081BA9837A75AEA8A48ACA500A145C107EB23BA2C89D4BC8)
 
 ## 设置样式
 
@@ -188,7 +188,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/V0DKd95-Qh6oallQux0nrQ/zh-cn_image_0000002793036982.png?HW-CC-KV=V1&HW-CC-Date=20261121T010949Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF088FE39FB47BCE15670B79535AAD60AE874B91C53163C5DFEE9BE4CA1A37D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/vpxe5ozZQwakh_NCxgNo9w/zh-cn_image_0000002826631575.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B5E64671C8ABDC3226D2080BECF78BC7FE0CB5729CCD5813846D9BC64EEE2F)
 
 ## 添加事件
 
@@ -288,4 +288,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/cXxcDiabQRiL-B0RcSAfDQ/zh-cn_image_0000002792877012.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010949Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D95397C23C0665922D01B9F8CCCE0DF891F430E0F48331CD35981CF58D5C3E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/RtVkT-KkRrGg3qG2BhRYog/zh-cn_image_0000002826511637.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAB04918D1A98D6887FF4817C91943FB51F02632E3730642255A63A16C72EA7A)

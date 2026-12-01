@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsActionBar (操作栏)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsActionBar (操作栏)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:59+08:00
+scraped_at: 2026-12-01T17:23:53+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:4798a9a9889ccf66cf7a2b2d71bc781f3836af6e5e93911ab28792e0f186b313
+content_hash: sha256:1525e7abd270faa38ab5b7209a1289f729f013bc5fabea71a142fe62dbfb3be9
 ---
 
 提供多个按钮操作，如果有主按钮则支持展开和收缩的动效，其内部包含了0或1个主按钮、0或多个非主按钮和背板，其中主按钮可以用户自定义CustomBuilder。
@@ -273,4 +273,4 @@ struct TestActionBar {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/S0IlYzvnRB-LnHwUe_pdMg/zh-cn_image_0000002821839743.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011459Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA4B58C76C0C63D5DC314D3E5D072E30AA0D4405F6E8116FB1C64454471A6FB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/KOSmVuz8RqKwPJyTm-EcHw/zh-cn_image_0000002798154462.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092352Z&HW-CC-Expire=31536000000&HW-CC-Sign=056BE14E10037D36C9FD40BDE4BC82223BB5573EDFB451D30C7138EDFE82D41E)

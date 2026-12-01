@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 创建瀑布流 (WaterFlow)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 列表与网格 > 创建瀑布流 (WaterFlow)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:05+08:00
+scraped_at: 2026-12-01T17:19:15+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c81aabb5656e9d41e2380772ad65eb058ff07d1184a7e0145eef971aa5eea1a2
+content_hash: sha256:2a1489aa65591ec5c27a6e2ac9c5e3980b129b34431f7eed5312d47995ab9271
 ---
 
 瀑布流[WaterFlow](../harmonyos-references/ts-container-waterflow.md)常用于展示图片信息，尤其在购物和资讯类应用中。
@@ -22,11 +22,11 @@ ArkUI提供了WaterFlow容器组件，用于构建瀑布流布局。WaterFlow组
 
 在瀑布流的纵向布局中，第一行的子节点按从左到右顺序排列，从第二行开始，每个子节点将放置在当前总高度最小的列。如果多个列的总高度相同，则按照从左到右的顺序填充。如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Bc8zhKOySomyltvowUROjg/zh-cn_image_0000002793036542.png?HW-CC-KV=V1&HW-CC-Date=20261121T010942Z&HW-CC-Expire=31536000000&HW-CC-Sign=91E86D59FC2F5A9B9EA8DC543D3707DCFE7D0AA0947ADE24A1175D71F7E46D1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/YYsJWHfHT3aH-e8wljtLpQ/zh-cn_image_0000002826631135.png?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=79500B5D45422839412B08B6B7EAC50B115BF6344D72AD9B2EAE1045768BBDF3)
 
 在瀑布流的横向布局中，每个子节点都会放置在当前总宽度最小的行。若多行总宽度相同，则按照从上到下的顺序进行填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/G8y5S9rjTKiEtA-Of6e_-g/zh-cn_image_0000002792876602.png?HW-CC-KV=V1&HW-CC-Date=20261121T010942Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B20FEC0F26540617DA3328A57B917B977F68C8159B4E2A2FE4FDA1892D7D3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/8rMUYxqKR4OcAp6AdM7s1w/zh-cn_image_0000002826511221.png?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=871193F4CDDF1283E444BD90F771F2AC3EF90716D098CE342115E9870A011CA6)
 
 ## 无限滚动
 
@@ -88,7 +88,7 @@ build() {
 
 由于在瀑布流布局中，各子节点的高度不一致，下面的节点位置依赖于上面的节点，所以重新加载所有数据会触发整个瀑布流重新计算布局，可能会导致卡顿。在数据末尾增加数据后，应使用[onDataAdd](../harmonyos-references/ts-rendering-control-lazyforeach.md#ondataadd8)通知，以使瀑布流能够识别新增数据并继续加载，同时避免对已有数据进行重复处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/GPRw0YojT1uPChUXwAoAwA/zh-cn_image_0000002821836507.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010942Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DC725FEC503548D56AB5CD5E06816DF089AF0CD54F6061A027CB172FE154DE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/p9W99luYSx-mRwvLKHNpGg/zh-cn_image_0000002798151224.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=75973494EC0EC8978893CC308CFA48C33C1768F44BD04EC13D8D16BB9228EE4B)
 
 ### 提前新增数据
 
@@ -133,7 +133,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/d26u2kjRSMGzhA8dVyuT-w/zh-cn_image_0000002821756509.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010942Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C481C86E7A0AE5602A10AA1E0BA3E46EFEF1EFBB4054B5AF913B5419F9E473B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/lfksmWH_SkGtxb3hXAQivg/zh-cn_image_0000002797991296.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=9966F1859AD31253EF0EAC219514E085C3F10F53ACF067C97A43B4095F10B4B2)
 
 ## 动态切换列数
 
@@ -219,13 +219,13 @@ export struct WaterFlowDynamicSwitchover {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/lHnDr53LQNmr-NlQ4pI4lw/zh-cn_image_0000002793036572.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010942Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A5D8C403F30DCEBFF26064D58BB4482E02F6ABC5A6D3984A51A3A5CAE90993B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/4_7b9mrASD6fws9CAnfclw/zh-cn_image_0000002826631165.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=0251A93654B720880C4FF147E887A5969284E7DA34EDDE40CBE8FE0B388F7125)
 
 ## 分组混合布局
 
 许多应用界面在瀑布流上方包含其他内容，这类场景可通过在Scroll或List内部嵌套WaterFlow来实现。类似下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/gaCYH3QlSkecS44Hhp0Qxw/zh-cn_image_0000002792876604.png?HW-CC-KV=V1&HW-CC-Date=20261121T010942Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF76454BB5B9C898A3636FDD50B1647967D6D30C42421537220E71B6A8F346D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/z9j5H8P9Sz28QMizkErFgQ/zh-cn_image_0000002826511223.png?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBD8195FE1AB35D82E4F21C990B3866DC0151896EFF35178C74B4BBA32137954)
 
 如果能够将不同部分的子节点整合到一个数据源中，那么通过设置[WaterFlowSections](../harmonyos-references/ts-container-waterflow.md#waterflowsections12)，可以在一个 WaterFlow 容器内实现混合布局。与嵌套滚动相比，这种方法可以简化滚动事件处理等应用逻辑。
 

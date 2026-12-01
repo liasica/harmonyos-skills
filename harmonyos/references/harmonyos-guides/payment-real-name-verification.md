@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-real-
 title: 实名信息验证/授权场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 用户身份验证服务 > 实名信息验证/授权场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ded98e9bef6ab3c2f8aa5c088e48436248e453f08dd41c0bd9551b3818f55542
+scraped_at: 2026-12-01T17:20:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:54b8b84b182d9074eeed57b96f7f15795207451b67c2578f81ff93af9acc09c5
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:ded98e9bef6ab3c2f8aa5c088e48436248e453f08dd41c0bd9551b3818f
 
 实名信息验证授权页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/05hrGqiNTBS_ejmdEq2lLQ/zh-cn_image_0000002821838125.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=26FB8289ADDF8FA496C0441D82DE9F2BFD8C456458CD563E93E8FF8789846493)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/N5MjTmvnSXmnzLzWyDbBTg/zh-cn_image_0000002797992928.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7F25A3589D35D32EB0F1F0962643D4D2F484B5C39B7F8D0838776EB567C9574)
 
 ## 接入流程
 
@@ -33,7 +33,7 @@ content_hash: sha256:ded98e9bef6ab3c2f8aa5c088e48436248e453f08dd41c0bd9551b3818f
 
 开发者通过接入Payment Kit实名信息验证授权能力，可以简便快捷地实现用户实名信息验证或获取用户授权后的实名信息（可二选一）。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/0_9pfUlhRBWXEfv9bT6b-A/zh-cn_image_0000002821758127.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9DB47E1B899C4687802334D5955BC9391B77D6B915FF567BA267DCC534D5EC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/OZ2tMNieQxit4Bm9VA9-lg/zh-cn_image_0000002826632795.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6DB1326CD45801DD8E0E509398D523711467CC56BA5ABF3CABA488D16697806)
 
 ### 实名信息验证
 
@@ -66,7 +66,7 @@ content_hash: sha256:ded98e9bef6ab3c2f8aa5c088e48436248e453f08dd41c0bd9551b3818f
 
 ## 接口说明
 
-拉起用户实名信息验证授权页面接口。具体API说明详见[接口文档](../harmonyos-references/payment-realnameservice.md#startrealnameverification)。
+拉起用户实名信息验证授权页面接口。具体API说明详见[API参考](../harmonyos-references/payment-realnameservice.md#startrealnameverification)。
 
 | 接口名 | 描述 |
 | --- | --- |

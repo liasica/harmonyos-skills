@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-xcomponent
 title: XComponent图形渲染常见问题定位指导
 breadcrumb: 最佳实践 > 行业场景解决方案 > 拍摄美化 > XComponent图形渲染常见问题定位指导
 category: best-practices
-scraped_at: 2026-11-24T12:47:50+08:00
+scraped_at: 2026-12-01T17:27:05+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:afadeb4e51ce976dec91b6f6e2e72b082425f146b110891747850c46c6af4254
+content_hash: sha256:a42f281ffb0f4d07ac55005b5e28573dc7f9da8cfcfa75ac74fb3baf68329582
 ---
 
 ## 概述
@@ -16,15 +16,15 @@ content_hash: sha256:afadeb4e51ce976dec91b6f6e2e72b082425f146b110891747850c46c6a
 
 XComponent组件负责创建Surface，并通过回调将Surface的相关信息告知应用。应用可以通过一系列接口设定Surface的属性。该组件本身不对所绘制的内容进行感知，亦不提供渲染绘制的接口。XComponent渲染的架构图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/v9BQdqfYSkuCJqBdUvqh3w/zh-cn_image_0000002717582231.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DE5224044CC076E098318E9F03FD3A5FEFD5B5DD5EE08D200D52CB71933F145 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/7EPalrM0QjuZc4Jc0LYY9g/zh-cn_image_0000002717582231.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E79167B641AA6B09FB0B81D12C5FFDB967308D1FA1A812B4DB97C3AE47CEDAD "点击放大")
 
 XComponent持有一个Surface，开发者能通过调用[NativeWindow](../harmonyos-references/capi-nativewindow.md)模块的接口，申请并提交Buffer至图形队列，以此方式将自绘制内容传送至该Surface，其主体流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mvoWSn5qRvqvOKkIJlsT7w/zh-cn_image_0000002687982486.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2A8B4DEAE31F2440B9F9BA3A33E202053F1DB13BA94E023770E815C57CE6AE0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/soxbr-mMTAyCeYBUo9TuLg/zh-cn_image_0000002687982486.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=759A47180FC8AD0E88FED756DCA29DCCAF70BEF96D18A9C8C19BD309940AE031 "点击放大")
 
 数据流向图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/AS4O1ewdQHudBVpKKTnftw/zh-cn_image_0000002717742103.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=790D0D7AB102DCFD515860FE450B8968A7CA7CB1F4166AC62B90F63CA74874B4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/OFPfX2a5TJy27K22XMDd9w/zh-cn_image_0000002717742103.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B6947646F00033109519C9C6907EA61494417C4BBD160FF2A4BF1AC1A47824E "点击放大")
 
 经过上述流程，应用自绘制的内容就可以显示在XComponent持有的Surface区域，而XComponent则负责将此Surface整合进UI界面，其中展示的内容正是开发者发送的自绘制内容。Surface的默认位置与大小与XComponent组件一致，开发者可利用[setXComponentSurfaceRect()](../harmonyos-references/ts-basic-components-xcomponent.md#setxcomponentsurfacerect12)接口自定义调整Surface的位置和大小。
 
@@ -36,13 +36,13 @@ XComponent持有一个Surface，开发者能通过调用[NativeWindow](../harmon
 
   在日志里面搜索XComponent，可以获取组件id信息、[onSurfaceCreated()](../harmonyos-references/ts-basic-components-xcomponent.md#onsurfacecreated12)和[onLoad()](../harmonyos-references/ts-basic-components-xcomponent.md#onload)的触发信息、通过[getXComponentSurfaceId()](../harmonyos-references/ts-basic-components-xcomponent.md#getxcomponentsurfaceid9)获取的Surface id信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ln5LJ8lmRZOdV81HMn21hQ/zh-cn_image_0000002687822624.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B673F754A4BE888277CB1B93575B429C24875262A95350587D360FDFC1BA8B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/ldF1VBbxSK6sMjUZKWiEpw/zh-cn_image_0000002687822624.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=084D25620D4AE70D00FB6357A35BDCF3223B3E130918BB4F19B809B0A6FCEF34 "点击放大")
 
 * 图形渲染异常信息及错误码
 
   在日志中搜索C01401或Bufferqueue，可以获取图形渲染异常信息和对应的错误码。错误码可参考[OHNativeErrorCode](../harmonyos-references/capi-graphic-error-code-h.md#ohnativeerrorcode)，异常信息如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/hJk9LrGkR1eIppzgd-QhwA/zh-cn_image_0000002717582233.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=89C6504BC9C3AD429369205D4C682DC53B955328D3D647D5B715E92969D07A73 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/rUb1JAPDQb2X_mJbStdE2Q/zh-cn_image_0000002717582233.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB454DF2554ED068C4790990B0F2D468DFDA6A3530F7BDE55101636C27916807 "点击放大")
 
 ### Hidumper查询图形渲染信息
 
@@ -50,13 +50,13 @@ XComponent持有一个Surface，开发者能通过调用[NativeWindow](../harmon
 
   参考[获取期望应用组件树](../harmonyos-guides/hidumper.md#获取期望应用组件树)获取组件树信息，然后搜索XComponent，可获取XComponent组件信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/s80ekcrFRoKNQp1Y1VGGWw/zh-cn_image_0000002687982488.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=06B25CCF3972B55CFBB047E7D1938993395E582286939EDFD1BC6FEAE82ED14E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/2jCxTDioRNCsSayeHoqyag/zh-cn_image_0000002687982488.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7416D888B430ADC7A6E3FCD24A7B221733AFFCE58B2B9C2EF80BDA33AB3CD30 "点击放大")
 
 * 查询Render Service服务能力
 
   参考[获取系统服务详细信息](../harmonyos-guides/hidumper.md#获取系统服务详细信息)获取Render Service信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/hq40hkY-SumthCMJwoxu2Q/zh-cn_image_0000002717742105.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA12FE40A5E83696D85492092169E41384C657AE1BDE38003E5C9D737C63284 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/F2XdwLZFQQOLImKGUnFY3Q/zh-cn_image_0000002717742105.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C491DF08C86AC106762E38B4F7F94DD0110420B699578D6D164A0637F7950C5 "点击放大")
 
 * 查询Render Service常见信息
 
@@ -66,13 +66,13 @@ XComponent持有一个Surface，开发者能通过调用[NativeWindow](../harmon
 
   RS树是Render Service根据UI组件树转换成的渲染树信息。使用hdc shell "hidumper -s RenderService -a RSTree" > RSTree.dump命令获取RS树信息，然后搜索SURFACE\_NODE，可获取XComponent组件对应的节点信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Xd9S3UVrR_y7JKzV1DOc9w/zh-cn_image_0000002687822626.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA258406E3BCDA2D872CA4B40552B46E4E2B20FB6ECF06C14191528F69CFFD61 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/-zO-vbAIRWOhXmE-za0pAQ/zh-cn_image_0000002687822626.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=479CB64CDBFD8791985BDA1A44AD215AF595F0CE501620785D9BF8257EBB38AC "点击放大")
 
   2. 获取Surface信息
 
   使用hdc shell "hidumper -s RenderService -a surface" > surface.dump命令获取Surface信息，然后根据XComponent id或者XComponent的Surface id搜索，可获取XComponent组件对应的Surface信息和图形队列信息，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/SnV4ljIvQ82gJ6ckdwUqJQ/zh-cn_image_0000002717582235.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0A742F93D7867D184AF1DFEB23AFB9D3820D6F45773AC67E50F94BDCDE09027 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ADCxyBZoTrOGbhUuQF89zA/zh-cn_image_0000002717582235.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D3E4080D6EA6551D7B5EBD1171E5FBAEF9AB937AF9F69EB80E263BFB6EDBAB9 "点击放大")
 
 ### Frame分析图形渲染帧异常信息
 

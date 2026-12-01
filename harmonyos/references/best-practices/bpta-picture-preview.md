@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-picture-pr
 title: 图片预览器
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 图片预览器
 category: best-practices
-scraped_at: 2026-11-24T12:47:50+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:56af1fcc67954ca5863ae6181908bb47d7105e9bf48b6749776878234f4d89b8
+scraped_at: 2026-12-01T17:27:05+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:6c09a08706f3e1558b1a515b46cee64de78b152673594f3519ada3dfa0e4cc76
 ---
 
 ## 概述
 
-图片预览器是常见的开发应用场景。在诸多日常使用的软件中，图片预览器都是提升用户体验的关键组件。它允许用户在上传、分享或编辑图片之前，先对图片进行预览，从而确保图片的质量和效果符合预期。本文章将深入探讨实现图片预览器过程中的几个复杂场景，具体包括：图片如何“跟手”，如何计算并合理限制图片的边界，以及如何解决Swiper组件与滑动手势之间产生的冲突问题。
+图片预览器是常见的开发应用场景。在诸多日常使用的软件中，图片预览器都是提升用户体验的关键组件。它允许用户在上传、分享或编辑图片之前，先对图片进行预览，从而确保图片的质量和效果符合预期。 本文将深入探讨实现图片预览器过程中的几个复杂场景，具体包括：图片如何“跟手”，如何计算并合理限制图片的边界，以及如何解决[Swiper](../doccenter-references/api/ts-container-swiper.md)组件与滑动手势之间产生的冲突问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Z0aEZpqMQ2OCzsUD105aUA/zh-cn_image_0000002194011008.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E50CB99E9576E4A9B86ADCD9F98DEF77FAEE417AEAE5529300CD2C66C3FCF8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/UsTOfvd4QyGYCzpfndOPuw/zh-cn_image_0000002826077811.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B71538D129D6B6C37E7019E6E7808E873FBAB51F143EF898E587CE27EAB9D6C7)
 
 ## 实现原理
 
@@ -25,7 +25,7 @@ content_hash: sha256:56af1fcc67954ca5863ae6181908bb47d7105e9bf48b6749776878234f4
 3. 大图片支持左右滑动查看。
 4. 点击或滑动图片指示器，主图会随之更新。
 
-其中，缩放图片是通过矩阵变换功能matrix4来实现的，图片的平移是通过属性translate来实现的。
+其中，缩放图片是通过矩阵变换功能[@ohos.matrix4](../doccenter-references/api/js-apis-matrix4.md)来实现的，图片的平移是通过属性[translate](../doccenter-references/api/ts-universal-attributes-transformation.md#translate)来实现的。
 
 ### 关键技术
 
@@ -35,22 +35,22 @@ content_hash: sha256:56af1fcc67954ca5863ae6181908bb47d7105e9bf48b6749776878234f4
 
 “跟手”操作细分为两大类别：平移“跟手”与缩放“跟手”。
 
-在平移“跟手”中，无论用户的手指如何在屏幕上滑动，其触摸点相对于图片所保持的百分比位置始终保持不变。缩放“跟手”，则是在图片依据用户手势进行缩放调整时，用户手势的中心点不仅相对于屏幕上的坐标保持不变，而且相对于图片内容的百分比位置也保持不变。如下图所示，屏幕是蓝色区域，初始图片是橙色区域，放大后的图片是灰色区域。
+在平移“跟手”中，无论用户的手指如何在屏幕上滑动，其触摸点相对于图片所保持的百分比位置始终保持不变。缩放“跟手”则是在用户手势缩放图片时，保持手势中心点相对屏幕坐标不变。同时，该中心点相对图片内容的百分比位置也保持不变。屏幕是蓝色区域，初始图片是橙色区域，放大后的图片是灰色区域，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/8H-IdQ7dSJmpFxHEIy17vg/zh-cn_image_0000002229451285.png?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=0822B0CC65432863375751601AC273F999152A1FE75FE166E3DF0E2FABEE4A78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/6bxIgWvHTmemBZfz2Tyo5Q/zh-cn_image_0000002825957753.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=43578DE05735E688F7D93E6A49D667C82EE9788BD3927504D69FBF4570E515A9)
 
-假定当前图片位置是<lastScale, offsetX, offsetY>，控件原始宽高为<w, h>，本次缩放图片的缩放值为scale，缩放的中心点百分比位置为<centerX, centerY>，偏移为<offX, offY>，计算终点位置设为<scale', offsetX', offsetY'>。
+假定当前图片位置是<lastScale, offsetX, offsetY>，组件原始宽高为<w, h>，本次缩放图片的缩放值为scale，缩放的中心点百分比位置为<centerX, centerY>，偏移为<offX, offY>，计算终点位置设为<scale', offsetX', offsetY'>。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/CuL7nyQnTWeMH2KnF6cjtg/zh-cn_image_0000002194011004.png?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=51DAE08D3C62EF6D5689676E2DA693D9AC813C5A0AA2262E38080B16F76705FF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/6SkpWq78T4eETj7kmkMKGw/zh-cn_image_0000002797717786.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D8C6BD4285FB8DF4B6DF8973D126A0EF7690C1A094ECCFB21296B13949E19B5)
 
-如上图所示，假定缩放时，未发生偏移，蓝色看作交互开始时的控件，橙色是交互后的控件，如果缩放中心点在图片中心（图1），那么控件最终的offset没有任何变化；如果缩放中心在最左边缘（图3），在放大的过程中，整个控件的中心向右发生了偏移。由此，可以计算出图片的最终位置。其中，图2、图3中的问号代表图片的偏移量，而图中的橙色圆点是图片缩放操作的中心点。在以下计算公式中，0.5 表示图片中心点的百分比位置，即 50% = 0.5。
+如上图所示，假定缩放时未发生偏移。蓝色表示交互开始时的组件，橙色表示交互后的组件。若缩放中心位于图片中心（图1），组件最终的offset保持不变；若缩放中心位于最左边缘（图3），放大过程中整个组件的中心向右偏移。由此可计算图片的最终位置。其中，图2、图3中的问号代表图片的偏移量，图中橙色圆点是图片缩放操作的中心点。在以下计算公式中，0.5表示图片中心点的百分比位置，即50% = 0.5。
 
 * scale' = 上次手势结束时的缩放值 \* 本次缩放图片的缩放值。
 
   = lastScale \* scale
 * offsetX' = 平移带来的偏移 + 缩放中心不在中心而带来的偏移。
 
-  = (offsetX + offX) + (0.5 - centerX) \* 控件大小变化之差
+  = (offsetX + offX) + (0.5 - centerX) \* 组件大小变化之差
 
   = (offsetX + offX) + (0.5 - centerX) \* (w \* lastScale - w \* lastScale \* scale)
 
@@ -61,9 +61,9 @@ content_hash: sha256:56af1fcc67954ca5863ae6181908bb47d7105e9bf48b6749776878234f4
 
   = (offsetY + offY) + (0.5 - centerY) \* h \* (1 - scale) \* lastScale
 
-  缩放中心百分比位置<centerX , centerY>计算。如下图，橙色为手机屏幕，触摸点反馈的坐标(x,y)是相较屏幕左上角的（假设控件布满全屏）。
+  缩放中心百分比位置<centerX , centerY>计算。橙色为手机屏幕，触摸点反馈的坐标(x,y)是相较屏幕左上角的（假设组件布满全屏），如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/cSjZHWsNSxmzxWdBuRMUHA/zh-cn_image_0000002229451301.png?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DC29E1EC7C231332E8773B7697611CA3167DE38BF762B1C1F3834D5E5B2BA59)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/-LeJZ4HXR0mZB8V55CiH3Q/zh-cn_image_0000002797557872.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAA220D85E610EB858DD01BEC37D62CB7C4C5861CDA46F7E7706550EF73AD30)
 * centerX = ( x - imgX ) / imgWidth
 
   = ( 触摸点坐标x- X方向图片左上角的坐标）/ 图片的宽度
@@ -79,20 +79,20 @@ content_hash: sha256:56af1fcc67954ca5863ae6181908bb47d7105e9bf48b6749776878234f4
 
 边界计算涉及两个方面：当前图片显示边界计算、offset范围计算。
 
-* 当前图片显示边界计算可得出当前图片显示的位置，左右上下是否与显示区域边界对齐，如果已经对齐，则不能继续往某个方向继续拖动。
-* 平移/缩放时必须对offset作限制，否则图片将被移出显示区域或是手势结束后周围有黑边。从原理上看，某个scale下offset（x&y方向上）的范围是固定的，所以只需在手势交互时根据当前的scale计算得出offsetRange即可（超出边界时取边界作为结果）。
+* 当前图片显示边界计算可得出当前图片显示的位置，左右上下是否与显示区域边界对齐，如果已经对齐，则不能继续往某个方向拖动。
+* 平移/缩放时必须对offset作限制，否则会将图片移出显示区域或是手势结束后周围有黑边。从原理上看，某个scale下offset（x&y方向上）的范围是固定的，所以只需在手势交互时根据当前的scale计算得出offsetRange即可（超出边界时取边界作为结果）。
 
 假定下面两个图中显示区域为黑框区域，当前放大倍率是curScale。
 
 如下图，当X方向offset到达上界时图片上边缘x坐标等于0：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/txrvXz_9S32kXwn07xlFnA/zh-cn_image_0000002194011016.png?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F1201D33EDE4BE855F31702A52A5BDC5E45264702F5A20C092E60F3B7AD7E43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/rTmQHTOzRSymMB4Xu1TYaw/zh-cn_image_0000002826077821.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C019B02DB02D7313DF5C5025DE07E90DE3CABAC68CB4F2BF0B0E65489CFA1A6)
 
 到达下界时，图片右边缘与显示区域右边缘重合：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/pgWS3lflQxmj5pesF-NqPQ/zh-cn_image_0000002193851408.png?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F760D1692F398B128501CD5EDED179C9F5B9393D7E922C6DBEA1C65F2151C34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/TXPwV-cISSSdizexa7f7FA/zh-cn_image_0000002825957759.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C9FC516A7AD9DAA478BCDAE044EE1D7D0B71B639BCF13958FB759C23C1BAB71)
 
-```typescript
+```screen
 // Calculate the actual display size of the scaled image.
 let scaledImageWidth = this.imageWidth * this.curScale;
 let scaledImageHeight = this.imageHeight * this.curScale;
@@ -104,7 +104,8 @@ if (scaledImageWidth > this.componentWidth) {
   this.maxOffsetX = maxXOffset;
   this.minOffsetX = -maxXOffset;
 } else {
-  // The width of the image does not exceed the width of the screen. It should be centered and no X-axis offset is allowed.
+  // The width of the image does not exceed the width of the screen.
+  // It should be centered and no X-axis offset is allowed.
   this.maxOffsetX = 0;
   this.minOffsetX = 0;
 }
@@ -112,7 +113,7 @@ if (scaledImageWidth > this.componentWidth) {
 
 Y方向同理，上下界为：
 
-```typescript
+```screen
 // Calculate the actual display size of the scaled image.
 let scaledImageWidth = this.imageWidth * this.curScale;
 let scaledImageHeight = this.imageHeight * this.curScale;
@@ -126,7 +127,8 @@ if (scaledImageHeight > this.componentHeight) {
   this.maxOffsetY = maxYOffset;
   this.minOffsetY = -maxYOffset;
 } else {
-  // The height of the image does not exceed the height of the screen. It should be centered and no Y-axis offset is allowed.
+  // The height of the image does not exceed the height of the screen.
+  // It should be centered and no Y-axis offset is allowed.
   this.maxOffsetY = 0;
   this.minOffsetY = 0;
 }
@@ -138,11 +140,11 @@ if (scaledImageHeight > this.componentHeight) {
 
 跟手技术细分为两大类别：平移“跟手”与缩放“跟手”，接下来，将对这两者进行讲解。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/lshwhllNTsqwDGJBhbVbmw/zh-cn_image_0000002229336801.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=341F1B2CEE4BBF1C0BE0CBA85707D7528609E7DAFE9A6634F6A363369FE58EDE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7XEef7N4TQm5O5DDSy-T9A/zh-cn_image_0000002797717790.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A13E8C2661A695AED615DA343290494F294BE28BA1C8A9E4E8B9DF94A93C6745)
 
-1. 响应平移手势：使用PanGesture接口实现滑动手势控制，为了实现单指滑动效果，需将参数fingers设置为1，当图片拖动后，即可获取当前图片的偏移量，具体为event.offsetX与event.offsetY。
+1. 响应平移手势：使用[PanGesture()](../doccenter-references/api/ts-basic-gestures-pangesture.md)接口实现滑动手势控制，为了实现单指滑动效果，需将参数fingers设置为1，当图片拖动后，即可获取当前图片的偏移量，具体为event.offsetX与event.offsetY。
 
-   ```typescript
+   ```screen
    // Slide picture
    // Swiping left and right under the default size should switch images
    PanGesture({ fingers: 1, distance: this.isDisableSwipe ? 3 : 50 })
@@ -151,11 +153,12 @@ if (scaledImageHeight > this.componentHeight) {
      })
      .onActionEnd(() => {
        this.imageModel.gestureEnd();
+       this.updateBarState();
      }),
    ```
 2. 图片平移：在onScale()方法中，算出图片经过拖动后，在X轴方向和Y轴方向上的新位置，分别为curOffsetX和curOffsetY，即为平移“跟手”后图片的位置。
 
-   ```typescript
+   ```screen
    // Pan gestures callback during movement.
    panGestureUpdate(event: GestureEvent): boolean {
      this.onScale(event.scale, event.offsetX, event.offsetY);
@@ -177,14 +180,12 @@ if (scaledImageHeight > this.componentHeight) {
      // When the image is in the process of moving, it has not reached the boundary point.
      this.isArriveBoundary = false;
      // If the image has not reached the boundary, do not allow the image to be switched.
-     if (!this.isArriveBoundary) {
-       this.isDisableSwipe = true;
-     }
+     this.isDisableSwipe = true;
    }
    ```
-3. 响应缩放手势：使用捏合手势PinchGesture接口，将参数fingers设置为2。当捏合手势识别成功时，onActionStart()回调被适时触发，在这一过程中，会计算出当前图片缩放中心百分比位置。手势移动过程中会触发onActionUpdate()回调函数，在onActionUpdate()回调函数里计算出当前图片的缩放值以及图片在X方向和Y方向的偏移量，并实时更新图片的位置。
+3. 响应缩放手势：使用捏合手势[PinchGesture()](../doccenter-references/api/ts-basic-gestures-pinchgesture.md)接口，将参数fingers设置为2。当捏合手势识别成功时，适时触发onActionStart()回调，在这一过程中，会计算出当前图片缩放中心百分比位置。手势移动过程中会触发onActionUpdate()回调函数，在onActionUpdate()回调函数里计算出当前图片的缩放值以及图片在X方向和Y方向的偏移量，并实时更新图片的位置。
 
-   ```typescript
+   ```screen
    // Two-finger scaling
    PinchGesture({ fingers: 2, distance: 1 })
      .onActionStart((event: GestureEvent) => {
@@ -198,9 +199,11 @@ if (scaledImageHeight > this.componentHeight) {
      })
      .onActionEnd(() => {
        this.imageModel.pinchGestureEnd();
+       this.updateBarStateLater();
      }),
    ```
-4. 图片缩放中心百分比位置的计算：成功识别到双指捏合手势触发onActionStart()函数，计算出图片缩放中心的百分比位置this.center，this.center用于图片缩放时，所产生的偏移量（若缩放中心并非位于图片中心点），下面将具体介绍图片缩放中心的百分比位置的计算方法：
+4. 图片缩放中心百分比位置的计算：双指捏合手势识别成功后触发onActionStart()函数，计算图片缩放中心的百分比位置this.center。该值用于计算缩放时产生的偏移量（缩放中心不在图片中心时）。图片缩放中心百分比位置的计算方法如下：
+
    * cX = Math.max((centerX - imgX) / imgDisplayWidth, 0)
 
      = Math.max((centerX - ((this.componentWidth - ( (this.imageWidth \* this.lastScale))) / 2 + this.lastOffsetX)) / (this.imageWidth \* this.lastScale), 0)
@@ -212,7 +215,7 @@ if (scaledImageHeight > this.componentHeight) {
 
      = Math.max((捏合手势中心点的Y轴坐标 - ((组件屏幕的高度 - (图片的高度 \* 上次图片的缩放值)) / 2 + 上次图片Y方向的偏移量)) / (图片的高度 \* 上次图片的缩放值), 0)
 
-     ```typescript
+     ```screen
      // Calculates the percentage position of the current zoom center relative to the picture
      evaluateCenter(centerX: number, centerY: number): [number, number] {
        let imgDisplayWidth = this.imageWidth * this.lastScale;
@@ -231,12 +234,12 @@ if (scaledImageHeight > this.componentHeight) {
        this.center = this.evaluateCenter(event.pinchCenterX, event.pinchCenterY);
        this.centerX = 1 - this.center[0];
        this.centerY = 1 - this.center[1];
-       AppStorage.setOrCreate('isImgDefaultSize', false);
+       AppStorage.setOrCreate('picturePreviewisImgDefaultSize', false);
      }
      ```
-5. 图片缩放：在捏合手势触发移动操作时，通过调用自定义onScale()方法，计算得出当前图片的缩放值以及由双指缩放动作引起的水平偏移量curOffsetX和垂直偏移量curOffsetY，最后，调用matrix4.identity().scale()对图片进行缩放，至此，图片的缩放“跟手”操作已完成。
+5. 图片缩放：捏合手势移动时，调用自定义onScale()方法计算当前图片的缩放值，以及由双指缩放动作引起的水平偏移量curOffsetX和垂直偏移量curOffsetY。随后调用matrix4.identity().scale()对图片进行缩放。至此，图片的缩放“跟手”操作已完成。
 
-   ```typescript
+   ```screen
    // General picture scaling value method.
    pictureScaling(scale: number): void {
      this.matrix = matrix4.identity().scale({
@@ -282,9 +285,7 @@ if (scaledImageHeight > this.componentHeight) {
      // When the image is in the process of moving, it has not reached the boundary point.
      this.isArriveBoundary = false;
      // If the image has not reached the boundary, do not allow the image to be switched.
-     if (!this.isArriveBoundary) {
-       this.isDisableSwipe = true;
-     }
+     this.isDisableSwipe = true;
    }
    ```
 
@@ -294,7 +295,7 @@ if (scaledImageHeight > this.componentHeight) {
 
    调用自定义initCurrentImageInfo()方法，计算出当前图片的宽度this.imageModel.imageWidth和高度this.imageModel.imageHeight。
 
-   ```typescript
+   ```screen
    /**
     * Set information about the current image: uri, whRatio, pixelMap, defaultSize, maxScaleValue
     * Obtain the Image information in advance for the size setting of
@@ -302,7 +303,12 @@ if (scaledImageHeight > this.componentHeight) {
     */
    initCurrentImageInfo(): void {
      try {
-       let img = this.context.resourceManager.getMediaContentSync(this.imageData?.id);
+       const context: common.UIAbilityContext | undefined =
+         this.getUIContext().getHostContext() as common.UIAbilityContext | undefined;
+       if (!context) {
+         return;
+       }
+       let img = context.resourceManager.getMediaContentSync(this.imageData?.id);
        let imageSource = image.createImageSource(img.buffer.slice(0));
        imageSource.getImageInfo(0).then((data: image.ImageInfo) => {
          this.imageWHRatio = data.size.width / data.size.height;
@@ -313,32 +319,43 @@ if (scaledImageHeight > this.componentHeight) {
          let scaleRatio = Math.min(widthRatio, heightRatio);
          this.imageModel.imageWidth = data.size.width * scaleRatio;
          this.imageModel.imageHeight = data.size.height * scaleRatio;
+         this.updateBarState();
        }).catch((err: BusinessError) => {
-         hilog.error(0x0000, TAG, `[error][getImageInfo]${err.message}`);
+         Logger.error(TAG, `[error][getImageInfo]${err.message}`);
+       }).finally(() => {
+         // Release the image source after obtaining image info to avoid resource leaks
+         imageSource.release().catch((err: BusinessError) => {
+           Logger.error(TAG, `[error][releaseImageSource]${err.message}`);
+         });
        });
      } catch (err) {
-       hilog.error(0x0000, TAG, `GetMediaContentSync failed. Cause code: ${err.code}, message: ${err.message}`);
+       Logger.error(TAG, `GetMediaContentSync failed. Cause code: ${err.code}, message: ${err.message}`);
      }
    }
    ```
 
    调用自定义windowSize()方法，计算出当前组件的宽度this.componentWidth和高度this.componentHeight。
 
-   最后，调用自定义evaluateOffsetRange()方法，在图片缩放后，计算出图片在四个方向上的边界值：具体包括最大水平偏移量this.maxOffsetX、最小水平偏移量this.minOffsetX、最大垂直偏移量this.maxOffsetY以及最小垂直偏移量this.minOffsetY
+   最后，调用自定义evaluateOffsetRange()方法，在图片缩放后，计算出图片在四个方向上的边界值：具体包括最大水平偏移量this.maxOffsetX、最小水平偏移量this.minOffsetX、最大垂直偏移量this.maxOffsetY以及最小垂直偏移量this.minOffsetY。
 
-   ```typescript
+   ```screen
    // Get window size.
    windowSize(): void {
+     const uiContext: UIContext | undefined = getUIContext();
+     const context: common.Context | undefined = uiContext?.getHostContext();
+     if (!context) {
+       return;
+     }
      window.getLastWindow(context).then((window: window.Window) => {
        try {
-         this.componentWidth = uiContext!.px2vp(window.getWindowProperties().windowRect.width);
-         this.componentHeight = uiContext!.px2vp(window.getWindowProperties().windowRect.height);
+         const currentUIContext: UIContext | undefined = getUIContext();
+         this.componentWidth = currentUIContext?.px2vp(window.getWindowProperties().windowRect.width) ?? 0;
+         this.componentHeight = currentUIContext?.px2vp(window.getWindowProperties().windowRect.height) ?? 0;
        } catch (err) {
-         hilog.error(DOMAIN, TAG, FORMAT,
-           `GetWindowProperties failed. Cause code: ${err.code}, message: ${err.message}`);
+         Logger.error(TAG, `GetWindowProperties failed. Cause code: ${err.code}, message: ${err.message}`);
        }
      }).catch((err: BusinessError) => {
-       hilog.error(DOMAIN, TAG, FORMAT, `GetLastWindow failed. Cause code: ${err.code}, message: ${err.message}`);
+       Logger.error(TAG, `GetLastWindow failed. Cause code: ${err.code}, message: ${err.message}`);
      });
    }
 
@@ -357,7 +374,8 @@ if (scaledImageHeight > this.componentHeight) {
        this.maxOffsetX = maxXOffset;
        this.minOffsetX = -maxXOffset;
      } else {
-       // The width of the image does not exceed the width of the screen. It should be centered and no X-axis offset is allowed.
+       // The width of the image does not exceed the width of the screen.
+       // It should be centered and no X-axis offset is allowed.
        this.maxOffsetX = 0;
        this.minOffsetX = 0;
      }
@@ -369,19 +387,20 @@ if (scaledImageHeight > this.componentHeight) {
        this.maxOffsetY = maxYOffset;
        this.minOffsetY = -maxYOffset;
      } else {
-       // The height of the image does not exceed the height of the screen. It should be centered and no Y-axis offset is allowed.
+       // The height of the image does not exceed the height of the screen.
+       // It should be centered and no Y-axis offset is allowed.
        this.maxOffsetY = 0;
        this.minOffsetY = 0;
      }
    }
    ```
-2. 图片在滑动或缩放过程中，一旦触及边界，便会触发restrictBound()方法进行判断。若图片抵达最上方边界，则立即将当前Y方向的偏移位置this.curOffsetY设置为该方向的最大偏移值this.maxOffsetY，以此实现对边界的有效限制。同样的逻辑也适用于其他三个方向：当图片到达最下方、最左侧或最右侧边界时，也会相应地调整其偏移位置，确保图片始终在规定的范围内活动。
+2. 图片在滑动或缩放过程中，一旦触及边界，便会触发pictureBoundaryRestriction()方法进行判断。若图片抵达最上方边界，则立即将当前Y方向的偏移位置this.curOffsetY设置为该方向的最大偏移值this.maxOffsetY，以此实现对边界的有效限制。同样的逻辑也适用于其他三个方向：当图片到达最下方、最左侧或最右侧边界时，也会相应地调整其偏移位置，确保图片始终在规定的范围内活动。
 
-   当图片滑动至左边界或右边界时，this.isDisableSwipe会被设置为false；此时，Swiper组件将激活滑动切换功能，允许用户切换图片。
+   当图片滑动至左边界或右边界时，将this.isDisableSwipe设置为false；此时，Swiper组件将激活滑动切换功能，允许用户切换图片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/PDP29gpcQMGPv8jguUBMEA/zh-cn_image_0000002194010992.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8463AFBAD4AD6332C1C8CBC30D9F7F96BEA3074B2BAAACF15CF7839A63DC45 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/oXTH6rVpQvq-xCRVm6yq0Q/zh-cn_image_0000002797557878.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BF876453371E61DFCA24C6674648227F5BB4683AF7A18C74CAD9DC97EF60BF2)
 
-   ```typescript
+   ```screen
    // Picture Boundary Restriction
    pictureBoundaryRestriction(): void {
      // X-axis boundary restriction
@@ -393,12 +412,18 @@ if (scaledImageHeight > this.componentHeight) {
        this.curOffsetX = this.minOffsetX;
        this.isDisableSwipe = false;
        this.isArriveBoundary = true;
+     } else {
+       // The X offset is within the boundary, keep the current state unchanged.
+       Logger.info(TAG, 'curOffsetX is within the boundary:', this.curOffsetX);
      }
      // Y-axis boundary limit
      if (this.curOffsetY > this.maxOffsetY) {
        this.curOffsetY = this.maxOffsetY;
      } else if (this.curOffsetY < this.minOffsetY) {
        this.curOffsetY = this.minOffsetY;
+     } else {
+       // The Y offset is within the boundary, keep the current offset unchanged.
+       Logger.info(TAG, 'curOffsetY is within the boundary:', this.curOffsetY);
      }
      // When the image cannot fill the entire screen, force it to be centered.
      let scaledImageWidth = this.imageWidth * this.curScale;
@@ -416,24 +441,27 @@ if (scaledImageHeight > this.componentHeight) {
 
 ### 实现Swiper组件与滑动手势冲突的解决方案
 
-当Swiper组件与PanGesture滑动手势事件在同一组件上并发作用时，两者之间的冲突会导致Swiper无法正常切换图片。下面，将详细讲解如何有效解决Swiper组件与滑动手势之间的冲突问题。
+当Swiper组件与PanGesture()滑动手势事件在同一组件上并发作用时，两者之间的冲突会导致Swiper无法正常切换图片。下面，将详细讲解如何有效解决Swiper组件与滑动手势之间的冲突问题。
 
 **说明** 
 
-* Swiper组件内包含了[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)拖动手势事件，用于滑动轮播子组件。[disableSwipe](../harmonyos-references/ts-container-swiper.md#disableswipe8)属性设为true会取消内部的PanGesture事件监听。
+* Swiper组件内包含了[PanGesture()](../harmonyos-references/ts-basic-gestures-pangesture.md)拖动手势事件，用于滑动轮播子组件。[disableSwipe](../harmonyos-references/ts-container-swiper.md#disableswipe8)属性设为true会取消内部的PanGesture()事件监听。
 
 1. 需要将Swiper组件的disableSwipe属性设置为变量this.isDisableSwipe，即disableSwipe(this.isDisableSwipe)。
 
    当图片处于默认尺寸，或是已滑动到左右边界之时，应将this.isDisableSwipe的值设定为false；当图片处于放大状态且尚未滑动至左右边界时，应将this.isDisableSwipe的值设定为true。
 
-   ```typescript
+   ```screen
    @Builder
    PhotoSwiper() {
      Swiper(this.homeSwipeController) {
-       ForEach(this.ImgData, (img: Resource) => {
+       ForEach(this.imgData, (img: Resource, index: number) => {
          ImageItemView({
            imageData: img,
-           isOverlay: this.isOverlay
+           isOverlay: this.isOverlay,
+           imageIndex: index,
+           isBehindTopBar: $isImageBehindTopBar,
+           isBehindBottomBar: $isImageBehindBottomBar
          })
            .width('100%')
            .height('100%')
@@ -443,21 +471,21 @@ if (scaledImageHeight > this.componentHeight) {
      .disableSwipe(this.isDisableSwipe)
      // ...
    ```
-2. PanGesture接口被用于实现滑动手势控制，其中参数distance需根据变量进行动态设置与判断。具体而言，当this.isDisableSwipe被设置为true时，Swiper组件将禁用滑动切换功能，此时，为了保持拖动图片时的流畅性，需要将distance的值设定为一个较小的数值。相反，当this.isDisableSwipe为false时，Swiper组件则会启用滑动切换功能，此时，为了让用户能够更灵敏地触发Swiper组件的滑动操作，distance的值则需适当增大，以优化用户的交互体验。至此，Swiper组件与滑动手势之间的冲突问题便得到解决。
+2. 使用PanGesture()接口实现滑动手势控制，其中参数distance需根据变量进行动态设置与判断。具体而言，当this.isDisableSwipe为true时，Swiper组件将禁用滑动切换功能。此时为保持拖动图片的流畅性，需将distance的值设为较小数值（如3）。相反，当this.isDisableSwipe为false时，Swiper组件则启用滑动切换功能。此时为便于用户触发切换，distance的值需适当增大（如50），以优化交互体验。至此，Swiper组件与滑动手势之间的冲突问题便得到解决。
 
-   ```typescript
+   ```screen
    PanGesture({ fingers: 1, distance: this.isDisableSwipe ? 3 : 50 })
    ```
 
 ## 常见问题
 
-### 在Swiper组件中，当为图片子组件配置了PanGesture后，Swiper无法正常翻页，该如何解决手势冲突？
+### 在Swiper组件中，当为图片子组件配置了PanGesture()后，Swiper无法正常翻页，该如何解决手势冲突？
 
-通过使用Swiper组件的disableSwipe属性，进行动态赋值，在图片保持默认尺寸或图片在放大状态下已触及边界时，将disableSwipe属性设置为false，从而使得Swiper能够切换图片；当图片处于放大状态且尚未到达边界时，则将disableSwipe属性设为true，此时Swiper的切换功能将被禁用。
+通过使用Swiper组件的disableSwipe属性，进行动态赋值，在图片保持默认尺寸或图片在放大状态下已触及边界时，将disableSwipe属性设置为false，从而使得Swiper能够切换图片；当图片处于放大状态且尚未到达边界时，则将disableSwipe属性设为true，此时Swiper不切换图片。
 
-### 当图片被放大后，若在拖动图片的过程中，该如何控制其边界，确保图片不会超出显示区域的界限？
+### 将图片放大后，若在拖动图片的过程中，该如何控制其边界，确保图片不会超出显示区域的界限？
 
-该问题涉及到图片边界的约束。主要涉及两个方面：当前图片显示边界计算以及offset范围计算。当前图片显示边界计算可得出当前图片显示的位置，左右上下是否与显示区域边界对齐，如果已经对齐，则不能继续往某个方向继续拖动。平移/缩放时必须对offset作限制，否则图片将被移出显示区域或是手势结束后周围有黑边。只需在手势交互时根据当前的scale计算得出offset的范围即可（超出边界时取边界作为结果），即可对图片边界进行限制。
+该问题涉及到图片边界的约束。主要涉及两个方面：当前图片显示边界计算以及offset范围计算。当前图片显示边界计算可得出当前图片显示的位置，左右上下是否与显示区域边界对齐，如果已经对齐，则不能继续往某个方向继续拖动。平移/缩放时必须对offset作限制，否则会将图片移出显示区域或是手势结束后周围有黑边。只需在手势交互时根据当前的scale计算得出offset的范围即可（超出边界时取边界作为结果），即可对图片边界进行限制。
 
 ## 示例代码
 

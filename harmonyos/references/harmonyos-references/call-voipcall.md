@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/call-voip
 title: voipCall (应用内通话管理)
 breadcrumb: API参考 > 应用服务 > Call Service Kit（通话服务） > ArkTS API > voipCall (应用内通话管理)
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:16+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:87c4a7263ba0e5ab890a38740b93c50feaa849902cb025db7a50da4087e9cb27
+scraped_at: 2026-12-01T17:26:11+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8099fc81b16fdcc43db9efd510120c14c8ba2174b5ad16d00ee6a18df89cc90b
 ---
 
 本模块提供应用内通话管理功能，包括向系统上报来电、上报去电、上报通话状态以及获取用户点击事件等。
@@ -271,7 +271,7 @@ reportIncomingCall(voipCallAttribute: VoipCallAttribute): Promise<ErrorReason>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| voipCallAttribute | [VoipCallAttribute](call-voipcall.md#voipcallattribute) | 是 | 应用内通话详细信息如用户头像、用户昵称、通话唯一标识等，详情请参见[VoipCallAttribute](call-voipcall.md#voipcallattribute)。（应用上报去电时，VoipCallAttribute中的voipCallState属性必须为VOIP\_CALL\_STATE\_DIALING。） |
+| voipCallAttribute | [VoipCallAttribute](call-voipcall.md#voipcallattribute) | 是 | 应用内通话详细信息如用户头像、用户昵称、通话唯一标识等，详情请参见[VoipCallAttribute](call-voipcall.md#voipcallattribute)。 |
 
 **返回值：**
 
@@ -308,7 +308,7 @@ interface Content {
 
 export default class VoipAbility extends UIAbility {
   onCreate(): void {
-    hilog.info(0x0000, 'testTag', 'VoipExtAbility onCreate.');
+    hilog.info(0x0000, 'testTag', 'VoipAbility onCreate.');
     try {
       pushService.receiveMessage('VoIP', this, async (data) => {
         let content: Content = JSON.parse(data.data);
@@ -354,7 +354,7 @@ export default class VoipAbility extends UIAbility {
       hilog.error(0x0000, 'testTag', 'Failed to receive message: %{public}d %{public}s', e.code, e.message);
     }
 
-    hilog.info(0x0000, 'testTag', 'Succeeded in registering VoIP.');
+    hilog.info(0x0000, 'testTag', 'Succeeded in reporting incoming call.');
   }
 }
 ```
@@ -375,7 +375,7 @@ reportOutgoingCall(voipCallAttribute: VoipCallAttribute): Promise<ErrorReason>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| voipCallAttribute | [VoipCallAttribute](call-voipcall.md#voipcallattribute) | 是 | 应用内通话详细信息如用户头像、用户昵称、通话唯一标识等，详情请参见[VoipCallAttribute](call-voipcall.md#voipcallattribute)。 |
+| voipCallAttribute | [VoipCallAttribute](call-voipcall.md#voipcallattribute) | 是 | 应用内通话详细信息如用户头像、用户昵称、通话唯一标识等，详情请参见[VoipCallAttribute](call-voipcall.md#voipcallattribute)。（应用上报去电时，VoipCallAttribute中的voipCallState属性必须为VOIP\_CALL\_STATE\_DIALING。） |
 
 **返回值：**
 
@@ -457,7 +457,7 @@ export default class VoipExtAbility extends UIAbility {
       hilog.error(0x0000, 'testTag', 'Failed to receive message: %{public}d %{public}s', e.code, e.message);
     }
     
-    hilog.info(0x0000, 'testTag', 'Succeeded in registering VoIP.');
+    hilog.info(0x0000, 'testTag', 'Succeeded in reporting outgoing call.');
   }
 }
 ```
@@ -530,8 +530,6 @@ export default class VoipExtAbility extends UIAbility {
       let e: BusinessError = err as BusinessError;
       hilog.error(0x0000, 'testTag', 'Failed to receive message: %{public}d %{public}s', e.code, e.message);
     }
-    
-    hilog.info(0x0000, 'testTag', 'Succeeded in registering VoIP.');
   }
 }
 ```

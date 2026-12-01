@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 单客户端订阅场景
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 单客户端订阅场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:33+08:00
+scraped_at: 2026-12-01T17:19:43+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6746ee6d4f8d45824d5ea69f77a00c19ba857cad142c2d7577f465a65cca2018
+content_hash: sha256:93c815a927f3f956752516d666979983e9e725f62292aeabfccbc8277133c9df
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:6746ee6d4f8d45824d5ea69f77a00c19ba857cad142c2d7577f465a65cc
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Dly7O2LgT9ucllUFp7tfLA/zh-cn_image_0000002793037362.png?HW-CC-KV=V1&HW-CC-Date=20261121T011007Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD2992D4D6E18AFD9766666F61D1A1ECA60224A7CC8CCF58584C38C556128F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/k0idmwqjSISDi_6xYkKllw/zh-cn_image_0000002826631965.png?HW-CC-KV=V1&HW-CC-Date=20261201T091943Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1E087E760225E7ADB7BC2BAD00C87BD6B0706A654588834BEAD44FD86EAFB6)
 
 **流程说明：**
 

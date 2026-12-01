@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-animat
 title: 设置窗口动效 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 其他开发场景 > 设置窗口动效 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:16+08:00
+scraped_at: 2026-12-01T17:19:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e1e24ab848a69ccca2dabb018324e29b3c3cd23cd390220224b6e0e543c77089
+content_hash: sha256:f83394d51acef41d9fc91a9015272de49f0f61fc98b28462018675f8ef4e6495
 ---
 
 ## 场景介绍
@@ -80,7 +80,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/L2tDPUBHQ5eycR6gxoaJ9A/zh-cn_image_0000002821837035.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E0F53BA76ECC20EB909229DB3B9E91A5CD4CB8477EB61C08A0A4C149CF7C317)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bh0aLjxLTr6a2ZTfGMZ7Xg/zh-cn_image_0000002798151758.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1C91AF3663F2D441F10F4D6150ABC88E07383050A1A27147E977F498A293758)
 
 ## 设置主窗口销毁时的转场动画
 
@@ -156,4 +156,4 @@ export default class EntryAbility extends UIAbility {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/5HK6CAGKQOC_mGItI7kACA/zh-cn_image_0000002821757037.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=0644450E79EF9FA8012C708505E03B9C593C9C4BDEEDB1F35A4ACCB4A3B1F61C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/i_qYrrgXSUq7cpAP8feyVg/zh-cn_image_0000002797991828.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=B89379F99EFB981CDEF11948483BDC66EBA62A7533106CF1CF0A3AC617AF9947)

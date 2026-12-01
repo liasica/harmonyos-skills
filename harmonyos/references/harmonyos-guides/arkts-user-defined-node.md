@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 自定义节点概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义节点 > 自定义节点概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:10+08:00
+scraped_at: 2026-12-01T17:19:19+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:2d1df06566f35b5ca880a886f81aca7cd084654185df1eac2fd05fd528944715
+content_hash: sha256:a546e4fb0040ebc19d3c6ac4f0047087a46c86907cf7f8b9ca3e3a3bab7337e6
 ---
 
 自定义节点是ArkUI通过接口提供的底层实体节点，具备部分基础能力，能够与系统组件混合显示。自定义节点的挂载与显示依赖于[自定义占位节点](arkts-user-defined-place-holder.md)。当前，自定义节点涵盖三类对象：[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)、[RenderNode](../harmonyos-references/js-apis-arkui-rendernode.md)和[BuilderNode](../harmonyos-references/js-apis-arkui-buildernode.md)。FrameNode表示单个自定义组件节点，RenderNode表示为更轻量级的渲染节点，而BuilderNode对象赋予了创建、更新系统组件及其组件树的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/LC6zuxJATs2aR7m5F35C2w/zh-cn_image_0000002821756817.png?HW-CC-KV=V1&HW-CC-Date=20261121T010946Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FFD5BCF0E696725298F58A5C187A9DA12A6F204496E81831705C3B44FAD71EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ICbAz_-MTdihXzTyk74xKg/zh-cn_image_0000002797991602.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=06FC9CD849E6C6837D58A8069C155E6F249F425E0655F48B0C7B35EFFA720C8D)
 
 ## 基本概念
 

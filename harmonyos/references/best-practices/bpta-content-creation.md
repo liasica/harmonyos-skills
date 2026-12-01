@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-content-cr
 title: AI辅助图文内容编创
 breadcrumb: 最佳实践 > 行业场景解决方案 > 社交通讯 > AI辅助图文内容编创
 category: best-practices
-scraped_at: 2026-11-24T12:47:50+08:00
+scraped_at: 2026-12-01T17:27:06+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:8bf899dd84ecc4452f77cb46d5f20f77fd63be8c39a3de9b459507a7f388ba84
+content_hash: sha256:18ae8fdf21c36bf2e5354505b7e1a11c54b53a092ca9a38c4714bd09fdb61be9
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:8bf899dd84ecc4452f77cb46d5f20f77fd63be8c39a3de9b459507a7f38
 
 图文编创操作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Dvjdc-BLT9mtEKcgExt0Hw/zh-cn_image_0000002229451385.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA07326768644C18907655999DE4472450D6874C1A22358EBF44D860C8A388BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ZicU9DjgQaaAWaOTd_wEsQ/zh-cn_image_0000002229451385.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=B19136AF69C4DC13C5C3400A9861AFDA52B12875AC3398C3CEFC69057F759249)
 
 ## 场景适用说明
 
@@ -102,7 +102,7 @@ photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessH
 
 长按图片可识别文字并实现物体抠图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/uwf4_ibfQi6INxi_9bmrQw/zh-cn_image_0000002229336901.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=A04D6E86121F3D6B383F135C2327C03C99A4F14DF8C5F43B0F5E48F281089FAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/Y2j5cLcpToKgBn99WNkV9g/zh-cn_image_0000002229336901.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B04D077AB6BA1434782582B331588BBCCF0F66CA604F031EF3666D27B8EB596)
 
 ### 关键点说明
 
@@ -353,7 +353,7 @@ build() {
 
 跨端相册获取新的图片
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/9fAzVEr1RwOCiPqrYu1NXw/zh-cn_image_0000002730181338.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=A798CB28DF6232F27ED7C9D9C984385A6B0FA36F4EF22BD1BF8981A40CA01691 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/3mYdtXZyQcq4-jmDO_hWfg/zh-cn_image_0000002730181338.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFEBDC7474ACD590F16888EF29BE7BF2CACE32C26DA0167A922B6709ACD4D4CC "点击放大")
 
 ### 子场景描述
 
@@ -447,7 +447,7 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 
 自由流转，接续编辑图文内容的功能已启用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/GsBoRGNwTVi4e4pWlOgIzg/zh-cn_image_0000002730021622.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB98B174F02BF7165BDA9E54CBBB4251DAD4CF3B7B98F791CC5AA0D9D045D4A4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4N2ZOV6jSWqpJDLPo3S9QA/zh-cn_image_0000002730021622.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E2D6EE07AC614174A794255C03F3C66C7B508ABD48540292711E51838884E44 "点击放大")
 
 ### 关键点说明
 

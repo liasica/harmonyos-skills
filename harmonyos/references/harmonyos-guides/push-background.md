@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-backgrou
 title: 推送后台消息
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 推送场景化消息 > 推送后台消息
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:20:46+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:ef5adf8d1047be68e63442a9b0849c19f9083258263f821a5cd133691735938f
 ---
 

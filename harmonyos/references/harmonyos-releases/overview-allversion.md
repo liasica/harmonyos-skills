@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-al
 title: 所有HarmonyOS开发套件版本
 breadcrumb: 版本说明 > 更多版本 > 所有HarmonyOS开发套件版本
 category: harmonyos-releases
-scraped_at: 2026-11-18T10:12:23+08:00
-doc_updated_at: 2026-11-17
-content_hash: sha256:d7e2305909fdb1d167178c75bb0c9368bca9c3ae71bdc916b1025c425aa46ee1
+scraped_at: 2026-12-01T17:17:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0d90dc28045907a1f1df7c1a2ac690079e6668e2f501674ffb98f6f12bc7fdc9
 ---
 
 HarmonyOS已面向开发者发布的所有版本清单如下：
@@ -13,7 +13,7 @@ HarmonyOS已面向开发者发布的所有版本清单如下：
 | HarmonyOS  开发者版本  （即API版本） | DevEco Studio  版本 | 发布时间 | 版本使用建议 | |
 | --- | --- | --- | --- | --- |
 | 新开发应用 | 已开发应用 |
-| [26.0.1 Beta1](overview-2601.md) | DevEco Studio 26.0.1 Beta1 | 2026/11/10 | 按需使用。  如需体验尝鲜26.0.1带来的新增特性，可使用此版本创建应用工程。 | 按需升级。  如需体验尝鲜26.0.1带来的新增特性，可使用此版本创建应用工程。 |
+| [26.0.1](overview-2601.md) | DevEco Studio 26.0.1 | 2026/11/30 | 按需使用。  如需体验尝鲜26.0.1带来的新增特性，可使用此版本创建应用工程。 | 按需升级。  如需体验尝鲜26.0.1带来的新增特性，可使用此版本创建应用工程。 |
 | [26.0.0](overview-2600.md) | DevEco Studio 26.0.0 Release | 2026/08/28 | 推荐使用。 | 推荐升级。 |
 | [6.1.1(24)](overview-611.md) | DevEco Studio 6.1.1 Release | 2026/05/26 | NA | 如需升级，建议直接升级至26.0.0。 |
 | [6.1.0(23)](overview-610.md) | DevEco Studio 6.1.0 Release | 2026/04/20 | NA | 如需升级，建议直接升级至26.0.0。 |

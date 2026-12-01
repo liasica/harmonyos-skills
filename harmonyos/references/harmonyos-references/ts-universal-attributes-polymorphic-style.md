@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 多态样式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 多态样式
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:03+08:00
+scraped_at: 2026-12-01T17:22:32+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:d729470933b4c0e03defb94c6b64017807eca8a5b93fcbc896e7c484dcf260ba
+content_hash: sha256:c26cc7a6f5d6eb552844c6c1928e1960b39ba31ff413d66b62ae2d0a350970bc
 ---
 
 设置组件在不同状态下的样式，适用于需要根据各种交互状态动态切换组件样式的场景，帮助开发者统一管理组件状态样式。
@@ -217,7 +217,7 @@ struct StyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/QsAOON0RQFSQoa4E9Czscw/zh-cn_image_0000002821758667.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B6011A279752C400CF4EA3339A75718C7864928E8D7CBC08D304A5A6CA459C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ZPXspey4QJGdabiORZ-h7g/zh-cn_image_0000002797993468.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC20BCB49DD314E8F91B5EE1A25E6A1085B5DA22B7286325FA6DA8B0F59D29BD)
 
 ### 示例2（设置Radio多态样式）
 
@@ -283,7 +283,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/VwvehxMySFivrTreU8YfTA/zh-cn_image_0000002793038732.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ED007E1155324C1033BEB512ED4E5BA70D17D4D128DE903D5B007D70237FABD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/7QaJ30m-Tla4ijldPX8Ftw/zh-cn_image_0000002826633339.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=8765834978A5D44D9F3683C7CDD631D30E1AF0CFCBAEA5C3E98266F44E5E9D20)
 
 ### 示例3（设置Builder多态样式）
 
@@ -344,4 +344,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/C2qZd0FzT3G5AAd7Hta5nQ/zh-cn_image_0000002792878758.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=20396F7516AC6F18DD55E752980BEF6B278D9373CDA64210A77A9BFE2AE54CF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/6I1aLGqPQcS-YTQCX_mlyw/zh-cn_image_0000002826513399.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D10C86F398081712BBDC7FF5CFFBBA5E545FF2B1C2CD2C526C08D0054CD136)

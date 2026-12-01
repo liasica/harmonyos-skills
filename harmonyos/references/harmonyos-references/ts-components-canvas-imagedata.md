@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-compon
 title: ImageData
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > ImageData
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:12+08:00
+scraped_at: 2026-12-01T17:22:48+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:617bb7d4c3587dd02d8cce6a5cf87bf12420ad315fa402c0c3d8830e6af40136
+content_hash: sha256:16f9490cc053eeaf381519b0e59a4be66854e5e6a3e8ccda972f61b31befb422
 ---
 
 ImageData对象用于存储Canvas渲染的像素数据，支持对像素进行读取、修改和操作，适用于图像处理、像素级编辑、特效滤镜等场景。通过ImageData可以精确控制图像的每个像素点，实现自定义图像处理算法，为Canvas绘图提供灵活的像素级数据访问能力。
@@ -109,4 +109,4 @@ struct Translate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/u5fchk9NSSSt-pvM9R4YFA/zh-cn_image_0000002821759121.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=83ECCEEF9160959CB0E69667168DEB04ADE4C76BD030363A2718508441CF59BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/PP_xH3_PS2SBVWxN7zQYVw/zh-cn_image_0000002797993910.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4DD54AAF789F255FDE2ADE3AE965BF5092458D952CA49C81CE16B5DD743D962)

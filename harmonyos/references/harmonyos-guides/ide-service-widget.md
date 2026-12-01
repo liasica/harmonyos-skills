@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-service-w
 title: 创建服务卡片
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 创建服务卡片
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:28+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:5f1a49618bf65a7a0f7f06a59f11a42617aa67a1849177569fa5ce29c73a29cf
+scraped_at: 2026-12-01T17:21:06+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c3282f0cee6d300cb56013f13d0c37a77c2ecff0c1ed59d8a8dca665fc8d2ba3
 ---
 
 ## 概述
@@ -42,6 +42,7 @@ content_hash: sha256:5f1a49618bf65a7a0f7f06a59f11a42617aa67a1849177569fa5ce29c73
 * 从DevEco Studio 6.0.0 Beta3开始，支持在API 20及以上工程创建Car设备可用的卡片。
 * 从DevEco Studio 6.0.0 Beta3开始，支持Phone设备创建独立静态/动态卡片。
 * DevEco Studio 5.1.1 Release（Build Version:5.1.1.850）版本、DevEco Studio 6.0.0 Release（Build Version:6.0.0.868）及以上版本，支持工程创建TV设备可用的卡片。
+* entry/feature模块支持创建静态卡片、动态卡片、独立静态卡片、独立动态卡片，HSP模块支持创建独立静态卡片、独立动态卡片。
 * 一个工程模块内，仅支持创建共包类型卡片或独立包类型卡片。
 * 每个模块最多可以配置16张卡片。
 
@@ -58,7 +59,7 @@ content_hash: sha256:5f1a49618bf65a7a0f7f06a59f11a42617aa67a1849177569fa5ce29c73
    * API 11 Stage模型及以上，创建元服务工程或在元服务工程中创建模块时，不再默认创建卡片和EntryCard。
 2. 在**Choose a Template for Your Service Widget**界面中，选择卡片模板，单击**Next**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/0DRRT3E-RGyk9bP4EiNaTw/zh-cn_image_0000002808766073.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B5FA1C354849057E80B7572B22FAF7FA57A520878015FB4675C79917597C37B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/l_0H6QyVSm-8WYcCCR8uKQ/zh-cn_image_0000002821742473.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AE935007EE6DDEF07676C49BC44003109111EF8358AB485C8A01A1FCBBE4B2F)
 3. 在**Configure Your Service Widget**界面中，配置卡片的基本信息，包括：
    * **Service widget name**：卡片的名称，在同一个应用/元服务中，卡片名称不能重复，且只能包含大小写字母、数字和下划线。
    * **Display name**：卡片预览面板上显示的卡片名称。仅API 11 及以上Stage工程支持配置该字段。
@@ -69,7 +70,7 @@ content_hash: sha256:5f1a49618bf65a7a0f7f06a59f11a42617aa67a1849177569fa5ce29c73
    * **Ability name：**选择一个挂靠卡片的Form Ability，或者创建一个新的Form Ability。
    * **Module name：**卡片所属的模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/GYpqzkBgTLWV27ssZTWYLw/zh-cn_image_0000002779566492.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E785663E4FABE00306DE0BC3965D7E1BFBF59F8423A914720E20C88360536C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/DOwgKmKaRQi9LFipl4EXCw/zh-cn_image_0000002821822467.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0560C1A41487547B7C1A5F48ED507F52BB1DD1B012E013F43F5D38DE7C1BCAC)
 4. 单击**Finish**完成卡片的创建。创建完成后，工具会自动创建出卡片的布局文件，并在form\_config.json文件中写入服务卡片的属性字段，关于各字段的说明请参考[配置文件说明](arkts-ui-widget-configuration.md)。
 5. 卡片创建完成后，请根据开发指导，完成卡片的开发，详情请参考[服务卡片开发指南](arkts-ui-widget.md)。
 
@@ -77,6 +78,6 @@ content_hash: sha256:5f1a49618bf65a7a0f7f06a59f11a42617aa67a1849177569fa5ce29c73
 
 在开发卡片过程中，支持对卡片进行实时预览。卡片通过ArkTS文件进行布局设计，在开发过程中，可以对布局文件进行实时预览，只要在布局文件中保存了修改的源代码，在预览器中就可以实时查看布局效果。在Phone和Tablet卡片的预览效果中，每个尺寸的卡片提供3种场景的预览效果，分别为极窄（Minimum）、默认（Default）、极宽(Maximum)，开发者应确保三种尺寸的显示效果均正常，以便适应不同屏幕尺寸的设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/MwT3JzfLTA6E3tvOoo4mrQ/zh-cn_image_0000002808886153.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3BA1EDC0E1B632A737F6371F2AC68D90A2839471CC3D50AE7EF28D441EBC473)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/SugjvtAkS2-305cIH0pMIA/zh-cn_image_0000002793022532.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=329637DFE125F99E704F73FD6A079F40764CFF45AEE42525A9AFB17746B39A16)
 
 关于预览器的使用详细说明请参考[界面预览](ide-previewer-01.md)。

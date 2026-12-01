@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-di
 title: 通过直达应用市场能力跳转至应用市场下载详情页
 breadcrumb: 指南 > 应用服务 > App Linking Kit（应用链接服务） > 通过直达应用市场能力跳转至应用市场下载详情页
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9ab955b5b7fe6c809c5bcee32eafe78223092c30f07ae90601e76c03d9d3b4d3
+scraped_at: 2026-12-01T17:20:30+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6023346587b99d5e7fd86291f508b8061f6e3cf45dd8527a5a52af5a3702fcad
 ---
 
 ## 场景介绍
@@ -31,11 +31,9 @@ content_hash: sha256:9ab955b5b7fe6c809c5bcee32eafe78223092c30f07ae90601e76c03d9d
 
 ## 约束与限制
 
-只能获取通过App Linking域名校验的应用链接，请参见[在HarmonyOS 开发者中心为应用创建关联的网址域名](app-linking-startupapp.md#在harmonyos-开发者中心为应用创建关联的网址域名)。
-
-支持接入直达应用市场能力的服务：华为分享、碰一碰分享、短信、畅联以及其他支持openLink API的场景。
-
-暂不支持接入的服务：浏览器、扫码（规划中，上线后自动生效，无需适配）。
+* 只能获取通过App Linking域名校验的应用链接，请参见[在HarmonyOS 开发者中心为应用创建关联的网址域名](app-linking-startupapp.md#在harmonyos-开发者中心为应用创建关联的网址域名)。
+* 支持接入直达应用市场能力的服务：华为分享、碰一碰分享、畅联以及其他支持openLink API的场景。
+* 暂不支持接入的服务：浏览器、扫码（规划中，上线后自动生效，无需适配）。
 
 ## 开发步骤
 
@@ -48,10 +46,10 @@ content_hash: sha256:9ab955b5b7fe6c809c5bcee32eafe78223092c30f07ae90601e76c03d9d
 
       只有[在HarmonyOS 开发者中心创建关联的网址域名](app-linking-startupapp.md#在harmonyos-开发者中心为应用创建关联的网址域名)状态为“成功”时，才支持配置直达应用市场链接。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/soaVQuw7QB23edRzn4qUWQ/zh-cn_image_0000002821837817.png?HW-CC-KV=V1&HW-CC-Date=20261121T011219Z&HW-CC-Expire=31536000000&HW-CC-Sign=D83C8723F12D2353931320B86DEF2DE8ED2377DE6CC26A64CDFB83667BDAF805)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/R-xqUpQBTKS7UdH93b3azg/zh-cn_image_0000002797992618.png?HW-CC-KV=V1&HW-CC-Date=20261201T092029Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A6F95C349B6302AB49F071465622235C50E322D26221D8325BE831FC9EDEE0D)
    3. 在配置页面，下拉选择与该域名关联的在架应用，为应用配置直达应用市场链接。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/b-R2eCZjRd-noHQKTixniw/zh-cn_image_0000002821757819.png?HW-CC-KV=V1&HW-CC-Date=20261121T011219Z&HW-CC-Expire=31536000000&HW-CC-Sign=D61CFFE9E42D47D90839DD27C51BF5F9C92270E28E077D5A58AAF6563549A736)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rRRPFX79TAGmnGlTYsDHHg/zh-cn_image_0000002826632485.png?HW-CC-KV=V1&HW-CC-Date=20261201T092029Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BCDF916B73BE1C62879F1FC7005F1010C54AAEB80143EF30706B275EADDB8C)
 
       * 可以点击“添加应用”为多个应用配置直达链接，当该域名下关联的在架应用全部配置后，无法再添加应用。
       * 可以根据以下规则配置直达链接。
@@ -82,7 +80,7 @@ content_hash: sha256:9ab955b5b7fe6c809c5bcee32eafe78223092c30f07ae90601e76c03d9d
 
       链接配置成功后，一般需要24~48小时才能生效，请耐心等待。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MG5qxMxQS8S9m2H__bNSeQ/zh-cn_image_0000002793037882.png?HW-CC-KV=V1&HW-CC-Date=20261121T011219Z&HW-CC-Expire=31536000000&HW-CC-Sign=82E6618CA8AF7EC56FB86A17CC33E41A5EDD7A42FA2D622616F7AD43EAA9B738)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ySsETCfqTGW0iBHIcaQLHg/zh-cn_image_0000002826512545.png?HW-CC-KV=V1&HW-CC-Date=20261201T092029Z&HW-CC-Expire=31536000000&HW-CC-Sign=0112C057296DAB7E4590F2BCF6296D09737364C7B79998C0EA7CB031A5EC9F53)
 2. 验证应用被拉起效果。
 
    * 方式一：将直达应用市场链接地址存入备忘录中，并点击验证该链接是否可以拉起应用。

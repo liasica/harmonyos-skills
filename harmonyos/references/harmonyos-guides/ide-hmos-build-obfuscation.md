@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-buil
 title: 混淆加固
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 混淆加固
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:57+08:00
+scraped_at: 2026-12-01T17:21:38+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:e4f2f7a1894bcfc4958881a630ec86a7d3f3ea1e86d80719e02e5e6e56e3ab1f
+content_hash: sha256:579cb7c01162493beb7008c563e31d97654978372202c45ade1a2dcaa314908a
 ---
 
 鸿蒙电脑DevEco Studio默认关闭源码混淆功能。如果在模块级build-profile.json5配置文件中开启源码混淆，则混淆规则配置文件obfuscation-rules.txt中默认开启推荐的混淆规则，包含-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation、-enable-export-obfuscation四个混淆选项，开发者可进一步在obfuscation-rules.txt文件中选择开启的混淆选项，关于混淆选项的介绍请查看[ArkGuard混淆配置选项](source-obfuscation-rule-options.md)。
@@ -78,7 +78,7 @@ content_hash: sha256:e4f2f7a1894bcfc4958881a630ec86a7d3f3ea1e86d80719e02e5e6e56e
 
    当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](source-obfuscation.md#混淆规则合并策略)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/HiAJnrqZS7OZ8Qj2jliN1w/zh-cn_image_0000002792001282.png?HW-CC-KV=V1&HW-CC-Date=20261128T023457Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC0E392BBB8631E0AB1B6308B7E18BD876E1AF7EFB54E63B438E6996204E06F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/wqf2i2z8Szif2Ru7oUlGXQ/zh-cn_image_0000002792001282.png?HW-CC-KV=V1&HW-CC-Date=20261201T092138Z&HW-CC-Expire=31536000000&HW-CC-Sign=E36C0BE9A3FB5899AF80002984AD39457C2BF7367F0ECBBD29CB62E3E4CA4FEB)
 
 ### HAR/HSP配置保留选项
 
@@ -113,4 +113,4 @@ content_hash: sha256:e4f2f7a1894bcfc4958881a630ec86a7d3f3ea1e86d80719e02e5e6e56e
 
    当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](source-obfuscation.md#混淆规则合并策略)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/umJ0NxLuRfmo-DkzHOhaww/zh-cn_image_0000002820681243.png?HW-CC-KV=V1&HW-CC-Date=20261128T023457Z&HW-CC-Expire=31536000000&HW-CC-Sign=85CDD563BD44DF2B9C3373D5B03B42F3DC4725FB661D0F19A54E97B4D073BD09)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/h_BJlVmORd-87XvoIQROtQ/zh-cn_image_0000002820681243.png?HW-CC-KV=V1&HW-CC-Date=20261201T092138Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B2B01E29CBF8E3F99EA1AA02559F83A312EC220C58D211FB7C6D786E15607C0)

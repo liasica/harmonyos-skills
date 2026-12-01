@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-real-
 title: 人脸核身实人验证场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 用户身份验证服务 > 人脸核身实人验证场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:34+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:34004b5584a98cc8de5a78d61435e376922359a7c36cb5e55f15ebef3804c662
+scraped_at: 2026-12-01T17:20:44+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:97884245d416358ed477ff4b068577946ad0942bf65acc0c64584bd3f560b4fd
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:34004b5584a98cc8de5a78d61435e376922359a7c36cb5e55f15ebef380
 
 人脸核身实人验证页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/miih9AsWSJOquc4m2uZrfg/zh-cn_image_0000002793038190.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=B79A9C05AEB738523DF8B374ACDE7F617E3ECFD917287BFDA811652BD927D8E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/rG_vxnCIQp26lxZJj6Ek7g/zh-cn_image_0000002826512853.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=971FFD72BF40CBA718E84238B9435FCC0E9E0F3DC2E0E7EEB48EF5CB26DB7610)
 
 ## 约束与限制
 
@@ -39,7 +39,7 @@ content_hash: sha256:34004b5584a98cc8de5a78d61435e376922359a7c36cb5e55f15ebef380
 
 开发者通过接入人脸核身实人验证能力，可以简便快捷的实现用户信息验证及本人操作的验证。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8pz-kns7R7KSMDzHhbiQvA/zh-cn_image_0000002792878220.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=244663A8A5CDEDCD6F78B1DF00548A46B5E3D619BA3F67652C2B12646B543B71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/NKkcNqPqQru4QksoVFunEA/zh-cn_image_0000002798152858.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F54A788255307CFE85FE10C850D0D2D67F862A2719B828CBE138D7C7E8F8DD8)
 
 1. 开发者客户端收集用户实名信息加密后请求开发者服务端发起人脸核身实人预验证。
 2. 开发者服务端请求Payment Kit服务端[人脸核身实人预验证](../harmonyos-references/payment-api-common-face-verifactaion-preverify.md)接口获取预验证ID（preVerifyId）。
@@ -59,7 +59,7 @@ content_hash: sha256:34004b5584a98cc8de5a78d61435e376922359a7c36cb5e55f15ebef380
 
 ## 接口说明
 
-拉起用户人脸核身实人验证页面的接口。具体API说明详见[接口文档](../harmonyos-references/payment-realnameservice.md#startfaceverification)。
+拉起用户人脸核身实人验证页面的接口。具体API说明详见[API参考](../harmonyos-references/payment-realnameservice.md#startfaceverification)。
 
 | 接口名 | 描述 |
 | --- | --- |

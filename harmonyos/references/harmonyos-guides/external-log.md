@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/external-log
 title: external_log日志介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > 通用日志 > external_log日志 > external_log日志介绍
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:51+08:00
+scraped_at: 2026-12-01T17:20:00+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2f7505009b124d581b9073ccd7dd54c9e6bc3e1fa5d34dfd9716c7c06e474423
+content_hash: sha256:d0dea7e4d7af194206606c9f49d16febf574bed1a9e804c59d8db265375e1610
 ---
 
 ## 简介
@@ -25,7 +25,7 @@ external\_log是应用沙箱内的故障日志文件路径，当应用通过HiAp
 
 应用通过订阅系统事件来获取对应系统事件发生时的external\_log故障日志文件内容，其实现原理如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/62rbYS0PQfa1yzLQlDHIbA/zh-cn_image_0000002793037494.png?HW-CC-KV=V1&HW-CC-Date=20261121T011150Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D18952F481C6689E041391BAD2D91B62AAEC3AE914FB92AD9D5572F726EFBE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/F-P-izS7RTOYhOPB13C7cg/zh-cn_image_0000002826632097.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC39534FDC48D12CB6603F95C8B657D9B8F236B3EE8DB0EC9C2D04223418F7C6)
 
 详细步骤如下：
 

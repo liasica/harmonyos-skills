@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-guid
 title: 获取设备的位置信息开发指导(ArkTS)
 breadcrumb: 指南 > 应用服务 > Location Kit（位置服务） > 获取设备的位置信息开发指导 > 获取设备的位置信息开发指导(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:28+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ae531d9fa104c00d14c79ac983248992304cd6deac945a2244f8a24ada23db85
+scraped_at: 2026-12-01T17:20:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5b313063ce2e6fd7bec100b8e0a0974303a5251e2a813f4689bd4feff3a496f2
 ---
 
 ## 场景概述
@@ -34,19 +34,20 @@ content_hash: sha256:ae531d9fa104c00d14c79ac983248992304cd6deac945a2244f8a24ada2
 1. 获取设备的位置信息，需要有位置权限，位置权限申请的方法和步骤见[申请位置权限开发指导](location-permission-guidelines.md)。
 2. 导入geoLocationManager模块，所有与基础定位能力相关的功能API，都是通过该模块提供的。
 
-   ```ts
+   ```typescript
    import { geoLocationManager } from '@kit.LocationKit';
+   import { BusinessError } from '@kit.BasicServicesKit';
    ```
 3. 调用获取位置接口之前需要先判断位置开关是否打开。
 
    查询当前位置开关状态，返回结果为布尔值，true代表位置开关开启，false代表位置开关关闭，示例代码如下：
 
-   ```ts
-   import { geoLocationManager } from '@kit.LocationKit';
+   ```typescript
    try {
-       let locationEnabled = geoLocationManager.isLocationEnabled();
+      let locationEnabled = geoLocationManager.isLocationEnabled();
+      // ...
    } catch (err) {
-       console.error("errCode:" + err.code + ", message:"  + err.message);
+      console.error('errCode:' + err.code + ', message:' + err.message);
    }
    ```
 
@@ -61,13 +62,13 @@ content_hash: sha256:ae531d9fa104c00d14c79ac983248992304cd6deac945a2244f8a24ada2
 
      如果对位置的新鲜度比较敏感，可以先获取缓存位置，将位置中的时间戳与当前时间对比，若新鲜度不满足预期可以使用方式二获取位置。
 
-     ```ts
-     import { geoLocationManager } from '@kit.LocationKit';
-     import { BusinessError } from '@kit.BasicServicesKit';
+     ```typescript
      try {
-         let location = geoLocationManager.getLastLocation();
+        let location = geoLocationManager.getLastLocation();
+        // ...
      } catch (err) {
-         console.error("errCode:" + err.code + ", message:"  + err.message);
+        console.error('errCode:' + err.code + ', message:'  + err.message);
+        // ...
      }
      ```
    * 方式二：获取当前位置。
@@ -87,9 +88,7 @@ content_hash: sha256:ae531d9fa104c00d14c79ac983248992304cd6deac945a2244f8a24ada2
 
      以快速定位策略(PRIORITY\_LOCATING\_SPEED)为例，调用方式如下：
 
-     ```ts
-     import { geoLocationManager } from '@kit.LocationKit';
-     import { BusinessError } from '@kit.BasicServicesKit';
+     ```typescript
      let request: geoLocationManager.SingleLocationRequest = {
         'locatingPriority': geoLocationManager.LocatingPriority.PRIORITY_LOCATING_SPEED,
         'locatingTimeoutMs': 10000
@@ -97,13 +96,16 @@ content_hash: sha256:ae531d9fa104c00d14c79ac983248992304cd6deac945a2244f8a24ada2
      try {
         geoLocationManager.getCurrentLocation(request).then((result) => { // 调用getCurrentLocation获取当前设备位置，通过promise接收上报的位置
            console.info('current location: ' + JSON.stringify(result));
+           // ...
         })
         .catch((error:BusinessError) => { // 接收上报的错误码
            console.error('promise, getCurrentLocation: error=' + JSON.stringify(error));
+           // ...
         });
-      } catch (err) {
-        console.error("errCode:" + err.code + ", message:"  + err.message);
-      }
+     } catch (err) {
+        console.error('errCode:' + err.code + ', message:'  + err.message);
+        // ...
+     }
      ```
 
    通过本模块获取到的坐标均为WGS-84坐标系坐标点，如需使用其它坐标系类型的坐标点，请进行坐标系转换后再使用。
@@ -122,29 +124,33 @@ content_hash: sha256:ae531d9fa104c00d14c79ac983248992304cd6deac945a2244f8a24ada2
 
    以地图导航场景为例，调用方式如下：
 
-   ```ts
-   import { geoLocationManager } from '@kit.LocationKit';
+   ```typescript
    let request: geoLocationManager.ContinuousLocationRequest= {
       'interval': 1,
       'locationScenario': geoLocationManager.UserActivityScenario.NAVIGATION
    }
    let locationCallback = (location:geoLocationManager.Location):void => {
       console.info('locationCallback: data: ' + JSON.stringify(location));
+      // ...
    };
+   // ...
    try {
       geoLocationManager.on('locationChange', request, locationCallback);
+      // ...
    } catch (err) {
-      console.error("errCode:" + err.code + ", message:"  + err.message);
+      console.error('errCode:' + err.code + ', message:'  + err.message);
+      // ...
    }
    ```
 
    如果不主动结束定位可能导致设备功耗高，耗电快；建议在不需要获取定位信息时及时结束定位。
 
-   ```ts
+   ```typescript
    // 该回调函数需要与on接口传入的回调函数保持一致。
    try {
       geoLocationManager.off('locationChange', locationCallback);
    } catch (err) {
-      console.error("errCode:" + err.code + ", message:"  + err.message);
+      console.error('errCode:' + err.code + ', message:'  + err.message);
+      // ...
    }
    ```

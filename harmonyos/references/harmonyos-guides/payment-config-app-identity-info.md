@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-confi
 title: 端侧应用配置
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 开发准备 > 端侧应用配置
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d69eb27e72aef57a05891524aac2672b5adf2c3828de6250220de95021af2afe
+scraped_at: 2026-12-01T17:20:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0608f2c9c9fbdd51eb875a2fe26f8a02bf42f7f2ede0bb32ee5781aac078efe4
 ---
 
 可下载并参考[示例代码-客户端](https://gitcode.com/HarmonyOS_Samples/payment-kit-sample-code-clientdemo-arkts)，以此来快速的完成商户端侧应用开发环境的构建。
@@ -24,7 +24,7 @@ content_hash: sha256:d69eb27e72aef57a05891524aac2672b5adf2c3828de6250220de95021a
 ```json
 {
   "app": {
-    "bundleName": "com.huawei.******.******.demo",
+    "bundleName": "com.huawei.******.******.demo"
   }
 }
 ```
@@ -46,7 +46,7 @@ content_hash: sha256:d69eb27e72aef57a05891524aac2672b5adf2c3828de6250220de95021a
             {
                 "name": "client_id",
                 "value": "..."
-            },
+            }
         ]
     }
 }
@@ -55,4 +55,4 @@ content_hash: sha256:d69eb27e72aef57a05891524aac2672b5adf2c3828de6250220de95021a
 * 其中**app\_id**的value值为应用的APP ID（在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)平台点击“开发者管理”，选择“ID、证书和Profile > APP ID”，在APP ID列表页面点击应用名称，进入应用详情页面，获取“APP ID”的值），详见下图的**标号1**处。
 * 其中**client\_id**的value值为应用的OAuth 2.0客户端ID（在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)平台“开发者管理”，选择“ID、证书和Profile > APP ID”，在APP ID列表页面点击应用名称，进入应用详情页面，获取“OAuth 2.0客户端ID（凭据）：Client ID”的值），详见下图的**标号2**处。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/D607SKZ0SNqWuMmvGsQhwQ/zh-cn_image_0000002792878208.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=B13675C2B15191FC5CE95D6D4EACB873CF8F7D32BE706507A0E1372CD1591F50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WpM16rmdTg25FhviUW3xgw/zh-cn_image_0000002798152846.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=02D969F894AF4E25CFA0B13AF821FC31F5035AEED04F59BB001C9E2C3EA98E86)

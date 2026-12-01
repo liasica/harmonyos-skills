@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 应用冷启动时延优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 应用启动与响应优化 > 应用冷启动时延优化
 category: best-practices
-scraped_at: 2026-11-24T12:47:53+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:37061e43e62da7000efa69a0cc12197b7852b4f36fc195da80da245383647c96
+scraped_at: 2026-12-01T17:27:08+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:259c095a8293590b3e3df6d03f59394f964a66cc9099a9fafc80e3302d56901b
 ---
 
 ## 概述
@@ -34,7 +34,7 @@ content_hash: sha256:37061e43e62da7000efa69a0cc12197b7852b4f36fc195da80da2453836
 
 **图1** 应用冷启动流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/cc4Ux7IxQ-2-pri9UpRkwg/zh-cn_image_0000002512014501.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=F198026F61A0486F951C06E058C7D722254C44EC96081AA805E732617F9DF982 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/wO8vRlHwSh6J8jWmaakEAg/zh-cn_image_0000002512014501.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44B11A5BEF5DCB6C8E78DB9EDA9A1A540F6FFEF6E0F67371501A18A0E00882C "点击放大")
 
 1. 应用进程创建和初始化阶段：此阶段系统完成应用进程的创建和初始化，包括启动页图标（startWindowIcon）的解码。
 2. Application和Ability初始化：该阶段包括资源加载、虚拟机创建、Application&Ability对象的创建与初始化、依赖模块加载等。
@@ -52,16 +52,16 @@ content_hash: sha256:37061e43e62da7000efa69a0cc12197b7852b4f36fc195da80da2453836
 
 1. 选择entry模块，暂时关闭模块build-profile中的混淆开关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/0Ab2VnI7Rwaib6UAteFOJw/zh-cn_image_0000002510840649.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9B9CC0D4C1F1264C035B62CAEB6BDC9B4C22069D55EE09EF7AD401425C1028F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/y2iNRrA3S8O90Stolgks-Q/zh-cn_image_0000002510840649.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7835983FCD6CB6A2BCF64A3B832A5DD0862F9376D143860A193BE626743180 "点击放大")
 2. 检查一下build模式，改为release。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/-bpzy-snSL6JB1Fm3fzaLg/zh-cn_image_0000002478640720.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=785535B9AA81F6303E7557655195922F65E8A2849501AC466D91B8A32E4B8992)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/yLExMq5TQPuWB0JOlQMy_Q/zh-cn_image_0000002478640720.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED9C41D36D0D5069267A59295599F8E4B65953CD113FD3FC1F4B9EDA2022E4E3)
 3. 点击菜单 -> tool -> AppAnalyzer，打开体检工具。
 4. 选择“场景化体检”，点击“手动性能冷启动体检”。
 
    工具开始准备，会自动编译、安装、运行当前工程，此时需要“保持手机解锁状态”，当准备完成后，会提示点击开始按钮，开始体检。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/VdzYJInJThGhvWBnbEpw5w/zh-cn_image_0000002478800706.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B116ADF886059572701FF1B6C1396FDECA6767DA593D1CD81F0EC0A651A138B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/PIJ42wcNTy-EcH316NMsDQ/zh-cn_image_0000002478800706.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFBC64AE6788428F57F1D72AC7972FB01CB00B0B479E49ED6E37565E707FE4BE "点击放大")
 5. 根据提示在设备上进行手动操作：
    1. 首先，在最近任务列表关闭应用。
    2. 进入手机设置，在顶部搜索栏中输入应用名，点击进入应用设置界面，如果该应用还有进程存活，在应用设置界面可以点击强行停止按钮。
@@ -87,7 +87,7 @@ AppAnalyzer详情报告中会显示动态检测可能导致冷启动完成时延
 
 在检测结果中，开发者可以通过点击报告表格中的对应方法名，快速跳转至对应代码片段，同时体检工具也会给出相应的优化建议，如将耗时函数放到子线程或进行缓存、使用多线程能力等，详细流程及示例可参考文档：[其他主线程优化思路](bpta-time-optimization-of-the-main-thread.md#section4365993361)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/COfn-c5wTtqtUFUzm0KDcw/zh-cn_image_0000002510841011.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3B954DBA52C6178A47F8D95E3FB70A31A5BE2C56E0C9A86C66DBD9D17F7CE5E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hzB6c8joTUilK92V4-vW6w/zh-cn_image_0000002510841011.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=4082D67D13DD679AAFB36FF2FD623A0B5415941C30A673E53C8562DCF5BB6DDA "点击放大")
 
 ### **import加载耗时**
 
@@ -95,34 +95,34 @@ AppAnalyzer详情报告中会显示动态检测可能导致冷启动完成时延
 
 **import加载耗时问题优化思路**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/l3ofj1tXSdmuLZsAI7OxSg/zh-cn_image_0000002510761277.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C69C3375855C04ABFFDBFEF270EC969E453A496258FC655957BB7E73CCE730F1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/WhLYUuBnQWiF7OW6-pl00Q/zh-cn_image_0000002510761277.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D167A8E91E1FBD3CA875F084004F63D98EFDBE40C5B5E438DC489883FC3A69F "点击放大")
 
 1. 分析模块使用情况：查看总结信息和未使用文件import列表信息，包括加载文件总耗时，和未使用文件数量和总耗时，了解未使用文件import情况。
 2. 查找依赖关系优化导入：点击第一个“下载”按钮下载全量依赖关系文件，使用调用链搜索框查找未使用文件依赖关系，结合代码逻辑对未使用文件进行延迟加载。
 3. 标记优化状态：点击第二个“下载”按钮下载全量import清单文件，统计已优化和未优化的未使用文件，分析全量文件的依赖关系。
 4. 再次进行冷启动检测：优化耗时最多的几个文件之后，再次进行冷启动检测，验证整改收益。在逐步优化未使用文件导入的过程中，收益会逐步降低，开发者需根据实际情况是否需要继续“lazy import”的整改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/u0V-imxwQsS7yf3Jfym_mw/zh-cn_image_0000002478801360.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C63371391D5D6F88CD5E5B8940EF22A6CAACA363DAE1A48CEFA74B8A4728392 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/qXB3ed7vRaad0UhwCOu8yA/zh-cn_image_0000002478801360.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F4A8FE4D7E70BD43EBC94123D850E75299B89254275DD75F42E843750040AFE "点击放大")
 
 **import加载耗时问题优化流程**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/UfH6-iH2T6ecQz7XBvqScg/zh-cn_image_0000002478641376.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CED8DF1651790DBE5449A758A2509E0C66223426709B0A7CC6FF8A4668617C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/FZBghOR9SEei21BZ_E8vSw/zh-cn_image_0000002478641376.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=9105931F4DA5DE5358230096D153A7B98A8AD3520ED74AFD4051D79FD3F9A1C4 "点击放大")
 
 1. 查找耗时最高的未使用import文件。
 
    在本地浏览器中打开下载的依赖关系的文件full\_dependency.html，视图中左侧列表表示已加载未使用的文件，并且按照耗时从高到低排序；右侧表示已使用文件，开发者需要关注未使用文件中耗时较多的几个文件导入，例如DetailView文件的导入。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/9HTXrsL8Q1WFNHcmug1ekQ/zh-cn_image_0000002510841309.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AB0C1A09C9260FF04ABC0CC22371FAFD3754B65BD5D3D22F4DC2C5C75963190 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/yJjBeFARS8S_hLFyx73O-Q/zh-cn_image_0000002510841309.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=6558D2EB64109A81FB6E47CB822B289B866F7613B192FCC1094E325D7FB7A174 "点击放大")
 2. 根据文件名检索文件调用关系链。
 
    在搜索框中通过文件名DetailView进行检索，该文件的依赖关系则会在下方节点视图中展示，并且默认会展示其子节点的使用情况，未使用的文件会被标红显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/qe17XpcYQvKiRnPLfuiSmQ/zh-cn_image_0000002510761285.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9D1DA56C00A1454CB1BE294D6FF9AC1565A938691BA3DA47F99763DF97A7163 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/iJNofmS4TSWNTHg9o-3vUg/zh-cn_image_0000002510761285.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EE84D112C52055F5658E2B7ADC3BAF3BD0B1F225D319B9DA24B28A8EE0B5619 "点击放大")
 3. 查看检索文件的上层和下层文件节点信息。
 
    查找上层文件节点信息，即目标文件被导入的位置；查找下层文件节点信息，目标文件的耗时是否由其子节点导致，如果下层文件耗时较长，则需要考虑优化子节点的导入。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/vYHtb7gYRR6E2ppPWXUdaQ/zh-cn_image_0000002478801366.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=E19EEA128F920CD7302D3C10EA445B7216DFE26CDE7003BEDCF3D007DFE72129 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/k3Hf4jo3QMiS9KIh-QC8Gw/zh-cn_image_0000002478801366.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=23085D1D8DDF0B4814D02C94ECA5A8BF282EDF6F15D9DCCDE12873A27A799418 "点击放大")
 4. 判断上层文件是否为为其他module的Index.ets文件导出。
    * 如果上层文件不为其他module的统一对外暴露接口文件（例如Index.ets），则可以在上层文件中使用对该模块使用lazy import进行优化。
 
@@ -141,7 +141,7 @@ AppAnalyzer详情报告中会显示动态检测可能导致冷启动完成时延
 
      例如CustomLayout1上层模块为library模块的Index.ets，其中有多个文件导出。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DdkTttLPQQG8NLc9gPd9Nw/zh-cn_image_0000002478641380.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7919800399F4581E56D79A938F34EC98BCD622962BCC00932C8D249133BCD4 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/_Kzfg35FRcuFpOuQVha2eg/zh-cn_image_0000002478641380.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B2B1E0195EB7A0BAC237E636348F68224E66C2B7C0817E3CC50B81A472DBD16 "点击放大")
 
      在Entry的首页通过依赖对应模块引入，会导致冷启动阶段将CustomLayout2和CustomLayout3等冷启动阶段无用的文件导入。
 
@@ -160,7 +160,7 @@ AppAnalyzer详情报告中会显示动态检测可能导致冷启动完成时延
 
    在下载全量import文件清单表格中，标记已优化的未使用文件，便于优化备忘，特别是当需要优化的文件比较多的时候。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ZA3OCCf-SUOi6lLc7v7krg/zh-cn_image_0000002510841315.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7817C81C876651402E86867706D2009D09CF343A63D315B2CBEF9B00A10CA06 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/YU7u128wSd-h6KCRqUTgwA/zh-cn_image_0000002510841315.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=55D916394696427B80D01F3480632C6312522FEADDA15B71942E905CEB81090B "点击放大")
 6. 重新进行冷启动场景化检测。
 
    当优化完成后，重新进行冷启动场景化检测，查看优化收益是否达到预期，如未达到预期，则需要重新进行分析优化。
@@ -171,14 +171,14 @@ AppAnalyzer详情报告中会显示动态检测可能导致冷启动完成时延
 
 * 网络请求本身耗时长
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/VejTWkOrR-uHxO7cMF4RJA/zh-cn_image_0000002478801796.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=72060F3E459697A9EC1797C313210981280EBFEE1C8443DA2D2341E5CB40A067 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Aw9lkcEfQlaeDUgi09MQTA/zh-cn_image_0000002478801796.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=390A2184AE6437799FA21172B6C6B5F6B0EDB2F04CE82D9A7FC9A5FBA82CF447 "点击放大")
 
   网络请求本身是否耗时可通过检测结果中的请求耗时时长来进行判断，时间越长，则网络请求本身耗时越久。详细分析请参考：[网络诊断：Network分析](../harmonyos-guides/ide-profiler-network.md)。
 
   网络请求本身耗时长，可对该URL请求进行预连接和预解析来优化网络传输速度，提前完成DNS查询和TCP/TLS握手，即在应用启动或空闲时提前建立并维护一个持久的连接池；还可以使用CDN来优化网络传输速度，即将静态资源部署到CDN上。
 * 网络请求发起太晚
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/fj8hYi5HTbyDU7j9UW3z9A/zh-cn_image_0000002478641822.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=38399ED3A5439AD9BC4336F0078993FDBAE4BE700EB1B1633D3A47D97E7022E8 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/2nnb4Bd8QriYIZ_X6s8TGg/zh-cn_image_0000002478641822.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD1A084DC681CBFE4682EB2F821D725EA0DAEFB33AAA43EB5BE84586F1D189E0 "点击放大")
 
   点击离手到请求发起间隔则表示用户进行点击操作后，到真正向服务器发起网络请求的那一刻止，这中间所经过的时间。可通过检测结果中的点击离手到请求发起间隔时长来进行判断，时间越长，则表示网络请求发起的越晚。可通过提前发起网络请求，来进行优化。可参考：[网络请求提前发送](bpta-application-cold-start-optimization.md#section199911250658)。
 
@@ -188,7 +188,7 @@ AppAnalyzer详情报告中会显示动态检测可能导致冷启动完成时延
 
 首页组件复杂度较高会影响首页加载绘制耗时，AppAnalyzer工具能检测出页面中组件自身创建是否耗时过长。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/wkNpXJP1Q2KLhX1Vi-zqdg/zh-cn_image_0000002478641864.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14861642CCFDC922149087B21B90AD3B1A76A676212EE243BE8A8BD5D2380AA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/F0C5QsGdQoaV4YVWk9NQKg/zh-cn_image_0000002478641864.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1FB53267E7A3738B7BBD2B3FF492F01940A2A5CA0C9B28A5A01DE7ACB1EBAE "点击放大")
 
 在静态检测可能故障原因表格中，可点击源文件定位到创建耗时的UI组件，根据提供的可能故障原因，去对UI组件进行相应优化修改，即可减少该UI组件自身创建耗时。
 
@@ -211,7 +211,7 @@ AppAnalyzer详情报告中会显示动态检测可能导致冷启动完成时延
 
 已录制一段Launch任务，具体操作步骤请参考[性能问题定位：深度录制](../harmonyos-guides/deep-recording.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/hAJgjLnsQDCglTePpbDV5g/zh-cn_image_0000002193851180.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC20FB2B66FF406DFE917262AC811C1F75236D4740128BA1318CA561AF3295B5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/uguh2zp1RgKgAzMB8wQa7g/zh-cn_image_0000002193851180.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA078CAFDB1EE6605C4CD94F800FC405364433D5BA1B541B8C24198AFB97A17 "点击放大")
 
 上图显示，Launch将应用的冷启动过程分为以下几个阶段：
 
@@ -227,7 +227,7 @@ AppAnalyzer详情报告中会显示动态检测可能导致冷启动完成时延
 
 阶段1对应图1中的第1阶段，阶段2对应图1中的第2阶段，阶段3和4对应图1中的第3阶段，阶段5和6对应图1中的第4阶段，阶段7对应图1中的第5阶段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/DXswu8M6SlKmRzTV4Sb7aw/zh-cn_image_0000002194010752.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D0AE67071FADA0F9086792A6A67E099DE7F349EB847C97EDDB8BCD1ABB1396 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZV6uzQLITzeqb8ZBZCZM4w/zh-cn_image_0000002194010752.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=65B4196085105CF3CAED9ACA6004600F4D86646924A46574389F9786779D9CBF "点击放大")
 
 **冷启动缓慢示例分析**
 
@@ -269,20 +269,20 @@ struct Index {
 
 首先创建Launch分析录制，可以观察到整个启动时间较长。UI Ability OnForeground阶段在应用冷启动过程中耗时最多，达到了3.3秒。因此，需要重点分析该阶段的耗时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/DyKAG7l9Shq_p3dSJy9RYA/zh-cn_image_0000002375918437.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDE10EC811A929D8B60E1CC472A5ED161849E8068D61D00F9FAD0BAB3A147ACE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/M576w00ASpm7Hu95tMPmYA/zh-cn_image_0000002375918437.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=22A404FA0CAD7694212D14071CAEACE01F63B0F2B7DD60F9EBD8AE2634F11A00 "点击放大")
 
 针对应用冷启动问题的性能分析，可以选择分析主线程的Trace数据或采样得到的函数热点。
 
 **分析主线程的Trace数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/e9OTh_6cTWeI3Hoqt6c2nA/zh-cn_image_0000002341876318.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B83B7914713D97F21393673A7D1AB4FD614A2081A7574D35FBCD1212086CE85D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/0e7_pAUBQBO1XH6eqJDzoQ/zh-cn_image_0000002341876318.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8AF9456F958A1E17885318E78258BDF2CCB54064B4A103E4A25D6EC1F2C286C "点击放大")
 
 1. 单击“Launch”泳道上的UI Ability OnForeground阶段，在下方“Details”面板中可查看所选阶段的耗时统计。
 2. 展开UI Ability OnForeground统计信息折叠表，可查看各函数的具体耗时信息。
 3. 根据Duration找到耗时最长的函数aboutToAppear。
 4. 单击图标按钮，可直接跳转至主线程的打点任务，查看相关Trace数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ITsEN-KfRjet-evotLGxoA/zh-cn_image_0000002375834697.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB7C46499A73BDF7BCD49E20579A47A4CB9DF3E79D05E49F115BF1E415CAC5B2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/u3AR4P-6TXO_WHQo_brrxw/zh-cn_image_0000002375834697.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=18111E7207091A2FEE53F43B4BCBA81A97C4AD635C709CD2924A14870F4AC121 "点击放大")
 
 在UI Ability OnForeground阶段的耗时主要由aboutToAppear引起。通过分析aboutToAppear中的代码逻辑，可以确定计算任务computeTask是导致耗时的原因。
 
@@ -290,14 +290,14 @@ struct Index {
 
 开发者也可以分析采样得到的函数热点直观的显示应用冷启动过程中具体函数的耗时，如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Gxt9n4VSRKO6AzpK3tG8Lg/zh-cn_image_0000002375915041.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A755B3EA69728F9AFD06613E9C3F1ED4DC8529FE8BD9F2CD6519EE497C6B566D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/N8mbfYjNQb6RUetjGIwZFQ/zh-cn_image_0000002375915041.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC3C200B9C26F36B68CA288F48DEE1EAABB7D30219A776E895C6B3837CDB21F "点击放大")
 
 1. 单击“Launch”泳道的UI Ability OnForeground阶段。
 2. 选择“ArkTS Callstack”泳道，它会基于时间轴展示CPU使用率和状态变化，以及当前调用栈名称和类型。
 3. 在“Details”详情面板中，可以查看这段时间内的函数热点，以Top-Down形式的树状列表展示。computeTask函数在aboutToAppear函数中耗时最多，占整个阶段的97.9%。双击该函数可跳转到源码。
 4. 此外，点击底部Flame Chart按钮打开火焰图可以更直观的看出热点函数的耗时情况，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/16gSnE7pT4GKEifrEhTQ6A/zh-cn_image_0000002342038042.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C68B7D387BAF253B3EA46D1EC24D954A7193842ED35952EAA5C98E5996625507 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/0GN07wPJQEG17OauCiMjwA/zh-cn_image_0000002342038042.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=74D7A58882325BC2815DC1D066977F1D364B22A2723087B435871FA57026E05B "点击放大")
 
 **冷启动速度优化**
 
@@ -337,13 +337,13 @@ struct Index {
 
 重新编译并运行程序，录制Launch过程。优化后，UI Ability OnForeground阶段的耗时显著缩短，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/0uyU8thdSQSVsZ-24F9AYQ/zh-cn_image_0000002229450977.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3783E515CEFF1A8D42FE35CBA5CBCD5DC314DF452EA2AFEE24F08C01F9A3DD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/tUYONp0YRgGIeC3oZmdfRw/zh-cn_image_0000002229450977.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05659898081F4EF24C070DD4B00FD39AAD52768E312929EDF26E8881772BC5A "点击放大")
 
 **查看首帧卡顿**
 
 为了识别首帧是否卡顿，可以先查看Launch的Frame泳道。应用的首帧渲染提交在First Frame - App Phase阶段，APP侧的这一帧表示应用渲染的首帧。如下图所示，此处首帧为36号帧。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/-I5JPMUKSJe9QF4EcKDIJg/zh-cn_image_0000002229336561.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF6004DF89BDD74CB8BD738344DB9AAAA58287D43170610226527C628FE3BE3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/E1kK0NAvT3eGfL_m8sVlqg/zh-cn_image_0000002229336561.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=71E8A4B1FB5DAEAD1D9E6C42EA5EC17F271BA35636A070CD50CD496FE6470005 "点击放大")
 
 如上所示36号帧被标记为了红色，表示首帧出现了卡顿。鼠标左键36号帧，可以看到它的期望提交渲染时间为左边白色竖线区域所示，这里出现了比较严重的延时。发现问题后，开发者可以参考前面讲到的示例进行问题定位和优化。
 
@@ -355,7 +355,7 @@ struct Index {
 
 应用在启动前加载过多不必要启动项，同时这些启动项在主线程串行执行，该阶段耗时为450ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Ik8LgUA4SKWEQDr2v0H6JQ/zh-cn_image_0000002229451033.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=409AB07A0752A458E46712106F65C8A2E6BF517A7D019DEA061EC484C2DEB8EC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/tSzElLjvS4qRgZQ6Q6l1sg/zh-cn_image_0000002229451033.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8E67AC96A83FD40DDA1A927A5811F8F57631FF1D1AABDF54849F0102FCF8A26 "点击放大")
 
 应用冷启动过程中，加载不必要的启动项会增加冷启动时间。建议延后加载或并行处理，具体可以参考[延迟加载Lazy-Import使用指导](bpta-arkts-high-performance.md#section12861143418213)。
 
@@ -373,13 +373,13 @@ struct Index {
 
 **图2** 应用首页框架加载时进行网络数据请求
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/X2HSlExhQ8C0R1HPSbG7Xg/zh-cn_image_0000002420612214.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC2712E36D0E4F322DE3422754A6431DC5CF8B6C01A9140A55321157F464AEFA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7jwJDhhYRYqT975pdSlDLg/zh-cn_image_0000002420612214.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4BFB41940C8352271425CFCA47990C4D4BA801B71AD14B1C82691005564EB57 "点击放大")
 
 将网络请求提前至AbilityStage/UIAbility的onCreate()生命周期回调函数中。这可以将首刷或二刷时间提前，减少用户等待时间。为了体现性能收益，将网络请求放到了更早的AbilityStage的onCreate()生命周期回调中。
 
 **图3** 网络请求提前至AbilityStage的onCreate()生命周期回调中
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/q4ypti9kRDqm9PfLP7aICQ/zh-cn_image_0000002420772730.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A60BE6D618E1AEC5F2060080DAC7B2F68CBE09F200D8108834DFC8C388EA12 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/zh1EnY9WQ_ypj3KZbfHNoA/zh-cn_image_0000002420772730.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=05BDC82841A33AD7A2A2980A53813BC96567F88F22627019CDFD5B81960AB462 "点击放大")
 
 【优化前】：在首页根组件的onAppear()回调中发起网络请求。
 
@@ -586,10 +586,10 @@ export let number = computeTask();
 使用Launch分析工具，对比优化前后启动性能。分析阶段从启动Ability（即H:void OHOS::AppExecFwk::MainThread::HandleLaunchAbility的开始点）到应用接收到网络数据返回后的首帧刷新（即H:ReceiveVsync dataCount:24Bytes now:timestamp expectedEnd:timestamp vsyncId:int的开始点）。
 
 **图4** 优化网络请求时机前   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/1zxttVNvSj6WYh94YX6m9g/zh-cn_image_0000002194010676.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6876A081F89EDA7979D20897F576CBAFE23CCDB8BD8B308AE5B167F0423FD3 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/4QQ3b3COTNm-PKK4HXUshA/zh-cn_image_0000002194010676.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=8474DED160B99B1A078312C2DD39CAA08FE7626E8F153C246B9D338FBB37D3D3 "点击放大")
 
 **图5** 优化网络请求时机后   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/BuZXWkkeTK--xhw060lf9A/zh-cn_image_0000002229450941.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAFCD9B43EF3407661BD2C97B459F5921F05324CD7E21A38741F7237CB5F83D9 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/P57wN6v6QvCEo6BHpf3RFQ/zh-cn_image_0000002229450941.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D6DC0E1C2A8E3DCC5EE58C6C25E35BFB435CB21D4D7FE3AA6B5E33CC5805F66 "点击放大")
 
 对比数据如下：
 
@@ -606,7 +606,7 @@ export let number = computeTask();
 
 **说明** 
 
-建议开发者优先使用[Code Linter代码检查](../harmonyos-guides/ide-code-linter.md)进行代码检查，重点关注[@performance/start-window-icon-check](../harmonyos-guides/ide-start-window-icon-check.md)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](../harmonyos-guides/ide-code-linter.md)进行代码检查，重点关注[@performance/start-window-icon-check](../harmonyos-guides/ide-start-window-icon-check.md)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
 
 **设置合适分辨率的startWindowIcon**
 
@@ -634,10 +634,10 @@ export let number = computeTask();
 下面使用Launch分析对比优化前的startWindowIcon（4096像素\\*4096像素）及优化后的startWindowIcon（144像素\\*144像素）的启动性能。分析阶段的起点为Process Creating，阶段终点为First Frame - Render Phase，优化前后的启动耗时如下图：
 
 **图6** 优化前使用4096px-4096px启动页图标应用启动耗时   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/WclmfTH6QRa-Pz08kId7nw/zh-cn_image_0000002229451013.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=86D1693A7673FF86CF2A3F8381245545CE34E07C19D51D1A4D7E7D8F30D9F98A)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/sIMiecGXTGiCQQJiTe7UAA/zh-cn_image_0000002229451013.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B038833622BA43A274AD3A7F5D2C2EBEC539B613E9A7A5C53177528358952FAC)
 
 **图7** 优化后使用144px-144px启动页图标应用启动耗时   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/dXacDm9pQAWxpZx7aaofpw/zh-cn_image_0000002229450965.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=763D67E37FF73DAB7A4D3FA32336ABE5ABC7E63B43470979A51C09B031E61442)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/u6SldSOKS0adtOEFp83ELA/zh-cn_image_0000002229450965.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=51AAA1D27D1A4B28D9DFA81396301627C9E377FC15FDE6DBD9814C259935DACA)
 
 优化后，应用启动时长缩短了37.2ms，设置合适的startWindowIcon分辨率能有效减少应用进程创建和初始化阶段的耗时。
 
@@ -676,10 +676,10 @@ export default class EntryAbility extends UIAbility {
 下面使用Launch分析，对优化import的模块前（模块数量15个）及优化import的模块后（移除不必要的模块剩余5个）的启动性能进行对比分析。分析的trace点为H:SourceTextModule::Evaluate，优化前后的启动耗时如下图：
 
 **图8** 优化前import 15个模块   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/xpy3PLb2RgGRr5hZj8eJCA/zh-cn_image_0000002229336481.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=F284CA338CCCEE3B1EC387D950EA154EE981D764315B556B4AD52AF5614FFEDE "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/OVZiHOjZSam0C-_tFCD1JQ/zh-cn_image_0000002229336481.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=36D1F1BD539B7095914199A6C5AFC9755636F88EC822A1E11D3CC9990F91E20A "点击放大")
 
 **图9** 优化后import 5个模块   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/iQ8aZowlTBKbhr5lFW75Eg/zh-cn_image_0000002229336453.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E27714DE471C66977AB3592A3B9F0580FDD73185BD8F92CB0E34D50F6094A08 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/z1D9ac4MSAOPpHyQ_wObFg/zh-cn_image_0000002229336453.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F524F2890468337EB5AFDE1EC522A265EDE949EF750EDC9DC1D0BF83FA8A197 "点击放大")
 
 对比数据如下：
 
@@ -699,10 +699,10 @@ export default class EntryAbility extends UIAbility {
   使用Launch分析，对比优化前（嵌套8层export \*）和优化后（直接从目标文件中import）的启动性能。分析阶段从开始加载abc文件（H:JSPandaFileExecutor::ExecuteFromAbcFile）到abc文件加载完成。
 
   **图10** （优化前）存在8层嵌套export \*   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/zFyTtsczTQqyJUciWc4-Dw/zh-cn_image_0000002193851128.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=80F5A2D7E7038CFF16606FAD530C12DEFE0524A9809FDB18A72195E33501670A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/KpXoCvAIQK2fYPDwQEm9LQ/zh-cn_image_0000002193851128.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE0446C4E6758AA8A50D0E114B5713EC6F46A06AB7A5A031D40BC01DF4E27940 "点击放大")
 
   **图11** （优化后）不存在嵌套export \*，从目标文件中直接import   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/oJD2eEYmTn-LOYokyh1wSg/zh-cn_image_0000002194010744.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DB1B88D83D662E5BC3A3D13F71FDEB2D98C58E4D1A34AAF406B8C793B17A5B1 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/oAe-kmTLRXSJFLpJOrSjVQ/zh-cn_image_0000002194010744.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=80A6E97DECA6CC4EBB31EBD36B4F0409348914F9969CEF8E8A6393C93E65A3E8 "点击放大")
 
   对比数据如下：
 
@@ -719,10 +719,10 @@ export default class EntryAbility extends UIAbility {
   对优化前（使用import \* as nm全量引用2000条数据）和优化后（使用import { One }按需引用）的启动性能进行对比分析。分析阶段从H:void OHOS::AppExecFwk::MainThread::HandleLaunchAbility(const std::shared\_ptr<AbilityLocalRecord> &)的开始点到结束点。
 
   **图12** 优化前，使用import \* as nm全量引用2000条数据   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/UBbAiRJETtadsgdte4OJHQ/zh-cn_image_0000002229450969.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CB2112DBFD93B131F4E5ED8F2431AFCF55CD542323F24434A168E94610B87A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/xcZJfBp6REG2WSlIOoovYQ/zh-cn_image_0000002229450969.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A6EDB1A2EC9BD8AB7F0D662FB2D9FBA89AF4365A359AB22BC08DF67F9335B1 "点击放大")
 
   **图13** 优化后，使用import { One }按需引用   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/-xy1QXx2TAqcrHTVrUylOg/zh-cn_image_0000002229450953.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=6826541D8A9B6C12164E0564D260D0F0130FB48AD88FB4A42249C39F76571CC5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/eQ92eT5sQqasMwZOOnt0qw/zh-cn_image_0000002229450953.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFE78A949030CB892F3D9FC049FB2D824BBEE567B9940FB69BFD76CE84F6CDB1 "点击放大")
 
   优化前后的对比数据如下：
 
@@ -749,7 +749,7 @@ HAR包中的导出文件Index.ets同时导出了MainPage.ets和SubPage.ets两个
 
 **图14** 优化前，加载模块时执行了非冷启动相关文件SubPage.ets。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/qzpf4ZrmSjSZrflzfJ60eQ/zh-cn_image_0000002454292713.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC11E96D2D5079AEB4C95BF187871C0F49312E2C2A08AAC097B58144536135CD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/sC_swMMjQ4mgWYB4iGB76A/zh-cn_image_0000002454292713.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=90F617695D3BA59FE46EC1452206FC118E2B3790384C8E947E2AB8142171523A "点击放大")
 
 以下为示例代码：
 
@@ -847,7 +847,7 @@ export { SubPage } from './src/main/ets/components/mainpage/SubPage'; // Non-col
 
 **图15** 优化方案一，拆分HAR导出文件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/glPn-w1_SGedm7wE7js-Xg/zh-cn_image_0000002454173657.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D917F10D6BD0FBDE8C858187EA60E61C83956628E0D93DA1E1F656648473D3B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/W9rfiZWwSu6J7ETNej9rfQ/zh-cn_image_0000002454173657.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A591C760F6DA63DD66783DCF6DED5D7BC7C4947FB3B1FDFE13880F8EA1D6D543 "点击放大")
 
 示例代码如下：
 
@@ -926,7 +926,7 @@ export { SubPage } from './src/main/ets/components/mainpage/SubPage'; // Non-col
 
 **图16** 优化方案二，首页导入冷启动文件时使用全路径展开
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/qa04FlezR1qrTK9_ubdREg/zh-cn_image_0000002420614820.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B4999AA2F45911BFBD64FAE743779EC44D0E1943394801F8CB86C66E98F99D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/MZdnybE7S4mI_cY_lM1sMg/zh-cn_image_0000002420614820.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E352FCE655DBED8BD9B7FF0FAC563EEA5844F3FB02AD1FD0D894D0D739386FA "点击放大")
 
 示例代码如下：
 
@@ -963,13 +963,13 @@ struct Index {
 使用Launch分析优化前后启动性能。阶段起点为UI Ability Launching，终点为应用首帧即First Frame - App Phase。
 
 **图17** 优化前：加载模块时执行了非冷启动相关文件   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/rN8NrKwnRCOAtqN82zP4IA/zh-cn_image_0000002229336505.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=00CBFE60605AB7FB8556A6FC1671BEB77C6120D3177E4AB178CA293F07EAA7BF "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/H8A7XObRQxmqy_MejjU1-w/zh-cn_image_0000002229336505.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=878A1AE5CC2A3DF2E8A88297ED6230A6C58F64278CAA21D0FD168A3D37EA017B "点击放大")
 
 **图18** 优化方案一：拆分HAR导出文件   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/6yQsibUETxK-KkM21oY1cw/zh-cn_image_0000002193851072.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=D54A8440F992B5D522C080B69594CCB99D45A8C5A5D1B9E13A3CB4A34A4F7DF7 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/TEAbOyiPQKqqOrU1hHAaNw/zh-cn_image_0000002193851072.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC0D4DE796F500C39AB2CDAACFF7FCB6847126BA8A6295C4175205959B1C20D3 "点击放大")
 
 **图19** 优化方案二：导入冷启动文件时全路径展开   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/wazDbaiGSxKSO9BMyOc2rg/zh-cn_image_0000002194010672.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=45F70DE478EBD8C4A739C03F9210E8ABD35E566DD3D93BE1E50C5FD11EBB60EB "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/feh49R_IRf-D_KEqRduXAQ/zh-cn_image_0000002194010672.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D6913D49CA64A847D8F3F0A8F91C7A302742EC9EA4F8EBE3EA92FDD1B056E35 "点击放大")
 
 优化前后的对比数据如下：
 
@@ -1017,10 +1017,10 @@ import { add20 } from 'hsp20';
 下面使用Launch分析，对比HAP与20个HSP混合打包以及将20个HSP包设计成HAR包的启动性能。
 
 **图20** HAP+20个HSP混合打包   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Tbs3uqYDRXCWtuYNgsm3HA/zh-cn_image_0000002229451061.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=08E4101416B5F77BBB7D0EEF99ADF02C79C00F74B63A4D81CEB9257D1CEC1FB0 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/mIgqXNbMS4SCR1VHjV7qBQ/zh-cn_image_0000002229451061.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4214BF6A9D790453ADB930F60262A12D5004D53FF59129AFA4B490C72C1A2FA "点击放大")
 
 **图21** 将20个HSP包设计成HAR包   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/3t7Js-k4Q0WC_utZ7tZMDg/zh-cn_image_0000002229450981.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1BC63CA85A3B4F29D703AA7D411796F296F98BC78E87989F1EFAC9120DB5A7D "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/wRHiUImHRwaW42NvUFg-jg/zh-cn_image_0000002229450981.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B631109FBD681B5E2F16F9164FB600064E25E874EFF63072FB62CCA1D0D1BCCB "点击放大")
 
 对比数据如下：
 
@@ -1074,10 +1074,10 @@ struct Index {
 使用Launch分析，对比优化前同步执行耗时操作和优化后异步执行耗时操作的启动性能。分析范围从Process Creating到First Frame - Render Phase，优化前后的启动耗时如下图所示。
 
 **图22** 优化前同步执行操作（computeTask），应用冷启动耗时   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/gxzKE26iRnSTJsvc_QnT0A/zh-cn_image_0000002229336541.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E411EAA0513417A854473EE7D08A70CCF674FC1DADD980B31B40250AEBC3BED)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/p23ZATA8QU68zW7sgh6eKA/zh-cn_image_0000002229336541.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0505E8FADB0CBB6900D97F8101D028992C3F4EC759D9B83B62C46EAAC31601B)
 
 **图23** 优化后异步执行操作（computeTaskAsync），应用冷启动耗时   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Ie56il1lSHueFWbhU0gO9Q/zh-cn_image_0000002229450973.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8E03E147E1E7C2D7B487A099BAA74C8A3DC99F48784AEF27B6D3AC384987AA8)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/5hcKlMnmR7aNAjSrZE2O1g/zh-cn_image_0000002229450973.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=95ABF9FB37C3B760FB972CE053F80B1AE3B72BC28C675CE1A086F15415045017)
 
 使用异步后，应用冷启动时间从2.2秒减少到220.9毫秒，速度提升显著。
 
@@ -1093,7 +1093,7 @@ Ability生命周期阶段执行相应的生命周期回调。
 
 **图24** UIAbility生命周期状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/brTlLPBgRuuLparDpvpYog/zh-cn_image_0000002454294977.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CECA4901D3813F68F3FEA6A02591FB3CB4833E575B99C3C7BE138DF16D3377C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/mL_MXlf2RVCsu1DkX762EQ/zh-cn_image_0000002454294977.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B3FA5E039E5B0E608C66972881703B42AC263FB879EDB288DFF426918A6B2C "点击放大")
 
 下面示例代码在UIAbility的回调函数onCreate()中分别执行了同步和异步操作：
 
@@ -1149,10 +1149,10 @@ export default class EntryAbility extends UIAbility {
 下面使用Launch分析，对比优化前同步执行耗时操作和优化后异步执行耗时操作的启动性能。分析从Process Creating阶段开始，到First Frame - Render Phase阶段结束。优化前后的启动耗时如下图所示。
 
 **图25** 优化前同步执行操作（computeTask），应用冷启动耗时   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/itanW8M3Qs-G-r_eyh4Bew/zh-cn_image_0000002193851092.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=526EDD9896FF8A0B1FC8A317FB07B4B223601646F39BEA7366F767010D6E2CF3)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/YTXC4US_TLioavICYfYSgw/zh-cn_image_0000002193851092.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AA2D150FE3C180A879915E1158B25AFD4AD2910C7B7C21DEF38E3B4DA89F874)
 
 **图26** 优化后异步执行操作（computeTaskAsync），应用冷启动耗时   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4Ym4U4LkSdquQ-KKVpIrtw/zh-cn_image_0000002194010748.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD5EC73B27A655F75F9C9AA126DC3E56DF161EFEF4FF24402F2FA7F1BA98C498)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/uxs-PqezTN27XLeBd7pOQw/zh-cn_image_0000002194010748.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99D09B6AF92E259A5F63A397A795E9D0272EC82EB232F08B0E77FDCDF055F38)
 
 使用延时异步后，应用冷启动时间显著提升，耗时从2.1秒减少到220毫秒。
 
@@ -1166,7 +1166,7 @@ export default class EntryAbility extends UIAbility {
 
 **图27** 被@Entry装饰的组件（页面）生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/OZONxWicSJOULXQOzoIQTQ/zh-cn_image_0000002420776488.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2479383CE8051AE680388665AC19AEB6D69331815F4EABEE941364329CA38D9C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ITU_8eySRPiZ_NuOBL85MQ/zh-cn_image_0000002420776488.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=37FE4FD09117B530CD696C48D32E80371DDF11D925A90EEAC55D69602C382CD6 "点击放大")
 
 在Page的回调函数aboutToAppear()中分别执行同步和异步操作的示例代码如下：
 
@@ -1218,10 +1218,10 @@ struct Index {
 如下图所示，优化前后的启动耗时对比：
 
 **图28** 优化前同步执行操作（computeTask），应用冷启动耗时   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wwDJ6jdCS2SnpeTBMm_Y2A/zh-cn_image_0000002229336521.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3C5C10E4FA865AF989A2DBC7D0D64B16EBAF8210E6F5B35F89836A4E0241C8)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/CfdgUNHHTBWiZwDuugpZIQ/zh-cn_image_0000002229336521.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=E32C77B1A8E92647D2DEEFEEC8CC1DBBDD761F0EFEE3DF74391794BA88341CC7)
 
 **图29** 优化后异步执行操作（computeTaskAsync），应用冷启动耗时   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/AHW3ihZtQ8ysgwSnOQVxOw/zh-cn_image_0000002229336501.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72E424D0686B9AB7E9FD00272659199F31EE22E228293B0F4F037F29639DB78 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/o64AKMwOQAKj0TuiHlRqsg/zh-cn_image_0000002229336501.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2D5A182D29F362A05A0BC352A589D233EB64F61AEE0E80F820550B194610A0 "点击放大")
 
 使用异步处理后，应用冷启动时间显著提升，耗时从2.4秒减少到238.3毫秒。
 
@@ -1231,7 +1231,7 @@ struct Index {
 
 **图30** 使用本地存储首页数据流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/r7i7l6ZXTL6FfnGmHfgukw/zh-cn_image_0000002420776904.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D54D267AA290C194AAA7705DB176D7C5841E78EC550235CEA1C01D9D88A8C25 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/BMKQyB1JSV2DbOUK5gMXDw/zh-cn_image_0000002420776904.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=99AC234F23A11B54C4EAE5133B07A5AC3969D1E17CA0B0CEF474301AE0B9F4B5 "点击放大")
 
 使用本地**存储**优先展示，可减少首帧展示延迟，缩短用户可见白屏时间，提升冷启动体验。
 
@@ -1373,10 +1373,10 @@ struct Index {
 下面对比优化前后的启动性能。分析阶段从启动Ability开始，到首次解析Pixelmap后的第一个vsync结束。
 
 **图31** 优化前未使用本地存储数据   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/aVIKh6zCQRGj_4MIQt91Bg/zh-cn_image_0000002229336461.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=8362A3237ECB56690A0DE02ADE5C3466D89D39EAF3D01D07DBBCC6D46FC0BE76 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/kXA6i4UUQzuv7uRvPVkjMQ/zh-cn_image_0000002229336461.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6140C3F691A5C430725EED865E4F8D86C4B28D5CE2840E87AA1945228A7A51F "点击放大")
 
 **图32** 优化后使用本地存储数据   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Em8vCulPSDOQcZZS8JeiDw/zh-cn_image_0000002194010688.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB96644C9CE2CF7A243260DE43E1FBE29ACF56C717E35EE4E25DA8241F4B4DFF "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ppm5_8m0TRGkx9l8AWYnIQ/zh-cn_image_0000002194010688.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F21F8A1248C1897192413687F908B299BC630FC1F2D97D86CC15649B28DFB3 "点击放大")
 
 对比数据如下：
 

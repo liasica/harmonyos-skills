@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-command-l
 title: 跨语言代码检查工具（codescanner）
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 跨语言代码检查工具（codescanner）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9921c1f509e92f08fae2a58ac8b8d709131ee6650a0fcb43352d572e36297c1d
+scraped_at: 2026-12-01T17:21:25+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3c30eb0936761988fff98c515a557d46eca17031ed9e52e99f0c0f93ba4e96cc
 ---
 
 ## 简介
@@ -160,13 +160,13 @@ projectPath：可选，待检查的工程根目录，支持绝对路径和相对
   codescanner D:\MyApplication --compileCommandsDir D:\MyApplication\.idea\.deveco\cxx -f html -c D:\MyApplication\codescanner\rule_config.json
   ```
 
-* 禁用CPP规则。
+* 禁用CPP规则。此参数与指定检测时执行的规则参数同时存在，将会检测两者的真子集。
 
   ```bash
   codescanner D:\MyApplication -f html --no-cpp
   ```
 
-* 禁用ArkTS规则。
+* 禁用ArkTS规则。此参数与指定检测时执行的规则参数同时存在，将会检测两者的真子集。
 
   ```bash
   codescanner D:\MyApplication --compileCommandsDir D:\MyApplication\.idea\.deveco\cxx -f html --no-arkts

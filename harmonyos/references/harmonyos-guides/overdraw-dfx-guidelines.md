@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/overdraw-dfx-
 title: 过度绘制调试使用指导
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 过度绘制调试使用指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:10+08:00
+scraped_at: 2026-12-01T17:20:21+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:851ee6f12e79bf00898da3b78493ec73fe59953fb65c2cbeefdd1a8dfaf5b5a9
+content_hash: sha256:4a962dc05cfb619ea885a2c1aafba76beab7510dcc1329d09e4c7675f3e2a84b
 ---
 
 当应用页面布局的嵌套程度过深时，应用渲染阶段会存在一些组件的绘制指令被其他组件的绘制指令部分或完全覆盖遮挡的情况，造成冗余的CPU、GPU等计算资源的使用。这种一个屏幕上的像素点被重复绘制了多次的情况被称为过度绘制（Overdraw）。开发者可通过系统提供的过度绘制调试指令，查看引起过度绘制的组件位置及其层级，从而减轻应用渲染时的负载。
@@ -23,14 +23,14 @@ content_hash: sha256:851ee6f12e79bf00898da3b78493ec73fe59953fb65c2cbeefdd1a8dfaf
   param set debug.graphic.overdraw true
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/fth6XkP7SbeI_fAhiSsl5w/zh-cn_image_0000002821837617.png?HW-CC-KV=V1&HW-CC-Date=20261121T011044Z&HW-CC-Expire=31536000000&HW-CC-Sign=755F779ED25464A26BBBEA50D49E8820DA8CF08B8AEF54CD6EF09C4E71922B76)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/26JdohDDSbWFczC9s-zTDw/zh-cn_image_0000002798152346.png?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D192A20791B4EFAFE66F7CA8F49EA8696ECC83B5D0E082D775B8921B32ABAA1)
 * 关闭过度绘制调试功能：
 
   ```screen
   param set debug.graphic.overdraw false
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/HUIPk5-kQkWv52WVOL9Pmg/zh-cn_image_0000002821757619.png?HW-CC-KV=V1&HW-CC-Date=20261121T011044Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DADAFBF0EEBA2D204CD661F8513E005433F05436FCEC48AC404A7054A478F35)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/q0VPEiyuROyKtxefmBxHhg/zh-cn_image_0000002797992418.png?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=839D579D80356E8DD17CBDDCE5BCE7F00BB7B8D8936399DD84E030670FC6480B)
 * 查看是否开启了过度绘制调试功能：
 
   true表示开启了过度绘制功能，false则表示未开启。
@@ -39,7 +39,7 @@ content_hash: sha256:851ee6f12e79bf00898da3b78493ec73fe59953fb65c2cbeefdd1a8dfaf
   param get debug.graphic.overdraw
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/3WbNbzbARUC7ozqMEGLMsQ/zh-cn_image_0000002793037682.png?HW-CC-KV=V1&HW-CC-Date=20261121T011044Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1CA9EC15B290D99948957AD9C39ED338E6AA18F056709D7E582894639472CD5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/6OFhm5QHS8ixrNjczh-OHQ/zh-cn_image_0000002826632285.png?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8942F12FE986302310361C8C271370F44D6E6178E85E51EEE69B2F5410D1DA7)
 
 ## 过度绘制组件分析
 
@@ -91,7 +91,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/ZA0TsvOiQH-6df-umsviDg/zh-cn_image_0000002792877712.png?HW-CC-KV=V1&HW-CC-Date=20261121T011044Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF7601C5066AF584D91449A8D5324B3AE8BA23B6F66EBE83FC3B9888F443912A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/5zF_Xl5qTe6ICqMMKxvjng/zh-cn_image_0000002826512345.png?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=26B59F0B0901B9A611F116681D66909D88122BBD09DD2AC13CBBFD98A12472B5)
 
 编译安装后打开过度绘制调试功能，应用界面如上图所示。
 

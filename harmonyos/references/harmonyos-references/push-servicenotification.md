@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-serv
 title: serviceNotification（服务通知）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > serviceNotification（服务通知）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:38+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:af57bb2ec63f449083f820840b9df5ab8dfed7cb415dfecf23feab0f8760a3e5
+scraped_at: 2026-12-01T17:26:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:df61d1ca26ee8bfae8e52bbd6b19c6d029374c3c0156a97918ffe0d7a4fed040
 ---
 
 为了向用户提供更好的服务和更优的体验，Push Kit为开发者提供了消息订阅能力，支持通过Push Token订阅和通过账号订阅两种类型。通过Push Token订阅可通过申请开通订阅通知消息自分类权益，发送对应的订阅消息。HarmonyOS元服务支持[通过账号订阅](../atomic-guides/push-as-subscription.md)。
@@ -165,7 +165,7 @@ requestSubscribeNotification(context: Context, entityIds: Array<string>, type?: 
 
 错误码1000900030仅当接口在元服务中使用时才涉及。
 
-错误码1000900011可能是推送服务无网被禁网，请到设置 移动网络 -> 流量管理 -> 应用联网，检查推送服务是否被禁网。
+错误码1000900011可能是推送服务无网被禁网，请在设备上选择“设置 -> 移动网络 -> 流量管理 -> 应用联网”，检查推送服务是否被禁网。
 
 **示例：**
 
@@ -380,7 +380,7 @@ export default class EntryAbility extends UIAbility {
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| entityId | string | 否 | 否 | 模板ID。 |
+| entityId | string | 否 | 否 | [公共模板编号](../doccenter-atomic-service/push-as-service-noti.md#section880418143379)。 |
 | entityName | string | 否 | 否 | 模板名称。 |
 | enable | boolean | 否 | 是 | 模板开关，true表示打开该模板通知，false表示关闭该模板通知。 |
 | entityType | [EntityType](push-servicenotification.md#entitytype) | 否 | 否 | 模板类型。 |

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏触控区域（C/C++）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（C/C++） > 设置游戏触控区域（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:24+08:00
+scraped_at: 2026-12-01T17:20:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3ad9bdda45d4ee16876de8b59fda16f29a2b7f19255c8222da802b4f6c9e360f
+content_hash: sha256:fc7123a700607ddfe8768c5032b673f1a158e8cd3c31b1f2261e539e6605a00e
 ---
 
 从API版本26.0.1开始，游戏场景感知服务支持触控区域优化设置触控区域能力。通过传入游戏触控区域信息，优化游戏跟手性，提升游戏触控响应速度。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/FedBuDC3R_CrqG2AlLuYGw/zh-cn_image_0000002793037980.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D942F3072E6925084F1072BC1C71AAE7DA6E5D81B0FC65DE9A20D95127726F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/s8qRCesjS6ePIn3G72TCow/zh-cn_image_0000002826512643.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3D36F19E5ACEFD848F9CEE81B31F895E70698D80E4F8D5FE3D84D1CEAB49C97)
 
 1. 游戏启动后调用[HMS\_GamePerformance\_Init()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[HMS\_GamePerformance\_UpdateTouchInfo()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_updatetouchinfo)接口向游戏场景感知上报游戏触控信息。
@@ -136,22 +136,22 @@ HMS_GamePerformance_DestroyTouchInfo(&touchInfo);
 1. 安装HiSmartPerf工具并完成准备工作，详情请参见[准备工作](../AppGallery-connect-Guides/smartperf-tool-preparation-0000001530990002.md)。
 2. 点击“游戏性能分析 > CPU Trace”，进入CPU Trace页面设置trace采集配置。设置完成后点击“开始采集”，分别采集设置触控区域前后，在游戏内点击相同区域时的trace信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/bZ89bgstS-6dzoJCxREo3A/zh-cn_image_0000002792878010.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=51FCD6053E58B61C8B169FC858A74CEA0941CD2638982FEAC39BDDACCCF8B419)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/vMGoKZuISXWqnPHdifqT6A/zh-cn_image_0000002798152648.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E89FD984A33B4E1754A6DE80970D2B68169AD5D10E8BED4AECD2C837F7985CD5)
 3. 采集结束后，点击“查看Trace”查看采集的trace文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ZBWCJCMRT_2-B--pm8EJeQ/zh-cn_image_0000002821837917.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=03DF15CB0EF3B3C0EEAF6667BDE9AEF9E13A8FD8A7B920B68028CAE1025B0970)
-4. 在trace文件内搜索“thp”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/3iasMEBiTPWcnKmyHu8FgQ/zh-cn_image_0000002821757919.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB18F561BE5D36E21B0FB0D49521BAE8D2DEA882AFC6452AF6F8CFB680454352)打开对应的进程，并点击thp旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/IYBeX5tTSBWEoUbhlwFsrA/zh-cn_image_0000002793037982.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=249F5B1C5B07189E4ADAAD8D3953D224DE7FD654C758FC865E2BC084DFE64AB6)进行标记。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/S-bX5_b3SNaKt3izIjPmBg/zh-cn_image_0000002797992720.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AE49EA609D9A2202F247451443F0D1319CCE553E01144C9F34F955BC1EEB664)
+4. 在trace文件内搜索“thp”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/xGhRlg1oSTiXSrNM2M_X4Q/zh-cn_image_0000002826632587.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B2DE563D7F946B4BABCB56C24CDAB9C543FB145D889103C9501B7F5E89520A9)打开对应的进程，并点击thp旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/5wXZQPMrTLm3YnmmPZwImA/zh-cn_image_0000002826512645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD70DAAE0A33191F817C89DAB407061BC4C18C72E00AAE1607877EFE4FD7680)进行标记。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/UhCos30UQCCJJxLeHM28OQ/zh-cn_image_0000002792878012.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=A82A036453A054DDE49027FC29F402EFF883E66BA4202A1B191A89364918C9F9)
-5. 在trace文件内搜索“aptouch\_daemon”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/R0Kiy7rrQoibLpYM1PfxxA/zh-cn_image_0000002821757919.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDF4CB0224216674C93021F2DC33A3F5DC30ED109278E08CEBC8FA69290361A6)打开对应的进程，并点击aptouch\_daemon旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/8xYzSQw1RF26vVAmQ5SOQQ/zh-cn_image_0000002793037982.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=79C6E341C4546DBD70254486680115649EAE319312CE670C410D14E147498491)进行标记。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/I4ggmTGESzqMYhiSPDvfHQ/zh-cn_image_0000002798152650.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFDFEEBC78D84B40C88757F23073DEA3B21897B86A9BB4039FF2237B17425FE3)
+5. 在trace文件内搜索“aptouch\_daemon”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QaxCVBb1TB-GaX3owLN8yw/zh-cn_image_0000002826632587.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B6764AFE263873718B749A487979AF18C10CEC1C013A5B6CB5CEB0F503CFC5C)打开对应的进程，并点击aptouch\_daemon旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/kip9suZFRsOvsKujm_BjRA/zh-cn_image_0000002826512645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F08C17CB9C95B1F4527C80D04E24E0A9B964FE01C899EA571F544585A73CEEE)进行标记。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Xr_dsdLHSc6U2LCEVNY11A/zh-cn_image_0000002821837919.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=F44A3966E7F323352DF756CEB240D033458E30684BDCA3FB28083E60DAD434CE)
-6. 在trace文件内搜索“mmi\_service”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/eQ-5VgGmTZKsBFEK_VqERA/zh-cn_image_0000002821757919.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC24029284CABF251A9388C0E5BED0E06802E1EA8FD34427430A091DD164EFA6)打开对应的进程，并点击mmi\_service旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/sIk9St3_SgmmT04SxckUSA/zh-cn_image_0000002793037982.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCE63464934E022C9CE76D30F1D5A698A2499AA1D5DC9D1DA6876DE6F88E4AB8)进行标记。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/EnOKYvTrSr69vJRNI3pjXg/zh-cn_image_0000002797992722.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2AB566D287A0F176B2AED893AC54D8A28FACA87881F6BDBB9DBBFE2337A30CC)
+6. 在trace文件内搜索“mmi\_service”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/jnSc1reHT-e-1RoPCFAERw/zh-cn_image_0000002826632587.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9CFB8EF5DC356880E685C553F1DD515FE232D56E7275459A05B2D1AAB7A0675)打开对应的进程，并点击mmi\_service旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/83tBRsHbRtqtHDEB-ZhaZg/zh-cn_image_0000002826512645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=C18A391BF822970760BB06C13E3B0572B23E3362569AE543051E218A802A89F8)进行标记。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/RJOYUTJ_TXujDEg5HBgMgQ/zh-cn_image_0000002821757921.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD5523B27CADC3EE72BBD679581B1A9AB7658CB09F3132DE0C16A2E53733EE11)
-7. 展开测试游戏的包名，并点击游戏包名和touchEventDispatch旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/klvaXKB5QlO8zLPXeN7KAQ/zh-cn_image_0000002793037982.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=E102099E3A6212E8BD4C266AE1EE0B90A5F44D1CACD3F914B0EBEA8AD3B97CE7)进行标记。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3hUCnTMeS_e39EzGNvKK3A/zh-cn_image_0000002826632589.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6F2E87C685D01C4993CB2F417F84AAE5EA578B3C0C6EB87C681645E4F98C1A)
+7. 展开测试游戏的包名，并点击游戏包名和touchEventDispatch旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/DtWe_L_wTN6eQxZ5HoFVYA/zh-cn_image_0000002826512645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=76EDE182EC56CBE0AB122A14C7D01D383D2E48F976C6BDE715E59B7CA66DEF09)进行标记。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/obq3VCK6SeCLkbaffvNrgQ/zh-cn_image_0000002793037984.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3E258C3DDEE343DD37379FFEA0AABA2CA3ED7FD004B1B4C38447522EE3B10A3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/QPpYg2q7QiefuzHFwP1bQg/zh-cn_image_0000002826512647.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=0805ADB66455F158C307AEF81C60794CE470DB39E37DAD749BFFAC8796309723)
 8. 通过对比设置触控区域前后从出现thp信号到mmi响应的时间，即可验证设置触控区域的效果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/y1VdOmNuRXqsczHEwqzaJg/zh-cn_image_0000002792878014.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F204733320857A9760D7145FFFCC10E7B4847E374CDF264EC0A234DAAFF4374)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_RM7E2gcRYCOHqQiNr6EBw/zh-cn_image_0000002798152652.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF0898509742DAF221745E2B9E051F327C362728FD0103DB0B2ED219B0138D25)

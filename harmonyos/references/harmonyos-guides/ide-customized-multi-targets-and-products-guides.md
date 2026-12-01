@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customize
 title: 能力说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 配置构建流程 > 配置多目标产物 > 能力说明
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9844bd6550c141a08a54cd4e38489e327e47c70ef17cf75b07b5d057e7374b24
+scraped_at: 2026-12-01T17:21:21+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1b507596e24b527d8d5b58c0a4bc4bd76187bf9f1c05875730a14d34c7c268c8
 ---
 
 通常情况下，应用厂商会根据不同的部署环境，不同的目标人群，不同的运行环境等，将同一个应用定制为不同的版本，如国内版、国际版、普通版、VIP版、免费版、付费版等。针对以上场景，DevEco Studio支持通过少量的代码配置以实例化不同的差异版本，在编译构建过程中实现一个应用构建出不同的目标产物版本，从而实现源代码、资源文件等的高效复用。
@@ -448,7 +448,6 @@ struct Index {
 ```json5
 {
   "app": {
-    "signingConfigs": [],
     "products": [
       {
         "name": "default",
@@ -830,7 +829,6 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 ```json5
 "app": { 
-  "signingConfigs": [], 
   "products": [ 
     { 
       "name": "default", 
@@ -867,7 +865,6 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 ```json5
 { 
   "app": { 
-    "signingConfigs": [], 
     "products": [ 
       { 
         "name": "default", 
@@ -918,7 +915,6 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 ```json5
 "app": { 
-  "signingConfigs": [], 
   "products": [ 
     { 
       "name": "default", 
@@ -964,7 +960,6 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 ```json5
 "app": { 
-  "signingConfigs": [], 
   "products": [ 
     { 
       "name": "default", 
@@ -1008,7 +1003,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 通常情况下，您首先需要在签名配置界面或工程的build-profile.json5文件中配置签名信息。例如在**File > Project Structure > Project > Signing Configs**界面，分别配置default、productA和productB的签名信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/cpS-aADGQzGNUtWFvTrg6A/zh-cn_image_0000002779407102.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=3004BF21AA24852D0DD1C08DC3C0B0684DE12E57570E6EA38F416A9998EA34BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/8q_qL4KZSs-XnNhBHBj9vA/zh-cn_image_0000002821823271.png?HW-CC-KV=V1&HW-CC-Date=20261201T092120Z&HW-CC-Expire=31536000000&HW-CC-Sign=F41750E7C2DD915228DAE534D6F13E93422B88B23E16FD2DA92BCD93A51D7CAD)
 
 签名信息配置完成后，再添加各个product对应的签名文件，示例如下所示：
 
@@ -1062,7 +1057,6 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
 ```json5
 {
   "app": {
-    "signingConfigs": [],
     "products": [
       {
         "name": "default",
@@ -1111,7 +1105,6 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
 ```json5
 { 
   "app": { 
-    "signingConfigs": [], //此处通过界面配置签名后会自动生成相应的签名配置，本文略 
     "products": [ 
       { 
         "name": "default", 
@@ -1168,14 +1161,14 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
 
 每个target对应一个HAP，每个product对应一个APP包，在编译构建时，如果存在多product或多target时，您可以指定编译具体的包。
 
-单击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Wv_FDtO2QU6SLXFP-RGvqA/zh-cn_image_0000002779407098.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4774DBEE3A880CBE962A3204151166D296082F157ABDF590BF2A49FEE3F419)图标，指定需要打包的**Product**及**Target**，然后单击**Apply**保存。例如选择"ProductA"中，entry模块对应的"free" Target。
+单击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/EI5y7b6rSkepuqYpOc_myg/zh-cn_image_0000002821743265.png?HW-CC-KV=V1&HW-CC-Date=20261201T092120Z&HW-CC-Expire=31536000000&HW-CC-Sign=D49B6A8D9446748DC1A8284CBA2BC739B0277C3213B025BB733911243276C23E)图标，指定需要打包的**Product**及**Target**，然后单击**Apply**保存。例如选择"ProductA"中，entry模块对应的"free" Target。
 
 * **Product**：选择需要构建的APP包。
 * **Build Mode**：选择[编译模式](ide-hvigor-compilation-options-customizing-guide.md#section192461528194916)。
 * **Product Info**：该APP包的BundleName和SigningConfig信息。
 * **Target Select**：选择各个模块的Target，该Target需要包含在定义的Product中才能选择，如果未包含则显示"No Target to apply"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/s-1w01ZOSw-_1gGqcjEqFA/zh-cn_image_0000002808886741.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C98B086A18987CCC056B790EE4EB527E2D026A5172E9BE51DDDFD7268534E74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/rc_QsSaJT5ylMm_xUGVpBQ/zh-cn_image_0000002792863352.png?HW-CC-KV=V1&HW-CC-Date=20261201T092120Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAE46CF69CA109BB5BFBCAF3FA639EDDE04EB373920EB0346089E1EB634F6C51)
 
 然后执行编译构建APP/HAP的任务：
 
@@ -1184,17 +1177,17 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
 
 如果您想将某个模块下的指定target打包生成HAP，可以在工程目录中，单击模块名，然后再单击**Build > Make Module** **‘模块名** **’**，此时DevEco Studio将构建生成模块下指定target对应的包。例如，按照上述配置，此时DevEco Studio将构建生成entry模块下free的HAP。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/juRBmCtARRCM1ZLueW_iSg/zh-cn_image_0000002808766659.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF3C202469A256A243F31A7AF788B0FE0FD51431A87F7F49DE0313484EBD1A14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/vjtKO626Riq36Yba0w6mng/zh-cn_image_0000002821823261.png?HW-CC-KV=V1&HW-CC-Date=20261201T092120Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF8EC674736FD5AC336B95C750292755CDBA7A887AD6C2F2F9D91C8189375A3E)
 
 ## 调试和运行指定的Target
 
-使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/L6TRinrPQiiv0d2ES1Kmpg/zh-cn_image_0000002779567078.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C7DAD90D279B779D9C40106FC41544BDAFC64DDA55319F7E06F4E7EEF13FC5D)图标，指定需要调试或运行的**Product**下对应的**Module Target**，然后单击**Apply**保存。
+使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Pjs9e3nTQJOy3WN3I4Gf2g/zh-cn_image_0000002793023326.png?HW-CC-KV=V1&HW-CC-Date=20261201T092120Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD217DE6D87EDA38D411A1ED0E27B5AE60BD850F4308163BEF2A918B7F1CAA0)图标，指定需要调试或运行的**Product**下对应的**Module Target**，然后单击**Apply**保存。
 
 **说明** 
 
 在选择需要调试或运行的target时，需要注意选择该target所属的Product，否则将找不到可调试和运行的target。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/N8W4mO53RuOp6ozED-OaZQ/zh-cn_image_0000002779567080.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B3F28FDC88ABD24A140267E0F0386801FD3F400E62176293A516BF561C0DC05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/JVWdfYowSSaKF_35pTMLwg/zh-cn_image_0000002821823265.png?HW-CC-KV=V1&HW-CC-Date=20261201T092120Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA827C0EC5A6EAF570CE77694D1BD73AFA559567E5DB8E8509F289C0F3FD6079)
 
 ## 多产物构建target
 
@@ -1240,7 +1233,7 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
 
 多个target的优先级顺序为：align target > 命令行指定模块target > 父级模块target > fallback target > default。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/rLbk3nviTS2j9oDCP2gj7w/zh-cn_image_0000002779407100.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C3D058ADAFCE45CBB71A635CA4D64058E901AD54A76A948553A18B33FAC1E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/DnuAhYSUSiO5bkqbRA4NJA/zh-cn_image_0000002793023328.png?HW-CC-KV=V1&HW-CC-Date=20261201T092120Z&HW-CC-Expire=31536000000&HW-CC-Sign=94E10F5072C781175B2F2C87922A6539D03DEFC0DEE615EB9F82B2504CC4572C)
 
 举例说明：
 
@@ -1298,7 +1291,7 @@ hvigorw --mode module -p module=entry -c properties.ohos.align.target=A -c prope
    ```
 5. 再次执行Sync即可导入插件。导入成功后，可在Hvigor任务树中看到以Seq结尾的新增任务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/2p7ifLZrQQKZ0yKx6jPAIA/zh-cn_image_0000002808766661.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA9BE0064402A00F7114566021F37886189244870C7328B64CA6A071DA859BAF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Eaa6RitFQim6ceuGyunc6Q/zh-cn_image_0000002821743269.png?HW-CC-KV=V1&HW-CC-Date=20261201T092120Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0FFC5CBDA7F1000A25AB49D16E876C52BBBF257EB4A4A1702DB58F3382210BA)
 
 ### 配置依赖
 

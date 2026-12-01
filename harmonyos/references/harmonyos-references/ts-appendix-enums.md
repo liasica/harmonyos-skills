@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-append
 title: 枚举说明
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 公共定义 > 枚举说明
 category: harmonyos-references
-scraped_at: 2026-09-10T06:25:47+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:3bc5edde066368262759f64dece84c78561b7947da4654473215669fe4c28eb6
+scraped_at: 2026-12-01T17:23:00+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b56b5659811b46402d87ceefd6161129904258525b6fa64c59502e2a5a0a2807
 ---
 
 本文档汇总ArkUI开发中的公共枚举，供开发者查询枚举值的含义和适用场景。
@@ -1132,7 +1132,7 @@ FontWeight是字重[fontWeight](ts-basic-components-text.md#fontweight)入参val
 | Press | 1 | 鼠标按键按下。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | Release | 2 | 鼠标按键释放。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | Move | 3 | 鼠标移动。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
-| Hover | 4 | 鼠标悬浮。  **说明：** 该枚举值无效。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| Hover | - | 鼠标悬浮。  **说明：** 该枚举值无效。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | ENTER\_WINDOW23+ | 4 | 鼠标进入窗口。  **模型约束：** 该接口仅可在Stage模型下使用。  **元服务API：** 从API version 23开始，该接口支持在元服务中使用。 |
 | LEAVE\_WINDOW23+ | 5 | 鼠标离开窗口。  **模型约束：** 该接口仅可在Stage模型下使用。  **元服务API：** 从API version 23开始，该接口支持在元服务中使用。 |
 | CANCEL18+ | 13 | 鼠标按键取消。通常在以下场景触发：  1. 组件失去焦点：当前持有焦点的组件因系统事件（如弹窗打断、应用切换）失去焦点时，会触发该动作。  2. 事件中断：鼠标操作过程中发生更高优先级事件（如系统级手势或强制回收事件流），导致当前鼠标操作被强制终止。  3. 异常状态退出：如组件销毁、渲染环境异常等场景下，未完成的鼠标事件会被标记为取消。  **模型约束：** 该接口仅可在Stage模型下使用。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |

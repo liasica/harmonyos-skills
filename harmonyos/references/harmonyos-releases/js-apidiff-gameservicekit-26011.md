@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-gameservicekit-26011
 title: Game Service Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Game Service Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Game Service Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:53+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:41+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:fb604089c8722c5e146e1e9c4c77226a70d21b34c200a34d0ed0c43607878898
 ---
 

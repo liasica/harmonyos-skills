@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-m
 title: "@ohos.matrix4 (矩阵变换)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.matrix4 (矩阵变换)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:57+08:00
+scraped_at: 2026-12-01T17:22:21+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:fd623bbf5774fa5f552fb90cc4d514fa1f16a5d9b71d15676c3868359bed448f
+content_hash: sha256:0c477a6f727cb7b75ae0d57b18ac2833e9a34e810254b1e72a183b540db3035a
 ---
 
 用于对组件进行[图形变换](ts-universal-attributes-transformation.md)的各种操作，为组件提供矩阵变换能力，支持对图形进行平移、旋转和缩放等。
@@ -211,7 +211,7 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/sbAq2yXlTVOIr4GCWhdmLQ/zh-cn_image_0000002793038590.png?HW-CC-KV=V1&HW-CC-Date=20261121T011240Z&HW-CC-Expire=31536000000&HW-CC-Sign=17169693218839FA8234A6AE84317DBA790E33534F348761FA4BB5BEF3A684BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/iVNcnIHFS4WGBkc9l-K7mQ/zh-cn_image_0000002826633201.png?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FB248AA87A8B494A8CE031D7DC8D58197055A59193E228DCBCB368D2562741E)
 
 ### combine
 
@@ -267,7 +267,7 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/_eAyafdBQD-4X5Rc7F9FrA/zh-cn_image_0000002792878620.png?HW-CC-KV=V1&HW-CC-Date=20261121T011240Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42D2B070109D722A28B9E53C67AADF4E57D08E9D73020FE45D829F3E3F9E961)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/mr4UpW1BT-umndiwmTK3pw/zh-cn_image_0000002826513259.png?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3A77F46F973DF1251836B8C623F648A1D6481A7283F9DD2483FBB787DCCD31)
 
 ### invert
 
@@ -360,7 +360,7 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/OvJKxQ4IS1uGEQ9IsPzjcw/zh-cn_image_0000002821838527.png?HW-CC-KV=V1&HW-CC-Date=20261121T011240Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F7D05910DEA1D53266683CCA65DF05FE8326F4511D6FDDD91685AE01B477AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UX_owAfLQGC4M4cFw_3TbQ/zh-cn_image_0000002798153260.png?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E48C01A300D8073F725C7375FF8D39A9618A9E6D441AB407D3E12EF07DBFE8)
 
 ### scale
 
@@ -413,7 +413,7 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Al3O2jQRQMCb322L84HLyw/zh-cn_image_0000002821758529.png?HW-CC-KV=V1&HW-CC-Date=20261121T011240Z&HW-CC-Expire=31536000000&HW-CC-Sign=6412000C2073538142A6EA749CC6D25169C3E2908FB29FC56918E1A9F95D73C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/dw25dwQWSb2wofzXOzWYdw/zh-cn_image_0000002797993332.png?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D32188D9AB630457B941702E4FDAAB6EC415CCC66BFE62C561B463D86DD436C)
 
 ### skew12+
 
@@ -466,7 +466,7 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/3lae0IFASQWDf2xw1ci8EQ/zh-cn_image_0000002793038592.jpeg?HW-CC-KV=V1&HW-CC-Date=20261121T011240Z&HW-CC-Expire=31536000000&HW-CC-Sign=83D54AF9AE7F4EF4FA9FD658B65247FC6FBF5269D40A76EA3D4F2D2A50F0106E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/z7lTqRj6SJetGzLAjWmsYw/zh-cn_image_0000002826633203.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC182AE0B1E98F59550F06777F4003E0005E9B274C0B44D42BEC28C1222D26F)
 
 ### rotate
 
@@ -518,7 +518,7 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/I5TbpXNCTi6soN9zH7DJeg/zh-cn_image_0000002792878622.png?HW-CC-KV=V1&HW-CC-Date=20261121T011240Z&HW-CC-Expire=31536000000&HW-CC-Sign=26F009A09A3B5FB464DD38760C9DEE185EEF433A013D77C3E08EBB9031E944FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/8UaIt9FeT5aKtEx4Uq7XsA/zh-cn_image_0000002826513261.png?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=60EACFCB51F6B59BCDD30319DA8DCDF38695A21B4C56C5B91669D20E14038356)
 
 ### transformPoint
 
@@ -579,7 +579,7 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/U-5gDx-aQ8mcwwJLt9gMmw/zh-cn_image_0000002821838529.png?HW-CC-KV=V1&HW-CC-Date=20261121T011240Z&HW-CC-Expire=31536000000&HW-CC-Sign=B61AD41884975A63CB27104292CBB98EEC07E9469CA2D137F4F2935ABB535B7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/n19qp2F7TPuvNLf2p7O8ZA/zh-cn_image_0000002798153262.png?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=012740F6DED729A6386B14A53C4D6C2AE108298A257507EBCED361F85FBF8FDC)
 
 ### setPolyToPoly12+
 
@@ -638,7 +638,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/WyCdFljmQVSLTT0RtkvgPA/zh-cn_image_0000002821758531.png?HW-CC-KV=V1&HW-CC-Date=20261121T011240Z&HW-CC-Expire=31536000000&HW-CC-Sign=85F2B28C153ADA621B93BB3A467773CEF31AED57B09FB82B3B363B032D8C46C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/nwfU_zjZRaWOlrgdpKlkhw/zh-cn_image_0000002797993334.png?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE437EF6D007BF4E83A8B4CC1295E2E91A268235F5B110209C79728676F848BA)
 
 ## TranslateOption
 
@@ -770,7 +770,7 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/c3l0UcedSGmzT30V0uwiXw/zh-cn_image_0000002793038594.png?HW-CC-KV=V1&HW-CC-Date=20261121T011240Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE227365D88F546CC0D50EF43A8364D9FCCC6551F1A1FC4BF4F7E22DFBA69904)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/fhl3LmnyT7iFjHLlnT3doA/zh-cn_image_0000002826633205.png?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=6412F3C5AAE375CFEF07628E8EC96125F68CC1460547B2A5B09BE88441CB88E1)
 
 ## matrix4.invert(deprecated)
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-file-back
 title: 应用数据备份恢复验证指导
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用数据备份恢复 > 应用数据备份恢复验证指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:20+08:00
+scraped_at: 2026-12-01T17:19:30+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:38d4e036ef0e74fcb9a6254ccd3e5052046fd1087186516b4d734e37a69264a9
+content_hash: sha256:161869ecc55633cd597bc9a43b16a65664b80cce9c3b37071043d9ddc23c055b
 ---
 
 为方便开发者验证[应用接入数据备份恢复](app-file-backup-extension.md)结果，此篇指南介绍了在鸿蒙设备上通过数据克隆应用触发数据备份恢复，以及常见问题说明。
@@ -19,10 +19,10 @@ content_hash: sha256:38d4e036ef0e74fcb9a6254ccd3e5052046fd1087186516b4d734e37a69
 
 1. 打开数据克隆应用，一部设备选择“这是新设备”，作为数据恢复侧，另一部设备选择“这是旧设备”，作为数据备份侧，按照提示连接两部设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/kSNwJV7jSI2jKlXFlpmFew/zh-cn_image_0000002821837109.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=691A0A29E4FD785E98BB7D76C5B5E00DB04E9FE385B83F7E43BB12B8E65056E7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/7fLqt5x4TAyfsXBdnGHDZQ/zh-cn_image_0000002798151834.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD76FB3123E11D5BEB557F64A39A5F160DC2B3562AFE01537DB1442E575C8794)
 2. 在选择数据页面，点击应用及数据，勾选待测试应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/-PRiQLWqSqS9nv0rLnJpSg/zh-cn_image_0000002821757111.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFC8B6E58A90F45C0EB81D7FAD52B3897B9300CA1C92187BD107BBE8457C3214)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Bhjh9L2eQqa5cxwqB8x5yA/zh-cn_image_0000002797991902.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=424734AEC2273F2C88C942E82E9A6ED9A4C3F3B21156AEF8D59A3EA90340E3CA)
 3. 等待备份恢复完成，根据备份恢复结果，并结合日志分析备份和恢复流程是否正常。
 
 ## 常见问题说明
@@ -47,7 +47,7 @@ content_hash: sha256:38d4e036ef0e74fcb9a6254ccd3e5052046fd1087186516b4d734e37a69
 
 克隆结束后，迁移结果显示“仅克隆应用，不迁移数据”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/6B_gNLSzQ_yrgSAvKN8dOQ/zh-cn_image_0000002793037174.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=248B8BC52B7FD27A278203652E71DC56F556C59D236717FEECDC2EC34BF2D131)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ZVOE4kppThmrVfrXZ12rXQ/zh-cn_image_0000002826631775.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5BBB4D5232EE7062D45AE816C595932535FBB8FD5642DB356C57102D2931091)
 
 **可能原因**
 
@@ -63,7 +63,7 @@ onBackup/onBackupEx未按照规范实现。
 
 克隆结束后，迁移结果显示“应用数据恢复失败”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/iI8tAVUoTCycvWDWcm1vHQ/zh-cn_image_0000002792877204.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A2701EBDA2564F484BC3B05E27F40C4DFDB5B83A252A64DF422A9130B9E83F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/w7zWMYZ0SomxINk8jDz-0w/zh-cn_image_0000002826511833.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5AB842EB13905083E15535EB31CD809FB79F184C6BE88878A3DD625FCF7743E)
 
 **可能原因**
 

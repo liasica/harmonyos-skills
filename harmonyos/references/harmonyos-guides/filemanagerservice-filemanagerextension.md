@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/filemanagerse
 title: 自定义文件角标和右键菜单项
 breadcrumb: 指南 > 应用服务 > File Manager Service Kit（文件管理服务） > 自定义文件角标和右键菜单项
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:22+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2df815f28c8a5bd351ce95e3108a24cdf41817782456cd9291c8ccf7ade94380
+scraped_at: 2026-12-01T17:20:32+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6eafa53130a2f1822ea1d0142c43e6968842bc43dc15c42d8b80e5feba60a65a
 ---
 
 从API版本26.0.1开始，新增支持自定义文件角标和右键菜单项。
@@ -16,12 +16,12 @@ content_hash: sha256:2df815f28c8a5bd351ce95e3108a24cdf41817782456cd9291c8ccf7ade
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/QvjA0OwbRkedQjdKz7-V3A/zh-cn_image_0000002793037962.png?HW-CC-KV=V1&HW-CC-Date=20261121T011222Z&HW-CC-Expire=31536000000&HW-CC-Sign=04406851241C3A38AD79B2A406F9017EB2165B7BFDAD015DFA5FF2B6E4E19989)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/vTwxcj6dSMGMF3nqfopjPQ/zh-cn_image_0000002826512625.png?HW-CC-KV=V1&HW-CC-Date=20261201T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC0183B0F33BA5A92046C708981855CBC5447411FF0EF587A9A23152575BA3E7)
 
 ## 约束限制
 
 * FileManagerExtensionAbility为独立的进程，由系统的文件管理服务拉起，不允许应用主动拉起。
-* 文件角标显示按应用安装顺序决策，仅问询当前设备上先安装的前15个注册文件扩展能力的应用；若同一文件目录被多个文件扩展监听，则按此顺序查询，仅展示最先安装且返回文件角标的第一个FileManagerExtensionAbility的角标。
+* 文件角标显示遵循应用安装顺序，系统仅查询设备上最先安装的前15个注册文件扩展能力的应用。若同一文件目录被多个文件扩展监听，则仅展示最先安装并返回角标的FileManagerExtensionAbility的角标。
 * 右键菜单最多支持3级子菜单。
 
 ## 接口说明

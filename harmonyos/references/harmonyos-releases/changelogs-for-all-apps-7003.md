@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: 针对所有应用的变更
 breadcrumb: 版本说明 > 更多版本 > 26.0.0 > OS平台能力 > OS平台行为变更说明 > 26.0.0 Release引入的行为变更 > 针对所有应用的变更
 category: harmonyos-releases
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5a2c8570d9ed943e11515edbc2d4e76d1d9f9c8c0e65fc19dce1da75b125c16b
+scraped_at: 2026-12-01T17:17:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d40566eaa6c2ade4f463caf58dc336ed4b69df9d49cc30ce37c5e4b8a12dd15b
 ---
 
 ## Ability Kit
@@ -157,14 +157,15 @@ let agentOnData = (method: string, context: RequestContext) => {
 
 **变更原因**
 
-图片解码后的宽×高像素乘积超过5000万时，按原图尺寸解码会占用大量内存，内存压力大甚至存在稳定性问题。为控制内存占用，该场景下[autoResize](../harmonyos-references/ts-basic-components-image.md#autoresize)属性默认值变更为true，即图片解码过程中开启降采样解码。该判断仅与图片像素尺寸相关，与图片文件大小及图片格式无关。
+图片解码后的宽×高像素乘积超过5000万时，按原图尺寸解码会占用大量内存，内存压力大甚至存在稳定性问题。为控制内存占用，该场景下对[autoResize](../harmonyos-references/ts-basic-components-image.md#autoresize)属性的行为进行了优化。该判断仅与图片像素尺寸相关，与图片文件大小及图片格式无关。
 
 **变更影响**
 
 此变更涉及应用适配。
 
-* 变更前：未设置[autoResize](../harmonyos-references/ts-basic-components-image.md#autoresize)时，Image组件的autoResize属性默认为false，即图片解码过程中不自动缩放，按原图尺寸解码。
-* 变更后：未设置autoResize时，如果图片解码后的宽×高像素乘积超过5000万，Image组件的autoResize默认设置为true，此时图片解码过程中会自动缩放，根据显示区域尺寸降采样解码。
+* API版本26.0.0之前：未设置[autoResize](../harmonyos-references/ts-basic-components-image.md#autoresize)时，Image组件的autoResize属性默认为false，即图片解码过程中不自动缩放，按原图尺寸解码。
+* API版本26.0.0：未设置autoResize时，如果图片解码后的宽×高像素乘积超过5000万，Image组件的autoResize默认值变更为true，此时图片解码过程中会自动缩放，根据显示区域尺寸降采样解码。
+* API版本26.0.1及之后：未设置autoResize时，如果解码前的原图宽×高像素乘积超过5000万，系统会自动开启降采样解码，在保持宽高比的前提下等比缩小，使解码后的像素总数不超过5000万。
 
 **起始 API Level**
 
@@ -252,11 +253,11 @@ struct MaterialScopeExample {
 
 变更前，Column组件通过systemMaterial设置了沉浸光感，沉浸光感效果生效。示例图片如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/wiJwj7t3ShalPXGjWxFDqA/zh-cn_image_0000002744123695.jpg?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA764F0A34BDC8D1FB2EC069AF4E7D716655A1E14835C5B4E8849035E4ACC3E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/5KkGEboJQMW521EdqbbOow/zh-cn_image_0000002744123695.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB417A47267BE1B2CD7F4C51A27D16FC42D187633A64D4FD91671E98E16B8A68)
 
 变更后，Column组件通过systemMaterial设置了沉浸光感，由于不处于生效范围内，沉浸光感效果不生效。示例图片如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/dFNB4dONSMCM3oWFcXKntw/zh-cn_image_0000002714364828.jpg?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=87FA5D3DAD9FD9BECC35E51AC86FC1BBE6552E992C0346E41E6002B4806A86E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/OApfuCTSSsuwJ9VLwmVIRw/zh-cn_image_0000002714364828.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=68F0C58C5562F3DEBBD1C88595D58CE770216ED8E0E77878C862D932F893E0DA)
 
 **起始 API Level**
 
@@ -353,11 +354,11 @@ struct MaterialScopeExample {
 
   在自定义组件中，为Column组件设置了沉浸光感，处于生效范围外，沉浸光感效果不生效。示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/iErj1mPWRIqSCKBmpjdxdw/zh-cn_image_0000002743963725.jpg?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=F17BE0C089BB095B67B7677281CA77E3C50BA6F935C2B1F833353576A05DBFE4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ITP2YvlHSQOIg3_hZ8fPqw/zh-cn_image_0000002743963725.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE2EA053E2D59A7C7E5941DD9169F378EC17CE534B0DAE68051C19231A9A7FC)
 
   在Navigation标题栏中，为Column组件设置了沉浸光感，处于生效范围内，沉浸光感效果生效。示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Iu3l8eYCQYerFKxtEH0jdw/zh-cn_image_0000002714524792.jpg?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF6FD3190400315104FBCACDFA6B9D43E8F8D2422DA3F440ED0BB8DDFE58877)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/KvKo7m0WSu2YIIEh2m3F9Q/zh-cn_image_0000002714524792.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B855139FF6E5FAC33FEDEA98A39D3AC25C71C7877BF787892BB570FAC33D2F5)
 * 底部TabBar适配指导
 
   以下示例展示了将Column组件放置于底部TabBar，使得通过systemMaterial设置的沉浸光感效果生效。
@@ -455,11 +456,11 @@ struct MaterialScopeExample {
 
   在自定义组件中，为Column组件设置了沉浸光感，处于生效范围外，沉浸光感效果不生效。示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/3cbUxKXpQ5emVL4Sx-tUtA/zh-cn_image_0000002744123697.jpg?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2171A4AEF247F44551B0DDC021D97EE45846BE1BFD0FA402136C757C56C5A5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/m8syfKHSQuWh_NbumaYIPg/zh-cn_image_0000002744123697.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A78B6997AA11E0F3CBBB3AA10A75847738AD367BEEC91C1C2A18E8D72EE29FA)
 
   在底部TabBar中，为Column组件设置了沉浸光感，处于生效范围内，沉浸光感效果生效。示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/2g65_43NQcKBVxKV6IrnHg/zh-cn_image_0000002714364830.jpg?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=9152E5110B70AD4AE39DC4FA54E3F362B09FFA11F4C7B3A2FE899E7B4E8E79FD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/fxciydyQRKu7az9vfxGHcA/zh-cn_image_0000002714364830.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA23EFCF58B904F17003BDC2CC241E5A6215083CA2C4C4A93EA47C000289A85A)
 * 弹窗类组件沉浸光感使用示例
 
   由于不处于Navigation/NavDestination标题栏或横向Tabs中barPosition为BarPosition.End的底部TabBar内，因此以下两个场景，设置于背板的沉浸光感效果不会生效：
@@ -532,7 +533,7 @@ struct MaterialScopeExample {
 
   使用CustomDialog的systemMaterial属性开启弹窗的沉浸光感效果，示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/4VsZEYfjRIKVZtaTgzhqtg/zh-cn_image_0000002743963727.jpg?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EF68B8760342043384CCCC18C7BC3D8BB6C8BCEA91110E6AD28B38880DEAF65)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/hjE37o2rRTuMQal7s_kz_Q/zh-cn_image_0000002743963727.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=09ED767BFDF652A0C08EA5B1410D493F922C66532F5431DC1108B897EFFFCCCD)
 
 ## Core File Kit
 

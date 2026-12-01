@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: WithEnv：环境变量容器
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 响应式环境变量 > WithEnv：环境变量容器
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:19+08:00
+scraped_at: 2026-12-01T17:22:58+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:a8a91ac0bd85d5622bf95e4ccf2af088aacf73fcf166fb3608ea298423e0beb8
+content_hash: sha256:ce4cd0d92e01b857179bbbaaa6a1169e78f2bf5ab11b2474b6b0a8f9a894f38a
 ---
 
 WithEnv组件用于为子组件树设置局部环境变量作用域。开发者可以通过该组件为后代组件提供自定义环境变量，或设置系统环境变量。
@@ -144,7 +144,7 @@ struct WithEnvExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/iC3HP0ZMSNGwXdS2JFmETA/zh-cn_image_0000002792879440.png?HW-CC-KV=V1&HW-CC-Date=20261121T011318Z&HW-CC-Expire=31536000000&HW-CC-Sign=A432638EDDF1DA6C071708EB2AAFB75F0CA4A1683C0601A91CA51347DB159B58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/DYnDXMUpRuuzXZHOhCUZJw/zh-cn_image_0000002826514065.png?HW-CC-KV=V1&HW-CC-Date=20261201T092258Z&HW-CC-Expire=31536000000&HW-CC-Sign=28F3FADBED8B775A8521BAB1D7D29150A833220DF0B0084EA073D94B4192E0B7)
 
 ### 示例2（设置局部布局方向）
 
@@ -194,4 +194,4 @@ struct WithEnvExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BRUA31DsTyK1kBY_8DbebA/zh-cn_image_0000002821839349.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011318Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB4D0AE166B99F6E191CCBE84CBA11692396FCC983943345C1895A4F538607D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YPDMsExWQgqDwSeSPYQkmQ/zh-cn_image_0000002798154064.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092258Z&HW-CC-Expire=31536000000&HW-CC-Sign=10173A7A5E30109D2486154BCDC14DD25C1E6363AB5F1F799BA0CA2B95D91E80)

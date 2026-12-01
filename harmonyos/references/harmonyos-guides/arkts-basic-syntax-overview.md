@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-basic-s
 title: 基本语法概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 基本语法概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:00+08:00
+scraped_at: 2026-12-01T17:19:10+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:19486849329878f02e8d26671e3071725ed7d3c9c307c7b9bd6074724964dc61
+content_hash: sha256:8bc54be522f3046cfed8f2f24046c148fc5007efe26924cb4d2c05df9acb802d
 ---
 
 在初步了解ArkTS语言后，本指南将以具体的示例来说明ArkTS的基本组成。
@@ -14,13 +14,13 @@ content_hash: sha256:19486849329878f02e8d26671e3071725ed7d3c9c307c7b9bd607472496
 
 **图1** 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/dtCMTl85SjCFIBfOh3-Gjg/zh-cn_image_0000002792876196.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011100Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DC5E714C08D7B677A0A358B3BC6CBD57BDB2FCAD9C35E9DF083A6932FE00262)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/J_KfkXI8TryqH40fVWzP8A/zh-cn_image_0000002826510815.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A76374EDA25DFF56586D48AD2CB0EAD82B96788D7A11FDEA3A1D22C56FDFBCE)
 
 本示例中，ArkTS的基本组成如下所示。
 
 **图2** ArkTS的基本组成
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/N8uz3r2FS1-05KMiicP1Jg/zh-cn_image_0000002821836101.png?HW-CC-KV=V1&HW-CC-Date=20261121T011100Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9F45BFE884780DA2FD3E2372E9D43458895ADA6EFC61447E9B5D808F5631C9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/dlomOemsQjaXh3sXsWocyA/zh-cn_image_0000002798150818.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EF60F51C9F40A2BAA71516CE343E3762829DC0C270445C3D551AE616616C58B)
 
 **说明** 
 

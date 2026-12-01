@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: SOTER
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > ArkTS API错误码 > SOTER
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:44+08:00
-doc_updated_at: 2026-06-12
-content_hash: sha256:7f2c6a76f861f61c70ca5f0260fcdae83cbb8966349eec40befb23b952899695
+scraped_at: 2026-12-01T17:24:03+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ba8efeead514a30cb2fc852d9ea668a7f935f4fccfe5b6d6b9c26ee43095bce3
 ---
 
 **说明** 
@@ -29,4 +29,5 @@ SOTER服务异常。
 **处理步骤**
 
 1. 检查网络状况。
-2. 重启系统。
+2. 若重试持续失败，重启设备后再次尝试。
+3. 若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。

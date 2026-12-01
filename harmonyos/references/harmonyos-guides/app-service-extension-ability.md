@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-service-e
 title: 使用AppServiceExtensionAbility组件实现后台服务
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > ExtensionAbility组件 > 使用AppServiceExtensionAbility组件实现后台服务
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:52+08:00
+scraped_at: 2026-12-01T17:19:00+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:001085d9b315051d0ebf81af478541d3822fa43d1e7663deb65c70122008bb5d
+content_hash: sha256:39f5df036e3eb49e391382969ccabaa7eda471bf52b99472fc5280810813a8ef
 ---
 
 ## 概述
@@ -60,7 +60,7 @@ AppServiceExtensionAbility组件当前仅支持2in1设备。
 1. 在工程Module对应的ets目录下，右键选择“New > Directory”，新建一个目录并命名为myappserviceextability。
 2. 在myappserviceextability目录，右键选择“New > ArkTS File”，新建一个文件并命名为MyAppServiceExtAbility.ets。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/V9JoitzcTXW8jf7MCLwZ1w/zh-cn_image_0000002792876106.png?HW-CC-KV=V1&HW-CC-Date=20261121T011051Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF31AFC12781840253B3888EFCDA71CDF82D4A1B981E1B3144D0268FA461670)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/QBbdIuBjT0OnGD6TiTgswg/zh-cn_image_0000002826510723.png?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C51C4F468CA72A5901544EFFE95E045FD4F5A9E59635A5182FE6FFB8DF681C0)
 
    其目录结构如下所示：
 

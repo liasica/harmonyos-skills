@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-color-e
 title: 色彩
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画效果 > 色彩
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:10+08:00
+scraped_at: 2026-12-01T17:19:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c1a85aab89d6a55bf98106b38846eb72ef37431feb14b64a84630238f540c1dc
+content_hash: sha256:282cc750afa4050ee7d74eb5915eef6b16b13c57ff39a1d6712b8901eec60ea1
 ---
 
 通过颜色渐变接口，可以设置组件的背景颜色渐变效果，实现在两个或多个指定的颜色之间进行平稳的过渡。
@@ -105,7 +105,7 @@ struct LinearGradientDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/LtevsxKJSaml0GBiful6PQ/zh-cn_image_0000002792876886.png?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5262B97603369B37371F61A3DDBF25D93113D6A1A2016090AB672BA6F2D808F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/m9kjT02uQuq7ZwMygXlpXw/zh-cn_image_0000002826511505.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA78E11B3169CEF251EC05712F4B04626D904709043DE41270F4298A11EC861)
 
 ## 为组件添加角度渐变效果
 
@@ -218,7 +218,7 @@ struct SweepGradientDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/eCO7z0CnRDeigb-gQjC1wg/zh-cn_image_0000002821836789.png?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE259E9818D3B5951F9B14F1C3306CA0EA1D21680634D086BF95FCDDAB3DCD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/IfiRAM8GQ2m5-mquYhoY0w/zh-cn_image_0000002798151510.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE3D7FEA0E33B0A8006B6E0604AE77E9E06E48076E4162BDC6047BDDA67020E3)
 
 ## 为组件添加径向渐变效果
 
@@ -325,4 +325,4 @@ struct RadialGradientDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/E_eZaKSoTJ265EhIrgpTTQ/zh-cn_image_0000002821756793.png?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D192E70B430AB54B9CD4C943A740405D8BAB5AD40BF70385832F9041A40D53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/kWhlTzmESoGNENtKQoZUqQ/zh-cn_image_0000002797991578.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC2C87713FF67E37880C87ED6A6AF812ED5A7824A0E5416393085578C1EC1947)

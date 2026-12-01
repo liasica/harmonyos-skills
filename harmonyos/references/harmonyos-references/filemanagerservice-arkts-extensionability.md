@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanag
 title: "@hms.filemanagement.FileManagerExtensionAbility (文件管理扩展能力)"
 breadcrumb: API参考 > 应用服务 > File Manager Service Kit（文件管理服务） > ArkTS API > @hms.filemanagement.FileManagerExtensionAbility (文件管理扩展能力)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:15+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5b876760e8eb97ee10b4ed8e2d291399799cf8cc68c017e6382b304ac33b1d59
+scraped_at: 2026-12-01T17:26:13+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:796a05bc32cd739fc60f3656c613c31e99bbf40a1013009020cd3a5cdde02243
 ---
 
 FileManagerExtensionAbility提供以下能力：在打开文件管理应用进入文件目录时，展示三方应用自定义的动态文件角标；在文件管理应用内单击右键时，展示三方应用自定义菜单。继承自[ExtensionAbility](../doccenter-references/api/js-apis-app-ability-extensionability.md)
@@ -156,7 +156,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 onQueryBadges(params: QueryBadgesParams): Promise<QueryBadgesResult>
 
-文件管理应用查询指定目录下文件的角标。文件管理器进入目录或刷新文件角标时回调，开发者在此回调中返回需要刷新的文件角标信息。使用Promise异步回调。
+文件管理应用查询指定目录下文件的角标。当文件管理应用查询指定目录下文件的角标时触发，开发者在此回调中返回需要刷新的文件角标信息。使用Promise异步回调。
 
 **说明** 
 
@@ -203,7 +203,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 onQueryMenu(params: QueryMenuParams): Promise<MenuConfig[]>
 
-右键单击菜单时查询扩展菜单配置。用户进入文件管理应用目录或桌面使用右键时调用，限制最多3级菜单。使用Promise异步回调。
+右键单击菜单时查询扩展菜单配置。当用户在文件管理应用目录或桌面单击右键时触发，开发者在此回调中返回菜单配置列表。限制最多3级菜单。使用Promise异步回调。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -248,7 +248,7 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 onMenuAction(params: MenuActionParams): Promise<void>
 
-菜单项点击处理。当用户点击菜单时，选择应用FileManagerExtensionAbility进行点击后的动作。FileManagerExtensionAbility收到回调后可执行自定义动作。使用Promise异步回调。
+菜单项点击处理。当用户点击菜单项时触发，开发者在此回调中处理自定义动作。使用Promise异步回调。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 

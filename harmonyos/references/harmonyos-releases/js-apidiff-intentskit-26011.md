@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-intentskit-26011
 title: Intents Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Intents Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Intents Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:54+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:42+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:d9e73e242b45ec35ee9371150ace9d8473f6a1314bf01c3a4e8dcb127049f4ea
 ---
 

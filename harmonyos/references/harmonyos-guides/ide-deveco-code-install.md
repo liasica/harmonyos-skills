@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-code-install
-title: 下载与安装
-breadcrumb: 指南 > DevEco Code > DevEco Code TUI > 下载与安装
+title: 快速入门
+breadcrumb: 指南 > DevEco Code > DevEco Code TUI > 快速入门
 category: harmonyos-guides
-scraped_at: 2026-11-24T12:42:51+08:00
-doc_updated_at: 2026-11-23
-content_hash: sha256:c226d9990b506c6239678c7aaeeffada979db428fee52317dcebe514fcc8576e
+scraped_at: 2026-12-01T17:21:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1ca85e971e0dd77d1a98892b8e47d81a85aca5af1380850ec446c06e340d2007
 ---
 
 DevEco Code支持通过npm包管理器进行分发，开发者可以在系统命令窗口或PowerShell中全局安装后，独立调用相关命令，灵活性高。
@@ -191,4 +191,50 @@ deveco upgrade
 ```shell
 deveco uninstall   // 卸载运行时数据和安装包，适用于彻底清除所有数据的场景
 npm uninstall -g @deveco/deveco-code   // 保留运行时数据，只卸载安装包，适用于保留配置项卸载重装的场景
+```
+
+## 使用
+
+**提问**
+
+可以使用@在消息中引用文件。示例：当遇到不熟悉的代码时，可以让DevEco Code讲解代码库。
+
+```shell
+在@packages/functions/src/api/index.ts中，身份验证是如何处理的？
+```
+
+**直接修改**
+
+请确保提供足够的细节，以便DevEco Code做出正确的修改。
+
+示例：
+
+```shell
+我们需要在/settings下添加身份验证。请查看@packages/functions/src/notes.ts中/notes下是如何处理的，并在@packages/functions/src/settings.ts中实现相同的逻辑。
+```
+
+**撤销修改**
+
+假设让DevEco Code做了一些修改。
+
+```shell
+Can you refactor the function in @packages/functions/src/api/index.ts?
+```
+
+如果发现结果不是想要的，可以使用/undo命令来撤销修改，支持多次运行/undo来撤销多次修改。
+
+```shell
+/undo
+```
+
+DevEco Code会还原所做的修改，并重新显示之前的消息。
+
+```shell
+Can you refactor the function in @packages/functions/src/api/index.ts?
+```
+
+也可以使用/redo命令来重做修改。
+
+```shell
+/redo
 ```

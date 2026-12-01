@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-effect-
 title: 使用ImageEffect编辑图片
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(C/C++) > 图片编辑和处理 > 使用ImageEffect编辑图片
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8d184e7edfaafe9a92b348e151b9af0d5b4c4c1d0d40a981543c9349879e23ac
+scraped_at: 2026-12-01T17:20:15+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d1738dd8c88fef44650d52f76205b3070e05180cad7ed2aa5c28bab4d16f56cb
 ---
 
 ## 场景介绍
@@ -30,15 +30,21 @@ CMakeLists.txt中添加以下lib。
 
 ```txt
 target_link_libraries(entry PUBLIC
-    libace_ndk.z.so
-    libimage_effect.so
-    libpixelmap.so
-    libnative_window.so
-    libnative_buffer.so
+     libace_napi.z.so
+     libpixelmap_ndk.z.so
+     libimage_packer.so
+     libimage_source.so
+     libhilog_ndk.z.so
+     libimage_effect.so
+     libpixelmap.so
+     libnative_window.so
+     libnative_buffer.so
+     ${EGL-lib}
+     ${GLES-lib}
 )
 ```
 
-根据处理的图像类型添加对应动态链接库：Pixelmap(libpixelmap.so)、NativeWindow(libnative\_window.so)、NativeBuffer(libnative\_buffer.so)
+根据处理的图像类型添加对应动态链接库：Pixelmap(libpixelmap.so)、NativeWindow(libnative\_window.so)、NativeBuffer(libnative\_buffer.so)。纹理输入场景（Texture）还需要额外链接EGL与OpenGL ES动态库（EGL、GLESv3）。
 
 **添加头文件**
 
@@ -110,22 +116,20 @@ target_link_libraries(entry PUBLIC
 
    **场景四：设置纹理输入类型。**
 
-   纹理输入场景是使用硬件GPU渲染的高性能场景，此场景下，应用需要提供合法的OpenGL上下文环境，并在正确的环境下，设置参数以及进行渲染操作。
+   纹理输入场景是使用硬件GPU渲染的高性能场景，此场景下，应用需要提供合法的OpenGL上下文环境，并在正确的环境下，设置参数以及进行渲染操作。该场景还需要引入EGL、OpenGL ES以及色彩空间管理相关头文件，例如#include <EGL/egl.h>、#include <GLES3/gl3.h>、#include <native\_color\_space\_manager/native\_color\_space\_manager.h>。
+
+   纹理输入类型从API版本20开始支持。应用需要自行创建输入、输出纹理（例如通过glGenTextures创建），并保证输入纹理与输出纹理不是同一块纹理。纹理输入场景下，滤镜直接处理GPU纹理，仅支持输入、输出均为纹理缓冲（EFFECT\_BUFFER\_TYPE\_TEXTURE）的滤镜，例如Brightness、Contrast。Crop等需要PixelMap信息的滤镜以及以像素缓冲注册的自定义滤镜不适用于纹理输入，需要从滤镜链中排除。
 
    ```
    // 设置输入的纹理ID。
-   errorCode = OH_ImageEffect_SetInputTextureId(imageEffect, inputTex, ColorSpaceName::SRGB);
-   if (errorCode != ImageEffect_ErrorCode::EFFECT_SUCCESS) {
-       OH_LOG_ERROR(LOG_APP, "OH_ImageEffect_SetInputTextureId fail!");
-       return;
-   }
+   errorCode = OH_ImageEffect_SetInputTextureId(imageEffect, inputTexture->GetName(), ColorSpaceName::SRGB);
+   CHECK_AND_RETURN_RET_LOG(errorCode == ImageEffect_ErrorCode::EFFECT_SUCCESS, result,
+                            "OH_ImageEffect_SetInputTextureId fail! errorCode = %{public}d", errorCode);
 
-   // 设置输出的纹理ID, 注意不能与输入是同一块纹理，否则可能产生渲染异常。
-   errorCode = OH_ImageEffect_SetOutputTextureId(imageEffect, outputTex);
-   if (errorCode != ImageEffect_ErrorCode::EFFECT_SUCCESS) {
-       OH_LOG_ERROR(LOG_APP, "OH_ImageEffect_SetOutputTextureId fail!");
-       return;
-   }
+   // 设置输出的纹理ID，注意不能与输入是同一块纹理，否则可能产生渲染异常。
+   errorCode = OH_ImageEffect_SetOutputTextureId(imageEffect, outputTexture->GetName());
+   CHECK_AND_RETURN_RET_LOG(errorCode == ImageEffect_ErrorCode::EFFECT_SUCCESS, result,
+                            "OH_ImageEffect_SetOutputTextureId fail!");
    ```
 
    **场景五：设置OHNativeWindow输入类型。**
@@ -142,23 +146,21 @@ target_link_libraries(entry PUBLIC
 
    ```ts
    XComponent({
-      id: 'xcomponentId',
-      type: 'surface',
-      controller: this.mXComponentController,
-      libraryname: 'entry'
+     id: 'xcomponentId',
+     type: XComponentType.SURFACE,
+     controller: this.mXComponentController,
+     libraryname: 'entry'
    })
-   .onLoad(() => {
-      // 获取XComponent的SurfaceId。
-      this.mSurfaceId = this.mXComponentController.getXComponentSurfaceId()
-
-      // 调用native接口获取输入SurfaceId。
-      this.mSurfaceId = imageEffect.getSurfaceId(this.mSurfaceId)
-
-      // 调用相机接口启动预览，将获取到的输入SurfaceId传递给相机框架。
-      // ...
-   })
-   .width('100%')
-   .height('100%')
+     .onLoad(async () => {
+       // 获取XComponent的SurfaceId。
+       this.mSurfaceId = this.mXComponentController.getXComponentSurfaceId();
+       // 调用native接口获取输入SurfaceId。
+       this.mSurfaceId = imageEffect.getSurfaceId(this.mSurfaceId);
+       // 调用相机接口启动预览，将获取到的输入SurfaceId传递给相机框架。
+       this.startPreview(this.mSurfaceId);
+     })
+     .width('100%')
+     .height('100%')
    ```
 
    (2) imageEffect.getSurfaceId的native c++层具体实现。
@@ -166,38 +168,44 @@ target_link_libraries(entry PUBLIC
    ```
    // 根据SurfaceId创建NativeWindow，注意创建出来的NativeWindow在使用结束后需要主动调用OH_NativeWindow_DestroyNativeWindow进行释放。
    uint64_t outputSurfaceId;
-   std::istrstream iss(outputSurfaceIdStr);
+   std::istrstream iss(surfaceId.c_str());
    iss >> outputSurfaceId;
+   LOG_I("outputSurfaceId %{public}llu", outputSurfaceId);
    OHNativeWindow *outputNativeWindow = nullptr;
    int32_t res = OH_NativeWindow_CreateNativeWindowFromSurfaceId(outputSurfaceId, &outputNativeWindow);
-   if (res != 0) {
-       OH_LOG_ERROR(LOG_APP, "OH_NativeWindow_CreateNativeWindowFromSurfaceId fail!");
-       return;
-   }
+   CHECK_AND_RETURN_RET_LOG(res == 0, result, "OH_NativeWindow_CreateNativeWindowFromSurfaceId fail!");
+
+   OH_ImageEffect *imageEffect = OH_ImageEffect_Create("imageEdit");
+   CHECK_AND_RETURN_RET_LOG(imageEffect != nullptr, result, "OH_ImageEffect_Create fail!");
+
+   ImageEffect_Any runningType;
+   runningType.dataType = ImageEffect_DataType::EFFECT_DATA_TYPE_INT32;
+   runningType.dataValue.int32Value = 1;
+   ImageEffect_ErrorCode errorCode = OH_ImageEffect_Configure(imageEffect, "runningType", &runningType);
+   CHECK_AND_RETURN_RET_LOG(errorCode == ImageEffect_ErrorCode::EFFECT_SUCCESS, result,
+                            "OH_ImageEffect_Configure fail!");
 
    // 设置输出显示的Surface。
-   ImageEffect_ErrorCode errorCode = OH_ImageEffect_SetOutputSurface(imageEffect, outputNativeWindow);
-   if (errorCode != ImageEffect_ErrorCode::EFFECT_SUCCESS) {
-       OH_LOG_ERROR(LOG_APP, "OH_ImageEffect_SetOutputSurface fail!");
-       return;
-   }
+   errorCode = OH_ImageEffect_SetOutputSurface(imageEffect, outputNativeWindow);
+   CHECK_AND_RETURN_RET_LOG(errorCode == ImageEffect_ErrorCode::EFFECT_SUCCESS, result,
+                            "OH_ImageEffect_SetOutputSurface fail!");
+
    // 获取输入的Surface。注意获取的inputNativeWindow在使用结束后需要主动调用OH_NativeWindow_DestroyNativeWindow进行释放。
    OHNativeWindow *inputNativeWindow = nullptr;
    errorCode = OH_ImageEffect_GetInputSurface(imageEffect, &inputNativeWindow);
-   if (errorCode != ImageEffect_ErrorCode::EFFECT_SUCCESS) {
-       OH_LOG_ERROR(LOG_APP, "OH_ImageEffect_GetInputSurface fail!");
-       return;
-   }
+   CHECK_AND_RETURN_RET_LOG(errorCode == ImageEffect_ErrorCode::EFFECT_SUCCESS, result,
+                            "OH_ImageEffect_GetInputSurface fail!");
+
+   ImageEdit::imageEffect_ = imageEffect;
 
    // 从获取到输入的NativeWindow中获取SurfaceId。
    uint64_t inputSurfaceId = 0;
    res = OH_NativeWindow_GetSurfaceId(inputNativeWindow, &inputSurfaceId);
-   if (res != 0) {
-       OH_LOG_ERROR(LOG_APP, "OH_NativeWindow_GetSurfaceId fail!");
-       return;
-   }
+   CHECK_AND_RETURN_RET_LOG(res == 0, result, "OH_NativeWindow_GetSurfaceId fail!");
 
-   // 将SurfaceId转成字符串进行返回。
+   OH_NativeWindow_DestroyNativeWindow(outputNativeWindow);
+   OH_NativeWindow_DestroyNativeWindow(inputNativeWindow);
+
    std::string inputSurfaceIdStr = std::to_string(inputSurfaceId);
    ```
 4. 启动效果器。

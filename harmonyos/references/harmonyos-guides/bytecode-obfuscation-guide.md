@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆开启指南
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆开启指南
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:00+08:00
+scraped_at: 2026-12-01T17:19:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2db3fdc399d0157c31a7fcab86e82f9869b08e163c8c0a8c2f9c710e2505198c
+content_hash: sha256:c7f27a63bbdc4b530f6c078d486e54fa5cfff2b2b75b97c572667eb9ea0e9030
 ---
 
 **注意** 
@@ -181,7 +181,7 @@ content_hash: sha256:2db3fdc399d0157c31a7fcab86e82f9869b08e163c8c0a8c2f9c710e250
 * origin目录：混淆前的modules.abc文件。
 * 配置信息文件：config.json，该文件记录了混淆的配置项和白名单列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Kesa7qW4RkiWhqGwkNqlSg/zh-cn_image_0000002792876192.png?HW-CC-KV=V1&HW-CC-Date=20261121T010936Z&HW-CC-Expire=31536000000&HW-CC-Sign=EADC3A2EBF1D21981525D790F2EB0A9C29C74EE9781A0621C49D74499976CC19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/CvX33t_eReODSlsZUsNiaA/zh-cn_image_0000002826510811.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D6E490270B404D0E6C825495354C853B66CEF5D3C43E932BE67C1004084C4F7)
 
 ## 报错栈还原
 
@@ -189,4 +189,4 @@ content_hash: sha256:2db3fdc399d0157c31a7fcab86e82f9869b08e163c8c0a8c2f9c710e250
 
 反混淆工具需要使用应用编译过程中生成的sourceMaps.json文件以及混淆名称映射文件nameCache.json文件，因此请本地备份它们；为方便问题定位，建议备份release目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/eAEUD-yfQVqhwXctwo0tNg/zh-cn_image_0000002821836097.png?HW-CC-KV=V1&HW-CC-Date=20261121T010936Z&HW-CC-Expire=31536000000&HW-CC-Sign=22FFB11CF0009BA76D4017CEF5265F5316231A7D8C8379D31340C2059953A3C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/ImYoF5w1R0mbN6WCweyZbg/zh-cn_image_0000002798150814.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=17969AD9AEF866F6F67DDD054469270132514508D37D80469F44274D3644217C)

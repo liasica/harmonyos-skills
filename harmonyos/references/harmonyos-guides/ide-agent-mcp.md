@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-agent-mcp
 title: 模型上下文协议（MCP）配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 自定义智能体配置 > 模型上下文协议（MCP）配置
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:48+08:00
+scraped_at: 2026-12-01T17:21:27+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:9c1e9dc3556cb871141c91a27a4fb350f17a5a2296254db320e3f3b92e8246e5
+content_hash: sha256:f2e47e36b3d04ddffb45e0ab763c14d09839fd93dc1a5838d011a4c64162ab80
 ---
 
 ## 功能介绍
@@ -23,12 +23,12 @@ content_hash: sha256:9c1e9dc3556cb871141c91a27a4fb350f17a5a2296254db320e3f3b92e8
 
 ## 操作步骤
 
-1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/bFnboywWS6qRDby9PAdvRw/zh-cn_image_0000002779566794.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3D50392680A2A395BD01EB355FDA07549A4C146E31FA6B8B56B21A564C7120E "点击放大")按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/vuuQGXgCRHesXSLiUsyJTg/zh-cn_image_0000002779406806.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=723E9BF4C4C5CC83A28DC78C8A479BA613F2D2426EDBC99909A93DC0F17252A4)按钮，选择**MCP**，进入配置页面。
+1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/-Mk8TIDnSquyyQlVnruEIw/zh-cn_image_0000002792862816.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=704CF895EA21D8A80FDEF7BDE66A43C88CFB1B91FA529000998904A671E722C3 "点击放大")按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Qyx3ckZxT9eDuOJySx7eEw/zh-cn_image_0000002792862812.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE434FBB193DEEDEE23565901E060EB14C5FCD7F5E93873161963D8AF7A0CCF)按钮，选择**MCP**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/RAgAE7IvT2m0Asm4PNAh2g/zh-cn_image_0000002779406816.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3AB292D0DB122B1769F7318BBC01582C187C7FB864CD0681C8CCF7FB7B6CD78 "点击放大")
-2. 添加MCP工具。点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/pMUtJGGmR4aptBMspan8wQ/zh-cn_image_0000002779566792.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1CC169EC1BB29DF3517FD0E7E42EFB5F2926E55FD8060E2B93D96B88D18F7CC "点击放大")按钮或**Add Manually**手动添加，点击**MCP Market**或**Add from MCP Market**从MCP Market添加。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/uucms3-ZRyGBvccJ-JXfmw/zh-cn_image_0000002821822725.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F2D72D4640863CC09136F152EA8E20709EF0F253D34D524B17A2E3DD2BE49A0 "点击放大")
+2. 添加MCP工具。点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Hcdxkvx2R8iu8pF9uCXjWQ/zh-cn_image_0000002821742717.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A727C7C488584046F9F109A1BD9326A37358356E9FFF0449BA333BED116D114 "点击放大")按钮或**Add Manually**手动添加，点击**MCP Market**或**Add from MCP Market**从MCP Market添加。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/KSbIXNJYSjWQIf4oXNaA8w/zh-cn_image_0000002808766381.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=A727B0FEC7296430FF470EAD9154B09DA60C843A28D114E985654A713D8FEF5E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/duNVFaCtTviyi-oqWEdEeA/zh-cn_image_0000002821742725.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=C70CE7DD9B510710CE6E2F18C77A73CAE1CE0B0C8C6CDA496374E81F15FA49C2 "点击放大")
 
    * **手动添加**：在编辑框中填写MCP工具的配置信息，填写完成后点击**Add**。
 
@@ -38,13 +38,13 @@ content_hash: sha256:9c1e9dc3556cb871141c91a27a4fb350f17a5a2296254db320e3f3b92e8
 
      Stdio方式支持配置cmd、args和env字段，SSE和Streamable HTTP方式支持配置url字段。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/wJJaRu4dSQeuhHFxpitG7g/zh-cn_image_0000002808886459.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=B76A19A3FD464718469C2669F310F6246C0B21AB71B3B09667217BEA7E6D9F4E "点击放大")
-   * **从MCP Market添加**：在搜索框中搜索目标MCP工具，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/BWbndIqbSk2MljvUKTYtCw/zh-cn_image_0000002779406814.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=74938E1206BF51DEE51F04FC01195F1CA2B9417A00C90224FB9E289B2DA96E44 "点击放大")按钮添加。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ZuUEFfVYQPWq-wOWpjbOjg/zh-cn_image_0000002821742727.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=77976DBDFC1D12003F053E0E6D879C5D7FD75D3287FAA437DE08561FEE20F6C6 "点击放大")
+   * **从MCP Market添加**：在搜索框中搜索目标MCP工具，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hbfxVQM4SN2JUfuW8tKeRw/zh-cn_image_0000002792862820.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1A42B66D316EAA89C4168B934FD48318F5637914769D3A2397106D67027737C "点击放大")按钮添加。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/xs6p745-QGKNRiUILwhTkg/zh-cn_image_0000002779566800.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CB6C1E63BCD0A56D64A8088F841969075EA88386FFA5E92E0FAAEA2E2ABD9A2 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/o8x6TJf_SWi6yyL00T5avg/zh-cn_image_0000002821742719.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B53D5987DD54872E32F385F1375FFCFF0E93337B31F8ABDA13AF2B5B6385F5D "点击放大")
 3. 在**MCP Tools**列表中，展示所有MCP工具信息，包括名称、连接状态、启用状态。同时，将鼠标悬浮在工具上会显示三个操作按钮：刷新、编辑和删除，方便开发者管理工具。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/gmxp7SP_QXGipHdseUbxNg/zh-cn_image_0000002779406820.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4367A8582AC34D451111617FB4789E1A5632C8379F6D0CC25648C8F8D3E1BC7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/xf7W-ld7QeK776_3NKtTww/zh-cn_image_0000002793022788.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=356B7ACE853A996E1DFD04CF0B07EAD8DA92B123BCB54EA9ADA187E47A8C183F "点击放大")
    * 名称：MCP工具名称，如time。
    * 连接状态：工具连接状态，包括“成功”、“失败”和“连接中”三种状态。
    * 启用状态：工具是否已启用。

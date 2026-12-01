@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 自定义内容
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 动态属性与自定义 > 自定义内容
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:03+08:00
+scraped_at: 2026-12-01T17:22:32+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:caa90e812ac692bff42b8d072484ac16d8bf1c7cc0e30a3cf496b63a64cea43b
+content_hash: sha256:1ff4598932dce94f623fb42c0d05c2e23c55b65dafcd14b643bdc3ebf61fb0ea
 ---
 
 支持通过样式builder自定义特定组件的内容区。
@@ -138,4 +138,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/erq0gmQsSpSsL3pyVnxbag/zh-cn_image_0000002821758707.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011252Z&HW-CC-Expire=31536000000&HW-CC-Sign=76928A36E3EBA383ABEC9A396156AAA8F8E8F7327321BF3264B89FD5EB59A013)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/YLJQ0RjKQXytXKNWZpHhww/zh-cn_image_0000002797993508.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFFF4C4FC14BC375064BB422C7605D4287D98CD6901AD3ED0CF81F34A894A891)

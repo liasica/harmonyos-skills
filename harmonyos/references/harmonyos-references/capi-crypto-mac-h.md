@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_mac.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_mac.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:41+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:ec9e720070dccc233d2f1412a812831b93471738062a7d6c48ff62cbf48f9c53
+scraped_at: 2026-12-01T17:23:56+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fba9dc7d9f86a43b317270433f2c462eb2fb0d208b8bdcc3cadbc51ba818020f
 ---
 
 ## 概述
@@ -64,7 +64,7 @@ enum CryptoMac_ParamType
 
 | 枚举项 | 描述 |
 | --- | --- |
-| CRYPTO\_MAC\_DIGEST\_NAME\_STR = 0 | HMAC的消息摘要算法名称，通过[OH\_CryptoMac\_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。取值："SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"SM3"、"MD5"。从API version 26.0.0开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。  **起始版本：** 20 |
+| CRYPTO\_MAC\_DIGEST\_NAME\_STR = 0 | HMAC的消息摘要算法名称，通过[OH\_CryptoMac\_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。取值："SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"SM3"、"MD5"。从API版本26.0.0开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。  **起始版本：** 20 |
 | CRYPTO\_MAC\_CIPHER\_NAME\_STR = 1 | CMAC的对称加密算法名称，通过[OH\_CryptoMac\_SetParam](capi-crypto-mac-h.md#oh_cryptomac_setparam)设置。取值："AES128"、"AES256"。  **起始版本：** 20 |
 
 ## 函数说明

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/deflate-and-i
 title: 压缩与解压
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 压缩与解压 > 压缩与解压
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:058863eb46d07519d07d1655c8d52c4c8e7d66f0ba31bf7d0021cabb0c733171
+scraped_at: 2026-12-01T17:19:55+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3e4cd1fd4e08d9d917c1cf18c34711283e6cb72f6c5d9f01c9a4e5690891b96a
 ---
 
 本文针对常见的几种压缩、解压场景，介绍相关函数的使用方法。
@@ -201,7 +201,7 @@ struct Index {
 
 ```typescript
 import { fileIo as fs} from '@kit.CoreFileKit';
-import { zlib } from '@kit.BasicServicesKit';
+import { BusinessError, zlib } from '@kit.BasicServicesKit';
 
 @Entry
 @Component
@@ -217,6 +217,8 @@ struct Index {
           console.info('deflateFile success');
           fs.closeSync(inFile.fd);
           fs.closeSync(outFile.fd);
+        }).catch((error: BusinessError) => {
+          console.error(`deflateFile failed, code: ${error.code}, message: ${error.message}`);
         })
       })
 
@@ -229,6 +231,8 @@ struct Index {
           console.info('inflateFile success');
           fs.closeSync(inFile.fd);
           fs.closeSync(outFile.fd);
+        }).catch((error: BusinessError) => {
+          console.error(`inflateFile failed, code: ${error.code}, message: ${error.message}`);
         })
       })
     }
@@ -295,7 +299,7 @@ async function deflateFile(src: fs.File, dest: fs.File) {
   } while (flush != zlib.CompressFlushMode.FINISH); // 循环从文件中读取数据，直到数据全部读取
   try {
     // 释放资源
-    zip.deflateEnd(strm);
+    await zip.deflateEnd(strm);
   } catch (err) {
     console.error('deflateEnd err: ' + JSON.stringify(err));
   }
@@ -362,7 +366,7 @@ async function inflateFile(src: fs.File, dest: fs.File) {
   } while (status != zlib.ReturnStatus.STREAM_END.valueOf())  // 循环从文件中读取数据，直到数据全部读取
   try {
     // 释放资源
-    zip.inflateEnd(strm);
+    await zip.inflateEnd(strm);
   } catch (err) {
     console.error('inflateEnd err: ' + JSON.stringify(err));
   }

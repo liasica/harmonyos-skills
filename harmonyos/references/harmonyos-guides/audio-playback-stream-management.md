@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-playbac
 title: 音频播放流管理
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频播放 > 音频播放流管理
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:56+08:00
+scraped_at: 2026-12-01T17:20:07+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3117370ca6cd9d9c9ec571a344f12faca186556c09c6bb577840a9496d955b5a
+content_hash: sha256:8d5e6a3d14e846a48ddb3400f9a1565adb6bfd3d5905b17f56172e32da5245dc
 ---
 
 对于播放音频类的应用，开发者需要关注该应用的音频流的状态以做出相应的操作，比如监听到状态为播放中/暂停时，及时改变播放按钮的UI显示。
@@ -43,7 +43,7 @@ content_hash: sha256:3117370ca6cd9d9c9ec571a344f12faca186556c09c6bb577840a9496d9
 
 如下为音频流管理调用关系图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/3IiTEA7BRKaiNs-DxYi0UQ/zh-cn_image_0000002793037530.png?HW-CC-KV=V1&HW-CC-Date=20261121T011031Z&HW-CC-Expire=31536000000&HW-CC-Sign=825B60E3A8BF0379DC198AA2011B757CA38803A7CAFF0B9DDA383CD6EB17B2FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/P0BUU7K7QtiyPQAaJHZnjg/zh-cn_image_0000002826632133.png?HW-CC-KV=V1&HW-CC-Date=20261201T092007Z&HW-CC-Expire=31536000000&HW-CC-Sign=750A2DCB12F82603E699FC355DE040B7F0569B793D99C54CD0D08AD211E03F9F)
 
 在进行应用开发的过程中，开发者需要先调用[getStreamManager](../harmonyos-references/arkts-apis-audio-audiomanager.md#getstreammanager9)创建AudioStreamManager实例，进而通过该实例管理音频流。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 轴事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 基础输入事件 > 轴事件
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:59+08:00
+scraped_at: 2026-12-01T17:22:28+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:d619b337c24d2686d5d852812a7f9ec8d9e504817a9b5adbc0ff210d5dbdeb1e
+content_hash: sha256:d54dc99cc25497507313fb0716a154f3ade596245c53cea58ac5e2e0830e56e0
 ---
 
 轴事件是指当鼠标或触控板等带指针输入设备的指针位于组件区域内时，因操作滚轮、触控板双指沿特定方向（轴）滑动或触控板双指捏合时触发的事件。“轴”指二维坐标系中的方向，分为水平（X轴）和垂直（Y轴）。
@@ -192,7 +192,7 @@ struct AxisEventExample {
 
 鼠标滚轮滚动时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/CKBbuYbCSfGQGPWMyVla7Q/zh-cn_image_0000002821758577.png?HW-CC-KV=V1&HW-CC-Date=20261121T011359Z&HW-CC-Expire=31536000000&HW-CC-Sign=96456A4EEB3ECF11EB4F31542E42845FA991814A1B3BDCDB79CBE13EF4AA4F72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/c3jm_46kSVmffMAD89i4rA/zh-cn_image_0000002797993380.png?HW-CC-KV=V1&HW-CC-Date=20261201T092228Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D07048A97483995626FCD93C758819F9F61AE8C680505835FC914AE11453995)
 
 ### 示例2（获取组件实时位置）
 
@@ -228,4 +228,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/wA6wiXgeRWeaemS_VkywYA/zh-cn_image_0000002821838575.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011359Z&HW-CC-Expire=31536000000&HW-CC-Sign=C288A3A81CB8554573CF2A03C8606214A745B290BEC68FC4769F7C02211FDDEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/gvj5yY0OTiSs-SlB1bKvTQ/zh-cn_image_0000002798153308.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092228Z&HW-CC-Expire=31536000000&HW-CC-Sign=11A9A38D81672E11A638741C330732DBF603FAF2F222A8589580DA2F5D42FAAC)

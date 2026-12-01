@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_material.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_material.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:16+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:1885e6edd3d90f2391fe6a19661fbb5677956fc1f86361b004b466ee931063d9
+scraped_at: 2026-12-01T17:23:08+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:701f1fa67341a41ec101002a4a5b73026dc6f61472f5ad4d4682a21d93b2c2c7
 ---
 
 ## 概述
@@ -55,7 +55,7 @@ content_hash: sha256:1885e6edd3d90f2391fe6a19661fbb5677956fc1f86361b004b466ee931
 | [ArkUI\_ErrorCode OH\_ArkUI\_NativeModule\_ImmersiveMaterial\_SetApplyShadow(ArkUI\_ImmersiveMaterialHandle material, bool applyShadow)](capi-native-material-h.md#oh_arkui_nativemodule_immersivematerial_setapplyshadow) | - | 设置沉浸式材质对象是否应用阴影。该参数对所有等级材质都生效。当该参数为true时，材质中的阴影效果生效，优先于阴影通用属性，适用于使用材质自带阴影的场景。当该参数为false时，阴影通用属性生效，材质无阴影效果，适用于需要使用自定义阴影效果替代材质阴影的场景。如果不设置，默认值为true。 |
 | [ArkUI\_ErrorCode OH\_ArkUI\_NativeModule\_ImmersiveMaterial\_GetApplyShadow(ArkUI\_ImmersiveMaterialHandle material, bool\* applyShadow)](capi-native-material-h.md#oh_arkui_nativemodule_immersivematerial_getapplyshadow) | - | 获取沉浸式材质对象是否应用阴影。如果从未显式设置过该属性，将返回默认值true。 |
 | [ArkUI\_ErrorCode OH\_ArkUI\_NativeModule\_ImmersiveMaterial\_SetInteractive(ArkUI\_ImmersiveMaterialHandle material, bool interactive)](capi-native-material-h.md#oh_arkui_nativemodule_immersivematerial_setinteractive) | - | 设置沉浸式材质对象是否可交互形变。该参数对所有等级材质都生效。当该参数为true时，材质可交互形变。当该参数为false时，材质不可交互形变。如果不设置，遵循组件的行为。 |
-| [ArkUI\_ErrorCode OH\_ArkUI\_NativeModule\_ImmersiveMaterial\_GetInteractive(ArkUI\_ImmersiveMaterialHandle material, bool\* interactive)](capi-native-material-h.md#oh_arkui_nativemodule_immersivematerial_getinteractive) | - | 获取沉浸式材质对象的可交互形变属性。如果从未设置过该属性，请先调用OH\_ArkUI\_NativeModule\_ImmersiveMaterial\_SetInteractive设置该属性后再获取。，函数将返回[ARKUI\_ERROR\_CODE\_PARAM\_ERROR](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode)。 |
+| [ArkUI\_ErrorCode OH\_ArkUI\_NativeModule\_ImmersiveMaterial\_GetInteractive(ArkUI\_ImmersiveMaterialHandle material, bool\* interactive)](capi-native-material-h.md#oh_arkui_nativemodule_immersivematerial_getinteractive) | - | 获取沉浸式材质对象的可交互形变属性。建议先通过[OH\_ArkUI\_NativeModule\_ImmersiveMaterial\_SetInteractive](capi-native-material-h.md#oh_arkui_nativemodule_immersivematerial_setinteractive)设置该属性后再调用本接口获取，如果从未设置过该属性，函数将返回[ARKUI\_ERROR\_CODE\_PARAM\_ERROR](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode)。 |
 | [ArkUI\_LightEffectOptionsHandle OH\_ArkUI\_NativeModule\_LightEffectOptions\_Create()](capi-native-material-h.md#oh_arkui_nativemodule_lighteffectoptions_create) | - | 创建光感交互效果配置对象，用于配置沉浸式材质的触摸高亮反馈效果。默认颜色为白色（0xffffffff）。 |
 | [void OH\_ArkUI\_NativeModule\_LightEffectOptions\_Destroy(ArkUI\_LightEffectOptionsHandle options)](capi-native-material-h.md#oh_arkui_nativemodule_lighteffectoptions_destroy) | - | 销毁光感交互效果配置对象。 |
 | [ArkUI\_ErrorCode OH\_ArkUI\_NativeModule\_LightEffectOptions\_SetColor(ArkUI\_LightEffectOptionsHandle options, uint32\_t color)](capi-native-material-h.md#oh_arkui_nativemodule_lighteffectoptions_setcolor) | - | 设置光感交互效果的颜色。如果不设置，默认颜色为白色（0xffffffff）。 |
@@ -280,7 +280,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_ImmersiveMaterial_GetMaterialColor(ArkUI_I
 
 | 类型 | 说明 |
 | --- | --- |
-| [ArkUI\_ErrorCode](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode) | [ARKUI\_ERROR\_CODE\_NO\_ERROR](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode) 操作成功。  [ARKUI\_ERROR\_CODE\_PARAM\_INVALID](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode) 参数异常（material为NULL或color为NULL），请确保material和color均为有效指针。 |
+| [ArkUI\_ErrorCode](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode) | [ARKUI\_ERROR\_CODE\_NO\_ERROR](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode) 操作成功。  [ARKUI\_ERROR\_CODE\_PARAM\_INVALID](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode) 参数异常（material为NULL或color为NULL），请确保material和color均为有效指针。  [ARKUI\_ERROR\_CODE\_PARAM\_ERROR](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode) 从未设置过该属性。 |
 
 ### OH\_ArkUI\_NativeModule\_ImmersiveMaterial\_SetApplyShadow()
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-csc
 title: 视频色彩空间转换
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 视频处理 > 视频色彩空间转换
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:07+08:00
+scraped_at: 2026-12-01T17:20:18+08:00
 doc_updated_at: 2026-04-30
-content_hash: sha256:3c5e60a7290db2e8bdc74f551cc8a46ea08c6cc31032e4e87ca56e05e6524597
+content_hash: sha256:37e576b6b0a4636595b6d07f415d4d7c2b78502094a526d46039968ef8d72eba
 ---
 
 开发者可以调用本模块提供的[C API接口](../harmonyos-references/capi-videoprocessing.md)，实现HDR2SDR、HDR2HDR、SDR2SDR、SDR2HDR的色彩空间转换。
@@ -14,17 +14,17 @@ content_hash: sha256:3c5e60a7290db2e8bdc74f551cc8a46ea08c6cc31032e4e87ca56e05e65
 
 * **视频编辑**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/jTZDtlGKT1-B-dljOad46g/zh-cn_image_0000002821837589.png?HW-CC-KV=V1&HW-CC-Date=20261121T011040Z&HW-CC-Expire=31536000000&HW-CC-Sign=27EB55C5AE94818727F9BDC68EF5E44B4D4E3320A7D06D6B9199C835A84096E7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-zwrx_8ORUyMRUVZLi73rg/zh-cn_image_0000002798152318.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3DDE0D6044AC6FB8E54D2E7FC1DA36D21059E7735D83E74AB120E6197AA50A9)
 * **视频分享**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/0nxD4_4FQv-mppj5q0MAiQ/zh-cn_image_0000002821757591.png?HW-CC-KV=V1&HW-CC-Date=20261121T011040Z&HW-CC-Expire=31536000000&HW-CC-Sign=82700F4E77B32950D045ECDD03C345D5386549BDBB2FCFF7C25FAA31287CCEB9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/iZN0gs4ZThWbBgTmNqVDEQ/zh-cn_image_0000002797992390.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=435280FE7B84388B5F5DF8D5AE3773DBC9CB4E857AEA6794AC33FEDE7CFB0516)
 * **视频直播**
 
   **支持以下场景使用：**
 
   使用HDR Vivid视频直播连麦，且对端不支持HDR Vivid视频录制场景。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/E7OBq5QqTDS-L3PqqXlnmw/zh-cn_image_0000002793037654.png?HW-CC-KV=V1&HW-CC-Date=20261121T011040Z&HW-CC-Expire=31536000000&HW-CC-Sign=235A73BF0879F741D340828CE7324F43E77128EC2D1C1129C0ABD1709914DF38)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/etKQcqI_R-K4ghPNv0cx_w/zh-cn_image_0000002826632257.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB5C96515441528AF8F8FB2C66AB8E5EB3F733DA6BC99BAEA88A5B2DC11F5E2)
 
 ## 规格说明
 

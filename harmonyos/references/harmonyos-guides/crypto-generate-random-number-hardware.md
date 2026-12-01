@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 使用硬件熵源生成安全随机数(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 随机数 > 使用硬件熵源生成安全随机数(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:30+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:d65d35b0555ffd2b84f153b7653d73cacb5639e94ba8e5744c0a256391716b2e
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:513ec31880bbde9417d6d5d286df57eaf12ab2cc718df01f920ec9f0da352fef
 ---
 
 从API版本21开始，可以选择使用硬件熵源生成安全随机数。
 
 随机数主要用于临时会话密钥生成和非对称加密算法密钥生成等场景。在加解密场景中，安全随机数生成器需要具备随机性、不可预测性和不可重现性。
 
-使用更安全的熵源，对随机数而言，就意味着 “结果难以被猜测或复现”，是 “真随机性” 的量化体现。
+使用更安全的熵源，对随机数而言，就意味着“结果难以被猜测或复现”，是“真随机性”的量化体现。
 
 当前硬件熵源通过调用[HUKS](huks-overview.md)接口实现。
 
@@ -44,7 +44,7 @@ content_hash: sha256:d65d35b0555ffd2b84f153b7653d73cacb5639e94ba8e5744c0a2563917
 ## 开发步骤
 
 1. 调用[cryptoFramework.createRandom](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreaterandom)，生成随机数实例。
-2. 调用[cryptoFramework.enableHardwareEntropy](../harmonyos-references/js-apis-cryptoframework.md#enablehardwareentropy21)，开启硬件熵源。
+2. 调用[Random.enableHardwareEntropy](../harmonyos-references/js-apis-cryptoframework.md#enablehardwareentropy21)，开启硬件熵源。
 3. （可选）设置DataBlob数据，调用[Random.setSeed](../harmonyos-references/js-apis-cryptoframework.md#setseed)，为随机数生成器设置种子。
 4. 设置指定字节长度，调用[Random.generateRandom](../harmonyos-references/js-apis-cryptoframework.md#generaterandom)或[Random.generateRandomSync](../harmonyos-references/js-apis-cryptoframework.md#generaterandomsync10)，生成安全随机数。
 
@@ -68,6 +68,7 @@ content_hash: sha256:d65d35b0555ffd2b84f153b7653d73cacb5639e94ba8e5744c0a2563917
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -87,10 +88,12 @@ content_hash: sha256:d65d35b0555ffd2b84f153b7653d73cacb5639e94ba8e5744c0a2563917
         console.info('[Sync]: rand result: ' + randData.data);
       } else {
         console.error('[Sync]: get rand result: fail!');
+        // ...
       }
     } catch (error) {
       let e: BusinessError = error as BusinessError;
       console.error(`do rand failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

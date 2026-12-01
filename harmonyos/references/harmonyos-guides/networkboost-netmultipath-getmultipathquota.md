@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 多网配额查询
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网并发） > 多网配额查询
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:bbe8166b20917226cb4e687dbe45ba750d3a079ffe2dfb675b25568d604c2200
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:63cab8d78c0a755e2b254a045e97eecd78470836e32bc0f2c92ad91eb19f7126
 ---
 
 ## 场景介绍
@@ -41,7 +41,9 @@ content_hash: sha256:bbe8166b20917226cb4e687dbe45ba750d3a079ffe2dfb675b25568d604
      console.info('getMultiPathQuotaStats multiPathQuota.remaining.count is:' + multiquota.remaining.count)
      // 剩余配额时间，单位为秒
      console.info('getMultiPathQuotaStats multiPathQuota.remaining.duration is:' + multiquota.remaining.duration)
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```

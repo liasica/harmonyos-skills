@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 拦截页跳转至管控应用
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 拦截页跳转至管控应用
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:39+08:00
+scraped_at: 2026-12-01T17:20:49+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:27f62392fef21840542944d8d7cfc7a118c9117f10f3fc379fc68b8fbb17953a
+content_hash: sha256:9f7e84b0f03552f5766d1c30c39340e91f1672fbc0f1d81e6ae184b7f9efe2ea
 ---
 
 ## 场景介绍
@@ -14,11 +14,11 @@ Screen Time Guard Kit支持用户通过被管控应用拦截页跳转至当前�
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/T7QMT9XwRTODzltiIBiEaA/zh-cn_image_0000002821758211.png?HW-CC-KV=V1&HW-CC-Date=20261121T011111Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF8E2AF056CE16015F47D0DF7C0DCE2AC37DDB50EB67B0DB8DCF247DDDDC00C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/IfG5Xi6oSsOEGr20riURuQ/zh-cn_image_0000002826632879.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=235392B43BBCE7E7A65DA3B9EF64833D37CDEA0751308799BC296F37644BEA0D)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/R48po-j5SICUXZNIoa1-Mw/zh-cn_image_0000002821838213.png?HW-CC-KV=V1&HW-CC-Date=20261121T011111Z&HW-CC-Expire=31536000000&HW-CC-Sign=479280885AC566A5716290E173D4B68188D59073D7796411F111078EED38CB15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/3FK0yTSmSDGVX0w98nsBiQ/zh-cn_image_0000002797993016.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5CAFD722352D0ED58F2857956DD5461534D175C32A1091C8D18FF6E1FC29030)
 
 流程说明：
 

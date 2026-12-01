@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/vibrator-guid
 title: 振动开发指导(C/C++)
 breadcrumb: 指南 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > 振动 > 振动开发指导(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:49+08:00
+scraped_at: 2026-12-01T17:19:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5d07b3c14f34127fc5a4647b8c960bcc0dcf29b452333b46828ecf6979c0bfbb
+content_hash: sha256:085a66c9581ad6c36065c7c619d91fd5c3b1dc0dc24c3741c873b24a71ad22a4
 ---
 
 ## 场景介绍
@@ -38,7 +38,7 @@ content_hash: sha256:5d07b3c14f34127fc5a4647b8c960bcc0dcf29b452333b46828ecf6979c
 
 1. 新建一个Native C++工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/BJDQ26_2QGSmja_umBFTCw/zh-cn_image_0000002793037472.png?HW-CC-KV=V1&HW-CC-Date=20261121T011022Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B6205665FE04DE4DD34995B5A2DC370965694372B59FB7FB269C0230D7A81B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/0X4Nhy3kTeWfg6G2fCGngw/zh-cn_image_0000002826632075.png?HW-CC-KV=V1&HW-CC-Date=20261201T091959Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6698942E6ECD078CE0CD5B88B39BCA79E27074B97AE2A428606F8073D882C77)
 2. 控制设备上的振动器，需要申请权限ohos.permission.VIBRATE。具体配置方式请参考[声明权限](declare-permissions.md)。
 
    ```json5

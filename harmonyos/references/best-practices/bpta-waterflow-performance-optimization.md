@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-waterflow-
 title: 瀑布流加载丢帧优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 瀑布流加载丢帧优化
 category: best-practices
-scraped_at: 2026-11-24T12:47:52+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:331b3ee2b07b86655c48fe9c286f6a0326fc66204b534e8706581f3b92510e28
+scraped_at: 2026-12-01T17:27:08+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:3ac7c770107a64f380694e16aad5273e80a7b6cbea34969029fff558df4c4d7c
 ---
 
 ## 概述
@@ -79,13 +79,13 @@ build() {
 在对应场景下，需通过事件加载数据以实现无限滑动。例如：使用瀑布流触底方法onReachEnd()和瀑布流组件滑动索引变化方法onScrollIndex()。
 
 * 在onReachEnd()方法中加载数据时，应用会在数据源中的所有数据渲染完毕后加载新数据。这会导致明显的加载动画出现，用户需要等待新数据加载完成才能继续浏览瀑布流。
-* 在onScrollIndex()方法中加载数据时，当瀑布流组件滑动导致可视区索引变化时，需要限制加载数据的条件。例如，当当前可视区最后一个组件的索引加20等于数据源数量时，才加载数据。这样可以避免每次索引变化时都加载数据。建议在onScrollIndex()方法中进行操作，使瀑布流在未到达底部时就开始加载数据，从而提升用户体验，使用户感知不到数据加载过程。
+* 在onScrollIndex()方法中加载数据时，当瀑布流组件滑动导致可视区索引变化时，需要限制加载数据的条件。例如，当目前可视区最后一个组件的索引加20等于数据源数量时，才加载数据。这样可以避免每次索引变化时都加载数据。建议在onScrollIndex()方法中进行操作，使瀑布流在未到达底部时就开始加载数据，从而提升用户体验，使用户感知不到数据加载过程。
 
 相关流程如下：
 
 **瀑布流组件加载流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/LDNoJ-nXQuuJt8p3UBMJ1w/zh-cn_image_0000002194010900.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FDFC7BD5838E4B13669F81F754EE55680F7C81830BB7C89F5F2209A0CAA3B90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/1fHz_21PRdm1iIPrLbjyHw/zh-cn_image_0000002194010900.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B739167FB75373F76BACF744A44190CB0859A8B95D2F404A59D16FE94EA7F740)
 
 示例如下：
 
@@ -135,7 +135,7 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
 
 **图1** 瀑布流页面卡片宽高计算逻辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/N22puUlhSP-vE_dB0m0OXQ/zh-cn_image_0000002194010908.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=594B91E06209D4CD5C3BE4E7736EFF8678DFA36A7CA0DA4F9D9FF52C9BD5E80D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/k8CrpgkcQKWux7gRNXw8tg/zh-cn_image_0000002194010908.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=E88BB57F4EE315A6DEE2DDDE1AA4BC1242678E864231EC16CA2B5DFF2737CA1F "点击放大")
 
 如上图所示，两列瀑布流卡片的宽度 = （屏幕宽度 - 2 \* 组件外边距（margin） - 瀑布流组件内边距（gap））/ 2。
 
@@ -162,7 +162,7 @@ getTitleHeight(title: string): number {
 
 **整体效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/lZUwI7rkQI2sqXvS5ZAFyA/zh-cn_image_0000002194010904.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=50355A2E71478F88432781C50ACBB78EF74A396D92A267BE57F0D8FA0B690773 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/tK4ERJcOQsGO0am0lcoYsQ/zh-cn_image_0000002194010904.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A76DE1C35D217FD328355B693EA8D5BB4E760523663EFD3EF93E33A1E674B659 "点击放大")
 
 下表为通过网络请求500条数据加载渲染，测试获得的数据（数据测试方式采用技术从左向右累加测试的）：
 

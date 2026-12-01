@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS错误码
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > ArkTS错误码
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3e8ab40235e6b6ce88ad693b406a796f7196c4c8f5a5aafbc28d13d2c7ce8267
+scraped_at: 2026-12-01T17:26:07+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ac2efe71bf8d51fec5c49b4e5c8cc93b423c93396fc5cacf393fb57be8968336
 ---
 
 **说明** 
@@ -178,13 +178,13 @@ Invalid input parameter value.
 
 **处理步骤**
 
-1. 在AppGallery Connect（简称AGC）的[开发与服务](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/myProject)中，选择对应的项目和对应的应用，在“常规 > 应用 ”下，找到**应用**的Client ID和APP ID。
+1. 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在“基础信息 > 基本信息”下，找到Client ID和APP ID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/g03hZIjnS4KkStcEyFtSbA/zh-cn_image_0000002793037818.png?HW-CC-KV=V1&HW-CC-Date=20261121T011634Z&HW-CC-Expire=31536000000&HW-CC-Sign=9524EB6250C3D24BF38A23D731CDAA5BE6CA006CB0994D7DB452416E22AD0DEA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bpORzlPaSeKgnCVEF4Qq7A/zh-cn_image_0000002826512481.png?HW-CC-KV=V1&HW-CC-Date=20261201T092606Z&HW-CC-Expire=31536000000&HW-CC-Sign=64933FED747B28517CE7AC62CC7A3D458F965642DDD6DDDB2A7F770401C83E98)
 
    * 若Client ID和APP ID不同：请检查module type为entry的模块下module.json5中的client\_id是否配置或配置的值是否正确，参考[配置Client ID](../harmonyos-guides/account-client-id.md)。
    * 若Client ID和APP ID相同：可无需配置Client ID。
-2. 请在AppGallery Connect中重新申请Profile文件并重新进行签名。在调试阶段，请参考[申请调试Profile](../app/agc-help-debug-profile-0000002248181278.md)，完成Profile申请并重新手动签名；在发布阶段，请参考[申请发布Profile](../app/agc-help-release-profile-0000002248341090.md)，完成Profile申请并重新手动签名。
+2. 请在HarmonyOS 开发者中心重新申请Profile文件并重新进行签名。在调试阶段，请参考[申请调试Profile](../doccenter-getting-started/agc-help-debug-profile-0000002248181278.md)，完成Profile申请并重新手动签名；在发布阶段，请参考[申请发布Profile](../doccenter-getting-started/agc-help-release-profile-0000002248341090.md)，完成Profile申请并重新手动签名。
 3. 需要通过授权API（[AuthorizationWithHuaweiIDRequest](account-api-authentication.md#authorizationwithhuaweiidrequest)）获取到匿名手机号，将其作为参数调用一键登录接口。
 4. 检查[authentication](account-api-authentication.md)相关接口参数。
 
@@ -314,8 +314,8 @@ Failed to check the fingerprint of the application bundle.
 
 **处理步骤**
 
-1. 检查module type为entry的模块下的module.json5配置文件中的Client ID是否正确，请参考[配置Client ID](../harmonyos-guides/account-client-id.md)。
-2. 检查AGC上应用的指纹证书，详情请见[添加公钥指纹](../app/agc-help-cert-fingerprint-0000002278002933.md#section7398154810570)。
+1. 检查module type为entry的模块下的module.json5配置文件中Client ID是否正确，请参考[配置Client ID](../harmonyos-guides/account-client-id.md)。
+2. 检查HarmonyOS 开发者中心上应用的指纹证书，详情请见[添加公钥指纹](../doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933.md#section7398154810570)。
 
 ## 1001600004 应用未申请对应permissions权限
 
@@ -480,8 +480,8 @@ Failed to check the fingerprint of the app bundle.
 
 **处理步骤**
 
-1. 检查module type为entry的模块下的module.json5配置文件中的Client ID是否正确，详情请见[配置Client ID](../harmonyos-guides/account-client-id.md)。
-2. 检查AGC上应用的指纹证书，详情请见[添加公钥指纹](../app/agc-help-cert-fingerprint-0000002278002933.md#section7398154810570)。
+1. 检查module type为entry的模块下的module.json5配置文件中Client ID是否正确，详情请见[配置Client ID](../harmonyos-guides/account-client-id.md)。
+2. 检查HarmonyOS 开发者中心上应用的指纹证书，详情请见[添加公钥指纹](../doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933.md#section7398154810570)。
 
 ## 1008100005 应用未申请对应permissions权限
 
@@ -591,8 +591,8 @@ Failed to check the fingerprint of the app bundle.
 
 **处理步骤**
 
-1. 检查module type为entry的模块下的module.json5配置文件中的Client ID是否正确，请参考[配置Client ID](../harmonyos-guides/account-client-id.md)。
-2. 检查AGC上应用的指纹证书，详情请见[添加公钥指纹](../app/agc-help-cert-fingerprint-0000002278002933.md#section7398154810570)。
+1. 检查module type为entry的模块下的module.json5配置文件中Client ID是否正确，请参考[配置Client ID](../harmonyos-guides/account-client-id.md)。
+2. 检查HarmonyOS 开发者中心上应用的指纹证书，详情请见[添加公钥指纹](../doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933.md#section7398154810570)。
 
 ## 1010060004 调用过于频繁
 
@@ -881,8 +881,8 @@ Failed to check the fingerprint of the application bundle.
 
 **处理步骤**
 
-1. 检查module type为entry的模块下的module.json5配置文件中的Client ID是否正确，请参考[配置Client ID](../harmonyos-guides/account-client-id.md)。
-2. 检查AGC上应用的指纹证书，详情请见[添加公钥指纹](../app/agc-help-cert-fingerprint-0000002278002933.md#section7398154810570)。
+1. 检查module type为entry的模块下的module.json5配置文件中Client ID是否正确，请参考[配置Client ID](../harmonyos-guides/account-client-id.md)。
+2. 检查HarmonyOS 开发者中心上应用的指纹证书，详情请见[添加公钥指纹](../doccenter-getting-started/agc-help-cert-fingerprint-0000002278002933.md#section7398154810570)。
 
 ## 1002500004 应用未申请对应permissions权限
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-adapta
 title: Web响应式布局
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 特殊界面布局场景 > Web响应式布局
 category: best-practices
-scraped_at: 2026-11-24T12:47:46+08:00
+scraped_at: 2026-12-01T17:27:01+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:ef8bd2e6335b236416f8d7b1c80529cb6ddb45ef9aa08e6355be783f1da0dbb2
+content_hash: sha256:c1bd75310534a494d7975f4485cc1c18a70d3b8e2be802e819ab589640d2693d
 ---
 
 ## 概述
@@ -176,7 +176,7 @@ window对象提供了resize事件注册，该事件在文档视图（窗口）�
 CSS中提供了grid布局，与[栅格布局（GridRow/GridCol）](../harmonyos-guides/arkts-layout-development-grid-layout.md)类似，它将网页内容划分成一个一个的网格，通过任意组合不同的网格，从而做出各种各样的布局。
 
 **图1** 宫格布局示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/57u0ShdcSzuzlCQYJJmfvw/zh-cn_image_0000002193850828.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F4A2DB1F9F3472E215B672CAAE8E060EE0253C09A8DA42F124CD7E675A67E5F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/1WwfWFMRRSGnHN4gUkIOMw/zh-cn_image_0000002193850828.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE533870A19B4420C30D82B692C43D05D0EFC4C77EACF9CA1F0FB66FEE02AF40 "点击放大")
 
 关于宫格布局，有几个关键概念需要了解。更多详细信息，开发者可以查阅CSS Grid的相关资料。
 
@@ -229,7 +229,7 @@ CSS中提供了grid布局，与[栅格布局（GridRow/GridCol）](../harmonyos-
 
 **图2** 示例代码效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/qkNyv6gmQQ2UsAXeHdYtDw/zh-cn_image_0000002193850848.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=99A819D28974CCAF83EBF500FD748677297B87ED28DB0173075439D9A637BF19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/bAAM1w4zTkGIFFbVV_QuMg/zh-cn_image_0000002193850848.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=A87D8DC523C154016E4BC8ACCC46E4AB6072FA7E4611B099E6AA8B557C8ACA62)
 
 当元素个数较少时，可以通过逐个书写（如grid-template-columns: 100px 100px 100px）的方式进行排列指定。然而，当元素数量较多，例如一行有十列时，这种写法的可读性会变差。此时，可以使用repeat()函数来简化书写。该函数接收两个参数：第一个参数为重复的次数，第二个参数为要重复的值。例如，上述写法可以改写为grid-template-columns: repeat(3, 100px)，效果相同。在多列情况下，repeat()函数能显著提高代码的可读性和简洁性。
 

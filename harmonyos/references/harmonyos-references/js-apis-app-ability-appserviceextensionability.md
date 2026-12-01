@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.AppServiceExtensionAbility (应用后台服务扩展组件)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.AppServiceExtensionAbility (应用后台服务扩展组件)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:32+08:00
+scraped_at: 2026-12-01T17:21:45+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:079e9875da865c03a39adb0908646dcc2d09265c1a59122f3d28ce8499f481e1
+content_hash: sha256:7d504acaf7e8a6640ff8e7058a6d7e5a4cb3325fa13b87cbb34b00e25cc35c17
 ---
 
 AppServiceExtensionAbility模块提供后台服务相关扩展能力，包括后台服务的创建、销毁、连接、断开等生命周期回调。
@@ -26,7 +26,7 @@ AppServiceExtensionAbility模块提供后台服务相关扩展能力，包括后
 
 AppServiceExtensionAbility提供了[onCreate()](js-apis-app-ability-appserviceextensionability.md#oncreate)、[onRequest()](js-apis-app-ability-appserviceextensionability.md#onrequest)、[onConnect()](js-apis-app-ability-appserviceextensionability.md#onconnect)、[onDisconnect()](js-apis-app-ability-appserviceextensionability.md#ondisconnect)和[onDestroy()](js-apis-app-ability-appserviceextensionability.md#ondestroy)生命周期回调，开发者可根据需要重写对应的回调方法。下图展示了AppServiceExtensionAbility的生命周期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/pw0x_dFeSg2YjYyloPcivQ/zh-cn_image_0000002821838477.png?HW-CC-KV=V1&HW-CC-Date=20261121T011206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E36D4962241099CA41167764634274289284AC3E2C38093848ACA01F357989A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/8voafhwMT1Km2oVhNXQcgg/zh-cn_image_0000002798153210.png?HW-CC-KV=V1&HW-CC-Date=20261201T092145Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5CDECED11E4C94B4E9760240E5203ADB263A59BB4280840BD0BA43F45F3AAA)
 
 * **onCreate**
 

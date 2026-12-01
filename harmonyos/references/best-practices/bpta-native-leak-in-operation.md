@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-native-lea
 title: 运维态高效处理Native泄漏
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 运维态稳定性分析 > 资源泄漏类问题分析 > 运维态高效处理Native泄漏
 category: best-practices
-scraped_at: 2026-11-24T12:47:58+08:00
+scraped_at: 2026-12-01T17:27:14+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:a7e1492679832e56be35ae06ce5ddf104282a45d1b0892eb14c00d25f2ac9043
+content_hash: sha256:e5cd5c3bc89200ce5e86e082062400836b9cb1f80d3b4c7684ebe05f6adb7949
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ Native泄漏是一种常见的泄漏类型。本文档主要介绍在运维态�
 
 排查流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/OKeaBqBvSmqaIsDEJSA89Q/zh-cn_image_0000002645091436.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EEAA8C81354E02601BACB64DC676711783ADCE019BDAAF02116290F958A0E1F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/famklN7pSFeBRAEzPbxY9Q/zh-cn_image_0000002645091436.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CA581AC3D03262B29FBAE66334C53E390FF4C7862531C6E54EAEEC5D7326BC3 "点击放大")
 
 **排查步骤**
 
@@ -35,7 +35,7 @@ Native泄漏是一种常见的泄漏类型。本文档主要介绍在运维态�
 
 在故障分析页面中，APMS基于堆栈关键行对同类异常进行精准汇聚，将具有相同泄漏根因和主泄漏方法的异常报告自动聚合成同一类问题，并按照发生占比排序。开发者可查看应用的TOP问题列表，结合业务对问题进行描述，标记优先级与问题状态，优先处理未修复的高优先级问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/u3BkMCq2RH2Zrjncs9YW0A/zh-cn_image_0000002644931526.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E3D770AF778461B3EE2D048F459E1D5E1BA8276DA910D97F2843BE62E1652EC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/j-tlRlhDTxq1pRIo4fSa5A/zh-cn_image_0000002644931526.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05ED3FF7DE78672DF14C3F4926DF46BA57964967F27504EA3E826965805590B "点击放大")
 
 **关键指标说明**
 
@@ -43,7 +43,7 @@ Native泄漏是一种常见的泄漏类型。本文档主要介绍在运维态�
 * 发生次数（占比）：泄漏问题发生的频率，帮助判断问题严重程度。
 * 影响设备数（占比）：受影响的设备数量，评估问题影响面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/et6lUTf0RnWmMmvZGEgHTg/zh-cn_image_0000002675091233.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A2FCD053BA764C65F8E191BBFCA70CC72B249F39C8071AB1FBFCFB8D6BD7FC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Zu5cuusaR4WvQj5wq0B3Rw/zh-cn_image_0000002675091233.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E088E79E0CA3FA22F2325C3C3F9D5A0613280B67C968061C8D1CE633CCFE1246 "点击放大")
 
 **故障详情页关键信息提取**
 
@@ -53,21 +53,21 @@ Native泄漏是一种常见的泄漏类型。本文档主要介绍在运维态�
 
   根据泄漏堆块的分配内存大小区分主次泄漏堆块。基于上述分析，平台将展示主次可疑泄漏方法详情以及对应的修复建议。排查优先从主泄漏堆块切入，核查主泄漏方法是否存在异常。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/INl008h3S1-6dNcymaKIOw/zh-cn_image_0000002675011391.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA9CA775BF0959992AAA8E029E6C7F28891F71D19A4DAF58F8F80E11FB617BE9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/NC_1BKT0R_OcH-utZlG2qw/zh-cn_image_0000002675011391.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=70DED1C35F49BF69D6A66B66C34D99C903024E24CB090CA884D7A840A38B3B04 "点击放大")
 * 分配栈信息
 
   展示当前选中的泄漏堆块和泄漏方法对应的堆栈信息。通过堆栈分配详情、堆栈树分配和火焰树三种不同的形式展现，以便开发者更直观便捷地查看分配栈信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/a4ImPhlHS8W8_GzBQPmrew/zh-cn_image_0000002645091438.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DCA6792EB8038F075555AE86706BBB3BF73EBF4F909DD8E62940B1D06043E56 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/fktXKT_RRCKl03LiRavu4Q/zh-cn_image_0000002645091438.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB603D02E93F8E7529DF21690234AD289B14D57ADF8AD50CC1817FE5454996B1 "点击放大")
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/9SgSxymLRdiOrllrcXRpoQ/zh-cn_image_0000002644931528.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E4966D4951A137348F08F8EBCEB7278C84D28690CA9D57D3B3C612842DB4A2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/YR7iRq1vTbWme0vGrAMTfw/zh-cn_image_0000002644931528.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1E7D964AA91FCE30C8C8557D0E62A3DED70987074A6176B05C2FD849C0E3F36 "点击放大")
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/QL81gGyST1Ow6qGGQv-86w/zh-cn_image_0000002675091235.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=F264F0A58435DB808D8795CE739E32D978B466CD697BB74DED838606500D0CF0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rfqwEIKlTJWCIw46xvhQ_A/zh-cn_image_0000002675091235.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E24A122C300121A74ADA2AE62B03DE65056E36A16BC2CB07D9A9152B7C41887 "点击放大")
 * 还原堆栈（符号表上传）
 
   通过上传SourceMap或.so符号表文件（JS/Web场景上传SourceMap，Native场景上传.so符号表文件），可将混淆后的堆栈地址还原为可读的代码行号与函数名。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/WnF15mBXTlyaPt3mMlKoJw/zh-cn_image_0000002675011393.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=BACA55AF942423E6D289F63BA2796A71F0271A170ACD729AD674FC3E1BD593B3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/uOCLXZdaS5enujZhQWuDHw/zh-cn_image_0000002675011393.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=25387AE6F4536A7DFCE3D9B37D48BD5C723069650A09B5271D3A5C798BB4F5D7 "点击放大")
 
 ## APMS平台Native泄漏分析案例
 
@@ -81,27 +81,27 @@ Native泄漏是一种常见的泄漏类型。本文档主要介绍在运维态�
 
 建议配置以下告警规则：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/V7_M82puS0y0eb9KVnfPVw/zh-cn_image_0000002645091440.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=70699DC7232BB6F1F9C04B1C9F0D72FBCB206A5697B92E843A8017633438802F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/RaC3jHAITICXRhYkok8ISg/zh-cn_image_0000002645091440.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=581414EFBA06EF7124FF0FF996ED1131E3D937DE13D9FC5F84189B2F40349082 "点击放大")
 
 配置告警规则后，当应用触发Native泄漏事件，设备会上报故障信息。系统开始收集后台数据，满足告警触发条件后，系统将发出预警。可参照下图步骤查看故障告警：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/G5AXRb4QQwOq3qgjELvCAg/zh-cn_image_0000002644931530.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25F6732DD728E7B742309CAF4840B793EE70C2831C4D2896F979600757B78F2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/LMXPqPJtTbKoM8ZaTozrlQ/zh-cn_image_0000002644931530.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF2545707C749EC723D4E40AC8C4E7B91F7E7FDB0BB0132151D768E9C9E5133E "点击放大")
 
 收到预警后，可点击“查看”进入故障指标页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EtWQMnkgRyi0sDzlUDVafA/zh-cn_image_0000002675091237.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=F170C5A5592740541B972B242404424F00E5489F8957348982665D632394A24D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/3_2S4xkoTtGuI01-fgRXRw/zh-cn_image_0000002675091237.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E6223EF9EDFFC5A68922AA32B80768CBDF31DE433FC45477FC00BFEA7EFB27C "点击放大")
 
 故障指标页面包含趋势分析、维度分布和TOP问题列表。开发者可以在界面设置不同的筛选条件对Native泄漏问题进行个性化分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/oTjwL97eTfq8ZXni8r3q8Q/zh-cn_image_0000002675011395.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F244DDEE4A7F8FECE47DB46899BEA0C0D80DDF2206018A984E5B44DB1DDE527 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/JRdPbJXfQUmC73W-Ou283Q/zh-cn_image_0000002675011395.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D0EF5EF72AE312FE2373EFC4C9EAF9A681AC9D3EBAC445891878CBBF4F5434 "点击放大")
 
 点击TOP问题列表中的查看，可以进入问题详情页查看问题详情，进一步分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jf6mG9yqTBmVVIyRB3pOJw/zh-cn_image_0000002645091442.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0BD2A579F0250BEE889855571F1790E543AADDED81EF447AD75F28C08477F49 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/vqhlaPpHQyGw6dhDIZsRGQ/zh-cn_image_0000002645091442.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC5E3A880B4255F754406162DAA9FCF37329CA0B22E78607BBD79A6DD9811AF "点击放大")
 
 开发者也可直接点击故障分析页面，通过条件筛选查看具体的TOP问题列表，点击查询按钮进入问题详情页进行进一步分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/kuGIgflJQ6SXhMkx2VatxA/zh-cn_image_0000002644931532.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=86010B8D0E76C1574A6A30EDF07A4F981CC4E8D1391E934B413C26888F74F70F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/_9oQpvWUQMyHLTWgsNpMng/zh-cn_image_0000002644931532.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B2F4B9E7A5AF548476867AA0D6F372833E30D54426754D0DFD9EABADF627B3 "点击放大")
 
 ### 问题查看与聚类
 
@@ -115,7 +115,7 @@ Native泄漏是一种常见的泄漏类型。本文档主要介绍在运维态�
 
 在问题列表中，每个问题都是同一类问题的汇总。APMS基于堆栈关键行进行准确的同类异常汇聚，将具有相同或相似泄漏堆栈的异常报告自动聚合成一个问题。开发者可点击“查看”进入问题详情页查看详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/vShnfoz9S6isL3XB4lgWXQ/zh-cn_image_0000002675091239.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CCBEA52498B7711C98CAAEE17C7A80D3D015C9428CC0FC64C11E9680E3F7C4C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/bIDJdUJUSXeAFJsWHAqeHA/zh-cn_image_0000002675091239.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F5D976428BB26576F8EA679B88E391358C95DF937A7A82347A34A95DD0153FE "点击放大")
 
 ### 根因定位与分析
 
@@ -125,13 +125,13 @@ Native泄漏是一种常见的泄漏类型。本文档主要介绍在运维态�
 
 问题概要：展示问题的核心身份信息，包括故障类型、故障模块，帮助开发者快速判断崩溃的基本属性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/LGD-tCYbQtSG8DKnmCI52Q/zh-cn_image_0000002675011397.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=D34147BDCB5AAC199757BEA5770054FC09EBEBF48EE5E9619F3175654E6B12E3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/w03uRu23TpWu9LxKA4be4Q/zh-cn_image_0000002675011397.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1F3D2E328328BC134970938AF4DA4217D223F1920C2D7E6C2E8E0EBE5EF6ED9 "点击放大")
 
 聚类数据：基于堆栈关键行和过滤筛选跳转至聚类同类故障，帮助开发者评估问题的影响范围与严重程度。
 
 分析报告：提供问题发生时的完整上下文，包括环境信息（设备型号、系统版本、ROM版本、前后台状态等）、堆栈信息、日志文件，并基于分析结果给出修复建议，辅助开发者高效完成问题排查与闭环。此处demo展示的故障模块是leak\_thread。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/cv3b_oe3SxagArSna0aNYg/zh-cn_image_0000002645091444.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A2757F287DF8D54058990CCB0294719245DD7C7D3A4373CD5A830DA3A22F408 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/xm4NeBf7Q22rlwn1U0fxXg/zh-cn_image_0000002645091444.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A17F553B0710F96C49B330A35F8BB3F3C665B2239E760D52E1BDE1B8BA9EFA5 "点击放大")
 
 **证据链分析**
 
@@ -139,21 +139,21 @@ Native泄漏是一种常见的泄漏类型。本文档主要介绍在运维态�
 
 根据故障详情分析，可以看出规格为4096B的堆块为核心泄漏堆块，libanon.so为核心泄漏库，leak \_thread为核心泄漏方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/K7Q7bwGYTz6_7kQ6kvg5BA/zh-cn_image_0000002644931534.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64F6A0DABFFB762EA3BD0EA1D859521A160705D4360279A2FC82732C1F2C2F4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/x-8GTGKlRHGknkvygylpHw/zh-cn_image_0000002644931534.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C0735099A1BC80A53AEBCED435000C1268A8B4473F17232E951643B6887C27 "点击放大")
 
 堆栈信息分析：三种形式（堆栈分配详情、堆栈树分配和火焰树）用于查看方法调用关系和疑似泄漏故障点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/T21SfjA6S9656Ub4cj84MQ/zh-cn_image_0000002675091241.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=5045CCB1ADFFA7866488CCBD583AF4177643AFBA00A4D5EB29FCF823FBFC5950 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PWfBgfnqSn2vto1JdH3e4w/zh-cn_image_0000002675091241.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ECB846B87807AEA34D41ECA499DB67949F25F0FE4B2D826BD52AD191944AF05 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/XeXBuOwxQDCewFVeLKouYA/zh-cn_image_0000002675011401.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B23DEAC65536CE88FCEB28AC3C7A3B76AAADEF37A09673243064EF31F168D9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ZgxXlqf_TwirimMvgoRBHQ/zh-cn_image_0000002675011401.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB35A3AA960648E88A923BB88FFDCF9B8A1A77152CE9F57D3C4DD9D90FB54290 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/6fca9KHIRze7uHk-mJs0qQ/zh-cn_image_0000002645091446.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=839F7CFB3AA49AD837AF6B27B41843D15ED3646EDD9FC74C60C88813C14E48D3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/2GCbzfWDSfGBysGtm_Qjww/zh-cn_image_0000002645091446.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4DED5F2F5B0C3C63310CB077039185D746651A6D46ECF2DF531945E6E27987E "点击放大")
 
 **下钻分析**
 
 下钻分析的核心逻辑是从一个汇总的指标或表象问题出发，将其拆分成多个组成部分，然后挑出最关键的线索继续向下拆分，不断重复这个过程，直到定位到具体的根因。平台会根据故障特征ID进行聚类并筛选TOP应用版本、系统版本以及设备型号。开发者可根据此重点关注问题高发的版本及设备，更精确的定位问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Rgy4byRlQ7KGvSsbw992pg/zh-cn_image_0000002644931536.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD8EACCD2AB154D02E065C57A7FDEC588376F833653C59A4E558CAE3BDAD5AF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/OBn5EQZgQFGaZTXNg7g51g/zh-cn_image_0000002644931536.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADBF9EB46E4A139F95558FF42F2EBF7CB4760BC72AD000D96E088AC2FF009E6E "点击放大")
 
 ### 修复与验证闭环
 
@@ -161,7 +161,7 @@ Native泄漏是一种常见的泄漏类型。本文档主要介绍在运维态�
 
 故障详情页面会提供修复建议，开发者可根据建议优化代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/11hjzbhyR8OQsxxgstzi9g/zh-cn_image_0000002675091245.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=E142C5DAF0CB89B579DF7C45842B9A446D49D3AC7E4AD599EA108A7AC762BF82 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2ZgB7sXaTDmx3M6wzZEE_A/zh-cn_image_0000002675091245.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=538B0431AC2DA7F7E62EBADAF2F3139DD0D3F1445AD1262B162B236428AFC983 "点击放大")
 
 **修复建议与闭环**
 
@@ -180,7 +180,7 @@ Operation Analyzer是DevEco Studio的插件，通过该插件可查看应用故�
 
 打开DevEco Studio后，在左侧可看到Operation Analyzer图标，点击后选择应用，再点击资源泄漏即可查看该类故障数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/7NW5SqDPRZSDdazQ6uiqQw/zh-cn_image_0000002675011403.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=79558BD29AD51092E729DC64B82B77132A6AAC319A5D034153DC33BFE1C28C31 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wh7Uzzj3RnKzu88js23GRw/zh-cn_image_0000002675011403.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C291F91681A1DAAB819A6CBB53F18AD1CDF37673FABF7F47A15CE1CB6BD53AF "点击放大")
 
 ### 问题分析
 
@@ -188,38 +188,38 @@ Operation Analyzer是DevEco Studio的插件，通过该插件可查看应用故�
 
 开发者可自定义筛选条件筛选需要查看的问题，可点击功能列表下具体的问题进一步查看问题详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/H_HKumhqSZGW_olqIQY7Qw/zh-cn_image_0000002645091448.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8193B96166467C77FCD81C3310CE5C7CE1B8E17631412CF8ECA22358BDC90AD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/d4h43gExRPqHyqNxXz6ang/zh-cn_image_0000002645091448.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=549E23439B2CDEF8D0E92865ABD5171193C93A4C60B30A9822A6897B22114439 "点击放大")
 
 **Operation Analyzer平台问题详情**
 
 平台的问题详情页同APMS平台功能相同，开发者可查看故障分析与修复建议排查问题。如果修复建议不能支撑解决问题，可进一步查看证据链、现场数据进行具体分析，符号表页签支持上传符号表，还原堆栈信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/e93eYOITQT-XWo54X5GaKA/zh-cn_image_0000002644931538.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1767491C83D5F8C38D4CC84DC627B7FB0A7380AE6851AA6A8759C7F694220BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/YYH9mp6WS1-38pC1KmQF3w/zh-cn_image_0000002644931538.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=85B2937478A492A93388149DC82F5D7D9B69C45D4D86924DB2B3A4454ABC29C5 "点击放大")
 
 开发者也可以查看问题分布图表，定位问题高发的应用版本、设备型号与系统版本，辅助进一步分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/6GpFnm5UQae1ROKqiwNksA/zh-cn_image_0000002675091247.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=00D91BB480F02F4F3D0CECE15232B74708ADA64C184D49DF77EF3C89259E9139 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/J-M8vwVlQ5mg6wPw2HiaKg/zh-cn_image_0000002675091247.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B604C39801845FFB192EE6880D40B648B95B8C2C7BD905658FE8614EA9FE92DA "点击放大")
 
 **Operation Analyzer关联离线符号表**
 
 Operation Analyzer平台提供了堆栈还原的能力，可以通过上传符号表（.so/.map/.json文件）完成堆栈还原，辅助分析问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/x5ix8C6BS-Wd3I1zMn4BmA/zh-cn_image_0000002675011405.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B3368FB301D30915D767810103CC2C49488A21D880A107DDE3B4AEEE508FBD5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/W859RfvTRIi1k_OSfTdVtQ/zh-cn_image_0000002675011405.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F7D216A61031B3131349F9E2A88E79EF14DFF0885B44810FD99FC1F5C5C56E "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/3Dm4hnrxSNeR99jDxPyF9Q/zh-cn_image_0000002645091450.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=710D9EBE1C4DA1B85A5FCEC4DBBC7A3326650761B112637E4706A16D9801054C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/XEt3UFvLRNGegNKFogTddg/zh-cn_image_0000002645091450.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C645B8078287D0236CEEDD2BBDFB977E4ABE8EBB7934A3E8CE00995A146D5D42 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Zkt-25ZaRA-RiC8Gycrmnw/zh-cn_image_0000002644931540.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D91F670448AE5771DDDF6EB698CF35F0F599E4E0BBB575A0ACC653D2F9463D0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/tp4lLVZSTc6rOaSNvS-FSQ/zh-cn_image_0000002644931540.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=361DB4572BCC00ADC49AFDB42D701CC363A801AA56434C825CD57091E33F2847 "点击放大")
 
 **Operation Analyzer关联代码**
 
 堆栈还原后，Operation Analyzer平台可将故障处与项目代码相关联，点击故障处可跳转到对应源码中，可辅助开发者更高效的定位问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zGWFHBcjQImILS5EeCQIsQ/zh-cn_image_0000002675091249.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B82C9B5A884F5042880B5099FCB0D10E68023CDBF55FC336F980E89D0C1858 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/AT4QTEAtRQeQ2IY1yCqoyg/zh-cn_image_0000002675091249.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE8AE8C519B561803669D92B52F74922A348C33E0B5BF86B3CF40E78D0F34956 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EkjCH4ySRpmbo87oMJSuQA/zh-cn_image_0000002675011407.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=641B0D3AB532AFED0947CC34E1FE880A41DEE0005B3C6FDE86EEE2E6DA59263C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Z8lWBooiQf-5n09oHYBrbg/zh-cn_image_0000002675011407.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F5277961054BBD2013B39661351A4D25C530EEB8CE812696B4D04ED6A15D9CF "点击放大")
 
 ### 问题修复
 
 Operation Analyzer平台会给出泄漏堆块、泄漏函数与修复建议，开发者可根据修复建议修复问题代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/UVtrmEQYSsGGXAN5bYVWhQ/zh-cn_image_0000002645091452.png?HW-CC-KV=V1&HW-CC-Date=20261124T044758Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D15DF6B95D00618D1E94AA9325A90E4ACDD7CD453BF93ED968757EE282A114E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/7Y7LRqpSSteRJ1xlUiRg7g/zh-cn_image_0000002645091452.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF24F3F943938602B2DC6880B1BE3A1858E9151ED33BF8A601FD3EF3D8AE8A1 "点击放大")

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_packer_native.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_packer_native.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:08+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:dacbb2c67782da56f33177345941400f0d7374635831cec71edacbd19da5bcd6
+scraped_at: 2026-12-01T17:25:32+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6009f9af5cfaebb0dd1f39234bde2b434ce10336757b40a98a35fd3da2bebb6f
 ---
 
 ## 概述
@@ -213,7 +213,7 @@ Image_ErrorCode OH_PackingOptions_SetMimeType(OH_PackingOptions *options,Image_M
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_BAD\_PARAMETER：参数错误。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_BAD\_PARAMETER：options或format为空。  IMAGE\_ALLOC\_FAILED：内存分配失败。  IMAGE\_COPY\_FAILED：内存拷贝失败。 |
 
 ### OH\_PackingOptions\_GetQuality()
 
@@ -240,7 +240,7 @@ Image_ErrorCode OH_PackingOptions_GetQuality(OH_PackingOptions *options,uint32_t
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_BAD\_PARAMETER：options或format为空。  IMAGE\_ALLOC\_FAILED：内存分配失败。  IMAGE\_COPY\_FAILED：内存拷贝失败。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_BAD\_PARAMETER：options或quality为空。 |
 
 ### OH\_PackingOptions\_SetQuality()
 

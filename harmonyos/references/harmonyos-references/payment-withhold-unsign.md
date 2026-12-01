@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-w
 title: 申请解约
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 签约代扣 > 申请解约
 category: harmonyos-references
-scraped_at: 2026-09-10T06:29:34+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:4392562ea4e3d9df86c0922fc49b9b0a5a0b5731987738ede7efa6eb0ffddab5
+scraped_at: 2026-12-01T17:26:33+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:dee6d4c05f74eb52d6db2d152fc8db52a056a854b0382b2b25332b37ac8636a5
 ---
 
 ## 功能介绍
@@ -76,7 +76,7 @@ Accept: application/json
 | subDesc | 否 | String | 业务错误描述信息。 |
 | sign | 是 | String | 签名值。用于开发者对响应报文进行防篡改验证。 |
 | mercNo | 否 | String | 解约商户号。 |
-| mercContractCode | 否 | String | 商户签约协议号。开发者请求签约时传入的签约协议号，由商户生成，商户需保证字段唯一性。最大长度64。 |
+| mercContractCode | 否 | String | 商户签约协议号。开发者请求签约时传入的签约协议号，由商户生成，商户需保证字段唯一性。最大长度为64。 |
 | planId | 否 | String | 协议模板ID。该模板ID是商户在向华为支付[提交代扣权限申请](../harmonyos-guides/payment-password-free-pay-overview.md)时由华为支付生成。 |
 
 ## 响应示例

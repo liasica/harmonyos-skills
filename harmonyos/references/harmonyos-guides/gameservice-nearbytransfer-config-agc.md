@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-n
 title: 开发准备
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏近场快传（可选） > 开发准备
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:24+08:00
+scraped_at: 2026-12-01T17:20:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9815da4851a5ee0a34e5311aec82d203901432aff3209abd291a66c581f43946
+content_hash: sha256:4a0868d578c595e760b3065bb414fd9f8fe562d238267fd4f9bcbf0af68048ed
 ---
 
 ## 创建游戏
@@ -23,7 +23,7 @@ content_hash: sha256:9815da4851a5ee0a34e5311aec82d203901432aff3209abd291a66c581f
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)平台，在“开发与服务”中选择目标应用，获取“项目设置 > 常规 > 应用”的**APP ID**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/L1TDl-l3Sre-GlfgBFCH1w/zh-cn_image_0000002793037986.png?HW-CC-KV=V1&HW-CC-Date=20261121T011223Z&HW-CC-Expire=31536000000&HW-CC-Sign=3050F22E0CAE48C3AE143D63F1EF3598F5AA18D679A4EC3AA2A43E9EDE86DBC6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/0S2tZhUmQAGlQNI1SJ5MXA/zh-cn_image_0000002826512649.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED937B3F2AF3DEDCAE90950B6B7434D6A9EB9F7600CBD2F2F0C94E025766F287)
 2. 在工程的entry模块module.json5文件中，新增metadata并配置app\_id，同时新增requestPermissions并配置如下权限。
 
    ```typescript

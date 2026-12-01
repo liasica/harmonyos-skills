@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/perf-detectio
 title: 性能检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 性能检测
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:51+08:00
+scraped_at: 2026-12-01T17:20:01+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:9aa966c4bdfc681c55e801d059b3dffed85c3076977b0888e742a0f72e08969f
+content_hash: sha256:e7664419394ae7bd4cf098624dba3c9428064da0a7571b9fb532e2d4bcd85cb5
 ---
 
 ## 启动耗时事件检测
@@ -18,7 +18,7 @@ content_hash: sha256:9aa966c4bdfc681c55e801d059b3dffed85c3076977b0888e742a0f72e0
 
 启动耗时事件统计时间起点为用户点击屏幕，默认结束点为启动动效完成，使用者可调用[reportDrawCompleted](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#reportdrawncompleted10)接口根据实际情况传入定制结束时间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/O1M4u4EvQFqnpfEv5yHLsw/zh-cn_image_0000002792877524.png?HW-CC-KV=V1&HW-CC-Date=20261121T011151Z&HW-CC-Expire=31536000000&HW-CC-Sign=A012F2E353EF984ECBD78FB43A78512D2D1E429DD3598094C36593FE79C35431)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Cvggq0y1Rf-pX_PIM6Zqxg/zh-cn_image_0000002826512157.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E66D18F5F3128E48F842A4829FE7AEAABBABE5AD3D41545FC7F6795D09A500)
 
 icon\_input\_time：用户点击屏幕时间点。
 
@@ -52,7 +52,7 @@ extend\_time：开发者定制的启动耗时，该时间为手指离开屏幕�
 
    最大单帧耗时超过50ms则为滑动丢帧，具体规则为max\_render\_frametime或max\_app\_frametime超过50ms时会触发该事件上报。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/7mGUvfebR4yGlnsC2vWSHA/zh-cn_image_0000002821837431.png?HW-CC-KV=V1&HW-CC-Date=20261121T011151Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B685A31F46A007A557FA6A6A4D4498F2FD14D1D46F5BE64A44FE46BA2FB4E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/TwMHv6-JS9i7VSFg1gEGXQ/zh-cn_image_0000002798152158.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=D352CE9E43B02581D1B7D8A6ABADF48633CE4A56012685DBAF33702C32080CA1)
 
 ### 约束与限制
 
@@ -85,7 +85,7 @@ extend\_time：开发者定制的启动耗时，该时间为手指离开屏幕�
 
 抓栈结果部分示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/PJv_BxNjSFa51TdyRVqnHQ/zh-cn_image_0000002821757433.png?HW-CC-KV=V1&HW-CC-Date=20261121T011151Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEC06BB79EAA6FAE4939584F695327E90EFB545A17E8E7CA37849A3695EFE4E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/uk6mOKb0TJWsjnhYauLNhg/zh-cn_image_0000002797992232.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BE2374F33E9A4CF9B76B54302EF25127CFBD338F7B3258CCD7DC4A7F88AF22F)
 
 此采样栈包含在滑动出现超过50ms卡顿时应用主线程调用信息，由于一般滑动卡顿过程较短，因此在出现问题时采集了一次调用栈。可根据同一场景卡顿上报的采样栈数据进行聚类，以判断该场景下滑动卡顿的具体根因。采样栈具体解析方法详见[主线程超时调用栈日志规格](apptask-timeout-guidelines.md#日志规格)。
 

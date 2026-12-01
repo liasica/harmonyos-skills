@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-ext
 title: 扩展屏投播开发指导
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 分布式媒体会话 > 使用投播组件 > 扩展屏投播开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:00+08:00
+scraped_at: 2026-12-01T17:20:11+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3a67f7cb131b6a8355adf2de938f949b6245428b5d9f770fc183d810f270a4e7
+content_hash: sha256:800430cb688cd0c95208a919981b60a97b9d58e266a03c43b0bb27acf79c33b2
 ---
 
 通过本节开发指导，可在系统镜像投屏后，获取投屏设备信息，实现扩展屏模式的投播，实现双屏协作的能力。
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/8lhnp5y2QpqPTtabrs2ylw/zh-cn_image_0000002821757513.png?HW-CC-KV=V1&HW-CC-Date=20261121T011200Z&HW-CC-Expire=31536000000&HW-CC-Sign=54850ADEC67118CBCE6C9A8F737604A58FBA58E11F001EB07CBF8B68AE90F65C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/9VXshD7-S0iw_1bkuTSrcw/zh-cn_image_0000002797992312.png?HW-CC-KV=V1&HW-CC-Date=20261201T092011Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A01258CDD931CA318EB05DF085B4247D1870BEE6AF8D6DC0393C2994EB76CB)
 
 * **虚拟扩展屏**
 

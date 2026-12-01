@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/adaptation-pr
 title: 适配流程
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用数据备份恢复 > 设备升级应用数据迁移适配指导 > 适配流程
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:20+08:00
+scraped_at: 2026-12-01T17:19:30+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:a4249ce474ae0a4aece33ae4bfa482eaadf471ab0d4a28c924b5f5c1ee74e589
+content_hash: sha256:243f78ef903d6d70970804b456377f2b5c5eb929fb9b196cb195855410a63514
 ---
 
 适配流程包括：适配准备、应用适配、开发者自验证、应用上架和端到端验证。
 
 **图1** 适配流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/AYsTxxmuQtywfy61Lskm8w/zh-cn_image_0000002821837113.png?HW-CC-KV=V1&HW-CC-Date=20261121T010956Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEA4BAC5AC825A2C3852823BD315FD9D91AF0AF761714E4E9A69A703550B35CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/edektl-RSIuc3y4tNtzkZA/zh-cn_image_0000002798151838.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A99772E2E323FBF8B755535DF030C8235C9C0FF4576302F9DF59E44C3F81D5)
 
 ## 适配准备阶段
 
@@ -30,7 +30,7 @@ content_hash: sha256:a4249ce474ae0a4aece33ae4bfa482eaadf471ab0d4a28c924b5f5c1ee7
 
 后续HarmonyOS应用通过访问HarmonyOS应用沙箱获取应用的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Irc-IUQeRiCUIkAP_vkMrg/zh-cn_image_0000002821757115.png?HW-CC-KV=V1&HW-CC-Date=20261121T010956Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35E65940EF1BB8F4D14EB1B4F060C85110CE262A352E2F477A82D80AC0E2DB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/iuDUWX50QQGAJOP-DT5RPQ/zh-cn_image_0000002797991906.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=16C341078F16638F1B9966A08DB811C635544E333502D11F54B2FE8EA941AEDC)
 
 备份恢复目录如下表中所示：
 

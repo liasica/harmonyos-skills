@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/allow-downloa
 title: 证书链校验时下载缺失的中间CA证书
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书链校验时下载缺失的中间CA证书
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:fb8f5bdf2b6dda90a8a00ffd6ab1a2d0f3bc9c54de769e05f21540bd85b4b39b
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:57710d522e745b686b0a39b8f1e602ef983afbe235b28d2f3852e3bf8b543913
 ---
 
-从API version 23开始，支持证书链校验时下载缺失的中间CA证书。
+从API版本23开始，支持证书链校验时下载缺失的中间CA证书。
 
 以创建X.509证书链为例，完成证书链对象的创建，创建过程校验时允许下载缺失的中间证书。
 
@@ -130,7 +130,8 @@ async function buildX509CertChain() {
     let data = await cert.buildX509CertChain(param);
     console.info('buildX509CertChain result: success, certChainLength = ' + data.certChain.getCertList().length);
   } catch (err) {
-    console.error(`buildX509CertChain failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`buildX509CertChain failed: errCode: ${e.code}, message: ${e.message}`);
   }
 }
 ```

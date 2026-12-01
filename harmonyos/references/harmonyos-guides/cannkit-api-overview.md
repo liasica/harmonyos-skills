@@ -3,19 +3,19 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-api-o
 title: 接口概述
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 基本概念 > 编程API > 接口概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:44+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:61c0b79de7605f8c3066f219f964766997d6b52f8566ae7770384f5cad225cfd
+scraped_at: 2026-12-01T17:20:54+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6f82b8d56a0855978ed597a625d1b08df09655b1b4f200101ed6a17d5f91a668
 ---
 
 AscendC算子采用标准C++语法和一组类库API进行编程，开发者可以根据自己的需求选择合适的API。AscendC编程类库API示意图如下所示，AscendC API的操作数都是Tensor类型：GlobalTensor和LocalTensor；类库API分为基础API和高阶API。
 
-* **基础API：** 实现对硬件能力的抽象，开放芯片的能力，保证完备性和兼容性。标注为ISASI（Instruction Set Architecture Special Interface，硬件体系结构相关的接口）类别的API，不能保证跨硬件版本兼容。
-* **高阶API：** 实现一些常用的计算算法，用于提高编程开发效率，通常会调用多种基础API实现。高阶API包括数学库、Matmul、Softmax等API。高阶API可以保证兼容性。
+* **基础API**：实现对硬件能力的抽象，开放芯片的能力，保证完备性和兼容性。标注为ISASI（Instruction Set Architecture Special Interface，硬件体系结构相关的接口）类别的API，不能保证跨硬件版本兼容。
+* **高阶API**：实现一些常用的计算算法，用于提高编程开发效率，通常会调用多种基础API实现。高阶API包括数学库、Matmul、Softmax等API。高阶API可以保证兼容性。
 
 **图1** AscendC编程类库API示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/a5iOEX2hQ5GCJFxFUDZ3WQ/zh-cn_image_0000002793038376.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC94FED07663AB4CBF4F3084C4BCD06E201A7B433407EF67FF53E76267CD3E46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/qhoRKLsbSc2I_GOjLTa_Pg/zh-cn_image_0000002826632983.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D52AF18CD001B513FA28A4E5A4DDF18FCD1A4DDBF1F6F5DD56D299627528C0)
 
 对于基础API，主要分为以下几类：
 
@@ -25,7 +25,7 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
 * **同步控制API**，完成任务间的通信和同步，比如EnQue、DeQue接口。不同的API指令间有可能存在依赖关系，从[硬件架构抽象](cannkit-hardware-architecture-abstraction.md)可知，不同的指令异步并行执行，为了保证不同指令队列间的指令按照正确的逻辑关系执行，需要向不同的组件发送同步指令。同步控制API内部即完成这个发送同步指令的过程，开发者无需关注内部实现逻辑，使用简单的API接口即可完成。
 * **ISASI(Instruction Set Architecture Special API)，** 硬件体系结构相关的API，该类接口不能保证跨硬件版本兼容。
 
-对于基础API中的**计算API，** 根据对数据操作方法的不同，分为以下**几种计算方式：**
+对于基础API中的**计算API**，根据对数据操作方法的不同，分为以下**两种计算方式：**
 
 * **整个tensor参与计算**：通过运算符重载的方式实现，支持“+, -, \*, /, |, &, <, >, <=, >=, ==, !=”，实现计算的简化表达。例如：
 
@@ -38,4 +38,4 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
 
 **图2** 计算API几种计算方式的特点
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/HY6n44vaTgycdEO6ETfj2A/zh-cn_image_0000002792878406.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=81AF6FF0AF335B6F3DDF76F26F6636A7A5C4C79EFD68141D72A80F9CE9DB7D15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/lBkDuzZnRs2TnsiFqsgYPg/zh-cn_image_0000002826513043.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=7172639ABD69FEFC2F3573E63211824758AB88A574C31A553BFA7059728A5736)

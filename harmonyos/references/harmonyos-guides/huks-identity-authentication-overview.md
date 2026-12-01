@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-identity
 title: 用户身份认证访问控制简介
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 本地密钥管理 > 密钥使用 > 访问控制 > 用户身份认证访问控制简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:36+08:00
+scraped_at: 2026-12-01T17:19:47+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:0815e5e73a6557a268a011533ce3285def9d0fc16ab89a18217c687ec56abf24
+content_hash: sha256:08c64d13caca6d39b07ed9340a79011648ed3a132936a02a1de5721e42b2e608
 ---
 
 HUKS提供了完备的密钥访问控制能力，以保证存储在HUKS中的密钥被合法正确地访问：
@@ -70,7 +70,7 @@ HUKS提供了完备的密钥访问控制能力，以保证存储在HUKS中的密
 
 * **根据AuthToken进行访问控制**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/o5bU7W6XTsKg0jh-_cPwJQ/zh-cn_image_0000002821837317.png?HW-CC-KV=V1&HW-CC-Date=20261121T011011Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB8E9333ADC62B00FD0BABF146745C4E6A74C1514236273ACC6C3112CED304F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/z8m911NmQuiNDSlWGXoUiA/zh-cn_image_0000002798152044.png?HW-CC-KV=V1&HW-CC-Date=20261201T091946Z&HW-CC-Expire=31536000000&HW-CC-Sign=770AB3194858217F1D9A49DF9F60AC83572F37DA7FF80A164E983572362CA093)
 
   用户身份认证访问控制流程如上图所示。
 

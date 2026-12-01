@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-phone
 title: 华为账号一键登录（获取手机号和UnionID/OpenID）
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 登录 > 华为账号一键登录（获取手机号和UnionID/OpenID）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d7094549de17
+scraped_at: 2026-12-01T17:20:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4fcd18d3c2b05b177429d2255409a182697a4a797e7229fb0b1526f8f0e81b7c
 ---
 
 ## 概述
@@ -37,20 +37,20 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
 
 1. 应用满足《[常见类型移动互联网应用程序必要个人信息范围规定](http://www.cac.gov.cn/2021-03/22/c_1617990997054277.htm)》中使用手机号的必要业务场景。
 2. 使用华为账号一键登录功能用户必须同意[《华为账号用户认证协议》](https://privacy.consumer.huawei.com/legal/id/authentication-terms.htm?code=CN&language=zh-CN)，当用户点击[《华为账号用户认证协议》](https://privacy.consumer.huawei.com/legal/id/authentication-terms.htm?code=CN&language=zh-CN)，系统浅色模式下应用需跳转到如下链接https://privacy.consumer.huawei.com/legal/id/authentication-terms.htm?code=CN&language=zh-CN，系统深色模式下跳转到https://privacy.consumer.huawei.com/legal/id/authentication-terms.htm?code=CN&language=zh-CN&bgmode=black。
-3. 应用在用户同意后获取到手机号，需要根据自身业务场景判断使用的方式，必要时增加其他安全验证手段，比如对二次放号的判断。
+3. 应用在用户同意后获取到手机号，需要根据自身业务场景判断使用的方式，必要时增加其他安全验证手段，比如对二次放号的判断。应用在用户同意后获取到完整手机号，需要调用[getMobileNumberConsistency](../harmonyos-references/account-api-authentication.md#getmobilenumberconsistency)接口校验该手机号与华为账号绑定手机号、当前设备SIM卡之间的一致性关系，将号卡一致性状态作为风控因子之一，判断是否触发必要的安全验证。
 4. 华为账号一键登录服务当前仅限中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）用户可用。
 5. 华为账号一键登录支持Phone、Tablet、PC/2in1设备。并且从5.1.1(19)版本开始，新增支持TV设备；从26.0.1版本开始，新增支持Car设备。
 6. 仅支持企业开发者使用一键登录，个人开发者请使用[华为账号登录](account-unionid-login-button.md)或[静默登录](account-silent-login.md)实现登录。
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/fF8Q6KmaS4GYhz9Y-FMcAw/zh-cn_image_0000002792877848.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=769AF34977A52DEA307DFCBABA8F4722805D868BA387B132D10731F47CDEC0A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/NwOtTDnCSfKIAxc0Z_mOKA/zh-cn_image_0000002798152486.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3E002A8409AC72BA30C4D6BD9016EB9099D210BC2B923C746056CB91E5D5D5C)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/8Bif62H9Q_GNTTl1thZIeA/zh-cn_image_0000002821837755.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C8E3062C8051DD5AE63D51E46C92B102D8716FD4A93FF3DCA2DA140BAC9302A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zdWTmavFSiuiKXeGY7fqJQ/zh-cn_image_0000002797992556.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=707A2694B228E078F706A5F694A95466D150DD8465FCEAF9B15B0C2208C742E4)
 
 ## 登录页面UX设计规范
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/rYgwjc1nQVq6YocfvEOxRw/zh-cn_image_0000002821757757.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DCD86B37B200875D9D553D33CBD5F4689166F14B9B38F7833A8973F635042E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/J0KOVuyASbWIvf8hfAHLpw/zh-cn_image_0000002826632423.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=6248BBE8F95A9260ECBCCA66B2D327EC0A5F55E2FEB80B76AB05792B732910C2)
 
 一键登录按钮的用户体验和UX设计需符合[【华为账号一键登录】按钮](../design-guides/id-0000001880001344.md#section41792374210)规范，用户体验设计图2中的华为标志按钮可参考[华为账号登录视觉规范](../design-guides/id-0000001880001344.md#section61791745172816)中的样式三。不符合规范的UX设计可能会对应用上架和用户体验带来影响。一键登录按钮的样式设计具体可以参考[华为账号登录按钮类型](../harmonyos-references/account-api-component-manager.md#style)。
 
@@ -58,7 +58,7 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
 
 用户使用华为账号一键登录能力，注册/登录应用时，可能存在多种场景，应用可参照以下流程，根据自身业务场景进行设计。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/d8Wsxcz_R1aYlV0JGIDibQ/zh-cn_image_0000002793037820.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6FD50E057FDC4DEA68EEF74A7FCAEC21E203D95321A009DF0ED488D9F9C82AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/WmaZOqKWQ0WKtx5t-SurKg/zh-cn_image_0000002826512483.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB313F80919E09D883CA6D65D43189FD9B177DC25B7BEA82DCAF6BDEB0D42C1B)
 
 **说明** 
 
@@ -72,7 +72,7 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
 
 **图1** 华为账号一键登录（用户首次登录应用）流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/1CYNePiuRLyB0FBo5LFNeQ/zh-cn_image_0000002792877850.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B9B20E60E565838F62B21FED342AB870A99DC1A190838B22BBE7F73C1B92EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/AnFEEpzLRVKkbjvoGUjF_w/zh-cn_image_0000002798152488.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=B184FB80418882AB6B1427BD267CE1695DD1ADAC0C02843E4D421B67663E076E)
 
 流程说明：
 
@@ -82,16 +82,19 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
 
       **说明** 
 
-      获取匿名手机号时建议设置超时处理，推荐设置5秒以保证用户体验。
+      1. 获取匿名手机号时建议设置超时处理，推荐设置5秒以保证用户体验。
+      2. 若预取号未获取到匿名手机号，则无法通过华为账号一键登录完成登录，应用需要展示其他登录方式页面。
    2. 若华为账号未登录，调用[AuthorizationWithHuaweiIDRequest](../harmonyos-references/account-api-authentication.md#authorizationwithhuaweiidrequest)授权请求会返回[1001502001 用户未登录华为账号](../harmonyos-references/errorcode-account-kit.md#section1001502001-用户未登录华为账号)错误码，此时应用需要展示其他登录方式进行应用登录。
-2. 展示一键登录页面阶段（序号5）：
+2. 展示登录页面阶段（序号5）：
 
-   1. 获取到的匿名手机号需要展示在页面上并设置好隐私协议，设置登录按钮类型为LoginType.QUICK\_LOGIN，展示包含[LoginWithHuaweiIDButton](../harmonyos-references/account-api-huawei-id-button.md#loginwithhuaweiidbutton)组件的一键登录页面。应用可结合实际登录风控场景，通过组件参数传入风险等级标识以[获取华为账号风险等级](account-get-risklevel-byquicklogin.md)，从而对恶意账号进行风控，提升应用的安全等级。
+   1. 未获取到匿名手机号，需要展示其他登录方式页面。
+   2. 获取到的匿名手机号需要展示在页面上并设置好隐私协议，设置登录按钮类型为LoginType.QUICK\_LOGIN，展示包含[LoginWithHuaweiIDButton](../harmonyos-references/account-api-huawei-id-button.md#loginwithhuaweiidbutton)组件的一键登录页面。应用可结合实际登录风控场景，通过组件参数传入风险等级标识以[获取华为账号风险等级](account-get-risklevel-byquicklogin.md)，从而对恶意账号进行风控，提升应用的安全等级。
 3. 点击一键登录关联用户账号阶段（序号6-16）：
 
    1. 用户同意协议后，点击华为账号一键登录按钮，应用可以通过[HuaweiIDCredential](../harmonyos-references/account-api-component-manager.md#huaweiidcredential)获取到Authorization Code等数据。
    2. 将获取的Authorization Code数据传给应用服务端，应用服务端通过Authorization Code调用[/oauth2/v6/quickLogin/getPhoneNumber接口](../harmonyos-references/account-api-get-user-info-quicklogin-by-code.md#接口原型)获取用户完整手机号和UnionID、OpenID。
-   3. 应用通过关联用户手机号和UnionID、OpenID完成用户登录。
+   3. 应用在获取到完整手机号与UnionID/OpenID后，调用[getMobileNumberConsistency](../harmonyos-references/account-api-authentication.md#getmobilenumberconsistency)接口，校验该手机号与华为账号绑定手机号、当前设备SIM卡之间的一致性关系，将号卡一致性状态作为风控因子之一，判断是否触发必要的安全验证。
+   4. 应用通过关联用户手机号和UnionID、OpenID完成用户登录。
 
 ### 用户非首次登录应用（可选）
 
@@ -99,7 +102,7 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
 
 **图2** 华为账号一键登录（用户非首次登录应用）流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/J2eFpWYiRT251rE1wlMZNQ/zh-cn_image_0000002821837757.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=51037E1FCEA056DAB5081B49228E6FDA2BC5E782A931B87A2148B2B6C963ECC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/yrKwgbCrRgKZ7gpOUhvxyA/zh-cn_image_0000002797992558.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2D9BCE638F3D5023546A0D2A5B504A1D5A007758940491FE600440F5A750622)
 
 流程说明：
 
@@ -259,7 +262,7 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
        ERROR_CODE_REQUEST_REFUSE = 1001500002
      }
    ```
-3. 展示一键登录页面并获取Authorization Code
+3. 展示登录页面并获取Authorization Code
 
    将获取到的匿名手机号设置给下面QuickLoginButtonComponent组件示例代码中的**quickLoginAnonymousPhone**变量，调用[LoginWithHuaweiIDButton](../harmonyos-references/account-api-huawei-id-button.md#loginwithhuaweiidbutton)组件，实现应用自己的登录页面，并展示华为账号一键登录按钮和华为账号用户认证协议（Account Kit提供跳转链接，应用需实现协议跳转，参见[约束与限制](account-phone-unionid-login.md#约束与限制)第2点），用户同意协议并点击一键登录按钮后，可获取到Authorization Code，将该值传给应用服务端用于获取用户信息（完整手机号、UnionID、OpenID）。通过code凭证获取用户信息可以有效避免因数据遍历、身份伪造、重放攻击导致的安全风险。
 
@@ -942,7 +945,7 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
 
 1）如已关联，结合风控、安全因素及自身业务场景判断，可展示已关联的账号，由用户选择是否使用华为账号登录应用，或免用户操作，静默登录应用，客户端开发结束。
 
-2）如未关联，则参考[首次登录应用开发流程](account-phone-unionid-login.md#用户首次登录应用-1)中的展示一键登录页面并获取Authorization Code继续开发。
+2）如未关联，则参考[首次登录应用开发流程](account-phone-unionid-login.md#用户首次登录应用-1)中的展示登录页面并获取Authorization Code继续开发。
 
 ### 借助DevEco Studio辅助开发（可选）
 
@@ -950,7 +953,7 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
 2. 在DevEco Studio菜单栏点击View > Tool Windows > Kit Assistant，或使用快捷键Alt + K，进入Kit Assistant页面。
 3. 在左侧目录中点击选中AccountKit > QuickLoginButton，并拖拽至新创建的容器中。即可在当前位置插入相应的代码片段。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/iXHzkVIiT5GhPemW0QA41Q/zh-cn_image_0000002821757759.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D26267C7CC7B3CDEAE4D7536BED237BCE203EDBFFB81F27F505CC95059505B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/s6X0G5oDQumaKpNrjdU5AA/zh-cn_image_0000002826632425.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=63C607D135D018441CD916B7303DA2227FA63E23648E41132EB3B8BDD8B63495)
 
    若代码片段插入失败，可查询[快速插入场景化代码片段](ide-kit-assistant.md)的说明排查原因。
 4. 在自动生成的代码段的getQuickLoginAnonymousPhone函数中，执行executeRequest函数可获取响应结果。
@@ -984,7 +987,7 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
 
 业务流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/IY2uwEPmQba636hGZJTWSg/zh-cn_image_0000002793037822.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=9837F81F30F0E0C5D0BBD193D29025814C9C105E4BE5C7E8723D9DE49B1B8F49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/LgQDXKlzS-2d5ayMnYSg8A/zh-cn_image_0000002826512485.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4F2A9655BEAF1342B55FEA59EEAB8791B3702594C59CDA7C8A4983A4CD44B19)
 
 * 准备：
 
@@ -1050,7 +1053,8 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
    2. 应用服务端提供接口用于接收应用客户端获取到的Authorization Code。
    3. 应用服务端获取到Authorization Code之后，对接华为账号服务器，可以参考[服务端开发](account-phone-unionid-login.md#服务端开发)，调用[/oauth2/v6/quickLogin/getPhoneNumber接口](../harmonyos-references/account-api-get-user-info-quicklogin-by-code.md#接口原型)获取完整手机号、UnionID、OpenID，同时也可以使用[华为账号一键登录服务端Skill](https://gitcode.com/HarmonyOS_Samples/accountkit-samplecode-serverdemo/tree/Java/huawei-account-kit-quicklogin-server)来进行代码开发，Skill使用方式详见[Account Kit Skill能力开放](account-skill.md)。
    4. 根据获取的UnionID、OpenID、完整手机号，判断登录用户是否为新用户、是否已关联等等（根据实际业务开发）。
-   5. 保存或更新用户信息到应用服务端，完成处理后，返回登录用户的信息至应用客户端。
+   5. 应用客户端在获取到完整手机号后，调用[getMobileNumberConsistency](../harmonyos-references/account-api-authentication.md#getmobilenumberconsistency)接口，校验该手机号与华为账号绑定手机号、当前设备SIM卡之间的一致性关系，将号卡一致性状态作为风控因子之一，判断是否触发必要的安全验证。
+   6. 保存或更新用户信息到应用服务端，完成处理后，返回登录用户的信息至应用客户端。
 
 ### 客户端与服务端联调
 
@@ -1058,11 +1062,11 @@ content_hash: sha256:b111f680f019c3f2aa5ad14b9c1f92431cd25586f5b5c0f69214d709454
 
 1. 在客户端获取到Authorization Code之后，传送给服务端接口；在服务端使用Authorization Code获取华为账号绑定的手机号、UnionID、OpenID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/jJr9F_7HTWirXwJ2a0WUjA/zh-cn_image_0000002792877852.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=116B9098F46DD62981E0DAF6ECBE1CA0CF78043EEEDAC19BB0B6362A45FA9AA9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Ch79o_5ORPee9zJrQWafUA/zh-cn_image_0000002798152490.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A2553246D11DBD459577207C4DF9BB914C343740BA3BE28DD5FEC2EA44D4FEA)
 2. 根据应用登录方案使用华为账号绑定的手机号、UnionID、OpenID登录成功后，应用服务端返回用户信息给应用客户端，应用客户端可根据需要进行本地持久化存储，例如：登录状态、用户账号名、手机号、用户身份标识等。
 3. 在应用客户端首页或个人信息页等位置，对当前登录用户信息进行展示，举例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Tvrc536ZSLShNz-R1MJr_A/zh-cn_image_0000002821837759.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F6947AA42D439C6837ECF9C4A8A0253DCF54A06E50200CF3769A3315974B027 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/gpkUJuJsQbyKQHB_Z3ox3g/zh-cn_image_0000002797992560.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E9F9BA3FE2CA4E15D77DF6900FD48B03EB3ECF5F3B34D0B04DCDF52344486F "点击放大")
 
 ## 开发后验证
 

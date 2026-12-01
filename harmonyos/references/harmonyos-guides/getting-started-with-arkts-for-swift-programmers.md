@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/getting-start
 title: 从Swift到ArkTS的迁移指导
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > 面向其他语言的ArkTS迁移指导 > 从Swift到ArkTS的迁移指导
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:47:25+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:e0ae9a1932beefbf84071110625a05ce2939dd637d9f4e10012160ba365dd70d
+scraped_at: 2026-12-01T17:18:59+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:50dced2b2f51fda33577dfb359a42fe84a1b118240ed1a825b6c30df9047697e
 ---
 
 对于熟悉Swift的开发者而言，ArkTS作为新的开发语言，带来了全新的开发体验与机遇。ArkTS在语法和编程范式上不仅继承了现代语言的特性，还针对生态进行了深度优化。理解Swift与ArkTS的差异和共性，能够帮助开发者快速上手应用开发，避开常见的编程误区。
 
-本文档基于Swift语言对ArkTS语言进行对比和介绍。如需更详细的了解，可参考[ArkTS语言介绍](introduction-to-arkts.md)。
+本文档基于Swift语言对ArkTS语言进行对比和介绍。如需更详细的了解，可参考[ArkTS语法](arkts-language-guide-basics.md)。
 
 ## 探索Swift与ArkTS的差异
 

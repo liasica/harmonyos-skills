@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 指定密钥参数生成非对称密钥对(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定密钥参数生成非对称密钥对(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ca9b82622ce9072e0ec4486d451f37c205944c31f6923132dc30d812ca734355
+scraped_at: 2026-12-01T17:19:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f07f160443adf476b7302e28260fa318b86efa267b52c20429114eae9d972f40
 ---
 
 以RSA、ECC、SM2为例，根据指定的密钥参数，生成非对称密钥对（KeyPair），并获取密钥参数属性。
@@ -22,7 +22,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 对应的算法规格请查看[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)。
 
-1. 调用[OH\_CryptoAsymKeySpec\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_create)，指定算法名为"RSA"， 密钥参数类型为CRYPTO\_ASYM\_KEY\_PUBLIC\_KEY\_SPEC，创建参数对象（keySpec）。
+1. 调用[OH\_CryptoAsymKeySpec\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_create)，指定算法名为"RSA"， 密钥参数类型为CRYPTO\_ASYM\_KEY\_KEY\_PAIR\_SPEC，创建参数对象（keySpec）。
 2. 指定uint8\_t类型的RSA密钥对数据（pk、sk、n），分别封装成[Crypto\_DataBlob](../harmonyos-references/capi-cryptocommonapi-crypto-datablob.md)。
 3. 调用[OH\_CryptoAsymKeySpec\_SetParam](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_setparam)，指定参数类型分别为CRYPTO\_RSA\_E\_DATABLOB（pk）、CRYPTO\_RSA\_D\_DATABLOB（sk）、CRYPTO\_RSA\_N\_DATABLOB（n），依次传入封装后的[Crypto\_DataBlob](../harmonyos-references/capi-cryptocommonapi-crypto-datablob.md)，设置参数对象（keySpec）。
 

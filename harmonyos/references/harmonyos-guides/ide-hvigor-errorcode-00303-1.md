@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-er
 title: 配置错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 配置错误码
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:09+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7baba8bfecabd045aa51909a4a8c7b90fc4a72d41090c750776c5f6b9a9ba00a
+scraped_at: 2026-12-01T17:21:24+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:581db9bf34bd7a919d1daf92a034db1f6c9fafd439b6a7bebbe1af1939dee31c
 ---
 
 ## 00303002 找不到某个任务对应的模块
@@ -210,7 +210,7 @@ ZZZ文件的configEntry字段或startupTasks下的srcEntry字段的值是绝对�
 
 确保值是相对路径。
 
-## 00303018 srcEntry或configEntry配置的文件后缀必须是ets,ts或js
+## 00303018 srcEntry或configEntry配置的文件后缀必须是ets，ts或js
 
 **错误信息**
 
@@ -804,7 +804,7 @@ workers字段配置了后缀不是.ets、.ts、.js的文件。
 
 从workers配置中移除XXX。
 
-## 00303052 API9及以上的LiteWearable工程仅支持JS
+## 00303052 API9及以上的Lite Wearable工程仅支持JS
 
 **错误信息**
 
@@ -812,7 +812,7 @@ Lite-wearable devices with API version 9 or later support only JS.
 
 **错误描述**
 
-API9及以上的LiteWearable工程仅支持JS。
+API 9及以上的Lite Wearable工程仅支持JS。
 
 **可能原因**
 
@@ -1856,7 +1856,7 @@ hvigorfile.ts中模块的名称是空字符串。
 
 检查hvigorfile.ts文件，确保模块名称是非空字符串。
 
-## 00303139 hook必须是beforeNodeEvaluate或afterNodeEvaluate
+## 00303139 hook必须是beforeNodeEvaluate()或afterNodeEvaluate()
 
 **错误信息**
 
@@ -1864,15 +1864,15 @@ node Hook must be beforeNodeEvaluate or afterNodeEvaluate.
 
 **错误描述**
 
-hook必须是beforeNodeEvaluate或afterNodeEvaluate。
+hook必须是beforeNodeEvaluate()或afterNodeEvaluate()。
 
 **可能原因**
 
-hook不是beforeNodeEvaluate或afterNodeEvaluate。
+hook不是beforeNodeEvaluate()或afterNodeEvaluate()。
 
 **处理步骤**
 
-确保hook类型是beforeNodeEvaluate或afterNodeEvaluate。
+确保hook类型是beforeNodeEvaluate()或afterNodeEvaluate()。
 
 ## 00303140 找不到节点
 
@@ -2199,7 +2199,7 @@ SDK组件缺失。
 
 **处理步骤**
 
-* 确保SDK路径下组件完整，默认路径：$DevEco Studio安装目录/sdk/default。
+* 确保SDK路径正确且组件完整，默认路径：$DevEco Studio安装目录/sdk/default。
 * 重新[下载DevEco Studio](https://developer.huawei.com/consumer/cn/download/)。
 
 ## 00303169 har模块中找不到对应的target
@@ -2326,7 +2326,7 @@ hvigorfile.ts中的版本号不是string类型。
 
 **处理步骤**
 
-检查hvigorfile.ts文件的setVersion接口，确保接口的参数为string类型。
+检查hvigorfile.ts文件的setVersion()接口，确保接口的参数为string类型。
 
 ## 00303184 依赖值不是string类型
 
@@ -2358,7 +2358,7 @@ Cannot add or delete products, at file:XXX.
 
 **可能原因**
 
-通过hvigorfile.ts插件的setBuildProfileOpt接口新增或删除了工程级build-profile.json5文件中的products。
+通过hvigorfile.ts插件的setBuildProfileOpt()接口新增或删除了工程级build-profile.json5文件中的products。
 
 **处理步骤**
 
@@ -2376,7 +2376,7 @@ Cannot rename products or runtimeOS. Keep the name or runtimeOS XXX unchanged.
 
 **可能原因**
 
-通过hvigorfile.ts插件的setBuildProfileOpt接口修改了工程级build-profile.json5文件中products下的name和runtimeOS。
+通过hvigorfile.ts插件的setBuildProfileOpt()接口修改了工程级build-profile.json5文件中products下的name和runtimeOS。
 
 **处理步骤**
 
@@ -3743,7 +3743,7 @@ deduplicateHar字段仅支持一个product中包含一个HAP的场景。
 
 确保每个product中只有一个HAP。
 
-## 00303274 当deduplicateHar为true时, libIsolation不能配置为true
+## 00303274 当deduplicateHar为true时，libIsolation不能配置为true
 
 **错误信息**
 
@@ -3751,7 +3751,7 @@ When 'deduplicateHar' is enabled, the 'libIsolation' field cannot be set to true
 
 **错误描述**
 
-当deduplicateHar为true时, libIsolation不能配置为true。
+当deduplicateHar为true时，libIsolation不能配置为true。
 
 **可能原因**
 

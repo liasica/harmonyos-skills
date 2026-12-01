@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sm2-ci
 title: 使用SM2密文格式转换(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用SM2密文格式转换(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:29+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:6f3565af051f634f9d0bbc9d1744febe0949edb1400e4d3056ccc392dee17764
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:cbbb924f8160c30535d523c82aaabf4d0f26a0bd0a23b4e531e1f0f5fe1d17c3
 ---
 
 当前支持的SM2密文格式为国密标准的ASN.1格式，其中各参数组合顺序为C1C3C2，具体参数含义请参考非对称密钥加解密算法规格中的[SM2](crypto-encryption-decryption.md#sm2)。
@@ -37,6 +37,7 @@ function testGenCipherTextBySpec() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -69,6 +70,7 @@ function testGetCipherTextSpec() {
   } catch (err) {
     let e: BusinessError = err as BusinessError;
     console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-prop
 title: "@Prop装饰器：父子单向同步"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V1） > 管理组件拥有的状态 > @Prop装饰器：父子单向同步
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:314bc28e172281e3181ccbc6d3102a4d3619b625d76ceb3d09d473dc82253e56
+scraped_at: 2026-12-01T17:19:12+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4f4f98f8a5570ad8a945eac77323697d827439c5edfab25c367904cb9a5f500c
 ---
 
 [@Prop](../harmonyos-references/ts-state-management-prop.md#prop)装饰的变量可以和父组件建立单向同步关系。
@@ -46,7 +46,7 @@ content_hash: sha256:314bc28e172281e3181ccbc6d3102a4d3619b625d76ceb3d09d473dc822
 
 初始化规则图示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/F4Ty7Lt9RHGTqLXlafk_OQ/zh-cn_image_0000002821756181.png?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDA8560308224B2F6830B5FA229B1BFA75F3143BA44D235E7B727FC2FA365815)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/pUu5_NtBTKqe_bmRMhZtiw/zh-cn_image_0000002797990968.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=B62FBCE9BCF1955F1E8109CECBE7340C882D5BFD684D1CFA1766F6A7165064E5)
 
 ## 观察变化和行为表现
 
@@ -181,7 +181,33 @@ struct Father {
 
 ## 限制条件
 
-* @Prop装饰变量时会进行深拷贝，在拷贝的过程中除了基本类型、Map、Set、Date、Array外，都会丢失类型。例如，对于通过NAPI提供的复杂类型（如[PixelMap](../harmonyos-references/arkts-apis-image-pixelmap.md)），由于其部分实现在Native侧，因此无法在ArkTS侧通过深拷贝获得完整的数据；同样，RegExp类型在拷贝过程中会丢失原类型，导致被@Prop装饰后无法调用正则相关函数。
+* @Prop装饰变量时会进行深拷贝，在拷贝的过程中除了基本类型、Map、Set、Date、Array外，都会丢失类型。例如，对于通过NAPI提供的复杂类型（如[PixelMap](../harmonyos-references/arkts-apis-image-pixelmap.md)和[HashSet](../harmonyos-references/js-apis-hashset.md)），由于其部分实现在Native侧，因此无法在ArkTS侧通过深拷贝获得完整的数据，调用复杂类型的函数时会抛出运行时异常The xxx method cannot be bound；同样，RegExp类型在拷贝过程中会丢失原类型，导致被@Prop装饰后无法调用正则相关函数。
+
+  ```ts
+  import { HashSet } from '@kit.ArkTS';
+
+  @Entry
+  @Component
+  struct Parent {
+    @State hashSet: HashSet<string> = new HashSet<string>();
+    build() {
+      Column() {
+        Child({
+          hashSet: this.hashSet
+        })
+      }
+    }
+  }
+
+  @Component
+  struct Child {
+    @Prop hashSet: HashSet<string> = new HashSet<string>(); // @Prop不支持系统类型，无法获取底层数据
+    build() {
+      // 调用has函数会抛出运行时异常'The has method cannot be bound'
+      Text(`Calling HashSet.has: ${this.hashSet.has('Hello world')}`)
+    }
+  }
+  ```
 * @Prop不支持装饰Function类型的变量，API version 23之前，应用在运行时会出现错误。
 
   从API version 23开始，在应用编译时添加了相关校验，@Prop装饰Function类型变量会提示ERROR，应在代码中删除Function类型变量的@Prop装饰器。
@@ -540,7 +566,7 @@ class Book {
 
 @Observed装饰的类的实例会被不透明的代理对象包装，此代理可以检测到包装对象内的所有属性更改。如果发生这种情况，此时，代理通知@Prop，@Prop对象值被更新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-B6R2XbMTGukK7YoIFfSsg/zh-cn_image_0000002793036246.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EA3C749AFAB073EF84AD2F593B0B801DE765201F0B8B11485B9C464C1F9FED4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7XOZP8i0R3iViIe1dWtUPw/zh-cn_image_0000002826630839.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=D432DFD18D7B0CBE7FBB73A880B39A229AF151DE3ECA02B63A2D30BE4AF04055)
 
 ### @Prop本地初始化不和父组件同步
 
@@ -614,7 +640,7 @@ struct MainProgram {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/cHH3UYWtSzqF1_NUZJvelg/zh-cn_image_0000002792876278.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2B57465B1BAC40E4D3134E22517126D1A15E937BAFFDFDBFD6360FF21171C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Yv8MfzhISFSwEByJ0XABnA/zh-cn_image_0000002826510897.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=668028C3D5EF4CA0878B01701D0A8A92C20C9546F7BE965117EAB8B910847EC3)
 
 ### @Prop嵌套场景
 
@@ -723,7 +749,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/v5cgXXBvR7GsY6DM7uuecw/zh-cn_image_0000002821836183.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010938Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABB3578AD46633BDA9FD19D640F808F4629397D33E5EBE91A5C0F7A093BC83A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Q9YRgZRARVSAEg0kcJ0c2Q/zh-cn_image_0000002798150900.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5EA7CD69BAB7C3BC1183DBCA299CBA75853988A97761C964BC8A2D1D5B8F686)
 
 ### 装饰Array类型变量
 

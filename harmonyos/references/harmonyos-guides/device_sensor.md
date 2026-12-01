@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device_sensor
 title: 穿戴设备传感器获取
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 穿戴设备传感器获取
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:44+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:a409b6599429f88423412c544eb9aa94cca8d2e31f8e6f5a6ebd2af57026db67
+scraped_at: 2026-12-01T17:20:00+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:744065f9898a99599c340c89c7464de146c9605c10301b9125b59029591d42a5
 ---
 
 **说明** 
@@ -40,13 +40,16 @@ content_hash: sha256:a409b6599429f88423412c544eb9aa94cca8d2e31f8e6f5a6ebd2af5702
 4. 调用[getSensorList](../harmonyos-references/wearengine_api.md#getsensorlist)方法，获取指定连接设备的传感器列表。
 
    ```typescript
+   // ...
    // 步骤3 获取SensorClient客户端
    let sensorClient: wearEngine.SensorClient = wearEngine.getSensorClient(this.getUIContext().getHostContext());
 
    // 步骤4 获取指定连接设备的传感器列表
    sensorClient.getSensorList(targetDevice.randomId).then((sensorList) => {
+     // ...
      console.info(`Succeeded in getting sensor list, result is ${sensorList}`);
    }).catch((error: BusinessError) => {
+     // ...
      console.error(`Failed to get sensor list. Code is ${error.code}, message is ${error.message}`);
    })
    ```
@@ -63,31 +66,41 @@ content_hash: sha256:a409b6599429f88423412c544eb9aa94cca8d2e31f8e6f5a6ebd2af5702
 2. 参见[目标设备选择](we-device-selection.md)章节，从已连接设备列表中选定需要通信的设备。
 3. 参见上一小节[获取穿戴设备的传感器列表](device_sensor.md#获取穿戴设备的传感器列表)，获取设备的传感器列表信息。
 4. 核对传感器列表中是否存在目标传感器。
-5. 订阅或取消订阅传感器数据上报。
+5. 订阅传感器数据上报。
 
    ```typescript
+   // ...
    let sensorClient: wearEngine.SensorClient = wearEngine.getSensorClient(this.getUIContext().getHostContext());
    let sensorList: wearEngine.Sensor[] = await sensorClient.getSensorList(targetDevice.randomId);
    sensorList.forEach((sensor, idx, arr) => {
-     if (sensor.type === wearEngine.SensorType.ACCELEROMETER) {
+     let sensorType: wearEngine.SensorType = wearEngine.SensorType.ACCELEROMETER;
+     // ...
+     if (sensor.type === sensorType) {
        let callback = (sensorResult: wearEngine.SensorResult) => {
+         // ...
          console.info(`Succeeded in getting sensor result, result is ${sensorResult}`);
        }
+       // ...
        // 订阅传感器数据上报
-       sensorClient.subscribeSensor(targetDevice.randomId, wearEngine.SensorType.ACCELEROMETER, callback).then(() => {
+       sensorClient.subscribeSensor(targetDevice.randomId, sensorType, callback).then(() => {
+         // ...
          console.info(`Succeeded in subscribing sensor data.`);
        }).catch((error: BusinessError) => {
+         // ...
          console.error(`Failed to subscribe sensor data. Code is ${error.code}, message is ${error.message}`);
        })
+     }
+   })
+   ```
+6. 请在合适时机取消订阅传感器数据上报。
 
+   ```typescript
        // 取消传感器数据上报
-       sensorClient.unsubscribeSensor(targetDevice.randomId, wearEngine.SensorType.ACCELEROMETER, callback).then(() => {
+       sensorClient.unsubscribeSensor(targetDevice.randomId, sensorType, callback).then(() => {
          console.info(`Succeeded in unsubscribing sensor data.`);
        }).catch((error: BusinessError) => {
          console.error(`Failed to unsubscribe sensor data. Code is ${error.code}, message is ${error.message}`);
        })
-     }
-   })
    ```
 
    **说明** 

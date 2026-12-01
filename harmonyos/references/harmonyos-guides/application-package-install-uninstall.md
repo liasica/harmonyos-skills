@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-p
 title: 应用安装卸载与更新开发指导
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用程序包基础知识 > 应用程序包安装卸载与更新 > 应用安装卸载与更新开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:49+08:00
+scraped_at: 2026-12-01T17:18:57+08:00
 doc_updated_at: 2026-04-29
-content_hash: sha256:ef3f832ab55dbee2d559eb10754357f8a13c80c9757de65c60b725737a78d318
+content_hash: sha256:1c88c6136577692e9be4cf5389e0c8965eac85a221056e355973f731b4eb3841
 ---
 
 本章节介绍应用程序包的安装卸载流程和两种更新方式。
@@ -16,13 +16,13 @@ content_hash: sha256:ef3f832ab55dbee2d559eb10754357f8a13c80c9757de65c60b725737a7
 
 **图1** 应用程序包安装和卸载流程（开发者）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/BcxK2kOYQZCt3AeMYzZS-g/zh-cn_image_0000002793036052.png?HW-CC-KV=V1&HW-CC-Date=20261121T010925Z&HW-CC-Expire=31536000000&HW-CC-Sign=A787F1D152857DA4C2039BC1AF17AE9F86F13601C080010C8A4F655F59FC52AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/2BhWKzNaTeC9dDMWda29-w/zh-cn_image_0000002826630643.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF80F866122B4DF3C11F65A2004F3B026652302DB8CE7FA2A136EC63956E9296)
 
 应用上架应用市场后，终端设备用户可在设备上通过应用市场安装应用。
 
 **图2** 应用程序包安装和卸载流程（终端设备用户）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/O13FTUTeTxCZ1Q-tfYUtjA/zh-cn_image_0000002792876084.png?HW-CC-KV=V1&HW-CC-Date=20261121T010925Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC74BCAE1F45D110D3DD2DAABB3107EFD976B776C68B20024252E96177F2B336)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Dk3oNCM1R0WUkGVVy57IRw/zh-cn_image_0000002826510701.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEFA26C35E338DC87F53AA6FBE9BE33EBCF5A038911D541F95A9CC8A6EF0AFA0)
 
 ## 应用程序包的更新
 

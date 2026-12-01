@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-serve
 title: 云侧服务准备
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 开发准备 > 云侧服务准备
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:23:24+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:2290a1f6db76a22150472a19800445e22347a0d50a0393fca33fd8883bcfcdcf
+scraped_at: 2026-12-01T17:20:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a71b7feb1edd20ba2b31c69a8b9601a6410c645be101ec0c72d6f6844ffa01f3
 ---
 
 Payment Kit服务提供了支付系统相关的一系列API接口。为减少API接口的接入工作量，提供了相应java版本的Maven依赖用于云侧服务对接。
@@ -233,9 +233,8 @@ public CallBackBaseResponse transactionResultNotify(@RequestBody Object callback
 
 **处理逻辑：**
 
-1、开发者生成SM4对称密钥，用于加密敏感数据内容并作为入参传递给华为支付。
-
-2、开发者使用华为支付提供的SM2密钥加密生成的SM4对称密钥并通过[PayMercAuth](../harmonyos-references/payment-model.md#paymercauth).sessionKey字段传递给华为支付用于解密敏感信息。
+1. 开发者生成SM4对称密钥，用于加密敏感数据内容并作为入参传递给华为支付。
+2. 开发者使用华为支付提供的SM2密钥加密生成的SM4对称密钥并通过[PayMercAuth](../harmonyos-references/payment-model.md#paymercauth).sessionKey字段传递给华为支付用于解密敏感信息。
 
 本质为SM4对称密钥加密，示例代码如下：
 

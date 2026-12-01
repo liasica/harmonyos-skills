@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-real-
 title: （可选）用户身份验证服务接入准备
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 开发准备 > （可选）用户身份验证服务接入准备
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:33+08:00
+scraped_at: 2026-12-01T17:20:43+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:95914a9d7579c613457737617204f2851f498fedb8a0835512a5c955da32fbbd
+content_hash: sha256:a0806cc4509c78f0e0f682d6356343b611e582ff9bf703fcf50a841a06bed501
 ---
 
 如不涉及身份验证服务接入，可跳过该章节。
@@ -18,17 +18,17 @@ content_hash: sha256:95914a9d7579c613457737617204f2851f498fedb8a0835512a5c955da3
 
 开启身份验证服务相关权限开关时，开发者需签署一份“开发者协议”，开发者同意协议并提交申请资料后需要等待审核（审核周期一般在1-3个工作日）通过后才能使用相关服务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cHIvOz4wRB249P3RVUscrw/zh-cn_image_0000002821838115.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=09384C1FF35C81A1FD875FE1D07A12D482F08F8B9A9530A97A40EAFBD32F6AF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/f8YAD2hoS3mmTQuVbYS_uA/zh-cn_image_0000002797992918.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=7681E424155904C1E7743EAB1D3BAF98BB6D2D5D1D891B6A98D8982454C31C24)
 
 ## 上传开发者公钥及下载华为公钥
 
 开发者可登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，在“鸿蒙支付服务 > 身份验证服务”菜单中的“公钥管理”页签下完成开发者证书的上传以及华为公钥证书下载。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/fklDvEdVRO6A9ajJVRj6NQ/zh-cn_image_0000002821758117.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C29FF247EFD47C4AFB0B9696D1B6FB5B4A518877AE861B9E18F655D21FE28405)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vu58-4V-Qe-GfNa4mMXS2A/zh-cn_image_0000002826632785.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B6263F594A97DDDE43995D8CF5DA21EBA996D9C8CD6AD8610540779DC4656F0)
 
 证书使用如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/DA9DM6-fTcuLQZxJ0yDJ0A/zh-cn_image_0000002793038180.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D2E1FCB84FBC1A8B922F500D4AB4D381762BF34771EAD9B99062ACE35242FD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/OgWE5ACLTYi38ZfQC1FPdA/zh-cn_image_0000002826512843.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=93528E6B3CB4B3BA7119EDFA093B18BB7E10DB9CCE715B1488730C852C93E20A)
 
 证书说明如下：
 

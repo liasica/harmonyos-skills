@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-file
 title: "@ohos.file.PhotoPickerComponent (PhotoPicker组件)"
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS组件 > @ohos.file.PhotoPickerComponent (PhotoPicker组件)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:17+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:ce37b4bb0171b0b552e05d1928c543a76ac0c6b8cd898b83cc6043360eb8ac20
+scraped_at: 2026-12-01T17:25:45+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:719b2ac5e71d039c23873e8667bbdc8cb39b0ddb14ee9f966b0f2f2fbfdb1fca
 ---
 
 PhotoPickerComponent是图片选择器组件，应用可以在布局中嵌入图片选择器组件，通过此组件，应用无需申请权限，即可实现媒体文件选择功能。图片选择器组件支持宫格浏览和大图预览两种视图模式，提供单选和多选两种选择模式，支持相机入口让用户拍摄新照片，并支持动态照片的预览和选择。在用户选择媒体文件后，应用即可访问用户选中的图片或视频文件。仅包含读权限。
@@ -77,7 +77,7 @@ PhotoPickerComponent({ pickerOptions?: PickerOptions, onSelect?: (uri: string) =
 | onPhotoBrowserChangeStart23+ | [PhotoBrowserChangeStartCallback](ohos-file-photopickercomponent.md#photobrowserchangestartcallback23) | 否 | - | 宫格视图进入到大图视图、大图浏览切换时产生的回调。  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API version 23开始，该接口支持在元服务中使用。 |
 | onError23+ | [ErrorCallback](ohos-file-photopickercomponent.md#errorcallback23) | 否 | - | 使用图片选择器组件发生错误时产生的回调。  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API version 23开始，该接口支持在元服务中使用。 |
 | onPhotoBrowserZoom | [PhotoBrowserZoomCallback](ohos-file-photopickercomponent.md#photobrowserzoomcallback) | 否 | - | 图片选择器组件进入大图后，双指放大缩小时的回调。  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。  **起始版本：** 26.0.0 |
-| onUnselectableItemClicked | [UnselectableItemClickedCallback](ohos-file-photopickercomponent.md#unselectableitemclickedcallback) | 否 | - | 在picker宫格或大图预览界面，当不可选中的图片被点击时产生的回调。  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.1.0开始，该接口支持在元服务中使用。  **起始版本：** 26.1.0 |
+| onUnselectableItemClicked | [UnselectableItemClickedCallback](ohos-file-photopickercomponent.md#unselectableitemclickedcallback) | 否 | - | 在picker宫格或大图预览界面，当不可选中的图片被点击时产生的回调。  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。  **起始版本：** 26.0.1 |
 
 ## PickerOptions
 
@@ -97,7 +97,7 @@ Picker配置选项，继承自[photoAccessHelper.BaseSelectOptions](arkts-apis-p
 | selectMode | [SelectMode](ohos-file-photopickercomponent.md#selectmode) | 否 | 是 | 图片选择器组件选择模式，包括多选和单选。  当不设置该参数时，默认为多选。  当仅需要用户选择单个文件时应设置为SINGLE\_SELECT（单选模式）。  当需要用户选择多个文件时使用MULTI\_SELECT（多选模式）或不填写此参数。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | maxPhotoSelectNumber | number | 否 | 是 | 图片最大的选择数量。取值范围[1, 500]，默认为500。单位：个。  受到最大选择总数[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#baseselectoptions).maxSelectNumber的限制。  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | maxVideoSelectNumber | number | 否 | 是 | 视频最大的选择数量。取值范围[1, 500]，默认为500。单位：个。  受到最大选择总数[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#baseselectoptions).maxSelectNumber的限制。  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| isSlidingSelectionSupported13+ | boolean | 否 | 是 | 是否支持滑动多选，true表示支持，false表示不支持。当不设置该参数时，默认值为false。重复选择场景不支持滑动多选。  **元服务API：** 从API version 13开始，该接口支持在元服务中使用。 |
+| isSlidingSelectionSupported13+ | boolean | 否 | 是 | 是否支持滑动多选，true表示支持，false表示不支持。当不设置该参数时，默认值为false。重复选择场景不支持滑动多选。  **元服务API：** 从API version 13开始，该接口支持在元服务中使用。  **设备行为差异：** 从API版本26.0.1开始，select方法支持Car设备，但isSlidingSelectionSupported属性不支持Car设备，所以在Car设备上配置本属性不会生效。 |
 | photoBrowserCheckboxPosition13+ | [number, number] | 否 | 是 | 设置大图页checkbox的位置。第一个参数为X方向偏移量，第二个参数为Y方向偏移量。传参范围[0, 1]，代表距离组件左上角0%-100%的偏移量。当不设置该参数时，默认值为[0, 0]。  **元服务API：** 从API version 13开始，该接口支持在元服务中使用。 |
 | gridMargin14+ | [Margin](ts-types.md#margin) | 否 | 是 | 设置组件宫格页margin。  **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 |
 | photoBrowserMargin14+ | [Margin](ts-types.md#margin) | 否 | 是 | 设置组件大图页margin。  **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 |
@@ -899,7 +899,7 @@ completed(): Promise<CompletedResult>
 | isRepeatSelectSupported | boolean | 否 | 是 | 是否支持单张图片重复选择。  true表示支持，false表示不支持。当不设置该参数时，默认为false。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
 | preselectedUris | Array<string> | 否 | 是 | 预选择图片的URI列表。数组长度受[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#baseselectoptions).maxSelectNumber、[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#photoselectoptions).maxPhotoSelectNumber和[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#photoselectoptions).maxVideoSelectNumber共同限制，取值范围[0, 500]，默认50，否则超出部分不生效。若不配置，则默认不预选择任何图片。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
 | checkBoxColor | string | 否 | 是 | 勾选框的背景色。  格式为8位十六进制颜色代码。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
-| backgroundColor | string | 否 | 是 | 图片选择器组件宫格页面背景色。格式为8位十六进制颜色代码。前2位表示透明度，后6位表示RGB颜色值。  示例：'#FFFFFFFF'表示白色不透明背景。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| backgroundColor | string | 否 | 是 | 图片选择器组件宫格页面背景色。格式为8位十六进制颜色代码。前2位表示透明度，后6位表示RGB颜色值。  示例：'#FFFFFFFF'表示白色不透明背景。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
 | checkboxTextColor | string | 否 | 是 | 勾选框内文本颜色。  格式为8位十六进制颜色代码。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
 | photoBrowserBackgroundColorMode | [PickerColorMode](ohos-file-photopickercomponent.md#pickercolormode) | 否 | 是 | 大图背景颜色。  包括跟随系统、浅色模式以及深色模式，默认为跟随系统。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
 | uiComponentColorMode | [PickerColorMode](ohos-file-photopickercomponent.md#pickercolormode) | 否 | 是 | Picker UI组件的颜色模式。  图片选择器组件宫格界面除背景色之外其他组件的深浅色风格，包括搜索框、相机入口、安全使用图库提示组件、推荐气泡等组件，一般与backgroundColor配合使用。默认为PickerColorMode.AUTO，跟随系统深浅色切换。  该属性设置为PickerColorMode.LIGHT时，一般不与深颜色的backgroundColor搭配；设置为PickerColorMode.DARK时，不与浅颜色的backgroundColor搭配，避免出现组件背景或文字无法看清楚的问题。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |

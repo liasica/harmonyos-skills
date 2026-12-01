@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 通用属性
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 组件通用信息 > 通用属性
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:20+08:00
+scraped_at: 2026-12-01T17:22:59+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:8ab8de3b805f4f8e4aca3f2a80590120ddbe0256b85b7d5875e48a76936a6ad1
+content_hash: sha256:357b8e9f5993c35ce07c05c5d0daccdf420adf637c0073ba0947b2082731e4cb
 ---
 
 **说明** 
@@ -110,7 +110,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3ZhKKxV4RjmhzJjMEYkkFg/zh-cn_image_0000002792879472.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011420Z&HW-CC-Expire=31536000000&HW-CC-Sign=B01C355965B75588C0C5BF4E145F7EB865C59CB0ECE27F4D9075F70E74065AAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/5YQpagmsQpeRMZSY9D0byA/zh-cn_image_0000002826514093.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092258Z&HW-CC-Expire=31536000000&HW-CC-Sign=670C98C2B0843E08F1576A684ED879D99E223391AD5ED242E10C21A18C81553C)
 
 ### 示例2
 
@@ -148,4 +148,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/qE1og84QQkK3cts-5u53Qw/zh-cn_image_0000002821839377.png?HW-CC-KV=V1&HW-CC-Date=20261121T011420Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FEF540010A3834CAC0A1FB1ED06F682869E89337A12932C4B3C773DE9171EEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/0R8y6edMTDSzRKsqko5Unw/zh-cn_image_0000002798154094.png?HW-CC-KV=V1&HW-CC-Date=20261201T092258Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E52F21BA43CDF2937FCD181037102362181C90754834AE55A97974684442EAE)

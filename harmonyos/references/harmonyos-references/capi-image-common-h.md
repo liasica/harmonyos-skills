@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_common.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_common.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:08+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:e87ec7e1c5097eacebb2f2f2d34c3493225f82a9e00657c9e32a10102faf3615
+scraped_at: 2026-12-01T17:25:30+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:599ce68636c2cf7bfe813bd91e3937fcedc144c66e0d0cb88a688744fb8e5459
 ---
 
 ## 概述
@@ -324,6 +324,7 @@ enum Image_ErrorCode
 | --- | --- |
 | IMAGE\_SUCCESS = 0 | 操作成功。 |
 | IMAGE\_BAD\_PARAMETER = 401 | 无效参数。 |
+| OH\_IMAGE\_ERROR\_NOT\_SYSTEM\_APPLICATION = 202 | 权限校验失败。非系统应用调用系统接口。  **起始版本：** 26.0.1 |
 | IMAGE\_UNSUPPORTED\_MIME\_TYPE = 7600101 | 不支持的MIME类型。 |
 | IMAGE\_UNKNOWN\_MIME\_TYPE = 7600102 | 未知的MIME类型。 |
 | IMAGE\_TOO\_LARGE = 7600103 | 过大的数据或图片。 |
@@ -338,6 +339,7 @@ enum Image_ErrorCode
 | IMAGE\_UNSUPPORTED\_MEMORY\_FORMAT = 7600205 | 不支持的内存格式。  **起始版本：** 13 |
 | IMAGE\_INVALID\_PARAMETER = 7600206 | 无效参数。  **起始版本：** 19 |
 | IMAGE\_UNSUPPORTED\_DATA\_FORMAT = 7600207 | 不支持的数据格式。  **起始版本：** 22 |
+| OH\_IMAGE\_ERROR\_DECOMPOSE\_FAILED = 7600208 | 图像分解失败。  **起始版本：** 26.0.1 |
 | IMAGE\_ALLOC\_FAILED = 7600301 | 申请内存失败。 |
 | IMAGE\_COPY\_FAILED = 7600302 | 内存拷贝失败。 |
 | IMAGE\_LOCK\_UNLOCK\_FAILED = 7600303 | 内存加锁或解锁失败。  **起始版本：** 15 |

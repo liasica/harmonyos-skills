@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-page-t
 title: 页面间转场 (pageTransition)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 动画 > 页面间转场 (pageTransition)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:14+08:00
+scraped_at: 2026-12-01T17:22:50+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:eaa462f081712b060ce1c712737f9bd67651b582b849af24bfc8ed9028df5e26
+content_hash: sha256:421dd0790089b5f47c1f17928180b99dfb68bbd83edf02f5f5c74a3ac270b537
 ---
 
 当路由（[router](js-apis-router.md)）进行切换时，可以通过在[pageTransition](ts-custom-component-lifecycle.md#pagetransition9)函数中自定义页面入场和页面退场的转场动效。详细指导请参考[页面转场动画](../harmonyos-guides/arkts-page-transition-animation.md)。
@@ -369,7 +369,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/lRN8fbXASF2aNGo9EpB59Q/zh-cn_image_0000002821839191.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011309Z&HW-CC-Expire=31536000000&HW-CC-Sign=45EBF82B4BD9AC3619857E391EE8965643DA74B89B66AD0E1C97F1BC65C5ABC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/1jSHUbReQGiZll1Z3Unwhw/zh-cn_image_0000002798153912.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E6C207757A7E175D55B9AEDD98DAB23568CB28BEEAFA5BBCA2164B25BA9D30)
 
 自定义方式2：配置了当前页面的入场动画为从左侧滑入，退场为平移加透明度变化。
 
@@ -429,7 +429,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/m2MlIU28QIeE-rR78-NpGg/zh-cn_image_0000002821759193.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011309Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F8BB9220C6FAD54768CE7ECF4069D4A573A14A60C2E29044EBBB05FE121D10D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/uGM00SyqRASS1PxO9A3rgA/zh-cn_image_0000002797993978.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFD18EEAA87F207D318F116D4C6D501CF11DF3ACA9A4E4F56F96800A6F3D16B5)
 
 ### 示例2（设置退入场平移效果）
 
@@ -515,7 +515,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/KepZQf-JRIC1-InxUoMzZg/zh-cn_image_0000002793039258.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011309Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00B937630C866238E5E251A790616431DD5254D32B852FE37333517D27C258D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/WTHWfgOpSROrNmO6CeCXSA/zh-cn_image_0000002826633849.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0903A25F9D5EF4E62A879E3914AA3BF81A56F756D6014191E8AF4B0BAF9185)
 
 自定义方式2：使用系统默认的退入场效果，将系统语言排版模式改为RTL。
 
@@ -575,4 +575,4 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/uwb5RKwySoOlTZW-RVMR0g/zh-cn_image_0000002792879288.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011309Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F5C8105C6F17161233B9C3AFE507C08ADB3CFF36D40007BA105CB1D835A73B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/vC_byTCeR4aQQyWl5wf6Fw/zh-cn_image_0000002826513913.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ECA22FB0595EB8C6C58327A49BC84D54C46679C5AEFD76AFC497E77ECF0538F)

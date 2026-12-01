@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-intro
 title: Intents Kit简介
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > Intents Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:46+08:00
+scraped_at: 2026-12-01T17:20:56+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:aea1d56d37f1c3c7e28e832e908da99025e11ff1ec82b11fea31205e981f1182
+content_hash: sha256:f47f51f972af3402432be63539f3bd803d1a7d6de54f769d83c5d10f9c9eaf9c
 ---
 
 Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意图连接了应用/元服务内的业务功能。
@@ -14,7 +14,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 
 系统入口、意图框架、鸿蒙生态的关系如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/fSzB86yJQ3irabQxfL0CiQ/zh-cn_image_0000002821838347.png?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE74148957B14590A9C88B69D56613338987DD362A329AD6C99AC023FD6AF94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/akOBCUsLSw6mRc_1iZSFRQ/zh-cn_image_0000002798153078.png?HW-CC-KV=V1&HW-CC-Date=20261201T092056Z&HW-CC-Expire=31536000000&HW-CC-Sign=68066DF0AC87614AFE6D07A3A455EE7BA9F7A8CD48DB2599062BFDA1ADDD36B7)
 
 ## Intents Kit优势
 
@@ -38,7 +38,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 
 HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用和意图共享：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/XZ_Vm8G0QZCpt3Q8Q-jYkA/zh-cn_image_0000002821758349.png?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99E490ACB7E7328F3B17A8E87AF8675AF4FA71E89C7BCD019F9CF0A78DE7440)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/msBLfzr6RMePqRR0yTVKxA/zh-cn_image_0000002797993150.png?HW-CC-KV=V1&HW-CC-Date=20261201T092056Z&HW-CC-Expire=31536000000&HW-CC-Sign=121809FB0B0119E8A36E260C38C7F773BF572572F6CF9091EE0AEDDB29A46EE3)
 
 | “**意图”运行方式** | **发起者** | **定义** |
 | --- | --- | --- |

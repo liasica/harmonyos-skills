@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-camera
 title: 更改地图位置
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 地图交互 > 更改地图位置
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9beaa7209ee94500966686115aa730e5a3c8f0a9e67e33209775184d88d26bba
+scraped_at: 2026-12-01T17:20:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ce6147f1db16d33c70a9b066aed9bcd76ffeb38f48067d5f25e00c2e74434e1b
 ---
 
 ## 场景介绍
@@ -16,11 +16,11 @@ content_hash: sha256:9beaa7209ee94500966686115aa730e5a3c8f0a9e67e33209775184d88d
 
 **图1** 相机移动前
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/YG-jwPmqQrmuDii4S1pb8Q/zh-cn_image_0000002821758049.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC73B776E124F7DB69796170F8EF48F50152DC00F9DEDD43F452DD89243244E7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ASPyZ8r3TSeC_jETRYhWnA/zh-cn_image_0000002826632717.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092040Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D159D1EA9E9709166C086869D1B797716F7DE378967B667015C63F80358D17B "点击放大")
 
 **图2** 相机移动后
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KoMhfXAMSS2EG65UE2XGcQ/zh-cn_image_0000002793038112.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ECA6A6E02B2117C442921703C6C2662F22172D44205E8638677081B8680D720 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/9_vaX07sS12DLThynWo0qQ/zh-cn_image_0000002826512775.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092040Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFED5D97986C971B89A75E602595B2393C250C3DC64D510AF5B7F335B09A510C "点击放大")
 
 ## 接口说明
 
@@ -84,11 +84,11 @@ content_hash: sha256:9beaa7209ee94500966686115aa730e5a3c8f0a9e67e33209775184d88d
 
    **图3** 相机移动前
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/2PHaFAqcRT6Jgppf4M_SMQ/zh-cn_image_0000002792878142.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8678F4B3928E64B58170BAAF128FFAD8CD73889A1192DF13EE2BD07090BF4AB5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/QOe5ZRS_RN63Kn_TsAeVqQ/zh-cn_image_0000002798152780.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092040Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAF3D96985DC317297EE62C58E43C4F7F7FC72A5422587238E1ABCF6D1AE2C46 "点击放大")
 
    **图4** 相机移动后
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/PqQbrkD6Rvy5M3qoYPX21A/zh-cn_image_0000002821838049.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1532A5791BF375C77346A7CF75CF5AACA52631D7459AB3F5DEC35DC5608F0E8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/OwUSIvMERTSIqkZr3w2Pxw/zh-cn_image_0000002797992852.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092040Z&HW-CC-Expire=31536000000&HW-CC-Sign=D47784A80A608B3BA30760D7EC8367178F3F7770CF4C1AA6E2754110588BDA4C "点击放大")
 4. 您还可以通过以下方式创建[CameraUpdate](../harmonyos-references/map-map-cameraupdate.md)对象。
 
    ```typescript

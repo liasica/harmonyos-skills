@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-explic
 title: 显式动画 (animateTo)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 动画 > 显式动画 (animateTo)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:14+08:00
+scraped_at: 2026-12-01T17:22:50+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:418311ffb0fcc44da0c3b0155470913f4e6443bbf7f753deaed5d5edae912fcf
+content_hash: sha256:1e8283404b43a9ff617d5eaefabe6fcb18c310d9e3871c4aed1af1dfac13a71c
 ---
 
 提供全局animateTo显式动画接口，为闭包内的状态变化添加过渡动效。与属性动画相同，对于改变布局类属性（如宽高）的动画，内容通常会直接跳转到最终状态，例如文字或[Canvas](ts-components-canvas-canvas.md)中的内容。如果希望内容跟随宽高变化，可以使用[renderFit](ts-universal-attributes-renderfit.md#renderfit)属性进行配置。
@@ -214,7 +214,7 @@ struct AnimateToExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/XnwVeyPHSqiXBolBz31EoQ/zh-cn_image_0000002821759191.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011414Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E7E32F15C7851679FAA852658FDC180321BA65143FE84455352CF75E144BC36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/YzrMx2GvSPqwyJavo56KRQ/zh-cn_image_0000002797993976.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=683B0A9863073361D63E9A99C48414C45AAF2115A2FCEE4E7F9101196624FC90)
 
 ### 示例2（动画执行结束后组件消失）
 
@@ -269,4 +269,4 @@ struct AttrAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/S8YOmsOlTy-JposOkBLv7g/zh-cn_image_0000002793039256.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011414Z&HW-CC-Expire=31536000000&HW-CC-Sign=317F9AF5B474FF7A55305A1A719B2E6333B61E5DB779A48F43B4EBE1D8DDFB46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/hTDT6bWOQ7a5qFIuTZSXMA/zh-cn_image_0000002826633847.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=191ABAACB7E23DFBCF7EEF40C870AA9FCF173A64C3565CBF663F5C777DE14D01)

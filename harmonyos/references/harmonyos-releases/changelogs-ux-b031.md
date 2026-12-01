@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: UX样式或效果的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.0(12) > OS平台能力 > 接口行为变更说明 > HarmonyOS NEXT Developer Beta2引入的接口行为变更 > UX样式或效果的变更
 category: harmonyos-releases
-scraped_at: 2026-11-13T07:34:14+08:00
+scraped_at: 2026-12-01T17:18:30+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:3df90bff3b588601f2759c6453e102541dc75051c8ef818b7d1f1b8be309bbd6
+content_hash: sha256:5b849fb67844853eb0da4ad04dd6c4bebe7b17159a5bb58afffefe533fd2604f
 ---
 
 ## TextInput、TextArea 设置TextAlign.Center且显示PlaceHolder文字时，光标位置的变更
@@ -182,11 +182,11 @@ popupPosition属性设置为undefined时应该重置为默认值，但当前实�
 
 API version 12之前，popupPosition属性设置为undefined时会保持现有状态，提示弹窗位置不发生变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/8ds9O3AyTp-kOhHoyKC5WQ/zh-cn_image_0000001987151785.png?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=002CAC1D103501353407AAB3CBB65DF3D632AC65219B1E6B277F5581CC81D6E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/kWWotZwCT7KjrjUcOmhmzw/zh-cn_image_0000001987151785.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC21F6533C4BDF24B7CBE6E59EC9006EF41C4BC0C6F7F2A9A6CA2C6505BA9B6D)
 
 API version 12及以后，popupPosition属性设置为undefined时会重置为默认值，提示弹窗位置会发生变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/4CaY5mXITjGsB8jeFi4sQw/zh-cn_image_0000001953232366.png?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=B16275EB487C976E825EE0FDFD2689B7BC20197083198E3A9C927AB484C3A3DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Rge3XP7HSuuKDue1EssBcQ/zh-cn_image_0000001953232366.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2EE20221D0B7CF150815F19329AAA00099D8769EE4F70C26B3E1946F1EB54E4)
 
 **变更的接口/组件**
 
@@ -553,11 +553,11 @@ struct ListExample {
 
 API version 12之前：autoCollapse属性默认值为false，当AlphabetIndexer组件高度不足时，不会折叠显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/e2T8xUZIQWCUZdkhdZVdPw/zh-cn_image_0000001987311653.png?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=874FCB1D6F6E8FCA608C322D33B311A09CD08F146857606E4B903F0B66EAAC61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/SS3vE7cyTF-g-2ZHKT-m-Q/zh-cn_image_0000001987311653.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=753413F21D13742E78987E939B364390ECD427B80F3DEA7CB50274C5EDECB12E)
 
 API version 12及之后：autoCollapse属性默认值为true，当AlphabetIndexer组件高度不足时，会折叠显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/TWUyqO9aRv-U_ZPa_VAvWA/zh-cn_image_0000001987151797.png?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2216895F906A1D41B190F8D9B4C4B538F3957B606C262AA34F18088C7ED2270)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/D-9vQ7rqSX611rf9T7zrMA/zh-cn_image_0000001987151797.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0522F5231001097101527E7EC22196615A54DD0ADFC10ED8C423117DDF926E2)
 
 **变更的接口/组件**
 

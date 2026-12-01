@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Flex
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 行列与堆叠 > Flex
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:05+08:00
+scraped_at: 2026-12-01T17:22:35+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:977fa7e91fce75bd3e7a60e3dcccc82ad50fe68baf1570e247485f83deab32fd
+content_hash: sha256:5e924912a0b199ad7a216a5dbaf4a4ac86780969f26ca014db83cc04c7292394
 ---
 
 Flex是以弹性方式布局子组件的容器组件，能够高效地排列、对齐子元素并分配剩余空间。
@@ -147,7 +147,7 @@ struct FlexExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/gfXjM67ORvmvUBpTgua98g/zh-cn_image_0000002821838717.png?HW-CC-KV=V1&HW-CC-Date=20261121T011404Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2B17938F5C0B3635CADCE2C796B114BB373173E5D1F8E6B3779F5BDE27A73EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ovXhxY__T1yEj7OVOQU1Sg/zh-cn_image_0000002798153456.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=D909BB99F899C17CD5D651CF5BB896BC91BE75679F3735756B788EB433DD90B0)
 
 ### 示例2（子组件单/多行排列）
 
@@ -197,7 +197,7 @@ struct FlexExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Jdfj4JWxTUmqP6xx2vAyag/zh-cn_image_0000002821758721.png?HW-CC-KV=V1&HW-CC-Date=20261121T011404Z&HW-CC-Expire=31536000000&HW-CC-Sign=F95A8580CD0ED238AC5CFF343FD8E8C8858271CCFD35C495365F407EE9E6E8B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/GgtjM2rnRe-VMppZW1ugkw/zh-cn_image_0000002797993522.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=61272FE9E48A8A276FDBA0D0728B66B8EFE158421BEECE42000D7F53AE681188)
 
 ### 示例3（子组件在主轴上的对齐格式）
 
@@ -250,7 +250,7 @@ struct FlexExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/fcrpmQZ9Q_OMig6FtViQdQ/zh-cn_image_0000002793038788.png?HW-CC-KV=V1&HW-CC-Date=20261121T011404Z&HW-CC-Expire=31536000000&HW-CC-Sign=10FC2980EBC1BEC4F8A18CBA13B7F8CD93C3573F1794E190CBA572BDD0AF5E76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/koxYRLOYSfGmajHYx5oEuw/zh-cn_image_0000002826633393.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=58B25479340BC5536407CEBC975734A695964CABBEF1936A5D156F6D9EBD9705)
 
 ### 示例4（子组件在交叉轴上的对齐方式）
 
@@ -303,7 +303,7 @@ struct FlexExample4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/lXbfp3e4S1-JbvgTLtjf0g/zh-cn_image_0000002792878816.png?HW-CC-KV=V1&HW-CC-Date=20261121T011404Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6480B66D96BAE303DCBA8714836A72ED5BB20B3085F8ACBE4893C1378933F31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/tXrmbAAnSF6jQC6XV1LKaA/zh-cn_image_0000002826513453.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=99E9D45FD3C799B4D51FA6156325867798CB6D9F0DB15CC623F5D2AC25484D1B)
 
 ### 示例5（多行内容的对齐方式）
 
@@ -368,7 +368,7 @@ struct FlexExample5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/AlBSiLoqRj2jGsfft2r2_Q/zh-cn_image_0000002821838719.png?HW-CC-KV=V1&HW-CC-Date=20261121T011404Z&HW-CC-Expire=31536000000&HW-CC-Sign=85076EF07984994F12D6A0AD71DD2F5E547BA7AD551E0D9A49DF6711F4B44CE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/umFdMsxGQ0C-FZ5Rq6UAOQ/zh-cn_image_0000002798153458.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=68BBFB76208CA386FD19C6D782FB45BB6C1776A265DD2C1D2A65713B39FF0BB3)
 
 ### 示例6（子组件单/多行排列时的主/交叉轴间距）
 
@@ -419,7 +419,7 @@ struct FlexExample6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/LjUf9APnSECI_60uucauPA/zh-cn_image_0000002821758723.png?HW-CC-KV=V1&HW-CC-Date=20261121T011404Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0881163CA2A2C2D9AE90F93812108E81F8AD873A168A4926E9E2BD471B6061D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/xNJ5XsxwS2--QPD8UEW6XA/zh-cn_image_0000002797993524.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DE70EC5B161D247C2195DEA8D3F4F994E16C50CA492C2E38D13ACEC971F263B)
 
 ### 示例7（宽度自适应的Flex容器）
 
@@ -475,4 +475,4 @@ struct FlexExample7 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/4mrmvfjzSTGo3-bYYHb4og/zh-cn_image_0000002793038790.png?HW-CC-KV=V1&HW-CC-Date=20261121T011404Z&HW-CC-Expire=31536000000&HW-CC-Sign=92194E10309ACBC05CF3AF38B8997628F7D86EA06AA524139508AA06F9201951)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/0Y5XiZZ5Qkm3RxeIyp2feA/zh-cn_image_0000002826633395.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=F045E9AA21B3B21CAA9403EAF08352967E154DECDF409CF0E30B710718B1F96E)

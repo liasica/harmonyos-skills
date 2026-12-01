@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/vision-im
 title: visionImageAnalyzer（AI识图控件）
 breadcrumb: API参考 > AI > Vision Kit（场景化视觉服务） > ArkTS API > visionImageAnalyzer（AI识图控件）
 category: harmonyos-references
-scraped_at: 2026-11-21T09:17:05+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:1c3de9ffb519a2f7f7a80efe95232ce69038763e9d29e43b66a0f6acdfd2209a
+scraped_at: 2026-12-01T17:26:50+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a0df6e145bf59f390ceb8b0027c73e5d817f6d286c62d9b358954f7c812dd0f3
 ---
 
 AI识图是通过聚合OCR（Optical Character Recognition，光学字符识别，指通过图像处理和模式识别技术将图像中的文字转换为机器编码的技术）、主体分割、实体识别、多目标识别等AI能力，提供场景化的文本识别、主体分割、识图搜索功能。
@@ -258,7 +258,7 @@ struct ImageDemo {
 
 示例图如下，AIButton离底部300vp
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/cNihy60uTgy_67gsTrAo9A/zh-cn_image_0000002821839863.png?HW-CC-KV=V1&HW-CC-Date=20261121T011704Z&HW-CC-Expire=31536000000&HW-CC-Sign=606EA101D53132FC8F660105382639CCCF51546A2C63DCD7CCC4456DD0165B2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/1f5D-cYMQYaoNiVrplSyLw/zh-cn_image_0000002798154588.png?HW-CC-KV=V1&HW-CC-Date=20261201T092649Z&HW-CC-Expire=31536000000&HW-CC-Sign=3390FE87FA1D9374626C9579962B10FF71A21F50DDB12E2A197F438E12352A9C)
 
 ### setAIButtonVisibility
 
@@ -309,7 +309,7 @@ struct ImageDemo {
 
 AIButton可见时如下图所示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/6m3yx_X9St63vOIYx8c_BQ/zh-cn_image_0000002821759865.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5ACC08C2A026D5087E12150B501870A19BE26A4251F328F98853602A8321FE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/9A7ibs47TcynFSxD7D1j1A/zh-cn_image_0000002797994654.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092649Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFD1BE63040543936350BFB1A38FFBA56C764FA9F78DF4FE18104EB616C93177)
 
 ### setCustomTextMenuItems
 
@@ -368,13 +368,13 @@ struct ImageDemo {
 
 示例如下图所示，菜单右侧增加自定义菜单项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/dceKH2YoTGO_Jsobnqdd6Q/zh-cn_image_0000002793039936.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011704Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B68540D9EE09AC3DC70622C3AAF4815677B2F0EDE56E6C034399DAE9D62ADD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/UUOz3A35QsSaKCbvjMU11g/zh-cn_image_0000002826634523.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092649Z&HW-CC-Expire=31536000000&HW-CC-Sign=16AABFF0C89FAF5948F812A46FF1F9DFA80C526935D98D109E8DCB69AA8BED6A)
 
 ### startSubjectAnalyzer
 
 startSubjectAnalyzer(): void
 
-开启主体识别，前提需确保当前设备支持主体识别功能。可通过监听 “subjectAnalysis” 事件回调获取主体，注意在等待返回主体时增加超时处理，避免因未识别到主体而一直处于等待状态。
+开启主体识别。识别前需通过调用[getImageAnalyzerSupportTypes](ts-image-common.md#getimageanalyzersupporttypes12)进行判断，确保当前设备支持主体识别功能。可通过监听 “subjectAnalysis” 事件回调获取主体，注意在等待返回主体时增加超时处理，避免因未识别到主体而一直处于等待状态。
 
 **系统能力：** SystemCapability.AI.VisionImageAnalyzer
 
@@ -722,9 +722,9 @@ struct ImageDemo {
     this.visionImageAnalyzerController.setAIButtonVisibility(true);
     this.visionImageAnalyzerController.on('objectSearchPanelVisibilityChange', (objectSearchPanelVisibility: visionImageAnalyzer.ObjectSearchPanelVisibility) => {
       this.visionImageAnalyzerController.getImageAnalyzerUIStatus().then((status: visionImageAnalyzer.ImageAnalyzerUIStatus) => {
-        console.info('Image data obtained successfully: ', status);
+        console.info('DEMO_TAG', 'Image analyzer ui status obtained successfully: ', status);
       }).catch((error: BusinessError) => {
-        console.error('DEMO_TAG', `Failed to obtain image data. Code: ${error.code}, message: ${error.message}`);
+        console.error('DEMO_TAG', `Failed to obtain image analyzer ui status. Code: ${error.code}, message: ${error.message}`);
       })
     });
   }
@@ -740,19 +740,18 @@ struct ImageDemo {
         .objectFit(ImageFit.Contain)
 
       Button('获取当前图片分析UI状态', { stateEffect: true, type: ButtonType.Capsule })
-        .width('80%')
+        .id('getImageAnalyzerUIStatus')
+        .width('40%')
         .height(40)
         .onClick(() => {
           this.visionImageAnalyzerController.getImageAnalyzerUIStatus()
             .then((status: visionImageAnalyzer.ImageAnalyzerUIStatus) => {
-              console.info('DEMO_TAG', 'Image data obtained successfully: ', status);
+              console.info('DEMO_TAG', 'Image analyzer ui status obtained successfully: ', status);
             })
             .catch((error: BusinessError) => {
-              console.error('DEMO_TAG', `Failed to obtain image data. Code: ${error.code}, message: ${error.message}`);
+              console.error('DEMO_TAG', `Failed to obtain image analyzer ui status. Code: ${error.code}, message: ${error.message}`);
             })
         })
-        .id('getImageAnalyzerUIStatus')
-        .width('40%')
     }.width('100%').height('100%')
   }
 }

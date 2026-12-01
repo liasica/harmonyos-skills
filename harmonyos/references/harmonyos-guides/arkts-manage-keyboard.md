@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-manage-
 title: 管理软键盘
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用文本 > 管理软键盘
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:06+08:00
+scraped_at: 2026-12-01T17:19:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:bb1d19cac2840e2ab0eacc59b40139448a09e68407d0eccdd64a1b11a66e44f8
+content_hash: sha256:87d3c1f13d13f65d0e50024509dbb1789bb387163017bab363fc0263a63fc01e
 ---
 
 软键盘是用户交互的重要途径，提供文本输入功能。本文介绍在使用系统输入框组件（[TextInput](../harmonyos-references/ts-basic-components-textinput.md)、[TextArea](../harmonyos-references/ts-basic-components-textarea.md)、[Search](../harmonyos-references/ts-basic-components-search.md)、[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)）时，如何控制软键盘的弹出和收起。
@@ -26,7 +26,7 @@ content_hash: sha256:bb1d19cac2840e2ab0eacc59b40139448a09e68407d0eccdd64a1b11a66
 
 以下示例展示了单击、双击和长按输入框时，软键盘弹出效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/UK2DbYw7RduSCXvqcRal0Q/zh-cn_image_0000002792876686.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DBF7684EE7011E24C4E5AE9D07C6324399DF13B8349F317BF697A5E07B3C4B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/iiVW8KpPTwydem5oyIr9XQ/zh-cn_image_0000002826511305.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A1A6226A3A350721EBCD64D1D43107BDAC9947CB52C287106B41B3E7CF089A)
 
 ### 通过代码请求焦点
 
@@ -57,7 +57,7 @@ struct RequestFocusShowKeyboard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Slv9GtzEQTmG7ANRjx2ZtQ/zh-cn_image_0000002821836591.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D09D6088AA3ED6D4C211DD77D1C6DF0F488FF25D5F8D08C6855CDA13080BE8FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/M--vPCE7SS-lg94aQa_2PA/zh-cn_image_0000002798151310.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=C523FA10205862FC61394157F679560CA2686041A31800317FE75EE7F5C9DF80)
 
 ### 使用外接键盘的按键走焦
 
@@ -86,7 +86,7 @@ struct TabKeyFocusShowKeyboard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/4sUAWkJMSrq4F5CxKVpyMQ/zh-cn_image_0000002821756593.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=7897FAA6A3939F1E523EC345AEA872904E2677BCF97586B26FA9DC46E453DEBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/5K4oJwUhTq-UhWBoCxtX_Q/zh-cn_image_0000002797991380.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B57F47512399EE54B52BE7280AC1DE0C64A9B880056106704370555AB8803D)
 
 ## 收起软键盘
 
@@ -127,7 +127,7 @@ struct CloseButtonClickKeyboard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/b0FtU6PQRdusw3T8dweTMg/zh-cn_image_0000002793036656.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D24E91344E6B74229B0F19A450D553BD090B165CC3BE0D49FA174C7DE1A4EA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/BtClLbfdQfSQ15CDJ-BhSw/zh-cn_image_0000002826631251.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=374B7988C2BB2D5D7D633C777D0A63B4CF23DA54029BB586B9CB2C827338ADE4)
 
 ### 拖拽文本
 
@@ -157,13 +157,13 @@ struct DragTextCloseKeyboard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/dCobdLiCSpSRkyCDVFFycQ/zh-cn_image_0000002792876688.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0CD620E272DA61045A09E916303407F17B19344E35404420A274113D6D9E0C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/VA4QCcWdRvuWDPWG4WEotg/zh-cn_image_0000002826511307.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DED96889B870A7EE19B7411130441B51AD3B2D985B58E2B6FCFC7082AE01D45)
 
 ### 接收侧滑手势
 
 下面的动图展示了“用户侧滑时软键盘收起”的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/CkrSmU24SHmzYiiy1BBWIQ/zh-cn_image_0000002821836593.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1E34676636B6697DA3BA29AE89DA8B6C17EBC5FA5E6DF0A5E1632F9B000FAAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/BMOMIoK2RC2-3km-jlmoew/zh-cn_image_0000002798151312.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=D023619F7CF26E94522CC093752A3A1357FA3364E3F5439955540D78884A9C48)
 
 ### 页面发生切换
 
@@ -257,7 +257,7 @@ struct PageChangeDestination {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/CzjwesO5S02tWXZS4JDAGA/zh-cn_image_0000002821756595.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=63E4D7E94B0ABE25767E91422236FD1DB674B3B8C4DDE305CAF7595AE15C2E44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/8AYY8dBASlGAHLZQLt8AGg/zh-cn_image_0000002797991382.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1546C37A5FF09A9E7A1FA987F991DCC447D6C164C13E35AE3A9687E9738920D)
 
 ### 通过输入框的TextInputController退出编辑态
 
@@ -288,7 +288,7 @@ struct TextInputControllerCloseKeyboard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/X-4PrSm_T3efvvdA9c4cXQ/zh-cn_image_0000002793036658.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=354151D16C6B744CE4963123BB143C304F129C59FE5DA52FB032C250506BA668)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/8UcOzOlaQB2RY6sEv6SiQA/zh-cn_image_0000002826631253.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=D196A8DC58E2E5C57E04880521E0F0F04746BD3C2E3AC2B25698D7F3963EDC1A)
 
 ### 焦点转移到不需要软键盘的组件
 
@@ -323,7 +323,7 @@ struct RequestFocusCloseKeyBoard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/kksogtx1TSWgGqDHCeAdug/zh-cn_image_0000002792876690.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B6964403C049214392994DC050CDBE641E041FE1E509A3338AB81C6289C61AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/cdv9nadnQ_OyBlEV_VRcOQ/zh-cn_image_0000002826511309.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DE94101D00BABFC6A8068F9DFAD3AD13B8E43B4898D07BC2D668EC287E14425)
 
 以下示例展示了滚动容器在开始滚动时收起键盘的场景。[List](../harmonyos-references/ts-container-list.md)开始滚动时，调用[clearFocus](../harmonyos-references/arkts-apis-uicontext-focuscontroller.md#clearfocus12)方法清理焦点，焦点转移到页面根容器节点，页面根容器节点不需要软键盘，从而收起软键盘。
 
@@ -360,7 +360,7 @@ struct ListScrollClearFocus {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/U5yzffM4T8-_JVNJuiwJ5g/zh-cn_image_0000002821836595.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A724ED4EFEED8D83636B9084BC2993B6E8B4AAA832DD58142BACD2D8FDB4D7E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/D2ntIi6jRR2vOUsModM3zQ/zh-cn_image_0000002798151314.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=70E638102C970F6DBFD7CD8C8AD0B25DDCF964C30DF6CDBE32B4832164936AC8)
 
 ## 常见问题
 
@@ -409,7 +409,7 @@ struct EmptyCustomKeyboard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/w-tkdOYnTu2o3MyZ7B6tyQ/zh-cn_image_0000002821756597.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9939AA32AAF71946575375DF90070AC03D97967B2B12C4E1183051896C6A8852)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/vCDdCZq5TTC-j6OIUjRQfA/zh-cn_image_0000002797991384.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89832B7342DBBD1379B54FB38B2D3DBCCA28FC3CD6399CB4E8D99EE11094142)
 
 ### 点击发送按钮后不收起键盘
 
@@ -451,4 +451,4 @@ struct KeepEditableStateOnSubmit {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/NBH50yheR-6ck-MPNMdXaw/zh-cn_image_0000002793036660.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=653678AE1C65B3ED8E782AD0260DF2084477DB07F4E98C6EF2E883F791E53FBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/I15n_rXaS3O8wfzXur74sQ/zh-cn_image_0000002826631255.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091915Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9C45221520FEC8D986437C563D6D8D0D4BC2CED953C69C4DC6FC465D1F8CB82)

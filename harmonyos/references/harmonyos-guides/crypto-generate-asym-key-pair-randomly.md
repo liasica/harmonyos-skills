@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 随机生成非对称密钥对(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 随机生成非对称密钥对(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:28+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:f8e05712cebbc911299987c9289d99944cc210f947c10887af53fff9bdf2995f
+scraped_at: 2026-12-01T17:19:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:210ee744f5b6a86097c4f2442614a2274f27327518988ab74cda39ea7cd2e5c3
 ---
 
 以RSA和SM2为例，随机生成非对称密钥对（KeyPair），并获得二进制数据。
@@ -28,12 +28,12 @@ content_hash: sha256:f8e05712cebbc911299987c9289d99944cc210f947c10887af53fff9bdf
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { BusinessError } from '@kit.BasicServicesKit';
 
-  function generateAsyKey() {
-    // 创建一个AsyKeyGenerator实例
-    let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024|PRIMES_2');
-    // 使用密钥生成器随机生成非对称密钥对
-    let keyGenPromise = rsaGenerator.generateKeyPair();
-    keyGenPromise.then(keyPair => {
+  async function generateAsyKey() {
+    try {
+      // 创建一个AsyKeyGenerator实例
+      let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024|PRIMES_2');
+      // 使用密钥生成器随机生成非对称密钥对
+      let keyPair = await rsaGenerator.generateKeyPair();
       let pubKey = keyPair.pubKey;
       let priKey = keyPair.priKey;
       // 获取非对称密钥对的二进制数据
@@ -41,15 +41,18 @@ content_hash: sha256:f8e05712cebbc911299987c9289d99944cc210f947c10887af53fff9bdf
       let skBlob = priKey.getEncoded();
       console.info('pk bin data: ' + pkBlob.data);
       console.info('sk bin data: ' + skBlob.data);
-    }).catch((error: BusinessError) => {
-      console.error(`generateAsyKey failed: errCode: ${error.code}, message: ${error.message}`);
-    });
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
+      console.error(`generateAsyKey failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
+    }
   }
   ```
 * 同步返回结果（调用方法[generateKeyPairSync](../harmonyos-references/js-apis-cryptoframework.md#generatekeypairsync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateAsyKeySync() {
     // 创建一个AsyKeyGenerator实例
@@ -67,9 +70,12 @@ content_hash: sha256:f8e05712cebbc911299987c9289d99944cc210f947c10887af53fff9bdf
         console.info('sk bin data: ' + skBlob.data);
       } else {
         console.error('[Sync]: get key pair result: fail!');
+        // ...
       }
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -90,12 +96,12 @@ content_hash: sha256:f8e05712cebbc911299987c9289d99944cc210f947c10887af53fff9bdf
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { BusinessError } from '@kit.BasicServicesKit';
 
-  function generateSM2Key() {
-    // 创建一个AsyKeyGenerator实例
-    let sm2Generator = cryptoFramework.createAsyKeyGenerator('SM2_256');
-    // 使用密钥生成器随机生成非对称密钥对
-    let keyGenPromise = sm2Generator.generateKeyPair();
-    keyGenPromise.then(keyPair => {
+  async function generateSM2Key() {
+    try {
+      // 创建一个AsyKeyGenerator实例
+      let sm2Generator = cryptoFramework.createAsyKeyGenerator('SM2_256');
+      // 使用密钥生成器随机生成非对称密钥对
+      let keyPair = await sm2Generator.generateKeyPair();
       let pubKey = keyPair.pubKey;
       let priKey = keyPair.priKey;
       // 获取非对称密钥对的二进制数据
@@ -103,15 +109,18 @@ content_hash: sha256:f8e05712cebbc911299987c9289d99944cc210f947c10887af53fff9bdf
       let skBlob = priKey.getEncoded();
       console.info('pk bin data: ' + pkBlob.data);
       console.info('sk bin data: ' + skBlob.data);
-    }).catch((error: BusinessError) => {
-      console.error(`generateSM2Key failed: errCode: ${error.code}, message: ${error.message}`);
-    });
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
+      console.error(`generateSM2Key failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
+    }
   }
   ```
 * 同步返回结果（调用方法[generateKeyPairSync](../harmonyos-references/js-apis-cryptoframework.md#generatekeypairsync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateSM2KeySync() {
     // 创建一个AsyKeyGenerator实例
@@ -129,9 +138,12 @@ content_hash: sha256:f8e05712cebbc911299987c9289d99944cc210f947c10887af53fff9bdf
         console.info('sk bin data: ' + skBlob.data);
       } else {
         console.error('[Sync]: get key pair result: fail!');
+        // ...
       }
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

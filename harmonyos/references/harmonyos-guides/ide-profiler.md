@@ -3,27 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler
 title: DevEco Profiler调优工具简介
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > DevEco Profiler调优工具简介
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:44+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:10b1e62ffad3f674b73d536ebf493c29393818b3337491cf1f20c79f7cd875fb
+scraped_at: 2026-12-01T17:21:23+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4747ee50bc2a980daa052cb898a8e45c613c3989612c65c4572a0e23164630fc
 ---
 
 为了帮助开发者更高效地进行性能问题的分析，DevEco Studio提供了场景化调优工具DevEco Profiler，希望为开发者带来高效、直通代码行的调优体验。开发者可以使用DevEco Profiler完成不同应用模型和场景下的完整性能数据采集，通过简单的工具操作即可完成数据采集，这些数据将帮助开发者洞悉应用在相应场景下的运行细节。
 
 工具整体设计遵循了Top-Down的设计理念和数据展示范式。被采集的数据经由工具分析，会由浅到深的以一条条泳道的形式直观地呈现到界面上，DevEco Profiler提供深入具体函数运行热点、CPU调度细节的分析能力，帮助用户搭建HarmonyOS应用性能模型。
-
-**说明** 
-
-* DevEco Profiler工具支持[使用USB连接方式](ide-run-device.md#section171436512424)或[使用无线连接方式](ide-run-device.md#section9315596477)的真机设备进行调优分析，不支持模拟器调优。
-* macOS 12及以上系统版本支持使用DevEco Profiler工具。
-
-您可以通过如下三种方式打开Profiler：
-
-* 在DevEco Studio顶部菜单栏中选择“View -> Tool Windows -> Profiler”。
-* 在DevEco Studio底部/左侧的工具栏中单击“Profiler”。
-* 使用“Ctrl+Shift+A”（macOS中为双击“Shift”）打开搜索功能，搜索“Profiler”。
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/iYvCoc1LSJurjTtxXmDWBQ/zh-cn_image_0000002779567416.png?HW-CC-KV=V1&HW-CC-Date=20261128T023444Z&HW-CC-Expire=31536000000&HW-CC-Sign=C35F09E9A8F0F01C54926D4BE76E66AA62BAB9EDBC8930634C1E263F5021730F "点击放大")
 
 * **[界面布局](ide-profiler-layout.md)**
 * **[会话区](ide-profiler-session.md)**

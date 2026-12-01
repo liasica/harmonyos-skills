@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-cli-faq
-title: 常见问题
-breadcrumb: 指南 > DevEco CLI > 常见问题
+title: DevEco CLI常见问题
+breadcrumb: 指南 > DevEco CLI > DevEco CLI常见问题
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:35:01+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:48239405128cfda0469f5e4237ce823e02ca14857f3340c8f4a6f6b061a8e260
+scraped_at: 2026-12-01T17:21:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8b1055e6b18c8dffe0561b7fc2cebfa5c14c895fed8d2e532b1f066ab98cee62
 ---
 
 ## 在鸿蒙电脑执行DevEco CLI命令时，提示"Signal 5（core dumped）"
@@ -14,7 +14,7 @@ content_hash: sha256:48239405128cfda0469f5e4237ce823e02ca14857f3340c8f4a6f6b061a
 
 DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/r53gg4TBT6q9MvthspvfCg/zh-cn_image_0000002779566638.png?HW-CC-KV=V1&HW-CC-Date=20261128T023501Z&HW-CC-Expire=31536000000&HW-CC-Sign=472106C83BBC2935B4C997D930879DC88200A938D73AF236D33AED421B8A7F9E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/GnKtG7sTRVe1AnCMVC6uPA/zh-cn_image_0000002821822649.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=30139014832014DCB1B102306139995006BE34ED717F791BCBAF788C176C0D4C "点击放大")
 
 **可能原因**
 
@@ -30,7 +30,7 @@ DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
 执行安装命令或检验环境搭建等命令时，提示没有node权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/BG3E4mRiST2tn78ID7PsOg/zh-cn_image_0000002808886303.png?HW-CC-KV=V1&HW-CC-Date=20261128T023501Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E5BC9906933B5D4A831D329278600447D299A7931D6C19A9396A834F62CD568)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ByrlZJwiT36lDlabSql7rg/zh-cn_image_0000002793022708.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6EC1356C39B0CE92673EE82D58FC06DF2D37C76744D2C9E184EF957134C87D7)
 
 **可能原因**
 
@@ -50,7 +50,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 在鸿蒙电脑上执行npm install -g @deveco/deveco-cli@stable命令安装DevEco CLI时，有报错提示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/acDFcytbRT21AkhhBrNNWA/zh-cn_image_0000002808766217.png?HW-CC-KV=V1&HW-CC-Date=20261128T023501Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B4286B81DAEA7D9F22B0DBAC94B65509AFFE55E9193B41619F02CCEDC31CE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/GpO0Fb-XSUqWyKB5YlnoDQ/zh-cn_image_0000002793022710.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8A35BFCC8200486B90FD19FA30FEDB5764DCBD0CCAFD76CC9C8F815BEB9999)
 
 **可能原因**
 

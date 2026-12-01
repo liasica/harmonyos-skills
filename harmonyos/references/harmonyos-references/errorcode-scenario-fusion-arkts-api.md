@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS API错误码
 breadcrumb: API参考 > 应用服务 > Scenario Fusion Kit（融合场景服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4823643a19787f1d1be34ceccf55256662b3b79c5f202b2cf40d84b2969eb8a8
+scraped_at: 2026-12-01T17:26:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f9ea7cf0a60e4279b9535f0274e56f2798125d800c0a62c6e0ff69b5a139bf8a
 ---
 
 **说明** 
@@ -34,15 +34,13 @@ Invalid service account id.
 
 **可能原因**
 
-1.传入的服务号ID不正确或已失效。
-
-2.服务号状态为已冻结。
+1. 传入的服务号ID不正确或已失效。
+2. 服务号状态为已冻结。
 
 **处理步骤**
 
-1.确认传入的服务号ID是否正确。
-
-2.确认服务号是否为生效状态，可在[我的华为服务号](https://developer.huawei.com/consumer/cn/console/service/FastService/service/1063)查看。
+1. 确认传入的服务号ID是否正确。
+2. 确认服务号是否为生效状态，可在[我的华为服务号](https://developer.huawei.com/consumer/cn/console/service/FastService/service/1063)查看服务号状态，根据异常原因和操作指引，恢复正常服务。
 
 ## 1009601002 用户未登录华为账号
 
@@ -74,15 +72,13 @@ Request server failed.
 
 **可能原因**
 
-1.传入非法参数。
-
-2.服务号云系统出现问题。
+1. 传入非法参数。
+2. 服务号云系统出现问题。
 
 **处理步骤**
 
-1.确认传入的[FollowComponentParams](scenario-fusion-atomicservice.md#followcomponentparams)参数是否合法。
-
-2.尝试重试操作或请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
+1. 确认传入的[FollowComponentParams](scenario-fusion-atomicservice.md#followcomponentparams)参数是否合法。
+2. 尝试重试操作或请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
 
 ## 1009601004 网络连接失败
 

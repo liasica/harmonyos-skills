@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-digit
 title: 数字人民币支付场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 数字人民币支付场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:33+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:68c8ee06d06dba0402c2c68b6090723c49c9e9613657647091ce3dd3ac518c7c
+scraped_at: 2026-12-01T17:20:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:76524ec5c3ee87a148bb3120298eb0aa955fb8b9e3d3f9c415ec20ddc6c182fa
 ---
 
 **说明** 
@@ -23,7 +23,7 @@ content_hash: sha256:68c8ee06d06dba0402c2c68b6090723c49c9e9613657647091ce3dd3ac5
 
 数字人民币收银台展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/7SBtiR33SgKRYJJtrXBnqQ/zh-cn_image_0000002792878214.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8E71105233BF562C30548A8152289B164F7E15A720D5BFA5DACF1F7BD2AFC43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/4YsjCwZIRSq3ifTkQYiaTw/zh-cn_image_0000002798152852.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=A09C32233D9E4EE83FB9C508BA20D66D1B4C0A514DB51A301E887BE887F13A08)
 
 ## 接入流程
 
@@ -38,7 +38,7 @@ content_hash: sha256:68c8ee06d06dba0402c2c68b6090723c49c9e9613657647091ce3dd3ac5
 
 开发者接入数字人民币支付服务，可以快速实现应用的数字人民币支付能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YCByiOYoSISriX10AQpWOw/zh-cn_image_0000002821838121.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=03B803CDD19E890061F72975D950D8937D973B38969D7ACB2791D7420EF25BAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/B0gQ-1x3RVGu4SBVk8gzbw/zh-cn_image_0000002797992924.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE5F0D0C41AD61B0AC03FE63DAA6185441AA6FB332996BBDF3A6A0D844C6CC8)
 
 1. 商户客户端请求商户服务器创建商品订单。
 2. 商户服务器按照商户模式（运营机构商户或受理服务机构商户）调用运营机构或受理服务机构提供的下单接口到数字人民币服务端下单，接口详情请参照商户合作的[运营机构或受理服务机构提供的开发指引](payment-faq-27.md)。
@@ -55,7 +55,7 @@ content_hash: sha256:68c8ee06d06dba0402c2c68b6090723c49c9e9613657647091ce3dd3ac5
 
 ## 接口说明
 
-接口返回值返回形式为Promise。具体API说明详见[接口文档](../harmonyos-references/payment-ecnypaymentservice.md)。
+接口返回值返回形式为Promise。具体API说明详见[API参考](../harmonyos-references/payment-ecnypaymentservice.md)。
 
 | 接口名 | 描述 |
 | --- | --- |

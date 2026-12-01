@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 多网状态监听
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网并发） > 多网状态监听
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:7061704fc9fe445c28b8d5a2daf818b1b5910e1e042651be78940c7e6940e7b1
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8980cdea51278d63e1d260eae1de2ce4ef3a2d722a3c0a436cab76f733332936
 ---
 
 ## 场景介绍
@@ -41,8 +41,10 @@ content_hash: sha256:7061704fc9fe445c28b8d5a2daf818b1b5910e1e042651be78940c7e694
        console.info('on multiPathStateChange pathState:', data.pathState);
        console.info('on multiPathStateChange pathType:', data.pathType);
      });
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```
 3. 当应用业务流程结束和应用退出时，取消订阅多网状态变化信息。
@@ -50,7 +52,9 @@ content_hash: sha256:7061704fc9fe445c28b8d5a2daf818b1b5910e1e042651be78940c7e694
    ```typescript
    try {
      netHandover.off('multiPathStateChange');
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```

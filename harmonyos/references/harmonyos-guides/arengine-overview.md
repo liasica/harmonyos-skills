@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-over
 title: AR Engine简介
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > AR Engine简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:08+08:00
+scraped_at: 2026-12-01T17:20:19+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:18836de5ab434d9644be4116180c46a3dcb3abe9eee3e53ebbf3d9c517d770a5
+content_hash: sha256:3d43ae5b3f858796928aa861bd62eef15f56ade01ae22e181a71ac8c39df13bd
 ---
 
 AR Engine（AR引擎服务）是一个用于在HarmonyOS上构建增强现实应用的引擎，提供了运动跟踪、环境跟踪等空间计算能力。
@@ -50,7 +50,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图1** 重力对齐世界坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/8lYd0fmvSIiEyO6bGz1qkA/zh-cn_image_0000002792877696.png?HW-CC-KV=V1&HW-CC-Date=20261121T011042Z&HW-CC-Expire=31536000000&HW-CC-Sign=27F1B7209BF6FA5F407E5BDB010D869A1D6FD3A002A6338823F216C1376753CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/jgke_M8BSEGwhp5ek4fKvQ/zh-cn_image_0000002826512329.png?HW-CC-KV=V1&HW-CC-Date=20261201T092019Z&HW-CC-Expire=31536000000&HW-CC-Sign=B184F82569A0E9D2BF6C77D03F14D719737B372A5BBB8F1B7F663ED86845076E)
 
 ### AR Engine重力对齐北向坐标系
 
@@ -62,7 +62,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图2** 重力对齐北向坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/HF-l06c-Tcm5JYdxMVSk5w/zh-cn_image_0000002821837603.png?HW-CC-KV=V1&HW-CC-Date=20261121T011042Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1AB9FE0A3DBD26783022978EBBADAA1AEE9AEAA4AE47DBB4BA4AB42340A23D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/zt84touxTlqgr-NCcEXYjg/zh-cn_image_0000002798152332.png?HW-CC-KV=V1&HW-CC-Date=20261201T092019Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFF5515E00E15528AC77B14F1579FE7F86226F34DDC09A358FBD4E549CAC59F8)
 
 ### AGP世界坐标系
 
@@ -73,7 +73,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图3** AGP世界坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/88CWJmqvTiqfM0nM0Wc4Jw/zh-cn_image_0000002821757605.png?HW-CC-KV=V1&HW-CC-Date=20261121T011042Z&HW-CC-Expire=31536000000&HW-CC-Sign=76F3BCD015EF63BFF9E926C6F7BA74BEF0BAEF7FA923460EB0B2B7AD9BD3FF33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/aMXzHkpgQ3237R-SFk1fxg/zh-cn_image_0000002797992404.png?HW-CC-KV=V1&HW-CC-Date=20261201T092019Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E8E1A18421178D1F4DFA8122A208A7E9359C0EFDBAA42A2AFBA8CE4D5508137)
 
 ## 约束与限制
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 形状裁剪
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 形状裁剪
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:02+08:00
+scraped_at: 2026-12-01T17:22:31+08:00
 doc_updated_at: 2026-09-20
-content_hash: sha256:d8fb23ec9195dfcf76dc24864b9fb5943ecb6043e7da8504a7cec43856c08766
+content_hash: sha256:d7ee0f88fa63053427bfa2efb2677331e7d02817027b9f76dd331b2a872dab94
 ---
 
 用于对组件进行裁剪、遮罩处理。
@@ -518,7 +518,7 @@ struct ClipAndMaskExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/T0mxRFq3S2ezeY0hvfv7aA/zh-cn_image_0000002793038696.png?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=493EAAD0AF2E6E88EEBA15178F30220BBF520824211A341290B4069F55375286)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/HXjZWdq6QHK78NdH_bKKnw/zh-cn_image_0000002826633307.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=39FA0C21DA1D2471A0C072F73ED1A1F9FA63CF17A659E3514B395D2584E3527C)
 
 ### 示例2（实现组件遮罩）
 
@@ -587,4 +587,4 @@ struct ProgressMaskExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/7yLVleLVRaW7SldJNvtOiw/zh-cn_image_0000002792878726.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C857B60677EDC6DACCED14702E47A769586A311252838DCBFFD33BAE549B82E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/jLyyjIV9TKOvdu0EmHj35w/zh-cn_image_0000002826513367.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=53095E3397EFBD9906A66F2D7EFFA7A3CC507ABB7325DFF0BBDFDCBA2E4AB1EF)

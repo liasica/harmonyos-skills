@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-erms
 title: 生态查询服务
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 生态查询服务
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:18+08:00
+scraped_at: 2026-12-01T17:20:28+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:38f8dcdc2818b77c15319b525cde2bebfc164ae7e4ee63f684bd7f06482ea33d
+content_hash: sha256:4bdd7423de2862cc15e8b993fa5ee8290dbadcfd48a1e95e9f9c000f0ba6ce31
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:38f8dcdc2818b77c15319b525cde2bebfc164ae7e4ee63f684bd7f06482
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Sw4FVUMcT5KD4fmgwgBPCw/zh-cn_image_0000002793037856.png?HW-CC-KV=V1&HW-CC-Date=20261121T011218Z&HW-CC-Expire=31536000000&HW-CC-Sign=A67A56E90E828F689933EC8468A78141B9B79E07116CB83236C522E86E3FD054)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/DV5VpG3fTr6rKRw9xDIxTg/zh-cn_image_0000002826512519.png?HW-CC-KV=V1&HW-CC-Date=20261201T092028Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DE2DB2065B2662ADC19CC48322FAFD2D2F5EB0112ED4C5196AF84FCC16223A7)
 
 1. 用户需要查询应用/元服务自身场景值或者查询广告验签版本。
 2. 应用调用[getSelfSceneCode](../harmonyos-references/store-scenemanager.md#scenemanagergetselfscenecode)接口和[getAdsVerificationVersion](../harmonyos-references/store-scenemanager.md#scenemanagergetadsverificationversion)接口分别获取自身场景值和广告验签版本。

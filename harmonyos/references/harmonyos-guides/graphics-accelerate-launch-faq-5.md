@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: "日志中频繁打印BusinessError: The Worker instance is not running, maybe worker is terminated when PostMessage错误信息，应该如何排查"
 breadcrumb: "指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > Graphics Accelerate Kit常见问题 > 游戏启动加速服务 > 日志中频繁打印BusinessError: The Worker instance is not running, maybe worker is terminated when PostMessage错误信息，应该如何排查"
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:14+08:00
+scraped_at: 2026-12-01T17:20:24+08:00
 doc_updated_at: 2026-05-08
-content_hash: sha256:950b084fc8ae339dcb80158ec5bb0a507e88dd94c640be01b14d67f801be2bc6
+content_hash: sha256:edcbd72dc69015068b23071740f4f3137b88ee8250ae90a8f692e72239689840
 ---
 
 该错误通常是由于Worker线程崩溃或被终止导致。
@@ -16,7 +16,7 @@ content_hash: sha256:950b084fc8ae339dcb80158ec5bb0a507e88dd94c640be01b14d67f801b
 TuanjieMainWorker Error TypeError: undefined is not callable entry|entry|1.0.0|src/main/ets/workers/TuanjieMainWorkerHandler.ts
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/U75hRbOdRZC6d3MLxOjxHw/zh-cn_image_0000002793037804.png?HW-CC-KV=V1&HW-CC-Date=20261121T011047Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AAC62D37320FD24B46E577A13B2C0930DCB920944D9033B088DB14FD0BC8E02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/qSFlQnOHQOGbrbZXTldB_w/zh-cn_image_0000002826632407.png?HW-CC-KV=V1&HW-CC-Date=20261201T092024Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF85504B7B69FBD2E60BA2BCA2170EB1E45E2D12582BF3B9C7E13B866EFAA041)
 
 根据worker.onerror日志排查，确认是否同时存在以下情况：
 

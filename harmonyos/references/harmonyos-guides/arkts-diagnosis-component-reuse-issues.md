@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-diagnos
 title: 组件复用问题诊断分析
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 自定义组件 > 自定义组件复用 > 组件复用问题诊断分析
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:01+08:00
-doc_updated_at: 2026-10-21
-content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f60208d528
+scraped_at: 2026-12-01T17:19:11+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b80720433eb494f5262099d70ec81983ebc22ffda20a6ca1bf5734cfd35829f8
 ---
 
 ## 概述
@@ -27,13 +27,13 @@ content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f6020
 1. 在DevEco Studio中启动AppAnalyzer工具，详细请参见[AppAnalyzer](../best-practices/bpta-performance-detection.md#section135451444171)。
 2. 本文展示的[正反例代码](https://gitcode.com/harmonyos_samples/BestPracticeSnippets/tree/master/ComponentReuse)分别位于positive和negative模块中，检测时需选择相应模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/0bwrVJ8FTJ64wd9ugjbG3A/zh-cn_image_0000002793036190.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=A687CF55FF2DE62D3A4512987B0FC4D7ADA9C20F019ABC34ABFD1EC864CB669C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/CrKvW7eSQS2wSmpeTfcNZA/zh-cn_image_0000002826630783.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3A6B305A7B989535AC658D81DB6D096CB5609D27CA31494D3B391C723114715)
 3. 点击工具“手动性能页面滑动体检”，按照提示进行检测操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/1wRxs2y7THqQsxu24z5Zbg/zh-cn_image_0000002792876222.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E325FC473A6B7F544E7CAB3C1577D1AE570EF9B3FCC89CC298518EB6B4525A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/JBFW4P8nRZS-KAaqSAar6A/zh-cn_image_0000002826510841.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3D59EEC723602B7B3A0813E2779C9F23A8AA403E8299947B1F08DB8DFA45E1)
 4. 通过分析检测结果，结合滑动过程中列表卡片的创建次数，可以分析出当前列表的组件未使用复用或者复用未生效。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yxz0WUsJSiOj2eA3k3SPiw/zh-cn_image_0000002821836127.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB262DCF16163FDD46413CD0D2A4E086AD661255C3EA83141DB3A70FC95FE152)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/VD3d_rsIRp6hPHenfx-ITg/zh-cn_image_0000002798150844.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=456C1C8C1B23CE20CF4000041A6C79080F56E109BCE79EFB75A742E6B7036D00)
 
 以下将介绍几种复用场景问题，通过代码分析和优化建议对组件复用问题进行修复。
 
@@ -43,7 +43,7 @@ content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f6020
 
   ListItem的根组件只有一个，且根组件整体结构组成不变。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/8bWDhuN2QgK0a6jaXBxY-w/zh-cn_image_0000002821756127.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=643BCD3AEDA8E358EC3C67CA6201F5AE8E544A9B95CCE28B46AE8742E883646A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/KNDQv6o5SPSpzGYsHsoDuQ/zh-cn_image_0000002797990912.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=F00341D648036E94DA454E32979B470E1A907B9BD1D3F01AD02E8448245FF25A)
 
   例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部的文本，中部的图片以及底部的发布时间。
 
@@ -100,7 +100,7 @@ content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f6020
 
   **①"总-分式"子组件可变结构**：ListItem的根组件只有一个，且根组件整体结构组成不变，局部子组件进行替换。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/XoqSgOs-RQKRHcFtG1lDZA/zh-cn_image_0000002793036192.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=E30F0585655BAF4D3C65839D9C70C6539FA8BA0031BEE79D5C1FA0ADA20ADE18)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/phUwqrmhT6WOm8Wtt4cmQg/zh-cn_image_0000002826630785.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=9043567BE7AD297AA0E7114869CD56CEDEE71A744FCE8C4A280C4A03E16D65E5)
 
   如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部文本、底部发布时间，根据展示类型不同，中部可展示单张图片、三张图片或视频。
 
@@ -166,7 +166,7 @@ content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f6020
 
   **②分类组合式结构**：ListItem的根组件有多种类型，不同类型的根组件布局组成不同。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/ByJXvjRQSEStKcrqHlVhIw/zh-cn_image_0000002792876224.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=20D53C66F24AFAD49B37273DFC2696BDE97DC915DDDCF28F0349A2C041A61CAD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/GUKQPJpaQ26syuNctYW11g/zh-cn_image_0000002826510843.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=32F3F2178430DB6132FFDE557A87FB606908E2232D3BB6D6F32888D6D7F37ED4)
 
   例如以下示例中，新闻列表的内容列表页，根据展示类型的不同，可分别展示包含单张图片、三张图片、视频的内容NewsContent。
 
@@ -236,7 +236,7 @@ content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f6020
 
   ListItem没有根组件，通过不同子组件相互组合，形成多种布局形态。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/LdDz53xkQTCTehYqr6tlow/zh-cn_image_0000002821836129.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB226CEC8AA78BB1BE546A6C29C01607930B7EA182097B93A81D715534B5A595)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/_Mz3DT4YTEuH8xiieJWkDw/zh-cn_image_0000002798150846.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA886772450CD6BDBEF51B145F77758CAE9C49D0A317129ED7F4A0E8BD820046)
 
   例如以下示例中，ListItem列表项根据type的不同，其子组件包含了顶部文本元素、底部的文本元素，根据展示类型的不同，中间可分别展示单张图片、三张图片、视频。
 
@@ -326,7 +326,7 @@ content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f6020
 
 * **场景一：父组件未使用复用，子组件使用复用**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/EIBAiCeYRh6uE-DslUA1Fw/zh-cn_image_0000002821756129.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E08BFD132A4DFD52C2DA8A582FADBEA102885214CAC0F096E42C887C7C13BFA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/PurHlLr5ReCGs1XZ-TOglQ/zh-cn_image_0000002797990914.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07F2385281EA0CF158346316921651D4408644B0A3A100AD3AB90F0D4D77218)
 
   例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部的文本，中部的图片以及底部的发布时间。
 
@@ -378,7 +378,7 @@ content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f6020
   ```
 * **场景二：复用嵌套**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/evFDp5OzTCiOQLjKLTY9ww/zh-cn_image_0000002793036194.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B07856A192009BE339C6FE95903EC62DDAFB5EC88F0170C255B9AD695F202DD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/eVP7X2ZxSo-Tr5j9cNZ9Nw/zh-cn_image_0000002826630787.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B53A1C76AAD277C62B3FC3C6EDA3B7A6FC857EEFCF861FAA879031DB971F40)
 
   例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部的文本，中部的图片以及底部的发布时间。
 
@@ -442,7 +442,7 @@ content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f6020
   ```
 * **场景三：reuseId分类过粗**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/4Vj_T-ChS6-J-souN-Ahjw/zh-cn_image_0000002792876226.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=431BF6E4A6A7C3648EEF1D4862BA1D861B0CA8B9562DAF266B12B6576DFE8130)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/u_0qofuwR6-vAjd4gbZxjQ/zh-cn_image_0000002826510845.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=F34AB2692DF4C06E92703772BFA6153C34D5D19C0792F3602948CD3804DE2426)
 
   如以下示例中，NewsContent是新闻列表的内容组件，其内部包含三个子组件：顶部文本、底部发布时间，根据展示类型不同，中部可展示单张图片、三张图片或视频。
 
@@ -503,7 +503,7 @@ content_hash: sha256:45a9d18c3581cae690abfc65462e97054c14a8cbbf349298b43608f6020
 
 下图中简单示意了常见的列表效果，显示区域中有三种不同类型的列表项，真实场景中还会有更多类型的列表项，复杂场景可能会多达几十种，此时如果严格按照列表项类型分类，会造成分类过细，滑动时不断有新的类型元素进入可视区，创建新的类型列表项，此时就容易发生滑动卡顿。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vl-ctjPsSpK9Lo-EXXmFbQ/zh-cn_image_0000002821836131.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2097A44B904B5658F468E64F69806DB9B1D686E701A8A95809BFC3630F016C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/6t0xZapnTKC6dHrP6YvrGA/zh-cn_image_0000002798150848.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AE49E7B551D4F9D0593AF615039E4BB5D5BADCD7B7066F7C3F867E77B11B6F0)
 
 例如以下示例中，NewsContent是新闻列表的内容组件，其内部包含多种子组件：顶部文本、底部发布时间，根据展示类型不同，中部可展示文本、单张图片、三张图片、视频等。
 
@@ -609,11 +609,11 @@ struct MiddleTextView {
 
 **典型Trace分析**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/2Dt-pOEsSlmAB-9HzFnkZw/zh-cn_image_0000002821756131.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAFB807AB27E8CED54E5E6DB36B1933F289125EEB06E6C8509B5B0FF6F74B5DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/WUtcYjxmRJGSwphe3Jn20Q/zh-cn_image_0000002797990916.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6D203635E523AA83011094DDE39B140A71A01D9F0277F0D59E0B03C047073E)
 
 上述案例中，BuildRecycle是典型的复用成功回调，此处执行耗时过长造成了应用丢帧，虽然当前操作在帧间，但是长耗时仍然会影响下一帧的执行。通过耗时函数检测，可以定位到具体的耗时方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/4yoRdGG-S6qnIt5adfN8fA/zh-cn_image_0000002793036196.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB199433BE46E1FD0CE53BDA64B11557D21A847E357C46EB7DBA53E08435D589)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/IO-na69vTDmZIOY9XJ5B5Q/zh-cn_image_0000002826630789.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=95D11AA401038343C4CDD0129B31AB3B19191C5E502318A2D62E53E00E72A591)
 
 这个场景下识别到Index文件中有stringify耗时长，此时可迅速定位到问题点，通过逻辑优化或者异步方案进行优化。
 
@@ -623,7 +623,7 @@ struct MiddleTextView {
 
 ### 复用过程刷新耗时长
 
-复用过程的更新与状态管理的标准更新一致，可参考文档：[状态管理最佳实践](../best-practices/bpta-status-management.md)。
+复用过程的更新与状态管理的标准更新一致，可参考文档：[学习UI范式状态管理](../doccenter-capabilities/arkts-state-management.md)。
 
 ## 总结
 

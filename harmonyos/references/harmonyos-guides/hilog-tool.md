@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog-tool
 title: hilogtool
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > hilogtool
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:55+08:00
+scraped_at: 2026-12-01T17:20:04+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:3023d30eb56d56b174f0f43bc6d7a177425276d749334cbae34a9554742cb29c
+content_hash: sha256:07fd9ba3b73a9fcf91a4e38eaf2b7ddf3ea25820abca5cd168a77ea80a8c31d7
 ---
 
 ## 使用场景
@@ -102,19 +102,19 @@ hilogtool parse --input xxx --output xxx --dict xxx
 
 在当前日志所在目录，通过cmd进入shell窗口，在shell窗口直接执行hilogtool parse，即可进行解析操作，如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/2sPSbUMbR0apCLrtMsVrew/zh-cn_image_0000002793037516.png?HW-CC-KV=V1&HW-CC-Date=20261121T011154Z&HW-CC-Expire=31536000000&HW-CC-Sign=034CB2240397ABF365AD091C96F68D50918D946CD336C92857A0A8E0E3DCFAF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/GiL8fDbESY-rj9C-9EIJwQ/zh-cn_image_0000002826632119.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C963B7304F137FEA4C73B45C465543D8839182468F629B302E055C4613023D)
 
 ### 解析指定目录下的hilog文件
 
 hilogtool parse -i D:\09-temp\dict-test -d D:\09-temp\dict-test
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/nZEEyEFWShqHt-vncK4ALQ/zh-cn_image_0000002792877546.png?HW-CC-KV=V1&HW-CC-Date=20261121T011154Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC68410C8AEF8C7BFD39467513BBE2A8223F995604C302CE11C538D410759AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/2R_nRRzgQFu_fSqPzh2NYA/zh-cn_image_0000002826512179.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA4C5B842C15114EBFCB4490518047CB36E3755F1DCDC3D09D7E786C1C09D793)
 
 ### 解析单个hilog文件
 
 hilogtool parse -i D:\09-temp\dict-test\hilog.025.20231020-154659.gz -d D:\09-temp\dict-test
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Hw0C0lnuTzylDXY8FljpGg/zh-cn_image_0000002821837453.png?HW-CC-KV=V1&HW-CC-Date=20261121T011154Z&HW-CC-Expire=31536000000&HW-CC-Sign=07F0B72D76794D28C53471B92EEFDC5654BF8F245583B56D583DF98AC17A349F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Veu6KkRsTHOuHxdLc1bqig/zh-cn_image_0000002798152180.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=9168E2106FB0F7C7635AEFD31553812A30E83CC6773CA92DDF44AC6A6916AA19)
 
 ## 自动化脚本
 
@@ -136,7 +136,7 @@ pause
 
 脚本运行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Kz-BzTMBRyuOxRApIN1PRA/zh-cn_image_0000002821757455.png?HW-CC-KV=V1&HW-CC-Date=20261121T011154Z&HW-CC-Expire=31536000000&HW-CC-Sign=875EDCD4AE6DD951B419857BA92460B574D5747961BD3C27C67217801C891CAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/RJNQJAMoTQ-Kp4ihrmvuvw/zh-cn_image_0000002797992254.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=36650965359ED8C9661B0747DA8476166DB1BCF479D1012125835AD731886BED)
 
 ### mac平台脚本
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-bytecod
 title: 方舟字节码文件格式
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > 方舟字节码 > 方舟字节码文件格式
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:14+08:00
-doc_updated_at: 2026-08-03
-content_hash: sha256:87462b374d49f9e3cf7c4b949396156c5fb2bbcb8d2cb58ab149a025c60870f1
+scraped_at: 2026-12-01T17:19:09+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:347e8e252ed18650719f20aad391561ff4029c08e15e07ff7126f1f16b78b85e
 ---
 
 本文详细介绍了方舟字节码文件的格式，旨在帮助开发者深入理解字节码文件的组成结构，以指导字节码的分析和修改。
@@ -524,7 +524,7 @@ MethodStringLiteralRegionIndex结构的作用是允许通过更紧凑的索引�
 
 ### Literal
 
-描述字节码文件中的字面量，根据字面量值的字节数的不同，有四种编码格式。分别是单字节编码、双字节编码、四字节编码和八字节编码。根据不同数值长度对应相应的编译格式，优化字节码文件大小。
+描述字节码文件中的字面量，根据字面量值的字节数的不同，有四种编码格式。分别是单字节编码、双字节编码、四字节编码和八字节编码。根据不同数值长度对应相应的编码格式，优化字节码文件大小。
 
 * 对齐方式：每种格式都有对应的对齐规则。
 * 格式：

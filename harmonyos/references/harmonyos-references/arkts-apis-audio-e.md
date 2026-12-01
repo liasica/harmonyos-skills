@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Enums
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > @ohos.multimedia.audio (音频管理) > Enums
 category: harmonyos-references
-scraped_at: 2026-11-19T09:53:25+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:60c50425a3ae7e73258167ed7093ea2151e5a59370a94c0fbef039af831deb7e
+scraped_at: 2026-12-01T17:25:08+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:499564121c48fc57dd582ff59b3658c2e3c68e996d2fec77374a4ef87ee4ac91
 ---
 
 **说明** 
@@ -541,7 +541,7 @@ content_hash: sha256:60c50425a3ae7e73258167ed7093ea2151e5a59370a94c0fbef039af831
 | SOURCE\_TYPE\_MIC | 0 | Mic音频源。  **系统能力：** SystemCapability.Multimedia.Audio.Core |
 | SOURCE\_TYPE\_VOICE\_RECOGNITION9+ | 1 | 语音识别源。  **系统能力：** SystemCapability.Multimedia.Audio.Core |
 | SOURCE\_TYPE\_PLAYBACK\_CAPTURE(deprecated) | 2 | 播放音频流（内录）录制音频源。  **系统能力：** SystemCapability.Multimedia.Audio.PlaybackCapture  从API version 10开始支持，从API version 12开始废弃，建议使用[录屏接口AVScreenCapture](capi-avscreencapture.md)替代。 |
-| SOURCE\_TYPE\_VOICE\_COMMUNICATION | 7 | 语音通话场景的音频源。该流类型启动录音时，会触发开启3A算法。  **系统能力：** SystemCapability.Multimedia.Audio.Core |
+| SOURCE\_TYPE\_VOICE\_COMMUNICATION | 7 | 语音通话场景的音频源。  在API版本23之前，单独启动录制不会开启3A算法，需同时使用[StreamUsage](arkts-apis-audio-e.md#streamusage).STREAM\_USAGE\_VOICE\_COMMUNICATION或[StreamUsage](arkts-apis-audio-e.md#streamusage).STREAM\_USAGE\_VIDEO\_COMMUNICATION类型播放才会触发开启3A算法。在API版本23及更高的版本中，单独启动此类型的录制，也会开启3A算法。  **系统能力：** SystemCapability.Multimedia.Audio.Core |
 | SOURCE\_TYPE\_VOICE\_MESSAGE12+ | 10 | 短语音消息的音频源。  **系统能力：** SystemCapability.Multimedia.Audio.Core |
 | SOURCE\_TYPE\_CAMCORDER13+ | 13 | 录像的音频源。  **系统能力：** SystemCapability.Multimedia.Audio.Core |
 | SOURCE\_TYPE\_UNPROCESSED14+ | 14 | 麦克风纯净录音的音频源（系统不做任何算法处理）。  **系统能力：** SystemCapability.Multimedia.Audio.Core |

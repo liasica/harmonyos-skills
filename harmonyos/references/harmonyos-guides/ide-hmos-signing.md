@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-sign
 title: 配置调试签名
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 配置调试签名
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:55+08:00
+scraped_at: 2026-12-01T17:21:35+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:4dacf5ed934a31064c56d6f6815bfa45c4f2dcf3791df5ada9b74c49270ce03b
+content_hash: sha256:13b58a5db71c85583bb9784300ed1a9da9bc67b2dcc31a31010a28135eb25602
 ---
 
 针对开发调试场景，鸿蒙电脑DevEco Studio提供[自动签名](ide-hmos-signing.md#section18815157237)和[手动签名](ide-hmos-signing.md#section297715173233)两种调试签名方式，帮助开发者高效进行应用调试。
@@ -37,7 +37,7 @@ content_hash: sha256:4dacf5ed934a31064c56d6f6815bfa45c4f2dcf3791df5ada9b74c49270
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/MW2NXCoaQ-qKdEiv7Dfocg/zh-cn_image_0000002820721221.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=C140A74E7B273BB64712433EA346F5F396F0BFF81793D5C3D863EEB02FF3F0F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/PYN5OaF_SQ2GomdmirjO_Q/zh-cn_image_0000002820721221.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=36B2BE9C83882CB3297280BDA6A8CAC47A03100FB8AB82E9C4D02BC78E77BE47)
 
    **说明** 
 
@@ -45,12 +45,12 @@ content_hash: sha256:4dacf5ed934a31064c56d6f6815bfa45c4f2dcf3791df5ada9b74c49270
    * 涉及受限权限的应用，上架时，应用市场（AGC）将根据应用的使用场景审核是否可以使用对应的受限权限，如不符合，应用的上架申请将被驳回。在配置ACL权限前，请审视是否符合[受限权限的使用场景](restricted-permissions.md)。当前仅少量符合特殊场景的应用可在通过审批后，使用受限权限，申请方式请见[申请使用受限权限](declare-permissions-in-acl.md)。
 3. 在菜单栏单击**文件 > 项目结构 > ${default} > 签名配置**，点击**Team**下拉框可以切换团队账号，点击**生成签名文件**按钮，即可完成签名。其中，default为产品的名称，与build-profile.json5文件中的[Products](ide-hvigor-build-profile-app.md#section45865492619)中"name"一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/WbFGFvaDRSeMOn1YexbkZA/zh-cn_image_0000002820681217.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=14E78A82EEFB406E8E1709BA02BEA3A4297B880CDBD608ACFCE1E3EFB21CC1B0 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/H-sKXoyvR5KMYby8tmc02g/zh-cn_image_0000002820681217.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E1D70E5F3E3D8B947080F23F6645BC3CF4A470DA13AD75211F1CA9ADDB118DA "点击放大")
 4. 签名完成后如下图所示。
 
    进入工程级build-profile.json5文件，在“signingConfigs”下查看配置成功的签名信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/afADvq3mSJ-qIFJ1ByOfhQ/zh-cn_image_0000002820721225.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA227EFB58D4BD1613D5575659BDF06A206C005D2990B2B45C8F1C508DA38029 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/Zkj8fiHyR92Dy-Laro0Vlw/zh-cn_image_0000002820721225.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=73128868B8FF69D5285AB785BE87B11F38F64B2DE329F365E372FA7B5DF2B213 "点击放大")
 
 ## 手动签名
 
@@ -68,7 +68,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 1. 在菜单栏单击**构建 > 生成密钥和证书请求文件**。
 2. 在生成密钥和证书请求文件界面，可以单击Keystore File后的文件图标选择已有的密钥库文件（存储有密钥的.p12文件）。若本地没有密钥库文件，单击**新建**进行创建。下面以新建密钥库文件为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/LmNh_XPxTvm1VzDQqufwIQ/zh-cn_image_0000002791841282.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=0483D25858F722B3449F763D2743091C002847ECFD4CD435108CDF1C051B55BB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/yizjw7QORQaSz-uAfcGqog/zh-cn_image_0000002791841282.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=73779E7E83469F8654D49888A021762D6DF11FEBF4626DC7F4EECC6D21467F1F "点击放大")
 3. 在**创建密钥存储文件**窗口中，填写密钥库信息后，单击**确认**。
    * **Keystore file(\*.p12)**：填写p12文件名，仅允许包含字母、数字、下划线（\_）、中划线（-）、句号（.）。
    * **Keystore File**: 设置密钥库文件存储路径。
@@ -76,13 +76,13 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    * **Confirm Password**：再次输入密钥库密码。
    * **Key Alias**：密钥的别名信息。请记住该别名，后续签名配置需要使用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/RHQoWPF2RJGFN0u69sUftw/zh-cn_image_0000002820681209.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CCECB7A399DF15E8CB96D834DC3977F76948B1B1939C7FE219F105CFA2DE2C8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/0r2fg5hwQNmAwYzgs4xKYg/zh-cn_image_0000002820681209.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2D3EAE0F94CE2DCFB43D62C49BA7059F22258B0904B41854BD7449F4A7187C1 "点击放大")
 4. 在**生成密钥和证书请求文件**界面，确认信息后点击**生成**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/SvGr5Yj_TtaMf2gJSyHVDw/zh-cn_image_0000002820721217.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=76FB61D4F6FAABB7EFB9C788C69C989BA0C90CD20E7593E65B4D92AE47C1F78E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/KfmkdYT8TReA_Gsy5JshIg/zh-cn_image_0000002820721217.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=255130CCB7147EFDBB838D3F460FA057862A5590AF26EF1278E55BF8F62E741F "点击放大")
 5. 创建CSR文件成功后，可以在存储路径下获取生成的密钥库文件（.p12）、证书请求文件（.csr）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/cGPJa2JGSLCmiA5_xxvd1Q/zh-cn_image_0000002820721219.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FC15F08A7C65B9ED151D8B25C670ECA9DD59561C1BF6BCDE93963FC6FEBFB4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/F1x_i-jXSD6oLmWaBzYWLg/zh-cn_image_0000002820721219.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=167B4D882D04BD16849D1260672CFC02FED8417539B1333F7577EFA5A0B29A78)
 
 ### 申请调试证书
 
@@ -113,7 +113,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/6WOIP3ZJQ4iBRmWO8u0eQA/zh-cn_image_0000002820681221.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=1304FF0112341FD733CBCF36B4952129289A4273255813BAE1E2F6489AC1F13F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/bu_G7tHtQ5SbpsfhL08T7Q/zh-cn_image_0000002820681221.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A6981E4B5CBB3DC92A8BD45B60DB54CD4329FF5F7C589CE0C8411FB2A791A4F)
 2. 使用[申请调试证书](ide-hmos-signing.md#section1723711253433)，在AGC中申请和下载Profile，将生成的Profile保存至本地，供配置签名使用，具体请参考[申请调试Profile](../app/agc-help-debug-profile-0000002248181278.md)。
 
 ### 配置签名信息
@@ -131,5 +131,5 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    * Store file、Profile file、Certpath file三个字段支持配置相对路径，以项目根目录为起点，配置文件所在位置的路径名称。
    * 密钥库文件、密钥库密码、密钥别名、密钥密码、Profile文件、数字证书文件必须配套使用，否则会导致签名失败。若失败请根据报错信息进行修改，再进行签名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/b-GS85ReS9G19NPXc8LXTQ/zh-cn_image_0000002820721215.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=02089F6EFB049E831662B282A2C57934583533EA6D06571592201960B57B6E09 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/3o6KrTowTZS0LPsOO7Uwaw/zh-cn_image_0000002820721215.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=107F5AC20749A4F1DEA5973E88505C02C956A59BE15759FEBE838E418E72F34A "点击放大")
 2. 签名完成后，进入工程级build-profile.json5文件，在“signingConfigs”下查看配置成功的签名信息。

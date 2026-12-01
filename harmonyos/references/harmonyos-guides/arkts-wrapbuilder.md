@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-wrapbui
 title: wrapBuilder：封装全局@Builder
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > wrapBuilder：封装全局@Builder
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:02+08:00
+scraped_at: 2026-12-01T17:19:11+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:93de929a1ca6ecbdfbf653f64fb6ed75c052b920b425f133b4c569e55cbd0279
+content_hash: sha256:2fee7d70c51b8cfbf94146aaafb552b1bbab141c20d48c69742a4f1f5cdd95be
 ---
 
 当在一个struct内使用多个全局@Builder函数实现UI的不同效果时，代码维护将变得非常困难，且页面不够整洁。此时，可以使用[wrapBuilder](../harmonyos-references/ts-universal-wrapbuilder.md)封装全局@Builder。
@@ -106,7 +106,7 @@ struct TestIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/S1bYvUnFT9SAF2SH4r5dyw/zh-cn_image_0000002821756161.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0AA618EFB1A587B9C2094126B8068FD901AD332874241F5C85A4730A19259C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/0iFDS5ykTt-tMVCzfKyAIg/zh-cn_image_0000002797990948.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=95240A44C75F47743A538B28653EABB90302944E459A40A7639036B789A4F311)
 
 ## @Builder方法赋值给变量在UI语法中使用
 
@@ -154,7 +154,7 @@ struct IndexItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/5E1zD67wTKyuospC50OHKg/zh-cn_image_0000002793036226.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=3168355AAC3B6ADFCF5AB5512C3565C2508E4CFB00978EB6181796BCA4A853DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/iVXgZbiKT16l2kGvFTfJRA/zh-cn_image_0000002826630819.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=98C1E666190E070F4CCF21F3A5B3E376C083BD684F30F891C04D0B5098049CC2)
 
 ## @Builder方法赋值给类或者接口的属性
 
@@ -199,7 +199,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zY1bYgCvTmWRxoZ8fkF2qA/zh-cn_image_0000002792876258.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8FE7AE4B2622F2DB23F612E8D2007114F13422995234C36A3BD7ECD6CF270A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/foX4UJjxTjasfaxY-ytiSw/zh-cn_image_0000002826510877.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=E98CD59CBD39B2F69A2EAB1EA2C8399A41D193B5F1221B6E545DF969B7596AF4)
 
 ## 引用传递
 
@@ -243,7 +243,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/A2DLmExmSVWcjsFOV9lh2g/zh-cn_image_0000002821836163.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=35CD8C8142ED637CF87283A3DB243DCB2C36A87DCC0FD55E0DD31457E14CCFA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/MyXswWPcTfKQ7lhC4JiIfA/zh-cn_image_0000002798150880.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4B093B20B3BFC9F2AA85C7817914FAEBE0C215F9E3DC4F1D79BAEFE5FE9CC85)
 
 ## 常见问题
 
@@ -295,4 +295,4 @@ struct TestBuilderIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/zVAKltK8S6ufT2eJTm248A/zh-cn_image_0000002821756163.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=24708E46B3C95C023C092CC24EA72D88FDE7F65B85733342878AA2AD9ED1D0C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/uAHfM8JoTvGSVq5tFBHMDw/zh-cn_image_0000002797990950.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74DB478EE0A99846F2B19868A02D0AC0B6C1700F4CAB217F3B8EB186BAB6AD5)

@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/client-server
 title: 客户端和服务端交互流程
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > 客户端和服务端交互流程
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:20+08:00
+scraped_at: 2026-12-01T17:19:29+08:00
 doc_updated_at: 2026-04-30
-content_hash: sha256:1fb51cd7ef8c8f53964e4a5a97e37a7d4b405ec7623a874cf85461dc11307b01
+content_hash: sha256:adadbb223975c35c9754335d7d235c2409081b0c31002d2aab13b40ce5024e3b
 ---
 
 [OE](content-embed-kit-terminology.md#oe)框架采用ExtensionAbility机制进行扩展，主要架构元素包括：[OE Extension](content-embed-kit-terminology.md#oe-extension)和[OE SA](content-embed-kit-terminology.md#oe-sa)。外部依赖元素包括：[AMS](content-embed-kit-terminology.md#ams)和[BMS](content-embed-kit-terminology.md#bms)。
 
 以下是OE客户端和服务端交互流程：客户端依赖服务端的OE Extension执行文档的嵌入与编辑操作；服务端则负责OE Extension的统一注册与管理。在运行时，服务端依据客户端请求，**动态启动**相应的OE Extension实例，以响应文档处理需求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/i9b9d_pNTICpsZZ_hAN3wg/zh-cn_image_0000002821837105.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1DD8A44CE6C251DDCCA358ED9B98F8CC23C6DDCA3A82BD9BA67C5E1DDCD7DCA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/DDL3gzH6TL2fGxPe1TyStw/zh-cn_image_0000002798151830.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE1715399E449E19FBE990EABA43D7376053585A608AD153496AFABF9E0C9008)
 
 下图为应用间内容嵌入与协同编辑开发时序图。
 
 客户端和服务端开发步骤详见：[客户端应用开发](content-embed-client-guidelines.md)和[服务端应用开发](content-embed-server-guidelines.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/iY1beSZBTXufJs8Aryk3jQ/zh-cn_image_0000002821757107.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=0064364ED4CEBAC88F676A16630F96E5D7FEEC8549E64A0782604B47F1D5349F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/rzNYpUmCSVqvVW-7-hhJag/zh-cn_image_0000002797991898.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C791B16B9C7EB15EB3BC2BC5D45C6E4278A2A5A775807D38223F162A78F017)
 
 1. 创建[OE文档](content-embed-kit-terminology.md#oe文档)：客户端创建OE文档有三种方式：基于[OEID](content-embed-kit-terminology.md#oeid)创建OE文档，基于文件创建OE文档，基于[OE格式文件](content-embed-kit-terminology.md#oe格式文件)加载OE文档。
 2. 创建[客户端OE对象](content-embed-kit-terminology.md#客户端oe对象)：客户端基于OE文档创建客户端OE对象，实现OE文档与客户端OE对象的关联，并用于与服务端通信。创建客户端OE对象完成后需注册该对象回调以响应OE服务端通知。

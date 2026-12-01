@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/file-persistp
 title: 授权持久化
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 用户文件 > 选择与保存用户文件 > 授权持久化
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:26+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:073de136bbecb138020c47e7ba4e97e0967c7edc5cc30a9b784e1d30946c7138
+scraped_at: 2026-12-01T17:19:31+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c68fd84fbfad520f1311de02a70f3c054edf3ad4306af2aa690b5c0df0a1780d
 ---
 
 ## 场景介绍
@@ -230,3 +230,15 @@ export async function activatePermissionExample(context: common.UIAbilityContext
 | 属性名称 | 含义 | 数据类型 | 是否可缺省 |
 | --- | --- | --- | --- |
 | name | 标识元信息名称，固定值为ohos.fileshare.supportPreservePersistentPermission。 | 字符串 | 该标签不可缺省。 |
+
+## 外接存储介质授权保留机制
+
+从API版本26.0.1开始，新增外接存储介质授权保留机制。
+
+当外接存储介质（如U盘、TF卡等）被拔出时，系统会清除该介质下所有的临时授权，并保留该介质下所有已持久化的授权记录。当同一介质再次插入时，系统自动恢复该介质下已保留的持久化授权至可用状态，无需用户重新授权。
+
+持久化授权记录的保留期限为 **30天**。当外接存储介质超过30天未再次插入，其对应的持久化授权记录将在任意外接介质插入时自动清理。
+
+**说明** 
+
+授权记录的30天保留期限基于系统时间计算。若系统时间被调整，保留期限的到期判断将以调整后的系统时间为准，可能导致授权记录提前清理或保留时间延长。

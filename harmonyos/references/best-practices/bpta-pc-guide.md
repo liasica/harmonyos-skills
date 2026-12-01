@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pc-guide
 title: 电脑应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 电脑 > 电脑应用开发
 category: best-practices
-scraped_at: 2026-11-24T12:47:49+08:00
+scraped_at: 2026-12-01T17:27:04+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:517754aa76ebb5026089d915d9375bb94ec7b2006b0d4b517935d4541fd1613f
+content_hash: sha256:f77618b286e97397b21f8ff605f6c29c1be44592d9eb7365a5cd32e73bd205f0
 ---
 
 ## 概述
@@ -210,10 +210,10 @@ content_hash: sha256:517754aa76ebb5026089d915d9375bb94ec7b2006b0d4b517935d4541fd
 
 * 若应用支持横屏，将以固定大小的横屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为1:1）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/I9mQxlfFSjeTEZOpzl4FPQ/zh-cn_image_0000002789073566.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2B82505BEC7F033ED8940F1B0BCE0EA4A485540F17751D9053C680D2F06495F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/P9fo1wj0Tvmg28ypidfDfg/zh-cn_image_0000002789073566.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBF4092D7D38060FAE652C83CC94F5B316E7E2FB2C67FC97440CD1938F61D0A)
 * 若应用仅支持竖屏，则以固定大小的竖屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为9:18）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Ko6bGfUwR-K3KHFpCvsgcw/zh-cn_image_0000002818072977.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=85BDAD433351D4CD84C578D932FB7607B032FEFABC0C002A8935F35319E43EFE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/kFfVCOo3RaayxJiOFRAxbg/zh-cn_image_0000002818072977.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=B867B81F4931405982BF76D5FDF848932FB9A401A03333BA4F127D260B69BA29)
 
 **说明** 
 
@@ -245,13 +245,13 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
 应用安装后，可进入设置->显示和亮度->应用显示布局，将应用显示比例调整为原始比例，即可退出兼容模式，方便开发者调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/nSsMpEykTUWBmY4x0P8Bpg/zh-cn_image_0000002788913636.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=172528F0607F35FE3D8C7C18EB04FB701D62963E96B4EFF2918A9CFBFD6D78FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Jzjm6dTvSFqox6d4hFk6OA/zh-cn_image_0000002788913636.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=51AF7674AE76ED0F9B45AA8FF2755559A5B797036BE9B8679E576D9DC4614DE6)
 
 ### 兼容运行上架配置
 
 应用上架时，在基本信息中勾选“兼容分发到PC/2in1的AppGallery”选项，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8nTU_qFDSayhxGPsuhA1Dw/zh-cn_image_0000002817953051.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A204819FF36DA9952B0F7E643E9C4AECE48C18AC16281448B36C9D2991B3076C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/OSyvbpDEQOm4ReYkoD03RQ/zh-cn_image_0000002817953051.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=F16A2A1797146F26481DE301D9470E17E2A56827B222D07F3B77581941035CEC)
 
 **说明** 
 
@@ -283,7 +283,7 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
   由于手机与电脑操作方式存在差异，部分页面未提供返回按钮：手机端可通过屏幕边缘向内滑动返回上一页，电脑端无该手势操作。为此电脑系统在应用窗口界面增设返回键，模拟边缘侧滑返回的交互效果，效果如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/IYuU4Op1QqCoulB4-8abfw/zh-cn_image_0000002789073568.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDE9A2186E03ADD3062294E3EF01C930C7659A1C969E7206D4C5623B9D7006EB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/yYhJN08HQoGaE0uOiI803w/zh-cn_image_0000002789073568.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA41CAC8A076E547479411C88BF423139DFAA7B715F3DF1FEB8EE3C343010BFB)
 * 安全键盘的差异
 
   电脑设备自带物理键盘，在安全登录场景中，若应用基于私有安全键盘SDK开发，用户通过物理键盘输入密码时，可能出现密码明文显示、无法输入、输入后无法提交等问题。对于上述情况，建议采用如下方案进行优化。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-app
 title: 性能体验设计
 breadcrumb: 最佳实践 > 性能 > 性能体验设计
 category: best-practices
-scraped_at: 2026-11-24T12:47:51+08:00
+scraped_at: 2026-12-01T17:27:06+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:b21804e47ea29a2a02a4f9568670f796ec632ef5c951089ed7caf4d6a68f2e18
+content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c57beb
 ---
 
 ## 概述
@@ -31,7 +31,7 @@ content_hash: sha256:b21804e47ea29a2a02a4f9568670f796ec632ef5c951089ed7caf4d6a68
 通过这些设计流程，不仅能提高用户满意度和忠诚度，还能降低应用风险，提升用户好感，增强市场竞争力。接下来，将首先介绍用户感知的整体指标和测评方法，然后分别阐述交互流畅体验和视觉流畅体验的设计原则及评价指标。
 
 **图1** 感知流畅性示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1Iz7kOe3RK2pKBec658ePw/zh-cn_image_0000002194011640.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D3FC2C46238FC10762060FB519E63E8DD9BF6BE5BFFC412EFB4408F817F5E22 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Ne0KYljVQTuzyWvJJaqSCA/zh-cn_image_0000002194011640.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=97CCAD9875362961233CDD8E904326782BA4ADCFDEF52062310FD17B79C4E61D "点击放大")
 
 ## 用户体验设计
 
@@ -84,7 +84,7 @@ content_hash: sha256:b21804e47ea29a2a02a4f9568670f796ec632ef5c951089ed7caf4d6a68
 根据完成时延进行评测并优化，优化前后对比图如下所示。
 
 **图2** 应用启动优化前后对比图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ixgIon8RSCS3Z2GyI4LKmg/zh-cn_image_0000002193852052.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E92F2858154C417DC3E307038E3549BF1E1EB6DEE29CB431A87CC67B8609BD31 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HwF-n4QVTTOpEspmjTKy9A/zh-cn_image_0000002193852052.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7797C1A139BB8F9527F85F73F06FBD0918AD1EA118FB82044300221D39A1DD1 "点击放大")
 
 ## 交互流畅体验设计
 
@@ -207,7 +207,7 @@ content_hash: sha256:b21804e47ea29a2a02a4f9568670f796ec632ef5c951089ed7caf4d6a68
 根据最大连续丢帧数的评测指标进行优化，优化前后对比图如下所示。
 
 **图3** 最大连续丢帧数优化前后对比图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/3hlVzNenR5qpmEDidPb33Q/zh-cn_image_0000002194011636.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=66D221028CE16603E58BC5C6FEE56EE90BB60EA4146ED0985E0ABC138405949A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/dzKdnuT5REisb6kvD_fY6w/zh-cn_image_0000002194011636.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=324E763AB37BED039E106DF69D214484FD8743D0D58A3078E2588D8D6FE7F665 "点击放大")
 
 ## 总结
 

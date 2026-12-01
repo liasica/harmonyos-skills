@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/preview-openf
 title: 文件打开加速（C/C++）
 breadcrumb: 指南 > 应用服务 > Preview Kit（文件预览服务） > 文件打开加速（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:23:26+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:1ea3c7b465e3e6bfbd36d4a7714d3810487fd66fc5e5759c093366de65363949
+scraped_at: 2026-12-01T17:20:45+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3267f81a43d11b59154e739366884d8916b49d02c43f2d1228aedd5295d7183b
 ---
 
 从5.0.3(15)版本开始，新增文件打开加速功能。提供注册和取消注册接口，应用可以注册一系列回调，文件打开加速服务通过调用回调接口向应用推荐文件进行预加载动作。
@@ -65,7 +65,7 @@ content_hash: sha256:1ea3c7b465e3e6bfbd36d4a7714d3810487fd66fc5e5759c093366de653
      {
        "name": "ohos.permission.PRELOAD_FILE"
      }
-   ],
+   ]
    ```
 2. 添加对应的头文件。
 

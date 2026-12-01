@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 设置自定义节点跨语言属性
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义节点 > 设置自定义节点跨语言属性
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:11+08:00
+scraped_at: 2026-12-01T17:19:20+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:89d8942cd0d19ff17c1064538f3ceb15ede4f306193672111b21b5702a424403
+content_hash: sha256:f29c8e13ae5389ef5db0d1e1108fdddc6894a2c21ceaa3b45ea5ae2892a44129
 ---
 
 ## 概述
@@ -782,7 +782,7 @@ struct CrossLanguage {
    ```
 8. 运行程序，在示例主页面点击CrossLanguage按钮进入跨语言属性设置页面，在ArkTS侧点击setCrossLanguageOptions按钮，设置当前attributeSetting为true，在Native侧点击按钮，设置ArkTS侧Scroll组件滚动条的颜色和粗细属性。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/e5ZFt8HwTW6ZgOG3uHGOhw/zh-cn_image_0000002792876926.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011110Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1D8FFEB1356AF895C8D63649ABF531DF3F07F8C3577E4AB058DF4F1B50F91D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/_UjxLdr6T6yLyvGROQnKXQ/zh-cn_image_0000002826511547.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=69BBE414697FF6B2EA7D55F175C8E10980900FDDB0E6859DBA8ED625F599FAFF)
 
 ## 支持跨语言设置属性的节点类型
 

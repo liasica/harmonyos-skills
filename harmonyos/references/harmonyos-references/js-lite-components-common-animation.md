@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: 动画样式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 组件通用信息 > 动画样式
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:24+08:00
+scraped_at: 2026-12-01T17:23:04+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:f102ef9f3690ecafc59b6aade7b204738992b812569110ace5d59e724d5dbde0
+content_hash: sha256:b517fb1f98424cea2893a849cc9a21d305d85f81aa7664ea47b3d69b56cd94b5
 ---
 
 组件支持通过style或css设置动态的旋转及平移效果。
@@ -57,7 +57,7 @@ rotate仅支持在@keyframes中使用，不支持在普通样式中设置或动�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/G_oFkuoESn-HrjH20wz5bQ/zh-cn_image_0000002821839617.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011323Z&HW-CC-Expire=31536000000&HW-CC-Sign=316C1718B1B7D7E6E1C768FA895CAFA7E13863A4C35266ADB2872C863A571A41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/mCtyrehTQq60FMojiGBmVA/zh-cn_image_0000002798154334.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092303Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C25235104252D57E466A1E712C168364E0BAD7BF2E0081289E7BE76A9C81888)
 
 **说明** 
 

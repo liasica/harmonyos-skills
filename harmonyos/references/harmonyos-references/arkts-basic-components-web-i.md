@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Interfaces（其他）
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Interfaces（其他）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:972afa98ab4222407ee747636e414216f3505f01c5a62f5d95fdc91ec52bc934
+scraped_at: 2026-12-01T17:23:33+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:83aad4c63b4b919d9d8a985462a9005dece122e940dbb614ae62471939d9cd0f
 ---
 
 **说明** 
@@ -24,7 +24,7 @@ content_hash: sha256:972afa98ab4222407ee747636e414216f3505f01c5a62f5d95fdc91ec52
 | src | string | [Resource](ts-types.md#resource) | 否 | 否 | 网页资源地址。如果访问本地资源文件，请使用resource协议或$rawfile资源引用。如果加载应用包外沙箱路径的本地资源文件（文件支持html和txt类型），请使用file://沙箱文件路径。  src不能通过状态变量（例如：@State）动态更改地址，如需更改，请通过[loadUrl()](arkts-apis-webview-webviewcontroller.md#loadurl)重新加载。 |
 | controller | [WebController](arkts-basic-components-web-webcontroller.md) | [WebviewController](arkts-apis-webview-webviewcontroller.md) | 否 | 否 | 控制器，通过controller可以控制Web组件各种行为，包括页面导航、生命周期状态、JavaScript交互等。从API version 9开始，WebController不再维护，建议使用[WebviewController](arkts-basic-components-web-t.md#webviewcontroller9)替代。 |
 | renderMode12+ | [RenderMode](arkts-basic-components-web-e.md#rendermode12) | 否 | 是 | 表示当前Web组件的渲染方式，RenderMode.ASYNC\_RENDER表示Web组件异步渲染，RenderMode.SYNC\_RENDER表示Web组件同步渲染，默认值RenderMode.ASYNC\_RENDER，该模式不支持动态调整。 |
-| incognitoMode11+ | boolean | 否 | 是 | 表示当前创建的Webview是否是隐私模式。true表示创建隐私模式，false表示创建正常模式。  默认值：false。  传入undefined或null时为false。 |
+| incognitoMode11+ | boolean | 否 | 是 | 表示当前创建的Webview是否是隐私模式。true表示创建隐私模式，false表示创建正常模式。  默认值：false。  传入undefined或null时为false。  注：在可穿戴设备上，该参数不生效。即便显式传入true，系统实际创建的仍为非隐私模式的webview。 |
 | sharedRenderProcessToken12+ | string | 否 | 是 | 表示当前Web组件指定共享渲染进程的token，多渲染进程模式下，相同token的Web组件会优先尝试复用绑定的渲染进程。绑定发生在渲染进程的初始化阶段。当渲染进程没有关联的Web组件时，其绑定关系将被移除。  默认值： ""。 |
 | emulateTouchFromMouseEvent22+ | boolean | 否 | 是 | 设定鼠标事件是否被转换成触摸事件。  默认值：false。 |
 

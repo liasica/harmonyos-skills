@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-window-
 title: 应用布局适配智慧多窗
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口模式 > 智慧多窗应用开发指导 > 应用布局适配智慧多窗
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b9acdf227231a769a9d73fc1752412f6546b6e7dfca06289bfc57f1840ef0f27
+scraped_at: 2026-12-01T17:19:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3914947a70c5163e46ce746028d25ca06e40f2f9931e6b3454936520fc2d52d1
 ---
 
 ## 应用布局适配智慧多窗的意义
@@ -36,7 +36,7 @@ content_hash: sha256:b9acdf227231a769a9d73fc1752412f6546b6e7dfca06289bfc57f1840e
 
 目前支持两种分屏样式：“上下分屏”和“左右分屏”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/pyQ5NvjpT060ZBD_zAdxlg/zh-cn_image_0000002792877116.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011115Z&HW-CC-Expire=31536000000&HW-CC-Sign=26807EBFED1FBD559DE158588FCE11AB0B7B5438349BCFB42584B2B5739C2C68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/4nQtqFn_RzSUqCAB7gNtLA/zh-cn_image_0000002826511743.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=7474CC25B726D39A9CEBF9B29D21CD7F9D8FEA7100BD771434B4F98FA6B72E7E)
 
 分屏比例指的是分屏下两应用间尺寸的比例，调整分屏比例会调整应用窗口的大小。
 
@@ -57,10 +57,10 @@ content_hash: sha256:b9acdf227231a769a9d73fc1752412f6546b6e7dfca06289bfc57f1840e
 
 主要步骤和示例如下：
 
-1. 在onWindowStageCreate方法中，获取Window对象。
-2. 通过getWindowProperties方法返回值中的windowRect获取窗口尺寸，写入AppStorage中用于UI侧窗口尺寸的首次初始化赋值。
+1. 在[onWindowStageCreate()](../doccenter-references/api/js-apis-app-ability-abilitylifecyclecallback.md#onwindowstagecreate)方法中，获取[Window](../doccenter-references/api/arkts-apis-window-window.md)对象。
+2. 通过[getWindowProperties()](../doccenter-references/api/arkts-apis-window-window.md#getwindowproperties9)方法返回值中的[windowRect](../doccenter-references/api/arkts-apis-window-i.md#windowproperties)获取窗口尺寸，写入[AppStorage](../doccenter-capabilities/arkts-appstorage.md)中用于UI侧窗口尺寸的首次初始化赋值。
 3. 使用on('windowSizeChange')注册窗口尺寸变化时的监听，并写入AppStorage中供UI侧布局使用。
-4. UI侧通过@StorageLink绑定窗口尺寸后，AppStorage中属性key值对应的数据一旦改变，UI侧会同步修改。
+4. UI侧通过[@StorageLink](../doccenter-references/api/ts-state-management-storagelink.md)绑定窗口尺寸后，AppStorage中属性key值对应的数据一旦改变，UI侧会同步修改。
 5. @StorageLink装饰的数据本身是状态变量，所以窗口尺寸发生变化时，会引起组件的重新渲染，开发者可以根据最新的窗口尺寸动态调整应用布局。
 
 ```ts
@@ -83,7 +83,7 @@ export default class EntryAbility extends UIAbility {
     });
     windowStage.loadContent('pages/Index', (err) => {
       if (err.code) {
-        console.error('Failed to load the content. Cause: ' + JSON.stringify(err));
+        console.error(`Failed to load the content. Code: ${err.code}, message: ${err.message}`);
         return;
       }
       console.info('Succeeded in loading the content.');
@@ -119,4 +119,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/FHWoGCBuRiSI6h55HuwBOQ/zh-cn_image_0000002821837023.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011115Z&HW-CC-Expire=31536000000&HW-CC-Sign=A772C371E925D542552CE62165CCFF2C94556A25F92095C932F221A8A5EE2FC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/qKEt8VpiTcOPAl_uqyGPMw/zh-cn_image_0000002798151744.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=B609D917BE80AC1E9AA995CD758C16707378DE354D950A1872A37D45CFBF645A)

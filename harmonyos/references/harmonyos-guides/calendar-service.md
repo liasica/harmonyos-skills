@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/calendar-serv
 title: 注册并管理一键服务日程
 breadcrumb: 指南 > 应用服务 > Calendar Kit（日历服务） > 注册并管理一键服务日程
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:20+08:00
+scraped_at: 2026-12-01T17:20:30+08:00
 doc_updated_at: 2026-04-29
-content_hash: sha256:58cb5ba83c6cbd9258d80b73437e2791da670f4f26a2514978ee48794ea1b147
+content_hash: sha256:e678618294f5471ad8805fafa4047330d88502509a550f0dd144af73c7244a07
 ---
 
 ## 场景介绍
@@ -20,24 +20,24 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
 
    选择团队账号，点击编辑，为对应的账号添加权限。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/RT8v42ejQcKkt1ZZoQShfw/zh-cn_image_0000002821837827.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FBB5329640ADB41BF485A22E882959CE0D1191B8F75C3AC35286EEA5DA1E6FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/PxUJGl3GS4WgKF1Y83wFUQ/zh-cn_image_0000002797992628.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E298ADAA28F49120EB2FC130C24DEA95B318FA1C8A7205ED2DC25A6B4D6E7319)
 
    确认对应的信息后，点击下一步。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/97CagdtTReCNZBqzXVQ6zQ/zh-cn_image_0000002821757829.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C2BABD2A52956421A2B8795798905311AE6CD2060B25B725964BF9C08D1541C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/BMArZKwXTcy75X1zzgwEMQ/zh-cn_image_0000002826632495.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACA22A347DB45E134FB7CEB95BAFCBB5F2A0378647FCE7A01E9549CDBF6EF2B5)
 
    勾选小艺开放平台管理员，选择下一步。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/5PKylVywTkma_H4wScSyDg/zh-cn_image_0000002793037892.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F25183FD018D3153CE7F7C3E35CF72D74024DBE51E5646D0F65C5DB2EE48620)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/k4x0IipUT9Wu4fiNvS-49Q/zh-cn_image_0000002826512555.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A150365F39B5001FE05CADED47C6FFA12C986413377C3677EDC437712B92D80C)
 2. 登录成功后，在侧边栏菜单中**生态服务**下选择**智慧服务**，点击进入**小艺开放平台**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/h8EyXWQuQxaJMI7REcSyHg/zh-cn_image_0000002792877922.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E8E7652F2FE54EE47FE7EA793C7B01EB9C64D87CAF22E2A486E1CC15C280586)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/-iPoBYiqTdyuN8RghRBm6A/zh-cn_image_0000002798152560.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=25835D1ECB4F39308DC29CD19F2A16FEC323B7954D064FE8AA91C93784AB2A23)
 3. 进入页面后，选择右侧**资源管理**，点击选择**其他服务**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/iaqO2BFyS8q-OY8BArcxWA/zh-cn_image_0000002821837829.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F4F93F027553C46D79050D8F9EA11E6614334CC0395CDF7788823FCC0D9BB41)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/EcHxIw_JQIOiuZhDljN6TQ/zh-cn_image_0000002797992630.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C1360A12D7CEDCFA34FAC2D613ED97075D69E7DCCD032BA4625C051EE76ECC)
 4. 进入页面后，点击右侧**创建服务**按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/hxEPPyAIRA2Krc9lgmaL8g/zh-cn_image_0000002821757831.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D2419FBC0CBE9B374876DDFD0D2DB400587963034F2D9D23BECA24196BB72FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/GaAHoDGIRVS0We9lLV8j6w/zh-cn_image_0000002826632497.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF1EEDF836C091692FC6979B9E97ED4D84F4B1ABE6710D8D6D0BF8F5EB00FA00)
 5. 选择服务模型。
 
    选择**自定义模型**，填写**服务名称**、**服务分类**、**默认语言**，点击**创建**按钮。
@@ -48,7 +48,7 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
 
    **默认语言**：由开发者根据业务选择配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/KVTuEFpBTwaae9sO_L2KPA/zh-cn_image_0000002793037894.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=0945A8BAD375AC171A96B0293BAD6E1BE81D86ADC3F6F170F75120A35837C57D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/DZc1iNhNRwO0fJSEcHGfWg/zh-cn_image_0000002826512557.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C3D200D16B1F68BBF8F0CFE637B45694E377F8997E07BF85EE491A008202B12)
 6. 创建完成后，填写服务的**基本信息**，点击**保存**按钮。
 
    **服务分类**：选择实用工具/日历。
@@ -57,24 +57,24 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
 
    **服务分级**：由开发者根据业务选择配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/O9hFhJl1QAGMw7F3i7yDwg/zh-cn_image_0000002792877924.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB14329F66E36461FE7AD0198091BBDA3B65D813E382C26502F02526C6E4D678)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/oQHeJ3hWS1qqZRmknXsItw/zh-cn_image_0000002798152562.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E94F1FC403E129AF3B9B621D7A1619DF6DCC492170E75B1B8A2016834DFBDDB3)
 7. 填写**服务呈现信息**，点击**保存**按钮。
 
    此页面必填字段均由开发者根据业务选择配置。建议在服务预览处上传用户界面示意图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/cPXxW2xNRZWqVMIJ4sGrDw/zh-cn_image_0000002821837831.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B6FA940AD602F93294CC83BE4E65817234AE70351EBF1F28146E1B3CCCF1E33)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TSafeyyuSmubFx8qX002OA/zh-cn_image_0000002797992632.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4D42B7540E32031514117FD3D039DB9DD366DC21FAEED41735F3200D031FCF)
 8. 进入**配置**，选择**新增用户意图**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/E7aLrG7DSkGXPo4zIo5FDQ/zh-cn_image_0000002821757833.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF7EECCEC3089B94612A93F559D83DA46CD816253271AF6A9535461527278C0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/PS-CQ5LHTD2x0dg6NFFiGw/zh-cn_image_0000002826632499.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B9BE5962EA5CE1C95188A8E97BE66865BD23613AED1626733EDEFA97CCB9C6C)
 9. 配置意图。
 
    1. 设置**意图标识**、**意图名称**和**意图分类**，勾选一键服务。意图分类选择“查日历”。
    2. 勾选一键服务之后，选择**服务类型**（请与Calendar Kit提供的日程服务类型[ServiceType](../harmonyos-references/js-apis-calendarmanager.md#servicetype)一致），点击**添加关联**按钮，输入**app包名**及**app名称**（请确保app包名及app名称准确匹配，否则一键服务无法生效）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Nxqwp0xPRBismjuHpTreaQ/zh-cn_image_0000002793037896.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=A02DD080968B836BDA893FE53F771B87BF329E06BE855CE939C22E18ECE6D0A0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/uOdJ0GvGRAmf7Sx4y4YJLw/zh-cn_image_0000002826512559.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E584C5F46C4F3CE425301F48190E8BD9A5CF675DB7DA1B6A00D6AE25D3059A)
 10. 配置意图的**实现类型**，选择**APK/RPK/FA/H5 link**，选择**新增实现**，点击**配置**按钮。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/UQJ8WAVMTLWRKmVKiAI9Yw/zh-cn_image_0000002792877926.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42416D75FA24A0613EB980B705300B36D2C9668B87933786A49C2C966F9E5F1)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/F70-FuCLQGORN2WK7eqnSA/zh-cn_image_0000002798152564.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E5A8BFFBB5F6712AE8CB01D00DA9E47BD4F59BF1245BD61257CB66F2279BAB4)
 11. 进入新增实现页面，填写**基本信息**和**配置方式**后，选择**保存**。
 
     1. 填写基本信息。实现名称由开发者根据业务自定义，推荐使用“应用名+一键服务类型”命名。
@@ -90,16 +90,16 @@ Calendar Kit提供日程一键服务功能，比如一键入会、一键追剧�
 
        其他必填字段，由开发者根据业务自行配置。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/xtlQICZiTKuZtlN_i1mMDQ/zh-cn_image_0000002821837833.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2DB6D6E5ACC4AA8EDFD1314E8163032DE2D5A7351198BC158CD72EE05986C4)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/6W-Pp-ffRFu7pw-yw0dv3g/zh-cn_image_0000002797992634.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=618FFA4FDF991D737EF4EB83A6CE364D6FBD6E6FA976B50E3DC65253692FD421)
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/9_lryYJ0Q-yVZoRe0wDX9Q/zh-cn_image_0000002821757835.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=F69DC3FF8D4E80E8B69D446C108ACA16834DCF0CC9333152B4131D0A67287699)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/uY87jSUfRxiO0fgntQEZJA/zh-cn_image_0000002826632501.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=84012730FFFEEE2859186674C80220961663B4C5034187FCB23184E5814F2AE3)
 12. 完成以上所有配置后，切换到**发布**模块，点击**上架**按钮，等待后台审核后，完成意图发布。
 
 **说明** 
 
 若已完成上架的服务，支持根据上文步骤再次调整修改，修改完成后，点击**升级**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/fiXIpMYJSl6ryCROzI059A/zh-cn_image_0000002793037898.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=3876C1EB33552EB40D5700FACCCB967BF08368EB7F3B1AAFFF7C3EBD22CDFFD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ekDvDgOiTUSsZ198nd9qEw/zh-cn_image_0000002826512561.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B80CB3F89939C853E88F02DEEDBAFE3706A444D0F4626D340FCDC4B7F4F46866)
 
 ## 客户端添加一键服务日程
 

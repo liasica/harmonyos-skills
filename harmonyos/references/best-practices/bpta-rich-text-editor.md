@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-rich-text-
 title: 实现富文本编辑器
 breadcrumb: 最佳实践 > 行业场景解决方案 > 社交通讯 > 实现富文本编辑器
 category: best-practices
-scraped_at: 2026-11-24T12:47:50+08:00
+scraped_at: 2026-12-01T17:27:06+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:198938a66131e906b8ee164b23b22378a444878fe375596b2b6b076618d4bbb3
+content_hash: sha256:752ae71db0da636e8a0f34a5ae1421cd58184fd38fa5d63cd20ea06c54e15b96
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:198938a66131e906b8ee164b23b22378a444878fe375596b2b6b076618d
 
 本文旨在探讨如何使用[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)组件，在内容发布场景中实现自定义表情、@好友、添加话题等功能，并提供示例代码详细拆解细节逻辑，如@好友如何被视为一个整体，编辑器中内容如何获取并归一化处理等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ZuX5oiJoRK2n1N_6la8njQ/zh-cn_image_0000002428614480.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=462FE73BC41A3743B8FCFD9EB45EEB4521B7165796B4B21C96F4E7F246516475 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ODPlqBA-QzqEimz3KMeZbQ/zh-cn_image_0000002428614480.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=27F305251EDD072B3EEC81966EFE4811E1DFE537EA42760DD7D05B6EEC7139DF "点击放大")
 
 ## 实现原理
 
@@ -88,7 +88,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击下方表情按钮，系统键盘切换为表情面板。点击表情图标，会在编辑区域光标后方添加对应的表情内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/I8g9BkGKRW6tv9SLqod3NA/zh-cn_image_0000002428774296.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=3440B5EE64848DD94AF67023C9F6526378EBC5659D6B4E0E4C0304633B4D9ACD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/iLw_E_kBRFm8EgZrRSFX-g/zh-cn_image_0000002428774296.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AFBA3B05A5C2DFDFCE6F08F93F3464212F50D7CDFDC1D7AF6A66B6F8CA64B78 "点击放大")
 
 ### 开发步骤
 
@@ -136,7 +136,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 添加话题、标题与@好友逻辑一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/iZ9IcLrvQmWh_tUNUT9MeA/zh-cn_image_0000002462252949.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3CEE060895BCCD557A29011F7A80F0E0CA659A82144AF35F55D21A63CCB720 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/TweaHwjZRpqBR2ErQr4xDw/zh-cn_image_0000002462252949.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=46C216B2158BD4CEBE65C2F098DFB01256C3DDDF91BF79A643C3996054BB3F37 "点击放大")
 
 ### 开发步骤
 
@@ -231,7 +231,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 光标不可落入@好友文本的内部。当用户点击或选中@好友这种自定义内容时，光标应自动跳转到内容的开始或结束位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/6QZxbA6MQw-5MJQzSEVF_Q/zh-cn_image_0000002462133105.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B17EAA95B82175C2A4D54FA891CE02D928B9E9AE7EF3864502FEB7CE93B9290 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/x46gV3t7SN-Gi9Cfw_QA7g/zh-cn_image_0000002462133105.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC9D89420D4D66DFFE561EE0D725C7F20208D349E7BE6522CF4AB877CA4B55C "点击放大")
 
 ### 开发步骤
 
@@ -297,7 +297,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击软键盘删除按钮，光标前待删除的是@好友等自定义内容时，则作为整体删除。其余内容删除时无需额外处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/DVGgW6K5Rm69ecbj1G1MzQ/zh-cn_image_0000002428614484.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=A76B17DC1A38E80260D90CD755FCADEB89814F6C47B1419CB79F9F5696321815 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/A84pnKwOTAeq1apUnz1y0w/zh-cn_image_0000002428614484.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE28AD85DBD26921FAB7D5CEC3DDC54FFE305259CDC6ABC2D9D8D9FCAFE172D "点击放大")
 
 ### 开发步骤
 
@@ -380,7 +380,7 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
    ```
 3. 图中内容通过getData()方法生成的数据序列化后的数据如下，如何与服务端交互或使用这些数据，根据业务需求调整即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/u0r3oJJZT1KAqWillD8yhQ/zh-cn_image_0000002428774300.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FA07B7EDEA640FBBE3C8594696FE7ACE2D884D722641BB020902B0E32995C3C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/XrVXByfETFGgT6VSrzt3Qw/zh-cn_image_0000002428774300.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A145E1112C8ABBB9DBFC066EDF2F1F7F83A11F7DA0657DE2972652606CFE5B5 "点击放大")
 
    ```json
    [{

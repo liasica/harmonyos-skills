@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-z
 title: "@ohos.zlib (Zip模块)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 数据文件处理 > @ohos.zlib (Zip模块)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:27:30+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:b9b4c4e6135af705dfee79647a8dc70b07de0821369f0d9a808b42690d58598c
+scraped_at: 2026-12-01T17:24:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8fe610b33dd9ca1349e9a14347dea39d5de4665365f2167b97d5d368001bfb78
 ---
 
 本模块基于zlib库开发，提供文件压缩和解压缩能力。采用DEFLATE算法，支持zlib、deflate和gzip格式的数据处理。
@@ -4270,9 +4270,9 @@ async function gzeofDemo(pathDir: string) {
   await gzip.gzopen(path, "wb");
   let writeBufferWithData = new ArrayBuffer(16);
   let uint8View = new Uint8Array(writeBufferWithData);
-  for (let i = 0; i < uint8View.length; i++) {
-    uint8View[i] = i;
-  }
+  uint8View.forEach((value: number, index: number) => {
+    uint8View[index] = index;
+  });
   let writeNum = await gzip.gzwrite(writeBufferWithData, 16)
   await gzip.gzclose();
   await gzip.gzopen(path, "rb");

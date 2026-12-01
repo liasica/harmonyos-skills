@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance
-title: gamePerformance（游戏场景感知）
-breadcrumb: API参考 > 应用服务 > Game Service Kit（游戏服务） > ArkTS API > gamePerformance（游戏场景感知）
+title: gamePerformance (游戏场景感知)
+breadcrumb: API参考 > 应用服务 > Game Service Kit（游戏服务） > ArkTS API > gamePerformance (游戏场景感知)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:17+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4ef780e7c384dd77cd146cb077771532fcd313a2ab1f05e51a166639826d86ff
+scraped_at: 2026-12-01T17:26:15+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:663c98c7f5acff15be6f07363f14edcab46e4fe552d5b7943f441730745fd0cc
 ---
 
 本模块提供接入Game Service Kit的游戏场景感知能力。
@@ -211,7 +211,7 @@ gamePlayerId、teamPlayerId和thirdOpenId不能同时为空。
 | **名称** | **类型** | 只读 | 可选 | **说明** |
 | --- | --- | --- | --- | --- |
 | deviceInfoType | [DeviceInfoType](gameservice-gameperformance.md#deviceinfotype) | 否 | 否 | 设备状态信息类型。 |
-| parameters | Record<string, string> | 否 | 是 | 设备状态信息参数。  **说明**：  仅deviceInfoType传参DeviceInfoType.THERMAL时支持传入。  - deviceInfoType传参DeviceInfoType.GPU时，parameters必须为空。  - deviceInfoType传参DeviceInfoType.THERMAL时，parameters可为空，也可传值。  - key取值固定为[DeviceInfoParameterKey](gameservice-gameperformance.md#deviceinfoparameterkey).THERMAL\_TEMP\_LEVEL。  - value为指定的温控档位值，取值参见[温控档位](gameservice-gameperformance.md#deviceinfo)。若不传值则指定为系统默认温控档位。 |
+| parameters | Record<string, string> | 否 | 是 | 设备状态信息参数。  **说明**：  仅deviceInfoType传参DeviceInfoType.THERMAL时支持传入。  - deviceInfoType传参DeviceInfoType.GPU时，parameters必须为空。  - deviceInfoType传参DeviceInfoType.THERMAL时，parameters可为空，也可传值。  - key取值固定为[DeviceInfoParameterKey](gameservice-gameperformance.md#deviceinfoparameterkey).THERMAL\_TEMP\_LEVEL。  - value为指定的温控档位值，取值参见[DeviceInfo](gameservice-gameperformance.md#deviceinfo)。若不传值则指定为系统默认温控档位。 |
 
 ## GameTouchArea
 

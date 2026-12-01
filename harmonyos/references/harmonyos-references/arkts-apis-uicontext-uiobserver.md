@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (UIObserver)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (UIObserver)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:57+08:00
+scraped_at: 2026-12-01T17:22:21+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:4332314d5ce7aef5479e9cc090f91fe9b91bd2542db3d76c09455f4992024e22
+content_hash: sha256:799af8738085f21d40b4849e54e60ae6c51c143a6b83ad6f7c366495b2c4545b
 ---
 
 UIObserver提供UI组件行为变化的无感监听能力。无感监听是指开发者注册回调函数后，无需手动轮询或主动查询组件状态；当目标组件状态变化时，系统会自动触发回调并返回变化信息。UIObserver支持监听Navigation页面状态变化（NavDestination）、滚动事件、路由页面状态、屏幕像素密度变化、绘制与布局完成情况、点击事件、手势触发信息、文本变化及组件内容切换等UI行为，适用于页面生命周期监控、滚动事件处理和渲染性能优化等场景。
@@ -2258,7 +2258,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/c9VQ4-_xQjeRrkkAP2wkUQ/zh-cn_image_0000002792878604.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B652E592150B5B9031FE84BEDDD1097D5628F5887082536302F47FC61809F54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/dqPpmc__QaaPyLtkhFEQNA/zh-cn_image_0000002826513243.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC05097980D088C3513A3ACC13991159A28758B9E217CB34A16D791D10526466)
 
 ## off('nodeRenderState')20+
 
@@ -2479,7 +2479,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/7E2HzPsTT-2YyH9vEPU5rg/zh-cn_image_0000002821838511.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=5201F2CC90E8EEE4E7CF263F08D4C694027AB12E1D5A575724BB5DADBBE1EE93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/BmSv1MWzQMu5rjoBdd2qmw/zh-cn_image_0000002798153244.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=0854516213B4D674D357D77392172C9C05D7B6150148199285CCE84766DEBFBA)
 
 ## removeGlobalGestureListener20+
 

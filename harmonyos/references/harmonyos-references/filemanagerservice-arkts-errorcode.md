@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanag
 title: ArkTS API错误码
 breadcrumb: API参考 > 应用服务 > File Manager Service Kit（文件管理服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:53+08:00
-doc_updated_at: 2026-04-20
-content_hash: sha256:223bd95b0f8267f2508bbda8dd44b2d9081e3354170c149538725cd25152b6ac
+scraped_at: 2026-12-01T17:26:12+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:db24188debe2032532df3bcd40e49e633cce4ae9bc02b6c42d2a3a2d61edcbd0
 ---
 
 **说明** 
@@ -28,9 +28,8 @@ Operation not permitted
 
 **处理步骤**
 
-1、通过系统文件选择器（FilePicker），[选择用户文件](../harmonyos-guides/select-user-file.md)从而获取URI临时权限。
-
-2、通过程序访问控制机制，[向用户申请授权](../harmonyos-guides/request-user-authorization.md)从而获取目录权限。
+1. 通过系统文件选择器（FilePicker），[选择用户文件](../harmonyos-guides/select-user-file.md)从而获取URI临时权限。
+2. 通过程序访问控制机制，[向用户申请授权](../harmonyos-guides/request-user-authorization.md)从而获取目录权限。
 
 ## 1014000002 没有该文件或目录
 
@@ -44,15 +43,13 @@ No such file or directory
 
 **可能原因**
 
-1、文件或目录不存在。
-
-2、当前调用方对该文件或目录无访问权限。
+1. 文件或目录不存在。
+2. 当前调用方对该文件或目录无访问权限。
 
 **处理步骤**
 
-1、确认文件路径是否存在。
-
-2、确认当前调用方对该文件或目录是否有访问权限。
+1. 确认文件路径是否存在。
+2. 确认当前调用方对该文件或目录是否有访问权限。
 
 ## 1014000003 存储空间不足
 

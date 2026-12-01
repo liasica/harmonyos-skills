@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: button
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > button
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:22+08:00
+scraped_at: 2026-12-01T17:23:01+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:ee447a2058127feea8d52bf11e11e3da9925da4c10652b046cbdaf626f4c69ea
+content_hash: sha256:fe11b6a57c43b88a70b6331d1bb9f10f79a0d5a6675d9c1809b64d5d4b3d98ac
 ---
 
 **说明** 
@@ -150,4 +150,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Hz-5AarGTDG5cRe4_PVZJw/zh-cn_image_0000002793039464.png?HW-CC-KV=V1&HW-CC-Date=20261121T011421Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B607B27960397FC3E8B082885E7417F3960D7201165F2DFB74F995ED3842914)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/gWdCEe2QT0SkKAXZWuPTAw/zh-cn_image_0000002826634047.png?HW-CC-KV=V1&HW-CC-Date=20261201T092300Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E67F11CFA6E140E8642307212F1A0B3571CB008056C8D43715706551181D59)

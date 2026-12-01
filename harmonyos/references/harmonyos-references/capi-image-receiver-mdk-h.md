@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_receiver_mdk.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_receiver_mdk.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:09+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:3850e849e50d2b105aa0735939be2056bbeb0ebd7972ae3e97e0de30ab007e5a
+scraped_at: 2026-12-01T17:25:34+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0e3e5be956193befde208f2e5d72872f57162c2d1058a53d3bc1c3843cfe0053
 ---
 
 ## 概述
@@ -219,7 +219,7 @@ int32_t OH_Image_Receiver_On(const ImageReceiverNative* native, OH_Image_Receive
 
 | 类型 | 说明 |
 | --- | --- |
-| int32\_t | [IRNdkErrCode](capi-image-mdk-common-h.md#irndkerrcode)：  IMAGE\_RESULT\_SUCCESS：操作成功。  IMAGE\_RESULT\_BAD\_PARAMETER：参数错误。  IMAGE\_RESULT\_JNI\_ENV\_ABNORMAL：JNI环境异常。  IMAGE\_RESULT\_INVALID\_PARAMETER：参数无效。  IMAGE\_RESULT\_GET\_SURFACE\_FAILED：获取surface失败。  IMAGE\_RESULT\_DATA\_UNSUPPORT：图像类型不支持。  IMAGE\_RESULT\_MEDIA\_DATA\_UNSUPPORT：媒体类型不支持。  IMAGE\_RESULT\_REGISTER\_LISTENER\_FAILED：注册监听器失败。IMAGE\_RESULT\_REGISTER\_BUFFER\_FAILED：注册缓冲区失败。 |
+| int32\_t | [IRNdkErrCode](capi-image-mdk-common-h.md#irndkerrcode)：  IMAGE\_RESULT\_SUCCESS：操作成功。  IMAGE\_RESULT\_BAD\_PARAMETER：参数错误。  IMAGE\_RESULT\_JNI\_ENV\_ABNORMAL：JNI环境异常。  IMAGE\_RESULT\_INVALID\_PARAMETER：参数无效。  IMAGE\_RESULT\_GET\_SURFACE\_FAILED：获取surface失败。  IMAGE\_RESULT\_DATA\_UNSUPPORT：图像类型不支持。  IMAGE\_RESULT\_MEDIA\_DATA\_UNSUPPORT：媒体类型不支持。  IMAGE\_RESULT\_REGISTER\_LISTENER\_FAILED：注册监听器失败。  IMAGE\_RESULT\_REGISTER\_BUFFER\_FAILED：注册缓冲区失败。 |
 
 ### OH\_Image\_Receiver\_GetSize()
 

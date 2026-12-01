@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-env-sy
 title: "@Env：环境变量"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 响应式环境变量 > @Env：环境变量
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:20+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:ae6d6a2fa74e460070f268d902344d1fbd9179601de76254fad649e5315a669d
+scraped_at: 2026-12-01T17:22:58+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a1d8402788ad169f9a69592188d5619053247964a39ef266e0c418be399b21eb
 ---
 
 @Env装饰器用于获取系统环境变量，帮助开发者感知系统环境变化并动态调整UI显示。
@@ -186,8 +186,6 @@ protected constructor()
 **起始版本：** 26.0.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
-
-**元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 

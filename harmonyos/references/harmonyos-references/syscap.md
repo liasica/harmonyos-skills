@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/syscap
 title: 系统能力SystemCapability使用指南
 breadcrumb: API参考 > API参考概述 > 系统能力SystemCapability使用指南
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:31+08:00
+scraped_at: 2026-12-01T17:21:44+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b2093bf64aa6ef821d454d88e524b5ff16ba4cd2c814f57417dbdd52efd5549e
+content_hash: sha256:b028cba5962b44b60487ce05072651fd7fbd3e42442b6010a2723cc9a470bd37
 ---
 
 本文将系统阐述SystemCapability（SysCap）的定义、用途，以及在单设备与多设备应用开发场景下的适配开发策略。
@@ -14,7 +14,7 @@ content_hash: sha256:b2093bf64aa6ef821d454d88e524b5ff16ba4cd2c814f57417dbdd52efd
 
 SystemCapability，下文统一简称为SysCap，用于标识一组实现特定开放能力的API集合，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/u0wz5yWtRN2Z8v5sDewg-g/zh-cn_image_0000002792878566.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBB834D8547F85F52AEAE313857D8DCE62139B259068B46A279E1D71560B70B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/WimVbi4nTNGdZS-cwVrEWg/zh-cn_image_0000002826513205.png?HW-CC-KV=V1&HW-CC-Date=20261201T092144Z&HW-CC-Expire=31536000000&HW-CC-Sign=87965FE587FF75D3C6FE10177C1A05A7C5D45A8069F5E7A807B5941689E663F4)
 
 以名为SystemCapability.Communication.Bluetooth.Core的蓝牙SysCap为例，它代表了一组蓝牙能力相关的API，包括：
 
@@ -44,7 +44,7 @@ SysCap的用途：
 
 SysCap与SDK、Kit形成结构化、层级化结构，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/mefWTISlReeXIyWp5RU4Rw/zh-cn_image_0000002821838473.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F5B5E683E4185EE5CE610E02A10C447553CF449544A034942E89918E7951BB2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/MBelfwFfR66r4ZSmwJcCvQ/zh-cn_image_0000002798153206.png?HW-CC-KV=V1&HW-CC-Date=20261201T092144Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F680A762D616B6C506BDC9575A665C7F3027F1EFCC098BCD9012D7DD3A3AE8)
 
 1. SDK由多个功能独立的Kit组成；
 2. 每个Kit包含一个或多个SysCap，且每个SysCap仅属于一个 Kit；
@@ -54,7 +54,7 @@ SysCap与SDK、Kit形成结构化、层级化结构，如下图所示：
 
 以Tablet设备为例，如果开发者在.ets文件上导入以“a”开头的某个模块的具体内容（例如：接口、类、函数、变量、对象等），DevEco Studio会联想出所有支持在Tablet上可用的某个模块的具体内容，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/TCZM6nX2Rdes5XrhPAyKYA/zh-cn_image_0000002821758475.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ED2D093E8184B3FC4D7B7CD4239BD8B8AC26F1BDC047C3A874FFD107AC31ACA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/a6yfiocpSu6lbHNq0iKt1g/zh-cn_image_0000002797993278.png?HW-CC-KV=V1&HW-CC-Date=20261201T092144Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F6D09089B20D950CD7540C228F6C34EB40630F1543E66BEDC47C218414F8A30)
 
 ## SysCap与Device type的关系
 
@@ -64,15 +64,15 @@ SDK的“device-define”文件夹可在DevEco Studio左侧项目栏的“外部
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/PiHoecRZSUCP4sMrqd5O3Q/zh-cn_image_0000002793038538.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E1974B597606EF0065C7E714916830B939BB420DE51F115954A7287D0581DB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Q1bEhPLqS2mgH5I1h2BB0w/zh-cn_image_0000002826633149.png?HW-CC-KV=V1&HW-CC-Date=20261201T092144Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB011087D3291B52F82150D9185BE4C31CCDF26EC699F8BD4951B0D4DD82D75C)
 
 开发者在DevEco Studio创建工程时，需要选择应用的设备类型Device type：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/tw-JIcfaRHKWl-DVS8MH0g/zh-cn_image_0000002792878568.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=F152BBB0283D3D95A282D7E29D266355B17EF1E3F42E8DC2E9936A74F715D193)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/26LWAiHSRvuiGUaUeAyaSg/zh-cn_image_0000002826513207.png?HW-CC-KV=V1&HW-CC-Date=20261201T092144Z&HW-CC-Expire=31536000000&HW-CC-Sign=A54E2E4758BE87712C35C811EAEDFB2D4C76FA15123A77A9BD5085A89B07E874)
 
 也可在新建工程后，通过修改module.json5文件中的[deviceTypes](../harmonyos-guides/module-configuration-file.md#devicetypes标签)指定应用支持的设备类型：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/rzRws1KcTauLWrm3l8PL1Q/zh-cn_image_0000002821838475.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=27F78CD93AE208AB0EA876EC1359135EAD93D4AAA63898C05D703BECE87C83D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/FrH1RpcWTtCeqC9oRMD6hA/zh-cn_image_0000002798153208.png?HW-CC-KV=V1&HW-CC-Date=20261201T092144Z&HW-CC-Expire=31536000000&HW-CC-Sign=90D2C5BDCE4F52A24412C546C022AD1FF7770A95F03FD0820C0B9354CF588613)
 
 DevEco Studio自动识别项目中的设备类型，定位SDK“device-define”下对应的SysCap集合，进而提取该设备支持的API，用于智能提示与自动联想，助力开发者精准、高效地调用所需接口。
 
@@ -226,7 +226,7 @@ registerCameraStatus(cameraManager: camera.CameraManager): void {
 
 单设备应用开发时，DevEco Studio只识别到一种设备类型，适配开发过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/-Zg4yAMPR3adILRrQV9pPQ/zh-cn_image_0000002821758477.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=9431FA10CF919941C5DF7945EADE8ED782D75A1826F08C1A6863A0D0E41FFEE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/fzOrpqvLRJSDsR2R3Ozing/zh-cn_image_0000002797993280.png?HW-CC-KV=V1&HW-CC-Date=20261201T092144Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFC9C29CBBD378AED92FDD36018501F5AE771BEE49F704A9C6E4F6839ACB0F7)
 
 1. 如果存在API在同一设备类型下的不同设备型号存在能力不一致的情况，需使用能力查询接口判断接口能力可用性（注意：此处的能力查询机制并非canIUse，请参见[使用能力查询接口判断API是否可用](syscap.md#使用能力查询接口判断api是否可用)）；
 2. 为了避免调用接口出现的异常情况，需要开发者进行错误码异常处理。
@@ -235,7 +235,7 @@ registerCameraStatus(cameraManager: camera.CameraManager): void {
 
 多设备应用开发时，DevEco Studio需同时识别多种设备类型，适配开发过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/qQh1OgFBTMWf7UecC334Yg/zh-cn_image_0000002793038540.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE18B5C3BCB6A5C7FBB664B67C5B47CEA2A9DAF6A8886F776CEEDA89A4B5975)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/MjoaqEjKQ4uB67fPBu8Otg/zh-cn_image_0000002826633151.png?HW-CC-KV=V1&HW-CC-Date=20261201T092144Z&HW-CC-Expire=31536000000&HW-CC-Sign=C75A22DCA3C6A61DE50DC64F2273DD5B0470CEAF4BC19BB9D183E3E080F9FCBD)
 
 1. 使用canIUse判断并集内交集外的SysCap集合是否可用；
 

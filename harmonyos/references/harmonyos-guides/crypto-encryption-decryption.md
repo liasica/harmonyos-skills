@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-encryp
 title: 加解密
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:03+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:e96ec286975592dedc27717e54c9b9e1bb35d8a4d0994992bff7bb4531ee256d
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5c92c2ec3391723449343614982fcf5d8b0b1bfe0c9cd4c55dc856946e45384f
 ---
 
 在数据存储或传输场景中，可以使用加解密操作保证数据的机密性，防止敏感数据泄露。
@@ -177,7 +177,7 @@ ECB、CBC加密模式，明文长度不是16字节整数倍，必须使用填充
 
 从API版本22开始，算法库支持该算法。
 
-算法库当前提供了[ChaCha20](crypto-key-generation-conversion.md#chacha20)加解密，默认的ChaCha20加解密时需要传入IV。默认ChaCha20需要的加解密参数为[IvParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#ivparamsspec)。
+算法库当前提供了[ChaCha20](crypto-key-generation-conversion.md#chacha20)加解密，默认ChaCha20需要的加解密参数为[IvParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#ivparamsspec)。
 
 常用的加密模式：Poly1305。Poly1305模式适用的加解密参数为[Poly1305ParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#poly1305paramsspec22)。
 

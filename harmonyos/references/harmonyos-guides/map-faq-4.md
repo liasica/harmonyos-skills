@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-faq-4
 title: 设置地图Logo始终显示
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > Map Kit常见问题 > 设置地图Logo始终显示
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d2d3361107c2e359e6aa735f1c2d9e57a938a6c93b5920507084a04e87036025
+scraped_at: 2026-12-01T17:20:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4d288d7635b6ade3e873f9e5bfdf25a2b5db5794169c37c8cfd1ea7ebeb0d8a7
 ---
 
 **现象描述**
 
 Map Kit地图Logo不可见。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/NlBMInr0RiysCJRhmKX9-w/zh-cn_image_0000002793038148.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63CF68A4005794E76AAF5667CB60C18E250064AB212C35E4FB4E58DA49988D0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/wWRxQ_S8Q-quavc9IUQD9g/zh-cn_image_0000002826512811.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092042Z&HW-CC-Expire=31536000000&HW-CC-Sign=C56A7DF365F3420C44C76718BB65DD70C7C868B85FF1369102B12C83603B3929 "点击放大")
 
 **可能原因**
 
@@ -148,4 +148,4 @@ struct MapKitAppDemo {
 
 展示效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/gQr7NHU8SKe6JUjajy4W9Q/zh-cn_image_0000002792878178.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B9B19520DA0A7270AF49CEFA24809C69AFD2F49B8A0CB3DA0A5B73BF404355E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/q-KpKk--RPG1nAsbuEVAaw/zh-cn_image_0000002798152816.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092042Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCCE9CE879D691FB4B85CDAEFE660CF0C18CF8192108F57DEF5B73BDE48619D1 "点击放大")

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.file.securityLabel (数据标签)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.file.securityLabel (数据标签)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:02+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:aeec900227fd2fa5dfc0fcf99123da95f3ce1b0ac1687da658067c7487b7fe8d
+scraped_at: 2026-12-01T17:23:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:366dcba4c91d4c60268ff6a75ac43b3aa131cda45dab16f28a32b4709f5fd3d6
 ---
 
 该模块提供文件数据安全等级的相关功能：向应用程序提供查询、设置文件数据安全等级的ArkTS接口。该功能可以帮助应用实现对不同安全等级文件的分级管理和访问控制，解决数据安全管控的需求，提升应用的数据安全合规性。
@@ -176,7 +176,11 @@ securityLabel.setSecurityLabelSync(filePath, "s0");
 
 getSecurityLabel(path:string):Promise<string>
 
-获取文件或目录的数据安全等级。若未设置过数据安全等级则默认返回“s3”。使用Promise异步回调。
+获取文件或目录的数据安全等级。若未设置过数据安全等级或指定的文件或目录不存在则默认返回“s3”。使用Promise异步回调。
+
+**说明** 
+
+指定路径的文件或目录不存在时，本接口不会抛出异常。建议在[fileIo.access](js-apis-file-fs.md#fileioaccess) /[fileIo.accessSync](js-apis-file-fs.md#fileioaccesssync)为真的条件语句内使用该函数。
 
 **系统能力**：SystemCapability.FileManagement.File.FileIO
 
@@ -223,7 +227,11 @@ securityLabel.getSecurityLabel(filePath).then((type: string) => {
 
 getSecurityLabel(path:string, callback:AsyncCallback<string>): void
 
-获取文件或目录的数据安全等级。若未设置过数据安全等级则默认返回“s3”。使用callback异步回调。
+获取文件或目录的数据安全等级。若未设置过数据安全等级或指定的文件或目录不存在则默认返回“s3”。使用callback异步回调。
+
+**说明** 
+
+指定路径的文件或目录不存在时，本接口不会抛出异常。建议在[fileIo.access](js-apis-file-fs.md#fileioaccess) /[fileIo.accessSync](js-apis-file-fs.md#fileioaccesssync)为真的条件语句内使用该函数。
 
 **系统能力**：SystemCapability.FileManagement.File.FileIO
 
@@ -267,7 +275,11 @@ securityLabel.getSecurityLabel(filePath, (err: BusinessError, type: string) => {
 
 getSecurityLabelSync(path:string):string
 
-以同步方法获取文件或目录的数据安全等级。若未设置过数据安全等级则默认返回“s3”。
+以同步方法获取文件或目录的数据安全等级。若未设置过数据安全等级或指定的文件或目录不存在则默认返回“s3”。
+
+**说明** 
+
+指定路径的文件或目录不存在时，本接口不会抛出异常。建议在[fileIo.access](js-apis-file-fs.md#fileioaccess) /[fileIo.accessSync](js-apis-file-fs.md#fileioaccesssync)为真的条件语句内使用该函数。
 
 **系统能力**：SystemCapability.FileManagement.File.FileIO
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-barr
 title: 视频场景弹幕绘制低功耗规则
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 视频场景弹幕绘制低功耗规则
 category: best-practices
-scraped_at: 2026-11-24T12:47:53+08:00
+scraped_at: 2026-12-01T17:27:09+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:9a70821165cf6bc8805d54e32a7e010b8e6018bcb7865da32533fa927c69f743
+content_hash: sha256:40a8539748d7249777319edb7bf75edde7619788910a0f613a7abf4cb4916a04
 ---
 
 ## 规则
@@ -61,7 +61,7 @@ void EGLCore::Draw() {
 
 抓取视频弹幕播放的systrace，三方应用调用RenderService进程进行弹幕绘制时，调用“H:RSDisplayRenderNodeDrawable Flush”函数，表示执行基于GPU硬件加速的渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/GP_IEp6vRBaVGdZwTm2Wxw/zh-cn_image_0000002194011168.png?HW-CC-KV=V1&HW-CC-Date=20261124T044753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B63E9D0F8A203A170D13D9CC5ADAD61887055E9D1F74822F43F18DC7A8D32B30 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/vAKSPrgWQ8Kn-U7Z9ktSfw/zh-cn_image_0000002194011168.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B8A3E721D4289387C5F61C37F2E345C407A61FADF55CB0615E61588A77D1BFE "点击放大")
 
 ## 示例代码
 

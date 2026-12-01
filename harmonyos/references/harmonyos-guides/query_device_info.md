@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/query_device_
 title: 穿戴设备信息查询
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 穿戴设备信息查询
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:44+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:1cee79d7a1c0c80358755462c019bc9198d2dfb11fa6fbcc762ff92c88d7c433
+scraped_at: 2026-12-01T17:19:59+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5e6bc427f6f1fe713cfced4707012079c611edd8a427cea4d16628bf4df798a0
 ---
 
 ```typescript
@@ -34,9 +34,11 @@ import { BusinessError } from '@kit.BasicServicesKit';
    deviceClient.getConnectedDevices().then(devices => {
      // 存储已连接的设备列表
      deviceList = devices;
+     // ...
      console.info(`Succeeded in getting deviceList, devices number is ${deviceList.length}`);
    }).catch((error: BusinessError) => {
      // 处理调用失败时捕获到的异常
+     // ...
      console.error(`Failed to get deviceList. Code is ${error.code}, message is ${error.message}`);
    });
    ```
@@ -44,14 +46,22 @@ import { BusinessError } from '@kit.BasicServicesKit';
 4. 调用[Device](../harmonyos-references/wearengine_api.md#device)对象中的[isWearEngineCapabilitySupported](../harmonyos-references/wearengine_api.md#iswearenginecapabilitysupported)接口可查询该设备是否支持传入的WearEngine能力（true：支持；false：不支持），以P2P能力为例。
 
    ```typescript
+   // ...
    if (deviceList.length > 0) {
      // 步骤3 从得到的设备列表中选取目标设备，并定义为device(假设数组中存在已连接设备且第一位即为目标设备)
      let targetDevice: wearEngine.Device = deviceList[0];
+     // ...
 
      // 步骤4 调用设备的方法查询是否支持某种WearEngine能力（以P2P为例）
-     targetDevice.isWearEngineCapabilitySupported(wearEngine.WearEngineCapability.P2P_COMMUNICATION).then((isSupportP2P) => {
+     let targetDeviceCapability: wearEngine.WearEngineCapability =
+       wearEngine.WearEngineCapability.P2P_COMMUNICATION;
+     // ...
+
+     targetDevice.isWearEngineCapabilitySupported(targetDeviceCapability).then((isSupportP2P) => {
+       // ...
        console.info(`Succeeded in checking p2p capability, result is ${isSupportP2P}`);
      }).catch((error: BusinessError) => {
+       // ...
        console.error(`Failed to check p2p capability. Code is ${error.code}, message is ${error.message}`);
      });
    }
@@ -77,9 +87,11 @@ import { BusinessError } from '@kit.BasicServicesKit';
    deviceClient.getConnectedDevices().then(devices => {
      // 存储已连接的设备列表
      deviceList = devices;
+     // ...
      console.info(`Succeeded in getting deviceList, devices number is ${deviceList.length}`);
    }).catch((error: BusinessError) => {
      // 处理调用失败时捕获到的异常
+     // ...
      console.error(`Failed to get deviceList. Code is ${error.code}, message is ${error.message}`);
    });
    ```
@@ -87,14 +99,21 @@ import { BusinessError } from '@kit.BasicServicesKit';
 4. 调用[Device](../harmonyos-references/wearengine_api.md#device)对象中的[isDeviceCapabilitySupported](../harmonyos-references/wearengine_api.md#isdevicecapabilitysupported)接口可查询该设备是否支持传入的Device能力（true：支持；false：不支持）。
 
    ```typescript
+   // ...
    if (deviceList.length > 0) {
      // 步骤3 从得到的设备列表中选取目标设备，并定义为device(假设数组中存在已连接设备且第一位即为目标设备)
      let targetDevice: wearEngine.Device = deviceList[0];
+     // ...
 
      // 步骤4 调用设备的方法查询是否支持某种Device能力（以是否支持应用安装为例）
-     targetDevice.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION).then((isSupportInstall) => {
+     let targetDeviceCapability: wearEngine.DeviceCapability = wearEngine.DeviceCapability.APP_INSTALLATION;
+     // ...
+
+     targetDevice.isDeviceCapabilitySupported(targetDeviceCapability).then((isSupportInstall) => {
+       // ...
        console.info(`Succeeded in checking install app capability, result is ${isSupportInstall}`);
      }).catch((error: BusinessError) => {
+       // ...
        console.error(`Failed to check install app capability. Code is ${error.code}, message is ${error.message}`);
      });
    }
@@ -120,9 +139,11 @@ import { BusinessError } from '@kit.BasicServicesKit';
    deviceClient.getConnectedDevices().then(devices => {
      // 存储已连接的设备列表
      deviceList = devices;
+     // ...
      console.info(`Succeeded in getting deviceList, devices number is ${deviceList.length}`);
    }).catch((error: BusinessError) => {
      // 处理调用失败时捕获到的异常
+     // ...
      console.error(`Failed to get deviceList. Code is ${error.code}, message is ${error.message}`);
    });
    ```
@@ -130,14 +151,18 @@ import { BusinessError } from '@kit.BasicServicesKit';
 4. 调用[Device](../harmonyos-references/wearengine_api.md#device)对象中的方法[getSerialNumber](../harmonyos-references/wearengine_api.md#getserialnumber)查询穿戴设备的SN。
 
    ```typescript
+   // ...
    if (deviceList.length > 0) {
      // 步骤3 从得到的设备列表中选取目标设备，并定义为device(假设数组中存在已连接设备且第一位即为目标设备)
      let targetDevice: wearEngine.Device = deviceList[0];
+     // ...
 
      // 步骤4 调用设备的方法查询SN
      targetDevice.getSerialNumber().then((sn) => {
+       // ...
        console.info(`Succeeded in getting device SN, result is ${sn}`);
      }).catch((error: BusinessError) => {
+       // ...
        console.error(`Failed to get device SN. Code is ${error.code}, message is ${error.message}`);
      });
    }

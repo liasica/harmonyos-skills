@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 多网并发网络加速
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网并发） > 多网并发网络加速
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:42+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478f6000
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d4a3c9ac16fa58bb62b12fdcada2ff68fda9897d233cc5fb85056a3dfafb5000
 ---
 
 ## 概述
@@ -55,7 +55,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
 ### 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ALKEV4oLRraKl38a3NRhXQ/zh-cn_image_0000002793037418.png?HW-CC-KV=V1&HW-CC-Date=20261121T011016Z&HW-CC-Expire=31536000000&HW-CC-Sign=294163E8BF27769A40A990C18CBFB6C68D3043C4AE2A06A8FA1E6CA11F5E8FB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/--pkp80TQgGNYKdPuvwF6w/zh-cn_image_0000002826632021.png?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=943D9D20FCEE1EA0B0FCC738CACE2B5CFB69C7666B2560E193A4A2D50BF12849)
 
 ### 代码实现
 
@@ -63,7 +63,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    根据当前网络传输任务通过[netBoost.setSceneDesc()](../harmonyos-references/networkboost-netboost.md#netboostsetscenedesc)设置多网场景，帮助系统进行多网并发管控和业务时长分析，当前对于文件分片上传任务选择'upload'场景。
 
-   ```ts
+   ```typescript
    /**
     * Enter or exit 'upload' scene.
     * @param enter true enter,false exit.
@@ -86,7 +86,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    通过[netHandover.getMultiPathQuotaStats()](../harmonyos-references/networkboost-nethandover.md#nethandovergetmultipathquotastats)获取当前多网配额，包括次数和时长等，应用可按需添加业务逻辑如提示用户剩余配额等。
 
-   ```ts
+   ```typescript
    /**
     * Obtain multi-network quota information.
     * @returns multi-network quota.
@@ -105,7 +105,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    通过[netHandover.requestMultiPath()](../harmonyos-references/networkboost-nethandover.md#nethandoverrequestmultipath)请求开启多网，支持Wi-Fi和蜂窝并发以及主卡和副卡并发，不支持开发者指定并发组合，并发组合由系统决定。
 
-   ```ts
+   ```typescript
    /**
     * Request a multi-network path.
     * @returns Returns true on success, otherwise false.
@@ -131,7 +131,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    多网请求成功后还需要使用[netHandover.on('multiPathStateChange')](../harmonyos-references/networkboost-nethandover.md#nethandoveronmultipathstatechange)监听多网状态，确认多网络通路的使能与可用情况，记录可用的NetHandle信息。
 
-   ```ts
+   ```typescript
    /**
     * Enable multi-network listening.
     * @param netHandleChange The callback when the netHandle changes.
@@ -158,7 +158,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    封装网络查询函数，通过[connection.getAllNetsSync()](../harmonyos-references/js-apis-net-connection.md#connectiongetallnetssync10)获取当前所有网络信息。由于网络传输任务一般放在子线程实现，而当前无法跨线程传递Socket对象和NetHandle对象，为了在子线程实现网络与Socket绑定需要获取所有网络信息，再通过之前请求多网后记录的NetHandle对象的ID找到指定网络在执行绑定操作；如果应用业务不涉及多线程问题可直接绑定上一步多网状态监听中获取到的NetHandle。
 
-   ```ts
+   ```typescript
    /**
     * Get all netHandles.
     * @returns Returns all netHandles on success,otherwise returns undefined
@@ -184,7 +184,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    遍历获取到的所有网络，将多网状态监听中记录的可用网络通过bindSocket()绑定到Socket上，后续的TCP Socket进行网络传输任务时将会使用绑定的网络。
 
-   ```ts
+   ```typescript
    /**
     * Binds the socket to the specified network path.
     * @param socketInstance  socket client.
@@ -225,22 +225,22 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    封装文件处理类，设置分片文件数据结构，包括当前文件片段数量、开始位置、分片大小、片段重试次数等信息。
 
-   ```ts
+   ```typescript
    /**
     * File upload chunk info.
     * */
    export class FileUpChunk {
-     chunkNumber: number = 1;
-     startPosition: number = 0;
-     chunkSize: number = 0;
-     buffer: ArrayBuffer = new ArrayBuffer(0);
-     retryTimes: number = 0;
+     public chunkNumber: number = 1;
+     public startPosition: number = 0;
+     public chunkSize: number = 0;
+     public buffer: ArrayBuffer = new ArrayBuffer(0);
+     public retryTimes: number = 0;
    }
    ```
 
    提供方法根据文件大小计算分片规格，开发者可根据业务需要自行实现分片策略。
 
-   ```ts
+   ```typescript
    function getChunkSize(fileSize: number): number {
      const MB = CommonConst.MIN_SLICE_FILE_SIZE;
      const fullMBs = Math.floor(fileSize / MB);
@@ -252,7 +252,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    通过[fileIo.statSync()](../harmonyos-references/js-apis-file-fs.md#fileiostatsync)获取待上传文件的大小等信息，按照计算出的分片规格对文件进行分片处理。
 
-   ```ts
+   ```typescript
    /**
     * Splits the file into segments.
     * @param file An opened file
@@ -286,7 +286,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    封装分片文件上传类，提供初始化分片上传接口，通知服务端待上传文件片段对应的存储路径。此处代码片段仅供参考，开发者可以根据自己业务的实际实现方式调整通信格式、请求参数等。
 
-   ```ts
+   ```typescript
    /**
     * Initializes the upload.
     * @param host Server host.
@@ -355,7 +355,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    封装网络上传接口，包括创建TCP Socket实例并绑定到指定网络NetHandle、设置网络请求头等配置、通过[TCPSocket.send()](../harmonyos-references/js-apis-socket.md#send-2)方法发送请求至服务端并通过[TCPSocket.on('message')](../harmonyos-references/js-apis-socket.md#onmessage-1)监听响应。
 
-   ```ts
+   ```typescript
    /**
     * Upload file segment.
     * @param host Server host.
@@ -424,7 +424,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    通过网络上传接口封装文件片段传输方法，包括读取当前文件片段、为当前NetHandle创建子线程发起上传任务、根据文件分片信息更新上传进度、以及失败重试等逻辑。在当前片段传输完毕后循环调用此方法上传剩余片段，直至无片段剩余。
 
-   ```ts
+   ```typescript
    /**
     * Upload file segment using assigned net.
     */
@@ -470,7 +470,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    遍历NetHandle调用上传文件片段方法，为每个网络通路分配网络传输任务，实现多网络通路并发传输文件片段的效果。
 
-   ```ts
+   ```typescript
    /**
     * Start upload file.
     */
@@ -494,7 +494,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    全部文件片段上传完毕后，通知服务端文件片段顺序，进行文件整合。
 
-   ```ts
+   ```typescript
    /**
     *  Merge all file segments.
     * */
@@ -522,7 +522,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
    通过[netHandover.releaseMultiPath()](../harmonyos-references/networkboost-nethandover.md#nethandoverreleasemultipath)释放多网，注销相关的监听方法。
 
-   ```ts
+   ```typescript
    /**
     * Stop multi net path.
     * */
@@ -559,7 +559,7 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
 ### 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/T5Nw8Y3hTtaZxGrl6igPag/zh-cn_image_0000002792877448.png?HW-CC-KV=V1&HW-CC-Date=20261121T011016Z&HW-CC-Expire=31536000000&HW-CC-Sign=81D5D515A54EF90E73B245AB9DF54F6AF4A479C9FD86A06F624A371C1E8688F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Ks_Uq5WYTYytsTHucF3YMg/zh-cn_image_0000002826512081.png?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=287038F6649FB47E148E8C7A32D3209B869F2AA4AE2930ED16E2347C4ABF1C12)
 
 ### 代码实现
 
@@ -567,7 +567,8 @@ content_hash: sha256:d5f7d3a2fb890611464deecbc981c7c356e3c86954435810f9b17a33478
 
 封装文件下载类，提供下载文件方法，根据下载对象链接与网络netId新建线程，发起文件下载任务。
 
-```ts
+```typescript
+// ...
 /**
  * Start download file.
  * */
@@ -615,7 +616,8 @@ public async startDownload() {
 
 使用默认网络下载第一个文件，刷新对应的下载进度。
 
-```ts
+```typescript
+// ...
 /**
  * Downloads the first file using the specified netHandle.
  * @param netHandle The specified netHandle to access the server.
@@ -662,7 +664,7 @@ private startDownFirstFile(netHandle: connection.NetHandle) {
 
 如果多网请求成功，在监听多网状态变更的回调中获取新的可用网络NetHandle，使用新网络NetHandle发起第二个文件的下载任务，达到并发下载的效果。
 
-```ts
+```typescript
 private netHandleChange: NetHandleChange = {
   onMultiNetSuccess: async (netHandle: connection.NetHandle): Promise<void> => {
     this.multiNetHandle = netHandle;

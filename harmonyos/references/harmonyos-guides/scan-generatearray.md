@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-generate
 title: 通过字节数组生成码图
 breadcrumb: 指南 > 媒体 > Scan Kit（统一扫码服务） > 码图生成 > 通过字节数组生成码图
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:08+08:00
+scraped_at: 2026-12-01T17:20:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:917baeb77b6b63bb53362e318978b8afafe07ee925d44384c40cd70888c7bd3c
+content_hash: sha256:238b8b902f96577c2d7ff9eb77568ec3c3a2e67a9acdcad04e66e439c024868d
 ---
 
 码图生成能力支持将字节数组转换为自定义格式的码图。
@@ -23,7 +23,7 @@ content_hash: sha256:917baeb77b6b63bb53362e318978b8afafe07ee925d44384c40cd70888c
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/au8Bt0bURGqqLsg1SonJtg/zh-cn_image_0000002821757603.png?HW-CC-KV=V1&HW-CC-Date=20261121T011041Z&HW-CC-Expire=31536000000&HW-CC-Sign=97409EE49D79D209F4CB00B584B6723F7281B414E29B01576C0E4D4C98C48FB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/opmcv6QeRJKpU0xV3-73ig/zh-cn_image_0000002797992402.png?HW-CC-KV=V1&HW-CC-Date=20261201T092018Z&HW-CC-Expire=31536000000&HW-CC-Sign=76F7A84637540068520AA7A49ACFA2FB620F88822D9AE5CFD977F88A147DC453)
 
 1. 用户向应用发起生成码图请求后，传入需要生成的码图信息，包括码图的类型、宽高等。
 2. 应用通过调用Scan Kit的createBarcode()接口启动码图生成能力。

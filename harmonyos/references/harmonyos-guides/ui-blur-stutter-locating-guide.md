@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-blur-stutt
 title: 模糊卡顿问题定位与指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画效果 > 模糊 > 模糊卡顿问题定位与指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:10+08:00
+scraped_at: 2026-12-01T17:19:19+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:fdf5939ce977a7b1d3faecf31dbe99c2c2f5b28d616d2c23c1411ec178ffa45f
+content_hash: sha256:c57fd548818586db7a257b63adaaa31417fb991780a5464549f94d0fddcc232c
 ---
 
 ## 概述
@@ -19,10 +19,10 @@ content_hash: sha256:fdf5939ce977a7b1d3faecf31dbe99c2c2f5b28d616d2c23c1411ec178f
 1. 在DevEco Studio中启动AppAnalyzer工具，详细请参见[AppAnalyzer](../best-practices/bpta-performance-detection.md#section135451444171)。
 2. 默认选择场景化体检，点击任一手动性能体检项（页面间转场、页面内转场、页面滑动）即可进入对应体检界面。本文以“手动性能页面间转场体检”为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/-8N6pmbaR76FUHJX0bucyA/zh-cn_image_0000002792876898.png?HW-CC-KV=V1&HW-CC-Date=20261121T010946Z&HW-CC-Expire=31536000000&HW-CC-Sign=E083D0C12328BD3BA80E0152E42211BB8DC93D6A2D832ED8DE732DF198876908)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/x7lHGgdjSkKis8Ti658wDg/zh-cn_image_0000002826511517.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=507396D5890C782DF7B37A7C751DF45BB0EEF38DFFADC954D1C8C5DB7038C47C)
 3. 完成体检后，打开体检报告并点击展开“转场卡顿率”部分。如果检测结果显示黄色或红色警告，且提示“可能故障原因”为“动态模糊绘制丢帧诊断”，则表明存在图像模糊性能问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/8z0er5ScRNW8einfKhPUIQ/zh-cn_image_0000002821836801.png?HW-CC-KV=V1&HW-CC-Date=20261121T010946Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7CC3E61056EFFC2B78D9410F7EA3CDF82D571FF3C368444E57674FD5FD837D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/64cwN7puRuaEzCsJDHTqcg/zh-cn_image_0000002798151522.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=805B848E75D3B70AD25BBB4D0045A5CE5511753C5834C15FB639B0961693EC63)
 
 在检测出的图像模糊报告中，若“可能故障原因”为“动态模糊绘制丢帧诊断”，可参考以下两点建议进行优化：
 
@@ -35,7 +35,7 @@ content_hash: sha256:fdf5939ce977a7b1d3faecf31dbe99c2c2f5b28d616d2c23c1411ec178f
 
 在使用动态模糊对图片组件进行处理时，若检测结果异常，动态模糊绘制过程中出现丢帧情况。建议改用静态模糊，以优化图片模糊性能。动态模糊与静态模糊的概念及使用场景，请参阅相关文档：[使用场景](ui-dynamic-vs-static-blur-examples.md#使用场景)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/v18avnB0RfSFFv7Wdz62TQ/zh-cn_image_0000002821756805.png?HW-CC-KV=V1&HW-CC-Date=20261121T010946Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EC54F22F94501DF82B82BAABED78129E1E3BFDC16EE408456FDB6795FF3CF6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/JD7reQkvTQWq9qKTuk7w5Q/zh-cn_image_0000002797991590.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DB2EB62E6C7C4CF109D657BF224F900632744ACC6E2CD4D4224AA64648AFC9C)
 
 例如，从检测报告中的可能故障原因中，点击组件所在源码文件，可跳转定位至TestStructPage.ets页面中的Column组件处。在示例代码中，使用了[blur](../harmonyos-references/ts-universal-attributes-image-effect.md#blur)动态模糊API对图片组件进行模糊处理，导致在检测中总耗时过长和丢帧。
 
@@ -188,7 +188,7 @@ export struct StaticBlur {
 
 在对非图片组件（如Text组件）或不适用静态模糊的场景（如Gif动图）使用模糊时，若检测结果显示动态模糊绘制时出现丢帧异常，可以考虑缩小模糊半径，以优化图片模糊性能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Ajq6l7pRQgSFHu8KCUUZqg/zh-cn_image_0000002793036868.png?HW-CC-KV=V1&HW-CC-Date=20261121T010946Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3409CA5B2EF57F355BF7DE595DE6BB6F32F41DEB48400C5440970D42C68840C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/LAl6uy9_R-K7Uh6jZDslUQ/zh-cn_image_0000002826631461.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=368496E5EBE2C78ABAB8FFCD7E4FA661CCEA419E51C93731DC0335C094568546)
 
 例如，从检测报告中可能故障原因中，点击组件所在源码文件，可跳转定位至ReduceBlurRadius.ets页面中的Text组件处。在示例代码中，使用了[backdropBlur()](../harmonyos-references/ts-universal-attributes-background.md#backdropblur)对Text组件进行背景模糊，其模糊半径为2。
 

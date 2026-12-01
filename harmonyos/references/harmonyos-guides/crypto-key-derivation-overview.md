@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-de
 title: 密钥派生
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥派生
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:27+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:3fcc1c599c613a5c4560e529d49117353d9c29efae6770b722c7e3791266a5e8
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:55110b5db0491ea9459cef5334243fd072262181ba62209519375eff97474c64
 ---
 
 密钥派生函数（key derivation function）是指使用伪随机函数从秘密值中导出一个或多个密钥。密钥派生函数可用于将密钥扩展到更长的密钥或获得所需格式的密钥。
@@ -68,11 +68,11 @@ SCRYPT算法是一个需要耗费大量内存和计算资源来派生密钥的�
 
 | 密钥派生算法 | 字符串参数 | API版本 |
 | --- | --- | --- |
-| SCRYPT | SCRYPT | 16+ |
+| SCRYPT | SCRYPT | 18+ |
 
 ## X963KDF算法
 
-X963KDF算法是一种基于HMAC的密钥派生函数（KDF），通常与椭圆曲线结合使用，用于生成密钥。
+X963KDF算法是ANSI X9.63的密钥派生函数，通常与椭圆曲线结合使用，用于生成密钥。
 
 | 密钥派生算法 | HMAC函数摘要算法 | 字符串参数 | API版本 |
 | --- | --- | --- | --- |

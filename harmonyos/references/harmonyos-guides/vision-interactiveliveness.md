@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/vision-intera
 title: 人脸活体检测
 breadcrumb: 指南 > AI > Vision Kit（场景化视觉服务） > 人脸活体检测
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:49+08:00
+scraped_at: 2026-12-01T17:20:58+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:d7763314ad763909a3a5bf212a2c38aeea2ae66c192c691da0fce57216541f6a
+content_hash: sha256:4f21f75c77e1c778c93a1d446c4126d23448c4705c7c31e6e05b82515fc94b57
 ---
 
 ## 场景介绍
@@ -22,11 +22,11 @@ content_hash: sha256:d7763314ad763909a3a5bf212a2c38aeea2ae66c192c691da0fce572165
 
 **图1** 权威认证**增强级**检测报告
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/0q2iMJxQS7inw6Qyb4DScA/zh-cn_image_0000002793038466.png?HW-CC-KV=V1&HW-CC-Date=20261121T011248Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C9AF68C538D922C716C90B8020E54AED6B65A55F036191B3422DBF5254F6F70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vJ9iECOcT0Gvi32jvbjduA/zh-cn_image_0000002826633075.png?HW-CC-KV=V1&HW-CC-Date=20261201T092058Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A515EC1EB2E4174E77BCA589BCAE21AF0F6380A2DB65B3228FD832F764729E)
 
 **图2** 活体检测示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/YOE0OLKYQXqdXaRXo6BAlw/zh-cn_image_0000002792878496.png?HW-CC-KV=V1&HW-CC-Date=20261121T011248Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8F9DC158939B31FC7A23260EF01474F27249B16B0BB3E073BAEBCE522098BDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uR6ztA7xQV69sFrXGcFd1w/zh-cn_image_0000002826513135.png?HW-CC-KV=V1&HW-CC-Date=20261201T092058Z&HW-CC-Expire=31536000000&HW-CC-Sign=F71CBEBF5DD576A1EA71C4910F4297B576CF0C8941EEFEE890BBE74E23952A0F)
 
 ## 约束与限制
 

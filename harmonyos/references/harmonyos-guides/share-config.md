@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-config
 title: 应用间配置共享 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 跨应用数据共享 > 一对多跨应用数据共享 > 应用间配置共享 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:46:53+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:c92b9af2cc8ad9613fe284b61f0e580d0a815849bcb12322ef1806ad179b5ff5
+scraped_at: 2026-12-01T17:19:05+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6d699952ccd5337337ad883b47941fa91cbc06fcb5c331f2296607383d636d53
 ---
 
 ## 场景介绍
@@ -92,7 +92,7 @@ crossAppSharedConfig字段配置说明：
         {
             "uri": "datashareproxy://com.example.example/key2",
             "value": "SHARED_CONFIG_DEMO2",
-            "allowList": ["6917573298752100864", "6917573298752100864"]
+            "allowList": ["6917573298752100864"]
         },
         {
             "uri": "datashareproxy://com.example.example/key3",

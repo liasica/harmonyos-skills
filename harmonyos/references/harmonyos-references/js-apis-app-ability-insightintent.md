@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.insightIntent (意图框架基础定义)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.insightIntent (意图框架基础定义)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:51:42+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:73ccee9d53d1081a956a596d4442842497a568bb5ebc9534b6fad0cc01333c8a
+scraped_at: 2026-12-01T17:21:46+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:319b9ae317d9c7fd31a0fa487fefff5ae8be97c9773dd34893e4fc0bdaf3d7ab
 ---
 
 本模块提供[意图框架](../harmonyos-guides/insight-intent-overview.md)基础定义。
@@ -61,7 +61,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ## IntentResult<T>20+
 
-意图执行的返回结果，支持[泛型类型](../harmonyos-guides/introduction-to-arkts.md#泛型类和接口)。
+意图执行的返回结果，支持[泛型类型](../harmonyos-guides/arkts-language-guide-generics.md#泛型类和泛型接口)。
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 

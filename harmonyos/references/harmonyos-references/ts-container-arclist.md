@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ArcList
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > ArcList
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:06+08:00
-doc_updated_at: 2026-09-30
-content_hash: sha256:4db73a015223ca8cc19fcf1ecde28abdf10672196a11f895a03fea7705bb6392
+scraped_at: 2026-12-01T17:22:36+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ecefa7cc6e6ed57db9317e5dc62031f9bd29cb3a1bda6ec4150225be06e93bc0
 ---
 
 弧形列表由沿弧形排列的一系列列表项组成，适用于圆形屏幕设备。适合连续、多行呈现同类数据，例如图片和文本。
@@ -204,7 +204,7 @@ friction(friction: Optional<number>)
 
 scrollBarWidth(width: Optional<LengthMetrics>)
 
-设置ArcList滚动条在按压态下的宽度。未设置时，按压态宽度为LengthMetrics.vp(24)。非按压态宽度固定为LengthMetrics.vp(4)，不受该属性影响。
+设置ArcList滚动条在按压态下的宽度，不支持百分比设置。未设置时，按压态宽度为LengthMetrics.vp(24)。非按压态宽度固定为LengthMetrics.vp(4)，不受该属性影响。
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -500,4 +500,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/sKfGgA75S8aOtba1Bu-2ew/zh-cn_image_0000002821758753.png?HW-CC-KV=V1&HW-CC-Date=20261121T011405Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6104431192BB0831F19D14DB504D86F8F346D205FFC616931D9ED780F5038EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/G___DISGQxSiGKzLDKVT-w/zh-cn_image_0000002797993554.png?HW-CC-KV=V1&HW-CC-Date=20261201T092235Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9332AC6B4582BB80F528922190E08E716B5290F9D47AE9912C64543350F0ED4)

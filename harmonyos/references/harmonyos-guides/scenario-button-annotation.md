@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-butt
 title: 按钮标注
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 按钮标注
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:54+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4bf94b6d5940292fe6785c45c960677264430dc88f08f985e349993ddcb0225e
+scraped_at: 2026-12-01T17:19:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e99a10272f8c6d56a154f935adb6bdaf56fe4b21af6ca192e56c7ccc6a5256ef
 ---
 
 ## 设计场景
 
 对于用户可点击等操作的任何按钮，如果不是文本类控件，则须通过给出标注信息，包括用户自定义的控件中的虚拟按钮区域，否则可能会导致屏幕朗读用户无法完成对应的功能。此类控件在进行标注时，标注文本不要包含控件类型、“单指双击即可打开”之类的字符串，此部分指引由屏幕朗读根据控件类型、控件状态，并结合用户是否开启了“新手指引”自动追加朗读。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Ozo1MIFnS5qJeVXivlHYug/zh-cn_image_0000002792876146.png?HW-CC-KV=V1&HW-CC-Date=20261121T010931Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9BADDE79E7377F06D078AEE249B7B9EAEAE9A595BC17BB241A7D81193C81D5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/kE50E4fSRJ6Bl4jp_8PQhw/zh-cn_image_0000002826510763.png?HW-CC-KV=V1&HW-CC-Date=20261201T091902Z&HW-CC-Expire=31536000000&HW-CC-Sign=A772352ED70E37A6C42393CAD19CA132412A13D7462C58777F9927BC965F66AF)
 
 ## 开发流程
 
@@ -56,7 +56,7 @@ export struct Rule_2_1_5 {
                 }
               })
               .accessibilityRole(AccessibilityRoleType.BUTTON)
-              .accessibilityText(this.isPlaying ? 'Pause' : 'Play') // 设置注释信息。
+              .accessibilityText(this.isPlaying ? 'Pause' : 'Play') // 设置标注信息。
             Text('Good_morning.mp3')
               .margin({
                 left: 10

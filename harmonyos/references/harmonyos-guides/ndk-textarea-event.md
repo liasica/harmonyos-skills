@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-textarea-
 title: 添加输入框文本事件监听
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 使用文本 > 添加输入框文本事件监听
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:12+08:00
+scraped_at: 2026-12-01T17:19:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:96ff9e2b758f8fc2bfa29ddefec5dab04a342234faba4821866fd2c2bf85d5a4
+content_hash: sha256:a529b09324c50266edd84e425a042320d64c344ffd0d37563583bf92cc7f47b5
 ---
 
 输入框包含多种交互行为，开发者可注册事件监听并获取状态。以下以多行文本输入框为例进行说明，单行文本输入框添加文本事件监听的步骤与此类似。
@@ -217,4 +217,4 @@ content_hash: sha256:96ff9e2b758f8fc2bfa29ddefec5dab04a342234faba4821866fd2c2bf8
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/GJgeC-kHQ1CeBiPXGsEPDw/zh-cn_image_0000002792876984.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010948Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCDBECA9032274C90AD51FA7A760836675ACB5C18E431A2AB8BB743A3864E15A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/DoHSDq9dTBmHfgb61nxNDA/zh-cn_image_0000002826511609.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=954A1AF7F5514C0DC9DB426C11D76BB6001FF483459D2BA16A7D0D844AA5BEA9)

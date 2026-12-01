@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: 查询设备标记状态
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > REST API > 查询设备标记状态
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:51+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:8e09c0fa7d572bb53be692f04b4fc77923065977dbffe09fc89e491d243fcc63
+scraped_at: 2026-12-01T17:24:01+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:69b2cdce0baf444cb1f402611dd227fca5238243e72e5be6cdf9e1e1203fccdd
 ---
 
 ## 功能介绍
@@ -58,7 +58,7 @@ Authorization格式：Bearer后面拼接空格，再拼接获取的鉴权信息�
 
 ## 请求示例
 
-```json
+```text
 POST /api/rms/v1/deviceVerify/getDeviceStatus HTTP/1.1
 Host: xxx
 Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---****
@@ -82,7 +82,7 @@ Content-Type: application/json;charset=utf-8
 
 ## 响应示例
 
-```json
+```text
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=utf-8
 

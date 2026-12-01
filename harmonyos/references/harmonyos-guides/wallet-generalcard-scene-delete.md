@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-genera
 title: 删除通用凭证
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 通用凭证 > 开发场景 > 删除通用凭证
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:42+08:00
+scraped_at: 2026-12-01T17:20:52+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7dc995466f960bda1555c9dcee0d4b6dd3055ba9a3dc5bd858ed25967c524611
+content_hash: sha256:778c7f6ef1a2b372d423ccefe3692a18277be1457644df9b30cc1fb3800a5163
 ---
 
 用户主动删除，将通用凭证从钱包中移除。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/x-iYdpizQSaopoxrISjIbQ/zh-cn_image_0000002793038326.png?HW-CC-KV=V1&HW-CC-Date=20261121T011242Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BFF580A4B98EEE32AA694E47A67A5B338C2B54681F0BE224958373908BE534D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/AU8SqvchTBGEPUX1PTIz0Q/zh-cn_image_0000002826512991.png?HW-CC-KV=V1&HW-CC-Date=20261201T092051Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFC8E041FF8C71E51DC19857299C117FF046F29CA2F71D327FC3A96C433EBC1)
 
 ## 服务端开发
 

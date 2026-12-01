@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-llm-t
 title: 两段式量化步骤
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > LLM大模型对接 > CANN LLM模型量化 > 量化使用步骤 > 两段式量化步骤
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:43+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:86d14584e583026b8fad7c0ac20a4664abb4baa001c5b29f9cad23359a833f90
+scraped_at: 2026-12-01T17:20:56+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3245939d4e7561e690b7da00419c4605555febba5d448537976e4d90153a4996
 ---
 
 量化工具采用标准的两段式执行流程：权重量化、激活量化。对于激活张量支持静态s16量化以及动态s8量化，动态量化在权重量化完成后即可完成，推荐使用动态量化；静态量化需完成两段式全流程。所有阶段均需在GPU（CUDA）或NPU环境下运行，支持单机单卡。
@@ -30,15 +30,15 @@ content_hash: sha256:86d14584e583026b8fad7c0ac20a4664abb4baa001c5b29f9cad23359a8
        "layer_strategy":{
            "model.embed_tokens": {
                "type": "<class 'torch.nn.modules.sparse.Embedding'>",
-               "quant_strategy": "Quant_Embed_MinMax",
+               "quant_strategy": "Quant_Embed_MinMax"
            },
            "model.layers.0.self_attn.q_proj": {
                "type": "<class 'torch.nn.modules.linear.Linear'>",
-               "quant_strategy": "Quant_INT8-4_ECO",
+               "quant_strategy": "Quant_INT8-4_ECO"
            },
            "lm_head": {
                "type": "<class 'torch.nn.modules.linear.Linear'>",
-               "quant_strategy": "Quant_INT8-4_ECO",
+               "quant_strategy": "Quant_INT8-4_ECO"
            }
        }
    }

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: div
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 容器组件 > div
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:24+08:00
+scraped_at: 2026-12-01T17:23:04+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:b124f206ccffc039b790e448766f712979d0546801e09b385b6f9dfa867afb53
+content_hash: sha256:385bf56e4c3615fc9b61dd9b80afc2e7824d7383e802f83a4f1aa21a36e83388
 ---
 
 基础容器，用作页面结构的根节点或将内容进行分组。
@@ -104,7 +104,7 @@ content_hash: sha256:b124f206ccffc039b790e448766f712979d0546801e09b385b6f9dfa867
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/y9m1TINzR_KIcDvas3T5qA/zh-cn_image_0000002821759619.png?HW-CC-KV=V1&HW-CC-Date=20261121T011424Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A624FC22706F541F7944D0361EF8F6C0D1DDE5A31B18B4D33AF726739E1158)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/-sn2zOXoS5CY7RFY-fAKKA/zh-cn_image_0000002797994404.png?HW-CC-KV=V1&HW-CC-Date=20261201T092304Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B71DCF0E08E20F61343B6B4FF7172BE85869725C4C7E6E2D1EF5518760C8D9A)
 2. Flex Wrap样式
 
    ```html
@@ -151,4 +151,4 @@ content_hash: sha256:b124f206ccffc039b790e448766f712979d0546801e09b385b6f9dfa867
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/mIqm4xddSWuqrFz8subtxQ/zh-cn_image_0000002793039686.png?HW-CC-KV=V1&HW-CC-Date=20261121T011424Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0AF960866EEABB2439D5BA9C31F2CD3644E8F08C882B68AC57BFD41A7199AF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/fueq_o-7QPy4v5m-LaOHBA/zh-cn_image_0000002826634273.png?HW-CC-KV=V1&HW-CC-Date=20261201T092304Z&HW-CC-Expire=31536000000&HW-CC-Sign=88929DEC72423775D22BB990CDCF179A3CFAA4686C670A24678E49100670CA37)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-overvie
 title: ArkUI简介
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > ArkUI简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:01+08:00
+scraped_at: 2026-12-01T17:19:10+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:eb7a6b68f06a449d5f00a7fd323e5e76c2fbedf25611a0110a4998cf3e373eda
+content_hash: sha256:9e6fa69d68526ebcb6314a7af29d9fcbcb0e5becbbfced239a3c93dfd1187d03
 ---
 
 ArkUI（方舟UI框架）为应用的UI开发提供了完整的基础设施，包括简洁的UI语法、丰富的UI功能（组件、布局、动画以及交互事件），以及实时界面预览工具等，可以支持开发者进行可视化界面开发。
@@ -30,7 +30,7 @@ ArkUI（方舟UI框架）为应用的UI开发提供了完整的基础设施，�
 
   **图1** 方舟UI框架示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/4gRECVmRTRCloR4soZTr2w/zh-cn_image_0000002821756099.png?HW-CC-KV=V1&HW-CC-Date=20261121T010936Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA1C24614BBD7773F9E433DEDE610BCE33FE27F138F2165E484DCA2E621BE7B1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/FIhv-6qSSXKI9yiFpE_Kmg/zh-cn_image_0000002797990884.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EAD4AC40804AF03D62A0B671FADCEE71E37847948C1680DECBEAC6460A33875)
 
 ## 不同应用类型支持的开发范式
 

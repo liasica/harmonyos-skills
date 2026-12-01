@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 指定PEM格式字符串数据转换非对称密钥对(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定PEM格式字符串数据转换非对称密钥对(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:28+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:5e8cb6bf6af1c12e29aed0e53b7eccf6f8ae4dd1bff169b1b60837199992fbff
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a7f7bada3fd48f3b8c21f2a90220cd547e5cea820bf9f01f6f902e9cded5ba57
 ---
 
 以RSA为例，根据指定的非对称密钥字符串数据，生成非对称密钥对（KeyPair）。
@@ -69,6 +69,7 @@ content_hash: sha256:5e8cb6bf6af1c12e29aed0e53b7eccf6f8ae4dd1bff169b1b6083719999
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`testPkcs1ToPkcs8ByPromise failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -76,6 +77,7 @@ content_hash: sha256:5e8cb6bf6af1c12e29aed0e53b7eccf6f8ae4dd1bff169b1b6083719999
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   let priKeyPkcs1Str1024: string =
     '-----BEGIN RSA PRIVATE KEY-----\n' +
@@ -108,6 +110,7 @@ content_hash: sha256:5e8cb6bf6af1c12e29aed0e53b7eccf6f8ae4dd1bff169b1b6083719999
         console.info('[Sync]: convert pem key pair result: success.');
       } else {
         console.error('[Sync]: convert pem key pair result: fail.');
+        // ...
       }
       let priPemKey = keyPairData.priKey;
       let pubPemKey = keyPairData.pubKey;
@@ -115,8 +118,10 @@ content_hash: sha256:5e8cb6bf6af1c12e29aed0e53b7eccf6f8ae4dd1bff169b1b6083719999
       let pubString = pubPemKey.getEncodedPem('X509');
       console.info('[Sync]TestPkcs1ToPkcs8BySync priString output: ' + priString);
       console.info('[Sync]TestPkcs1ToPkcs8BySync pubString output: ' + pubString);
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`Sync failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

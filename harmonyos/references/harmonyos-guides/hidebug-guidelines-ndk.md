@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hidebug-guide
 title: HiDebug接口使用示例（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 系统调试信息获取 > HiDebug接口使用示例（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:56+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:707cc1dc8e7e1791767d5f5f47b645b0275421eb6d53e74e7c7be2e9a32450b7
+scraped_at: 2026-12-01T17:20:04+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:68cd286c854f77874f82f84bd0f95d8c9a650e39a215c22eb6684644e46c1038
 ---
 
 HiDebug C/C++接口功能独立，需要获取调试信息时直接调用。具体调用示例请参考下文。
@@ -356,7 +356,7 @@ HiDebug C/C++接口功能独立，需要获取调试信息时直接调用。具�
 
 **注意** 
 
-该功能仅支持ARM64架构，且仅可在debug版本应用中使用，需配合[hiprofiler](hiprofiler.md#async_type参数介绍)调优组件追踪完整的异步调用栈。
+该功能仅支持ARM64架构，且仅可在debug版本应用中使用，需配合[hiprofiler](hiprofiler.md#async_type参数介绍)调优组件并参考[步骤二运行工程](hidebug-guidelines-ndk.md#步骤二运行工程)中使能配置参数才能追踪完整的异步调用栈。
 
 ### 步骤一：新增异步上下文管理接口示例代码
 
@@ -568,7 +568,12 @@ HiDebug C/C++接口功能独立，需要获取调试信息时直接调用。具�
 
 ### 步骤二：运行工程
 
-1. 启动hiprofiler采集任务，使能异步上下文追踪。
+1. 使能配置参数
+
+   ```shell
+   hdc shell param set hilog.debug.async_stack.enable_developer_stack true
+   ```
+2. 启动hiprofiler采集任务，使能异步上下文追踪。
 
    ```shell
    hdc shell
@@ -599,5 +604,5 @@ HiDebug C/C++接口功能独立，需要获取调试信息时直接调用。具�
    }
    CONFIG
    ```
-2. 点击DevEco Studio界面中的运行按钮，然后单击应用界面上的“testAsyncContext”按钮。
-3. 在DevEco Studio底部切换到“Log”窗口，设置日志过滤条件为“testTag”，即可查看异步调用链日志。
+3. 点击DevEco Studio界面中的运行按钮，然后单击应用界面上的“testAsyncContext”按钮。
+4. 在DevEco Studio底部切换到“Log”窗口，设置日志过滤条件为“testTag”，即可查看异步调用链日志。

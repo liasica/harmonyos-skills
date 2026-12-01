@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-animato
 title: 帧动画（ohos.animator）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 帧动画（ohos.animator）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:10+08:00
+scraped_at: 2026-12-01T17:19:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f24f97ff0ba4d70a6384eedd1d7df3fdb50c151071af88a04243e584319e91cb
+content_hash: sha256:3f77c1669ddff6f8e08f812203e82f3dd1147ae5e67eea7de6a5b30b389bc5b8
 ---
 
 帧动画具备逐帧回调的特性，便于开发者在每一帧中处理需调整的属性。通过向应用提供[AnimatorResult](../harmonyos-references/js-apis-animator.md#animatorresult)的onFrame属性逐帧回调，帧动画使开发者能够在应用的每一帧设置属性值，从而实现组件属性值变化的自然过渡，营造出动画效果。帧动画接口详情可参考[@ohos.animator (动画)](../harmonyos-references/js-apis-animator.md)。
@@ -19,9 +19,9 @@ content_hash: sha256:f24f97ff0ba4d70a6384eedd1d7df3fdb50c151071af88a04243e584319
 
 如图所示，帧动画在动画过程中即可实时响应，而属性动画按最终状态响应。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/nfJMcxs4Rr6nXF3tvH6c0w/zh-cn_image_0000002792876900.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=791AD667098F20D95C43971F6C3C80CA80E87490C8728BE5AE0FC6664935C956)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pw9-tflARG2NX77fRyZ2fg/zh-cn_image_0000002826511519.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7CF8C3A93F111075E3FA634CAF7BE6E7EA2165D4BA295541AD7E054670563EE)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Z6b584w5T8GVmwS6VNsphg/zh-cn_image_0000002821836803.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE5EAA9737FD64B7712C67163499573C4A26FB805DB2E01BAE43152E48AC7F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/BJIB2okDQYazVNdCCDCjBw/zh-cn_image_0000002798151524.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA9EC0AC2D9D5BC14EAA128762DB4F7A97EA39BD247766E7661C9672C812FCBE)
 
 ## 使用帧动画实现动画效果
 
@@ -242,4 +242,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/qoBrHZlsQ0yy44fTwTdUKA/zh-cn_image_0000002821756807.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCC718192F6EEEB2095805BCFC51AABE5A8D3FEBA4F06C2FC3F137CFE8C2AA08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/V7-LV8h_R3qFf4--zHRlLg/zh-cn_image_0000002797991592.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDF3D52D34D44800CF948EF5580626B6086F1593ED4E7F923BAED74CDB9B1BFE)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 网络质量评估 (C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 网络质量 (C/C++) > 网络质量评估 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:3cfd29794f7653576723c973e19564b1ba23550d12ca2543ba26abfa92b512c5
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:90c46bc5e6b23ca82b76ac90dca5da13bf8cd5eaefa9c691647ac64aaee7af40
 ---
 
 ## 场景介绍
@@ -58,15 +58,14 @@ content_hash: sha256:3cfd29794f7653576723c973e19564b1ba23550d12ca2543ba26abfa92b
 
    int32_t RegisterNetQualityCallback()
    {
-       HMS_NetworkBoost_NetQosChange callback;
-       callback = onNetworkQoSChanged;
+       HMS_NetworkBoost_NetQosChange callback = onNetworkQoSChanged;
        // 注册回调，获取回调Id，该Id由系统返回并用于后续取消注册操作
        int32_t ret = HMS_NetworkBoost_RegisterNetQosCallback(callback, &callbackId);
-       printf("注册网络质量结果: %d, Id：%d\n", ret, callbackId);
+       printf("注册网络质量结果: %d, Id: %d\n", ret, callbackId);
        return ret;
    }
    ```
-4. 当应用业务流程结束，通过取消注册的方式取消监听网络质量评估信息。
+4. 当应用业务流程结束，取消注册网络质量评估信息状态变化回调。
 
    ```cpp
    int32_t UnregisterNetQualityCallback()

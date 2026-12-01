@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-cms-si
 title: 证书CMS签名
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书CMS签名
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:fb4530cdded8252efd7f6bd888f1b7bb1b63d22693e1694679e48211c4624859
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c68bc611dd75bdef62c2b7cecb8e2b89b1579b679c4434ca21bced31b051fced
 ---
 
-从API version 18开始，支持证书CMS签名。
+从API版本18开始，支持证书CMS签名。
 
-从API version 22开始，支持证书CMS封装。
+从API版本22开始，支持证书CMS封装。
 
 PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic Message Syntax，加密消息语法）作为PKCS #7的扩展，支持的数据类型包括数据、签名数据、封装数据、签名和封装数据、摘要数据以及加密数据。该标准常用于保护数据的完整性和机密性。
 
@@ -26,7 +26,7 @@ PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic
 2. 调用[cert.createCmsGenerator](../harmonyos-references/js-apis-cert.md#certcreatecmsgenerator18)创建cmsGenerator对象。
 3. 调用[cmsGenerator.addSigner](../harmonyos-references/js-apis-cert.md#addsigner18)添加签名者信息。
 4. 调用[cmsGenerator.addCert](../harmonyos-references/js-apis-cert.md#addcert18)添加证书。
-5. 调用[cmsGenerator.doFinal](../harmonyos-references/js-apis-cert.md#dofinal18)获取Cms最终签名数据。
+5. 调用[cmsGenerator.doFinal](../harmonyos-references/js-apis-cert.md#dofinal18)获取CMS最终签名数据。
 
 * 异步方法示例：
 
@@ -84,46 +84,39 @@ async function testPkcs7SignByPromise() {
     // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
-  cert.createX509Cert(certEncodingBlob, (error, x509Cert) => {
-    if (error) {
-      console.error(`createX509Cert failed: errCode: ${error.code}, message: ${error.message}`);
-    } else {
-      try {
-        let cmsContentType = cert.CmsContentType.SIGNED_DATA;
-        let cmsGenerator = cert.createCmsGenerator(cmsContentType);
-        console.info('testPkcs7SignByPromise createCmsGenerator result: success.');
-        let privateKeyInfo: cert.PrivateKeyInfo = {
-          key: rsaStr1024,
-          password: '123456'
-        };
-        // addCert设置为true时，第二次addSigner或者addCert增加相同的证书，会报错。
-        let config: cert.CmsSignerConfig = {
-          mdName: 'SHA256',
-          addCert: false,
-          addAttr: true,
-          addSmimeCapAttr: true
-        }
-        cmsGenerator.addSigner(x509Cert, privateKeyInfo, config);
-        console.info('testPkcs7SignByPromise addSigner result: success.');
-        cmsGenerator.addCert(x509Cert);
-        console.info('testPkcs7SignByPromise addCert result: success.');
-        let content = new Uint8Array([1, 2, 3, 4]);
-        let optionsFinal: cert.CmsGeneratorOptions = {
-          contentDataFormat: cert.CmsContentDataFormat.BINARY,
-          outFormat: cert.CmsFormat.PEM,
-          isDetached: true
-        };
-        cmsGenerator.doFinal(content, optionsFinal).then(result => {
-          console.info('testPkcs7SignByPromise doFinal result: success, result = %s', result);
-        }).catch((error: BusinessError) => {
-          console.error(`testPkcs7SignByPromise failed: errCode: ${error.code}, message: ${error.message}`);
-        });
-      } catch (err) {
-        let e: BusinessError = err as BusinessError;
-        console.error(`testPkcs7SignByPromise failed: errCode: ${e.code}, message: ${e.message}`);
-      }
+  try {
+    let x509Cert = await cert.createX509Cert(certEncodingBlob);
+    let cmsContentType = cert.CmsContentType.SIGNED_DATA;
+    let cmsGenerator = cert.createCmsGenerator(cmsContentType);
+    console.info('testPkcs7SignByPromise createCmsGenerator result: success.');
+    let privateKeyInfo: cert.PrivateKeyInfo = {
+      key: rsaStr1024,
+      password: '123456'
+    };
+    // addCert设置为true时，第二次addSigner或者addCert增加相同的证书，会报错。
+    let config: cert.CmsSignerConfig = {
+      mdName: 'SHA256',
+      addCert: false,
+      addAttr: true,
+      addSmimeCapAttr: true
     }
-  });
+    cmsGenerator.addSigner(x509Cert, privateKeyInfo, config);
+    console.info('testPkcs7SignByPromise addSigner result: success.');
+    cmsGenerator.addCert(x509Cert);
+    console.info('testPkcs7SignByPromise addCert result: success.');
+    let content = new Uint8Array([1, 2, 3, 4]);
+    let optionsFinal: cert.CmsGeneratorOptions = {
+      contentDataFormat: cert.CmsContentDataFormat.BINARY,
+      outFormat: cert.CmsFormat.PEM,
+      isDetached: true
+    };
+    let result = await cmsGenerator.doFinal(content, optionsFinal);
+    console.info('testPkcs7SignByPromise doFinal result: success, result = %s', result);
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
+    console.error(`testPkcs7SignByPromise failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
+  }
 }
 ```
 
@@ -177,48 +170,44 @@ function stringToUint8Array(str: string): Uint8Array {
   return new Uint8Array(arr);
 }
 
-function testPkcs7SignBySync() {
+async function testPkcs7SignBySync() {
   let certEncodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
     // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
-  cert.createX509Cert(certEncodingBlob, (error, x509Cert) => {
-    if (error) {
-      console.error(`createX509Cert failed: errCode: ${error.code}, message: ${error.message}`);
-    } else {
-      try {
-        let cmsContentType = cert.CmsContentType.SIGNED_DATA;
-        let cmsGenerator = cert.createCmsGenerator(cmsContentType);
-        console.info('testPkcs7SignBySync createCmsGenerator success.');
-        let privateKeyInfo: cert.PrivateKeyInfo = {
-          key: rsaStr1024,
-          password: '123456'
-        };
-        // addCert设置为true时，第二次addSigner或者addCert增加相同的证书，会报错。
-        let config: cert.CmsSignerConfig = {
-          mdName:'SHA256',
-          addCert:false,
-          addAttr:false,
-          addSmimeCapAttr:false
-        }
-        cmsGenerator.addSigner(x509Cert, privateKeyInfo, config);
-        console.info('testPkcs7SignBySync addSigner result: success.');
-        cmsGenerator.addCert(x509Cert);
-        console.info('testPkcs7SignBySync addCert result: success.');
-        let content = new Uint8Array([1,2,3,4]);
-        let optionsFinal: cert.CmsGeneratorOptions = {
-          contentDataFormat : cert.CmsContentDataFormat.BINARY,
-          outFormat : cert.CmsFormat.DER,
-          isDetached : false
-        };
-        let output = cmsGenerator.doFinalSync(content, optionsFinal);
-        console.info('testPkcs7SignBySync doFinalSync result: success, output = %s.', output);
-      } catch (err) {
-        let e: BusinessError = err as BusinessError;
-        console.error(`testPkcs7SignBySync failed: errCode: ${e.code}, message: ${e.message}`);
-      }
-    }
-  });
+  try {
+    let x509Cert = await cert.createX509Cert(certEncodingBlob);
+    let cmsContentType = cert.CmsContentType.SIGNED_DATA;
+    let cmsGenerator = cert.createCmsGenerator(cmsContentType);
+    console.info('testPkcs7SignBySync createCmsGenerator success.');
+    let privateKeyInfo: cert.PrivateKeyInfo = {
+      key: rsaStr1024,
+      password: '123456'
+    };
+    // addCert设置为true时，第二次addSigner或者addCert增加相同的证书，会报错。
+    let config: cert.CmsSignerConfig = {
+      mdName: 'SHA256',
+      addCert: false,
+      addAttr: false,
+      addSmimeCapAttr: false
+    };
+    cmsGenerator.addSigner(x509Cert, privateKeyInfo, config);
+    console.info('testPkcs7SignBySync addSigner result: success.');
+    cmsGenerator.addCert(x509Cert);
+    console.info('testPkcs7SignBySync addCert result: success.');
+    let content = new Uint8Array([1,2,3,4]);
+    let optionsFinal: cert.CmsGeneratorOptions = {
+      contentDataFormat: cert.CmsContentDataFormat.BINARY,
+      outFormat: cert.CmsFormat.DER,
+      isDetached: false
+    };
+    let output = cmsGenerator.doFinalSync(content, optionsFinal);
+    console.info('testPkcs7SignBySync doFinalSync result: success, output = %s.', output);
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
+    console.error(`testPkcs7SignBySync failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
+  }
 }
 ```

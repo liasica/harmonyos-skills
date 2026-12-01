@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ui-test
 title: 黑盒覆盖率测试
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 测试框架 > 黑盒覆盖率测试
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:40+08:00
+scraped_at: 2026-12-01T17:21:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0b0bb46230f3495884658a823ad4b797505ae8663c917a86fe50ac48638213c4
+content_hash: sha256:071311df987905e288a82eb2bf1426e451c846c442c8b7aba030457831b778ed
 ---
 
 DevEco Studio支持黑盒覆盖率测试，不需要开发测试用例，将编译插桩的HAP包推到设备上，然后对该应用/元服务模拟用户操作，测试完成后可生成覆盖率报告，当前仅支持Stage模型。
@@ -24,7 +24,7 @@ DevEco Studio支持黑盒覆盖率测试，不需要开发测试用例，将编�
 
 从DevEco Studio 5.1.0 Release版本开始，支持自定义参与覆盖率测试的文件。在工程目录下创建coverage-filter.json5文件，在文件中配置相关字段，DevEco Studio编译插桩时将按照coverage-filter.json5文件中的配置进行过滤。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/fjHOnEPGRd-HThmoJzXIWQ/zh-cn_image_0000002779406754.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=E10A38E4C2327C1CB6E7A9FD822EDEB1E968C33F9479825388053095E1DCFB8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/xgvqLcDATnGB-Yq8UUkP9A/zh-cn_image_0000002793022704.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=65354BD4B0AFA01F99DF63739C2B45D59B6B5530686FB54FF5248FB50DBFC795)
 
 **说明** 
 
@@ -105,8 +105,8 @@ export default EntryAbility;
      + 调试场景下，该配置不生效，运行的是未插桩的应用。
      + attach调试和等待调试场景下，该配置会导致断点不准确，建议取消该配置。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/iSFeicWsSW6DM5xM5rFZ5w/zh-cn_image_0000002779406758.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4AC27C3CC03C6C7E3D09F6BABB07D736148B606FA4A517359941C90AA946F2)
-  2. 点击工具栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/JhpsxBRsTN-QD_pJ7B1rBA/zh-cn_image_0000002779406766.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2F3047957EAEBB819FFAD51DB85E8F7070D00DBEB60120280D225CAAC217C4)，DevEco Studio会启动编译插桩，并推包安装到设备上。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/NdwknJeoQ5eWPMEsgpE_BA/zh-cn_image_0000002821742643.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C87429BEF467EBC3D4301AE1F8C156A1B4B74A035D41A437CC6C8FE55EE6D31)
+  2. 点击工具栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/XWYUHkCMTtKibY0ZmaCHwA/zh-cn_image_0000002792862732.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC7E45A4623DED274E45A76B49B80CF2F3546BA0067FED1496B6AE5E665933E2)，DevEco Studio会启动编译插桩，并推包安装到设备上。
 * **方式二：通过命令行进行编译与安装**
   1. 执行hvigor插桩编译命令，编译后在{projectPath}/{moduleName}/.test/default/intermediates/ohosTest路径下会生成init\_coverage.json文件，供后续生成覆盖率报告使用。
 
@@ -115,7 +115,7 @@ export default EntryAbility;
      ```
 
      + moduleName：执行测试的模块。
-     + targetName/productName：当前生效的target/product，可以通过点击DevEco Studio右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/mgLPw0rfSJyCxyxynBw8LQ/zh-cn_image_0000002779406752.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF7BB7C961727DBA7AADF417E6598CE42C51633BE8C2AB080B2C6C67323FA542)图标进行查看。
+     + targetName/productName：当前生效的target/product，可以通过点击DevEco Studio右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/llcbWskdQD6V85hZvVxG2w/zh-cn_image_0000002821742647.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=44EE473BC349AF5C170BF9A0501BD94096AD7123496F3690B551A7986EBC78FC)图标进行查看。
 
      **说明** 
 
@@ -189,7 +189,7 @@ export default EntryAbility;
    在多模块相互跳转的场景下，需要取各模块的init\_coverage.json文件路径，与bjc\_cov\_yyyyMMdd\_HHmmss\_SSS.json文件通过#拼接生成coverageFile参数。
 3. 在本地找到报告文件路径并在浏览器中打开，查看代码覆盖率详情，关于覆盖率的计算方式请参考[查看覆盖率报告](ide-ui-test.md#section10394362109)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/eMHCNamOQvmPJdhtEnDoDw/zh-cn_image_0000002779406760.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=388E081592FA4D45326DBD81AC172B4B135A557203A3468C09154E92FAE76A8E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/QPpUr3MXRnqp9yh6w6WNAw/zh-cn_image_0000002792862744.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB7C3AFAE6A2DDC9F674CA6541CD5FE151D81686C8D859340F9D6C09B14C9169)
 
 ## 查看覆盖率报告
 
@@ -204,7 +204,7 @@ export default EntryAbility;
 
 * 行覆盖率（Lines）：每个可执行代码行是否都已执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/hfTJ1gRGRDehktYHPzG0qw/zh-cn_image_0000002808766327.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=3755249D44966C5FA4919BF7E7A05D66D8D34A678BF5A7BF0A17A50DE8C0EB96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/hZd5j2xuQYCj34OapRndkg/zh-cn_image_0000002821822643.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=B17B6E010EADB176AE3F65076EF785E07AA001813375FB87B324AFBD137A4A64)
 
 以下是关于三个测量维度的细节说明：
 
@@ -279,7 +279,7 @@ export default EntryAbility;
   + 绿色：语句/函数覆盖。
   + Nx：表示当前可执行代码行被执行了N次。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ugpKog96SSGaFVX7kkE8tg/zh-cn_image_0000002779566742.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=907B1B19CE1DB536D92EDBDB039B6218BEEB5AF963A39F5404315CD3A86226B4)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/lAQtwbJxTJesbPQz7J2Vmg/zh-cn_image_0000002792862742.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=774395E1969461DC255FAD4771C22F15767270C0BC70E1CB1EDB4C9C623ADFFE)
 * **通过注释语法忽略指定代码**
 
   代码中的某些分支可能很难、甚至无法测试，DevEco Studio提供了instrument ignore \* 语法来进行忽略，使得某些代码不计入覆盖率。
@@ -416,7 +416,7 @@ export default EntryAbility;
 
     - 如果方法内没有任何实现，是个空方法，则regions数组只有一个元素，即方法对应的代码区域，示例如下。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/Byd0ReRGQMiluLoDsm0XDA/zh-cn_image_0000002779566750.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1A524C2A6D8F89AFC52A93CB22AF3C712BF2083D9EF99709B58A224207AE89)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/yRMdJu0TQZ24v1i6ecCpIw/zh-cn_image_0000002793022702.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=4535E0EC888B1381B931A211E2D9D2F4A47511B139BE962CD00C233DFA1823E8)
 
       ```json5
       {
@@ -440,7 +440,7 @@ export default EntryAbility;
       ```
     - 如果方法内只有一个代码区域，则regions数组有两个元素，示例如下。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ICxHKSwJRUCmxtIaNG6drQ/zh-cn_image_0000002808886409.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=72BF079D5590B706E3F61D6C9AAA5A9F6DE8C6675F47E8BDA96743F8125D1711)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/4-1mxSiYQZOGKs7HXa-Zwg/zh-cn_image_0000002821742637.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7349BF29617D3F4CB5E243A765B8DBFD2EC60FED3BD756E5E84BE1D731BF38A)
 
       ```json5
       {
@@ -476,7 +476,7 @@ export default EntryAbility;
       ```
     - 如果方法内存在多个代码区域，则每新增一个代码区域，regions数组就增加一个元素，示例如下。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ZDds3XCMSVaxFwDn9HEulg/zh-cn_image_0000002808766329.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=884B8FB77A8176E799954543CD31065FBAB84274143C43E8E9B9683B98E6D917)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/m2l15NuxRGmWxnvCpbtTKw/zh-cn_image_0000002821822645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8705921B43D07C5D84CF286E85CCFBE5FE9F64BEDD6D81657B2B036EE956B7E)
 
       ```json5
       {
@@ -550,7 +550,7 @@ export default EntryAbility;
 
     **示例一：**调用eeee(2)。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/k8QubfoQTkOElMRWBQpUqA/zh-cn_image_0000002779406764.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=0608F089D2FF9DB152552697180A2FAB9BC2F89A96D84451677C0AEBACE6E866)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/cuL_ziWISO-Ku9ZAJ6orQw/zh-cn_image_0000002821742649.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=192791ADBF416C9B07A4D9E435F4E100DBECF79752E496CBD2E80ABA4F312896)
 
     ```json5
     {
@@ -634,7 +634,7 @@ export default EntryAbility;
 
     **示例二：**调用bbb(2)和bbb(-1)，该方法触发两次。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/XGZo81mDQ8e57Q9FhsmZQQ/zh-cn_image_0000002779566730.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=08CC7C11C6FD4EEA079295FD4B7099F02EDAC5E1C4D636007B4E19E4705C100D)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/bje_B_3DTweUy90xGh0m4g/zh-cn_image_0000002821822639.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BFACAF567F0EC48DB12091A6576AEC56AA98F8BFC54430C628CAAADCBE7FC6F)
 
     branches的0号元素，对应12行，trueCount和falseCount都为1，表示该行触发了两次，一次满足条件，一次不满条件。
 
@@ -695,7 +695,7 @@ export default EntryAbility;
 
   exeLine记录了所有可执行行的行号，示例如下。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ztj2k1ZxTMa_99qm4cBVTg/zh-cn_image_0000002808886411.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=00CA71550FF9A556E45E305A227291021B1B48AFDC6F74D93923834D49E3B52A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/NvnQ1MeEShiUgLyAfRth-w/zh-cn_image_0000002793022698.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B4E3798DE150AC7A093B8FD55F1480E5ABC8B0998F2E80CA49F85B234724FD)
 
   生成的exeLine为：
 

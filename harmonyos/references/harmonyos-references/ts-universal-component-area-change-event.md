@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 组件区域变化事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 组件变化事件 > 组件区域变化事件
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:01+08:00
+scraped_at: 2026-12-01T17:22:30+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:8c32e77200833297f8f6e7d8232c93c60d61ba9dd8804b591e36815300a30cf3
+content_hash: sha256:5844dd3eaffeef7333b26a32f3f5edfffe63f5dc9fe567e3e5c6ee77c230cf1e
 ---
 
 组件区域变化事件指组件显示的尺寸、位置等发生变化时触发的事件，适用于需要监听组件布局变化并获取变化前后区域信息的场景，帮助开发者根据组件尺寸或位置变化及时更新页面内容或执行相关业务逻辑。
@@ -146,7 +146,7 @@ struct AreaExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/2NkcIgo_T3-C0vcYTBzdAQ/zh-cn_image_0000002821758589.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=C503307B3AFEF6FE502D796B5F591668970832079C84653AABF2EBA05FDDC7A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/8vMPHE8aSH2O0vPZcf-C2Q/zh-cn_image_0000002797993392.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD5B7D9AB713426D892BD664BBFF6EA67D60BFA6DA0DB5F67A638C2BADA7D9CA)
 
 ### 示例2（使用onAreaChange自定义间隔监听区域变化）
 
@@ -183,4 +183,4 @@ struct AreaExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/_Jk5OZ01QNulDRpWEPJjtA/zh-cn_image_0000002793038652.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C7081539F1B1151E6176ADE5B44381D433D4B15A96C9A7E58C8128AAD4AE922)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/7XdsMBwgS16humWiQnPfUg/zh-cn_image_0000002826633263.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=C175400327FF1CB6916D3887991CEAEA6575B6B7733B4C60F18562DD4BBE5E75)

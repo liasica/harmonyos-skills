@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-playbac
 title: 使用AVPlayer播放视频(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 播放 > 使用AVPlayer播放视频(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:05+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f3a10856c7b3c95ff01568d232bc24ed076cda244ac95fee41fa697ca8976676
+scraped_at: 2026-12-01T17:20:16+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:001e90d0b9ed8b531e1c2f035a5c39c963d5941a865342ab8ee1be191801a0da
 ---
 
 当前提供两种视频播放开发的方案：
@@ -19,7 +19,7 @@ content_hash: sha256:f3a10856c7b3c95ff01568d232bc24ed076cda244ac95fee41fa697ca89
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/7m577IFHS32gieEig5Kcmw/zh-cn_image_0000002793037628.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE9C8C7A3450A4BF22E810B8E89D91466B4353905FE0FF025D743B6983AB9EB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/RaiOIL5MTFu7WhFOQszP2A/zh-cn_image_0000002826632231.png?HW-CC-KV=V1&HW-CC-Date=20261201T092016Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC6E2502EB25CA6FC693FAB5BEA8C4BE39F96BB1755274663A5D9DF29E7DA63)
 
 状态的详细说明请参考[AVPlayerState](../harmonyos-references/arkts-apis-media-t.md#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统较多的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源释放。
 
@@ -104,7 +104,7 @@ content_hash: sha256:f3a10856c7b3c95ff01568d232bc24ed076cda244ac95fee41fa697ca89
        case 'idle': // 成功调用reset接口后触发该状态机上报。
          console.info(`${this.tag}: setAVPlayerCallback AVPlayer state idle called.`);
          break;
-       case 'initialized': // avplayer 设置播放源后触发该状态上报。
+       case 'initialized': // avplayer设置播放源后触发该状态上报。
          console.info(`${this.tag}: setAVPlayerCallback AVPlayer state initialized called.`);
          if (this.surfaceId) {
            this.avPlayer.surfaceId = this.surfaceId; // 设置显示画面，当播放的资源为纯音频时无需设置。
@@ -212,7 +212,7 @@ content_hash: sha256:f3a10856c7b3c95ff01568d232bc24ed076cda244ac95fee41fa697ca89
    * 需要使用[支持的播放格式与协议](media-kit-intro.md#支持的格式与协议)。
 
    ```typescript
-   // 更换url。
+   // 更换URL。
    let url = '';
    if (this.avPlayer == null) {
        return;
@@ -302,7 +302,7 @@ content_hash: sha256:f3a10856c7b3c95ff01568d232bc24ed076cda244ac95fee41fa697ca89
    ```
 
    ```typescript
-   // 更换url。
+   // 更换URL。
    let url = '';
    if (this.avPlayer == null) {
        return;

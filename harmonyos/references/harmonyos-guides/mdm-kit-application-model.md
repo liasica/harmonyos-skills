@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-appli
 title: 应用模型
 breadcrumb: 指南 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > 应用模型
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:47+08:00
+scraped_at: 2026-12-01T17:19:57+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:48b702b5dd5582a25108a439f03f499bfde6114e62767c74fd653f06af92ff92
+content_hash: sha256:e7c52544c16fa8c7c10507abac5f66c457ddd3babc068dbd391acbc359c14000
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ MDM应用进程模型继承于普通应用[进程模型](process-model-overview.
 
 **图1** MDM应用进程模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zY1ninPMR6OL8tnaRlokvQ/zh-cn_image_0000002821837387.png?HW-CC-KV=V1&HW-CC-Date=20261121T011147Z&HW-CC-Expire=31536000000&HW-CC-Sign=59D90C9B687ECEC9C994FCEBE68DF98AE6B2503CB7A1C7DC4236C348EEF19838)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/pZqyn-LTR9iYgTR5oYKWBg/zh-cn_image_0000002798152114.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A93C8527EE9C0CA363F4D11315C1284A73FF4082FC4EE20277CABF66446B3EB)
 
 ### EnterpriseAdmin进程的生命周期
 
@@ -30,19 +30,19 @@ Admin组件被激活后有独立的进程，支持系统状态变更回调。与
 
 **图2** MDM应用处于前台并且已经激活时
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/lI4kV4CMQxu5sgaxeffY4A/zh-cn_image_0000002821757389.png?HW-CC-KV=V1&HW-CC-Date=20261121T011147Z&HW-CC-Expire=31536000000&HW-CC-Sign=E691CDA844452962DFCFD7D5D0ADA1194C07F7598349F7B45B941BA6B66B928D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/g01yhMEpRPuwtlbaC6AQDw/zh-cn_image_0000002797992188.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F3B84F3C257120F07795E2EF9977AD901BFAACFEFE154BE3372482D32B0FFB2)
 
 **图3** 存在MDM应用的前台进程和EnterpriseAdmin进程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/RWwkirF1QwiHcu-inEU49Q/zh-cn_image_0000002793037452.png?HW-CC-KV=V1&HW-CC-Date=20261121T011147Z&HW-CC-Expire=31536000000&HW-CC-Sign=92091955097E876B96D3F8B9B10DF274764ABCBC42E3210D7DE5371446915F58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/FGPjzcMaRsqdMLuBtWtKyg/zh-cn_image_0000002826632055.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2A65E816ADF62BCA5878A69625DCFDC40E1ABB2543ABEB93D156AF667F437AE)
 
 **图4** 应用主进程停止时，EnterpriseAdmin进程仍然运行
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/jMJ7p_ZZTiKubSOgffoPUQ/zh-cn_image_0000002792877482.png?HW-CC-KV=V1&HW-CC-Date=20261121T011147Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F8402826887BEBE93F261538802A8FFA1339B9FF0AEEF4D984D3F38F3C25F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/KyDAK8WHQ_C_a1g2dXGrxg/zh-cn_image_0000002826512115.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=551C78B9E9E0B7F5B1A1B56FF00CEFBA989C1F6BB0AE21EC59B4A1818D8887C1)
 
 **图5** EnterpriseAdmin进程支持系统事件回调
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rhgxUv2ATPq9UDv0cGRuHA/zh-cn_image_0000002821837389.png?HW-CC-KV=V1&HW-CC-Date=20261121T011147Z&HW-CC-Expire=31536000000&HW-CC-Sign=383CDC62B2FB60E222CA2EF26655FE5387DCBCD86E3D20D9024E4FA4CF1CD9EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/7tuUzV-3R-CcZ4IjOyFIuw/zh-cn_image_0000002798152116.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F367217764383665C65FB93457C817AC95BBDC64276246A246E2C95D443BEE)
 
 * onAdminEnabled：当MDM应用的Admin组件被激活时的事件回调。
 * onAdminDisabled：当MDM应用的Admin组件被取消激活时的事件回调。
@@ -77,4 +77,4 @@ MDM管控接口使用[ACL授权](app-permission-mgmt-overview.md#权限机制中
 
 **图6** EDM服务校验逻辑
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/UKo2iGyxTvWb_-eKlJdcjQ/zh-cn_image_0000002821757391.png?HW-CC-KV=V1&HW-CC-Date=20261121T011147Z&HW-CC-Expire=31536000000&HW-CC-Sign=107854FCC4B487477ED99C86B28C04C90C021AA7E61AB856F67156DF2F0DCE4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/cKUDcZAoQVaW97dHSjknZA/zh-cn_image_0000002797992190.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6FB0A052798852A49A2807534B915CF4C202CCAF398DAD747388712F37BA07)

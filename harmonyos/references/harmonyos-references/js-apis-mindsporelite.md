@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-m
 title: "@ohos.ai.mindSporeLite (端侧AI框架)"
 breadcrumb: API参考 > AI > MindSpore Lite Kit（昇思推理框架服务） > ArkTS API > @ohos.ai.mindSporeLite (端侧AI框架)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:11+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:274c7cad88e4d56c093579d4d9d74e79542f017071b2784f025052e9a9cde432
+scraped_at: 2026-12-01T17:26:48+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d1f273255bc5c58b39db1b6387c5fe4a4f61e029bef44b425863fd9a0bf61967
 ---
 
 MindSpore Lite是一个轻量化、高性能的端侧AI引擎，提供了标准的模型推理和训练接口，内置通用硬件高性能算子库，支持Neural Network Runtime Kit使能AI专用芯片加速推理，助力打造全场景智能应用。
@@ -1499,7 +1499,7 @@ globalContext.getApplicationContext()
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
-| DEFAULT\_FORMAT | -1 | 未知数据排布方式。 |
+| DEFAULT\_FORMAT | -1 | 默认数据排布方式。 |
 | NCHW | 0 | 数据排布方式为NCHW。 |
 | NHWC | 1 | 数据排布方式为NHWC。 |
 | NHWC4 | 2 | 数据排布方式为NHWC4。 |

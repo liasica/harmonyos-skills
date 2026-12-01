@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/user-authenti
 title: User Authentication Kit术语
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > User Authentication Kit术语
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:39+08:00
+scraped_at: 2026-12-01T17:19:49+08:00
 doc_updated_at: 2026-08-14
-content_hash: sha256:17f2f76fea3f4921d905524eae8fa9277dee16246f90ea04dad322698f908e89
+content_hash: sha256:f77d216830456a8710b2a7623b62bbd77f5624bd60de82762f581311f8dbd7da
 ---
 
 ## M
@@ -16,7 +16,7 @@ content_hash: sha256:17f2f76fea3f4921d905524eae8fa9277dee16246f90ea04dad322698f9
 
 示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/rD5xCOBiTeGZrYY8vnyfsw/zh-cn_image_0000002792877418.png?HW-CC-KV=V1&HW-CC-Date=20261121T011013Z&HW-CC-Expire=31536000000&HW-CC-Sign=B195505B7F632029FF118CC7D8AB4EE5AD35CA38037C3CC7DE9B9F0E456481CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/S_j9ArNUS_m1fzyIjQ4-aQ/zh-cn_image_0000002826512051.png?HW-CC-KV=V1&HW-CC-Date=20261201T091949Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F99A52710E319531F7B60AA2FF74799AA0498C2E552A6A541D449986EB99283)
 
 ### 模应用弹窗
 
@@ -24,4 +24,4 @@ content_hash: sha256:17f2f76fea3f4921d905524eae8fa9277dee16246f90ea04dad322698f9
 
 示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/htv2b33MQXim2olMBBuNtw/zh-cn_image_0000002821837325.png?HW-CC-KV=V1&HW-CC-Date=20261121T011013Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1501671E497E328A19802CAAF98F268878CD71EE636794320A860B3578327BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/F8dDMBypTU69YdKAL0ttfw/zh-cn_image_0000002798152052.png?HW-CC-KV=V1&HW-CC-Date=20261201T091949Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DCC92C23208CDA8A5CA73278E6DF9B5E21B8760937D21416C45D07CCBADED9)

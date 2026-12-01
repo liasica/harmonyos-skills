@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/filemanagerse
 title: 删除文件到回收站
 breadcrumb: 指南 > 应用服务 > File Manager Service Kit（文件管理服务） > 删除文件到回收站
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:50:25+08:00
-doc_updated_at: 2026-07-28
-content_hash: sha256:558914935e34f0645721978470ef3fb2a5d65c82bca513b1562d2ec34792270e
+scraped_at: 2026-12-01T17:20:32+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:15a84b44255a7c08ecd5f3441d8b44d0f225e5d1fcd2ce614b94623daf2b1416
 ---
 
 ## 场景介绍
@@ -20,14 +20,14 @@ content_hash: sha256:558914935e34f0645721978470ef3fb2a5d65c82bca513b1562d2ec3479
 
 ## 示例代码
 
-1.导入文件管理服务模块及相关模块。
+1. 导入文件管理服务模块及相关模块。
 
 ```typescript
 import { fileManagerService } from '@kit.FileManagerServiceKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 ```
 
-2.删除指定文件到回收站。
+1. 删除指定文件到回收站。
 
 ```typescript
 private async deleteFile(targetUri: string) {

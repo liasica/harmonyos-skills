@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/incoming-call
 title: 来电场景
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 来电场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:20+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:a3990fb5c08c61edecc9d3882238089fd33daf816546c4f10a6d5c9d1b9663ee
+scraped_at: 2026-12-01T17:20:30+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2e9caad4491d7a28cb62b811f05202dd2eaba8d15b6291c7e2a084b9f4214b0d
 ---
 
 ## 场景介绍
@@ -28,15 +28,15 @@ content_hash: sha256:a3990fb5c08c61edecc9d3882238089fd33daf816546c4f10a6d5c9d1b9
 
 ### 来电场景：接听流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/AB_McYQxSMezj-WgsyWjCw/zh-cn_image_0000002821837843.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011053Z&HW-CC-Expire=31536000000&HW-CC-Sign=724D772D260ADDD7E5538166E3F23740E0C6CA7503DEDEAFD6A196B56096FB1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/sWo7fO9aRDmRzlx0-dE8rQ/zh-cn_image_0000002797992644.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C2EC9D90F958301DB13589E3EA5778E6D5233D6E8C185E30EF42BD09DF13027)
 
 ### 来电场景：拒接流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/xbvhEeTGSqGi4jHOStIeww/zh-cn_image_0000002821757845.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011053Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB6DF6479F4AA5B960CA48375D69463EB14B575B0BD9FC7C67E68BCEDA537B75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/grlp5A89TO6ysddIPNHBOQ/zh-cn_image_0000002826632511.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6230E7EC2EE9342F6FD37468687D8603CB7B955859F6465C1656CCCA9F620CD)
 
 ## 接口说明
 
-来电场景的接口，由[voipCall](../harmonyos-references/call-voipcall.md)提供。更多接口信息详见[接口文档](../harmonyos-references/call-voipcall.md)。
+来电场景的接口，由[voipCall](../harmonyos-references/call-voipcall.md)提供。
 
 | 接口名 | 描述 |
 | --- | --- |

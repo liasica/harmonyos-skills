@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/user-authenti
 title: User Authentication Kit简介
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > User Authentication Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:38+08:00
+scraped_at: 2026-12-01T17:19:48+08:00
 doc_updated_at: 2026-09-20
-content_hash: sha256:91fc64bcfdec675a22640c120bb4f07a30e816a66feceddcb93de2b14e224b34
+content_hash: sha256:9f23a7d5a6a3a818b5aa3cc185d370ea8c0906bef673a57cedb5949f1d971594
 ---
 
 User Authentication Kit（用户认证服务）提供了基于用户在设备本地注册的锁屏口令、人脸、指纹、伴随设备来认证用户身份的能力。
@@ -20,7 +20,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 ### 单设备场景（口令认证、指纹认证、人脸认证）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/MqWN7vDqTzO7R7OjjjAcyg/zh-cn_image_0000002821837321.png?HW-CC-KV=V1&HW-CC-Date=20261121T011138Z&HW-CC-Expire=31536000000&HW-CC-Sign=5632E06663957BB313CBE1B92B23526E177B63449C7D5ACA2A965E4BDD6DA387)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/It5ZYdYcQiu8ltaSiMfa_A/zh-cn_image_0000002798152048.png?HW-CC-KV=V1&HW-CC-Date=20261201T091948Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8C385CBC31F7DECBEB7F7E0E2F8051B6F03023C3D17F7442870BECC95932887)
 
 ### 伴随设备场景
 
@@ -34,11 +34,11 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 伴随设备无感认证，伴随设备需具有持续跟踪用户能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/6Pb5k_eHTBeLhcwS8uOrBw/zh-cn_image_0000002821757323.png?HW-CC-KV=V1&HW-CC-Date=20261121T011138Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F98A63BD5490A73200CBE969B07957BDDDFD536DBA7EB0962831C35E6461EDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/yV1X1OKFQ3q9k4suVYakOw/zh-cn_image_0000002797992120.png?HW-CC-KV=V1&HW-CC-Date=20261201T091948Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C71DCB564D33EACF4FECE02E2F864714DB75B44D3A01C8D3C05C92DBB255327)
 
 伴随设备代理认证，伴随设备需具备独立认证用户身份的能力。如在多屏协同场景中，PC/2in1设备作为伴随设备，用户可通过PC/2in1设备完成本地人脸或指纹认证，当前该能力仅开放给系统应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/lqGozPFFRtO8ilgSqiDgqA/zh-cn_image_0000002793037386.png?HW-CC-KV=V1&HW-CC-Date=20261121T011138Z&HW-CC-Expire=31536000000&HW-CC-Sign=D930799BC89A5FBD7AC556C9FBA08D510FBCAC0275C4E4B95EAFBB9166A88960)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BKnMUUPmTDyqHwhhjH6VLg/zh-cn_image_0000002826631989.png?HW-CC-KV=V1&HW-CC-Date=20261201T091948Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDEF22F41D2E049059B0C03860CB87A7A0C1745F35118BD82062F0B05F74C3FD)
 
 ## 约束与限制
 
@@ -91,7 +91,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 统一用户认证框架架构如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/_0tpElYmQp-L4bA-x5clMw/zh-cn_image_0000002792877416.png?HW-CC-KV=V1&HW-CC-Date=20261121T011138Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F29627E077130969A547B762FC889FDFDFF82087F47F8FC9CD4B4102682060B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/LctyrGhLRo6fix2YCLNAfg/zh-cn_image_0000002826512049.png?HW-CC-KV=V1&HW-CC-Date=20261201T091948Z&HW-CC-Expire=31536000000&HW-CC-Sign=646F84C0A3B2336F70AC208FABDF185BD381C949CDE0B7298F37FC1B80701118)
 
 用户认证框架主要包括四个部分：
 

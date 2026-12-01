@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 碰一碰文件分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 碰一碰文件分享
 category: best-practices
-scraped_at: 2026-11-24T12:47:43+08:00
+scraped_at: 2026-12-01T17:26:57+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:44fe5390586719855f8ada2feae1f62c3c1386f2d8bc31441680656650f2d2db
+content_hash: sha256:3208f9f64d55dc2f54ab02db3b74b2ba34cee9afbc40db2dd6a029012a8f9561
 ---
 
 ## 概述
@@ -28,11 +28,11 @@ content_hash: sha256:44fe5390586719855f8ada2feae1f62c3c1386f2d8bc31441680656650f
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/B-Fl4JQWSAChzBwVezk6PA/zh-cn_image_0000002447912893.png?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=78414635D1ABB58271361A225E8EDB0A0B027B75D38DC5A05546EB49EB9952D0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/aNnWy0hSQW2qeRgkP_kHqQ/zh-cn_image_0000002447912893.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=298B16DE6FA9BDEEC64BD55412A78E617E1BF07DE531C4297ADE805B56C376A3 "点击放大")
 
 碰一碰文件分享基于华为分享服务，通过手机与手机碰一碰或手机与PC/2in1屏幕碰一碰实现文件的跨端传输。应用需实现监听方法[on('knockShare')](../harmonyos-references/share-harmony-share.md#onknockshare)，用户触发碰一碰后即可分享文件至对方设备。文件接收则由分享服务按照[目标设备接收分享数据一步直达体验](../harmonyos-guides/share-access-one-step.md)处理，存储于图库或文件管理中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/qiJLoiYFS_arhUv7j4iC3w/zh-cn_image_0000002414273862.png?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=75936379AB00F929F11999FF67AF19C7B64933C57DBC348236637195009472E4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/9eKCcvLfRv-kucpjYAwkUQ/zh-cn_image_0000002414273862.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=E33F1574E9FFF8CB01DB31AB79E0139038EE0F6FA6315FDCCEB12F1A8800D0E5 "点击放大")
 
 PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应用还可以注册监听文件接收接口[on('dataReceive')](../harmonyos-references/share-harmony-share.md#ondatareceive)方法，手机分享的文件将存储于应用沙箱目录下。详情可参考[手机与手机碰一碰分享](../harmonyos-guides/knock-share-between-phones.md)、[手机与PC/2in1碰一碰分享](../harmonyos-guides/knock-share-pc-phones.md)。
 

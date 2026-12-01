@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprise-de
 title: 企业场景下的数据备份与还原
 breadcrumb: 指南 > 系统 > 基础功能 > Enterprise Foundation Kit（企业办公开发服务） > 企业场景下的数据备份与还原
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4b8c364ad0f33a87946f275f0ea4f77253d6b932705b936ba6f4795ae8b0b136
+scraped_at: 2026-12-01T17:19:55+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7bf95ce47fda06021bb7ec647941fd02fcb2fca0ecfcb731c6ac6ec5a5a6135b
 ---
 
 从API版本26.0.1开始，新增企业批量部署还原能力。
@@ -55,7 +55,7 @@ content_hash: sha256:4b8c364ad0f33a87946f275f0ea4f77253d6b932705b936ba6f4795ae8b
    import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
    import { BusinessError } from '@kit.BasicServicesKit';
    import { common } from '@kit.AbilityKit';
-   import { fileIo as fs } from '@kit.CoreFileKit';
+   import { fileIo } from '@kit.CoreFileKit';
    import { hilog } from '@kit.PerformanceAnalysisKit';
    ```
 2. 在待备份设备，调用接口[backupUserData](../harmonyos-references/enterprise-foundation.md#backupuserdata)，备份用户数据。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-spatiality
 title: 沉浸光感
 breadcrumb: 最佳实践 > 技术创新 > 空间化 > 沉浸光感
 category: best-practices
-scraped_at: 2026-11-24T12:47:41+08:00
-doc_updated_at: 2026-11-10
-content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e8d82f
+scraped_at: 2026-12-01T17:26:56+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:2f08099fd9fba5c603456fd08701b7f35dfd3b2b4c90b8518f592e21ae1a27a7
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e
 
 [沉浸光感](../harmonyos-guides/arkts-immersive-light-sense.md)是空间化视觉的基石，为组件（标题栏、导航栏、工具栏等）提供三种视觉效果：内容相关的毛玻璃模糊、按压状态的弹性光效反馈、以及滑动过程的透明度渐变。悬浮组件则是空间化的交互载体，底部导航栏从传统的贴底色块变为悬浮圆角胶囊，配合MiniBar折叠展开、智感握姿左右跟随等能力，让交互更加自然流畅。空间化的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/m8VtdWxWTd-KDlKSygHsWg/zh-cn_image_0000002594475428.png?HW-CC-KV=V1&HW-CC-Date=20261124T044740Z&HW-CC-Expire=31536000000&HW-CC-Sign=57490AA6EE3F8C33DD5D36E42BE6969271704A4DA76A53A35A3704FB22F288BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/e8JgoXglSGiSr9BUaR075g/zh-cn_image_0000002594475428.png?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=56BA9C68016C961A148B999D5375B3D0989E5CC136EAEFD6138043B6C2327220 "点击放大")
 
 本文将从沉浸光感的基础概念切入，重点围绕首眼沉浸光感、自适应悬浮导航与智感握姿智能交互三大应用场景，系统介绍如何在HarmonyOS应用中快速接入沉浸光感能力。
 
@@ -35,7 +35,7 @@ content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e
 
 沉浸光感视觉示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/SfVbJrEVQ4yyajihcuJHGQ/zh-cn_image_0000002594053198.png?HW-CC-KV=V1&HW-CC-Date=20261124T044740Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5E49F9FE5C38854F7CCC7662EB43B692D736EE9121FECA69A1F72F234098216 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CsoLfiWCT1eWwcQeTTRVYg/zh-cn_image_0000002594053198.png?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=44C586D8E60F083228F50E73C0B4C3C0279359671B8235A2C2E5C5AE26FCA87A "点击放大")
 
 ### 沉浸光感的档位
 
@@ -105,7 +105,7 @@ content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e
 
 标题栏是沉浸光感最直观的体现。沉浸光感标题栏示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/7obsiKFuSX2AfT5L3qKkxQ/zh-cn_image_0000002624492723.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044740Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE296A049178C54CABE2B715FCA4258EA101599C5AF7FD687D945929392AC136 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/aQNOxCRSS7iU-foWqm43Cg/zh-cn_image_0000002624492723.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=626AAB6F5DDD0AE9BF5A2055FE432960BA9BC41BDB566FC4C134B276C1EEB08E "点击放大")
 
 * 标题栏使用材质
 
@@ -133,7 +133,7 @@ content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e
 
   1. 通过[dynamicHideTitleBar](../harmonyos-references/ui-design-hdsnavigation.md#dynamichidetitlebar)属性的hideTitleArea和hideStatusBar分别启动标题栏、状态栏的动态显隐功能。
   2. 通过[dynamicHideTitleBar](../harmonyos-references/ui-design-hdsnavigation.md#dynamichidetitlebar)属性的mode设置动态显隐模式，[HideMode](../harmonyos-references/ui-design-hdsnavigation.md#hidemode)支持三种模糊模式（SCROLL\_UP\_TO、SCROLL\_UP、SCROLL\_DOWN）以及混合模式（SCROLL\_UP\_TO\_BLEND\_SCROLL\_UP）。
-  3. 调用[bindToScrollable](../harmonyos-references/ui-design-hdsnavigation.md#bindtoscrollable)接口绑定内容区滚动组件，实现标题栏和状态栏模糊度与透明度的同步变化。
+  3. 通过[bindToScrollable](../harmonyos-references/ui-design-hdsnavigation.md#bindtoscrollable)属性绑定内容区滚动组件，实现标题栏和状态栏模糊度与透明度的同步变化。
 
 ### 底部导航适配
 
@@ -143,14 +143,14 @@ content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e
 
   悬浮导航示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/UDwFD-MjS5W4RwBjOAZgvg/zh-cn_image_0000002594213114.png?HW-CC-KV=V1&HW-CC-Date=20261124T044740Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE85AA11EED3215D462EC49989AD364AF27E2F1F94C8D0D9E33ACAABF3E99FA1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/LfTRQAVjTl-vOOC53msPig/zh-cn_image_0000002594213114.png?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=3717001202BAE71F7AC59A30F4549AD33C29E87F3AFBDB35FAD638F446BCA784 "点击放大")
 * 设置沉浸光感效果
 
   悬浮导航栏的沉浸光感效果可通过barFloatingStyle中的systemMaterialEffect属性进行配置，其中materialType用于定义材质风格，materialLevel则控制材质强度。
 
   沉浸光感示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/RnK0ggwHTHi8Mr3EegBAiQ/zh-cn_image_0000002624612573.png?HW-CC-KV=V1&HW-CC-Date=20261124T044740Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0819A575DBCAD43ADDE5336F271FB15CDC2DE5F1672EFCA561DA25EFD5DFE29 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/A_HdwylaS5KmYf24VMnibg/zh-cn_image_0000002624612573.png?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EA908AAABB8894F8767AFC41476214F5F896BECD2BBD017D00A888DDB7BA022 "点击放大")
 * 沉浸式MiniBar
 
   针对悬浮导航的多功能场景，例如音乐播放等需同时展示底部导航和播放控制的场景，HdsTabs提供了MiniBar能力，即在底部导航栏中嵌入一个可折叠展开的[迷你栏](../harmonyos-guides/ui-design-hds-tabs-bar-floating.md#迷你栏)。
@@ -160,13 +160,13 @@ content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e
 
   MiniBar示意图如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/qUUG1LYrTyWlFCdkP6BycA/zh-cn_image_0000002594053200.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044740Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFBF782D57FD1A60FFA3D459922D3660652DE24B20E8E7747E4ADDFC677F8298)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4IujLH-yRkqbKSM5Ei8qQw/zh-cn_image_0000002594053200.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=2763B0408CFB3DD65366A931D544C2C61729CCF1C41C36D2DA9206B1D2EF991E)
 
 ### 内容区域组件适配
 
 对于内容区域中的普通组件，可通过设置其[systemMaterial](../harmonyos-references/ts-universal-attributes-image-effect.md#systemmaterial)属性为ImmersiveMaterial实例来启用新材质效果。支持三个关键参数配置：
 
-* **style**: 用于定义材质视觉样式，可选值详见[ImmersiveStyle](../harmonyos-references/arkts-apis-uimaterial.md#immersivestyle)枚举。
+* **style**：用于定义材质视觉样式，可选值详见[ImmersiveStyle](../harmonyos-references/arkts-apis-uimaterial.md#immersivestyle)枚举。
 * **interactive**：控制是否启用交互形变效果。
 * **lightEffect**：用于配置光感交互反馈效果。
 
@@ -176,7 +176,7 @@ content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e
 
 效果示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ZKesotjaTFioCY8lfFezBA/zh-cn_image_0000002624492725.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044740Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A332678577B85E0921B3246664F58D9D1B8892A8D9D97196DEB7951E417A20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Q3KZx3u0TOCbQPA8gR7mTQ/zh-cn_image_0000002624492725.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05E32794326239A24495552C77B0596A9EC1DB861512437A28CF1082DF7C314)
 
 ## 场景一：应用首眼沉浸光感
 
@@ -234,7 +234,7 @@ content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e
 
   1. 通过[dynamicHideTitleBar](../harmonyos-references/ui-design-hdsnavigation.md#dynamichidetitlebar)属性的hideTitleArea和hideStatusBar分别设置为true，以启动标题栏、状态栏的动态显隐功能。
   2. 通过[dynamicHideTitleBar](../harmonyos-references/ui-design-hdsnavigation.md#dynamichidetitlebar)属性的mode设置为HideMode.SCROLL\_UP\_TO，上滑到固定位置隐藏，下滑到固定位置显示。
-  3. 调用[bindToScrollable](../harmonyos-references/ui-design-hdsnavigation.md#bindtoscrollable)接口绑定内容区滚动组件，实现标题栏和状态栏模糊度与透明度的同步变化。
+  3. 通过[bindToScrollable](../harmonyos-references/ui-design-hdsnavigation.md#bindtoscrollable)属性绑定内容区滚动组件，实现标题栏和状态栏模糊度与透明度的同步变化。
 
   ```typescript
   .hideBackButton(false)
@@ -310,7 +310,7 @@ content_hash: sha256:eb1dbd8f1dd98c5bd47494555a2d500391995eed11c779fbf3b0b70af3e
 
 菜单栏沉浸光感适配的核心是通过封装版本兼容的材质工具类，实现API级别的平滑过渡。菜单栏沉浸光感效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/COhwE3EaSmW1Caozb0Ft2Q/zh-cn_image_0000002624951609.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8485DCA0ABB31324A3664C78E1FCFCC9A43749AB5DC6752DCD42F66C697EC5A4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/DCIAwN8PQ7yL_4GdHjhCsw/zh-cn_image_0000002624951609.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D15056FB2D7A1CCFB2FF1B4D9D0DC859322B8A545FDA10EA3FA7AE1D353D3C "点击放大")
 
 * 材质工具类封装
 

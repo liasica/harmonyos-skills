@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用终止事件（ArkTS）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用终止事件 > 订阅应用终止事件（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:47+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:81c8f71821ceb813706093a53e62acd029fccf995ad8606ccc6f51e78c015675
+scraped_at: 2026-12-01T17:20:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:bb3eb83331f9c1e5fff28f5c38d85a6bd51c0ec6da54e17c0718b97db8ada740
 ---
 
 ## 应用终止事件规格说明
@@ -59,6 +59,10 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
            hilog.info(0x0000, 'testTag', `HiAppEvent eventInfo.params.foreground=${eventInfo.params['foreground']}`);
            // 开发者可以获取到应用终止事件发生的原因
            hilog.info(0x0000, 'testTag', `HiAppEvent eventInfo.params.reason=${eventInfo.params['reason']}`);
+           // 获取发起终止进程操作的进程ID
+           hilog.info(0x0000, 'testTag', `HiAppEvent eventInfo.params.calling_pid=${eventInfo.params['calling_pid']}`);
+           // 获取发起终止进程操作的进程名称
+           hilog.info(0x0000, 'testTag', `HiAppEvent eventInfo.params.calling_process_name=${eventInfo.params['calling_process_name']}`);
            hilog.info(0x0000, 'testTag', `HiAppEvent eventInfo.params.app_running_unique_id=${eventInfo.params['app_running_unique_id']}`);
            hilog.info(0x0000, 'testTag', `HiAppEvent eventInfo.params.bundle_version=${eventInfo.params['bundle_version']}`);
            hilog.info(0x0000, 'testTag', `HiAppEvent eventInfo.params.last_exit_detail_info=${JSON.stringify(eventInfo.params['last_exit_detail_info'])}`);

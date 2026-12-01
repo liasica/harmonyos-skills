@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: XComponent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 渲染绘制 > XComponent
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4f285341a8e6b97a3d69e97e27766ba1a9039da7cd5b194faa74aed9ab00e4a3
+scraped_at: 2026-12-01T17:22:50+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:cc0e0b3fdb7296b1f4d4179af251d615d456cf81b87bfa42da88cfc588fba841
 ---
 
 提供用于图形绘制和媒体数据写入的Surface，XComponent负责将其嵌入到视图中，支持应用自定义Surface位置和大小。同时支持AI图像分析、HDR视频亮度调节、防截屏录屏隐私保护、画布自绘制等能力，适用于视频播放、相机预览、游戏渲染、图像AI识别等需要高性能自绘制和媒体内容展示的场景。具体指南请参考[自定义渲染（XComponent）文档](../harmonyos-guides/napi-xcomponent-guidelines.md)。
@@ -793,7 +793,7 @@ surfaceWidth和surfaceHeight属性的取值都不可超过8192px，否则会导�
 
 **说明** 
 
-本示例画图逻辑具体实现（和nativeRender相关的函数实现）可以参考[ArkTS XComponent示例](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/ArkUISample/ArkTSXComponent)
+本示例画图逻辑具体实现（和nativeRender相关的函数实现）可以参考[自定义渲染（XComponent）开发示例](../harmonyos-guides/napi-xcomponent-guidelines.md#开发示例)。
 
 ```ts
 // xxx.ets
@@ -917,7 +917,7 @@ struct XComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/t6btaTeaS0Cf3oL6ZM6XPA/zh-cn_image_0000002821759185.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011308Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F13A92A47521BB4CA41FC8BC044BC06EDB8164B574073C4A19D53B73E553B30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/JEEEfHV-QGetdp9napmH-A/zh-cn_image_0000002797993970.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9945FE69C06C602D39351EBB34AD79BC101E1CFC3C6512F4872A12D6CC47041)
 
 ### 示例2（在Surface旋转过程中锁定）
 
@@ -925,7 +925,7 @@ struct XComponentExample {
 
 **说明** 
 
-本示例画图逻辑具体实现（和nativeRender相关的函数实现）可以参考[ArkTS XComponent示例](https://gitcode.com/openharmony/applications_app_samples/tree/master/code/DocsSample/ArkUISample/ArkTSXComponent)。
+本示例画图逻辑具体实现（和nativeRender相关的函数实现）可以参考[自定义渲染（XComponent）开发示例](../harmonyos-guides/napi-xcomponent-guidelines.md#开发示例)。
 
 ```ts
 // xxx.ets
@@ -1032,7 +1032,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KQ2dUDhhTRWas1Axo4y8Rw/zh-cn_image_0000002793039250.png?HW-CC-KV=V1&HW-CC-Date=20261121T011308Z&HW-CC-Expire=31536000000&HW-CC-Sign=6251EEA634817D107ADD10AB8D683820BB0F2B2B3A1AEAB64866455A87C16A37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/FtVffBfQTM2BOGUCW89ZwA/zh-cn_image_0000002826633841.png?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=968DB8D8CC9B5E09F9F5D38B2BBFD448D316F7AC7A71B2595D021E5F19BFB719)
 
 ### 示例4（XComponent实现沉浸式效果）
 
@@ -1079,7 +1079,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/BXDsx_fXSSu7kN25gCaiVQ/zh-cn_image_0000002792879278.jpeg?HW-CC-KV=V1&HW-CC-Date=20261121T011308Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ED75FC42490079CEF7A674655DF5231A40B4BE84A41C7313C9E8D43B05CC887)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/LTr4j48RSDu86HjDE7Uujg/zh-cn_image_0000002826513905.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A538D44122B5027F0266A02F647DF53434F97F2844EC362B16A6CFFDFE6C0FB)
 
 ### 示例5（设置XComponent持有Surface在渲染时是否需要被视为不透明）
 
@@ -1087,7 +1087,7 @@ struct Index {
 
 **说明** 
 
-本示例画图逻辑具体实现（和nativeRender相关的函数实现）可以参考[ArkTS XComponent示例](https://gitcode.com/openharmony/applications_app_samples/tree/master/code/DocsSample/ArkUISample/ArkTSXComponent)。
+本示例画图逻辑具体实现（和nativeRender相关的函数实现）可以参考[自定义渲染（XComponent）开发示例](../harmonyos-guides/napi-xcomponent-guidelines.md#开发示例)。
 
 ```ts
 // xxx.ets
@@ -1183,4 +1183,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/SSVjkuowTlKGm-SDTgeUCw/zh-cn_image_0000002821839185.jpeg?HW-CC-KV=V1&HW-CC-Date=20261121T011308Z&HW-CC-Expire=31536000000&HW-CC-Sign=D381822B712134461251BDCCA3E7BA06CDA608FF45423543B8CB67B637F496BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/l3nx2VVYR1Wx-qEDjDfR2Q/zh-cn_image_0000002798153906.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=30ECC3A7584EE7EF6FCEE5835473C88B2EC4954CB8A50D1638A018F1DDC5ACB3)

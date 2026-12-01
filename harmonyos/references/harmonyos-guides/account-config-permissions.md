@@ -3,24 +3,24 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-confi
 title: 申请账号权限
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 开发准备 > 申请账号权限
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:15+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:58646b05467904197de16d64ce43279b5e13daf05641bc317f18a67c46125e9b
+scraped_at: 2026-12-01T17:20:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2bb41a34421593bba9f5a28a66a6d045dac2d9781dc570fb7647a19a8934319f
 ---
 
 请参考“[应用开发准备](application-dev-overview.md)”章节，创建应用、使用DevEco Studio创建应用工程。
 
 **说明** 
 
-如需申请华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表权限，则需按照以下步骤完成权限申请，否则可跳过本章节。
+如需申请华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表、获取用户风险等级权限，则需按照以下步骤完成权限申请，否则可跳过本章节。
 
 ## 申请前自检
 
-申请权限前请参考**表1**，了解账号权限支持的能力和使用条件，并根据**表2**、**表3**、**表4**、**表5**、**表6**完成自检，确认您的**应用类型、设备类型、开发者类型等**是否符合申请条件，不符合条件的申请将被驳回。
+申请权限前请参考**表1**，了解账号权限支持的能力和使用条件，并根据**表2**、**表3**、**表4**、**表5**、**表6**、**表7**完成自检，确认您的**应用类型、设备类型、开发者类型等**是否符合申请条件，不符合条件的申请将被驳回。
 
 **说明** 
 
-华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表权限，仅支持企业开发者申请，不支持个人开发者申请。个人开发者可使用[华为账号登录](account-unionid-login-button.md)或[静默登录](account-silent-login.md)实现登录，无需申请权限。
+华为账号一键登录、获取您的手机号、获取收货地址、获取您的年龄段、获取亲密圈关系列表、获取用户风险等级权限，仅支持企业开发者申请，不支持个人开发者申请。个人开发者可使用[华为账号登录](account-unionid-login-button.md)或[静默登录](account-silent-login.md)实现登录，无需申请权限。
 
 **表1** 账号权限说明
 
@@ -31,6 +31,7 @@ content_hash: sha256:58646b05467904197de16d64ce43279b5e13daf05641bc317f18a67c461
 | 获取收货地址 | 支持应用获取用户的**地址**，地址可以用做收货或者发货。 | 无限制 | 企业开发者 | Phone、Tablet、PC/2in1、TV、Car |
 | 获取您的年龄段 | 支持应用获取用户的**实名年龄段**信息。 | 游戏类应用 | 企业开发者 | Phone、Tablet、PC/2in1、Wearable、TV、Car |
 | 获取亲密圈关系列表 | 支持应用获取用户亲密圈关系列表。 | 无限制 | 企业开发者 | Phone、Tablet |
+| 获取用户风险等级 | 支持应用获取用户风险等级，风控恶意账号，提升自身安全等级。 | 购物类、游戏类应用 | 企业开发者 | Phone、Tablet、PC/2in1、Wearable、TV 、Car |
 
 **表2** 华为账号一键登录权限申请自检表
 
@@ -81,11 +82,21 @@ content_hash: sha256:58646b05467904197de16d64ce43279b5e13daf05641bc317f18a67c461
 | 3 | 若应用近期存在违规记录，则不予审批或有权收回权限。 |
 | 4 | 若用户举报或发现开发者不合理的使用，华为有权收回权限。 |
 
+**表7** 获取用户风险等级权限申请自检表
+
+| 序号 | 自检项内容 |
+| --- | --- |
+| 1 | 开发者必须为企业开发者。 |
+| 2 | 仅支持购物类、游戏类应用申请，其他类型应用暂不开放。 |
+| 3 | 应用是否上架应用市场，若不上架需要说明原因。 |
+| 4 | 若应用近期存在违规记录，则不予审批或有权收回权限。 |
+| 5 | 若用户举报或发现开发者不合理的使用，华为有权收回权限。 |
+
 ## 申请步骤
 
-1. 在 AppGallery Connect（简称AGC）的[开发与服务](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/myProject)中，选择相应的项目，然后选择需要申请对应权限的HarmonyOS应用。
+1. 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择需要申请对应权限的 HarmonyOS 应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Q4c6kDiaShuG4bmDVkH_Cw/zh-cn_image_0000002793037814.png?HW-CC-KV=V1&HW-CC-Date=20261121T011048Z&HW-CC-Expire=31536000000&HW-CC-Sign=80F356801CDF4EC193A7CA309A89D998A7467DA6BF8972A5D0A6AAC8A415AF12)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/BKmRQo3PRGiWl9TMcEQfhg/zh-cn_image_0000002826632417.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEB9BB51BFF69DD4AD45007040E6B8BDF714E46DD579AB7C6835E2A27AA13852)
 2. 在“开放能力管理”中，选择想要申请的账号权限，并点击“申请”。
 
    **说明** 
@@ -94,20 +105,20 @@ content_hash: sha256:58646b05467904197de16d64ce43279b5e13daf05641bc317f18a67c461
 
    图示仅为示例，不同应用类型展示不同权限，请以实际页面显示为准。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/Ji0aZEIvRfWL35mOVVPJyQ/zh-cn_image_0000002792877844.png?HW-CC-KV=V1&HW-CC-Date=20261121T011048Z&HW-CC-Expire=31536000000&HW-CC-Sign=25C98B9D3CD948DC14F9E77D18FC6A8F2C67230690394C0783BAA02E9AB42AB8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/It3JNEJNSNS-Nr_q9G-NVg/zh-cn_image_0000002826512477.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=468FF1C946B078C6A240E0E8826BFAC17FDB0B3A75D28CE404EA93E90CFD6756)
 3. 点击申请后，请根据应用实际情况填写“申请原因”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/NWElMiMnQ6SM7pwwanza8A/zh-cn_image_0000002821837751.png?HW-CC-KV=V1&HW-CC-Date=20261121T011048Z&HW-CC-Expire=31536000000&HW-CC-Sign=5403D7DF1D7881FE4F4C41CE3D22E78C80C72E7C1FD535561ECB3962511F987C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/9TqByHYrRxGchdwK8fxrrA/zh-cn_image_0000002798152482.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=642E40DF909CA9CE16068B9CE64CC78A38178F229C929310CEA7FD4C76E1082F)
 
    **说明** 
 
    申请原因填写模板：
 
    * **应用介绍**：说明应用类型，例如XXX应用属于XXX类型的应用。
-   * **使用场景**：说明权限使用场景，例如在XXX场景下，需要使用XX能力。使用场景参见表5 使用场景类型，若为其他场景，请按实际类型填写。
+   * **使用场景**：说明权限使用场景，例如在XXX场景下，需要使用XX能力。使用场景参见表8 使用场景类型，若为其他场景，请按实际类型填写。
    * **申请用途**：描述该权限的用途，例如用户使用XXX功能后，进行XXX操作，提供XXX服务。
 
-   **表7** 使用场景类型
+   **表8** 使用场景类型
 
    | **使用场景类型** | **业务场景描述** |
    | --- | --- |
@@ -148,8 +159,11 @@ content_hash: sha256:58646b05467904197de16d64ce43279b5e13daf05641bc317f18a67c461
 
    **图1** 修改前
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/HVMpKipNS1C2Ck2uocWORg/zh-cn_image_0000002821757753.png?HW-CC-KV=V1&HW-CC-Date=20261121T011048Z&HW-CC-Expire=31536000000&HW-CC-Sign=46008441260C67FA6B5BD078D28998AD45A7C20DF1998EDFF8671F8EC0493644)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Jtr-0H9kTu2ORH_S0LwzVg/zh-cn_image_0000002797992552.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EE372104C63F1FCBD68EF8F193D892BF365629E45CA79EF709A2D4F03D228C9)
 
    **图2** 修改后
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/vrGSoUn9Rja9K-AsIvE05A/zh-cn_image_0000002793037816.png?HW-CC-KV=V1&HW-CC-Date=20261121T011048Z&HW-CC-Expire=31536000000&HW-CC-Sign=D70FB353F08D0F2FE337243EDD51C129FC869BB993BBE0954ACF6E7D9504AF97)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/5Z_DJG3eTxqShjkXOTtgig/zh-cn_image_0000002826632419.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E7FA8A0820961DC01C65FABE43F33DD4DC480531272A47DAB7080A8615821AC)
+6. 权限申请结果及失败原因请在HarmonyOS 开发者中心的[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage/application)中查看。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/JU4kugjFS-u7MyDypdILww/zh-cn_image_0000002826512479.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B6762ADA084D73FF38FCAD45E5AC034ADF527D86BE7D9949A275258C22D3F55)

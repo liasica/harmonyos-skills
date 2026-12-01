@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/vibrator-guid
 title: 振动开发指导(ArkTS)
 breadcrumb: 指南 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > 振动 > 振动开发指导(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:49+08:00
+scraped_at: 2026-12-01T17:19:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c2e3e53e97088b38d6faf694acf62ce4451c4099cbb11301f66e4850488003fc
+content_hash: sha256:9799f3c98116e9cdd4b47283d712b7abd59c2c4cbddd3ad4ee3a2e57b2509580
 ---
 
 ## 场景介绍
@@ -160,7 +160,7 @@ JSON文件共包含3个属性。
 
 1. 新建一个工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/SF159urcQxqbxC4g34Wtpw/zh-cn_image_0000002821757409.png?HW-CC-KV=V1&HW-CC-Date=20261121T011149Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D11FDA707FB44D012A611C3E548E0422C359317BB67FFCB87B48AFB62DADC3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/iPwS7Gc9QtKiuLvxz5uj7w/zh-cn_image_0000002797992208.png?HW-CC-KV=V1&HW-CC-Date=20261201T091958Z&HW-CC-Expire=31536000000&HW-CC-Sign=302820B1640F6B458E6389D78BCC259712539BB13450259209A532980FBC3110)
 2. 配置权限，具体配置方式请参考[声明权限](declare-permissions.md)。
 
    ```json5

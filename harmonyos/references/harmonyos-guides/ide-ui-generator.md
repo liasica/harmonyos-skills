@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ui-genera
 title: 应用UI生成
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 应用UI生成
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:48+08:00
+scraped_at: 2026-12-01T17:21:27+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:0099f9196b428a23edc73fa6425ef1814b772c97751eba990c1c346b17fcfa62
+content_hash: sha256:68226817afba7660bebc4e5fb5cd2012f6dc2a1456e9988eac16f5658cd809bd
 ---
 
 UI Generator用于快速生成可编译、可运行的HarmonyOS UI工程，支持基于已有UI布局文件（XML），快速生成对应的HarmonyOS UI代码，其中包含HarmonyOS基础工程、页面布局、组件及属性和资源文件等。
@@ -18,7 +18,7 @@ UI Generator用于快速生成可编译、可运行的HarmonyOS UI工程，支�
 
 1. 在DevEco Studio菜单栏，点击**File > Setting****s...**（macOS为**DevEco Studio > Preferences****/Settings**）**> Plugins**，在Installed列表中找到UI Generator插件，点击**Enable**启用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/D8CqbRbGTwOMdzELIwnRcw/zh-cn_image_0000002808767119.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E407DE9A3E580618B0261DC081764F205AE577B914245585CC7992D5CACCEA9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/gWziSFkRSo-xD0LChWIQ1A/zh-cn_image_0000002793023884.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE5D87ED10A63CA5492BB9B1E89626476A68C4080465999794215C9EA3FDF184)
 2. 单击OK并关闭设置窗口，插件启用成功。
 
 ## 开始使用
@@ -32,10 +32,10 @@ UI Generator用于快速生成可编译、可运行的HarmonyOS UI工程，支�
    | SDK path | 等于或高于编译应用包所使用版本的SDK路径。 |
    | Git Bash path | Git Bash工具存放路径。若本地已下载安装Git Bash，插件将自动获取其路径。 |
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/1O4BpWX4SXeIFQJ6D900bg/zh-cn_image_0000002779407564.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE93385A0A4B87680FE0BE01DA521A6644425794F051134B0D815494795E2CA2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/QICHTfw6QlaLshmAm-6wjg/zh-cn_image_0000002821823833.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=649899A37EC2F9D59B852CD1CF633B009423D58216B1920B91C7033BF4910173)
 3. 选择将要生成的XML页面（可在搜索框进行搜索），勾选后点击向右箭头将选中的XML导入至右侧。点击**Next**开始生成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/bEimknVjRxWnjz2rsU9VNw/zh-cn_image_0000002808767117.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=49CE6210652C4599DA00426F95ACE245B68BE8B114BF7E06CD1AEDF1049E1BDA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/u1_LGCgNRqCjC-tM41T__g/zh-cn_image_0000002793023880.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3991ADF2B8B72C31407DFA591F8279233792917D2C8C34ADA28655B43671081)
 4. 配置输出工程待配置项，点击**Finish**进行生成。
 
    | 待配置项 | 说明 |
@@ -43,17 +43,17 @@ UI Generator用于快速生成可编译、可运行的HarmonyOS UI工程，支�
    | Destination Path | 生成新工程的保存路径（默认生成到用户目录下UIGenerationProjects，用户可根据需要自行更改） |
    | Compatible SDK | 生成的新工程所使用的SDK版本 |
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ld8R1MTuSoikGmLisyQUOA/zh-cn_image_0000002779407566.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD012234E6DCCC503B934AE6D73DD4A155D870F4722879E24387BAC22FCCCBA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/gVGy1buFR9y-AFg_lOozxg/zh-cn_image_0000002792863924.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=295587131047AFC51C1B27D412BE180F99D959D54B5CC43E75707F9E8D769390)
 5. （可选）如果所选XML无有效根节点，需要选择根节点信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/xo07g9cfQIWewrLTzhRVHQ/zh-cn_image_0000002808887203.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=2726D7DFF2309E349EF97252AC9761D5487A099D0BED8F41B79263C6CB98D47A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/BhrpQSesQ-SW9XouvGyKdg/zh-cn_image_0000002821743827.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE9B7C601D6D9004C7B5361E1C3F27D292473F8C9552F54D1C2CC390645AAD0)
 6. 点击**Finish**，在弹窗中点击确认，打开新工程。
 
    生成的页面位于entry > src > main > ets > pages目录下，可以点击Previewer查看页面预览效果。不支持生成的组件、属性会以注释的形式给出，方便后续定位修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/WgCoK9v-SrOl2OnoxhWRjA/zh-cn_image_0000002808887205.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FFE034262529894704A74DE76064D48ADAC857175CC97B2471CBDF1843C9ACD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/GAtFFWA4STefZB4pUbFL_Q/zh-cn_image_0000002821823835.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=29B11BAB1506C323E78DB188BBB66C1DF3FA4B4A97C372DABF6D27C54CEC8D50)
 7. 生成的新工程内的entry > src > main > resources目录包含文本、图像、颜色资源。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/PxnCQn5KRMy2hczpvaR5Uw/zh-cn_image_0000002779567540.png?HW-CC-KV=V1&HW-CC-Date=20261128T023447Z&HW-CC-Expire=31536000000&HW-CC-Sign=22EABE817B26C10A14AE334AB823E048429F49E1390E21862D3BBE1E544D4397 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/0WpVRpqiRWKxKFJLFIf0WQ/zh-cn_image_0000002793023882.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=A724730910CEFE731B973B675BB96B4472BE8EF68C632EE322E019F3DEE382AE "点击放大")
 
    更多操作指导，请参考视频课程：[毕方HarmonyOS UI代码生成工具](https://developer.huawei.com/consumer/cn/training/course/live/C101731322888995220)。

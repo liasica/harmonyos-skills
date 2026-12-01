@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/normal-object
 title: 普通对象
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 并发线程间通信 > 线程间通信对象 > 普通对象
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:57+08:00
+scraped_at: 2026-12-01T17:19:06+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:26d5e24237f09b948435b85d1ada9cf4c3785dc1e8983a503d61e4f02f1829e0
+content_hash: sha256:267a72a70b7f119490a6548cb7a6fe4b9c0e1da949eb7f7c6d2bf60f7f191efa
 ---
 
 普通对象跨线程时通过拷贝（序列化）形式传递，两个线程的对象内容一致，但指向各自线程的隔离内存区间，被分配在各自线程的虚拟机本地堆（LocalHeap）。序列化支持类型包括：除Symbol之外的基础类型、Date、String、RegExp、Array、Map、Set、Object（仅限简单对象，比如通过"{}"或者"new Object"创建，普通对象仅支持传递属性，不支持传递其原型及方法）、ArrayBuffer、TypedArray。通信过程如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Z5lKODP0SYuunvzz34vD2A/zh-cn_image_0000002793036136.png?HW-CC-KV=V1&HW-CC-Date=20261121T011057Z&HW-CC-Expire=31536000000&HW-CC-Sign=538C476435E2FB7448595E753F7572977178B8311F62C2B0C9B4855AF1AB7618)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/JBAUoDp6QfWFYVRaJZPRAw/zh-cn_image_0000002826630727.png?HW-CC-KV=V1&HW-CC-Date=20261201T091906Z&HW-CC-Expire=31536000000&HW-CC-Sign=A56A10848480E92B95B5B0B51F179935D889BAE76525892DD6C8A97B999521F1)
 
 **说明** 
 

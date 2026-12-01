@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-inst
 title: ohpm install
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm install
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:46+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4166ddf7225e9bdba1497cbd086df7aea24d9c9eeedff1f1151c8f5f786367b8
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:93161f4465e74d2ac7cacec108c9e2f22462775a43fbb80c3ca31d15d554d59c
 ---
 
 安装三方库。
@@ -61,7 +61,7 @@ alias: i
 ### install\_all
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 * 别名：all
 
 可以在install命令后面不配置参数、配置--all或者--install\_all 参数，安装您项目下所有模块在其oh-package.json5中配置的全部依赖项。
@@ -71,28 +71,28 @@ alias: i
 ### save-dynamic
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 可以在 install 命令后面配置 --save-dynamic 参数，安装的三方库信息将会写入 oh-package.json5 文件的 dynamicDependencies 中。
 
 ### save-dev
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 可以在 install 命令后面配置 --save-dev 参数，安装的三方库信息将会写入 oh-package.json5 文件的 devDependencies 中。
 
 ### save-prod
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 
 可以在 install 命令后面配置 --save-prod 参数，安装的三方库信息将会写入 oh-package.json5 文件的 dependencies 中，这是 ohpm 的默认行为。
 
 ### no-save
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 
 可以在install命令后面配置--no-save参数，安装的三方库信息将不会写入 oh-package.json5 文件中。不配置参数时，安装的三方库信息将写入oh-package.json5文件中。
 
@@ -121,7 +121,7 @@ alias: i
 ### fetch\_timeout
 
 * 默认值：60000
-* 类型：Number
+* 类型：number
 * 别名：ft
 
 可以在 install 命令后面配置 --ft <number> 或者 --fetch\_timeout <number> 参数，设置操作的超时时间，如果没有指定，默认超时时间为60000ms。
@@ -129,7 +129,7 @@ alias: i
 ### strict\_ssl
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 
 在install命令后面不配置参数、配置--strict\_ssl或--strict\_ssl true参数时，开启校验HTTPS证书。
 
@@ -138,7 +138,7 @@ alias: i
 ### max\_concurrent
 
 * 默认值：50
-* 类型：Number
+* 类型：number
 * 别名：mc
 
 可以在 install 命令后面配置 --mc <number> 或者 --max\_concurrent <number> 参数，设置最大活动并发请求数（即ohpm操作期间任何时间的最大网络请求数），如果没有指定，默认最大并发请求数为50次。
@@ -146,7 +146,7 @@ alias: i
 ### retry\_times
 
 * 默认值：1
-* 类型：Number
+* 类型：number
 * 别名：rt
 
 可以在 install 命令后面配置 --rt <number> 或者 --retry\_times <number> 参数，设置操作失败前的最大重试次数，如果没有指定，默认最大重试次数为1次。
@@ -154,7 +154,7 @@ alias: i
 ### retry\_interval
 
 * 默认值：1000
-* 类型：Number
+* 类型：number
 * 别名：ri
 
 可以在 install 命令后面配置 --ri <number> 或者 --retry\_interval <number> 参数，设置重试失败前的等待时间，如果没有指定，默认等待时间为1000ms。
@@ -162,7 +162,7 @@ alias: i
 ### experimental-concurrently-safe
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 
 可以在 install 命令后面配置 --experimental-concurrently-safe 参数，并发安全地安装依赖。这是一个实验性选项。
 
@@ -176,49 +176,49 @@ alias: i
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在 install 命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### lockfile\_stable\_order
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在 install 命令后面配置 --lockfile\_stable\_order 参数，当oh-package.json5文件未变更时，当前已生成的oh-package-lock.json5各字段内容不变。
 
 ### odm\_r2\_project\_root
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在 install 命令后面配置 --odm\_r2\_project\_root 参数。当存在overrideDependencyMap配置，且其配置项对应的配置文件内存在相对路径的依赖配置时，ohpm会基于工程根路径解析和查询相对路径，详情参见[odm\_r2\_project\_root](ide-ohpmrc.md#section136621053184912)。
 
 ### enable\_cross\_process\_lock
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在 install 命令后面配置 --enable\_cross\_process\_lock 参数，由于oh\_modules目录结构限制，ohpm不支持在同一个工程下并行运行多个ohpm install、ohpm update或ohpm uninstall命令。若需要在同一个工程下执行多个ohpm install、ohpm update或ohpm uninstall命令，可将该配置设置为true，使多个命令以串行的方式运行。
 
 ### resolve\_conflict\_strict
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在 install 命令后面配置 --resolve\_conflict\_strict 参数，ohpm会按照严格模式处理依赖版本冲突，详情参见[resolve\_conflict\_strict](ide-ohpmrc.md#section1942983310492)。
 
 ### resolve\_conflict
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在 install 命令后面不配置参数或配置--resolve\_conflict参数，ohpm会自动处理依赖版本冲突，详情参见[resolve\_conflict](ide-ohpmrc.md#section368717475562)。
 
@@ -227,28 +227,28 @@ alias: i
 ### cache
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在 install 命令后面配置 --cache <string> 参数，设置缓存路径。
 
 ### auto\_skip\_install
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 26.0.0.410版本开始，可以在 install 命令后面配置 --auto\_skip\_install参数，设置是否需要校验跳过本次安装，详情参见[auto\_skip\_install](ide-ohpmrc.md#section10908614105919)。
 
 ### metadata\_cache
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 26.0.0.410版本开始，可以在 install 命令后面配置 --metadata\_cache 参数，设置是否读取oh-install-meta.json5文件内的缓存元数据和~/.ohpm/cache/metadata下的元数据缓存文件，详情参见[metadata\_cache](ide-ohpmrc.md#section184761329339)。
 
 ### symlink\_for\_local\_dep
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 26.0.0.630版本开始，可以在install命令后面配置--symlink\_for\_local\_dep参数，设置后会对本地HAR依赖解压后的路径，创建软链接。详情参见[symlink\_for\_local\_dep](ide-ohpmrc.md#section10418162818277)。
 
@@ -262,7 +262,7 @@ ohpm install @ohos/lottie
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/DpZpSbX5R_Cjs4bnBxrZ6Q/zh-cn_image_0000002808766853.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=02834C832C4DF03D36F37ACFF124A9F8A672EC6AFB22E9BB8426872C4CFC296A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/RZBhdeOtRDy1-Is_ETVkgw/zh-cn_image_0000002821743865.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECAAD223D2283C8BA543B63D9EAB0114C65986203DAC6F883687DD0E8080A6E6 "点击放大")
 
 ## oh\_modules
 

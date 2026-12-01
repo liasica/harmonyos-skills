@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-confi
 title: 订单确认发货（消耗型/非消耗型/非续期订阅商品）
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 订单确认发货（消耗型/非消耗型/非续期订阅商品）
 category: harmonyos-references
-scraped_at: 2026-09-10T06:29:18+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:72aa3d7f402384698606deabc9413f11f44c0f90cf99b52c22fa313d218d0e9b
+scraped_at: 2026-12-01T17:26:20+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:82e860fd79cfd9c91ce08da9c967be14864cabab3639108168e4d06cfa9428a1
 ---
 
 ## 功能介绍
@@ -14,7 +14,7 @@ content_hash: sha256:72aa3d7f402384698606deabc9413f11f44c0f90cf99b52c22fa313d218
 
 ## 场景描述
 
-开发者服务器收到IAP服务端关键事件通知后，调用[订单状态查询（消耗型/非消耗型/非续期订阅型商品）](iap-query-order-status.md)接口获取订单的最新状态，再根据订单状态发放权益，具体请参见[确保权益发放](../harmonyos-guides/iap-delivering-products.md#确保权益发放)。
+开发者服务器收到IAP服务端关键事件通知后，调用[订单状态查询（消耗型/非消耗型/非续期订阅商品）](iap-query-order-status.md)接口获取订单的最新状态，再根据订单状态发放权益，具体请参见[确保权益发放](../harmonyos-guides/iap-delivering-products.md#确保权益发放)。
 
 **说明** 
 

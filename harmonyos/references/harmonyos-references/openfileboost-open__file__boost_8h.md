@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/openfileb
 title: open_file_boost.h
 breadcrumb: API参考 > 应用服务 > Preview Kit（文件预览服务） > C API > 头文件和结构体 > 头文件 > open_file_boost.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:37+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b055a52cd4f6fb6282edd8b8b208d1387a9f11dda6406f8b8e78ead6478dc8ad
+scraped_at: 2026-12-01T17:26:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5382d39596e49814e69a926e5c16cea722868ff916af4bc7aaf0bf07a936fc92
 ---
 
 ## 概述
@@ -71,7 +71,7 @@ content_hash: sha256:b055a52cd4f6fb6282edd8b8b208d1387a9f11dda6406f8b8e78ead6478
 | [FileScanBoost\_ErrCode](openfileboost_preview.md#filescanboost_errcode) [HMS\_Preview\_FileScanBoost\_ScanResultSetState](openfileboost_preview.md#hms_preview_filescanboost_scanresultsetstate) ([FileScanBoost\_ScanResult](openfileboost_preview.md#filescanboost_scanresult) \*result, [FileScanBoost\_ScanState](openfileboost_preview.md#filescanboost_scanstate) state) | 在结果中设置扫描状态。 |
 | [FileScanBoost\_ErrCode](openfileboost_preview.md#filescanboost_errcode) [HMS\_Preview\_FileScanBoost\_ScanResultSetMaxAtomicTime](openfileboost_preview.md#hms_preview_filescanboost_scanresultsetmaxatomictime) ([FileScanBoost\_ScanResult](openfileboost_preview.md#filescanboost_scanresult) \*result, int64\_t maxAtomicTime) | 在结果中设置最大原子时间。 |
 | [FileScanBoost\_ErrCode](openfileboost_preview.md#filescanboost_errcode) [HMS\_Preview\_FileScanBoost\_ScanResultSetMemSize](openfileboost_preview.md#hms_preview_filescanboost_scanresultsetmemsize) ([FileScanBoost\_ScanResult](openfileboost_preview.md#filescanboost_scanresult) \*result, int64\_t memSize) | 在结果中设置内存大小。 |
-| [FileScanBoost\_ErrCode](openfileboost_preview.md#filescanboost_errcode) [HMS\_Preview\_FileScanBoost\_RegisterFileScan](openfileboost_preview.md#hms_preview_filescanboost_registerfilescan) ([HMS\_Preview\_FileScanBoost\_OnFileScan](openfileboost_preview.md#hms_preview_filescanboost_onfilescan) fileScanCb, [FileScanBoost\_ScanOption](openfileboost_preview.md#filescanboost_scanoption) \*option) | 使用扩展名过滤方式注册多文件类型的回调函数。 在上一次注册结果注销之前，请勿重复注册。 重复注册将返回错误码[FILE\_SCAN\_BOOST\_ERROR\_ALREADY\_REGISTERED](openfileboost_preview.md)， 且仅首次注册的信息生效。 |
+| [FileScanBoost\_ErrCode](openfileboost_preview.md#filescanboost_errcode) [HMS\_Preview\_FileScanBoost\_RegisterFileScan](openfileboost_preview.md#hms_preview_filescanboost_registerfilescan) ([HMS\_Preview\_FileScanBoost\_OnFileScan](openfileboost_preview.md#hms_preview_filescanboost_onfilescan) fileScanCb, [FileScanBoost\_ScanOption](openfileboost_preview.md#filescanboost_scanoption) \*option) | 使用扩展名过滤方式注册多文件类型的回调函数。 在上一次注册结果注销之前，请勿重复注册。 重复注册将返回错误码[FILE\_SCAN\_BOOST\_ERROR\_ALREADY\_REGISTERED](openfileboost_preview.md#filescanboost_errcode)， 且仅首次注册的信息生效。 |
 | [FileScanBoost\_ErrCode](openfileboost_preview.md#filescanboost_errcode) [HMS\_Preview\_FileScanBoost\_UnregisterFileScan](openfileboost_preview.md#hms_preview_filescanboost_unregisterfilescan) (void) | 移除已注册的文件扫描回调函数。注意，注销意味着该应用程序所有未报告扫描结果的扫描任务均失效。 同时，在发起注销之前，应用程序需要清理未完成的扫描任务。 |
 | [FileScanBoost\_ErrCode](openfileboost_preview.md#filescanboost_errcode) [HMS\_Preview\_FileScanBoost\_ReportScanResult](openfileboost_preview.md#hms_preview_filescanboost_reportscanresult) (const char \*path, uint32\_t pathLen, [FileScanBoost\_ScanResult](openfileboost_preview.md#filescanboost_scanresult) \*result) | 报告文件扫描操作的完成结果。 |
 | [OpenFileBoost\_ErrCode](openfileboost_preview.md#openfileboost_errcode) [HMS\_Preview\_OpenFileBoost\_SupportFileCreate](openfileboost_preview.md#hms_preview_openfileboost_supportfilecreate) (const char \*suffix, uint32\_t suffixLen, uint64\_t lowerLimitKb, uint64\_t upperLimitKb, [OpenFileBoost\_SupportFile](openfileboost_preview.md#openfileboost_supportfile) \*\*outSupportFile) | 创建[OpenFileBoost\_SupportFile](openfileboost_preview.md#openfileboost_supportfile)。 |

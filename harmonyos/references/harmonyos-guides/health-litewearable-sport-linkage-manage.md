@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-litewe
 title: 管理运动
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > LiteWearable应用开发 > 管理运动
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:21+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:11800a293907b136275279fe458733fe82b24c10050e14fec7f657c27284dee1
+scraped_at: 2026-12-01T17:20:37+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c78a38cb4287211d31cad35e72af8dfb3c6a35727c1cefbb97ef3c0fcc8c9316
 ---
 
 ## 场景介绍
@@ -40,186 +40,205 @@ content_hash: sha256:11800a293907b136275279fe458733fe82b24c10050e14fec7f657c2728
 1. 导入运动健康服务功能模块。
 
    ```javascript
-   import healthService from '@hms.health.service';
-   import healthStore from '@hms.health.store';
+   import healthService from '@hms.health.service'
+   import healthStore from '@hms.health.store'
    ```
 2. 配置运动。
 
    ```javascript
-   function config() {
-     let workoutOptions = {
-       linkageType: healthService.workout.LinkageType.ACTIVITY_LINK,
-       sportType: healthStore.exerciseSequenceHelper.badminton.EXERCISE_TYPE.id,
-       activityGoals: [
-         {
-           type: healthService.workout.TargetType.CALORIE,
-           value: 100
-         }
-       ]
-     };
-     try {
-       healthService.workout.config(workoutOptions);
-     } catch (err) {
-       // 异常场景处理
-     }
-   }
+   config() {
+       let workoutOptions = {
+           linkageType: healthService.workout.LinkageType.ACTIVITY_LINK,
+           sportType: healthStore.exerciseSequenceHelper.badminton.EXERCISE_TYPE.id,
+           activityGoals: [
+               {
+                   type: healthService.workout.TargetType.CALORIE,
+                   value: 100
+               }
+           ]
+       };
+       this.showResult1 = 'config begin'
+       try {
+           healthService.workout.config(workoutOptions);
+           this.showResult1 = 'config success'
+       } catch (err) {
+           this.showResult1 = JSON.stringify(err)
+       }
+   },
    ```
 3. 开启运动。
 
    ```javascript
-   function start() {
-     try {
-       let startResult = healthService.workout.start();
-     } catch (err) {
-       // 异常场景处理
-     }
-   }
+   start() {
+       this.clearResults()
+       this.showResult1 = 'start begin'
+       try {
+           const ret = healthService.workout.start()
+           this.showResult1 = 'start result: ' + JSON.stringify(ret)
+       } catch (err) {
+           this.showResult1 = JSON.stringify(err)
+       }
+   },
    ```
 4. 暂停/恢复运动。
 
-   ```javascript
-   function pause() { // 暂停运动
-     try {
-       healthService.workout.pause();
-     } catch (err) {
-       // 异常场景处理
-     }
-   }
+   暂停运动。
 
-   function resume() { // 恢复运动
-     try {
-       healthService.workout.resume();
-     } catch (err) {
-       // 异常场景处理
-     }
-   }
+   ```javascript
+   pause() { // 暂停运动
+       this.showResult1 = 'pause begin'
+       try {
+           healthService.workout.pause();
+           this.showResult1 = 'pause success'
+       } catch (err) {
+           this.showResult1 = JSON.stringify(err)
+       }
+   },
+   ```
+
+   恢复运动。
+
+   ```javascript
+   resume() { // 恢复运动
+       this.showResult1 = 'resume begin'
+       try {
+           healthService.workout.resume();
+           this.showResult1 = 'resume success'
+       } catch (err) {
+           this.showResult1 = JSON.stringify(err)
+       }
+   },
    ```
 5. 订阅数据，可以实时获取运动数据，并对获取的运动数据进行处理。
 
    ```javascript
-   function onData() {
-     const callback = (sampleReals) => {
-       // 运动数据回调处理流程
-     };
+   onData() {
+       this.showResult1 = 'onData begin'
+       const callback = (sampleReals) => {
+           this.showResult1 = JSON.stringify(sampleReals)
+       };
 
-     try {
-       healthService.workout.onData(undefined, callback);
-     } catch (e) {
-       if (e.code === 1009104001) { // 运动已开启其他应用已调用start开启联 动
-         // 回到准备界面
-       } else if (e.code === 1009104003) { // 在当前状态下，指令非法。请先开启运动
-         // 回到准备界面
+       try {
+           healthService.workout.onData(undefined, callback);
+           this.showResult1 = 'onData success'
+       } catch (err) {
+           this.showResult1 = JSON.stringify(err)
        }
-     }
-   }
+   },
    ```
 6. 下发融合数据（根据需求调整调用时机）。
 
    ```javascript
-   function sendData() {
-     let sampleReal = {
-       dataType: healthStore.healthDataTypes.WORKOUT_REALTIME,
-       time: new Date().getTime(),
-       fields: {
-         avgShotSpeed: 10
-       }
-     };
+   sendData() {
+       this.showResult1 = 'sendData begin'
+       let sampleReal = {
+           dataType: healthStore.healthDataTypes.WORKOUT_REALTIME,
+           time: new Date().getTime(),
+           fields: {
+               avgShotSpeed: 10
+           }
+       };
 
-     try {
-       healthService.workout.sendData([sampleReal]);
-     } catch(err) {
-      // 异常场景处理
-     }
-   }
+       try {
+           healthService.workout.sendData([sampleReal]);
+           this.showResult1 = 'sendData success'
+       } catch (err) {
+           this.showResult1 = JSON.stringify(err)
+       }
+   },
    ```
 7. 解订阅数据（根据需求调整调用时机）。
 
    ```javascript
-   function offData() {
-     const callback = (sampleReals) => {
-       // 运动数据回调处理流程
-     };
+   offData() {
+       this.showResult1 = 'offData begin'
+       const callback = (sampleReals) => {
+           this.showResult1 = JSON.stringify(sampleReals)
+       };
 
-     try {
-       healthService.workout.offData(undefined, callback);
-     } catch (e) {
-       // 异常场景处理
-     }
-   }
+       try {
+           healthService.workout.offData(undefined, callback);
+           this.showResult1 = 'offData success'
+       } catch (err) {
+           this.showResult1 = JSON.stringify(err)
+       }
+   },
    ```
 8. 保存锻炼记录。
 
    ```javascript
-   function saveData() {
-     let healthSequence = {
-       dataType: healthStore.healthDataTypes.WORKOUT_REALTIME,
-       // insertDataSource插入数据源接口返回的DataSourceId
-       dataSourceId: 'xxx',
-       localDate: '09/26/2023',
-       startTime: 1695740400000,  // 2023-9-26 23:00:00
-       endTime: 1695769200000,   // 2023-9-27 7:00:00
-       timeZone: '+0800',
-       modifiedTime: 1695769200000,
-       exerciseType: healthStore.exerciseSequenceHelper.badminton.EXERCISE_TYPE,
-       duration: 1800000,
-       summaries: {
-         avgShotSpeed: 25.5,
-         maxShotSpeed: 32.8,
-         shots: 125,
-         maxContinuousRally: 7,
-         forehandStroke: 45,
-         backhandStroke: 32,
-         overhandStroke: 18,
-         underhandStroke: 10,
-         smash: 23,
-         highClear: 15
+   saveData() {
+       let healthSequence = {
+           dataType: healthStore.exerciseSequenceHelper.DATA_TYPE,
+           dataSourceId: 'xxx',
+           localDate: '09/26/2023',
+           startTime: 1695740400000, // 2023-9-26 23:00:00
+           endTime: 1695769200000, // 2023-9-27 7:00:00
+           timeZone: '+0800',
+           modifiedTime: 1695769200000,
+           exerciseType: healthStore.exerciseSequenceHelper.badminton.EXERCISE_TYPE,
+           duration: 1800000,
+           summaries: {
+               avgShotSpeed: 25.5,
+               maxShotSpeed: 32.8,
+               shots: 125,
+               maxContinuousRally: 7,
+               forehandStroke: 45,
+               backhandStroke: 32,
+               overhandStroke: 18,
+               underhandStroke: 10,
+               smash: 23,
+               highClear: 15
+           }
        }
-     }
-
-     try {
-       healthStore.saveData(healthSequence);
-     } catch (err) {
-       // 异常处理流程
-     }
-   }
+       this.showResult1 = 'saveData begin'
+       try {
+           healthStore.saveData(healthSequence);
+           this.showResult1 = 'saveData success'
+       } catch (err) {
+           this.showResult1 = JSON.stringify(err)
+       }
+   },
    ```
 9. 读取锻炼记录。
 
    ```javascript
-   function readData() {
-     const startTime = 1698040800000; // 2023-10-23 14:00:00
-     const endTime = 1698042600000; // 2023-10-23 14:30:00
+   readData() {
+       const startTime = 1698040800000; // 2023-10-23 14:00:00
+       const endTime = 1698042600000; // 2023-10-23 14:30:00
 
-     const sequenceReadRequest = {
-       startTime: startTime,
-       endTime: endTime,
-       exerciseType: healthStore.exerciseSequenceHelper.badminton.EXERCISE_TYPE,
-       count: 1,
-       sortOrder: healthStore.SortOrder.DESC,
-       readOptions: {
-         withPartialDetails: ['exerciseHeartRate']
+       const sequenceReadRequest = {
+           startTime: startTime,
+           endTime: endTime,
+           exerciseType: healthStore.exerciseSequenceHelper.badminton.EXERCISE_TYPE,
+           count: 1,
+           sortOrder: healthStore.SortOrder.DESC,
+           readOptions: {
+           }
+       };
+
+       const callback = (samplePoints) => {
+           this.showResult1 = JSON.stringify(samplePoints)
+       };
+       this.showResult1 = 'readData begin'
+       try {
+           healthStore.readData(sequenceReadRequest, callback);
+           this.showResult1 = 'readData success'
+       } catch (err) {
+           this.showResult1 = JSON.stringify(err)
        }
-     };
-
-     const callback = (samplePoints) => {
-       // 锻炼记录数据回调处理流程
-     };
-
-     try {
-       healthStore.readData(sequenceReadRequest, callback);
-     } catch (err) {
-       // 异常处理流程
-     }
-   }
+   },
    ```
 10. 停止运动。
 
     ```javascript
-    function stop() {
-      try {
-        healthService.workout.stop();
-      } catch (err) {
-        // 异常场景处理
-      }
+    stop() {
+        this.showResult1 = 'stop begin'
+        try {
+            healthService.workout.stop();
+            this.showResult1 = 'stop success'
+        } catch (err) {
+            this.showResult1 = JSON.stringify(err)
+        }
     }
     ```

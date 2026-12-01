@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-window-
 title: 应用声明支持智慧多窗
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口模式 > 智慧多窗应用开发指导 > 应用声明支持智慧多窗
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:16+08:00
-doc_updated_at: 2026-09-01
-content_hash: sha256:37cf239eb2e3a4691618bb6e5964c0cdd4810082b5179538f027e26711756779
+scraped_at: 2026-12-01T17:19:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d1a1148a53ef91e663e33764bc537ce9596344829dfefa7752052229cc9dd9a7
 ---
 
 当应用需要智慧多窗的能力时，可以通过在[module.json5配置文件](module-configuration-file.md)中对应标签添加相关字段声明支持。
@@ -18,7 +18,7 @@ content_hash: sha256:37cf239eb2e3a4691618bb6e5964c0cdd4810082b5179538f027e267117
 
 supportWindowMode缺省值为["fullscreen", "split", "floating"]。
 
-**supportWindowMode**属性主要标识当前UIAbility所支持的窗口模式，支持的字段及含义如下表所示。
+**supportWindowMode**属性主要标识当前[UIAbility](../doccenter-references/api/js-apis-app-ability-uiability.md)所支持的窗口模式，支持的字段及含义如下表所示。
 
 | 字段 | 说明 |
 | --- | --- |
@@ -57,18 +57,18 @@ supportWindowMode缺省值为["fullscreen", "split", "floating"]。
 
 ## 应用内分屏
 
-应用内分屏功能允许[声明支持分屏](multi-window-support.md#声明支持分屏)的应用在全屏显示模式下，通过调用startAbility方法启动UIAbility并形成分屏。该功能能够增强应用的多任务处理能力，提升用户的操作体验。
+应用内分屏功能允许[声明支持分屏](multi-window-support.md#声明支持分屏)的应用在全屏显示模式下，通过调用[startAbility()](../doccenter-references/api/js-apis-inner-application-uiabilitycontext.md#startability-1)方法启动[UIAbility](../doccenter-references/api/js-apis-app-ability-uiability.md)并形成分屏。该功能能够增强应用的多任务处理能力，提升用户的操作体验。
 
 仅在Tablet设备、PC/2in1设备，以及支持横屏桌面且处于展开状态的折叠屏设备上生效。
 
 此处以点击按钮启动分屏为例，主要步骤和示例如下所示：
 
-1. 在应用中获取UIAbilityContext 对象，这是启动分屏所必需的上下文对象，用于后续调用startAbility接口。
+1. 在应用中获取[UIAbilityContext](../doccenter-references/api/js-apis-inner-application-uiabilitycontext.md)对象，这是启动分屏所必需的上下文对象，用于后续调用startAbility()接口。
 
    ```ts
    this.hostContext = this.getUIContext()?.getHostContext() as common.UIAbilityContext;
    ```
-2. 调用startAbility接口启动UIAbility，形成分屏。调用startAbility接口时，设置StartOptions对象，需要指定窗口模式[windowMode](../harmonyos-references/js-apis-app-ability-startoptions.md#startoptions)，需设置为WINDOW\_MODE\_SPLIT\_PRIMARY或者WINDOW\_MODE\_SPLIT\_SECONDARY。并可根据需要设置其他StartOptions属性或startAbility参数，如Want对象。
+2. 调用startAbility()接口启动UIAbility，形成分屏。调用startAbility()接口时，设置[StartOptions](../doccenter-references/api/js-apis-app-ability-startoptions.md)对象，需要指定窗口模式[windowMode](../harmonyos-references/js-apis-app-ability-startoptions.md#startoptions)，需设置为WINDOW\_MODE\_SPLIT\_PRIMARY或者WINDOW\_MODE\_SPLIT\_SECONDARY。并可根据需要设置其他StartOptions属性或startAbility()参数，如[Want](../doccenter-references/api/js-apis-app-ability-want.md)对象。
 
    从API版本26.0.0开始，支持使用分屏比例字段[splitRatio](../harmonyos-references/js-apis-app-ability-startoptions.md#startoptions)（需设置为EQUAL、PRIMARY\_DOMINANT或者SECONDARY\_DOMINANT，默认为EQUAL）设置应用内分屏比例。
 
@@ -76,7 +76,11 @@ supportWindowMode缺省值为["fullscreen", "split", "floating"]。
    // 创建StartOptions并设置为主窗口模式，以主窗口占较大比例，副窗口占较小比例的布局启动分屏。
    let option: StartOptions = { windowMode: AbilityConstant.WindowMode.WINDOW_MODE_SPLIT_PRIMARY, splitRatio: window.SplitRatioPreference.PRIMARY_DOMINANT };
    let want: Want = { bundleName: 'com.example.startsplitdemo', abilityName: 'EntryAbility1', moduleName: '' };
-   this.hostContext?.startAbility(want, option);
+   this.hostContext?.startAbility(want, option).then(() => {
+     hilog.info(DOMAIN, TAG, '启动成功');
+   }).catch((err: BusinessError) => {
+     hilog.error(DOMAIN, TAG, `Code: ${err.code}, message: ${err.message}`);
+   });
    ```
 
    从API版本26.0.0开始，支持指定窗口模式[windowMode](../harmonyos-references/js-apis-app-ability-startoptions.md#startoptions)为WINDOW\_MODE\_SPLIT，可从全屏窗口拉起应用内分屏，形成二分屏。在支持三分屏的设备上，从二分屏拉起应用内分屏，形成三分屏。
@@ -85,7 +89,11 @@ supportWindowMode缺省值为["fullscreen", "split", "floating"]。
    // 创建StartOptions并设置窗口模式为分屏模式WINDOW_MODE_SPLIT，右侧分屏
    let option: StartOptions = { windowMode: AbilityConstant.WindowMode.WINDOW_MODE_SPLIT };
    let want: Want = { bundleName: 'com.example.startsplitdemo', abilityName: 'EntryAbility1', moduleName: '' };
-   this.hostContext?.startAbility(want, option);
+   this.hostContext?.startAbility(want, option).then(() => {
+     hilog.info(DOMAIN, TAG, '启动成功');
+   }).catch((err: BusinessError) => {
+     hilog.error(DOMAIN, TAG, `Code: ${err.code}, message: ${err.message}`);
+   });
    ```
 3. 若继续执行上述步骤，可继续启动其他UIAbility窗口。分屏窗口数量未满时，支持拉起新的分屏窗口；分屏窗口数量已满时，支持分屏窗口替换。
 
@@ -261,23 +269,23 @@ struct Index {
 
 图1 启动左侧分屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/M2NopzevSXKpUS3r1eQMpQ/zh-cn_image_0000002793037084.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011115Z&HW-CC-Expire=31536000000&HW-CC-Sign=016F6AD7336DE7244CF44FE1986EA30E5BB387D130F46070AD6D4F54E67AEBF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/iCbvpNjeRUamOJmvNI5_wQ/zh-cn_image_0000002826631681.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF21D68E003FA96F448B940DEDB943B4E98714546849968D4C478E17A08CC381)
 
 图2 启动右侧分屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Zh5RTsfdSpu39aIkeelewg/zh-cn_image_0000002792877114.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011115Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B8B5FE234B4AEB02E7622ED77B02FA149662A30DF95CE46D531EF1ECCE3625F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/MDIiC38eTKeu9vu8--5M_Q/zh-cn_image_0000002826511741.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF1F6B387F016EAC22C50A8D565A5C7C7D4156DFEF792B205E7B7D210E5023A)
 
 图3 以左分屏占较大比例启动
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/SmGeeHBRRjKYq725WsQErA/zh-cn_image_0000002821837021.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011115Z&HW-CC-Expire=31536000000&HW-CC-Sign=91B7E173C1427006716D82E9E9AE8A841A50F971A2915EF95C1DF0BD7045D74B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/f90DWV9wRPex_P8pmjWxVQ/zh-cn_image_0000002798151742.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=49ECE411FB789307294DB4917F9FE07B5C287D84645D98FBCF2AE70FAE877067)
 
 图4 以右分屏占较大比例启动
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/lQtdfd17SV6-BhHwRBz49Q/zh-cn_image_0000002821757023.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011115Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D446A22FDD9594864551E99086B51C2403F3EA6357113FF700F5BEDBC189F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fQFQhHQES9eAyGntCBWUfw/zh-cn_image_0000002797991812.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C7C913626992D70C567928F16F6DF735AB76EF6B3E1D7263A1176406F8487B)
 
 图5 从二分屏拉起应用内分屏，形成三分屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/JPCIEPgQT4GsLJk0DYyvyw/zh-cn_image_0000002793037086.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011115Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E04A24019494A5831A932CF42666990747A2D3B89FEF663CBD15B024252390)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/2EAkkskeSu-suoRZ5x3XLg/zh-cn_image_0000002826631683.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=753C0B57607BB1D08D25C5286868CEF6D70D6FDD5BD59364DD8AAF80C20EC631)
 
 ## 应用内多窗
 

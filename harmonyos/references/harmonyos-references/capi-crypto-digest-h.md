@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_digest.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_digest.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:41+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:91a231efff92f9555cccea4dad8415cea1773bfb917ebc2354717a3a807406dd
+scraped_at: 2026-12-01T17:23:56+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a92fc0bc6999d2f7c6f377c1e8fafa63c9c0057eae379aba9f01f20451b3e9f8
 ---
 
 ## 概述
@@ -61,7 +61,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest *
 
 | 参数项 | 描述 |
 | --- | --- |
-| const char \*algoName | [in] 摘要算法名称，不能为NULL。取值如下：  - 从API version 12开始支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"MD5"、"SM3"。  - 从API version 22开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。 |
+| const char \*algoName | [in] 摘要算法名称，不能为NULL。取值如下：  - 从API版本12开始支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"、"MD5"、"SM3"。  - 从API版本22开始支持"SHA3-256"、"SHA3-384"、"SHA3-512"。 |
 | [OH\_CryptoDigest](capi-cryptodigestapi-oh-cryptodigest.md) \*\*ctx | [out] 指向摘要上下文指针的指针。ctx不能为NULL，\*ctx必须为NULL。 |
 
 **返回：**

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-template
 title: 工程模板介绍
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 工程模板介绍
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:26+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:140ace349e3fe14816dc8bad5e3d45737ac58ab68caa3487f1b30913f2612aff
+scraped_at: 2026-12-01T17:21:04+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e74d82185bc93ef33fd75e438593ca5b97cac8fcfcf30ae0ad5c9e6187856b4a
 ---
 
 DevEco Studio支持多种品类的应用/元服务开发，预置丰富的工程模板，可以根据工程向导轻松创建适应于各类设备的工程，并自动生成对应的代码和资源模板。同时，DevEco Studio还提供了多种编程语言供开发者进行应用/元服务开发，包括ArkTS、JS和C/C++。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-k5vmLwNT5CAxk6xgiF7gg/zh-cn_image_0000002808886157.png?HW-CC-KV=V1&HW-CC-Date=20261128T023426Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2E46C50047201BA670E54DD9B7FCBEDEB60D2F8CD60E9D23BD8965EB7DFA82C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/x-dfP6q-SieuYPyd5-Ky-Q/zh-cn_image_0000002793022606.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1CE9E4832ADD020407D69BF41BDCB375F48C3203FBFD99FA6F2FB58E50045CD)
 
 工程模板支持的开发语言及模板说明如下表所示：
 
@@ -20,6 +20,7 @@ DevEco Studio支持多种品类的应用/元服务开发，预置丰富的工程
 | Native C++ | 用于Phone、Tablet、2in1、Car、Wearable、TV设备的模板，作为应用调用C++代码的示例工程，界面显示“Hello World”。 |
 | [CloudDev]Empty Ability | 端云一体化开发通用模板。更多信息请参见[端云一体化开发](agc-harmonyos-clouddevguide.md)。  **约束与限制**：该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 |
 | [Lite]Empty Ability | 用于Lite Wearable设备的模板，展示了基础的Hello World功能。可基于此模板，修改设备类型及RuntimeOS，进行小型嵌入式设备开发。 |
+| [Lite]Native C++ | 26.0.1版本新增。  用于Lite Wearable设备的模板，展示了基础的Hello World功能。可基于此模板，修改设备类型，进行小型嵌入式SO应用开发。 |
 | Flexible Layout Ability | 用于创建跨设备应用开发的三层工程结构模板。三层工程结构包含common（公共能力层）、features（基础特性层）、products（产品定制层）。 |
 | Embeddable Ability | 用于开发支持被其他应用嵌入式运行的元服务的工程模板。 |
 | [ArkUI-X]Empty Ability | 创建一个展示基础的Hello World功能的模板，构建基于HarmonyOS应用的跨平台应用包。更多信息请参见[ArkUI-X概览](https://gitcode.com/arkui-x/docs/blob/master/zh-cn/ArkUI-X-Overview-zh.md#arkui-x概览)。 |

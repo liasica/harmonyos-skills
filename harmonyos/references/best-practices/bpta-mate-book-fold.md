@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-mate-book-
 title: 折叠电脑应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 电脑 > 折叠电脑应用开发
 category: best-practices
-scraped_at: 2026-11-25T11:33:30+08:00
+scraped_at: 2026-12-01T17:27:04+08:00
 doc_updated_at: 2026-11-24
-content_hash: sha256:0d3d0deae152199e7d80f46ffb7fa302c49fe40611fa3d003b531d4f4579c857
+content_hash: sha256:82f4a52b3e48d74c672af4e1b311dc3c90e67d6edc7e6e43fdd85efd5457abe7
 ---
 
 ## 概述
@@ -101,7 +101,7 @@ HarmonyOS折叠电脑凭借其独特的折叠设计、全屏触控和[虚拟键�
 
 [Display](../harmonyos-references/js-apis-display.md#display)对象中包含屏幕宽高，屏幕可用区域宽高等重要信息，对应的Display区域如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/NlB1sxRrQsStyXaSdF_-kg/zh-cn_image_0000002795858304.png?HW-CC-KV=V1&HW-CC-Date=20261125T033329Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B09569AECD676EEED485DD6A44193DE5139A94F7E88A50DD9BDB6462F3FABEB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Asp7IjmpSdCnAJDwc1mrZA/zh-cn_image_0000002795858304.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=29C6FC375CB6BA304BF85F2EEEBB8D8DEF3E3871E2EA21A18BE2ACE1E2259191 "点击放大")
 
 | API | 说明 |
 | --- | --- |
@@ -187,7 +187,7 @@ MateBook Fold S产品由展开态->折叠态后，后置相机镜头会变为前
 
 悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/x8DiO7EoTL2caWyqB3emKg/zh-cn_image_0000002795858314.png?HW-CC-KV=V1&HW-CC-Date=20261125T033329Z&HW-CC-Expire=31536000000&HW-CC-Sign=F62CBFE7F2FAE72F6B9FE424666584C5EE03102AEBDDEBBA93FA2FDF56217EC6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/C2chcStmSISyAQaVYTtbGg/zh-cn_image_0000002795858314.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BCF8A55EEF1030E3DF5D74B0698CA351AF853206B8DE249C974078FE17C0C8E "点击放大")
 
 ### 开合适配
 

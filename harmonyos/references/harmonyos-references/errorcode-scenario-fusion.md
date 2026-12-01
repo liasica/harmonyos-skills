@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS组件错误码
 breadcrumb: API参考 > 应用服务 > Scenario Fusion Kit（融合场景服务） > ArkTS组件 > ArkTS组件错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:08+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:e7f8612b438f9a31d2674a2b2a756a9da30f30e709a49eba6f5f5fdbd0c93a28
+scraped_at: 2026-12-01T17:26:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:37385453a50210eff6ae7d8cc24595fe5a3d6f84dafa354119f6fbea7f2853be
 ---
 
 ArkTS组件错误码由通用错误码、语言基础类库错误码、依赖kit错误码和特有错误码组成。
@@ -96,15 +96,13 @@ Invalid share parameter value. Possible causes: 1. The uniformDataType parameter
 
 **可能原因**
 
-1.分享参数uniformDataType不在支持的取值范围内。
-
-2.content参数格式非法。
+1. 分享参数uniformDataType不在支持的取值范围内。
+2. content参数格式非法。
 
 **处理步骤**
 
-1.按照取值范围修改分享参数[uniformDataType](scenario-fusion-functionalbuttoncomponentmanager.md#shareparam)的值。
-
-2.确认[content](scenario-fusion-functionalbuttoncomponentmanager.md#shareparam)参数的格式是否正确。
+1. 按照取值范围修改分享参数[uniformDataType](scenario-fusion-functionalbuttoncomponentmanager.md#shareparam)的值。
+2. 确认[content](scenario-fusion-functionalbuttoncomponentmanager.md#shareparam)参数的格式是否正确。
 
 ## 1003500012 实况窗订阅次数超出限制
 

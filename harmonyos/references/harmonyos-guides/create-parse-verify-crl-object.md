@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-parse-
 title: 证书吊销列表对象的创建、解析和校验
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书吊销列表对象的创建、解析和校验
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:58d4cf03942c5ffeab5112230ae8585fbe74e04d129a4d63e8445cc88b05f069
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:86f5825b484143b29f44bce71f888c70dc5a4f7de2a119dc87745d18038b9717
 ---
 
 以校验证书是否已吊销为例，完成证书吊销列表对象的创建、解析和校验。若证书已被吊销，将打印被吊销日期。
@@ -21,7 +21,7 @@ content_hash: sha256:58d4cf03942c5ffeab5112230ae8585fbe74e04d129a4d63e8445cc88b0
 2. 基于已有的CRL数据，调用[cert.createX509CRL](../harmonyos-references/js-apis-cert.md#certcreatex509crl11)创建X.509证书吊销列表的对象。
 3. 解析证书吊销列表信息。
 
-   此处以获取证书吊销列表版本、证书吊销列表类型、证书吊销列表颁发者名称、证书吊销列表对象的字符串类型数据为例，更多字段信息获取接口请查看API参考文档[X509CRL11+](../harmonyos-references/js-apis-cert.md#x509crl11)。
+   此处以获取证书吊销列表版本、证书吊销列表类型、证书吊销列表颁发者名称、证书吊销列表对象的字符串类型数据为例，更多字段信息获取接口请查看API参考文档[X509CRL](../harmonyos-references/js-apis-cert.md#x509crl11)。
 4. 基于已有公钥信息，创建PublicKey公钥对象。
 
    具体可参考加解密算法库框架-指定二进制数据生成非对称密钥对[convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)。
@@ -39,7 +39,7 @@ import { util } from '@kit.ArkTS';
 
 // ...
 // CRL示例
-function crlSample(): void {
+async function crlSample() {
   let textEncoder = new util.TextEncoder();
   let encodingBlob: cert.EncodingBlob = {
     // 将CRL数据从string转为Uint8Array。
@@ -48,13 +48,9 @@ function crlSample(): void {
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
 
-  // 创建X509CRL实例。
-  cert.createX509CRL(encodingBlob, (err, x509Crl) => {
-    if (err != null) {
-      // 创建X509CRL实例失败。
-      console.error(`createX509Crl failed, errCode: ${err.code}, errMsg:${err.message} `);
-      return;
-    }
+  try {
+    // 创建X509CRL实例。
+    let x509Crl = await cert.createX509CRL(encodingBlob);
     // 创建X509CRL实例成功。
     console.info('createX509CRL result: success.');
 
@@ -73,32 +69,16 @@ function crlSample(): void {
     console.info(`X509 CRL crlString: ${crlString}`);
 
     // 公钥的二进制数据需要传入@ohos.security.cryptoFramework的convertKey()方法去获取公钥对象。
-    try {
-      let keyGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024|PRIMES_3');
-      console.info('createAsyKeyGenerator result: success.');
-      let pubEncodingBlob: cryptoFramework.DataBlob = {
-        data: pubKeyData,
-      };
-      keyGenerator.convertKey(pubEncodingBlob, null, (e, keyPair) => {
-        if (e == null) {
-          console.info('convertKey result: success.');
-          x509Crl.verify(keyPair.pubKey, (err, data) => {
-            if (err == null) {
-              // 签名验证成功。
-              console.info('verify result: success.');
-            } else {
-              // 签名验证失败。
-              console.error(`verify failed, errCode: ${err.code}, errMsg: ${err.message}`);
-            }
-          });
-        } else {
-          console.error(`convert key failed, errCode: ${e.code}, errMsg: ${e.message}`);
-        }
-      })
-    } catch (error) {
-      let e: BusinessError = error as BusinessError;
-      console.error(`get pubKey failed, errCode: ${e.code}, errMsg: ${e.message}`);
-    }
+    let keyGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024|PRIMES_3');
+    console.info('createAsyKeyGenerator result: success.');
+    let pubEncodingBlob: cryptoFramework.DataBlob = {
+      data: pubKeyData,
+    };
+    let keyPair = await keyGenerator.convertKey(pubEncodingBlob, null);
+    console.info('convertKey result: success.');
+    await x509Crl.verify(keyPair.pubKey);
+    // 签名验证成功。
+    console.info('verify result: success.');
 
     // 使用certFramework的createX509Cert()方法创建一个X509Cert实例。
     let certBlob: cert.EncodingBlob = {
@@ -107,40 +87,28 @@ function crlSample(): void {
     };
     let revokedFlag = true;
     let serial: bigint = BigInt('0');
-    cert.createX509Cert(certBlob, (err, x509Cert) => {
-      if (err == null) {
-        try {
-          serial = x509Cert.getCertSerialNumber();
-          // 检查证书是否被吊销。
-          revokedFlag = x509Crl.isRevoked(x509Cert);
-          console.info(`revokedFlag is: ${revokedFlag}`);
-          if (!revokedFlag) {
-            console.info('the given x509Cert is not revoked.');
-            return;
-          }
-          // 根据序列号来获取被吊销的证书。
-          try {
-            let crlEntry = x509Crl.getRevokedCert(serial);
-            console.info('getRevokedCert result: success.');
-            let serialNumber = crlEntry.getSerialNumber();
-            console.info(`crlEntry serialNumber is: ${serialNumber}`);
+    let x509Cert = await cert.createX509Cert(certBlob);
+    serial = x509Cert.getCertSerialNumber();
+    // 检查证书是否被吊销。
+    revokedFlag = x509Crl.isRevoked(x509Cert);
+    console.info(`revokedFlag is: ${revokedFlag}`);
+    if (!revokedFlag) {
+      console.info('the given x509Cert is not revoked.');
+      return;
+    }
+    // 根据序列号来获取被吊销的证书。
+    let crlEntry = x509Crl.getRevokedCert(serial);
+    console.info('getRevokedCert result: success.');
+    let serialNumber = crlEntry.getSerialNumber();
+    console.info(`crlEntry serialNumber is: ${serialNumber}`);
 
-            // 获取被吊销证书的吊销日期。
-            let date = crlEntry.getRevocationDate();
-            console.info(`revocation date is: ${date}`);
-          } catch (error) {
-            let e: BusinessError = error as BusinessError;
-            console.error(`getRevokedCert failed, errCode: ${e.code}, errMsg: ${e.message}`);
-          }
-        } catch (error) {
-          let e: BusinessError = error as BusinessError;
-          console.error(`isRevoked failed, errCode: ${e.code}, errMsg:${e.message}`);
-        }
-      } else {
-        console.error(`create x509 cert failed, errCode: ${err.code}, errMsg: ${err.message}`);
-      }
-    })
-
-  });
+    // 获取被吊销证书的吊销日期。
+    let date = crlEntry.getRevocationDate();
+    console.info(`revocation date is: ${date}`);
+  } catch (error) {
+    let e: BusinessError = error as BusinessError;
+    console.error(`crlSample failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
+  }
 }
 ```

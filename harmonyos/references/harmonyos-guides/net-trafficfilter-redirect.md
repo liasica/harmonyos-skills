@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-trafficfi
 title: 重定向网络流量(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 管理网络 > 重定向网络流量(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:41+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:9f5135869ffd637855449fa181df7f2377304ad3546ee1f8541515a718535f6b
+scraped_at: 2026-12-01T17:19:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:18c6a0f32dea106e0af9a53deae8a911ad461518aa0ae60ad373950e41cd2f4f
 ---
 
 ## 场景介绍
@@ -17,6 +17,8 @@ content_hash: sha256:9f5135869ffd637855449fa181df7f2377304ad3546ee1f8541515a7185
 * VPN透明代理：将需要代理的应用流量无感知地引流到本地或远程代理服务。
 
 **说明** 
+
+从API版本26.0.0开始支持网络流量重定向能力。
 
 流量重定向能力需要系统权限支持，应用需在module.json5中声明ohos.permission.kernel.TRAFFIC\_FILTER权限，并在原生侧调用C API。
 

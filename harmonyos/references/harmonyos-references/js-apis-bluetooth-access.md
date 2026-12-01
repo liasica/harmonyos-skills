@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetooth.access (蓝牙access模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.bluetooth.access (蓝牙access模块)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:51:33+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:eb66776678e5490e7caa3ad0e4226cce0050d1920bed27327bec1896a8c8d661
+scraped_at: 2026-12-01T17:24:10+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9bc3d3182074bbddaa86d265582e55e45424a24b396982e359e5e9764af8c614
 ---
 
 本模块提供了打开和关闭蓝牙、获取蓝牙开关状态以及其他相关方法。
@@ -359,7 +359,7 @@ addPersistentDeviceId(deviceId: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备的虚拟MAC地址，例如："XX:XX:XX:XX:XX:XX"。  该地址一般来源于蓝牙扫描结果，如：可通过调用[startScan](js-apis-bluetooth-ble.md#startscan15)或[connection.startBluetoothDiscovery](js-apis-bluetooth-connection.md#connectionstartbluetoothdiscovery)扫描得到。 |
+| deviceId | string | 是 | 对端设备的虚拟MAC地址，例如："11:22:33:44:55:66"。  该地址一般来源于蓝牙扫描结果，如：可通过调用[startScan](js-apis-bluetooth-ble.md#startscan15)或[connection.startBluetoothDiscovery](js-apis-bluetooth-connection.md#connectionstartbluetoothdiscovery)扫描得到。 |
 
 **返回值**：
 
@@ -411,7 +411,7 @@ deletePersistentDeviceId(deviceId: string): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备的虚拟MAC地址，例如："XX:XX:XX:XX:XX:XX"，  该地址一般来源于蓝牙扫描结果，如：通过调用[startScan](js-apis-bluetooth-ble.md#startscan15)或[connection.startBluetoothDiscovery](js-apis-bluetooth-connection.md#connectionstartbluetoothdiscovery)扫描得到。 |
+| deviceId | string | 是 | 对端设备的虚拟MAC地址，例如："11:22:33:44:55:66"，  该地址一般来源于蓝牙扫描结果，如：通过调用[startScan](js-apis-bluetooth-ble.md#startscan15)或[connection.startBluetoothDiscovery](js-apis-bluetooth-connection.md#connectionstartbluetoothdiscovery)扫描得到。 |
 
 **返回值**：
 
@@ -503,7 +503,7 @@ isValidRandomDeviceId(deviceId: string): boolean;
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备的虚拟MAC地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备的虚拟MAC地址，例如："11:22:33:44:55:66"。 |
 
 **返回值**：
 

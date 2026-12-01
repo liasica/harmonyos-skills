@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: button
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 基础组件 > button
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:26+08:00
+scraped_at: 2026-12-01T17:23:05+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:5429c81bcd9ce9b59506d7ad598e184f3b18b023730acfbb80cc0da85b7d9fed
+content_hash: sha256:b40726f3bbcf9fbc0a1e9925e33c1d2fdb78a5039000cd7991cdcee2a0e4730b
 ---
 
 按钮组件，包括胶囊按钮、圆形按钮和文本按钮。
@@ -92,4 +92,4 @@ content_hash: sha256:5429c81bcd9ce9b59506d7ad598e184f3b18b023730acfbb80cc0da85b7
 
 **4\*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/LnjoWGNZTHKjV6KigGixDg/zh-cn_image_0000002793039708.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011425Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8FC810F08F7FBBC2FEB00928E534763EAF280270BFDA2553BB8090F1E693B44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/KZUXzJlTRriUL07EWXvG5A/zh-cn_image_0000002826634297.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092305Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A92BC582F1102A0C9C9AC3F59BA02805283011093D53E579AC7919B5767A65)

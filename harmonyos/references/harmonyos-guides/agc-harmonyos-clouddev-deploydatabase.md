@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 部署云数据库
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云数据库 > 部署云数据库
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:29+08:00
+scraped_at: 2026-12-01T17:21:06+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:a1a82308ddf589e717e2fb25e6a98a6b3e8c23c306162b71220aac47db17423e
+content_hash: sha256:8a24a713a94c935348d145f0f79ca4f1afc9f538d5ab460c3a04649c1a6d22c0
 ---
 
 完成数据条目创建后，您可以直接部署该数据条目。您也可以等所有对象类型和数据条目开发完成后，再统一批量部署到HarmonyOS 开发者中心。
@@ -19,12 +19,12 @@ content_hash: sha256:a1a82308ddf589e717e2fb25e6a98a6b3e8c23c306162b71220aac47db1
 
 1. 右击“clouddb”目录，选择“Deploy Cloud DB”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/LlnLIqzSToSQS8TvKQNlrg/zh-cn_image_0000002179338588.png?HW-CC-KV=V1&HW-CC-Date=20261128T023429Z&HW-CC-Expire=31536000000&HW-CC-Sign=75D1574D96DC0938C4D7DA40BD71CFBD2414642CDA1AF495E55121F7235AF5D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/D8JTNSJ0S2WFG5aDbXAkzQ/zh-cn_image_0000002179338588.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=F04232384BC033787CD6604DD5DEB9A2FE5A74237303515D992EA3C021F29C18)
 2. 您可在底部状态栏右侧查看云数据库打包与部署进度。
 
    请您耐心等待，直至出现“Deploy successfully”消息，表示云数据库已成功部署。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/iseK8MUyTtiToABEiq2UCg/zh-cn_image_0000002179338568.png?HW-CC-KV=V1&HW-CC-Date=20261128T023429Z&HW-CC-Expire=31536000000&HW-CC-Sign=2529CF43BFD941FAC720C6244B7DDF4D5A504359700950EA1A4B7A0693636A6B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/LaVj78ZZQg-E6SG_W-vlmg/zh-cn_image_0000002179338568.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=B30AF51C7E32C442E7F1D8DEB80612395FC5B52AAE9C228B01B34F8BAE332E07)
 
    **注意** 
 
@@ -33,10 +33,10 @@ content_hash: sha256:a1a82308ddf589e717e2fb25e6a98a6b3e8c23c306162b71220aac47db1
    如果后续又在本地工程修改了对象类型，请重新部署云数据库，DevEco Studio将自动更新schema.json文件；如果后续在HarmonyOS 开发者中心修改了对象类型，您需[手动从HarmonyOS 开发者中心导出schema.json文件](../AppGallery-connect-Guides/agc-clouddb-agcconsole-objecttypes-0000001127675459.md#section1558018208151)，拷贝至本地工程的“AppScope/resources/rawfile”目录下。否则，可能导致schema.json文件中的对象类型和代码中的对象类型不一致，端侧访问云数据库时提示[1008230002](../harmonyos-references/errorcode-cloudfoundation.md#section1008230002-云数据库schema配置错误)错误。
 3. 在菜单栏选择“Tools > CloudDev”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/-IR8qGIqQwW67ZCEmsUqHg/zh-cn_image_0000002179338580.png?HW-CC-KV=V1&HW-CC-Date=20261128T023429Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A530C020CD595D8C7F01C674BF32D76B7FC38E9F64C7A1488F889AE2C3BECCE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/hShQA_h5Sx61H9FT-ko9Bg/zh-cn_image_0000002179338580.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=51176FBC94664874BC92CEAD17183FB73A0F2561D287B41EAD0A74E5A271AC6F)
 4. 在打开的CloudDev面板中，点击“Serverless > Cloud DB”下的“Go to console”，进入当前项目的云数据库服务页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/vpb2bo6vTfq6yPmKJzvETA/zh-cn_image_0000002179338576.png?HW-CC-KV=V1&HW-CC-Date=20261128T023429Z&HW-CC-Expire=31536000000&HW-CC-Sign=F337BE3ECD425B7105D4B149C73F02A6BBE247BD8AB20E0E3D5401AF77FB5EE3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/IKSE2wFXQji7_n0e_ZMzPA/zh-cn_image_0000002179338576.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AFBB96BD4AC4C8C70058587F945353ACD5E753A9E0D56749D00C97A3038451C)
 5. 分别点击“对象类型”、“存储区”与“数据”页签，可查看到本地开发的云数据库资源均已成功部署至HarmonyOS 开发者中心。
 
    部署成功后，您便可以从端侧访问云数据库了，具体请参见[在端侧访问云数据库](agc-harmonyos-clouddev-invokeclouddatabase.md)。
@@ -45,11 +45,11 @@ content_hash: sha256:a1a82308ddf589e717e2fb25e6a98a6b3e8c23c306162b71220aac47db1
 
    对象类型“Post”与“objecttype1”：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/cb7hnQ1KQ-qa6t42Wl6u0w/zh-cn_image_0000002214704533.png?HW-CC-KV=V1&HW-CC-Date=20261128T023429Z&HW-CC-Expire=31536000000&HW-CC-Sign=322897BEAC8852A358E8386193CC36B1D916B5E7AE35B920095F041C9098A8D9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/DzviZyTtQlGQKxB-7hOpzw/zh-cn_image_0000002214704533.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6A8DD60C1F5D9DD291BF126FFFAE575C4733C5E7840580131F73898AD9118A)
 
    对象类型“Post”所属存储区“Demo”、“objecttype1”所属存储区“cloudDBZoneName1”：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/hF5oxyR_QAq9hWhEHPQsog/zh-cn_image_0000002179498272.png?HW-CC-KV=V1&HW-CC-Date=20261128T023429Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7F39F9E68BC694B3D51E965F49DB423459FC72F0D99D37CEAAF5B1BD3D4D539)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/cR7GID57TTGkl3YusKkaeQ/zh-cn_image_0000002179498272.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F6B610016D06109E4DFC475664ACBF74FAC46EC5C88D0B958B5EF7678B31FC6)
 
    “d\_Post.json”内的数据条目、“d\_objecttype1.json”内的数据条目：
 
@@ -57,6 +57,6 @@ content_hash: sha256:a1a82308ddf589e717e2fb25e6a98a6b3e8c23c306162b71220aac47db1
 
    部署对象类型或数据条目JSON文件，实际是部署JSON文件内包含的对象类型或数据条目。因此，您在HarmonyOS 开发者中心查看到的将是一个个对象类型或者一条条数据，而非JSON文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/mSduzkIkQ1-q-sy6TfBCVw/zh-cn_image_0000002214704537.png?HW-CC-KV=V1&HW-CC-Date=20261128T023429Z&HW-CC-Expire=31536000000&HW-CC-Sign=5172C5BE60F1BA35EF95E74DEC7DC442E0D0980F1CD67D4987117F16C46C2BA8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/HlvF3Yf3TN2ZcbjDQJpcKA/zh-cn_image_0000002214704537.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=432DB9605DCCFAEB2978EDD5659D368794BB3600E2CF9C4A1EB39C367F1EBA0C)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/camYwGYxTgqYshYaCh_CuQ/zh-cn_image_0000002179338572.png?HW-CC-KV=V1&HW-CC-Date=20261128T023429Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBBAF0DBD4A6F861B88EB9FE874F73733B1A0C00B5CB68F34F3609268AF93233)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/umfYrojqTue071Fl8P-WkA/zh-cn_image_0000002179338572.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E991086C1D1B92C5544C270C3D129D6372FC18D97BC9E02392F91974F691EF3)

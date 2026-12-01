@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-offlinema
 title: 离线地图
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 离线地图
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:58+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-01T17:20:42+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:6b685dcfc690816af48369da4f52a4cc4fcf304237b92133c045f43bd7297302
 ---
 

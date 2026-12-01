@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆常见问题
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆常见问题
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:01+08:00
+scraped_at: 2026-12-01T17:19:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0d49d594630d7d43ed6e0a74b62a8753a7c2ad70712002473b81c76148b73439
+content_hash: sha256:0544f09bfb7845ce7e4559764831178d37820a101cf4107dfc03e28f0b2877bd
 ---
 
 ## 字节码混淆与源码混淆差异
@@ -25,7 +25,7 @@ content_hash: sha256:0d49d594630d7d43ed6e0a74b62a8753a7c2ad70712002473b81c76148b
 
 **目录差异**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Ro9bn9mtSjCo1yfMHwyGzw/zh-cn_image_0000002821756097.png?HW-CC-KV=V1&HW-CC-Date=20261121T010936Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43689903B5E4DFA7405DC48139E9F66600630CF78B123C9C9BD56F77260FD69) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/6oJx5_BHRFKp3xilMid0pA/zh-cn_image_0000002793036162.png?HW-CC-KV=V1&HW-CC-Date=20261121T010936Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABA585B376AC2E8A7F827A213B9DDB7EAA3E7FD3A3E988EE5DF28AFD87F99D95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/OQnyK2XPQIWQkQTTvybXoQ/zh-cn_image_0000002797990882.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CE08335AE56EE0B08B70D8DADD61A6CBD196A75563BA534E2A7615C0DFD9279) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/YVZeMK4hQeehUf-1N0sYZQ/zh-cn_image_0000002826630755.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=46E4534DDB58B8566D2EE179653AA1B2620C107D1DE0333084C5166E6F3E603D)
 
 字节码混淆后，obfuscation目录中多了obf、origin文件夹和config.json文件，具体详见[混淆效果](bytecode-obfuscation-guide.md#查看混淆效果)。
 
@@ -221,7 +221,7 @@ callargs2 0x2e, v2, v3
 * 混淆后的文件目录：build/default/[...]/release/obfuscation/obf。
 * 混淆名称映射表及系统API白名单目录：build/default/[...]/release/obfuscation。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/K6vPD4oqRH-nsKS72EpmKQ/zh-cn_image_0000002792876192.png?HW-CC-KV=V1&HW-CC-Date=20261121T010936Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA5A4D8F2071C73D6097A8047B6977B8991735E15B433D67B6B5F11362A83AD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/lreSALRORn2vMhhH6XemJQ/zh-cn_image_0000002826510811.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=85EF854B648D9E40DCA7F965FBAC2DA94AB15E4B498A76C5D6226E58BDCDCD74)
 
 * 名称映射表文件：nameCache.json，该文件记录了字节码名称混淆的映射关系。
 * 系统API白名单文件：systemApiCache.json，该文件记录了SDK中的接口与属性名称，与其重名的源码不会被混淆。
@@ -514,7 +514,7 @@ city1
 
 HSP需要将给其他模块用的方法配置到白名单中。因为主模块里也需要配置相同的白名单，所以推荐将HSP配置了白名单的混淆文件（假设名称为hsp-white-list.txt）添加到依赖它的模块的混淆配置项里，即下图files字段里。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/zYzaTMZXQh-EJetiois01g/zh-cn_image_0000002792876194.png?HW-CC-KV=V1&HW-CC-Date=20261121T010936Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0DACA832258C22D18D7220BF25D3F78A945CB21EBD331063715456CD6FB69BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/29WrCjTtQSe6iDAFGyUqAA/zh-cn_image_0000002826510813.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=819CC9E362550DD8FD866C63FB43009F506D62D2C0BC33A24B5A64A184791B66)
 
 **案例一：动态导入某个类，类定义的地方被混淆，导入类名时却没有混淆，导致报错**
 
@@ -706,7 +706,7 @@ person["m"] = 20;
 
 工程的目录结构如下图所示，模块library1的外层还有目录"directory"，开启文件名混淆后，"directory" 被混淆为f12，导致路径找不到。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/kBQDtgfqR963RvjW5AdGQQ/zh-cn_image_0000002821836099.png?HW-CC-KV=V1&HW-CC-Date=20261121T010936Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E249D5E9CBD12F1D69C9E9EC6B53B31DF93AAC51465064E8BC6A72CCA26A045)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/isvYZzKpTR6GpQN-2gkldA/zh-cn_image_0000002798150816.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB3B493075C0260E1CDF873EA8A8CA904ADB304ECC0D92F980F7D6D78921F29A)
 
 **解决方案**：
 

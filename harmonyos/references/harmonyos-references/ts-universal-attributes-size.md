@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 尺寸设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 布局与边框 > 尺寸设置
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:02+08:00
+scraped_at: 2026-12-01T17:22:30+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:50f81e41a7965e47a473ef6616ecddac8b98a48f634afe98aaa28f774ac9b985
+content_hash: sha256:cc3876335fdfa3bc40ef6615880d47bbd3a31eea79f0ff12b59e0726a33f010b
 ---
 
 设置组件的宽高、边距。通过设置组件尺寸相关属性，可以实现灵活的页面布局和响应式设计，常见场景包括固定组件大小、按比例分配布局空间、设置组件内外边距、实现安全区域适配等。
@@ -434,7 +434,7 @@ struct SizeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/iSrg91xHQreIK5GBdMg7Gg/zh-cn_image_0000002821758603.png?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=628BDF16FE0AE1630BE161C2A2E42EB40BD2DD85103D3DB2CD45805EFBD2EE9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/9uXcvomEQ_yoaM1aj3aCaQ/zh-cn_image_0000002797993406.png?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA54D3C112B42AA79209E9E48205720A0669B571CC34CF42DC1A2C94A8A186BA)
 
 ### 示例2（LocalizedPadding和LocalizedMargin类型的使用）
 
@@ -486,11 +486,11 @@ struct SizeExample {
 
 从左至右显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/QoKqDtU_QiuwGW6Ig5NN9A/zh-cn_image_0000002793038666.png?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A5D8D22E36EC2C036F354E8A1C8742A8E91BDCD54D9C4082D3F5A26C0B8D357)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/FKoX-iwLRwKUwDMj40Av4A/zh-cn_image_0000002826633277.png?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=418B56999DEC8934D4964382564EB1F99BFD78B833C0DEEA1F8DC35476C9901B)
 
 从右至左显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/2iNQxIYNTOaWLUKrht4XsQ/zh-cn_image_0000002792878696.png?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=99118DDEA969B9B0C7841F44B20B0E1BE55FCD3C8BB7968F99C2D717279332E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/rneCos63SCKHXwTgFPMHFQ/zh-cn_image_0000002826513337.png?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=41EE195B38D3EE305F3A841E9C36FDB087378AF987F31A31EAB6D2C1D1D905AC)
 
 ### 示例3（设置组件级安全区）
 
@@ -524,7 +524,7 @@ struct SafeAreaPaddingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Qf1sYTBpRGaR2k7w93vZJA/zh-cn_image_0000002821838603.png?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F6596FA930981886D22643C74B62EBB0E7C59392D85CE739C892CB0CEB114D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/oMmnXyxzTpyLJQyqw0xeiQ/zh-cn_image_0000002798153338.png?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FE168E933D8BC1054BC5A5A0A6AE666B702786FAFF0C5B48382ACDAEEB66CC0)
 
 ### 示例4（使用attributeModifier动态设置安全区）
 
@@ -569,7 +569,7 @@ struct SafeAreaPaddingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/iLOugdeiTeuyw4cP9wrIEg/zh-cn_image_0000002821758605.png?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=893B68BE49E339FC939446243A9D195414DCFBB3EDFBD17DE1884E0455EA446C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/7-0ESBa_T0uFUGh-HpZ6ug/zh-cn_image_0000002797993408.png?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD433E53F184B0A2C3EC30ACF671CD95C58A987B237E305FC8739AEB45E55EFD)
 
 ### 示例5（设置布局策略）
 
@@ -626,7 +626,7 @@ struct LayoutPolicyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/rBO_9t9wSIu6t84hxw1y7w/zh-cn_image_0000002793038668.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011401Z&HW-CC-Expire=31536000000&HW-CC-Sign=052841D43BDA3C5EFD59A87EB10774C43A8A3605ACB25A825BDFC6FF38FA72E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/LFErMIVhSBa88grx4XM-uw/zh-cn_image_0000002826633279.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=47C2A1E7A723A2C561D4AAE2DD9C857C4ED7474AD9E6BD48466A1208372506C0)
 
 ### 示例6（子组件单方向设置matchParent效果）
 

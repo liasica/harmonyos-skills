@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 隔空传送快速分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 隔空传送快速分享
 category: best-practices
-scraped_at: 2026-11-24T12:47:43+08:00
+scraped_at: 2026-12-01T17:26:57+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:6820d1a0401ce678c3e00cb3f0360d41764f45619dac039d6c504d8eba6f2eda
+content_hash: sha256:691bf7079fa3cb1584accd181627b5fd18a669de73f1a5c834eba14a3c3f066f
 ---
 
 ## 概述
@@ -21,7 +21,7 @@ content_hash: sha256:6820d1a0401ce678c3e00cb3f0360d41764f45619dac039d6c504d8eba6
 
 ### 关键技术
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ApPu3FcrSqGgFjoWaEU4Rg/zh-cn_image_0000002464125198.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C787B511C861FA494B9900D14C4C6001911CD29B971B550329CECA94CAF82E6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/C4X1ivMeRMmklXnEKmpLTg/zh-cn_image_0000002464125198.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92D29FAC98C48E109FAB1C539A6387AE3FF01D6F34165145926A174A6C6E632 "点击放大")
 
 隔空传送基于分享服务，允许用户通过简单的“一抓一放”手势实现跨设备分享，当前支持手机、平板、电脑，使用体验一致，应用接入只需监听harmonyShare.on('gesturesShare')方法。
 
@@ -35,7 +35,7 @@ content_hash: sha256:6820d1a0401ce678c3e00cb3f0360d41764f45619dac039d6c504d8eba6
 
 ### 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/izRbZu5YRy2bPiMC4K14mQ/zh-cn_image_0000002497324205.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF5DF35C3CD3F5003532C806B1B94EFBFF581CA29D8B51F2CC4D3BC5583AE6B1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ctHAzCU_SO-8U3v61SiJng/zh-cn_image_0000002497324205.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F62412E3C4217B8A4290566FC1B8251B71E9519DFB3E38786E7D9B322C3E416 "点击放大")
 
 1. **分享注册监听与取消监听**：在分享页面的生命周期函数（如aboutToAppear或onPageShow）中，注册 harmonyShare.on('gesturesShare') 事件监听，以监听隔空传送事件。当页面即将隐藏或应用退至后台时，通过harmonyShare.off('gesturesShare')取消该监听。
 2. **构建分享数据**：定义需要分享的数据[SharedData](../harmonyos-references/share-system-share.md#shareddata)。

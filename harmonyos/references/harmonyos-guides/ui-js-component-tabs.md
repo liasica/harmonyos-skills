@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: tabs开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 容器组件 > tabs开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:14+08:00
+scraped_at: 2026-12-01T17:19:23+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:20f0cf857bf534c83d7d50183fd5115419c1b0bbf3caca04c0f387d2d3c5cd58
+content_hash: sha256:42cbf661034aff442daacf5cad4785f785394066bdb4421f7fb77b38b6725849
 ---
 
 tabs是一种常见的界面导航结构。通过页签容器，用户可以快捷地访问应用的不同模块。具体用法请参考[tabs API](../harmonyos-references/js-components-container-tabs.md)。
@@ -54,7 +54,7 @@ tabs是一种常见的界面导航结构。通过页签容器，用户可以快�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/kqMynAM4Th-08DXbvsYNlA/zh-cn_image_0000002821836919.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=733D55FAEB96EA74B5EDA49623BF1789E6B8E9FEBE6F8C716B5F6BAAB676413E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/39ooNODIRTaey_bl6bBXQQ/zh-cn_image_0000002798151638.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=649D5E4077592C019792B57AE229B612A6B161E7F108BF2143E5F3F5E30E70F6)
 
 ## 设置样式
 
@@ -108,7 +108,7 @@ tabs是一种常见的界面导航结构。通过页签容器，用户可以快�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s44LvRtrSDaJNVPqY7uCMw/zh-cn_image_0000002821756921.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=360648D9B0A8862D06FB6607DFBDBC2A9FBD8CB60FB721481855915B5F89DE5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ylgh8syfSO2gp4ZB76jeWw/zh-cn_image_0000002797991708.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCB105125976B95D66244F1B33068C51D4318CFEE4C5055864B505CF4A954363)
 
 ## 显示页签索引
 
@@ -146,7 +146,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/dYcDBKvuSjWd7ojcA6z6BA/zh-cn_image_0000002793036984.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=2537011788B88E8EAED3AC5184B10B5BA41E2F0C785C4B1108182E04E9235E62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/H0voX7yqS2e9fBoAic4N7Q/zh-cn_image_0000002826631579.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=983614DBD28B2073C887599B688BFDAB81443869B4FDF15F022B5C1328BFCEDA)
 
 **说明** 
 
@@ -264,4 +264,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/muuUnWoMSMmtNElnqC_wbQ/zh-cn_image_0000002792877014.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CD4D924FF97E6C0C54FFB940C728468F05DA62F1589693E263B6DAF8119F9A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ybVa7KthTcKqkFIp040viQ/zh-cn_image_0000002826511639.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=66536FB07E0CE83904D8836BDE81F658EC7317D4B422442659CF06620CFFDA3C)

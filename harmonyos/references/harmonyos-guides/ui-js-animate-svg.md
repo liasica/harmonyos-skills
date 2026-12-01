@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-animate
 title: svg动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 动效开发指导 > CSS动画 > svg动画
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:14+08:00
+scraped_at: 2026-12-01T17:19:24+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:0722e120cb987acb6edfc7b9ea643fbcb21a4bc300b261b3fc7fdcd8482d98e6
+content_hash: sha256:9d528ad4915e5702e0941ebcf3665fcf708e5b3dea8d8d5cb4fd0c38dbf14ffc
 ---
 
 为svg组件添加动画效果。
@@ -40,7 +40,7 @@ content_hash: sha256:0722e120cb987acb6edfc7b9ea643fbcb21a4bc300b261b3fc7fdcd8482
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nNNwg2KbRfS-S4wAAkesGA/zh-cn_image_0000002821836971.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97A5130176ECF769E4C4261352BE94ED0DDD6A53F90B46189155C2CF81AE208)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/W2Tvay61Q4GOW2B130EzVg/zh-cn_image_0000002798151690.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03C3FEE4A69B4A678F1B235EECDB9DD7C19D1DD67E44DFEBC1762288955F27A)
 
 **说明** 
 
@@ -64,7 +64,7 @@ content_hash: sha256:0722e120cb987acb6edfc7b9ea643fbcb21a4bc300b261b3fc7fdcd8482
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/bi0JpnUpSbm8Vux6wBiSFw/zh-cn_image_0000002821756973.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=515379643C9D9DFBF993F7ABD7EEB01974DA22B8944A3A40322E0157D9BC2B8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/rl9gXfoKTAq0LC0rB5YaxA/zh-cn_image_0000002797991762.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1EF487F382500DEA9D27D237FF4B7BCCDC086E4A88529A7A14304E6B7B129E)
 
 ## animateTransform动画
 
@@ -106,4 +106,4 @@ content_hash: sha256:0722e120cb987acb6edfc7b9ea643fbcb21a4bc300b261b3fc7fdcd8482
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/bZNzQqwGQ522P3b-M7-hNw/zh-cn_image_0000002793037036.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B7D837D75DDC0DC894349F5CD81C54C0E15CFD822664132A8695134B0137C7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/eY26XaXJQ4icDzNigr7-zg/zh-cn_image_0000002826631631.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BACCB851D1BCFE86196DCAB6728A0971A9995A4BD67A49DA4F0811141FB6C91)

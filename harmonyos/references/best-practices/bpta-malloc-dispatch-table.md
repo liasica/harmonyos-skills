@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-malloc-dis
 title: 内存泄漏定制能力开放使用指导
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 资源泄漏类问题检测 > 内存泄漏类问题检测方法 > 内存泄漏定制能力开放使用指导
 category: best-practices
-scraped_at: 2026-11-24T12:47:55+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:5bf7630fefa6b2a2ce7b77cbe717b43106695cec39f5b8b8b955585f30ca69c0
+scraped_at: 2026-12-01T17:27:11+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:d04f95b17d3de4ce8b1ff3676eb1b3ebc20e1f51ca2cd467e72285a18b18c98d
 ---
 
 ## 概述
@@ -32,7 +32,7 @@ MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](..
 
 如下图示例，开发者可使用自定义函数替换标准库函数，应用程序调用标准库函数时实际上执行的是自定义的函数。通过MallocDispatchTable里的函数指针，调用标准库函数时可以重定向到自定义的函数。MallocDispatchTable的主要功能在于将标准库函数的实现和自定义函数进行解耦。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/RPJDO5QyTwSDvf8jk6ZbYQ/zh-cn_image_0000002501437914.png?HW-CC-KV=V1&HW-CC-Date=20261124T044754Z&HW-CC-Expire=31536000000&HW-CC-Sign=94760FCEA8DA0BC491196770FAE5F39716D53BF556D53F65C43D388A809B5425)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/aMlVW6w8TzuzfygdDJmLuQ/zh-cn_image_0000002501437914.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=27E1C120D735FA880BFAA7C9AA1D9A00D4ECA1C38FF133C795B32E95A1CE1ACE)
 
 开发人员可使用提供的[OH\_HiDebug\_SetMallocDispatchTable()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_setmallocdispatchtable)接口设置libc标准库中使用的MallocDispatchTable；使用[OH\_HiDebug\_GetDefaultMallocDispatchTable()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_getdefaultmallocdispatchtable)接口获取libc中默认的MallocDispatchTable。
 
@@ -141,4 +141,4 @@ MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](..
 
 ## 示例代码
 
-* [性能分析工具](https://gitcode.com/HarmonyOS_Samples/guide-snippets/blob/master/PerformanceAnalysisKit/HiDebugTool/README_zh.md)
+* [性能分析工具](https://gitcode.com/HarmonyOS_Samples/guide-snippets/blob/master/PerformanceAnalysisKit/HiDebugTool)

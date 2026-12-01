@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-cp
 title: 配置CPP
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 配置构建流程 > 配置CPP
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b209cbdcb8a439abe042e7f81875ed068da91fad221c883f484af82a0b4786ea
+scraped_at: 2026-12-01T17:21:20+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d8a5f0749094fcf1e3f65e2e54d8670b7a2255d1f71e28f8dc12513e2f369a77
 ---
 
 Hvigor集成CMake、Ninja为cpp代码的构建工具。在初始状态下，无需额外配置，您也可以添加以下自定义配置，定制cpp代码编译。
@@ -21,7 +21,7 @@ externalNativeOptions是Native编译配置项。
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
 | path | 字符串 | 可选 | CMake构建脚本（CMakeLists.txt文件）地址。 |
-| abiFilters | 字符串数组 | 可选 | HarmonyOS当前支持的ABI编译环境，包括：   * arm64-v8a * x86\_64   如不配置该参数，编译时默认为arm64-v8a。 |
+| abiFilters | 字符串数组 | 可选 | HarmonyOS当前支持的ABI编译环境，包括：   * arm64-v8a * x86\_64 * armv8m（从26.0.1版本开始支持） * riscv32（从26.0.1版本开始支持）   仅Lite Wearable设备支持armv8m和riscv32，并且需在FA模型工程的工程级build-profile.json5中配置runtimeOS为HarmonyOS，nativeCompiler为BiSheng。  如不配置该参数，编译时默认为arm64-v8a。 |
 | arguments | 字符串/字符串数组 | 可选 | CMake编译参数。  Hvigor将会把此处的自定义参数传递给CMake构建工具，您可通过CMake官方文档查找您所需的编译参数，同时它也将覆盖默认同名参数。 |
 | cppFlags | 字符串 | 可选 | C++编译器参数。  从DevEco Studio 6.0.1 Beta1版本开始，新增"-iclang"参数，提升编译效率，具体请参考[通过IClang提升C++增量编译效率](ide-hvigor-experimental-properties.md#section324586847)。 |
 | cFlags | 字符串 | 可选 | C编译参数。仅模块级build-profile.json5文件支持配置。  从DevEco Studio 6.0.1 Beta1版本开始，新增"-iclang"参数，提升编译效率，具体请参考[通过IClang提升C++增量编译效率](ide-hvigor-experimental-properties.md#section324586847)。 |
@@ -47,13 +47,14 @@ nativeLib是Native库（.so）相关配置。
 
 ### filter
 
-filter是Native 库（.so）文件的筛选选项。配置后优先级高于[napiLibFilterOption](ide-hvigor-build-profile-app.md#section1488712919295)。
+filter是Native 库文件的筛选选项。配置后优先级高于[napiLibFilterOption](ide-hvigor-build-profile-app.md#section1488712919295)。
 
 **表3** filter字段说明
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| excludes | 字符串数组 | 可选 | 根据正则表达式排除匹配到的.so文件，匹配到的.so文件将不会被打包。 |
+| include | 字符串数组 | 可选 | 指定需要打包的Native产物，支持打包隐藏目录（以“.”开头的目录）下的文件，但不支持隐藏文件（以“.”开头的文件）。支持glob语法。include优先级比excludes低。  示例请参考[配置字段示例](ide-hvigor-cpp.md#section813742919594)。  从26.0.1版本开始支持。 |
+| excludes | 字符串数组 | 可选 | 指定需要排除的Native产物，匹配到的Native产物将不会被打包。支持glob语法。excludes优先级比include高。  示例请参考[配置字段示例](ide-hvigor-cpp.md#section813742919594)。 |
 | pickFirsts | 字符串数组 | 可选 | 按照.so文件的[优先级顺序](ide-hvigor-cpp.md#li143214241919)，打包最高优先级的.so文件。 |
 | pickLasts | 字符串数组 | 可选 | 按照.so文件的[优先级顺序](ide-hvigor-cpp.md#li143214241919)，打包最低优先级的.so文件。 |
 | enableOverride | 布尔值 | 可选 | 是否允许当.so文件重名冲突时，使用高优先级的.so文件覆盖低优先级的.so文件：   * true：允许。 * false（缺省默认值）：不允许。 |
@@ -68,7 +69,7 @@ filter是Native 库（.so）文件的筛选选项。配置后优先级高于[nap
   + 三方包（包括远程三方包及本地har包）的优先级高于本地依赖模块的优先级。
   + 按照广度优先的遍历方式来收集依赖，如下图，优先级顺序为current > library0 > library1 > library5 > library2 > library3 > library4。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Q9CPfAYATvKki3QdKEWmGA/zh-cn_image_0000002808886437.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFD11703E1A3B4F7E098B3CC2272351C1957C7F9587D8E3A1226B7D6D6165D9A "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/vLZGWjCaSxKmCua5pcJlsA/zh-cn_image_0000002793022762.png?HW-CC-KV=V1&HW-CC-Date=20261201T092120Z&HW-CC-Expire=31536000000&HW-CC-Sign=61C6CB445C0C595E0FF6A34C3303D91CD05A5EE00BF5D461B2E950B6C3E6A120 "点击放大")
 * **select**
 
   **表4** select字段说明
@@ -241,9 +242,14 @@ set_target_properties(library::library PROPERTIES
           "exclude": [] //执行strip的过滤正则表达式规则
         },
         "filter": { // 可通过此选项自定义此cpp产物.so是否打包到应用包中
+          "include": [
+            "arm64-v8a/lib1.bin", // 打包所有名称为“lib1”的.bin文件
+            "arm64-v8a/.bin/*.so", // 打包所有.bin目录下的.so文件
+            "**/*" // 打包该模块libs目录下的所有文件
+          ], 
           "excludes": [ // 根据正则表达式排除匹配到的.so文件，匹配到的.so文件将不会被打包，可用于打包时缩小包体积
             "**/3.so", // 排除所有名称为“3”的.so文件
-            "**/x86_64/*.so" // 排除所有x86_64架构的.so文件
+            "**/x86_64/*.so" // 排除所有x86_64架构的.so文件    
           ], 
           "pickFirsts": ["**/1.so"], // 按照.so文件的优先级顺序，打包最高优先级的.so文件
           "pickLasts": ["**/2.so"], // 按照.so文件的优先级顺序，打包最低优先级的.so文件

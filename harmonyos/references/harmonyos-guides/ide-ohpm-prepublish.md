@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-prep
 title: ohpm prepublish
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm prepublish
 category: harmonyos-guides
-scraped_at: 2026-10-09T08:15:24+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:a2cfc144b8065c6d0c079090a11c14c793c4f0ebdd77be1c4b86665f0f4948f7
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1d7c9b7f02f8a2441e0bb92b5ebbcdc512365cbbe6390b70648f48339dbecfd1
 ---
 
 预发布一个三方库。
@@ -32,14 +32,14 @@ ohpm prepublish [options] <har_or_tgz_file>
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在 prepublish 命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 

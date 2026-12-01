@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hopping
 title: 概述
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 概述
 category: best-practices
-scraped_at: 2026-11-24T12:47:41+08:00
+scraped_at: 2026-12-01T17:26:55+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:d83d5515bd27c9e6b87aae4dfa8bb689d577255dc448ab48d67322f05d827ba3
+content_hash: sha256:b53514dea259a41966041ffd4c7964070cfaa1988bb47c34a0535cb5e6dde7c5
 ---
 
 ## 概述
@@ -44,7 +44,7 @@ content_hash: sha256:d83d5515bd27c9e6b87aae4dfa8bb689d577255dc448ab48d67322f05d8
 
 自由流转依赖于HarmonyOS提供的分布式运行环境，底层依托分布式软总线，解决设备发现、连接、组网等痛点，打通1+8+N互联互通能力，对外提供硬件、数据、应用三个维度的跨设备访问能力，应用开发只需遵循框架并适配应用层提供的API，就能实现设备之间的跨端迁移和多端协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/IHTp5CzmQ_yoCBecOx8hdg/zh-cn_image_0000002563685202.png?HW-CC-KV=V1&HW-CC-Date=20261124T044741Z&HW-CC-Expire=31536000000&HW-CC-Sign=095A40CDE3BD30E41441FB5E4DCCB66D6485EC8E5EB2A2EC5A653A0B01E93A1B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/NwrBvCfBRhKN16lPaHCygQ/zh-cn_image_0000002563685202.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE7B44555A16AA261947D304AF799E61EC93895C94C4EEA4A8B94C5C17278847 "点击放大")
 
 ### 特性
 

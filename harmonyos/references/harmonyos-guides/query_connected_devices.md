@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/query_connect
 title: 已连接穿戴设备查询
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 已连接穿戴设备查询
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:44+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:90fa038398eec09d2559b096eeaeb32e68a6ad4ca523f6f789ae34d033bbcf52
+scraped_at: 2026-12-01T17:19:59+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:23e72443424a755c4a0d0929f2f70ddf57325ac0f767ea74de82a4ca6b810f76
 ---
 
 **说明** 
@@ -20,23 +20,15 @@ Wear Engine提供查询用户已连接的穿戴设备列表（即支持Wear Engi
 2. 调用[getConnectedDevices](../harmonyos-references/wearengine_api.md#getconnecteddevices)方法，查询用户已连接的穿戴设备列表。
 
    ```typescript
-   // 在使用Wear Engine服务前，请导入WearEngine与相关模块
-   import { wearEngine } from '@kit.WearEngine';
-   import { BusinessError } from '@kit.BasicServicesKit';
-
-   // 步骤1：获取DeviceClient对象
-   // this.getUIContext().getHostContext() 表示应用上下文Context对象
-   let deviceClient: wearEngine.DeviceClient = wearEngine.getDeviceClient(this.getUIContext().getHostContext());
-   // 创建一个设备列表用于存储返回的设备
    let deviceList: wearEngine.Device[] = [];
-
-   // 步骤2：调用getConnectedDevices方法，查询用户是否有已连接的穿戴设备
    deviceClient.getConnectedDevices().then(devices => {
-     // 处理返回的设备列表
+     // 存储已连接的设备列表
      deviceList = devices;
-     console.info(`Succeeded in getting deviceList, deviceList number is ${deviceList.length}`);
+     // ...
+     console.info(`Succeeded in getting deviceList, devices number is ${deviceList.length}`);
    }).catch((error: BusinessError) => {
      // 处理调用失败时捕获到的异常
+     // ...
      console.error(`Failed to get deviceList. Code is ${error.code}, message is ${error.message}`);
    });
    ```

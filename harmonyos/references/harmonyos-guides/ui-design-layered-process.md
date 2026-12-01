@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-lay
 title: （推荐）分层图标处理
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 图标处理 > （推荐）分层图标处理
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:25+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:9e994ca8ef4274540dd8c2af913774638985bba94a454305189efa4054804e54
+scraped_at: 2026-12-01T17:19:35+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7cb3373cc0c376acdbcefa0444812d761c9014b0f0bd0aa105ade0b01f8e9c25
 ---
 
 ## 场景介绍
@@ -18,15 +18,15 @@ content_hash: sha256:9e994ca8ef4274540dd8c2af913774638985bba94a454305189efa40548
 * 展示应用详情：可调用UI Design Kit处理单个分层图标的接口获取处理后的应用图标。
 * 展示跟随在线主题的应用图标：可调用UI Design Kit处理分层图标的接口获取主题换肤后的应用图标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/mw9CXpIvSLC1sttHPptmPg/zh-cn_image_0000002821837221.png?HW-CC-KV=V1&HW-CC-Date=20261121T011125Z&HW-CC-Expire=31536000000&HW-CC-Sign=824AE57D391CEF3E051C1A6E09C3A12D5FDD84852AA6A15369D44DE81BC5F247)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/A2-STuGFS22Xs4V7Z7GR0g/zh-cn_image_0000002821757223.png?HW-CC-KV=V1&HW-CC-Date=20261121T011125Z&HW-CC-Expire=31536000000&HW-CC-Sign=8749AF4258FB87F3AC62FAF018E7DEE50DB078D3D13D797852635CF19B23FF51)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/mbhS1_gISg6v-P5rUfFfIw/zh-cn_image_0000002793037286.png?HW-CC-KV=V1&HW-CC-Date=20261121T011125Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B4F1CA71254D58B90EE574772C18FAB7B3642507A3E6F34FF6AD520729ADD7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/CzT2KsHMTMSepDM-od7C4w/zh-cn_image_0000002798151948.png?HW-CC-KV=V1&HW-CC-Date=20261201T091934Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A34F169C0011BF560EE1A84E39CBF671F0409B63A39E7F19633130668D66B3E)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/S1es7NiPRt2gf8M7aK4ttg/zh-cn_image_0000002797992020.png?HW-CC-KV=V1&HW-CC-Date=20261201T091934Z&HW-CC-Expire=31536000000&HW-CC-Sign=09BF6D1864947B3C63AAFCA5079DFD5EE5BF6926BA6887BE914A85FDA59AF615)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/hVM4e4ZETbel0LLs3vgIJw/zh-cn_image_0000002826631889.png?HW-CC-KV=V1&HW-CC-Date=20261201T091934Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F21116872D1B8873414DB842859007C3F9ED2CE97ED4C339BE16806F890069C)
 
 ## 约束条件
 
-分层图标处理支持Phone、Tablet、PC/2in1设备，并且从5.1.1(19)版本开始，新增支持TV设备。
+分层图标处理支持Phone、Tablet及PC/2in1设备。从5.1.1(19)版本开始，新增支持TV设备，从26.0.1版本开始，新增支持Car设备。
 
 ## 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/kI_PuVDmT1qFZuRyhbUAxw/zh-cn_image_0000002792877316.png?HW-CC-KV=V1&HW-CC-Date=20261121T011125Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6CF28FCA8BD991F18A9FDACFA6F4CE464B65A16B080A0054AC46A14A96A24F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/WdJKZA2ERjaggeWhfB2J-Q/zh-cn_image_0000002826511949.png?HW-CC-KV=V1&HW-CC-Date=20261201T091934Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B8086FC99D38AF7454A3ABFADCF3BDAA52D9C89A0101634AD8EADBE6423799)
 
 1. 设置分层图标，将前景资源和背景资源放至entry/src/main/resources/base/media文件中，并在该目录下创建一个json文件（例如：drawable.json）：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: TextClock
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > TextClock
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:12+08:00
+scraped_at: 2026-12-01T17:22:47+08:00
 doc_updated_at: 2026-09-01
-content_hash: sha256:885e5789592bbcf03d9565175d94742a3eba72d14260a716dfcb9384e40c68eb
+content_hash: sha256:e48840851ed167478b4554cf8234f2fcb991bf64989b2aa48b2f4fb28dd51493
 ---
 
 TextClock组件通过文本将当前系统时间显示在设备上，支持不同时区的时间显示和时间格式自定义，最高精度到秒级。适用于需要在应用界面上实时展示系统时间、支持多时区显示的场景，可帮助开发者快速实现时间文本展示功能，无需手动计算和更新时间。
@@ -469,7 +469,7 @@ struct Second {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/o-3egbSKRW6ekyO8C6D48A/zh-cn_image_0000002821839101.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44EBEC32F7001E0E52BFA71A5E3B6C6D885D1414EC4DC51D4524866985EE3B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/k1TMFK3BRy-SGg-CpP9BSw/zh-cn_image_0000002798153826.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D45CBFFBA0C66860974EF26F8C734B4CA31F387CB21030FEBD38736AD3152C6)
 
 ### 示例2（设定文本阴影样式）
 
@@ -514,7 +514,7 @@ struct TextClockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/F30msPxATkKdJVoLeaqjtA/zh-cn_image_0000002821759103.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F6AC4F0969E86FDD418CAB8AFF37238AC2ACB00B0A98558271F29D35EA47565)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/N4nSlkzySEmEzsiQtbqqXA/zh-cn_image_0000002797993892.png?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=756AE89CA43D262E91CF285C5ACA388A97604EB25BF172339C5DD3A5822DB973)
 
 ### 示例3（设定自定义内容区）
 
@@ -601,7 +601,7 @@ struct TextClockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/J9hbiWFPRsmKXsH1lMh0Cg/zh-cn_image_0000002793039170.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E37C8F2CD72392EB806CBB4827E5F42429D1A182676D5D52431383B325B3666)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/yotFLN8ETRa3c-4aD9XQJA/zh-cn_image_0000002826633763.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5EB59C3DC6711A6FDCA9E2B932CCE987DD40C228F9652C65A4C0F07851409F0)
 
 ### 示例4（设置前导零）
 
@@ -636,7 +636,7 @@ struct TextClockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/eKSNNUgCRf6oZLS24FA2GQ/zh-cn_image_0000002792879200.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68EC9AAEAD6DC67FD41082151F0B42D2D5760E8D8459561BD62BD800784E0F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ANtryj17SwWtrW_JgHWQbA/zh-cn_image_0000002826513825.png?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F1EDD1AC2233E34E7049F43D5A3D347BEED6CE59834B7CB63642BF49DDF0C8D)
 
 ### 示例5（设置文字显示样式）
 
@@ -691,4 +691,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/qn1TRERMSL2O6rujmg_ZSg/zh-cn_image_0000002821839103.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE45698AEDDC43BCE3205307308CADB98E10B9824BF7422671F620148D809ED2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/V7GOwIGkQGiwzKNYbXBFIQ/zh-cn_image_0000002798153828.png?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E4EF1857844B3AADFD14F32855CC657FCA1ED6992636FFA7348533437D5816D)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: exerciseSequenceHelper (锻炼记录类型常量)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > 运动健康数据类型常量及模型定义 > exerciseSequenceHelper (锻炼记录类型常量)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:997dbe9cb52469dd11c9accafb6c288116a239cdc1fa3e4a89aac75233f25c99
+scraped_at: 2026-12-01T17:26:19+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3fb64e6231a47144db102f1b8d4e433a3fba8771b2f70ff35a6ddc3df43ee4e2
 ---
 
 本模块提供锻炼记录数据类型常量及数据模型。
@@ -2346,7 +2346,7 @@ type SummaryFields = healthFields.OutdoorSkiingSummary
 
 ### DetailFields
 
-type DetailFields = healthFields.OutdoorSnowboardDetail
+type DetailFields = healthFields.OutdoorSkiingDetail
 
 户外双板滑雪详情数据字段列表。
 
@@ -2536,7 +2536,7 @@ type Model = healthModels.CrossCountrySkiing
 
 | 类型 | **说明** |
 | --- | --- |
-| [healthModels.SkiMountaineering](health-api-healthmodels.md#crosscountryskiing) | 越野滑雪锻炼记录数据模型。 |
+| [healthModels.CrossCountrySkiing](health-api-healthmodels.md#crosscountryskiing) | 越野滑雪锻炼记录数据模型。 |
 
 ### SummaryFields
 

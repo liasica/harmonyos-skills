@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-r
 title: 华为账号其他方式登录获取用户风险等级
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 获取华为账号用户信息 > 获取风险等级 > 华为账号其他方式登录获取用户风险等级
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a3a32c9d4e037739f6f002e8917c97857ec6ced1d42905080ba3f2c209d3275f
+scraped_at: 2026-12-01T17:20:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:322133108f1b6d28c133ad003eb2caf6194f281e3372a7942bf1fb678bcfe473
 ---
 
 ## 场景介绍
@@ -19,7 +19,7 @@ content_hash: sha256:a3a32c9d4e037739f6f002e8917c97857ec6ced1d42905080ba3f2c209d
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/j8WLIh-rSLysfUHC2V5fQw/zh-cn_image_0000002793037832.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=01420E5989707A24C244018D41F6FDD42AE0ED3AB8469DACB3A2B83894704A6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/CIWivuakRw2EwHeV3tPImQ/zh-cn_image_0000002826512495.png?HW-CC-KV=V1&HW-CC-Date=20261201T092026Z&HW-CC-Expire=31536000000&HW-CC-Sign=16327034E0A00F5A22E7C46E714B37F548B4B1CC1D177DA3C5FD1525ACB04725)
 
 流程说明：
 
@@ -42,31 +42,9 @@ content_hash: sha256:a3a32c9d4e037739f6f002e8917c97857ec6ced1d42905080ba3f2c209d
 ## 开发前提
 
 1. 在进行代码开发前，请确保已按照“开发准备”章节中的指导完成[配置签名和指纹](account-sign-fingerprints.md)、[配置Client ID](account-client-id.md)。
-2. 应用在使用获取风险等级能力之前，需要完成对应的scope权限申请。
+2. 应用在使用获取风险等级能力之前，需要完成“获取用户风险等级”权限申请，请参考[申请账号权限](account-config-permissions.md)完成权限申请。
 
-   scope权限申请审批未完成或未通过，将报错[1001502014 应用未申请scopes或permissions权限](account-faq-2.md)。当前可通过发送邮件至[accountkit@huawei.com](mailto:accountkit@huawei.com)进行申请。
-
-   请提供如下信息进行申请，我们会在1-2个工作日内回复申请结果，请您留意邮箱消息。
-
-   **邮件主题**：【获取风险等级】权限申请
-
-   **邮件正文**：（请在正文中描述下具体希望申请的权限）
-
-   **企业名称**：\*\*\*
-
-   **应用名称**：\*\*\*
-
-   **应用包名**：com.\*\*\*.\*\*\*
-
-   **APP ID**：1\*\*\*\*12
-
-   **Client ID**：1\*\*\*\*14
-
-   **背景介绍**：（请提供应用简单介绍，便于快速了解）
-
-   **使用场景**：（请提供相关使用场景的文字描述、交互流程图或参考交互视频等，可提供类似应用的使用场景进行说明）
-
-   **使用该权限的必要性**：（请提供应用需要该权限和信息的必要性）
+   若权限申请审批未完成或未通过，将报错[1001502014 应用未申请scopes或permissions权限](account-faq-2.md)。
 
 ## 客户端开发
 

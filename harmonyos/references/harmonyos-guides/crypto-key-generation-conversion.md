@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-ge
 title: 密钥生成与转换
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:25+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:78d570cc9662279db61bcddaa9fff0ddcb97472bae57131935388b7a151ce836
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a52d907f7e99a9f8d05b277617265f85dbb081ca4c4ddd19831cef88c9fd3974
 ---
 
 在以下场景中，经常需要使用密钥生成操作：
@@ -16,7 +16,7 @@ content_hash: sha256:78d570cc9662279db61bcddaa9fff0ddcb97472bae57131935388b7a151
 4. 获取算法库密钥对象的二进制数据，用于存储或传输。
 5. 对于非对称密钥，获取密钥对象的参数属性，用于存储或传输。
 
-其中，密钥对象Key包括对称密钥SymKey和非对称密钥（公钥PubKey和私钥PriKey），其中公钥和私钥组成密钥对KeyPair。
+其中，密钥对象Key包括对称密钥SymKey和非对称密钥（公钥PubKey和私钥PriKey），公钥和私钥组成密钥对KeyPair。
 
 ## 对称密钥生成和转换规格
 
@@ -350,12 +350,6 @@ Fp域下的ECC密钥参数包括：
 DSA（Digital Signature Algorithm），是一种基于模运算和整数有限域离散对数难题的公钥密码算法，常用于数字签名和验签，不能用于加解密。
 
 当前支持使用字符串参数和密钥参数两种方式生成DSA密钥。
-
-**约束与限制**
-
-使用同步接口生成DSA2048或DSA3072非对称密钥，或者处理明文长度超过2048位，会导致耗时增加。
-
-系统对主线程有时间限制，耗时较长会导致失败。建议生成大位数密钥时，使用异步接口或[使用多线程并发能力](multi-thread-concurrency-overview.md)。
 
 **使用字符串参数生成**
 

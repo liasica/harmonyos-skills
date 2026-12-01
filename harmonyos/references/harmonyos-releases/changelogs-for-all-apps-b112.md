@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: OS平台API行为的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.1(13) > OS平台能力 > OS平台行为变更说明 > HarmonyOS 5.0.1(13) Release引入的行为变更 > OS平台API行为的变更
 category: harmonyos-releases
-scraped_at: 2026-11-13T07:34:14+08:00
+scraped_at: 2026-12-01T17:18:27+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:4785bfb1d001f9ce0bd29c7ee0fef6f4c2566968377d70d8329e316347646a38
+content_hash: sha256:bd3c640903dbfe315bac6b63685743a3ed3fcc256de6740ddbb70c180d7527cc
 ---
 
 ## ArkUI
@@ -344,7 +344,7 @@ Openharmony SDK目录下toolchains/modulecheck/app.json scheme文件。
 
 升级SDK版本后，如果DevEco Studio编辑器中提示如下报错，请按照新规则修改应用的bundleName。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/AyEpbpPpStulcn3HF4eA_g/zh-cn_image_0000002143569014.png?HW-CC-KV=V1&HW-CC-Date=20261112T233241Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF2A0E6F85971959D5D9CDCF9CBF1627809386E4A23DBDC2FB53DFD75D52E91D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/I4SHO84pQhysd_anpZdRug/zh-cn_image_0000002143569014.png?HW-CC-KV=V1&HW-CC-Date=20261201T091826Z&HW-CC-Expire=31536000000&HW-CC-Sign=1096F25FD30B19E80656A9D60B608571CB9D99FDCCA38F3FC85161F9A27EC17B)
 
 ## 工具
 

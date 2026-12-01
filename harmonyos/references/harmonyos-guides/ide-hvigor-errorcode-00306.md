@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-er
 title: 规格错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 规格错误码
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:08+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:617aaff87388ad71ee2f62674b84e25f0f204ff7739c86e2882715000be88e05
+scraped_at: 2026-12-01T17:21:23+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e5919fe9ec801ccd45b49d1ee31835b36e697b17b7ba81db4915b637ced101e4
 ---
 
 ## 00306001 文件路径长度超过最大限制
@@ -69,9 +69,8 @@ Invalid project path. Current path does not match: XXX.
 
 **错误信息**
 
-The compatibleSDKVersion XXX cannot be smaller than YYY declared in library ZZZ或
-
-The project's compatibleSdkVersion: XXX cannot be lower than the minimum compatible version YYY required by the dependencies: ZZZ.
+1. The compatibleSDKVersion XXX cannot be smaller than YYY declared in library ZZZ.
+2. The project's compatibleSdkVersion: XXX cannot be lower than the minimum compatible version YYY required by the dependencies: ZZZ.
 
 **错误描述**
 
@@ -362,7 +361,64 @@ Only the byte code har supports to configure the bundledDependencies. At file: X
 1. 确保工程级build-profile.json5的buildOption.strictMode包含useNormalizedOHMUrl属性，并将其设置为true。
 2. 确保模块级build-profile.json5文件中，buildOption.arkOptions.byteCodeHar设置为true。
 
-## 00306026 LiteWearable穿戴类型只支持JS开发
+## 00306023 armv8m和riscv32 abiFilters仅支持FA模型工程、HarmonyOS运行时和BiSheng编译器
+
+**错误信息**
+
+The XXX architecture requires faMode apiType, HarmonyOS runtime and BiSheng compiler. Current apiType: YYY, runtimeOS: ZZZ, nativeCompiler: WWW.
+
+**错误描述**
+
+XXX abiFilters仅支持FA模型工程、HarmonyOS运行时和BiSheng编译器。
+
+**可能原因**
+
+配置abiFilters为armv8m或者riscv32时，配置apiType非faMode，runtimeOS非HarmonyOS, 或nativeCompiler非BiSheng。
+
+**处理步骤**
+
+1. 若不需要该abiFilters配置，从abiFilters中移除riscv32或armv8m配置。
+2. 若需要使用该abiFilters配置，在FA模型工程下，模块级或项目级build-profile.json5中将runtimeOS设置为HarmonyOS，项目级build-profile.json5中将nativeCompiler设置为BiSheng。
+
+## 00306024 include字段不允许匹配隐藏文件
+
+**错误信息**
+
+The include pattern matches dot files in the libs directory. Collecting dot files is not allowed.
+
+**错误描述**
+
+include字段匹配了libs目录中的隐藏文件，隐藏文件不允许收集。
+
+**可能原因**
+
+libs目录下包含隐藏文件，include字段glob语法匹配了该隐藏文件。
+
+**处理步骤**
+
+1. 检查libs目录中是否存在隐藏文件（以“.”开头的文件）。如果需要收集这些文件，请重命名文件。
+2. 如果必须保留隐藏文件，请调整include字段的匹配规则，避免匹配隐藏文件。
+
+## 00306025 Wearable设备不支持riscv32或armv8m
+
+**错误信息**
+
+In faMode, when deviceType is solely 'wearable', abiFilters only supports 'arm64-v8a', 'armeabi-v7a', or 'x86\_64'. Current abiFilters: XXX. At file: YYY.
+
+**错误描述**
+
+在FA模型工程中，当deviceType仅为wearable时，abiFilters仅支持arm64-v8a、armeabi-v7a或x86\_64。
+
+**可能原因**
+
+deviceType仅配置为wearable时，abiFilters配置为riscv32或armv8m。
+
+**处理步骤**
+
+1. 对于wearable设备，将abiFilters设置为arm64-v8a、armeabi-v7a或x86\_64。
+2. 如果需要设置abiFilters为riscv32或armv8m，请将deviceType更改为liteWearable。
+
+## 00306026 Lite Wearable穿戴类型只支持JS开发
 
 **错误信息**
 
@@ -370,11 +426,11 @@ Lite wearable only support JS.
 
 **错误描述**
 
-LiteWearable穿戴类型只支持JS开发。
+Lite Wearable穿戴类型只支持JS开发。
 
 **可能原因**
 
-在LiteWearable穿戴类型的项目中存在TS文件。
+在Lite Wearable穿戴类型的项目中存在TS文件。
 
 **处理步骤**
 
@@ -397,6 +453,44 @@ The XXX module YYY that the current module depends on does not support the devic
 **处理步骤**
 
 更新依赖模块，选择支持该设备类型的模块作为依赖。
+
+## 00306028 liteWearable设备不支持arm64-v8a、armeabi-v7a、x86\_64
+
+**错误信息**
+
+In faMode, when deviceType is solely 'liteWearable', abiFilters only supports 'riscv32' or 'armv8m'. Current abiFilters: XXX. At file: YYY.
+
+**错误描述**
+
+在FA模型工程中，当deviceType仅为liteWearable时，abiFilters仅支持riscv32、armv8m。
+
+**可能原因**
+
+deviceType仅配置为liteWearable时，abiFilters配置为arm64-v8a、armeabi-v7a或x86\_64。
+
+**处理步骤**
+
+1. 对于liteWearable设备，将abiFilters设置为riscv32或armv8m。
+2. 如果需要设置abiFilters为arm64-v8a、armeabi-v7a或x86\_64，请将deviceType更改为wearable。
+
+## 00306029 依赖模块不支持设备类型
+
+**错误信息**
+
+In faMode, native C++ builds are not supported when deviceType contains device types other than 'liteWearable'. Current deviceType: XXX. At file: YYY,
+
+**错误描述**
+
+在FA模型工程中，当deviceType包含除liteWearable以外的设备类型时，不支持C++构建。
+
+**可能原因**
+
+在FA模型工程中，C++模块构建时，deviceType配置除了liteWearable外，还包含其他设备类型。
+
+**处理步骤**
+
+1. 如需构建C++模块，从deviceType中移除liteWearable，或拆分模块，避免将liteWearable与其他设备类型混合。
+2. 如果不需要构建C++模块，移除build-profile.json5中的externalNativeOptions配置。
 
 ## 00306030 transformLib不是相对路径
 
@@ -563,7 +657,7 @@ In OpenHarmony configuration:
 
 在HarmonyOS配置中：
 
-* 当API版本为10~25时，compatibleSdkVersion/targetSdkVersion是字符串类型，例如 '5.0.0(12)'。
+* 当API版本为10~25时，compatibleSdkVersion/targetSdkVersion是字符串类型，例如'5.0.0(12)'。
 * 当API版本为26及以上时，compatibleSdkVersion/targetSdkVersion是字符串类型，例如'26.0.0'。
 
 在OpenHarmony配置中：

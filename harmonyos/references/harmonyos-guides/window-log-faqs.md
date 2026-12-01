@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-log-fa
 title: 窗口开发常见日志问题与定位
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口开发常见日志问题与定位
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:22+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3aa1565e86774127d1a6e2b5e4c346d85a7cc2c6a753620b4b3777b2b5a2709b
+scraped_at: 2026-12-01T17:19:27+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e64af0e2ee2774cccaabf950e5c2e95b31d704ac2ec766c288c52195d6584b9b
 ---
 
 ## 使用窗口hidumper命令查看窗口信息定位问题
@@ -74,12 +74,25 @@ total window num: 12
 | DisplayId | 显示设备ID | 屏幕设备的唯一标识，0表示主屏幕，多屏场景下可通过[getAllDisplays()](../harmonyos-references/js-apis-display.md#displaygetalldisplays9)查询所有屏幕的DisplayId。 |
 | Pid | 进程ID | 创建该窗口的应用进程ID，如18299。 |
 | WinId | 窗口唯一标识符 | 窗口ID，用于唯一标识一个窗口实例，如13。 |
-| Type | 窗口类型 | 应用窗口：1表示应用主窗口，2表示应用子窗口；系统窗口：值为2000+。该值是系统内部标识，不直接对应[WindowType](../harmonyos-references/arkts-apis-window-e.md#windowtype7)枚举值。 |
+| Type | 窗口类型 | 应用主窗口为1；应用子窗口为1000+（1001表示普通应用子窗口）；系统窗口为2000+。该值是系统内部窗口类型标识，与[WindowType](../harmonyos-references/arkts-apis-window-e.md#windowtype7)枚举取值不同。 |
 | Mode | 窗口模式 | 1表示全屏模式。该值是系统内部标识，不完全对应[WindowMode](../harmonyos-references/js-apis-app-ability-abilityconstant.md#windowmode12)枚举值。 |
 | Flag | 状态标志位 | 状态标识值。当前该字段为预留字段，无实际意义。 |
 | ZOrd | 窗口层级（Z序） | 数值越大层级越高，如4比2层级高，-1表示隐藏层级。 |
 | Orientation | 窗口方向 | 窗口方向标识值。当前该字段为预留字段，无实际意义。 |
 | [ x y w h ] | 窗口矩形区域 | 窗口位置和大小，坐标以屏幕左顶点为原点。如[0 0 720 1280]表示位置(0,0)，大小720x1280。 |
+
+Type字段取值与窗口类型的对应关系如下表所示：
+
+| Type取值 | 窗口类型 | 说明 |
+| --- | --- | --- |
+| 1 | 应用主窗口 | 应用默认创建的主窗口，如示例中的note0（备忘录）、camera0（相机）。 |
+| 1001 | 普通应用子窗口 | 通过createSubWindow()等接口创建的子窗口，如确认弹窗、菜单等。 |
+| 2000+ | 系统窗口 | 主要为系统应用创建并使用的窗口（如状态栏、导航栏、桌面等），开发者通常不可创建；例外是全局悬浮窗，应用申请[ohos.permission.SYSTEM\_FLOAT\_WINDOW](restricted-permissions.md#ohospermissionsystem_float_window)权限后可通过[createWindow()](../harmonyos-references/arkts-apis-window-f.md#windowcreatewindow9-1)创建。该取值仅用于调试时识别窗口归属。 |
+
+**说明** 
+
+* 上表仅列出调试中开发者可感知的常见取值，系统内部还存在其他窗口类型，此处不一一列举。
+* 该取值为系统内部窗口类型标识，与[WindowType](../harmonyos-references/arkts-apis-window-e.md#windowtype7)枚举取值不同，开发时请勿在应用代码中使用该数值。
 
 ### 查看获焦窗口
 

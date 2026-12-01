@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-devic
 title: 使用本地真机运行应用
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 使用本地真机运行应用
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:37+08:00
+scraped_at: 2026-12-01T17:21:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fe14fe31ff402f828b276cf693cfb6038e8dac2e54c9a8eec1da0171a537f605
+content_hash: sha256:f373a635d0a2fbebfad8cd54b3d0675e37f069aac26bd617277ec5283b3a857f
 ---
 
 在本地真机中运行HarmonyOS应用/元服务，可以采用USB连接方式或者无线连接方式。
@@ -26,10 +26,10 @@ Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
 2. 在**设置 > 系统 > 开发者选项**中，打开**USB调试**开关（确保设备已连接USB）。
 3. 在真机设备中会弹出“允许USB调试”的弹框，单击**允许**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/3kHvexclTz63ALVYFnZkUw/zh-cn_image_0000002808887023.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC5F9FED8FB5AF7039738757D72CD87CBDE040E17AF0E6FD78E7457DC3C7C7E)
-4. 在菜单栏中，单击**Run>Run '模块名称'**或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/8SejZaRtQ_ukIr-PjcXOyQ/zh-cn_image_0000002808766941.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7638D306C6C9BF47CF701827F2A0D45EFDA52878FA0E172D267749C7DD5A147)，或使用默认快捷键**Shift+F10**（macOS为**Control+R**）运行应用/元服务。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/sHkwzrZ7TMybQtmjItZtOQ/zh-cn_image_0000002792864006.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=D725459D3DA026175CD60F684C966EF245606AC8EBCE1D5E38DBBAD49B374551)
+4. 在菜单栏中，单击**Run>Run '模块名称'**或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-CSDuFo-S9u8G-S3crgZfQ/zh-cn_image_0000002793023966.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DAA14FD0FC644433DDF301B31A8E4A557F774A4920CBEADBCA56477A676AC68)，或使用默认快捷键**Shift+F10**（macOS为**Control+R**）运行应用/元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/azgoDe3PQfa40gVCQ4Cc8A/zh-cn_image_0000002779567370.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B838232A56C3D1C8B6A938FFEEB01737FD7E74C79E26F814EA0063D805FD402F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/XQcmyrbGSEK_evV3G6EDvw/zh-cn_image_0000002821823917.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=D97D154D6A05402C43214009E448094C040D26DD4D347F2CD61F301C7F172A2F)
 5. DevEco Studio启动HAP的编译构建和安装。安装成功后，设备会自动运行安装的HarmonyOS应用/元服务。
 
 ### 使用设备连接助手排查问题
@@ -44,7 +44,7 @@ Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
 
 如果重启后仍识别不到设备，请参考[真机设备识别常见问题](../harmonyos-faqs/app-debugging-faq-0012.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/LSQjHVIOSaiCvHv7yobgyQ/zh-cn_image_0000002779567368.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF314ECE6986E54D927CCB662FD187A31D949A5D4E3B4B8BF708FBB0EB51C29E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/6VgKmVD-RP-w7zaS12TMWw/zh-cn_image_0000002793023970.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BCA3DBA8A8D5FD2927935BD50B8E50779BAD141FB63D7D78A8337A046C3F486)
 
 **DevEco Studio 6.1.1 Release****以下版本**
 
@@ -59,7 +59,7 @@ Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
 1. 将真机设备和PC连接到同一WLAN网络。
 2. 在**设置 > 系统 >** **开发者选项**中，打开**无线调试**或**通过WLAN调试**（Wearable设备）开关，并获取设备端的IP地址和端口号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/RadKrfHxSquE8wvLjpk_VA/zh-cn_image_0000002779567366.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF0689501EF65151A2E8BF35E8E4190734B204038338CC81A6141E6F7622C17E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/-nu5AZT0RgGczUzvX636qQ/zh-cn_image_0000002821823915.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D3CDB141E61DD82CA3B4224978D7A7638F4D57B16B278381FD83AAD2FD2079C "点击放大")
 3. 连接设备，有两种方式。
    * 通过DevEco Studio连接。
      + **6.1.1 Release及以上版本：**单击菜单栏**Tools > IP Connection**，或者在设备下拉列表单击**IP Connection**，按照IP:port格式输入设备的IP地址和端口号，单击**Connect**连接设备，连接成功后会显示在列表中，默认开启屏幕常亮。
@@ -73,18 +73,18 @@ Wearable设备仅支持无线连接方式（Lite Wearable设备不支持）。
 
        退出后，DevEco Studio将停止发送亮屏指令，设备可正常进入休眠。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/E1gEPuXeSTCamHOY8um2TQ/zh-cn_image_0000002779407388.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA5A07612DBA16A598D912A3348A9B1AB3B616E0DEBA6FD3A476A690B6F76333)
-     + **6.1.1 Release以下版本：**单击菜单栏**Tools > IP Connection**，输入连接设备的IP地址和端口号，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/497Ct-45TweFUDkRVc8oxg/zh-cn_image_0000002808887021.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E756192602E06D72FBB32B52BFF84F0C6DE75BE3E4C540D3FE251DB65AF1F0C1)，连接正常后，设备状态为**online**。
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Rr0PgVsySVG-ZWHjPV37Mw/zh-cn_image_0000002821743915.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=78D0C1EE4352EF0807631F02C7736D4E3C8FDD617571EF351B3A258807AC17A8)
+     + **6.1.1 Release以下版本：**单击菜单栏**Tools > IP Connection**，输入连接设备的IP地址和端口号，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8nLNd7GzRQ2p4WbFjiThuQ/zh-cn_image_0000002821743911.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6AD8B6705AF80DD60801A24DAF20DA3C755303982869D0055B28FA3AE5FC490)，连接正常后，设备状态为**online**。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kuFyPfltQ02R8-PE-wzWRA/zh-cn_image_0000002808766943.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=4621D0A90C517060AC295F8E892CC2E55ACA8BC3DBF75A39E789770B60D37D85)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/_u4A_lNWQ1uky0hg4WIHsQ/zh-cn_image_0000002821823913.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9178C8A29C520AF38A08EFFFB44B867C8C5B8A55169C5B395743B13A6700557)
    * 通过hdc连接，关于hdc工具的使用指导请参考[hdc](hdc.md)。
 
      ```bash
      hdc tconn 设备IP地址:端口号
      ```
-4. 在菜单栏中，单击**Run>Run'模块名称'**或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/iyTXz3P-SUucvVaOsBk1gA/zh-cn_image_0000002808887025.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=56FD0F307ABE92039686B64558F66DC9B02CB879EF54FCC1418F1693A540A040)，或使用默认快捷键**Shift+F10**（macOS为**Control+R**）运行应用/元服务。
+4. 在菜单栏中，单击**Run>Run'模块名称'**或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/gpBG6rXcQwOJrF8i4n_ILA/zh-cn_image_0000002821743913.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=99536AB30F0278D5A61C0F2758D924C5DB8F698DFB8F82F75F70122131B9AAE6)，或使用默认快捷键**Shift+F10**（macOS为**Control+R**）运行应用/元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gDuxbgHYTNGGvOnlRLxsdA/zh-cn_image_0000002808766945.png?HW-CC-KV=V1&HW-CC-Date=20261128T023437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F6726DFEA09EC3B38B38232F0C06778A6239B7C25F661C3DCA704D1A484F9B0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/NOZ4WF2YQbaNZGeoqV2oDQ/zh-cn_image_0000002793023968.png?HW-CC-KV=V1&HW-CC-Date=20261201T092115Z&HW-CC-Expire=31536000000&HW-CC-Sign=B634EE3AB48DF9D8D03658DF3018F5672C8772F6273CD7FA5F233790DF9B88ED)
 5. DevEco Studio启动HAP的编译构建和安装。安装成功后，设备会自动运行安装的HarmonyOS应用/元服务。
 
 ### 使用Wearable设备运行Lite Wearable应用

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-parse-
 title: 证书扩展信息对象的创建、解析和校验
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书扩展信息对象的创建、解析和校验
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:397c7c81d27f88facbee629580bd37ac8409aebe0d7475950bf0970db7a41054
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3624c891e5aa430a18567f34386d7cd6f0ba52319ce921d075fb4bee0c84c66e
 ---
 
 以获取证书指定对象标识符（OID）域段，并判断是否为CA（证书颁发机构）证书为例，完成证书扩展信息对象的创建、解析和校验。
@@ -40,7 +40,7 @@ let extData = new Uint8Array([
 ]);
 
 // 证书扩展示例
-function certExtensionSample(): void {
+async function certExtensionSample() {
   let textEncoder = new util.TextEncoder();
   let encodingBlob: cert.EncodingBlob = {
     data: extData,
@@ -48,31 +48,25 @@ function certExtensionSample(): void {
     encodingFormat: cert.EncodingFormat.FORMAT_DER
   };
 
-  // 创建一个证书扩展实例。
-  cert.createCertExtension(encodingBlob, (err, certExtension) => {
-    if (err != null) {
-      // 证书扩展实例创建失败。
-      console.error(`createCertExtension failed, errCode:${err.code}, errMsg:${err.message}`);
-      return;
-    }
+  try {
+    // 创建一个证书扩展实例。
+    let certExtension = await cert.createCertExtension(encodingBlob);
     // 证书扩展实例创建成功。
     console.info('createCertExtension result: success.');
-
-    try {
-      // 根据OID获取证书扩展信息。
-      let oidData = '2.5.29.14';
-      let oid: cert.DataBlob = {
-        data: textEncoder.encodeInto(oidData),
-      }
-      let entry = certExtension.getEntry(cert.ExtensionEntryType.EXTENSION_ENTRY_TYPE_ENTRY, oid);
-
-      // 检查证书是否为CA证书。
-      let pathLen = certExtension.checkCA();
-      console.info('checkCA result: success.');
-    } catch (err) {
-      let e: BusinessError = err as BusinessError;
-      console.error(`operation failed, errCode:${e.code}, errMsg:${e.message}`);
+    // 根据OID获取证书扩展信息。
+    let oidData = '2.5.29.14';
+    let oid: cert.DataBlob = {
+      data: textEncoder.encodeInto(oidData),
     }
-  });
+    let entry = certExtension.getEntry(cert.ExtensionEntryType.EXTENSION_ENTRY_TYPE_ENTRY, oid);
+
+    // 检查证书是否为CA证书。
+    let pathLen = certExtension.checkCA();
+    console.info('checkCA result: success.');
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
+    console.error(`operation failed, errCode:${e.code}, errMsg:${e.message}`);
+    // ...
+  }
 }
 ```

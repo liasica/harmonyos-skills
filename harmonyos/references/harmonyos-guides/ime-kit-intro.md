@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ime-kit-intro
 title: IME Kit简介
 breadcrumb: 指南 > 应用框架 > IME Kit（输入法开发服务） > IME Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:23+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:9958dff8b9f0a6e2d728f8c9a7732349a62ae8c03fbe5d5954890cba6d0a805c
+scraped_at: 2026-12-01T17:19:33+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4ae781bca3ea11ffd5c7a015333161f75548fc45b25a1906488ded87d35468d0
 ---
 
-IME Kit 负责建立编辑框所在应用与输入法应用之间的通信通道，确保两者可以共同协作提供文本输入功能，也为系统应用提供管理输入法应用的能力。
+IME Kit负责建立编辑框所在应用与输入法应用之间的通信通道，确保两者可以共同协作提供文本输入功能，也为系统应用提供管理输入法应用的能力。
 
 ## 使用场景
 
@@ -16,7 +16,7 @@ IME Kit提供输入法框架和输入法服务两类API。用于实现输入法�
 
 ## 框架原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/6i39wNeiROSL2dndTDnEzA/zh-cn_image_0000002792877296.png?HW-CC-KV=V1&HW-CC-Date=20261121T011123Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5B5A1D040D264987F1685E1AC8E2DFBDC4C02C7F54FB99AC11C880782CE98CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/_1NDhKboQrmd9HOAPHUzzw/zh-cn_image_0000002826511927.png?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA58E5339CD331FDEB8B7452F59AC289990D2693C8684454D1A70CA4958F676)
 
 ## 功能特点
 
@@ -35,7 +35,7 @@ IME Kit提供输入法框架和输入法服务两类API。用于实现输入法�
 
 ## 与相关Kit的关系
 
-ArkUI: IME Kit在输入法软键盘和自绘编辑框时使用ArkUI提供的部分组件、事件、动效、状态管理等能力，例如Text、Button组件，onClick点击事件。
+ArkUI:IME Kit在输入法软键盘和自绘编辑框时使用ArkUI提供的部分组件、事件、动效、状态管理等能力，例如Text、Button组件，onClick点击事件。
 
 ## 约束限制
 
@@ -47,7 +47,7 @@ ArkUI: IME Kit在输入法软键盘和自绘编辑框时使用ArkUI提供的部�
 
 模拟器与真机存在通用差异，详情请参见“[模拟器与真机的差异](ide-emulator-specification.md#section1227613205203)”。
 
-## IME Kit API参考
+## API参考
 
 * [inputMethodEngine](../harmonyos-references/js-apis-inputmethodengine.md)
 * [inputMethod](../harmonyos-references/js-apis-inputmethod.md)

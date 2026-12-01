@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-ag
 title: 使用X25519进行密钥协商(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥协商 > 使用X25519进行密钥协商(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:30+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:2dc1d9c97290eb1cc4dde2726aed8c5ffc283565fdcc6f338db573aeab99cab6
+scraped_at: 2026-12-01T17:19:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b8f735103969ae39ab38ca20c9120cfa4a5b5b0711f3cfde67ff47f29272bf90
 ---
 
 对应的算法规格请查看[密钥协商算法规格：X25519](crypto-key-agreement-overview.md#x25519)。
@@ -49,10 +49,12 @@ content_hash: sha256:2dc1d9c97290eb1cc4dde2726aed8c5ffc283565fdcc6f338db573aeab9
         console.info('x25519 output: ' + secret1.data);
       } else {
         console.error('x25519 result is not equal.');
+        // ...
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -87,10 +89,12 @@ content_hash: sha256:2dc1d9c97290eb1cc4dde2726aed8c5ffc283565fdcc6f338db573aeab9
         console.info('x25519 output: ' + secret1.data);
       } else {
         console.error('x25519 result is not equal.');
+        // ...
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-plug-
 title: Transformer插件式量化
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > Transformer结构量化 > Transformer插件式量化
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:43+08:00
+scraped_at: 2026-12-01T17:20:52+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0356040cb7eeb5ba85675838c12f6e3a975406053666b796e4cd4ba5639ad34d
+content_hash: sha256:d1c8fa505a86041df23df1dfb06385e8073a344852270b80b151c8d93ec3686b
 ---
 
 ## 简介
@@ -16,9 +16,9 @@ content_hash: sha256:0356040cb7eeb5ba85675838c12f6e3a975406053666b796e4cd4ba5639
 
 PTQ和QAT是两种量化参数优化策略，PTQ使用推理工程即可完成量化校准，QAT需要结合训练工程来进行量化感知训练。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/5t3nvzOrSZeORM78JGPCiw/zh-cn_image_0000002793038354.png?HW-CC-KV=V1&HW-CC-Date=20261121T011243Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07FDF32C16FE9B40972A1A2B98D46F8D7E5541B6079F2F4CAA79B209331C28A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/bKkZUDUXT0q7QxtWJ25VzQ/zh-cn_image_0000002826513021.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=5081E2316A167D12956690D1D88517B82B9878BAC144C5B07110D57B6A612DE3)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/iIREShScRe2xUpOnJ6d3BA/zh-cn_image_0000002792878384.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011243Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34D37CEF8EE256FBB35643EBF7044BB555E429053428303181AA3C768AFDAC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/DS3KgMJ2R5CSWcYW1dHaKg/zh-cn_image_0000002798153022.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=283271F326546406BDB429973754D47414E611B0BCC8FD0C6F71B7A91DF99BCB)
 
 ## 接口使用说明
 

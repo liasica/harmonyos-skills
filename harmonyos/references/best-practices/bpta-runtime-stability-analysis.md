@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-runtime-st
 title: 运维态稳定性分析概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 运维态稳定性分析 > 运维态稳定性分析概述
 category: best-practices
-scraped_at: 2026-10-29T08:03:28+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:b62cec9c1fe248177a3e07d967f22e9319449b9770793aac1ca311c997471bec
+scraped_at: 2026-12-01T17:27:14+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:e8ee22ca6129b7ff219b7b17b4952eae2767ab584edce62b61bd1fa72a9e0a08
 ---
 
-应用性能监测服务（Application Performance Management Service，简称[APMS](../app/agc-help-apms-introduction-0000002236333914.md)）是华为面向鸿蒙应用开发者打造的智能化运维平台，构建了涵盖“故障指标—故障告警—故障分析—质量报告”的全链路质量保障体系，帮助开发者在应用上线后持续监测稳定性与性能表现，实现问题的快速发现、精准定位与高效修复。
+应用性能监测服务（Application Performance Management Service，简称APMS可查看[业务介绍](../app/agc-help-apms-introduction-0000002236333914.md)）是华为面向鸿蒙应用开发者打造的智能化运维平台，构建了涵盖“故障指标—故障告警—故障分析—质量报告”的全链路质量保障体系，帮助开发者在应用上线后持续监测稳定性与性能表现，实现问题的快速发现、精准定位与高效修复。
 
 本章节聚焦于APMS平台三大核心能力——故障指标、故障告警、故障分析，围绕鸿蒙应用现网最常见的三类稳定性问题：应用崩溃（Crash）、内存泄漏（Memory Leak）、应用冻屏（AppFreeze），沉淀出一系列可落地的分析思路、定位方法与修复策略。能力具体介绍如下：
 

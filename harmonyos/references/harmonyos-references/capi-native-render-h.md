@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_render.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_render.h
 category: harmonyos-references
-scraped_at: 2026-10-15T07:08:42+08:00
-doc_updated_at: 2026-10-14
-content_hash: sha256:1c292b5821b8601d2df6ec31bef2b01781f743f2333b3b41b343d5c28d24de0a
+scraped_at: 2026-12-01T17:23:16+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a1cd189485baaacff84a7a7dcbab2e9b774a1a42fbea60dfb1590aad355cd716
 ---
 
 ## 概述
@@ -191,6 +191,7 @@ content_hash: sha256:1c292b5821b8601d2df6ec31bef2b01781f743f2333b3b41b343d5c28d2
 | [ArkUI\_RenderNodeClipOption\* OH\_ArkUI\_RenderNodeUtils\_CreateRenderNodeClipOptionFromOvalShape(ArkUI\_RectShapeOption\* shape)](capi-native-render-h.md#oh_arkui_rendernodeutils_createrendernodeclipoptionfromovalshape) | - | 从椭圆形形状创建裁剪。 |
 | [ArkUI\_RenderNodeClipOption\* OH\_ArkUI\_RenderNodeUtils\_CreateRenderNodeClipOptionFromCommandPath(ArkUI\_CommandPathOption\* path)](capi-native-render-h.md#oh_arkui_rendernodeutils_createrendernodeclipoptionfromcommandpath) | - | 从自定义绘制路径创建裁剪。 |
 | [void OH\_ArkUI\_RenderNodeUtils\_DisposeRenderNodeClipOption(ArkUI\_RenderNodeClipOption\* option)](capi-native-render-h.md#oh_arkui_rendernodeutils_disposerendernodeclipoption) | - | 释放渲染节点裁剪。 |
+| [int32\_t OH\_ArkUI\_RenderNodeUtils\_GetRenderNode(ArkUI\_NodeHandle node, ArkUI\_RenderNodeHandle\* renderNode)](capi-native-render-h.md#oh_arkui_rendernodeutils_getrendernode) | - | 获取已被接纳为附属节点的目标节点的RenderNode。如果一个RenderNode是通过该接口获取的，调用[ArkUI\_NativeNodeAPI\_1](capi-arkui-nativemodule-arkui-nativenodeapi-1.md)的[disposeNode](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#disposenode)接口主动销毁FrameNode时，需要额外调用[OH\_ArkUI\_RenderNodeUtils\_DisposeNode](capi-native-render-h.md#oh_arkui_rendernodeutils_disposenode)释放该RenderNode。 |
 | [void OH\_ArkUI\_RenderNodeUtils\_SetRectShapeOptionValue(ArkUI\_RectShapeOption\* option, float x, float y, float width, float height)](capi-native-render-h.md#oh_arkui_rendernodeutils_setrectshapeoptionvalue) | - | 设置矩形形状选项的边框矩形范围。 |
 | [void OH\_ArkUI\_RenderNodeUtils\_SetRoundRectShapeOptionValue(ArkUI\_RoundRectShapeOption\* option, float x, float y, float width, float height)](capi-native-render-h.md#oh_arkui_rendernodeutils_setroundrectshapeoptionvalue) | - | 设置圆角矩形形状选项的边框矩形范围。 |
 | [ArkUI\_RenderBlurStyleOption\* OH\_ArkUI\_RenderNodeUtils\_CreateBlurStyleOption()](capi-native-render-h.md#oh_arkui_rendernodeutils_createblurstyleoption) | - | 创建一个模糊样式对象。 |

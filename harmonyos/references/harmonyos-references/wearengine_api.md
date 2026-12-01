@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengin
 title: wearEngine（穿戴设备能力开放）
 breadcrumb: API参考 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > ArkTS API > wearEngine（穿戴设备能力开放）
 category: harmonyos-references
-scraped_at: 2026-11-14T08:52:19+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:7b86828e47e304cce7cd13ae81ffe762c5532e3d8f262ebf952f0cae2ef5c279
+scraped_at: 2026-12-01T17:25:00+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0aecebb1f21dd0891260ebc7027674a411f6c541700f240dde2a2b4119fa9853
 ---
 
 本模块提供手机与穿戴设备侧的交互能力。应用可调用模块内接口实现如下功能：
@@ -1121,7 +1121,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -1207,7 +1207,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -1295,7 +1295,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -1480,7 +1480,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -1606,7 +1606,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -1715,7 +1715,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -1813,7 +1813,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -1911,7 +1911,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -2014,7 +2014,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -2117,7 +2117,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {
@@ -2220,7 +2220,7 @@ try {
 
     if (idx === deviceList.length - 1) {
       // 若不存在目标设备则抛出错误
-      throw new Error('cannot find target device');
+      throw new Error('Cannot find target device');
     }
   })
 } catch (error) {

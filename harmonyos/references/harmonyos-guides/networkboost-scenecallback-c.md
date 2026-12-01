@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 网络场景识别 (C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 网络质量 (C/C++) > 网络场景识别 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:253144b8943406e3d151608dafdad34af062be20798fcdb101294a5af546a4cf
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2c08a0cbadb6b52356ce3b4ebb37b880e982f8e08bce393c6d2b6b6e1fcccdd6
 ---
 
 ## 场景介绍
@@ -65,15 +65,14 @@ content_hash: sha256:253144b8943406e3d151608dafdad34af062be20798fcdb101294a5af54
 
    int32_t RegisterNetSceneCallback()
    {
-       HMS_NetworkBoost_NetSceneChange callback;
-       callback = onNetworkSceneChanged;
+       HMS_NetworkBoost_NetSceneChange callback = onNetworkSceneChanged;
        // 注册回调，获取回调Id，该Id由系统返回并用于后续取消注册操作
        int32_t ret = HMS_NetworkBoost_RegisterNetSceneCallback(callback, &callbackId);
        printf("注册网络场景结果: %d, Id：%d\n", ret, callbackId);
        return ret;
    }
    ```
-4. 当应用业务流程结束，通过取消注册的方式取消监听网络场景识别信息。
+4. 当应用业务流程结束，取消注册网络场景信息状态变化回调。
 
    ```cpp
    int32_t UnregisterNetSceneCallback()

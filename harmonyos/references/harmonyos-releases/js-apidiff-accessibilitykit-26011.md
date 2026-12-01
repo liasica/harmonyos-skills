@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-accessibilitykit-26011
 title: Accessibility Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Accessibility Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Accessibility Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:52+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:40+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:6a9a7903cc02b40870e7bef3a2cf7dd96f2941e255044a4ea3015a2c73cb5924
 ---
 

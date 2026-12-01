@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hmaf-a2a-dev-
 title: 通过AgentExtensionAbility实现智能体间A2A协议通信
 breadcrumb: 指南 > AI > Agent Framework Kit（智能体框架服务） > 通过AgentExtensionAbility实现智能体间A2A协议通信
 category: harmonyos-guides
-scraped_at: 2026-10-31T07:33:18+08:00
-doc_updated_at: 2026-10-30
-content_hash: sha256:9b7c413db6d3bccb6184f80dca46a4d6448a4d7445e0881ef20fe198289f8cd3
+scraped_at: 2026-12-01T17:20:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:46dbd8e93d77a92ad446b32dc7c8b73864d70a843c24f5d5b047df0d9f419660
 ---
 
 从API版本26.0.0开始，新增支持通过AgentExtensionAbility实现智能体间A2A协议通信。
@@ -47,7 +47,7 @@ A2A协议支持智能体之间的高效通信，其核心业务功能包括：
 
 ## 接口说明
 
-本模块提供A2A协议的服务端API，具体接口说明请参见[A2A Server模块API文档](../harmonyos-references/hmaf-a2a-protocol.md)。
+本模块提供A2A协议的服务端API，具体接口说明请参见[A2A (A2A协议)](../harmonyos-references/hmaf-a2a-protocol.md)。
 
 主要接口包括：
 
@@ -305,7 +305,7 @@ export default class MyAgentExtensionAbility extends AgentExtensionAbility {
 
 AgentChips请求用于小艺应用感知用户当前所在App，向Agent请求推荐内容。本小节提供了一个App端回复小艺AgentChips请求的示例。
 
-参考[小艺AgentChips交互流程](../service/agent2agent-chips-0000002660585431.md)，小艺会向AgentExtensionAbility所在的App发送一个PerceptionSuggest类型的请求。
+参考[小艺AgentChips交互流程](../doccenter-celia/agent2agent-chips-0000002735604998.md)，小艺会向AgentExtensionAbility所在的App发送一个PerceptionSuggest类型的请求。
 
 通过定义OnDataCallback中method为'PerceptionSuggest'的处理流程，Agent即可按照小艺AgentChips交互流程的示例报文格式进行回复。
 

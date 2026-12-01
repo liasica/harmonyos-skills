@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 多设备资源文件
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备资源文件
 category: best-practices
-scraped_at: 2026-11-24T12:47:46+08:00
+scraped_at: 2026-12-01T17:27:01+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:f69e75eb6e62ca02fc396eb0e00e89aafcb87148dcd26984cca07ef2cf3dc99a
+content_hash: sha256:917ffd5fb908cd0a775c28342e9a0570657c136ae334db345d0757a49e53c630
 ---
 
 在页面开发过程中，经常需要用到颜色、字体、间距、图片等资源，在不同的设备或配置中，这些资源的值可能不同。有两种方式处理：
@@ -86,7 +86,7 @@ base目录与限定词目录下面可以创建资源组目录，用于存放特�
 
 在代码中通过 "$r('app.type.name')" 的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/mUTOftadQe2tUWzXvyefwA/zh-cn_image_0000002321308262.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A500F914DD9051A1B4ED21C465569252FED58213C3042650AF950917854A1B8A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/PmhwPGUzTWSLFFzXo8myzg/zh-cn_image_0000002321308262.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=B93A860E34089CFF44241B18CDEE7516499CA3D93606AD6018D7353E6C7D45A1 "点击放大")
 
 ```typescript
 @Entry

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 业务概述
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏资源加速服务 > 资源包后台下载 > 业务概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:13+08:00
+scraped_at: 2026-12-01T17:20:24+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:3c1309dcd9ba516bba98bb0aec400e0d81a88613e065ea74b331877471d67a98
+content_hash: sha256:9978c0760cbe15cb4000f01b9da3852732eaf3ad7a4d08b9575c4b2640b7c85f
 ---
 
 资源包后台下载是将资源文件（例如关卡包、3D角色模型、纹理等）静默下载到用户设备中，减少游戏启动后等待资源包下载的时间，解决游戏启动慢的问题，为用户提供即开即玩的游戏体验。
@@ -23,24 +23,24 @@ content_hash: sha256:3c1309dcd9ba516bba98bb0aec400e0d81a88613e065ea74b331877471d
 
   用户在应用市场安装游戏后、或在应用市场更新游戏后，在游戏未启动状态下，若检测到该游戏有资源包需要更新，将自动触发资源包下载。用户下拉通知栏，实时查看资源包下载进度。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/amtWR09mSY6o86kXWwmytg/zh-cn_image_0000002821757721.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011046Z&HW-CC-Expire=31536000000&HW-CC-Sign=F293166AAF191A0EB67378B124107A43608F1ECC39FC6A3D43C306AC6069CB89 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/TsBz6ay9TYmSQlvzOsmf-g/zh-cn_image_0000002797992520.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F390D11AC28134E4B22667CE5B0F45A91996D58484B0BDADB0AD7523F2F5A66 "点击放大")
 * 场景二
 
   待用户设备满足闲时条件时，在游戏未启动状态下，若检测到上次更新资源包未完成，或该游戏有新的资源包需要更新，将自动触发资源包下载。用户下拉通知栏，实时查看资源包下载进度。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/mN35nmQzQNCG9jepzZ4k2g/zh-cn_image_0000002793037784.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011046Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A2CA60D2D59E984C4D418138C81017E04C167D38A639C28691B53CEE0BBBF6F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/XtL5o7Q7TaaM1i3p0Zf9tg/zh-cn_image_0000002826632387.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6F8BDEF422CBDAB8B22C399CE89604D9FF6BF4928C12E3C4E6E069D0F02DE95 "点击放大")
 
 ### 系统后台切应用前台接续下载资源包
 
 用户在应用市场安装游戏后、或在应用市场更新游戏后，在游戏未启动状态下，若检测到该游戏有资源包需要更新，将自动触发资源包下载。用户下拉通知栏，实时查看资源包下载进度。在下载过程中点击游戏App，游戏接管未完成的下载任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/jkbbfdIQRq6AyZJgz0DaQQ/zh-cn_image_0000002792877814.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011046Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7797426CF7081E198CCA74140A05AFD921FB695657CC7338C9FF97BA6C6F514 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/h4qjiGfTSo-xeV0DeL-OTA/zh-cn_image_0000002826512447.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5BC9DEDBA005FC38DDA02296E541110005AC9E7AE85E583620D2FD0741208B "点击放大")
 
 ### 应用前台下载资源包
 
 用户点击游戏App，若检测到上次更新资源包未完成，或该游戏有新的资源包需要更新，游戏将接续执行未完成的下载任务或提交新的下载任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/g0OAMx05RxK0uzdSgo7DVQ/zh-cn_image_0000002821837721.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011046Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E64F3D106E5A51CEB57D539DFE73C281E36DE80143A44203D1830974C58FBB3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/llxm0DAEQn6yRthn4gYUIA/zh-cn_image_0000002798152450.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE90948AF7A48B0C3F09A77453B1248C2F5F8E36E1103E9938D1827B420622ED "点击放大")
 
 ### 应用前台切应用后台下载资源包
 
@@ -50,7 +50,7 @@ content_hash: sha256:3c1309dcd9ba516bba98bb0aec400e0d81a88613e065ea74b331877471d
 
 应用前台下载资源包的过程中，将游戏切至后台，资源包下载任务不中断。用户下拉通知栏，实时查看资源包下载进度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/L1v6R-uJRDa0OOukKVMYMA/zh-cn_image_0000002821757723.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011046Z&HW-CC-Expire=31536000000&HW-CC-Sign=05D05DF5E77D86F93AAAE6F2B579D8A6BC38B23ABCA72F92AAD85FE6AF2205A9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/p2MbNEsPT_O6s1VRjWL5_Q/zh-cn_image_0000002797992522.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A6F1025E076DA5C4A3D37C8C632C6B8BF2A0CF2B5D09F71C009A7DF0F7C63B "点击放大")
 
 ## 实现流程
 

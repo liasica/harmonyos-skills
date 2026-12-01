@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: menu开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > menu开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:14+08:00
+scraped_at: 2026-12-01T17:19:24+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:12c528de56460821ba8ecddec8b87a0db237140d23da514e8b061607300271bd
+content_hash: sha256:6a15cf5241cfd5805777f5b92e33f1a441e123ab0d286d91b8de166d3e58a92f
 ---
 
 提供菜单组件，作为临时性弹出窗口，用于展示用户可执行的操作，具体用法请参考[menu](../harmonyos-references/js-components-basic-menu.md)。
@@ -42,7 +42,7 @@ content_hash: sha256:12c528de56460821ba8ecddec8b87a0db237140d23da514e8b061607300
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/RBnGruYSSHW94j3wBQskAg/zh-cn_image_0000002821756949.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAFED537DF75D0B1B0C091F102726F7731C5736F7681CB2DFB5746E68741ED0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/O4zePvbvRnOMU8bxV46dGA/zh-cn_image_0000002797991738.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB5CB4DBBBE4F833F152E77BA3BC0050A075E2CEBEDF502E339FCB3886E1980C)
 
 **说明** 
 
@@ -96,7 +96,7 @@ option{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/vLMWYm9mSe2fHWIRBn6fmw/zh-cn_image_0000002793037012.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=73678EAC32771D39E8D004975EE03BCE0744D74C53FEA2630735FE03FCB8707B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/_uGsTVe_SmuQSnYtNCYs7A/zh-cn_image_0000002826631607.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA2CE679447BAFBB0E841CCAF307510B0D4605443928045CD77274D19682E77)
 
 ## 绑定事件
 
@@ -159,4 +159,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/gqBwnJlvRCGxjzpsdHDE1w/zh-cn_image_0000002792877042.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34C259F40574C03950B122F4738408779663CBB06B156B0DCACAD7AD7425000)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/GGQf5vzpRQ61LQucN3ETHA/zh-cn_image_0000002826511667.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B240F61135BA380BE28649066D40E85E0F8A1C062BA056AA12D89C85C1368A)

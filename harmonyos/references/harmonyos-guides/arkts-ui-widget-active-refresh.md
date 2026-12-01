@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: ArkTS卡片主动刷新
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片页面刷新 > ArkTS卡片主动刷新
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:22+08:00
+scraped_at: 2026-12-01T17:19:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:474b0a19aa25cefe51d4895c541aeeeb9b406c545744be7d5a322f588c5835db
+content_hash: sha256:cc0abe3ec3b2ffa90c196fa0285b6689b0b3662056694d30cd6eec79a3350261
 ---
 
 本文主要提供主动刷新的开发指导，刷新流程请参考[主动刷新概述](arkts-ui-widget-interaction-overview.md#主动刷新)。
@@ -189,7 +189,7 @@ content_hash: sha256:474b0a19aa25cefe51d4895c541aeeeb9b406c545744be7d5a322f588c5
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/T2RVka_PTGOcas7NALrcGQ/zh-cn_image_0000002821837149.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010958Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F22091A6CFEAFEBA5B2D9C385BD80A970B02653C4E0045805F930825ADE0B47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/7fbNFn1cRE2gaUiVi3G3vA/zh-cn_image_0000002798151874.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B66EF335C8EBC16498274A6434355800461F7C6F19AB0BDFE78C9C2C8F04E2F)
 
 ## 卡片提供方批量请求刷新卡片内容
 
@@ -354,4 +354,4 @@ content_hash: sha256:474b0a19aa25cefe51d4895c541aeeeb9b406c545744be7d5a322f588c5
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/nqdOx8gTTsyxfchO7IrtEg/zh-cn_image_0000002821757151.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010958Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E269AF6C96C61BF4BE9F6B4A7724450ED7285B78D45B3DAD78D4E4FAB6BE02F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Y-6RPrmqQaqEg404h2V5-A/zh-cn_image_0000002797991946.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=E564C83D42E6E068FCC87C3FD5A0E7A8602751E164FABCCD52F16D726914002F)

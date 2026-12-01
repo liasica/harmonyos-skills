@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 无障碍属性
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 无障碍属性
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:04+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:28d932f81ac0a58a15775da4278a1aab52ca1d78aba19ce7bd02dad85d456e39
+scraped_at: 2026-12-01T17:22:33+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:dbf8b30b8ba34472700d338ae0563571b21963d7895d23c2adc846a95b72c434
 ---
 
 设置组件的无障碍属性和事件，以充分利用无障碍功能。支持设置无障碍分组、无障碍文本、无障碍说明、无障碍重要性、无障碍虚拟子节点、无障碍组件类型、屏幕朗读焦点控制、状态播报、自定义无障碍操作等能力，适用于需要为视障用户提供屏幕朗读辅助、提升应用无障碍可达性的场景。
@@ -616,7 +616,7 @@ accessibilityTextHint(value: string): T
 
 **说明** 
 
-从API version 20开始，该接口支持在[attributeModifier](ts-universal-attributes-attribute-modifier.md#attributemodifier)中调用。该接口用于设置组件通用属性，通过该属性接口进行配置的文本内容仅会被车机的无障碍服务所监听并响应，因此该接口仅在与车机交互的场景下生效，用于和车机服务进行[地址推送联动](../harmonyos-guides/car-address-hop.md)。
+从API version 20开始，该接口支持在[attributeModifier](ts-universal-attributes-attribute-modifier.md#attributemodifier)中调用。该接口用于设置组件通用属性，通过该属性接口进行配置的文本内容仅会被车机的无障碍服务所监听并响应，因此该接口仅在与车机交互的场景下生效，用于和车机服务进行地址推送联动。
 
 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
@@ -994,7 +994,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/c8oj0ttnTSWrSqIHRHlOfQ/zh-cn_image_0000002793038754.png?HW-CC-KV=V1&HW-CC-Date=20261121T011251Z&HW-CC-Expire=31536000000&HW-CC-Sign=60E4CDE759CFE3428F6DFCB073A8208F8A4849323A687084F38B072299C62A37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/qs0fpSY3Qxi1jMJw9lSUXg/zh-cn_image_0000002826633361.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=292C8B59F0A9CD2247A68460D175E8BC60D6142423ACB0CC76790800E93DD203)
 
 ### 示例6（设置无障碍聚合功能下的子组件状态和操作接管功能）
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Classes (其他)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Classes (其他)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:17+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:0354bca719636d4c664c24a546f2d0ae52e88157d60bff449c4fbd6457b6f9ac
+scraped_at: 2026-12-01T17:25:44+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c44d481b56aa8dbf0192520fb807595cfbc14632e9f70c61d08fd5baca03fe79
 ---
 
 **说明** 
@@ -34,8 +34,8 @@ content_hash: sha256:0354bca719636d4c664c24a546f2d0ae52e88157d60bff449c4fbd6457b
 | MIMEType | [PhotoViewMIMETypes](arkts-apis-photoaccesshelper-e.md#photoviewmimetypes) | 否 | 是 | 可选择的媒体文件类型，若无此参数，则默认为图片和视频类型。  **注意：**  当配置参数[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#baseselectoptions).mimeTypeFilter、[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#baseselectoptions).combinedMediaTypeFilter、[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#baseselectoptions).photoViewMimeTypeFileSizeFilters或[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#baseselectoptions).assetFilter时，此参数配置将自动失效。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | maxSelectNumber | number | 否 | 是 | 选择媒体文件数量的最大值，单位：个。取值范围[1, 500]，若不设置则默认为50。此参数会限制[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#baseselectoptions).preselectedUris数组长度以及[PhotoSelectOptions](arkts-apis-photoaccesshelper-class.md#photoselectoptions).maxPhotoSelectNumber和[PhotoSelectOptions](arkts-apis-photoaccesshelper-class.md#photoselectoptions).maxVideoSelectNumber的取值。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | isPhotoTakingSupported11+ | boolean | 否 | 是 | 是否支持拍照，true表示支持，false表示不支持，默认为true。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
-| isSearchSupported11+ | boolean | 否 | 是 | 是否支持搜索，true表示支持，false表示不支持，默认为true。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
-| recommendationOptions11+ | [RecommendationOptions](arkts-apis-photoaccesshelper-class.md#recommendationoptions11) | 否 | 是 | 图片推荐相关配置参数。若需要根据图片数据分析结果推荐相应图片，则配置此参数；若不配置，则不会显示推荐图片。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| isSearchSupported11+ | boolean | 否 | 是 | 是否支持搜索，true表示支持，false表示不支持，默认为true。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。  **设备行为差异：** 从API版本26.0.1开始，select方法支持Car设备，但isSearchSupported属性不支持Car设备，所以在Car设备上配置本属性不会生效。 |
+| recommendationOptions11+ | [RecommendationOptions](arkts-apis-photoaccesshelper-class.md#recommendationoptions11) | 否 | 是 | 图片推荐相关配置参数。若需要根据图片数据分析结果推荐相应图片，则配置此参数；若不配置，则不会显示推荐图片。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。  **设备行为差异：** 从API版本26.0.1开始，select方法支持Car设备，但recommendationOptions属性不支持Car设备，所以在Car设备上配置本属性不会生效。 |
 | preselectedUris11+ | Array<string> | 否 | 是 | 预选择图片的URI列表。数组长度受[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#baseselectoptions).maxSelectNumber、[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#photoselectoptions).maxPhotoSelectNumber和[BaseSelectOptions](arkts-apis-photoaccesshelper-class.md#photoselectoptions).maxVideoSelectNumber共同限制，取值范围[0, 500]，默认50，否则超出部分不生效。若不配置，则默认不预选择任何图片。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
 | isPreviewForSingleSelectionSupported12+ | boolean | 否 | 是 | 单选模式下是否需要进入大图预览，true表示需要，false表示不需要，默认为true。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | singleSelectionMode18+ | [SingleSelectionMode](arkts-apis-photoaccesshelper-e.md#singleselectionmode18) | 否 | 是 | 单选模式类型。默认为大图预览模式（SingleSelectionMode.BROWSER\_MODE）。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
@@ -61,7 +61,7 @@ content_hash: sha256:0354bca719636d4c664c24a546f2d0ae52e88157d60bff449c4fbd6457b
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| isEditSupported11+ | boolean | 否 | 是 | 是否支持编辑照片，true表示支持，false表示不支持，默认为true。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 |
+| isEditSupported11+ | boolean | 否 | 是 | 是否支持编辑照片，true表示支持，false表示不支持，默认为true。  **元服务API：** 从API version 11开始，该接口支持在元服务中使用。  **设备行为差异：** 从API版本26.0.1开始，select方法支持Car设备，但isEditSupported属性不支持Car设备，所以在Car设备上配置本属性不会生效。 |
 | isOriginalSupported12+ | boolean | 否 | 是 | 是否显示选择原图按钮，true表示显示，false表示不显示，默认为false。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | subWindowName12+ | string | 否 | 是 | 子窗口名称。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
 | completeButtonText14+ | [CompleteButtonText](arkts-apis-photoaccesshelper-e.md#completebuttontext14) | 否 | 是 | 完成按钮显示的内容。不配置该参数时，使用系统默认按钮文本。  完成按钮指在界面右下方，用户点击表示图片选择已完成的按钮。  **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-trusta
 title: "证书链校验时从PKCS #12文件构造TrustAnchor对象数组"
 breadcrumb: "指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书链校验时从PKCS #12文件构造TrustAnchor对象数组"
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:390701992b937bec8c8317b9dcf1e7d85a85670758d793f6e067cbb68241721b
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3e542fca4ec403519eeab6e9ff0d087d9184ddd19696305aafae397808d0743f
 ---
 
 证书链校验时从PKCS #12文件构造TrustAnchor对象数组。
@@ -19,16 +19,15 @@ content_hash: sha256:390701992b937bec8c8317b9dcf1e7d85a85670758d793f6e067cbb6824
 import { cert } from '@kit.DeviceCertificateKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
-function test() {
+async function test() {
   // ...
   try {
-    cert.createTrustAnchorsWithKeyStore(p12Data, '123456').then((data) => {
-      console.info('createTrustAnchorsWithKeyStore result: success, the num of result is :' + data.length);
-    }).catch((err: BusinessError) => {
-      console.error(`createTrustAnchorsWithKeyStore failed, errCode: ${err.code}, message: ${err.message}`);
-    })
+    let data = await cert.createTrustAnchorsWithKeyStore(p12Data, '123456');
+    console.info('createTrustAnchorsWithKeyStore result: success, the num of result is :' + data.length);
   } catch (error) {
-    console.error(`createTrustAnchorsWithKeyStore failed, errCode: ${error.code}, message: ${error.message}`);
+    let e: BusinessError = error as BusinessError;
+    console.error(`createTrustAnchorsWithKeyStore failed, errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```

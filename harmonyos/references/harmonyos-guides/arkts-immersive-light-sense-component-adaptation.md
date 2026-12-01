@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersi
 title: 组件适配沉浸光感
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 沉浸光感 > 沉浸光感开发指导 > 组件适配沉浸光感
 category: harmonyos-guides
-scraped_at: 2026-10-27T07:38:50+08:00
-doc_updated_at: 2026-10-26
-content_hash: sha256:420a7ef3e7715f17f64d849d7d1eb83c8f48cd62a37798728f4e337059d27ade
+scraped_at: 2026-12-01T17:19:18+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9b5bd98a46ee4b7b2e69af67e1111f93230e5260dcbacbd1ce6cea76b364d5a7
 ---
 
 本文按导航类、弹窗类、按钮与选择类、其余组件四大场景分类，系统介绍各组件如何通过应用级开关与组件级配置开启沉浸光感，涵盖沉浸光感的视觉效果、设置方法及适配要点，帮助开发者快速完成沉浸光感的组件适配。
@@ -72,9 +72,9 @@ Toast支持通过应用级开启、组件级开启方式开启沉浸光感。
 
 ### 气泡提示（Popup和Tips）
 
-Popup和Tips支持通过组件级开启方式开启沉浸光感。
+Popup和Tips仅支持通过组件级开启方式开启沉浸光感。
 
-应用级开启：应用级开关处于[ENABLE](../harmonyos-references/arkts-apis-uimaterial.md#materialstate)模式下，气泡提示不会默认开启沉浸光感。
+应用级开启：当前组件不支持应用级开启。
 
 组件级开启：气泡支持通过[PopupOptions](../harmonyos-references/ts-universal-attributes-popup.md#popupoptions类型说明)中的systemMaterial字段设置沉浸光感效果；悬浮提示通过[TipsOptions](../harmonyos-references/ts-universal-attributes-tips.md#tipsoptions类型说明)中的systemMaterial字段设置。
 
@@ -108,7 +108,7 @@ Popup和Tips支持通过组件级开启方式开启沉浸光感。
 
 bindSheet半模态转场仅支持通过组件级开启方式开启沉浸光感。
 
-应用级开启：应用级开关处于[ENABLE](../harmonyos-references/arkts-apis-uimaterial.md#materialstate)模式下，bindSheet半模态转场不会默认开启沉浸光感。
+应用级开启：当前组件不支持应用级开启。
 
 组件级开启：bindSheet支持通过[SheetOptions](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheetoptions)中的systemMaterial字段设置沉浸光感效果。systemMaterial默认值为undefined，无默认沉浸光感效果，需显式设置后生效。设置systemMaterial后，其影响的背景色[backgroundColor](../harmonyos-references/ts-universal-attributes-background.md#backgroundcolor)、边框颜色[borderColor](../harmonyos-references/ts-universal-attributes-border.md#bordercolor)、边框宽度[borderWidth](../harmonyos-references/ts-universal-attributes-border.md#borderwidth)、阴影[shadow](../harmonyos-references/ts-universal-attributes-image-effect.md#shadow)等属性不再生效，不建议与上述属性一起使用。
 
@@ -120,9 +120,9 @@ bindSheet半模态转场仅支持通过组件级开启方式开启沉浸光感�
 
 ### 按钮（Button）
 
-按钮支持通过组件级开启方式开启沉浸光感。
+按钮仅支持通过组件级开启方式开启沉浸光感。
 
-应用级开启：应用级开关处于[ENABLE](../harmonyos-references/arkts-apis-uimaterial.md#materialstate)模式下，按钮不会默认开启沉浸光感。
+应用级开启：当前组件不支持应用级开启。
 
 组件级开启：按钮支持通过[systemMaterial](../harmonyos-references/ts-universal-attributes-image-effect.md#systemmaterial)属性为[Button](../harmonyos-references/ts-basic-components-button.md)组件设置沉浸光感效果。
 

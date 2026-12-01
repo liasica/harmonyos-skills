@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cloudfoun
 title: cloudCommon (公共模块)
 breadcrumb: API参考 > 应用服务 > Cloud Foundation Kit（云开发服务） > ArkTS API > cloudCommon (公共模块)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:47195b3e8de43a772a06e3d759acb7e82f1073b203a85758353b731e280451d2
+scraped_at: 2026-12-01T17:26:11+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2cd58fc046c562474b7687345255eed2d09b64ff74893fbfc5f8c65372a5c06d
 ---
 
 本模块提供初始化云开发服务的能力。
@@ -50,7 +50,7 @@ init(options?: CloudOptions): void
 
 **说明** 
 
-云函数业务免鉴权，开发云函数无需获取用户凭据。开发云存储或云数据库业务则需要获取用户凭据。获取用户凭据有两种方式，以下代码仅以通过AGC认证服务SDK获取为例，完整代码可参考[AuthProvider.getAccessToken](cloudfoundation-cloudcommon.md#getaccesstoken)方法的“方式一”示例。
+云函数业务免鉴权，开发云函数无需获取用户凭据。开发云存储或云数据库业务则需要获取用户凭据。获取用户凭据有两种方式，以下代码仅以通过认证服务SDK获取为例，完整代码可参考[AuthProvider.getAccessToken](cloudfoundation-cloudcommon.md#getaccesstoken)方法的“方式一”示例。
 
 ```typescript
 import { cloudCommon } from '@kit.CloudFoundationKit';
@@ -108,7 +108,7 @@ cloudCommon.init({
 
 ## AuthProvider
 
-认证提供方。开发者可以使用[AGC认证服务SDK](../app/agc-help-auth-introduction-0000002271496181.md)获取AuthProvider，或者使用华为账号服务的[获取用户级凭证](account-api-obtain-user-token.md)接口自定义AuthProvider。
+认证提供方。开发者可以使用[认证服务SDK](../app/agc-help-auth-introduction-0000002271496181.md)获取AuthProvider，或者使用华为账号服务的[获取用户级凭证](account-api-obtain-user-token.md)接口自定义AuthProvider。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -142,11 +142,11 @@ getAccessToken(isForceRefresh: boolean): Promise<string>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<string> | Promise对象，返回用户凭据（该用户凭据可使用AGC认证服务SDK或华为账号服务的获取用户级凭证接口生成）。 |
+| Promise<string> | Promise对象，返回用户凭据（该用户凭据可使用认证服务SDK或华为账号服务的获取用户级凭证接口生成）。 |
 
 **示例：**
 
-* （推荐）方式一：使用AGC认证服务SDK获取AuthProvider（SDK会主动调用getAccessToken方法，无需开发者操作）
+* （推荐）方式一：使用认证服务SDK获取AuthProvider（SDK会主动调用getAccessToken方法，无需开发者操作）
 
   1. 在应用级（一般为entry目录下）“oh-package.json5”文件里面添加认证服务SDK依赖。
 

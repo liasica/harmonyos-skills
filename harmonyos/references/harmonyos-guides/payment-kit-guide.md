@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-kit-g
 title: Payment Kit（鸿蒙支付服务）
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务）
 category: harmonyos-guides
-scraped_at: 2026-10-11T07:22:20+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:4ad5f514d46dceae91ca0a5f85e62a476e72c99f1954fcaf6738916dfbc5d92e
+scraped_at: 2026-12-01T17:20:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3fa881413ac32b703b11f7739ed4d4d16a0606350d25389aa1ea4d17ad4c4faa
 ---
 
 * **[Payment Kit简介](payment-introduction.md)**
@@ -22,6 +22,6 @@ content_hash: sha256:4ad5f514d46dceae91ca0a5f85e62a476e72c99f1954fcaf6738916dfbc
 * **[用户身份验证服务](payment-real-name-service.md)**
 * **[沙盒环境验证](payment-sandbox-test.md)**
 * **[运营工具](payment-promotion-service.md)**
-* **[Payment Kit术语表](payment-glossary.md)**
+* **[Payment Kit术语](payment-glossary.md)**
 * **[服务与支持](payment-service-support.md)**
 * **[Payment Kit常见问题](payment-faq.md)**

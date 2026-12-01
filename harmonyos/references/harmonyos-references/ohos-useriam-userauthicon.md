@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-user
 title: "@ohos.userIAM.userAuthIcon (嵌入式用户身份认证控件)"
 breadcrumb: API参考 > 系统 > 安全 > User Authentication Kit（用户认证服务） > ArkTS组件 > @ohos.userIAM.userAuthIcon (嵌入式用户身份认证控件)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:15:10+08:00
+scraped_at: 2026-12-01T17:24:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:826f58480c8987ca339ce4c5976629ff0d914dac1170cd36377702f2adb9d0f7
+content_hash: sha256:adc941163070b8786aee480aada5ec22e39a54e5b853bc70c96134b72eb086ba
 ---
 
 **userAuthIcon**模块是HarmonyOS用户身份认证体系（UserIAM）的UI组件模块，提供了一个开箱即用的身份认证图标组件（UserAuthIcon）。该组件用于在应用UI中展示人脸认证或指纹认证的图标，支持自定义图标颜色和尺寸，并可在点击图标时直接启动系统身份认证弹窗组件。
@@ -35,7 +35,7 @@ UserAuthIcon是一个ArkTS自定义组件（@Component struct），封装了认�
 * **onAuthResult**：认证结果回调。
 * **onIconClick**：图标点击回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/leDwTVzDRGyT6rjikPm5CA/zh-cn_image_0000002821839751.png?HW-CC-KV=V1&HW-CC-Date=20261121T011509Z&HW-CC-Expire=31536000000&HW-CC-Sign=1512414D849A5C49A9203AD02B73DDDF7D20C22595700DABB0F16AE35D6E967F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/tStBYHnKQJ-sw0hgvrhrzA/zh-cn_image_0000002798154470.png?HW-CC-KV=V1&HW-CC-Date=20261201T092409Z&HW-CC-Expire=31536000000&HW-CC-Sign=00BB5D27AD5D1F81AD961DDE36B94DAE97AAFE0DCC7AB7CC8CD1370C75E5A9BA)
 
 ## API组合使用关系说明
 
@@ -167,8 +167,8 @@ struct Index {
 
 **人脸认证图例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/lQML4Qx1TqaHm0it5flUSg/zh-cn_image_0000002821759751.png?HW-CC-KV=V1&HW-CC-Date=20261121T011509Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F0A8EB6F8DDCAF7E895484B33B76022A1BA397BE6AB41C662B604BCE56523DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/_tkaUOJoSfGenaQOF4c0Qg/zh-cn_image_0000002797994538.png?HW-CC-KV=V1&HW-CC-Date=20261201T092409Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD0CBCDD934342696C0FB85EB55E74C9F014486C877571550CF1F58B54ED2DAF)
 
 **指纹认证图例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ldOy2Kn1TGGGgt7fN62VFA/zh-cn_image_0000002793039820.png?HW-CC-KV=V1&HW-CC-Date=20261121T011509Z&HW-CC-Expire=31536000000&HW-CC-Sign=C17DEF16B429AC6B6EFBF185405A1F1E997E9D00D8F7DD18339507C6E3D4D08D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/hy6pJAKqRuq8i-ZZ4f48SQ/zh-cn_image_0000002826634409.png?HW-CC-KV=V1&HW-CC-Date=20261201T092409Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EA008D1DFC82B9083E3F082DDA9EA81CC9B6C219A511789AEAD93DF963FA710)

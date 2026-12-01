@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-popup-a
 title: 不依赖UI组件的全局菜单 (openMenu)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 菜单 > 不依赖UI组件的全局菜单 (openMenu)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:07+08:00
+scraped_at: 2026-12-01T17:19:17+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:29ac8604405710e4ffd91d255d9fccf056942afc5111e54468a127fd58633bf3
+content_hash: sha256:b4ad18c2b3aa10f9499499fcf6b52f797c26e219c6f7129c3b145b01cbc551ea
 ---
 
 [菜单控制 (Menu)](arkts-popup-and-menu-components-menu.md)在使用时依赖绑定UI组件，否则无法使用。从API version 18开始，可以通过使用全局接口[openMenu](../harmonyos-references/arkts-apis-uicontext-promptaction.md#openmenu18)的方式，在无UI组件的场景下直接或封装使用，例如在事件回调中使用或封装后对外提供能力。
@@ -27,7 +27,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/DcNtZp5mTQ-aMLSfYP-zqQ/zh-cn_image_0000002792876780.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=E412BCE696C77ACAE206F96818C7E6BFB8EB01D32EC2CE78189C2558056C12B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/1iPca89wRJuzenYSR76ctQ/zh-cn_image_0000002826511399.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFF0037FDE19D637EE0661E14A0D2B70B69D43A6A316B2A8A814AFDFC9ECF107)
 
 ### 创建ComponentContent
 
@@ -167,7 +167,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/yGKkEgMsS8imJ6oBLbFb7Q/zh-cn_image_0000002792876780.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=938701A2D722F16F79F388DF7700B9A1CE664FEAE52FEC35BAC7054CC3595C82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/y39NVqGXSOC40rCEtj8S6g/zh-cn_image_0000002826511399.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=416F4352D570FA053B533A0FE8D0F0EB3F32F6CEA74A797C734CF8A2A5705F8A)
 
 ## 关闭菜单
 
@@ -184,7 +184,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/wlWMDiY4TiCW9vIzTTMFGw/zh-cn_image_0000002792876780.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=A433EDB68B157059494385A897E00F580941AF608402A712B2CDDDE69B15B60B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/GM6NOmJiSY2gMbqrs3mA1A/zh-cn_image_0000002826511399.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=D505AA490DC11E33E8E60CD6F8A2B81A03D64F3732140D71F3C1C847E2EB2B74)
 
 **说明** 
 

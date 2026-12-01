@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-musi
 title: 多设备音乐界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备音乐界面
 category: best-practices
-scraped_at: 2026-11-24T12:47:47+08:00
+scraped_at: 2026-12-01T17:27:02+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:1d429c042f5345c0da1724a63ea432caad70cb4d264dda51e7cfa8c0798ebc24
+content_hash: sha256:5c9da71f156c1745e0ddd78a201bcd94f5dcac7df6ae63b32162d8a9a4eb3022
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:1d429c042f5345c0da1724a63ea432caad70cb4d264dda51e7cfa8c0798
 
 应用的UX设计可参考[音乐听书](../design-guides/responsive-design-examples1-0000001957369849.md#section12973333171715)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/oStt1vOXRiGauy_CTCbbDw/zh-cn_image_0000002622170035.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A631A90CDCF335718893F6152ECAB760A3847FEE6E0C5635B0D0680944243FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/N3Etusf7QjKEddaRLkg0tA/zh-cn_image_0000002622170035.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=56E1570BDB50237C6E2B2BA7D1BD6419932976384DF7CAF647A9FE60056E307E "点击放大")
 
 ## 工程管理
 
@@ -219,7 +219,7 @@ content_hash: sha256:1d429c042f5345c0da1724a63ea432caad70cb4d264dda51e7cfa8c0798
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/fngowNAMTbiocJfeRxDyTA/zh-cn_image_0000002622249901.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB868916BF315D55F15BED3527F36039D5A3B4486E7C90DEAE9145BFAD8F7F3D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/HqvOr7RLTkmf3GEmxAv5Rg/zh-cn_image_0000002622249901.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9DA1460E3E6F4F74D320F67C65D54F8C3D2D6FD58C7F2784F561C196F430C3E "点击放大")
 
 **界面开发**
 
@@ -241,7 +241,7 @@ content_hash: sha256:1d429c042f5345c0da1724a63ea432caad70cb4d264dda51e7cfa8c0798
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Y6Dr6z3sRcuHEqPwgJbcPg/zh-cn_image_0000002622170043.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D594525C6AB70FB1BBBA1DB4D184457CD4E4EBDCF61E35BA979EE05534C0860B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/uBGy849IQ2KYI-1x1odjBg/zh-cn_image_0000002622170043.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=53B9EEE5066A83E322902C23D662AADB0A71AE4570E0BA3423461DB0B17B4329 "点击放大")
 
 **界面开发**
 
@@ -270,7 +270,7 @@ content_hash: sha256:1d429c042f5345c0da1724a63ea432caad70cb4d264dda51e7cfa8c0798
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/wwosekjLRgepTSSWsRXReQ/zh-cn_image_0000002591610438.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A02002F1273AF28B72A5FDF3A0CEBF9096DA681EC971F8A687EB165D85BBDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jUEd13vPRmG7QLpoHA_dVg/zh-cn_image_0000002591610438.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6F1C10AC72E1351FEEEC274B1B54818A18AAD71A5F69270A773571BB84FF78 "点击放大")
 
 **界面开发**
 
@@ -289,7 +289,7 @@ content_hash: sha256:1d429c042f5345c0da1724a63ea432caad70cb4d264dda51e7cfa8c0798
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ngr9R2l4Rp6FEFLIf-bz7Q/zh-cn_image_0000002591770364.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=085EFEDA9139AFC5E57609CE04F639AF84687C71EFBFF73F1AFC5962DA651107 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/6KgOCW6ITVS7bi0sssoLeg/zh-cn_image_0000002591770364.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=7395F89A40F94DC093541A7615F637BF72EBA8AA7821D40E067C3A229A659E99 "点击放大")
 
 **界面开发**
 
@@ -313,7 +313,7 @@ content_hash: sha256:1d429c042f5345c0da1724a63ea432caad70cb4d264dda51e7cfa8c0798
 
 穿戴首页通过[ArcSwiper](../harmonyos-references/ts-container-arcswiper.md)实现首页与歌单列表的横向切换，并在首页显示当前播放的音乐以方便用户操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/sEuARNCdQG2MCss3hskimg/zh-cn_image_0000002622249905.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB3C8EBE29E2AB482292AD72C7F6F8CA4C37252C7B0B61FF55E104949E910AC7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/iju4ujWbSUigmfcmdar6hQ/zh-cn_image_0000002622249905.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13B868DE1A2651F6BA2D52C24A80FB954BD6701A3AF26B0500F3129CA06FAC2 "点击放大")
 
 实现方案如下表：
 
@@ -328,7 +328,7 @@ content_hash: sha256:1d429c042f5345c0da1724a63ea432caad70cb4d264dda51e7cfa8c0798
 
 穿戴列表页主要展示歌曲列表内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/50liqxpUQtGb6efOxv3xZw/zh-cn_image_0000002622170045.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A67E9E77E0BF4DF454A3F34237A253442A7D43B7D3DB4310677C725BAD4628E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/1GHLuESoSCmsRcoclDfapA/zh-cn_image_0000002622170045.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F44293528D6885A4B111C2CAA1943157FFB834BBEF3573F26B35E12B889947 "点击放大")
 
 实现方案如下表：
 
@@ -341,7 +341,7 @@ content_hash: sha256:1d429c042f5345c0da1724a63ea432caad70cb4d264dda51e7cfa8c0798
 
 穿戴播放页划分为三个区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/LyhB321qSKWoB3tu3QMrjQ/zh-cn_image_0000002591610440.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=82930D3078E68158CCC1E1171E1B19E008734B9271F562C4BA4859018B58AF99 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/2bAxEgSSSJ-kawFxENCq1A/zh-cn_image_0000002591610440.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A4C03C4D6BA9F85DECB68039A87EA8E8A3CC8C7EA88ED4DD6281319A43E1E39 "点击放大")
 
 实现方案如下表：
 

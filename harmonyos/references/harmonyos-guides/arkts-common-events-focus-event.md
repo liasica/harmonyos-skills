@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 支持焦点处理
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 支持焦点处理
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:10+08:00
+scraped_at: 2026-12-01T17:19:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d0d86a7a3179b07d8a36448768d13c65750d47e763ece664f845591f1a168788
+content_hash: sha256:8022408a94f318773d196d729a11284424429f67d048d9a4e38a784f73181ea4
 ---
 
 ## 基础概念与规范
@@ -62,11 +62,11 @@ export struct FocusActiveExample {
 
 按下Tab键，焦点激活态显示。点击鼠标退出焦点激活态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/jvuj5JanQhWdkRA9MuWXIg/zh-cn_image_0000002793036820.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4542E2045B418EDA6DEB8457F56A3E55E2D4849C33395ED2AF3589C878FA2793)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/i_p3S94HQzuVNUPjlho_Og/zh-cn_image_0000002826631413.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=032B2572F8EDE17E03D47EE3D5447D1DE857D4A1FCAD4D868A72F79B23460C77)
 
 调用[activate](../harmonyos-references/arkts-apis-uicontext-focuscontroller.md#activate14)接口进入和退出焦点激活态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Kbr_tbOtSKqThjqcojrEig/zh-cn_image_0000002792876850.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=829116F43728155CAAF75803FC73B4E4E855928DD3857C4F65D8C880E73C5363)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/iC5h5ZhqRiurTviQJkWh-Q/zh-cn_image_0000002826511469.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=1029A6F2AD8324E5896672DC2870D5F153AE7A6259FD20D301F5704CC52CB895)
 
 示例操作步骤：
 
@@ -196,7 +196,7 @@ export struct FocusTransferExample {
 
 运行后点击Button1，请求焦点给Row组件，Row组件的第一个可获焦子节点Button2获焦。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/H2y20eEWTRCADqgbO_reIA/zh-cn_image_0000002821836755.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A58863713E377F868A9DED0ED8DB40313524799C58E04926C8D0587B6622C52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/K74Mps2SRzCboRJGOiM9Zw/zh-cn_image_0000002798151474.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=E257EE51CDDEFD9B0F364BC94F4965B73A80A1D960AEB077D9747A5C9C26BAF8)
 
 ### 走焦规范
 
@@ -298,15 +298,15 @@ export struct FocusLinerExample {
 
 Tab键走焦：按照子节点的挂载顺序循环走焦。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/QAKVLTDSTMClXqGPImzFzA/zh-cn_image_0000002821756757.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FDE4EBC48BF30C7483FFDDF00EB38A7911680E0A21C6A59A4A398EDD8DDBB26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/C8C-jneSTJiGtI6ctuUR9A/zh-cn_image_0000002797991544.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5D5051599D756AE07445EC564AD46EC59D7A95F87B0C57042AD5EA30EBEC89D)
 
 方向键上下走焦：纵向的Column容器中，可以使用上下键走焦，无法使用左右键走焦。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Nls89VViSSWSo9l6V5JpSg/zh-cn_image_0000002793036822.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC666B98DC33FC9FD9991DA9D96F7AFC88793C26E9F460273B77B1E9AB13B5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/KUEDRdMLSP2bqe9EzCWbkQ/zh-cn_image_0000002826631415.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D19A86E99D0E7B1455CBDD66DBE16EB2CA9C8FFCD139B104285B2C0C9F8F4530)
 
 横向的Row容器中，可以使用左右键走焦，无法使用上下键走焦。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ntPtaEIpSYeggxHOFtt0_w/zh-cn_image_0000002792876852.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=8103A63BE5D0AD65567A6DD016B46DD92DBB8B10ED5895E686408D6104AD654E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/tnLDRRVMRIKEpWbNk8_ZPQ/zh-cn_image_0000002826511473.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A29B3D8F3FACFCD20B322BCAB9B35EB632230927DFE163ACA5B17358E5A9ABD)
 
 **投影走焦算法**
 
@@ -350,7 +350,7 @@ export struct ProjectAreaFocusExample {
 
 Flex多行组件布局，组件大小一致，走焦正常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/CVLMhfzKTpOMVE-STP3cvQ/zh-cn_image_0000002821836757.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=822C54CD41D3033D6A3C134015ADA360676049649ABA15EBE7BF1A8C14FF0BAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/wtUflL0LSJmDxirmW9_Mww/zh-cn_image_0000002798151476.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC7ACA9CF265206223E5D8058C69AABE874ED1C36DA90805FE840A8E69B0E54)
 
 ```typescript
 @Entry
@@ -381,7 +381,7 @@ export struct ProjectAreaFocusFlexExample {
 
 Flex多行组件布局，组件大小不一且有纵向的交叠关系，无法Tab键走焦至下方4、5按钮组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/20hpPqPUQxaPPP4h8IOiqQ/zh-cn_image_0000002821756759.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=1700D409EC848A1B30B4A0073D3126A92F6C36CE71137FB9BCD60EB00B76A068)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/5C-WFrAGQ5aGnZDKr0pO5g/zh-cn_image_0000002797991546.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0380F9A1B0872813369984DF733AB7DF0C0B95E5B50A364E0419941683C127F)
 
 **自定义走焦算法**
 
@@ -463,7 +463,7 @@ export struct OnFocusBlur {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/9ROdOHSTQju2jMzMaKevHg/zh-cn_image_0000002793036824.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E0D1B6E4FE60AFDC5E8924B5D7D9D54ABC6BA4AB0889282D463F9F903739C80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/oCQ8LcNkTfWJgYHBMT9ZFw/zh-cn_image_0000002826631417.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AFC4842F2D5ACB0815F79C888248D6708C32B7E43A94A69C2C2B3BE27102BA6)
 
 上述示例包含以下3步：
 
@@ -685,7 +685,7 @@ export struct FocusableExample {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/jAzrJuFFQHKwsNY4Yphp2w/zh-cn_image_0000002792876854.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=E82108472351391FDA2454FE80F92E2968990ACEC6993DD8766F18513E336202)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/7EkFAGnFTH6bfjN37xl1nA/zh-cn_image_0000002826511475.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D88C6B65F8F81839892821F59443DE092AFCA436565DA9332AA7B046493D7352)
 
 上述示例包含以下3步：
 
@@ -751,7 +751,7 @@ export struct ScopeFocusExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/7X7RmOnvTiCahhP0IoSwBA/zh-cn_image_0000002821836759.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA055B3D3183C979DE292F96A175E7ECA5915F8813BA2D7C6A75542213535DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/auq3Cv6HRvGPe7fGGMoLog/zh-cn_image_0000002798151478.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F5CC305537379A62776FB8D826920D644C9FC326BF570D2C8B37991A65E220A)
 
 上述示例包含以下2步：
 
@@ -794,7 +794,7 @@ export struct TabStopExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Hi7Wc72gTDaK6mXrKBOwOg/zh-cn_image_0000002821756763.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9AF43BAA8960389970E3DF6285E58D7C0B60A97FD26702B55F9F87543B9D3B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/gqhEAOO1TvCKeGg8ijYgLA/zh-cn_image_0000002797991548.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F3B219936930C3C48EF5348199C41E86A37B3617E4934EEB9C5268A01F1D22)
 
 上述示例包含以下2步：
 
@@ -873,7 +873,7 @@ export struct DefaultFocus {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Zxm9qenwTNaSyVZnLL8ruA/zh-cn_image_0000002793036826.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D41BDD57A4E022CDDB508F3A006D738E09AE10826D69CDAC5D591EF281DDD25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ng5PJBasSP-AF5ClHzVyGw/zh-cn_image_0000002826631419.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEEB2F3D483435ABF93D237A542C2402BDB38C140EBD761DCEC19C65EDCBBB3C)
 
 上述示例包含以下2步：
 
@@ -968,7 +968,7 @@ export struct RequestFocusExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/C7pzhpS1SMOuW-OCtlySGw/zh-cn_image_0000002792876856.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C32B5DE311A331AE7907A06301F94AFBE17B6E5381AF9A26D92BBE91A2139987)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/cFouRK7AQR6wL3nVl4O4rA/zh-cn_image_0000002826511477.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBCFDC6615B9ABAD2E01A7E5BD8E5014B664FC29158C2620BD3B4F509F016779)
 
 上述示例包含以下2步：
 
@@ -1085,7 +1085,7 @@ export struct RequestFocusExample {
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/dp8BkhxURUG6z6s0eH9P3Q/zh-cn_image_0000002821836761.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=234F8CE31A1C333F0B4E2695B09D32A2B95BC887EF54673B39A7B59FE6D3DAEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/LigbWX0GTvScKkogd76lrQ/zh-cn_image_0000002798151480.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EFBA11E506E0FA3B53DA18B021B9B239AFBA58DEB8741398503B21ED8EE601F)
 
 上述示例包含以下3步：
 
@@ -1153,11 +1153,11 @@ export struct NextFocusExample {
 
 Tab键走焦：未配置nextFocus时，Tab键走焦顺序为A->B->C->D->E->F。配置nextFocus之后，Tab键走焦顺序为A->F->B->C->D->E->A。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/v9r12rAFTou769LfhkvUZg/zh-cn_image_0000002821756765.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A175D6C7D1FC151B08B0F7FCD2D37B156C16D658C996D1F6BCBBE0946C049D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/MlPg6GKaRQiePVSYdyq6Ng/zh-cn_image_0000002797991550.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BED96D16D3BAF7BC73991C13811E3A515D265C99379965B5426DF813FFF7380)
 
 方向键走焦（以方向下键为例）：未配置nextFocus时，按下Tab键激活焦点态之后，按方向下键走焦顺序为A->D->E->F。配置nextFocus之后，按下Tab键激活焦点态之后，按方向下键走焦顺序为A->B->C->D->E->F->A。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/bu8Ib2rkQ5Su2xOhNGHqNQ/zh-cn_image_0000002793036828.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF4814C1F9590E412886A673E89740820B4542AA6FA2FA93A06DBA67D62E70C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/P6tzzslcRdCuc-R-GJ3IfA/zh-cn_image_0000002826631421.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D03CF82DB4DECFCCE04B73B24B0911DD5040797D6F253C155191FE51541EDD02)
 
 ### tabIndex自定义走焦
 
@@ -1209,7 +1209,7 @@ export struct TabIndexExample {
 
 Tab键走焦：只在配置TabIndex的节点间循环走焦。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qqmn1DrORie8Lt0oZh7O9w/zh-cn_image_0000002792876858.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E80B9AF804A3FD3606FA4FE98FF83A44AD4733B7238196A1C3EB7BDC34431EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0Ic6rz0cQ8SWCL98nuOoHw/zh-cn_image_0000002826511479.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B61859B6DF2A57A0BB48B2E79CE589BFC2AC238A0296C95D085375E147ADAB)
 
 tabIndex配置在容器上时，如果容器中的所有组件都没有获焦过，则走到第一个可获焦组件上，否则会走到上次获焦的节点。
 
@@ -1243,7 +1243,7 @@ export struct TabIndexFocusExample {
 
 Tab键走焦：tabIndex配置在容器上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/z4X3Y796Q2Wnn6npafyZDw/zh-cn_image_0000002821836763.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8747513EA1C20DBEF77A36C6CB2A13292DA3885FC77EAE23C423E3EAFE2D2F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/x9jPh7T9TBycByeE7DiPvQ/zh-cn_image_0000002798151482.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A9FF99257E5805AB0BD08294DD09A5DE96A26A67E15A78307AD0BB809BA8376)
 
 上述示例包含以下3步：
 
@@ -1397,7 +1397,7 @@ export struct FocusScopePriority {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/MZOHPyjNQ6WaXr9BQmkCRw/zh-cn_image_0000002821756767.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4490E74D99AA2D04863D249E6EAFC6FCBC44804C72BEB693F21D079B71B7F4EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/SBmnsssKTBGFp0HVTzGZgg/zh-cn_image_0000002797991552.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A4052DEC4D25D31BC1312D7F076EEBEDA6205FB8D61168C0F12736A24CD9A92)
 
 上述示例包含以下2步：
 
@@ -1468,7 +1468,7 @@ export struct FocusScopeIdExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/JTakq9rmRK-kdnlNacnJ4g/zh-cn_image_0000002793036830.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F41794065E341BE6D9E1A57D428E0032978AE18FD6F0D8298FD5FE545E53E7B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/J6f7ZHs1S_-KYA0OOSHOuA/zh-cn_image_0000002826631423.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=505D9FE17EE168871CA9A77F25E81DD052D667FDE95450BB785B3FF133306BC3)
 
 上述示例包含以下3步：
 
@@ -1518,7 +1518,7 @@ export struct FocusOnclickExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/n0m8U4vXSFmRq81dUO5WVw/zh-cn_image_0000002792876860.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=40F7DA4FBECD94EB044A9ADE1FEE96DC53C25B7AE805E3531DD5B93382054B3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/nv18v1xlRfi17CfNRt9YiA/zh-cn_image_0000002826511481.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B807286A5178A4C5DD8F3D944DEA362606DF507D899D2AE9338E455C2F372EB)
 
 ## 组件获焦能力说明
 

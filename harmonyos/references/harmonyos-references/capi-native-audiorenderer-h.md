@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audiorenderer.h
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 头文件 > native_audiorenderer.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:15:53+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:bbab7ca7cdc87b90faa6d1888d57706eb819a3d280746f437d8332a5e60ef6cb
+scraped_at: 2026-12-01T17:25:10+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6808690981c306045b31dc219a5956366eeb9c60100db61d1534d3aa70602d84
 ---
 
 ## 概述
@@ -1090,6 +1090,10 @@ typedef int32_t (*OH_AudioRenderer_OnWriteDataCallbackAdvanced)(OH_AudioRenderer
 | 类型 | 说明 |
 | --- | --- |
 | int32\_t | 应用实际填充有效音频数据的长度。返回值必须在[0, audioDataSize]范围内。  如果返回值小于0，系统将调整为0。 并且，如果返回值大于audioDataSize，系统将其调整到audioDataSize。  注意返回值必须是单个采样点大小的整数倍。  比如，双声道S16格式的音频数据，必须是4(2 \* 16 / 8)的整数倍。  否则，可能造成播放杂音。 |
+
+**参考：**
+
+[OH\_AudioRenderer\_OnWriteDataCallback()](capi-native-audiostream-base-h.md#oh_audiorenderer_onwritedatacallback)
 
 ### OH\_AudioRenderer\_GetLatency()
 

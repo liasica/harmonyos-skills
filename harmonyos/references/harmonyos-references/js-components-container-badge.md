@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: badge
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > badge
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:21+08:00
+scraped_at: 2026-12-01T17:22:59+08:00
 doc_updated_at: 2026-09-01
-content_hash: sha256:3852dbfd7b541ba4af68f9d9dff864b3dfcfc05da582709c72aeb4315b5813b2
+content_hash: sha256:d16f1acf3f35f899a7582a895855afa81b65b3943a45c142f10a3e76d93d4296
 ---
 
 **说明** 
@@ -111,4 +111,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/8VYT36YnRX6rmxIdbuGVEA/zh-cn_image_0000002821839385.png?HW-CC-KV=V1&HW-CC-Date=20261121T011420Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C6B141148E038F9C98BDB0810E3517A3457AF57B364F259E48CE39AEF78A339)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/vEHNCTQ-SXWiuiHaDGvchg/zh-cn_image_0000002798154102.png?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E3DAFB603E3E5B58F4E52D9798BE8E8CE01D688B74606408E12FED32298DEA)

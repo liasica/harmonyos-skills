@@ -3,10 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-archit
 title: Crypto Architecture Kit术语
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > Crypto Architecture Kit术语
 category: harmonyos-guides
-scraped_at: 2026-10-11T07:21:28+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:e1d35f870e4f6096e1acef3e06cfcc8995f3b1b575ac18b1d0ddf801bddc4473
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:593098a9861e24e4406531f4efb48777f46e9d480160df447068c9ef04bd381b
 ---
+
+## 数字
+
+### 3DES Triple Data Encryption Algorithm；三重数据加密算法
+
+也称3DESede或TripleDES，使用3个64位的密钥对数据进行加密-解密-加密（相当于对每个数据块执行三次DES），密钥长度更长、安全性高于DES，但处理速度不如DES。不安全的算法，不建议使用。
 
 ## A
 
@@ -222,12 +228,6 @@ SHA系列摘要算法的第三代，包括SHA3-256、SHA3-384、SHA3-512等，�
 
 加解密双方使用同一个密钥完成数据加密、解密的密钥体制，即发送方用某密钥及算法将明文加密为密文，接收方用同一密钥及相同算法的逆运算解密还原明文。
 
-## T
-
-### 3DES Triple Data Encryption Algorithm；三重数据加密算法
-
-也称3DESede或TripleDES，使用3个64位的密钥对数据进行加密-解密-加密（相当于对每个数据块执行三次DES），密钥长度更长、安全性高于DES，但处理速度不如DES。不安全的算法，不建议使用。
-
 ## X
 
 ### X25519；椭圆曲线密钥交换算法
@@ -236,4 +236,4 @@ SHA系列摘要算法的第三代，包括SHA3-256、SHA3-384、SHA3-512等，�
 
 ### X963KDF；基于X9.63标准的密钥派生函数
 
-一种基于X9.63标准的密钥派生函数，通常与椭圆曲线结合使用，用于从原始密钥材料和共享信息派生指定长度的密钥。
+一种基于ANSI X9.63的密钥派生函数，通常与椭圆曲线结合使用，用于从原始密钥材料和共享信息派生指定长度的密钥。

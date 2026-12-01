@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 图片边框设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 布局与边框 > 图片边框设置
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:02+08:00
+scraped_at: 2026-12-01T17:22:31+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:89119560c039ff5e68c52a0677889b1b2d39246e83581dbf53467105bba2ade2
+content_hash: sha256:ce65d12e1f6838ceb45246ebf2a66501500d082b74a3cccf1a0fc4364a8079ef
 ---
 
 设置组件的图片边框样式。
@@ -121,7 +121,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/h4-NW5xGShm-oOUmCAlqGg/zh-cn_image_0000002821758621.png?HW-CC-KV=V1&HW-CC-Date=20261121T011250Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D1747E2E6B343C2B444499342453D5E9F9C859F6BD1DC61887690EFCAA2E10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/kVr3SkpmThSDWhqYHgQJvQ/zh-cn_image_0000002797993424.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=710807BC5E84371945F5CCFC9B0912CD68408D9293121A705FA48171ACA95885)
 
 ### 示例2（动态调整属性值）
 
@@ -221,7 +221,7 @@ struct BorderImage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/bloGmV88RFGGLgQIxxnlww/zh-cn_image_0000002793038684.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011250Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C6AE2B9D604F1905EE1EB4B92B2120F1692BA8BBA629EC5FC65E145862830C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/J5zUzHUhT86dFHAcRCuzPg/zh-cn_image_0000002826633295.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=57483825178DDF31AC1F1C9A795AE3AC36B75A01D9984263F617628E4BC29905)
 
 ### 示例3（使用LocalizedEdgeWidths类型值）
 
@@ -381,4 +381,4 @@ struct BorderImage {
 
 显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/4kgY7Ot6TFS0NubZSAkxcQ/zh-cn_image_0000002792878714.png?HW-CC-KV=V1&HW-CC-Date=20261121T011250Z&HW-CC-Expire=31536000000&HW-CC-Sign=417F6691B79416B987467228AA3EF9D8BB59112E4131F6DECE0C74CDBD33195D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/AiA6H8nsQryXcvWhwgaoZQ/zh-cn_image_0000002826513355.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C58B0915E14BAFE902AF5B2B46192280B5385646D32370254351EF9B1FD4118)

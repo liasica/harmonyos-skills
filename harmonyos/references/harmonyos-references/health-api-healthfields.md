@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: healthFields (运动健康数据字段)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > 运动健康数据类型常量及模型定义 > healthFields (运动健康数据字段)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3caef77b12c4928c0438c87fd7c4ea5ffeb972d4080be09a3a77a66e73b25972
+scraped_at: 2026-12-01T17:26:17+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3121ea65d46fe0117119ee2c75c0e1cf9d6aa635d5c2fb10d073af7fadb497fb
 ---
 
 本模块提供运动健康数据字段列表。
@@ -2285,7 +2285,7 @@ type WaterTemperatureSummary = Omit<QuantitySummary, 'avg'>
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| trainingLoad | number | 是 | 有氧训练负荷和有氧训练负荷的总和。 |
+| trainingLoad | number | 是 | 有氧训练负荷和无氧训练负荷的总和。 |
 | aerobic | number | 是 | 有氧训练负荷。 |
 | anaerobic | number | 是 | 无氧训练负荷。 |
 
@@ -2851,7 +2851,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 
 type AnalogPowerSummary = Omit<QuantitySummary, 'max' | 'min'>
 
-模拟功率统计数据字段列表，继承自统计基类数据字段列表中min以外字段。
+模拟功率统计数据字段列表，继承自统计基类数据字段列表中max和min以外字段。
 
 **系统能力：** SystemCapability.Health.HealthStore
 

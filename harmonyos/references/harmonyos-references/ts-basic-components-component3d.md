@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Component3D
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 渲染绘制 > Component3D
 category: harmonyos-references
-scraped_at: 2026-09-21T06:20:59+08:00
-doc_updated_at: 2026-09-20
-content_hash: sha256:f2a44b452a90f0b1249c9b2c828ad86eb0e5fadad88a046364ecb61c05a3106d
+scraped_at: 2026-12-01T17:22:50+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9ef2935d471efa1e875ca3ee2983d37087a56f8fffba4a9cb705d28c421f2002
 ---
 
 3D渲染组件，用于将ArkGraphics 3D场景或glTF（.gltf文件和.glb文件）模型渲染到ArkUI界面中，支持自定义场景模式与自动场景模式，并提供自定义渲染管线能力。
@@ -42,7 +42,7 @@ Component3D组件配置选项。
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| scene | [ResourceStr](ts-types.md#resourcestr) | [Scene](ts-basic-components-component3d.md#scene12) | 否 | 是 | 3D模型资源文件或场景对象，默认值为undefined。  当传入glTF（.gltf文件和.glb文件）模型时，组件以自动场景模式运行，框架会自动创建基础相机、光源和默认手势交互（旋转、缩放），其相关参数由框架内部管理，不支持外部修改，开发者仅可通过Component3D的属性对展示效果进行配置。  当传入Scene对象时，组件以自定义场景模式运行，相机、光源及交互由开发者通过ArkGraphics 3D API自行创建和管理。  当不填写此参数时，组件仅作为自定义渲染管线（shader/customRender）的输出容器使用。  **说明：**  自定义场景模式下未内置相机控制器，因此不会自动响应拖拽或缩放手势；如需交互，请开发者接入手势并更新相机的位置与旋转。 |
+| scene | [ResourceStr](ts-types.md#resourcestr) | [Scene](ts-basic-components-component3d.md#scene) | 否 | 是 | 3D模型资源文件或场景对象，默认值为undefined。  当传入glTF（.gltf文件和.glb文件）模型时，组件以自动场景模式运行，框架会自动创建基础相机、光源和默认手势交互（旋转、缩放），其相关参数由框架内部管理，不支持外部修改，开发者仅可通过Component3D的属性对展示效果进行配置。  当传入Scene对象时，组件以自定义场景模式运行，相机、光源及交互由开发者通过ArkGraphics 3D API自行创建和管理。  当不填写此参数时，组件仅作为自定义渲染管线（shader/customRender）的输出容器使用。  **说明：**  自定义场景模式下未内置相机控制器，因此不会自动响应拖拽或缩放手势；如需交互，请开发者接入手势并更新相机的位置与旋转。 |
 | modelType | [ModelType](ts-basic-components-component3d.md#modeltype枚举说明) | 否 | 是 | 3D场景显示合成方式。  默认值：ModelType.SURFACE  **说明：**  设置为ModelType.TEXTURE时通过GPU合成显示。  设置为ModelType.SURFACE时通过专有硬件合成显示。  一般开发者可以使用默认值而无需关心此项设置。 |
 
 ## ModelType枚举说明
@@ -58,7 +58,7 @@ Component3D组件配置选项。
 | TEXTURE | 0 | 使用GPU合成显示3D场景。 |
 | SURFACE | 1 | 使用专有硬件显示3D场景。 |
 
-## Scene12+
+## Scene
 
 type Scene = import('../api/@ohos.graphics.scene').Scene
 
@@ -163,7 +163,7 @@ renderWidth(value: Dimension)
 
 设置3D渲染分辨率的宽度。渲染分辨率的宽高可以不同于控件的宽高，若渲染分辨率与控件分辨率宽高不一致时会上采样或下采样到控件宽高。
 
-不调用此属性时默认渲染分辨率。
+若不调用此属性，则使用默认渲染分辨率。
 
 渲染分辨率在控件创建后不支持动态修改。
 
@@ -183,7 +183,7 @@ renderHeight(value: Dimension)
 
 设置3D渲染分辨率的高度。渲染分辨率的宽高可以不同于控件的宽高，若渲染分辨率与控件分辨率宽高不一致时会上采样或下采样到控件宽高。
 
-不调用此属性时默认渲染分辨率。
+若不调用此属性，则使用默认渲染分辨率。
 
 渲染分辨率在控件创建后不支持动态修改。
 

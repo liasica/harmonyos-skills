@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/remote-voip-c
 title: 外设VoIP通话控制
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 外设VoIP通话控制
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:95f2452d6d555a486cbbd222a55c6667fa4e27ea39eaed051dd138722eaf2675
+scraped_at: 2026-12-01T17:20:30+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c04f680649146566216bb40bb54d049e42d9f9acf0e432a94c73b06d34e1c05d
 ---
 
 ## 场景介绍
 
-从API26.0.1版本开始，新增外设VoIP通话控制。
+从API版本26.0.1开始，新增外设VoIP通话控制。
 
 用户在远端设备（如第三方穿戴设备）上控制本设备的VoIP通话，称为外设VoIP通话控制场景。在该场景中，运行在远端设备上的应用可以接听、拒接当前来电，或者挂断当前通话。由系统选择待控制的VoIP通话，优先选择第一路通话，无需应用指定callId。
 
@@ -35,7 +35,7 @@ content_hash: sha256:95f2452d6d555a486cbbd222a55c6667fa4e27ea39eaed051dd138722ea
 
 ## 接口说明
 
-外设VoIP通话控制场景的接口，由[voipCallControl](../harmonyos-references/call-voipcallcontrol.md)提供。更多接口信息详见[接口文档](../harmonyos-references/call-voipcallcontrol.md)。
+外设VoIP通话控制场景的接口，由[voipCallControl](../harmonyos-references/call-voipcallcontrol.md)提供。更多接口信息详见[voipCallControl (VoIP通话控制)](../harmonyos-references/call-voipcallcontrol.md)。
 
 | 接口名 | 描述 |
 | --- | --- |

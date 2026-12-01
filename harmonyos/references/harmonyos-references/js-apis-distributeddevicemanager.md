@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.distributedDeviceManager (设备管理)"
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > ArkTS API > @ohos.distributedDeviceManager (设备管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:36+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bcd0bf29873f4c16a8e0659f59fc12ed9f2e4fc20c13506dbbf33be0011c603e
+scraped_at: 2026-12-01T17:24:17+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b613a8fd183c471e00d061da05d4e789661cdbc18a39de62dc7d82b244b8d530
 ---
 
 本模块提供分布式设备管理能力，包括设备的发现、认证、状态监听和信息查询等功能。设备管理基于设备信任模型，通过发现周边设备并进行认证绑定来建立可信连接，已认证的可信设备可用于分布式业务。
@@ -695,7 +695,7 @@ try {
 
 bindTarget(deviceId: string, bindParam: {[key: string]: Object;} , callback: AsyncCallback<{deviceId: string;}>): void
 
-认证设备，将发现的不可信设备通过认证流程绑定为可信设备。认证过程中，系统会根据bindParam中指定的认证类型发起认证请求，认证成功后设备将加入可信设备列表，可通过getAvailableDeviceListSync查询。当不再需要与目标设备进行分布式业务时，可调用unbindTarget解除绑定。使用callback异步回调。
+认证设备，将发现的不可信设备通过认证流程绑定为可信设备（HarmonyOS产品的设备，登录相同华为账号后自动触发认证，用户无需通过此接口触发认证）。认证过程中，系统会根据bindParam中指定的认证类型发起认证请求，认证成功后设备将加入可信设备列表，可通过getAvailableDeviceListSync查询。当不再需要与目标设备进行分布式业务时，可调用unbindTarget解除绑定。使用callback异步回调。
 
 **需要权限**：ohos.permission.DISTRIBUTED\_DATASYNC
 
@@ -763,7 +763,7 @@ try {
 
 unbindTarget(deviceId: string): void
 
-解除认证设备，用于在不再需要与目标设备进行分布式业务时，解除与该设备的认证关系。与bindTarget方法配合使用，仅能解除已通过bindTarget认证绑定的可信设备。解除后设备将从可信设备列表中移除，可通过getAvailableDeviceListSync或getAvailableDeviceList查询确认。
+解除认证设备，用于在不再需要与目标设备进行分布式业务时，解除与该设备的认证关系（HarmonyOS产品的设备，退出华为账号后，与周边同账号设备的可信关系自动解除，用户无需通过此接口触发同账号设备的可信关系解除认证）。与bindTarget方法配合使用，仅能解除已通过bindTarget认证绑定的可信设备。解除后设备将从可信设备列表中移除，可通过getAvailableDeviceListSync或getAvailableDeviceList查询确认。
 
 **需要权限**：ohos.permission.DISTRIBUTED\_DATASYNC
 

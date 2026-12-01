@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsTabs (底部页签)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsTabs (底部页签)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:15:00+08:00
+scraped_at: 2026-12-01T17:23:54+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6f9d2a25d62a1afef9cfe9c7c3524b4375501dbb36eb0942a566f6c7ba7115cc
+content_hash: sha256:a680edd7070449464e8c4ae6882f8fcf044072fc354f585ce4c985817065a9b8
 ---
 
 本模块提供Tabs容器组件的分割线样式，模糊样式和页签侧边栏半屏居中对齐样式的效果。
@@ -1234,7 +1234,7 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/QlP5vL5bRNuzaqnN9CQUmA/zh-cn_image_0000002821839745.png?HW-CC-KV=V1&HW-CC-Date=20261121T011459Z&HW-CC-Expire=31536000000&HW-CC-Sign=45DB8F895C8239989E1346033F4EBEF63E69FE2C8922AADC0594B53CE35CE13B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/7bwfsgW9R4aAaP-Z9gcVIA/zh-cn_image_0000002798154464.png?HW-CC-KV=V1&HW-CC-Date=20261201T092352Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FC296A2848BAE1C09FF7B30B43332E1DFCA5C9608DC88ACB2A1935EFAF4CACD)
 
 ### 支持出血效果
 
@@ -1283,7 +1283,7 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pF7WdHgBTqCiLylQ0_xEjQ/zh-cn_image_0000002821759745.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011459Z&HW-CC-Expire=31536000000&HW-CC-Sign=98229E3DF4C999A40345E3122D2E308724E8EC09FDCBF8E5953903132402E4B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/vTNuQFIsQgKaWrz7MFMXzQ/zh-cn_image_0000002797994532.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092352Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E63BD162D457A60818BD15E4C9CE5AD7350E11334C11214D205AFA0AF013ACD)
 
 ### 页签半屏居中对齐布局
 
@@ -1329,7 +1329,7 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/0FFPX675QgCcioBfM0wBpg/zh-cn_image_0000002793039814.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011459Z&HW-CC-Expire=31536000000&HW-CC-Sign=5584D24162CDF6FC340870594F1B26525B0390AF33356EC0F96FF331C2BA92CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/eCsV8aVsRc2l2bv_A6yRvw/zh-cn_image_0000002826634403.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092352Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6ADB3A341229C34258AFAD5DABC6323E7D796FA244C59AC237678232BF8B563)
 
 ### 页签栏悬浮样式
 
@@ -1415,4 +1415,4 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/3US9lOxwR_W37wPwP8Q00A/zh-cn_image_0000002792879842.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011459Z&HW-CC-Expire=31536000000&HW-CC-Sign=776ED6BB841775FABF813AA9950A2F023D6FBE9813F30ABBBAC2CBE98D65E544)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/hn4247j9S7qd7ydzl8SH3g/zh-cn_image_0000002826514463.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092352Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC79688BBB4A77E17A1C2658391868A4747664A1999F6EACBE81922677605A1)

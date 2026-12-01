@@ -3,14 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-appl
 title: 申请开放能力权限指导
 breadcrumb: 指南 > 应用服务 > Location Kit（位置服务） > 开发准备 > 申请开放能力权限指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:30+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:3eefbf5e627c2b29c3fb7216e95d0e892ae6fcc997d52b200c6e3568506b3a92
+scraped_at: 2026-12-01T17:20:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c17742f5b0c5426ccb320206590aef0fb4e2707d5d3e85b42f242765889d01b1
 ---
 
 ## 开放能力申请准备
 
 请先参考[应用开发准备](application-dev-overview.md)完成基本准备工作，再继续以下开放能力准备项。
+
+本文涉及的开放能力仅面向已完成企业实名认证的开发者开放，暂不支持个人开发者申请。
+
+企业开发者需根据实际业务场景提交申请，经审核通过后方可使用相应能力。
 
 ### 室内高精度定位
 
@@ -28,18 +32,18 @@ content_hash: sha256:3eefbf5e627c2b29c3fb7216e95d0e892ae6fcc997d52b200c6e3568506
 2. 在项目列表选择项目，并在应用列表下选择需要申请室内高精度定位功能的应用。
 3. 进入“项目设置 > 开放能力管理”页面，选择能力名称为定位服务（HarmonyOS NEXT），然后点击“室内高精度定位”对应的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Gvigb5t5TuK-SAX9TiRYIQ/zh-cn_image_0000002821838011.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1399F96CD31D9A19A74C90865D85A91FA53FF67221C0BF0AECF23CDB02013F4B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/DQkVnq2XQNWSq8wdoaBd2g/zh-cn_image_0000002797992814.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D92FADFEB188C1F7A911AB00EAEAD9CAB615F67AD944F03AC1D430411D95DA0)
 4. 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用介绍、使用场景、申请用途，然后点击“提交”按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/JSXRGJleR06AagzhJa2nnA/zh-cn_image_0000002821758013.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FE7DE62726E882E196253494812CAB06E54AD4745B7BBA121017525A7D46C08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/91wUkqljQyG0qKSIwAjpnw/zh-cn_image_0000002826632681.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=F21724697F080094D4ED1F515BECC730B5C4881829B9E7F696F33D0CD7B1BA73)
 
 返回“开放能力管理”页面，原“申请”变为“申请中”，1~3个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/6QfZip8wSPaddDegrXHE0w/zh-cn_image_0000002793038076.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=60EE3ABF3B48886CB02F1852425C72A40BD41D190FEAE88A941430FC19F06AF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/qahzaOCLQ5aILS7vYeJkRA/zh-cn_image_0000002826512739.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=185CB98BF4A67A9BB438D577104464BD35281C4ADF69FA65226186DD9273328C)
 
 申请通过后，互动中心会发送通知给您，同时“申请中”会变为置灰显示的“申请”，至此，应用已成功开启室内高精度定位开放能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/vmJGSI5aS-aFnwBx5hyjzA/zh-cn_image_0000002792878106.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96988F7A6AD5DC350FC539EA5994531E2B88D0A16B92A14C63E2BE6C2A73C6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/RIloP02yQC6EHxA-we4CFg/zh-cn_image_0000002798152744.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACB9E2190E96E96C75FBD288DE2B6B3E5F92175816BB9F1238F5A0657204DB3)
 
 ### 位置语义
 
@@ -51,18 +55,18 @@ content_hash: sha256:3eefbf5e627c2b29c3fb7216e95d0e892ae6fcc997d52b200c6e3568506
 2. 在项目列表选择项目，并在应用列表下选择需要申请位置语义功能的应用。
 3. 进入“项目设置 > 开放能力管理”页面，选择能力名称为定位服务（HarmonyOS NEXT），然后点击“位置语义”对应的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/y6TQ9P25RU6EiHbVeVYXWw/zh-cn_image_0000002821838011.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B7F98BED034EC8CBFA306976C969ECFBF3453CE07B3513243B3D4E57FBBBFD1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Krytbdy5RCiRubZTGy1yXA/zh-cn_image_0000002797992814.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C023F5D2C7CDA1A4B35552A0AF961A82A83A4F3889C6F7F89C48A2346656BED)
 4. 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用介绍、使用场景、申请用途，然后点击“提交”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/KNL-N7uvRBmPnKHPJ7-inQ/zh-cn_image_0000002821838013.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1656D0C6914FC92B2647739512E9882C29D5FF2113ABD6823DE19C332497BE4B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-pNAKjY8Q8inthiwj2SUFw/zh-cn_image_0000002797992816.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=C64D8A52D4C6AE6C7DE43E4DB4B85636D0CD3DE0C6296A43891161133F3ECCE8)
 
    返回“开放能力管理”页面，原“申请”变为“申请中”，1~3个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/KxDQJeWsT2eLHVZJ9vCRHg/zh-cn_image_0000002821758015.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7620B8CD8448A6F1C88AFC7699C38BD1AE62DF5D45C5D9678DA02F23AB8C1F22)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/EhahdMZeTjq4ZB22iIZWMg/zh-cn_image_0000002826632683.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8D8EDBE9F8690188B5AB8B1B8548A728554D5D007708BBA7FEC020F5A33CCB1)
 
    申请通过后，互动中心会发送通知给您，同时“申请中”会变为置灰显示的“申请”，至此，应用已成功开启位置语义开放能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/MjQXBDHuT6iHrkOrXzSSRg/zh-cn_image_0000002793038078.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=394E95CCC3B1BB447D5F999232A1506A3395B421DE3022AEE0A84370E51568D2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/dNB9raHDRdSChFUNUsn0CQ/zh-cn_image_0000002826512741.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2C80AD5600ADF79182B5AA29A5AFC690CE43A5A6DEF270CB177011A32EA22F)
 
 ### 围栏后台唤醒
 
@@ -74,18 +78,18 @@ content_hash: sha256:3eefbf5e627c2b29c3fb7216e95d0e892ae6fcc997d52b200c6e3568506
 2. 在项目列表选择项目，并在应用列表下选择需要申请围栏后台唤醒功能的应用。
 3. 进入“项目设置 > 开放能力管理”页面，选择能力名称为定位服务（HarmonyOS NEXT），然后点击“围栏后台唤醒”对应的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Jls1h8jaTzig3MY7HobvsQ/zh-cn_image_0000002821838011.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E81D934BBD22A34A0131528478788C2BD52056AA7293D27AAA426F215DEFFB03)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Yi3a2wbARouFexU0gZgRNg/zh-cn_image_0000002797992814.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DA305A78F038550EC74AE2943085B3579A715070559A0A01F7D4F73F1B6382D)
 4. 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用介绍、使用场景、申请用途，然后点击“提交”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/d_sr2H0TSxy2TFZsgbNdEw/zh-cn_image_0000002792878108.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F50EFDC98F4D96295446F8BD3BB32E4F7104D88B53927AD3543BFBFB9B5338C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/UHOjpqEySsu5z_pWeULNww/zh-cn_image_0000002798152746.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D844A0C366DB8FD0A3BB8CE64757CC4DD8ABA83A94D19545BEC7D957D510997)
 
    返回“开放能力管理”页面，原“申请”变为“申请中”，1~3个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/HmwfXXQtSMWqYzQLdcu2EA/zh-cn_image_0000002821838015.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=67AB0073C432819418631EA1E06D40BB589E4BCD006FA70EFB569E8CB6D18518)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/KvmeohEERMCR0x2zVUDCMA/zh-cn_image_0000002797992818.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F01153B55A3E15C8F52C87A3CA3F61278DB00D6180137D9AA3D547DA9C47EE3)
 
    申请通过后，互动中心会发送通知给您，同时“申请中”会变为置灰显示的“申请”，至此，应用已成功开启围栏后台唤醒开放能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/zvI4rC4RR9yBFwZgp8Gupw/zh-cn_image_0000002821758017.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A72E6528C2011A41BBEFFB4231DBE7B7EC70FB350B2140B063129A03D0D6F68)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/RkrOT5N6QBeTJYTqPUDRYA/zh-cn_image_0000002826632685.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=10E46C485F3A625A530E523567ECBD5584034320FDDEE875748D8E2D57BC3A46)
 
 ### 获取蓝牙扫描信息
 
@@ -97,15 +101,15 @@ content_hash: sha256:3eefbf5e627c2b29c3fb7216e95d0e892ae6fcc997d52b200c6e3568506
 2. 在项目列表选择项目，并在应用列表下选择需要申请获取蓝牙扫描信息功能的应用。
 3. 进入“项目设置 > 开放能力管理”页面，选择能力名称为定位服务（HarmonyOS NEXT），然后点击“获取蓝牙扫描信息”对应的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/f75TZqJATnSOP3Wqv-ZDcg/zh-cn_image_0000002821838011.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E6B26C95394B2FAC82F03B10B09C1BBB287975CB8C0048E22917959AF09615)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/0dl2BpIeSuSHUhSIyDZ6ww/zh-cn_image_0000002797992814.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=90158CBA0DEE0FC9DCCCEB95F0ACF0F2FB5A641AE3632FE223F0A9383B74B01A)
 4. 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用介绍、使用场景、申请用途，然后点击“提交”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Xcltw80FQH-6-H_posfS0w/zh-cn_image_0000002793038080.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC852CEEFEA63B92AF260BFB21C4F415EF97A64843A3A29ECBAD8514A6A2598E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/3aBsSEcjRk2VR3tYxAUjQw/zh-cn_image_0000002826512743.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E7B0BFDE176D5439376ABFEA61FA4185416054AC20F840C81365763A75A61C5)
 
    返回“开放能力管理”页面，原“申请”变为“申请中”，1~3个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/_n9_WqqZS-u2hj1wNVR2pw/zh-cn_image_0000002792878110.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=85D7CA9EA1E6373736580D074B332AAC2FCA5B86BC9E8B8E5803D58321B91E97)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/2LbP9o1tSgW4xfh4YXisvA/zh-cn_image_0000002798152748.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE88ECB73B8F5B82061AB6453A1A7E0439DFB3CFAB4EE716ED48DDB763753256)
 
    申请通过后，互动中心会发送通知给您，同时“申请中”会变为置灰显示的“申请”，至此，应用已成功开启获取蓝牙扫描信息开放能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/-S3H_PK2R8CiSkPLoZeySg/zh-cn_image_0000002821838017.png?HW-CC-KV=V1&HW-CC-Date=20261121T011230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F28676CC4EC62D2DE91316E60BE641D3B948D00875761838B80D18370447EAB1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/auVKvlFNR3uWgr3IFN6PMw/zh-cn_image_0000002797992820.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0A260A99655B377FDA55D6F5CD2899D055B1FF99A9A8C10466076B741E462F)

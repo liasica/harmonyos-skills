@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: ohpm-repo encrypt_password
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 相关命令 > ohpm-repo encrypt_password
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:27+08:00
+scraped_at: 2026-12-01T17:21:04+08:00
 doc_updated_at: 2026-01-15
-content_hash: sha256:156e6bb95b8461b6c01d26c3d3f17e3fd4a248955e3153b3c3e3c699fabc8fca
+content_hash: sha256:c08434082c99b2d22713392faec0a3be9ba66e8f696446ff5e0f2998d87e6b72
 ---
 
 对键入的密码类型字符串进行加密。
@@ -39,4 +39,4 @@ ohpm-repo encrypt_password --crypto_path D:\encryptPath
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/L03_2BbTTK2RAoNx9P211A/zh-cn_image_0000002808884761.png?HW-CC-KV=V1&HW-CC-Date=20261128T023427Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE489F4D9A75D2E3B81B37F31376501CE41FBC347B19B01AEA4239F8840F9F76 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/4WKjeXl_QRu6cggg7K6PvA/zh-cn_image_0000002792863564.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D51BB98D1947CB734C77B2ACFEFA73BDE898CFF54EAAD01BF1141576F25DA3E4 "点击放大")

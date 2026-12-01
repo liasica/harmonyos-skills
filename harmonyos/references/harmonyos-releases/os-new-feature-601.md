@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/os-new-feat
 title: OS新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 6.0.1(21) > OS平台能力 > OS新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-09-02T14:58:38+08:00
-doc_updated_at: 2026-08-04
-content_hash: sha256:81ac648c2a6150092283b2fc71fae768892fd779598a38a857d241ea3004a229
+scraped_at: 2026-12-01T17:18:04+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c154dcfb0e727ed2d548556bec5cbbe22a4f4ba24773e5acc517647c3c843d70
 ---
 
 ## 6.0.1(21) Release关键特性
@@ -77,7 +77,7 @@ C API新增支持设置子进程配置信息对象的uid是否隔离。（[API�
   + 新增属性NODE\_SLIDER\_BLOCK\_LINEAR\_GRADIENT\_COLOR，用于定义Slider滑块的颜色。
   + 新增属性NODE\_SLIDER\_TRACK\_LINEAR\_GRADIENT\_COLOR，用于定义Slider滑轨的背景颜色。
   + 新增属性NODE\_SLIDER\_SELECTED\_LINEAR\_GRADIENT\_COLOR，用于定义Slider滑轨的已滑动部分颜色。
-* 新增ListItem划出菜单管理器，支持展开和收起指定ListItem的划出菜单。（[ArkTS API参考](../harmonyos-references/ts-container-listitem.md#listitemswipeactionmanager21)、[C API参考](../harmonyos-references/capi-native-type-h.md#oh_arkui_listitemswipeaction_expand)）
+* 新增ListItem划出菜单管理器，支持展开和收起指定ListItem的划出菜单。（[ArkTS API参考](../harmonyos-references/ts-container-listitem.md#listitemswipeactionmanager21)、[C API参考](../doccenter-references/api/capi-list-item-h.md#oh_arkui_listitemswipeaction_expand)）
 * 滚动组件通用接口增强生命周期回调事件，新增：
   + 滚动组件开始拖动时触发onWillStartDragging（[API参考](../harmonyos-references/ts-container-scrollable-common.md#onwillstartdragging21)）；
   + 滚动组件结束拖拽时触发onDidStopDragging（[API参考](../harmonyos-references/ts-container-scrollable-common.md#ondidstopdragging21)）；

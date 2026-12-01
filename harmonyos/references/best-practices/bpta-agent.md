@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-agent
 title: 智能体场景开发案例
 breadcrumb: 最佳实践 > AI使能 > 智能体场景开发案例
 category: best-practices
-scraped_at: 2026-11-24T12:47:50+08:00
+scraped_at: 2026-12-01T17:27:06+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:8f3d72c30955cbbfd7cda34eb7b9baafd0bde7fad2fc6a741dea39348a2bf497
+content_hash: sha256:a30d676c4e27ddeaeb30247b1278617ed69226088e047b01494c684656d3f843
 ---
 
 ## 简介
@@ -32,7 +32,7 @@ content_hash: sha256:8f3d72c30955cbbfd7cda34eb7b9baafd0bde7fad2fc6a741dea39348a2
 
 准备条件：真机调试及端插件开发需在HarmonyOS 5.1.0 Release及以上版本的设备上进行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/JWKuW0CxTjSGZzGmcObSNg/zh-cn_image_0000002358083477.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C4E659954F1DE52E06D72EC6291F2FCF4943B497694D1CDB1F9546100E64B27 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/aUwGdBcjT0aCuZRMathSlw/zh-cn_image_0000002358083477.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C4C8B9060366FC735D94CB934A712BA2CBC45F5040437A9998B9F3098519EB "点击放大")
 
 ### 模式选择
 
@@ -52,7 +52,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 不同编排模式的智能体，能力拓展部分的功能点也会有所区别。各编排模式的区别可参考开发者指导文档[快速开始](../doccenter-celia/quickstart-0000002762985731.md)，开发者可根据不同模式的区别，考虑使用场景应该适配何种编排模式的智能体，选择对应的编排模式，并设定智能体相关信息，便可创建对应模式的智能体。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/tqVk5pAGR7WpEGzoW4Bt2g/zh-cn_image_0000002490331108.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE944E705642E709883AE44095F9E50BF3D4EEF2390009408D306CDA271DC62 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/0FgcqfauRe2GB8QcuZItLQ/zh-cn_image_0000002490331108.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB0F45463757CC710018EF14D876E4FBDE95DE26270C9E5E88F9F5D30B820718 "点击放大")
 
 ### 智能体编排
 
@@ -60,9 +60,9 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 以下为LLM模式和工作流模式的编排页面：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Jp4oAqm9S2uzOKaDxeg2vw/zh-cn_image_0000002522373909.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EAE3C1DE5614DC0D1B452DE118B60629C2FAD579E51995E75FCD14DC38D113B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ZGYlGnSNT8-h27ZqKqlZzA/zh-cn_image_0000002522373909.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=18749605E448A97D789CE67FEE7014BA908E91D690928257065545735003ABAB "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/2RMaAo69T_WMi7oGi8dN5A/zh-cn_image_0000002490496464.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F465E84ADBB73C51E9C062FFC337BD68E5D0578744A3836218A360DD7324104 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/2WqjfA7uQiG9Crb9d7Hlwg/zh-cn_image_0000002490496464.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=35453B457805B1C70AF43A0ED2C080DF6107F92EC1DB25300C44DFD2EF6C41E9 "点击放大")
 
 ### 功能验证
 
@@ -109,7 +109,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 1. 调试测试：调试与预览界面可以进行交互测试，预览实际交互场景，也可点击右上角调试按钮，进入调试详情页，查看详细的调测信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/3OhDwYKbR8Wio13Wv0xafA/zh-cn_image_0000002358083481.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6FF63CA8D6F4083A5ED7F69572DD2E68CD96D435BEBED30BC606108D0F6205B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/7hstIaBTRVK5TIdOZkHAJw/zh-cn_image_0000002358083481.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ABE90D31BA02223E397E08EBD78D234499C34BF85CC1B354DD930BC475D7AFF "点击放大")
 2. 真机测试：点击调试与预览页面右上角的真机测试，可发布真机测试。真机测试前需配置白名单，开发者（团队账户需管理员权限）可通过新增组来管理真机调试用户，每个团队最多可创建100个用户组，每个用户组最多可添加100个用户。 开发者在服务发布至真机调试后，处于真机调试用户白名单中的用户可以访问到该开发测试服务，详见开发者指导文档[真机测试](../doccenter-celia/debug-and-preview-0000002762838261.md#section2389456174816)。
 
 **上架升级**
@@ -440,10 +440,10 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
       |  |  |
    3. 按照任务执行顺序连接对应节点
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/E1x_q3D8QemBtYMho3w-0Q/zh-cn_image_0000002358003581.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FD1432FB166CEDEB8243B12B76CB05812826FBFF189B2B213B137393942022C "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/D-qWEDwqRGK72MWhMwrPmQ/zh-cn_image_0000002358003581.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=66D51CFAA5E12EF102594D2EE6C11539EF31AC862A441899F680E510BC69DBC0 "点击放大")
 3. 测试上架：点击【试运行】后，进入调试页面，可自行测试整体流程（无法在小艺开放平台调试端插件适配情况，只能测试工作流整体流程）。测试无误后，点击【上架】，进入上架审核阶段，待审核通过，即可在智能体中添加插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/j46CU0eeQ_qfQekONVm-og/zh-cn_image_0000002324005016.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=834C7AE49835DEDFC01E5852FEA4F7DE03286544A913649DBE73BFF515862D33 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/85fDUuw9Sfujqu0j3Jcksw/zh-cn_image_0000002324005016.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=73BEBD735ECB1239B9728CFD023F7982D843ABCB51F6F11F175BCBEBEFEFE51D "点击放大")
 
 **工作流模式智能体编排**
 
@@ -465,7 +465,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 功能测试完成后，点击【保存】【上架】即可将智能体提交到上架审核阶段，具体流程可参考开发者指导文档[入门指南](../doccenter-celia/harmonyos-service-0000001238266717.md)。上架完成后，可在端侧小艺的智能体页面搜索查询到创建的智能体并使用。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/J8DelIV2SEmDg2kiwMsdYQ/zh-cn_image_0000002358003589.png?HW-CC-KV=V1&HW-CC-Date=20261124T044750Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0708A0F56E08BDA3C2A121B74794ABB5865048E7DB8D26123CA4A6EB378757D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/h4p_qOOsTAmAL5-DVt8YoQ/zh-cn_image_0000002358003589.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9C00627B24085F16B5B05468509EB614EF4DA094EE1D84278661C5BAC40E3C6 "点击放大")
 
 ## 总结
 

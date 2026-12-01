@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds
 title: 设置页签的图标出血样式
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 底部页签 > 设置页签的图标出血样式
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:25+08:00
+scraped_at: 2026-12-01T17:19:35+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:c9bff5200e5f4482b36352e49ed229db5fd5365b71c06d2d7a9b8fa29df1bcfa
+content_hash: sha256:e742a8c20eeac865f79e7e6c0e009e6fe4923cd9b94ca76aef4ea31655e3a3bc
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:c9bff5200e5f4482b36352e49ed229db5fd5365b71c06d2d7a9b8fa29df
 
 [HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)容器组件扩展支持出血图标样式。当应用开发者需要tabBar内的页签高度超出tabBar时，可以通过设置对应页签的属性，添加出血效果的自定义组件，图标超出容器部分最大高度为4vp。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/RuquLyp_RdCXjrAHbr0sYg/zh-cn_image_0000002793037298.png?HW-CC-KV=V1&HW-CC-Date=20261121T011125Z&HW-CC-Expire=31536000000&HW-CC-Sign=6622D147F1A3A411B1A07099CB166B72F309602064592F78BF5E6A00A88EACFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/MjqvanorR6SUNFwo0r9pTQ/zh-cn_image_0000002826631901.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E1E8BAEA1E9CDD756EEF212C399655A86287FD358D4EB20E99134B2ACD3E1B0)
 
 ## 约束条件
 

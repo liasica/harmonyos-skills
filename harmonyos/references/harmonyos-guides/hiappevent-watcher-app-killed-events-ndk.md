@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅应用终止事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用终止事件 > 订阅应用终止事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:47+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:c469ce5cc96377acc503f7d1c0cf8ba5d3cfdb702ade0ac30f303749a50800f7
+scraped_at: 2026-12-01T17:20:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f2ee5f6363cce23787cad5c45eda307b05dc8436d94c0febea541c4e9d77cd66
 ---
 
 ## 应用终止事件规格说明
@@ -87,7 +87,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    编辑工程中的“entry > src > main > cpp > napi\_init.cpp”文件，定义onReceive类型观察者相关方法，并且新增Native内存泄漏方法：
 
    ```
-   // 定义一变量，用来缓存创建的观察者的指针。
+   // 定义一个变量，用来缓存创建的观察者的指针。
    static HiAppEvent_Watcher *appKillWatcherR;
 
    static void HandleAppKillEventInfo(const struct HiAppEvent_AppEventInfo &appEventInfos)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-sync-of-
 title: 键值型数据库跨设备数据同步 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 同应用跨设备数据同步（分布式） > 键值型数据库跨设备数据同步 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:56+08:00
+scraped_at: 2026-12-01T17:19:05+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:02287ab8f47545273f9d46f2ff6a8b3ab4154bb64c7a9387a3c3b4d139604d4e
+content_hash: sha256:e83fa36483c5c7fa6035a14f75e25bd65761fbfbb00f2c015bcbbe3477081361
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:02287ab8f47545273f9d46f2ff6a8b3ab4154bb64c7a9387a3c3b4d1396
 
 单版本是指数据在本地是以单个条目为单位的方式保存，当用户修改时，直接在这个条目上进行修改。在数据端端同步后多个设备全局只保留一份数据，多个设备的相同记录（主码相同）会按时间最新保留一条记录，数据不分设备，设备之间修改相同的key会覆盖。端端同步也以此为基础，按照它在本地被写入或更改的顺序将当前最新一次修改逐条同步至远端设备，常用于联系人、天气等应用存储场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/mrcFDAraRLa3y6vB-XXusQ/zh-cn_image_0000002793036122.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011055Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3E47B759EF2A0550F8E39E18A0599D9CFFA988605A2005705E7B184FB82F8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/P7tUN8lrREG1kW-WIS_6JA/zh-cn_image_0000002826630713.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091904Z&HW-CC-Expire=31536000000&HW-CC-Sign=28A3A4C96F04FB95B2B82418101F608811F0E93C9E1318CC2EE219D7EEE79DA8)
 
 ### 多设备协同数据库
 
@@ -28,7 +28,7 @@ content_hash: sha256:02287ab8f47545273f9d46f2ff6a8b3ab4154bb64c7a9387a3c3b4d1396
 
 底层按照设备的维度管理这些数据，多设备协同数据库支持以设备的维度查询分布式数据，但是不支持修改远端设备同步过来的数据。需要分开查询各设备数据的可以使用设备协同版本数据库。常用于图库缩略图存储场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/23OcwM7nT5OzmEIOHlyGwA/zh-cn_image_0000002792876154.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011055Z&HW-CC-Expire=31536000000&HW-CC-Sign=008785A6B2A5B1A66EB2A5DE66631A7F214CB3BED89F1F8A7856724BF3BC2FC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/kDN85uzQTTarEh33iMHHqQ/zh-cn_image_0000002826510773.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091904Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E9CC71C675F1B0DE98AADDDB557B5FF7AAB23780E995BCA9F6DC9A27E98B11)
 
 ## 端端同步方式
 
@@ -48,7 +48,7 @@ content_hash: sha256:02287ab8f47545273f9d46f2ff6a8b3ab4154bb64c7a9387a3c3b4d1396
 
 ### 数据跨设备端端同步机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/T3WWDgczTNu1zlsABG2Edw/zh-cn_image_0000002821836059.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011055Z&HW-CC-Expire=31536000000&HW-CC-Sign=08DFA56829634DCAE13EBD63A225999C5292661736CFA6DF0E8D44EE18C85619)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/xf8eLJJiS22JQdZpadsNMQ/zh-cn_image_0000002798150774.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091904Z&HW-CC-Expire=31536000000&HW-CC-Sign=D55ACAB47A0AF339D8C564D5FD867EA7AAF3E8B84C5C868A4CF16E09DD8CE05D)
 
 如图所示，通过put、delete接口触发自动端端同步，将分布式数据通过通信适配层发送给对端设备，实现分布式数据的自动端端同步。
 
@@ -86,7 +86,7 @@ content_hash: sha256:02287ab8f47545273f9d46f2ff6a8b3ab4154bb64c7a9387a3c3b4d1396
 
 此处以单版本键值型数据库跨设备数据端端同步的开发为例。以下是具体的开发流程和开发步骤。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/8bcP76AGS6S7zFkXrBKyPg/zh-cn_image_0000002821756059.png?HW-CC-KV=V1&HW-CC-Date=20261121T011055Z&HW-CC-Expire=31536000000&HW-CC-Sign=A01623566059A57BC9968605A3CAE13F58E58143B0F52E19054C615E7B807856)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/fv7WYWjhTLuK0GXAVwxEaA/zh-cn_image_0000002797990844.png?HW-CC-KV=V1&HW-CC-Date=20261201T091904Z&HW-CC-Expire=31536000000&HW-CC-Sign=649BA0DFB11D65A1A506589370E1E695FF3EC8B9E626B6C46A001B85D8F96118)
 
 **说明** 
 

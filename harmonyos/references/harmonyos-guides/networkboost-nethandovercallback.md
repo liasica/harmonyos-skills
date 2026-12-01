@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 连接迁移通知
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网切换） > 连接迁移通知
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:9f0b164502ac3cf5e1aeaf2a0dc7684715ed6a5546f77c6d2f9e151d5d8dc351
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:896ed3b6d36452a752911dc74d13cd812963906604141cb4671ef9d1fbd4ba6d
 ---
 
 ## 场景介绍
@@ -42,8 +42,10 @@ content_hash: sha256:9f0b164502ac3cf5e1aeaf2a0dc7684715ed6a5546f77c6d2f9e151d5d8
          console.info('handover complete');
        }
      });
+     // ...
    } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```
 3. 当应用业务流程结束，取消订阅连接迁移变化信息。
@@ -51,7 +53,10 @@ content_hash: sha256:9f0b164502ac3cf5e1aeaf2a0dc7684715ed6a5546f77c6d2f9e151d5d8
    ```typescript
    try {
      netHandover.off('handoverChange');
+     // ...
    } catch (err) {
-     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     const error: BusinessError = err as BusinessError;
+     console.error(`Failed to unregister handoverChange callback, code is ${error.code}, message is ${error.message}`);
+     // ...
    }
    ```

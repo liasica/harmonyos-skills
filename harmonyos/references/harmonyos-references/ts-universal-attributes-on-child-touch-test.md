@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 自定义事件分发
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 交互事件分发控制 > 自定义事件分发
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:01+08:00
+scraped_at: 2026-12-01T17:22:29+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:25bc4f7b802890d30dd197eb22dfe09f7c406abbbb3c253182e560cd59cfc529
+content_hash: sha256:14d29d28663404a96593f227c3d3b46422594032611228673ffe6a80c24bbfe4
 ---
 
 在处理触屏事件时，ArkUI会在触屏事件触发前进行按压点和组件区域的[触摸测试](../harmonyos-guides/arkts-interaction-basic-principles.md#触摸测试)，收集需要响应触屏事件的组件，再基于触摸测试结果分发相应的触屏事件。在父节点，可以通过onChildTouchTest决定子节点的触摸测试方式，影响子组件的触摸测试，从而影响后续的触屏事件分发。具体影响参考[TouchTestStrategy](ts-universal-attributes-on-child-touch-test.md#touchteststrategy11枚举说明)枚举说明。
@@ -181,7 +181,7 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Fry9LT4NSPK2mxNw6Y6EWw/zh-cn_image_0000002821758587.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011249Z&HW-CC-Expire=31536000000&HW-CC-Sign=E35B6578A034301806B54580121927F05391EC67F3B774E4D60B0127E25E5399)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/TrrRPAbATsOglK3qfat1Ug/zh-cn_image_0000002797993390.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A81BF0A3BB535FE92D6F619985156820B2939C6D76F2C6C4DB54C93F1C6E50B)
 
 ### 示例2（设置事件派发策略为FORWARD）
 
@@ -256,7 +256,7 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/7xm4jRoGSDCTKeO_1inYjQ/zh-cn_image_0000002793038650.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011249Z&HW-CC-Expire=31536000000&HW-CC-Sign=F87D36544F28500F84AEFB587F6E1CAB4393E831C43C168156FCDF17C3C48806)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/amBSydfGQlSRkd6ZafCK9A/zh-cn_image_0000002826633261.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFE4EC3425C410D31D7E3DDDB3FF4BD2A00C450B4ED48CFFF5FCF69DCE85FA58)
 
 ### 示例3（设置事件派发策略为DEFAULT）
 
@@ -326,4 +326,4 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/MvwafLtITR2ygh2Rn1D7Sg/zh-cn_image_0000002792878680.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011249Z&HW-CC-Expire=31536000000&HW-CC-Sign=6448710603C127A572F23502E1F0DE82FD75DF10AD421F8783AC205A7B501BE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ueBoxOsXTpKcMhByf55b2g/zh-cn_image_0000002826513321.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=4421A88FACD44884D26742E0CEF8E6A9BC7145690921AD5EFC8BC5E368E3B5B8)

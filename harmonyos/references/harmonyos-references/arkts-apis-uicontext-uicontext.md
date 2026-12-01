@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (UIContext)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (UIContext)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:57+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:391f8ac8c484f3491b9151e505222442b32847c035618331f0739f3c755d92c2
+scraped_at: 2026-12-01T17:22:22+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:aabce29e81d4dce132ad5843b757d6cd93fddaa84c8ec6be45b346bb1e817010
 ---
 
 UIContext实例对象，用于提供与当前UI实例关联的上下文能力，支持获取UI相关控制器、管理弹窗与动画、查询节点和窗口信息、进行像素单位转换等，适用于在指定UI实例中管理页面、组件和交互行为的场景。
@@ -477,7 +477,7 @@ struct UIContextCompare {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/yKgXs7LXSGiyTNSbsCj2aw/zh-cn_image_0000002793038570.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D8E81EA0C1EF1A30147156538CB20DDED81A9138F6A25B2770494BE9080D4A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/lvm7ZyO8T86pE2meOONIfA/zh-cn_image_0000002826633181.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=9107980897CB580B79792F4AADFD6C9C1A628B2221A69EB6C8420A4FB5C648B4)
 
 ## getFont
 
@@ -888,7 +888,7 @@ struct AnimateToImmediatelyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/fdPkEhE9SfeGZaC6Wza15w/zh-cn_image_0000002792878600.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=100D6688CB77708EA96723EBB1C90D8A991D9ED66998803CB7A18517417EDF11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NVg7tSxER4q2Ik60IZtK7g/zh-cn_image_0000002826513239.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=6164BDF878EA5CA5A37CD01FDE2D68DE8C19500EE35E7EC782B608BC0B9C5F81)
 
 ## animateTo
 
@@ -1413,7 +1413,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/16oJgdI3RRChSNedbr4DJg/zh-cn_image_0000002821838507.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=81FB5672DBAD5782A8AECFBF6D13112A31151006B80CED84D6F59DF993738B1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/dcRSEWjyRLCiKO55BhTHOA/zh-cn_image_0000002798153240.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E123378791725AF6FBE35241F958ADAB596B35B6A812376758C2BECD7982062)
 
 ## showActionSheet
 
@@ -1487,7 +1487,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/xAcNmNpJQ8eQJLSLMLZ5Bg/zh-cn_image_0000002821758509.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9A0D0DA840947B1E798CDC30A1895C74D38A4929E7D91C8D0795E2298D1C3C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Mxba3DF9RIemyo2OA1ETsA/zh-cn_image_0000002797993312.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9CA1ACB25E454E243B8905354B23037324A422C4C7B19AA066DB494A77CD925)
 
 ## showDatePickerDialog
 
@@ -1566,7 +1566,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/wE0adJBDSRmnldCxD90qyg/zh-cn_image_0000002793038572.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD8009CAE8261D541FE2364B0B4EE4CE668816DC05455F00FEDCA0FE165FB88A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/HKgA7bKNTSqiGehzAalurQ/zh-cn_image_0000002826633183.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=C212561CA844709B01A7C3CD0AAC442121F816DBCA938961142F296D48F759C7)
 
 ## showTimePickerDialog
 
@@ -1716,7 +1716,7 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/fKag_OJDTEGU4o-s2PFMZA/zh-cn_image_0000002792878602.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=A471F5069BEBBDEA92C0DDC38617166D6A0B303CA6735DA4EB65D500BD9057DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Ri5iIMUKSbqBhhi64qxMqQ/zh-cn_image_0000002826513241.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=54B852533913B89E47C24ABF964CCC2E73E2DB51DB909220B2B46ADCAE5F89AE)
 
 ## showTextPickerDialog20+
 
@@ -3761,7 +3761,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/QNe_5DkTQCWKG3P9eBMPbg/zh-cn_image_0000002821838509.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=70309022D1D32F88C26D8EA51ED3EBBDB5DD7ADF047298DE87469A0207839967)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/B1_w38ZHTlC8Msyw3uu7Sg/zh-cn_image_0000002798153242.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5542B276800522E156BD6BBA48EEC35886646905808FDACFECF72B8C0B6F67)
 
 ## unbindTabsFromScrollable13+
 
@@ -4418,7 +4418,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/06U6Cce5RcKcpwLLi-Bycw/zh-cn_image_0000002821758511.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=364971EBBC74C8A0059FF2E58BB5431830D9FDE07A35F9CBF09C8D031B47CCE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/aOrAEoUXSaORbVDoLlYFHg/zh-cn_image_0000002797993314.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=60C54FDAC1BA8005E7938D2AACE298343201EB3BC77C5CB365A0B9E8A0573336)
 
 ## getPageRootNode24+
 
@@ -4429,8 +4429,6 @@ getPageRootNode(): FrameNode | null
 **元服务API：** 从API version 24开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-**模型约束：** 此接口可在Stage模型和FA模型下使用。
 
 **返回值：**
 
@@ -4573,7 +4571,7 @@ export struct PageThree {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/HRt9TdV-QDSSC0STiNGwLQ/zh-cn_image_0000002793038574.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011355Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2C3D1DFCE4807CEB66E826E7DB9FD729EA7BC7E36A500C8F29395A85A425708)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/98MEUBDzSGWnBLUUpwz8pw/zh-cn_image_0000002826633185.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=6134778FCCEEDF6B3E11D5408F4380CFD94571B67B1E9FCEA13AEF0576E430DD)
 
 ## isEasySplit24+
 

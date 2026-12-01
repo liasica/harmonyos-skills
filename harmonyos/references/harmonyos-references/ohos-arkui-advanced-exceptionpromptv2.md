@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ExceptionPromptV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > ExceptionPromptV2
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:17+08:00
+scraped_at: 2026-12-01T17:22:54+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:6fb307461867d6703c1b8d94f23c3f6a2ea1dfb74fcd6244544ed20efb020b97
+content_hash: sha256:40ffbfe235e44cde1d007c37e6e3da05622cc7baae8206e1d3d5029c7fb2922a
 ---
 
 异常提示V2组件，适用于有异常需要提示异常内容的情况。
@@ -217,7 +217,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/_5kr62OIS0CmGaiHKBFEZQ/zh-cn_image_0000002792879394.png?HW-CC-KV=V1&HW-CC-Date=20261121T011313Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D292EAAD84E4C1C5D456DBC9EE1D0795CA1E3F21A353FE19F9C8B94E9685C1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lqFd8lWJTLOYs_Qprgu3GA/zh-cn_image_0000002826514017.png?HW-CC-KV=V1&HW-CC-Date=20261201T092253Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3782F0052CDA4846AC33AC98C933C48B4C751045B682B8EE330187022F1A52C)
 
 ### 示例2（设置弹窗类型的异常提示）
 
@@ -340,7 +340,7 @@ struct Index1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/GCvjOX0dRWi5FAnaDBqfBQ/zh-cn_image_0000002821839303.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011313Z&HW-CC-Expire=31536000000&HW-CC-Sign=B54E6FF8E23384F58CB45472F9514EF5C2E50D625F5984DA7D4F03A8788A95C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/wmycljUeTGq3mGFmQILIxQ/zh-cn_image_0000002798154018.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092253Z&HW-CC-Expire=31536000000&HW-CC-Sign=06BECA35FAA328624A74F3DAFD376E41E8415E0FD89749023ED52BC26AD3192F)
 
 ### 示例3（设置Symbol类型图标）
 
@@ -384,4 +384,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/PjdmEJgKRDSfHwKI52zeSw/zh-cn_image_0000002821759301.png?HW-CC-KV=V1&HW-CC-Date=20261121T011313Z&HW-CC-Expire=31536000000&HW-CC-Sign=75495624CD429D2AD57F300A85B3F180E9DD26E4F1E8769279DA812695C74DBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/SWCpR5owTumBesL8pQmWqQ/zh-cn_image_0000002797994088.png?HW-CC-KV=V1&HW-CC-Date=20261201T092253Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC8182A46C0C8C5F585CDC86D37AE68B1D395073F9936AD87336C8A78CF2E554)

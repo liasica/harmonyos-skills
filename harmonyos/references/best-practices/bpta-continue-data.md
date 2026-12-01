@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-d
 title: 应用接续数据迁移
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 跨端迁移 > 应用接续数据迁移
 category: best-practices
-scraped_at: 2026-11-24T12:47:42+08:00
+scraped_at: 2026-12-01T17:26:56+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:7da10bd6ac7aab3d1d7b6e831e4bb85a545f7cb5a4933adb43585aa40f935b0b
+content_hash: sha256:fa3dafbcccf37384e7bdeb00e5afbeb845fcb511ccca6d0c094db2b5f9e4d716
 ---
 
 ## 概述
@@ -19,7 +19,7 @@ content_hash: sha256:7da10bd6ac7aab3d1d7b6e831e4bb85a545f7cb5a4933adb43585aa40f9
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/XyCvevv2QR2yfngCPqxovQ/zh-cn_image_0000002563683642.png?HW-CC-KV=V1&HW-CC-Date=20261124T044741Z&HW-CC-Expire=31536000000&HW-CC-Sign=771E796142C1EF28A000EE7A617FD5D72D601491679E81478441EC18C235E492 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ztMDPZTcQfCnbkj1hCc8hA/zh-cn_image_0000002563683642.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B28050A60D65D2314CB746EDB41B44BF9B8C15C7CE2D5B2A88CFF9358EF682 "点击放大")
 
 实现原理见[运作机制](bpta-continue-cast.md#section1218874218264)。
 
@@ -27,7 +27,7 @@ content_hash: sha256:7da10bd6ac7aab3d1d7b6e831e4bb85a545f7cb5a4933adb43585aa40f9
 
 接入应用接续需要[启用应用接续能力](bpta-continue-cast.md#section15192222815)、[配置应用启动模式类型](bpta-continue-cast.md#section10604645308)、[源端保存迁移数据](bpta-continue-cast.md#section634613594303)和[对端恢复数据](bpta-continue-cast.md#section12346113618453)，具体开发流程见[应用接续概述](bpta-continue-cast.md)，本文只关注在不同场景下迁移数据方案的选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ZCfVLWWOS3qjgLM8zMWOgg/zh-cn_image_0000002594323411.png?HW-CC-KV=V1&HW-CC-Date=20261124T044741Z&HW-CC-Expire=31536000000&HW-CC-Sign=42155DAB86E16E3C6C0A94A4D2D8235AC9EB04CC33182F40FEF6E18708BA34D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/7BCOWSMbSyWoyl3Bfo9jdw/zh-cn_image_0000002594323411.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC98CBBAA6B42279D1C5662129206B2114BFB1D51626774B2C76FB243C87B04)
 
 ## 使用want.param数据迁移
 

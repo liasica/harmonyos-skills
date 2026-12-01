@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mechanic-kit-
 title: Mechanic Kit简介
 breadcrumb: 指南 > 系统 > 硬件 > Mechanic Kit（机械设备管理服务） > Mechanic Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:49+08:00
+scraped_at: 2026-12-01T17:19:59+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:a985a9d3fedf345efd05e87cfca0dbf94c0dde663b3917a6c5a7f9b6e4dcd754
+content_hash: sha256:63561972f13afab7ab9efd35120d4eb8858a3c0fd2d2051f6f0a42fadd402395
 ---
 
 Mechanic Kit 是机械体设备控制器提供的API集合。从API version 20起，应用可使用Mechanic Kit控制机械体设备。Mechanic Kit 提供了完整的三方机械体设备配件集成方案，满足手机与云台等设备间的交互需求。
@@ -48,7 +48,7 @@ Mechanic Kit为开发者提供全面的机械体设备操控能力，核心功�
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/20phJEmtRg2gR0HmX59P7w/zh-cn_image_0000002792877502.png?HW-CC-KV=V1&HW-CC-Date=20261121T011149Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF127FCAF20058AE65636FEE5D634AF98872885F10416476CB52D5F8E2824C7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/x-p3npmUT5qfv2HfyBUNxQ/zh-cn_image_0000002826512135.png?HW-CC-KV=V1&HW-CC-Date=20261201T091959Z&HW-CC-Expire=31536000000&HW-CC-Sign=796AD6FCE9D73EEDA76155E515F997A221B882DB713A46186AC1E150D4E5137E)
 
 图注：灰色代表暂未支持。
 

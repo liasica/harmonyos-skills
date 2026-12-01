@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.driver.deviceManager (外设管理)"
 breadcrumb: API参考 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > ArkTS API > @ohos.driver.deviceManager (外设管理)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:15:41+08:00
+scraped_at: 2026-12-01T17:24:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b5c452b59e5069d6a767527ca3cfd171125a0fd56fd12456e9a15181b298b4dd
+content_hash: sha256:8dc518d92bc9810d048a35dd6d259c11354f82c48e7b217596e3918dc97a4cc6
 ---
 
 本模块是驱动开发套件提供的设备管理接口集合，提供外接设备信息的查询能力、应用与外设驱动之间的绑定与解绑能力。本模块的接口可用于实现以下功能：
@@ -16,7 +16,7 @@ content_hash: sha256:b5c452b59e5069d6a767527ca3cfd171125a0fd56fd12456e9a15181b29
 
 本模块的外设访问能力需要多个 API 组合完成，典型调用流程为：**查询设备 → 绑定设备获取通信对象 → 通过通信对象与驱动交互 → 解绑设备释放资源**。设备绑定的生命周期视图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8so4R9_CSB-vZMGQzl6J6g/zh-cn_image_0000002792879886.png?HW-CC-KV=V1&HW-CC-Date=20261121T011511Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B3CA93697240FF45FE8B1178C6ED464D084A7508502D0166F7AA0E2A640AB96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/HV6T-4-tT1KxBq_N2eX81w/zh-cn_image_0000002826514509.png?HW-CC-KV=V1&HW-CC-Date=20261201T092454Z&HW-CC-Expire=31536000000&HW-CC-Sign=048EB16ACB535C15AAE6126502904D46114F7DFF018663A2BD410DF53D441622)
 
 **说明** 
 

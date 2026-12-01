@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit
 title: CANN
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 模块 > CANN
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:44+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e62c377ade2ca4c22110e1e99bd9b22d6860bf80f85ebc972d2c7dd2843cceb9
+scraped_at: 2026-12-01T17:26:45+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ebce26691c0b04e1134ad9269bbe907dd1ea6fe5c1cb0f060ce5b0fe5cd608f4
 ---
 
 ## 概述
@@ -689,7 +689,7 @@ enum HiAI_SingleOpPadMode
 
 | 枚举值 | 描述 |
 | --- | --- |
-| HIAI\_SINGLEOP\_PAD\_MODE\_SPECIFIC | 如果填充算法未设置，将根据参数**pads**采用显示填充。 |
+| HIAI\_SINGLEOP\_PAD\_MODE\_SPECIFIC | 如果填充算法未设置，将根据参数**pads**采用显式填充。 |
 | HIAI\_SINGLEOP\_PAD\_MODE\_SAME | 对输入进行填充使输出维度与输入维度相同。输出维度由ceil(输入维度 / 步长)确定。 |
 | HIAI\_SINGLEOP\_PAD\_MODE\_SAME\_UPPER | 使用SAME\_UPPER填充模式，当填充长度为奇数时，起始的填充长度小于等于末尾的填充长度。 |
 | HIAI\_SINGLEOP\_PAD\_MODE\_SAME\_LOWER | 使用SAME\_LOWER填充模式，当填充长度为奇数时，起始的填充长度大于等于末尾的填充长度。 |
@@ -3375,7 +3375,7 @@ AIPP参数设置给NN\_Tensor后，其内存在tensor使用完成后，调用[HM
 
 | 名称 | 描述 |
 | --- | --- |
-| tensor | [NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)指针实例，非空，否则返回空指针。 |
+| tensor | [NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)指针实例，非空，否则返回错误码。 |
 | aippParams[] | AIPP参数数组。 |
 | aippNum | AIPP参数数量。 |
 

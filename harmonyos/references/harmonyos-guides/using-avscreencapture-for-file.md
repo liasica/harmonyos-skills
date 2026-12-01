@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-avscree
 title: 使用AVScreenCapture录屏写文件(C/C++)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 录制 > 使用AVScreenCapture录屏写文件(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:41+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:161364e99232d076aed00fa96c45cfa1ef620152f10b769707cac15ccb6dcdc8
+scraped_at: 2026-12-01T17:20:17+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6ab42621749c21e5e27e33418dbfbc19590235636bffc60ece57f985bf971412
 ---
 
 录屏主要为主屏幕录屏功能。
@@ -34,7 +34,7 @@ content_hash: sha256:161364e99232d076aed00fa96c45cfa1ef620152f10b769707cac15ccb6
 
 在确定的状态下执行不合适的方法会导致AVScreenCapture发生错误，开发者需要在调用状态转换的方法前进行状态检查，避免程序运行异常。
 
-**在 CMake 脚本中链接动态库**
+**在CMake脚本中链接动态库**
 
 ```c
 target_link_libraries(entry PUBLIC libnative_avscreen_capture.so libability_runtime.so libnative_display_manager.so)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-lifecy
 title: 窗口生命周期
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口基础能力 > 窗口生命周期
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:16+08:00
+scraped_at: 2026-12-01T17:19:26+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b59984615e2e0d2b988a9d57eaacc79b9f8c2817fa1f30047289779b3a0e6f37
+content_hash: sha256:bce372d6058ab0ed845e80a823e8877e2a38a484fd68c567bb113802cc07b489
 ---
 
 ## 生命周期概述
@@ -14,7 +14,7 @@ content_hash: sha256:b59984615e2e0d2b988a9d57eaacc79b9f8c2817fa1f30047289779b3a0
 
 Stage模型下，一个UIAbility对应一个WindowStage，一个WindowStage对应一个应用主窗（MainWindow），UIAbility、WindowStage和应用主窗三者之间的关系如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LGzUq5THTcSiQ0IkGY2DJw/zh-cn_image_0000002821837029.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF3B834E7268262DE073A3D14A197E6917E16177FD1342C423D5DFAE7656DAEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/qXVT9cvKQQOKP_d6w1CPYg/zh-cn_image_0000002798151750.png?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4875CE737AEABA606A7A6BA9350C676BBA0E2A4240FE9C84088A92622124263)
 
 每个UIAbility实例都会与一个WindowStage实例绑定。WindowStage是应用进程内的窗口管理器，负责管理主窗口的生命周期和显示逻辑。主窗口是ArkUI的绘制区域，可以加载不同的ArkUI页面，为用户提供交互界面。
 
@@ -52,7 +52,7 @@ RESUMED和PAUSED状态分别在窗口切换至前台和切换至后台时触发�
 
 应用主窗口生命周期事件流转关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/6so90D7rTZ-PYnAacH_U9A/zh-cn_image_0000002821757031.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D0B51BC66DC106A384DA5D604B68A475D251C5C688DADD18AEB65A674D49D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/y84gPt5dRaiDI0pLCEP6dw/zh-cn_image_0000002797991822.png?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA8538A000E15F8C17E4D2456CB1993637E7E3AF04F99EADE5B1DF175504F91)
 
 ### 监听应用主窗的生命周期状态变化
 

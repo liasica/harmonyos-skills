@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-icon-c
 title: 应用图标配置与开发
 breadcrumb: 最佳实践 > 应用框架 > 程序包结构 > 应用图标配置与开发
 category: best-practices
-scraped_at: 2026-11-24T12:47:44+08:00
+scraped_at: 2026-12-01T17:26:59+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:5ec5f8e302999fca70b1ffe7c3548cf1a45d0a99617c743f8b52aa693b714341
+content_hash: sha256:ce8be8aa8b3d29d18bca144795041c4e8d1fbb65cb475b1bb3e451e4605c4aaf
 ---
 
 ## 概述
@@ -219,8 +219,8 @@ UI Design Kit提供了应用图标处理能力，支持单层图标和分层图�
 
    app.json5文件：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/wZkRd3d-TUWGUMFw8V1-HA/zh-cn_image_0000002548066135.png?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B56D0A2853ABD7C1B13D4E4EF8E11A920964F52EA2AD958A2801968A550A4991)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/c3ALfl9oSwybSg_4LV4P6Q/zh-cn_image_0000002548066135.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=86D9377D5B2B7886205A7D982D78C27B9D3F15B3CA490D80F7D55241CA82D469)
 
    module.json5文件的abilities标签：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/NWcwuwEGSj-xojdMMhQkAg/zh-cn_image_0000002516546242.png?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99A30D2DE4D7B90C388075DC8BC11241869AFDC7CDA1F16D238C5352E7FCA67)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/7Jouv-7MRESrfnidRJjtaw/zh-cn_image_0000002516546242.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F13F0AC78AB9B16FC4E73C3504B5998A4F5E68C94F547FCFC929D435ABF4D5C)

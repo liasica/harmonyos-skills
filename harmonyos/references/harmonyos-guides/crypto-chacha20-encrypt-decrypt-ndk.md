@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-chacha
 title: 使用ChaCha20对称密钥加解密(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用ChaCha20对称密钥加解密(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:835ab7b3b980be129144afbd8ae2d56f747c67aa5935c236e7636082dde3513e
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:193eab5f7835cde41560a80fd4a090ec86e3a6ba0a890728d8777bc77bb51452
 ---
 
 从API版本22开始，算法库支持该算法。
@@ -297,7 +297,7 @@ OH_Crypto_ErrCode doTestChaCha20Poly1305()
 
     uint8_t aad[8] = {1, 2, 3, 4, 5, 6, 7, 8};
     uint8_t tag[16] = {0};
-    uint8_t iv[12] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4}; // iv使用安全随机数生成。
+    uint8_t iv[12] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4};
     Crypto_DataBlob ivData = {.data = iv, .len = sizeof(iv)};
     Crypto_DataBlob aadData = {.data = aad, .len = sizeof(aad)};
     Crypto_DataBlob tagData = {.data = tag, .len = sizeof(tag)};

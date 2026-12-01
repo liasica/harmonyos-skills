@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-developm
 title: Function Flow Runtime开发指导
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:47+08:00
+scraped_at: 2026-12-01T17:19:57+08:00
 doc_updated_at: 2026-08-07
-content_hash: sha256:12b2774bf5f933b47a57e108c16c3a4ab008f494cdc0305963811926f7cbd307
+content_hash: sha256:8043d1ae22aed9593def471ae13c9fedfc36d8d7e71487a942a3db326d75b0b1
 ---
 
 ## 介绍
@@ -603,7 +603,7 @@ FFRT C API已集成在NDK中，在DevEco Studio中可以直接使用对应的接
 
 FFRT的部署依赖FFRT动态库libffrt.so和一组头文件，其中动态库仅导出C接口，C++接口调用C接口，并基于头文件的方式将API中的C++元素编译到用户的动态库中，从而保证了ABI兼容性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/iIOhpPQ0Ri-1tCU4-DkJRA/zh-cn_image_0000002821757387.png?HW-CC-KV=V1&HW-CC-Date=20261121T011020Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A392F05DB09027E667E74085E887E88CED432CE11857FE5EC6FCDCBAA2524A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/7Oo7LZZHQXCl7ONsomGlMA/zh-cn_image_0000002797992186.png?HW-CC-KV=V1&HW-CC-Date=20261201T091956Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C3EE3FB7E34CEFF16293AED5D51B12B569B58E4BD68676B6B5AB3149E0D396)
 
 如果要使用FFRT C++ API，需要使用FFRT C++接口三方库[@ppd/ffrt](https://ohpm.openharmony.cn/#/cn/detail/@ppd%2Fffrt)，该三方库是由FFRT官方维护的FFRT C++ API库。
 

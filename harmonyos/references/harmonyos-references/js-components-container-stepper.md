@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: stepper
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > stepper
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:21+08:00
+scraped_at: 2026-12-01T17:23:01+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:e017c5abfb714a600d71fdc73e990981bc69e595cfb8df8e6fd1eab8c5a38006
+content_hash: sha256:acf62798114a72360e14928a7c472c1d20d342e77c138bb2161446bd17a1ee2f
 ---
 
 **说明** 
@@ -192,4 +192,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/V4kgtQTQSsetb4lF-2OeUQ/zh-cn_image_0000002792879488.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011319Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A5ECC2D8D895471E304B96EE831B2C27F7554001B174A94E0A44F77F575CAD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/KOjyU_0QSNi01ylztj7S5w/zh-cn_image_0000002826514109.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092300Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E2AB18662B080CA1AD34BE908B256F00F2B7B3B2DB79611514C1CFD1860F4CC)

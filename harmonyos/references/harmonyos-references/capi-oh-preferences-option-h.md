@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-p
 title: oh_preferences_option.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > oh_preferences_option.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:42+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:147c9dc3efdb5c809fa8629cb1d7646be6e1c286df0fa1823f205fb1eaa298d1
+scraped_at: 2026-12-01T17:22:04+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:50f1458a61905bc189d109dde85749e8cdb8640894035628711f04ce97208a71
 ---
 
 ## 概述
@@ -115,7 +115,7 @@ int OH_PreferencesOption_SetFileName(OH_PreferencesOption *option, const char *f
 
 **参考：**
 
-OH\_Preferences\_ErrCode
+[OH\_Preferences\_ErrCode](capi-oh-preferences-err-code-h.md#oh_preferences_errcode)
 
 ### OH\_PreferencesOption\_SetBundleName()
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appkilled-gui
 title: App Killed（应用终止）检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > App Killed（应用终止）检测
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:45+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:8bfda97a9630791b882d9ddcbb17cd8b78f9d5070d2a5f2ecb8e83ade116c576
+scraped_at: 2026-12-01T17:20:01+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:010ce54dafb684c68f1c133131e7d44926dfc91cc5eb3ba4aca1271d60bbcd02
 ---
 
 ## 简介
@@ -94,6 +94,7 @@ content_hash: sha256:8bfda97a9630791b882d9ddcbb17cd8b78f9d5070d2a5f2ecb8e83ade11
    | OomKiller | 整机低内存，触发了内核管控，按照一定策略终止应用。 | 尝试降低应用自身的内存占用，以减少被整机管控策略选中的概率。 | 否 | 否 |
    | CpaKiller | DRM（Digital Rights Management）业务申请内存但是内存不足时，会按照一定策略终止进程以回收内存。 | 尝试降低应用自身的内存占用，以减少被整机管控策略选中的概率。 | 否 | 否 |
    | KillApplication | 应用主动退出。 | 无需处理。 | 否 | 否 |
+   | KillProcess | 应用主动退出。  **说明**：从API版本26.0.0开始支持该参数。 | 无需处理。 | 否 | 否 |
    | OnRemoteDied | 远程服务死亡。 | 检查依赖的远程服务是否正常。 | 否 | 否 |
    | Restart | 应用重启。 | 无需处理。 | 否 | 否 |
    | UserRequest | 最近任务上划或清理。 | 无需处理。 | 否 | 否 |
@@ -102,6 +103,8 @@ content_hash: sha256:8bfda97a9630791b882d9ddcbb17cd8b78f9d5070d2a5f2ecb8e83ade11
    | Logout | 用户注销时，卸载应用沙箱。 | 无需处理。 | 否 | 否 |
    | PermissionUpdate | 应用权限更新。 | 检查应用权限使用是否合理。 | 否 | 否 |
    | aaForceStop | 通过aa命令强制停止应用。 | 无需处理。 | 否 | 否 |
+   | signalKill | 应用收到SIGKILL等信号被终止。  **说明**：从API版本26.0.1开始支持该参数。 | 检查是否有外部进程发送信号，或系统因资源管控发送信号。 | 否 | 否 |
+   | signalExit | 应用进程通过exit()系统调用主动退出。  **说明**：从API版本26.0.1开始支持该参数。 | 检查应用退出逻辑，确认是否为预期行为。若为非预期退出，需排查调用栈。 | 否 | 否 |
    | ThreadBlock6S | 应用主线程卡死超时。 | 检查应用主线程是否存在阻塞操作，优化代码逻辑。 | 是 | 是，具体参考[ThreadBlock6S](appfreeze-guidelines.md#thread_block_6s应用主线程卡死超时)。 |
    | AppInputBlock | 用户输入响应超时。 | 检查应用UI响应是否及时，优化输入处理逻辑。 | 是 | 是，具体参考[AppInputBlock](appfreeze-guidelines.md#app_input_block用户输入响应超时)。 |
    | LifecycleTimeout | 应用生命周期超时。 | 检查应用生命周期回调是否存在耗时操作。 | 是 | 否 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-bytecod
 title: 方舟字节码基本原理
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > 方舟字节码 > 方舟字节码基本原理
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7852cdc2685c2b723e3ac5c2a942e410cf037c1a838e0bd4f339c0ca11802fbd
+scraped_at: 2026-12-01T17:19:10+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5ac3ed6bcfd20ee7ef855bb217ed0f590aac64e008e1887da27e871278674548
 ---
 
 ## 总体设计
@@ -40,7 +40,7 @@ content_hash: sha256:7852cdc2685c2b723e3ac5c2a942e410cf037c1a838e0bd4f339c0ca118
 
 **约束**
 
-* 本文中所有采用代码形式描述的内容均遵循[ArkTS语言规范](introduction-to-arkts.md)。
+* 本文中所有采用代码形式描述的内容均遵循[ArkTS语法](arkts-language-guide-basics.md)。
 * 本文仅适用于版本号为12.0.6.0的方舟字节码（版本号为方舟编译器内部保留字段，开发者无需关注）。
 
 ### 字节码构成

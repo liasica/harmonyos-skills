@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: Cloud Foundation Kit简介
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > Cloud Foundation Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:20+08:00
+scraped_at: 2026-12-01T17:20:30+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:a0ba9aae4f7fd652e31fe5907049b2e3c98bbd97d42af001d87672bcd1f0d67a
+content_hash: sha256:b77eca44212c7d02b104b7878d1184ba31c15edb46a7e4c216421808e871ab08
 ---
 
 Cloud Foundation Kit（云开发服务）可以按需为应用提供云函数、云数据库、云存储、预加载等云端服务。应用运行所需的服务器和环境均可由云端平台提供，开发者只需关注应用的业务逻辑，而无需关心基础设施（例如：服务器、操作系统、容器等）。
@@ -33,7 +33,7 @@ DevEco Studio中还提供了[端云一体化开发](agc-harmonyos-clouddev-overv
 
 便捷操作云函数、云数据库、云存储、预加载服务，简化应用/元服务开发与运维相关的事务，快速构建应用/元服务的后端服务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ZjpolaQcQTeRZF9s31EkZw/zh-cn_image_0000002792877944.png?HW-CC-KV=V1&HW-CC-Date=20261121T011053Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D2AA97A640550E094564AF45D4FCEFF4D16BC0AE858669FC57F5101D1E10C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/JLWBrz3EQAWAizAuihzOqg/zh-cn_image_0000002798152582.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A839FC3A1E352B128F34847F81EEB2BCD67D5FCCE5235DE05BA4634A6A8F04F)
 
 ### 计算密集型任务
 
@@ -47,7 +47,7 @@ DevEco Studio中还提供了[端云一体化开发](agc-harmonyos-clouddev-overv
 * 对数据的同步，例如数据的抽取、转化或者加载。
 * 对视频或者图像的处理，例如生成不同分辨率的视频或者图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/w0brpl_VRBupV6WyA37-PA/zh-cn_image_0000002821837851.png?HW-CC-KV=V1&HW-CC-Date=20261121T011053Z&HW-CC-Expire=31536000000&HW-CC-Sign=E706A4CF72A655E06C7F5F5D5C940CF9BBFCE7571EBB63640C723483C278F04F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/yigd2PhRToeeExWIEyGEfw/zh-cn_image_0000002797992652.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7EE1F6EB13D530A103E411F62D76AB3EDC9CB2D7E70A108005E1DF1E215A259)
 
 ### 协议适配和转换场景
 
@@ -55,7 +55,7 @@ DevEco Studio中还提供了[端云一体化开发](agc-harmonyos-clouddev-overv
 
 例如：可以将数据存储、身份验证、消息队列、推送通知、定时任务等功能切片通过云服务实现胶水层的链接、转换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/yxlNOmVoTkyiiYiKLZlLmQ/zh-cn_image_0000002821757853.png?HW-CC-KV=V1&HW-CC-Date=20261121T011053Z&HW-CC-Expire=31536000000&HW-CC-Sign=1137809BD8E6F4FC6D34326828928A119062150565AFEFBAC1CF387F08968571)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ghWrmJz4RkuGGmI-I9dpSA/zh-cn_image_0000002826632519.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=063582030AD41EB526913C6454D13FFD0867D140C4192F082C4635DFAE05DB66)
 
 ### 浪涌式访问场景
 
@@ -63,7 +63,7 @@ DevEco Studio中还提供了[端云一体化开发](agc-harmonyos-clouddev-overv
 
 Cloud Foundation Kit能根据业务访问量快速自动扩容，规避业务高峰时系统异常的风险，度过业务流量高峰期，使应用从容应对诸如秒杀、节日活动等业务场景；并发量骤降时，弹性伸缩的特性亦支持自动缩容，释放闲置资源，避免浪费。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ntjbm3aMTLSpCC55N1meRQ/zh-cn_image_0000002793037916.png?HW-CC-KV=V1&HW-CC-Date=20261121T011053Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B4C1A72F34E00A3D53EA841D83A548A3334925C2999B443A57C9B325DE2E2D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/GLP9eHwxQ9Oq2-KGtFSf3Q/zh-cn_image_0000002826512579.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=40C8B828886177A16E6510DFBE4E9509585DB3D17415DBBF569DE85BC8FB3B67)
 
 ## 约束与限制
 

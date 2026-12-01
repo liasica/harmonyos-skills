@@ -3,10 +3,15 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-re
 title: 版本说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 版本说明
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:01639f82e7b9b0b672bec28db8af637fe024b8df7fd8838159b5a09a870f83bf
+scraped_at: 2026-12-01T17:21:20+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:71084fcc06f2d752ae33931c0f8530c7857cf8772dabf87123a7f7e86d39bc88
 ---
+
+## DevEco Studio 26.0.1 Release
+
+* 工程级和模块级build-profile.json5的abiFilters字段支持配置为armv8m或riscv32，仅支持Lite Wearable设备使用。具体请参考[配置CPP](ide-hvigor-cpp.md)。
+* 工程级和模块级build-profile.json5的filter下新增include字段，用于指定需要打包的Native产物，支持打包隐藏目录下的文件，但不支持隐藏文件。具体请参考[配置CPP](ide-hvigor-cpp.md)。
 
 ## DevEco Studio 26.0.0 Release
 
@@ -198,7 +203,7 @@ content_hash: sha256:01639f82e7b9b0b672bec28db8af637fe024b8df7fd8838159b5a09a870
 
 如果历史工程的工程级build-profile.json5文件中signingConfigs下的name字段为空字符串，编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/V756ofnPTLGfwiMq3ub2Uw/zh-cn_image_0000002808766909.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D55C2D6816D547D7E7FE55940061684CD292D8A4BFDC024AAC2ED2FD114CBAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/9mVEIwlkQQGjBdQj4fa5Zw/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261201T092119Z&HW-CC-Expire=31536000000&HW-CC-Sign=E871D5E44C2798CBE5A70AAF18A2FDA05ED3EBEF6240BC58A4824BF42DE33632)
 
 **适配指导**
 
@@ -225,7 +230,7 @@ content_hash: sha256:01639f82e7b9b0b672bec28db8af637fe024b8df7fd8838159b5a09a870
 
 如果历史工程使用了Form卡片并且在卡片页面文件（form\_config.json文件src字段对应的值）中直接或间接引用了HSP模块，则编译会报错，并提示相关文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/v9zBOGcESNKiw5Yc6F1tIw/zh-cn_image_0000002808886989.png?HW-CC-KV=V1&HW-CC-Date=20261128T023441Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7A89441170BB8E36D0EFBB311B555B30C0FAE2A2024F97687E1D9A7462B1FD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/R82I26MYRi6PKAUoRFlg6Q/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261201T092119Z&HW-CC-Expire=31536000000&HW-CC-Sign=30677FB396A5BA1900B52795CBA29F4FFF008F6EACACB111305A6D8FCF3EE365 "点击放大")
 
 **适配指导**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-list
 title: ohpm list
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm list
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:46+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:64ec465022493df0dfe583564edcbfa857d5edad1673bf031eb8e8ff88024485
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c48f89c61687cff4982acf9eb4277f3a2840a5d70a8acfbc37abdae2d4fb35c7
 ---
 
 列出已安装的三方库。
@@ -70,7 +70,7 @@ alias: ls
 ### recursive
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 * 别名：r
 
 OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 --recursive 参数，以打印工程所有module安装的三方库信息，以及它们的依赖关系。
@@ -85,14 +85,14 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在 list 命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该命令仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
@@ -108,7 +108,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
   结果示例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ywM1NEj3REi93ecw07k_vg/zh-cn_image_0000002779407528.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CFB2D93DDE7E3FBE36BBEDBD17057E19FACEE5BD164C3918F3B2F067B4CE296 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/2is-NGRTRNy1NVioIIjHPg/zh-cn_image_0000002793023886.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACB683F5855BAB29FBA23EAFE9FE7295096FCBE109E04839F9EC1BAC439B3358 "点击放大")
 * 查看当前项目安装的**某个**三方库的依赖关系
 
   执行以下命令：
@@ -119,7 +119,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
   结果示例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/j5U7ePy8RjyXxpjdoooHnw/zh-cn_image_0000002808767083.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=657E79FC8AB407E678B348EE01DF1EA0FE5B7A321EE2AE1DEDC0AE6D287771F4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/-g_JWKXSRAeFa9pQhc5qDQ/zh-cn_image_0000002792863930.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C3E74193755DEFC2915686C835D24298B303B19C942DB1EAE82BE21488B6CC2)
 * 查看当前项目所有module安装的**所有**三方库及依赖关系。
 
   执行以下命令：

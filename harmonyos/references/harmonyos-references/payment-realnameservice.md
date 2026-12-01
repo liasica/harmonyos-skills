@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-realnameservice
-title: realNameService(身份验证服务)
-breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > ArkTS API > realNameService(身份验证服务)
+title: realNameService (身份验证服务)
+breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > ArkTS API > realNameService (身份验证服务)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:31+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:26:31+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:692fc454d4423ed79db1abd8ed8bfaa3f90a151a3885eefa0529f94834915697
 ---
 

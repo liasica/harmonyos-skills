@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hidebug (Debug调试)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hidebug (Debug调试)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:54b73167340bc44be1287146cf99b19b5a431f95a871a6dc84acae0b711ad20d
+scraped_at: 2026-12-01T17:25:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:298aa5840132a859d764799a966b854f4fcae001f8337b8c85d9207efb9f4e95
 ---
 
 为应用提供多种调试、调优的方法，帮助开发者定位性能瓶颈、优化应用性能。主要功能包括：内存数据分析、CPU使用率监控、trace采集、profiler采集、VM堆快照转储。由于该模块的接口大多比较耗费性能，接口调用较为耗时，且基于HiDebug模块定义，该模块内的接口仅建议在应用调试、调优阶段使用。若需要在其他场景使用时，请认真评估所需调用的接口对应用性能的影响。
@@ -602,7 +602,7 @@ trace单位流量实测方法：limitSize设置为最大值500M，调用startApp
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Invalid argument, Possible causes:1.The limit parameter is too small. 2.The parameter is not within the enumeration type. 3.The parameter type error or parameter order error. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
 | 11400102 | Capture trace already enabled. |
 | 11400103 | No write permission on the file. |
 | 11400104 | Abnormal trace status. |
@@ -822,7 +822,7 @@ setAppResourceLimit(type: string, value: number, enableDebugLog: boolean): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Invalid argument, Possible causes:1.The limit parameter is too small. 2.The parameter is not in the specified type. 3.The parameter type error or parameter order error. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
 | 11400104 | Set limit failed due to remote exception. |
 
 **示例**：
@@ -1007,7 +1007,7 @@ getVMRuntimeStat(item: string): number
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 401 | Possible causes: 1. Invalid parameter, a string parameter required. 2. Invalid parameter, unknown property. |
+| 401 | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
 
 **示例**：
 

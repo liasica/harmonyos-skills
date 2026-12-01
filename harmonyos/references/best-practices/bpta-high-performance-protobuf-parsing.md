@@ -3,17 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-high-perfo
 title: 高性能Protobuf解析
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 对象序列化性能优化 > 高性能Protobuf解析
 category: best-practices
-scraped_at: 2026-10-16T07:06:47+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:7f1866af528a2f0f385c596fcbbddb14009b1da6c6e1ebb7f6072a14e6b6a497
+scraped_at: 2026-12-01T17:27:08+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:f1d9d400c7c5a7f88a6053a0ecd9386b1540606f914db005c04ebab2d6db8099
 ---
 
 ## 概述
 
-在跨语言通信场景中，[Protocol Buffers](https://protobuf.dev/)通过序列化和反序列化机制实现结构化数据的高效交互。[TurboTransProtobuf](https://gitcode.com/openharmony-sig/turbo_trans)是基于ArkTS的高性能Protocol Buffers解析方案，针对现有的[protobufjs](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fprotobufjs)方案进行了多维度优化：
+在跨语言通信场景中，[Protobuf](https://protobuf.dev/)通过序列化和反序列化机制实现结构化数据的高效交互。[TurboTransJSON](https://gitcode.com/openharmony-sig/turbo_trans)是基于ArkTS的高性能Protocol Buffers解析方案，针对现有的[@ohos/protobufjs(V3.0.2)](https://ohpm.openharmony.cn/#/cn/detail/@ohos%2Fprotobufjs)方案进行了多维度优化：
 
 * 全量类型支持：完整兼容.proto定义中的所有数据类型（包括map、oneof、any、数组等），同时适配singular、optional、required等关键字。
-* 系统生态兼容：原生支持[Sendable](../harmonyos-guides/arkts-sendable.md)类型，可无缝适配hvigor插件的代码生成流程，确保工程构建与运行的一致性。
+* 系统生态兼容：原生支持[Sendable对象简介](../harmonyos-guides/arkts-sendable.md)类型，可无缝适配hvigor插件的代码生成流程，确保工程构建与运行的一致性。
 * 双协议兼容：无需额外配置，原生兼容proto2与proto3两种Protocol Buffers协议版本。
 * 高性能优化：核心序列化/反序列化逻辑通过Native层实现，与protobufjs实现方案相比，性能提升超过20%。
 
@@ -97,7 +97,7 @@ TurboTransProtobuf通过Native层优化与代码生成实现高性能反序列�
      }
    }
    ```
-5. 通过[taskpool](../harmonyos-guides/taskpool-introduction.md).execute()调度子线程将二进制格式数据反序列化为业务对象。
+5. 通过[TaskPool简介](../harmonyos-guides/taskpool-introduction.md)的execute()调度子线程将二进制格式数据反序列化为业务对象。
 
    ```typescript
    let res = await taskpool.execute(decodeUser, encodeBuf) as UserProfile | undefined;
@@ -117,7 +117,7 @@ TurboTransProtobuf在跨线程数据传输方面采用了以下优化策略：
 
 ### 开发步骤
 
-1. 配置[插件和第三方库](bpta-high-performance-protobuf-parsing.md#li139972026192313)依赖后，确保在工程根目录下的hvigorfile.ts文件内将sendable属性设置为true：
+1. 配置[引入TurboTransProtobufPlug...](bpta-high-performance-protobuf-parsing.md#li139972026192313)依赖后，确保在工程根目录下的hvigorfile.ts文件内将sendable属性设置为true：
 
    ```screen
    import { turboTransProtobufPlugin } from '@hadss/turbo-trans-protobuf-plugin';
@@ -179,7 +179,7 @@ TurboTransProtobuf在跨线程数据传输方面采用了以下优化策略：
 在Protobuf大数据解析场景中，服务端生成大数据后，在子线程中通过分片处理将数据拆分为可并行传输的片段，利用异步传输机制发送至客户端。客户端接收分片数据后，在子线程中重组合并数据，待所有分片接收完成后，统一进行反序列化操作。TurboTransProtobuf通过以下机制优化大数据解析性能：
 
 * Native层性能优化：核心反序列化逻辑通过Native层实现，相比纯JavaScript方案（如ProtobufJS）性能提升超过20%。在创建对象时，直接通过Native创建Sendable对象，确保反序列化结果可直接跨线程传输，避免内存拷贝。
-* 子线程解析：利用HarmonyOS的[Worker](../harmonyos-guides/worker-introduction.md)机制，将大数据解析任务调度至子线程执行，防止主线程阻塞。
+* 子线程解析：利用HarmonyOS的[Worker简介](../harmonyos-guides/worker-introduction.md)机制，将大数据解析任务调度至子线程执行，防止主线程阻塞。
 
 ### 开发步骤
 

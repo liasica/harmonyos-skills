@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-e
 title: "@ohos.enterprise.systemManager (系统管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > ArkTS API > @ohos.enterprise.systemManager (系统管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:07+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:89b7e4cdc064a31eafea8683cd9f78af9a12ab2dca039cdf40bfe8932b383252
+scraped_at: 2026-12-01T17:24:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5f715e9fcc5779627d6df38bbe301500f35e90e3c8aedcb48214c0402916bfdd
 ---
 
 本模块提供系统管理能力，包括NTP时间服务器设置、OTA升级策略管理、系统更新管理、按键事件处理策略、日志收集、设备激活锁管理等功能。适用于企业设备管理场景，帮助企业管理员统一管控设备系统配置、升级策略和安全策略，提升企业设备管理效率和安全性。
@@ -645,7 +645,7 @@ try {
 
 setLocalHotaDomain(domain: string): void
 
-设置设备本机HOTA（Huawei Over-the-Air）域名。设置成功后，系统将使用指定的HOTA域名进行升级。适用于企业内网升级场景，帮助企业管理员指定设备本机HOTA域名，使设备能够从企业指定的升级服务器获取升级包，避免通过公网升级，提升升级的安全性和可控性。调用本接口前，可通过[common.isFeatureSupported](js-apis-enterprise-common.md#commonisfeaturesupported)接口（入参为common.ManagedFeature.LOCAL\_HOTA\_DOMAIN）查询设备是否支持本机HOTA域名特性。
+设置设备本机HOTA（Huawei Over-the-Air）域名。设置成功后，系统将使用指定的HOTA域名进行升级。适用于企业内网升级场景，帮助企业管理员指定设备本机HOTA域名，使设备能够从企业指定的升级服务器获取升级包，避免通过公网升级，提升升级的安全性和可控性。部分产品版本不支持，调用本接口前，可通过[common.isFeatureSupported](js-apis-enterprise-common.md#commonisfeaturesupported)接口（入参为common.ManagedFeature.LOCAL\_HOTA\_DOMAIN）查询设备是否支持本机HOTA域名特性。
 
 HOTA域名使用流程：
 

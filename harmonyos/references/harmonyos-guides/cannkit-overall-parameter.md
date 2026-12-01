@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-overa
 title: ATC参数
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型转换 > 离线模型转换 > ATC参数
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:89056903bf147f27e796e9ee3a671bfdc5db021bf032fc0599ae8d45687d028e
+scraped_at: 2026-12-01T17:20:53+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0ac522ff2aabb54387b43f675b62b82405766f015536ca4b451f3075da6f5cae
 ---
 
 **说明** 
@@ -18,7 +18,7 @@ content_hash: sha256:89056903bf147f27e796e9ee3a671bfdc5db021bf032fc0599ae8d45687
 | --h/help | 显示帮助信息。 | 否 | 不涉及 |
 | --mode | 运行模式。  0：生成DaVinci模型。  1：模型转json。json可查看模型结构的文本格式。  3：仅做预检，检查模型文件的内容是否合法。 | 否 | 0 |
 | --model | 原始框架模型文件路径。 | 是 | 不涉及 |
-| --framework | 原始框架类型。  0：Caffe。  3：TensorFlow。  5：ONNX。  6：MindSpore。  **说明：**  - 当mode为1时，该参数可选，可以指定Caffe或TensorFlow或ONNX或MindSpore，不指定时默认为离线模型转json。  - 当mode为0或3时，该参数必选，可以指定Caffe或TensorFlow或ONNX或MindSpore。  - 当原始模型格式为TensorFlow的CheckPoint、SavedModel、TFLite时，推荐使用[tf2onnx](https://github.com/onnx/tensorflow-onnx)工具转换成ONNX模型后使用。 | 是 | 不涉及 |
+| --framework | 原始框架类型。  0：Caffe。  3：TensorFlow。  5：ONNX。  6：MindSpore。  **说明：**  - 当mode为1时，该参数可选，可以指定Caffe或TensorFlow或ONNX或MindSpore，不指定时默认为离线模型转json。  - 当mode为0或3时，该参数必选，可以指定Caffe或TensorFlow或ONNX或MindSpore。  - 当原始模型格式为TensorFlow的CheckPoint、SavedModel、TFLite时，推荐使用[tf2onnx](https://github.com/onnx/tensorflow-onnx)工具转换成ONNX模型后使用。 | 是  **说明：**  - 当mode为1时，该参数可选。  - 当mode为0或3时，该参数必选。 | 不涉及 |
 | --weight | 权值文件路径。当原始模型是Caffe时需要指定。当原始模型是其他框架时不需要指定。 | 否 | 不涉及 |
 | --output | 存放转换后的离线模型文件的路径（包含文件名），例如"out/caffe\_resnet18"。转换后的模型文件会自动以.om的后缀结尾。 | 是 | 不涉及 |
 | --hiai\_version | 指定使用ATC的版本，当前支持：v300|v310|IR。 | 否 | IR |

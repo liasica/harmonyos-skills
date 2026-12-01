@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-kem-en
 title: 使用KEM进行密钥封装解封装(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥封装解封装 > 使用KEM进行密钥封装解封装(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fc58ea7afb56708e5af6c68c8551d8e5b1262cbf8ccd7565c4fc4cb57906c0d4
+scraped_at: 2026-12-01T17:19:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d81db2429607fc282c0a3c06ab613e1494592658f03d05fb8f3339dfa6a68d91
 ---
 
 从API版本26.0.0开始，支持ML-KEM算法的密钥封装解封装，对应的算法规格请查看[密钥封装解封装算法规格](crypto-kem-encapsulate-decapsulate.md#算法规格)。
@@ -47,10 +47,10 @@ ML-KEM（Module-Lattice-Based Key-Encapsulation Mechanism）是一种基于格�
 
   namespace Kem {
     export async function kemDecapsulateAwait() {
-      let asyKeyGenerator = cryptoFramework.createAsyKeyGenerator('ML-KEM-768');
-      let keyPair = await asyKeyGenerator.generateKeyPair();
-      let kem : cryptoFramework.Kem = cryptoFramework.createKem(cryptoFramework.KemAlgNameId.ML_KEM_768);
       try {
+        let asyKeyGenerator = cryptoFramework.createAsyKeyGenerator('ML-KEM-768');
+        let keyPair = await asyKeyGenerator.generateKeyPair();
+        let kem : cryptoFramework.Kem = cryptoFramework.createKem(cryptoFramework.KemAlgNameId.ML_KEM_768);
         let encapResult : cryptoFramework.KemEncapResult = await kem.encapsulate(keyPair.pubKey, null);
         let sharedSecret : Uint8Array = await kem.decapsulate(keyPair.priKey, encapResult.wrappedKey);
         console.info('decapsulate success');
@@ -72,10 +72,10 @@ ML-KEM（Module-Lattice-Based Key-Encapsulation Mechanism）是一种基于格�
 
   namespace Kem {
     export function kemDecapsulateSync() {
-      let asyKeyGenerator = cryptoFramework.createAsyKeyGenerator('ML-KEM-768');
-      let keyPair = asyKeyGenerator.generateKeyPairSync();
-      let kem : cryptoFramework.Kem = cryptoFramework.createKem(cryptoFramework.KemAlgNameId.ML_KEM_768);
       try {
+        let asyKeyGenerator = cryptoFramework.createAsyKeyGenerator('ML-KEM-768');
+        let keyPair = asyKeyGenerator.generateKeyPairSync();
+        let kem : cryptoFramework.Kem = cryptoFramework.createKem(cryptoFramework.KemAlgNameId.ML_KEM_768);
         let encapResult : cryptoFramework.KemEncapResult= kem.encapsulateSync(keyPair.pubKey, null);
         let sharedSecret : Uint8Array = kem.decapsulateSync(keyPair.priKey, encapResult.wrappedKey);
         console.info('decapsulateSync success');

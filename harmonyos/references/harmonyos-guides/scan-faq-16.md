@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-faq-16
 title: 默认界面扫码/自定义界面扫码体验设计
 breadcrumb: 指南 > 媒体 > Scan Kit（统一扫码服务） > Scan Kit常见问题 > 默认界面扫码/自定义界面扫码体验设计
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:08+08:00
+scraped_at: 2026-12-01T17:20:19+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:b1e61eea52d2a98b17255f7e7cd7a0cfdb06cff33e361e1c50527b41175d7011
+content_hash: sha256:6217e37fd2b39eb2a2d9a23d3496674f53afedf4b0093261735cd22df561a34b
 ---
 
 **问题现象**
@@ -16,4 +16,4 @@ content_hash: sha256:b1e61eea52d2a98b17255f7e7cd7a0cfdb06cff33e361e1c50527b41175
 
 点击按钮拉起默认界面扫码或自定义界面扫码后，将按钮置灰，说明正在拉起扫码功能，以“默认界面扫码”按钮为例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/A17eifnXQgScxMXMcUksuQ/zh-cn_image_0000002793037666.png?HW-CC-KV=V1&HW-CC-Date=20261121T011042Z&HW-CC-Expire=31536000000&HW-CC-Sign=E481652990764071062F32A962F8743DBA36EE4CA357D9C90EB4DE4C8790558B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/YAwJHnUpTZ6dzumoEkPP6w/zh-cn_image_0000002826632269.png?HW-CC-KV=V1&HW-CC-Date=20261201T092019Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D3D6FDEC2CA6126C2C8737EED62006A30D084CCB7C4B487F28C821016689464)

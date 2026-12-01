@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_source_native.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_source_native.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:09+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:a46aab325d9d234a23854b8ad84a4342bc0a5a92bac20b194344d52624add13e
+scraped_at: 2026-12-01T17:25:33+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:aa735c88e2dba6174ddd1a2bc54748ad1d23b59bb7ae81efc870c06d7a77456e
 ---
 
 ## 概述
@@ -1356,7 +1356,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImagePropertyArraySize(OH_ImageSourceNat
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_SOURCE\_INVALID\_PARAMETER：source、key、value或size为nullptr。  IMAGE\_SOURCE\_UNSUPPORTED\_MIME\_TYPE：不支持查询当前mimetype的图像属性。  IMAGE\_SOURCE\_UNSUPPORTED\_METADATA：指定的元数据不存在，或者不是数组或字符串类型的值。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_SOURCE\_INVALID\_PARAMETER：source、key或size为nullptr。  IMAGE\_SOURCE\_UNSUPPORTED\_MIME\_TYPE：不支持查询当前mimetype的图像属性。  IMAGE\_SOURCE\_UNSUPPORTED\_METADATA：指定的元数据不存在，或者不是数组或字符串类型的值。 |
 
 ### OH\_ImageSourceNative\_GetImagePropertyString()
 

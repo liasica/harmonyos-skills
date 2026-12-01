@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: qrcode
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > qrcode
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:22+08:00
+scraped_at: 2026-12-01T17:23:01+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:f34747b3445e58f9cb0525ef87f047a80df2f469a037b9cdb1eaf2ffb36b5f01
+content_hash: sha256:844e75e2902fb2024e0d882b706efd8a8098d7f6ba7ecb83fbaa31954b0a99d3
 ---
 
 **说明** 
@@ -120,4 +120,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ThzUGuIEQoqNneKvx7Lktw/zh-cn_image_0000002821759407.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011422Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5232A3DB1CA1604B184C8467C4E5BD74CE6F2F8F17E69C785B2E7229307C1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/4qpBsLqJRK2trRAJTx_-_Q/zh-cn_image_0000002797994192.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092301Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AACC33F2A5914DEC611A00534FB950F59144D7528B7F376E409C3F457DC22DA)

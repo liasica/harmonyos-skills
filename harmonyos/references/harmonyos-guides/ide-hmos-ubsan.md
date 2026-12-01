@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-ubsa
 title: 使用UBSan检测未定义行为
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 日志与故障分析 > 故障分析 > 使用UBSan检测未定义行为
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:56+08:00
+scraped_at: 2026-12-01T17:21:36+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:340e8f2ad0d1f2c7cf9caff8f6fe834a73d532ce0994ff0bc9967f9703bed6d2
+content_hash: sha256:fa5236175c5f03ff87408788d5eb537442d3413f87bd597ff6b63b21464cc7b0
 ---
 
 代码中出现未定义行为，最初可能不会产生任何问题，但是随着代码的复杂度提高，未定义行为可能造成程序崩溃或发生错误，检测出根源会变得更加困难。UBSan（Undefined Behavior Sanitizer）可以检测代码中出现的未定义行为，帮助用户清除未定义行为引起的运行时错误。
@@ -27,12 +27,12 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
 
 ### 方式一
 
-1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/9dUdEaZlQ22xKbQVzEUWkg/zh-cn_image_0000002791841252.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CE932B67AB9E851C0560405B1219F90946B86670360E5836170B856042FCD04)按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/X4GS9YzcSYqsRWVwkRqrcA/zh-cn_image_0000002820721197.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E32193E565EACA6BE1BAE7C280CF049340449B748CAD8A55BBA1A2D08660157 "点击放大")按钮打开配置界面。
+1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/gq5WUVCrSiWTKVRfTyLJIw/zh-cn_image_0000002791841252.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=071554AC67FC68C01F3263139F2546D6D0F7C15F79A80FAB9D33912C643A4946)按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/JGpjDdwFSXSE7fKJjqFfBw/zh-cn_image_0000002820721197.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ED4FD58907B6199D805312F4A362C487899F88861797E0D9718865B21D15825 "点击放大")按钮打开配置界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/L-e3CHPXRmO31SDjnXMXQQ/zh-cn_image_0000002820681185.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAE13867BCEE42CB2D03AFDC3CE16F873F66F8ACA9F2A6D368F09EA92614D1D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/m_j0tP5aQD-F8OjfE3eunA/zh-cn_image_0000002820681185.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA99764E5D24E7C09342032FCF762A2CE3B8317F38095DD15410A4E01B2C50A)
 2. 在配置界面点击**故障分析**，勾选**未定义行为检测**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/EOATreqvSjuxoD-CtkCwCg/zh-cn_image_0000002792001222.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE6B92902C80DB0C23A086FBF4EB5696881B9225C085E82CA21D507DEA0841D9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ZQkKRj5JRtWvVyx-JSNmog/zh-cn_image_0000002792001222.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E7BF805D7B72C43F31ED9590C65C9949AA6A7029CFF07A2A40C738AC2B5FBD)
 
 ### 方式二
 
@@ -42,18 +42,18 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
     "ubsanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/WMclUBRgQxqUhDPLgRj2cw/zh-cn_image_0000002792001226.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CE89FE4F332494F3B00F72C1C4CCBBD89AB9EAE09C0F91C3CD7CDD080F5A91B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/9MLwJk8TQYCVtADzBeOT7g/zh-cn_image_0000002792001226.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=77CCFAB85FC66B1C5AD2033FF2FE9BB74370B03E09AE3BBD8D8F0A7F075439EE)
 2. 在需要开启UBSan的模块中，通过添加构建参数开启UBSan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
 
    ```screen
    "arguments": "-DOHOS_ENABLE_UBSAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/UPXcbunSTx2HTgf0C-XfMg/zh-cn_image_0000002791841248.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14B9B3DC73F4E20B7DDCC3AD9C91C1569E20867FEA9F2D357866EC5ADE9BE19)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/hYZCyVwFTmCOHJI3bNZfug/zh-cn_image_0000002791841248.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=301B18DFDA3E3B28B6A8DED09B4C4E248397E9C40BE0FB8835779684C09CDF04)
 
 ## 使用UBSan
 
 1. 运行或调试当前应用。
 2. 当检测出未定义行为时，弹出UBSan log信息，点击信息中的链接即可跳转到未定义行为的代码处。日志中的异常检测类型请参考[UBSan异常检测类型](../best-practices/bpta-stability-ubsan-detection.md#section124211321406)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/8qKaYSA6RV23suNQDcTXPg/zh-cn_image_0000002791841246.png?HW-CC-KV=V1&HW-CC-Date=20261128T023455Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC949BF79C9E1B6CCCEB9A78B7863DA38BC342865FB1823C5AA44C082E9ED59)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/DfFgNdaxT8eBz921sib5SQ/zh-cn_image_0000002791841246.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C43978D1145407213E36C3E6C8758A63EFFA155471E9379A89C6C2C6E0EB630)

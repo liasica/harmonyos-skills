@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-data-
 title: 数据排布格式
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 附录 > Tensor基础知识参考 > 数据排布格式
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:45+08:00
-doc_updated_at: 2026-06-27
-content_hash: sha256:e957daa6b38d27b8e2ade94cec841647d184b7c5b685b35211427515a868ca7d
+scraped_at: 2026-12-01T17:20:55+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b56ddf12aee57f25a729515532a0b00f6ff7d353ff79463110d9935c1b924440
 ---
 
 Format为数据的物理排布格式，决定了如何解读数据的维度，比如1D，2D，3D，4D，5D等。
@@ -23,7 +23,7 @@ Format为数据的物理排布格式，决定了如何解读数据的维度，�
 
 如下图所示，以一张格式为RGB的图片为例，NCHW中，C排列在外层，实际存储的是“RRRRRRGGGGGGBBBBBB”，即同一通道的所有像素值顺序存储在一起；而NHWC中C排列在最内层，实际存储的则是“RGBRGBRGBRGBRGBRGB”，即多个通道的同一位置的像素值顺序存储在一起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Fe1QRdx0RrmJphEiIxYyxg/zh-cn_image_0000002821838325.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=A38DB6AE15F02E119267694C47C7D56F30F781131798E5E68591A392EE9827B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/k59-jON7TKeZTTo4fTX36g/zh-cn_image_0000002798153056.png?HW-CC-KV=V1&HW-CC-Date=20261201T092055Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B955E02F366644E9B62D069A7AB3C8DF236B79EE1E33C4C237C7F833C8282C5)
 
 尽管存储的数据相同，但不同的存储顺序会导致数据的访问特性不一致，因此即便进行同样的运算，相应的计算性能也会不同。
 
@@ -35,7 +35,7 @@ C1=(C+C0-1)/C0。如果结果不整除，向上取整。
 
 NHWC/NCHW -> NC1HWC0的转换过程为：将数据在C维度进行分割，变成C1份NHWC0/NC0HW，再将C1份NHWC0/NC0HW在内存中连续排列成NC1HWC0，其格式转换示意图如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/dgx4So5VTIa3fELwynqz-w/zh-cn_image_0000002821758327.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A031EF5382006A138CC4144A42E48347A02A079C9CE08C61D317A680FC645B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/nlyPbh4gRoWEvwXXCT4kyQ/zh-cn_image_0000002797993128.png?HW-CC-KV=V1&HW-CC-Date=20261201T092055Z&HW-CC-Expire=31536000000&HW-CC-Sign=35DEB7FB701A7A90C7ABE2AA21E0C90FC17D296C942E769A392F30A6F61851C1)
 
 * NHWC -> NC1HWC0的转换公式如下。
 
@@ -50,9 +50,9 @@ NHWC/NCHW -> NC1HWC0的转换过程为：将数据在C维度进行分割，变�
 
 ## FRACTAL\_NZ
 
-FRACTAL\_NZ是分形格式，如Feature Map的数据存储，在cube单元计算时，输出矩阵的数据格式为NW1H1H0W0。整个矩阵被分为（H1\*W1）个分形，按照column major排布，形状如N字形；每个分形内部有（H0\*W0）个元素，按照row major排布，形状如z字形。考虑到数据排布格式，将NW1H1H0W0数据格式称为Nz（大N小z）格式。其中，H0,W0表示一个分形的大小，示意图如下所示：
+FRACTAL\_NZ是分形格式，如Feature Map的数据存储，在cube单元计算时，输出矩阵的数据格式为NW1H1H0W0。整个矩阵被分为（H1\*W1）个分形，按照column major排布，形状如N字形；每个分形内部有（H0\*W0）个元素，按照row major排布，形状如z字形。考虑到数据排布格式，将NW1H1H0W0数据格式称为Nz（大N小z）格式。其中，H0，W0表示一个分形的大小，示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/sdT2ceYHSI244HLWVJqgWQ/zh-cn_image_0000002793038390.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=C777F7B45A6A68DC2C229956C69828E01F3D0C643B5B8D0AC4F659ABD9D08FA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/l95RPRKWSH6k3ct4W2o3-A/zh-cn_image_0000002826632997.png?HW-CC-KV=V1&HW-CC-Date=20261201T092055Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E6D0F6DF13FD03580589703591460B7B5553576CD66CBDDC99431C5B4CF4A7)
 
 ND –> FRACTAL\_NZ的变换过程为：
 
@@ -62,11 +62,11 @@ ND –> FRACTAL\_NZ的变换过程为：
 
 ## FRACTAL\_Z
 
-FRACTAL\_Z是用于定义卷积权重的数据格式，由FT Matrix（FT：Filter，卷积核）变换得到。FRACTAL\_Z是送往Cube的最终数据格式，采用“C1HW,N1,N0,C0”的4维数据排布。
+FRACTAL\_Z是用于定义卷积权重的数据格式，由FT Matrix（FT：Filter，卷积核）变换得到。FRACTAL\_Z是送往Cube的最终数据格式，采用“C1HW, N1, N0, C0”的4维数据排布。
 
 数据有两层Tiling，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Lv5AHyxeSwWGRZawlLM_Xg/zh-cn_image_0000002792878420.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE73E70C251FB99459751D604EBEF6887F727241F69C935F62DC1BF57B3C3C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/jG-YtdTwRkO8EGd0o-FXng/zh-cn_image_0000002826513057.png?HW-CC-KV=V1&HW-CC-Date=20261201T092055Z&HW-CC-Expire=31536000000&HW-CC-Sign=2029C9CB54ADF0E5691970BE92C22749BCC4DB7EFD03FEF2C815514F0A7E50D0)
 
 第一层与Cube的Size相关，数据按照列的方向连续（小n）；第二层与矩阵的Size相关，数据按照行的方向连续（大Z）。
 

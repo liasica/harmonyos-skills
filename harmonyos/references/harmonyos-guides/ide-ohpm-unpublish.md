@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-unpu
 title: ohpm unpublish
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm unpublish
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:46+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:1e57c5d6e807a9a21c1cd61b5a5cedb6fffa379f11b063646a86907b4fa94e40
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ac2cd86a8f6078481537a075052e363d26add89dbd88187e746601d45d2b18c4
 ---
 
 下架已发布的三方库。
@@ -34,7 +34,7 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 ### force
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 * 别名：f
 
 默认不开启。使用--force或者-f参数，开启强制下架。
@@ -49,21 +49,21 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 ### publish\_id
 
 * 默认值：""
-* 类型：String
+* 类型：string
 
 可以在 unpublish 命令后面配置 --publish\_id <id> 参数，指定发布码。
 
 ### key\_path
 
 * 默认值：""
-* 类型：String
+* 类型：string
 
 可以在 unpublish 命令后面配置 --key\_path <p> 参数，指定ssh私钥路径。
 
 ### fetch\_timeout
 
 * 默认值：60000
-* 类型：Number
+* 类型：number
 * 别名：ft
 
 可以在 unpublish 命令后面配置 --ft, --fetch\_timeout <number> 参数，设置操作的超时时间，如果没有指定，默认超时时间为60000ms。
@@ -71,7 +71,7 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 ### strict\_ssl
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 
 可以在 unpublish 命令后面不配置参数、配置--strict\_ssl或--strict\_ssl true参数时，开启校验HTTPS证书。
 
@@ -80,14 +80,14 @@ ohpm unpublish [options] [<@group>]<pkg>[@<version>]
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在 unpublish 命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
@@ -101,4 +101,4 @@ ohpm unpublish demo@1.0.0 -f
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/b_Sl6HUSRBm9xu1nMdDddw/zh-cn_image_0000002779407356.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A138A560E6FE5B426009835A6A5FE7D398861E3820FB2A0F87A7ABDE771953 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Hlf9yLarRCa8HPM6OKcz4g/zh-cn_image_0000002793023772.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=78A4AD94CECA6ADC7705A855B8B3B15454B7D32A46F1AB9E5928DFE4A129093A "点击放大")

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-daily-
 title: 日常活动
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > Phone/Tablet应用开发 > 开放数据类型 > 采样数据 > 日常活动
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:18+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:eb1ffef2ac5492092805b2a03c09e3daa6b7fa496c9368a98eae74638700c36e
+scraped_at: 2026-12-01T17:20:35+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b624c7c887354ebf4459307fe3ea23f1ad467caced158465de14b25ae3bcc04b
 ---
 
 此数据记录用户在一小段时间内的日常活动数据。
@@ -14,7 +14,7 @@ content_hash: sha256:eb1ffef2ac5492092805b2a03c09e3daa6b7fa496c9368a98eae7463870
 
   **说明** 
 
-  Wearable设备暂不支持该数据类型。读取实时日常活动数据使用[读取实时三环数据](health-wearable-three-ring-read.md)接口。
+  读取实时日常活动数据使用[读取实时三环数据](health-three-ring-read.md)接口。
 
 ## OAuth权限
 

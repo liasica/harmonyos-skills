@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ads-publisher
 title: 原生广告
 breadcrumb: 指南 > 应用服务 > Ads Kit（广告服务） > 流量变现服务开发 > 原生广告
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:17+08:00
-doc_updated_at: 2026-09-01
-content_hash: sha256:d14a7a7545e725691179e2ae97f7742b86e6f6a996fc29db1d099aa70ed8b1e7
+scraped_at: 2026-12-01T17:20:27+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4f187e3106f4a2271aab45a1d84a83d1522a1fa9093c1cb8d72af837aa5ab2f0
 ---
 
 ## 场景介绍
 
 原生广告是与应用内容融于一体的广告，通过“和谐”的内容呈现广告信息，在不破坏用户体验的前提下，为用户提供有价值的信息，展示形式包含图片和视频，支持您自由定制界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/WILf16yOQ5idBSq2nYM1FA/zh-cn_image_0000002793037840.png?HW-CC-KV=V1&HW-CC-Date=20261121T011050Z&HW-CC-Expire=31536000000&HW-CC-Sign=06882324D61981167D9ED8ED9230C63677C36E8C354D8BD5E7706DE6A8722CB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/3frZkNU7Sv2FRsjsJE0eVg/zh-cn_image_0000002826512503.png?HW-CC-KV=V1&HW-CC-Date=20261201T092027Z&HW-CC-Expire=31536000000&HW-CC-Sign=38204F04E7125C612BCFD0D1DBC32CE759BEB4371AFD2284C9B9CAF2481C9ED3)
 
 ## 约束与限制
 
 支持Phone、Tablet、PC/2in1设备。
 
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
 
 ## 接口说明
 

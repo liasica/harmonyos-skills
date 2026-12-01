@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-ark-
 title: 使用Node-API接口创建ArkTS运行时环境
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API典型使用场景 > 使用Node-API接口创建ArkTS运行时环境
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ce4f791cda41b56023076b8b4697b109da440500680c0c4efe7ba07f68b26a7a
+scraped_at: 2026-12-01T17:21:00+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9ee6489dfcf4f05d27d7b6897e6f7597b36d3809679bec4d35781b1eb394de2c
 ---
 
 ## 场景介绍
@@ -82,7 +82,7 @@ content_hash: sha256:ce4f791cda41b56023076b8b4697b109da440500680c0c4efe7ba07f68b
       .reserved = { 0 },
   };
 
-  extern "C" __attribute__((constructor)) void RegisterQueueWorkModule()
+  extern "C" __attribute__((constructor)) void RegisterEntryModule()
   {
       napi_module_register(&nativeModule);
   }

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebviewController)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebviewController)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:59+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cf83f0aa53772d6e261b59bc814dc299a6b979118ddab1fa9a7153e1f1504928
+scraped_at: 2026-12-01T17:23:30+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:62e4c7cb67aebf25c443444eec1da4edba24b2caa50760b6a12f8f7d5494a302
 ---
 
 WebviewController是Web组件各种行为的核心控制器，提供网页加载与导航控制、JavaScript交互、生命周期、滚动控制、页面缩放与内容查找、消息端口通信、缓存与证书管理等广泛功能。一个WebviewController对象只能控制一个Web组件，且必须在Web组件和WebviewController绑定后，才能调用WebviewController上的方法（静态方法除外）。
@@ -399,7 +399,7 @@ struct WebComponent {
    }
    ```
 
-   在“src\main\resources\rawfile”文件夹下创建index.html：
+   在“src/main/resources/rawfile”文件夹下创建index.html：
 
    ```html
    <!-- index.html -->
@@ -10929,9 +10929,9 @@ static setUserAgentClientHintsEnabled(enabled: boolean): void
 
 **说明** 
 
-User-Agent Client Hints（UA-CH）是一种替代传统User-Agent字符串的隐私保护机制，通过按需请求和结构化数据传递客户端信息，减少过度追踪风险。
-
-不使用该方法时，默认不开启User-Agent Client Hints功能。
+* User-Agent Client Hints（UA-CH）是一种替代传统User-Agent字符串的隐私保护机制，通过按需请求和结构化数据传递客户端信息，减少过度追踪风险。
+* 不使用该方法时，默认不开启User-Agent Client Hints功能。
+* 在调用本接口前，若Web内核尚未初始化（即未创建Web组件且未调用[initializeWebEngine](arkts-apis-webview-webviewcontroller.md#initializewebengine)），必须先调用[initializeWebEngine](arkts-apis-webview-webviewcontroller.md#initializewebengine)完成初始化，否则接口调用无效。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 

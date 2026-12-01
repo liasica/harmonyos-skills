@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (ImageReceiver)
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > ArkTS API > @ohos.multimedia.image (图片处理) > Interface (ImageReceiver)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:38+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e56f9d5f6c3fe569d18b9edd63a1399430736cacfcf96be594fbdfa668f71315
+scraped_at: 2026-12-01T17:25:28+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:cfa97f4b19cf37cba19945547bdd1f66d02e2e6f66be7cc32fc8a9020e33ebe3
 ---
 
 ImageReceiver类，用于获取组件surface id、接收最新的图片和读取下一张图片以及释放ImageReceiver实例。ImageReceiver作为图片的接收方和消费者，其参数属性实际上不会对接收到的图片产生影响。图片属性的配置应在发送方和生产者上进行，如相机预览流[createPreviewOutput](arkts-apis-camera-cameramanager.md#createpreviewoutput)。
@@ -436,7 +436,7 @@ setMemoryName(name: string): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 7900201 | Invalid parameter. Possible causes:  Name is empty.  Name contains no visible characters after filtering.  The length of name exceeds 256 bytes.  Ensure the name parameter contains visible ASCII characters. |
+| 7900201 | Invalid parameter. Possible causes:  Name is empty.  Name contains no visible characters after filtering.  The length of name exceeds 255 bytes.  Ensure the name parameter contains visible ASCII characters. |
 
 **示例：**
 

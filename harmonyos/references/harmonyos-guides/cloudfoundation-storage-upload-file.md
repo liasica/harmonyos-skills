@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 上传指定文件至云侧
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云存储 > 上传指定文件至云侧
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:23:14+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:b20b2ec212a22bf5b1f77aec9bc86c5e495276da23a267e0512fa2bf8e822b5f
+scraped_at: 2026-12-01T17:20:31+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1f70cff63c0e8e04d85725e65962b1a2ef8228529ca7267802764c71f6eef163
 ---
 
-开发者可以快速将本地设备上的文件上传至云侧，上传完后，可以前往AppGallery Connect的“云存储”页面，查看上传的文档内容。
+开发者可以快速将本地设备上的文件上传至云侧，上传完后，可以前往HarmonyOS 开发者中心的“云存储”页面，查看上传的文档内容。
 
 **说明** 
 
@@ -116,4 +116,4 @@ content_hash: sha256:b20b2ec212a22bf5b1f77aec9bc86c5e495276da23a267e0512fa2bf8e8
 
    **说明** 
 
-   上传完成，可以登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择项目，进入“云存储”界面查看文件列表。
+   上传完成，可以登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，选择项目，进入“云存储”界面查看文件列表。

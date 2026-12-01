@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-convert-c
 title: 坐标纠偏
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 地图计算工具 > 坐标纠偏
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:30+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:20:42+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:a77c21493d907fffe1d6bcd42ee0d617115d49c463c5e10f3b81b1f167fcc06e
 ---
 

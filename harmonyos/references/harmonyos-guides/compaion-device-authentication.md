@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/compaion-devi
 title: 伴随设备认证
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 伴随设备认证
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:38+08:00
+scraped_at: 2026-12-01T17:19:49+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:bb220fd815e1db03936c99c21df4396d8f10e78ec83aac138839dc60ddb2c480
+content_hash: sha256:68d77a491a497cd1e5bee80f0aed5ed148dc1c2257d83ecbd8b405f7946eaf74
 ---
 
 从API版本26.0.0开始，用户认证服务新增伴随设备认证方式。用户可通过佩戴的伴随设备完成身份认证。
@@ -25,7 +25,7 @@ content_hash: sha256:bb220fd815e1db03936c99c21df4396d8f10e78ec83aac138839dc60ddb
 
 发起伴随设备认证前需先在主设备上“设置->生物识别与密码->协同认证”页面添加伴随设备。具体流程如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xKOk50JyQhi6AG5TRPziOQ/zh-cn_image_0000002821757323.png?HW-CC-KV=V1&HW-CC-Date=20261121T011012Z&HW-CC-Expire=31536000000&HW-CC-Sign=2362B42BB56B22BBF8E363A76A4593769D3A68CEACADAAD24EF0F7FD8284B73C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ms-uMSNXR9SjBT2BIz74Rg/zh-cn_image_0000002797992120.png?HW-CC-KV=V1&HW-CC-Date=20261201T091948Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E5E1A1BDF3936EDCE9889E948A4B777605E8B4D89B5B8055753DF1C1ED52F3C)
 
 **说明** 
 

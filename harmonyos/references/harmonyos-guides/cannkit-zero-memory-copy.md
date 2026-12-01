@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-zero-
 title: 内存零拷贝
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 端侧部署 > 部署性能优化 > 内存零拷贝
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:43+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7d0cb8d0703184760215fc0b5c1a7c32c9fd6d4631516be277d00c215896eeb7
+scraped_at: 2026-12-01T17:20:53+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b429879b870c253b923e18847502f1083d1651684eab148fce1656c696c62aa7
 ---
 
 ## 概述
@@ -18,4 +18,4 @@ content_hash: sha256:7d0cb8d0703184760215fc0b5c1a7c32c9fd6d4631516be277d00c21589
 
 **说明** 
 
-若size为模型输出大小，对于输出张量，建议开发者申请ION内存的大小为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/8ykbSq-gTcGBPgKTXJRRew/zh-cn_image_0000002821758297.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=24191B373EA2A277EDA5DAB9970652B42D630080CDB047D420149485CD95F749)。
+若size为模型输出大小，对于输出张量，建议开发者申请ION内存的大小为：((size + 255)/4096 +1)\*4096。

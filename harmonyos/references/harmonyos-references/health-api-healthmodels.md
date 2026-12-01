@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: healthModels (运动健康数据模型)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > 运动健康数据类型常量及模型定义 > healthModels (运动健康数据模型)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:19+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c34c0bd2beab59405420e761fa9548bea75d53097991d75a2e2533f8722ba8cd
+scraped_at: 2026-12-01T17:26:18+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:16e017f69da2f24c743e2a358cc58d2a297060c82dd6e4dc17e735c080141223
 ---
 
 本模块提供运动健康数据模型。
@@ -984,7 +984,7 @@ type OutdoorSnowboard = healthStore.ExerciseSequence<healthFields.OutdoorSnowboa
 
 | 类型 | **说明** |
 | --- | --- |
-| [healthStore.ExerciseSequence](health-api-healthstore.md#exercisesequence)<[healthFields.OutdoorSnowboardSummary](health-api-healthfields.md#outdoorsnowboardsummary), [healthFields.OutdoorSnowboardgDetail](health-api-healthfields.md#outdoorsnowboarddetail)> | 户外单板滑雪锻炼记录数据模型。 |
+| [healthStore.ExerciseSequence](health-api-healthstore.md#exercisesequence)<[healthFields.OutdoorSnowboardSummary](health-api-healthfields.md#outdoorsnowboardsummary), [healthFields.OutdoorSnowboardDetail](health-api-healthfields.md#outdoorsnowboarddetail)> | 户外单板滑雪锻炼记录数据模型。 |
 
 ## OutdoorSkiing
 

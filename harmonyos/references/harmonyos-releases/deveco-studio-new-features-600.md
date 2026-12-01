@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/deveco-stud
 title: 新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 6.0.0(20) > DevEco Studio > 新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-09-24T06:48:47+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:cf8787de8477ec924278b2d1d9301f8438be0d2929cc1eb948c49b291e18da7e
+scraped_at: 2026-12-01T17:18:14+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:480ec5e69f7d1d0807f84653a7f34d5a62ee3d4c4b9d2fbe9f8b4d3927b0e793
 ---
 
 ## DevEco Studio 6.0.0 Release（6.0.0.878）兼容性配套关系
@@ -317,7 +317,7 @@ DevEco Studio 6.0.0.456配套使用的命令行工具列表、支持的API范围
 
 * ohpm支持配置exclusions移除版本号依赖和文件依赖（.har/.tgz依赖）的一个或多个直接子依赖。具体请参考[工程级oh-package.json5 字段说明](../harmonyos-guides/ide-oh-package-json5.md#section02162312018)。
 * ohpm config新增encrypt命令，用于使用加密组件加密标准输入的数据，并输出密文到标准输出。具体请参考[ohpm config](../harmonyos-guides/ide-ohpm-config.md)。
-* ohpmrc支持配置enable\_boost\_extraction\_speed字段用于ohpm安装解压提速。具体请参考[默认配置项](../harmonyos-guides/ide-ohpmrc.md#zh-cn_topic_0000001792216397_默认配置项)。
+* ohpmrc支持配置enable\_boost\_extraction\_speed字段用于ohpm安装解压提速。具体请参考[默认配置项](../harmonyos-guides/ide-ohpmrc.md#section44263447172)。
 
 ### 变更特性
 
@@ -405,7 +405,7 @@ DevEco Studio 6.0.0.418配套使用的命令行工具列表、支持的API范围
   + Profiler工具Energy模版支持能耗异常数据展示并定位到异常能耗组件。具体请参考[能耗诊断：Energy分析](../harmonyos-guides/ide-profiler-energy.md)。
 * 提供Graphics Profiler工具捕获GPU帧信息。具体请参考[GPU帧捕获工具：Graphics Profiler](../harmonyos-guides/ide-graphics-profiler.md)。
 * ohpm支持使用@module通过模块名指向模块目录的方式引入依赖。具体请参考[依赖配置说明](../harmonyos-guides/ide-oh-package-json5.md#section2016910347161)。
-* ohpm命令行工具支持list --recursive选项展示所有模块的依赖树。具体请参考[recursive](../harmonyos-guides/ide-ohpm-list.md#section1585593414216)。
+* ohpm命令行工具支持list --recursive选项展示所有模块的依赖树。具体请参考[recursive](../harmonyos-guides/ide-ohpm-list.md#section752045518196)。
 * hvigor-config.json5文件的execution下新增optimizationStrategy字段，用于指定构建模式。同时命令行参数支持--optimization-strategy=performance/memory。具体请参考[hvigor-config.json5文件](../harmonyos-guides/ide-hvigor-set-options.md)和[hvigorw](../harmonyos-guides/ide-hvigor-commandline.md)。
 * hvigor-config.json5文件的properties下新增以下字段。具体请参考[hvigor-config.json5文件](../harmonyos-guides/ide-hvigor-set-options.md)。
   + 新增ohos.rollupCache.usePathPlaceholder字段，用于指定是否将build目录下rollup缓存中的绝对路径替换为占位符。

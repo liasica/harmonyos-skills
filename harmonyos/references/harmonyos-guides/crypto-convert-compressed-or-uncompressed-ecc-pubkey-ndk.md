@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 使用ECC压缩/非压缩公钥格式转换(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用ECC压缩/非压缩公钥格式转换(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f29eda213bd26eb73fc4ddaf5046646e04a70c2afda7ec9c625c47550e0c062b
+scraped_at: 2026-12-01T17:19:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3463f4e428a9d143a3086c372d24b65e244b6832d1f4e6ba65b168933ed3764b
 ---
 
 可通过指定ECC公钥数据生成公钥对象（[PubKey](../harmonyos-references/capi-cryptoasymkeyapi-oh-cryptopubkey.md)），也可从公钥对象中获取ECC公钥数据。
@@ -24,9 +24,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 指定非压缩公钥数据转换为压缩公钥数据
 
-1. 指定uint8\_t类型的ECC非压缩公钥数据，封装成[Crypto\_DataBlob](../harmonyos-references/capi-cryptocommonapi-crypto-datablob.md)。
-
-   公钥和私钥可单独传入，此处示例传入非压缩公钥。
+1. 指定uint8\_t类型的ECC非压缩公钥数据，封装成[Crypto\_DataBlob](../harmonyos-references/capi-cryptocommonapi-crypto-datablob.md)。此处示例传入非压缩公钥。
 2. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'ECC\_BrainPoolP256r1'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
 3. 调用[OH\_CryptoAsymKeyGenerator\_Convert](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入封装后的[Crypto\_DataBlob](../harmonyos-references/capi-cryptocommonapi-crypto-datablob.md)，生成非对称密钥对象（OH\_CryptoKeyPair）。
 4. 调用[OH\_CryptoPubKey\_Encode](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptopubkey_encode)，设置参数为'X509|COMPRESSED'，获取压缩公钥数据的字节流。

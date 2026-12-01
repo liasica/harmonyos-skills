@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 响应式布局
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面布局响应式变化 > 响应式布局
 category: best-practices
-scraped_at: 2026-11-24T12:47:47+08:00
+scraped_at: 2026-12-01T17:27:02+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:053351b23b820a0ed8c0bd5473d139317c08482a024d071dee565dee1785b1f8
+content_hash: sha256:0d84b3f2aacfc81dfafe8acce0450c4c47488174fac598ef2d13fc2e03999540
 ---
 
 ## 概述
@@ -17,10 +17,10 @@ content_hash: sha256:053351b23b820a0ed8c0bd5473d139317c08482a024d071dee565dee178
 响应式布局是基于响应式设计方法论进行布局的方法，核心思想是页面根据不同屏幕尺寸自动调整布局，提供更舒适的界面和更好的用户体验。响应式布局页面的效果图如下：
 
 **图1** 响应式布局示意图1  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/vDtZ9nXNSzWwSzx90ZaDeg/zh-cn_image_0000002355146009.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=1987B17268A22EB16D6CE25F609AE951AE002ED12FEBAE398D82D440D3469452 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/-BL15w8RT_aEIWt9ERWAFw/zh-cn_image_0000002355146009.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=066DEECEB704A3DAABBD96AFDDB177C5DD75D22B61AFE12F552D13CD345E638E "点击放大")
 
 **图2** 响应式布局示意图2  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/SU1BQ7LZS8aaNKi48HeSnw/zh-cn_image_0000002321147306.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=64780DA9B909FD271D4243559FB2BFA353F6F047E5883850E51608F73845E1F1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ofVxnh-LSlmhKqBSEgdnBQ/zh-cn_image_0000002321147306.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C74CCFFAE0B96C1F493DB638F0E1050F36DC693C223C5AD33D41A657CDA2B911 "点击放大")
 
 本文将详细介绍实现响应式布局的四种响应式布局能力，帮助开发者实现响应式布局效果。
 
@@ -72,7 +72,7 @@ content_hash: sha256:053351b23b820a0ed8c0bd5473d139317c08482a024d071dee565dee178
 | lg | [1.2, +∞) |
 
 **图3** HarmonyOS常用设备断点区间表  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/cq9oxdCqSVOQ7U8c9GlkcA/zh-cn_image_0000002748577159.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0D5B46B9473428732E71D986F927635AAD1CFDD94B79B657924FA28D1A5B2D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/UY6XNP5LRQ2scCdm5SItcQ/zh-cn_image_0000002748577159.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E212E586353E3EA85ED3997C40BAB46A58A5A8CCA7D7EAE85EA77FC40E292499 "点击放大")
 
 **说明** 
 
@@ -313,7 +313,7 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 
 为了提供独特的用户体验，类方形小窗口设计为独特布局。常见场景为手机上下1:1分屏或小方形屏（如Pura X的外屏），可使用横向断点为sm，纵向断点为md进行区分，示意图如下。更多详情和示例代码请参考[阔折叠/阔直板应用开发](bpta-purax-guide.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/pXY2ufXUQ3qivZZxcRan_g/zh-cn_image_0000002355146073.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=405E123867B43BDC7FD99DFF6D565E1CDB37124F6CDF5F1BE403D3B43FF8D3FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/UnyfsmdZQ3WVm4EdawhauQ/zh-cn_image_0000002355146073.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA10649EE8893A5D3FD83F7DD03B91DBF74A5F170EFDB073939D7EB2180DB63)
 
 **其他特殊场景**
 
@@ -321,16 +321,16 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 
 本章节以视频类应用的全屏播放页为例。在手机横屏时，不支持旋转；在双折叠展开态和平板竖屏时，支持旋转。由于这三种场景的横向断点都在md范围内，无法区分，因此需要结合横向断点和纵向断点进行区分，以兼容多种设备的全屏播放窗口旋转方案。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/NeeU3uh9QKe6ar-OJhbbvA/zh-cn_image_0000002321147370.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F787A9A4221C71F8E34495EE2310E8377F866B9D44C9906D8B89B749680388 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/0arL6tUVSO6buITFVPzp1g/zh-cn_image_0000002321147370.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BCAE5185717EE3FE8E65074731CEB50D9EC4F86635F06DCE9B365B7DBB30735 "点击放大")
 
 1. 确保已完成[通过断点刷新UI](bpta-multi-device-responsive-layout.md#section175001836203617)中的初始化操作。
 2. 使用@Watch装饰器监听状态变量isFullScreen的变化，以判断视频是否全屏播放，并在显示或隐藏时同步修改窗口方向。全屏播放时，未使用断点的窗口设置逻辑如下：需要将窗口设置为AUTO\_ROTATION\_LANDSCAPE属性的情况包括手机、双折叠屏（X 系列）的折叠态与半折态。
 
    **图4** **手机效果图**  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/rWRxxkY0Tw-ZE9Tw1Xl4Pw/zh-cn_image_0000002355265933.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1E04C1C72E336853381866C957BEBFD5B62934A5B5672998A72A22790C678B8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/p25GaSISTYidSpRnGzSNvg/zh-cn_image_0000002355265933.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C13971A52A17027AFC6A4FB74960A506CC67E822B4E566650E5D15C6D06BD283 "点击放大")
 
    **图5** **双折叠屏（X系列）半折态**  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/rN7pVSERRGyr0ZMjOWg2rA/zh-cn_image_0000002321307226.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BF911EF874B25CF49F908FB1B00F00FC1FBB0ED120DF4944A085A4CBD287059 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/dZjU-5qCRiO6GvRuJZXGhQ/zh-cn_image_0000002321307226.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50597CED5A5E017FAB5CCE02B89681C301B33EBB7E3DFE00CBA6C9F61A5E43C "点击放大")
 
    **反例：**
 
@@ -599,7 +599,7 @@ HarmonyOS的栅格系统采用了12列设计，因为12可以被2、3、4、6整
 4. 自动换行和自适应：栅格布局可以完成一对多布局的自动换行和自适应。当页面元素的数量超出了一行或一列的容量时，他们会自动换到下一行或下一列，并且在不同的设备上自适应排版，使得页面布局更加灵活和适应性强。
 
 **图6** 栅格示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/uPfi472ZQ42Q_G4_0oOJxg/zh-cn_image_0000002461092273.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=91266B50D18B9F10A5A3223F9FCF2DEC0F92C53B1BD84C3E71E41F2F3BCAC8A8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/u7m4Zgs5SeawwW__xRVo6Q/zh-cn_image_0000002461092273.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB3EE2C095FD8EA7A1F9942EFA37107EF82AD90DE280DA8D358828EB310C824 "点击放大")
 
 栅格的样式由Margin、Gutter、Columns三个属性决定。
 
@@ -672,7 +672,7 @@ Gutter： 24vp
 
 图片左下角显示了当前设备屏幕的尺寸（即应用窗口尺寸），可以看到随着窗口尺寸发生变化，栅格的断点也相应发生了改变（为了便于理解，下图中将设备的DPI设置为160，此时1vp=1px）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/gjWa2Ps6SgeVnbgs2dtFEg/zh-cn_image_0000002355265993.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC7ACA568CA2631293EECEBA46F15C10CFC61F80FE43277C220A1B82985292B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/mvo03stXQzO7sFZsNvT08g/zh-cn_image_0000002355265993.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=48ADD528FDF003D42192114DE08154D7BABC184ED5E17C0671FFE44835F49A61 "点击放大")
 
 ```screen
 @Entry
@@ -840,7 +840,7 @@ struct GridRowSample3 {
 
 通过通用属性margin或者padding，均可以控制栅格组件与其父容器左右两侧的距离，但padding区域计算在栅格组件内而margin区域计算在栅格组件外。此外，借助onBreakpointChange事件，还可以改变不同断点下margin或padding值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/MeH2EGHoSV63K22NiXEujQ/zh-cn_image_0000002355266017.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A09D6CDB2BCFB6AB88395431AED2838D346238C2042A907A8F97E38BA27CB0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/TE1x14B-RquokIA6_EV7-Q/zh-cn_image_0000002355266017.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=32143EFFE10ED9E509C820E9CF23319F5B3C9E1D1F3DF10BFD0FF278820867B9 "点击放大")
 
 ```screen
 @Entry
@@ -1166,7 +1166,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 当横向vp大于等于600vp时，显示分栏布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/iVuxIDyKQ9Wiyot2gveYUw/zh-cn_image_0000002427564766.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A56FA1B0749A12C8C366ED7C2B04B386990E3D56B6089B2780CF524B183D4DB5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/_8NFJEKKR2GjcTHMOyuceQ/zh-cn_image_0000002427564766.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1CBE72FFB19D273C7B79A4B29F15CAD93AD5B10E4ADD91AD641DBE15A07F6F5 "点击放大")
 
 ### 重复布局
 
@@ -1174,7 +1174,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 重复布局适用于对宽高比敏感的图片和组合内容，当内容放大以后导致原图放大超过150%的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/e8Cu7KeCSN22j8nF-4bO4g/zh-cn_image_0000002460966061.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E643CC2480F93608186D3FF03B32A64ED9A5FF95B5D8A0E469248CDA1B192E16 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/40zjxAxrST-dZ5Qs0aosPA/zh-cn_image_0000002460966061.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=994A4AF69EF56FEDC07E7F8314091E0F11BDB24249874CCD07D9BA03F46EDC80 "点击放大")
 
 ### 挪移布局
 
@@ -1184,7 +1184,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 例如上下布局的插画和文字，横屏后左右布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/-f75Q8djR_arrChO_zJfLg/zh-cn_image_0000002427408746.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CB3329AB61D6103E8A1A36219E36BD43DD4048531672712C0D2AE9DA519A9B0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/XBmslXY-QTSkVOK5jzUeVw/zh-cn_image_0000002427408746.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D1B36CB9C0AA7ED8AB06234FAADD4432263F7ADE350C2F84A990807603040B9 "点击放大")
 
 ### 缩进布局
 
@@ -1192,7 +1192,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 缩进布局适用于纯段落文本/上图下段落文本/卡片的布局结构的场景，在其对应的栅格规格下，缩进的规则占用栅格数量进行布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/pBOwE5NBQceBktYGg6HdBg/zh-cn_image_0000002321147530.png?HW-CC-KV=V1&HW-CC-Date=20261124T044745Z&HW-CC-Expire=31536000000&HW-CC-Sign=63EC655D71C91D30F1F5EB99A05B1A18752C21C5924BCE355100615707FC5032 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/69hHO6zhTMOpoc7eV5iZog/zh-cn_image_0000002321147530.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=19644273098DA52A578E1A7DA04DDFA62FBA56CF45B18281E8EE8BB9B28B4566 "点击放大")
 
 当栅格为8 columns或12 columns时可以使用6 columns和8 columns的缩进布局。
 

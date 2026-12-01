@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-3dbuildin
 title: 3D建筑
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 3D建筑
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:22980e2943fdaca30e2e7029e60156e99d53a4b88131c0778e7445cfb4916c63
+scraped_at: 2026-12-01T17:20:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:da58e8ab50bb2574058b7a3ee8ab365b2f375397979a2ef05c53a52e0ad1613b
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:22980e2943fdaca30e2e7029e60156e99d53a4b88131c0778e7445cfb49
 
 3D建筑主要用于展示城市建筑外观，帮助用户直观了解城市面貌，同时还可应用于楼盘、小区等三维模型的呈现，辅助用户全面了解周边环境。此外，在导航定位、旅游导览以及商业选址分析等场景中也有广泛应用，能够为用户提供更加真实、直观的地图体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/KWKbdVcNQjKMTNLJLFt_eA/zh-cn_image_0000002821838069.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94F789331649C0FEE8EA2E4995DF62E183C1E7E85676A97E7C11E6C9DA40FCA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/YIPguFt2Tbuqhmwun7FgnQ/zh-cn_image_0000002797992872.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092040Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FEC05B58D9F5BE66174742480422F1F0224AE84F40DD26881EFBF715CBFD84D "点击放大")
 
 ## 接口说明
 

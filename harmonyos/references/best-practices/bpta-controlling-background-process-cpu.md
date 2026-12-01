@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-controllin
 title: 控制后台进程CPU使用率
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台硬件资源合理使用 > 控制后台进程CPU使用率
 category: best-practices
-scraped_at: 2026-11-24T12:47:54+08:00
+scraped_at: 2026-12-01T17:27:09+08:00
 doc_updated_at: 2026-03-12
-content_hash: sha256:87bb2eb10157b8197b7af07d1221cf019ffdfc12206c00a5c7961fd2e6d2ef65
+content_hash: sha256:e611decd031da1eb8d9a9312fc92a17e04a0f8be4ad83e9e06e9616544d833ed
 ---
 
 CPU使用率表示进程在CPU上的运行时间占总时间的百分比，计算公式为：CPU使用率 = 运行时间 / 总时间。单核CPU使用率的最大值为100%，多核CPU使用率的最大值为核数乘以100%。例如，8核CPU使用率的最大值为800%。
@@ -22,10 +22,10 @@ CPU使用率表示进程在CPU上的运行时间占总时间的百分比，计�
 
 1. 连接设备，打开命令行窗口，输入hdc shell进入设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-1kPbRDeSKarz4XZlxRUbA/zh-cn_image_0000002229450601.png?HW-CC-KV=V1&HW-CC-Date=20261124T044754Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A63CF07C7A83BA779F41DCC5232E6F4AF29C7F8EB5439508009903562B7F63 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/dFqcz4k7Qwu8LdD7QRIa6Q/zh-cn_image_0000002229450601.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AF6C813F20C724CDDC8EF3F303CE94B073574233C6565581167F30A6918987F "点击放大")
 2. 输入ps -ef | grep bundleName，查询应用使用率的进程号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/qtvyRSk3SBOOwx-5zXDP8g/zh-cn_image_0000002229336117.png?HW-CC-KV=V1&HW-CC-Date=20261124T044754Z&HW-CC-Expire=31536000000&HW-CC-Sign=75C93B40B910C4479DE5FF590A071A1B0D0BF2EC7A45BD7444E5613904B32BAA "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/3q18j1a9T6aQ54oTEi_22Q/zh-cn_image_0000002229336117.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=C542FDCBEB38CFBCBE0EF26F594893AFC1240F85CCB4D9AD42DACDD7AE03A2D4 "点击放大")
 3. 输入：top -p xxx，查看对应进程的使用率。查询结果中，CPU列显示进程的实时使用率。其中，xxx是进程ID(PID)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/EB6fh4V2R9ivKRz2FlYGmg/zh-cn_image_0000002194010320.png?HW-CC-KV=V1&HW-CC-Date=20261124T044754Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BB865009855C8502F2BF535B3E22BE75CF8867C747381AB06EDC3AF4B07ACD3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/QGSBs2brReuC3dCbk64FuQ/zh-cn_image_0000002194010320.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C06A4AD720DCD65162F4F5DDF699EF56100DA211798FCF7104B66BD113CF5BF "点击放大")

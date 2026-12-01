@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/oaid-service
 title: 开放匿名设备标识服务
 breadcrumb: 指南 > 应用服务 > Ads Kit（广告服务） > 开放匿名设备标识服务
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:72635b9882b92fc5354d7d28404d89416fdfec7781f584b64ea03d07baf9a31c
+scraped_at: 2026-12-01T17:20:27+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4a3061d9cd9dfd4772429ee11df9511e1b7e02eb1c51f2b62726332d51c08bd8
 ---
 
 ## 获取OAID信息
@@ -37,7 +37,7 @@ OAID会在下述场景中发生变化：
 
 开放匿名设备标识服务能力支持Phone、Tablet、PC/2in1设备，并且从API version 20开始，新增支持TV设备。
 
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
 
 获取OAID信息前，请确保已充分告知用户相关信息并取得用户授权同意。请务必先弹出隐私协议窗口，获得用户的明确同意后再获取OAID。未经用户同意，获取 OAID 将涉嫌违反数据采集相关规定，可能会面临隐私合规风险。
 
@@ -80,7 +80,7 @@ OAID会在下述场景中发生变化：
      }
    }
    ```
-2. 应用在需要获取OAID信息时，应通过调用requestPermissionsFromUser接口获取对应权限。
+2. 应用在需要获取OAID信息时，应通过调用requestPermissionsFromUser()接口获取对应权限。
 
    **说明** 
 

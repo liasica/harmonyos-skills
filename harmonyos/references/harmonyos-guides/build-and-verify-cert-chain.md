@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/build-and-ver
 title: 构建并校验证书链
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 构建并校验证书链
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:32+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:2cddec9f1280005db9e7c2dabecead5a853623dd465c163a3f36d5a5210bde06
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:09c778e79289dd1e1495c5933aea6743b4f3eb28515788151f726c9685eb954b
 ---
 
 从API版本26.0.0开始，证书链校验器提供证书链构建和校验能力，支持通过[CertValidationParams](../harmonyos-references/js-apis-cert.md#certvalidationparams)参数配置构建和校验行为，包括信任锚设置、证书吊销检查、日期校验等。
@@ -51,6 +51,7 @@ async function createX509Cert(certData: string): Promise<cert.X509Cert> {
   } catch (error) {
     let e: BusinessError = error as BusinessError;
     console.error(`createX509Cert failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
   return x509Cert;
 }
@@ -120,6 +121,7 @@ async function createX509Cert(certData: string): Promise<cert.X509Cert> {
   } catch (error) {
     let e: BusinessError = error as BusinessError;
     console.error(`createX509Cert failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
   return x509Cert;
 }
@@ -187,6 +189,7 @@ async function createX509Cert(certData: string): Promise<cert.X509Cert> {
   } catch (error) {
     let e: BusinessError = error as BusinessError;
     console.error(`createX509Cert failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
   return x509Cert;
 }
@@ -203,6 +206,7 @@ async function createX509CRL(crlDataStr: string): Promise<cert.X509CRL> {
   } catch (error) {
     let e: BusinessError = error as BusinessError;
     console.error(`createX509CRL failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
   return x509CRL;
 }
@@ -286,6 +290,7 @@ async function createX509Cert(certData: string): Promise<cert.X509Cert> {
   } catch (error) {
     let e: BusinessError = error as BusinessError;
     console.error(`createX509Cert failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
   return x509Cert;
 }

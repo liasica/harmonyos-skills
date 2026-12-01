@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-prompts
 title: 自定义提示词库（Prompts）配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 自定义智能体配置 > 自定义提示词库（Prompts）配置
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:48+08:00
+scraped_at: 2026-12-01T17:21:28+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:9438103fe7ee4d2f9372027e0d3cae187c3397b43570a7b52d4e2150ee5a8825
+content_hash: sha256:1e9adee9655675700bf9180aec1a47b32588ff298c1e10fb32ec3ea6f0b2ed47
 ---
 
 ## 功能介绍
@@ -15,26 +15,26 @@ content_hash: sha256:9438103fe7ee4d2f9372027e0d3cae187c3397b43570a7b52d4e2150ee5
 ## 操作步骤
 
 1. 点击页面右侧菜单栏CodeGenie图标完成登录后，可以通过如下两种方式打开Prompts配置界面：
-   * 点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/xFmfHkIfQg-TNNsn_G_9Pw/zh-cn_image_0000002779407062.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=9802152E3593157EACEB39E17661DA59B13EFEC19CC792F2D0FE96FDAA4F28EA)按钮，选择**Prompts**。
+   * 点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/SA7cUx93QqG-1to1qlXmnQ/zh-cn_image_0000002821743207.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=253D36299CC513D3F9C375BADAE726A6CDE89A8A4D37CE32D808CDD8A9A84E46)按钮，选择**Prompts**。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/5Ue49Qg_RSaIfAjhrlIfkw/zh-cn_image_0000002779567044.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=D000E9F8C2D0D398C933D8B59017CEC80C6B0F1C77D88E1A1CCC0D18EB0FB825)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Ej-B5LRWQfGJoR5-ru8I6Q/zh-cn_image_0000002792863292.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=B68FADB34703590BBC8CA2AD7FDF0309876F4F6D772967F8F38232B86143B61D)
    * 在代码编辑区右键唤醒菜单栏，点击**CodeGenie > Add New Prompts**。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/gYR-bxFFQc2u_OQG5EM7MQ/zh-cn_image_0000002779407066.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=75AAB0964C49F0F25468E12E4C35C3AF7BB94741891E51D8692EB1EFAB6A9A79)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/vfidDmR4RRmBXrrT4GdA7g/zh-cn_image_0000002821823207.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=779EBB91FB5FBD06D3F597CFBB393B9ADD0FA1D3CC5F8AE07475C2EA3D901EA1)
 2. 点击**Add Now**进入Prompts配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/SZ_Jk8yCTDqpq6zHhIXTBw/zh-cn_image_0000002779407064.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=737066DE816DCB386082B3018AB2AF3CD8F58EBF14B5B1FFD6186D8F1AE55F67)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/6nvH_4BBRuSKPO3Jzh8sLQ/zh-cn_image_0000002793023262.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC9242B3231EED3EAE30C5E9E1F01328CCF95D4FF0D272B182587F0B5BCE1E4F)
 3. 填写提示词名称、提示词内容等，点击**Save**进行保存。
    * **Title**：提示词名称，长度不超过20个字符。
    * **Prompt**：提示词的具体内容，长度不超过5000个字符。
    * **Auto-reference selected code for context**：是否自动引用所选代码作为上下文，勾选该选项后，会将选中代码和提示词一并发送给CodeGenie。
-   * **Auto send prompts to AI**：是否自动发送给CodeGenie，不勾选该选项时需手动点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1cyStRDvSkKz0kHaBIJnqg/zh-cn_image_0000002779567042.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=424725812FEF71FE3C7E7C66AF9E5D2AE93D27026B3F0A675BEFACF797C65AE9)发送。
+   * **Auto send prompts to AI**：是否自动发送给CodeGenie，不勾选该选项时需手动点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/wGHerGkOS3KcQfXK-vsvgw/zh-cn_image_0000002821743203.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=39154428EF43FC8481FEB565EA75E89B952BC71A89C4DB577B4AC0D39BD46CB9)发送。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/9qalU8OcSSKmnKpgxxY9mw/zh-cn_image_0000002808886701.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97D9767B06ECBCC40B9CB9C62168171AD94A7A2DF1F4C3104215124C8FDD4C7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/QphUzHfHSAKT5gYsf1UY9g/zh-cn_image_0000002821743201.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5E5B716D083DF35FE9F653C474EA2468FCE6E414CA3BFF29A5A9FC969421C9C)
 
    将鼠标悬浮在自定义Prompts上，可出现编辑和删除按钮，方便开发者编辑或删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/iPpkl0tkTvWI1ZDrTYTYUg/zh-cn_image_0000002779407060.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAF03A1CCD4D6B487DAC307CCC32A9C03F782AE46D7A67EA7F3BE11569EE74F0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/5fqsldSDSDmRFYkhjg2H9w/zh-cn_image_0000002792863294.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A70E41183ADB40E28DDF3D654FEEC3733C166795D9741BF6BCB4C401E49A141)
 4. 选中代码片或在编辑区空白位置右键，点击CodeGenie下的提示词（如安全检查），发送提示词后等待AI解析回复。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/VWjDI8i8Ssy5PMhv5qz8QQ/zh-cn_image_0000002808766619.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=842A4BE7E5C46EE99CA1A0753A9122C48D2038F406E9D8CF99F01B752C285C1F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/-68gEmFKRv-TUd8-EW1DWg/zh-cn_image_0000002821743199.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5EB77F446751B23DE461E3C7AC3ADF75DAB27D450657F0D715A8C6EEAC22AA0)

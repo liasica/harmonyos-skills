@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-time-optim
 title: 主线程耗时操作优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 主线程耗时操作优化
 category: best-practices
-scraped_at: 2026-11-24T12:47:52+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:9dff3d7a6cdc5f09b401f286b6dd2fdb621cb2725a4065a48ae170fe18babe6b
+scraped_at: 2026-12-01T17:27:08+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:69ef75834a2e73dc4fefab13d98c3ce2c011cfb41a102c55f30f177442511083
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ content_hash: sha256:9dff3d7a6cdc5f09b401f286b6dd2fdb621cb2725a4065a48ae170fe18b
 
   **说明** 
 
-  建议开发者优先使用[Code Linter代码检查](../harmonyos-guides/ide-code-linter.md)，重点关注[@performance/hp-arkui-avoid-empty-callback](../harmonyos-guides/ide_hp-arkui-avoid-empty-callback.md)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+  建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](../harmonyos-guides/ide-code-linter.md)，重点关注[@performance/hp-arkui-avoid-empty-callback](../harmonyos-guides/ide_hp-arkui-avoid-empty-callback.md)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
 
 【反例】：release版本中冗余日志打印，Trace打点，以及无业务代码的空回调
 
@@ -182,7 +182,7 @@ struct NoRedundantOperation {
 ```
 
 **图1** 反例标签"H:ScrollSlide"Trace图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/XbjvUfasTNSgId48XdveRA/zh-cn_image_0000002193850140.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=70150264FC19ECE8D032E3AEB50D326A96062740D6FE69EF2DB98AAD0E91C331 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/2HUxxGK4R4-brISikK9V9A/zh-cn_image_0000002193850140.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=4226B5651B5DBF47148DA676EB77DA537E085584BEB8052700832AFCD4A00FAD "点击放大")
 
 通过上图可知，在3.5s的滑动过程中，总计触发了424次日志打印以及Trace追踪，打印一次日志的平均耗时为84μs，由此可以计算出冗余的debug日志浪费了35.616ms。release版本建议删除无效日志的打印。
 
@@ -367,21 +367,21 @@ struct PositiveOfOnScroll {
 * 耗时对比
 
 **图2** 案例一onWillScroll事件回调耗时  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/wXIn_lXWTw6LQcyhjySDFw/zh-cn_image_0000002194009712.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A8148B0CD6B1211C4735A0D92E8EAC30264C67390443706F9F022612E78BCA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/boRuZ4qrRay8inyI-RFerA/zh-cn_image_0000002194009712.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=1095F3032B5A9B6654C92734A4630F90C2F2590CEDF9F661F1E66AD97CE23FE7 "点击放大")
 
 **图3** 案例二onWillScroll事件回调耗时  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/5QdzRUu9SJmhhRDlhHZ1Lw/zh-cn_image_0000002194009728.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=35DD91C347A3F68B6376A658535649C29EEA601C8F3831E2DCA0B824631DAF20 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/LOIWLD2CThqWwyVbNFBe7Q/zh-cn_image_0000002194009728.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=61BA4F49FF2F64079C95CDD2F2B174D1DA93856C872937F2AE3A279C7FF80310 "点击放大")
 
 * 帧率对比
 
 **图4** onWillScroll执行耗时操作的丢帧率  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/zPhEDQjdRVq8HnPWskoO3Q/zh-cn_image_0000002194009704.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C548172812EC5456745A43AAE9F2FB19A28DA7796156C2AB2AA1236F55D0984 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/MOgAWdjPTPycJhpRP0U7Rg/zh-cn_image_0000002194009704.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA8AF0B22FFF9292110898AAE6D2B310DE8DC1DC1559D4944CD64BC96DDF010 "点击放大")
 
 **图5** onWillScroll不执行耗时操作的丢帧率  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UYFoBeCgS2K353QT20z6xg/zh-cn_image_0000002193850112.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AA03E57C3751B14474748D459FB3CB6AB25BD00DD3A152FE759A48C801EBEA8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/N7e2kI0qS1ePLdkCBjrDcg/zh-cn_image_0000002193850112.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=584E518AAB1F0DD0B2989582A79C169883CF33DF4F31F74A2152A3FA8DE7EA61 "点击放大")
 
 **图6** 首帧Trace详细信息  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/298hVRJYRrGgrdNaABhQ3Q/zh-cn_image_0000002231669457.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3C6639A21F7E87950F73F203692D021ECDA765AA6D60176BDD5F80D506BEF6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/6lcpHRFES3Cve8j3c2XD6w/zh-cn_image_0000002231669457.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=9137E4831E485853CBB01A2CC67E809C504C7F9D5A12218EB587AEDABD741560 "点击放大")
 
 通过图2、图3可知，onWillScroll事件回调中带有耗时操作，会占用主线程20ms左右的时间。由图4可知在具有耗时操作的滑动过程中，丢帧率高达87.5%。观察图6卡顿首帧Trace的详细信息发现，原本期望完成时间为8.3ms。因为onWillScroll中耗时操作的影响，使得实际处理时间为25ms，远超期望时间，短时间内连续触发该回调就会导致发生连续丢帧现象。因此在开发过程中，开发者应该尽量避免在高频事件回调中处理耗时操作，否则将导致应用性能大幅下降。
 
@@ -437,10 +437,10 @@ aboutToReuse(params: Record<string, number>): void {
 **结果对比**
 
 **图7** 反例滑动时单个aboutToReuse耗时  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/-1PxrmkTRLWp_UYDCKg2bw/zh-cn_image_0000002194009716.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F3AC0F7051C7FCB442F97B6CF7D051D29A1CB0C0CD9BB5A49B4A01559CCFF57 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/cp0jZCfoTOO6FWKQAD8GRg/zh-cn_image_0000002194009716.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B95D341D3B43F5DE9D44BB2F2AA840BF3567262C9555676E198C2E8B837806B8 "点击放大")
 
 **图8** 正例滑动时单个aboutToReuse耗时  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/xjbifvobQWO-CIV5rD8tiQ/zh-cn_image_0000002231555137.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=E445C547C46373C468879075AE950AEB018138201C076E1A66420299F7F386F3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/4HaPEun9Sz6Mj7JKXWx03A/zh-cn_image_0000002231555137.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EEFE3645710CB1E6328CF97313F1AC28EFA09278679C9229667A21AD91300AF "点击放大")
 
 如图7所示，从反例Trace中“H:ReuseOfGrid”标签可以看出，单个aboutToReuse执行耗时20ms。而从图8正例Trace中“H:ReuseOfGrid”标签看，单个aboutToReuse执行耗时仅56μs。带有耗时操作的单个aboutToReuse执行耗时远超期望时间8.3ms，在Grid滑动高频调用aboutToReuse的场景中，将会导致应用连续丢帧卡顿，性能大幅下降。因此，组件复用时应避免在aboutToReuse中执行耗时操作。
 
@@ -658,10 +658,10 @@ build() {
 **结果对比**
 
 **图9** itemGenerator中执行耗时操作的滑动效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/jnL0mGY6TT-LTOg8NRnsAw/zh-cn_image_0000002229335521.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=7699760CB1C31195655878E949E1566BC0C3F4F2154D2233931EDF85C3523555)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/FSvVhFZoScueaf-rbifyvA/zh-cn_image_0000002229335521.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA57E4D3C2DAE948EB0226A407E10F95B8CC45B46340C022E7838FBDFCA91C64)
 
 **图10** itemGenerator中不执行耗时操作的滑动效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/kNb9Vd_BSAmWpE_W4qZOEg/zh-cn_image_0000002194009708.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55DDB7FD6313799885D1F17CC23D076725A0675AAE4A93DFA4066722E72EDE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/n_CoE5S7RWenoljMCaxwcg/zh-cn_image_0000002194009708.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF8E8C74DFF874A5FBB035FAD41FB76A798A6A0DF2E37E6D515620D181EB8AAD)
 
 图9是在itemGenerator入参函数中执行耗时操作的滑动效果，可以明显看出滑动时存在卡顿，item节点刷新慢等问题。图10是在aboutToAppear中执行耗时操作，把耗时操作计算的值timeConsumingValue传入itemGenerator的滑动效果，可以看出滑动效果流畅，无卡顿问题。
 
@@ -850,7 +850,7 @@ struct PositiveOfProperty {
 
 **说明** 
 
-建议开发者优先使用[Code Linter代码检查](../harmonyos-guides/ide-code-linter.md)，重点关注[@performance/hp-arkui-use-taskpool-for-web-request](../harmonyos-guides/ide-hp-arkui-use-taskpool-for-web-request.md)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](../harmonyos-guides/ide-code-linter.md)，重点关注[@performance/hp-arkui-use-taskpool-for-web-request](../harmonyos-guides/ide-hp-arkui-use-taskpool-for-web-request.md)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
 
 **ResourceManager**
 
@@ -979,10 +979,10 @@ ResourceManager通过getXXXSync接口同步获取资源的方式有两种，1、
 **结果对比**
 
 **图11** 通过资源对象获取数据的耗时  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/baNkLHfAQa-NGMdu9yXZ3g/zh-cn_image_0000002229335497.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B08A1CF7C3C41D3FE2FF8AB89E2A3E3C339A2B8CED259686779CC44D83116C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Ip1zgvRPS4KoX5cfKsv0Og/zh-cn_image_0000002229335497.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D7470D42601DE4F232DFF50C7229FA5C8C8C01DAA68463C5D1A80DE94CF7D43 "点击放大")
 
 **图12** 通过资源id获取数据的耗时  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/4Tdi0YDyStq5DnEqtnFCmQ/zh-cn_image_0000002193850108.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA6C868D8FC55BF201268972168E148F395C8C9B3D306A2847DA9E9C62CE64E0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nteZszlmQJaOUMeaHz-D7Q/zh-cn_image_0000002193850108.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB89EF1E253D325E58764F03629E1ED9CA58DFDCE37D53AE6B80911A3707734 "点击放大")
 
 getStringSync参数为资源信息时（1.956ms）比参数为资源ID值时（0.071ms）耗时更多，因为通过resource对象获取资源时，获取的是拷贝对象，获取过程中发生了一次深拷贝，而通过资源ID获取子元素，直接获取原对象的引用。所以当需要使用类似方法时，使用资源ID值作为参数更优。
 
@@ -992,7 +992,7 @@ getStringSync参数为资源信息时（1.956ms）比参数为资源ID值时（0
 
 **说明** 
 
-建议开发者优先使用[Code Linter代码检查](../harmonyos-guides/ide-code-linter.md)，重点关注[@performance/hp-arkui-use-word-break-to-replace-zero-width-space](../harmonyos-guides/ide_hp-arkui-use-word-break-in-space.md)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
+建议开发者优先使用[Code Linter代码检查（ArkTS/TS）](../harmonyos-guides/ide-code-linter.md)，重点关注[@performance/hp-arkui-use-word-break-to-replace-zero-width-space](../harmonyos-guides/ide_hp-arkui-use-word-break-in-space.md)规则。若扫描结果中出现该规则相关问题，可参考本章节提供的优化建议进行调整。
 
 零宽空格（Zero Width Space, ZWSP）是一个特殊的Unicode字符。它是一个不可见的字符，其宽度为零，不占用任何可见空间。在文本处理系统中，尽管它在视觉上是不可见的，但它在文本中确实存在，并可以作为潜在的断点，即允许在此位置断开行。这意味着如果一行文本过长需要自动换行时，文本可以在零宽空格的位置进行折行，而不影响单词的完整性。
 
@@ -1103,7 +1103,7 @@ export class Item {
 使用profiler工具抓取Trace：
 
 **图13** 不使用多线程的Trace信息  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/9RPle-cxRxCt7lw-e-uJOg/zh-cn_image_0000002229450001.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9C808425A0B764A9BDA26E47DDE1EFBEA432AB8536747A3FC0C9B9192BBEFFD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/1THBYK_bSPePJLrFcNmnCw/zh-cn_image_0000002229450001.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=22A4009A65880C80C539157A41D09E5A76B7F3EA4212DA34EDC4DD8273AAEE9B "点击放大")
 
 从图中可以看到，在主线程中出现了大块的耗时，直接导致用户在滑动的时候能感受到明显的卡顿。异步回调函数最后也由主线程执行，所以应该尽量避免在回调函数中执行耗时操作。可以使用系统自带的[@ohos.taskpool（启动任务池）](../harmonyos-references/js-apis-taskpool.md)多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞，以下为使用TaskPool优化后的代码：
 
@@ -1199,12 +1199,12 @@ async function mockRequestData(context: Context): Promise<Item[]> {
 ```
 
 **图14** 使用多线程的Trace信息  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Qq_bGeAhRG2gGne0Lz95HQ/zh-cn_image_0000002229335505.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=973C76C7BF879C3577E521D1C1D0632704C1F619E0A780CF43E91103F9DF1AF1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/KBsEBxu8TYKcVJpxkJk09w/zh-cn_image_0000002229335505.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF1C6E0060A17AF144F8FD57764B462D3882FD7C22BD28E466F4C2E485B439D "点击放大")
 
 通过上图可以看出，使用多线程能力TaskPool后，将原先在主线程中的获取资源的任务getRawFileContent转移到了TaskWorker线程，避免了获取资源导致的主线程长时间阻塞，但是TaskWorker将结果返回给主线程，主线程反序列化数据的过程中依然会消耗一定时间，接下来在泳道图中搜索"H:Deserialize"标签查看主线程反序列化耗时。
 
 **图15** 主线程反序列化耗时  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/tQa6uHjsSSO3vXWYorAm4w/zh-cn_image_0000002229335525.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CAE5163E7388245D29E959E33058463875DC9CDEA807CFDA8E323738D0AA103 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wutmxWn2TVWHfeXqUQNLOg/zh-cn_image_0000002229335525.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00A7A1662F4CFC1532841940495002E0ADC5FECA503958E0B571680F3B8917A "点击放大")
 
 从图中可以看出主线程在反序列化TaskWorker线程返回的数据依然存在12ms的耗时，超过当前测试设备的Vsync周期（8.3ms），应用可能会因此引起卡顿。针对跨线程的序列化耗时问题，系统提供了@Sendable装饰器来实现内存共享，可以在返回的Item类上使用@Sendable装饰器，继续优化性能。
 
@@ -1226,7 +1226,7 @@ export class Item {
 上述示例代码中在TaskWorker线程返回的Item对象上使用了@Sendable，系统会使用共享内存的方式处理使用了@Sendable的类，从而降低反序列化的开销，抓取Trace图如下：
 
 **图16** 使用@Sendable装饰器后主线程反序列化耗时  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/4s6Pg24BRNaSsleemSkhhw/zh-cn_image_0000002229449973.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3FB7D5C2DE2B341BA545E1527E0F8AB3ABFBDC917730B42B71011FE6E403AD9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/PRF5lb3_RrKqw_jp2I-sVw/zh-cn_image_0000002229449973.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A354821EFE5BD316DF8C711894AB0038A6AB75906739A674CBA08549005F9DF "点击放大")
 
 从图中可以看出反序列化的耗时由12ms减少到1.6ms，明显减少了主线程的阻塞时间，所以当主线程需要反序列化其他线程返回的大量数据时，可以使用@Sendable装饰器减少主线程的时间消耗。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-litewe
 title: 管理运动实时数据
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > LiteWearable应用开发 > 管理运动实时数据
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:28+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:804de5e68b0c94e22f029f40d7e5816b6ac5b0bef3b2e9e5e4d71fb02fa17046
+scraped_at: 2026-12-01T17:20:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:03715ee08186bf002fdfc49491b6c929596b95f95f8acd0595c839b652e776aa
 ---
 
 运动实时数据是指用户在运动过程中由穿戴设备持续采集、并按一定频率实时上报的动态数据。
@@ -223,7 +223,7 @@ content_hash: sha256:804de5e68b0c94e22f029f40d7e5816b6ac5b0bef3b2e9e5e4d71fb02fa
 | steeringRatio | number | 否 | 走刃占比。 |
 | totalAltitude | number | 是 | 累计爬升。单位：m |
 | totalDescend | number | 是 | 累计下降。单位：m |
-| totalRise | number | 是 | 累计爬升。单位：m |
+| totalRise | number | 是 | 累计上升。单位：m |
 | turnRoundness | number | 否 | 弯形圆润度。 |
 | turnSymmetry | number | 否 | 弯形对称度。 |
 
@@ -306,7 +306,7 @@ content_hash: sha256:804de5e68b0c94e22f029f40d7e5816b6ac5b0bef3b2e9e5e4d71fb02fa
 | step | number | 是 | 步数。 |
 | totalAltitude | number | 是 | 累计爬升。单位：m |
 | totalDescend | number | 是 | 累计下降。单位：m |
-| totalRise | number | 是 | 累计爬升。单位：m |
+| totalRise | number | 是 | 累计上升。单位：m |
 | verticalOscillation | number | 是 | 垂直振幅。单位：cm |
 
 ### 户外骑行
@@ -333,7 +333,7 @@ content_hash: sha256:804de5e68b0c94e22f029f40d7e5816b6ac5b0bef3b2e9e5e4d71fb02fa
 | speed | number | 是 | 速度详情。单位：m/s |
 | totalAltitude | number | 是 | 累计爬升。单位：m |
 | totalDescend | number | 是 | 累计下降。单位：m |
-| totalRise | number | 是 | 累计爬升。单位：m |
+| totalRise | number | 是 | 累计上升。单位：m |
 
 ### 匹克球
 
@@ -446,7 +446,7 @@ content_hash: sha256:804de5e68b0c94e22f029f40d7e5816b6ac5b0bef3b2e9e5e4d71fb02fa
 | duration | number | 是 | 运动时长。单位：s |
 | heartRate | number | 是 | 运动心率。单位：次/分钟 |
 | totalCalories | number | 是 | 运动消耗总热量，包含基础代谢与活动消耗，单位：cal，取值范围：(0, ∞)。 |
-| totalRise | number | 是 | 累计爬升。单位：m |
+| totalRise | number | 是 | 累计上升。单位：m |
 | floors | number | 否 | 爬楼层数。 |
 | avgFloorSpeed | number | 否 | 平均每分钟楼层数。 |
 | stairs | number | 否 | 台阶数。 |
@@ -454,4 +454,4 @@ content_hash: sha256:804de5e68b0c94e22f029f40d7e5816b6ac5b0bef3b2e9e5e4d71fb02fa
 
 ## 订阅/写入实时运动数据
 
-开启运动后，可通过[onData](../harmonyos-references/health-api-healthservice-lite.md#ondata)接口订阅运动中产生的实时数据，并通过[sendData](../harmonyos-references/health-api-healthservice-lite.md#ondata)写入实时数据，具体用法请参考[管理运动](health-litewearable-sport-linkage-manage.md)。
+开启运动后，可通过[onData](../harmonyos-references/health-api-healthservice-lite.md#ondata)接口订阅运动中产生的实时数据，并通过[sendData](../harmonyos-references/health-api-healthservice-lite.md#senddata)写入实时数据，具体用法请参考[管理运动](health-litewearable-sport-linkage-manage.md)。

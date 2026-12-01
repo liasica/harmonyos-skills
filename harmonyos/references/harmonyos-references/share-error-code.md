@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-err
 title: ArkTS API错误码
 breadcrumb: API参考 > 应用服务 > Share Kit（分享服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:08+08:00
-doc_updated_at: 2026-04-20
-content_hash: sha256:e007e814a20289cd31e8b3bd050064da6d7d58536b573cc7d15dd60d581c3daa
+scraped_at: 2026-12-01T17:26:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2ff7e846fbc8d1ad836e6c5124071a4a61153294de4d0bc84cf6960db1666413
 ---
 
 **说明** 
@@ -60,7 +60,7 @@ IPC data is oversized.
 
 **错误描述**
 
-跨进程传输数据超过上限200KB（包含want数据本身的字段）。
+跨进程传输数据超过[Want字段的约束限制](../doccenter-references/api/js-apis-app-ability-want.md#约束限制)。
 
 **可能原因**
 

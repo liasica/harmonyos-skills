@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-en
 title: 使用RSA私钥进行编码解码(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用RSA私钥进行编码解码(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c1210360ca15d58ad50cc9f530cf139fe00952e44aea03f233efdf5b651a9423
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8ae283f45b138ddc6437d3acadbae6e7d118121f5a2c727aab75581bae9ea56e
 ---
 
 ## 在CMake脚本中链接相关动态库
@@ -27,7 +27,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 1. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)生成RSA非对称密钥生成器keyGen。
 
    如何生成RSA非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)。
-2. 调用[OH\_CryptoAsymKeyGenerator\_SetPassword](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_setpassword)，传入编码后的私钥字符串与编码口令。
+2. 调用[OH\_CryptoAsymKeyGenerator\_SetPassword](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_setpassword)，传入编码口令。
 3. 调用[OH\_CryptoAsymKeyGenerator\_Convert](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入参数CRYPTO\_PEM和编码后的私钥字符串，返回RSA密钥对。
 
 * 编码示例：

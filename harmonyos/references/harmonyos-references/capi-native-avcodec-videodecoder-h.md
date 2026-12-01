@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avcodec_videodecoder.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_avcodec_videodecoder.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:28:08+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:e58a42bcc47a7a780e0af1986ae4e3b3d2ac49011f4063a2cc46fcbc1163881e
+scraped_at: 2026-12-01T17:25:15+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:04c683f7a2a5d6a045cb61b4cd237d114f37abdbac3d06aca623b9dfcd2564a2
 ---
 
 ## 概述
@@ -88,7 +88,7 @@ content_hash: sha256:e58a42bcc47a7a780e0af1986ae4e3b3d2ac49011f4063a2cc46fcbc116
 | [OH\_AVErrCode OH\_VideoDecoder\_RenderOutputBuffer(OH\_AVCodec \*codec, uint32\_t index)](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_renderoutputbuffer) | 将index对应的输出缓冲返回给解码器，并通知解码器完成在输出surface上渲染其中的解码数据。  如果之前没有配置输出surface，则调用此接口仅将指定index对应的输出缓冲区返回给解码器。 |
 | [OH\_AVErrCode OH\_VideoDecoder\_RenderOutputBufferAtTime(OH\_AVCodec \*codec, uint32\_t index, int64\_t renderTimestampNs)](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_renderoutputbufferattime) | 将index对应的输出缓冲返回给解码器，并通知解码器在开发者指定的时间内完成在输出surface上渲染。 |
 | [OH\_AVErrCode OH\_VideoDecoder\_FreeOutputBuffer(OH\_AVCodec \*codec, uint32\_t index)](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_freeoutputbuffer) | 将处理后的输出缓冲区返回到解码器。用户使用完需要及时调用此接口释放输出缓冲区，否则会阻塞解码流程。 |
-| [OH\_AVErrCode OH\_VideoDecoder\_IsValid(OH\_AVCodec \*codec, bool \*isValid)](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_isvalid) | 在解码器实例存在的情况下，检查当前解码器服务是否有效。 |
+| [OH\_AVErrCode OH\_VideoDecoder\_IsValid(OH\_AVCodec \*codec, bool \*isValid)](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_isvalid) | 检查当前编解码器实例是否有效。 |
 | [OH\_AVErrCode OH\_VideoDecoder\_SetDecryptionConfig(OH\_AVCodec \*codec, MediaKeySession \*mediaKeySession, bool secureVideoPath)](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_setdecryptionconfig) | 设置解密配置。在调用OH\_VideoDecoder\_Prepare接口之前，可选择调用此接口。 |
 | [OH\_AVErrCode OH\_VideoDecoder\_QueryInputBuffer(struct OH\_AVCodec \*codec, uint32\_t \*index, int64\_t timeoutUs)](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_queryinputbuffer) | 查询下一个可用输入缓冲区的索引。  调用此接口后需要接着调用[OH\_VideoDecoder\_GetInputBuffer](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_getinputbuffer)接口获取缓冲区实例，并通过[OH\_VideoDecoder\_PushInputBuffer](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_pushinputbuffer)接口传递给解码器。  需要注意的是，上述操作仅在同步模式下支持。 |
 | [OH\_AVBuffer \*OH\_VideoDecoder\_GetInputBuffer(struct OH\_AVCodec \*codec, uint32\_t index)](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_getinputbuffer) | 获取可用输入缓冲区的实例。  需要注意的是，此接口仅适用于同步模式。 |
@@ -737,7 +737,7 @@ OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)
 
 **描述**
 
-在解码器实例存在的情况下，检查当前解码器服务是否有效。
+检查当前编解码器实例是否有效。
 
 **系统能力：** SystemCapability.Multimedia.Media.VideoDecoder
 
@@ -748,7 +748,7 @@ OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | 指向视频解码实例的指针。 |
-| bool \*isValid | 输出参数，指向布尔类型的指针。只有当接口返回AV\_ERR\_OK时，该值表示解码器服务的有效性（true为有效，false为无效）。建议开发者将isValid初始化为false。 |
+| bool \*isValid | 输出参数，指向布尔类型的指针。只有当接口返回AV\_ERR\_OK时，该值表示解码器实例的有效性（true为有效，false为无效）。建议开发者将isValid初始化为false。 |
 
 **返回：**
 

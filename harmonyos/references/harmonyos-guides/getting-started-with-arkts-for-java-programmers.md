@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/getting-start
 title: 从Java到ArkTS的迁移指导
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > 面向其他语言的ArkTS迁移指导 > 从Java到ArkTS的迁移指导
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:50:57+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0419cfee80c39b2546e7490d1339c9439c6ba4d775f5e86e04116f4aa1465c93
+scraped_at: 2026-12-01T17:18:58+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:410710ad5a4c384bfe9f7a851bac41bd0a2837acb9d0a6be4527a2543a328c90
 ---
 
 对于熟悉Java的开发者而言，ArkTS作为新的开发语言，带来了全新的开发体验与机遇。ArkTS在语法和编程范式上不仅继承了现代语言的特性，还针对生态进行了深度优化。理解Java与ArkTS的差异和共性，能够帮助开发者快速上手应用开发，避开常见的编程误区。
 
-本文档基于Java语言对ArkTS语言进行对比和介绍。如需更详细的了解，可参考[ArkTS语言介绍](introduction-to-arkts.md)。
+本文档基于Java语言对ArkTS语言进行对比和介绍。如需更详细的了解，可参考[ArkTS语法](arkts-language-guide-basics.md)。
 
 ## 探索Java与ArkTS的差异
 

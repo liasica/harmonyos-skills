@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-performanceanalysiskit-26011
 title: Performance Analysis Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Performance Analysis Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Performance Analysis Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:54+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:41+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:3c89d2cccec59bbf5d8753b2a98f477e8ab7deae6adf779c473f54274f2c2459
 ---
 

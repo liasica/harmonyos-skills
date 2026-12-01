@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-aipp-
 title: AIPP参数
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型转换 > AIPP转换后数据预处理 > AIPP参数
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:44+08:00
-doc_updated_at: 2026-07-03
-content_hash: sha256:a20827a9ec15c389c7a26d016104f730d960a33e8f2c2222a07c7923ad9ac5c9
+scraped_at: 2026-12-01T17:20:53+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6f0143ce399dd74251a0cafd17f5dd1a1c41b7dff562882ff0eed4c3ea089809
 ---
 
 AIPP分为静态AIPP和动态AIPP，两者使用严格区分，静态AIPP模型不能接收模型推理时传入的AIPP参数，不兼容动态AIPP场景，静态与动态AIPP区别详见下表。
@@ -22,9 +22,7 @@ AIPP可配置的图片格式如下：
 * YUV420SP\_U8
 * XRGB8888\_U8
 * ARGB8888\_U8
-* YUYV\_U8
 * YUV422SP\_U8
-* AYUV444\_U8
 * YUV400\_U8
 * RGB888\_U8
 
@@ -97,22 +95,22 @@ RB/UV通道交换丰富了输入图片的格式，开启RB/UV通道交换后，A
 
 * YUV转BGR
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/g6xyVYywQf-SSe6fa5N7AQ/zh-cn_image_0000002821838291.png?HW-CC-KV=V1&HW-CC-Date=20261121T011243Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F8DC8806D6753F420D1562B6D38B2E6437C9740FB8C3E20E85039AD4113A86F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/8xW_d-zVTZyXqncdNd5G2A/zh-cn_image_0000002797993094.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=00A19D4435B76AA9A64A278F334EA7367149E4223BECBEA89389C5306912F715)
 * BGR转YUV
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/XUXTxcXHQbKIvDbW6_xlGg/zh-cn_image_0000002821758293.png?HW-CC-KV=V1&HW-CC-Date=20261121T011243Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B22C1C8C1C09FB56C9FB7210443A99E112353C927A657CA32F31A3159424820)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/iQXJHJzNSjeVfLxYbQfr9Q/zh-cn_image_0000002826632961.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=C75EE40595D1AFE5131CAEF3A690FFA32DB856258B16B46681FB73A7BC0D7ED7)
 
 参考2：BT-601 narrow、JPEG和BT-709 narrow三种类型图片的转换公式。
 
 * BT-601 narrow
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/UdClohOlQnu2PnauEX8UWQ/zh-cn_image_0000002793038356.png?HW-CC-KV=V1&HW-CC-Date=20261121T011243Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C78E2C848550DD320CE4423C51011F6587C5F55AD15F3165F17C9740D60B89)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/MFVnoYfoR1uxItYhNVDH3w/zh-cn_image_0000002826513023.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=F757F6AC33F8A14980F9AD4E98FEEED9FB36A5D7EA242E2533B983A0E6CDD6DC)
 * JPEG
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/oV52BUMcTu6sC8Mq8sC-dA/zh-cn_image_0000002792878386.png?HW-CC-KV=V1&HW-CC-Date=20261121T011243Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E64470293F0843EFF20CD3A8948755E10A70476E76EBD35B16ED0F9A4CE9E0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/AAavyOEWSOiT9H82hUOJnQ/zh-cn_image_0000002798153024.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E66FF14133B9A80F7B628E06293F87B9E1A4C6D3396270AA309B023130ADAC9)
 * BT-709 narrow
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/bdSy0JN_ShOoWNitmFgUEQ/zh-cn_image_0000002821838293.png?HW-CC-KV=V1&HW-CC-Date=20261121T011243Z&HW-CC-Expire=31536000000&HW-CC-Sign=199196CF565149676D89A1D7C2A8DD297AE0D50A8CE17764FE080BFECE1F86EE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/XSTA1YsASaKpBvDBvZdwlg/zh-cn_image_0000002797993096.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D25E7C9481636A0F29E022368B217098A5A537A913CCC9729C91780DD3327E)
 
 使用配置文件生成静态AIPP模型时，需要根据以上的公式配置CSC矩阵以及"input\_bias"或者"output\_bias"的值。使用IR定义AIPP CSC功能算子，以及使用CANN Kit接口配置CSC参数时，支持传入目标类型，由系统来填充CSC配置参数。
 
@@ -241,4 +239,3 @@ AIPP的Padding功能用于对输入图片进行补边，涉及的参数如下。
 **说明** 
 
 * 上下左右的Padding值不要超过32，如果Padding值过大，AIPP将使用软件代码进行处理，效率低于硬件实现。
-* padding\_value\_chn\_0~padding\_value\_chn\_3暂不支持。

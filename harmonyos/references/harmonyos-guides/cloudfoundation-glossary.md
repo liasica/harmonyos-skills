@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: Cloud Foundation Kit术语
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > Cloud Foundation Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:54+08:00
-doc_updated_at: 2026-08-03
-content_hash: sha256:fe8f4517f2799bf1639a2aa0e039bfada3137e8ef311aec032f5ded622b75b7e
+scraped_at: 2026-12-01T17:20:32+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3399f998af59c340e0cf60a911d9815c4b9fd3d827b1295a0fd7cc2367f612f1
 ---
 
 ## C
@@ -30,7 +30,7 @@ Cloud Foundation Kit提供的云端文件存储服务，支持上传、下载、
 
 ### Debug Credential；调试凭据
 
-模拟器调试时使用的临时访问凭证，需在AppGallery Connect云侧注册后用于验证HarmonyOS应用/元服务对Cloud Foundation Kit的访问。
+模拟器调试时使用的临时访问凭证，需在HarmonyOS 开发者中心注册后用于验证HarmonyOS应用/元服务对Cloud Foundation Kit的访问。
 
 ## I
 

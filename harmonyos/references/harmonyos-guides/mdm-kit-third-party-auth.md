@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-third
 title: 三方自定义身份认证
 breadcrumb: 指南 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > 三方自定义身份认证
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:47+08:00
+scraped_at: 2026-12-01T17:19:57+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b9777e64c21186db3dd90c66979ccf346eb588f780a1d2ec42f3408fd2dd02ec
+content_hash: sha256:1b975fa5021d7dc88182173bda71341254a383f7c087219cb7fde6284ea1f4ef
 ---
 
 从API版本26.0.1开始，系统支持扩展三方自定义认证能力，用于设备解锁登录。锁屏提供USB Key解锁登录界面，支持三方自定义的USB Key身份认证。
@@ -92,7 +92,7 @@ MDM（Mobile Device Management，移动设备管理）应用支持为账号添�
 4. MDM应用调用closeSession关闭会话，凭据添加完成。
 5. （可选）调用setUnlockPolicy配置设备解锁策略。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/hRwDgiIGQOWOdsE4d4_P2g/zh-cn_image_0000002821837391.png?HW-CC-KV=V1&HW-CC-Date=20261121T011147Z&HW-CC-Expire=31536000000&HW-CC-Sign=60CD43C38B46131AC474C3F9D1BF382FCE5C83D08256B081CA15868FA2A13FEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/UjUogp9ZS7KeTuao82fEfw/zh-cn_image_0000002798152118.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E3CAE396FAF8B83613F4F9ABA0F999FE11E579CA215E56F309EF77B2DC23319)
 
 **说明** 
 
@@ -195,7 +195,7 @@ export async function bindUsbKey(uiContext: UIContext): Promise<string> {
 5. MDM应用调用closeSession关闭会话，凭据删除完成。
 6. （可选）调用setUnlockPolicy将设备解锁策略重置为系统内置认证方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/yHC51vb9Qy-A25TNCJDg3w/zh-cn_image_0000002821757393.png?HW-CC-KV=V1&HW-CC-Date=20261121T011147Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B67B3C0FE8E50DB7291D475F9F46AFF376C6CF9A3CEEB706E738AC3C5ECFA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/gXgzmjHCQJCKVMe4vqXsQg/zh-cn_image_0000002797992192.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C26AE457C9EA160518C7F1A1173F989E5671E9B6B786DDEAFEBDA6D7BD02E36)
 
 **说明** 
 

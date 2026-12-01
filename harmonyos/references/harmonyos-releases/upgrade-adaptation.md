@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/upgrade-ada
 title: 应用升级适配指导——向26.0.0升级
 breadcrumb: 版本说明 > 应用升级适配与兼容性 > 应用升级适配指导——向26.0.0升级
 category: harmonyos-releases
-scraped_at: 2026-11-18T10:13:12+08:00
+scraped_at: 2026-12-01T17:18:56+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:a9e38c788e47815db47badc5b26f353db9b2fe2ef2807f08ec3e7b211948f10b
+content_hash: sha256:8a4b20e741f85b46b2f75f20d9f00166a0b742f55eb1b665a6005c46c84d243d
 ---
 
 ## 应用升级适配简介
@@ -16,7 +16,7 @@ HarmonyOS版本在快速迭代更新的过程中，新增了大量的API，少�
 
 迁移阶段包含以下几个阶段：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/FPgzmEFfTfOKBf9XzT8Gow/zh-cn_image_0000002699792890.png?HW-CC-KV=V1&HW-CC-Date=20261118T021312Z&HW-CC-Expire=31536000000&HW-CC-Sign=57ECDAA4C62B7D352B9BF99AFAF06AF486EA16A49A16D6DB0F55B0E4546B3B52 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/1KzhQEDvRmqD_4uryjbcvA/zh-cn_image_0000002699792890.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=19AB5CFD7CA0789912AC39A72DF20B1B84B091734F279161F2A1F74A452D599B "点击放大")
 
 **说明** 
 
@@ -57,13 +57,13 @@ DevEco Studio升级版本后，如果应用工程中未显式配置[targetSdkVer
 
 1. 在DevEco Studio菜单栏点击“**Tools > API Change Assistant**”打开API变更助手，此时编辑区下方的API Change Assistant页签中，支持按模块查看API变更情况。选择需要对比的SDK版本号范围，点击**Start Scan**开始扫描。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/U0s4HU6jTtiOXNs4R2X81w/zh-cn_image_0000002732068043.png?HW-CC-KV=V1&HW-CC-Date=20261118T021312Z&HW-CC-Expire=31536000000&HW-CC-Sign=F99074A57B2FA0535919A36745A4328CD0EAFD118A036512DB588BE1F9B712D4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/dUSBNo6FTPOIWA5nRFXh6Q/zh-cn_image_0000002732068043.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BD6E9681E0E63983E7A9AC403CA499561DC44344524BEEC21F359F4A24201F8)
 2. 扫描完成将展示当前工程中使用的API是否在选择比较的SDK版本之间发生行为变更。点击Code Location中的代码地址，跳转到相应的代码编写位置；如需更多指导，可点击Guidance link中的链接，跳转至版本说明文档中查看详情。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/VwPel2nDSliEqMmT_u1Drg/zh-cn_image_0000002733344967.png?HW-CC-KV=V1&HW-CC-Date=20261118T021312Z&HW-CC-Expire=31536000000&HW-CC-Sign=233EF189C32FAAE1AAC3C746D91563F683617E274E3BE0E8D0B8D5A49444DFC8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/TALJQCNwTbKdp6rzQX1qmw/zh-cn_image_0000002733344967.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB18709016995E1F3A7DEBE90C3DFAB77954E1FA1794CA6F60599D358C3CCDA1 "点击放大")
 3. 点击**Export**，选择API变更的存放位置后导出变更数据；点击**Scan Again**可重新进行扫描。通过右侧Setting按钮，可以设置在扫描API时，可使用的最大堆内存的大小，默认值为3072MB，当工程代码量较大导致扫描缓慢时，可以适当调大该参数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/aQPDN5XRSpmUWeHPBYfN-A/zh-cn_image_0000002729392225.png?HW-CC-KV=V1&HW-CC-Date=20261118T021312Z&HW-CC-Expire=31536000000&HW-CC-Sign=085D06334B0FA5920F4DF85B014F21F8EC9D13DF4342E16C89672108FD25F80F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/jArfaAB1RBKjjdOE6wZu_Q/zh-cn_image_0000002729392225.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AAFE03C6F1B5A5861B00BB53A594CE05822104EDB67C65437937024B1F9322C "点击放大")
 
 ### 查看官网发布的全量变更
 

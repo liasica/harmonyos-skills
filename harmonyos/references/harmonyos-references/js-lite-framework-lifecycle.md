@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-f
 title: 生命周期
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 框架说明 > 生命周期
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:24+08:00
+scraped_at: 2026-12-01T17:23:03+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:c010e1f0c5891c54a5552e2855edd8c46d6316824c9f0dd1b2c30434ccae85db
+content_hash: sha256:e526cc98d66561d3f0c9062f4d79f6e66e8089206557425b1651354cf0d71738
 ---
 
 生命周期用于描述应用和页面从创建、显示、隐藏到销毁的状态变化过程。开发者可以通过应用生命周期和页面生命周期函数，在对应阶段处理初始化、页面显示隐藏响应、销毁清理等逻辑，适用于管理应用启动退出、页面切换和前后台状态变化的场景，有助于按阶段组织业务逻辑和资源管理。
@@ -44,4 +44,4 @@ content_hash: sha256:c010e1f0c5891c54a5552e2855edd8c46d6316824c9f0dd1b2c30434cca
 * 页面隐藏到后台运行：onHide()
 * 页面从后台运行恢复到前台：onShow()
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/QmtqoamMRfmxuRubZ7FbrA/zh-cn_image_0000002821759543.png?HW-CC-KV=V1&HW-CC-Date=20261121T011322Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDFD537BD111ACF957C1FB7468C228DC47964340739185F150859565DEF90D93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/9Owc3dJTTLWckcccwzQoMw/zh-cn_image_0000002797994328.png?HW-CC-KV=V1&HW-CC-Date=20261201T092303Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF1D43C5CDA76FD2A74EA421E131C5B51F467A133F928B9322832EB014CA456)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-live
 title: 互动卡片概述
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > 互动卡片开发 > 互动卡片概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:23+08:00
+scraped_at: 2026-12-01T17:19:33+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:cc1efe71dc7811905c8b08957e70750802d20244149b111699027d0e73af915e
+content_hash: sha256:5b8e11c8556f1ee4efc030d4c80c5d138dbc505dc8ecb85e3617a11b024039de
 ---
 
 从API version 20开始，支持互动卡片。互动卡片提供卡片动效能力，例如卡片破框动效，丰富信息提醒、浅层交互功能，显著提升用户体验。
@@ -20,7 +20,7 @@ content_hash: sha256:cc1efe71dc7811905c8b08957e70750802d20244149b111699027d0e73a
 
 **图1** 趣味交互类型互动卡片样例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/BV9Q9OqZR3qy6-TPBxvf9w/zh-cn_image_0000002792877260.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010958Z&HW-CC-Expire=31536000000&HW-CC-Sign=8903D79E079D2AB1AC9393D5EA3952742DFA4D5B095FF41A293FB0073F358EC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/VhnZxU5bTm61_brDl6SA9A/zh-cn_image_0000002826511891.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEA8C6B582D65147B7861D6E30256C4B42283EB3D01BF555FE06C98E79FECD92)
 
 ### 场景动效类型
 

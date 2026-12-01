@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit-l
 title: llm_engine.h
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 头文件和结构体 > 头文件 > llm_engine.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:10+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:6a2de29b7d4a0bed54b0c35674b3fcc4710f9b92d34a889733643f122c6346c2
+scraped_at: 2026-12-01T17:26:44+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9dc28058bd725a89b102c06b4a602f14fde1d48ab3764491a30b587f071c4e4b
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:6a2de29b7d4a0bed54b0c35674b3fcc4710f9b92d34a889733643f122c6
 
 **引用文件：** <CANNKit/llm\_engine.h>
 
-**库：** 新增libcann\_llm\_engine.so
+**库：** libcann\_llm\_engine.so
 
 **系统能力：** SystemCapability.AI.CANN.LLMEngine
 

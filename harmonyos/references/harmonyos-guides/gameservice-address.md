@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-a
 title: 配置回调地址
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 附录 > 配置回调地址
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:24+08:00
+scraped_at: 2026-12-01T17:20:34+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:f9ac22a7181e6422d13553c155fa76dfcb7505ca6a16260fd4031dafef1be112
+content_hash: sha256:ad74c2add227ed473a16ac2fd31271d18e1634a80e311c83de2dd0613ecdba7c
 ---
 
 若在关键事件发生时，华为游戏服务器向开发者服务器发送事件通知，请前往AppGallery Connect配置开发者服务器的回调地址。发送通知的接口原型等信息请参见[解绑账号通知](../harmonyos-references/gameservice-unbindplayer-notification.md)接口。涉及的关键事件及对应的处理逻辑如下：
@@ -19,4 +19,4 @@ content_hash: sha256:f9ac22a7181e6422d13553c155fa76dfcb7505ca6a16260fd4031dafef1
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的游戏。
 2. 左侧菜单选择“构建 > 游戏服务”，在“账号方案接入回调地址配置”配置开发者服务器地址，回调地址要求支持HTTPS协议，且具有合法商用证书，用于华为游戏服务器在发生关键事件时向该地址发送事件通知。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/xExEI72XSbe0Co-6Z9wvrw/zh-cn_image_0000002792878018.png?HW-CC-KV=V1&HW-CC-Date=20261121T011056Z&HW-CC-Expire=31536000000&HW-CC-Sign=805F9CCA3F93AE87B4F3CD5697D293997BB2BDDCA662849B674DE2F816EB25F0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/UFHbOfI_QNOW5hyf87bpPw/zh-cn_image_0000002798152656.png?HW-CC-KV=V1&HW-CC-Date=20261201T092034Z&HW-CC-Expire=31536000000&HW-CC-Sign=330A428AF8D04894EF8FABCAF261FFF735EA32CBC087B0DCE04988AB31D50734)

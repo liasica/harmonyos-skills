@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 指定密钥参数生成非对称密钥对(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定密钥参数生成非对称密钥对(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:29+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa82754b31
+scraped_at: 2026-12-01T17:19:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:65fbabb4be04fd709a0621388a5a1d3b1badb5401b643509548f016dcc401b77
 ---
 
 以RSA、ECC、SM2为例，根据指定的密钥参数，生成非对称密钥对（KeyPair），并获取密钥参数属性。
@@ -32,6 +32,7 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   // RSA公钥密钥参数生成函数
   function genRsaPubKeySpec(nIn: bigint, eIn: bigint): cryptoFramework.RSAPubKeySpec {
@@ -82,21 +83,27 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
   }
 
   // 根据RSA公钥规格生成RSA公钥，获取密钥规格，并与预期值进行比较
-  function rsaUsePubKeySpecGetCallback() {
-    let rsaPubKeySpec = genRsa2048PubKeySpec();
-    let rsaGeneratorSpec = cryptoFramework.createAsyKeyGeneratorBySpec(rsaPubKeySpec);
-    rsaGeneratorSpec.generatePubKey((error, key) => {
-      if (error) {
-        console.error('generate pubKey failed, ' + 'error code: ' + error.code + 'error message' + error.message);
-      }
-      let pubKey = key;
-      let nBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_N_BN);
-      let eBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_PK_BN);
-      if (compareRsaPubKeyBySpec(rsaPubKeySpec, nBN, eBN) != true) {
-        console.error('error pub key big number');
-      } else {
-        console.info('n, e in the pubKey are same as the spec.');
-      }
+  function rsaUsePubKeySpecGetCallback(): Promise<void> {
+    return new Promise<void>((resolve, reject) => {
+      let rsaPubKeySpec = genRsa2048PubKeySpec();
+      let rsaGeneratorSpec = cryptoFramework.createAsyKeyGeneratorBySpec(rsaPubKeySpec);
+      rsaGeneratorSpec.generatePubKey((error, key) => {
+        if (error) {
+          let e: BusinessError = error as BusinessError;
+          console.error(`generate pubKey failed: errCode: ${e.code}, message: ${e.message}`);
+          // ...
+          return;
+        }
+        let pubKey = key;
+        let nBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_N_BN);
+        let eBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_PK_BN);
+        if (compareRsaPubKeyBySpec(rsaPubKeySpec, nBN, eBN) != true) {
+          console.error('error pub key big number');
+        } else {
+          console.info('n, e in the pubKey are same as the spec.');
+        }
+        resolve();
+      });
     });
   }
   ```
@@ -104,6 +111,7 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   // RSA公钥密钥参数生成函数
   function genRsaPubKeySpec(nIn: bigint, eIn: bigint): cryptoFramework.RSAPubKeySpec {
@@ -155,23 +163,28 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
 
   // 根据RSA公钥规格生成RSA公钥，获取密钥规格，并与预期值进行比较
   function rsaUsePubKeySpecGetSync() {
-    let rsaPubKeySpec = genRsa2048PubKeySpec();
-    let rsaGeneratorSpec = cryptoFramework.createAsyKeyGeneratorBySpec(rsaPubKeySpec);
+
     try {
+      let rsaPubKeySpec = genRsa2048PubKeySpec();
+      let rsaGeneratorSpec = cryptoFramework.createAsyKeyGeneratorBySpec(rsaPubKeySpec);
       let pubKey = rsaGeneratorSpec.generatePubKeySync();
       if (pubKey != null) {
         let nBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_N_BN);
         let eBN = pubKey.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.RSA_PK_BN);
         if (compareRsaPubKeyBySpec(rsaPubKeySpec, nBN, eBN) != true) {
           console.error('error pub key big number');
+          // ...
         } else {
           console.info('n, e in the pubKey are same as the spec.');
         }
       } else {
         console.error('get pub key result: fail!');
+        // ...
       }
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`get pub key result failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -274,22 +287,18 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
   }
 
   // 根据EccCommonSpec实例生成ECC密钥对，获取密钥规格
-  function testEccUseCommKeySpecGet() {
+  async function testEccUseCommKeySpecGet() {
     try {
       let commKeySpec = genEccCommonSpec(); // 使用参数属性，构造ECC公私钥公共密钥参数对象
       let generatorBySpec = cryptoFramework.createAsyKeyGeneratorBySpec(commKeySpec); // 使用密钥参数对象创建生成器
-      let keyPairPromise = generatorBySpec.generateKeyPair(); // 生成ECC密钥对。
-      keyPairPromise.then(keyPair => { // 使用生成器创建ECC密钥对
-        showEccSpecDetailInfo(keyPair.priKey, 'priKey'); // 对私钥获取相关密钥参数属性
-        showEccSpecDetailInfo(keyPair.pubKey, 'pubKey'); // 对公钥获取相关密钥参数属性
-      }).catch((error: BusinessError) => {
-        // 逻辑错误等异步异常在此捕获
-        console.error(`generateComm failed: errCode: ${error.code}, message: ${error.message}`);
-      })
-    } catch (error) {
-      // 参数错误等同步异常在此捕获
-      let e: BusinessError = error as BusinessError;
+      let keyPair = await generatorBySpec.generateKeyPair(); // 生成ECC密钥对。
+      showEccSpecDetailInfo(keyPair.priKey, 'priKey'); // 对私钥获取相关密钥参数属性
+      showEccSpecDetailInfo(keyPair.pubKey, 'pubKey'); // 对公钥获取相关密钥参数属性
+    } catch (err) {
+      // 参数错误等同步异常、逻辑错误等异步异常均在此捕获
+      let e: BusinessError = err as BusinessError;
       console.error(`ecc comm spec failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -297,6 +306,7 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function showBigIntInfo(bnName: string, bnValue: bigint | string | number) {
     if (typeof bnValue === 'string') {
@@ -369,7 +379,8 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
         let pkY = key.getAsyKeySpec(cryptoFramework.AsyKeySpecItem.ECC_PK_Y_BN);
         showBigIntInfo('--- pkY', pkY);
       }
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`getAsyKeySpec failed: errCode: ${e.code}, message: ${e.message}`);
     }
   }
@@ -385,10 +396,13 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
         showEccSpecDetailInfo(keyPair.pubKey, 'pubKey'); // 对公钥获取相关密钥参数属性
       } else {
         console.error('get key pair result: fail!');
+        // ...
       }
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       // 逻辑错误等异常在此捕获
       console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -436,6 +450,7 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -443,6 +458,7 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function genSM2KeyPairSpec() {
     let sm2CommonParamsSpec = cryptoFramework.ECCKeyUtil.genECCCommonParamsSpec('NID_sm2');
@@ -469,9 +485,12 @@ content_hash: sha256:057269577e298e0c957a959eb94b99378ea4aa7c9aa5b52b3cd75faa827
         console.info('ECC_CURVE_NAME_STR: ' + sm2CurveName); // NID_sm2
       } else {
         console.error('get key pair result: fail!');
+        // ...
       }
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

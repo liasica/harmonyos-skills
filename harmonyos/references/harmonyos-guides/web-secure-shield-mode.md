@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-secure-sh
 title: 坚盾守护模式
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理Web组件的网络安全与隐私 > 坚盾守护模式
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:18+08:00
+scraped_at: 2026-12-01T17:19:28+08:00
 doc_updated_at: 2026-07-09
-content_hash: sha256:37925202b8ab4e8a26d62039c2c81252a573a607e3edc70965720071c1b1d565
+content_hash: sha256:78631597c4f21568b9444b24094280324dc7ba996d658cb1fe31c5a3c118557f
 ---
 
 坚盾守护模式提供给高安全需求用户的系统级别安全模式。该模式通过限制设备基础功能，增强安全性，有效抵御远程攻击面的针对性攻击。
@@ -29,7 +29,7 @@ content_hash: sha256:37925202b8ab4e8a26d62039c2c81252a573a607e3edc70965720071c1b
 
 要评估应用在坚盾守护模式下的受影响程度及兼容性，可前往“设置 > 隐私和安全 > 坚盾守护模式”开启。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ycm1YLhbRXeKU9a-lRFrDQ/zh-cn_image_0000002792877154.png?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCAEE9E58F23E8C8CDB342AE2754CB6A8DE990F200F3D846F6748CB2E84045C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/afPqZVMZQAWk1yKjFNQFww/zh-cn_image_0000002826511783.png?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=252D23304293FC109C7458DFEBC2402193CAE37DE20708DD862206F4CA4358CB)
 
 **说明** 
 

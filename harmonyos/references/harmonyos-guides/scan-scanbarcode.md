@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-scanbarc
 title: 默认界面扫码
 breadcrumb: 指南 > 媒体 > Scan Kit（统一扫码服务） > 默认界面扫码
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:08+08:00
+scraped_at: 2026-12-01T17:20:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4b3de8d803fe4cd456ac7aed73e8064c66e898eea4056a50c6979a47a42336db
+content_hash: sha256:3a46d8ca2e28ab5af64ef22fec77b8df21dd79c11877e6f091c44d4fd3d08cc3
 ---
 
 默认界面扫码能力提供系统级体验一致的扫码界面，包含相机预览流，相册扫码入口，暗光环境闪光灯开启提示。Scan Kit默认界面扫码对系统相机权限进行了预授权且调用期间处于安全访问状态，无需开发者再次申请相机权限。适用于不同扫码场景的应用开发。
@@ -20,7 +20,7 @@ content_hash: sha256:4b3de8d803fe4cd456ac7aed73e8064c66e898eea4056a50c6979a47a42
 
 默认界面扫码UX：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/ZmAW5HUERLeHAZTNMvvQOg/zh-cn_image_0000002793037662.png?HW-CC-KV=V1&HW-CC-Date=20261121T011207Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B2FF5B460646164476B43660372D8B68B084C6F42085CD6D30C1D0BAF65BA53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/1YyY-LLCTwKw3Jw3u0azcw/zh-cn_image_0000002826632265.png?HW-CC-KV=V1&HW-CC-Date=20261201T092018Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2444DDAC0D6AAFBB2FC8D090EB5E2E5538B80DEE569D3394001E4FFA16BB3AA)
 
 **说明** 
 
@@ -48,7 +48,7 @@ content_hash: sha256:4b3de8d803fe4cd456ac7aed73e8064c66e898eea4056a50c6979a47a42
 
 使用默认界面扫码的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/cDbdwxdmRx283mV0KZP8-w/zh-cn_image_0000002792877692.png?HW-CC-KV=V1&HW-CC-Date=20261121T011207Z&HW-CC-Expire=31536000000&HW-CC-Sign=028F923F298A056C749C0F5B8604697407D62C70E8AA95E21489007EB1DB04C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/trHJ6FUhTq6qHkuNc8Tykg/zh-cn_image_0000002826512325.png?HW-CC-KV=V1&HW-CC-Date=20261201T092018Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D634DAF84EEC9EBE23FB0DE85DCDD7CC0B52D1DDF91A31D00D6F581BB039A20)
 
 1. 用户向开发者的应用发起扫码请求。
 2. 开发者的应用通过调用Scan Kit的startScanForResult()接口启动扫码界面。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.UiTest"
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > ArkTS API > @ohos.UiTest
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:884c8e0009bf569d0d0e3bc3bf4bf7afb98927fa603fb5bcffb7f2e371097f14
+scraped_at: 2026-12-01T17:25:08+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:832bbf6e1d4dbdf653f7593384046340e20427eeef052ac0f42cad931cc5e08a
 ---
 
 UiTest提供UI自动化测试能力，供开发者在测试场景使用，主要支持控件查找与操作、坐标点击/滑动、按键注入、截图、窗口管理、多指操作、鼠标/手写笔/触摸板操作等能力。
@@ -23,7 +23,7 @@ UiTest提供UI自动化测试能力，供开发者在测试场景使用，主要
 **说明** 
 
 * 本模块首批接口从API version 8开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-* 本模块接口在[自动化测试脚本](../harmonyos-guides/uitest-guidelines.md#使用arkts接口进行ui测试)中使用。
+* 本模块接口在[自动化测试脚本](../doccenter-testing/uitest-guidelines.md#使用arkts接口进行ui测试)中使用。
 * 本模块接口不支持并发调用。
 
 ## 导入模块
@@ -397,7 +397,7 @@ text(txt: string, pattern?: MatchPattern): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| txt | string | 是 | 指定控件文本，用于匹配目标控件文本。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| txt | string | 是 | 指定控件文本，用于匹配目标控件文本。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 | pattern | [MatchPattern](js-apis-uitest.md#matchpattern) | 否 | 指定的文本匹配模式，默认为[EQUALS](js-apis-uitest.md#matchpattern)。 |
 
 **返回值：**
@@ -437,7 +437,7 @@ id(id: string): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| id | string | 是 | 指定控件的id值。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| id | string | 是 | 指定控件的id值。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -476,7 +476,7 @@ id(id: string, pattern: MatchPattern): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| id | string | 是 | 指定控件的id值。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| id | string | 是 | 指定控件的id值。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 | pattern | [MatchPattern](js-apis-uitest.md#matchpattern) | 是 | 指定的文本匹配模式。 |
 
 **返回值：**
@@ -516,7 +516,7 @@ type(tp: string): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| tp | string | 是 | 指定控件类型。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| tp | string | 是 | 指定控件类型。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -555,7 +555,7 @@ type(tp: string, pattern: MatchPattern): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| tp | string | 是 | 指定控件类型。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| tp | string | 是 | 指定控件类型。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 | pattern | [MatchPattern](js-apis-uitest.md#matchpattern) | 是 | 指定的文本匹配模式。 |
 
 **返回值：**
@@ -595,7 +595,7 @@ clickable(b?: boolean): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| b | boolean | 否 | 指定控件可点击状态。true：可点击。false：不可点击。默认为true。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| b | boolean | 否 | 指定控件可点击状态。true：可点击。false：不可点击。默认为true。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -634,7 +634,7 @@ longClickable(b?: boolean): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| b | boolean | 否 | 指定控件可长按点击状态。true：可长按点击。false：不可长按点击。默认为true。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| b | boolean | 否 | 指定控件可长按点击状态。true：可长按点击。false：不可长按点击。默认为true。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -673,7 +673,7 @@ scrollable(b?: boolean): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| b | boolean | 否 | 指定控件可滑动状态。true：可滑动。false：不可滑动。默认为true。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| b | boolean | 否 | 指定控件可滑动状态。true：可滑动。false：不可滑动。默认为true。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -712,7 +712,7 @@ enabled(b?: boolean): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| b | boolean | 否 | 指定控件使能状态。true：使能。false：未使能。默认为true。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| b | boolean | 否 | 指定控件使能状态。true：使能。false：未使能。默认为true。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -751,7 +751,7 @@ focused(b?: boolean): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| b | boolean | 否 | 指定控件获焦状态。true：获焦。false：未获焦。默认为true。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| b | boolean | 否 | 指定控件获焦状态。true：获焦。false：未获焦。默认为true。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -790,7 +790,7 @@ selected(b?: boolean): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| b | boolean | 否 | 指定控件被选中状态。true：被选中。false：未被选中。默认为true。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| b | boolean | 否 | 指定控件被选中状态。true：被选中。false：未被选中。默认为true。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -829,7 +829,7 @@ checked(b?: boolean): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| b | boolean | 否 | 指定控件被勾选状态。true：被勾选。false：未被勾选。默认为true。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| b | boolean | 否 | 指定控件被勾选状态。true：被勾选。false：未被勾选。默认为true。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -868,7 +868,7 @@ checkable(b?: boolean): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| b | boolean | 否 | 指定控件能否被勾选状态。true：能被勾选。false：不能被勾选。默认为true。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| b | boolean | 否 | 指定控件能否被勾选状态。true：能被勾选。false：不能被勾选。默认为true。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -907,7 +907,7 @@ isBefore(on: On): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| on | [On](js-apis-uitest.md#on9) | 是 | 特征控件的属性要求。 可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
+| on | [On](js-apis-uitest.md#on9) | 是 | 特征控件的属性要求。 可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
 
 **返回值：**
 
@@ -949,7 +949,7 @@ beforeComponent(com: Component): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| com | [Component](js-apis-uitest.md#component9) | 是 | 特征控件。 可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
+| com | [Component](js-apis-uitest.md#component9) | 是 | 特征控件。 可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
 
 **返回值：**
 
@@ -992,7 +992,7 @@ isAfter(on: On): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| on | [On](js-apis-uitest.md#on9) | 是 | 特征控件的属性要求。 可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
+| on | [On](js-apis-uitest.md#on9) | 是 | 特征控件的属性要求。 可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
 
 **返回值：**
 
@@ -1034,7 +1034,7 @@ afterComponent(com: Component): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| com | [Component](js-apis-uitest.md#component9) | 是 | 特征控件。 可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
+| com | [Component](js-apis-uitest.md#component9) | 是 | 特征控件。 可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
 
 **返回值：**
 
@@ -1077,7 +1077,7 @@ within(on: On): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| on | [On](js-apis-uitest.md#on9) | 是 | 特征控件的属性要求。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
+| on | [On](js-apis-uitest.md#on9) | 是 | 特征控件的属性要求。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
 
 **返回值：**
 
@@ -1119,7 +1119,7 @@ withinComponent(com: Component): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| com | [Component](js-apis-uitest.md#component9) | 是 | 特征控件。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
+| com | [Component](js-apis-uitest.md#component9) | 是 | 特征控件。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件树，以判断控件间位置关系。 |
 
 **返回值：**
 
@@ -1162,7 +1162,7 @@ inWindow(bundleName: string): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| bundleName | string | 是 | 应用窗口的包名。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| bundleName | string | 是 | 应用窗口的包名。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -1201,7 +1201,7 @@ description(val: string, pattern?: MatchPattern): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| val | string | 是 | 控件的描述属性。 可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| val | string | 是 | 控件的描述属性。 可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 | pattern | [MatchPattern](js-apis-uitest.md#matchpattern) | 否 | 指定的文本匹配模式，默认为[EQUALS](js-apis-uitest.md#matchpattern)。 |
 
 **返回值：**
@@ -1241,7 +1241,7 @@ hint(val: string, pattern?: MatchPattern): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| val | string | 是 | 指定控件提示文本。 可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| val | string | 是 | 指定控件提示文本。 可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 | pattern | [MatchPattern](js-apis-uitest.md#matchpattern) | 否 | 指定的文本匹配模式，默认为[EQUALS](js-apis-uitest.md#matchpattern)。 |
 
 **返回值：**
@@ -1281,7 +1281,7 @@ belongingDisplay(displayId: number): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| displayId | number | 是 | 指定控件所属屏幕ID，取值范围：大于等于0的整数。  **说明：** 传入displayId不存在时，将抛出17000007异常。可通过[getAllDisplays](js-apis-display.md#displaygetalldisplays9)获取当前所有的display对象，并由display对象获取对应的屏幕ID。可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| displayId | number | 是 | 指定控件所属屏幕ID，取值范围：大于等于0的整数。  **说明：** 传入displayId不存在时，将抛出17000007异常。可通过[getAllDisplays](js-apis-display.md#displaygetalldisplays9)获取当前所有的display对象，并由display对象获取对应的屏幕ID。可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 
 **返回值：**
 
@@ -1324,7 +1324,7 @@ originalText(text: string, pattern?: MatchPattern): On
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| text | string | 是 | 指定控件文本，用于匹配目标控件文本。 可以借助[DevEco Testing](../harmonyos-guides/deveco-testing.md)中UiViewer获取控件节点属性。 |
+| text | string | 是 | 指定控件文本，用于匹配目标控件文本。 可以借助[DevEco Testing](../doccenter-testing/deveco-testing.md)中UiViewer获取控件节点属性。 |
 | pattern | [MatchPattern](js-apis-uitest.md#matchpattern) | 否 | 指定的文本匹配模式，默认为[EQUALS](js-apis-uitest.md#matchpattern)。 |
 
 **返回值：**

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/abilityconnec
 title: 跨设备连接UIAbility开发指南
 breadcrumb: 指南 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > 应用跨设备连接管理 > 跨设备连接UIAbility开发指南
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:14b57acb2fcc7ec0cc5e06cb125cd0a69ec2afd0e63fe1330e145148dd9b3718
+scraped_at: 2026-12-01T17:19:50+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:84df6edfeff9dcf2d00d3d042641c5ad068421f7f83cefb2f77f169e66e056b7
 ---
 
 ## 简介
@@ -37,7 +37,7 @@ content_hash: sha256:14b57acb2fcc7ec0cc5e06cb125cd0a69ec2afd0e63fe1330e145148dd9
 
 **图1** 应用跨设备连接运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ZjnOhdOHQSyaczf-RtRUkw/zh-cn_image_0000002821837333.png?HW-CC-KV=V1&HW-CC-Date=20261121T011140Z&HW-CC-Expire=31536000000&HW-CC-Sign=A23C3A65F8907AB9897E01671C841B3C3E894489581B88D02D0F4B7D73112698)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/sKBtUQj1QWWTwE43khlnsw/zh-cn_image_0000002798152060.png?HW-CC-KV=V1&HW-CC-Date=20261201T091950Z&HW-CC-Expire=31536000000&HW-CC-Sign=D363FDEE1F54F2A302675076E621CC6F5BAB12DAB2EF1AFB704EDA3A3CF6793A)
 
 ### 约束与限制
 
@@ -239,19 +239,45 @@ createSessionFromWant(collabParam: Record<string, Object>): number {
 
 在应用创建会话成功并获得sessionId后，开发者可调用on()方法进行对应事件的监听，通过触发回调函数的方式通知监听者，以便执行对应业务。
 
-```ts
-import { abilityConnectionManager } from '@kit.DistributedServiceKit';
-import { hilog } from '@kit.PerformanceAnalysisKit';
-
-abilityConnectionManager.on("connect", this.sessionId,(callbackInfo) => {
-  hilog.info(0x0000, 'testTag', 'session connect, sessionId is', callbackInfo.sessionId);
-});
-abilityConnectionManager.on("disconnect", this.sessionId,(callbackInfo) => {
-  hilog.info(0x0000, 'testTag', 'session disconnect, sessionId is', callbackInfo.sessionId);
-});
-abilityConnectionManager.on("receiveMessage", this.sessionId,(callbackInfo) => {
-  hilog.info(0x0000, 'testTag', 'session receiveMessage, sessionId is', callbackInfo.sessionId);
-});
+```typescript
+registerSessionEvent(sessionId: number) {
+  abilityConnectionManager.on('connect',sessionId,(callbackInfo) => {
+    try {
+      AppStorage.setOrCreate<boolean>('isConnected', true);
+      AppStorage.setOrCreate<string>('receiveMessage', 'connect success');
+    } catch (err) {
+      console.error(TAG + 'Failed to update AppStorage in connect callback. Error: ' + JSON.stringify(err) ?? '');
+    }
+  });
+  abilityConnectionManager.on('disconnect',sessionId,(callbackInfo) => {
+    try {
+      abilityConnectionManager.destroyAbilityConnectionSession(sessionId)
+      AppStorage.setOrCreate<boolean>('isConnected', false);
+      AppStorage.setOrCreate<string>('receiveMessage', 'session disconnect');
+    } catch (err) {
+      console.error(TAG + 'Failed to handle disconnect. Error: ' + JSON.stringify(err) ?? '');
+    }
+  })
+  abilityConnectionManager.on('receiveMessage',sessionId,(callbackInfo) => {
+    try {
+      AppStorage.setOrCreate<string>('receiveMessage', callbackInfo.msg);
+      if (callbackInfo.msg == 'startStream') {
+        hilog.info(0x0000, 'testTag', 'startStream');
+      }
+    } catch (err) {
+      console.error(TAG + 'Failed to handle receiveMessage. Error: ' + JSON.stringify(err) ?? '');
+    }
+  })
+  abilityConnectionManager.on('receiveData',sessionId,(callbackInfo) => {
+    try {
+      let decoder = util.TextDecoder.create('utf-8');
+      let str = decoder.decodeToString(new Uint8Array(callbackInfo.data));
+      AppStorage.setOrCreate<string>('receiveMessage', str);
+    } catch (err) {
+      console.error(TAG + 'Failed to handle receiveData. Error: ' + JSON.stringify(err) ?? '');
+    }
+  })
+}
 ```
 
 **发送消息**

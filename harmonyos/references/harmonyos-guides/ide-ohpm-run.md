@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-run
 title: ohpm run
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm run
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:46+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a5fc03f3ec950821fb125400adce7eea69391f9928c0a7862ca3a453a9998d4e
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7d6b2a2d967809acec7deeec1a6f5af5d266498267b363cddaf131240d9be3b2
 ---
 
 执行用户自定义脚本。
@@ -73,14 +73,14 @@ ohpm run --prefix <path> <脚本别名>
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
@@ -122,7 +122,7 @@ ohpm run testSuc
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/yVKGqzhJRbmcXa9LvBizrg/zh-cn_image_0000002808886983.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB150B42D1A8C37E6A14C81CE719A57CCA73C690EF2456E0D1A61200168187B8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wzmdd54PQausflEiSOdGQw/zh-cn_image_0000002821823663.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7DFF205679F065E65AC04AAA526D11C37E39D842523084CF3965A0D83C37E39 "点击放大")
 
 ### 失败示例
 
@@ -134,7 +134,7 @@ ohpm run testFail
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/lB7_hBZ2SuW2Hjxfg5yqww/zh-cn_image_0000002779567318.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E65FF802DDDB96CFDF0EFEE253F23FF46C2F7BB4D610367F733E91078EF1450 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/t9S4k72YRSymB_MfIhsx3g/zh-cn_image_0000002793023714.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B07CC98393C73D42D4A4C18EE46A4F2E7B97736E5D9144E0931AF41774AC741 "点击放大")
 
 ### 逻辑符(&&、||)使用示例
 
@@ -146,4 +146,4 @@ ohpm run testLogic
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/n1W1_HbxQE6lRYcxRJbcaQ/zh-cn_image_0000002808886981.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=B716B0397225CBFC2DFF96F8092FDD9BEA11F7FE41CADE34944673D8C2ED4301 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/7tbQ6achTm-CwS6xtFhd1A/zh-cn_image_0000002821823665.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=B64397B8B214C1606562DAB752FA42F79A07994D7302AAA1D2F4609B955CBD7A "点击放大")

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/openmp-guidel
 title: OpenMP应用构建和运行指南
 breadcrumb: 指南 > NDK开发 > 代码开发 > OpenMP支持 > OpenMP应用构建和运行指南
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:52+08:00
+scraped_at: 2026-12-01T17:21:03+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f9a395b0d3b369a1df1bf41670c62bcab3ea2593f7872f5d27fb20cb3cc16c5a
+content_hash: sha256:0763ee7737d3e7badef248c409379f43b2489944d6411eb2335a1a9d14b29a86
 ---
 
 HarmonyOS NDK中提供了OpenMP的动态库和静态库文件，支持开发者在Native应用中使用OpenMP。本文用于指导开发者在[DevEco Studio](https://developer.huawei.com/consumer/cn/deveco-studio/)中调用库文件使用OpenMP的并行化能力，更详细的使用示例和API标准请查看官方文档[clang-OpenMPSupport](https://clang.llvm.org/docs/OpenMPSupport.html)。
@@ -155,10 +155,10 @@ struct Index {
 
 运行前请检查设备连接并配置好[Signature](../doccenter-deveco-studio/ide-signing-auto.md)信息。直接点击右上角运行按钮，应用启动后设备进入“Hello OpenMP”界面，点击“Hello OpenMP”标签，打开DevEco Studio下方“Log”查看页面，即可看到并行打印的“Hello OpenMP！”消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/W94q99ZCRmixHz6q4oVRug/zh-cn_image_0000002821838441.png?HW-CC-KV=V1&HW-CC-Date=20261121T011252Z&HW-CC-Expire=31536000000&HW-CC-Sign=4059A615E59F888BA4E6B10B64B4DFA73C53E9998F6E9D1C8BDD3619F23A6BAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/XmSI5349Qt2BmrsqeS2Wow/zh-cn_image_0000002798153172.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42A1EEA9AE51303E29376AD7A016E0F963ED52C1DF6824327A9ED9F2B89A1AE)
 
 **注意** 
 
 OpenMP程序运行时，HiLog中会输出“dlopen\_impl load library header failed for libarcher.so”的报错信息（如下图）。该报错信息中提到的libarcher.so，在OpenMP程序开启Tsan检测时才需要使用。目前HarmonyOS未支持OpenMP程序的Tsan检测能力，因此该错误信息可忽略，不影响程序正常运行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/htquSR7EQq6vnCWXvvZ5YQ/zh-cn_image_0000002821758443.png?HW-CC-KV=V1&HW-CC-Date=20261121T011252Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C6EDAACB1D5EE11C23D69FC1FE10E7FB97A395AD3C2CF4C0F0A286FFB5E3CE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/IueTu-49QWafjn6nnDX5VQ/zh-cn_image_0000002797993244.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED9912EB02A79DD75808B01B97382B2EABEE87E3DD038211625CCB77121DB1FE)

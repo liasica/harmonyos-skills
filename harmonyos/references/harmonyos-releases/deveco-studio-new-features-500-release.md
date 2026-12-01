@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/deveco-stud
 title: 新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.0(12) > DevEco Studio > 新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-09-02T14:59:07+08:00
-doc_updated_at: 2026-06-27
-content_hash: sha256:f8d4f38420072a629d0ea45dc749cd612f4b2134121225195575a84137921a69
+scraped_at: 2026-12-01T17:18:55+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5bdcd9ba0ad35882049ea6ea5502aa87f91b3b3f94b8380476ecb7483d1c7c60
 ---
 
 ## DevEco Studio 5.0.0 Release（5.0.3.910）兼容性配套关系
@@ -186,7 +186,7 @@ DevEco Studio 5.0.3.910配套使用的命令行工具列表、支持的API范围
 * Find Usages查找结果支持过滤变量赋值和变量引用位置。具体请参考[代码引用查找](../harmonyos-guides-V5/ide-editer-overview-V5.md#section16665161301116)。
 * Code Linter新增安全、性能及风格规范类代码规则。具体请参考[规则变更说明](../harmonyos-guides-V5/ide-codelinter-rules-change-V5.md)。
 * DevEco Profiler heapsnapshot文件导入功能支持导入泄漏文件列表，展示泄漏的ArkTS实例。具体请参考[Heap Snapshot离线导入](../harmonyos-guides-V5/ide-snapshot-basic-operations-V5.md#section6760173514388)。
-* DevEco Profiler 支持perfdata、sys类型trace数据数据文件导入。具体请参考[会话区](../harmonyos-guides-V5/ide-profiler-session-V5.md)。
+* DevEco Profiler 支持perfdata、sys类型trace数据文件导入。具体请参考[会话区](../harmonyos-guides-V5/ide-profiler-session-V5.md)。
 * 工程级build-profile.json5中modules的srcPath字段新增支持引用工程外模块。具体请参考[build-profile.json5](../harmonyos-guides-V5/ide-hvigor-build-profile-V5.md)。
 * 工程级和模块级build-profile.json5中headerPath和arguments字段均支持配置数组。具体请参考[build-profile.json5](../harmonyos-guides-V5/ide-hvigor-build-profile-V5.md)。
 * 编辑器支持查看类和接口的Type Hierarchy层次结构。具体请参考[代码阅读](../harmonyos-guides-V5/ide-editer-overview-V5.md)。

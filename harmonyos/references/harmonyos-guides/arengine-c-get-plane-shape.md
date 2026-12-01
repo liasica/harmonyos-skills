@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-c-ge
 title: 识别目标形状（C/C++）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 物体语义 > 识别目标形状（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:39db01d95895df3eec623035a12bb3d6ca000a4638a1f5c3169aaf07132a0ad1
+scraped_at: 2026-12-01T17:20:20+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a688bfb9bb6264e3537d135c7a4d16537fd5234a9299ac2440b89331ebf4a8eb
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/harmonyos_samples/arengine_-sample-code_-clientdemo_cpp)。
@@ -93,7 +93,7 @@ CHECK(HMS_AREngine_ARTrackableList_GetSize(arSession, planeList, &planeListSize)
    ```
 4. 获取该实例目标形状，识别结果存放在label中。
 
-   参考[HMS\_AREngine\_ARTarget\_GetShapeType](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_artarget_getshapetype)。[AREngine\_ARTargetShapeLabel](../harmonyos-references/arengine-capi-arengine.md#arengine_artargetshapelabel)为枚举类型，描述了目标物体形状。
+   参考[HMS\_AREngine\_ARTarget\_GetShapeType](../harmonyos-references/arengine-capi-arengine.md#hms_arengine_artarget_getshapetype)函数。该函数返回[AREngine\_ARTargetShapeLabel](../harmonyos-references/arengine-capi-arengine.md#arengine_artargetshapelabel)类型的枚举值，用于描述目标物体的形状。
 
 ## 销毁可跟踪对象列表
 

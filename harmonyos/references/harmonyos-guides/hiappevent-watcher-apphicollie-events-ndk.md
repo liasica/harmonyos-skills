@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅任务执行超时事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 任务执行超时事件 > 订阅任务执行超时事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:47+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:d185241f2fc1027fa9f1a209a10674c3be1f6e6a1db3529493e0913ae824cbf0
+scraped_at: 2026-12-01T17:20:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8f7202da09f37b3504ec6e22e5392681779ca27d46d11e2f84b451dbee599a0a
 ---
 
 ## 简介
@@ -66,7 +66,6 @@ content_hash: sha256:d185241f2fc1027fa9f1a209a10674c3be1f6e6a1db3529493e0913ae82
    # 新增三方库依赖libjsoncpp.so(解析订阅事件中的json字符串)
    target_link_libraries(entry PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/jsoncpp/${OHOS_ARCH}/lib/libjsoncpp.so)
    target_include_directories(entry PRIVATE ${DEST_DIR}/jsoncpp-1.9.6/include/json)
-   # 新增动态库依赖libohhicollie.so（HiCollie对外检测接口）
    target_link_libraries(entry PUBLIC libohhicollie.so)
    ```
 4. 编辑工程中的“entry > src > main > cpp > napi\_init.cpp”文件，导入依赖的头文件，并定义LOG\_TAG。

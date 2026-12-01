@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/spatial-recon
 title: 加载3DGS模型
 breadcrumb: 指南 > 图形 > Spatial Recon Kit（空间建模服务） > 加载3DGS模型
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:14+08:00
+scraped_at: 2026-12-01T17:20:25+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:67ffa023fd957126d099399ad436b269091234a0292ba11e87ba8ba3b791b127
+content_hash: sha256:9ae0ede49fce0ddca94b56ec963275eded2fde1047e825502a697d1077988fdc
 ---
 
 ## 适用场景
@@ -14,7 +14,7 @@ content_hash: sha256:67ffa023fd957126d099399ad436b269091234a0292ba11e87ba8ba3b79
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/EWPdv1puTye90k1QmNeFGg/zh-cn_image_0000002821757743.png?HW-CC-KV=V1&HW-CC-Date=20261121T011047Z&HW-CC-Expire=31536000000&HW-CC-Sign=9299CCD3710D085B617B0D52B915FDC1D9EA8A7599FD0389F3A3FF501B526882)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/0FTLQBIMSIqq56N-cWDrxg/zh-cn_image_0000002797992542.png?HW-CC-KV=V1&HW-CC-Date=20261201T092024Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEDB70FC2119FBB44F80F9A16DA4C8931E37F87EA66249FBCED4BBFB72883D85)
 
 ## 接口说明
 

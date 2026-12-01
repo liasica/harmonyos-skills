@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-verify
 title: 证书链在线校验证书吊销状态
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书链在线校验证书吊销状态
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:32+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:35189aab1580a7523cd34ca10070d1cb62e94b3b759c248e9cbdca83da306a83
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4fb17fb5a2280bec1be70b13900554ac41aade44b568650d351254a407deba10
 ---
 
 ## 本地证书链吊销状态校验时仅校验终端实体证书
@@ -23,12 +23,13 @@ content_hash: sha256:35189aab1580a7523cd34ca10070d1cb62e94b3b759c248e9cbdca83da3
 3. 调用[cert.createX509Cert](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建X.509证书对象。
 4. 调用[cert.createX509CRL](../harmonyos-references/js-apis-cert.md#certcreatex509crl11)创建X.509证书吊销列表对象。
 5. 构造[cert.CertChainValidationParameters](../harmonyos-references/js-apis-cert.md#certchainvalidationparameters11)证书链校验参数对象。
-6. 调用[cert.validate](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
+6. 调用[x509CertChain.validate](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
 
 本地仅校验终端实体证书的吊销状态示例：
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 // string转Uint8Array。
 function stringToUint8Array(str: string): Uint8Array {
@@ -51,7 +52,9 @@ async function createCertChain(certData: string): Promise<cert.X509CertChain> {
   try {
     x509CertChain = await cert.createX509CertChain(encodingBlob);
   } catch (err) {
-    console.error(`createCertChain failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCertChain failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
   return x509CertChain;
 }
@@ -68,7 +71,9 @@ async function createCert(certData: string): Promise<cert.X509Cert> {
   try {
     x509Cert = await cert.createX509Cert(encodingBlob);
   } catch (err) {
-    console.error(`createCert failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCert failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
   return x509Cert;
 }
@@ -107,7 +112,9 @@ async function doTestLeafCertCrlCheck() {
     await x509CertChain.validate(param);
     console.info(`validate result: success.`);
   } catch (error) {
-    console.error(`x509CertChain validate failed: errCode: ${error.code}, message: ${error.message}`);
+    let e: BusinessError = error as BusinessError;
+    console.error(`x509CertChain validate failed: errCode: ${e.code}, message: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -126,16 +133,17 @@ async function doTestLeafCertCrlCheck() {
 2. 调用[cert.createX509CertChain](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11)创建证书链对象。
 3. 调用[cert.createX509Cert](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建X.509证书对象。
 4. 构造[cert.CertChainValidationParameters](../harmonyos-references/js-apis-cert.md#certchainvalidationparameters11)证书链校验参数。
-5. 调用[cert.validate](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
+5. 调用[x509CertChain.validate](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
 
 **说明** 
 
-本开发指导中提供的示例代码需要在配置网络的前提下执行。
+本开发指导中提供的示例代码需要在配置网络的前提下执行。需要申请ohos.permission.INTERNET权限，配置方式请参见[声明权限](declare-permissions.md)。
 
 在线校验中间证书的吊销状态示例：
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 // string转Uint8Array。
 function stringToUint8Array(str: string): Uint8Array {
@@ -158,7 +166,8 @@ async function createCertChain(certData: string): Promise<cert.X509CertChain> {
   try {
     x509CertChain = await cert.createX509CertChain(encodingBlob);
   } catch (err) {
-    console.error(`createCertChain failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCertChain failed: errCode: ${e.code}, message: ${e.message}`);
   }
   return x509CertChain;
 }
@@ -175,7 +184,8 @@ async function createCert(certData: string): Promise<cert.X509Cert> {
   try {
     x509Cert = await cert.createX509Cert(encodingBlob);
   } catch (err) {
-    console.error(`createCert failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCert failed: errCode: ${e.code}, message: ${e.message}`);
   }
   return x509Cert;
 }
@@ -199,7 +209,8 @@ async function doTestCaCheck() {
     await x509CertChain.validate(param);
     console.info(`validate result: success.`);
   } catch (error) {
-    console.error(`x509CertChain validate failed: errCode: ${error.code}, message: ${error.message}`);
+    let e: BusinessError = error as BusinessError;
+    console.error(`x509CertChain validate failed: errCode: ${e.code}, message: ${e.message}`);
   }
 }
 ```
@@ -218,7 +229,7 @@ async function doTestCaCheck() {
 2. 调用[cert.createX509CertChain](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11-2)创建证书链对象。
 3. 调用[cert.createX509Cert](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建X.509证书对象。
 4. 构造cert.CertChainValidationParameters证书链校验参数，配置revocationCheckParam为RevocationCheckOptions.REVOCATION\_CHECK\_OPTION\_IGNORE\_NETWORK\_ERROR，以忽略网络不可达的情况。
-5. 调用[cert.validate](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
+5. 调用[certChain.validate](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
 
 在线CRL检查忽略网络不可达异常示例：
 
@@ -283,7 +294,8 @@ async function validateCRL() {
     await certChain.validate(param);
     console.info('validateCRL result: success.');
   } catch (err) {
-    console.error(`X509CertChain validate failed: errCode: ${err.code}, message: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`X509CertChain validate failed: errCode: ${e.code}, message: ${e.message}`);
   }
 }
 ```

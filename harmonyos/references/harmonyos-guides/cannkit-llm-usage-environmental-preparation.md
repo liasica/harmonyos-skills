@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-llm-u
 title: 环境准备
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > LLM大模型对接 > CANN LLM模型量化 > 量化使用步骤 > 环境准备
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:43+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6dfcde78e14e37a284277cc26b25ac8062c568973eeb686e10e79fc5ae01db3c
+scraped_at: 2026-12-01T17:20:56+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:308f85bdc07add4cb155b27b631f93f60fe432a4ffe1f6450bdebedde37a018a
 ---
 
 将大模型部署到资源受限的PC设备时，通常需要对模型进行量化，CANN LLM模型量化提供了对应的量化工具链。
@@ -99,7 +99,7 @@ extra_training_config:          # 训练dtype
 
 cutoff_len: 128                 # 样本序列长度
 num_samples: 256                # 激活量化校准样本数
-quant_param_2: False            # kirinx90默认false，kirin9020平台默认为true
+quant_param_2: False            # Kirin X90默认False
 embedding_separate: True        # True表示单独保存为bin文件，False表示导出embedding的量化参数到量化文件
 lm_head_size:                   # 指定lmhead长度
 ```

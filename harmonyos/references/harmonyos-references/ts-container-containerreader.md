@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ContainerReader
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 行列与堆叠 > ContainerReader
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:05+08:00
+scraped_at: 2026-12-01T17:22:35+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:44854f43705aa9e0e8376676850a9c7ca050f3dab845ea749854e1bca1199df9
+content_hash: sha256:dfc56750d7e25e034273bde1ba5c72fe217504b3476b4711dc3a41298953382e
 ---
 
 ContainerReader是容器断点组件，用于在动态场景下根据容器尺寸获取断点信息并进行响应式布局。该组件通过[双向绑定](../harmonyos-guides/arkts-new-binding.md#系统组件参数双向绑定)实时返回容器的尺寸和断点，使开发者能够基于容器大小进行差异化的组件创建和布局。
@@ -191,7 +191,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/pmBSap-SSpWazKW86zG3zA/zh-cn_image_0000002821758733.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011254Z&HW-CC-Expire=31536000000&HW-CC-Sign=72996A62B05F7DB598108BF2D2B05BCA0EE25A5B6D903279E5698E3D29A9AE3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/RdakeYozS1-fVJQ8zLNLLg/zh-cn_image_0000002797993534.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=73C565A7FF3185E94281D85868E8F334424378E9A9DB269B690D15A717648F20)
 
 ### 示例2 （自定义断点配置）
 
@@ -266,7 +266,7 @@ struct Index {
 
 通过单击按钮改变父容器的宽度，返回不同的宽度断点值，从而调整布局方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/GhnrP1EFQHqkwXud4AyTZw/zh-cn_image_0000002793038800.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011254Z&HW-CC-Expire=31536000000&HW-CC-Sign=74E1EC4D5DCCFF6A4019EF20A49B2E7B76C995211B0627857A6200C2F2E2817F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/r0nwg3_CSTqYH86wDyoLRQ/zh-cn_image_0000002826633405.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBDC8882527B9328DFA4D9DD40AA19AD5E61E778122309A0B7C3FB7317B15F50)
 
 ### 示例3 （利用宽度断点动态调整列数）
 
@@ -351,4 +351,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/6fP-JTAMREOcwb383jc6Qg/zh-cn_image_0000002792878828.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011254Z&HW-CC-Expire=31536000000&HW-CC-Sign=194255CF1E15DE49015AD0825F54432253385E2CDBD863C9C34D4DBD800F4BAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/gKjE5H06RYCjOwg4KYTV6w/zh-cn_image_0000002826513465.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ADA77B06006E89DD69573E7EBC131F0B0DE7C10F67241A9DF11CB7FE5E06075)

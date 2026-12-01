@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-transi
 title: 概述
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 交通卡 > 概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:40+08:00
+scraped_at: 2026-12-01T17:20:50+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:939de21cab0c14b3c36cb799648db6a8d98cd3611dbdc061a64616e2bcb69f56
+content_hash: sha256:3af219d00b7e3bb1ca32e17ebeeae3586c4a5c967e7f16c7cb8796ee7b785fd6
 ---
 
 Wallet Kit中的交通卡服务向开发者App提供NFC交通卡的开通、卡片信息读取、余额在线充值、卡片信息更新和删卡等开放能力。
@@ -14,7 +14,7 @@ Wallet Kit中的交通卡服务向开发者App提供NFC交通卡的开通、卡�
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/cIp2qlvYS9ucDlf8haNZug/zh-cn_image_0000002821838245.png?HW-CC-KV=V1&HW-CC-Date=20261121T011113Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F41D2D8C56A782AADB14B9823455030F98B5D519EDC202BCFCF723C57F36F1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/24C6-RQ5TNaIEZqMUsTMJA/zh-cn_image_0000002797993048.png?HW-CC-KV=V1&HW-CC-Date=20261201T092050Z&HW-CC-Expire=31536000000&HW-CC-Sign=13DBABA325D9DC1FAAB83E391BB0D7E340260CED41677BA6BCB882F403292F23)
 
 ### 角色分工
 

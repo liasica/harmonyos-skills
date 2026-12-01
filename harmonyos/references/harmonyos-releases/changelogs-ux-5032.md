@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: UX样式或效果的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.3(15) > OS平台能力 > OS平台行为变更说明 > HarmonyOS 5.0.3(15) Beta2引入的行为变更 > UX样式或效果的变更
 category: harmonyos-releases
-scraped_at: 2026-09-02T15:16:36+08:00
-doc_updated_at: 2026-06-27
-content_hash: sha256:509446e7662bda81b1bb5ddbb6178336157d3a021d8a8873c00a64a3281802c9
+scraped_at: 2026-12-01T17:18:23+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7f92adf002cb4cb7cc0fc00d28309320649179b79d0659054a5104666d3a9941
 ---
 
 ## 动态照片自动播放效果变更
@@ -71,8 +71,8 @@ UX规范变更。
 
 此变更不涉及应用适配。
 
-* 变更前：Tabs组件的TabBar上滑隐藏，下滑消失，2s不操作后自动显示。
-* 变更后：Tabs组件的TabBar上滑隐藏，下滑消失，2s不操作后不会自动显示。
+* 变更前：Tabs组件的TabBar上滑隐藏，下滑显示，2s不操作后自动显示。
+* 变更后：Tabs组件的TabBar上滑隐藏，下滑显示，2s不操作后不会自动显示。
 
 **起始API Level**
 

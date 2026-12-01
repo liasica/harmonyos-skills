@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-promo
 title: 选券场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 运营工具 > 平台券 > 选券场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3ff477136523d8672e3ae92060b024114cd853d31e1f9d754449690f995dcd59
+scraped_at: 2026-12-01T17:20:44+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7fb07488c0e6db25b4ea5863cc646736e21de4f30a4974807b125753139e1ffb
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:3ff477136523d8672e3ae92060b024114cd853d31e1f9d754449690f995
 
 选券场景效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/bE-AOPDtQSui9V4Gwhl0Fw/zh-cn_image_0000002792878224.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=657DF225D8087F43389A1472C8EC583D16E98BAE69F5C0D5390CC285CE793DA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/R3oEFleFTGC2i4WPySe2pg/zh-cn_image_0000002798152862.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC081C54B7C0FCC708D6BBC87AB96C26D1F59915FBE74AC8EBD453BE0FEA41A7)
 
 ## 接入流程
 
@@ -33,7 +33,7 @@ content_hash: sha256:3ff477136523d8672e3ae92060b024114cd853d31e1f9d754449690f995
 
 关于选券场景的业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/FeQ9FtdjT_uBfTibcOaRWw/zh-cn_image_0000002821838131.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FC8B355B6382CA3D58EAEA510C979F0F0D3744FC4AA994013B37101FEBD9FC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/6N3FqdeVRfSpS5CIr543tw/zh-cn_image_0000002797992934.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=F695FA6C758B4423FCF5F8E617A1FD85857777C647F4D8FDE636EA828E452E44)
 
 1. 用户选好商品后进入商家服务结算页。
 2. 商户客户端请求Payment Kit客户端查询用户可用券。
@@ -56,7 +56,7 @@ content_hash: sha256:3ff477136523d8672e3ae92060b024114cd853d31e1f9d754449690f995
 
 ## 接口说明
 
-查询用户可用券场景和选券场景涉及接口如下，更详细信息详见[API接口文档](../harmonyos-references/payment-promotionservice.md#startpromotionentrydialog)。
+查询用户可用券场景和选券场景涉及接口如下，更详细信息详见[API参考](../harmonyos-references/payment-promotionservice.md#startpromotionentrydialog)。
 
 | 接口名 | 描述 |
 | --- | --- |
@@ -67,7 +67,7 @@ content_hash: sha256:3ff477136523d8672e3ae92060b024114cd853d31e1f9d754449690f995
 
 ### 查询用户可用券
 
-6.1.1(24)版本前，在拉起选券组件前，商户根据[查询用户可用券](../harmonyos-references/payment-api-common-promotion-service-inquiry.md)接口查询用户可用券，如果用户无可用券可不拉起选券组件。业务接口请求示例代码可参考[业务接口请求](payment-server-connect.md#业务接口请求)。
+6.1.1(24)版本前，在拉起选券组件前，商户根据[查询用户可用平台券](../harmonyos-references/payment-api-common-promotion-service-inquiry.md)接口查询用户可用券，如果用户无可用券可不拉起选券组件。业务接口请求示例代码可参考[业务接口请求](payment-server-connect.md#业务接口请求)。
 
 从6.1.1(24)版本开始，客户端可调[getOrderAvailableCoupons](../harmonyos-references/payment-promotionservice.md#getorderavailablecoupons)接口查询用户可用券。示例代码如下：
 

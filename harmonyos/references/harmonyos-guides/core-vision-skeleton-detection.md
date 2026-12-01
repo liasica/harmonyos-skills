@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/core-vision-s
 title: 骨骼点检测
 breadcrumb: 指南 > AI > Core Vision Kit（基础视觉服务） > 骨骼点检测
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:46+08:00
+scraped_at: 2026-12-01T17:20:56+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:2375a02650b770a8a3ef6424d2e7a5983803e5b6e7edd6032d0f18727e57948b
+content_hash: sha256:905e0bb8385de9fa9fd092a4a5fecab9908269f4195940e99841dd163314f1e7
 ---
 
 ## 适用场景
@@ -16,7 +16,7 @@ content_hash: sha256:2375a02650b770a8a3ef6424d2e7a5983803e5b6e7edd6032d0f18727e5
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/hob1eOrQR9W3okVm0VYzAQ/zh-cn_image_0000002821758347.png?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED159A05EDF9C73BCF40910CE429A9309DB44CE3B2E4DFF37CEEEA2CDBA19643)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/fDpjMVVZQD-ZB6oNaCKaiQ/zh-cn_image_0000002797993148.png?HW-CC-KV=V1&HW-CC-Date=20261201T092056Z&HW-CC-Expire=31536000000&HW-CC-Sign=85721C52CF1C2A9A77B8F5A3CF08144C2B3D12BCF378490E677F2A4884F4816E)
 
 ## 开发步骤
 

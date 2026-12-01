@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-netwo
 title: 网络结构搜索训练
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > CNN结构量化 > 网络结构搜索训练
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:43+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:794c76819586a24c1fc5229aa0332b9fc8caabc3c2f4accf03e9d48660bba9bf
+scraped_at: 2026-12-01T17:20:53+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:32356f8f20841c7985afa7ccfa6dda2904759e03358a00d568a65ecb09f5ab72
 ---
 
 网络结构搜索训练请按照如下步骤进行：
@@ -30,7 +30,7 @@ content_hash: sha256:794c76819586a24c1fc5229aa0332b9fc8caabc3c2f4accf03e9d48660b
    pymoo==0.3.2
    pathlib
    mpi4py==3.1.4
-   sklearn
+   scikit-learn
    opencv-python
    matplotlib
    numpy==1.23.5
@@ -122,7 +122,7 @@ scenario:
 | --- | --- | --- | --- | --- |
 | **scenario.strategy** | N/A | N/A | N/A | N/A |
 | name | string | NASEA | 是 | 策略名。 |
-| framework | string | TensorFlow、PyTorch | 是 | 训练框架 |
+| framework | string | TensorFlow、PyTorch | 是 | 训练框架。 |
 | batch\_size | int | N/A | 是 | 数据集的batch\_size。 |
 | epochs | int | N/A | 是 | 数据集轮询次数。 |
 | **scenario.strategy.supernet** | N/A | N/A | N/A | N/A |
@@ -296,13 +296,13 @@ TensorFlow开发者执行python3 tools\_dopt/dopt\_tf\_py3/dopt\_so.py -c scen.y
 
 * loss-模型精度损失loss曲线
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ZaEMB-W2SXyWVMorDSKfLg/zh-cn_image_0000002821758285.png?HW-CC-KV=V1&HW-CC-Date=20261121T011242Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8AEEC54CC263F73901ECDD0BFC3B31718A320269E94B741C7BFB98CF98A3AEA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/gT-QRAddSAO8BHuAT-4T-A/zh-cn_image_0000002826632953.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=58B491DCAD2EEFEB609EB9B47E53FF473469C2226114571AC898BCBB6D3DA6D7)
 * lr-学习率变化曲线
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/G2_aS5-KQeWvly9dGOsA2A/zh-cn_image_0000002793038348.png?HW-CC-KV=V1&HW-CC-Date=20261121T011242Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7A53025E5424C6727C7A5E843E2EFA024BB5C3E3B1FD30F8C92E69E25AEEEA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/xh00IHzbQB265AZrErBHjQ/zh-cn_image_0000002826513015.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=A94A7B995C53E0CE6E21CAB06145C0AB8C7E9801BA541513A36E7739AAA14B91)
 * pareto-帕累托前沿图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/UaOArVjbStymGXaQLeM41g/zh-cn_image_0000002792878378.png?HW-CC-KV=V1&HW-CC-Date=20261121T011242Z&HW-CC-Expire=31536000000&HW-CC-Sign=50BF660C088975B7AAEBFE1D85BABFC77DEA2309189B07F168CBDEE22DC9E8A9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/cLN3YtlnRWa2hSSVAeHbTQ/zh-cn_image_0000002798153016.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=5112409A94917550310D152A415D1E5636633BDEAFC3878197126ACA36A81396)
 
 帕累托图横坐标为模型大小或计算量即约束项，纵坐标为结构搜索后的精度。图中的精度为搜索过程的评估结果，如果要获得更好的精度，建议对搜索结构进行充分训练。
 
@@ -312,7 +312,7 @@ TensorFlow开发者执行python3 tools\_dopt/dopt\_tf\_py3/dopt\_so.py -c scen.y
 
 搜索结束后，工具会自动将pareto图中模型结构保存在results目录，生成多个model\_arch\_result\_$NUM.py文件。其中$NUM文件编号与pareto图上的编号一致，头部有model\_param\_size和accuracy，开发者可根据TensorBoard中的pareto图或者这两个参数选择合适的网络结构，例如TensorFlow版本的搜索结果（PyTorch版本的搜索结果只是实现框架不同，不再赘述）如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/I_rj5b01R2CcvLtSkfuZRQ/zh-cn_image_0000002821838285.png?HW-CC-KV=V1&HW-CC-Date=20261121T011242Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED939B2CDF0CA59BCBB2D9321AFF91D0366A3AD5565A77436080B528BF97426)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ScuAVCNrSTqGUpPhcy6E8g/zh-cn_image_0000002797993088.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=02DD22DA9A5A1A3A2E497D35CB643BC89D1576845A82D7F77A1DD09EEE8A1893)
 
 开发者选定合适的模型结构文件，可以拷贝到results的上一级目录，并执行模型结构文件。
 
@@ -322,4 +322,4 @@ python3 model_arch_result_$NUM.py
 
 执行结束后，当前目录下会生成模型的pb文件和TensorBoard日志文件，开发者可通过TensorBoard查看模型的图结构。如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/XTU4rGSnS62eRZRzx-qcBg/zh-cn_image_0000002821758287.png?HW-CC-KV=V1&HW-CC-Date=20261121T011242Z&HW-CC-Expire=31536000000&HW-CC-Sign=D964A5481380F44A5F6B95025EB278D6F1B3139AB4101AAE785A1CCE9CB630F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Nzff6oAASFaTojgATy9tog/zh-cn_image_0000002826632955.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=400EF7BA7CE410A3F6EDB729AD9BAB3CE837B7EBBCD23BED79677E6BAF682BB8)

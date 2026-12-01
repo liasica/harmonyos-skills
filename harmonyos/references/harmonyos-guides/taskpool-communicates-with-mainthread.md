@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/taskpool-comm
 title: TaskPool任务与宿主线程通信
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 并发线程间通信 > 线程间通信场景 > TaskPool任务与宿主线程通信
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:03+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d70c8b05d162c77d70bdfb4346b6ef23877cfb0029f87f26b560cbb32883f2fc
+scraped_at: 2026-12-01T17:19:07+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:82392921cefcebf76638740e33fc03b73e60d4d6eb717f96d7253ddd3b6c1aca
 ---
 
 如果Task不仅需要返回最终执行结果，还需定时通知宿主线程状态和数据变化，或分段返回大量数据（如从数据库读取大量数据），可按以下方式实现。
 
 下面以多个图片加载任务结果实时返回为例说明。
 
-在需要执行的Task中，添加sendData()接口将消息发送给宿主线程。在宿主线程通过onReceiveData()接口接收消息。这样宿主线程就可以通过notice()接口接收到Task发送的数据。
+在需要执行的Task中，添加sendData()接口将消息发送给宿主线程。在宿主线程通过onReceiveData()接口接收消息。这样宿主线程就可以通过notice()方法接收到Task发送的数据。
 
 ```typescript
 export class IconItemSource {

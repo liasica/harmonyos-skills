@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audio_converter.h
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 头文件 > native_audio_converter.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:20+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:57c5a532c7c24387d6f143213009a7aa4a96f04dbeb2e0ba7eda91c505d11732
+scraped_at: 2026-12-01T17:25:10+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f40969646d585c4ebaa5353fb89a1fc68962750d032adfb81faea7cb41041694
 ---
 
 ## 概述
@@ -148,7 +148,7 @@ OH_AudioConverter_Result OH_AudioConverter_Create(const OH_AudioConverter_Format
 
 | 类型 | 说明 |
 | --- | --- |
-| [OH\_AudioConverter\_Result](capi-native-audio-converter-h.md#oh_audioconverter_result) | AUDIOCONVERTER\_SUCCESS：创建音频格式转换器成功，可以正常执行后续流程。  AUDIOCONVERTER\_ERROR\_INVALID\_PARAM：函数输入参数无效，需要检查传入的音频格式转换器指针是否非nullptr。  AUDIOCONVERTER\_ERROR\_UNSUPPORTED\_FORMAT：音频输入/输出格式组合不支持，输入或输出格式超出允许范围，需要检查配置的音频格式。  AUDIOCONVERTER\_ERROR\_SYSTEM：系统错误，需要检查是否使用已销毁的音频格式转换器执行格式转换。 |
+| [OH\_AudioConverter\_Result](capi-native-audio-converter-h.md#oh_audioconverter_result) | AUDIOCONVERTER\_SUCCESS：创建音频格式转换器成功，可以正常执行后续流程。  AUDIOCONVERTER\_ERROR\_INVALID\_PARAM：函数输入参数无效，需要检查传入的音频格式转换器指针是否非nullptr。  AUDIOCONVERTER\_ERROR\_UNSUPPORTED\_FORMAT：音频输入/输出格式组合不支持，输入或输出格式超出允许范围，需要检查配置的音频格式。  AUDIOCONVERTER\_ERROR\_MEMORY\_ALLOC\_FAILED：创建音频格式转换器内存分配失败。  AUDIOCONVERTER\_ERROR\_SYSTEM：系统错误，需要检查是否使用已销毁的音频格式转换器执行格式转换。 |
 
 ### OH\_AudioConverter\_Destroy()
 

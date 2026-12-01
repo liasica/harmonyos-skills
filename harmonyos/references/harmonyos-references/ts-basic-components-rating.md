@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Rating
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > Rating
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:10+08:00
+scraped_at: 2026-12-01T17:22:42+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:4efba85fbd75f495882e9459bc02541a78b95c8e02b1a9d743b682d5eb610d6d
+content_hash: sha256:a186aba959195f6acc3503c5a0a6f008818ef8e5d77a55a2fb649bf1dae5a2be
 ---
 
 提供在给定范围内选择评分的组件，通常用于商品评价、内容打分等应用场景。
@@ -395,7 +395,7 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/tfah9GJcQwC3AY7CF98aSA/zh-cn_image_0000002821838871.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011409Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F42EBC545E003DCA01C732D34114EF2259F14D7C62BD71A26104D71F28869F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/gn4IYDsDQkmkz8JjYnzowg/zh-cn_image_0000002798153604.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=23D3CBBBB0FF7907A0FDCB4C3E07D83F042747C0758F8182C095AE89B069B59B)
 
 ### 示例2（自定义评分条）
 
@@ -601,7 +601,7 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/MeWcg8fVSHKx0WMPd5tp8A/zh-cn_image_0000002821758875.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011409Z&HW-CC-Expire=31536000000&HW-CC-Sign=584231E8DFD59F10CB5C8AE0BC363BCBC81F593AA7FE5B819CAEF9293DD92D8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/3BQLIlFCRpmBBrpVg66KaQ/zh-cn_image_0000002797993670.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=9806A7769BB7FBC42D906F36E16C77277A5C84C9117C4E76938A8535C88DDAF6)
 
 ### 示例3（通过Resource资源设置评分的样式）
 
@@ -639,7 +639,7 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/HOiPcAzXQXiey-dXFiAMgw/zh-cn_image_0000002793038938.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011409Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC7135D53B508C4CBEB717C46062907416197A1384E1FC99DF453A86FB6726A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/FRsTgS8HTlyNZX6B4qPY4w/zh-cn_image_0000002826633541.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=764941765481C3F32AD38BEFB513CD79534CD3FC866C13FBA15B9CF942BAAA64)
 
 ### 示例4（设置评分的样式）
 
@@ -680,4 +680,4 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/1kaqGne1SQ2T4e1Nwu5ALw/zh-cn_image_0000002793038938.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011409Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F9E1A786268DCD13CDB03F72BC2F59599F0DDE8C8649B791A299337CB6C5193)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/dBBU-EncQy6yF1l3ECboCA/zh-cn_image_0000002826633541.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=15ADB9AE0A8A897E87A7E46F473AC6538D55CD537110F8D564A841997226F94D)

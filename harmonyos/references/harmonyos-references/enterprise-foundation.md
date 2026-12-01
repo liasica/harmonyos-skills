@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/enterpris
 title: "@hms.pcService.enterpriseDeployRestore (企业场景下的数据备份与还原)"
 breadcrumb: API参考 > 系统 > 基础功能 > Enterprise Foundation Kit（企业办公开发服务） > ArkTS API > @hms.pcService.enterpriseDeployRestore (企业场景下的数据备份与还原)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:53:01+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:dda026660ab9bfa94b8d67494b5e53fa0ef73dc9c671fde6f32e05f5bd0b08a2
+scraped_at: 2026-12-01T17:24:44+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:52b42e0e2a4cdadb3c109943f9ed6da922d565568fba6c7d113b37e4cfc1c214
 ---
 
 本模块提供企业批量部署还原能力，包括用户数据备份、用户数据还原、应用沙箱数据备份、应用沙箱数据还原等。
@@ -30,9 +30,9 @@ import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| bundleName | string | 否 | 否 | 应用包名。 |
+| bundleName | string | 否 | 否 | 应用包的名称，对应[app.json5](../harmonyos-guides/app-configuration-file.md)中配置的bundleName字段。 |
 | versionCode | number | 否 | 否 | 应用包的版本号，对应[app.json5](../harmonyos-guides/app-configuration-file.md)中配置的versionCode字段。 |
-| versionName | string | 否 | 否 | 应用包的版本文本描述信息。 |
+| versionName | string | 否 | 否 | 应用包的版本文本描述信息，对应[app.json5](../harmonyos-guides/app-configuration-file.md)中配置的versionName字段。 |
 
 ## BackupRestoreProgressInfo
 
@@ -46,7 +46,7 @@ import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| progress | number | 否 | 否 | 备份或还原的进度。 |
+| progress | number | 否 | 否 | 备份或还原的进度，取值范围：[0,100]。 |
 
 ## BackupRestoreProgressCallback
 
@@ -288,7 +288,7 @@ getAllowedBackupAndRestoreBundleList():Promise<BundleInfo[]>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<BundleInfo[]> | Promise对象，返回可备份或还原的应用信息列表。 |
+| Promise<[BundleInfo](enterprise-foundation.md#bundleinfo)[]> | Promise对象，返回可备份或还原的应用信息列表。 |
 
 **错误码：**
 

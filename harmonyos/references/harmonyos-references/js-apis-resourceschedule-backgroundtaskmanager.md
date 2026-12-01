@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.resourceschedule.backgroundTaskManager (后台任务管理)"
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > ArkTS API > @ohos.resourceschedule.backgroundTaskManager (后台任务管理)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:48+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:a2053bc88ee7e664c3b1443e7640f1a6d8066273bc6ece65eec9d35b060237ef
+scraped_at: 2026-12-01T17:23:36+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:970753e7d29915a0408024b9d428b76fea4ebf67b87be11bf5bb1875ad218ef4
 ---
 
 本模块提供申请后台任务的接口。当应用退至后台时，开发者可以通过本模块接口为应用申请短时、长时任务，避免应用进程被终止或挂起。开发指导请参考[长时任务开发指南](../harmonyos-guides/continuous-task.md)、[短时任务开发指南](../harmonyos-guides/transient-task.md)。
@@ -1793,6 +1793,7 @@ export default class EntryAbility extends UIAbility {
 | SYSTEM\_CANCEL\_USER\_UNAUTHORIZED | 14 | 申请特殊场景类型长时任务，但是用户未授权。 |
 | SYSTEM\_CANCEL\_NOT\_USE\_NEARLINK | 15 | 申请NEARLINK类型长时任务，但是未使用星闪相关业务。  **起始版本：** 26.0.1 |
 | SYSTEM\_CANCEL\_NOT\_USE\_USB | 16 | 申请USB类型长时任务，但是未检测到USB设备。  **起始版本：** 26.0.1 |
+| SYSTEM\_CANCEL\_USB\_ALREADY\_OCCUPIED | 17 | 申请USB类型长时任务，但是USB设备已经被占用。  **起始版本：** 26.0.1 |
 
 ## BackgroundSubMode16+
 
@@ -1867,6 +1868,7 @@ export default class EntryAbility extends UIAbility {
 | SYSTEM\_SUSPEND\_NEARLINK\_DATA\_NOT\_EXIST | 18 | 申请星闪类型长时任务，但是一段时间没有星闪数据流。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
 | SYSTEM\_SUSPEND\_USER\_UNAUTHORIZED | 19 | 申请特殊场景类型长时任务，但是用户未授权。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
 | SYSTEM\_SUSPEND\_USB\_NOT\_USED | 20 | 申请USB类型长时任务，但是未使用USB设备。  **起始版本：** 26.0.1  **模型约束：** 此接口仅可在Stage模型下使用。 |
+| SYSTEM\_SUSPEND\_USB\_ALREADY\_OCCUPIED | 21 | 申请USB类型长时任务，但是USB设备已经被占用。  **起始版本：** 26.0.1  **模型约束：** 此接口仅可在Stage模型下使用。 |
 
 ## ContinuousTaskActiveInfo20+
 

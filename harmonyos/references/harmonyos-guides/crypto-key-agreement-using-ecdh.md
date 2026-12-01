@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-ag
 title: 使用ECDH进行密钥协商(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥协商 > 使用ECDH进行密钥协商(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:30+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:f14c56c31ec67359900a72c8365deab8e50fa611dd930f83036e6b20b0b28847
+scraped_at: 2026-12-01T17:19:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5d58e9c61ab44187f3fe71ae9530ec9bbf217148336535a08d01cd4946ccbaa5
 ---
 
 对应的算法规格请查看[密钥协商算法规格：ECDH](crypto-key-agreement-overview.md#ecdh)。
@@ -52,10 +52,12 @@ content_hash: sha256:f14c56c31ec67359900a72c8365deab8e50fa611dd930f83036e6b20b0b
         console.info('ecdh output: ' + secret1.data);
       } else {
         console.error('ecdh result is not equal.');
+        // ...
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -92,10 +94,12 @@ content_hash: sha256:f14c56c31ec67359900a72c8365deab8e50fa611dd930f83036e6b20b0b
         console.info('ecdh output: ' + secret1.data);
       } else {
         console.error('ecdh result is not equal.');
+        // ...
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

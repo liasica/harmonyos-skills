@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-attribu
 title: 动态属性设置常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI开发常见问题 > 动态属性设置常见问题
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:15+08:00
+scraped_at: 2026-12-01T17:19:25+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:2032ad12bcee29457bc88ce8f80f916ed063a24f11e5f2569a3e6efefd883549
+content_hash: sha256:3a756a6f5da508a7efdc49023f95e87491c79bbf6f1507e7daff927243cf0336
 ---
 
 本文档介绍动态属性设置的常见问题并提供参考。
@@ -16,7 +16,7 @@ content_hash: sha256:2032ad12bcee29457bc88ce8f80f916ed063a24f11e5f2569a3e6efefd8
 
 使用AttributeModifier对组件进行[动态属性设置](../harmonyos-references/ts-universal-attributes-attribute-modifier.md)，设置某些属性后出现[JS Crash](jscrash-guidelines.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/f12T_q-BTmCiAyNo-cMfCw/zh-cn_image_0000002793037060.png?HW-CC-KV=V1&HW-CC-Date=20261121T011115Z&HW-CC-Expire=31536000000&HW-CC-Sign=05469518524709AEACE6F68B99224B8BFBB51654028F5CF709805135F98E3FD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/vcWuvIBDSxGQh5-ikaruhQ/zh-cn_image_0000002826631655.png?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F57BA3E95DD9CD8292C6EC750B5248D51972A2CA4EDEFF7EF08C90360EF2220)
 
 **解决措施**
 
@@ -55,4 +55,4 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/w7usw3AiQIWBcvx5XYKwMQ/zh-cn_image_0000002792877090.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011115Z&HW-CC-Expire=31536000000&HW-CC-Sign=F62CA73CC06BB311CA0E89596708A321C3F51C835DD389C13D47D65BB60D0216)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/-Axf6iKvQPyEFBlLEassqA/zh-cn_image_0000002826511717.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=959B000E66272EBE1AE3EA1A505CADAA85A37575F5C9486F77DEC44CE67F5F6B)

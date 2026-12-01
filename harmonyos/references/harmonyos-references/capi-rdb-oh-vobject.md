@@ -3,13 +3,13 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb-
 title: OH_VObject
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 结构体 > OH_VObject
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:43+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:8470f151d251229ff4c20331b486ecb8e0873bebb7eb85fdb0deb2de7e08dfcb
+scraped_at: 2026-12-01T17:22:07+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d2609f92cf9b30334a259ae0929de5fa3ab10d2b18985f5edfacd71396cd4136
 ---
 
 ```c
-typedef struct {...} OH_VObject
+typedef struct OH_VObject {...} OH_VObject
 ```
 
 ## 概述

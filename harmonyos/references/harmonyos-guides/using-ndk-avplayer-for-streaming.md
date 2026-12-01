@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-avp
 title: 使用AVPlayer播放流媒体(C/C++)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 播放 > 使用AVPlayer播放流媒体(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:06+08:00
+scraped_at: 2026-12-01T17:20:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3156929a5c3263cc1d36dfd5b4d5bf90861d669b1c4135d70bdee4bb3ef8f9ed
+content_hash: sha256:cebf12d9e9760633846ee67ef98a5b277a96736c55bd80299a5e6a0477f6e635
 ---
 
 从API version 11开始，支持使用[AVPlayer](../harmonyos-references/capi-avplayer.md)实现端到端播放流媒体资源。本开发指导将以完整地播放一个流媒体作为示例，向开发者讲解AVPlayer流媒体播放相关功能。
@@ -18,7 +18,7 @@ content_hash: sha256:3156929a5c3263cc1d36dfd5b4d5bf90861d669b1c4135d70bdee4bb3ef
 
 **播放状态变化示意图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wSuv_caWRaK0tGREwx2aDQ/zh-cn_image_0000002821837583.png?HW-CC-KV=V1&HW-CC-Date=20261121T011206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BCDB96693BA0582FD55B5DEBB6D4B750C303FC38FE72FB270704168AC24DBB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/-QmrP8lvTf-MZY2ZXTNgsA/zh-cn_image_0000002798152312.png?HW-CC-KV=V1&HW-CC-Date=20261201T092016Z&HW-CC-Expire=31536000000&HW-CC-Sign=7856B10D7ECF71AF3ADE0BB088159BA9DD6F30D519432AC87E2C9B2485FDB7A9)
 
 ## 开发建议
 

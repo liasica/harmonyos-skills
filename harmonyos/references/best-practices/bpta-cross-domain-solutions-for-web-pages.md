@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-cross-doma
 title: Web页面跨域解决方案
 breadcrumb: 最佳实践 > 应用框架 > ArkWeb > Web页面跨域解决方案
 category: best-practices
-scraped_at: 2026-11-24T12:47:45+08:00
+scraped_at: 2026-12-01T17:26:59+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:276d98a5f02bb64af607cf86547a8a3f0527104316c5fb5b485385b04d2f5c26
+content_hash: sha256:67cd30895ae5741d937f5c07d91d2992432a95d6dfe04ce7a5b9c41f424dcd12
 ---
 
 ## 概述
@@ -86,7 +86,7 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
 * 代理请求：在WebView中设置拦截器拦截Web页面发起的跨域请求，使用[rcp（数据请求）](../harmonyos-references/remote-communication-rcp.md)代理请求到目标远程服务器。rcp与远程服务器的通信不受浏览器限制，因此可以接收到服务器的响应结果，但将结果传回WebView时仍需配置跨域响应头来解决跨域问题。
 
   **图1** 代理请求方案流程图  
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Bwh_s5nhQc-YPHxoWyChVw/zh-cn_image_0000002451165758.png?HW-CC-KV=V1&HW-CC-Date=20261124T044744Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F8B12881CC0DE6491E9890A212DDEAF39C400295B033F970A3841EC308CF8BA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/U0I40_irRLi9nfOZV6Tbog/zh-cn_image_0000002451165758.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B588233F8830E707C30CAE2D5AF5C6D9AC290E83F41821ACD6408569FE53476 "点击放大")
 
 ### 开发步骤
 

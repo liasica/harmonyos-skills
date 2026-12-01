@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-navi-snap
 title: 轨迹绑路
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 路径规划 > 轨迹绑路
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:30+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:20:41+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:b8dc4c1990f724afbb08a52141695b79821a23013c778be0b7d14cff006789d1
 ---
 

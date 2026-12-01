@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: polyline
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > polyline
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:23+08:00
+scraped_at: 2026-12-01T17:23:02+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:33a63fcd805e8965e866839e994f15cce64453ec3c1004cea1c248c3517e0e4e
+content_hash: sha256:2ab5427f45d0c069a4b406301d0bb20b4e69d4af56b8196c381aca02b4debcdb
 ---
 
 **说明** 
@@ -43,4 +43,4 @@ content_hash: sha256:33a63fcd805e8965e866839e994f15cce64453ec3c1004cea1c248c3517
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/fr-Ct0wySzSnmYtOgjhwdQ/zh-cn_image_0000002792879548.png?HW-CC-KV=V1&HW-CC-Date=20261121T011322Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A88423D671DD74EFB3C0A4361F5D033A526266A1A080912A73A0B8728210381)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/0BaoZASDR8mn9ffTz0CSxw/zh-cn_image_0000002826514171.png?HW-CC-KV=V1&HW-CC-Date=20261201T092302Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D9E51F3FD853F8692D95D3F34AA8FFFAAB0F2416EE1AB107C1CCC31B24F83C6)

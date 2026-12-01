@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 修改策略
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 守护策略管理 > 修改策略
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:39+08:00
+scraped_at: 2026-12-01T17:20:49+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:0455e5e6c1b83b4634d03b35b2a877976a95ce16c3666c8d3833f6a383264425
+content_hash: sha256:0ca85b245bbe4ea630cd43e4151a1f4c6153eead43367f3dc8a5f0f68bc4cf70
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:0455e5e6c1b83b4634d03b35b2a877976a95ce16c3666c8d3833f6a3832
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/3i5chntXQgeWgclXH1DG7g/zh-cn_image_0000002821758209.png?HW-CC-KV=V1&HW-CC-Date=20261121T011239Z&HW-CC-Expire=31536000000&HW-CC-Sign=952D6CC9D98C19891D4C13E6C03D3EA8AA1EAEA1AB7E2FFCB6275867B1095006)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/FAuzJCOMTHGicAqCgYlxEA/zh-cn_image_0000002826632877.png?HW-CC-KV=V1&HW-CC-Date=20261201T092048Z&HW-CC-Expire=31536000000&HW-CC-Sign=52304BC4A3F7FDBB62E4A812CD8F8B0BEE67FDAA4793AFFD82C2039E0C98BF43)
 
 流程说明：
 

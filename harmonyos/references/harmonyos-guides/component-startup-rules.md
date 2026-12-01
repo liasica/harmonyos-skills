@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/component-sta
 title: 组件启动规则
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > 组件启动规则
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:52+08:00
+scraped_at: 2026-12-01T17:19:00+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:593f959cdd436ec363895ccf80f35fb4cdf540f2c3fb2de7903c65a6e0634d09
+content_hash: sha256:59eae8c9e5dbb90719e89f5d81f39345859bac7f77c44642ee30ac13d11041b0
 ---
 
 启动组件是指一切启动或连接应用组件的行为：
@@ -50,7 +50,7 @@ content_hash: sha256:593f959cdd436ec363895ccf80f35fb4cdf540f2c3fb2de7903c65a6e06
 
 下图中的BACKGROUND权限是指ohos.permission.START\_ABILITIES\_FROM\_BACKGROUND，CALL权限是指ohos.permission.ABILITY\_BACKGROUND\_COMMUNICATION。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/ZEeL5hVqSISzWNcnS4Q25g/zh-cn_image_0000002821836015.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=A40A1D7BB55B32303FC79DC9FF62D88219BF0644A22ED2C4370FB06880AEEEE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8FW2vkhlQWu-bFBq691d8Q/zh-cn_image_0000002798150728.png?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D5536E4C9E7B670FEFFBF3FDFEFC0B7410CD771DBB8FC7F422FF9EFE480A4A)
 
 ## 分布式跨设备组件启动规则
 
@@ -64,4 +64,4 @@ content_hash: sha256:593f959cdd436ec363895ccf80f35fb4cdf540f2c3fb2de7903c65a6e06
 
 下图中的BACKGROUND权限是指ohos.permission.START\_ABILITIES\_FROM\_BACKGROUND，DATASYNC权限是指ohos.permission.DISTRIBUTED\_DATASYNC。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/82LyFYZCRDCLlEycs_9JSA/zh-cn_image_0000002821756015.png?HW-CC-KV=V1&HW-CC-Date=20261121T011052Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F740C1D515AD3446177E51886C686521948896961A57CD313D9819074DCA9A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/oOgJb786SU6g7xH0Dhvj8Q/zh-cn_image_0000002797990800.png?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=92C57E9DD7AA6876949CA377CDCB86D1CEA59E6CFFF84C56783D519536965E28)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avtranscoder-
 title: 创建异步线程执行AVTranscoder视频转码(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 视频转码 > 创建异步线程执行AVTranscoder视频转码(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:06+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:7b79def97a21a37e529fc5ed8b5339ea81b5bb55f3046a6dd3f941d0b0a69f78
+scraped_at: 2026-12-01T17:20:16+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a1a3cf29374bb68d5952e02c2a199804fd25b25aa411f508783aab7357893b00
 ---
 
 在开发过程中，应用经常会创建异步线程执行视频转码任务以满足不同诉求，主要包括：
@@ -55,13 +55,13 @@ content_hash: sha256:7b79def97a21a37e529fc5ed8b5339ea81b5bb55f3046a6dd3f941d0b0a
 
   计算过程：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Ql0j26H5Qf6bPlg95ZOj2w/zh-cn_image_0000002821757567.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D86F5970D4ED76DC4EDB849AE744E85CD3588F27FEAF4756941108646C9DA38)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/8olJsgvLTE-7Q40yK_q_CQ/zh-cn_image_0000002797992366.png?HW-CC-KV=V1&HW-CC-Date=20261201T092016Z&HW-CC-Expire=31536000000&HW-CC-Sign=6812626D824646A47B8CAC6DA3D1F5D5B8C22D3F53C2B38B56B93596C2E4F5A3)
 
   分辨率和帧率的系数由以下经验公式计算可得。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/aQwb342UTB2vqOrAQQ0ETQ/zh-cn_image_0000002793037630.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02CC3AC8FF43B401F40F433E5F758999EB07A12274A9BA034E7358399772BE1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/-D25IAwmSCOkeLVEMDOK5w/zh-cn_image_0000002826632233.png?HW-CC-KV=V1&HW-CC-Date=20261201T092016Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A95A4CB4B60DF0EF621EECBF4D447BC845B123A22CA7D3E425EBEE5A5314C71)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/7nNUUfQ9Sg-0IHuRHubX8g/zh-cn_image_0000002792877660.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8F2E3E8EC6E81C02CC258FE1436F6766CCEC8ED996170488B6566C86E76A8D3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/gsRUbkjnRFyqxMVnUpcUAg/zh-cn_image_0000002826512293.png?HW-CC-KV=V1&HW-CC-Date=20261201T092016Z&HW-CC-Expire=31536000000&HW-CC-Sign=42712FB94B4315B5685F8EF2BB1DD9E5F3DE713F783500C68AE56EE1A92D29D0)
 
   上述计算帧率的公式y=clip(0.5, 2, x)表示：如果x∈[0.5, 2.0]，取y=x；如果x＜0.5，取y=0.5；如果x＞2.0，取y=2.0。
 * **码率计算**
@@ -127,7 +127,7 @@ export class AVTranscoderDemo {
                 // 转码完成回调函数。
                 this.avTranscoder.on('complete', async () => {
                     console.info(`AVTranscoder is completed`);
-                    await this.releaseTranscoderingProcess();
+                    await this.releaseTranscoderProcess();
                 });
                 // 错误上报回调函数。
                 this.avTranscoder.on('error', (err: BusinessError) => {
@@ -137,7 +137,7 @@ export class AVTranscoderDemo {
         }
     }
     // 开始转码对应的流程。
-    async startTranscoderingProcess() {
+    async startTranscoderProcess() {
         if (canIUse("SystemCapability.Multimedia.Media.AVTranscoder") && this.context != undefined) {
             if (this.avTranscoder != undefined) {
                 await this.avTranscoder.release();
@@ -159,7 +159,7 @@ export class AVTranscoderDemo {
         }
     }
     // 暂停转码对应的流程。
-    async pauseTranscoderingProcess() {
+    async pauseTranscoderProcess() {
         if (canIUse("SystemCapability.Multimedia.Media.AVTranscoder")) {
             if (this.avTranscoder != undefined) { // 仅在调用start返回后调用pause为合理调用。
                 await this.avTranscoder.pause();
@@ -167,7 +167,7 @@ export class AVTranscoderDemo {
         }
     }
     // 恢复对应的转码流程。
-    async resumeTranscoderingProcess() {
+    async resumeTranscoderProcess() {
         if (canIUse("SystemCapability.Multimedia.Media.AVTranscoder")) {
             if (this.avTranscoder != undefined) { // 仅在调用pause返回后调用resume为合理调用。
                 await this.avTranscoder.resume();
@@ -175,7 +175,7 @@ export class AVTranscoderDemo {
         }
     }
     // 释放转码流程。
-    async releaseTranscoderingProcess() {
+    async releaseTranscoderProcess() {
         if (canIUse("SystemCapability.Multimedia.Media.AVTranscoder")) {
             if (this.avTranscoder != undefined) {
                 // 1.释放转码实例。
@@ -187,15 +187,15 @@ export class AVTranscoderDemo {
     }
     // 一个完整的【开始转码-暂停转码-恢复转码-转码完成】示例。
     async avTranscoderDemo() {
-        await this.startTranscoderingProcess(); // 开始转码。
-        await this.pauseTranscoderingProcess(); // 暂停转码。
-        await this.resumeTranscoderingProcess(); // 恢复转码。
-        await this.releaseTranscoderingProcess(); // 释放转码。
+        await this.startTranscoderProcess(); // 开始转码。
+        await this.pauseTranscoderProcess(); // 暂停转码。
+        await this.resumeTranscoderProcess(); // 恢复转码。
+        await this.releaseTranscoderProcess(); // 释放转码。
     }
 }
 ```
 
-具体如何使用转码能力对视频进行转码，可以参见文档：[用AVTranscoder实现视频转码](using-avtranscoder-for-transcodering.md)。
+具体如何使用转码能力对视频进行转码，可以参见文档：[用AVTranscoder实现视频转码](using-avtranscoder-for-transcoding.md)。
 
 ## 使用异步线程的方式进行转码
 

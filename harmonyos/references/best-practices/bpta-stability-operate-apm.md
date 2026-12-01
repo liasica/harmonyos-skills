@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: APM能力建设
 breadcrumb: 最佳实践 > 稳定性 > 稳定性运维 > APM能力建设
 category: best-practices
-scraped_at: 2026-11-24T12:47:59+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:7b2a889e78b7fcb9705a60e60cbc40249ca40499c54ce7d4b6a3ee199b3d6bde
+scraped_at: 2026-12-01T17:27:15+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:2c4ecd83266121795e9d1d4a6da40f259fe7b16d4963de1d513e73c4a5187005
 ---
 
 APM作为应用性能管理平台，可线上监控应用质量。系统提供采集质量数据的能力，开发者可以收集这类数据构建APM平台。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/lBX-oOnbT0yIxJDvpbKIzw/zh-cn_image_0000002404125277.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=8998E50A02E5CD46710DCF8B43ACC8438A4460CE921BBCE44B4B4B3BACA9A6DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/n1lc6whTTMSTP_IMFAG0Sg/zh-cn_image_0000002404125277.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=04CCC99E564CE98132466B373E29993737876AE9F188E5F12D4BBE9775CBD086 "点击放大")
 
 本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](../doccenter-references/api/js-apis-hiviewdfx-hiappevent.md)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
 
@@ -52,7 +52,7 @@ external\_log返回的路径是沙箱目录，非真实物理路径，应用有�
 
 原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/e8L3ymx6Smah81iAe4iQgA/zh-cn_image_0000002382129722.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=98EF2410BD6FFAB0653DE69CA9FD6839AA3EF8D8221ECF557BBDC991B9FC98C9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/a0vE4fU2S--f3OyUZdK3ag/zh-cn_image_0000002382129722.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E047DBF4B2B37496286B41980E07611C12FC3DC09BBF70585EBB6CA16EFDF9 "点击放大")
 
 **说明** 
 
@@ -103,10 +103,10 @@ hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRAS
 
 以崩溃采集为例，可参考如下设计：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/X-B_5A22TkSCdc_bU6McMw/zh-cn_image_0000002404045473.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EF0FACB4E2C98E2F2873C02154612C87E80EFE48730A566E13E2E3C6F555656)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/t5MHXjYRQhSLnTL8BXs3kQ/zh-cn_image_0000002404045473.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=5107B6285381E78B842EEB56A70D0E60B2E415A398FDE8AAB279DA748053C9D3)
 
 1. APM代码早于业务代码。
-2. 应用启动阶段注册ErrorManager()，可以捕获JS异常，发生JsError崩溃时进程不会退出。参考[如何使用ErrorManager捕获异常](../harmonyos-faqs-V5/faqs-arkts-81-V5.md)。
+2. 应用启动阶段注册ErrorManager()，可以捕获JS异常，发生JsError崩溃时进程不会退出。参考[错误管理开发指导](../doccenter-capabilities/errormanager-guidelines.md)。
 3. 在ErrorManager回调中执行takeNext()接口获取JsError崩溃事件。
 4. 应用发生CPP Crash异常退出，下次启动获取NativeCrash崩溃事件。
 5. 获取的崩溃信息可以持久化存储，上传后再删除，避免上传失败导致数据丢失。

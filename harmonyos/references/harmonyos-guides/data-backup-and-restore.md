@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-backup-a
 title: 数据库备份与恢复 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 数据可靠性与安全性 > 数据库备份与恢复 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2ac7ae6d14dd9fdc9151bb0018aa1e8f014144fecbc2124c5fcee5cdb41172b0
+scraped_at: 2026-12-01T17:19:05+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:83185c0870878b75227f6c02c36e00b373a075e4342c62165e7b0824cd16ff13
 ---
 
 ## 场景介绍
@@ -376,6 +376,9 @@ try {
            }
            hilog.error(DOMAIN, 'BackupAndRestore', JSON.stringify(err));
          }
+       }).catch((err: Error) => {
+         let e = err as BusinessError;
+         hilog.error(DOMAIN, 'BackupAndRestore', `Failed to query. Code:${e.code}, message:${e.message}`);
        })
    }
    ```

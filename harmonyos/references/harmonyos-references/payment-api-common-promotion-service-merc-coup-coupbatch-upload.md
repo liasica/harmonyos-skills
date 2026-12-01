@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 上传券预存Code
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 券批次 > 上传券预存Code
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:29+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:ad9ac5ed372398eeaa4f01c96f0dd36ef447340c2919b986549f3d03d7a39359
+scraped_at: 2026-12-01T17:26:36+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a15df1ca3aea4a21f9a82fe7cef17f8c602ac52b65e79b8fd539d781b052e7c2
 ---
 
 ## 功能介绍
@@ -75,12 +75,12 @@ Content-Type: application/json
 | batchNo | 是 | String | 批次号。 |
 | totalCount | 是 | Integer | 本次上传操作，去重后实际上传的code数目。 |
 | successCount | 是 | Integer | 本次上传操作上传成功个数。 |
-| successCodes | 否 | List<String> | 本次新增上传成功的code信息。  单个券code长度为【1，32】，条目个数限制为【1，200】。 |
+| successCodes | 否 | List<String> | 本次新增上传成功的code信息。  单个券code长度为[1，32]，条目个数限制为[1，200]。 |
 | successTime | 是 | String | 上传操作完成时间。格式为yyyy-MM-dd'T'HH:mm:ss.SSSZ，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss.SSS表示时分秒，Z为对应的时区。例如：2023-03-28T17:50:12.000+0800表示，北京时间2023年3月28日 17点50分12秒。注意：要使用必须传准确的UTC时间。 |
 | failCount | 否 | Integer | 本次上传操作上传失败的code数。 |
 | failCodes | 否 | List<[UploadFailReason](payment-model.md#uploadfailreason)> | 本次导入失败的code信息，请参照错误信息，修改后重试。 |
-| existCodes | 否 | List<String> | 历史已存在的code列表，本次不会重复导入。  **说明**：单个券code长度为【1，32】，条目个数限制为【1，200】。 |
-| duplicateCodes | 否 | List<String> | 本次重复导入的code会被自动过滤，仅保留一个做导入，如满足要求则成功。如不满足要求，则失败。请参照报错提示修改重试。  **说明**：单个券code长度为【1，32】，条目个数限制为【1，200】。 |
+| existCodes | 否 | List<String> | 历史已存在的code列表，本次不会重复导入。  **说明**：单个券code长度为[1，32]，条目个数限制为[1，200]。 |
+| duplicateCodes | 否 | List<String> | 本次重复导入的code会被自动过滤，仅保留一个做导入，如满足要求则成功。如不满足要求，则失败。请参照报错提示修改重试。  **说明**：单个券code长度为[1，32]，条目个数限制为[1，200]。 |
 
 ## **响应示例**
 

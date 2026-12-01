@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 通用方法
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 组件通用信息 > 通用方法
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:21+08:00
+scraped_at: 2026-12-01T17:22:59+08:00
 doc_updated_at: 2026-09-24
-content_hash: sha256:f2e89c69cc362518efa3801490d5d2fbef10e34a52929a5cbff1d66959f92765
+content_hash: sha256:3bfb625afae450b02870513ea4ba416df002c10e22855db154f680b7f29e97a8
 ---
 
 **说明** 
@@ -189,7 +189,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QuryKXEqQbOan1AkFMUWBA/zh-cn_image_0000002793039448.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011318Z&HW-CC-Expire=31536000000&HW-CC-Sign=75790AA107E089EB7FE6691549D5328DF05F5B97CA3D29B4BD53974402BF7A23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/J6J8ot7rTeqCdmNooyXsqQ/zh-cn_image_0000002826634031.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7B3DDA09D4DDCFBF384F422748936C1E079A0B437162E34BD3D70B85B32FC66)
 
 ## getBoundingClientRect
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: 更新设备标记状态
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > REST API > 更新设备标记状态
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:51+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:38f90ee167b22a3da522bec3d73f37be1c72ee2d0173ab8f749669f8852038f1
+scraped_at: 2026-12-01T17:24:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6d743c38dba827a3a957f7c5a5c555a12aa149393e2d22ea54edae1676315bd2
 ---
 
 ## 功能介绍
@@ -60,7 +60,7 @@ Authorization格式：Bearer后面拼接空格，再拼接获取的鉴权信息�
 
 ## 请求示例
 
-```json
+```text
 POST /api/rms/v1/deviceVerify/setDeviceStatus HTTP/1.1
 Host: xxx
 Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---****
@@ -81,7 +81,7 @@ Content-Type: application/json;charset=utf-8
 
 ## 响应示例
 
-```json
+```text
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=utf-8
 

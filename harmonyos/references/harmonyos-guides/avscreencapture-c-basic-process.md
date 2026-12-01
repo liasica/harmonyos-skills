@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avscreencaptu
 title: AVScreenCapture录屏基础流程
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 录制 > 使用AVScreenCapture录屏取码流(C/C++) > AVScreenCapture录屏基础流程
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:06+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:48b69b355f73de9b62e0d6eb29383066420a35fbf9350488a6aa1431c8a10aff
+scraped_at: 2026-12-01T17:20:17+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e5f4a79f1f391e778ae442318fb5abdc58c322814daba598e99368b0099b76c9
 ---
 
 屏幕录制功能支持开发者获取屏幕数据，适用于屏幕录制、会议共享、直播等场景。开发者可通过调用[AVScreenCapture](media-kit-intro.md#avscreencapture)模块的C API，采集设备内外的音视频数据源。该模块需与窗口管理（Window）、图形处理（Graphic）等模块协同工作，以完成完整的视频采集流程。
@@ -23,7 +23,7 @@ content_hash: sha256:48b69b355f73de9b62e0d6eb29383066420a35fbf9350488a6aa1431c8a
 
 基础流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/HM9WX7TvSfKUkU-hvSzH6w/zh-cn_image_0000002793037648.png?HW-CC-KV=V1&HW-CC-Date=20261121T011040Z&HW-CC-Expire=31536000000&HW-CC-Sign=21E1C605095EF24A5712A4A230D95B6F29FA84DFA705AE468EFAE6BE51A0E4B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/F8dlEuO5TYO_dclNeSMvHQ/zh-cn_image_0000002826632251.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B2E9F491ACB8E58B4C48E9BD984B3681E24DD4FC9240E328AF9F3FB0E7210D8)
 
 录屏采集的内容输出方式如下。
 
@@ -38,7 +38,7 @@ content_hash: sha256:48b69b355f73de9b62e0d6eb29383066420a35fbf9350488a6aa1431c8a
 
   隐私保护弹框：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/4oWkM0mAR1ucXiIdZzvIXg/zh-cn_image_0000002792877678.png?HW-CC-KV=V1&HW-CC-Date=20261121T011040Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F319D34AFF2EFF232C93BA6D3BAE89707A0690019C68BA102C52B8B813F0E42)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/X1ODM_snSU6LR5BY_0LcWA/zh-cn_image_0000002826512311.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7854DF81748687D6078B1AE13AE997446BC865624B45D0A313946519CFE96C1)
 
 ## 通用开发步骤
 
@@ -80,7 +80,7 @@ g_avCapture = OH_AVScreenCapture_Create();
 如果配置了采集麦克风音频数据，需：
 
 * 配置麦克风权限ohos.permission.MICROPHONE，配置方式请参见[向用户申请权限](request-user-authorization.md)。
-* 申请长时任务，申请方式请参见[申请长时任务](continuous-task.md)。
+* 申请长时任务，申请方式请参见[长时任务(ArkTS)](continuous-task.md)。
 
 录屏存文件时默认只开启内录。录制过程中，麦克风可以动态开启/关闭，开启后，可同时启动内外录制。
 
@@ -416,7 +416,7 @@ config.videoInfo.videoCapInfo.displayId = 0;
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Y3qK6XQXRBG8vivrsBaSLw/zh-cn_image_0000002821837585.png?HW-CC-KV=V1&HW-CC-Date=20261121T011040Z&HW-CC-Expire=31536000000&HW-CC-Sign=17A0B04BB9479CB7A666A2F7F8F6FFE3E5EBB6553EA359213627659E68E6B19D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/TwF_aN-BRR-1TnZi7jrmzQ/zh-cn_image_0000002798152314.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D5491788D6ACBAB433F639243B66A3F171F54896FF94720014C0DA368128F57)
 
 ### 录制主屏幕
 
@@ -476,7 +476,7 @@ config.videoInfo.videoCapInfo.missionIDsLen = static_cast<int32_t>(g_missionIds.
 // 在配置参数结束后执行"g_missionIds.clear()"。
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/3I_bhCUuRZKTpSuVxEiwug/zh-cn_image_0000002821757587.png?HW-CC-KV=V1&HW-CC-Date=20261121T011040Z&HW-CC-Expire=31536000000&HW-CC-Sign=71503B1869912B21922A0D990DC895676757FA6A334D08FFA0E43227B1596B9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/F6IE4iaIQbi_328xoMh7Fw/zh-cn_image_0000002797992386.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BCA3E42B4B299B25A59CA6C4F895B8943D38486AC2ABFBA8A7F8F6FFADAD9E9)
 
 若期望同时录制多个窗口，需要传入期望录制的窗口ID列表。
 

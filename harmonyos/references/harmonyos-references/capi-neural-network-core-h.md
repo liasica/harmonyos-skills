@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-neur
 title: neural_network_core.h
 breadcrumb: API参考 > AI > Neural Network Runtime Kit（Neural Network运行时服务） > C API > 头文件 > neural_network_core.h
 category: harmonyos-references
-scraped_at: 2026-10-11T07:28:46+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:e43b0cb69cc5cf960bffa01aa89aad8399dda9d9d722c1fd3055c96f9f9b7396
+scraped_at: 2026-12-01T17:26:50+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2746b0af0ac591fb2ff624b6bc6d1cc76a3c59188b546234f1f7a25fc5e7940f
 ---
 
 ## 概述
@@ -62,8 +62,8 @@ Neural Network Core的接口目前均不支持多线程并发调用。
 | [NN\_Tensor \*OH\_NNTensor\_CreateWithSize(size\_t deviceID, NN\_TensorDesc \*tensorDesc, size\_t size)](capi-neural-network-core-h.md#oh_nntensor_createwithsize) | 按照指定内存大小和[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)创建[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)实例。  该接口使用**size**作为张量数据的字节数，并为其分配设备内存。设备将直接通过“零拷贝”方式获取张量数据。  该接口会将**tensorDesc**复制到[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)中。因此当**tensorDesc**不再使用时，您应该调用[OH\_NNTensorDesc\_Destroy](capi-neural-network-core-h.md#oh_nntensordesc_destroy)接口销毁它。  **deviceID**表示所选设备ID，如果为0，则使用第1台设备。  **tensorDesc**必须提供，如果它是空指针，则该接口返回错误码。  **size**必须不小于**tensorDesc**的数据占用字节数（可由[OH\_NNTensorDesc\_GetByteSize](capi-neural-network-core-h.md#oh_nntensordesc_getbytesize)获取），否则该接口将返回错误码。如果张量形状是动态的，不会检查**size**。  当[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)实例不再使用时，需要调用[OH\_NNTensor\_Destroy](capi-neural-network-core-h.md#oh_nntensor_destroy)销毁它。 |
 | [NN\_Tensor \*OH\_NNTensor\_CreateWithFd(size\_t deviceID,NN\_TensorDesc \*tensorDesc,int fd,size\_t size,size\_t offset)](capi-neural-network-core-h.md#oh_nntensor_createwithfd) | 按照指定共享内存的文件描述符和[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)创建[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)实例。  该接口复用文件描述符**fd**对应的共享内存，**fd**可能来自另一个[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)实例。当调用[OH\_NNTensor\_Destroy](capi-neural-network-core-h.md#oh_nntensor_destroy)接口销毁该接口创建的张量时，不会释放该张量数据的内存。  该接口会将**tensorDesc**复制到[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)中。因此当**tensorDesc**不再使用时，您应该调用[OH\_NNTensorDesc\_Destroy](capi-neural-network-core-h.md#oh_nntensordesc_destroy)接口销毁它。  **deviceID**表示所选设备。如果为0，则默认使用当前设备列表中的第1台设备。  必须提供**tensorDesc**，如果为空指针，则该接口返回错误码。  当[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)实例不再使用时，需要调用[OH\_NNTensor\_Destroy](capi-neural-network-core-h.md#oh_nntensor_destroy)销毁它。 |
 | [OH\_NN\_ReturnCode OH\_NNTensor\_Destroy(NN\_Tensor \*\*tensor)](capi-neural-network-core-h.md#oh_nntensor_destroy) | 销毁一个[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)实例。  当不再使用[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)实例时，需要调用该接口销毁该实例，否则将发生内存泄漏。  如果**tensor**或**\*tensor**为空指针，则该接口将返回错误码，并且不执行销毁操作。 |
-| [NN\_TensorDesc \*OH\_NNTensor\_GetTensorDesc(const NN\_Tensor \*tensor)](capi-neural-network-core-h.md#oh_nntensor_gettensordesc) | 获取[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)的[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)实例。  调用该接口获取指定[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)实例的内部[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)实例指针。  您可以从返回的[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)实例中获取各种类型的张量属性，例如名称/数据布局/数据类型/形状等。  您不应销毁返回的[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)实例，因为它指向了[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)的内部实例，否则一旦调用[OH\_NNTensor\_Destroy](capi-neural-network-core-h.md#oh_nntensor_destroy)将会发生双重释放的内存崩溃。  如果**Tensor**是空指针，则该接口将会返回空指针。 |
-| [void \*OH\_NNTensor\_GetDataBuffer(const NN\_Tensor \*tensor)](capi-neural-network-core-h.md#oh_nntensor_getdatabuffer) | 获取[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)数据的内存地址。  您可以从张量数据内存读取/写入数据。数据内存是从设备上的共享内存映射的，因此设备驱动可通过这种“零拷贝”方式直接获取张量数据。  张量数据仅能使用对应共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH\_NNTensor\_GetOffset](capi-neural-network-core-h.md#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH\_NNTensor\_GetSize](capi-neural-network-core-h.md#oh_nntensor_getsize)获取。  如果**Tensor**是空指针，则该接口将会返回空指针。 |
+| [NN\_TensorDesc \*OH\_NNTensor\_GetTensorDesc(const NN\_Tensor \*tensor)](capi-neural-network-core-h.md#oh_nntensor_gettensordesc) | 获取[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)的[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)实例。  调用该接口获取指定[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)实例的内部[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)实例指针。  您可以从返回的[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)实例中获取各种类型的张量属性，例如名称/数据布局/数据类型/形状等。  您不应销毁返回的[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)实例，因为它指向了[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)的内部实例，否则一旦调用[OH\_NNTensor\_Destroy](capi-neural-network-core-h.md#oh_nntensor_destroy)将会发生双重释放的内存崩溃。  如果**tensor**是空指针，则该接口将会返回空指针。 |
+| [void \*OH\_NNTensor\_GetDataBuffer(const NN\_Tensor \*tensor)](capi-neural-network-core-h.md#oh_nntensor_getdatabuffer) | 获取[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)数据的内存地址。  您可以从张量数据内存读取/写入数据。数据内存是从设备上的共享内存映射的，因此设备驱动可通过这种“零拷贝”方式直接获取张量数据。  张量数据仅能使用对应共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH\_NNTensor\_GetOffset](capi-neural-network-core-h.md#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH\_NNTensor\_GetSize](capi-neural-network-core-h.md#oh_nntensor_getsize)获取。  如果**tensor**是空指针，则该接口将会返回空指针。 |
 | [OH\_NN\_ReturnCode OH\_NNTensor\_GetFd(const NN\_Tensor \*tensor, int \*fd)](capi-neural-network-core-h.md#oh_nntensor_getfd) | 获取[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)数据所在共享内存的文件描述符。  文件描述符**fd**对应了一块设备共享内存，可以通过[OH\_NNTensor\_CreateWithFd](capi-neural-network-core-h.md#oh_nntensor_createwithfd)被另外一个[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)使用。  如果**tensor**或**fd**为空指针，该接口将返回错误。 |
 | [OH\_NN\_ReturnCode OH\_NNTensor\_GetSize(const NN\_Tensor \*tensor, size\_t \*size)](capi-neural-network-core-h.md#oh_nntensor_getsize) | 获取[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)数据所在共享内存的大小。  **size**与接口[OH\_NNTensor\_CreateWithSize](capi-neural-network-core-h.md#oh_nntensor_createwithsize)和[OH\_NNTensor\_CreateWithFd](capi-neural-network-core-h.md#oh_nntensor_createwithfd)的参数**size**相同，但对于通过[OH\_NNTensor\_Create](capi-neural-network-core-h.md#oh_nntensor_create)创建的张量，**size**等于张量数据实际占用字节数（可由[OH\_NNTensorDesc\_GetByteSize](capi-neural-network-core-h.md#oh_nntensordesc_getbytesize)获取）。  张量数据仅能使用文件描述符**fd**对应的共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH\_NNTensor\_GetOffset](capi-neural-network-core-h.md#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH\_NNTensor\_GetSize](capi-neural-network-core-h.md#oh_nntensor_getsize)获取。  如果**tensor**或**size**为空指针，该接口将返回错误。 |
 | [OH\_NN\_ReturnCode OH\_NNTensor\_GetOffset(const NN\_Tensor \*tensor, size\_t \*offset)](capi-neural-network-core-h.md#oh_nntensor_getoffset) | 获取[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)数据所在共享内存上的偏移量。  **offset**是张量数据在对应共享内存上的偏移量，可以通过[OH\_NNTensor\_CreateWithFd](capi-neural-network-core-h.md#oh_nntensor_createwithfd)接口，连同共享内存文件描述符、共享内存总大小一起被另外的[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)使用。  张量数据仅能使用文件描述符**fd**对应的共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH\_NNTensor\_GetOffset](capi-neural-network-core-h.md#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH\_NNTensor\_GetSize](capi-neural-network-core-h.md#oh_nntensor_getsize)获取。  如果**tensor**或**offset**为空指针，该接口将返回错误。 |
@@ -1020,7 +1020,7 @@ NN_TensorDesc *OH_NNTensor_GetTensorDesc(const NN_Tensor *tensor)
 
 您不应销毁返回的[NN\_TensorDesc](capi-neuralnetworkruntime-nn-tensordesc.md)实例，因为它指向了[NN\_Tensor](capi-neuralnetworkruntime-nn-tensor.md)的内部实例，否则一旦调用[OH\_NNTensor\_Destroy](capi-neural-network-core-h.md#oh_nntensor_destroy)将会发生双重释放的内存崩溃。
 
-如果**Tensor**是空指针，则该接口将会返回空指针。
+如果**tensor**是空指针，则该接口将会返回空指针。
 
 **起始版本：** 11
 
@@ -1050,7 +1050,7 @@ void *OH_NNTensor_GetDataBuffer(const NN_Tensor *tensor)
 
 张量数据仅能使用对应共享内存中的[offset, size)一段，其中offset是共享内存上的偏移量，可以通过[OH\_NNTensor\_GetOffset](capi-neural-network-core-h.md#oh_nntensor_getoffset)获取，而size是共享内存的总大小，可以通过[OH\_NNTensor\_GetSize](capi-neural-network-core-h.md#oh_nntensor_getsize)获取。
 
-如果**Tensor**是空指针，则该接口将会返回空指针。
+如果**tensor**是空指针，则该接口将会返回空指针。
 
 **起始版本：** 11
 

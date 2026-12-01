@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interfaces (其他)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.window (窗口) > Interfaces (其他)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:59+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2473c6f48772821fd0eb098471f141f500126ba751e65cf38960e810a49f443c
+scraped_at: 2026-12-01T17:22:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4fc67157e796e98d8cdbe81194f735aed08c06c7d0b7317218a34a3cf2ff49eb
 ---
 
 **说明** 
@@ -141,7 +141,7 @@ content_hash: sha256:2473c6f48772821fd0eb098471f141f500126ba751e65cf38960e810a49
 
 示意图展示了leftRect、topRect、rightRect、bottomRect的含义。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/9T_a7wcRTZGKxaRJxYEEjw/zh-cn_image_0000002821838571.png?HW-CC-KV=V1&HW-CC-Date=20261121T011358Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B1FEDD9C91613A47ED87A7B9C64679288EFE6D600498B478E87F2A6FB884D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/9qsl0uLCTOmjyG9C_HbZkQ/zh-cn_image_0000002798153304.png?HW-CC-KV=V1&HW-CC-Date=20261201T092223Z&HW-CC-Expire=31536000000&HW-CC-Sign=556F87A62E668F8B70EC6F9AABB7C9210858D344DACE60E4802A635D713DF453)
 
 ## UIEnvAvoidAreaVP23+
 
@@ -456,7 +456,7 @@ content_hash: sha256:2473c6f48772821fd0eb098471f141f500126ba751e65cf38960e810a49
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | curve | [WindowAnimationCurve](arkts-apis-window-e.md#windowanimationcurve20) | 否 | 否 | 动画曲线类型。 |
-| duration | number | 否 | 是 | 动画播放的时长，单位毫秒（ms）。  取值范围为[0, 3000]。默认值为0，表示不播放动画。  根据动画曲线类型决定是否必填。 |
+| duration | number | 否 | 是 | 动画播放的时长，单位毫秒（ms）。  取值范围为[0, 3000]，超出取值范围时会返回错误码1300016。默认值为0，表示不播放动画。  根据动画曲线类型决定是否必填。 |
 | param | [WindowAnimationCurveParam](arkts-apis-window-t.md#windowanimationcurveparam20) | 否 | 是 | 动画曲线参数，根据动画曲线类型决定是否必填。不设置，则默认为空。 |
 
 ## WindowSnapshotAnimationConfig
@@ -519,7 +519,7 @@ content_hash: sha256:2473c6f48772821fd0eb098471f141f500126ba751e65cf38960e810a49
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | config | [WindowAnimationConfig](arkts-apis-window-i.md#windowanimationconfig20) | 否 | 否 | 本次转场动画配置。 |
-| opacity | number | 否 | 是 | 不透明度，转场动画作用的窗口属性，值为0时窗口完全透明，默认值为1.0。当动画类型为WindowTransitionType.DESTROY时，代表动画终点的不透明度。取值范围0~1.0，在动画结束时恢复为1.0。 |
+| opacity | number | 否 | 是 | 不透明度，转场动画作用的窗口属性，值为0时窗口完全透明，默认值为1.0。当动画类型为WindowTransitionType.DESTROY时，代表动画终点的不透明度。取值范围为[0, 1.0]，超出取值范围时会返回错误码1300016。在动画结束时恢复为1.0。  该参数以float32精度存储，通过[getWindowTransitionAnimation()](arkts-apis-window-window.md#getwindowtransitionanimation20)获取的值可能因系统内的double与float转换导致精度截断而与传入值存在细微差异。 |
 
 ## StartAnimationParams20+
 

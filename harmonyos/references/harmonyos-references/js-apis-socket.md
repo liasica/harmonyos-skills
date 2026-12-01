@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.net.socket (Socket连接)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.socket (Socket连接)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:51+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:0cab2defcd86e7206bb634e5bdec3b0a620c67a3de31dda7b42768d07aba47bb
+scraped_at: 2026-12-01T17:24:22+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:63e0d5c8cae8cc6d476388823d8fd8dfb159b8737e5959c4fe03b4830c928c00
 ---
 
 本模块提供利用Socket进行数据传输的能力，支持TCPSocket、UDPSocket、WebSocket和TLSSocket。
@@ -5048,7 +5048,7 @@ client.connect(connectOpt).then(() => {
   client.getExtraOptions().then((options : socket.ExtraOptionsBase) => {
     console.info('options: ' + JSON.stringify(options));
   }).catch((err: Object) => {
-    console.error('setExtraOptions fail: ' + JSON.stringify(err));
+    console.error('getExtraOptions fail: ' + JSON.stringify(err));
   });
 }).catch((err: Object) => {
   console.error('connect fail: ' + JSON.stringify(err));
@@ -5144,9 +5144,9 @@ let client: socket.LocalSocket = socket.constructLocalSocketInstance();
 client.on('message', (value: socket.LocalSocketMessageInfo) => {
   const uintArray = new Uint8Array(value.message)
   let messageView = '';
-  for (let i = 0; i < uintArray.length; i++) {
-    messageView += String.fromCharCode(uintArray[i]);
-  }
+  uintArray.forEach((code: number) => {
+    messageView += String.fromCharCode(code);
+  });
   console.info('total: ' + JSON.stringify(value));
   console.info('message information: ' + messageView);
 });
@@ -5185,9 +5185,9 @@ let messageView = '';
 let callback = (value: socket.LocalSocketMessageInfo) => {
   const uintArray = new Uint8Array(value.message)
   let messageView = '';
-  for (let i = 0; i < uintArray.length; i++) {
-    messageView += String.fromCharCode(uintArray[i]);
-  }
+  uintArray.forEach((code: number) => {
+    messageView += String.fromCharCode(code);
+  });
   console.info('total: ' + JSON.stringify(value));
   console.info('message information: ' + messageView);
 }
@@ -6286,28 +6286,40 @@ on(type: 'message', callback: Callback<LocalSocketMessageInfo>): void
 import { socket } from '@kit.NetworkKit';
 import { common } from '@kit.AbilityKit';
 
-let server: socket.LocalSocketServer = socket.constructLocalSocketServerInstance();
-let context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
-let sandboxPath: string = context.filesDir + '/testSocket';
-let listenAddr: socket.LocalAddress = {
-  address: sandboxPath
-}
-server.listen(listenAddr).then(() => {
-  console.info("listen success");
-}).catch((err: Object) => {
-  console.error("listen fail: " + JSON.stringify(err));
-});
-server.on('connect', (connection: socket.LocalSocketConnection) => {
-  connection.on('message', (value: socket.LocalSocketMessageInfo) => {
-    const uintArray = new Uint8Array(value.message);
-    let messageView = '';
-    for (let i = 0; i < uintArray.length; i++) {
-      messageView += String.fromCharCode(uintArray[i]);
+@Entry
+@Component
+struct Index {
+  aboutToAppear(): void {
+    let server: socket.LocalSocketServer = socket.constructLocalSocketServerInstance();
+    let context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
+    let sandboxPath: string = context.filesDir + '/testSocket';
+    let listenAddr: socket.LocalAddress = {
+      address: sandboxPath
     }
-    console.info('total: ' + JSON.stringify(value));
-    console.info('message information: ' + messageView);
-  });
-});
+    server.listen(listenAddr).then(() => {
+      console.info("listen success");
+    }).catch((err: Object) => {
+      console.error("listen fail: " + JSON.stringify(err));
+    });
+    server.on('connect', (connection: socket.LocalSocketConnection) => {
+      connection.on('message', (value: socket.LocalSocketMessageInfo) => {
+        const uintArray = new Uint8Array(value.message);
+        let messageView = '';
+        uintArray.forEach((code: number) => {
+          messageView += String.fromCharCode(code);
+        });
+        console.info('total: ' + JSON.stringify(value));
+        console.info('message information: ' + messageView);
+      });
+    });
+  }
+
+  build() {
+    Column() {
+      Text('LocalSocketServer')
+    }
+  }
+}
 ```
 
 ### off('message')11+
@@ -6342,9 +6354,9 @@ let server: socket.LocalSocketServer = socket.constructLocalSocketServerInstance
 let callback = (value: socket.LocalSocketMessageInfo) => {
   const uintArray = new Uint8Array(value.message)
   let messageView = '';
-  for (let i = 0; i < uintArray.length; i++) {
-    messageView += String.fromCharCode(uintArray[i]);
-  }
+  uintArray.forEach((code: number) => {
+    messageView += String.fromCharCode(code);
+  });
   console.info('total: ' + JSON.stringify(value));
   console.info('message information: ' + messageView);
 }

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_kdf.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_kdf.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:41+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:f6acc3946af5f9741b2c51f388094f91fef77605078f9198cc2518ae8452b7df
+scraped_at: 2026-12-01T17:23:56+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:66f1cab3920f920bd4fa299d939f58fe1e9e25befa195c511f4fd89af7602442
 ---
 
 ## 概述
@@ -93,7 +93,7 @@ OH_Crypto_ErrCode OH_CryptoKdfParams_Create(const char *algoName, OH_CryptoKdfPa
 
 | 参数项 | 描述 |
 | --- | --- |
-| const char \*algoName | [in] KDF参数算法名称，不能为NULL。取值如下：  - 从API version 20开始支持"HKDF"、"PBKDF2"、"SCRYPT"。  - 从API version 22开始支持"X963KDF"。 |
+| const char \*algoName | [in] KDF参数算法名称，不能为NULL。取值如下：  - 从API版本20开始支持"HKDF"、"PBKDF2"、"SCRYPT"。  - 从API版本22开始支持"X963KDF"。 |
 | [OH\_CryptoKdfParams](capi-cryptokdfapi-oh-cryptokdfparams.md) \*\*params | [out] 指向KDF参数指针的指针。params不能为NULL，\*params必须为NULL。 |
 
 **返回：**
@@ -168,7 +168,7 @@ OH_Crypto_ErrCode OH_CryptoKdf_Create(const char *algoName, OH_CryptoKdf **ctx)
 
 | 参数项 | 描述 |
 | --- | --- |
-| const char \*algoName | [in] KDF算法名称。不能为NULL。格式为"KDF类型|摘要算法"，取值如下：  - 从API version 20开始支持"PBKDF2|SHA1"、"PBKDF2|SHA224"、"PBKDF2|SHA256"、"PBKDF2|SHA384"、"PBKDF2|SHA512"、"PBKDF2|SM3"。从API version 26.0.0开始支持"PBKDF2|SHA3-256"、"PBKDF2|SHA3-384"、"PBKDF2|SHA3-512"。  - 从API version 20开始支持"HKDF|SHA1"、"HKDF|SHA224"、"HKDF|SHA256"、"HKDF|SHA384"、"HKDF|SHA512"、"HKDF|SM3"。HKDF支持可选的第三个参数指定模式："EXTRACT\_AND\_EXPAND"（默认）、"EXTRACT\_ONLY"、"EXPAND\_ONLY"，示例："HKDF|SHA256|EXTRACT\_ONLY"。从API version 26.0.0开始支持"HKDF|SHA3-256"、"HKDF|SHA3-384"、"HKDF|SHA3-512"。  - 从API version 20开始支持"SCRYPT"。  - 从API version 22开始支持"X963KDF|SHA1"、"X963KDF|SHA224"、"X963KDF|SHA256"、"X963KDF|SHA384"、"X963KDF|SHA512"。从API version 26.0.0开始支持"X963KDF|SHA3-256"、"X963KDF|SHA3-384"、"X963KDF|SHA3-512"。 |
+| const char \*algoName | [in] KDF算法名称。不能为NULL。格式为"KDF类型|摘要算法"，取值如下：  - 从API版本20开始支持"PBKDF2|SHA1"、"PBKDF2|SHA224"、"PBKDF2|SHA256"、"PBKDF2|SHA384"、"PBKDF2|SHA512"、"PBKDF2|SM3"。从API版本26.0.0开始支持"PBKDF2|SHA3-256"、"PBKDF2|SHA3-384"、"PBKDF2|SHA3-512"。  - 从API版本20开始支持"HKDF|SHA1"、"HKDF|SHA224"、"HKDF|SHA256"、"HKDF|SHA384"、"HKDF|SHA512"、"HKDF|SM3"。HKDF支持可选的第三个参数指定模式："EXTRACT\_AND\_EXPAND"（默认）、"EXTRACT\_ONLY"、"EXPAND\_ONLY"，示例："HKDF|SHA256|EXTRACT\_ONLY"。从API版本26.0.0开始支持"HKDF|SHA3-256"、"HKDF|SHA3-384"、"HKDF|SHA3-512"。  - 从API版本20开始支持"SCRYPT"。  - 从API版本22开始支持"X963KDF|SHA1"、"X963KDF|SHA224"、"X963KDF|SHA256"、"X963KDF|SHA384"、"X963KDF|SHA512"。从API版本26.0.0开始支持"X963KDF|SHA3-256"、"X963KDF|SHA3-384"、"X963KDF|SHA3-512"。 |
 | [OH\_CryptoKdf](capi-cryptokdfapi-oh-cryptokdf.md) \*\*ctx | [out] 指向KDF上下文指针的指针。ctx不能为NULL，\*ctx必须为NULL。 |
 
 **返回：**

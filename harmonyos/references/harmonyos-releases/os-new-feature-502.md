@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/os-new-feat
 title: 新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.2(14) > OS平台能力 > 新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-09-10T06:21:18+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:2d2e9954f7c81e4568f80efa90389fd46f07fe394d28d6ef69e0d7c158d7fd76
+scraped_at: 2026-12-01T17:18:25+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:689c8e277b44f0d7528e71d07b622c450453881c24e267a0256978caaf1b7cd2
 ---
 
 ## Ability Kit
@@ -219,7 +219,7 @@ content_hash: sha256:2d2e9954f7c81e4568f80efa90389fd46f07fe394d28d6ef69e0d7c158d
 
 ## XEngine Kit
 
-新增支持平板和PC/2in1设备。（[指南](../harmonyos-guides/xengine-kit-preparations.md#硬件要求)）
+新增支持平板和PC/2in1设备。（[指南](../doccenter-capabilities/xengine-kit-introduction.md)）
 
 ## 公共
 

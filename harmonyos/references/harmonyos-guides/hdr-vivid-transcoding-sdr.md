@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdr-vivid-tra
 title: HDR Vivid视频转码SDR视频开发实践
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码开发实践 > HDR Vivid视频转码SDR视频开发实践
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:59+08:00
-doc_updated_at: 2026-10-21
-content_hash: sha256:dc30014e7700ee88b3a18e6754471aa4395b812da5cd3ebdd9262a23e4cbab19
+scraped_at: 2026-12-01T17:20:11+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:03f6118b3310684e2aa17ef61ff9912083fe1f949070655e602faa59c82ba685
 ---
 
 ## 概述
@@ -29,11 +29,11 @@ content_hash: sha256:dc30014e7700ee88b3a18e6754471aa4395b812da5cd3ebdd9262a23e4c
 
 使用[AVTranscoder](media-kit-intro.md#avtranscoder)可以实现视频转码功能，从API version 20开始支持视频转码的C/C++开发，转码功能可在手机、平板、PC/2in1等设备上作为系统提供的基础能力使用。可以通过调用[canIUse()](../harmonyos-references/js-apis-syscap.md#caniuse)接口来判断当前设备是否支持AVTranscoder，当canIUse("SystemCapability.Multimedia.Media.AVTranscoder")的返回值为true时，表示可以使用转码能力。转码步骤如下：初始化与准备阶段，调用[OH\_AVTranscoder\_Create()](../harmonyos-references/capi-avtranscoder-h.md#oh_avtranscoder_create)创建`OH\_AVTranscoder` 对象；启动与运行阶段，调用OH\_AVTranscoder\_Start()启动转码任务，此时可调用[OH\_AVTranscoder\_Pause()](../harmonyos-references/capi-avtranscoder-h.md#oh_avtranscoder_pause)暂停任务。在暂停状态下，可调用[OH\_AVTranscoder\_Resume()](../harmonyos-references/capi-avtranscoder-h.md#oh_avtranscoder_resume)恢复任务；任务进行时，若想取消该任务，可调用[OH\_AVTranscoder\_Cancel()](../harmonyos-references/capi-avtranscoder-h.md#oh_avtranscoder_cancel)终止转码任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/C1sgvx1zQfGQ3DVGQslfdw/zh-cn_image_0000002792877598.png?HW-CC-KV=V1&HW-CC-Date=20261121T011159Z&HW-CC-Expire=31536000000&HW-CC-Sign=A15F1992054445B5AA54BE60BA8889C3A7E88B449E871F8E4FF890D9F9442F64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/aQzMGYsMQ3qmVowhWrvruw/zh-cn_image_0000002826512231.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B70BECFD9597CBD85A818948FEA7BF158243BF0D2B9A28E49AA2A50FEF6885)
 
 ### 开发步骤
 
-具体开发步骤，可参考[使用AVTranscoder实现视频转码(C/C++)](using-ndk-avtranscoder-for-transcodering.md)。
+具体开发步骤，可参考[使用AVTranscoder实现视频转码(C/C++)](using-ndk-avtranscoder-for-transcoding.md)。
 
 关键点：调用[OH\_AVTranscoderConfig\_SetDstVideoType()](../harmonyos-references/capi-avtranscoder-h.md#oh_avtranscoderconfig_setdstvideotype)设置输出视频的编码格式为“video/avc”。
 

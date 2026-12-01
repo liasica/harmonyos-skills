@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-ringtone
-title: ArkTS API 错误码
-breadcrumb: API参考 > 媒体 > Ringtone Kit（铃声服务） > ArkTS API > ArkTS API 错误码
+title: ArkTS API错误码
+breadcrumb: API参考 > 媒体 > Ringtone Kit（铃声服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:38+08:00
-doc_updated_at: 2026-07-28
+scraped_at: 2026-12-01T17:25:46+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:bc3a4a0728e1da597d2e03ff98b5544ac564cbc0502b9a306b2850b4ded9c275
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetooth.common (蓝牙common模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.bluetooth.common (蓝牙common模块)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:48+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:529b7068a9cc82425e31839d2c34b5fe27e54e87a094ff02c27aa7e8c07ca833
+scraped_at: 2026-12-01T17:24:09+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:777a88d931a5e8b2276a21dd683cb5cea56529ce0e4dfc778d2d46571bcf7659
 ---
 
 本模块提供了蓝牙公共接口和参数类型。首批接口包括在调用[connection.pairDevice](js-apis-bluetooth-connection.md#connectionpairdevice21)时用于指定目标设备的MAC地址与地址类型的相关参数。
@@ -28,7 +28,7 @@ import { common } from '@kit.ConnectivityKit';
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| address | string | 否 | 否 | 表示蓝牙设备的地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| address | string | 否 | 否 | 表示蓝牙设备的地址，例如："11:22:33:44:55:66"。 |
 | addressType | [BluetoothAddressType](js-apis-bluetooth-common.md#bluetoothaddresstype) | 否 | 否 | 表示地址类型为蓝牙设备的实际MAC地址或虚拟MAC地址。 |
 | rawAddressType23+ | [BluetoothRawAddressType](js-apis-bluetooth-common.md#bluetoothrawaddresstype23) | 否 | 是 | 表示地址类型为蓝牙协议定义的Public类型或Random类型。默认值请参见相关接口说明，未传入时使用系统默认地址类型。 |
 

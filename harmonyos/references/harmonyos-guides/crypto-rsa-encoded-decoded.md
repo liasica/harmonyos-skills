@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-en
 title: 使用RSA私钥进行编码解码(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用RSA私钥进行编码解码(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:28+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:48eb3b38e691399fa602b042c2961d33aacf39276b3ccf27f3385c89435f0c61
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:547b1b8550797ad24efbbc44e8badc4ab697ab092627dfa3baddabd4bd82654b
 ---
 
 **编码**
@@ -46,6 +46,7 @@ content_hash: sha256:48eb3b38e691399fa602b042c2961d33aacf39276b3ccf27f3385c89435
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`prikeyEncoding failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -75,15 +76,17 @@ content_hash: sha256:48eb3b38e691399fa602b042c2961d33aacf39276b3ccf27f3385c89435
     '-----END RSA PRIVATE KEY-----';
 
   async function prikeyDecoding() {
-    let asyKeyGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
-    asyKeyGenerator.convertPemKey(null, priKeyPkcs1EncodingStr, '123456')
-      .then(keyPair => {
-        let priKey = keyPair.priKey;
-        if (priKey) {
-          console.info('convertPemKey result: success.');
-        }
-      }).catch((error: BusinessError) => {
-      console.error(`convertPemKey failed: errCode: ${error.code}, message: ${error.message}`);
-    });
+    try {
+      let asyKeyGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
+      let keyPair = await asyKeyGenerator.convertPemKey(null, priKeyPkcs1EncodingStr, '123456');
+      let priKey = keyPair.priKey;
+      if (priKey) {
+        console.info('convertPemKey result: success.');
+      }
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
+      console.error(`convertPemKey failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
+    }
   }
   ```

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/br-developmen
 title: 蓝牙设置
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 蓝牙 > 蓝牙设置
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:39+08:00
+scraped_at: 2026-12-01T17:19:49+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:6de1aac6d0ea830d8005e50d691f2b0fa20a753c7a2072a6f47f142b7dcaf8c0
+content_hash: sha256:634bbe225e0cbc2a90d418b200f87672df3d61a3e1cae530f39ebdc7b3d0d860
 ---
 
 ## 简介
@@ -84,7 +84,7 @@ try {
 
 系统弹出对话框并提示应用“想要开启蓝牙”，如下图1。若用户同意授权，将开启蓝牙。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Xb3ItusTS62M4nBla4WnRA/zh-cn_image_0000002792877420.png?HW-CC-KV=V1&HW-CC-Date=20261121T011139Z&HW-CC-Expire=31536000000&HW-CC-Sign=43596B5C10537C9AF68C62DB151882835A6DCCF5F9303B8AAA76E3E45B4D78E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/BPKLpLglQh-PyNl8u9lBlw/zh-cn_image_0000002826512053.png?HW-CC-KV=V1&HW-CC-Date=20261201T091949Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8719AE84F5B92E84AB2E34E7E89CF07DA87859ECEDBC5A00D7D817498FB63A6)
 
 **图1** 开启蓝牙对话框
 
@@ -107,7 +107,7 @@ try {
 
 系统弹出对话框并提示应用“想要关闭蓝牙”，如下图2。若用户同意授权，将关闭蓝牙。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Zg5ox461T8OKpwYkrUzfnw/zh-cn_image_0000002821837327.png?HW-CC-KV=V1&HW-CC-Date=20261121T011139Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3D84B6002E657CDA36F7075E7EA5DB8FA42BE73CF41C6519523542BC67940C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/C9XRVQLmRiO9y_cE--ufxw/zh-cn_image_0000002798152054.png?HW-CC-KV=V1&HW-CC-Date=20261201T091949Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B0E45553F99C89E79A9986E0D6B5236D65DE4F98917894536E407BAF9C117B8)
 
 **图2** 关闭蓝牙对话框
 

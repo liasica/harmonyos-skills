@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agent-powered
 title: 代理提醒(ArkTS)
 breadcrumb: 指南 > 应用框架 > Background Tasks Kit（后台任务开发服务） > 代理提醒(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:20+08:00
+scraped_at: 2026-12-01T17:19:30+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2dedcaf0e38fa1469782e3ebf467a005f8ca3871ba8d11d2f7fcab2787d16ee2
+content_hash: sha256:d424df1de2fc0d7fc8e5ed62730f4e9b1b2e1f22af082f0feb59a18032c8a91f
 ---
 
 ## 功能介绍
@@ -80,23 +80,23 @@ content_hash: sha256:2dedcaf0e38fa1469782e3ebf467a005f8ca3871ba8d11d2f7fcab2787d
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择“应用管理”页签。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/7HdNpY8wS3-ebMC2Xwypmw/zh-cn_image_0000002793037166.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC203ECAE1BE7BE49BAE60EB1E45CA2062131B332F007B247675B6AADB281A60)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gyTqFloBTZy9910Xd9kA7Q/zh-cn_image_0000002826631767.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFC138597017C08A8A2243AF17C35B427A4260A361075F17CBB7F0EC7A8D8657)
 2. 在左侧项目列表中找到您的项目，在项目下的应用列表中选择需要申请代理提醒的应用。如果无对应应用，请先[创建HarmonyOS应用](../app/agc-help-create-app-0000002247955506.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/jYlHzESpSZWuPFxVbNiNCQ/zh-cn_image_0000002792877196.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=D996163BE6CB715552C68FB53D25517247B6F80CD8317E2793CE8E9D59F56309)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Zri0FpujR6SmJNbGSGcFdA/zh-cn_image_0000002826511825.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=E15953B968A5EF4097F9A97C9C6291C63F6F36F190D07EB8985EF56126C8CCCF)
 3. 在“基础信息”->“开放能力管理”->“开放能力申请”页面，点击“代理提醒”卡片对应的“申请”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/6VfRKvkyQF2crPyXS70NeQ/zh-cn_image_0000002821837103.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=55FBB3E9ED16CAA9B501DCF54043DA5DCB117C4EE935D0BF2B536FC7D4BA5C7B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/zSMPvvlaQ0qtHS3jI12ZcQ/zh-cn_image_0000002798151828.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=E205C0A086AEE7385BB586625118B463EFBC689FE008E20615281B9338756FB2)
 4. 在“新建业务申请”窗口填写申请原因，上传代理提醒功能场景截图和应用分类信息截图，然后点击“提交”。应用分类信息可登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，在“应用管理”页签中选择“应用上架”->“应用信息”查询。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/-UDHAG-qRRGE_3pfmg6sNg/zh-cn_image_0000002821757105.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6BA4EB8CAF70135D47685D08C5C53D32B7B2E89615494B3880F157AD6A6A0C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/7fBhg3fkT1uSDeyF06So9Q/zh-cn_image_0000002797991896.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B55960A04598AB33CCB88160C0692E2715837C6159881DFEC9067123B11A61D)
 5. 返回“开放能力管理”页面，申请状态由“未申请”变为“审核中”，8个工作日反馈申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/HuFyLMAJSrOEMQjQZTdyeg/zh-cn_image_0000002793037168.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=841E2FF087A940EC03451BB8E8B59CCEAA7E3A5AA7ED3612E67538345F114D6F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_D6w1lM9T-Cxb8XwnNJjeQ/zh-cn_image_0000002826631769.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=4699AE55AD2BA14C463102E08DBF259D982DFC6D1A10B7E3CA66D4BD615AF09A)
 6. 申请审批通过后，互动中心会发送通知给您，同时申请状态会变为“已通过”。
 7. 能力申请通过后，勾选代理提醒的能力开关，点击右上角“保存”。至此，您的应用已成功接入开放能力。此时，调试和发布应用必须重新生成Profile文件并使用[手动签名](ide-signing-manual.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/7_kaS-68Spmwym-Vcz57Ow/zh-cn_image_0000002792877198.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=572044AC4FAAF65A099FE88E52709CE792967432FC4CA6C7E2ED923721D00BBD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YyH0Di91QeGHZD_QEO4myg/zh-cn_image_0000002826511827.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=95075F58DFFFABED471237FFEB156C3427B2449C793F1BB9748CBB67C0AE71C4)
 
 ### 申请权限
 

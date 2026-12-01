@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: FIDO
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > ArkTS API错误码 > FIDO
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:52+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:2c5c87f8bd97f58b621611210ffb9e9b0d4f5bf88aecf6cc0915685607799f17
+scraped_at: 2026-12-01T17:24:03+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:959953b5f528286e998bbb0c77ce71dcd73ddbc98ac785cf6818fb430d8bce1d
 ---
 
 **说明** 
@@ -161,7 +161,8 @@ System Interruption.
 
 **处理步骤**
 
-重启移动端设备。
+1. 重启移动端设备。
+2. 若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
 
 ## 1005900016 未知错误
 
@@ -181,6 +182,7 @@ FIDO服务未知异常。
 
 1. 重试。
 2. 重启设备，重试。
+3. 若问题仍无法解决，请选择[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
 
 ## 1005900017 切换到自定义认证方式
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-api-
 title: 服务动态推送接口
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > REST API > 服务动态 > 服务动态推送接口
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:58+08:00
+scraped_at: 2026-12-01T17:26:40+08:00
 doc_updated_at: 2026-09-24
-content_hash: sha256:cd09ea0ce930e8ce8e2783f496196a9858694050697190bd2bd06a25ecd15492
+content_hash: sha256:7c9aa7b665ad9adc638a4f9b72c10f63204f2b28ccfd0f93e8604afb74f38510
 ---
 
 ## 功能介绍
@@ -462,7 +462,7 @@ user close service.
 
 **处理步骤**
 
-请检查服务动态开关是否关闭，如关闭，需打开开关后再调用接口进行测试。服务动态开关设置路径：桌面主屏从左往右滑进入负一屏，点击头像进入“我的”，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/wGdSI6VHSsmdfI8Yinu6hA/zh-cn_image_0000002821759859.png?HW-CC-KV=V1&HW-CC-Date=20261121T011658Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EBA8E6974B35B4CC1646DCC88A44D85B61FD9803BE2C90FA3724E99039FF6A0 "点击放大")，再点击“动态管理”，在“服务动态”列表找到对应的场景开关进行操作。
+请检查服务动态开关是否关闭，如关闭，需打开开关后再调用接口进行测试。服务动态开关设置路径：桌面主屏从左往右滑进入负一屏，点击头像进入“我的”，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/vywnyND6SISjWfIV2Ya8JQ/zh-cn_image_0000002797994648.png?HW-CC-KV=V1&HW-CC-Date=20261201T092639Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CC64DAB920A750170971EDF700E4F14AF65EE841F04B6FCC12F7E704557083B "点击放大")，再点击“动态管理”，在“服务动态”列表找到对应的场景开关进行操作。
 
 ### 82600014 非法的图片资源ID
 
@@ -538,8 +538,8 @@ no authorization device.
 
 添加路径：
 
-* 方式一：桌面主屏从左往右滑进入负一屏，点击头像进入“我的”，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/QvMvXQO3QaiCS6yMtEeckQ/zh-cn_image_0000002821759859.png?HW-CC-KV=V1&HW-CC-Date=20261121T011658Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA210269E76302E5AAE74CFBD2E0F6A4A40FE4E129347DCE5D1481CC16759A4 "点击放大")，再点击“设置 > 服务数据同步 > 本设备开关打开”，开启设备授权。
-* 方式二：打开任意元服务，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/nXyF6b8uSvGDSEwXQ1DA8w/zh-cn_image_0000002821759859.png?HW-CC-KV=V1&HW-CC-Date=20261121T011658Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB9DA0CE16C56F3ECDDB65952E17CA0CC6D9877A5D9FA1135E7286EBF41EBE6C "点击放大")，再点击“设置 > 服务数据同步 > 本设备开关打开”，开启设备授权。
+* 方式一：桌面主屏从左往右滑进入负一屏，点击头像进入“我的”，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/hizj-p82SI6NxfMEXpK6gg/zh-cn_image_0000002797994648.png?HW-CC-KV=V1&HW-CC-Date=20261201T092639Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF713667BFD85CEBB05C24C8F11028BE1E431B9A18F100558CDFD5DB89F46397 "点击放大")，再点击“设置 > 服务数据同步 > 本设备开关打开”，开启设备授权。
+* 方式二：打开任意元服务，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/mM47brH0QuCGWfmroNS1xQ/zh-cn_image_0000002797994648.png?HW-CC-KV=V1&HW-CC-Date=20261201T092639Z&HW-CC-Expire=31536000000&HW-CC-Sign=69D8CC856E7A563A0BE9B9CD633DC629110117095E1427532DE58EF8B0FDEEE8 "点击放大")，再点击“设置 > 服务数据同步 > 本设备开关打开”，开启设备授权。
 
 ### 82600018 服务动态事件已结束
 

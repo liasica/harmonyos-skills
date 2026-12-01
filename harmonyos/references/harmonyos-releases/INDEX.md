@@ -1,6 +1,6 @@
 # 版本说明（harmonyos-releases）
 
-共 1311 篇文档。
+共 1317 篇文档。
 
 - [26.0.0](2600.md)
 - [26.0.1](2601.md)
@@ -21,6 +21,8 @@
 - [API变更清单](apidff-600.md)
 - [API变更清单](apidiff-2600.md)
 - [API变更清单](apidiff-2601.md)
+- [26.0.1 Beta1引入的API](apidiff-26011.md)
+- [26.0.1 Release引入的API](apidiff-26012.md)
 - [API变更清单](apidiff-502-beta1.md)
 - [API变更清单](apidiff-503.md)
 - [API变更清单](apidiff-504.md)
@@ -197,6 +199,7 @@
 - [DevEco Studio](ide-overview-releasenote-611.md)
 - [DevEco Studio（Windows/macOS版）](ide-overview-releasenote.md)
 - [Ability Kit](js-apidiff-abilitykit-26011.md)
+- [Ability Kit](js-apidiff-abilitykit-26012.md)
 - [Ability Kit](js-apidiff-abilitykit-5031.md)
 - [Ability Kit](js-apidiff-abilitykit-5032.md)
 - [Ability Kit](js-apidiff-abilitykit-5051.md)
@@ -573,6 +576,7 @@
 - [Connectivity Kit](js-apidiff-connectivitykit-b105.md)
 - [Connectivity Kit](js-apidiff-connectivitykit-b123sp18.md)
 - [Connectivity Kit](js-apidiff-connectivitykit-hdc.md)
+- [Contacts Kit](js-apidiff-contactskit-26012.md)
 - [Contacts Kit](js-apidiff-contactskit-5032.md)
 - [Contacts Kit](js-apidiff-contactskit-6021.md)
 - [Contacts Kit](js-apidiff-contactskit-6101.md)
@@ -800,6 +804,7 @@
 - [IME Kit](js-apidiff-imekit-b123sp18.md)
 - [IME Kit](js-apidiff-imekit-hdc.md)
 - [Input Kit](js-apidiff-inputkit-26011.md)
+- [Input Kit](js-apidiff-inputkit-26012.md)
 - [Input Kit](js-apidiff-inputkit-5032.md)
 - [Input Kit](js-apidiff-inputkit-504.md)
 - [Input Kit](js-apidiff-inputkit-510.md)
@@ -985,6 +990,7 @@
 - [Network Boost Kit](js-apidiff-networkboostkit-b031.md)
 - [Network Boost Kit](js-apidiff-networkboostkit-b065.md)
 - [Network Kit](js-apidiff-networkkit-26011.md)
+- [Network Kit](js-apidiff-networkkit-26012.md)
 - [Network Kit](js-apidiff-networkkit-5031.md)
 - [Network Kit](js-apidiff-networkkit-5032.md)
 - [Network Kit](js-apidiff-networkkit-504.md)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds
 title: 设置侧边栏半屏居中对齐样式
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 底部页签 > 设置侧边栏半屏居中对齐样式
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:25+08:00
+scraped_at: 2026-12-01T17:19:35+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:88225c4dca1a3a260b442de70b2092db05726631099e087df67224b132543e51
+content_hash: sha256:99b8d958414c1f114175932aa691d77620f8becf152a9d916f7074a84e145d7b
 ---
 
 ## 场景介绍
@@ -16,12 +16,12 @@ content_hash: sha256:88225c4dca1a3a260b442de70b2092db05726631099e087df67224b1325
 
 * 半屏居中对齐布局
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gf71nJ9vQbGY4CVT6Wy1iw/zh-cn_image_0000002792877328.png?HW-CC-KV=V1&HW-CC-Date=20261121T011000Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D7CBF37BCF01FA05DA5F8075CEE19B0194ED3FE59B661D406D2AC94BF1B181)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/FQsHxcgET2W-It9prldKDQ/zh-cn_image_0000002826511961.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE746C202F89C92860D74BAF6A013C562298275F77B3431609DF2AC6D6A156F8)
 * 默认横向和纵向布局
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/az1S-1KnQouTh37ShdtT0w/zh-cn_image_0000002821837235.png?HW-CC-KV=V1&HW-CC-Date=20261121T011000Z&HW-CC-Expire=31536000000&HW-CC-Sign=362238B4BC4868F6767B61F6A66314B1E45390CD129009775E75384B1036C3B1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/DCDPLJ_-SnKb2FULfIgqvg/zh-cn_image_0000002798151962.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA7DABAC0E0A40E5F1BD57E56D5A80636E270118C0D5AA7E44F54FDD378804FF)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/z0GMD1LATtKjrE8mry6gTQ/zh-cn_image_0000002821757237.png?HW-CC-KV=V1&HW-CC-Date=20261121T011000Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB02CA0A54BE84ABEC0E2583D325E2A2330511C0F013AE55ED6932C49439420A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-0a8LPamRACBz7yOszUg_w/zh-cn_image_0000002797992034.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B68C1F6437C6671FBF560EF6699045D794B619E1EB18423580EB49ECBC7119F)
 
 ## 约束条件
 

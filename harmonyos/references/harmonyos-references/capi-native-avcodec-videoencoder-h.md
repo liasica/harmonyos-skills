@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avcodec_videoencoder.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_avcodec_videoencoder.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:28:08+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:8a0c513781c1a65e898a5c72f222c863ed682ec371c88d89b3ec0ea5316bee9b
+scraped_at: 2026-12-01T17:25:15+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c3101473be697a186623550a076f0dd7cb3290adbd65c41a3222608336b163f4
 ---
 
 ## 概述
@@ -96,7 +96,7 @@ content_hash: sha256:8a0c513781c1a65e898a5c72f222c863ed682ec371c88d89b3ec0ea5316
 | [OH\_AVErrCode OH\_VideoEncoder\_PushInputParameter(OH\_AVCodec \*codec, uint32\_t index)](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_pushinputparameter) | - | Surface模式下，将index对应帧的编码参数送入编码器编码。 |
 | [OH\_AVErrCode OH\_VideoEncoder\_FreeOutputBuffer(OH\_AVCodec \*codec, uint32\_t index)](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_freeoutputbuffer) | - | 将处理后的index对应的OH\_AVBuffer退回给编码器。开发者使用完需要及时调用此接口释放输出缓冲区，否则会阻塞编码流程。 |
 | [OH\_AVFormat \*OH\_VideoEncoder\_GetInputDescription(OH\_AVCodec \*codec)](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_getinputdescription) | - | 编码器接收到的图像的描述信息。调用[OH\_VideoEncoder\_Configure](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_configure)后调用此接口。  需要注意的是，返回指针所指向的OH\_AVFormat实例的生命周期需要由开发者通过调用[OH\_AVFormat\_Destroy](capi-native-avformat-h.md#oh_avformat_destroy)接口释放。 |
-| [OH\_AVErrCode OH\_VideoEncoder\_IsValid(OH\_AVCodec \*codec, bool \*isValid)](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_isvalid) | - | 在编码器实例存在的情况下，检查当前编码器服务是否有效。 |
+| [OH\_AVErrCode OH\_VideoEncoder\_IsValid(OH\_AVCodec \*codec, bool \*isValid)](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_isvalid) | - | 检查当前编解码器实例是否有效。 |
 | [OH\_AVErrCode OH\_VideoEncoder\_QueryInputBuffer(struct OH\_AVCodec \*codec, uint32\_t \*index, int64\_t timeoutUs)](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_queryinputbuffer) | - | 查询下一个可用输入缓冲区的索引。  调用此接口后需要接着调用[OH\_VideoEncoder\_GetInputBuffer](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_getinputbuffer)接口获取缓冲区实例，并通过[OH\_VideoEncoder\_PushInputBuffer](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_pushinputbuffer)接口传递给编码器。  需要注意的是，上述操作仅在同步模式下支持。 |
 | [OH\_AVBuffer \*OH\_VideoEncoder\_GetInputBuffer(struct OH\_AVCodec \*codec, uint32\_t index)](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_getinputbuffer) | - | 获取可用输入缓冲区的实例。  需要注意的是，此接口仅适用于同步模式。 |
 | [OH\_AVErrCode OH\_VideoEncoder\_QueryOutputBuffer(struct OH\_AVCodec \*codec, uint32\_t \*index, int64\_t timeoutUs)](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_queryoutputbuffer) | - | 查询下一个可用输出缓冲区的索引。通过[OH\_VideoEncoder\_GetOutputBuffer](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_getoutputbuffer)接口获取的缓冲区实例可以通过[OH\_VideoEncoder\_FreeOutputBuffer](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_freeoutputbuffer)接口将处理后的输出缓冲区返回到编码器。  需要注意的是，上述操作仅在同步模式下支持。 |
@@ -234,7 +234,7 @@ OH_AVErrCode OH_VideoEncoder_CreatePrimaryWithPreproc(const char *mime, OH_AVCod
 
 | 参数项 | 描述 |
 | --- | --- |
-| const char \*mime | MIME类型字符串，不可为NULL。必须是支持的类型。 |
+| const char \*mime | MIME类型字符串，不可为NULL。必须是支持的类型。请参阅[AVCODEC\_MIME\_TYPE变量](capi-native-avcodec-base-h.md#变量)。 |
 | [OH\_AVCodec](capi-codecbase-oh-avcodec.md) \*\*codec | 双指针，用于接收创建的编码器实例，不可为NULL。创建成功后需通过[OH\_VideoEncoder\_Destroy](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_destroy)销毁。 |
 
 **返回：**
@@ -426,12 +426,12 @@ OH_AVErrCode OH_VideoEncoder_Configure(OH_AVCodec *codec, OH_AVFormat *format)
 | --- | --- | --- | --- | --- |
 | \ | \ | \ | AV\_ERR\_OK | 使用编码器默认值 |
 | 超出范围 | 超出范围 | 不支持的模式 | AV\_ERR\_INVALID\_VAL | 异常值均报错 |
-| 正常值 | 正常值 | \ | AV\_ERR\_INVALID\_VAL | Bitrate 与 Quality 冲突 |
+| 正常值 | 正常值 | \ | AV\_ERR\_INVALID\_VAL | Bitrate与Quality冲突 |
 | 正常值 | \ | \ | AV\_ERR\_OK | 使能默认码控模式 |
-| 正常值 | \ | BITRATE\_MODE\_VBR、BITRATE\_MODE\_CBR | AV\_ERR\_OK | - |
+| 正常值 | \ | BITRATE\_MODE\_VBR、BITRATE\_MODE\_CBR | AV\_ERR\_OK | \ |
 | 正常值 | \ | BITRATE\_MODE\_CQ | AV\_ERR\_INVALID\_VAL | Bitrate 与 CQ 模式冲突 |
 | \ | 正常值 | \ | AV\_ERR\_OK | 使能 CQ 模式 |
-| \ | 正常值 | BITRATE\_MODE\_CQ | AV\_ERR\_OK | - |
+| \ | 正常值 | BITRATE\_MODE\_CQ | AV\_ERR\_OK | \ |
 | \ | 正常值 | BITRATE\_MODE\_VBR、BITRATE\_MODE\_CBR | AV\_ERR\_INVALID\_VAL | Quality 与 VBR、CBR 模式冲突 |
 | \ | \ | BITRATE\_MODE\_VBR、BITRATE\_MODE\_CBR | AV\_ERR\_OK | 使用编码器默认码率 |
 | \ | \ | BITRATE\_MODE\_CQ | AV\_ERR\_OK | 使用默认quality |
@@ -881,7 +881,7 @@ OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)
 
 **描述**
 
-在编码器实例存在的情况下，检查当前编码器服务是否有效。
+检查当前编解码器实例是否有效。
 
 **系统能力：** SystemCapability.Multimedia.Media.VideoEncoder
 
@@ -892,7 +892,7 @@ OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | 指向视频编码实例的指针。 |
-| bool \*isValid | 输出参数，指向布尔类型的指针。只有当接口返回AV\_ERR\_OK时，该值表示编码器服务的有效性（true为有效，false为无效）。建议开发者将isValid初始化为false。 |
+| bool \*isValid | 输出参数，指向布尔类型的指针。只有当接口返回AV\_ERR\_OK时，该值表示编码器实例的有效性（true为有效，false为无效）。建议开发者将isValid初始化为false。 |
 
 **返回：**
 

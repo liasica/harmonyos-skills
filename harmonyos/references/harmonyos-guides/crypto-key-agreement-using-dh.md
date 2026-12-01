@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-ag
 title: 使用DH进行密钥协商(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥协商 > 使用DH进行密钥协商(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:30+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:2192896a1c4aba9fbdbcddb068938c04c5ffaa34e97ab11fa71f44751d966e1e
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0485be7287e80db13609656f45311dd658b5322632e7216013360d70ef4de3a1
 ---
 
 对应的算法规格请查看[密钥协商算法规格：DH](crypto-key-agreement-overview.md#dh)。
@@ -42,10 +42,12 @@ content_hash: sha256:2192896a1c4aba9fbdbcddb068938c04c5ffaa34e97ab11fa71f44751d9
         console.info('DH output: ' + secret1.data);
       } else {
         console.error('DH result is not equal.');
+        // ...
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -73,10 +75,12 @@ content_hash: sha256:2192896a1c4aba9fbdbcddb068938c04c5ffaa34e97ab11fa71f44751d9
         console.info('DH output: ' + secret1.data);
       } else {
         console.error('DH result is not equal.');
+        // ...
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

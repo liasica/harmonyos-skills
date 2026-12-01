@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certificate-f
 title: 证书算法库框架概述
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书算法库框架概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-06-16
-content_hash: sha256:a6ae3eb43952a1b0c4fd8a8bb178879ee3ff87ff75225f1ea23bad1eda470625
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4f68b4bb6f2614c433a8df18f57de4c538c95eb32f697d78ca49858f131025bb
 ---
 
 证书算法库框架是一个屏蔽了第三方算法库实现差异的证书算法框架，向应用提供证书、证书扩展域段、证书吊销列表的创建、解析及校验能力，此外还提供了证书链的校验能力。
@@ -18,7 +18,7 @@ content_hash: sha256:a6ae3eb43952a1b0c4fd8a8bb178879ee3ff87ff75225f1ea23bad1eda4
 
 ## 基本概念
 
-证书算法库框架提供X.509证书的解析、序列化、X.509证书签名验证、X.509证书吊销列表、证书链校验器等相关的功能。
+证书算法库框架提供X.509证书的解析、序列化、X.509证书签名验签、X.509证书吊销列表、证书链校验器等相关的功能。
 
 在开发具体的功能前，开发者需要先了解证书领域的一些基本概念。包括但不限于：
 
@@ -38,19 +38,19 @@ content_hash: sha256:a6ae3eb43952a1b0c4fd8a8bb178879ee3ff87ff75225f1ea23bad1eda4
 
 ### X.509证书的基本结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/X_cGig4zTW-UMcmKj1WgAA/zh-cn_image_0000002821837271.png?HW-CC-KV=V1&HW-CC-Date=20261121T011006Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC62E4416E3DBBD2B1415D76113A1FC9BEBCEF4D9739EEAC8F77C568CE5D3656)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Th4YLj17QHKBQSwrWQ_VFA/zh-cn_image_0000002798151998.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=6234D459883F16A68594AA06999188D1EEC476F112DE8AF700F00A27E3CD62BA)
 
 样例证书文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/nj1uQn6TQTSTq6Hb-tQiLg/zh-cn_image_0000002821757273.png?HW-CC-KV=V1&HW-CC-Date=20261121T011006Z&HW-CC-Expire=31536000000&HW-CC-Sign=31E510B19C593AEEE6ABD06A2F27791FBBE3DFDB3B7CB7DF28EF47AF1D405088)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/TVfQBfjhThe4iMoa9ONwHA/zh-cn_image_0000002797992070.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B7A895B273E61A8B95F8CD34782D0F6AAB1AF765FAA97E73F901B48C8AFB0E)
 
 ### X.509证书吊销列表（CRL）基本结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ooW66wppTUS_udqau5PQOg/zh-cn_image_0000002793037336.png?HW-CC-KV=V1&HW-CC-Date=20261121T011006Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E5749DA51ADA18C3F6DEC0FD14B627CEB43230A366DEFC73B68D68725D7AA7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Gi1MIzL1T_6pUPviHE_Rdg/zh-cn_image_0000002826631939.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=F050E20264013E23D0DD76908C800183DCFD1C1226041B2DAB998A7D23C47421)
 
 样例CRL文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/DCCsGqQYRt-CF7YC5OwAlw/zh-cn_image_0000002792877366.png?HW-CC-KV=V1&HW-CC-Date=20261121T011006Z&HW-CC-Expire=31536000000&HW-CC-Sign=774A1185E7B52FDFFEE95E6C4DED0E136FD50AD59602DE3F9EBC2161DC0842CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/nUmXXl9RSqaiIcAOfvkRyg/zh-cn_image_0000002826511999.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D07733FE37BC7A3D5E6D388BA4B149892C3DAD2062037B0C14156A280B3204)
 
 ## 约束与限制
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 通过sysTransOrderNo查询订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 基础支付 > 查询支付订单 > 通过sysTransOrderNo查询订单信息
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:04+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:fa66cc8a94a17cb8147d3ccf1740dd515e141781b70472d434e21e7a1d8ea3a4
+scraped_at: 2026-12-01T17:26:34+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:cefb4a34b91e474bb6f546e39e956ce43a19bea166ee5516812be74e68147633
 ---
 
 ## 功能介绍
@@ -78,7 +78,7 @@ PayMercAuth:
 | subDesc | 否 | String | 业务错误描述信息。 |
 | sign | 是 | String | 签名值。用于开发者对响应报文进行防篡改验证。 |
 | sysTransOrderNo | 否 | String | 华为支付系统订单号。 |
-| mercOrderNo | 是 | String | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最大长度46。 |
+| mercOrderNo | 是 | String | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最大长度为46。 |
 | orderStatus | 是 | String | 订单状态。  - TRX\_SUCCESS：交易成功  - TRX\_FAILED：交易失败  - TRX\_APPLY：交易处理中 |
 | payload | 否 | String | 预留信息，如商户请求时传递该参数，此时会原样返回。 |
 | currency | 是 | String | 交易币种单位，最大长度为3。  CNY （默认，当前仅支持该币种单位） |
@@ -88,8 +88,8 @@ PayMercAuth:
 | finishTime | 否 | String | 支付完成时间，UTC时间格式（yyyy-MM-dd'T'HH:mm:ss.SSSZ）。 |
 | paymentTools | 否 | String | 支付工具。  - WECHAT\_MICROPAY：微信小程序支付  - AGMT：快捷  - ACCT：账户余额  - HUAWEIPAY：华为pay |
 | promotionDetail | 否 | List<[PromotionItem](payment-model.md#promotionitem)> | 营销信息，订单参与营销活动时才会返回。 |
-| spMercNo | 否 | String | 平台类商户/服务商商户号。最大长度12。 |
-| subMercNo | 否 | String | 平台子商户/特约商户商户号。最大长度12。 |
+| spMercNo | 否 | String | 平台类商户/服务商商户号。最大长度为12。 |
+| subMercNo | 否 | String | 平台子商户/特约商户商户号。最大长度为12。 |
 | spAppId | 否 | String | 平台类商户/服务商关联的应用ID。 |
 | subAppId | 否 | String | 特约商户关联的应用ID。  **说明：** 平台子商户当前不支持绑定AppID，平台类商户请求传递该入参可能导致校验异常。 |
 | payer | 否 | [PayerOut](payment-model.md#payerout) | 用户支付时客户端信息。 |

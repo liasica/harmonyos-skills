@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: 栅格布局
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 栅格布局
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:14+08:00
+scraped_at: 2026-12-01T17:19:24+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:e2184f2226501165ff919e5d5085a250f51a1a88421e937de02541a64b67ba8b
+content_hash: sha256:d3399358cbc3455fc46939c2a6e89e5376b65b0388dbda028a217239d6ef24bc
 ---
 
 栅格布局容器根节点，使用grid-row与grid-col进行栅格布局。API具体描述请参考[grid-container](../harmonyos-references/js-components-grid-container.md)。
@@ -37,7 +37,7 @@ content_hash: sha256:e2184f2226501165ff919e5d5085a250f51a1a88421e937de02541a64b6
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ort-hV_iTxO4h-boTuJlrw/zh-cn_image_0000002793037026.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=51FB836467C8E1B83346566062E5BDA6F27ACD3AEFF65DCF6D987963D6F5A84B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/yGenoC1dQAaItsGEg1sGwg/zh-cn_image_0000002826631621.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=6947A3960FF9A4F2024CA4B62707061456CB682037F79AF6E22C7CBD46BCDC75)
 
 **说明** 
 
@@ -106,7 +106,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/U5Ux3nRISYuEqPsP0iSkNg/zh-cn_image_0000002792877056.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=462CBFC1CE47EEA062D32FBBA02987109957276496D8613063F477BB3392D41E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/-6Bb-Gv1T7ijxrNcaUvepg/zh-cn_image_0000002826511681.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=26D184A2DFCB7413EB090B2500EDF7CD1CFBD2465E0B177E8668AA5686F7EFC9)
 
 ## 添加grid-col
 
@@ -162,7 +162,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/jC3qRxISS9O54lPnMcJEYw/zh-cn_image_0000002821836963.png?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ED29FC429DC2050523485FC85272F2D4DFC5DF1B42E00F938432B66E0238768)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/VP1CdhNyRWmIcxhvnMCuCg/zh-cn_image_0000002798151682.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DD58D1F787FD7A85E7390EBDB703C00091CA36F680CDB3279DCF8BD989FC2EF)
 
 **说明** 
 
@@ -237,4 +237,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/eb3TWTbzTf6xCanmNgkZPQ/zh-cn_image_0000002821756965.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011114Z&HW-CC-Expire=31536000000&HW-CC-Sign=F11E929D01688737BD39F1E13EF764345915032565D2AAB552EA271517EC71DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/XHOrJNckQxayWQPjOM2YFg/zh-cn_image_0000002797991754.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD14BFDBC457EF0B18BF20C5DD3F45BCE5787A7CD210141C5FC9337C34583338)

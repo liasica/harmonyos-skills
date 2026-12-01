@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: LazyVWaterFlowLayout
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > LazyVWaterFlowLayout
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:06+08:00
+scraped_at: 2026-12-01T17:22:38+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:987d49b6a6027d0399d5772c63e0e63491b9783c6f8d5d0f40f231d1b89792cb
+content_hash: sha256:9bac515ebbb0e93fac18c2b4576f0f86b74986736315b6fb9dd7b2fe520c5ffc
 ---
 
 LazyVWaterFlowLayout用于实现支持懒加载的瀑布流布局，适用于展示大量高度不一的列表项场景，如图片墙、商品列表等。通过懒加载机制，该组件仅加载可视区域及附近内容，减少内存占用和渲染开销，提升滚动流畅度。该组件应位于竖直方向的[List](ts-container-list.md)、[Scroll](ts-container-scroll.md)或[WaterFlow](ts-container-waterflow.md)组件下，并支持通过[FlowItem](ts-container-flowitem.md)、[LazyColumnLayout](ts-container-lazycolumnlayout.md)、[自定义组件](../harmonyos-guides/arkts-create-custom-components.md)或[NodeContainer](ts-basic-components-nodecontainer.md)组件封装后使用。
@@ -446,7 +446,7 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/4xE4_g20R2yPO9t46JWjYQ/zh-cn_image_0000002821758789.png?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=19401643CD52D97AEDEB636B7DB175A01A9854DF4F1182AD2C0B4808A651CF94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/sWfKOwIpRGWhH1iNbCeWHw/zh-cn_image_0000002797993590.png?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A23CEB955CC0C752772AF632AA16B3309327CDD9F5CCC6A432229E1A347FF40)
 
 ### 示例2（设置头部组件或尾部组件及吸附效果）
 
@@ -555,7 +555,7 @@ struct LazyVWaterFlowLayoutStickyDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/6Qd9NvwWT7WUs0ChBtdxkg/zh-cn_image_0000002793038858.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B688299A5044099FA5F135B7B950A95ADED1D3F08E5966D65FE6AF1BD464981)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/CgN-TFfYRg6wYpjcIY3LnQ/zh-cn_image_0000002826633461.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D1C430D052AA5F40CC2D0077D6AFA37A7B2CFD80BE4BBEB1468FAEB88C3257E)
 
 ### 示例3（设置自适应列数）
 
@@ -685,4 +685,4 @@ struct LazyVWaterFlowLayoutColumnsTemplateDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4yvqGI-3S_Ceszz6OUDxew/zh-cn_image_0000002792878886.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011255Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C6AA3A3B8AEE6A7C9352D7DB55B11706224F2B3377356DAD4B5C8D093D3323)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hr8WzMd7SLmENf0A03IUzQ/zh-cn_image_0000002826513521.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE4ACCC55B5556A0CD15A7F2FDA7EAA36E68B43742C31F42A4AE520CF31A31B2)

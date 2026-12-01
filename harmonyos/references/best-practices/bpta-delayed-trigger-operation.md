@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-delayed-tr
 title: 操作延时触发
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 操作延时触发
 category: best-practices
-scraped_at: 2026-11-24T12:47:52+08:00
+scraped_at: 2026-12-01T17:27:08+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:7f2d364b99feede7a145563cf9414f73d16332db5dbccaf152c05a252f849b41
+content_hash: sha256:cb97f6fd1f68ebb77a2782dbf96579015597d1acff93afd43a016b128683377a
 ---
 
 ## **延迟加载Lazy-Import与动态加载await import**
@@ -30,7 +30,7 @@ content_hash: sha256:7f2d364b99feede7a145563cf9414f73d16332db5dbccaf152c05a252f8
 
 下面示例中，所有变量均从DeviceInfo模块中导出。除了冷启动用到的name模块，一些非关键路径模块（如screen和storage）也一起被导出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/cXCYW9jPSxCNaS0CCYSxJw/zh-cn_image_0000002533090658.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B2D7301EDDCB11796C8591B394D2F37C55595821F244536C588B71FF15F1A2E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/etyP4gVVRQe3_OmwxEZibg/zh-cn_image_0000002533090658.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEA7113FCC4393C5DFA5EA8867235E2114F04BE1E12130644A228BB29BD9D33C "点击放大")
 
 ```typescript
 // entry\src\main\ets\pages\Index.ets
@@ -78,7 +78,7 @@ export { name, screen, storage };
 
 使用体检工具可以查看冷启动阶段未使用的模块和这些模块的加载耗时。将这些未使用模块（storage和screen）从关键路径中剥离，添加lazy标识进行延迟加载。修改后，从下图Trace中可以观察到冷启动阶段仅加载了DeviceName模块。OtherDeviceInfo模块被推迟到用户首次点击文本时才会执行。从修改前后的Trace可以看出，冷启动耗时有所降低。具体请参阅[import加载耗时](../doccenter-app-quality/bpta-application-cold-start-optimization.md#section16955857103112)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/AIT__v0vRY-0bVYg3uZAKQ/zh-cn_image_0000002563810679.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8BD2F29CA31AB261CCB7E90BDBCBDBD732206FECAA98A3EEAE84D19B9AFB0BA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/v_2dNUsmTNmvmwvx84pDuA/zh-cn_image_0000002563810679.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF81693E0133582C5FB6552826A9D154CCA9FF718630CC376C82604EB4B06C3B "点击放大")
 
 ```typescript
 // entry\src\main\ets\pages\Index.ets
@@ -171,7 +171,7 @@ struct Index {
 export const title = 'HarmonyOS';
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/MR3MeFZmTPqGClRAfWWjJw/zh-cn_image_0000002547097925.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FD0BD625F972D2CC2BCDB708E3A13D03F2B26DD4CC491254865EFBB1D084CB5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/kMPcthX2R2-OdpZc7e8NAQ/zh-cn_image_0000002547097925.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDE6B8DA9D1A323990CA14914EE555ADDA378FF7830CD5171077216E6DFC2DCD "点击放大")
 
 使用体检工具记录冷启动Trace，识别启动阶段未使用的模块及其加载耗时。在该示例中，不需要在用户点击事件前加载libentry.so模块，建议删除import testNapi from 'libentry.so'语句，仅在需要使用时通过import()函数动态加载该模块。下图为修改后采集的冷启动Trace，从图中可以看到冷启动阶段不再加载libentry.so。从修改前后的Trace可以看出降低了冷启动的耗时。
 
@@ -207,7 +207,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/QoQP_6l5SeeSk-GFNBJ0Bw/zh-cn_image_0000002515418092.png?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=939F85173E2FC41CD2ECBAFB06E49754970D60BEF0B6DE00133DA5FD50CC9F83 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/8MMpakqLTyCDpa8JMWelhw/zh-cn_image_0000002515418092.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=2678832000693170902436B73CF356F782C2C44D40DF2BA0809F31DA2BD12172 "点击放大")
 
 ## **延迟执行资源释放操作**
 

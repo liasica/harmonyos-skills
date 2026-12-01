@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pop-up-contro
 title: 弹窗类控件走焦
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 弹窗类控件走焦
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9c835e0738289b8a54cffd82772eab39469a1794cdc077ca284f817bfabb4363
+scraped_at: 2026-12-01T17:19:03+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8a567bc47bc92abfbf02af797a072ac4dde08bdcdb84a811e0d1402e36828627
 ---
 
 ## 设计场景
@@ -15,7 +15,7 @@ content_hash: sha256:9c835e0738289b8a54cffd82772eab39469a1794cdc077ca284f817bfab
 * 模态弹窗为强交互形式，会中断用户当前的操作流程，要求用户必须做出响应才能继续其他操作，通常用于需要向用户传达重要信息的场景。屏幕朗读模式下，模态弹窗弹出时，焦点会自动聚焦到模态弹窗上，在弹窗关闭前无法聚焦到弹窗外节点。
 * 非模态弹窗为弱交互形式，不会影响用户当前操作行为，用户可不进行回应，通常都有时间限制，出现一段时间后会自动消失，一般用于向用户传递信息并引导用户执行功能操作的场景。屏幕朗读模式下，非模态弹窗弹出时，焦点默认自动聚焦到非模态弹窗上，弹窗关闭前允许聚焦到弹窗外节点。特别地，如果弹窗是以子窗形式出现，则只能通过不抬手走焦或触摸聚焦的方式聚焦到弹窗外节点，而无法通过抬手走焦的方式聚焦到弹窗外节点。
 
-支持设置模态类型的弹窗控件包括[Popup](../harmonyos-references/ohos-arkui-advanced-popup.md)、[Menu](../harmonyos-references/ts-basic-components-menu.md)、[Diaglog](../harmonyos-references/ohos-arkui-advanced-dialog.md)、[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)。
+支持设置模态类型的弹窗控件包括[Popup](../harmonyos-references/ohos-arkui-advanced-popup.md)、[Menu](../harmonyos-references/ts-basic-components-menu.md)、[Dialog](../harmonyos-references/ohos-arkui-advanced-dialog.md)、[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)。
 
 ## 开发流程
 

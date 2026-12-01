@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certmanager-u
 title: 用户证书凭据开发指导
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书管理服务 > 用户证书凭据开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:32+08:00
+scraped_at: 2026-12-01T17:19:42+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:43bb16212bd237e20c3e785ea5db9afb940214694bf25ad17fde978c03034ed3
+content_hash: sha256:b048f6adee48bcccb32979040b888875c5024e6a91e68783ef9b3d67742365c1
 ---
 
 如果您的应用在访问应用服务器时，应用服务器要求使用设备用户的证书凭据对用户进行身份认证，则您的应用可以使用本功能进行用户证书凭据的安装和使用，如您的应用通过双向HTTPS登录企业内部的应用服务器。
 
 用户证书凭据功能提供了用户级别的证书凭据（包含证书链和私钥）的安全存储、授权管理和签名能力。用户证书凭据的公私钥对存储在[Universal Keystore Kit](huks-overview.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/I3e7Q5LHQ5ePN5kM1e6v_g/zh-cn_image_0000002793037340.png?HW-CC-KV=V1&HW-CC-Date=20261121T011006Z&HW-CC-Expire=31536000000&HW-CC-Sign=295A38B5C99FEAA0F287C11273857946EEC7239F6060AD7D288D3D6E77E88D80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/G7vDHARZR3qJI4KV8rYXfw/zh-cn_image_0000002826631943.png?HW-CC-KV=V1&HW-CC-Date=20261201T091942Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D6B1CD34AC1F57269E5B1E1B4386B6C4A92F60E398D409272F917BF38C746AE)
 
 用户证书凭据归属于设备的用户，可以由设备的用户通过系统设置应用进行安装和管理，应用也可以通过API拉起证书管理服务的对话框，引导用户完成安装。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encodin
 title: 时域可分层视频编码
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 时域可分层视频编码
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:58+08:00
+scraped_at: 2026-12-01T17:20:10+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:703c06687f038eccb0de2cd8703890471151bdac5ed5433bbf37b347eb5b17e8
+content_hash: sha256:dc4606b51cdba47941b91a9a95966d85a4303e756b6fbdd16355fcabbab8fd5a
 ---
 
 ## 基础概念
@@ -18,13 +18,13 @@ content_hash: sha256:703c06687f038eccb0de2cd8703890471151bdac5ed5433bbf37b347eb5
 
 **时域可分层视频编码**，是指能编码出时域分层码流的视频编码，下图展示了通过参考关系构建的4层时域分层码流结构。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3ozLjaA0S4OBmi1-yrWBIA/zh-cn_image_0000002821757487.png?HW-CC-KV=V1&HW-CC-Date=20261121T011158Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC5D7088AD02BA42F95C20916C06FE69214B9AF08438FE3585209F9D9B3B27BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/VbpnnXqbR9qX6yS1kZGL2w/zh-cn_image_0000002797992286.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7BA518EFD12B5B5021C7F5AD8005BB622ABA56FFAD58D41963E8BD6AF53A3C1)
 
 从高到低逐层丢弃部分层级的码流（丢弃顺序L3->L2->L1），能实现不同程度的帧率伸缩，以满足传输和解码能力的变化需求。
 
 如下图所示，这是上述4层时域分层码流结构丢弃L3后组成的新的码流结构，能在解码正常的情况下实现帧率减半的效果。其他层的丢弃同理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/syA8-yhQRIaC0yYemvfg0Q/zh-cn_image_0000002793037550.png?HW-CC-KV=V1&HW-CC-Date=20261121T011158Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE2E649A588C5E34F9BDA220FB00A1FE6FD4B88EFC3B1EE0B9F0082C4182375)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Wh2rUkPyT4CV7_MmHPtMJw/zh-cn_image_0000002826632153.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CBCCF8085336F3D0CFEF060A63B9A43865733206ECCEFD4E021D3D6C0E37774)
 
 ### 时域分层码流结构介绍
 
@@ -93,15 +93,15 @@ content_hash: sha256:703c06687f038eccb0de2cd8703890471151bdac5ed5433bbf37b347eb5
 
 使用举例1：TGOP=4时的相邻参考模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/jYrXfgc2S3mPvgrkT2eSuA/zh-cn_image_0000002792877580.png?HW-CC-KV=V1&HW-CC-Date=20261121T011158Z&HW-CC-Expire=31536000000&HW-CC-Sign=657F7D0014FD4C62BB579C06EBB43D9DD11DC31AD0857D46C3F5B47B36F64BCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/8_JFULUhT1GTHPeo1ivGpw/zh-cn_image_0000002826512213.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD362195AEC62764FD6323F067702F8F4F0755B65D14CBC05260F16CC4F928C3)
 
 使用举例2：TGOP=4时的跨帧参考模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/LBw85wP9SqSGBNHcrse5JA/zh-cn_image_0000002821837487.png?HW-CC-KV=V1&HW-CC-Date=20261121T011158Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9EFF5A2D1E84367EACDBB5D1CA332AC88A62D83390C2BA38FF17122E675EBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/jJgGeeJGRYWxFkGwiu9BYg/zh-cn_image_0000002798152214.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=936592C3565AE24210C18047B52B6ED1144EA609F80EA2A9AFBA4C000AF38AE2)
 
 使用举例3：TGOP=4时的均匀分层模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/L3OaUHe2SaaQ0GGjV4tttg/zh-cn_image_0000002821757489.png?HW-CC-KV=V1&HW-CC-Date=20261121T011158Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5AC3AA3DBB9B5753FFD2D862AB5E80BA488F1DC73A7985A63F2C32DB410EFD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/d04rfdlgRjexb-IwiM9KlA/zh-cn_image_0000002797992288.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=A76B065545EB56901AC556D9A0CC3799965AC2686ACD24407077AD49B9AF77DF)
 
 ### 开发指导
 

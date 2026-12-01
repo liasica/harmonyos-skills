@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-m
 title: 媒体数据封装
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 媒体数据封装与解封装 > 媒体数据封装
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:35+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:5ef2856c37073ffde047eee1a2e167d6157289183cbdce4569d77b66ae01f2a1
+scraped_at: 2026-12-01T17:20:11+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:398397cbc048890d4430e20789cf5c2a70369e4f9695c09f798a0f1b446109b2
 ---
 
 开发者可以调用本模块的Native API接口，完成音视频封装，即将音频、视频等编码后的媒体数据，按一定的格式存储到文件里。
@@ -107,23 +107,30 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
    OH_AVFormat *format = OH_AVFormat_Create(); // 使用OH_AVFormat_Create创建format。
 
    // 设置已定义的key。
-   OH_AVFormat_SetStringValue(format, OH_MD_KEY_CREATION_TIME, "2024-12-28T00:00:00.000000Z"); // 从API version 14开始支持设置创建时间（使用ISO 8601标准的时间格式且为UTC时间）。
+   // 从API version 14开始支持设置创建时间（使用ISO 8601标准的时间格式且为UTC时间）。
+   OH_AVFormat_SetStringValue(format, OH_MD_KEY_CREATION_TIME, "2024-12-28T00:00:00.000000Z");
    OH_AVFormat_SetStringValue(format, OH_MD_KEY_COMMENT, "comment test"); // 从API version 20开始支持设置备注。值类型为string。
-   OH_AVFormat_SetIntValue(format, OH_MD_KEY_ENABLE_MOOV_FRONT, 1); // 从API version 20开始支持moov box位于mdat box前。默认值为0，设置1代表moov box位于mdat box前。
-   OH_AVFormat_SetFloatValue(format, OH_MD_KEY_LATITUDE, 39.9); // 从API version 24开始支持设置纬度，值类型为float，范围为[-90.0, 90.0]。当需要设置地理位置信息时，纬度和经度是必选的，不能仅设置一种。
-   OH_AVFormat_SetFloatValue(format, OH_MD_KEY_LONGITUDE, 116.3); // 从API version 24开始支持设置经度，值类型为float，范围为[-180.0, 180.0]。当需要设置地理位置信息时，纬度和经度是必选的，不能仅设置一种。
-   OH_AVFormat_SetFloatValue(format, OH_MD_KEY_ALTITUDE, 44.4); // 从API version 24开始支持设置海拔，值类型为float，设置地理位置信息时海拔是可选的。
+   // 从API version 20开始支持moov box位于mdat box前。默认值为0，设置1代表moov box位于mdat box前。
+   OH_AVFormat_SetIntValue(format, OH_MD_KEY_ENABLE_MOOV_FRONT, 1);
+   // 从API version 24开始支持设置纬度，值类型为float，范围为[-90.0, 90.0]。当需要设置地理位置信息时，纬度和经度是必选的，不能仅设置一种。
+   OH_AVFormat_SetFloatValue(format, OH_MD_KEY_LATITUDE, KEY_LATITUDE);
+   // 从API version 24开始支持设置经度，值类型为float，范围为[-180.0, 180.0]。当需要设置地理位置信息时，纬度和经度是必选的，不能仅设置一种。
+   OH_AVFormat_SetFloatValue(format, OH_MD_KEY_LONGITUDE, KEY_LONGITUDE);
+   // 从API version 24开始支持设置海拔，值类型为float，设置地理位置信息时海拔是可选的。
+   OH_AVFormat_SetFloatValue(format, OH_MD_KEY_ALTITUDE, KEY_ALTITUDE);
 
    // 设置用户自定义key（需要com.openharmony.开头）。
-   OH_AVFormat_SetIntValue(format, "com.openharmony.testInt", 1024); // 值类型为int32_t。
-   OH_AVFormat_SetFloatValue(format, "com.openharmony.testFloat", 1.024); // 值类型为float。
+   OH_AVFormat_SetIntValue(format, "com.openharmony.testInt", HarmonyOS_TEST_INT); // 值类型为int32_t。
+   OH_AVFormat_SetFloatValue(format, "com.openharmony.testFloat", HarmonyOS_TEST_FLOAT); // 值类型为float。
    OH_AVFormat_SetStringValue(format, "com.openharmony.testString", "string test"); // 值类型为string，长度不超过256个字符。
    uint8_t testData[] = {1, 2, 3};
-   OH_AVFormat_SetBuffer(format, "com.openharmony.testBuffer", testData, sizeof(testData)); // 从API version 20开始支持值类型为uint8_t*。
+   // 从API version 20开始支持值类型为uint8_t*。
+   OH_AVFormat_SetBuffer(format, "com.openharmony.testBuffer", testData, sizeof(testData));
 
-   int ret = OH_AVMuxer_SetFormat(muxer, format); // 设置封装的format。
+   int ret = OH_AVMuxer_SetFormat(muxer_, format); // 设置封装的format。
    if (ret != AV_ERR_OK) {
-      // 设置format失败，未找到有效待写入的key数据。
+       // 设置format失败，未找到有效待写入的key数据。
+       AVCODEC_SAMPLE_LOGW("Set format failed, ret: %{public}d", ret);
    }
    OH_AVFormat_Destroy(format); // 销毁。
    ```
@@ -133,20 +140,22 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 
    ```
    int audioTrackId = -1;
-   uint8_t *buffer = ...; // 编码config data，如果没有可以不传。
-   size_t size = ...;  // 编码config data的长度，根据实际情况配置。
+   uint8_t *buffer = nullptr; // 编码config data，如果没有可以不传。
+   size_t size = 0;  // 编码config data的长度，根据实际情况配置。
    OH_AVFormat *formatAudio = OH_AVFormat_Create(); // 使用OH_AVFormat_Create创建format，这里以封装44100Hz采样率、2声道的AAC-LC音频为例。
+   CHECK_AND_RETURN_RET_LOG(formatAudio != nullptr, AVCODEC_SAMPLE_ERR_ERROR, "Create audio format failed");
    OH_AVFormat_SetStringValue(formatAudio, OH_MD_KEY_CODEC_MIME, OH_AVCODEC_MIMETYPE_AUDIO_AAC); // 必填。
-   OH_AVFormat_SetIntValue(formatAudio, OH_MD_KEY_AUD_SAMPLE_RATE, 44100); // 必填。
-   OH_AVFormat_SetIntValue(formatAudio, OH_MD_KEY_AUD_CHANNEL_COUNT, 2); // 必填。
+   OH_AVFormat_SetIntValue(formatAudio, OH_MD_KEY_AUD_SAMPLE_RATE, AUD_SAMPLE_RATE); // 必填。
+   OH_AVFormat_SetIntValue(formatAudio, OH_MD_KEY_AUD_CHANNEL_COUNT, AUD_CHANNEL_COUNT); // 必填。
    OH_AVFormat_SetIntValue(formatAudio, OH_MD_KEY_PROFILE, AAC_PROFILE_LC); // 选填。
-   OH_AVFormat_SetBuffer(formatAudio, OH_MD_KEY_CODEC_CONFIG, buffer, size); // 选填。
-
-   int ret = OH_AVMuxer_AddTrack(muxer, &audioTrackId, formatAudio);
-   if (ret != AV_ERR_OK || audioTrackId < 0) {
-       // 音频轨添加失败。
+   if (buffer != nullptr && size > 0) {
+       OH_AVFormat_SetBuffer(formatAudio, OH_MD_KEY_CODEC_CONFIG, buffer, size); // 选填。
    }
+
+   int ret = OH_AVMuxer_AddTrack(muxer_, &audioTrackId, formatAudio);
    OH_AVFormat_Destroy(formatAudio); // 销毁。
+   CHECK_AND_RETURN_RET_LOG(ret == AV_ERR_OK && audioTrackId >= 0, AVCODEC_SAMPLE_ERR_ERROR,
+       "Add audio track failed, ret: %{public}d", ret);
    ```
 
    **方法二：用OH\_AVFormat\_CreateAudioFormat创建format**
@@ -180,23 +189,27 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
 
    ```
    int videoTrackId = -1;
-   uint8_t *buffer = ...; // 编码config data，如果没有可以不传。
-   size_t size = ...;  // 编码config data的长度，根据实际情况配置。
+   uint8_t *buffer = nullptr; // 编码config data，如果没有可以不传。
+   size_t size = 0;  // 编码config data的长度，根据实际情况配置。
    OH_AVFormat *formatVideo = OH_AVFormat_Create();
+   CHECK_AND_RETURN_RET_LOG(formatVideo != nullptr, AVCODEC_SAMPLE_ERR_ERROR, "Create video format failed");
    OH_AVFormat_SetStringValue(formatVideo, OH_MD_KEY_CODEC_MIME, OH_AVCODEC_MIMETYPE_VIDEO_AVC); // 必填。
-   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_WIDTH, 1280); // 必填。
-   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_HEIGHT, 720); // 必填。
-   OH_AVFormat_SetBuffer(formatVideo, OH_MD_KEY_CODEC_CONFIG, buffer, size); // 选填。
+   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_WIDTH, KEY_WIDTH); // 必填。
+   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_HEIGHT, KEY_HEIGHT); // 必填。
+   if (buffer != nullptr && size > 0) {
+       OH_AVFormat_SetBuffer(formatVideo, OH_MD_KEY_CODEC_CONFIG, buffer, size); // 选填。
+   }
    OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_COLOR_PRIMARIES, OH_ColorPrimary::COLOR_PRIMARY_BT709); // 色彩信息，选填。
-   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_TRANSFER_CHARACTERISTICS, OH_TransferCharacteristic::TRANSFER_CHARACTERISTIC_BT709); // 色彩信息，选填。
-   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_MATRIX_COEFFICIENTS, OH_MatrixCoefficient::MATRIX_COEFFICIENT_BT709); // 色彩信息，选填。
+   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_TRANSFER_CHARACTERISTICS,
+       OH_TransferCharacteristic::TRANSFER_CHARACTERISTIC_BT709); // 色彩信息，选填。
+   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_MATRIX_COEFFICIENTS,
+       OH_MatrixCoefficient::MATRIX_COEFFICIENT_BT709); // 色彩信息，选填。
    OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_RANGE_FLAG, 1); // 色彩信息，选填。值为0代表limited range，值为1代表full range。
 
-   int ret = OH_AVMuxer_AddTrack(muxer, &videoTrackId, formatVideo);
-   if (ret != AV_ERR_OK || videoTrackId < 0) {
-       // 视频轨添加失败。
-   }
+   int ret = OH_AVMuxer_AddTrack(muxer_, &videoTrackId, formatVideo);
    OH_AVFormat_Destroy(formatVideo); // 销毁。
+   CHECK_AND_RETURN_RET_LOG(ret == AV_ERR_OK && videoTrackId >= 0, AVCODEC_SAMPLE_ERR_ERROR,
+       "Add video track failed, ret: %{public}d", ret);
    ```
 
    **方法二：用OH\_AVFormat\_CreateVideoFormat创建format**
@@ -258,19 +271,23 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
    std::vector<int32_t> audioTrackIDsVector = {0}; // 根据实际情况设置被辅助音频轨的编号，可填写多个值。
    int32_t *audioAuxlTrackIDs = audioTrackIDsVector.data();
    OH_AVFormat *audioAuxlFormat = OH_AVFormat_Create();
+   CHECK_AND_RETURN_RET_LOG(audioAuxlFormat != nullptr, AVCODEC_SAMPLE_ERR_ERROR, "Create audio format failed");
    OH_AVFormat_SetStringValue(audioAuxlFormat, OH_MD_KEY_CODEC_MIME, OH_AVCODEC_MIMETYPE_AUDIO_AAC); // 必填。
-   OH_AVFormat_SetIntValue(audioAuxlFormat, OH_MD_KEY_AUD_SAMPLE_RATE, 44100); // 必填。
-   OH_AVFormat_SetIntValue(audioAuxlFormat, OH_MD_KEY_AUD_CHANNEL_COUNT, 2); // 必填。
+   OH_AVFormat_SetIntValue(audioAuxlFormat, OH_MD_KEY_AUD_SAMPLE_RATE, AUD_SAMPLE_RATE); // 必填。
+   OH_AVFormat_SetIntValue(audioAuxlFormat, OH_MD_KEY_AUD_CHANNEL_COUNT, AUD_CHANNEL_COUNT); // 必填。
    OH_AVFormat_SetIntValue(audioAuxlFormat, OH_MD_KEY_PROFILE, AAC_PROFILE_LC); // 选填。
-   OH_AVFormat_SetIntValue(audioAuxlFormat, OH_MD_KEY_TRACK_TYPE, static_cast<int32_t>(OH_MediaType::MEDIA_TYPE_AUXILIARY)); // 必填。
+   OH_AVFormat_SetIntValue(audioAuxlFormat, OH_MD_KEY_TRACK_TYPE,
+       static_cast<int32_t>(OH_MediaType::MEDIA_TYPE_AUXILIARY)); // 必填。
    OH_AVFormat_SetStringValue(audioAuxlFormat, OH_MD_KEY_TRACK_REFERENCE_TYPE, "auxl"); // 必填。
-   OH_AVFormat_SetStringValue(audioAuxlFormat, OH_MD_KEY_TRACK_DESCRIPTION, "com.openharmony.audiomode.auxiliary"); // 必填。
-   OH_AVFormat_SetIntBuffer(audioAuxlFormat, OH_MD_KEY_REFERENCE_TRACK_IDS, audioAuxlTrackIDs, audioTrackIDsVector.size()); // 必填。
+   OH_AVFormat_SetStringValue(audioAuxlFormat, OH_MD_KEY_TRACK_DESCRIPTION,
+       "com.openharmony.audiomode.auxiliary"); // 必填。
+   OH_AVFormat_SetIntBuffer(audioAuxlFormat, OH_MD_KEY_REFERENCE_TRACK_IDS, audioAuxlTrackIDs,
+       audioTrackIDsVector.size()); // 必填。
 
-   int ret = OH_AVMuxer_AddTrack(muxer, &audioAuxlTrackId, audioAuxlFormat);
-   if (ret != AV_ERR_OK || audioAuxlTrackId < 0) {
-       // 音频辅助轨添加失败。
-   }
+   int ret = OH_AVMuxer_AddTrack(muxer_, &audioAuxlTrackId, audioAuxlFormat);
+   OH_AVFormat_Destroy(audioAuxlFormat);
+   CHECK_AND_RETURN_RET_LOG(ret == AV_ERR_OK && audioAuxlTrackId >= 0, AVCODEC_SAMPLE_ERR_ERROR,
+       "Add audio auxiliary track failed, ret: %{public}d", ret);
    ```
 
    **添加视频辅助轨**
@@ -280,18 +297,21 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
    std::vector<int32_t> videoTrackIDsVector = {0}; // 根据实际情况设置被辅助视频轨的编号，可填写多个值。
    int32_t *videoAuxlTrackIDs = videoTrackIDsVector.data();
    OH_AVFormat *videoAuxlFormat = OH_AVFormat_Create();
+   CHECK_AND_RETURN_RET_LOG(videoAuxlFormat != nullptr, AVCODEC_SAMPLE_ERR_ERROR, "Create video format failed");
    OH_AVFormat_SetStringValue(videoAuxlFormat, OH_MD_KEY_CODEC_MIME, OH_AVCODEC_MIMETYPE_VIDEO_AVC); // 必填。
-   OH_AVFormat_SetIntValue(videoAuxlFormat, OH_MD_KEY_WIDTH, 1280); // 必填。
-   OH_AVFormat_SetIntValue(videoAuxlFormat, OH_MD_KEY_HEIGHT, 720); // 必填。
-   OH_AVFormat_SetIntValue(videoAuxlFormat, OH_MD_KEY_TRACK_TYPE, static_cast<int32_t>(OH_MediaType::MEDIA_TYPE_AUXILIARY)); // 必填。
+   OH_AVFormat_SetIntValue(videoAuxlFormat, OH_MD_KEY_WIDTH, KEY_WIDTH); // 必填。
+   OH_AVFormat_SetIntValue(videoAuxlFormat, OH_MD_KEY_HEIGHT, KEY_HEIGHT); // 必填。
+   OH_AVFormat_SetIntValue(videoAuxlFormat, OH_MD_KEY_TRACK_TYPE,
+       static_cast<int32_t>(OH_MediaType::MEDIA_TYPE_AUXILIARY)); // 必填。
    OH_AVFormat_SetStringValue(videoAuxlFormat, OH_MD_KEY_TRACK_REFERENCE_TYPE, "vdep"); // 必填。
    OH_AVFormat_SetStringValue(videoAuxlFormat, OH_MD_KEY_TRACK_DESCRIPTION, "com.openharmony.moviemode.depth"); // 必填。
-   OH_AVFormat_SetIntBuffer(videoAuxlFormat, OH_MD_KEY_REFERENCE_TRACK_IDS, videoAuxlTrackIDs, videoTrackIDsVector.size()); // 必填。
+   OH_AVFormat_SetIntBuffer(videoAuxlFormat, OH_MD_KEY_REFERENCE_TRACK_IDS, videoAuxlTrackIDs,
+       videoTrackIDsVector.size()); // 必填。
 
-   int ret = OH_AVMuxer_AddTrack(muxer, &videoAuxlTrackId, videoAuxlFormat);
-   if (ret != AV_ERR_OK || videoAuxlTrackId < 0) {
-       // 视频辅助轨添加失败。
-   }
+   int ret = OH_AVMuxer_AddTrack(muxer_, &videoAuxlTrackId, videoAuxlFormat);
+   OH_AVFormat_Destroy(videoAuxlFormat);
+   CHECK_AND_RETURN_RET_LOG(ret == AV_ERR_OK && videoAuxlTrackId >= 0, AVCODEC_SAMPLE_ERR_ERROR,
+       "Add video auxiliary track failed, ret: %{public}d", ret);
    ```
 8. 添加封面轨。
 
@@ -300,15 +320,15 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
    ```
    int coverTrackId = -1;
    OH_AVFormat *formatCover = OH_AVFormat_Create();
+   CHECK_AND_RETURN_RET_LOG(formatCover != nullptr, AVCODEC_SAMPLE_ERR_ERROR, "Create cover format failed");
    OH_AVFormat_SetStringValue(formatCover, OH_MD_KEY_CODEC_MIME, OH_AVCODEC_MIMETYPE_IMAGE_JPG);
-   OH_AVFormat_SetIntValue(formatCover, OH_MD_KEY_WIDTH, 1280);
-   OH_AVFormat_SetIntValue(formatCover, OH_MD_KEY_HEIGHT, 720);
+   OH_AVFormat_SetIntValue(formatCover, OH_MD_KEY_WIDTH, KEY_WIDTH);
+   OH_AVFormat_SetIntValue(formatCover, OH_MD_KEY_HEIGHT, KEY_HEIGHT);
 
-   int ret = OH_AVMuxer_AddTrack(muxer, &coverTrackId, formatCover);
-   if (ret != AV_ERR_OK || coverTrackId < 0) {
-       // 添加封面失败。
-   }
+   int ret = OH_AVMuxer_AddTrack(muxer_, &coverTrackId, formatCover);
    OH_AVFormat_Destroy(formatCover); // 销毁。
+   CHECK_AND_RETURN_RET_LOG(ret == AV_ERR_OK && coverTrackId >= 0, AVCODEC_SAMPLE_ERR_ERROR,
+       "Add cover track failed, ret: %{public}d", ret);
    ```
 
    **方法二：用OH\_AVFormat\_CreateVideoFormat创建format**
@@ -317,11 +337,10 @@ target_link_libraries(sample PUBLIC libnative_media_core.so)
    int coverTrackId = -1;
    OH_AVFormat *formatCover = OH_AVFormat_CreateVideoFormat(OH_AVCODEC_MIMETYPE_IMAGE_JPG, 1280, 720);
 
-   int ret = OH_AVMuxer_AddTrack(muxer, &coverTrackId, formatCover);
-   if (ret != AV_ERR_OK || coverTrackId < 0) {
-       // 添加封面失败。
-   }
+   int ret = OH_AVMuxer_AddTrack(muxer_, &coverTrackId, formatCover);
    OH_AVFormat_Destroy(formatCover); // 销毁。
+   CHECK_AND_RETURN_RET_LOG(ret == AV_ERR_OK && coverTrackId >= 0, AVCODEC_SAMPLE_ERR_ERROR,
+       "Add cover track failed, ret: %{public}d", ret);
    ```
 9. 调用OH\_AVMuxer\_Start()开始封装。
 
@@ -471,15 +490,18 @@ flv格式封装需要配置的key请参考AVCodec支持的格式中的[媒体数
    OH_AVFormat *format = OH_AVFormat_Create(); // 使用OH_AVFormat_Create创建format。
 
    // 设置已定义的key。
-   OH_AVFormat_SetStringValue(format, OH_MD_KEY_CREATION_TIME, "2024-12-28T00:00:00.000000Z"); // 从API version 14开始支持设置创建时间（使用ISO 8601标准的时间格式且为UTC时间）。
-   OH_AVFormat_SetStringValue(format, OH_MD_KEY_COMMENT, "comment test"); // 从API version 20开始支持设置备注。值类型为string。
+   // 从API version 14开始支持设置创建时间（使用ISO 8601标准的时间格式且为UTC时间）。
+   OH_AVFormat_SetStringValue(format, OH_MD_KEY_CREATION_TIME, "2024-12-28T00:00:00.000000Z");
+   // 从API version 20开始支持设置备注。值类型为string。
+   OH_AVFormat_SetStringValue(format, OH_MD_KEY_COMMENT, "comment test");
 
    // 设置用户自定义key（需要com.openharmony.开头）。
    OH_AVFormat_SetStringValue(format, "com.openharmony.testString", "string test"); // 值类型为string，长度不超过256个字符。
 
-   int ret = OH_AVMuxer_SetFormat(muxer, format); // 设置封装的format。
+   int ret = OH_AVMuxer_SetFormat(muxer_, format); // 设置封装的format。
    if (ret != AV_ERR_OK) {
-      // 设置format失败，未找到有效待写入的key数据。
+       // 设置format失败，未找到有效待写入的key数据。
+       AVCODEC_SAMPLE_LOGW("Set format failed, ret: %{public}d", ret);
    }
    OH_AVFormat_Destroy(format); // 销毁。
    ```
@@ -497,11 +519,10 @@ flv格式封装需要配置的key请参考AVCodec支持的格式中的[媒体数
    OH_AVFormat *formatAudio = OH_AVFormat_CreateAudioFormat(OH_AVCODEC_MIMETYPE_AUDIO_AAC, 44100, 2);
    OH_AVFormat_SetIntValue(formatAudio, OH_MD_KEY_PROFILE, AAC_PROFILE_LC); // 选填。
 
-   int ret = OH_AVMuxer_AddTrack(muxer, &audioTrackId, formatAudio);
+   int ret = OH_AVMuxer_AddTrack(muxer_, &audioTrackId, formatAudio);
    OH_AVFormat_Destroy(formatAudio);
-   if (ret != AV_ERR_OK || audioTrackId < 0) {
-       // 音频轨添加失败。
-   }
+   CHECK_AND_RETURN_RET_LOG(ret == AV_ERR_OK && audioTrackId >= 0, AVCODEC_SAMPLE_ERR_ERROR,
+       "Add audio track failed, ret: %{public}d", ret);
    ```
 
    示例中添加音频轨的实现与[mp4格式封装开发步骤](audio-video-muxer.md#mp4格式封装开发步骤)中步骤5的方法二一致。
@@ -533,8 +554,10 @@ if (ret != AV_ERR_OK || audioTrackId < 0) {
 
    ```
    OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_COLOR_PRIMARIES, OH_ColorPrimary::COLOR_PRIMARY_BT709); // 选填。
-   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_TRANSFER_CHARACTERISTICS, OH_TransferCharacteristic::TRANSFER_CHARACTERISTIC_BT709); // 选填。
-   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_MATRIX_COEFFICIENTS, OH_MatrixCoefficient::MATRIX_COEFFICIENT_BT709); // 选填。
+   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_TRANSFER_CHARACTERISTICS,
+       OH_TransferCharacteristic::TRANSFER_CHARACTERISTIC_BT709); // 选填。
+   OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_MATRIX_COEFFICIENTS,
+       OH_MatrixCoefficient::MATRIX_COEFFICIENT_BT709); // 选填。
    OH_AVFormat_SetIntValue(formatVideo, OH_MD_KEY_RANGE_FLAG, 1); // 选填。值为0代表limited range，值为1代表full range。
    ```
 2. 调用OH\_AVMuxer\_Start()开始封装。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-clea
 title: ohpm clean
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm clean
 category: harmonyos-guides
-scraped_at: 2026-10-11T07:23:12+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:538e94b4181fc427257f1cb162c99a8f464875f53b95845c99a9501163934f28
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:800a5e4b4f4703a5b57350556d583355386e9486321bb855baae29d2dab8d74f
 ---
 
 清理工程下所有模块的ohpm安装产物。
@@ -25,7 +25,7 @@ ohpm clean|cls
 ### keep-lockfile
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 * 别名：kl
 
 可以在 clean 命令后面配置--kl或者--keep-lockfile参数，执行清理时会保留oh-package-lock.json5文件和oh-package-targetName-lock.json5文件（指定选项--target\_path安装时生成）。
@@ -33,14 +33,14 @@ ohpm clean|cls
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在 clean 命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 

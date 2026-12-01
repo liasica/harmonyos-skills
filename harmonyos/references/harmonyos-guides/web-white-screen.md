@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-white-scr
 title: 定位与解决Web白屏问题
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web调试维测 > 定位与解决Web白屏问题
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:19+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ae6e4b4385327b585b4ed570119261608a5afdff08c527a715da1958b71f8740
+scraped_at: 2026-12-01T17:19:29+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:022f9bfd8ebd78d8854b4a357f3d57887d97d9f013a63fb7196e8c10e73b17ef
 ---
 
 Web页面出现白屏的原因众多，本文列举了若干常见白屏问题的排查步骤，供开发者快速定位。
@@ -103,7 +103,7 @@ Web页面出现白屏的原因众多，本文列举了若干常见白屏问题�
 
    （3）网络里面是否有资源加载时间特别长等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/j7vK8xicTdOvyXaG6ZQHQA/zh-cn_image_0000002821837099.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=776B780A56A16AB721D73C34AFE802D46C161CCA69503C891C5C09DFB9B8A33C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/YNRqQTYFRbuSNCa8M1FRWg/zh-cn_image_0000002798151824.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=00DCA1A09FF4FFB20343726C1EF049DD3B729516089324C63E118ABBCFA39CFF)
 2. 检查控制台，确认是否存在因MixedContent策略或CORS策略导致的异常，或JS错误等。可参考[解决Web组件本地资源跨域问题](web-cross-origin.md)。为了提高安全性，ArkWeb内核禁止file协议和resource协议访问跨域请求。因此，在使用Web组件加载本地离线资源的时候，Web组件会拦截file协议和resource协议的跨域访问。Web组件无法访问本地跨域资源时，DevTools控制台会显示报错信息：
 
    ```txt
@@ -333,8 +333,8 @@ Web组件提供了两种渲染模式，能够根据不同的容器大小进行�
 
 Web组件提供了自适应页面布局的能力，详情见 [Web组件大小自适应页面内容布局](web-fit-content.md)，使用时也需要注意以下约束条件：
 
-* 配置同步渲染模式：webSetting({renderingMode: WebRenderingMode.SYNCHRONOUS})。
-* 关闭滚动效果：webSetting({overScrollMode: OverScrollMode.NEVER})。
+* 配置同步渲染模式：Web({renderMode: RenderMode.SYNC\_RENDER})。
+* 关闭滚动效果：.overScrollMode(OverScrollMode.NEVER)。
 * 此模式下不支持动态调整组件高度，确保页面高度固定。
 * 避免在FIT\_CONTENT模式下启用键盘避让属性RESIZE\_CONTENT，以免导致布局失效。
 * css样式height: <number> vh和Web组件大小自适应页面布局存在计算冲突，请检查height: <number> vh是否是由body节点以内的第一个高度css样式。如以下结构，id为2的dom节点高度将为0，导致白屏。
@@ -355,7 +355,7 @@ Web组件提供了自适应页面布局的能力，详情见 [Web组件大小自
     ```html
     <body>
       <div id = "1">
-        <div id = "2"><div style = "height: 20px"><div/></div>
+        <div id = "2"><div style = "height: 20px"></div></div>
         <div id = "3" style = "height: 20px">子dom</div>
       </div>
     </body>
@@ -414,7 +414,7 @@ Web组件提供了自适应页面布局的能力，详情见 [Web组件大小自
 
 下面说明一下Web组件网络加载过程中的关键日志，正常情况下一个Web组件的加载过程应该包含这些关键节点：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/-eRyFiFJTVabVhAQYVconw/zh-cn_image_0000002821757101.png?HW-CC-KV=V1&HW-CC-Date=20261121T010955Z&HW-CC-Expire=31536000000&HW-CC-Sign=05D7669A18765109A0BF066F8FAFFE58A0BB156523826D47ADE9ECEC30FAD658)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/yvjHJ8WfSVa7FWw0uSeHrg/zh-cn_image_0000002797991892.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5AA3A5FAA0726009426B1736EC854B4530FD806711517EABED424CDF2388E09)
 
 | 日志关键字 | 说明 |
 | --- | --- |
@@ -435,11 +435,11 @@ Web组件提供了自适应页面布局的能力，详情见 [Web组件大小自
 
 **问题现象：**
 
-用WebView加载H5在Phone上表现正常，但是在Tablet/PC/2in1上白屏。
+用WebView加载H5在Phone上表现正常，但是在Tablet/2in1上白屏。
 
 **可能原因：**
 
-Tablet/PC/2in1的WebView默认采用多进程加载，iframe默认使用子进程加载。主进程加载完成后，若子进程尚未加载完成，会导致白屏现象。
+Tablet/2in1的WebView默认采用多进程加载，iframe默认使用子进程加载。主进程加载完成后，若子进程尚未加载完成，会导致白屏现象。
 
 **解决措施：**
 

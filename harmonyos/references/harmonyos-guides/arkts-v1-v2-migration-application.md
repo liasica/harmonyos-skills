@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 应用内状态变量迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > 应用内状态变量迁移
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:01+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:100ae903407b66461291ca146785f46e2a52c642fe7ea32d03da2d5217cc319e
+scraped_at: 2026-12-01T17:19:13+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:953ee51ed85ced6c2d8144d1f3c7fecad4b5ef1119b707d991c9096670476709
 ---
 
 本文档主要介绍应用内状态变量迁移，包含以下场景。
@@ -113,7 +113,7 @@ struct Page2 {
 }
 ```
 
-使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/route\_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:route\_map"。
+使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/router\_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:router\_map"。
 
 ```json
 {
@@ -210,7 +210,7 @@ struct Page2 {
 }
 ```
 
-使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/route\_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:route\_map"。
+使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/router\_map.json，并替换pageSourceFile为Page2页面的路径，并且在module.json5中添加："routerMap": "$profile:router\_map"。
 
 ```json
 {

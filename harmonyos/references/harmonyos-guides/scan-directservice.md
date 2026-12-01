@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-directse
 title: 接入“扫码直达”服务
 breadcrumb: 指南 > 媒体 > Scan Kit（统一扫码服务） > 接入“扫码直达”服务
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:07+08:00
+scraped_at: 2026-12-01T17:20:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b44026d8e938396b2b6158125576abdf82a0b6a6a528e55e7a297c4d531613cc
+content_hash: sha256:4a0a10e35be46010cd1074e8ecfbfae0524ef12b5437cb025762be79c2761d96
 ---
 
 **说明** 
@@ -24,7 +24,7 @@ content_hash: sha256:b44026d8e938396b2b6158125576abdf82a0b6a6a528e55e7a297c4d531
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/FwxfeqeFQ76pJIpPMdvYEQ/zh-cn_image_0000002821837597.png?HW-CC-KV=V1&HW-CC-Date=20261121T011041Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A34F2214D73E31DB7CFD090C97B966934331153D1E48F08B282D52AD8E33830)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/fCtV1QeUR-q8nBvycaD6LA/zh-cn_image_0000002798152326.png?HW-CC-KV=V1&HW-CC-Date=20261201T092018Z&HW-CC-Expire=31536000000&HW-CC-Sign=171AE2BB7DA5EA2DE02E44D9A34651786462D2B893B9F60D8D9BEADFBF566684)
 
 1. 开发者参考App Linking指导完成域名注册。
 2. 用户通过HarmonyOS扫码入口发起扫码请求。
@@ -125,7 +125,7 @@ content_hash: sha256:b44026d8e938396b2b6158125576abdf82a0b6a6a528e55e7a297c4d531
 
 集成效果，以美团单车场景为例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/kvnPxVKiQm64wxEwqauRgg/zh-cn_image_0000002821757599.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011041Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E99993F26959E15D587DD15E80CD3AF24A95B5C7D345AFAB032611554CFB390)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/HuLTLWjRRTWR4WmzZ_9JfA/zh-cn_image_0000002797992398.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092018Z&HW-CC-Expire=31536000000&HW-CC-Sign=A439D42FFB408C8F461933BAB1B77E3F4F060A3DF140D276EB8DF0DF12BD83B2)
 
 ## 开发后验证
 

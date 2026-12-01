@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: QRCode
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > QRCode
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:12+08:00
+scraped_at: 2026-12-01T17:22:46+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:c69770fa19c393b7dd799ac78fd03c9f608b47061a07c6e73067161ca507ce48
+content_hash: sha256:4179583f8c068e42cf1f03f89a99ddc9538fb22ea10b54794a7ff18374d74bc1
 ---
 
 QRCode组件用于显示单个二维码，支持自定义二维码颜色、背景颜色及内容不透明度，适用于需要展示二维码以供扫描获取字符串信息的场景。
@@ -134,7 +134,7 @@ struct QRCodeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/l-S5wJ8sQ5qHVZzsz9mavw/zh-cn_image_0000002793039168.png?HW-CC-KV=V1&HW-CC-Date=20261121T011411Z&HW-CC-Expire=31536000000&HW-CC-Sign=0423165CEBF9491A067C52D85B13F0893B633970B9390F10987116CC3DE3B6B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/JM8SJtfsQv-G_QyPsCMU2g/zh-cn_image_0000002826633761.png?HW-CC-KV=V1&HW-CC-Date=20261201T092245Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A97BF2E35D3DFF7A59E1CC7366A2914ACE0DB36D914A1CE966B2DEF7E8003E6)
 
 ### 示例2（设置背景颜色为透明）
 
@@ -160,4 +160,4 @@ struct QRCodeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/fZHOiDDuQBmaxILE9yQqQQ/zh-cn_image_0000002792879198.png?HW-CC-KV=V1&HW-CC-Date=20261121T011411Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF98E9D45707433FF5AA5B938AE94BD4A5BF8FD10D062DC195C920AE0081FAE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/9cSJgvSvSxuzXpDQGGDgYQ/zh-cn_image_0000002826513823.png?HW-CC-KV=V1&HW-CC-Date=20261201T092245Z&HW-CC-Expire=31536000000&HW-CC-Sign=E315E2F49046296369A36D698668EECBB183C083A5F3E93C1B1C914DD44973E1)

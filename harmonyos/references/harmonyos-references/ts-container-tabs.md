@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Tabs
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 导航与切换 > Tabs
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:08+08:00
+scraped_at: 2026-12-01T17:22:39+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:556e1a85b5439ac2b0b76b1c7c2ce1e283e3ae152fbf576c8f968b5809d4aee7
+content_hash: sha256:4638489639648e82d78fa085c3bfe0b7d4277157539e0dd41d67b66292fba3e4
 ---
 
 通过页签进行内容视图切换的容器组件，每个页签对应一个内容视图。
@@ -1967,7 +1967,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8GCJXe8dRM6CEC2aULzjHg/zh-cn_image_0000002793038886.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=3053AA87C02BBF0AD4DCCA536979033FB875402B7AF2191F0ABE3DC93C4E2C96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/eYofau6iQVuX7tFzVDIkEg/zh-cn_image_0000002826633489.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=A420415A4FAADAFD6D35C3F18B24CB9F1C8EA47DBBEC036F59BA7FB5A2A603A6)
 
 ### 示例2（设置Scrollable模式下的TabBar的布局样式）
 
@@ -2085,7 +2085,7 @@ struct TabsExample6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/L4v2xva5Ske2iWbU246Rqw/zh-cn_image_0000002792878916.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=048F72A757FECC9B28ECEAFA600FD982CD7216C4729D6B280A84A933C19D46F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/HiJMnRKISuevy--4x-Krgw/zh-cn_image_0000002826513549.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=10AB8A1389FD0AD4E903CB1634E6C274B214E027C14901CDC0BB8DDC6E8AA155)
 
 ### 示例3（自定义页签切换联动）
 
@@ -2162,7 +2162,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/W0ZX5E5LR4aTTyDDm8toAw/zh-cn_image_0000002821838821.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=403F99083A4237D9EC6C66DE932D90EE25322943C12A7EFB48F754B558DBBDB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/aQKQa4QjRbi9rixiYNGFmg/zh-cn_image_0000002798153554.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ECCAB1FF093DDD006B5D0DF4F6875C577180045063A212DA26A73F4CB0F3B26)
 
 ### 示例4（分割线基本属性）
 
@@ -2272,7 +2272,7 @@ struct TabsDivider1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7GjrI9-NQ-WUYTi-SE81nQ/zh-cn_image_0000002821758819.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F058573B6EEB0A033190278EEF1C89474AC8BFC6726DD7864ABF0370B49B9C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/lcfVyhN6ThqDrASEWUQjGQ/zh-cn_image_0000002797993620.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=449ECCE206280BF8965373F5F144E32FA7C7EA9F9E0E14C12F9EF5FF7B6C542B)
 
 ### 示例5（设置TabBar渐隐）
 
@@ -2385,7 +2385,7 @@ struct TabsOpaque {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/mr5O4S0QQF6YncnLpPmUYQ/zh-cn_image_0000002793038888.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B7BE4EF4E6BDDFCA6E18AAE3A1004E4D6146E6AEEACE7976DE6CBE7723CBC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/nbyPcHntTxukQGlsuB0lXw/zh-cn_image_0000002826633491.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=C41B63405995AF8CB15B1BF31B63A70F54D370D6045E4D82B15BE937DD4F2AF1)
 
 ### 示例6（设置TabBar叠加在TabContent内容上）
 
@@ -2437,7 +2437,7 @@ struct barHeightTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/czc2OEKsT8uvpYc0eatFUg/zh-cn_image_0000002792878918.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E79D75370E55BE0671FF68485CDC95393C68A63322AA0BAE40EE632311BCED9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/P80PxvRKTM2eQ1nowjbRaw/zh-cn_image_0000002826513551.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC2526EF32E5C97DDDF979263F53846BBDF676989DE98E1A491D1AE86F4231E2)
 
 ### 示例7（设置TabBar栅格化可见区域）
 
@@ -2541,7 +2541,7 @@ struct TabsExample5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/YOIVLL09T7iEkOyYQB-xXQ/zh-cn_image_0000002821838823.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=78DEF7532CAF4571EF61ABF1EB4EC0A0ECC2CEB5C93F01C0F302688058ABAFA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ue0YsQwOTpmKNVbAP3hQBA/zh-cn_image_0000002798153556.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4866918AED57DD7A60ED17AD60B1A7186C0AA6AAE3B8B0FEDEC69923025F1F)
 
 ### 示例8（自定义Tabs页面切换动画）
 
@@ -2631,7 +2631,7 @@ struct TabsCustomAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/xEt-s_QaSRm6Kd8mbpHM2A/zh-cn_image_0000002821758821.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D38C971081DEB77B88D1C0A43D2E1F1999366F143086BBC4D5F84DE48FAFCFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/NPnf-MqKS9Wl3hsxXKeBrg/zh-cn_image_0000002797993622.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D413FB9274F6115DB4C30D596AC57DD44707ECF92C0B64D6839309696B48817)
 
 ### 示例9（页面切换拦截）
 
@@ -2723,7 +2723,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/agpPFOA3RDOqcn6lbD3TlQ/zh-cn_image_0000002793038890.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D669E567CA0E68D987AB431E4D6465C26E9C490CCC666E877805ACAAEC24A32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/TJJ--iYNScuQ243_mFbhJA/zh-cn_image_0000002826633493.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=162091FEB7CCB68C47BAE9618426ED80490BAAB63C4AC6DC63DD598D5DBC2C4A)
 
 ### 示例10（自定义TabBar切换动画）
 
@@ -2894,7 +2894,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/xup2cA2bQpOTr2JF9o1soA/zh-cn_image_0000002792878920.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4A39C563566CC31E3AB54E4EDE4C3CD8EECCF475D28F1C4E6EE0D1CCD81B8CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/6SPmeFMYSxG9FfHRwK4TfA/zh-cn_image_0000002826513553.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=221F1D87454797E3B93EEC8B739CA38A80BF45F79C794A6EBCF1E1254B1DF5EE)
 
 ### 示例11（预加载子节点）
 
@@ -3023,7 +3023,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/qQIu_oedQ3CX9KkxmukQsQ/zh-cn_image_0000002821838825.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF9EC5CD130C87AB9727E0C0AB5D01340CA4341339AE173826C3FC5D9405558)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/aeYHpYUTS6a6vyrzHLcFBg/zh-cn_image_0000002798153558.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE6F2C219C36DB3BF60C85FBB127F3E50F7897A6EC98CF47AC40BD1EAC187C7B)
 
 ### 示例13（页面懒加载和释放）
 
@@ -3131,7 +3131,7 @@ struct TabsSwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/pJiFrob_Q8aqOpXwaJRx3Q/zh-cn_image_0000002821758823.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FFC32B51167343620C21AACE92F410145584380C205AD8704B18F006A89FFE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/fyvL6rAwTduhrVhr0KmTrQ/zh-cn_image_0000002797993624.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D8B17E42509DA5904D4192C2EE1D96F7B008F03EADFC151E5B37A9F0AA8304)
 
 ### 示例14（设置翻页动效）
 
@@ -3205,7 +3205,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Kcdis4yiSd6kaG8jBh5t_A/zh-cn_image_0000002793038892.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=4977069181C6E0F836B2CCFCB6EA1415F18178E9B7A3A12167683A7B6523A719)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/PfvbRrMBQQmys0B9TGe4JQ/zh-cn_image_0000002826633495.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=537D7CF6232C9EAA00CDFFC66BF4803DA84D5527BF3B28C3DCF84743489A4EC1)
 
 ### 示例15（页签超出TabBar区域显示）
 
@@ -3297,7 +3297,7 @@ struct TabsBarModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/0jagX5FCSHGPP1PT1pisMA/zh-cn_image_0000002792878922.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=8109A2E2BA7D601CFF4C5178E720AD37F35D06B9AB767765052466BF8AF086C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/_GFC7pZ1QMq3xN4r7oMEgQ/zh-cn_image_0000002826513555.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9B0CE45A37C5D71E73D28932E571C1B2E4F1D6B75B6DC6B0D8226F9E9BE1EE5)
 
 ### 示例16（页签对齐布局）
 
@@ -3402,7 +3402,7 @@ struct TabsBarModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/M87qEwMhQJi6IQdAEdCzTA/zh-cn_image_0000002821838827.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED90BC7A7D7C2E79515241D81FA90A92BCBD18154F411912FEF0A06F481FACB2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/potHCFoeS5-re062tCDkyQ/zh-cn_image_0000002798153560.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=2573F544D74B0A7B19962900A5178400DCC8B1DC732D0C569429F4235196D2D6)
 
 ### 示例17（Tabs与TabBar同步切换）
 
@@ -3480,7 +3480,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/lvx38zw9TEGlDczF2Rw8Xg/zh-cn_image_0000002821758825.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=19AA81F0BFC5E1FF28F7EE9946DB24E2D67AFC2DE4817D4EAD462DCBDA6A4B37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/JNedmV-9TRuuVwwlkx4QMw/zh-cn_image_0000002797993626.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=0005DB3B863B57223B599FC0E82458E9E334EBA6EA60214B12A61BDF16DDB9B3)
 
 ### 示例18（释放Tabs子组件）
 
@@ -3608,7 +3608,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/tShVwIw3Q4OW_JlpiTWxfw/zh-cn_image_0000002793038894.png?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=79227B0691EE9AD12A7F32AE7B5F61B7E5EA10025DB67033305F436A2907F525)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Fr60vnJxSBqaM63uT1GHVQ/zh-cn_image_0000002826633497.png?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=27FFC7AAA4369D8B6E0803F4A26645ABD2D5413F8FBA934115085E8866C46157)
 
 ### 示例20（设置边缘滑动效果）
 
@@ -3665,7 +3665,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/pCNgLh5bQ8OAQa-UjZN5rQ/zh-cn_image_0000002792878924.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=59B57691347D4F5317BC004138FEF406CEA68A04C4F633ABF1C1AF73AFB2714D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/sR_v8X13STiZxaRI2uxFXg/zh-cn_image_0000002826513557.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFE1763917E953D86AF032BD8AE01A99D0D43023E306B0CA556B8409D40D5C2E)
 
 ### 示例21（Tabs设置翻页动画曲线）
 
@@ -3757,7 +3757,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/5GcXk-oJRsOm22Sv3oXIXQ/zh-cn_image_0000002821838829.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=5507DF434E87AA0DCC9A076DF275236B4814A6C6A305756184A314BC3395EF07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/FwhPC3RmTLOIWGHWAKUNSA/zh-cn_image_0000002798153562.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=12DC28CA3B22CB883D86F871AF6CB7B22129662BB8C94B1AF57EFC33C8129F8F)
 
 ### 示例22（监听Tabs页面滑动事件）
 
@@ -3858,7 +3858,7 @@ struct TabsDidScrollExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/XI6LZrM6SxWAeqr5f4vf9w/zh-cn_image_0000002821758831.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=757C18334F715929F644BB7A38A9F210DA2416DD189C18558CACAB2BA1B71EBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ANcUJYroSgOeLMlolO4Pkg/zh-cn_image_0000002797993628.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E732B7E1F1E984D0B21B5E2F0A568655BD956ABD6EDC32DA1F00ED547430724)
 
 ### 示例23（Tabs嵌套滚动）
 
@@ -3925,7 +3925,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-s8QeRdPRm6AsIqZVAfXhw/zh-cn_image_0000002793038896.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=555B75A18B00BCF43B273C996530A84EDB1DFBEA7D376454F8A4205473719603)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/K906VdNfSdGMNtH75Fguuw/zh-cn_image_0000002826633499.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=64688E9BD4B34F037C98B19F1E2E3C3DD293BBD3CA7268477AA72FE7EF48FD87)
 
 ### 示例24（TabBar悬浮样式）
 
@@ -3981,7 +3981,7 @@ struct TabsFloatingStyleExample {
 
 该示例配图为高算力设备强档效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/DlnbTGGwQH6jD0fHZ3D3RA/zh-cn_image_0000002792878926.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9009A53F1EAD3F019F3F8175B27B2D9BC97EAF64E4E4BCD46C1966295A281A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/C4S7tgz0RVOwv-od2VYjRg/zh-cn_image_0000002826513559.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCA3EFE3CD788F277270DF9B7E8D7AFF8253537AE1CB1312926EA8AD27A6E4A6)
 
 ### 示例25（设置侧边页签栏样式）
 
@@ -4095,7 +4095,7 @@ struct TabsSidebarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/G9LIHpLqSlm7o0lkhUXBog/zh-cn_image_0000002821838831.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=81F00B8A8AE4D3BC98ADF17DBF9836EBBDE44450954E71DAE75874C9EFDF5651)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/WNOsHGLhQ0W9G3EJKgYAcw/zh-cn_image_0000002798153564.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=E351E70D5F0035B3AEACBB5705A823A89A8879D99BDE6EB8994ED52350550FC9)
 
 ### 示例26（设置侧边栏展示模式）
 
@@ -4163,7 +4163,7 @@ struct TabsSideBarDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/8i079jyQQcOB8aHmHLN13w/zh-cn_image_0000002821758833.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9427C7B5395278F2F84E260869E71995E2AFD028A52598E10B44C7BC93281E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/6nda7L-lQImIHMDnBsKS9A/zh-cn_image_0000002797993630.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4E9665D5097CCB5F46F50CB96D50AEE11AAC4CF37BC2C388DB1A21948654E7)
 
 ### 示例27（设置侧边页签栏内容的显示效果）
 
@@ -4232,7 +4232,7 @@ struct TabsSidebarContentStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/1jk_32N1R5qVVgfoTu_uDw/zh-cn_image_0000002793038898.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B669D5AD370BA103222AF18713488B587C8EF8A7E6BB43D9EDE083C5D9A8C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/8NbwjTkbQzSxuOPxJKoWNg/zh-cn_image_0000002826633501.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=849C449C5AF9F9BF6D61E0A2B0231211152BB41AE96BB26456B6A538E40F73A5)
 
 ### 示例28（设置侧边页签栏模式下分割线支持拖拽效果）
 
@@ -4294,7 +4294,7 @@ struct TabsSidebarDraggableExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/KVu2lLIVQfmpH8M4g0v3-Q/zh-cn_image_0000002792878928.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=91063EF995F8D6ED6A8F2CA856B76758C329AF8EEF43CD6CC4038AFDA4A0503D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/42z8HzHCTU-6_IHW790RWw/zh-cn_image_0000002826513561.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=8425A96412B215B19B75861A56DB35AA737CCCE7FBE9BB0577D4ECC0DC917EEF)
 
 ### 示例29（自定义显示模式断点）
 
@@ -4369,4 +4369,4 @@ struct TabsSidebarBreakpointExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/bvZl9GneQMqOsSqP9AHrQw/zh-cn_image_0000002821838833.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD62FF22D3A548CA7D1320C837F148F6C93D717F32449F3E08DE3FB63A6D705F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/bhmOIaMfTuuGqz1ECKAzEw/zh-cn_image_0000002798153566.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50B8955EF0F110F42E0343E154F2FFD76181FC5C71B4EB2FE024EF4BE3438EB)

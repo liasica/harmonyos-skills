@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-startup-o
 title: 拉起指定应用概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定应用 > 拉起指定应用概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:53+08:00
+scraped_at: 2026-12-01T17:19:01+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:46af531fde48018abf87f986eec9508c9f049de0f33e224c6d824280e437b317
+content_hash: sha256:2546339e1719b49e100b95275273674f78d103d6578e4cea53725f38e547cc35
 ---
 
 本章节主要介绍如何通过应用链接跳转的方式拉起指定应用。
@@ -59,11 +59,11 @@ Deep Linking与App Linking均可以使用[openLink()](../harmonyos-references/js
 
 通过App Linking方式拉起指定应用的示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/rDeaY_LQRR6wGzq03PfKlg/zh-cn_image_0000002821836027.png?HW-CC-KV=V1&HW-CC-Date=20261121T010929Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3CF6C947218D09E074F452E7510E65CBF8AFCFB42291291EF7831624A22481)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/LFmaCHWsQNKnNWDqkY9p0A/zh-cn_image_0000002798150740.png?HW-CC-KV=V1&HW-CC-Date=20261201T091900Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EE56DF59853741D63F5219F32203A00FB30FA438E7748616D1323B9427C3D03)
 
 通过Deep Linking方式拉起应用时，如果存在多个符合条件的应用，需要用户选择后方可跳转到指定应用。示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/nRF0SgwoSZCPB1Plaeb3RQ/zh-cn_image_0000002821756027.png?HW-CC-KV=V1&HW-CC-Date=20261121T010929Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA0A026B44AF78DED4617B80D88650F583657DB12D5BA2B7A5F6D8D940106A44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/E51sK_HtSOqSitRfWwsuYA/zh-cn_image_0000002797990812.png?HW-CC-KV=V1&HW-CC-Date=20261201T091900Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9FF487EF3199047E9C6785895ABD8ABBFBB6F9670F31A75D8CA004471E52FBF)
 
 ## 常见问题
 

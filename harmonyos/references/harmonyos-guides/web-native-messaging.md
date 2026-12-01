@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-native-me
 title: 使用WebNativeMessagingExtensionAbility组件实现浏览器扩展和应用通信场景
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 使用WebNativeMessagingExtensionAbility组件实现浏览器扩展和应用通信场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:19+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:79ef476e2ff17bc2bdab830cd5bf525e2dc83cdb7966753c7c5e5ee31b0e9e24
+scraped_at: 2026-12-01T17:19:29+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:664d3865096427a2e5f2792ccbec5d579e4fa6795d624f5d19b4634d86c4f2ef
 ---
 
 ## 概述
@@ -14,9 +14,9 @@ content_hash: sha256:79ef476e2ff17bc2bdab830cd5bf525e2dc83cdb7966753c7c5e5ee31b0
 
 从API version 21开始，支持开发者在应用中使用[WebNativeMessagingExtensionAbility](../harmonyos-references/arkts-apis-web-webnativemessagingextensionability.md)组件，为浏览器扩展提供后台服务能力。
 
-浏览器扩展通过[WebExtensions runtime API](https://developer.mozilla.org/zh-CN/docs/Mozilla/Add-ons/WebExtensions/API/runtime)连接WebNativeMessagingExtensionAbility，双方通信是通过共享pipe文件描述符后调用IO接口实现。
+浏览器扩展通过[WebExtensions runtime API](https://developer.mozilla.org/zh-CN/docs/Mozilla/Add-ons/WebExtensions/API/runtime)连接WebNativeMessagingExtensionAbility。连接建立后，扩展通过 runtime.Port 收发消息；应用则基于浏览器传递的文件描述符，调用文件 I/O接口完成消息收发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/6yZghE-IQOi3NruwnkGqFQ/zh-cn_image_0000002821757093.png?HW-CC-KV=V1&HW-CC-Date=20261121T011119Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B059F5DA255522B3043B64EAF53E67A812BC43861A088296DDE72B50EB8D950)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/DGJT_Mh8TQeANj1skglf_w/zh-cn_image_0000002797991884.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=79850FA8C9B1808F10EE976441B5230A111922CF33A0B18E35A415D6392B8F17)
 
 **说明** 
 
@@ -44,7 +44,7 @@ NativeMessaging面向两类开发者：应用开发者和浏览器应用开发�
 
 ### 整体流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/m1xjQMG_Q-OkueNeT5DE1A/zh-cn_image_0000002793037156.png?HW-CC-KV=V1&HW-CC-Date=20261121T011119Z&HW-CC-Expire=31536000000&HW-CC-Sign=72CFFEC898BA57B2B6F527556B9F037E4ED5EE613F74CDF9C4B10F75FF2CB707)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/SbAzHKyJSx-6tBB4L9S46g/zh-cn_image_0000002826631757.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=3349A18BE6AB724C7603D3EF68152AB5BC009FCA8DAF3D054DC8478EF85D7E52)
 
 * **流程：**
 
@@ -326,7 +326,7 @@ function sendMessageToNative() {
 
 浏览器负责实现扩展runtime接口，拉起WebNativeMessagingExtensionAbility，建立和管理NativeMessaging连接。需要申请权限：ohos.permission.WEB\_NATIVE\_MESSAGING。
 
-1. 当接收到创建NativeMessaging连接时，先通过[get20](../harmonyos-references/js-apis-data-datashare.md#get20)获取目标应用的extension配置。然后读取WebNativeMessagingExtensionAbility名称和允许访问的扩展列表。最后校验是否允许访问。
+1. 当接收到创建NativeMessaging连接时，先通过[get](../harmonyos-references/js-apis-data-datashare.md#get20)获取目标应用的extension配置。然后读取WebNativeMessagingExtensionAbility名称和允许访问的扩展列表。最后校验是否允许访问。
 
    ```typescript
    import { dataShare } from '@kit.ArkData';

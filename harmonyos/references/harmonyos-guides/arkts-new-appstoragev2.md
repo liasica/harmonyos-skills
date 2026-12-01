@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-app
 title: "AppStorageV2: 应用全局UI状态存储"
 breadcrumb: "指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理应用拥有的状态 > AppStorageV2: 应用全局UI状态存储"
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:03+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a71f66b3b4b15bd0c8aab485b2b77daef023b85b89b0d34e364a971c5e49d0e8
+scraped_at: 2026-12-01T17:19:12+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:66eba389b3485a8884cc07edb012675649b0017784000228ac07cb6ad8f383fd
 ---
 
 为了增强状态管理框架对应用全局UI状态变量的共享能力，开发者可以使用AppStorageV2存储应用全局UI的状态变量数据。
@@ -168,7 +168,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/5t9ztc0uQT-S2mIOB34BpA/zh-cn_image_0000002792876368.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010940Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A8CCEB8C8FA24B7A901651E9664EA614F29C7BB7FED51E53A207AA110700FF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Ijj5XXbpSXSOTHhEXqnLZA/zh-cn_image_0000002826510987.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDD74C1FE104C30C60937C8BD76BBDE9D10FB59378BE8D1F8037B49638A6BDB2)
 
 ### 在两个页面之间存储数据
 
@@ -304,7 +304,7 @@ struct PageTwo {
 }
 ```
 
-使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/route\_map.json，并替换pageSourceFile为PageTwo页面的路径，并且在module.json5中添加："routerMap": "$profile:route\_map"。
+使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/router\_map.json，并替换pageSourceFile为PageTwo页面的路径，并且在module.json5中添加："routerMap": "$profile:router\_map"。
 
 ```json
 {
@@ -321,4 +321,4 @@ struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/B85T84q-RjGTTP3hU-G3Gg/zh-cn_image_0000002821836273.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010940Z&HW-CC-Expire=31536000000&HW-CC-Sign=27DC6D9E4E601338077B9C9DCFDC8CDF8D60B7648F3A9ABF0D6071108FE3A075)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/RmHt3OE-QTO3yIxG4DTgWQ/zh-cn_image_0000002798150990.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=E74F280E1FC58EF7B9EF748599DB5D9871F7732AD7B97BF0FBC728531714A5BF)

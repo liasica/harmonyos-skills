@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-info
 title: ohpm info
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm info
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:46b849dad07f4d0fd622ebeb2e8ba67c527a3d30e5b428aed25f1137e1748c4f
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:da945f2d77388951c387916224bdb157a5d3a8f90faa25438c8b4f72dc034d0f
 ---
 
 查询指定三方库的具体信息。
@@ -39,7 +39,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ### fetch\_timeout
 
 * 默认值：60000
-* 类型：Number
+* 类型：number
 * 别名：ft
 
 可以在 info 命令后面配置 --ft <number> 或者 --fetch\_timeout <number> 参数，用以设置操作的超时时间，如果没有指定，默认超时时间为60000ms。
@@ -47,7 +47,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ### strict\_ssl
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 
 在info命令后面不配置参数、配置--strict\_ssl或--strict\_ssl true参数时，开启校验HTTPS证书。
 
@@ -56,21 +56,21 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ### pageNum
 
 * 默认值：1
-* 类型：Number
+* 类型：number
 
 当field设置为versions时生效，可以在field后面配置 --pageNum <number> 参数，取值范围：[1, 10000]，表示在版本以列表分页展示时的页码数，可与pageSize一起使用。
 
 ### pageSize
 
 * 默认值：100
-* 类型：Number
+* 类型：number
 
 当field设置为versions时生效，可以在field后面配置 --pageSize <number> 参数，取值范围：[1, 500]，表示在版本以列表形式分页展示时每页的版本数量，可与pageNum一起使用。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 

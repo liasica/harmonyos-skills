@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-file-uplo
 title: 使用Web组件上传文件
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页文件上传与下载 > 使用Web组件上传文件
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:19+08:00
+scraped_at: 2026-12-01T17:19:28+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2ee8a768c1904946df7323db585532bed8589bd7763f8d410a916e79ef14cc6b
+content_hash: sha256:b7cf15f007603537378fdb2eb8d37e2ae65c4b4b1fad7fcd4ffbe73646ebaf56
 ---
 
 Web组件支持前端页面选择文件上传功能，应用开发者可以使用[onShowFileSelector()](../harmonyos-references/arkts-basic-components-web-events.md#onshowfileselector9)接口来处理前端页面文件上传的请求，如果应用开发者不做任何处理，ArkWeb会提供默认行为来处理前端页面文件上传的请求。应用开发者也可以通过获取到的前端数据，自定义拉起Picker。
@@ -68,7 +68,7 @@ struct WebComponent {
   </html>
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/-_f1UBfHQ9e1doU4ImC_Wg/zh-cn_image_0000002793037132.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010954Z&HW-CC-Expire=31536000000&HW-CC-Sign=938E712927FDAC854A106D807DF01F1360E1855F5215211D493D9F87C9A52FCA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/5dqAq3-7TweohcrzUPUMBQ/zh-cn_image_0000002826631731.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=E322C239D880FCE90A97BB20C5425248DFC5AC3E4C7273827D867A98855657B7)
 
 ## 使用onShowFileSelector拉起图库
 
@@ -129,7 +129,7 @@ struct WebComponent {
   </html>
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/T5OInWpbRvah0Y1eY3Vp-Q/zh-cn_image_0000002792877162.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010954Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9BE5BB0A23B62724CB536B66867ECF6E76B98635EDD69A21B0883A7CE377125)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9y46juSeSFOwRLgfAdw_ow/zh-cn_image_0000002826511791.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F7DF4F2B557710947DFBEE5A8B9AE2C934044444EA3C54B27A4E4666100F41C)
 
 ## 使用onShowFileSelector拉起相机
 
@@ -227,7 +227,7 @@ HTML页面代码
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/ZsBRicqJQ0GQ5vRcc3zOqw/zh-cn_image_0000002821837069.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010954Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE880CBE46C6EAEC6B4F76B94A402E6523F9D5E0B10531637F682ACE32E656F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Xv7kqd6eQiKacd82sx9rbg/zh-cn_image_0000002798151794.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=F566E9D47572259CD1A18FC8F79A54E9DC85E2DCCEFF3BC46F0AC7BD5737019A)
 
 ## 使用ArkWeb默认的方式处理文件上传请求
 
@@ -322,7 +322,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/IeRRG7b9R1OPmQjGfNlyrA/zh-cn_image_0000002821757071.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010954Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A1BCB88B75208F0A6095ED360381A86B7C372010EDB94B872ADEBB127A521E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/xkMc6OAiRomPHCm-O630jA/zh-cn_image_0000002797991862.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=5891864D023EB3F94C4A7A3969A94A1537B08CF2B5B50FB49CBF4F52CD920808)
 
 ## 自定义处理JS接口拉起的文件请求
 
@@ -474,7 +474,7 @@ struct WebComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/xwHY2fKrRpyxahsivYVf0A/zh-cn_image_0000002793037134.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010954Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A68F1884B345B848A47E2C6D560FFD4093DDAC48C35A40337B6278A01DF866C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/uWRLU6E1SwOw0tLKy2mXoQ/zh-cn_image_0000002826631733.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CB650C6BF1A26443EDA150522217F8524FCD466EDBFB819C124CCF485E06B32)
 
 样例以HTML中的showSaveFilePicker()配合ArkTS中documentViewPicker.save()方法为例。
 

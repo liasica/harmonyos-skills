@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: AccessibilityExtensionContext (辅助功能扩展上下文)
 breadcrumb: API参考 > 应用框架 > Accessibility Kit（无障碍服务） > ArkTS API > AccessibilityExtensionContext (辅助功能扩展上下文)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:24:40+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:d8bf51ad116fff355e57ceb1f4d620b18c77792fbe123ad37126df40ed60e5db
+scraped_at: 2026-12-01T17:21:58+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3ee20181cff6a9904dae1c1be0b69001557620853e2cbd2ea9e82b294ba52f6b
 ---
 
 AccessibilityExtensionContext是AccessibilityExtensionAbility上下文环境，继承自ExtensionContext。
@@ -64,7 +64,7 @@ class EntryAbility extends AccessibilityExtensionAbility {
 | isActive | boolean | 否 | 否 | 表示元素是否处于活动状态。true表示元素处于活动状态，false表示元素不处于活动状态，默认值为true。 |
 | isEnable | boolean | 否 | 否 | 表示元素是否启用。true表示元素已启用，false表示元素未启用，默认值为false。 |
 | isHint | boolean | 否 | 否 | 表示元素是否为提示状态。true表示元素处于提示状态，false表示元素不处于提示状态，默认值为false。 |
-| isFocused | boolean | 否 | 否 | 表示元素是否聚焦。true表示元素处于聚焦状态，false表示元素不处于聚焦状态，默认值为false。 |
+| isFocused | boolean | 否 | 否 | 表示元素是否处于聚焦状态。true表示元素处于聚焦状态，false表示元素不处于聚焦状态，默认值为false。 |
 | isPassword | boolean | 否 | 否 | 表示元素是否为密码。true表示元素为密码，false表示元素不为密码，默认值为false。 |
 | isVisible | boolean | 否 | 否 | 表示元素是否可见。true表示元素可见，false表示元素不可见，默认值为false。 |
 | itemCount | number | 否 | 否 | 项目的总数，取值范围大于等于0。默认值为0。 |

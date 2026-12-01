@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-redirecti
 title: 管理页面跳转及浏览记录导航
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页加载与浏览记录 > 管理页面跳转及浏览记录导航
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:18+08:00
+scraped_at: 2026-12-01T17:19:28+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:f368aff5de14134dd5b4fd2ef5046d652b975c3c94908aa8c54262ae363e92a0
+content_hash: sha256:63da3bfc2278290d48a34a7f349f7921a50f69d8905b0619bd0701f8ec3b11fe
 ---
 
 为了提高页面访问速度，浏览记录导航允许用户通过“前进”和“后退”按钮在历史记录的页面之间切换。Web组件支持用户跳转到应用内其他页面或者进行跨应用跳转。
@@ -172,4 +172,4 @@ Web组件可以实现点击前端页面超链接跳转到其他应用。
   </html>
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/k_b9wM27TIysh_XeORuypA/zh-cn_image_0000002793037130.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011118Z&HW-CC-Expire=31536000000&HW-CC-Sign=486741DBE17C98D22E66E72E545648F6CF83D0726D26A6CC14695C5A3AB3A194)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/OO1DGKdSSAmyaiE43yGIog/zh-cn_image_0000002826631729.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=B21B03F2625F6A13B3A2F849D6CFFF9EE895ECDD7E56177420FDE264970E29CB)

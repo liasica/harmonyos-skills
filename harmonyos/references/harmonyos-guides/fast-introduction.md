@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-introduc
 title: FAST Kit简介
 breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > FAST Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2830fae060bb753931ca9ad6586c13226a0e74f80a67853f60e607a1bf4149f4
+scraped_at: 2026-12-01T17:19:56+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c4c2b95e987c958d399379da2fc55e732a5c81d43ff02623c470e320b8b4cc7f
 ---
 
 FAST Kit（算法加速服务）以理论计算机为基础、面向开发者提供算法加速能力。当前开放线段表、矩形划分求解器、数字信号处理（DSP）、数理预测与系统性能优化接口，支撑应用的开发体验和用户体验提升。
 
 当前FAST Kit包括以下功能域：
 
-* 高阶数据结构（Advanced Data Structure）加速功能域旨在融合理论计算机科学中具有理论保证的高级数据结构与现代硬件特性，当前提供[线段表数据结构](fast-segment-map.md)，[并发哈希表数据结构](fast-concurrent-hashmap.md)。
-* 规划求解（Solver）加速功能域旨在将理论计算机科学与运筹学中的优化求解能力运用到鸿蒙生态中的各类场景，当前提供[矩形划分求解器](fast-rect-partition.md)、[多项式零点求解器](fast-polynomial-root.md)。
+* 高阶数据结构（Advanced Data Structure）加速功能域旨在融合理论计算机科学中具有理论保证的高级数据结构与现代硬件特性，当前提供[线段表数据结构](fast-ads-segment-map.md)，[并发哈希表数据结构](fast-ads-concurrent-hashmap.md)。
+* 规划求解（Solver）加速功能域旨在将理论计算机科学与运筹学中的优化求解能力运用到鸿蒙生态中的各类场景，当前提供[矩形划分求解器](fast-solver-rect-partition.md)、[多项式零点求解器](fast-solver-polynomial.md)。
 * 数字信号处理（Digital Signal Processing）加速功能域旨在提供高性能的向量运算、FFT变换及二阶IIR滤波器能力，当前提供[向量运算](fast-dsp-vector-calculation.md)，[FFT变换](fast-dsp-transform.md)，[二阶IIR滤波](fast-dsp-iir-filter.md)。
-* 容器（Collections）加速功能域旨在提供高性能的容器数据结构，当前提供[哈希表数据结构](fast-hashmap.md)。
-* 算法（Algorithm）加速功能域旨在提供高性能的通用算法，当前提供[通用排序算法](fast-algorithm.md)，支持任意数据类型的完整排序、部分排序以及自然语言字符串排序。
-* 数理预测（Math Prediction）加速功能域旨在提供基于历史采样数据的预测能力，当前提供[智能序列预测](fast-math-prediction.md)。
-* 系统性能优化（Scheduling Optimization）加速功能域旨在允许应用程序向系统提供性能场景信息，系统据此在API生效范围内尽可能优化应用性能，以提升用户体验，当前提供[系统性能优化接口（ArkTS）](fast-scheduling-optimization_arkts.md)和[系统性能优化接口（C/C++）](fast-scheduling-optimization_c.md)。
+* 容器（Collections）加速功能域旨在提供高性能的容器数据结构，当前提供[哈希表数据结构](fast-collections-hashmap.md)。
+* 算法（Algorithm）加速功能域旨在提供高性能的通用算法，当前提供[通用排序算法](fast-utils-algorithm-sort.md)，支持任意数据类型的完整排序、部分排序以及自然语言字符串排序。
+* 数理预测（Math Prediction）加速功能域旨在提供基于历史采样数据的预测能力，当前提供[智能序列预测](fast-math-prediction-mathprediction.md)。
+* 系统性能优化（Scheduling Optimization）加速功能域旨在允许应用程序向系统提供性能场景信息，系统据此在API生效范围内尽可能优化应用性能，以提升用户体验，当前提供[系统性能优化接口（ArkTS）](fast-scheduling-optimization-arkts.md)和[系统性能优化接口（C/C++）](fast-scheduling-optimization-c.md)。
 
 ## 场景介绍
 
@@ -89,26 +89,22 @@ FAST Kit基于理论计算机科学，通过理论算法优化，为应用的性
 
 ## 约束与限制
 
-### 支持的国家和地区
-
-当前仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
-
 ### 支持的设备
 
 | FAST Kit提供的能力 | 支持的设备类型 |
 | --- | --- |
-| [线段表数据结构](fast-segment-map.md) | Phone、Tablet、PC/2in1 |
-| [并发哈希表数据结构](fast-concurrent-hashmap.md) | Phone、Tablet、PC/2in1 |
-| [矩形划分求解器](fast-rect-partition.md) | Phone、Tablet、PC/2in1 |
-| [多项式零点求解器](fast-polynomial-root.md) | Phone、Tablet、PC/2in1 |
+| [线段表数据结构](fast-ads-segment-map.md) | Phone、Tablet、PC/2in1 |
+| [并发哈希表数据结构](fast-ads-concurrent-hashmap.md) | Phone、Tablet、PC/2in1 |
+| [矩形划分求解器](fast-solver-rect-partition.md) | Phone、Tablet、PC/2in1 |
+| [多项式零点求解器](fast-solver-polynomial.md) | Phone、Tablet、PC/2in1 |
 | [向量运算](fast-dsp-vector-calculation.md) | Phone、Tablet、PC/2in1 |
 | [FFT变换](fast-dsp-transform.md) | Phone、Tablet、PC/2in1 |
 | [二阶IIR滤波](fast-dsp-iir-filter.md) | Phone、Tablet、PC/2in1 |
-| [哈希表数据结构](fast-hashmap.md) | Phone、Tablet、PC/2in1 |
-| [通用排序算法](fast-algorithm.md) | Phone、Tablet、PC/2in1 |
-| [智能序列预测](fast-math-prediction.md) | Phone、Tablet、PC/2in1 |
-| [系统性能优化（ArkTS）](fast-scheduling-optimization_arkts.md) | Phone、Tablet、PC/2in1、Wearable、TV  从API版本26.0.1开始，新增支持Car设备 |
-| [系统性能优化（C/C++）](fast-scheduling-optimization_c.md) | Phone、Tablet、PC/2in1、Wearable、TV  从API版本26.0.1开始，新增支持Car设备 |
+| [哈希表数据结构](fast-collections-hashmap.md) | Phone、Tablet、PC/2in1 |
+| [通用排序算法](fast-utils-algorithm-sort.md) | Phone、Tablet、PC/2in1 |
+| [智能序列预测](fast-math-prediction-mathprediction.md) | Phone、Tablet、PC/2in1 |
+| [系统性能优化（ArkTS）](fast-scheduling-optimization-arkts.md) | Phone、Tablet、PC/2in1、Wearable、TV  从API版本26.0.1开始，新增支持Car设备 |
+| [系统性能优化（C/C++）](fast-scheduling-optimization-c.md) | Phone、Tablet、PC/2in1、Wearable、TV  从API版本26.0.1开始，新增支持Car设备 |
 
 ## 模拟器支持情况
 

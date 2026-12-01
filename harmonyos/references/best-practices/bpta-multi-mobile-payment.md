@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-mobi
 title: 多设备移动支付界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备移动支付界面
 category: best-practices
-scraped_at: 2026-11-24T12:47:49+08:00
+scraped_at: 2026-12-01T17:27:03+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:215ea582335a2bcd58d41222ba054bf1933b0820b024eb95d2991323169ec190
+content_hash: sha256:6543624937d6a7bfdb05ed6af860d0c245ef999a58df20af86a83afde64fbb27
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:215ea582335a2bcd58d41222ba054bf1933b0820b024eb95d2991323169
 
 移动支付应用的UX设计可参考[移动支付类](../design-guides/mobile-payment-0000001957421613.md)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/hMmMehuOQCCJyGiW1rflVQ/zh-cn_image_0000002583509660.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A17C3D585D16A7B6B994B98888054A3A5CFB87D4DF83B7BB414BBE5E31686B4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/jhS9-dBXTzSxE38mxDYPng/zh-cn_image_0000002583509660.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1058AA6CEE4F37C2B34DA0C0ABEC46EC00E64627714951414D69AF84E312B5F "点击放大")
 
 ## 工程管理
 
@@ -231,7 +231,7 @@ content_hash: sha256:215ea582335a2bcd58d41222ba054bf1933b0820b024eb95d2991323169
 
 电脑端推荐页与移动端推荐页内容基本一致，差异点在于，移动端使用底部页签进行内容视图切换，电脑端使用侧边栏进行切换。按照模块，将推荐页相关内容划分为2个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gy_slQzrSBCWlo4gqyk2hQ/zh-cn_image_0000002614029343.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DE85E590317712B74EFEF9F7884E68DD8F1FD36F645012FCDDB49362E86AC95 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/BDRIxaPeQOO_oxz3KsHvhw/zh-cn_image_0000002614029343.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8902A6DC3AD86885DCE53F88BB43318612FE1A96B146AE6B29EFAC059575E3 "点击放大")
 
 **界面开发**
 

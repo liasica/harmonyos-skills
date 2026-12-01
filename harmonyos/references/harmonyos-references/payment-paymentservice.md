@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: paymentService (鸿蒙支付服务)
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > ArkTS API > paymentService (鸿蒙支付服务)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c1205fca094ea6662fd95edb1ad46fa97a84d74457cdb1de175909c075a79440
+scraped_at: 2026-12-01T17:26:32+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:527a3676b18f84606c0b6715f8afd7435c118d60aedf3ad6824883ba8f572f08
 ---
 
 本模块提供支付、签约服务能力，包括基础支付、支付并签约、合单支付、签约代扣等。
@@ -180,7 +180,7 @@ struct Index {
 
 requestPayment(context: common.UIAbilityContext, orderStr: string, callback: AsyncCallback<void>): void
 
-该方法提供基础支付、支付并签约等功能，调用该方法前请确保网络已连接，调用该方法后会拉起Payment Kit收银台，支付完成后使用callback异步回调。
+该方法提供基础支付、支付并签约等功能，调用该方法前请确保网络已连接，调用该方法后会拉起Payment Kit收银台，支付完成后使用AsyncCallback异步回调。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -340,7 +340,7 @@ struct Index {
 
 requestContract(context: common.UIAbilityContext, contractStr: string, callback: AsyncCallback<void>): void
 
-该方法提供签约功能，调用该方法前请确保网络已连接，调用该方法后会拉起Payment Kit签约收银台，签约完成后使用callback异步回调。
+该方法提供签约功能，调用该方法前请确保网络已连接，调用该方法后会拉起Payment Kit签约收银台，签约完成后使用AsyncCallback异步回调。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

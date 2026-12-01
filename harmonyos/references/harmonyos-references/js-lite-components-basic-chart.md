@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: chart
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 基础组件 > chart
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:25+08:00
+scraped_at: 2026-12-01T17:23:04+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:2e9bff9c114b346b990995812a8e9bfb107bf0a287542ad4854d7eb938a096c3
+content_hash: sha256:0685c81978cf23095e099e56ae594ed886f6b457d3708d0c6aef6b684ee6bc9f
 ---
 
 图表组件，用于呈现线形图、柱状图界面。
@@ -207,7 +207,7 @@ content_hash: sha256:2e9bff9c114b346b990995812a8e9bfb107bf0a287542ad4854d7eb938a
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/WZ6451PfRBmvKpYpc6ehqg/zh-cn_image_0000002793039688.png?HW-CC-KV=V1&HW-CC-Date=20261121T011424Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2262A674CE1A6BD1889573894B380881EB994C4BAA22C7E1944154C126BC5CC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/AVAcB7FvSCGchk_7JYPnbg/zh-cn_image_0000002826634275.png?HW-CC-KV=V1&HW-CC-Date=20261201T092304Z&HW-CC-Expire=31536000000&HW-CC-Sign=4903892914715D573274BF6FBD57129C7D64301D52BFFBE476AFBA8FD7DB0099)
 2. 柱状图
 
    ```html
@@ -268,4 +268,4 @@ content_hash: sha256:2e9bff9c114b346b990995812a8e9bfb107bf0a287542ad4854d7eb938a
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/4fY0XQSUTOeGscu2araRaA/zh-cn_image_0000002792879716.png?HW-CC-KV=V1&HW-CC-Date=20261121T011424Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEF73F4325ED64D4428A6BBAF87618CD5E770E31252DC0A8D8A2D084C1516221)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/YLPgZF1XTJyZQUQAwn546w/zh-cn_image_0000002826514337.png?HW-CC-KV=V1&HW-CC-Date=20261201T092304Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CFCFF096FFA6CBFABF988A234336F7788A45AC9D5D648C667063B3FEE61815E)

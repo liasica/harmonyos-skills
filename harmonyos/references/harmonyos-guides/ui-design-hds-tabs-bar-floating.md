@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds
 title: 设置页签栏的悬浮样式
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 底部页签 > 设置页签栏的悬浮样式
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:25+08:00
+scraped_at: 2026-12-01T17:19:35+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:6489ff3a5411d1ab0e8bf2ba2dc332bc68f10f3a0d4e3938ecca038da1c17331
+content_hash: sha256:2f2036590a137b431625ee2041243a63f639b0c3540ff2d01652febfb3ae0ca3
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:6489ff3a5411d1ab0e8bf2ba2dc332bc68f10f3a0d4e3938ecca038da1c
 
 页签栏悬浮样式如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/CVYIkdJVQ3iqF8WNN6aNYw/zh-cn_image_0000002793037300.png?HW-CC-KV=V1&HW-CC-Date=20261121T011000Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC11087C48558F2D1AA3F6740378361931A3500A02C469CFAA5A886F9A51D21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/kBRvrDlnSb21h3g7foqDEA/zh-cn_image_0000002826631903.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A4BF239849B48399A82F41132B81CFD34698266DAECAFF188441C7D89E34330)
 
 ## 迷你栏
 
@@ -24,11 +24,11 @@ content_hash: sha256:6489ff3a5411d1ab0e8bf2ba2dc332bc68f10f3a0d4e3938ecca038da1c
 
 迷你栏的折叠样式如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/KDR4DsyARwuBYuDB-PVwBg/zh-cn_image_0000002792877330.png?HW-CC-KV=V1&HW-CC-Date=20261121T011000Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD208FBAF63CA7FBDFDC65592B573664901D50A1C56322CAF6A3BAA9A4477004)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/R74FCIdOSIGEqXsg0mDMSQ/zh-cn_image_0000002826511963.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=8647D78779D03FB4EA81CB2582AA7449067CF008D91324364A166185B35EF803)
 
 迷你栏的展开样式如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/yETjhyE1THmbm7PDbsJtKQ/zh-cn_image_0000002821837237.png?HW-CC-KV=V1&HW-CC-Date=20261121T011000Z&HW-CC-Expire=31536000000&HW-CC-Sign=7662AE2E824C83B51521AC803EBF12FD208FBDDA7DBB6B35CF7509A5522E8939)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zxKMKODOQ6yU6XWB9d-RtQ/zh-cn_image_0000002798151964.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADC590032DD032C09449F58533C68C11B3250DAFCE121B973083922DACBDF999)
 
 ## 约束条件
 

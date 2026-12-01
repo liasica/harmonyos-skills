@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 业务场景设置(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移(多网并发)（C/C++） > 业务场景设置(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:4c84ea3886cc313561f1fabe472eb1b9b09e0ee022eabe7b5cf6935d552d9537
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1745289e0d29c6505b9d4ca2cbf1dcf823ff7a7589ed56cc39db51912b9fd949
 ---
 
 从6.0.2(22)开始，支持业务场景设置。
@@ -44,7 +44,7 @@ content_hash: sha256:4c84ea3886cc313561f1fabe472eb1b9b09e0ee022eabe7b5cf6935d552
        sceneDesc.duration = 0;
        sceneDesc.startTime = 0;
        sceneDesc.scene = NB_SERVICE_LOGIN;
-       sceneDesc.sceneEvent = SCENE_EVENT_ENTER;
+       sceneDesc.sceneEvent = NB_SCENE_EVENT_ENTER;
        int32_t ret = HMS_NetworkBoost_SetSceneDesc(sceneDesc);
        if (ret == 0) {
            printf("业务场景设置成功: duration=%ld, startTime=%ld, scene=%d, sceneEvent=%d\n",

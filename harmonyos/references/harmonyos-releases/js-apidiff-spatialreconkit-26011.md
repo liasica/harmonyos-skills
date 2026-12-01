@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-spatialreconkit-26011
 title: Spatial Recon Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Spatial Recon Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Spatial Recon Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:54+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:42+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:86b40f4ee3bba86d31ccad82fc673704ce182bebb7a0b8a4e36ebbe1263b7075
 ---
 

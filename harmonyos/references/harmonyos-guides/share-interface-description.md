@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-interfa
 title: 应用内处理分享内容
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 系统分享 > 目标应用处理分享内容 > 应用内处理分享内容
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:32+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:38ab0717bc8382e6e7f9fe30e0aa13d1dfe3b1ed8c9c40aab167dfccc5615ec1
+scraped_at: 2026-12-01T17:20:49+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3a88104edd67f378578fc8899894caebac2eb972fd238b6f6403bdb50e30f0a4
 ---
 
 目标应用可以通过[UIAbility](../harmonyos-references/js-apis-app-ability-uiability.md)构建接收分享内容的界面，并将应用显示到分享面板应用推荐区内，以实现将分享内容传递到目标应用内进行处理。开发时需要接入方实现[UIAbility](../harmonyos-references/js-apis-app-ability-uiability.md)并于module.json5中注册支持分享内容的能力。
 
 ## 接口说明
 
-getSharedData接口用于从want中获取分享数据；getContactInfo接口用于从want中获取联系人信息（仅当用户选择联系人分享时有返回值）。具体API说明详见[接口文档](../harmonyos-references/share-system-share.md#getshareddata)。
+getSharedData接口用于从want中获取分享数据；getContactInfo接口用于从want中获取联系人信息，当用户选择联系人分享时有返回值，否则返回空值。具体API说明详见[systemShare](../harmonyos-references/share-system-share.md)。
 
 **表1** 目标应用解析分享数据接口功能介绍
 

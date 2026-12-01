@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: GlobalHandle类型内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkTS内存泄漏故障模式说明 > GlobalHandle类型内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-11-24T12:47:56+08:00
+scraped_at: 2026-12-01T17:27:12+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:7099889b4396c984b991671f24efbf61a288795432155e89e15649c854792018
+content_hash: sha256:e73b7a4cb84e0312b9e797ad3a377859a57cc7bfb844d639acd7bd74e023254c
 ---
 
 ## 概述
@@ -67,9 +67,9 @@ GlobalHandleRoot：C++代码为了长期保留ArkTS对象引用创建了持久�
 
 代码中GlobalHandle()函数申请100MB的数组对象，箭头函数使用该数组对象，并传入自定义Native接口create\_but\_no\_delreference()。箭头函数传入Native接口后，napi\_create\_reference()创建的GlobalHandle持有传入的函数对象未释放，该函数对象即为GlobalHandleRoot。示例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/PiYp5ZgrQ2-Lo44Hx3dE4w/zh-cn_image_0000002729464441.png?HW-CC-KV=V1&HW-CC-Date=20261124T044756Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EFDD947B97174540CD00A99D5A2E627D3C64C3E6EC2CA9D4A3E8F480E801F9A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/DlJFf4sLS7yDzN_xo6BeGw/zh-cn_image_0000002729464441.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=554BF5BCE5D56029CB1CA28145E34B63FE4D0E57929E1BBAE79E3905B9B96305 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-DeYjQc2Sz6QexFiInKbXg/zh-cn_image_0000002699865070.png?HW-CC-KV=V1&HW-CC-Date=20261124T044756Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBBB171953AC26AA5687593FD93D1D5873231C53EA48CB2F014233FC8B2EF2FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/m6ZKzp4mQtWtis2EM31arA/zh-cn_image_0000002699865070.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CAABE5D9E3AA4F4F8AF72CDA6F87169E65BC85626DB3AD9FC841157BB1F1F01)
 
 **问题分析思路**
 
@@ -79,11 +79,11 @@ GlobalHandleRoot：C++代码为了长期保留ArkTS对象引用创建了持久�
 
 3. 参考[运维态内存泄漏分析方法](bpta-overview-of-arkts-memory-leaks-overview.md#section1289738624)，发现内存快照中有三个内存占用100MB的array对象，在内存快照中占用了最多的内存。查看array对象的根节点为匿名函数，根节点类型为GlobalHandleRoot，说明是GlobalHandle持有导致泄漏。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MJxsM6-2RWC3DA9Q43lhoQ/zh-cn_image_0000002729584401.png?HW-CC-KV=V1&HW-CC-Date=20261124T044756Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5A2446E10F42509017DFBA6650C76D29ED72830EC7043B1170405A84C3C9B79 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/cwvvEuu2Q3CGjg5Ft7R2eg/zh-cn_image_0000002729584401.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=E81CCB53616CF30641EAD5E5B85F9A2EECA88A96CD312273DEFF3D302C5D7362 "点击放大")
 
 4. 使用[Handle泄漏检测工具使用方法](bpta-overview-of-arkts-memory-leaks-overview.md#section1943877608)进行进一步分析，找到对应创建GlobalHandle引用的调用栈。检测工具获取的调用栈如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/j_rgxRCrS7i5TfPl6POZrg/zh-cn_image_0000002699705182.png?HW-CC-KV=V1&HW-CC-Date=20261124T044756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0E49BF709A94E4463ACE393C677C904B230D8611D3EF93564CBF4DD77E6B615 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/nso8S0PsSUWuIVCK4vlNhA/zh-cn_image_0000002699705182.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84180A18E4352D4673D7004ED69F28FC21F68BE4991DB7B73BB1CF77C9F8223 "点击放大")
 
 5. 分析调用栈可知泄漏对象创建路径，结合业务代码分析是否存在内存泄漏场景。查看该调用栈，发现开发者没有调用napi\_delete\_reference()合理管控napi\_ref的生命周期导致内存泄漏。
 

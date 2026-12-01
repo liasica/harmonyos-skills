@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-bu
 title: 模块级build-profile.json5文件
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 配置文件 > 模块级build-profile.json5文件
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:07+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:adf7ef6e01c747097ae507845054b4cf93841e6dbe788f0a791bc6a4cbd084bb
+scraped_at: 2026-12-01T17:21:21+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:34a97918a922a4c240a7068c3aaee0e831e18830eb64c2927a4c7902c64271bf
 ---
 
 ## 配置文件结构
@@ -102,6 +102,7 @@ buildOptionSet
     └── workers
 └── nativeLib
     └── filter
+        └── include
         └── excludes
         └── pickFirsts
         └── pickLasts
@@ -739,7 +740,7 @@ packingOptions是打包配置项，仅支持HAR模块。从DevEco Studio 5.1.0 R
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| basePackage | 字符串 | 可选 | 指定需要定制的字节码HAR的abc文件的相对路径。配置后，编译时支持替换掉abc中的同名文件，以实现对字节码HAR的定制修改，具体使用方式请参考[三方SDK定制修改部分源码](../harmonyos-faqs/faqs-compiling-and-building-192.md)。 |
+| basePackage | 字符串 | 可选 | 指定需要定制的字节码HAR的abc文件的相对路径。配置后，编译时支持替换掉abc中的同名文件，以实现对字节码HAR的定制修改，具体使用方式请参考[字节码HAR定制修改部分源码的实践](ide-hvigor-build-har.md#section6668121013306)。 |
 
 packingOptions字段示例：
 

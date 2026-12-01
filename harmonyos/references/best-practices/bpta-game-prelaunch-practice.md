@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-game-prela
 title: 游戏预启动
 breadcrumb: 最佳实践 > 场景创新 > 游戏 > 游戏预启动
 category: best-practices
-scraped_at: 2026-11-24T12:47:43+08:00
+scraped_at: 2026-12-01T17:26:58+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:c6c24c890a9d6f20de99cd98e4d390217188dc03bafe536126f0567e7117563d
+content_hash: sha256:38f31ba9d6e53d6622d7f50e3d8ecb59b0cc4fdac8fed7b61f0063592dd469cb
 ---
 
 ## 概述
@@ -22,11 +22,11 @@ content_hash: sha256:c6c24c890a9d6f20de99cd98e4d390217188dc03bafe536126f0567e711
 
 冷启动效果如图所示。用户点击图标后，需依次经过Logo展示、健康游戏公告展示和资源加载等流程才能进入登录界面，启动时间约12s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/dwTDKEdUTuuxt30oGquofw/zh-cn_image_0000002594529170.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=19D999CA6F4337FFCE1B25ECB44BE4CEF5C5C7078AC4831E74FA1B873667DD19 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/cZiyPj9YSjGzrII0Y-IoeA/zh-cn_image_0000002594529170.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=A426D0F574B261920D15382F5F2C0E1E778FBB1E1C8B50599162A6EFD452CA84 "点击放大")
 
 预启动效果如图所示。用户点击游戏后，展示健康游戏公告后直接进入登录界面，并提示“启动加速中”，启动时间约3s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/1zm0Sn-jRHSX2npZPcPQdg/zh-cn_image_0000002624889501.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=316B26093648FD99C08F52E3A1304DD1D9521DF9781380BE433BB075219D6FED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/ZM6qxSouSZy5Vq7igrxyyQ/zh-cn_image_0000002624889501.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5C2D62EE5FDD8BAB41B477760E781F623F659F1B9449143593269A876024FE "点击放大")
 
 ## 开发步骤
 

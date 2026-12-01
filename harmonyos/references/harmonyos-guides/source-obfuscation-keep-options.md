@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆保留选项
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆保留选项
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:00+08:00
+scraped_at: 2026-12-01T17:19:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:51eca19ff46b8d8c711ce716388d10fc12582887d3961b34e9449c6a8cc32e78
+content_hash: sha256:54f800b2eff59100bf86ff9554e53537270660a1f3df01ca8e0ad761696f2f49
 ---
 
 从API version 10开始，开启混淆后代码中的方法、属性或路径将被混淆。但在运行时，通过混淆前的原始名称访问已被混淆的方法、属性或路径，可能会导致功能失效。因此需要根据不同的场景配置相应的保留选项。
@@ -410,7 +410,7 @@ filepath仅支持相对路径，./和../为相对于混淆配置文件所在目�
 
 模块级oh\_modules和工程级oh\_modules在DevEco Studio中的目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/EaXClc25TcS3ECVN1psXxw/zh-cn_image_0000002793036156.png?HW-CC-KV=V1&HW-CC-Date=20261121T010936Z&HW-CC-Expire=31536000000&HW-CC-Sign=C42311AFE3C974C0029BD8E81728F4312C2BD5162B91D2A18003AA221841ECB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/nW1O1G5XQNCYPnR8kIl3yA/zh-cn_image_0000002826630749.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4F8CB463D7AF8AD327AC7B512F252584FC06DC397FD7C6CDE816B10DE5FD26)
 
 **使用该选项时，需要注意以下事项：**
 

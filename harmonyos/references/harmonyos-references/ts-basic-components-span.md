@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Span
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > Span
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:09+08:00
+scraped_at: 2026-12-01T17:22:44+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:53cf284c3af5121ac11ae7a157c88528f9f66a5163e171a9080f2f6a220cffdb
+content_hash: sha256:f80e78549c976d1f3a8eb50b4f8016ad95bade4d7067e7adb3196e4c548e19f4
 ---
 
 作为[Text](ts-basic-components-text.md)、[ContainerSpan](ts-basic-components-containerspan.md)组件的子组件，用于显示行内文本，支持对文本的字体、颜色、大小等样式进行细粒度设置。适用于在同一行文本中混合显示不同样式的场景，如不同字体颜色的文本、添加装饰线或阴影效果等。
@@ -576,7 +576,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/BnkeZB-MS8quSKhi9eYwPw/zh-cn_image_0000002821758979.png?HW-CC-KV=V1&HW-CC-Date=20261121T011409Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0D9E82E7E985A567E9007EA630E59D49C923DD6E4F389787E639712364C75C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/BarAu6QsRmaw5PUono3YkQ/zh-cn_image_0000002797993774.png?HW-CC-KV=V1&HW-CC-Date=20261201T092242Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5DC65FF54A4BE23F67B463480027B5F8B614606B9C0F9C1E9DD819E18553EA4)
 
 ### 示例2（设置文本阴影）
 
@@ -630,7 +630,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/MrqA0STuQFKlLySG8m4j-Q/zh-cn_image_0000002793039050.png?HW-CC-KV=V1&HW-CC-Date=20261121T011409Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A051861E04A0C1A4E914AD5EE703F8B955B2BFBE35970FC7BB8C367CC8211F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/iZUA-J6NRiem7koMs6bigg/zh-cn_image_0000002826633645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092242Z&HW-CC-Expire=31536000000&HW-CC-Sign=197DB7D1D813B2BC9655F069EAC76091A870BEA017776657AE6531B96B51A28B)
 
 ### 示例3（设置背景样式）
 
@@ -654,7 +654,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Ljm07VUGRvSUn1Hx8d9iDA/zh-cn_image_0000002792879074.png?HW-CC-KV=V1&HW-CC-Date=20261121T011409Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E2758208083E0B2862DBC7D12ECE7430102AADF6E81B049F04238DB9B26250D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/HYx4nOBXTjSlIb8lFoHWtQ/zh-cn_image_0000002826513705.png?HW-CC-KV=V1&HW-CC-Date=20261201T092242Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5DCCB84BF5142A247584E86E2DB0B79D3D51D20E69B36A5ADD91F2691CD88E8)
 
 ### 示例4（设置文本基线偏移量）
 
@@ -691,7 +691,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ZcKrPjNnR_W-EoYdBPrTQA/zh-cn_image_0000002821838985.png?HW-CC-KV=V1&HW-CC-Date=20261121T011409Z&HW-CC-Expire=31536000000&HW-CC-Sign=D83F230D6294E8CB271653AC0FED3A3760D11883C9258A26D1667BE52891BCEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/iDqwjs_2Rxed832cS2Lykg/zh-cn_image_0000002798153710.png?HW-CC-KV=V1&HW-CC-Date=20261201T092242Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D1DD2A63E283A8D0BEF78595F0A79F7EDC4CA9C5FA1ED56A9F85ABFD449DBF8)
 
 ### 示例5（设置文本可变字体的属性）
 
@@ -724,4 +724,4 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/6ukjJK5wRFmVc8NU6rlxng/zh-cn_image_0000002792878998.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011409Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E0E7E6481A3617976F9EAF62B5253D05C9CCFACCE299BEB703D84DB8B3F3489)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/dSATypwlQbSkCKyNSJB3pA/zh-cn_image_0000002826513629.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092242Z&HW-CC-Expire=31536000000&HW-CC-Sign=1386B4BDAB18F21C588DC4B87CB6ECD7621FA4248B9520986FF9991F927E4716)

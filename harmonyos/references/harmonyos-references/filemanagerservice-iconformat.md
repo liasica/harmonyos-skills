@@ -3,14 +3,19 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanag
 title: 图标格式说明
 breadcrumb: API参考 > 应用服务 > File Manager Service Kit（文件管理服务） > 图标格式说明
 category: harmonyos-references
-scraped_at: 2026-09-02T15:20:37+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:2b41d92f348581e2955e2feb756060adcee782026e2fa631703e6b0cec5101d2
+scraped_at: 2026-12-01T17:26:13+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0cacc79962954ff8e87aa2d04030b35fc64537393c7a6ebd5bd9ad690e3b8352
 ---
+
+**说明** 
+
+从API版本26.0.1开始，新增支持.app文件后缀。
 
 | 文件后缀 | UTD-ID |
 | --- | --- |
 | .hap | openharmony.hap |
+| .app | openharmony.app |
 | .dot | com.microsoft.word.dot |
 | .dotx | org.openxmlformats.wordprocessingml.template |
 | .lst | general.text-lst |

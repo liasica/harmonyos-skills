@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-partn
 title: 平台类商户合单支付场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 平台类商户合单支付场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:33+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:619c890489970c86d3707eca8f4bba13819266c33c682976a86e992a61bd8faf
+scraped_at: 2026-12-01T17:20:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ad4d68192e4bd0ba76001365d82893f9e727bfed2f6b48d589de2a22923066ab
 ---
 
 ## 场景介绍
@@ -18,13 +18,13 @@ content_hash: sha256:619c890489970c86d3707eca8f4bba13819266c33c682976a86e992a61b
 
 华为支付收银台合单支付展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/te5THNyORq2QmCaUweTGNw/zh-cn_image_0000002821758119.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A9C5200DE9F0CE9B09FC2B5601860ABA01CBE13DD99E15CA3C344FA45398AE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/UPgFXrGbRny1RHT7ho4u4A/zh-cn_image_0000002826632787.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=807434D37F8A35928AA5B59714F33359902ACC5973DA9FDAA95C0D6AADFC305B)
 
 ## 业务流程
 
 开发者通过接入Payment Kit合单支付，可以将多个子订单合并到同一个主订单里完成支付。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Q9k7_tL2THq6Bi8NtjPDTw/zh-cn_image_0000002793038182.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=65DE9F0351ED1BECD9F0D070F16AF6C5C861970A66AC1AA1D8BCC4F30CF83877)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/lif-eDMaRnOwGWKYWJboIg/zh-cn_image_0000002826512845.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE3C5782B5D71D9C9ADC9A7DCAA2B3429EF1600C4BB1C9A99AB4E874E6E556D)
 
 1. 商户客户端请求商户服务端创建合单支付订单。
 2. 商户服务器通过调用Payment Kit服务端[平台类商户合单支付预下单](../harmonyos-references/payment-partner-combined-app-prepay.md)接口。
@@ -38,11 +38,11 @@ content_hash: sha256:619c890489970c86d3707eca8f4bba13819266c33c682976a86e992a61b
 10. Payment Kit客户端展示支付结果页。
 11. 用户关闭支付结果页后Payment Kit客户端会返回支付状态给商户客户端。
 12. Payment Kit服务端异步处理支付完成后，会调用商户预下单时通过callbackUrl传递的回调接口返回支付结果信息给商户服务器。
-13. 商户服务器收到支付结果回调响应后，使用[SM2验签方式](../harmonyos-references/payment-rest-overview.md#验签规则)对支付结果进行验签。
+13. 商户服务器收到支付结果回调响应后，使用[SM2验签](../harmonyos-references/payment-rest-overview.md#验签规则)方式对支付结果进行验签。
 
 ## 接口说明
 
-接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[接口文档](../harmonyos-references/payment-paymentservice.md)。
+接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[API参考](../harmonyos-references/payment-paymentservice.md)。
 
 | 接口名 | 描述 |
 | --- | --- |

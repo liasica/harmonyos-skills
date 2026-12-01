@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-cl
 title: 命令
 breadcrumb: 指南 > DevEco CLI > 命令
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:27+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d768bb75bfc12124a769c3a7686a4f0a5e167408bd713ece39309a870bc0185c
+scraped_at: 2026-12-01T17:21:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:83bfb3b2db671e4d31fad365bc440b6ba57791f67d88412673c48d11f720fd10
 ---
 
 ## help
@@ -200,6 +200,7 @@ devecocli create --app-name <name> --project-path <path> --bundle-name <bundle> 
 | --project-path | 可选，工程路径，默认为：./<appName>。 |
 | --bundle-name | 可选，包名，默认为：com.example.<appname>，appname自动转为小写。更多请参考[app.json5配置文件标签](app-configuration-file.md#配置文件标签)。 |
 | --api-level | 可选，API级别，最小值为17，最大值从安装的DevEco Studio的HarmonyOS SDK中自动获取。 |
+|  |  |
 
 **示例：**
 

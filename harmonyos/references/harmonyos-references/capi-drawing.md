@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: Drawing
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 模块 > Drawing
 category: harmonyos-references
-scraped_at: 2026-10-17T06:48:27+08:00
-doc_updated_at: 2026-10-16
-content_hash: sha256:7074bbe0b2425b3e0518ab12fab2b5e9f5c1eb1bdd9963f25a321ea91bed5f4f
+scraped_at: 2026-12-01T17:25:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:cad83f5fc0192f6aa6ffa644d93ae8141574defa1723ef25c7d561899ba83603
 ---
 
 ## 概述
@@ -43,6 +43,7 @@ Drawing模块提供包括2D图形渲染、文字绘制和图片显示等功能�
 | [drawing\_memory\_stream.h](capi-drawing-memory-stream-h.md) | 文件中定义了与内存流相关的功能函数。 |
 | [drawing\_path.h](capi-drawing-path-h.md) | 文件中定义了与自定义路径相关的功能函数。 |
 | [drawing\_path\_effect.h](capi-drawing-path-effect-h.md) | 文件中定义了与路径效果相关的功能函数。 |
+| [drawing\_path\_iterator.h](capi-drawing-path-iterator-h.md) | 声明与路径操作迭代器对象相关的函数。路径操作迭代器用于遍历路径中的操作指令（如移动、连线、贝塞尔曲线、闭合等），迭代器从路径起始位置依次遍历各操作指令，内部维护当前遍历位置。支持创建和销毁迭代器、判断是否还有下一个操作、读取下一个操作并将迭代器前移、查看下一个操作但不移动迭代器。通过迭代器可在不修改原始路径的情况下逐条读取路径操作信息。  本模块为单线程模型策略，需要调用方自行管理线程安全和上下文状态的切换。 |
 | [drawing\_pen.h](capi-drawing-pen-h.md) | 文件中定义了与画笔相关的功能函数。 |
 | [drawing\_pixel\_map.h](capi-drawing-pixel-map-h.md) | 声明与绘图模块中的像素图对象相关的函数。 |
 | [drawing\_point.h](capi-drawing-point-h.md) | 文件中定义了与坐标点相关的功能函数。 |

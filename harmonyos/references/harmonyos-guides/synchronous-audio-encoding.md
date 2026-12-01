@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/synchronous-a
 title: 音频编码同步模式
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 音频编码同步模式
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:59+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:7d18753f839e219e3b0b005e87a9db01c5d0e8b8e06de1811674700c06010abe
+scraped_at: 2026-12-01T17:20:09+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:46b5817acd505a8aa464f93c454e403e47ae525a1f0e414420bdd0cae293866c
 ---
 
 从API version 20开始，支持音频编码同步模式。
@@ -47,7 +47,7 @@ content_hash: sha256:7d18753f839e219e3b0b005e87a9db01c5d0e8b8e06de1811674700c060
 * 虚线表示可选。音频编码不涉及解密，无需调用OH\_AudioCodec\_SetDecryptionConfig。
 * 实线表示必选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Mz9wdlKESoOqB9ZMBTylZg/zh-cn_image_0000002821837481.png?HW-CC-KV=V1&HW-CC-Date=20261121T011032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9039C61F8AE549ECBE10461A8D7AA6EFAA2F77F1B68FBBD6A1C8EA68E95DA472)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UX3dD2ufT0Sr-ojPHbdMEw/zh-cn_image_0000002798152208.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=344C4389563F177A92B54683E21D02B5168A7E25E26A68A0EFC13F8EA1ED8114)
 
 ### 在CMake脚本中链接动态库
 
@@ -112,11 +112,11 @@ target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 
    配置选项key值说明：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/qOnMRgvNRRWfAw1_ILTKLQ/zh-cn_image_0000002793037544.png?HW-CC-KV=V1&HW-CC-Date=20261121T011032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B4380DDA0E4A884D36159055892676DA1BA4E364BF34998548C8E55780F8249)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/MPphHItvQBOUS_ao7Ifa3w/zh-cn_image_0000002826632147.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=84C459623F1AFBEE92A35173CD7070EB2EA6CD2FE849BD2FECB3DC3D5C487A41)
 
    各音频编码类型参数范围说明：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/OIfZD6sxTDOO64cejUk8jQ/zh-cn_image_0000002792877574.png?HW-CC-KV=V1&HW-CC-Date=20261121T011032Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97A0EBD0E12FF711290DBE57F1ADA0B4203D58BE82BC5A29943E0109FE198A3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/hTl9zfMpTxegj46xcDSavg/zh-cn_image_0000002826512207.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DCAA7DB9A7C89C9B5D1D9CCD9D24ABCD24AF102EA97F98DFF1EE640D8A7CA12)
 
    例如，对44100Hz采样率、2声道立体声、SAMPLE\_S16LE采样格式的PCM音频，以32000bps的码率进行AAC编码的调用流程如下：
 

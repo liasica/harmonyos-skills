@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/start-email-a
 title: 拉起邮件类应用（startAbilityByType）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起邮件类应用（startAbilityByType）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:53+08:00
+scraped_at: 2026-12-01T17:19:02+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b477d64b7f8267ea277ce6945f03c0e605554111ea829602860917856f4ccaf4
+content_hash: sha256:bb60244dd1216c49539a5fbd788063e36b05f38843cb68aa3d37a8c0988b79c9
 ---
 
 本章节介绍如何拉起邮件类应用扩展面板。
@@ -95,7 +95,7 @@ startAbilityByType接口中type字段为mail，对应的wantParam参数：
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/aQTCN05DQminUkpvrpcnlQ/zh-cn_image_0000002821836031.png?HW-CC-KV=V1&HW-CC-Date=20261121T011053Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC4C2C31B0AE00D24185A9520E5DA481179AF9AC91DA021EF6ED802E55B04BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/n4UfVshJQkiMmCUwHgq2GA/zh-cn_image_0000002798150746.png?HW-CC-KV=V1&HW-CC-Date=20261201T091901Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EF091934F423DB41F22A8B32A9B775EB21B052E62751D829FE945809E0884EF)
 
 ## 目标方开发步骤
 

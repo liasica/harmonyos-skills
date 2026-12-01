@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-add-water
 title: 添加、删除水印
 breadcrumb: 指南 > 应用服务 > PDF Kit（PDF服务） > pdfService能力 > 添加、删除水印
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:35+08:00
+scraped_at: 2026-12-01T17:20:45+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b6777bb332c24bf787baffc8f9ece0a28d638e9b3913a9273cd58d951b80e4bf
+content_hash: sha256:07368a0fc9711d347eb55839d7e708d39dbbafd68c4f2481885f3e249b07012c
 ---
 
 对指定页面添加水印，包括文本水印或图片水印。
@@ -13,7 +13,7 @@ content_hash: sha256:b6777bb332c24bf787baffc8f9ece0a28d638e9b3913a9273cd58d951b8
 * 文本水印可以设置字体、大小、旋转，位置等属性。
 * 图片水印可以设置缩放、旋转、透明度和位置等属性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/n9JTW3ZmSPW4BGHdAG_vyA/zh-cn_image_0000002792878228.png?HW-CC-KV=V1&HW-CC-Date=20261121T011107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B475094103D0E42B26088B17405211301694C3CCCB795C043A9A63EDE1A5BEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/xTlz7x2JQi2YcQzWY1k4Vg/zh-cn_image_0000002798152866.png?HW-CC-KV=V1&HW-CC-Date=20261201T092044Z&HW-CC-Expire=31536000000&HW-CC-Sign=F876509148C40FF016F119B0CA97CC91952138F4A85BA894BE117B1AC0D71740)
 
 ## 接口说明
 

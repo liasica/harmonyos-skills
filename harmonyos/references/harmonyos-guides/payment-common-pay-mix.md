@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-commo
 title: 混合支付场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 通用收银台接入 > 混合支付场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:33+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:d50dadf1739504ca9f1314dfffa3b480da16a167c0af723d9207af23019f86b1
+scraped_at: 2026-12-01T17:20:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7235b340622a88e82e02e3066e771d671ea88b7295c06eb022695de16c51996a
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:d50dadf1739504ca9f1314dfffa3b480da16a167c0af723d9207af23019
 
 通用收银台混合支付页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Tp9MhvpgSQWTPZ7O0A1sZg/zh-cn_image_0000002793038186.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5903000E899D6494168E4ABC8584ED3A09E507AD2CAE4FDFA66B69D1A2448DEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/kQaxt-f4Q9yxUebNdNJ-Rw/zh-cn_image_0000002826512849.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=796C6B15BCC31845DFA82F51D280C02001E3041965F1ACF81D8B1D2619555F57)
 
 ## 接入流程
 
@@ -34,7 +34,7 @@ content_hash: sha256:d50dadf1739504ca9f1314dfffa3b480da16a167c0af723d9207af23019
 
 混合支付模式，收银台上用户可选择华为支付或三方支付方式支付。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/o2G-nwu3QcaoDLtRrhBmag/zh-cn_image_0000002792878216.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=797FC59768CE4853EF0AEFF0A2A5DA8C2CA1423808FAAB3272F19BDF42B25D11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/pnJ0rj1nTk6d-E0tYrA3JQ/zh-cn_image_0000002798152854.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=17F7DAFAC221DAC7A006C4ED96C769D57064BEC4F4A882453E98F641C4018B30)
 
 1. 商户客户端请求商户服务器创建订单。
 2. 商户服务器按照商户模型调用Payment Kit服务端[直连商户预下单](../harmonyos-references/payment-prepay.md)或[平台类商户/服务商预下单](../harmonyos-references/payment-agent-prepay.md)接口。
@@ -49,7 +49,7 @@ content_hash: sha256:d50dadf1739504ca9f1314dfffa3b480da16a167c0af723d9207af23019
 2. Payment Kit服务端处理支付操作。
 3. Payment Kit服务端同步返回支付状态给Payment Kit客户端，Payment Kit客户端展示支付状态后返回商户客户端。
 4. Payment Kit服务端通过回调接口将支付结果返回给商户服务端。
-5. 商户服务端收到支付结果回调响应后，使用[SM2验签方式](../harmonyos-references/payment-rest-overview.md#验签规则)对支付结果进行验签
+5. 商户服务端收到支付结果回调响应后，使用[SM2验签](../harmonyos-references/payment-rest-overview.md#验签规则)方式对支付结果进行验签。
 
 ### 选择三方支付场景
 
@@ -112,7 +112,7 @@ content_hash: sha256:d50dadf1739504ca9f1314dfffa3b480da16a167c0af723d9207af23019
 
 ## 接口说明
 
-混合支付场景拉起通用收银台接口通过Promise返回结果。具体API说明详见[接口文档](../harmonyos-references/payment-paymentservice.md)。
+混合支付场景拉起通用收银台接口通过Promise返回结果。具体API说明详见[API参考](../harmonyos-references/payment-paymentservice.md)。
 
 | 接口名 | 描述 |
 | --- | --- |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/query_and_sub
 title: 状态查询与订阅
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 状态查询与订阅
 category: harmonyos-guides
-scraped_at: 2026-11-04T08:29:56+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:401f7fb6e07d7c5ad7df338c87adf05cce23a07d6e2deef9083e08b2833aae34
+scraped_at: 2026-12-01T17:20:00+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c08b31e7c090b2f3ab5d03eb79f4ea2cbd45bbac5edf954251db5e07b2d93187
 ---
 
 **说明** 
@@ -59,15 +59,20 @@ content_hash: sha256:401f7fb6e07d7c5ad7df338c87adf05cce23a07d6e2deef9083e08b2833
    * 通过[MonitorData](../harmonyos-references/wearengine_api.md#monitordata)对象，返回指定指标状态的查询结果。
 
      ```typescript
+     // ...
      // 步骤3 获取MonitorClient对象
      let monitorClient: wearEngine.MonitorClient = wearEngine.getMonitorClient(this.getUIContext().getHostContext());
+     let monitorItem: wearEngine.MonitorItem = wearEngine.MonitorItem.WEAR_STATUS;
+     // ...
 
      // 步骤4 查询指定指标状态（以佩戴状态为例）
-     monitorClient.queryStatus(targetDevice.randomId, wearEngine.MonitorItem.WEAR_STATUS).then((result: wearEngine.MonitorData) => {
+     monitorClient.queryStatus(targetDevice.randomId, monitorItem).then((result: wearEngine.MonitorData) => {
        // 获取到所查状态的状态值，处理对应业务逻辑
+       // ...
        console.info(`Succeeded in querying wear status, result is ${result.code}.`);
      }).catch((error: BusinessError) => {
        // 处理调用失败时捕获到的异常
+       // ...
        console.error(`Failed to query wear status. Code is ${error.code}, message is ${error.message}.`);
      });
      ```
@@ -90,37 +95,49 @@ content_hash: sha256:401f7fb6e07d7c5ad7df338c87adf05cce23a07d6e2deef9083e08b2833
    * 通过[Callback](../harmonyos-references/js-apis-base.md#callback)<[MonitorEventData](../harmonyos-references/wearengine_api.md#monitoreventdata)>对象，返回设备状态的订阅结果。
 
    ```typescript
+   // ...
    // 步骤3 获取MonitorClient对象
    let monitorClient: wearEngine.MonitorClient = wearEngine.getMonitorClient(this.getUIContext().getHostContext());
 
    // 步骤4 定义回调函数
    let callback = (monitorEventData: wearEngine.MonitorEventData) => {
      // 处理监听到状态变化后的业务逻辑
+     // ...
      console.info(`Succeeded in listening change of ${monitorEventData.event}, the new status is ${monitorEventData.data}.`);
    };
+   // ...
 
    // 步骤5 调用订阅方法
+   let monitorEvent: wearEngine.MonitorEvent = wearEngine.MonitorEvent.EVENT_WEAR_STATUS_CHANGED;
+   // ...
    monitorClient.subscribeEvent(
      targetDevice.randomId,
-     wearEngine.MonitorEvent.EVENT_WEAR_STATUS_CHANGED,
+     monitorEvent,
      callback
    ).then(() => {
+     // ...
      console.info(`Succeeded in subscribing wear status.`);
    }).catch((error: BusinessError) => {
+     // ...
      console.error(`Failed to subscribe wear status. Code is ${error.code}, message is ${error.message}.`);
    });
    ```
 6. 调用[unsubscribeEvent](../harmonyos-references/wearengine_api.md#unsubscribeevent)方法，解除穿戴设备状态变化的订阅。（需要传入订阅时使用的回调函数对象）
 
    ```typescript
+   // ...
    // 步骤6 取消订阅，取消订阅时需要传入与订阅时相同的回调函数对象才可正常取消订阅
+   let monitorEvent: wearEngine.MonitorEvent = wearEngine.MonitorEvent.EVENT_WEAR_STATUS_CHANGED;
+   // ...
    monitorClient.unsubscribeEvent(
      targetDevice.randomId,
-     wearEngine.MonitorEvent.EVENT_WEAR_STATUS_CHANGED,
+     monitorEvent,
      callback
    ).then(() => {
+     // ...
      console.info(`Succeeded in unsubscribing wear status`);
    }).catch((error: BusinessError) => {
+     // ...
      console.error(`Failed to unsubscribe wear status. Code is ${error.code}, message is ${error.message}.`);
    });
    ```

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-build-pop
 title: 构建弹窗
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 构建弹窗
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:12+08:00
+scraped_at: 2026-12-01T17:19:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5389a20884091ec4189150db53d667bece703b918f27b95edb5cb13513ae74de
+content_hash: sha256:04b95aad41db15a858a0321fc02506ed08c552c2fcf5aa3e0f65e350beeaf04d
 ---
 
 可以通过创建弹窗控制器和创建自定义弹窗的内容对象两种方法显示自定义弹窗，设置其样式和内容。
@@ -284,7 +284,7 @@ content_hash: sha256:5389a20884091ec4189150db53d667bece703b918f27b95edb5cb13513a
      }
      ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/j4YGK0bCQiGPbZJc658JQw/zh-cn_image_0000002821756893.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011112Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2970D656EE7519B6ACD5B87EC80866F62C4B1C174932066238C445F77F50734)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/5Z4S0y6gSSaGvMnHOn-7_Q/zh-cn_image_0000002797991680.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091922Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3DC5FE6B8F71B0990469BB463878B52D6F7535B55590F57431330EF205119F)
 
 ## 弹窗的生命周期
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 修改券批次信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 券批次 > 修改券批次信息
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:29+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:224ca1c5fbce30ab0c8023d9884593a43b86c3f345e3b89390fd47586ea0a487
+scraped_at: 2026-12-01T17:26:36+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3357d2b30caa13bb9c4800d9bd53ed067118e92b95187edefb7614db846775cc
 ---
 
 ## 功能介绍
@@ -44,6 +44,7 @@ content_hash: sha256:224ca1c5fbce30ab0c8023d9884593a43b86c3f345e3b89390fd47586ea
 | couponSendRule | 否 | [CouponSendRuleMod](payment-model.md#couponsendrulemod) | 券分发规则。 |
 | displayInfo | 否 | [CouponDisplayInfoMod](payment-model.md#coupondisplayinfomod) | 优惠券展示信息。 |
 | notifyConfig | 否 | [NotifyConfig](payment-model.md#notifyconfig) | 批次操作事件通知商户的appId和Url。  **说明**：华为流量场景发券时，该参数必传。 |
+| appendInfo | 否 | [CouponBatchAppendInfo](payment-model.md#couponbatchappendinfo) | 附加信息。 |
 
 ## 请求示例
 

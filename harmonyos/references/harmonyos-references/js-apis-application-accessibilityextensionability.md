@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.application.AccessibilityExtensionAbility (辅助功能扩展能力)"
 breadcrumb: API参考 > 应用框架 > Accessibility Kit（无障碍服务） > ArkTS API > @ohos.application.AccessibilityExtensionAbility (辅助功能扩展能力)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:24:40+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:6084408eea82e19ff2a42955904c67ac521534e0f8024d92c91ea674156232a2
+scraped_at: 2026-12-01T17:21:56+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:961d7a1f985337d073fd053c63901ed7af125a1389a921f4677e31a5fe7da6d9
 ---
 
 AccessibilityExtensionAbility基于ExtensionAbility框架，提供辅助功能扩展业务的能力。
@@ -282,6 +282,10 @@ type TouchGuideType = 'touchBegin' | 'touchEnd' | 'touchGuideGesture'
 ## AccessibilityExtensionAbility
 
 AccessibilityExtensionAbility基于ExtensionAbility框架，提供辅助功能扩展业务的能力。
+
+**说明** 
+
+AccessibilityExtensionAbility接口自API version 12起已废弃，当前版本不支持调用，无替代接口。
 
 ### 属性
 

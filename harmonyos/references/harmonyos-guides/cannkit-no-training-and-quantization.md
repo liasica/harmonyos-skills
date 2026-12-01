@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-no-tr
 title: 无训练量化
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > CNN结构量化 > 无训练量化
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c6fbc6e60bae4d31cb6bfaf04fa0f95b9d7a5122894e74d8527683c0c916e357
+scraped_at: 2026-12-01T17:20:53+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:74aea8c28d5f5b84e10081405195079414e4ac20aff187b2dce4d4f1dc117f6d
 ---
 
 ## 输入准备
@@ -68,7 +68,7 @@ config.prototxt参数说明如下表所示。其中BINARY模式不进行预处�
 
 | 参数名称 | 参数描述 | 是否必填 |
 | --- | --- | --- |
-| strategy | 优化策略，当前对所有框架都只支持Quant\_INT8-8。 | 否，默认策略为Quant\_INT8-8 |
+| strategy | 优化策略，支持Quant\_INT8-8、Quant\_INT16-8。 | 否，默认策略为Quant\_INT8-8 |
 | device | 使用GPU还是CPU进行量化。  - USE\_GPU：GPU模式  - USE\_CPU：CPU模式 | 否，默认CPU模式 |
 | exclude\_op | 量化算子黑名单，配置该参数，算子不进行量化。  支持两种方式，开发者可任选一种或两种方式混合使用。  - 使用一个exclude\_op，exclude\_op包含多个op\_name，用分号隔开。  - 使用多个exclude\_op，每个exclude\_op包含一个op\_name 。  当所给op\_name不在模型内时，会报错。  **说明：** ONNX的exclude\_op应该为weight name。 | 否，默认值为None |
 | preprocess\_parameter | 校准数据配置文件路径。 | 是 |

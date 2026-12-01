@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-ap
 title: healthFields (运动健康数据字段)(Lite)
 breadcrumb: API参考 > 应用服务 > Health Service Kit（运动健康服务） > ArkTS API > 运动健康数据类型常量及模型定义 > healthFields (运动健康数据字段)(Lite)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:20117d96c77cce0f603e1310575192e6a3f8925369c80cc2844e5b34d9403ab1
+scraped_at: 2026-12-01T17:26:18+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:62a1154cca4cad749e7829f560ca2a08415858768eebe480545aad06d4b887c1
 ---
 
 本模块提供运动健康数据字段列表。
@@ -136,7 +136,7 @@ type ExerciseHeartRateSummary = QuantitySummary
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| trainingLoad | number | 是 | 有氧训练负荷和有氧训练负荷的总和。 |
+| trainingLoad | number | 是 | 有氧训练负荷和无氧训练负荷的总和。 |
 | aerobic | number | 是 | 有氧训练负荷。 |
 | anaerobic | number | 是 | 无氧训练负荷。 |
 
@@ -167,7 +167,7 @@ type ExerciseHeartRateSummary = QuantitySummary
 
 | **名称** | **类型** | 必填 | **说明** |
 | --- | --- | --- | --- |
-| totalCalories | number | 是 | 运动消耗总热量，包含基础代谢和活动那个消耗，单位：cal，取值范围：(0, ∞)。 |
+| totalCalories | number | 是 | 运动消耗总热量，包含基础代谢和活动消耗，单位：cal，取值范围：(0, ∞)。 |
 | activeCalories | number | 否 | 运动主动消耗的热量，单位：cal，取值范围：(0, ∞)。 |
 
 ## DistanceSummary
@@ -254,7 +254,7 @@ type CadenceSummary = QuantitySummary
 
 type AnalogPowerSummary = Omit<QuantitySummary, 'max'>
 
-模拟功率统计数据字段列表，继承自统计基类数据字段列表中min以外字段。
+模拟功率统计数据字段列表，继承自统计基类数据字段列表中max以外字段。
 
 **系统能力：** SystemCapability.Health.HealthStore.Lite
 

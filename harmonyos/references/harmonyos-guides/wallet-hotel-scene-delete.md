@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-hotel-
 title: 删除酒店房卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 酒店房卡 > 开发场景 > 删除酒店房卡
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:41+08:00
+scraped_at: 2026-12-01T17:20:51+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:db937391735de7a8e16072d4c0ab5b3f3c3e5c522c69f1428dec6013249c13f5
+content_hash: sha256:10651a9c864b4621a15729abc727ebb3a79d6d6fb0c59463f7ef2fb0bb491b8e
 ---
 
 用户主动删除，将酒店房卡从钱包中移除。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/AKeIznGEQlKeJodOwvrJ7w/zh-cn_image_0000002821838269.png?HW-CC-KV=V1&HW-CC-Date=20261121T011241Z&HW-CC-Expire=31536000000&HW-CC-Sign=40115577F4DA5A6A6753595D35EA7C74DA0A50E0E61965FE7F3D229025A1AB62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/mFvsNW97TiWBiNVDSv7Ilw/zh-cn_image_0000002797993072.png?HW-CC-KV=V1&HW-CC-Date=20261201T092051Z&HW-CC-Expire=31536000000&HW-CC-Sign=900348B5360951A1037FA5BB9CAC2AB44B043274D5C69F1FE8B3C568C3AE9DC2)
 
 ## 服务端开发
 

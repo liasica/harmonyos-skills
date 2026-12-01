@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-onnx-
 title: ONNX框架
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子部署 > AI框架算子适配 > ONNX框架
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3c938b555361eec7c31cc3076cd0a2f8dad1cab31a9cb762899470b38251ba0c
+scraped_at: 2026-12-01T17:20:55+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:3fdeaadaef59dfd05f05c4a43b9d1261ce660de26d6db31af717d02ec907d695
 ---
 
 ## 适配插件开发
@@ -48,7 +48,7 @@ namespace domi {
 
    开发者需要在回调函数中实现属性的解析和映射，具体实现方式如下：
 
-   ONNX原始模型中，属性为repeated message类型，对于repeated message类型的参数，可使用**GetAttr(const char \*name, ge::AscendString &attr\_value)** 接口获取其属性值，然后将AscendString类型的属性值转换为String类型，再将其转换为json格式进行属性字段的解析。
+   ONNX原始模型中，属性为repeated message类型，对于repeated message类型的参数，可使用\*\*GetAttr(const char \*name, ge::AscendString &attr\_value)\*\*接口获取其属性值，然后将AscendString类型的属性值转换为String类型，再将其转换为json格式进行属性字段的解析。
 
    实现如下所示：
 
@@ -85,7 +85,7 @@ namespace domi {
 
    * 当前版本GetAttr()与SetAttr()接口不支持对原始文件中数据类型为double和uint64的字段进行解析。
    * 使用ATC工具执行模型转换时，对属性的获取情况不会进行强校验。所以进行算子适配插件实现时，若开发者调用GetAttr()失败，建议根据算子实际情况增加相应的处理逻辑，例如：针对必选属性，可返回失败；针对可选属性，可设置默认值。
-   * 对于float32的非常量输入，如果算子注册只支持float16, 框架会自动插入cast算子将float32的输入转成float16的输入，计算完成后通过cast算子将输出转回float32的输出。对于float32的常量输入，框架不会自动转换，需要开发者自行修改权重格式、类型，以匹配算子的输入。
+   * 对于float32的非常量输入，如果算子注册只支持float16，框架会自动插入cast算子将float32的输入转成float16的输入，计算完成后通过cast算子将输出转回float32的输出。对于float32的常量输入，框架不会自动转换，需要开发者自行修改权重格式、类型，以匹配算子的输入。
 
 ## 调用样例
 
@@ -93,7 +93,7 @@ namespace domi {
 
 在完成如下步骤之前，开发者需要先参考上文内容完成自定义AddCustom算子kernel侧和host侧的开发、ONNX适配插件的开发，并完成算子的编译部署。
 
-完整样例请参考[AddCustom算子实现](https://gitcode.com/HarmonyOS_Samples/cannkit_samplecode_add_custom_cpp)和[ONNX框架调用示例](https://gitcode.com/HarmonyOS_Samples/cannkit_samplecode_add_custom_cpp/blob/master/FrameworkLaunch/Onnx/create_addcustom_onnx.py) 。
+完整样例请参考[AddCustom算子实现](https://gitcode.com/HarmonyOS_Samples/cannkit_samplecode_add_custom_cpp)和[ONNX框架调用示例](https://gitcode.com/HarmonyOS_Samples/cannkit_samplecode_add_custom_cpp/blob/master/FrameworkLaunch/Onnx/create_addcustom_onnx.py)。
 
 1. 通过python代码生成该自定义算子。
 

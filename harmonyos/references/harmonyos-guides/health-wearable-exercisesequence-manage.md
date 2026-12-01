@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-wearab
 title: 管理锻炼记录数据
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > Wearable应用开发 > 管理运动健康数据 > 管理锻炼记录数据
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:20+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:b78d44fddda3d872f2eb79311e4c1f8b8d6449fefc2807e3c23fb018b726d7c6
+scraped_at: 2026-12-01T17:20:36+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:bf6bad590cf1457d36e4b3f46edf6936cccebc4bb6b9e1580ec7ed94b3f7d32f
 ---
 
 ## 场景介绍
@@ -81,7 +81,7 @@ content_hash: sha256:b78d44fddda3d872f2eb79311e4c1f8b8d6449fefc2807e3c23fb018b72
 
    ```typescript
    try {
-     await healthStore.saveData(runningSequence);
+     await healthStore.saveData(runningSequences);
      hilog.info(0x0000, 'testTag', 'Succeeded in saving data.');
    } catch (err) {
      hilog.error(0x0000, 'testTag', `Failed to save data. Code: ${err.code}, message: ${err.message}`);

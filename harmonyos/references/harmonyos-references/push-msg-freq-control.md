@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-msg-
 title: 消息频控
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > REST API > 场景化消息推送 > 消息频控
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:58+08:00
+scraped_at: 2026-12-01T17:26:40+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:db28198ea67ef5ea8937a3942f27de20bcd81af4dc9d486aa9d1cf03770af22d
+content_hash: sha256:07ec2c6dde7753934622bdc560795a65e2724a38472db08f59a8bc0c087d5ee6
 ---
 
 Push Kit消息频控包括场景化消息频控、设备消息频控、测试消息频控和消息推送速率管控，当超过了某个频控规则限制会返回对应的[回执状态码](../harmonyos-guides/push-msg-receipt.md#回执状态码)。
@@ -42,7 +42,7 @@ Push Kit消息频控包括场景化消息频控、设备消息频控、测试消
 
 消息推送速率是指应用QPS（每秒推送的设备个数），当应用QPS超过阈值时请求会返回[HTTP响应码](push-scenariozed-api-response.md#http响应码) 503。应用QPS与应用类型相关，并且随着应用在华为终端上的月活跃用户人数增加而增长，您可以登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)查询到应用QPS阈值，查询路径：“开发与服务 > 推送服务 > 配置 > 选择应用”，选择需要查看的应用，下方即可查到对应的QPS阈值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/wSd4QU1LRbOcEZ3tJXPfyQ/zh-cn_image_0000002821839857.png?HW-CC-KV=V1&HW-CC-Date=20261121T011658Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB43CE8337B3A53EF6ABFD9BBE53F449918122A7ECB56E61C0AFA07E764DE01E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/YdERoo35Rf2fgdjLeLLdiw/zh-cn_image_0000002798154582.png?HW-CC-KV=V1&HW-CC-Date=20261201T092639Z&HW-CC-Expire=31536000000&HW-CC-Sign=42486BB7A542285A37F472C370B5C0F0C06562D0970C87C892FDC959272BDEED)
 
 **说明** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 添加策略
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 守护策略管理 > 添加策略
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:39+08:00
+scraped_at: 2026-12-01T17:20:49+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:0ce623112d980824215346ea9a43509925f455212718cab062b2a740e711eb76
+content_hash: sha256:123cfe766f14910d6c0edf629f6f6edce2650dd17b4ffaff2d94aa6995df6ad2
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:0ce623112d980824215346ea9a43509925f455212718cab062b2a740e71
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/0PLM1m_jTnqBmRp7lN6inw/zh-cn_image_0000002821838207.png?HW-CC-KV=V1&HW-CC-Date=20261121T011111Z&HW-CC-Expire=31536000000&HW-CC-Sign=72FC85F6359EE3CB071A50A2EE2668E2744D2338302CF9BEF35D970FF1754FB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/7X1PDIFQREagt96gONCl5w/zh-cn_image_0000002797993010.png?HW-CC-KV=V1&HW-CC-Date=20261201T092048Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE42C1594DDD51FF96F4F22CEBD6B3C8D20486FE0703279FAE99F664D408865F)
 
 流程说明：
 

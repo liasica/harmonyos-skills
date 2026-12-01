@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom
 title: 自定义组件的生命周期（推荐）
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 自定义组件 > 自定义组件的生命周期（推荐）
 category: harmonyos-references
-scraped_at: 2026-09-10T06:25:41+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:279d0a13890385f2194b54b5dba19c95d4f675e8e7cd3024a31f7b6c94cf9024
+scraped_at: 2026-12-01T17:22:53+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:86ea5f84a7f4eca79d107e60fd6296568565a35a1dfdda3ac5863c3b73bdba71
 ---
 
 自定义组件的生命周期回调函数用于通知开发者该自定义组件的生命周期，这些回调函数是私有的，在运行时由开发框架在特定的时间进行调用，不能从应用程序中手动调用这些回调函数。该生命周期机制涵盖了自定义组件的初始化、出现、构建、回收与复用、激活与非激活、销毁等阶段，开发者可在相应阶段的回调中执行状态修改、数据埋点上报、监听注册等操作。此外，开发者还可借助CustomComponentLifecycle对生命周期状态进行监控与观察，适用于需要对组件生命周期进行精细化管理（如组件复用回收、状态埋点、激活控制等）的场景。
@@ -31,7 +31,7 @@ ComponentInit: MethodDecorator
 
 **示例：**
 
-参见[生命周期使用示例](ts-custom-component-new-lifecycle.md#生命周期使用示例)。
+参见[示例1（生命周期使用）](ts-custom-component-new-lifecycle.md#示例1生命周期使用)。
 
 ## @ComponentAppear
 
@@ -47,7 +47,7 @@ ComponentAppear: MethodDecorator
 
 **示例：**
 
-参见[生命周期使用示例](ts-custom-component-new-lifecycle.md#生命周期使用示例)。
+参见[示例1（生命周期使用）](ts-custom-component-new-lifecycle.md#示例1生命周期使用)。
 
 ## @ComponentBuilt
 
@@ -63,7 +63,7 @@ ComponentBuilt: MethodDecorator
 
 **示例：**
 
-参见[生命周期使用示例](ts-custom-component-new-lifecycle.md#生命周期使用示例)。
+参见[示例1（生命周期使用）](ts-custom-component-new-lifecycle.md#示例1生命周期使用)。
 
 ## @ComponentDisappear
 
@@ -79,7 +79,7 @@ ComponentDisappear: MethodDecorator
 
 **示例：**
 
-参见[生命周期使用示例](ts-custom-component-new-lifecycle.md#生命周期使用示例)。
+参见[示例1（生命周期使用）](ts-custom-component-new-lifecycle.md#示例1生命周期使用)。
 
 ## @ComponentReuse
 
@@ -106,7 +106,7 @@ ComponentReuse: MethodDecorator
 
 **示例：**
 
-参见[生命周期使用示例](ts-custom-component-new-lifecycle.md#生命周期使用示例)。
+参见[示例1（生命周期使用）](ts-custom-component-new-lifecycle.md#示例1生命周期使用)。
 
 ## @ComponentRecycle
 
@@ -122,7 +122,7 @@ ComponentRecycle: MethodDecorator
 
 **示例：**
 
-参见[生命周期使用示例](ts-custom-component-new-lifecycle.md#生命周期使用示例)。
+参见[示例1（生命周期使用）](ts-custom-component-new-lifecycle.md#示例1生命周期使用)。
 
 ## @ComponentActive
 
@@ -140,7 +140,7 @@ ComponentActive: MethodDecorator
 
 **示例：**
 
-参见[激活和非激活生命周期使用示例](ts-custom-component-new-lifecycle.md#激活和非激活生命周期使用示例)。
+参见[示例2（激活和非激活生命周期使用）](ts-custom-component-new-lifecycle.md#示例2激活和非激活生命周期使用)。
 
 ## @ComponentInactive
 
@@ -158,7 +158,7 @@ ComponentInactive: MethodDecorator
 
 **示例：**
 
-参见[激活和非激活生命周期使用示例](ts-custom-component-new-lifecycle.md#激活和非激活生命周期使用示例)。
+参见[示例2（激活和非激活生命周期使用）](ts-custom-component-new-lifecycle.md#示例2激活和非激活生命周期使用)。
 
 ## CustomComponentLifecycle
 
@@ -451,7 +451,9 @@ struct Index {
 }
 ```
 
-## 生命周期使用示例
+## 示例
+
+### 示例1（生命周期使用）
 
 本示例展示了生命周期回调函数的部分使用场景：
 
@@ -537,7 +539,7 @@ struct Child {
 }
 ```
 
-## 激活和非激活生命周期使用示例
+### 示例2（激活和非激活生命周期使用）
 
 本示例展示了组件回收复用场景下，自定义组件激活和非激活生命周期回调函数触发情况，建议按以下步骤执行：
 

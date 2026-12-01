@@ -3,16 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-code-scan
 title: Code Scanner代码检查（跨语言）
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Scanner代码检查（跨语言）
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:35+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7b93380bf756cf76895bb1d7acca0e24dd1dbac1dc7b63d612303686adb599a7
+scraped_at: 2026-12-01T17:21:14+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4ba03a38dadf5c940d1adb4c1e26da6f024cd807fcc089b85d77363763b1b969
 ---
 
 从26.0.0版本开始，DevEco Studio新增Code Scanner功能，用于检查整个项目的资源泄漏问题。开发者可根据扫描结果中的告警提示，手动修复代码缺陷，在代码开发阶段，确保代码质量。
 
 ## 约束与限制
-
-### 支持的国家/地区
 
 该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
@@ -28,10 +26,10 @@ content_hash: sha256:7b93380bf756cf76895bb1d7acca0e24dd1dbac1dc7b63d612303686adb
 
    对于ArkTS工程，需勾选ARKTS下的扫描规则；对于C++工程，需勾选CPP下的扫描规则。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/oXt-A2uxSC2CTWY3rNEKbQ/zh-cn_image_0000002808886199.png?HW-CC-KV=V1&HW-CC-Date=20261128T023435Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA1471F3D0A6586350EA3655747142F34C08E9FE6A75164DB9AED2E950E79BAE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/KgNPxLQ4RymJ2_YTPC0xGw/zh-cn_image_0000002792862674.png?HW-CC-KV=V1&HW-CC-Date=20261201T092113Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB48130E52548FD0F6E3147ED23B4558046E6DB9B14E850D86B4B497BD5339CA "点击放大")
 2. 在菜单栏点击**Code > Code Scanner >** **Scan**，开始全量代码扫描。
 3. 扫描完成后，在底部工具面板查看检查结果。
 
    Severity统计了所有告警数量，点击**All**、**Fatal**、**Error**、**Warn**可分别查看对应告警级别的具体信息。点击**Filter by scene**下拉菜单，可以筛选不同规则的检查结果。单击告警文件可以查看告警信息和对应配置的规则。双击某条告警结果，可以跳转到对应代码缺陷位置；选中告警结果时，可以在右侧Execution Trace窗口查看告警原因和问题的来源到问题的发生点的可能的执行流。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/-1Fe6vHPSFG0zW3PkVWyWg/zh-cn_image_0000002808766119.png?HW-CC-KV=V1&HW-CC-Date=20261128T023435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A377635FF1A9B7A490A5C840F4F7C6A7FFBF3E62759EDE5AACBDE9F52BFF681D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/MmNuyUbNQged-Hy3OLySyw/zh-cn_image_0000002821742583.png?HW-CC-KV=V1&HW-CC-Date=20261201T092113Z&HW-CC-Expire=31536000000&HW-CC-Sign=31AE79637BD9374EDBA416513A20F731BD7C4D3A6EF163051A950F7FF5C71601)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-co
 title: 命令行构建工具（hvigorw）
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 命令行构建工具（hvigorw）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ef5f8dde445b175ed10667325c852ece3f7b2cfddbcb8f8a6566075352f3c248
+scraped_at: 2026-12-01T17:21:25+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:071e01a29743cbcc820ff0129cffee94c8ec1c448e539e9c02fcb2661db3b2cb
 ---
 
 hvigorw作为Hvigor的wrapper包装工具，支持自动安装Hvigor构建工具和相关插件依赖，以及执行Hvigor构建命令。
@@ -64,7 +64,7 @@ hvigorw [taskNames...] <options>
 | -p module={ModuleName}@{TargetName} | 指定模块及target进行编译，可指定多个相同类型的模块进行编译，以逗号隔开；TargetName不指定时默认为default。  限制：此参数需要与--mode module参数搭配使用。  缺省时：执行AssembleHap任务会编译工程下所有模块，默认指定target为default。 |
 | -p ohos-test-coverage={true | false} | 执行测试框架代码覆盖率插桩编译，详细使用请参考[使用命令行执行测试](ide-instrument-test.md#section14255191913322)。 |
 | -p coverage={true | false} |
-| -p parameterFile=param.json/json5 | 设置oh-package.json5文件的参数配置文件，其中"param"可自行修改为对应配置文件名称。详细使用请参考[parameterFile](ide-oh-package-json5.md#section122411462820)。 |
+| -p parameterFile=param.json5 | 设置oh-package.json5文件的参数配置文件，其中param可自行修改为对应配置文件名称。详细使用请参考[parameterFile](ide-oh-package-json5.md#section122411462820)。 |
 | -p buildVersion=1 | 设置构建版本号为1，详细使用请参考[app.json5的buildVersion](app-configuration-file.md#配置文件标签)。  该参数从hvigorw 6.23.3版本开始支持。 |
 
 ### 日志

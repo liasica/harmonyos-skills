@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 多网发起和释放
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网并发） > 多网发起和释放
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:0fc99c54cb2fae2e79a65b0ebfa2bf91a090823ade4ebafb59bd6655166e3279
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2f1f557aeca03439045424881fe06f490e987e75ddb825c9aa09ea7d2eccf714
 ---
 
 ## 场景介绍
@@ -44,10 +44,12 @@ content_hash: sha256:0fc99c54cb2fae2e79a65b0ebfa2bf91a090823ade4ebafb59bd6655166
    ```typescript
    try {
      netHandover.requestMultiPath((data: netHandover.MultiPathRequestResult) => {
-      console.info(` requestMultiPath result:` + JSON.stringify(data));
+       console.info(` requestMultiPath result:` + JSON.stringify(data));
      });
-    } catch (err) {
+     // ...
+   } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```
 3. 当应用业务流程结束，通过releaseMultiPath接口释放多网。
@@ -55,7 +57,9 @@ content_hash: sha256:0fc99c54cb2fae2e79a65b0ebfa2bf91a090823ade4ebafb59bd6655166
    ```typescript
    try {
      netHandover.releaseMultiPath();
-    } catch (err) {
+     // ...
+   } catch (err) {
      console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
+     // ...
    }
    ```

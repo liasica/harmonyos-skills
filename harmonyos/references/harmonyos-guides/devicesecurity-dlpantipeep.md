@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 防窥保护
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 防窥保护
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:34+08:00
+scraped_at: 2026-12-01T17:19:44+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:230b3c0f9eb06c26a451323d1b051a71af5a8acf8aa3e410dc9ff445a02a3485
+content_hash: sha256:a7a8bfcf64113a70f1ab06a17b5cacf80bf1ed959aaccfcfcbc4fb67f06efa0e
 ---
 
 ## 场景介绍
@@ -29,7 +29,7 @@ content_hash: sha256:230b3c0f9eb06c26a451323d1b051a71af5a8acf8aa3e410dc9ff445a02
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/DsJViwKMS7ycfJzlxXvw_A/zh-cn_image_0000002793037370.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011008Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E4F64909FA9507B5E609CD964A775B11D9CF920E9C45D029B179BF4289511A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/67zzCdv0QzK7N5drk-0YJg/zh-cn_image_0000002826631973.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091944Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA41C29B4BE9504B9988B05E577259570A0CC482E0359C4932CB77F052BE403D)
 
 **流程说明：**
 

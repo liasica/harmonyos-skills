@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-compon
 title: 画布绘制通用属性
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > 画布绘制通用属性
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:14+08:00
+scraped_at: 2026-12-01T17:22:49+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:85354284e07a67e8f14fcc971c99f2845c1b242e4426a9929bad5f71187007b9
+content_hash: sha256:3dc093a93cf98fd366783eea022997206cf12a8994f1d13a24ee0a899ddc434b
 ---
 
 画布绘制组件[CanvasRenderingContext2D](ts-canvasrenderingcontext2d.md)和[OffscreenCanvasRenderingContext2D](ts-offscreencanvasrenderingcontext2d.md)的通用属性。
@@ -91,7 +91,7 @@ struct FillStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/jtfcLCV0TvOJCJIHj8AhvQ/zh-cn_image_0000002792879230.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=152C5E826CA07382EF746F48F3487C5F0CB568EC66D15B85C5DA22F3F5DEB335)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/_w8Dl3APRcGOcnaAYyGNEg/zh-cn_image_0000002826513855.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECC22D5606722CBD7BAC4F365227DFBC4E405527043B27AE0AC3782E6CA01F86)
 
 ## lineWidth
 
@@ -139,7 +139,7 @@ struct LineWidthExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/k_rhscaUQHGJvfKRnvOXAw/zh-cn_image_0000002821839137.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=0162AB9B7A2FEC37E1EF0C2EEE5589A61005C8AC83A13C96075DC200792106F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Vc3rzH4BSyqtdtGTC0zS4g/zh-cn_image_0000002798153858.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=076839513C9D0F1C3485E91251856FEC90A14FE6EF7675BEDBD477D249D0A33C)
 
 ## strokeStyle
 
@@ -219,7 +219,7 @@ struct StrokeStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/uYl2ijr5QlaGk3xVy72JyA/zh-cn_image_0000002821759135.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF7321F6A6A4BF42F994F8162C1229A4FD16E6A20C8E1005A2A44816B1F1123C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/LkstGVXjSrGTUWoD1WEdfA/zh-cn_image_0000002797993924.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E77DDC0D9B963E3635D83859CB2679C7B61311FD3C078B2F4250021B8E33B2A)
 
 ## lineCap
 
@@ -271,7 +271,7 @@ struct LineCapExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/-56Rw3hyReeCaxF2RcCB6A/zh-cn_image_0000002793039202.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA00A6AE71F56779D62B054AC91961015D454288AC93A76800B63366659F9433)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/065OQzxrQyCBCm1t1lCx3w/zh-cn_image_0000002826633795.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF99C4CCF4F7BD0E9EA5994B969E9A074E5CAD3E2DEFAD8D666EDAE8ADEB726E)
 
 ## lineJoin
 
@@ -324,7 +324,7 @@ struct LineJoinExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/9y_RjckxQX-QeAsZfTUCVw/zh-cn_image_0000002792879232.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D817EA68A57744F1BD1F297C95E777ADAF5E0D9399F0F01D44C5532A2D32AE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Td-gKa9_TdyE7HLUg8lXzA/zh-cn_image_0000002826513857.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=973455C40140D21B31C6FED52BC064627CF532771C698C28143D9C569A9CE95F)
 
 ## miterLimit
 
@@ -377,7 +377,7 @@ struct MiterLimit {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/i2SyuVF7Rm6KFBNgKYo1EA/zh-cn_image_0000002821839139.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E1D5FFAFF0725792DC4ED7FDCDF6C0C16F7F291A9F0B1301BC72CCDD380E76D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ph2_RzN8S7qltuHvAbTzHw/zh-cn_image_0000002798153860.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=D47358567A4B59DD084A8A48C730BCA1AE4318F82C8A85FC0E9E9C53E0B2F29E)
 
 ## font
 
@@ -447,7 +447,7 @@ struct FontDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FduxvBbURfaovyr-I_YhWg/zh-cn_image_0000002821759137.jpeg?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=3850E92EB720AC1A1D4FD40698ACF714405812E89D4F23053A7A714B808101B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Uk98H9XsSXOwXvnu21LrMA/zh-cn_image_0000002797993926.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=30870281E2CCE5EA8DA1DEAFA7913BD629C179106AC4BC3EE6610E5B8A7F5535)
 
 ## textAlign
 
@@ -514,7 +514,7 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Kh5i2Y9oQJ-VPt_2_Uy8Rw/zh-cn_image_0000002793039204.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=855698D81EC8605D4FC3BB4D28CCE58FACDFF6E36A275DDFE8CE2EC8E3CA4E09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/XA9CMmBhRryeZ3cjsewErQ/zh-cn_image_0000002826633797.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE084F685EDEEB31F50BCA0D1119C9217DB333238D3D07F6B077B07D6EE7B3A6)
 
 ## textBaseline
 
@@ -581,7 +581,7 @@ struct TextBaseline {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/tkWfVG-GQ2u9Iq_65_hz_g/zh-cn_image_0000002792879234.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=248088B59EC920066104BB3AC98A61B336947DE1C55EF3D4290D1AE95EF3F737)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/AJJ000jsTvKpOg__MG9obg/zh-cn_image_0000002826513859.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA09B37652F454DB8E16C00250CFA35A1E42CE1F55D64811094913AA8155AB1)
 
 ## globalAlpha
 
@@ -632,7 +632,7 @@ struct GlobalAlpha {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/bTwRknn3TOegiAO_oN7tEg/zh-cn_image_0000002821839141.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=56579117F1F28D9804923C6D9C0A08180A1176B712C406DAD02B254CB19684C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/k6HCdnEbRJOtt6_Yo7a4Sg/zh-cn_image_0000002798153862.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C133B7DB35C3B34D5B0266CCF932843A6E803DAEFDFFD0C2D8E15A485666C67)
 
 ## lineDashOffset
 
@@ -682,7 +682,7 @@ struct LineDashOffset {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/omIeWU5fTimwXhgKy_p3Og/zh-cn_image_0000002821759139.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=8737E98BCF5D682D03F852036AD36651EB38C27F4C7D4CB32DCE6A01D2C0A1AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/j27o00TBRWKPmIEaxWI1oA/zh-cn_image_0000002797993928.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=106CAE61BFE88B2012F30375366A13457DC8F4EAAF39A08F8ABA50EC7E48C5AF)
 
 ## globalCompositeOperation
 
@@ -876,7 +876,7 @@ struct GlobalCompositeOperation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Q8okd-6bQSe1BiuwvWSk2g/zh-cn_image_0000002793039206.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=664A1EBA8DF04F4B26D9EE2A29FC44E7082ACDFF03225BEB9473385CA0C6B9A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1ir0ydVPRHCnvZaQHfpF9A/zh-cn_image_0000002826633799.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=0989280A8E409F8626B1DBC14ECAB89AB0A036FA3805C060B862EE7F00284C11)
 
 ## shadowBlur
 
@@ -926,7 +926,7 @@ struct ShadowBlur {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/k5AjwV84Qsm2JyNvua1poA/zh-cn_image_0000002792879236.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE28F0EE8CE2F4E9660108B7E0A012F164B22A160C92DF6CD2E5F2E28CC43237)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/r63ArRp1RPmse8FZ_wsLug/zh-cn_image_0000002826513861.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=97D89F5199FF55B488B81E2CB333C76A4388CEAB54E5EFBAEB112B4E746076E6)
 
 ## shadowColor
 
@@ -976,7 +976,7 @@ struct ShadowColor {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/9z5ATlAwT0SqARBHK7fnrQ/zh-cn_image_0000002821839143.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=F831B4961FDA46A26C538C309B3C5E7DF02EB71BF32517B0D121EA2565B30090)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/buXb1JP7QSOnq2EUhS3VdA/zh-cn_image_0000002798153864.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=016269F124FA50C365E9381ADE1AB875D06787236534F558502C204363B4AE7B)
 
 ## shadowOffsetX
 
@@ -1027,7 +1027,7 @@ struct ShadowOffsetX {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/5EokCEnbQRS3aLAipeSxGg/zh-cn_image_0000002821759141.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=805811FB68108052F5B234741B0D5A9A7E0F48CE3258F7688BC3E48DDFB7090E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/jSboF1cnSJqBCWNouQnikg/zh-cn_image_0000002797993930.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C90D7B217A6C86DB8AB1F22B21A4AF6BFE99BB59EA4B4F786E6C6EA7DD23617)
 
 ## shadowOffsetY
 
@@ -1078,7 +1078,7 @@ struct ShadowOffsetY {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/H3V6KQz9S0aNUNxGnLNHuw/zh-cn_image_0000002793039208.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1295141CB4A622669BE8F5EF1A3C0F907C72AAAC1E9F25BEDABCB7101B6FED2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5vdHEE2rTtKH469vKpJ2ow/zh-cn_image_0000002826633801.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=C520DEAAEFE2E0567C767A891D5F356C8E9645AA73889F3E435AFA29E5B357FE)
 
 ## imageSmoothingEnabled
 
@@ -1132,7 +1132,7 @@ struct ImageSmoothingEnabled {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/sdlJeG_eTKi9CxPbcMVYag/zh-cn_image_0000002792879238.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7C9F2FB1F16B130E79F3CADEE66E2137C455D82BA1CA610278A207DE584C433)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Z6HGA5wHR2Sqx2wIBrvOIg/zh-cn_image_0000002826513863.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=308DCF9BEFBAC95DB7D8F8A2F2F9214504FB3556BEC77E010A639A97EDB57F46)
 
 ## imageSmoothingQuality
 
@@ -1191,7 +1191,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/pBeeamtXToiYGaA7Hi1MgQ/zh-cn_image_0000002821839145.jpeg?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D740FF507785370EB8145F23E8134C3B59E0DF2950E104D90CABE8E3FE28CE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/qU9KrUVNQgubGWTPIaUDdw/zh-cn_image_0000002798153866.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=D852B9FF1A4C2D40F2AD6FF63FD256829B494D7B19105385AA6313F5688187FD)
 
 ## direction
 
@@ -1247,7 +1247,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/UOnOz3ByTWGBNxksd5axWg/zh-cn_image_0000002821759145.jpeg?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B0EB09ABBE9FB3A20E7FA61677755FF2A497EFA87D63571EF4298D5E392C9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2VedA9L1SNe4Qt0L7siRbw/zh-cn_image_0000002797993932.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=139A7AE4E60CAEF8422456698E2421BA01E46251CB845A9E70B547BE3ADA5F59)
 
 ## filter
 
@@ -1332,7 +1332,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8Q8s5gzzSjCTtKmES_ajpQ/zh-cn_image_0000002793039210.jpeg?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=084CB3515C087057DFE3BC5C6426F472C3AF721FAC0A3D2FC2514C346BF0DDF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/-7L9puz2QEmZ5j8VfY30uQ/zh-cn_image_0000002826633803.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF1613EBF550025880E7E294BB2F4420604451976E9358AD1D333EAD5892B8E)
 
 ## letterSpacing18+
 
@@ -1386,7 +1386,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/XaHMk_k-RsG77a81xFFWlQ/zh-cn_image_0000002792879240.jpeg?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=8116AEB032E1622E9A6B68FA31D6676C5637EB017BC205EC469C5A3E1687B763)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/8pNrPsoOQhappmGx6WdzMw/zh-cn_image_0000002826513865.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2B15CFBF001397E3934E7A4DE16FEAC34C0CC0E5844E798220C720B1E9D7A81)
 
 ## antialias24+
 
@@ -1454,7 +1454,7 @@ struct AntialiasDemoOff {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Cvw3Z0mPQh2wnKCDguTgag/zh-cn_image_0000002821839147.jpeg?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=932E1DB8E4175F45EAC40DC1E844F5E29508CE8BC84FBCB32951D856E4E25BE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/60kO_8_CRGS8HHegZYc8hQ/zh-cn_image_0000002798153868.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=D40EAD97AC847513EC592D6CF657E24CE58479E010ABFA7B6FCDBBED15720753)
 
 ## CanvasDirection
 

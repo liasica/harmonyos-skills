@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-avplaye
 title: 使用AVPlayer播放音频(ArkTS)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 播放 > 使用AVPlayer播放音频(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:05+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:8c398ebffc255905598608c321c99f9c6d6b511f64ba2c406b5db16088c9873f
+scraped_at: 2026-12-01T17:20:16+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5adac000462428946f85ecfaefeef18f58393c6879568028b725ae018c6923a3
 ---
 
 使用[AVPlayer](media-kit-intro.md#avplayer)可以实现端到端播放原始媒体资源，本开发指导将以完整播放一首音乐作为示例，向开发者讲解AVPlayer音频播放相关功能。如需播放PCM音频数据，请使用[AudioRenderer](using-audiorenderer-for-playback.md)。
@@ -16,7 +16,7 @@ content_hash: sha256:8c398ebffc255905598608c321c99f9c6d6b511f64ba2c406b5db16088c
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/PtWHIzwrRxCHViWI_pEmaQ/zh-cn_image_0000002821757565.png?HW-CC-KV=V1&HW-CC-Date=20261121T011205Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E458995D3BEA7E867CBF77DF483F647AFE15635397D8FF235DDE7936FC3C50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/DschU0POTdu6aoW6KUHM6Q/zh-cn_image_0000002797992364.png?HW-CC-KV=V1&HW-CC-Date=20261201T092016Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B75DE49CDF5BC1F318AE68D9AAD632EA508714EBF1EFA48F8F1C5AE7E550AC5)
 
 状态的详细说明请参考[AVPlayerState](../harmonyos-references/arkts-apis-media-t.md#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统大量的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源利用。
 
@@ -39,7 +39,7 @@ content_hash: sha256:8c398ebffc255905598608c321c99f9c6d6b511f64ba2c406b5db16088c
    ```typescript
    import { media } from '@kit.MediaKit';
    // ...
-       // 创建avPlayer实例对象
+       // 创建avPlayer实例对象。
        this.avPlayer = await media.createAVPlayer();
    ```
 2. 设置业务需要的监听事件，搭配全流程场景使用。支持的监听事件包括：
@@ -98,7 +98,7 @@ content_hash: sha256:8c398ebffc255905598608c321c99f9c6d6b511f64ba2c406b5db16088c
        case 'idle': // 成功调用reset接口后触发该状态机上报。
          console.info(`${this.tag}: setAVPlayerCallback AVPlayer state idle called.`);
          break;
-       case 'initialized': // avplayer 设置播放源后触发该状态上报。
+       case 'initialized': // avplayer设置播放源后触发该状态上报。
          console.info(`${this.tag}: setAVPlayerCallback AVPlayer state initialized called.`);
          if (this.surfaceId) {
            this.avPlayer.surfaceId = this.surfaceId; // 设置显示画面，当播放的资源为纯音频时无需设置。
@@ -327,7 +327,7 @@ content_hash: sha256:8c398ebffc255905598608c321c99f9c6d6b511f64ba2c406b5db16088c
    ```
 
    ```typescript
-   // 更换url。
+   // 更换URL。
    let url = '';
    if (this.avPlayer == null) {
      return;

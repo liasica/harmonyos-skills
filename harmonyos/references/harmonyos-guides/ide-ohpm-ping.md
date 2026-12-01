@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-ping
 title: ohpm ping
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm ping
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3e19084d901019df25a21e87b5168b5d61b1d9d4eea0a0a950e102877d9a5a83
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:be2fec24ebd904eb963ee882c8ac4e1c845b5f22b97c933919e8f04e65132f4c
 ---
 
 ping ohpm 仓库地址。
@@ -44,7 +44,7 @@ ohpm ERROR: HttpCode 404, API ping in your_registry - Not Found
 ### fetch\_timeout
 
 * 默认值：60000
-* 类型：Number
+* 类型：number
 * 别名：ft
 
 可以在 ping 命令后面配置 --ft <number> 或者 --fetch\_timeout <number> 参数，设置操作的超时时间，如果没有指定，默认超时时间为 60000 ms。
@@ -52,7 +52,7 @@ ohpm ERROR: HttpCode 404, API ping in your_registry - Not Found
 ### strict\_ssl
 
 * 默认值：true
-* 类型：Boolean
+* 类型：boolean
 
 可以在ping命令后面不配置参数、配置--strict\_ssl或--strict\_ssl true参数时，开启校验HTTPS证书。
 
@@ -68,6 +68,6 @@ ohpm ERROR: HttpCode 404, API ping in your_registry - Not Found
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。

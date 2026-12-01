@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds
 title: 沉浸光感
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 沉浸光感
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:26+08:00
+scraped_at: 2026-12-01T17:19:36+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:63ad2974b1579b1dfff6d0cfda00ef731934a0cd45d83380ede3fb7b6df54651
+content_hash: sha256:27158917c15d2fb5c94329846200b6b795f57758434425f62c44f33922429883
 ---
 
 ## 场景介绍
@@ -330,4 +330,4 @@ content_hash: sha256:63ad2974b1579b1dfff6d0cfda00ef731934a0cd45d83380ede3fb7b6df
 
    **沉浸光感材质效果展示**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bw3gOkoOSiWrODOwD72Khg/zh-cn_image_0000002821837245.png?HW-CC-KV=V1&HW-CC-Date=20261121T011125Z&HW-CC-Expire=31536000000&HW-CC-Sign=06636BC80ECD6A64F126A3329761AE0708F96B682A254615225D1B90093657BA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/0LPMDcskR2OFpz4q0Aa2Yw/zh-cn_image_0000002798151972.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=C930E2E0A93687F2579EC6E8A71F165AD40DEB8ED4E27B5C9912A5B43ED724CA)

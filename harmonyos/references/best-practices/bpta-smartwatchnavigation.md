@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch
 title: 智能穿戴导航协同
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 典型全场景协同开发案例 > 智能穿戴导航协同
 category: best-practices
-scraped_at: 2026-11-24T12:47:43+08:00
+scraped_at: 2026-12-01T17:26:57+08:00
 doc_updated_at: 2026-11-24
-content_hash: sha256:0331b17120849138f73dd6b232aff25ba906e8f30121447aebe7329df7de0035
+content_hash: sha256:9fd606a9af673879393adf66edbbbaecfd1936af127875816c74839a41612231
 ---
 
 ## 概述
@@ -47,7 +47,7 @@ content_hash: sha256:0331b17120849138f73dd6b232aff25ba906e8f30121447aebe7329df7d
 
 ### 实现方案
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/JPoaLw9LSEmiZYJyNE365w/zh-cn_image_0000002353086117.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2DECDE3DC411000072FDE01D81B1E84CF4A644DF8BD1C92ED03C497D530BFAF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/PRd-QO8KR5iWuZBiN6lXGg/zh-cn_image_0000002353086117.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E22001046C6B34F8330A427D98E5638CC465CC7E9E3F8ED5196F7FFB414F1AB "点击放大")
 
 ## 界面开发
 
@@ -90,7 +90,7 @@ content_hash: sha256:0331b17120849138f73dd6b232aff25ba906e8f30121447aebe7329df7d
 **地图点击（目的地标记）：**
 
 **图1** 地图点击操作时序图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/4fQdB1I7S-iIsgIWUFCHig/zh-cn_image_0000002318967344.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D80ADBD13CE88E3E3BFA94513DC642588A3BE2B1B5CABBF913A913DD770BA6D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ApuVbS7ZQZqhidgo6lAfww/zh-cn_image_0000002318967344.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=78A1D20D651F854C2C1F34D9FFC2CA10149AB40F542091ECB91B96021FC886A9 "点击放大")
 
 开发步骤如下：
 

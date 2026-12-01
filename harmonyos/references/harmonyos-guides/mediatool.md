@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mediatool
 title: 媒体库资源访问工具
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > 命令行工具 > 媒体库资源访问工具
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:42+08:00
-doc_updated_at: 2026-06-05
-content_hash: sha256:06845fba535513fef1e5a7c4b19fb749e7c822cc16f190f235f8ced5cf01d828
+scraped_at: 2026-12-01T17:20:05+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:da9968067af7512a1c3c94d0ee41af16b17295335ceffaa078fc1e001d7228dd
 ---
 
 开发者可通过[mediatool工具](mediatool.md#mediatool工具)或[hdc命令](mediatool.md#hdc命令)操作媒体库资源。媒体库为图库提供和管理数据，媒体库中的图片视频会在图库界面呈现。
@@ -264,7 +264,7 @@ uri是媒体库资产的唯一标识符。mediatool使用uri来判断需要操�
 
 可使用以下方式获取uri：
 
-* mediatool query 加上 -u 的选项可以返回对应媒体资产的uri。需要输入对应资产的显示名（在图库中展示的名字带后缀名）。
+* mediatool query加上-u的选项可以返回对应媒体资产的URI。需要输入对应资产的显示名，即在图库中展示的名字带后缀名。
 
 媒体库uri可以用于mediatool recv命令导出特定媒体库资产，也可以用于mediatool delete删除特定媒体库资产。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-comput
 title: 消息认证码计算CMAC(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息认证码计算 > 消息认证码计算CMAC(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:889944bb8c9d8b5cd2da08f7ebbc6684eaf735c019856638293fbd7a55597fd6
+scraped_at: 2026-12-01T17:19:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7cd717ae80498be0dcdec6b19cfb98ca3188afd435d8ce4a146ac2ed3e38af7a
 ---
 
 CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保消息在传输过程中未被篡改。
@@ -62,6 +62,7 @@ CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保�
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -76,7 +77,7 @@ CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保�
     let symKeyBlob: cryptoFramework.DataBlob = { data: symKeyData };
     let aesGenerator = cryptoFramework.createSymKeyGenerator('AES128');
     let symKey =  aesGenerator.convertKeySync(symKeyBlob);
-    console.info('[Sync]convertKey result: success.');
+    console.info('[Sync]convertKeySync result: success.');
     return symKey;
   }
   function doCmacBySync() {
@@ -100,6 +101,7 @@ CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保�
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -156,6 +158,7 @@ CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保�
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -170,7 +173,7 @@ CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保�
     let symKeyBlob: cryptoFramework.DataBlob = { data: symKeyData };
     let aesGenerator = cryptoFramework.createSymKeyGenerator('AES128');
     let symKey = aesGenerator.convertKeySync(symKeyBlob);
-    console.info('[Sync]convertKey result: success.');
+    console.info('[Sync]convertKeySync result: success.');
     return symKey;
   }
   function doLoopCmacBySync() {
@@ -200,6 +203,7 @@ CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保�
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

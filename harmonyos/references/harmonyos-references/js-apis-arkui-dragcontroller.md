@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.arkui.dragController (DragController)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.dragController (DragController)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:54+08:00
-doc_updated_at: 2026-09-14
-content_hash: sha256:98f3715d3765ea036cc8b394a41b8bd8f7f67f1417e4027e74f0206cadcc68ce
+scraped_at: 2026-12-01T17:22:17+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:16f6a88978e9bfb28584f77445547300539254319505e2acbe539729f2b75ce2
 ---
 
 本模块提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽动作，并在拖拽过程中携带拖拽信息，适用于应用需要自主控制拖拽发起时机、拖拽预览效果和拖拽数据传递的场景，帮助应用实现更灵活的自定义拖拽交互。
@@ -76,7 +76,7 @@ struct DragControllerPage {
   @State text: string = ''
 
   @Builder
-  draggingBuilder() {
+  DraggingBuilder() {
     Column() {
       Text('DraggingBuilder')
         .fontColor(Color.White)
@@ -138,7 +138,7 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/krMtXvkQRjGqVTuxNyqbYQ/zh-cn_image_0000002821758489.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=2203A3C4AE2F2A24EEAA766B2C9C9C97BA51D568A3D7D9796BD1502769AFEF3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/S7YiNvF6TbuCw3jHX3prXw/zh-cn_image_0000002797993292.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E12704437A5313CE450A7BFAEB9058CA85FBD0A0A81DA66168954D9D6880FF5)
 
 ## dragController.executeDrag(deprecated)
 
@@ -290,7 +290,7 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/YPc88OfYQu6Eb7Sx2Qx3Iw/zh-cn_image_0000002793038552.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B2FBDFA58E65B1DE922A586031AE21E2B766BC980870CDDE43CAAA99AF349FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/43KKbX5tSV2jjtxsvvh7Qg/zh-cn_image_0000002826633163.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=F36A110535662A6DD1610573FF70DAB2D75809041196E400E63B919C99515C6C)
 
 ## DragInfo
 
@@ -585,7 +585,7 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Z8Nx52ldRoufdRzh2I4Dfw/zh-cn_image_0000002792878582.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=639E9D5164F791E810230F27A5CD14F7C368AC85DE4FB03721A1C4A7D760F98B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Lu6Ws5_IShSsjsol3PEGUw/zh-cn_image_0000002826513221.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B6D640AAC538A12B8F7C4039DB59E98AEC7730F1D9FDB74D611C0DFB3FC974)
 
 ## DragAction11+
 
@@ -861,7 +861,7 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/3DaaQjYfTLSK5RtVB9PwJQ/zh-cn_image_0000002821838489.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=439A5C55DBC9E404B6D75F8154435A7A0134A2BE31032A27D569334941BC7E84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/G3Ukto2oQA6_hD-TDK2FFw/zh-cn_image_0000002798153222.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=95EEC07AE00F4A0ED9D2075BC8D9B54AE7A9C5F27166775CCCD8BB6C52FF851D)
 
 ### on('statusChange')11+
 
@@ -1305,7 +1305,7 @@ animate(options: AnimationOptions, handler: () => void): void
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Jfl10FDiR4unVmP2iBQQIg/zh-cn_image_0000002821758491.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=409DB4D3C183CE7C686466F4FEECBAAB13EBDBB583FA248E8249C8CC7FC9714F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/HHHawAotTgukucNVhuzJFQ/zh-cn_image_0000002797993294.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ACA3CD07237F6227116AE7981D036EFD19141FBFD7412C1BF493526B97FE211)
 
 ## DragStartRequestStatus18+
 

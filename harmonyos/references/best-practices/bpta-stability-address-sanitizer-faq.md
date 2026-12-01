@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 适配常见问题
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 适配常见问题
 category: best-practices
-scraped_at: 2026-11-24T12:47:54+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:6f0dceb10f4b71623c2e7079db42ab17541c150496af9b64ce55bf80e551e912
+scraped_at: 2026-12-01T17:27:10+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:5faf60bf1d37861106e9aa8c904e2c4b40dc4ac42fbd17022b305ed024368428
 ---
 
 ## HWASan napi int64转换时存在精度丢失
@@ -35,7 +35,7 @@ Thread: T0 0x005a00002000 stack: [0x007ed30ba000,0x007ed38b9000) sz: 8384512 tls
 
 开启HWASan后，使用BinXO对无源码C/C++动态库进行插桩时，编译日志中可能出现BinXO相关告警，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/HFk-BuKVRSiS3irHQeHtBg/zh-cn_image_0000002797298753.png?HW-CC-KV=V1&HW-CC-Date=20261124T044754Z&HW-CC-Expire=31536000000&HW-CC-Sign=589A9FEE4604A8CAEB62CB2375DCB5DD7A41F57FCC6B1AE01E3B0BECFD121186 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/aHAaMEynQQ6czPc73f-2iw/zh-cn_image_0000002797298753.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=001BD1BA375DDAE21321F559F3DE5E1EBD15EDAC21E82AEF3698BE0BE9FDC249 "点击放大")
 
 此类告警不会直接阻塞编译。对于无法完成插桩的动态库，工具会自动跳过该文件，不影响其他符合条件的动态库继续插桩。具体告警说明如下：
 
@@ -54,28 +54,39 @@ Thread: T0 0x005a00002000 stack: [0x007ed30ba000,0x007ed38b9000) sz: 8384512 tls
 
 **常见原因**：发布版so本身不大，但编译时默认带上了完整的调试信息（.debug\_\*段），导致文件膨胀到几百MB甚至1GB以上。这些debug段对插桩没有用处，清除后，文件大小如果小于128MB即可正常处理。
 
-**判断是否带debug段**：readelf查看段表。
+**判断是否带debug段**：llvm-readelf查看段表。
 
 ```screen
-readelf -SW libxxx.so | grep -E '\.debug|\.zdebug'
+llvm-readelf -SW libxxx.so | grep -E '\.debug|\.zdebug'
 ```
 
-* 有输出：带debug段
-* 无输出：不带debug段
+Windows环境没有grep命令，可使用findstr替代（CMD和PowerShell均可用）：
 
-**带debug段**：用strip清除debug段。
+```screen
+llvm-readelf -SW libxxx.so | findstr debug
+```
+
+有输出：带debug段，以libtest.so为例，命令输出如下图所示：
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/P4SzH1AKSOCBuHnVvmoCew/zh-cn_image_0000002824217269.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1C5A7D261261539BC4B722FFA13200BD8B4039A1CD5828D0C55F6706894C526 "点击放大")
+
+无输出：不带debug段，以libtest.so为例，命令无输出，如下图所示：
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/sWum_Bw3SgKfjo8hr8F0hw/zh-cn_image_0000002824177351.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA2F6002F22F8D538853C915BCD735A01430D5106F618C6CFE92F133680A2E18 "点击放大")
+
+**带debug段**：用llvm-strip清除debug段。
 
 ```screen
 # 备份原文件
 cp libxxx.so libxxx.so.bak
 # 清除debug段
-strip libxxx.so
+llvm-strip libxxx.so
 ```
 
 **strip后验证**：先确认debug段已删除。
 
 ```screen
-readelf -SW libxxx.so | grep -E '\.debug|\.zdebug'
+llvm-readelf -SW libxxx.so | grep -E '\.debug|\.zdebug'
 ```
 
 再确认文件大小。
@@ -84,6 +95,6 @@ readelf -SW libxxx.so | grep -E '\.debug|\.zdebug'
 ls -lh libxxx.so
 ```
 
-文件已无debug段，请确认文件大小小于128MB后，再重新进行BinXO插桩。
+请确认文件大小小于128MB后，再重新使能BinXO二进制插桩能力，重新编译构建应用。
 
 **不带debug段或strip后仍超过128MB**：说明文件过大不是debug段导致的，而是代码/数据本身很大。超过BinXO的硬性限制。

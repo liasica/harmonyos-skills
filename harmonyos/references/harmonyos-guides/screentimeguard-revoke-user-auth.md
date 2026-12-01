@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 取消用户授权
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 用户授权管理 > 取消用户授权
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:38+08:00
+scraped_at: 2026-12-01T17:20:48+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:7e15e2911c7b27c90e882edc2166d2dd01ff95a9ffc839e326f2f3657ab4ecf0
+content_hash: sha256:90f60746a07a162da3c6ddf6b0830b151f5ce132e80dbfa64f929e92c1e68d52
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:7e15e2911c7b27c90e882edc2166d2dd01ff95a9ffc839e326f2f3657ab
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/GU8-xkQ7RQyXdKiRPwPGhg/zh-cn_image_0000002821838203.png?HW-CC-KV=V1&HW-CC-Date=20261121T011238Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D6E8D40B95F5205CC8AA7B502584525689F005F50EF4B988DF50C7EF03282A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/_fCvnpMiRTa1WSG9wgCt4w/zh-cn_image_0000002797993006.png?HW-CC-KV=V1&HW-CC-Date=20261201T092048Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3C03FE7E6C2C4F42F2484B7F7D0C7AF9693ABFBCBBACB495449B5C56975249)
 
 流程说明：
 

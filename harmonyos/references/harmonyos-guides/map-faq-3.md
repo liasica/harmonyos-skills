@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-faq-3
 title: 手势卡顿或者不生效
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > Map Kit常见问题 > 手势卡顿或者不生效
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:50:29+08:00
-doc_updated_at: 2026-06-12
+scraped_at: 2026-12-01T17:20:42+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:b4215b7e9a434417965c85001bc614ce7d40de2de056b2d973d9151c2fb5eaec
 ---
 

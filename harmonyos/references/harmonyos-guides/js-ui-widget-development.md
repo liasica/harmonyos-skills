@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/js-ui-widget-
 title: JS卡片开发指导（Stage模型）
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > JS卡片开发 > JS卡片开发指导（Stage模型）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:24+08:00
+scraped_at: 2026-12-01T17:19:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c61695eddcd876b27bcb9f8fd068ea1b74351f135c4d3a6adee155a584a22201
+content_hash: sha256:4da17439824f863392e12a2f981aa427e27dbaa80651801547088ae5d00d830a
 ---
 
 Stage模型是从API version 9开始支持，目前主推且会长期演进的模型。该模型采用面向对象的方式，将应用组件以类接口的形式开放给开发者，可以进行派生，利于扩展能力。
@@ -371,7 +371,7 @@ export default class JsCardFormAbility extends FormExtensionAbility {
 
 开发者可以使用类Web范式（HML+CSS+JSON）开发JS卡片页面。生成如下卡片页面，可以这样配置卡片页面文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/2162fh8yQwCrr3wShpj4aA/zh-cn_image_0000002821757203.png?HW-CC-KV=V1&HW-CC-Date=20261121T011123Z&HW-CC-Expire=31536000000&HW-CC-Sign=371786750405FE8D24CB32B7D13914B9F64A8B087AA498667B43E6EC8CFD9A41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/QggpFtyYT6mqEoGKuCiVdw/zh-cn_image_0000002797992000.png?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=C235C99E9F35F1DDFCBC1A557F94ED707207ED01A87FC4BEDD762371FF4C9BD4)
 
 * HML：使用类Web范式的组件描述卡片的页面信息。
 

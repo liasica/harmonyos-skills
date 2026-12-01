@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-kit-intr
 title: Push Kit简介
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > Push Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:36+08:00
+scraped_at: 2026-12-01T17:20:45+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:2e5ead0d978071721422bbb7279309e14fa3a7fac69cfe588a489d8a2c06d9f9
+content_hash: sha256:8e07e09d2a13db96d75b3cf25bbba7f7afae0d86a1d00cb51afabb7acefc77d3
 ---
 
 Push Kit（推送服务）是华为提供的消息推送平台，建立了从云端到终端的消息推送通道。所有HarmonyOS应用可通过集成Push Kit，实现向应用实时推送消息，使消息易见，构筑良好的用户关系，提升用户的感知度和活跃度。
@@ -30,7 +30,7 @@ Push Kit（推送服务）是华为提供的消息推送平台，建立了从云
 
 推送消息指的是应用**通过Push Kit发送的**，在华为终端设备上显示的通知消息。显示场景主要包括通知中心、锁屏、横幅、桌面图标角标与通知图标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/H6nSa7EyTEeQ3q2W1QwPPg/zh-cn_image_0000002821758139.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011235Z&HW-CC-Expire=31536000000&HW-CC-Sign=75994B3D9565FED377F9B750E7A1248E6210EB38D44AFB8703DB1B938F1A288A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/VBq5SPfxTsamq_0kexW2Ug/zh-cn_image_0000002826632807.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092045Z&HW-CC-Expire=31536000000&HW-CC-Sign=677CF569CCFA89C1F1B5C202991EB6EBBB4312A2B2FB8DF5473ECABE3FE8F092)
 
 有关各场景的详细说明请参见[通知提示场景](../design-guides/system-features-notification-0000001793074217.md#section162699204401)。
 
@@ -51,7 +51,7 @@ Push Kit支持以下消息类型：
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/JunymNInRb2Eu3Fif8nPbA/zh-cn_image_0000002793038202.png?HW-CC-KV=V1&HW-CC-Date=20261121T011235Z&HW-CC-Expire=31536000000&HW-CC-Sign=495193CE454357DF4EB2ACE4306E4A8D72ED86DAFC7D17955DF467E16385AA4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/uIlp-4mcQyG_z-18-C3Dxw/zh-cn_image_0000002826512865.png?HW-CC-KV=V1&HW-CC-Date=20261201T092045Z&HW-CC-Expire=31536000000&HW-CC-Sign=85A3E31820BF2FD90FF5CADBA94CF84A7DA2DB14366ACBFF21323BD1349F9A39)
 
 使用Push Kit的主要业务流程如下：
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-listening
 title: 事件交互
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 地图交互 > 事件交互
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:29+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:20:40+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:8d73dca0b2e7b30ec78d2b84c406ec892e9cbca9eb83d5fe00275c76069747a6
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-dimensi
 title: 视频编解码宽高、跨距与裁剪信息说明
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > AVCodec Kit常见问题 > 视频编解码宽高、跨距与裁剪信息说明
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:00+08:00
+scraped_at: 2026-12-01T17:20:11+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:497c43623771e54d2f50f4fc05c1b3224362a137acc00dceb2770ac07b5f68a3
+content_hash: sha256:23d4f5be58e0384764fd7b19bb24fa69e39275f8ee004a7c001c0b376f6c6d95
 ---
 
 ## 概述
@@ -102,7 +102,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图1** NV12格式图像的内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/SbgyzaZSRGmsk-Y-6H5ssQ/zh-cn_image_0000002821757485.png?HW-CC-KV=V1&HW-CC-Date=20261121T011034Z&HW-CC-Expire=31536000000&HW-CC-Sign=96EEA8C24C374B83DFBA05E5922B5268014C62AE7AE53BBF79A1A3C7A095E1CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/qLc132R3TYCmXj841lEJXA/zh-cn_image_0000002797992284.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=398A7FE01745631CB6A270E6457B5C195DD02A72196971CE1F58B9A729279B28)
 
 图1中各参数含义：
 
@@ -119,7 +119,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图2** 解码器输出Buffer的内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ReL80OOvQhujPYnZpyYUWA/zh-cn_image_0000002821837491.png?HW-CC-KV=V1&HW-CC-Date=20261121T011034Z&HW-CC-Expire=31536000000&HW-CC-Sign=44D31E3E0957161934CDAC2E7FF9E4D8A3BC4E901582E0282DD4A9EE3ED465B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_BZ-KO3mQFSiwyOm1F7Nvg/zh-cn_image_0000002798152218.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=09F49320217F15D08FF80657899B5D04B4D2939150A21901F285FC5A3EF38AB8)
 
 图2中各参数含义：
 
@@ -138,7 +138,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图3** 含crop信息时解码器侧内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/FPgcEuC1TaiEwKHwFJXdNg/zh-cn_image_0000002821757511.png?HW-CC-KV=V1&HW-CC-Date=20261121T011034Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1EEFA5B51F05146EBF781A41DAC57659577FDC70692078E08D0B445AA63D911)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/TSg0Iw8_SgSZ8n-hdvHwMg/zh-cn_image_0000002797992310.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3DEDB4B6F1FA4B9083D6AE28564128275B12B3398083E66F8C2CBB7BC2B0E16)
 
 解码器特有的4个裁剪参数定义了**有效显示区域**的矩形范围。
 

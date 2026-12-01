@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: FullScreenLaunchComponent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > FullScreenLaunchComponent
 category: harmonyos-references
-scraped_at: 2026-09-10T06:25:43+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:8e8b8175c6a15f3aa91fcffddde8ffa911e90f995b30dc1e48e41c43b51c5a05
+scraped_at: 2026-12-01T17:22:54+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f037a146b899ddcf349d8d93e98f62fcdc2992cab67df693ac3fc3c133f6e712
 ---
 
 全屏启动元服务组件，当提供方授权使用方嵌入式运行元服务时，使用方全屏嵌入式运行元服务；未授权时，使用方跳出式拉起元服务。
@@ -59,7 +59,7 @@ FullScreenLaunchComponent({ content: Callback<void>, appId: string, options?: At
 
 * 若元服务通过调用[terminateSelfWithResult](js-apis-inner-application-uiabilitycontext.md#terminateselfwithresult)退出，其携带的信息会传给回调函数的入参；
 * 若元服务通过调用[terminateSelf](js-apis-inner-application-uiabilitycontext.md#terminateself)退出，上述回调函数的入参中，"code"取默认值"0"，"want"为"undefined"；
-* 从API version 26.0.0开始，元服务通过手势侧滑退出触发onTerminated回调。
+* 从API版本26.0.0开始，元服务通过手势侧滑退出触发onTerminated回调。
 
 ## 示例
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: Line
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图形绘制 > Line
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:13+08:00
+scraped_at: 2026-12-01T17:22:49+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:6a25be8db286863c1c759c940b19b74cbee0b5dc7b9de10a68ae39a358784db8
+content_hash: sha256:13f737099bbfa7fe97e1c52c6a41d9dc354b67fa55af3edbbe5ecdbc2deff5ce
 ---
 
 Line组件用于在应用界面中绘制直线，支持自定义直线的起点、终点、颜色、宽度、透明度、虚线样式、端点样式等属性。适用于绘制分隔线、装饰性线条、图表中的坐标轴或连接线、自定义图形边框等场景。
@@ -179,7 +179,7 @@ struct LineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/wwgrQVF0TEaeKyxLClKMSQ/zh-cn_image_0000002821759175.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C0E4AE9B8AC739C8CC2BD71A5FE28407E74300619E5F608D24E1D84E68EBF7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/2DmhZmtjQJi52qhYzYgbnw/zh-cn_image_0000002797993960.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DDBE187D9791AA9C1545D62B82684D58A66E401F938B24EB9743EBA86FD8227)
 
 ### 示例2（线条端点绘制）
 
@@ -228,7 +228,7 @@ struct LineExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/FJZW-UC7QdWDOwnJf_6jAA/zh-cn_image_0000002793039240.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D974B2176965DF8DA1800ED68D7B3A182AD20625E5B015B25FF7374D8783188)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/a9bmonPGTnG_RGLqbT0Gfw/zh-cn_image_0000002826633831.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3FF80DD62BE6E355EC21EDE874AF49CA9DE0BA4D8AF0DA25744A34B40D2198)
 
 ### 示例3（线条间隙绘制）
 
@@ -289,7 +289,7 @@ struct LineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/wCZpPv2VQQ-buYbmszSAeQ/zh-cn_image_0000002792879268.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=F67D1C3F108E17CB439B27049670A6FD194C73FBB13B35D87A042ECA902B7E57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/jPvoC9JmTuGbZ2gESpNlKA/zh-cn_image_0000002826513895.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=D79466601AECC9BC471EF04FAAA28B7E1F316759AAA385F8C1500B382F89AE8E)
 
 ### 示例4（宽和高使用不同参数类型绘制直线）
 
@@ -331,7 +331,7 @@ struct LineTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8ruWP9VBSlqh0NsAqsWPFQ/zh-cn_image_0000002821839175.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C20551EF438E46819EBE46963FF479A405005475E9E2210ECBA93F3A9BD921D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/bQ4v-6vmTWGRm18m6lfQTQ/zh-cn_image_0000002798153896.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3F0CA58083C1D39EA7DAE442B182B1F322F34EFB8E44F2A15F7C58409B92C94)
 
 ### 示例5（使用attributeModifier动态设置Line组件的属性）
 
@@ -369,4 +369,4 @@ struct LineModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/GVFnPwbWS32sSUgzElgi9Q/zh-cn_image_0000002821759177.png?HW-CC-KV=V1&HW-CC-Date=20261121T011412Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A151A7552E105D4671916C926F4038B06904EFDF9FCEA2DD33E2264ED8A19CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/YhfkhVycSaqIvvHyIpZIoA/zh-cn_image_0000002797993962.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=12F02372EAE98BA06B2970B87CB22AC9F055B9AF8504D2306EEA7BD4126B23EB)

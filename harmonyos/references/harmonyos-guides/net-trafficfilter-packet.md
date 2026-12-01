@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-trafficfi
 title: 过滤网络报文(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 管理网络 > 过滤网络报文(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:41+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:7b8b90031c843da89c40b8cfb6321b113bbf8ef9728edcca9cc9abec2641a265
+scraped_at: 2026-12-01T17:19:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5c3e704def909a0a2970339f4235fc777927db95f3a928b8039f41f5a8600294
 ---
 
 ## 场景介绍
@@ -16,6 +16,8 @@ content_hash: sha256:7b8b90031c843da89c40b8cfb6321b113bbf8ef9728edcca9cc9abec264
 * 应用流量管控：对特定进程的网络行为进行审计或限制。
 
 **说明** 
+
+从API版本26.0.1开始支持网络报文过滤能力。
 
 报文过滤能力需要系统权限支持，应用需在module.json5中声明ohos.permission.kernel.TRAFFIC\_FILTER权限，并在原生侧调用C API。该权限为系统权限，仅系统应用或经签名的特权应用可申请使用。
 

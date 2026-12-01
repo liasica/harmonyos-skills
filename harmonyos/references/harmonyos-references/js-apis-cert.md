@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.security.cert (证书模块)"
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > ArkTS API > @ohos.security.cert (证书模块)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:15:10+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:b98fa703ed026777b499c5a6858c8be39eee5a0e2c99155b34161534c84cba33
+scraped_at: 2026-12-01T17:24:07+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1bd990fa1b36d20041c15799057fb50b5171f062abd97c45321cb817a1d11b64
 ---
 
 证书算法库框架提供证书相关接口。其中，依赖加解密算法库框架的基础算法能力的部分，详细接口说明可参考[@ohos.security.cryptoFramework (加解密算法库框架)](js-apis-cryptoframework.md)。
 
 **说明** 
 
-本模块首批接口从API version 9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+本模块首批接口从API版本9开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 
@@ -29,41 +29,41 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
-| INVALID\_PARAMS | 401 | 非法入参。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| NOT\_SUPPORT | 801 | 操作不支持。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_OUT\_OF\_MEMORY | 19020001 | 内存错误。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_RUNTIME\_ERROR | 19020002 | 运行时错误。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_PARAMETER\_CHECK\_FAILED20+ | 19020003 | 参数检查失败。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
-| ERR\_CRYPTO\_OPERATION | 19030001 | 调用三方算法库API出错。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_CERT\_SIGNATURE\_FAILURE | 19030002 | 证书验签错误。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_CERT\_NOT\_YET\_VALID | 19030003 | 证书尚未生效。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_CERT\_HAS\_EXPIRED | 19030004 | 证书过期。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_UNABLE\_TO\_GET\_ISSUER\_CERT\_LOCALLY | 19030005 | 无法获取证书的颁发者。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_KEYUSAGE\_NO\_CERTSIGN | 19030006 | 证书的密钥用途不含证书签名。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_KEYUSAGE\_NO\_DIGITAL\_SIGNATURE | 19030007 | 证书的密钥用途不含数字签名。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| ERR\_MAYBE\_WRONG\_PASSWORD18+ | 19030008 | 私钥密码可能不正确。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
-| ERR\_CERT\_UNTRUSTED | 19030009 | 证书不受信任。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_CERT\_HAS\_REVOKED | 19030010 | 证书已被吊销。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_UNKNOWN\_CRITICAL\_EXTENSION | 19030011 | 未知的关键扩展。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_CERT\_HOSTNAME\_MISMATCH | 19030012 | 证书主机名不匹配。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_CERT\_EMAIL\_ADDRESS\_MISMATCH | 19030013 | 证书邮箱地址不匹配。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_CERT\_KEYUSAGE\_MISMATCH | 19030014 | 证书密钥用途不匹配。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_CRL\_NOT\_FOUND | 19030015 | 无法获取证书吊销列表。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_CRL\_NOT\_YET\_VALID | 19030016 | 证书吊销列表尚未生效。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_CRL\_HAS\_EXPIRED | 19030017 | 证书吊销列表已过期。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_CRL\_SIGNATURE\_FAILURE | 19030018 | 证书吊销列表验签失败。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_CRL\_ISSUER\_NOT\_FOUND | 19030019 | 无法获取证书吊销列表颁发者。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_OCSP\_RESPONSE\_NOT\_FOUND | 19030020 | 无法获取在线证书状态协议（OCSP）响应。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_OCSP\_RESPONSE\_INVALID | 19030021 | OCSP响应无效。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_OCSP\_SIGNATURE\_FAILURE | 19030022 | OCSP验签失败。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_OCSP\_CERT\_STATUS\_UNKNOWN | 19030023 | OCSP证书状态未知。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| ERR\_NETWORK\_TIMEOUT | 19030024 | 网络连接超时。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| INVALID\_PARAMS | 401 | 非法入参。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| NOT\_SUPPORT | 801 | 操作不支持。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_OUT\_OF\_MEMORY | 19020001 | 内存错误。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_RUNTIME\_ERROR | 19020002 | 运行时错误。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_PARAMETER\_CHECK\_FAILED20+ | 19020003 | 参数检查失败。  **元服务API：** 从API版本20开始，该接口支持在元服务中使用。 |
+| ERR\_CRYPTO\_OPERATION | 19030001 | 调用三方算法库API出错。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_CERT\_SIGNATURE\_FAILURE | 19030002 | 证书验签错误。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_CERT\_NOT\_YET\_VALID | 19030003 | 证书尚未生效。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_CERT\_HAS\_EXPIRED | 19030004 | 证书过期。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_UNABLE\_TO\_GET\_ISSUER\_CERT\_LOCALLY | 19030005 | 无法获取证书的颁发者。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_KEYUSAGE\_NO\_CERTSIGN | 19030006 | 证书的密钥用途不含证书签名。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_KEYUSAGE\_NO\_DIGITAL\_SIGNATURE | 19030007 | 证书的密钥用途不含数字签名。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| ERR\_MAYBE\_WRONG\_PASSWORD18+ | 19030008 | 私钥密码可能不正确。  **元服务API：** 从API版本18开始，该接口支持在元服务中使用。 |
+| ERR\_CERT\_UNTRUSTED | 19030009 | 证书不受信任。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_CERT\_HAS\_REVOKED | 19030010 | 证书已被吊销。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_UNKNOWN\_CRITICAL\_EXTENSION | 19030011 | 未知的关键扩展。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_CERT\_HOSTNAME\_MISMATCH | 19030012 | 证书主机名不匹配。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_CERT\_EMAIL\_ADDRESS\_MISMATCH | 19030013 | 证书邮箱地址不匹配。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_CERT\_KEYUSAGE\_MISMATCH | 19030014 | 证书密钥用途不匹配。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_CRL\_NOT\_FOUND | 19030015 | 无法获取证书吊销列表。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_CRL\_NOT\_YET\_VALID | 19030016 | 证书吊销列表尚未生效。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_CRL\_HAS\_EXPIRED | 19030017 | 证书吊销列表已过期。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_CRL\_SIGNATURE\_FAILURE | 19030018 | 证书吊销列表验签失败。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_CRL\_ISSUER\_NOT\_FOUND | 19030019 | 无法获取证书吊销列表颁发者。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_OCSP\_RESPONSE\_NOT\_FOUND | 19030020 | 无法获取在线证书状态协议（OCSP）响应。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_OCSP\_RESPONSE\_INVALID | 19030021 | OCSP响应无效。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_OCSP\_SIGNATURE\_FAILURE | 19030022 | OCSP验签失败。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_OCSP\_CERT\_STATUS\_UNKNOWN | 19030023 | OCSP证书状态未知。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| ERR\_NETWORK\_TIMEOUT | 19030024 | 网络连接超时。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
 
 ## DataBlob
 
 二进制数据的封装接口，核心字段data为Uint8Array类型。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -75,7 +75,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 数据数组的列表。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -87,7 +87,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 表示证书编码格式的枚举。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -101,7 +101,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 表示生成证书相关数据的编码格式的枚举。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -116,7 +116,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 CSR属性字段，当前仅支持字符串类型的属性字段，属性值添加到CSR中编码为utf-8。常见的type为challengePassword。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -129,7 +129,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 用于生成CSR的配置参数，包含主体名称、扩展、摘要算法、输出格式等。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -151,7 +151,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 表示获取证书字段的枚举。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -167,7 +167,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 证书扩展OID类型的枚举。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -181,7 +181,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 证书扩展项类型的枚举。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -195,7 +195,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 表示获取编码格式的枚举。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -207,7 +207,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 表示一个编码后的二进制数据块。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -220,7 +220,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 证书链数据，在证书链校验时，作为入参传入。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -234,7 +234,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用者备用名称”（Subject Alternative Name）及其他扩展项中。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -254,7 +254,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示X.509 GeneralName，定义在RFC 5280中，可出现在Subject Alternative Name等扩展中。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -271,30 +271,30 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| x509Cert | [X509Cert](js-apis-cert.md#x509cert) | 否 | 是 | 指定具体的证书对象。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| validDate | string | 否 | 是 | 指定证书有效期，例如：20231121074700Z。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| issuer | Uint8Array | 否 | 是 | 指定证书颁发者，为DER编码格式。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| keyUsage | Array<boolean> | 否 | 是 | 指定是否需要匹配密钥用途。true为需要，false为不需要。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| serialNumber | bigint | 否 | 是 | 指定证书的序列号。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| subject | Uint8Array | 否 | 是 | 指定证书主体名称，DER编码格式。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| publicKey | [DataBlob](js-apis-cert.md#datablob) | 否 | 是 | 指定证书公钥，DER编码格式。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| publicKeyAlgID | string | 否 | 是 | 指定证书公钥的算法。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| subjectAlternativeNames12+ | Array<[GeneralName](js-apis-cert.md#generalname12)> | 否 | 是 | 指定证书主体备用名称。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| matchAllSubjectAltNames12+ | boolean | 否 | 是 | 指定是否需要匹配证书主体备用名称。true为需要，false为不需要。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| authorityKeyIdentifier12+ | Uint8Array | 否 | 是 | 指定证书颁发机构密钥。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| minPathLenConstraint12+ | number | 否 | 是 | 指定证书CA路径长度。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| extendedKeyUsage12+ | Array<string> | 否 | 是 | 指定证书扩展用途。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| nameConstraints12+ | Uint8Array | 否 | 是 | 指定待匹配名称约束条目，与证书nameConstraints扩展中任一名称约束条目的类型与值进行匹配。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| certPolicy12+ | Array<string> | 否 | 是 | 指定证书策略。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| privateKeyValid12+ | string | 否 | 是 | 指定证书私钥有效期。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| subjectKeyIdentifier12+ | Uint8Array | 否 | 是 | 指定证书主体公钥标识符（Subject Key Identifier扩展）。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| privateKey | string | Uint8Array | 否 | 是 | 指定证书私钥，string表示PEM格式私钥，Uint8Array表示DER格式私钥。  **起始版本**：26.0.0  **模型约束**：此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| x509Cert | [X509Cert](js-apis-cert.md#x509cert) | 否 | 是 | 指定具体的证书对象。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| validDate | string | 否 | 是 | 指定证书有效期，例如：20231121074700Z。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| issuer | Uint8Array | 否 | 是 | 指定证书颁发者，为DER编码格式。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| keyUsage | Array<boolean> | 否 | 是 | 指定是否需要匹配密钥用途。true为需要，false为不需要。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| serialNumber | bigint | 否 | 是 | 指定证书的序列号。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| subject | Uint8Array | 否 | 是 | 指定证书主体名称，DER编码格式。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| publicKey | [DataBlob](js-apis-cert.md#datablob) | 否 | 是 | 指定证书公钥，DER编码格式。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| publicKeyAlgID | string | 否 | 是 | 指定证书公钥的算法。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| subjectAlternativeNames12+ | Array<[GeneralName](js-apis-cert.md#generalname12)> | 否 | 是 | 指定证书主体备用名称。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| matchAllSubjectAltNames12+ | boolean | 否 | 是 | 指定是否需要匹配证书主体备用名称。true为需要，false为不需要。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| authorityKeyIdentifier12+ | Uint8Array | 否 | 是 | 指定证书颁发机构密钥。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| minPathLenConstraint12+ | number | 否 | 是 | 指定证书CA路径长度。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| extendedKeyUsage12+ | Array<string> | 否 | 是 | 指定证书扩展用途。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| nameConstraints12+ | Uint8Array | 否 | 是 | 指定待匹配名称约束条目，与证书nameConstraints扩展中任一名称约束条目的类型与值进行匹配。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| certPolicy12+ | Array<string> | 否 | 是 | 指定证书策略。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| privateKeyValid12+ | string | 否 | 是 | 指定证书私钥有效期。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| subjectKeyIdentifier12+ | Uint8Array | 否 | 是 | 指定证书主体公钥标识符（Subject Key Identifier扩展）。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| privateKey | string | Uint8Array | 否 | 是 | 指定证书私钥，string表示PEM格式私钥，Uint8Array表示DER格式私钥。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
 
 ## X509CRLMatchParameters11+
 
 用于匹配证书吊销列表的过滤参数。如果参数中任一项都未指定，则匹配所有证书吊销列表。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -310,7 +310,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 证书链创建参数。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -324,7 +324,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示证书链创建结果。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -337,7 +337,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示X.509信任锚，用于校验证书链。使用信任锚中的证书或者公钥作为可信根，对证书链进行校验。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -356,19 +356,19 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
-| REVOCATION\_CHECK\_OPTION\_PREFER\_OCSP | 0 | 优先采用OCSP进行校验，默认采用CRL校验。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| REVOCATION\_CHECK\_OPTION\_ACCESS\_NETWORK | 1 | 支持通过访问网络获取CRL或OCSP响应进行吊销状态的校验，默认为关闭。仅支持通过证书中的CDP扩展中获取首个CRL分发点地址以检查证书吊销状态，或通过AIA扩展获取首个OCSP服务器地址以进行吊销状态验证，且仅支持http协议。必须声明ohos.permission.INTERNET权限。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| REVOCATION\_CHECK\_OPTION\_FALLBACK\_NO\_PREFER | 2 | 当ACCESS\_NETWORK选项打开时有效，如果优选的校验方法由于网络原因导致无法校验证书状态，则采用备选的方案进行校验。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| REVOCATION\_CHECK\_OPTION\_FALLBACK\_LOCAL | 3 | 当ACCESS\_NETWORK选项打开时有效，如果在线获取CRL和OCSP响应都由于网络的原因导致无法校验证书状态，则采用本地设置的CRL和OCSP响应进行校验。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| REVOCATION\_CHECK\_OPTION\_CHECK\_INTERMEDIATE\_CA\_ONLINE22+ | 4 | 当ACCESS\_NETWORK选项打开时有效。如果开启了该能力，对终端实体证书OCSP或CRL校验成功，则会继续校验中间证书的吊销情况。默认关闭。  **注意**：当前能力与REVOCATION\_CHECK\_OPTION\_LOCAL\_CRL\_ONLY\_CHECK\_END\_ENTITY\_CERT不能同时开启。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
-| REVOCATION\_CHECK\_OPTION\_LOCAL\_CRL\_ONLY\_CHECK\_END\_ENTITY\_CERT22+ | 5 | 如果开启了该能力，则会拿本地吊销列表校验终端实体证书的吊销情况。默认关闭。  **注意**：当前能力与REVOCATION\_CHECK\_OPTION\_CHECK\_INTERMEDIATE\_CA\_ONLINE不能同时开启。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
-| REVOCATION\_CHECK\_OPTION\_IGNORE\_NETWORK\_ERROR23+ | 6 | 如果开启了该能力，通过访问网络获取CRL或OCSP响应进行吊销状态的校验时，忽略网络不可达错误。默认关闭，默认情况下，网络不可达可能导致证书链校验失败。  **元服务API：** 从API version 23开始，该接口支持在元服务中使用。 |
+| REVOCATION\_CHECK\_OPTION\_PREFER\_OCSP | 0 | 优先采用OCSP进行校验，默认采用CRL校验。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| REVOCATION\_CHECK\_OPTION\_ACCESS\_NETWORK | 1 | 支持通过访问网络获取CRL或OCSP响应进行吊销状态的校验，默认为关闭。仅支持通过证书中的CDP扩展中获取首个CRL分发点地址以检查证书吊销状态，或通过AIA扩展获取首个OCSP服务器地址以进行吊销状态验证，且仅支持http协议。必须声明ohos.permission.INTERNET权限。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| REVOCATION\_CHECK\_OPTION\_FALLBACK\_NO\_PREFER | 2 | 当ACCESS\_NETWORK选项打开时有效，如果优选的校验方法由于网络原因导致无法校验证书状态，则采用备选的方案进行校验。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| REVOCATION\_CHECK\_OPTION\_FALLBACK\_LOCAL | 3 | 当ACCESS\_NETWORK选项打开时有效，如果在线获取CRL和OCSP响应都由于网络的原因导致无法校验证书状态，则采用本地设置的CRL和OCSP响应进行校验。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| REVOCATION\_CHECK\_OPTION\_CHECK\_INTERMEDIATE\_CA\_ONLINE22+ | 4 | 当ACCESS\_NETWORK选项打开时有效。如果开启了该能力，对终端实体证书OCSP或CRL校验成功，则会继续校验中间证书的吊销情况。默认关闭。  **注意**：当前能力与REVOCATION\_CHECK\_OPTION\_LOCAL\_CRL\_ONLY\_CHECK\_END\_ENTITY\_CERT不能同时开启。  **元服务API：** 从API版本22开始，该接口支持在元服务中使用。 |
+| REVOCATION\_CHECK\_OPTION\_LOCAL\_CRL\_ONLY\_CHECK\_END\_ENTITY\_CERT22+ | 5 | 如果开启了该能力，则会拿本地吊销列表校验终端实体证书的吊销情况。默认关闭。  **注意**：当前能力与REVOCATION\_CHECK\_OPTION\_CHECK\_INTERMEDIATE\_CA\_ONLINE不能同时开启。  **元服务API：** 从API版本22开始，该接口支持在元服务中使用。 |
+| REVOCATION\_CHECK\_OPTION\_IGNORE\_NETWORK\_ERROR23+ | 6 | 如果开启了该能力，通过访问网络获取CRL或OCSP响应进行吊销状态的校验时，忽略网络不可达错误。默认关闭，默认情况下，网络不可达可能导致证书链校验失败。  **元服务API：** 从API版本23开始，该接口支持在元服务中使用。 |
 
 ## ValidationPolicyType12+
 
 表示证书链在线校验策略的枚举。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -381,7 +381,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示证书中密钥用途的枚举。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -401,9 +401,9 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示证书吊销检查标志的枚举。
 
-**起始版本**：26.0.0
+**起始版本：** 26.0.0
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
 **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。
 
@@ -420,9 +420,9 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示OCSP摘要算法的枚举。
 
-**起始版本**：26.0.0
+**起始版本：** 26.0.0
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
 **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。
 
@@ -440,9 +440,9 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示证书吊销检查参数。
 
-**起始版本**：26.0.0
+**起始版本：** 26.0.0
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
 **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。
 
@@ -461,9 +461,9 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示证书验证参数。
 
-**起始版本**：26.0.0
+**起始版本：** 26.0.0
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
 **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。
 
@@ -489,9 +489,9 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示证书验证结果。
 
-**起始版本**：26.0.0
+**起始版本：** 26.0.0
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
 **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。
 
@@ -505,7 +505,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 表示证书链校验证书吊销状态的参数。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -527,21 +527,21 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| date | string | 否 | 是 | 用于检查证书有效性的日期。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| trustAnchors | Array<[X509TrustAnchor](js-apis-cert.md#x509trustanchor11)> | 否 | 否 | 表示信任锚列表。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| trustSystemCa20+ | boolean | 否 | 是 | 是否信任系统CA。默认值为false。true表示使用系统预置的CA证书库作为信任锚；false表示不使用系统预置的CA证书库作为信任锚。  **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 |
-| allowDownloadIntermediateCa23+ | boolean | 否 | 是 | 表示是否允许尝试从网络下载缺失的中间CA证书。  true表示允许；false表示不允许。默认值为false。  下载地址将从证书AIA扩展中获取，仅支持http，如需使用网络下载，需申请ohos.permission.INTERNET权限。配置方式请参见[声明权限](../harmonyos-guides/declare-permissions.md)。  **元服务API：** 从API version 23开始，该接口支持在元服务中使用。 |
-| certCRLs | Array<[CertCRLCollection](js-apis-cert.md#certcrlcollection11)> | 否 | 是 | 用于检查证书是否被吊销的CRL集合。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| revocationCheckParam12+ | [RevocationCheckParameter](js-apis-cert.md#revocationcheckparameter12) | 否 | 是 | 表示需要校验证书吊销状态的参数对象。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| policy12+ | [ValidationPolicyType](js-apis-cert.md#validationpolicytype12) | 否 | 是 | 表示需要校验证书的策略类型。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| sslHostname12+ | string | 否 | 是 | 表示需要校验证书中主机名，与policy配合使用。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| keyUsage12+ | Array<[KeyUsageType](js-apis-cert.md#keyusagetype12)> | 否 | 是 | 表示需要校验证书中的密钥用途。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| date | string | 否 | 是 | 用于检查证书有效性的日期。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| trustAnchors | Array<[X509TrustAnchor](js-apis-cert.md#x509trustanchor11)> | 否 | 否 | 表示信任锚列表。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| trustSystemCa20+ | boolean | 否 | 是 | 是否信任系统CA。默认值为false。true表示使用系统预置的CA证书库作为信任锚；false表示不使用系统预置的CA证书库作为信任锚。  **元服务API：** 从API版本20开始，该接口支持在元服务中使用。 |
+| allowDownloadIntermediateCa23+ | boolean | 否 | 是 | 表示是否允许尝试从网络下载缺失的中间CA证书。  true表示允许；false表示不允许。默认值为false。  下载地址将从证书AIA扩展中获取，仅支持http，如需使用网络下载，需申请ohos.permission.INTERNET权限。配置方式请参见[声明权限](../harmonyos-guides/declare-permissions.md)。  **元服务API：** 从API版本23开始，该接口支持在元服务中使用。 |
+| certCRLs | Array<[CertCRLCollection](js-apis-cert.md#certcrlcollection11)> | 否 | 是 | 用于检查证书是否被吊销的CRL集合。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| revocationCheckParam12+ | [RevocationCheckParameter](js-apis-cert.md#revocationcheckparameter12) | 否 | 是 | 表示需要校验证书吊销状态的参数对象。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| policy12+ | [ValidationPolicyType](js-apis-cert.md#validationpolicytype12) | 否 | 是 | 表示需要校验证书的策略类型。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| sslHostname12+ | string | 否 | 是 | 表示需要校验证书中主机名，与policy配合使用。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
+| keyUsage12+ | Array<[KeyUsageType](js-apis-cert.md#keyusagetype12)> | 否 | 是 | 表示需要校验证书中的密钥用途。  **元服务API：** 从API版本12开始，该接口支持在元服务中使用。 |
 
 ## CertChainValidationResult11+
 
 表示证书链校验的返回值。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -554,7 +554,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在“使用�
 
 P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -568,7 +568,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 表示解析PKCS #12的配置。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -584,7 +584,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 表示基于密码的加密算法枚举。
 
-**元服务API：** 从API version 21开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本21开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -598,7 +598,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 表示基于密码的加密算法参数，当前仅支持PBES2。
 
-**元服务API：** 从API version 21开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本21开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -612,7 +612,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 表示PKCS #12的MAC摘要算法枚举。
 
-**元服务API：** 从API version 21开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本21开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -626,7 +626,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 表示创建PKCS #12的配置。
 
-**元服务API：** 从API version 21开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本21开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -648,14 +648,14 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
-| SIGNED\_DATA | 0 | 签名数据。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
-| ENVELOPED\_DATA22+ | 1 | 封装数据，包含带认证的封装数据。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
+| SIGNED\_DATA | 0 | 签名数据。  **元服务API：** 从API版本18开始，该接口支持在元服务中使用。 |
+| ENVELOPED\_DATA22+ | 1 | 封装数据，包含带认证的封装数据。  **元服务API：** 从API版本22开始，该接口支持在元服务中使用。 |
 
 ## CmsContentDataFormat18+
 
 表示Cms内容数据格式的枚举。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -668,7 +668,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 表示CMS编码格式的枚举。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -681,7 +681,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 表示RSA类型CMS签名填充方式的枚举。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -694,7 +694,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 CMS KeyAgree类型接收者摘要算法的枚举。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -708,7 +708,7 @@ CMS KeyAgree类型接收者摘要算法的枚举。
 
 CMS封装数据的内容加密算法的枚举。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -725,7 +725,7 @@ CMS封装数据的内容加密算法的枚举。
 
 从CMS中获取证书不同类型的枚举。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -738,7 +738,7 @@ CMS封装数据的内容加密算法的枚举。
 
 表示私钥信息。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -755,17 +755,17 @@ CMS封装数据的内容加密算法的枚举。
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| mdName | string | 否 | 否 | 消息摘要算法的名称，例如 "SHA384"，当前支持"SHA1"、"SHA256"、"SHA384"、"SHA512"。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
-| rsaSignaturePadding22+ | [CmsRsaSignaturePadding](js-apis-cert.md#cmsrsasignaturepadding22) | 否 | 是 | RSA签名填充方式。默认值为：PKCS1\_PADDING。  当设置为 PKCS1\_PSS\_PADDING 时，mdName 必须为 "SHA256"、"SHA384" 或 "SHA512"。  **说明**：仅当签名者私钥类型为RSA时有效。  **元服务API：** 从API version 22开始，该接口支持在元服务中使用。 |
-| addCert | boolean | 否 | 是 | 是否添加证书。默认为true。true为需要，false为不需要。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
-| addAttr | boolean | 否 | 是 | 是否添加签名属性。默认为true。true为需要，false为不需要。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
-| addSmimeCapAttr | boolean | 否 | 是 | 是否将SMIME能力添加到Cms对象。默认为true。true为需要，false为不需要。  **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 |
+| mdName | string | 否 | 否 | 消息摘要算法的名称，例如 "SHA384"，当前支持"SHA1"、"SHA256"、"SHA384"、"SHA512"。  **元服务API：** 从API版本18开始，该接口支持在元服务中使用。 |
+| rsaSignaturePadding22+ | [CmsRsaSignaturePadding](js-apis-cert.md#cmsrsasignaturepadding22) | 否 | 是 | RSA签名填充方式。默认值为：PKCS1\_PADDING。  当设置为 PKCS1\_PSS\_PADDING 时，mdName 必须为 "SHA256"、"SHA384" 或 "SHA512"。  **说明**：仅当签名者私钥类型为RSA时有效。  **元服务API：** 从API版本22开始，该接口支持在元服务中使用。 |
+| addCert | boolean | 否 | 是 | 是否添加证书。默认为true。true为需要，false为不需要。  **元服务API：** 从API版本18开始，该接口支持在元服务中使用。 |
+| addAttr | boolean | 否 | 是 | 是否添加签名属性。默认为true。true为需要，false为不需要。  **元服务API：** 从API版本18开始，该接口支持在元服务中使用。 |
+| addSmimeCapAttr | boolean | 否 | 是 | 是否将SMIME能力添加到Cms对象。默认为true。true为需要，false为不需要。  **元服务API：** 从API版本18开始，该接口支持在元服务中使用。 |
 
 ## CmsKeyTransRecipientInfo22+
 
 CMS封装数据的KeyTrans接收方信息。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -777,7 +777,7 @@ CMS封装数据的KeyTrans接收方信息。
 
 CMS封装数据的KeyAgree接收方信息。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -794,7 +794,7 @@ CMS封装数据的接收者信息。
 
 至少需要设置一个接收者。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -807,7 +807,7 @@ CMS封装数据的接收者信息。
 
 表示生成CMS消息的配置选项。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -821,7 +821,7 @@ CMS封装数据的接收者信息。
 
 CMS验签的配置。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -836,7 +836,7 @@ CMS验签的配置。
 
 CMS解封装的配置。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -853,7 +853,7 @@ createX509Cert(inStream : EncodingBlob, callback : AsyncCallback<X509Cert>) : vo
 
 表示创建X.509证书对象。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -902,7 +902,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -921,7 +921,7 @@ createX509Cert(inStream : EncodingBlob) : Promise<X509Cert>
 
 表示创建X.509证书对象。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -976,7 +976,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -997,7 +997,7 @@ verify(key : cryptoFramework.PubKey, callback : AsyncCallback<void>) : void
 
 表示对证书验签。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1045,7 +1045,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingBlob的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1081,7 +1081,7 @@ verify(key : cryptoFramework.PubKey) : Promise<void>
 
 表示对证书验签。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1134,7 +1134,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1164,7 +1164,7 @@ getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
 表示获取X.509证书序列化数据。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1212,7 +1212,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1238,7 +1238,7 @@ getEncoded() : Promise<EncodingBlob>
 
 表示获取X.509证书序列化数据。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1288,7 +1288,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 // 证书二进制数据，需业务自行赋值。
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 cert.createX509Cert(encodingBlob).then(x509Cert => {
@@ -1309,7 +1309,7 @@ getPublicKey() : cryptoFramework.PubKey
 
 表示获取X.509证书公钥。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1356,7 +1356,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1381,7 +1381,7 @@ checkValidityWithDate(date: string) : void
 
 表示检查X.509证书有效期。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1431,7 +1431,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1459,7 +1459,7 @@ getVersion() : number
 
 表示获取X.509证书版本。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1496,7 +1496,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 cert.createX509Cert(encodingBlob, (error, x509Cert) => {
@@ -1518,7 +1518,7 @@ getSerialNumber() : number
 
 **说明** 
 
-从API version 9开始支持，从API version 10开始废弃，建议使用[getCertSerialNumber](js-apis-cert.md#getcertserialnumber10)替代。
+从API版本9开始支持，从API版本10开始废弃，建议使用[getCertSerialNumber](js-apis-cert.md#getcertserialnumber10)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1555,7 +1555,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1576,7 +1576,7 @@ getCertSerialNumber() : bigint
 
 表示获取X.509证书序列号。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1622,7 +1622,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1654,7 +1654,7 @@ getIssuerName() : DataBlob
 
 获取的证书颁发者名称为ASCII编码，转换为字符串后，是以斜杠（/）开始，以斜杠（/）分隔相对可分辨名称的可分辨名称字符串。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1702,7 +1702,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1728,7 +1728,7 @@ getIssuerName(encodingType: EncodingType): string
 
 根据编码类型获取X.509证书颁发者名称。
 
-**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1795,7 +1795,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1829,7 +1829,7 @@ getSubjectName(encodingType?: EncodingType) : DataBlob
 
 建议设置encodingType参数为EncodingType.ENCODING\_UTF8，获取的证书主体名称是以逗号（,）分隔相对可分辨名称的可分辨名称字符串。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1884,7 +1884,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1917,7 +1917,7 @@ getNotBeforeTime() : string
 
 表示获取X.509证书有效期起始时间。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1965,7 +1965,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -1991,7 +1991,7 @@ getNotAfterTime() : string
 
 表示获取X.509证书有效期截止时间。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2039,7 +2039,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -2065,7 +2065,7 @@ getSignature() : DataBlob
 
 表示获取X.509证书签名数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2113,7 +2113,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -2139,7 +2139,7 @@ getSignatureAlgName() : string
 
 表示获取X.509证书签名算法名称。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2187,7 +2187,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -2213,7 +2213,7 @@ getSignatureAlgOid() : string
 
 表示获取X.509证书签名算法的对象标识符OID(Object Identifier)。OID是由国际标准组织(ISO)的名称注册机构分配。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2261,7 +2261,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -2287,7 +2287,7 @@ getSignatureAlgParams() : DataBlob
 
 表示获取X.509证书签名算法参数。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2351,7 +2351,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -2377,7 +2377,7 @@ getKeyUsage() : DataBlob
 
 表示获取X.509证书密钥用途。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2434,7 +2434,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -2460,7 +2460,7 @@ getExtKeyUsage() : DataArray
 
 表示获取X.509证书扩展密钥用途。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2519,7 +2519,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -2545,7 +2545,7 @@ getBasicConstraints() : number
 
 表示获取X.509证书基本约束。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2582,7 +2582,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -2607,7 +2607,7 @@ getSubjectAltNames() : DataArray
 
 获取到的X.509证书主体可选名称数据带字符串结束符。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2666,7 +2666,7 @@ let certData = '-----BEGIN CERTIFICATE-----\n' +
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(certData),
-  // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+  // 编码格式，支持FORMAT_PEM和FORMAT_DER。
   encodingFormat: cert.EncodingFormat.FORMAT_PEM
 };
 
@@ -2696,7 +2696,7 @@ getIssuerAltNames() : DataArray
 
 获取到的X.509证书颁发者可选名称数据带字符串结束符。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2779,7 +2779,7 @@ getItem(itemType: CertItemType) : DataBlob
 
 表示获取X.509证书对应的字段。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2862,7 +2862,7 @@ match(param: X509CertMatchParameters): boolean
 
 判断证书是否与输入参数匹配。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -2967,7 +2967,7 @@ getCRLDistributionPoint(): DataArray
 
 获取X.509证书CRL的分发点统一资源标识符。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3043,7 +3043,7 @@ getIssuerX500DistinguishedName(): X500DistinguishedName
 
 获取X.509证书颁发者的X.500可分辨名称。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3128,7 +3128,7 @@ getSubjectX500DistinguishedName(): X500DistinguishedName
 
 获取X.509证书主体的X.500可分辨名称。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3213,7 +3213,7 @@ toString(): string
 
 获取对象的字符串类型数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3298,7 +3298,7 @@ toString(encodingType: EncodingType): string
 
 根据编码类型获取对象的字符串类型数据。
 
-**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3388,7 +3388,7 @@ hashCode(): Uint8Array
 
 获取DER格式数据的哈希值。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3473,7 +3473,7 @@ getExtensionsObject(): CertExtension
 
 获取证书扩展对象。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3558,7 +3558,7 @@ createCertExtension(inStream : EncodingBlob, callback : AsyncCallback<CertExtens
 
 创建一个证书扩展对象。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3619,7 +3619,7 @@ createCertExtension(inStream : EncodingBlob) : Promise<CertExtension>
 
 创建一个证书扩展对象。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3688,7 +3688,7 @@ getEncoded() : EncodingBlob
 
 获取证书扩展的序列化数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3755,7 +3755,7 @@ getOidList(valueType : ExtensionOidType) : DataArray
 
 获取证书扩展的OID列表。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3829,7 +3829,7 @@ getEntry(valueType: ExtensionEntryType, oid : DataBlob) : DataBlob
 
 根据OID获取证书扩展项的值。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3908,7 +3908,7 @@ checkCA() : number
 
 检查证书是否为CA证书。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -3974,7 +3974,7 @@ hasUnsupportedCriticalExtension(): boolean
 
 判断是否存在不支持的关键扩展。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4033,7 +4033,7 @@ createX509Crl(inStream : EncodingBlob, callback : AsyncCallback<X509Crl>) : void
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[cert.createX509CRL](js-apis-cert.md#certcreatex509crl11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL](js-apis-cert.md#certcreatex509crl11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4101,7 +4101,7 @@ createX509Crl(inStream : EncodingBlob) : Promise<X509Crl>
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[cert.createX509CRL](js-apis-cert.md#certcreatex509crl11-1)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL](js-apis-cert.md#certcreatex509crl11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4171,7 +4171,7 @@ createX509CRL(inStream : EncodingBlob, callback : AsyncCallback<X509CRL>) : void
 
 表示创建X.509证书吊销列表对象。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4237,7 +4237,7 @@ createX509CRL(inStream : EncodingBlob) : Promise<X509CRL>
 
 表示创建X.509证书吊销列表对象。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4303,11 +4303,11 @@ cert.createX509CRL(encodingBlob).then(_X509CRL => {
 
 ## X509Crl(deprecated)
 
-提供用于X.509证书吊销列表操作的API
+提供用于X.509证书吊销列表操作的API。
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL](js-apis-cert.md#x509crl11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL](js-apis-cert.md#x509crl11)替代。
 
 ### isRevoked(deprecated)
 
@@ -4317,7 +4317,7 @@ isRevoked(cert : X509Cert) : boolean
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.isRevoked](js-apis-cert.md#isrevoked11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.isRevoked](js-apis-cert.md#isrevoked11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4419,7 +4419,7 @@ getType() : string
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getType](js-apis-cert.md#gettype11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getType](js-apis-cert.md#gettype11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4478,7 +4478,7 @@ getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getEncoded](js-apis-cert.md#getencoded11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded](js-apis-cert.md#getencoded11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4553,7 +4553,7 @@ getEncoded() : Promise<EncodingBlob>
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getEncoded](js-apis-cert.md#getencoded11-1)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded](js-apis-cert.md#getencoded11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4625,7 +4625,7 @@ verify(key : cryptoFramework.PubKey, callback : AsyncCallback<void>) : void
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.verify](js-apis-cert.md#verify11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify](js-apis-cert.md#verify11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4778,7 +4778,7 @@ verify(key : cryptoFramework.PubKey) : Promise<void>
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.verify](js-apis-cert.md#verify11-1)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify](js-apis-cert.md#verify11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4932,7 +4932,7 @@ getVersion() : number
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getVersion](js-apis-cert.md#getversion11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getVersion](js-apis-cert.md#getversion11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4991,7 +4991,7 @@ getIssuerName() : DataBlob
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getIssuerName](js-apis-cert.md#getissuername11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getIssuerName](js-apis-cert.md#getissuername11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5066,7 +5066,7 @@ getLastUpdate() : string
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getLastUpdate](js-apis-cert.md#getlastupdate11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getLastUpdate](js-apis-cert.md#getlastupdate11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5141,7 +5141,7 @@ getNextUpdate() : string
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getNextUpdate](js-apis-cert.md#getnextupdate11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getNextUpdate](js-apis-cert.md#getnextupdate11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5216,7 +5216,7 @@ getRevokedCert(serialNumber : number) : X509CrlEntry
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getRevokedCert](js-apis-cert.md#getrevokedcert11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCert](js-apis-cert.md#getrevokedcert11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5297,7 +5297,7 @@ getRevokedCertWithCert(cert : X509Cert) : X509CrlEntry
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getRevokedCertWithCert](js-apis-cert.md#getrevokedcertwithcert11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCertWithCert](js-apis-cert.md#getrevokedcertwithcert11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5414,7 +5414,7 @@ getRevokedCerts(callback : AsyncCallback<Array<X509CrlEntry>>) : void
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getRevokedCerts](js-apis-cert.md#getrevokedcerts11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts](js-apis-cert.md#getrevokedcerts11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5488,7 +5488,7 @@ getRevokedCerts() : Promise<Array<X509CrlEntry>>
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getRevokedCerts](js-apis-cert.md#getrevokedcerts11-1)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts](js-apis-cert.md#getrevokedcerts11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5559,7 +5559,7 @@ getTbsInfo() : DataBlob
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getTBSInfo](js-apis-cert.md#gettbsinfo11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getTBSInfo](js-apis-cert.md#gettbsinfo11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5634,7 +5634,7 @@ getSignature() : DataBlob
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getSignature](js-apis-cert.md#getsignature11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignature](js-apis-cert.md#getsignature11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5709,7 +5709,7 @@ getSignatureAlgName() : string
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getSignatureAlgName](js-apis-cert.md#getsignaturealgname11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgName](js-apis-cert.md#getsignaturealgname11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5784,7 +5784,7 @@ getSignatureAlgOid() : string
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getSignatureAlgOid](js-apis-cert.md#getsignaturealgoid11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgOid](js-apis-cert.md#getsignaturealgoid11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5859,7 +5859,7 @@ getSignatureAlgParams() : DataBlob
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRL.getSignatureAlgParams](js-apis-cert.md#getsignaturealgparams11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgParams](js-apis-cert.md#getsignaturealgparams11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5937,7 +5937,7 @@ isRevoked(cert : X509Cert) : boolean
 
 表示检查证书是否吊销。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6037,7 +6037,7 @@ getType() : string
 
 表示获取证书吊销列表类型。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6094,7 +6094,7 @@ getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
 表示获取X.509证书吊销列表的序列化数据。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6167,7 +6167,7 @@ getEncoded() : Promise<EncodingBlob>
 
 表示获取X.509证书吊销列表的序列化数据。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6237,7 +6237,7 @@ verify(key : cryptoFramework.PubKey, callback : AsyncCallback<void>) : void
 
 表示对X.509证书吊销列表进行验签。使用callback异步回调。验签支持RSA算法。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6348,9 +6348,9 @@ let encodingBlob: cert.EncodingBlob = {
 
 cert.createX509CRL(encodingBlob, (error, x509CRL) => {
   if (error) {
-    console.error(`createX509Crl failed, errCode: ${error.code}, errMsg: ${error.message}`);
+    console.error(`createX509CRL failed, errCode: ${error.code}, errMsg: ${error.message}`);
   } else {
-    console.info('createX509Crl result: success.');
+    console.info('createX509CRL result: success.');
     try {
       let keyGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024|PRIMES_3');
       console.info('createAsyKeyGenerator result: success.');
@@ -6388,7 +6388,7 @@ verify(key : cryptoFramework.PubKey) : Promise<void>
 
 表示对X.509证书吊销列表进行验签。使用Promise异步回调。验签支持RSA算法。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6503,7 +6503,7 @@ let encodingBlob: cert.EncodingBlob = {
 };
 
 cert.createX509CRL(encodingBlob).then(x509CRL => {
-  console.info('createX509Crl result: success.');
+  console.info('createX509CRL result: success.');
 
   try {
     // 生成公钥对象。
@@ -6530,7 +6530,7 @@ cert.createX509CRL(encodingBlob).then(x509CRL => {
     console.error(`get pubKey failed, errCode: ${e.code}, errMsg: ${e.message}`);
   }
 }).catch((error: BusinessError) => {
-  console.error(`createX509Crl failed, errCode: ${error.code}, errMsg: ${error.message}`);
+  console.error(`createX509CRL failed, errCode: ${error.code}, errMsg: ${error.message}`);
 });
 ```
 
@@ -6540,7 +6540,7 @@ getVersion() : number
 
 表示获取X.509证书吊销列表的版本号。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6601,7 +6601,7 @@ getIssuerName() : DataBlob
 
 获取到的X.509证书吊销列表颁发者名称数据带字符串结束符。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6674,7 +6674,7 @@ getIssuerName(encodingType: EncodingType): string
 
 根据编码类型获取X.509证书吊销列表颁发者名称。
 
-**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6757,7 +6757,7 @@ getLastUpdate() : string
 
 表示获取X.509证书吊销列表最后一次更新日期。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6830,7 +6830,7 @@ getNextUpdate() : string
 
 表示获取证书吊销列表下一次更新的日期。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6903,7 +6903,7 @@ getRevokedCert(serialNumber : bigint) : X509CRLEntry
 
 表示通过指定证书序列号获取证书吊销条目。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6982,7 +6982,7 @@ getRevokedCertWithCert(cert : X509Cert) : X509CRLEntry
 
 表示通过指定证书对象获取证书吊销条目。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7097,7 +7097,7 @@ getRevokedCerts(callback : AsyncCallback<Array<X509CRLEntry>>) : void
 
 表示获取证书吊销条目列表。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7169,7 +7169,7 @@ getRevokedCerts() : Promise<Array<X509CRLEntry>>
 
 表示获取证书吊销条目列表。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7238,7 +7238,7 @@ getSignature() : DataBlob
 
 表示获取X.509证书吊销列表的签名数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7311,7 +7311,7 @@ getSignatureAlgName() : string
 
 表示获取X.509证书吊销列表签名的算法名称。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7384,7 +7384,7 @@ getSignatureAlgOid() : string
 
 表示获取X.509证书吊销列表签名算法的对象标识符OID（Object Identifier）。OID是由国际标准化组织（ISO）的名称注册机构分配。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7457,7 +7457,7 @@ getSignatureAlgParams() : DataBlob
 
 表示获取X.509证书吊销列表签名的算法参数。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7531,7 +7531,7 @@ getTBSInfo() : DataBlob
 
 表示获取证书吊销列表的tbsCertList信息。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7604,7 +7604,7 @@ getExtensions(): DataBlob
 
 表示获取CRL扩展的DER格式数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7680,7 +7680,7 @@ match(param: X509CRLMatchParameters): boolean
 
 判断证书吊销列表是否与输入参数匹配。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7802,7 +7802,7 @@ getIssuerX500DistinguishedName(): X500DistinguishedName
 
 获取CRL颁发者的X.500可分辨名称对象。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7872,7 +7872,7 @@ toString(): string
 
 获取对象的字符串类型数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -7942,7 +7942,7 @@ toString(encodingType: EncodingType): string
 
 根据编码类型获取对象的字符串类型数据。
 
-**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8022,7 +8022,7 @@ hashCode(): Uint8Array
 
 获取DER格式数据的哈希值。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8092,7 +8092,7 @@ getExtensionsObject(): CertExtension
 
 获取CRL扩展对象。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8167,7 +8167,7 @@ createCertChainValidator(algorithm :string) : CertChainValidator
 
 表示创建证书链校验器对象。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8213,7 +8213,7 @@ try {
 
 证书链校验器对象。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8229,7 +8229,7 @@ validate(certChain : CertChainData, callback : AsyncCallback<void>) : void
 
 由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate](js-apis-cert.md#checkvaliditywithdate)方法进行检查。详见[证书规格](../harmonyos-guides/certificate-framework-overview.md#证书规格)。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8358,7 +8358,7 @@ validate(certChain : CertChainData) : Promise<void>
 
 由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate](js-apis-cert.md#checkvaliditywithdate)方法进行检查。详见[证书规格](../harmonyos-guides/certificate-framework-overview.md#证书规格)。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8493,12 +8493,12 @@ validateCert(cert: X509Cert, params: CertValidationParams): Promise<CertValidati
 1. 可信锚点源：始终使用可信任证书列表（trustedCerts）作为信任锚点源。仅当trustSystemCa设置为true时，预配置的证书才会被用作信任锚源。
 2. 颁发者搜索顺序：系统首先从信任锚源中搜索颁发者。如果无法找到颁发者，系统将在不受信任的证书列表（untrustedCerts）中搜索。在线下载的中间CA证书即为不受信任的证书。
 3. 信任锚锁定：一旦在信任锚源中找到颁发者，后续的查找过程就不会回溯到不受信任的证书，即后续的证书必须来自信任锚源。
-4. 构建完成条件：如果partialChain为false（默认值），则仅当找到根证书（来自签名证书）时，构建才算完成。如果partialChain为true，则当在信任锚源中首次找到颁发者时，构建即完成。
+4. 构建完成条件：如果partialChain为false（默认值），则仅当找到根证书（自签名证书）时，构建才算完成。如果partialChain为true，则当在信任锚源中首次找到颁发者时，构建即完成。
 5. 后续验证：证书链构建完成后，执行其他验证操作，如证书验签和证书吊销检查。
 
-**起始版本**：26.0.0
+**起始版本：** 26.0.0
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
 **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。
 
@@ -8672,7 +8672,7 @@ validateCert();
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRLEntry](js-apis-cert.md#x509crlentry11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry](js-apis-cert.md#x509crlentry11)替代。
 
 ### getEncoded(deprecated)
 
@@ -8682,7 +8682,7 @@ getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRLEntry.getEncoded](js-apis-cert.md#getencoded11-2)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded](js-apis-cert.md#getencoded11-2)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8765,7 +8765,7 @@ getEncoded() : Promise<EncodingBlob>
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRLEntry.getEncoded](js-apis-cert.md#getencoded11-3)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded](js-apis-cert.md#getencoded11-3)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8846,7 +8846,7 @@ getSerialNumber() : number
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRLEntry.getSerialNumber](js-apis-cert.md#getserialnumber11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getSerialNumber](js-apis-cert.md#getserialnumber11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8913,7 +8913,7 @@ getCertIssuer() : DataBlob
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRLEntry.getCertIssuer](js-apis-cert.md#getcertissuer11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getCertIssuer](js-apis-cert.md#getcertissuer11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8990,7 +8990,7 @@ getRevocationDate() : string
 
 **说明** 
 
-从API version 9开始支持，从API version 11开始废弃，建议使用[X509CRLEntry.getRevocationDate](js-apis-cert.md#getrevocationdate11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getRevocationDate](js-apis-cert.md#getrevocationdate11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9069,7 +9069,7 @@ getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
 表示获取证书吊销条目的序列化数据。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9150,7 +9150,7 @@ getEncoded() : Promise<EncodingBlob>
 
 表示获取证书吊销条目的序列化数据。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9229,7 +9229,7 @@ getSerialNumber() : bigint
 
 表示获取被吊销的证书的序列号。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9300,7 +9300,7 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### getCertIssuer11+
 
-getCertIssuer() : DataBlob
+getCertIssuer(): DataBlob
 
 表示获取被吊销证书的颁发者名称。
 
@@ -9308,7 +9308,7 @@ getCertIssuer() : DataBlob
 
 获取到的被吊销证书的颁发者名称数据带字符串结束符。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9384,7 +9384,7 @@ getCertIssuer(encodingType: EncodingType): string
 
 根据编码类型获取被吊销证书的颁发者名称。
 
-**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9427,15 +9427,15 @@ function stringToUint8Array(str: string): Uint8Array {
   return new Uint8Array(arr);
 }
 
- let crlData = '-----BEGIN X509 CRL-----\n' +
-    'MIIBTDCBtgIBATANBgkqhkiG9w0BAQsFADBZMQswCQYDVQQGEwJDTjEPMA0GA1UE\n' +
-    'CAwG6ZmV6KW/MQ8wDQYDVQQHDAbopb/lrokxDzANBgNVBAoMBua1i+ivlTEXMBUG\n' +
-    'A1UEAwwO5Lit5paH5rWL6K+VIyMXDTI1MDMyNDA5MTExNVoXDTI1MDQyMzA5MTEx\n' +
-    'NVowGTAXAgYBcqcmOsAXDTI1MDIyMDA2MTMwM1qgDjAMMAoGA1UdFAQDAgECMA0G\n' +
-    'CSqGSIb3DQEBCwUAA4GBACedFnn4unfYLiRCl1ZAFXx6LFdX6U+IZ/buW44xKAWi\n' +
-    'fyvcSxKIeGtMVjmQSs4HeNfNujIjaDN1+/J2nLSmHPiQ/c0LAc47zefVt2VnFuR4\n' +
-    'TMUJEDUlnekYfDMxQqtihAO/Bpw33twK6otDvaAPm9vJoCu8JmGXxt6g+8vbYuNT\n' +
-    '-----END X509 CRL-----\n';
+let crlData = '-----BEGIN X509 CRL-----\n' +
+  'MIIBTDCBtgIBATANBgkqhkiG9w0BAQsFADBZMQswCQYDVQQGEwJDTjEPMA0GA1UE\n' +
+  'CAwG6ZmV6KW/MQ8wDQYDVQQHDAbopb/lrokxDzANBgNVBAoMBua1i+ivlTEXMBUG\n' +
+  'A1UEAwwO5Lit5paH5rWL6K+VIyMXDTI1MDMyNDA5MTExNVoXDTI1MDQyMzA5MTEx\n' +
+  'NVowGTAXAgYBcqcmOsAXDTI1MDIyMDA2MTMwM1qgDjAMMAoGA1UdFAQDAgECMA0G\n' +
+  'CSqGSIb3DQEBCwUAA4GBACedFnn4unfYLiRCl1ZAFXx6LFdX6U+IZ/buW44xKAWi\n' +
+  'fyvcSxKIeGtMVjmQSs4HeNfNujIjaDN1+/J2nLSmHPiQ/c0LAc47zefVt2VnFuR4\n' +
+  'TMUJEDUlnekYfDMxQqtihAO/Bpw33twK6otDvaAPm9vJoCu8JmGXxt6g+8vbYuNT\n' +
+  '-----END X509 CRL-----\n';
 
 let encodingBlob: cert.EncodingBlob = {
   data: stringToUint8Array(crlData),
@@ -9464,11 +9464,11 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### getRevocationDate11+
 
-getRevocationDate() : string
+getRevocationDate(): string
 
 表示获取证书被吊销的日期。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9541,9 +9541,9 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 getExtensions(): DataBlob
 
-表示获取CRL的扩展。
+表示获取DER格式的CRL条目的扩展数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9551,7 +9551,7 @@ getExtensions(): DataBlob
 
 | 类型 | 说明 |
 | --- | --- |
-| [DataBlob](js-apis-cert.md#datablob) | 表示X509CRLEntry扩展用途。 |
+| [DataBlob](js-apis-cert.md#datablob) | 表示CRL条目的扩展数据。 |
 
 **错误码：**
 
@@ -9621,7 +9621,7 @@ hasExtensions(): boolean
 
 表示判断CRL条目是否有扩展。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9696,7 +9696,7 @@ getCertIssuerX500DistinguishedName(): X500DistinguishedName
 
 获取被吊销证书的颁发者的X.500可分辨名称对象。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9765,7 +9765,7 @@ toString(): string
 
 获取对象的字符串类型数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9834,7 +9834,7 @@ hashCode(): Uint8Array
 
 获取DER格式数据的哈希值。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9903,7 +9903,7 @@ getExtensionsObject(): CertExtension
 
 获取CRL条目的扩展对象。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -10039,7 +10039,7 @@ createCertCRLCollection(certs: Array<X509Cert>, crls?: Array<X509CRL>): CertCRLC
 
 表示创建证书和证书吊销列表集合对象，并返回相应的结果。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -10156,7 +10156,7 @@ selectCerts(param: X509CertMatchParameters): Promise<Array<X509Cert>>
 
 查找证书和证书吊销列表集合中所有与参数匹配的证书对象。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -10253,7 +10253,7 @@ selectCerts(param: X509CertMatchParameters, callback: AsyncCallback<Array<X509Ce
 
 查找证书和证书吊销列表集合中所有与参数匹配的证书对象。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -10345,7 +10345,7 @@ selectCRLs(param: X509CRLMatchParameters): Promise<Array<X509CRL>>
 
 查找证书和证书吊销列表集合中所有与参数匹配的证书吊销列表对象。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -10476,7 +10476,7 @@ selectCRLs(param: X509CRLMatchParameters, callback: AsyncCallback<Array<X509CRL>
 
 查找证书和证书吊销列表集合中所有与参数匹配的证书吊销列表对象。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -10602,7 +10602,7 @@ createX509CertChain(inStream: EncodingBlob): Promise<X509CertChain>
 
 表示创建X.509证书链对象。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -10724,7 +10724,7 @@ createX509CertChain(inStream: EncodingBlob, callback: AsyncCallback<X509CertChai
 
 表示创建X.509证书链对象。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -10836,7 +10836,7 @@ createX509CertChain(certs: Array<X509Cert>): X509CertChain
 
 表示使用X509Cert数组方式创建X.509证书链对象，并同步返回结果。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -10926,7 +10926,7 @@ buildX509CertChain(param: CertChainBuildParameters): Promise<CertChainBuildResul
 
 表示使用CertChainBuildParameters对象方式创建X.509证书链对象。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -11053,7 +11053,7 @@ async function buildX509CertChain() {
     console.info('ca subject name: ' + certChainBuildResult.validationResult.trustAnchor.CACert?.getSubjectName().data);
   } catch (error) {
     let e: BusinessError = error as BusinessError;
-    console.error(`createX509CertChain failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    console.error(`buildX509CertChain failed, errCode: ${e.code}, errMsg: ${e.message}`);
   }
 }
 
@@ -11066,7 +11066,7 @@ parsePkcs12(data: Uint8Array, config: Pkcs12ParsingConfig): Pkcs12Data
 
 解析PKCS #12。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -11280,7 +11280,7 @@ parsePkcs12(data: Uint8Array, password: string): Promise<Pkcs12Data>
 
 解析PKCS #12。使用Promise方式返回结果。
 
-**元服务API：** 从API version 21开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本21开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -11498,7 +11498,7 @@ createPkcs12(data: Pkcs12Data, config: Pkcs12CreationConfig): Promise<Uint8Array
 
 表示创建PKCS #12。使用Promise异步回调。
 
-**元服务API：** 从API version 21开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本21开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -11679,7 +11679,7 @@ createPkcs12Sync(data: Pkcs12Data, config: Pkcs12CreationConfig): Uint8Array
 
 表示创建PKCS #12，同步返回结果。
 
-**元服务API：** 从API version 21开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本21开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -11858,9 +11858,9 @@ async function doTestCreatePkcs12Sync() {
 
 createTrustAnchorsWithKeyStore(keystore: Uint8Array, pwd: string): Promise<Array<X509TrustAnchor>>
 
-表示从PKCS #12中读取ca证书来构造[TrustAnchor](js-apis-cert.md#x509trustanchor11)对象数组。使用Promise异步回调。
+表示从PKCS #12中读取ca证书来构造[X509TrustAnchor](js-apis-cert.md#x509trustanchor11)对象数组。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12023,7 +12023,7 @@ getCertList(): Array<X509Cert>
 
 获取X.509证书列表。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12141,7 +12141,7 @@ validate(param: CertChainValidationParameters): Promise<CertChainValidationResul
 
 校验证书链。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12296,7 +12296,7 @@ validate(param: CertChainValidationParameters, callback: AsyncCallback<CertChain
 
 使用校验参数校验证书链。使用callback异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12438,7 +12438,7 @@ toString(): string
 
 获取对象的字符串类型数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12566,7 +12566,7 @@ hashCode(): Uint8Array
 
 获取DER格式数据的哈希值。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12694,7 +12694,7 @@ generateCsr(keyInfo: PrivateKeyInfo, config: CsrGenerationConfig): string | Uint
 
 表示使用指定的私钥，传入主体、扩展、摘要算法、输出格式等配置参数去生成CSR。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12794,7 +12794,7 @@ createX500DistinguishedName(nameStr: string): Promise<X500DistinguishedName>
 
 表示使用字符串格式的名称创建X500DistinguishedName对象。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12865,7 +12865,7 @@ createX500DistinguishedName(nameDer: Uint8Array): Promise<X500DistinguishedName>
 
 表示使用DER格式的名称创建X500DistinguishedName对象。使用Promise异步回调。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12934,7 +12934,7 @@ getName(): string
 
 获取可分辨名的字符串。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -12987,7 +12987,7 @@ getName(type: string): Array<string>
 
 按指定类型获取相对可分辨名称的字符串。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13044,7 +13044,7 @@ getName(encodingType: EncodingType): string
 
 根据指定编码格式获取可分辨名称的字符串。
 
-**元服务API：** 从API version 20开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本20开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13101,9 +13101,9 @@ getName(type: string, encodingType: EncodingType): Array<string>
 
 根据指定类型和编码格式获取相对可分辨名称的字符串数组。
 
-**起始版本**：26.0.0
+**起始版本：** 26.0.0
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
 **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。
 
@@ -13163,7 +13163,7 @@ getEncoded(): EncodingBlob
 
 获取X.500可分辨名称的DER编码数据。
 
-**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13214,7 +13214,7 @@ createCmsGenerator(contentType: CmsContentType): CmsGenerator
 
 表示创建CmsGenerator对象。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13315,7 +13315,7 @@ addSigner(cert: X509Cert, keyInfo: PrivateKeyInfo, config: CmsSignerConfig): voi
 
 由于OpenSSL不支持自签名证书的验签操作，因此自签名证书不能作为签名者。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13409,10 +13409,10 @@ function testAddSigner() {
           };
           // addCert设置为true时，第二次addSigner增加相同的证书，会报错。
           let config: cert.CmsSignerConfig = {
-            mdName:'SHA256',
-            addCert:false,
-            addAttr:false,
-            addSmimeCapAttr:false
+            mdName: 'SHA256',
+            addCert: false,
+            addAttr: false,
+            addSmimeCapAttr: false
           };
           cmsGenerator.addSigner(x509Cert, privateKeyInfo, config);
           console.info('testAddSigner addSigner result: success.');
@@ -13433,7 +13433,7 @@ addCert(cert: X509Cert): void
 
 如果未调用addSigner接口，并且仅添加证书后，生成的CMS签名数据将只包含证书。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13519,7 +13519,7 @@ setRecipientEncryptionAlgorithm(algorithm: CmsRecipientEncryptionAlgorithm): voi
 
 该方法应在创建ENVELOPED\_DATA类型的CmsGenerator后立即调用。如果未调用此方法，则默认使用AES\_256\_GCM作为加密算法。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13569,7 +13569,7 @@ addRecipientInfo(recipientInfo: CmsRecipientInfo): Promise<void>
 
 该方法至少需要设置一个接收者。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13661,16 +13661,16 @@ async function testAddRecipientInfo() {
     let cmsGenerator = cert.createCmsGenerator(cmsContentType);
     console.info(`createCmsGenerator result: success.`);
 
-    let eccCert : cert.CmsKeyAgreeRecipientInfo = {
-      cert : eccX509Cert,
-      digestAlgorithm : cert.CmsKeyAgreeRecipientDigestAlgorithm.SHA256
+    let eccCert: cert.CmsKeyAgreeRecipientInfo = {
+      cert: eccX509Cert,
+      digestAlgorithm: cert.CmsKeyAgreeRecipientDigestAlgorithm.SHA256
     };
-    let rsaCert : cert.CmsKeyTransRecipientInfo = {
-      cert : rsaX509Cert
+    let rsaCert: cert.CmsKeyTransRecipientInfo = {
+      cert: rsaX509Cert
     };
     let recipientInfo: cert.CmsRecipientInfo = {
-      keyTransInfo : rsaCert,
-      keyAgreeInfo : eccCert
+      keyTransInfo: rsaCert,
+      keyAgreeInfo: eccCert
     };
     await cmsGenerator.addRecipientInfo(recipientInfo);
     console.info(`addRecipientInfo result: success.`);
@@ -13687,7 +13687,7 @@ doFinal(data: Uint8Array, options?: CmsGeneratorOptions): Promise<Uint8Array | s
 
 用于获取CMS最终数据，例如CMS签名数据或CMS封装数据。使用Promise异步回调。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13785,10 +13785,10 @@ async function testDoFinalByPromise() {
         };
         // addCert设置为true时，第二次addSigner或者addCert增加相同的证书，会报错。
         let config: cert.CmsSignerConfig = {
-          mdName:'SHA256',
-          addCert:false,
-          addAttr:true,
-          addSmimeCapAttr:true
+          mdName: 'SHA256',
+          addCert: false,
+          addAttr: true,
+          addSmimeCapAttr: true
         };
         cmsGenerator.addSigner(x509Cert, privateKeyInfo, config);
         console.info('testDoFinalByPromise addSigner result: success.');
@@ -13796,9 +13796,9 @@ async function testDoFinalByPromise() {
         console.info('testDoFinalByPromise addCert result: success.');
         let content = new Uint8Array([1, 2, 3, 4]);
         let optionsFinal: cert.CmsGeneratorOptions = {
-          contentDataFormat : cert.CmsContentDataFormat.BINARY,
-          outFormat : cert.CmsFormat.PEM,
-          isDetached : true
+          contentDataFormat: cert.CmsContentDataFormat.BINARY,
+          outFormat: cert.CmsFormat.PEM,
+          isDetached: true
         };
         cmsGenerator.doFinal(content, optionsFinal).then(result => {
           console.info('testDoFinalByPromise doFinal result: success, result = %s', result);
@@ -13820,7 +13820,7 @@ doFinalSync(data: Uint8Array, options?: CmsGeneratorOptions): Uint8Array | strin
 
 用于获取CMS消息，例如CMS签名数据或CMS封装数据。
 
-**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -13918,10 +13918,10 @@ function testDoFinalSync() {
           };
           // addCert设置为true时，第二次addSigner或者addCert增加相同的证书，会报错。
           let config: cert.CmsSignerConfig = {
-            mdName:'SHA256',
-            addCert:false,
-            addAttr:false,
-            addSmimeCapAttr:false
+            mdName: 'SHA256',
+            addCert: false,
+            addAttr: false,
+            addSmimeCapAttr: false
           };
           cmsGenerator.addSigner(x509Cert, privateKeyInfo, config);
           console.info('testDoFinalSync addSigner result: success.');
@@ -13929,9 +13929,9 @@ function testDoFinalSync() {
           console.info('testDoFinalSync addCert result: success.');
           let content = new Uint8Array([1, 2, 3, 4]);
           let optionsFinal: cert.CmsGeneratorOptions = {
-            contentDataFormat : cert.CmsContentDataFormat.BINARY,
-            outFormat : cert.CmsFormat.DER,
-            isDetached : false
+            contentDataFormat: cert.CmsContentDataFormat.BINARY,
+            outFormat: cert.CmsFormat.DER,
+            isDetached: false
           };
           let output = cmsGenerator.doFinalSync(content, optionsFinal);
           console.info('testDoFinalSync doFinalSync result: success, output = %s.', output);
@@ -13952,7 +13952,7 @@ getEncryptedContentData(): Promise<Uint8Array>
 
 如果创建了类型为ENVELOPED\_DATA的CmsGenerator并使用了数据分离来生成CMS封装数据，使用此方法来获取加密的内容数据。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -14041,24 +14041,24 @@ async function testGetEncryptedContentData() {
     let algorithm = cert.CmsRecipientEncryptionAlgorithm.AES_256_GCM;
     cmsGenerator.setRecipientEncryptionAlgorithm(algorithm);
     console.info(`setRecipientEncryptionAlgorithm result: success.`);
-    let eccCert : cert.CmsKeyAgreeRecipientInfo = {
-      cert : eccX509Cert,
-      digestAlgorithm : cert.CmsKeyAgreeRecipientDigestAlgorithm.SHA256
+    let eccCert: cert.CmsKeyAgreeRecipientInfo = {
+      cert: eccX509Cert,
+      digestAlgorithm: cert.CmsKeyAgreeRecipientDigestAlgorithm.SHA256
     };
-    let rsaCert : cert.CmsKeyTransRecipientInfo = {
-      cert : rsaX509Cert
+    let rsaCert: cert.CmsKeyTransRecipientInfo = {
+      cert: rsaX509Cert
     };
     let recipientInfo: cert.CmsRecipientInfo = {
-      keyTransInfo : rsaCert,
-      keyAgreeInfo : eccCert
+      keyTransInfo: rsaCert,
+      keyAgreeInfo: eccCert
     };
     await cmsGenerator.addRecipientInfo(recipientInfo);
     console.info(`addRecipientInfo result: success.`);
     let content = new Uint8Array([1, 2, 3, 4]);
     let optionsFinal: cert.CmsGeneratorOptions = {
-      contentDataFormat : cert.CmsContentDataFormat.BINARY,
-      outFormat : cert.CmsFormat.PEM,
-      isDetached : true
+      contentDataFormat: cert.CmsContentDataFormat.BINARY,
+      outFormat: cert.CmsFormat.PEM,
+      isDetached: true
     };
     let cms = await cmsGenerator.doFinal(content, optionsFinal);
     console.info(`doFinal result: success, cms = %s`, cms);
@@ -14077,7 +14077,7 @@ createCmsParser(): CmsParser
 
 表示创建CmsParser对象。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -14229,9 +14229,9 @@ setRawData(data: Uint8Array | string, cmsFormat: CmsFormat): Promise<void>
 
 **说明** 
 
-支持PEM跟DER格式的CMS消息。string对应PEM格式；Uint8Array对应DER格式数据。
+支持PEM和DER格式的CMS消息。string对应PEM格式；Uint8Array对应DER格式数据。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -14381,7 +14381,7 @@ getContentType(): CmsContentType
 
 用于获取CMS内容类型。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -14525,7 +14525,7 @@ verifySignedData(config: CmsVerificationConfig): Promise<void>
 
 用于验证签名数据类型的CMS消息。使用Promise方式返回结果。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -14676,7 +14676,7 @@ getContentData(): Promise<Uint8Array>
 
 用于从签名数据类型的CMS消息中获取内容数据。使用Promise异步回调。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -14819,7 +14819,7 @@ getCerts(type: CmsCertType): Promise<Array<X509Cert>>
 
 传入枚举值，用于从签名数据类型的CMS消息中获取证书。当前支持获取签名者证书或全部证书。使用Promise异步回调。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -14971,7 +14971,7 @@ decryptEnvelopedData(config: CmsEnvelopedDecryptionConfig): Promise<Uint8Array>
 
 用于解密封装数据类型的CMS消息。使用Promise异步回调。
 
-**元服务API：** 从API version 22开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本22开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -15075,7 +15075,7 @@ async function testCmsDecryptTest() {
     let cmsDecrypt: cert.CmsParser = cert.createCmsParser();
     await cmsDecrypt.setRawData(envelopeData, cert.CmsFormat.PEM);
     let decPlainText: Uint8Array = await cmsDecrypt.decryptEnvelopedData(config);
-    console.info('[XTS] Decrypt result: success, decPlainText = ' + decPlainText);
+    console.info('Decrypt result: success, decPlainText = ' + decPlainText);
     console.info('decryptEnvelopedData result: success.');
   } catch (err) {
     let e: BusinessError = err as BusinessError;

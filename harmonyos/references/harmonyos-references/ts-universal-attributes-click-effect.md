@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 点击回弹效果
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 点击回弹效果
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:02+08:00
+scraped_at: 2026-12-01T17:22:31+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:99ea9e956917e10bbc73b427c868409b6f8f199b5dfec552a777c4d8da8c4815
+content_hash: sha256:ddf07cc90229f34022efd82cf6fc34096314a8cae29f1061a1bd36e801e88878
 ---
 
 设置组件的点击回弹效果。
@@ -146,4 +146,4 @@ struct ToggleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/_UzJqUiJQ4e9LT0H2MTlUw/zh-cn_image_0000002793038704.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011402Z&HW-CC-Expire=31536000000&HW-CC-Sign=65FF228DB694A21AE734AD2981DFD749EBD5857DA361040A46937B13FBF2AA6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/zglNWVybQE6mf1i2S-aCpw/zh-cn_image_0000002826633315.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092231Z&HW-CC-Expire=31536000000&HW-CC-Sign=64776303EB23A8C995A5CD4D593D0862D92CF6DC70E2DDDFE8BB1A9A03328CF5)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 多网状态监听(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移(多网并发)（C/C++） > 多网状态监听(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:b6f9859e2b50b6d485e513733fe9daa1ae12f6701ecf8b029b61150bc59976ed
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:cf0c60add316a1fbf5f2c92bdb420828a9d91ef0a1a9aabf658f2800a4ab54dc
 ---
 
 从6.0.2(22)开始，支持多网状态监听。
@@ -60,7 +60,7 @@ content_hash: sha256:b6f9859e2b50b6d485e513733fe9daa1ae12f6701ecf8b029b61150bc59
        return ret;
    }
    ```
-4. 当应用业务流程结束，通过取消注册的方式取消多网状态监听。
+4. 当应用业务流程结束，取消注册多网状态变化回调。
 
    ```cpp
    int32_t UnregisterMultiPathStateChange() {

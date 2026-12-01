@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-connectivitykit-26011
 title: Connectivity Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Connectivity Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Connectivity Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:53+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:41+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:8795b33c200640b9fe7154f0a02476ea16105710edb803b9ab2e77e1185998e3
 ---
 

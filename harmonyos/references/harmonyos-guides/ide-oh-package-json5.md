@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-oh-packag
 title: oh-package.json5
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > oh-package.json5
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2f40756571b14afe770f55bf8a2896f5763fabc6f69dfe806a99753bdab0bab8
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0a93d7ff83c3ea4d22fb937eff04053173ff83b19c59c2cd9eeb20e1d057a3dd
 ---
 
 从OHPM 5.0.0版本开始，支持区分工程级与模块级oh-package.json5配置。其中：
@@ -340,7 +340,7 @@ ohpm客户端在5.3.0版本开始支持exclusions机制，可以在项目级oh-p
 
 ```json5
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the basic information.",
   "exclusions": {
     "@ohos/lib1@1.0.0": ['@ohos/lib1_sub1'],  // 排除远程依赖@ohos/lib1的子依赖：@ohos/lib1_sub1
@@ -390,7 +390,7 @@ OHPM客户端在1.6.0版本开始支持参数化配置。可以在项目级别�
 
 ```json5
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": './parameterFile/parameterFile.json5', // 开启参数化并指定参数化配置文件路径
   "overrides": {
@@ -508,7 +508,7 @@ AppTest
 ```json5
 // 使用${key}方式获取参数值
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": '${ohpm_environment}', 
   "properties": {
@@ -518,7 +518,7 @@ AppTest
 
 // 使用json属性访问方式获取参数值
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": '${versions.release}',
   "properties": {
@@ -531,7 +531,7 @@ AppTest
 
 // 使用字符串拼接的方式获取参数值
 {
-  "modelVersion": "6.1.1",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": './parameterFile/${versions.debug}.json5',
   "properties": {

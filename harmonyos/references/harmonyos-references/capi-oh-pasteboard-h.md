@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-p
 title: oh_pasteboard.h
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 头文件 > oh_pasteboard.h
 category: harmonyos-references
-scraped_at: 2026-09-24T06:54:04+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:67b618fa1964c63959ac43f0cb90ef1986d4a815bf3fdae7917766dc3eac5dd3
+scraped_at: 2026-12-01T17:24:41+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:048c5d38d6e5d8e0d9e1db582a76b41a19a031ace53f3ed925d93e85acc54961
 ---
 
 ## 概述
@@ -329,6 +329,10 @@ int OH_PasteboardObserver_SetData(OH_PasteboardObserver* observer, void* context
 | 类型 | 说明 |
 | --- | --- |
 | int | 返回执行的错误码。错误码定义详见[PASTEBOARD\_ErrCode](capi-oh-pasteboard-err-code-h.md#pasteboard_errcode)。  若返回ERR\_OK，表示执行成功。  若返回ERR\_INVALID\_PARAMETER，表示传入了无效参数。 |
+
+**参考：**
+
+[OH\_PasteboardObserver](capi-pasteboard-oh-pasteboardobserver.md) [Pasteboard\_Notify](capi-oh-pasteboard-h.md#pasteboard_notify) [PASTEBOARD\_ErrCode](capi-oh-pasteboard-err-code-h.md#pasteboard_errcode)
 
 ### OH\_Pasteboard\_Create()
 
@@ -778,6 +782,10 @@ void OH_Pasteboard_GetDataParams_SetProgressListener(Pasteboard_GetDataParams* p
 | --- | --- |
 | [Pasteboard\_GetDataParams](capi-pasteboard-getdataparams.md)\* params | 表示指向剪贴板Pasteboard\_GetDataParams的指针。 |
 | const [OH\_Pasteboard\_ProgressListener](capi-oh-pasteboard-h.md#oh_pasteboard_progresslistener) listener | 表示进度上报回调函数，仅在[progressIndicator](capi-oh-pasteboard-h.md#oh_pasteboard_getdataparams_setprogressindicator)设置为PASTEBOARD\_NONE时生效。该参数支持传入NULL，以表示无需进度回调。 |
+
+**参考：**
+
+[Pasteboard\_GetDataParams](capi-pasteboard-getdataparams.md) [OH\_Pasteboard\_ProgressListener](capi-oh-pasteboard-h.md#oh_pasteboard_progresslistener)
 
 ### OH\_Pasteboard\_ProgressInfo\_GetProgress()
 

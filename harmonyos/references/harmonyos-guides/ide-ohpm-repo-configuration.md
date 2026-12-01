@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: 配置文件
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 配置文件
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:51+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a19058a897eb884a47dceb4baca684716cd0ba70b2a8fba6d39bee9720941401
+scraped_at: 2026-12-01T17:21:05+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1c657ab22bdac07a598f387a0fd6ed592985e75f32d7e1ae6531686e1ba28b81
 ---
 
 config.yaml是ohpm-repo的重要文件，可以在其中修改默认参数配置，启动插件和扩展功能。ohpm-repo私仓解压目录中的conf目录下带有一个默认配置文件config.yaml，ohpm-repo执行install命令时默认读取该文件。
@@ -37,18 +37,18 @@ https_cert: ''                # https 服务使用的 crt 的路径  (不配置�
 deploy_root: ''                # 安装根目录，只支持绝对路径，且目录必须存在
 
 ##### server numeric limit section #####
-max_package_size: 500          # 上传包大小限制，单位是MB (0, 500]，不配置或配置为0默认为 500
-max_extract_size: 800          # 压缩包解压后大小限制，单位是MB ，不配置或配置为0默认为 800
-max_extract_file_num: 30000    # 压缩包解压后文件个数限制，不配置或配置为0默认为30000个
-max_batch_package_num: 200     # 批量上传时zip包根目录中包含的.har和.tgz包的数量限制，单位为个，取值范围为(0,1000]，默认为200。不配置或配置为0时，取默认值
-user_rate_limit: 100           # 用户访问频率控制，单位是次/小时 (0, 10000]，不配置或配置为0默认为 100
-fetch_timeout: 60              # 请求/响应的超时时间，单位是秒 (0, 3600]，不配置或配置为0默认为 60
-keep_alive_timeout: 60         # TCP 保持连接的超时时间，单位是秒 (0, 3600]，不配置或配置为0默认为 60
-api_timeout: 60                # api超时时间，单位是秒(0, 3600]，不配置或配置为0默认为 60
-upload_api_timeout: 300        # 上传三方包api超时时间，单位是秒(0, 3600]，不配置或配置为0默认为 300
-upload_lock_hour: 24           # 下架某一三方包所有版本后，限时禁止同名三方包上传，单位是小时 (0, 168]，不配置或配置为0默认为 24
-upload_max_times: 100          # 单用户24小时内上传次数限制 (0, 100000]，不配置或配置为0默认为 100
-operation_log_retention: 100   # 数据库中操作日志保留时间，单位是天，不配置或配置为0默认为 100
+max_package_size: 500          # 上传包大小限制，单位是MB (0, 500]，不配置或配置为0时默认为500
+max_extract_size: 800          # 压缩包解压后大小限制，单位是MB ，不配置或配置为0时默认为800
+max_extract_file_num: 30000    # 压缩包解压后文件个数限制，不配置或配置为0时默认为30000个
+max_batch_package_num: 200     # 批量上传时zip包根目录中包含的.har和.tgz包的数量限制，单位为个，取值范围为(0,1000]，不配置或配置为0时默认为200
+user_rate_limit: 100           # 用户访问频率控制，单位是次/小时，取值范围为(0,10000]，不配置或配置为0时默认为100
+fetch_timeout: 60              # 请求/响应的超时时间，单位是秒，取值范围为(0,3600]，不配置或配置为0时默认为60
+keep_alive_timeout: 60         # TCP 保持连接的超时时间，单位是秒，取值范围为(0,3600]，不配置或配置为0时默认为60
+api_timeout: 60                # api超时时间，单位是秒，取值范围为(0,3600]，不配置或配置为0时默认为60
+upload_api_timeout: 300        # 上传三方包api超时时间，单位是秒，取值范围为(0,3600]，不配置或配置为0时默认为300
+upload_lock_hour: 24           # 下架某一三方包所有版本后，限时禁止同名三方包上传，单位是小时，取值范围为(0,168]，不配置或配置为0时默认为24
+upload_max_times: 100          # 单用户24小时内上传次数限制，取值范围为(0,100000]，不配置或配置为0时默认为100
+operation_log_retention: 100   # 数据库中操作日志保留时间，单位是天，不配置或配置为0时默认为100
 
 ##### metadata storage section #####
 ## 数据存储类型 filedb 和 mysql 二选一，不可都配置
@@ -284,7 +284,7 @@ ohpm-repo运行过程产生的用户信息，运行状态等元数据存储配�
 
 * type: 存储插件名称，为filedb。
 * config: 插件配置，具体为：
-  + path: 数据库文件存储地址，默认值为./db，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy\_root](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_关于-deploy_root)为根目录。
+  + path: 数据库文件存储地址，默认值为./db，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy\_root](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_deploy_root)为根目录。
 
 **说明** 
 
@@ -336,7 +336,7 @@ db:
 
 * type: 插件名称，为fs。
 * config: 插件配置，具体为：
-  + path: 存储根目录路径，默认为./storage，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy\_root](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_关于-deploy_root)为根目录。
+  + path: 存储根目录路径，默认为./storage，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy\_root](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_deploy_root)为根目录。
   + server: 仓库内容的下载地址，当[listen](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_listen)的host为0.0.0.0且本机存在多个网络接口时，**必须配置**。
     - server的格式如下：<[listen](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_listen)的proto>://<host>:<[listen](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_listen)的port>；
     - 当配置项[listen](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_listen)的host不为0.0.0.0时，则server**默认**取listen的完整格式，例如listen为127.0.0.1:8088，故server默认值为http://127.0.0.1:8088；
@@ -450,7 +450,7 @@ proxy_set_header x-forwarded-for $remote_addr
 
 ### uplink
 
-* uplink\_cache\_path：远程包缓存路径，默认路径为./uplink，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy\_root](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_关于-deploy_root)为基准目录。
+* uplink\_cache\_path：远程包缓存路径，默认路径为./uplink，支持相对和绝对路径配置，当配置为相对路径时，则以[deploy\_root](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_deploy_root)为基准目录。
 * uplink\_cache\_time：远程包metadata缓存时间，单位为小时，默认168小时，取值范围为(0, 8760]。
 * uplink\_ca\_files：指定ca证书路径，用于校验uplink配置的服务端证书的有效性。可以设置多个ca证书路径，以英文逗号间隔，默认为''。
 
@@ -464,7 +464,7 @@ uplink_ca_files: ''
 
 ### logs
 
-* logs\_path: 日志存储，默认路径为./logs，支持相对路径和绝对路径配置，当配置为相对路径时，以[deploy\_root](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_关于-deploy_root)为基准目录。
+* logs\_path: 日志存储，默认路径为./logs，支持相对路径和绝对路径配置，当配置为相对路径时，以[deploy\_root](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_deploy_root)为基准目录。
 
 参考配置如下：
 

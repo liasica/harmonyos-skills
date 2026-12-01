@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 消息摘要计算MD5(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息摘要计算 > 消息摘要计算MD5(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:30+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:7c6f4ada6f50cb5da59fc5837271483446c90cb5d4aed714bd52cd8ea979d300
+scraped_at: 2026-12-01T17:19:40+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:84d0a3c59cf9c8a9f7892d7df62ed7062d8f51b0be1b88e8c3fb872d08e060e2
 ---
 
 对应的算法规格请查看[消息摘要计算算法规格](crypto-generate-message-digest-overview.md#支持的算法与规格)。
@@ -48,6 +48,7 @@ content_hash: sha256:7c6f4ada6f50cb5da59fc5837271483446c90cb5d4aed714bd52cd8ea97
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -72,6 +73,7 @@ content_hash: sha256:7c6f4ada6f50cb5da59fc5837271483446c90cb5d4aed714bd52cd8ea97
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -94,7 +96,7 @@ content_hash: sha256:7c6f4ada6f50cb5da59fc5837271483446c90cb5d4aed714bd52cd8ea97
     try {
       let mdAlgName = 'MD5'; // 摘要算法名。
       let md = cryptoFramework.createMd(mdAlgName);
-      // 假设信息总共43字节，根据utf-8解码后，也是43字节。
+      // 假设信息总共43字节，根据utf-8编码后，也是43字节。
       let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
       let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
       let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无要求。
@@ -110,6 +112,7 @@ content_hash: sha256:7c6f4ada6f50cb5da59fc5837271483446c90cb5d4aed714bd52cd8ea97
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -124,7 +127,7 @@ content_hash: sha256:7c6f4ada6f50cb5da59fc5837271483446c90cb5d4aed714bd52cd8ea97
     try {
       let mdAlgName = 'MD5'; // 摘要算法名。
       let md = cryptoFramework.createMd(mdAlgName);
-      // 假设信息总共43字节，根据utf-8解码后，也是43字节。
+      // 假设信息总共43字节，根据utf-8编码后，也是43字节。
       let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
       let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
       let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无要求。
@@ -140,6 +143,7 @@ content_hash: sha256:7c6f4ada6f50cb5da59fc5837271483446c90cb5d4aed714bd52cd8ea97
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

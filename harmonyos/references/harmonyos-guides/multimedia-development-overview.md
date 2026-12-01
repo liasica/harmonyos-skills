@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multimedia-de
 title: 媒体开发概览
 breadcrumb: 指南 > 媒体 > 媒体开发概览
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:56+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:9301ebd635fd65d40ae02109b8563c4db9178f4a27b0e9c7bce718cb4e963e4d
+scraped_at: 2026-12-01T17:20:06+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:26607a13b549e4dc81ad4eb528f3eaca5b61ee06aa944849ae8215f57733d5c1
 ---
 
 HarmonyOS提供丰富的一站式媒体业务开放能力，开发者能够在系统上快速开发主流的媒体业务，满足常规高频使用场景，并提供优秀的性能表现。
 
 ## 媒体系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/l6IaN0zvR8i4uJLpZolAHQ/zh-cn_image_0000002821757463.png?HW-CC-KV=V1&HW-CC-Date=20261121T011155Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA66F724474FC4B9F72D4ABC673CE683B2B0774BAE808991F62967C6AA183D38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/h0WebARTTUCP5TYU3f6zeA/zh-cn_image_0000002797992262.png?HW-CC-KV=V1&HW-CC-Date=20261201T092006Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFBBC399B64DC6DC96D15A711F98141AD07D4B4949DB6429167EE47ECD3BD43B)
 
 媒体系统架构提供用户视觉、听觉信息的处理能力，例如音视频信息的采集、编码存储、解码播放等。操作系统实现中，根据不同的媒体信息处理内容，将媒体划分为不同的模块，包括音频、视频、图片等。
 
@@ -354,7 +354,7 @@ AVRecorder提供音频录制的能力，帮助开发者录制纯音频文件。
 
 | 分类 | 资源链接 |
 | --- | --- |
-| 视频转码 | - ArkTS API参考：[AVTranscoder](../harmonyos-references/arkts-apis-media-avtranscoder.md)  - 开发指南：[使用AVTranscoder实现视频转码(ArkTS)](using-avtranscoder-for-transcodering.md)  - 开发指南：[创建异步线程执行AVTranscoder视频转码(ArkTS)](avtranscoder-practice.md) |
+| 视频转码 | - ArkTS API参考：[AVTranscoder](../harmonyos-references/arkts-apis-media-avtranscoder.md)  - 开发指南：[使用AVTranscoder实现视频转码(ArkTS)](using-avtranscoder-for-transcoding.md)  - 开发指南：[创建异步线程执行AVTranscoder视频转码(ArkTS)](avtranscoder-practice.md) |
 | 元数据 | - ArkTS API参考：[AVMetadataExtractor](../harmonyos-references/arkts-apis-media-avmetadataextractor.md)  - C API参考：[AVMetadataExtractor](../harmonyos-references/capi-avmetadataextractor.md)  - 开发指南：[使用AVMetadataExtractor提取音视频元数据信息(ArkTS)](avmetadataextractor.md)  - 开发指南：[使用AVMetadataExtractor获取元数据(C/C++)](using-ndk-avmetadataextractor-for-media.md) |
 | 缩略图 | - ArkTS API参考：[AVImageGenerator](../harmonyos-references/arkts-apis-media-avimagegenerator.md)  - C API参考：[AVImageGenerator](../harmonyos-references/capi-avimagegenerator.md)  - 开发指南：[使用AVImageGenerator提取视频指定时间图像(ArkTS)](avimagegenerator.md)  - 开发指南：[使用AVImageGenerator获取视频帧(C/C++)](using-ndk-avimagegenerator-for-video.md)  - 最佳实践：[基于系统能力获取视频缩略图](video-thumbnail-system.md) |
 | 更多 | [Media Kit开发指南](media-kit.md)  [Media Kit API参考](../harmonyos-references/media-api.md) |

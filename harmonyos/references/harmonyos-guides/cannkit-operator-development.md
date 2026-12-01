@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-opera
 title: 快速入门
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 快速入门
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:44+08:00
+scraped_at: 2026-12-01T17:20:54+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e923898500f1fb9a90d5c6826283f2d51786887014c6f59c446002a524b3e54c
+content_hash: sha256:d8f1e5bd3f4200da0b92209360c5e6628b051df666db75287754123677c86a89
 ---
 
 本节以一个简单算子为例，带开发者体验从算子工程创建、代码编写、编译部署到运行验证的开发全流程，让开发者对算子开发工程有个宏观的认识，此处我们以输入是动态shape的Add算子实现为例，为了与内置Add算子区分，定义算子类型为AddCustom。
@@ -58,7 +58,7 @@ content_hash: sha256:e923898500f1fb9a90d5c6826283f2d51786887014c6f59c446002a524b
 
 **图1** 核函数调用关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/33tIo6eWQui5KaoJ28ijrA/zh-cn_image_0000002792878392.png?HW-CC-KV=V1&HW-CC-Date=20261121T011244Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F7E4314D6B3BB1CB6F8769195C865383686359E0118475CCA016006746E91B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/yK_tDz58RzCSABgoU2sciQ/zh-cn_image_0000002826513029.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=D00EB60FEF041645DFDD50A248819540ACD04200336E69C3CE57C62E1B759031)
 
 由此可见除了Init函数完成初始化外，Process中完成了对流水任务：搬入、计算、搬出的调用，开发者可以重点关注三个流水任务的实现。
 

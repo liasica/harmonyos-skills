@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 触摸事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 基础输入事件 > 触摸事件
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:59+08:00
+scraped_at: 2026-12-01T17:22:29+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:425d2f123b1c33ff3126657c025a824889b2c0bbd015c019898bc8e35c6b70c1
+content_hash: sha256:5003fdc65e20eff07e6a8564c70a6d07a45fc253847e1d2465a4934328c0a57a
 ---
 
 触摸事件由手指、手写笔或鼠标左键在组件上按下、滑动或抬起时触发，可用于获取触摸类型、触点位置、触点变化和历史点等信息，适用于处理点击、滑动、多指触控等交互场景，帮助应用根据用户触摸行为进行响应。
@@ -228,7 +228,7 @@ struct TouchExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/g1IWWBd1RvaNQ7rwV7oyUA/zh-cn_image_0000002821758575.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011358Z&HW-CC-Expire=31536000000&HW-CC-Sign=913379D6F46DA64EA1CB601BB1959623DACF910145DB218EF977F6108595DF66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5Pmo1MdJQ1qisF58WzNpHg/zh-cn_image_0000002797993378.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092228Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A4022EDE1AAFD88CEDE980F7150E284C2FD311B36926F13F5D5E7AB45B9193)
 
 ### 示例2（获取组件实时位置）
 
@@ -263,4 +263,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/vmOekyxSSTWMPgSvK_YD7g/zh-cn_image_0000002793038638.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011358Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1721AF0E8B258C5DE975C9A2B5D7636D268F11534976C81C00409A1B40707E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/871buVyxQOqgJ3tLlE5tRQ/zh-cn_image_0000002826633249.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092228Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF602E490DD1E8E2CC006207BC3D2B1B60DBC19054DB71A7FDB3A2A2A2971C5)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/layered-image
 title: 配置应用图标和名称
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 典型场景的开发指导 > 配置应用图标和名称
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:50+08:00
+scraped_at: 2026-12-01T17:18:56+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4bdeed8f4c393ce8608e690c9a729ed7c7437f5c4749655bcdd112d4c96ae313
+content_hash: sha256:8efbda7341308c4e0bcd3afcde1dd655eecff5e11d7c7510e944d146917042bd
 ---
 
 本页面提供应用图标和名称的配置指导。应用图标分为单层图标和分层图标。单层图标包含一个图片，分层图标包含前景图和背景图。图标规范详见[图标资源规范](../design-guides/application-icon-0000001953444009.md#section634668113212)，应用上架审核时对应用信息有限制，请参考应用审核指南的[应用信息](../50104.md#section1729024510210)，确保应用信息符合相关限制规范，图标和名称配置约束详见[图标和名称配置](application-component-configuration-stage.md#应用图标和名称配置)。
@@ -18,7 +18,7 @@ content_hash: sha256:4bdeed8f4c393ce8608e690c9a729ed7c7437f5c4749655bcdd112d4c96
 
 效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/T6ux8P5JTuarLqwqvd5yxg/zh-cn_image_0000002821755991.png?HW-CC-KV=V1&HW-CC-Date=20261121T010926Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BFE94AD48733D7F9D13ACC9570BED31AF3EB9203D7A39E9E2E3A17EF721B4B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/2ewtDb5sSxWuHZmQUJCrcQ/zh-cn_image_0000002797990774.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=3474E4E8EC45A04015B959FAC7EC5D609BA5A7AE8B4D521F59DA415FE4E86A4E)
 
 ## 配置优先级和生成策略
 

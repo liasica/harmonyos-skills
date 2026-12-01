@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 预下单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 支付并签约 > 预下单
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a834a49cf020ea9f7a84cdd99d4ecd8ceffbeec09c8b9488d40849b07c8b7459
+scraped_at: 2026-12-01T17:26:32+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:764d4dcac7de4477c27d88660a8a3363097281fd8354eb81d4fe79a1029f58fe
 ---
 
 ## 功能介绍
@@ -43,15 +43,15 @@ content_hash: sha256:a834a49cf020ea9f7a84cdd99d4ecd8ceffbeec09c8b9488d40849b07c8
 | 参数 | 是否必选 | 类型 | 说明 |
 | --- | --- | --- | --- |
 | appId | 是 | String | 应用ID。获取方式请参见[AppID管理及关联](../pay-docs/hwzf-appidguanli-0000001757041165.md)。 |
-| mercOrderNo | 是 | String | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最小长度为1，最大长度46。 |
-| mercNo | 是 | String | 商户号。最大长度12。 |
-| tradeSummary | 是 | String | 交易的摘要。格式建议：“商户应用名称-商品描述”。最大长度128。 |
+| mercOrderNo | 是 | String | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最小长度为1，最大长度为46。 |
+| mercNo | 是 | String | 商户号。最大长度为12。 |
+| tradeSummary | 是 | String | 交易的摘要。格式建议：“商户应用名称-商品描述”。最大长度为128。 |
 | totalAmount | 是 | Long | 订单金额，必须为大于0的整数值，单位：分。 |
 | currency | 否 | String | 交易币种单位，最大长度为3。  CNY （默认，当前仅支持该币种单位） |
 | goodsDetail | 否 | List<[GoodDetail](payment-model.md#gooddetail)> | 订单详细信息列表。 |
 | allocationType | 否 | String | 分账类型。  - NO\_ALLOCATION：不分账（默认）  - DELAY\_ORDER\_ALLOCATION：延时分账  **说明：** 使用该字段需联系开发者的商户对接人协助申请开通分账能力。分账相关操作参见[分账交易管理](../pay-docs/hwzf-dongjiefenzhang-0000001200646822.md)。 |
 | callbackUrl | 是 | String | 回调通知地址，通知URL必须为外网环境可直接访问的URL，要求为https地址。具体要求参考[通知回调接口说明](payment-rest-overview.md#通知回调接口说明)。最大长度为512。 |
-| payload | 否 | String | 商户预留信息，在查询和回调通知时会原样返回。最大长度255。 |
+| payload | 否 | String | 商户预留信息，在查询和回调通知时会原样返回。最大长度为255。 |
 | expireTime | 否 | String | 交易过期时间。此时间必须为准确的UTC时间。  格式要求："yyyy-MM-dd'T'HH:mm:ss.SSSZ" 。  **说明：**  - 下单过期时间，不传默认2个小时，如果传递则最小值无限制，最大180天，超过180天系统会报错。  - 传已过时间可能会导致订单因过期、超时等原因异常关闭。  - 开发者可以参考[获取对应的UTC过期时间示例](payment-appendix.md#获取对应的utc过期时间示例)来获取对应的UTC过期时间。 |
 | contractInfo | 是 | [ContractInfo](payment-model.md#contractinfo) | 签约信息。 |
 | payer | 否 | [PayerIn](payment-model.md#payerin) | 支付者信息。 |
@@ -99,7 +99,7 @@ Accept: application/json
 | subDesc | 否 | String | 业务错误描述信息。 |
 | sign | 是 | String | 签名值。用于开发者对响应报文进行防篡改验证。 |
 | prepayId | 是 | String | 预支付ID。有效期10分钟。 |
-| mercOrderNo | 否 | String | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最小长度为1，最大长度46。 |
+| mercOrderNo | 否 | String | 商户订单号，由商户自己生成，商户需保证订单信息唯一性。最小长度为1，最大长度为46。 |
 
 ## 响应示例
 

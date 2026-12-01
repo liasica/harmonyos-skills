@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-bindi
 title: 商户号绑定AppID
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 开发准备 > 商户号绑定AppID
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:33+08:00
+scraped_at: 2026-12-01T17:20:43+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e29559026e4e47c164d7d49f9b4e5479bb05168e3471739b382e048ab52bf647
+content_hash: sha256:bcc4012af947c6208eea0aa92b372413640f81339083b6b321123da87e11bb8b
 ---
 
 **说明** 
@@ -33,15 +33,15 @@ AppID绑定详细可参见[AppID管理及关联](../pay-docs/hwzf-appidguanli-00
 
 1. 请登录[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)进入“商户中心 > 产品功能 > AppID管理 > 新增关联AppID”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/qFGNAwSOQhe1ui635qMGAg/zh-cn_image_0000002792878202.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DF53B03E8054882263C0D4C5D7068162916CB156EBBA53189F73B3C0C3E0F2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/mAeSYr9YQcWjxE-93XzepA/zh-cn_image_0000002798152840.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=978DB1D71FE13695606BFF4DDF5BBD5B000F86FC4F5F13990E82FCCB478A4517)
 2. 申请绑定AppID后，应用管理员登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站选择对应的项目后，完成对应的商户“授权”操作， 操作路径如下：
 
    * **HarmonyOS应用**：“应用管理 > 盈利 > 鸿蒙支付服务 > 支付服务（非虚拟类）> 待关联商户号”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/7IHhT8GnSSycICjUAQHVbw/zh-cn_image_0000002821838109.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=29C6E70802307F947BF2A69A3B230D101151CF44E82AEB21D6B55D52DEEC287D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/7tImUbHSSnWxMRQ_SK0Ijg/zh-cn_image_0000002797992912.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC65379B9936818B2671F1FF87917A83682F079023EA2750901456AB82BC9A7D)
    * **元服务**：“应用管理 > 支付与交易 > 鸿蒙支付 > 支付服务（非虚拟类）> 待关联商户号”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_BI5T05fRoiprp1IznpWhg/zh-cn_image_0000002821758111.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=604A8195E2CC130DF57C8A294DE69B7722ACAF2A1131A0CEA1C359AEBDB08C98)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/e3YO3e1iSMyb0PUVSdTkQQ/zh-cn_image_0000002826632779.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ADCC9B629621F29C05DDC311126E55D7DBF4F0A7730923B20D23550EEDF0040)
 
 ## 服务商绑定
 
@@ -58,29 +58,29 @@ AppID绑定详细可参见[AppID管理及关联](../pay-docs/hwzf-appidguanli-00
 
 1. 服务商登录[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)进入“商户中心 > 产品功能 > AppID管理”，在“服务商绑定的AppID”页签内点击“新增关联AppID”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/K_4fTmLCTaSjatB84JERDg/zh-cn_image_0000002793038174.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A90E9D6378E39C61C9BD332969C604EC2F97A4F5E91B68D1EBD1075252307BE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Cp5zNII6T-muHu5qd_hjGg/zh-cn_image_0000002826512837.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6B7A4695DF6536DE270ED903245B5938D2603FB9A347E45EF52164FDA31D2CF)
 2. 申请绑定AppID后，应用管理员登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站选择对应的项目后，完成对应的商户“授权”操作， 操作路径如下：
 
    * **HarmonyOS应用**：“应用管理 > 盈利 > 鸿蒙支付服务 > 支付服务（非虚拟类）> 待关联商户号”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/GBUOM95QS7CrNF0UkUUpdA/zh-cn_image_0000002821838109.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2698B577D67F6696C479B11F9558A10C62A8A7885D15DB4E9D107681E4D4AFD)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UAuNbmxYRvahTlAx-wN6iw/zh-cn_image_0000002797992912.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=26ADA79F5D17F9510C3B79A75D584ACD3E526FA737601960B9E627B42775F317)
    * **元服务**：“应用管理 > 支付与交易 > 鸿蒙支付 > 支付服务（非虚拟类）> 待关联商户号”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/qlcZVox9Qkq60_C2MO5bBg/zh-cn_image_0000002821758111.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD5493819B509986A92140CCBFA27ABDA98ED336C434FB773FB95422438F668)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/kilXUML4Q3yIu0TpkmP4pQ/zh-cn_image_0000002826632779.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B0FF61576E2858D8977F59A9B905979D49A6A76526933C8C7FAF2888FE9ABA)
 
 ### 服务商邀请特约商户绑定AppID
 
 1. 服务商登录[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)进入“商户中心 > 产品功能 > AppID管理”，在“特约商户绑定的AppID”页签内根据服务商下的特约商户列表，选择特约商户发起AppID绑定申请邀请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/FpVf9rtWSXeElxp0hJNYnw/zh-cn_image_0000002792878204.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D52BE9883C114392AD9DC97EB4F66E7B870EB388142E19BBC46CEB488E46B8B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/T8JQfEp0TFmq6tjLzoIS7Q/zh-cn_image_0000002798152842.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEC2EA79200F3F1C7E792D7CE265CA3B9D561ECCEDE67DE24FFC059EC234FA34)
 2. 特约商户登录[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)进入“商户中心 > 产品功能 > AppID管理”选择“服务商为我绑定的AppID列表”中的数据，点击去确认，对服务商邀请绑定AppID进行确认。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/LXLZ8hTET96LtKDTTEEtBA/zh-cn_image_0000002821838111.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=78DA671211EC836EBDDA17CC93BC2C83C0F74A21C2CD962134BF41AA64EAB246)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/8gFJOMOiS1ubFLXmO7CJbg/zh-cn_image_0000002797992914.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=10EB7A436D73DCFA2837B037C66F96DDC11BB74AACB6A654233E160441DF9BEC)
 3. 特约商户确认绑定AppID后，应用管理员登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站选择对应的项目后，完成对应的商户“授权”操作， 操作路径如下：
 
    * **HarmonyOS应用**：“应用管理 > 盈利 > 鸿蒙支付服务 > 支付服务（非虚拟类）> 待关联商户号”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/v6HCTKG_R0qCyOwG3OfPaA/zh-cn_image_0000002821838109.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=00DEBA1C89133969CBE6F7ED800DE581D9C0BAEE5FAB7B83487DED5F39806B26)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/SkX7SMHZT4KkAlh-xP23ag/zh-cn_image_0000002797992912.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E4B18E1ACEE7C54F5C2BA09E01D345F72814D1AF9CF9AAFD1BE8785362A1642)
    * **元服务**：“应用管理 > 支付与交易 > 鸿蒙支付 > 支付服务（非虚拟类）> 待关联商户号”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/b-rGb5TsTfqyELiT2SGy0g/zh-cn_image_0000002821758111.png?HW-CC-KV=V1&HW-CC-Date=20261121T011105Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BF2554218745C8E2249DFE29A448226437C93055FA59DB694FAA5D5A46F024D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/dSoD81qoQq-FiofuERigmQ/zh-cn_image_0000002826632779.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=993AABB3997E3C371A3559441B0094BA78A587C0E5B938095DED375A837D9A45)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-privac
 title: 应用隐私保护
 breadcrumb: 最佳实践 > 安全设计 > 应用隐私保护
 category: best-practices
-scraped_at: 2026-11-24T12:47:59+08:00
+scraped_at: 2026-12-01T17:27:16+08:00
 doc_updated_at: 2026-11-24
-content_hash: sha256:0d99d88e7ee1e57eb7530e7edf5f41c6cb11316566df60f56056f2f1fe4bf06d
+content_hash: sha256:5249f827f1999861fda0f91759b2c9ede85d0e8bcf7de0dbe437a7ac620bb397
 ---
 
 ## 概述
@@ -106,7 +106,7 @@ content_hash: sha256:0d99d88e7ee1e57eb7530e7edf5f41c6cb11316566df60f56056f2f1fe4
 
 **图1** 权限申请弹窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/xoq0npsMTPOQly0AcrQySg/zh-cn_image_0000002681797507.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=95A4FB783DF3A3E929ECAA3CCA9DC9719F86F69623B679C98C5439ADECDFA75C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/-RJ3lqSDSoGWNNWZEvqS6A/zh-cn_image_0000002681797507.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=68BDCB1A081C4DF231DA7039F4E1424F9D4D10677595D0BEF6CB250A49FF1EBE "点击放大")
 
 接下来介绍模糊位置申请的实现方法：
 
@@ -188,7 +188,7 @@ content_hash: sha256:0d99d88e7ee1e57eb7530e7edf5f41c6cb11316566df60f56056f2f1fe4
 
 用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API9版本之后引入了@ohos.file.picker (选择器)，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/78QzwohsS_O6n21VakVDhg/zh-cn_image_0000002193851256.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4C9585ACD463DCF0AF397B7FB872AE10DB80AC045A64F460655CF32A2987255 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/OKLf2GmEQ2WhskbfGL4Fdg/zh-cn_image_0000002193851256.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4082994E77F81E23004B0D818C8021CE1C9D77ABFFE341588E0AACB5BA76A34 "点击放大")
 
 示例代码如下：
 

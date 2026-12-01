@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.test.PerfTest"
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > ArkTS API > @ohos.test.PerfTest
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:17+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:44a67006a3564e29bac0ce46f8522c434a04c31c64d788ed9bc19d67d38dae5d
+scraped_at: 2026-12-01T17:25:05+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1a89f32833e559dedd39a84fb1f36b9cc648962008f0d6f5c22b2807e0f3236c
 ---
 
 PerfTest提供白盒性能测试能力，供开发者在测试场景使用。支持对指定代码段或指定场景自动化执行测试，并采集耗时、CPU、内存、时延、帧率等性能数据。
@@ -13,7 +13,7 @@ PerfTest提供白盒性能测试能力，供开发者在测试场景使用。支
 **说明** 
 
 * 本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-* 本模块接口在[单元测试框架](../harmonyos-guides/unittest-guidelines.md)中使用。
+* 本模块接口在[单元测试框架](../doccenter-testing/unittest-guidelines.md)中使用。
 * 本模块接口不支持并发调用。
 * 本模块接口适用于手机、平板、PC/2in1、智慧屏、车机。
 

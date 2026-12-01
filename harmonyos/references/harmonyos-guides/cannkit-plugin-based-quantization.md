@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-plugi
 title: CNN插件式量化
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > CNN结构量化 > CNN插件式量化
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1c3da709d65e466fd4b6d5e47945aa04e1b38de7829d49daf0ff5eb38ebc48d6
+scraped_at: 2026-12-01T17:20:53+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4acc4d408652dafd200ccb20effb9b054c1b96b69712f4cba42973d9ac63a00f
 ---
 
 ## 依赖环境准备
@@ -154,7 +154,7 @@ optimize\_model接口在session中构造模型，并根据配置的量化策略j
       )
 
       ## 调用完optimize_model之后，加载模型权重
-      saver = tf.Saver()
+      saver = tf.train.Saver()
       saver.restore(ckpt)
       tf.global_variables_initializer().run()
   ```
@@ -211,7 +211,7 @@ from dopt.dopt_tf.opt_main import generate_final_model
 ```python
 with tf.Session(config=config) as sess:
     build_tf_model()
-        generate_final_model(
+    generate_final_model(
         sess,
         config_file         = FLAGS.config_file,
         output_name_list    = output_name_list,

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (MeasureUtils)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (MeasureUtils)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:55+08:00
+scraped_at: 2026-12-01T17:22:19+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:d9f79332d8fd88673c19424785d36b72e69d84768fdf2d6a962eb497c154b226
+content_hash: sha256:07dba23c93da64d7e1bdc611e1fdea88a0904269d38914fffe7c59057ab649c5
 ---
 
 MeasureUtils提供文本宽度、高度等相关计算能力，适用于文本自适应布局、多行文本截断、动态UI适配等场景。通过该类可精确计算文本尺寸，帮助开发者在布局前预判文本显示效果，避免文本溢出或布局错乱等问题。
@@ -252,7 +252,7 @@ struct TextDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/oJaMEGAKQze9MCUjMjLCKg/zh-cn_image_0000002821758501.png?HW-CC-KV=V1&HW-CC-Date=20261121T011239Z&HW-CC-Expire=31536000000&HW-CC-Sign=672064C6997ED22F1066A668540107C251320981B0CD045C4D2E825EA3CBC8BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ZN8enj-JR0a7ZGGG1cwQMw/zh-cn_image_0000002797993304.png?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=54165DFB0378FC45D219AE2BB4B8E0043B570BF5C0446C51800F47BE1AF6AD22)
 
 ## getParagraphs20+
 
@@ -486,4 +486,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/2niWKAT-QM6QY2MZke-8yA/zh-cn_image_0000002793038564.png?HW-CC-KV=V1&HW-CC-Date=20261121T011239Z&HW-CC-Expire=31536000000&HW-CC-Sign=B49F5C40CB303FD100B5734BEAF71166AAC0892025BD7904F1ADDE315FBBB6B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ut2fc_KGQJ2McA-8UKIZEw/zh-cn_image_0000002826633175.png?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C56E2F7F5F5D6E337CCD63D1202070800AB36FFFAF8D5661489A1ED2881F3E)

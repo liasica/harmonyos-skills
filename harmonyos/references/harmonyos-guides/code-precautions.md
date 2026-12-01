@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/code-precauti
 title: 应用升级过程代码开发注意事项
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用数据备份恢复 > 设备升级应用数据迁移适配指导 > 应用升级过程代码开发注意事项
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:21+08:00
+scraped_at: 2026-12-01T17:19:30+08:00
 doc_updated_at: 2026-05-18
-content_hash: sha256:1871a5381963ebbdaa2ae7bf84ea91f872c0959aae135513ab69f64bdbaf9c9b
+content_hash: sha256:8a1edca70c61f39167f690bdff2da110edaba6433222bc61de32b393d557ee91
 ---
 
 ## 区分升级场景和克隆场景
@@ -86,7 +86,7 @@ export default class EntryBackupAbility extends BackupExtensionAbility {
 
 为解决该问题，系统提供数据迁移公共目录文件继承方案，支持应用将记录的HarmonyOS公共媒体库文件URI或者路径转换为对应的HarmonyOS NEXT公共媒体库文件URI或者路径，并且返回对应文件类型。当应用需要在HarmonyOS NEXT中访问公共媒体库中的文件时，可以使用转换后的HarmonyOS NEXT公共媒体库文件URI或者路径，通过HarmonyOS NEXT提供的公共媒体库API进行授权访问。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/WfiF-MtgQ8iqvrER1_Mr1Q/zh-cn_image_0000002821757127.png?HW-CC-KV=V1&HW-CC-Date=20261121T011120Z&HW-CC-Expire=31536000000&HW-CC-Sign=718C3F2440243B8B739CBD5272A99C9A90895B29CEBB09DFB691957DB41E22C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/PRMveyoXQjmR2iFd05TNMQ/zh-cn_image_0000002797991920.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E4D647D9B6F85DD0818431767C9BF77D8F4BAA8055256A8DAA216DB3B1078F)
 
 ### 代码实现
 

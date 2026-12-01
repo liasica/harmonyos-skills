@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-embed-ark
 title: 嵌入ArkTS组件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > NDK对接ArkTS > 嵌入ArkTS组件
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:12+08:00
+scraped_at: 2026-12-01T17:19:21+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9f9bb39c00e593a6b7dbfdbc84f74c79092257f6b872be0117a5efba4d7f8d7f
+content_hash: sha256:7b073abd8afa6f59c5a570ecf5790797a9f03668aebee310a876a27fdcc27c16
 ---
 
 ArkUI在Native侧提供的能力作为ArkTS的子集，部分能力不会在Native侧提供，如声明式UI语法，自定义struct组件，UI高级组件。
@@ -22,7 +22,7 @@ ArkUI在Native侧提供的能力作为ArkTS的子集，部分能力不会在Nati
 
 **图1** Refresh组件挂载文本列表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/H3ZvbpwUTiqPu7MCGcv8PQ/zh-cn_image_0000002792876976.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010947Z&HW-CC-Expire=31536000000&HW-CC-Sign=5242BE1BA405CEF014CF5AADC4E944106BBB4B61BC74369EAAE8BF3F32C8B015)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/GoqelZtNSeCu14LH20B7BQ/zh-cn_image_0000002826511601.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=453B22EDD3C715A459784F6914C0B3F3FF93FC11C391DFD6D281577EE48FC08D)
 
 1. 注册ArkTS组件创建函数给Native侧，以便Native侧调用，创建函数使用ComponentContent能力进行封装。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-statistic
 title: 统计网络流量消耗
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 管理网络 > 统计网络流量消耗
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:44+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ecf86d42e489bb01afeedb15601d74552a9f2c207b13ac196dcd00085ce8062b
+scraped_at: 2026-12-01T17:19:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ab54e797992f2d3f3c052181292cb97a84b2583456d507a6a113fe6148d53c79
 ---
 
 ## 简介
@@ -66,12 +66,18 @@ content_hash: sha256:ecf86d42e489bb01afeedb15601d74552a9f2c207b13ac196dcd00085ce
      hilog.info(0x0000, 'testTag', JSON.stringify(stats));
      // ...
    })
+   .catch((err: BusinessError) => {
+     this.logMessage = `Failed to get cellular downstream traffic: ${JSON.stringify(err)}`;
+   });
    // ...
    // 获取蜂窝实时上行流量数据。
    statistics.getCellularTxBytes().then((stats: number) => {
      hilog.info(0x0000, 'testTag', JSON.stringify(stats));
      // ...
    })
+   .catch((err: BusinessError) => {
+     this.logMessage = `Failed to get cellular upstream traffic: ${JSON.stringify(err)}`;
+   });
    // ...
    ```
 4. 获取所有网卡流量数据。

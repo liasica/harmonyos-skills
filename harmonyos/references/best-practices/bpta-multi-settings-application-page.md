@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-sett
 title: 多设备设置界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备设置界面
 category: best-practices
-scraped_at: 2026-11-24T12:47:48+08:00
+scraped_at: 2026-12-01T17:27:03+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:736f4031c753e2dcc4280cbe67a9747044bfea5e329f2983ff3dfd81b3e6966d
+content_hash: sha256:e9289fe3434cd0f0bde0395a467d3b83310785990de2040f6872e26811610953
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:736f4031c753e2dcc4280cbe67a9747044bfea5e329f2983ff3dfd81b3e
 
 设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/2G4aSSlLRkq1mexzbBlRsA/zh-cn_image_0000002579408634.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=71791ABD6BEA1E38CFED8F8633C68AAA7D680E2AD11C8BA6717EFA24543E94EB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Uq8_y0lbRBiIr9a6nQ4eLA/zh-cn_image_0000002579408634.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AF32213D47681AA81E932F9E626BF78D548C075495A98380A7A8D737D170F7C "点击放大")
 
 ## 工程管理
 
@@ -139,7 +139,7 @@ content_hash: sha256:736f4031c753e2dcc4280cbe67a9747044bfea5e329f2983ff3dfd81b3e
 
 设置应用导航与详情页主要展示列表按钮及对应详情页，点击导航按钮实现详情页跳转。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/hVie6vb3TJ-IDRsqP6XKzQ/zh-cn_image_0000002579408636.png?HW-CC-KV=V1&HW-CC-Date=20261124T044748Z&HW-CC-Expire=31536000000&HW-CC-Sign=27C5C8BDD313CF245E0CD7FC6C3DC1CC835CDBAA5D0E8D5F3C1A0E6BEF2622A6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/e0IMSQwHRdKHvVyolRbL4w/zh-cn_image_0000002579408636.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=809352D433ECDC8B2099E748064399227B72DD537CA312B895B05B327AB3D36E "点击放大")
 
 **界面开发**
 

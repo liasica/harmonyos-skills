@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-withh
 title: 签约代扣场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 免密支付接入 > 签约代扣场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:621de42789b222f2981eb01d9acae1046d3aa10924415ca682d462f19dce4b57
+scraped_at: 2026-12-01T17:20:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0fc96806d449415987a53527b70ea6515b09f412754b3bf3b6bf81c034e930b7
 ---
 
 ## 场景介绍
@@ -18,13 +18,13 @@ content_hash: sha256:621de42789b222f2981eb01d9acae1046d3aa10924415ca682d462f19dc
 
 华为支付签约页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/IxOQq9GdSnaXO2ORZjeoUQ/zh-cn_image_0000002821758121.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=685A0365DE7C4900B717ACF09FDCE29CD7F3B7FA83AFCF1C23890BBEE50FF0E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/egPbTOkxQ5qfFfI4nT8mjQ/zh-cn_image_0000002826632789.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE6DD157C4B155E567D96FBD0A226CB6C1EF22F8686FE8A6E8640391611EB92)
 
 ## 业务流程
 
 开发者通过接入Payment Kit 签约代扣能力，在获取用户签约授权的前提下，可以向用户的华为支付账户发起支付扣款，无需用户输入支付密码就可以优先使用签约的支付方式完成扣款。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/5G0LzOqNQACz54xiCCvH5g/zh-cn_image_0000002793038184.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00CC9C6F927D59910CDB3B9FD9933B94D146663826317494452587DEEE57397)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Pn0LVQHESE-NyrxEZYPRsA/zh-cn_image_0000002826512847.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9CFA1B16444BDD40B81757E0922F74062574B06ECB7A162A1EB74E244E58DD3)
 
 1. 商户客户端请求商户服务端创建签约订单。
 2. 商户服务端按照商户模型调用Payment Kit服务端[直连商户预签约](../harmonyos-references/payment-withhold-presign.md)或[服务商预签约](../harmonyos-references/payment-partner-withhold-presign.md)接口。
@@ -38,15 +38,15 @@ content_hash: sha256:621de42789b222f2981eb01d9acae1046d3aa10924415ca682d462f19dc
 10. Payment Kit客户端展示签约结果页。
 11. 用户关闭签约结果页后Payment Kit客户端会返回商户客户端。
 12. 签约完成后Payment Kit服务器会调用商户服务端调用预签约接口时传递的回调接口返回签约结果信息给商户服务器。
-13. 商户服务器收到签约结果回调响应后，使用[SM2验签方式](../harmonyos-references/payment-rest-overview.md#验签规则)对签约结果进行验签。
+13. 商户服务器收到签约结果回调响应后，使用[SM2验签](../harmonyos-references/payment-rest-overview.md#验签规则)方式对签约结果进行验签。
 14. 签约完成后，商户服务器后续可以调用Payment Kit服务端[直连商户申请免密代扣](../harmonyos-references/payment-withhold-apply.md)/[服务商申请免密代扣](../harmonyos-references/payment-partner-withhold-apply.md)接口来完成扣款服务。
 15. 商户服务器调用Payment Kit服务端申请免密代扣接口后，Payment Kit服务端同步返回代扣申请结果。
 16. Payment Kit服务端处理代扣扣款成功后，会调用商户服务器请求代扣接口时传递回调接口返回扣款结果信息给商户服务器。
-17. 商户服务器收到扣款结果回调响应后，使用[SM2验签方式](../harmonyos-references/payment-rest-overview.md#验签规则)对扣款结果进行验签。
+17. 商户服务器收到扣款结果回调响应后，使用[SM2验签](../harmonyos-references/payment-rest-overview.md#验签规则)方式对扣款结果进行验签。
 
 ## 接口说明
 
-接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[接口文档](../harmonyos-references/payment-paymentservice.md)。
+接口返回值有两种返回形式：Promise和AsyncCallback。Promise和AsyncCallback只是返回方式不一样，功能相同。具体API说明详见[API参考](../harmonyos-references/payment-paymentservice.md)。
 
 | 接口名 | 描述 |
 | --- | --- |

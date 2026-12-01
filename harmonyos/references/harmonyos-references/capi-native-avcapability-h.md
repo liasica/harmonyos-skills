@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avcapability.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_avcapability.h
 category: harmonyos-references
-scraped_at: 2026-09-18T06:50:47+08:00
-doc_updated_at: 2026-09-17
-content_hash: sha256:7371c4b0fd68ae32d9e0b37d4f709ec86040ab074c51b6bdd46d28719871ad9d
+scraped_at: 2026-12-01T17:25:14+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7a6b4b7eeb4c374e07244b25c4d15fe8c98c195554a311509a5dedfff8a9337a
 ---
 
 ## 概述
@@ -47,8 +47,8 @@ content_hash: sha256:7371c4b0fd68ae32d9e0b37d4f709ec86040ab074c51b6bdd46d2871987
 | [OH\_AVCapability \*OH\_AVCodec\_GetCapabilityByCategory(const char \*mime, bool isEncoder, OH\_AVCodecCategory category)](capi-native-avcapability-h.md#oh_avcodec_getcapabilitybycategory) | 获取指定类别中的编解码器能力。通过指定类别，匹配的编解码器仅限于硬件编解码器或软件编解码器。 |
 | [OH\_AVCapability \*\*OH\_AVCodec\_GetCapabilityList(OH\_AVCodecType codecType, uint32\_t \*count)](capi-native-avcapability-h.md#oh_avcodec_getcapabilitylist) | 获取指定编解码器类型的能力列表。此功能会根据提供的编解码器类型检索出系统支持的所有匹配的编解码器能力。 |
 | [bool OH\_AVCapability\_IsHardware(OH\_AVCapability \*capability)](capi-native-avcapability-h.md#oh_avcapability_ishardware) | 检查能力实例是否描述了硬件编解码器。 |
-| [bool OH\_AVCapability\_IsSecure(OH\_AVCapability \*capability)](capi-native-avcapability-h.md#oh_avcapability_issecure) | 检查能力实例是否描述了一个DRM解码器。 |
-| [const char \*OH\_AVCapability\_GetName(OH\_AVCapability \*capability)](capi-native-avcapability-h.md#oh_avcapability_getname) | 获取对应的编解码器名称。 |
+| [bool OH\_AVCapability\_IsSecure(OH\_AVCapability \*capability)](capi-native-avcapability-h.md#oh_avcapability_issecure) | 检查能力实例是否描述了一个DRM（Digital Rights Management）解码器。 |
+| [const char \*OH\_AVCapability\_GetName(OH\_AVCapability \*capability)](capi-native-avcapability-h.md#oh_avcapability_getname) | 获取编解码器名称。 |
 | [const char \*OH\_AVCapability\_GetMimeType(OH\_AVCapability \*capability)](capi-native-avcapability-h.md#oh_avcapability_getmimetype) | 获取编解码器的MIME类型。 |
 | [bool OH\_AVCapability\_CheckMimeType(OH\_AVCapability \*capability, const char \*mimeType)](capi-native-avcapability-h.md#oh_avcapability_checkmimetype) | 检查编解码器的MIME类型是否与指定的MIME类型匹配。 |
 | [int32\_t OH\_AVCapability\_GetMaxSupportedInstances(OH\_AVCapability \*capability)](capi-native-avcapability-h.md#oh_avcapability_getmaxsupportedinstances) | 获取编解码器支持的最大实例数。 |
@@ -261,7 +261,7 @@ bool OH_AVCapability_IsSecure(OH_AVCapability *capability)
 
 **描述**
 
-检查能力实例是否描述了一个DRM解码器。
+检查能力实例是否描述了一个DRM（Digital Rights Management）解码器。
 
 **起始版本：** 24
 
@@ -285,7 +285,7 @@ const char *OH_AVCapability_GetName(OH_AVCapability *capability)
 
 **描述**
 
-获取对应的编解码器名称。
+获取编解码器名称。
 
 **系统能力：** SystemCapability.Multimedia.Media.CodecBase
 

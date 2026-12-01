@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 开发准备
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏启动加速服务 > 开发准备
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:13+08:00
+scraped_at: 2026-12-01T17:20:24+08:00
 doc_updated_at: 2026-06-16
-content_hash: sha256:45e1dbd4718f5c9b6e758ce31f91f5043a29096245354cc6a4696f5770febfbd
+content_hash: sha256:72b8b0575df4f5accd4bf42dd32b6ad91d1332f38d108ced39e53b509887ca56
 ---
 
 请先参考[应用开发准备](application-dev-overview.md)完成基本准备工作，再继续以下开发准备项。
@@ -26,15 +26,15 @@ content_hash: sha256:45e1dbd4718f5c9b6e758ce31f91f5043a29096245354cc6a4696f5770f
 3. 进入“项目设置 > 开放能力管理”页面。
 4. 点击“游戏启动加速服务”对应的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/ASAj0sMWSuaylGerWd2azg/zh-cn_image_0000002821757733.png?HW-CC-KV=V1&HW-CC-Date=20261121T011213Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B8F178F5B5AB2EF7FC3925D8A67FE85651AE35982A372A2025AE787FC1D77B8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/1IQkPdWUQgGbDVya-1EKXw/zh-cn_image_0000002797992532.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D09482D3ABC18E6675288BC2B8BAFDF7B4696181D6778F746D20B3B6289DD8)
 5. 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用介绍、使用场景、申请用途，然后点击“提交”按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/K-T5egv3QBm3mGF6M1aTCA/zh-cn_image_0000002793037796.png?HW-CC-KV=V1&HW-CC-Date=20261121T011213Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C54C7EE8F46EA97D47E76E2561250BBE576151A2E84AC8B5D6EB5F4193502C1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ADUjdOKFSwCfaVd05TpN8g/zh-cn_image_0000002826632399.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=8064393B66EE25530CB0456713B9E1932C412F0075D98C44F757838CC8CF2F70)
 
    返回“开放能力管理”页面，申请状态显示“审核中”，1~3个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Q-xa4ZGVSV2xZfB77Uq2Lg/zh-cn_image_0000002792877826.png?HW-CC-KV=V1&HW-CC-Date=20261121T011213Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F87E557449AAAB5C88002F3F618497BF62644D1A98E3633C1E3B7D42A224BC1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/zIVzMNWES22odEsv7rkIuw/zh-cn_image_0000002826512459.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=B46DF604F5CA6BFC49573737E59F229395B202052808C88645C801586B699924)
 
    申请通过后，互动中心会发送通知给您，同时申请状态显示“已通过”，至此，应用已成功开启游戏启动加速服务开放能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/t7IPIk3dT2WdblT7xU3kVQ/zh-cn_image_0000002821837733.png?HW-CC-KV=V1&HW-CC-Date=20261121T011213Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4DBB28DEB493709B00A0C8F670570F0718FA92473ABD6EB94F552C23F3CF04A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/654S7cUGTZGsYESolkDcZw/zh-cn_image_0000002798152464.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=2577086CD700620856D75F7E5DB392775A2CFB04CB48692AD3517DF3FE96393A)

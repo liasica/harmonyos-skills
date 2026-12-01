@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/float-view-gu
 title: 闪控窗开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口类型 > 闪控窗开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:16+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822f0551
+scraped_at: 2026-12-01T17:19:25+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2a70fbde9dffe4fc18f61397807bb3bc84f2a7a6e2b971b6e5ea22040934b24d
 ---
 
 ## 场景介绍
@@ -51,15 +51,11 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
 
 闪控窗支持的模板类型可见[FloatViewTemplateType](../harmonyos-references/js-apis-floatview.md#floatviewtemplatetype)，不同模板类型效果可见闪控窗[视觉规格](../design-guides/floatview-0000002624640357.md#section910624871013)。
 
-## 前提条件
-
-使用闪控窗需要申请ohos.permission.FLOAT\_VIEW，此权限为user\_grant权限，需要[声明权限](declare-permissions.md)并[向用户申请授权](request-user-authorization.md)。
-
 ## 开发场景
 
 ### 基础场景：单独操作闪控窗
 
-1. 使用闪控窗前请先参考[前提条件](float-view-guide.md#前提条件)申请ohos.permission.FLOAT\_VIEW权限。
+1. 使用闪控窗前需要申请[ohos.permission.FLOAT\_VIEW](../doccenter-capabilities/restricted-permissions.md#ohospermissionfloat_view)权限，需要[声明权限](declare-permissions.md)并[向用户申请授权](request-user-authorization.md)。
 
    ```typescript
    // 应用初始化创建，确认用户授权状态
@@ -70,6 +66,9 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      atManager.checkAccessToken(bundleInfo.appInfo.accessTokenId, 'ohos.permission.FLOAT_VIEW').then(data => {
        console.info('Permission check: ' + JSON.stringify(data));
        this.result = data === abilityAccessCtrl.GrantStatus.PERMISSION_GRANTED ? '权限已授权' : '权限未授权';
+     }).catch((err: BusinessError) => {
+       console.error(TAG + `checkAccessToken failed, ${err?.code}, ${err?.message}.`);
+       this.result = '权限检查错误';
      });
 
      let enable: boolean = floatView.isFloatViewEnabled();
@@ -193,7 +192,8 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
 
 绑定需要同时具有ohos.permission.USE\_FLOAT\_BALL和ohos.permission.FLOAT\_VIEW权限。
 
-1. 使用闪控窗和闪控球前请先参考[前提条件](float-view-guide.md#前提条件)申请ohos.permission.FLOAT\_VIEW和ohos.permission.USE\_FLOAT\_BALL权限。
+1. 使用闪控球前需要申请[ohos.permission.USE\_FLOAT\_BALL](../doccenter-capabilities/restricted-permissions.md#ohospermissionuse_float_ball)权限，具体可见[申请受限权限](declare-permissions-in-acl.md)。
+2. 使用闪控窗前需要申请[ohos.permission.FLOAT\_VIEW](../doccenter-capabilities/restricted-permissions.md#ohospermissionfloat_view)权限，需要[声明权限](declare-permissions.md)并[向用户申请授权](request-user-authorization.md)。
 
    ```typescript
    // 应用初始化创建，申请用户授权
@@ -204,6 +204,9 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      atManager.checkAccessToken(bundleInfo.appInfo.accessTokenId, 'ohos.permission.FLOAT_VIEW').then(data => {
        console.info('Permission check: ' + JSON.stringify(data));
        this.result = data === abilityAccessCtrl.GrantStatus.PERMISSION_GRANTED ? '权限已授权' : '权限未授权';
+     }).catch((err: BusinessError) => {
+       console.error(TAG + `checkAccessToken failed, ${err?.code}, ${err?.message}.`);
+       this.result = '权限检查错误';
      });
 
      let enable: boolean = floatView.isFloatViewEnabled();
@@ -223,7 +226,7 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
        });
    }
    ```
-2. 导入模块并声明闪控窗控制器和闪控球控制器，声明页面视图组件。
+3. 导入模块并声明闪控窗控制器和闪控球控制器，声明页面视图组件。
 
    ```typescript
    // 声明闪控窗控制器
@@ -251,7 +254,7 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      }
    }
    ```
-3. 使用[floatView.create()](../harmonyos-references/js-apis-floatview.md#floatviewcreate)接口创建闪控窗控制器实例，使用[floatingBall.create()](../harmonyos-references/js-apis-floatingball.md#floatingballcreate)接口创建闪控球控制器实例。
+4. 使用[floatView.create()](../harmonyos-references/js-apis-floatview.md#floatviewcreate)接口创建闪控窗控制器实例，使用[floatingBall.create()](../harmonyos-references/js-apis-floatingball.md#floatingballcreate)接口创建闪控球控制器实例。
 
    ```typescript
    async createWindowAdvanced(): Promise<void> {
@@ -284,10 +287,10 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      console.info(TAG + 'State updated to BIND');
    }
    ```
-4. 使用[floatView.bind()](../harmonyos-references/js-apis-floatview.md#floatviewbind)接口将闪控窗控制器与闪控球控制器绑定，绑定时需要配置闪控球参数。
-5. 使用[setUIContext()](../harmonyos-references/js-apis-floatview.md#setuicontext)设置闪控窗页面内容。
-6. 通过[getFloatViewLimits()](../harmonyos-references/js-apis-floatview.md#floatviewgetfloatviewlimits)获取窗口尺寸限制，通过[setWindowSize()](../harmonyos-references/js-apis-floatview.md#setwindowsize)设置合适的窗口大小。
-7. 通过[start()](../harmonyos-references/js-apis-floatview.md#start)接口启动闪控窗，绑定状态下会同时启动闪控球, 开发者可收到闪控球创建回调。
+5. 使用[floatView.bind()](../harmonyos-references/js-apis-floatview.md#floatviewbind)接口将闪控窗控制器与闪控球控制器绑定，绑定时需要配置闪控球参数。
+6. 使用[setUIContext()](../harmonyos-references/js-apis-floatview.md#setuicontext)设置闪控窗页面内容。
+7. 通过[getFloatViewLimits()](../harmonyos-references/js-apis-floatview.md#floatviewgetfloatviewlimits)获取窗口尺寸限制，通过[setWindowSize()](../harmonyos-references/js-apis-floatview.md#setwindowsize)设置合适的窗口大小。
+8. 通过[start()](../harmonyos-references/js-apis-floatview.md#start)接口启动闪控窗，绑定状态下会同时启动闪控球, 开发者可收到闪控球创建回调。
 
    ```typescript
    private async bindControllersAndStart(): Promise<void> {
@@ -325,7 +328,7 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      }
    }
    ```
-8. 通过[stop()](../harmonyos-references/js-apis-floatview.md#stop)停止闪控窗，绑定状态下会同时停止闪控球。
+9. 通过[stop()](../harmonyos-references/js-apis-floatview.md#stop)停止闪控窗，绑定状态下会同时停止闪控球。
 
    ```typescript
    deleteAll(): void {
@@ -354,24 +357,24 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      }
    }
    ```
-9. （可选）通过[floatView.unbind()](../harmonyos-references/js-apis-floatview.md#floatviewunbind)解绑闪控窗与闪控球。
+10. （可选）通过[floatView.unbind()](../harmonyos-references/js-apis-floatview.md#floatviewunbind)解绑闪控窗与闪控球。
 
-   ```typescript
-   unbindFloatViewAndBall(): void {
-     this.bindState = BindState.UNBIND;
-     this.statusText = '当前状态: 解绑';
-     console.info(TAG + 'State updated to UNBIND');
-     if (!this.floatViewController || !this.floatingBallController) {
-       console.warn(TAG + 'Controllers not initialized, unbinding not executed');
-       return;
-     }
-     floatView.unbind(this.floatViewController, this.floatingBallController).then(() => {
-       console.info(TAG + 'Succeeded in unbinding');
-     }).catch((err: BusinessError) => {
-       console.error(TAG + `Unbind failed. Code: ${err.code}, Message: ${err.message}`);
-     });
-   }
-   ```
+    ```typescript
+    unbindFloatViewAndBall(): void {
+      this.bindState = BindState.UNBIND;
+      this.statusText = '当前状态: 解绑';
+      console.info(TAG + 'State updated to UNBIND');
+      if (!this.floatViewController || !this.floatingBallController) {
+        console.warn(TAG + 'Controllers not initialized, unbinding not executed');
+        return;
+      }
+      floatView.unbind(this.floatViewController, this.floatingBallController).then(() => {
+        console.info(TAG + 'Succeeded in unbinding');
+      }).catch((err: BusinessError) => {
+        console.error(TAG + `Unbind failed. Code: ${err.code}, Message: ${err.message}`);
+      });
+    }
+    ```
 
 ### 复杂场景：与防窥保护组合使用
 
@@ -379,14 +382,9 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
 
 防窥保护基于SystemCapability.Security.DlpAntiPeep能力实现。识别逻辑为：系统将长期通过人脸解锁的用户标记为机主。当传感器检测到非机主与机主同时注视屏幕时，会通过回调向应用发送被窥视状态通知（HIDE），应用据此触发隐私保护动作。
 
-**前提条件**
-
-* 本场景需要申请以下权限：
-  + ohos.permission.FLOAT\_VIEW
-  + ohos.permission.DLP\_GET\_HIDE\_STATUS
-* 还需要在**系统设置 > 隐私与安全 > 防窥保护**中打开对应应用开关。可通过canIUse('SystemCapability.Security.DlpAntiPeep')判断当前设备是否支持防窥保护。
-
-1. 封装防窥保护工具类，核心能力为：检测设备是否支持防窥功能、查询系统开关状态、获取当前窥视状态，并在必要时调用系统蒙层接口进行隐私遮挡。
+1. 使用闪控窗前需要申请[ohos.permission.FLOAT\_VIEW](../doccenter-capabilities/restricted-permissions.md#ohospermissionfloat_view)权限，需要[声明权限](declare-permissions.md)并[向用户申请授权](request-user-authorization.md)。
+2. 使用防窥保护前需要申请[ohos.permission.DLP\_GET\_HIDE\_STATUS](../doccenter-capabilities/restricted-permissions.md#ohospermissiondlp_get_hide_status)权限，具体可见[申请受限权限](declare-permissions-in-acl.md)。还需在**系统设置 > 隐私与安全 > 防窥保护**中打开对应应用开关。可通过canIUse('SystemCapability.Security.DlpAntiPeep')判断当前设备是否支持防窥保护。
+3. 封装防窥保护工具类，核心能力为：检测设备是否支持防窥功能、查询系统开关状态、获取当前窥视状态，并在必要时调用系统蒙层接口进行隐私遮挡。
 
    ```typescript
    // 判断是否支持防窥保护
@@ -441,7 +439,7 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      });
    }
    ```
-2. 注册防窥保护状态监听。
+4. 注册防窥保护状态监听。
 
    调用[dlpAntiPeep.on('dlpAntiPeep')](../harmonyos-references/devicesecurity-dlpantipeep-api.md#ondlpantipeep)接口注册防窥保护状态监听。其中PASS表示当前设备屏幕无人窥视，HIDE表示有除机主以外的人在窥视设备屏幕。
 
@@ -468,7 +466,7 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      }
    }
    ```
-3. 初始化防窥状态并注册回调，申请闪控窗权限。
+5. 初始化防窥状态并注册回调。
 
    初始化时依次检查设备支持情况、开关状态与当前状态。
 
@@ -557,7 +555,7 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
        });
    }
 
-   // 应用初始化创建，申请用户授权
+   // 应用初始化
    aboutToAppear(): void {
      this.initAntiPeepStatus();
      this.requestPermission();
@@ -565,7 +563,7 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      console.info(TAG + 'floatView enabled is: ' + enable);
    }
    ```
-4. 创建并启动闪控窗。
+6. 创建并启动闪控窗。
 
    使用[floatView.create()](../harmonyos-references/js-apis-floatview.md#floatviewcreate)创建控制器，通过[setUIContext()](../harmonyos-references/js-apis-floatview.md#setuicontext)、[getFloatViewLimits()](../harmonyos-references/js-apis-floatview.md#floatviewgetfloatviewlimits)、[setWindowSize()](../harmonyos-references/js-apis-floatview.md#setwindowsize)、[start()](../harmonyos-references/js-apis-floatview.md#start)完成页面内容设置与启动，并通过[onStateChange()](../harmonyos-references/js-apis-floatview.md#onstatechange)、[onRectChange()](../harmonyos-references/js-apis-floatview.md#onrectchange)、[onLimitsChange()](../harmonyos-references/js-apis-floatview.md#onlimitschange)注册状态与尺寸限制变化回调。
 
@@ -620,7 +618,7 @@ content_hash: sha256:a46c01f191bfb4852b0785b680ae35d865836ef25d17d87aedc59162822
      });
    }
    ```
-5. 通过[stop()](../harmonyos-references/js-apis-floatview.md#stop)停止闪控窗。
+7. 通过[stop()](../harmonyos-references/js-apis-floatview.md#stop)停止闪控窗。
 
    ```typescript
    // 停止闪控窗

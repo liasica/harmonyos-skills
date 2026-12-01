@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-litewe
 title: 力量训练
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > LiteWearable应用开发 > 开放数据类型 > 锻炼记录数据 > 力量训练
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:48:20+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:18c9e8e75a6342e2b6eea1a4e333a4774d946ad40d7c8a72e6e37a68555a49c6
+scraped_at: 2026-12-01T17:20:37+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fecd89306396fdd8f3ae547502d2c48daf9e9cefddf5a262c9ae3f9e3ccc311a
 ---
 
 从API版本6.1.1(24)开始，支持该数据类型开放。
@@ -20,10 +20,8 @@ content_hash: sha256:18c9e8e75a6342e2b6eea1a4e333a4774d946ad40d7c8a72e6e37a68555
 
 -字段定义：[exerciseSequenceHelper.strengthTraining.SummaryFields](../harmonyos-references/health-api-exercisesequencehelper-lite.md#summaryfields-5)
 
-| **字段**列表 | 描述 | 类型 | 可选/必选 |
-| --- | --- | --- | --- |
 | **字段**列表 | 描述 | **类型** | 可选/必选 |
-| -------- | -------- | -------- | -------- |
+| --- | --- | --- | --- |
 | startTime | 运动开始时间，Unix时间戳，单位：ms。 | number | M |
 | totalTime | 运动总时长，单位：s。 | number | M |
 | targetDuration | 目标运动时长，单位：s，默认值：0。 | number | O |

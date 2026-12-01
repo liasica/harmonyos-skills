@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ipc-
 title: ipc_cparcel.h
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 头文件 > ipc_cparcel.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:56+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:e8ecdbb904723359f732488ed5d5f6c15d0c3f282bc6b080a2d71d1655d1fa23
+scraped_at: 2026-12-01T17:23:47+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:79d32a736c28b2fe61e5c0ad0da4a3ccc7004e358f344e122f5f22560ae7a249
 ---
 
 ## 概述
@@ -128,6 +128,8 @@ OHIPCParcel* OH_IPCParcel_Create(void)
 **系统能力：** SystemCapability.Communication.IPC.Core
 
 **起始版本：** 12
+
+**资源释放：** [OH\_IPCParcel\_Destroy](capi-ipc-cparcel-h.md#oh_ipcparcel_destroy)
 
 **返回：**
 

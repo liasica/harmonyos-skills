@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-b
 title: 内容分享
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 碰一碰分享 > 手机与手机碰一碰分享 > 内容分享
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:40+08:00
+scraped_at: 2026-12-01T17:20:50+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:50254b49d20d408b8e3421c6fd3599601c0d6c39543d1c0365d536c040f30e9c
+content_hash: sha256:4ec1215aa26e034a6da8e2436a44f0a0be7597d0a83f1bc9ff6d01b4da08b44a
 ---
 
 ## 注册碰一碰事件
@@ -16,10 +16,10 @@ content_hash: sha256:50254b49d20d408b8e3421c6fd3599601c0d6c39543d1c0365d536c040f
 
 * 文本提示**可碰一碰分享至 HarmonyOS 5 及以上版本手机**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/y2AV-XWPQCiLttge3rCapg/zh-cn_image_0000002821838221.png?HW-CC-KV=V1&HW-CC-Date=20261121T011112Z&HW-CC-Expire=31536000000&HW-CC-Sign=310D6AB9C93A8035E78643B0522C00E10E61328F9CBD6E6EAD736C79496F45A7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/UWgqetb8RzKI-hAWOgP6XA/zh-cn_image_0000002797993024.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A25B6A3A6C50D0514D632F3EA2B1ADB81CFA61ABDAF913EF76EA1FCCB1ACA43)
 * 动图提示**可碰一碰分享**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/TLVdfRARSb-hYbwLX3lPJw/zh-cn_image_0000002821758223.png?HW-CC-KV=V1&HW-CC-Date=20261121T011112Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E07C56C08CF01B19216C148E89F68F5CBD095449E2A2AC3275BDFC2473DA692)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/4t4MU-sDTH-TvIDD9US4mg/zh-cn_image_0000002826632891.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B91A086679C90054035392A3EAFC2CB6A466F6918E147603673A3FBC15B2248)
 
   Share Kit提供统一的动图资源文件以方便应用接入。
 
@@ -208,7 +208,7 @@ export default struct Index {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/SG9bd73mSJ-MjBZsNvuYOw/zh-cn_image_0000002821758227.png?HW-CC-KV=V1&HW-CC-Date=20261121T011112Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE937E4286F11EB8ED52F45C06D5A4A113B1219367FE3F01EB2CA031BBD3AC75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/7scIC0zBSGi2GXs9c4MAOg/zh-cn_image_0000002826632895.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D11E052DBF727ECC72A2D1CD30B5A49AC01BF72DDA4F787744F1C84F73A5E73)
 
 示例代码：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: ArcScrollBar
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > ArcScrollBar
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:06+08:00
+scraped_at: 2026-12-01T17:22:37+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:0c879361a22cb45fca955dc29d59ef575459470f65caa11c1f91a725bc3c3c01
+content_hash: sha256:56a0d1a607fd6831d550600fcb944ff949b124a6b717d84fb03076fb68d11e38
 ---
 
 弧形滚动条组件ArcScrollBar，适用于圆形屏幕等需要弧形滚动条的场景，用于配合可滚动组件使用，如[ArcList](ts-container-arclist.md)、[List](ts-container-list.md)、[Grid](ts-container-grid.md)、[Scroll](ts-container-scroll.md)、[WaterFlow](ts-container-waterflow.md)。
@@ -95,4 +95,4 @@ struct ArcScrollBarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Jg1Jeqp1Quq5fKhctFw8wA/zh-cn_image_0000002821838801.png?HW-CC-KV=V1&HW-CC-Date=20261121T011256Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DDFB088A1B4A31F65B57A6E6788ED83E25BDB8220103F6A4259137B076B12F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/DmGlfJ5eTTGpuloDsmx8kw/zh-cn_image_0000002798153534.png?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=E65BBAFCA3E6FBA9EF45743F653C4FD80B88B17D0E355EBC1299429BCD6339EB)

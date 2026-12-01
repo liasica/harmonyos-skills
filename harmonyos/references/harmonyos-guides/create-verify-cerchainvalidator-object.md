@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-verify
 title: 证书链校验器对象的创建和校验
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书链校验器对象的创建和校验
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:31+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:41ac5193492a9471c21e935f453a67ab95f267c077111431ae25049344e86944
+scraped_at: 2026-12-01T17:19:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7aa7ea2793e9d7af971bdabecfe829c68fc6f15f806d6c3440a384a3952d4b6f
 ---
 
 证书链是由一组证书组成的证书集合，以图中样例证书文件为例，即可放在一个证书链中。
 
 样例中可以看到GlobalSign自签名了证书，GlobalSign也签发了GlobalSign RSA OV SSL CA 2018的证书，GlobalSign RSA OV SSL CA 2018又签发了第三级证书。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/IKCQMF-3SRmqpAUtXnkKTg/zh-cn_image_0000002821837273.png?HW-CC-KV=V1&HW-CC-Date=20261121T011006Z&HW-CC-Expire=31536000000&HW-CC-Sign=305D5B239154D626ADA3333FBD04E4FA17364E796A0F7C7FDA19CF85D38D1711)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0s8hj4p7Q_CJRAY7eCK7FA/zh-cn_image_0000002798152000.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=914C1E69318DE5E3888A0855FD1C7F1AAF71378D0D58A547E9DE8BAC0DFF78E6)
 
 开发者可以参考示例将已有的多个证书构建出证书链数据。
 
@@ -31,6 +31,7 @@ content_hash: sha256:41ac5193492a9471c21e935f453a67ab95f267c077111431ae25049344e
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 import { util } from '@kit.ArkTS';
 
 // CA数据，这只是一个示例，需要根据具体业务来赋值。
@@ -80,7 +81,7 @@ let secondCaCertData = '-----BEGIN CERTIFICATE-----\n' +
   '-----END CERTIFICATE-----\n';
 
 // 证书链校验器示例。在这个示例中，验证了一个二级证书链。
-function certChainValidatorSample(): void {
+async function certChainValidatorSample() {
   let textEncoder = new util.TextEncoder();
   // 证书链校验器算法。目前仅支持PKIX。
   let algorithm = 'PKIX';
@@ -90,7 +91,9 @@ function certChainValidatorSample(): void {
   try {
     validator = cert.createCertChainValidator(algorithm);
   } catch (err) {
-    console.error(`createCertChainValidator failed, errCode: ${err.code}, errMsg: ${err.message}`);
+    let e: BusinessError = err as BusinessError;
+    console.error(`createCertChainValidator failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
     return;
   }
 
@@ -134,14 +137,15 @@ function certChainValidatorSample(): void {
   };
 
   // 验证证书链。
-  validator.validate(certChainData, (err, data) => {
-    if (err != null) {
-      // 校验失败。
-      console.error(`validate failed, errCode: ${err.code}, errMsg: ${err.message}`);
-    } else {
-      // 校验成功。
-      console.info('validate result: success.');
-    }
-  });
+  try {
+    await validator.validate(certChainData);
+    // 校验成功。
+    console.info('validate result: success.');
+  } catch (err) {
+    let e: BusinessError = err as BusinessError;
+    // 校验失败。
+    console.error(`validate failed, errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
+  }
 }
 ```

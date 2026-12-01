@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-pdfview-h
 title: 高亮显示PDF文档
 breadcrumb: 指南 > 应用服务 > PDF Kit（PDF服务） > PdfView预览组件 > 高亮显示PDF文档
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:35+08:00
+scraped_at: 2026-12-01T17:20:45+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:4fdcd5ad6605e802d3937e3d7ab26395411ead1c60caf5733a84ed521a2c0563
+content_hash: sha256:7af8c5fe12861a3d8ce89b28db166351105a6e327c519f35e33e239f6563a26e
 ---
 
 PDF文档在预览时，可以对页面的矩形区域或文本设置高亮显示，高亮颜色可以自定义。
 
 [setHighlightText](../harmonyos-references/pdf-arkts-pdfviewmanage.md#sethighlighttext)可以同时高亮多个不同的文本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/QRiPOe4UTxmToptgx_VOWA/zh-cn_image_0000002792878230.png?HW-CC-KV=V1&HW-CC-Date=20261121T011235Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCCF5BD42C7C530E46EF7B86AE8E4DB6BFA2CCB692991FED6B4A9E07D393E5B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/lOKWa1oHTlOf_Cjy6v1dmQ/zh-cn_image_0000002798152868.png?HW-CC-KV=V1&HW-CC-Date=20261201T092045Z&HW-CC-Expire=31536000000&HW-CC-Sign=31DBA30167A4BBED61D9D145A043BA6333A1223DCB53CF32CB35A89DBD331321)
 
 ## 接口说明
 

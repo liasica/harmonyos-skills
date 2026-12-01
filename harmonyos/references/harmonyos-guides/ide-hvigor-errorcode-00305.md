@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-er
 title: 语法错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 语法错误码
 category: harmonyos-guides
-scraped_at: 2026-11-04T08:31:34+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:f8d7ad80bf7e725b2af7d4b54a5dabec4637a71ae7cf949c506cad945efb1f3e
+scraped_at: 2026-12-01T17:21:22+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fffbc6397382829e90a5739b906968c263c3edcd70bc4d3e4813575034adca7f
 ---
 
 ## 00305001 ArkTS语法检查报错
@@ -212,7 +212,7 @@ YYY文件中tag标签存在不符合要求的字符。
 
 **处理步骤**
 
-确保tag标签以字母或数字开头，长度不超过60个字符，只能由字母、数字、句点（.）、中划线（-）、下划线（\_）组成，且不能配置为'latest'。
+确保tag标签以字母或数字开头，长度不超过60个字符，只能由字母、数字、句点（.）、中划线（-）、下划线（\_）组成，且不能配置为latest。
 
 ## 00305014 出现了“未知类型”错误
 

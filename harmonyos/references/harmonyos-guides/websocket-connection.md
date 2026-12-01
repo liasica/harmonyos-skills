@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/websocket-con
 title: 使用WebSocket访问网络
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用WebSocket访问网络
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:44+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f4d75b2f27a8a0c9dc4479ea51341a34cfbf59f681f9fc2d905d9032f374a0ae
+scraped_at: 2026-12-01T17:19:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4609cf5a2a4061ad81742de977819d728b952c82ddbe34e56bbdae13ff690c35
 ---
 
 ## 场景介绍
@@ -210,5 +210,7 @@ WebSocket支持[心跳检测机制](https://datatracker.ietf.org/doc/html/rfc645
        hilog.error(0x0000, 'testTag', 'server stop service failed');
        // ...
      }
+   }).catch((err: BusinessError) => {
+     hilog.error(0x0000, 'testTag', 'errCode: ' + err.code + 'errMessage: ' + err.message);
    });
    ```

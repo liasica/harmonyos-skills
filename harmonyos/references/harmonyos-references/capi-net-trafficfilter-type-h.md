@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-
 title: net_trafficfilter_type.h
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 头文件 > net_trafficfilter_type.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:41+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6c390a1ccd225aae2378a0a15b75514d0ee6d90c417a32b89122c4f1227b680d
+scraped_at: 2026-12-01T17:24:24+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fd07b149f1d15dd5ca45b7dba4b8d8b4c9bdadc508ab06a979e93bec51cd2340
 ---
 
 ## 概述
@@ -60,6 +60,8 @@ content_hash: sha256:6c390a1ccd225aae2378a0a15b75514d0ee6d90c417a32b89122c4f1227
 | [OH\_TrafficFilter\_IPFamily](capi-net-trafficfilter-type-h.md#oh_trafficfilter_ipfamily) | OH\_TrafficFilter\_IPFamily | IP地址族。 |
 | [OH\_TrafficFilter\_PortMatchType](capi-net-trafficfilter-type-h.md#oh_trafficfilter_portmatchtype) | OH\_TrafficFilter\_PortMatchType | 端口匹配类型。 |
 | [OH\_TrafficFilter\_HookPoint](capi-net-trafficfilter-type-h.md#oh_trafficfilter_hookpoint) | OH\_TrafficFilter\_HookPoint | 钩子点类型，指定规则在网络协议栈中生效的位置。报文经过内核网络协议栈时会在不同阶段触发钩子点，规则在对应钩子点处对报文进行拦截。例如INPUT链处理进入本机的报文，OUTPUT链处理本机发出的报文。 |
+| [OH\_TrafficFilter\_PacketCopyMode](capi-net-trafficfilter-type-h.md#oh_trafficfilter_packetcopymode) | OH\_TrafficFilter\_PacketCopyMode | 报文复制模式枚举。 |
+| [OH\_TrafficFilter\_PacketDecision](capi-net-trafficfilter-type-h.md#oh_trafficfilter_packetdecision) | OH\_TrafficFilter\_PacketDecision | 报文处理决策类型。 |
 
 ### 宏定义
 

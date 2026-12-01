@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 连接迁移通知 (C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移(多网切换) (C/C++) > 连接迁移通知 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:348ed7003b768ea9a54f48b638973798015fc217261f153e768f7c901f3c659c
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e49507e95f3f991475fd67816990e91842afb98d86dd7526ce29abbe7ff47322
 ---
 
 ## 场景介绍
@@ -59,7 +59,7 @@ content_hash: sha256:348ed7003b768ea9a54f48b638973798015fc217261f153e768f7c901f3
        return ret;
    }
    ```
-4. 当应用业务流程结束，通过取消注册的方式取消监听连接迁移信息。
+4. 当应用业务流程结束，取消注册连接迁移回调。
 
    ```cpp
    int32_t UnregisterNetworkHandoverCallback() {

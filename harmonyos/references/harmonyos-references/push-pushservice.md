@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-push
 title: pushService（推送服务基础能力）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > pushService（推送服务基础能力）
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:57+08:00
-doc_updated_at: 2026-10-14
-content_hash: sha256:ace690aa80c44fc8a6b1d2827f413e9f75e270aa3fb097f15ad1f70a299fb267
+scraped_at: 2026-12-01T17:26:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:50fbb35181ff15aaa5de2753a9058e1dc2d35c63fc432359e526904208acf6f0
 ---
 
 本模块作为HarmonyOS消息推送的基础模块，提供Push Token管理、应用内多账号消息推送及消息接收等核心能力。
@@ -14,7 +14,7 @@ content_hash: sha256:ace690aa80c44fc8a6b1d2827f413e9f75e270aa3fb097f15ad1f70a299
 
 Push Token是Push Kit为应用分配的推送令牌，每台设备上每个应用的Push Token具有唯一性。开发者获取Push Token后需上报到应用服务器，用于向终端设备推送消息，Push Cloud将根据消息体中携带的Push Token，将消息下发至目标设备的目标应用。推送消息流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/wisKcou8RiKV5YX15kUcEQ/zh-cn_image_0000002821759851.png?HW-CC-KV=V1&HW-CC-Date=20261121T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0211112DE156D24249C4E1D7FFA479BF8C194B154AB16266262075F0A630D51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/45f1jslQTnq5mRX80PZCnA/zh-cn_image_0000002797994640.png?HW-CC-KV=V1&HW-CC-Date=20261201T092637Z&HW-CC-Expire=31536000000&HW-CC-Sign=B175BF8B097AD3DE2B4B802F7C5C81551CEA711E19175C51DE07A0E59B56F22F)
 
 若应用服务器未及时更新Push Token，将影响消息的正常推送。
 
@@ -34,7 +34,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
 
 开发者调用[bindAppProfileId](push-pushservice.md#pushservicebindappprofileid)接口建立应用内账号与Push Token的绑定关系，并在推送消息时指定Push Token及目标账号（参见[profileId](push-scenariozed-api-request-param.md#notification)参数），Push Kit会校验应用内当前登录账号与推送目标账号是否一致，仅当二者匹配时，消息才会展示。
 
-开发者也可以通过以下方式解决上述问题：Push Kit支持在应用内退出账号时调用deleteToken接口删除Push Token，避免因更新不及时导致消息无法正常推送，在应用内登录或切换账号时调用getToken接口重新申请Push Token。新Push Token需及时上报给应用服务器。
+开发者也可以通过以下方式解决上述问题：Push Kit支持在应用内退出账号时调用deleteToken接口删除Push Token，在应用内登录或切换账号时调用getToken接口重新申请Push Token。新Push Token需及时上报给应用服务器，避免因更新不及时导致消息无法正常推送。
 
 * **消息接收**
 
@@ -49,7 +49,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
 
 接收消息流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/7Q_zBQTDStGSwnZpUI43aA/zh-cn_image_0000002793039922.png?HW-CC-KV=V1&HW-CC-Date=20261121T011656Z&HW-CC-Expire=31536000000&HW-CC-Sign=D42D5610502EFA52BB7A2734889A6DD95BC58C134E7369ECBA1E1A5025D642CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ATJ3zAA_S7WZ7qGEEESGWw/zh-cn_image_0000002826634509.png?HW-CC-KV=V1&HW-CC-Date=20261201T092637Z&HW-CC-Expire=31536000000&HW-CC-Sign=36131EF4EAC17A26FA63F74A2765F6B40E34B56EB783CCBBA631A6A4982ECD99)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1125,7 +1125,7 @@ off(type: 'distributedMessageReceive', callback?: DistributedMessageCallback): v
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| type | string | 是 | 监听事件，固定为'distributedMessageReceive'即分布式消息接收事件。 |
+| type | string | 是 | 监听事件，固定为'distributedMessageReceive'，即分布式消息接收事件。 |
 | callback | [DistributedMessageCallback](push-pushservice.md#distributedmessagecallback) | 否 | 回调函数，用于取消注册distributedMessageReceive监听事件。取消注册后，应用无法在该callback方法中接收分布式消息。  **说明：**  若取消注册时不传入callback，则会取消注册distributedMessageReceive事件下所有的callback。 |
 
 **错误码：**

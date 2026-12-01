@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-data-s
 title: 应用数据安全
 breadcrumb: 最佳实践 > 安全设计 > 应用数据安全
 category: best-practices
-scraped_at: 2026-11-24T12:47:59+08:00
+scraped_at: 2026-12-01T17:27:16+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:a8ee71d74dba52a2d35e1bde9b98f929eb416bbd0b117344a40216240a1c28bc
+content_hash: sha256:82df4a219f7dd7d588435ab0d5ca487913a0212424c5434c1234cc0582cdc0f4
 ---
 
 ## 概述
@@ -34,7 +34,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 根据设备安全能力，如是否有TEE和安全存储芯片等，将设备安全等级分为SL1、SL2、SL3、SL4和SL5五个等级。例如，智能穿戴设备通常为低安全的SL1设备，手机和平板通常为高安全的设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/twfKqQvyT-uG268B3svQNQ/zh-cn_image_0000002229450445.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EF9B4704EB870DFBC41FC1B40E1C4D1945EE865DE30DE100E473A1BC508ABCA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/XY6viNApTO2ySnmY4-cO0Q/zh-cn_image_0000002229450445.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A4B38F458574EEE6727C84FC8101D2551E908D84891513697C6F6C8D0DEA22D "点击放大")
 
 设备从SL1到SL5分级，在完整性保护、加密及数据保护、权限及访问控制、可信执行环境和漏洞防利用这几个维度对应的安全能力要求逐渐提高。
 
@@ -63,7 +63,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 除了对数据进行内容分类，开发者还需遵守相关法律法规，例如通用数据保护条例（GDPR）和个人信息保护法，以保护用户隐私和数据安全。具体的数据分类图如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/hSP1JD7JTNOTbx1objAMbQ/zh-cn_image_0000002229335969.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDBB9EA2CEAC12069A1EC26066078836645796CB94FDC064047E8BFFBDC69953)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/tNF8ggKwQv6Jsx7SCqPAGA/zh-cn_image_0000002229335969.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=4777FD870ABBFFDDEAAB7272AB1DEA7562B55B2E36038765E88896E761C0480E)
 
 按照个人数据分类分级规范要求，可将数据分为S1、S2、S3、S4四个安全等级。
 
@@ -158,7 +158,7 @@ getEl1Path(): void {
 
 **图1** 场景设计图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/AXHsP3uTRlWNb2Z_dHLsWA/zh-cn_image_0000002651598502.png?HW-CC-KV=V1&HW-CC-Date=20261124T044759Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC5AD5121C2EACB93EAA4B22FB57AA69E14176CF488AC1E3AF28051C10C60F0C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/YKYxHRJCRh-dd4GrvgZGCQ/zh-cn_image_0000002651598502.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD9CB8F2DF30E8B12924DA6AEFF15292318B89006C36E579839D8BFA68C38741 "点击放大")
 
 ### 场景开发
 

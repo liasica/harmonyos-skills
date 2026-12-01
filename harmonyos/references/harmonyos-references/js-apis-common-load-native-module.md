@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: loadNativeModule (同步动态加载系统库接口)
 breadcrumb: API参考 > 公共基础能力 > ArkTS API > loadNativeModule (同步动态加载系统库接口)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:29:52+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:5a464d30dc36fe172f4c82d3cf3675815debcfaaac10f20f315627d65d2ca771
+scraped_at: 2026-12-01T17:26:49+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:86c80b8c4e4f1b6be8e0c257ceebdb7c4b7e37afb6465ca94a05c3cad9ba85cd
 ---
 
 本模块提供了同步动态加载系统库接口的能力。
@@ -60,7 +60,7 @@ loadNativeModule接口用于同步动态加载native模块，目的是按需加�
 
 以加载libentry.so为例，需要完成以下配置。
 
-1. 在模块级oh-package.json5文件中配置dependencies字段。配置说明见[模块级oh-package.json5](../harmonyos-guides/ide-oh-package-json5.md#zh-cn_topic_0000001792256137_oh-packagejson5-字段说明)。
+1. 在模块级oh-package.json5文件中配置dependencies字段。配置说明见[模块级oh-package.json5](../doccenter-deveco-studio/ide-oh-package-json5.md#section13378134951212)。
 
    ```json
    {

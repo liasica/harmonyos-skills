@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ohaudio
 title: 推荐使用OHAudio开发音频录制功能(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频录制 > 开发麦克风录制(外录)功能 > 推荐使用OHAudio开发音频录制功能(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:57+08:00
+scraped_at: 2026-12-01T17:20:08+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:02e050f1ace57e143dfad65776be46bda1f7bbf6af7838417b8c6d4bfe3d7348
+content_hash: sha256:e03724f533e5b68c77081c29d51b6c4abf7c3ed6a3eba79a360a07ed62e792d6
 ---
 
 OHAudio是系统在API version 10中引入的一套C API，此API在设计上实现归一，同时支持普通音频通路和低时延通路。仅支持PCM格式，适用于依赖Native层实现音频输入功能的场景。
@@ -14,7 +14,7 @@ OHAudio是系统在API version 10中引入的一套C API，此API在设计上实
 
 OHAudio音频录制状态变化示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/yJw-0Cj-SACIQXRdYylUXA/zh-cn_image_0000002792877560.png?HW-CC-KV=V1&HW-CC-Date=20261121T011156Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CD4F4C43422BB1DB84EF86E08668CD0A90EC3FF3ACAC285E5B19BD92CAE9B77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/qSQM8HunQyuBa1IdID_Gxw/zh-cn_image_0000002826512193.png?HW-CC-KV=V1&HW-CC-Date=20261201T092007Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC5A7467E54CABCD3DA10B83EE2CC37D0ECFFFBACB36DB0A0E955668B476F38)
 
 ## 使用入门
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-partn
 title: 引导用户绑卡场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 引导用户绑卡场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5ee017d2f9b9dee5b23ebc2a7a098fa6cab888fc30d0df2d123e639fa75e82a7
+scraped_at: 2026-12-01T17:20:43+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6eaf8b5e7f7669475915468253411d9542bfbfaecb95abc749a872bc7ec3993d
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:5ee017d2f9b9dee5b23ebc2a7a098fa6cab888fc30d0df2d123e639fa75
 
 引导用户绑卡页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/jc6P4OGoQoG65Zlh3e98NA/zh-cn_image_0000002793038188.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2CBD38FD1DEE8101F476B8C22DF48DE1EBB273C538FC8AD97AA1F9271CE5698)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/CJoFhb3KSNKD6H1CiLN8Rw/zh-cn_image_0000002826512851.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB1A5DB69992F869FB240044432B0C2BFE2D00F21CF1294628D0D4B65D3F6ECA)
 
 ## 提供绑卡跳转应用信息
 
@@ -32,7 +32,7 @@ content_hash: sha256:5ee017d2f9b9dee5b23ebc2a7a098fa6cab888fc30d0df2d123e639fa75
 
 开发者接入引导用户绑卡，具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/0Vb4y1CkTZqbQZDr3bcY1Q/zh-cn_image_0000002792878218.png?HW-CC-KV=V1&HW-CC-Date=20261121T011106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43B1F12496FEE808CCC4CA9D67672F407CB1CCBE9FD61097721CE5BB11183C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/p9uOpbt5QvaLyuT46mqHgA/zh-cn_image_0000002798152856.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEDABF57E02921AF0EE81F7DBD357FFD09D24D4CF84F13B53A20C71B8A67B0A)
 
 **场景1：用户取消绑卡**
 
@@ -54,7 +54,7 @@ content_hash: sha256:5ee017d2f9b9dee5b23ebc2a7a098fa6cab888fc30d0df2d123e639fa75
 
 ## 接口说明
 
-拉起用户绑卡页面接口。具体API说明详见[接口文档](../harmonyos-references/payment-paymentservice.md#requestbindcard)。
+拉起用户绑卡页面接口。具体API说明详见[API参考](../harmonyos-references/payment-paymentservice.md#requestbindcard)。
 
 | 接口名 | 描述 |
 | --- | --- |

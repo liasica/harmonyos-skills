@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 随机生成对称密钥(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 随机生成对称密钥(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:28+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:cf8a074f8f83700a4ebcb68bc669d4d11f426560aadfbb3ce86b511013fa5bfe
+scraped_at: 2026-12-01T17:19:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:43f993b28a153757c1965ef25841392eb6c1c69a528156e6febc14f520501020
 ---
 
 以AES和SM4为例，随机生成对称密钥（SymKey），并获得二进制数据。
@@ -26,18 +26,20 @@ content_hash: sha256:cf8a074f8f83700a4ebcb68bc669d4d11f426560aadfbb3ce86b511013f
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { BusinessError } from '@kit.BasicServicesKit';
 
-  function testGenerateAesKey() {
-    // 创建SymKeyGenerator实例
-    let symKeyGenerator = cryptoFramework.createSymKeyGenerator('AES256');
-    // 使用密钥生成器随机生成对称密钥
-    let promiseSymKey = symKeyGenerator.generateSymKey();
-    promiseSymKey.then(key => {
+  async function testGenerateAesKey() {
+    try {
+      // 创建SymKeyGenerator实例
+      let symKeyGenerator = cryptoFramework.createSymKeyGenerator('AES256');
+      // 使用密钥生成器随机生成对称密钥
+      let key = await symKeyGenerator.generateSymKey();
       // 获取对称密钥的二进制数据，输出256位密钥。长度为32字节
       let encodedKey = key.getEncoded();
       console.info('key hex: ' + encodedKey.data);
-    }).catch((error: BusinessError) => {
-      console.error(`testGenerateAesKey failed: errCode: ${error.code}, message: ${error.message}`);
-    });
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
+      console.error(`testGenerateAesKey failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
+    }
   }
   ```
 * 同步方法（调用方法[generateSymKeySync](../harmonyos-references/js-apis-cryptoframework.md#generatesymkeysync12)）：
@@ -58,6 +60,7 @@ content_hash: sha256:cf8a074f8f83700a4ebcb68bc669d4d11f426560aadfbb3ce86b511013f
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`testSyncGenerateAesKey failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -78,18 +81,20 @@ content_hash: sha256:cf8a074f8f83700a4ebcb68bc669d4d11f426560aadfbb3ce86b511013f
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { BusinessError } from '@kit.BasicServicesKit';
 
-  function testGenerateSM4Key() {
-    // 创建SymKeyGenerator实例
-    let symKeyGenerator = cryptoFramework.createSymKeyGenerator('SM4_128');
-    // 使用密钥生成器随机生成对称密钥
-    let promiseSymKey = symKeyGenerator.generateSymKey();
-    promiseSymKey.then(key => {
+  async function testGenerateSM4Key() {
+    try {
+      // 创建SymKeyGenerator实例
+      let symKeyGenerator = cryptoFramework.createSymKeyGenerator('SM4_128');
+      // 使用密钥生成器随机生成对称密钥
+      let key = await symKeyGenerator.generateSymKey();
       // 获取对称密钥的二进制数据，输出128位字节流。长度为16字节
       let encodedKey = key.getEncoded();
       console.info('key hex: ' + encodedKey.data);
-    }).catch((error: BusinessError) => {
-      console.error(`testGenerateSM4Key failed: errCode: ${error.code}, message: ${error.message}`);
-    });
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
+      console.error(`testGenerateSM4Key failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
+    }
   }
   ```
 * 同步方法（调用方法[generateSymKeySync](../harmonyos-references/js-apis-cryptoframework.md#generatesymkeysync12)）：
@@ -110,6 +115,7 @@ content_hash: sha256:cf8a074f8f83700a4ebcb68bc669d4d11f426560aadfbb3ce86b511013f
     } catch (err) {
       let e: BusinessError = err as BusinessError;
       console.error(`testSyncGenerateSm4Key failed: errCode: ${e.code}, errMsg: ${e.message}`);
+      // ...
     }
   }
   ```

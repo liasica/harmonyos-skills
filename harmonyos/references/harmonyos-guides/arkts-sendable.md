@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendabl
 title: Sendable对象简介
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 并发线程间通信 > 线程间通信对象 > Sendable对象 > Sendable对象简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:58+08:00
+scraped_at: 2026-12-01T17:19:07+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a97195b28e8dca63b25aa4092cb880eca054ab790cc5e836ad71d9aa00bf9997
+content_hash: sha256:82afb3e4965161c2e81b39301b0e1cc7c2d15110f60a92e641ccd9535f6475ea
 ---
 
 在传统JS引擎中，要优化对象的并发通信开销，唯一的方法是将实现下沉到Native侧，通过[Transferable对象](transferabled-object.md)的转移或共享来降低开销。然而，开发者仍有大量对象并发通信的需求，这个问题在业界JS引擎中尚未解决。
@@ -14,7 +14,7 @@ ArkTS提供了Sendable对象类型，它是一种可在ArkTS并发实例间安�
 
 Sendable对象可共享，跨线程前后指向同一个JS对象。如果Sendable对象通过调用Napi接口与一个Native对象绑定，当共享传递Sendable对象时，其绑定的Native对象也会一并共享传递。通信过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/W8-Y8CtGSpq-xNXmwxifJw/zh-cn_image_0000002821836075.png?HW-CC-KV=V1&HW-CC-Date=20261121T011057Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C16142A59132ECBB4141936C8247B48E49FE8E88A7242DD4FE9C25ED84C01F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9i2jSinaSQO-B-TYpw65yg/zh-cn_image_0000002798150792.png?HW-CC-KV=V1&HW-CC-Date=20261201T091907Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF5E6BACD0103BAB1F87FC8E764C00C1EAC03D2EA881C6F9D6487FB5C7186E5)
 
 与其它ArkTS数据对象不同，符合Sendable协议的数据对象在运行时应为类型固定的对象。
 
@@ -160,7 +160,7 @@ struct enumusage {
 
 **SharedHeap与LocalHeap关系图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hh5SdThPT7uICLlisgiEkw/zh-cn_image_0000002821756075.png?HW-CC-KV=V1&HW-CC-Date=20261121T011057Z&HW-CC-Expire=31536000000&HW-CC-Sign=C081D22ACDE7E2AB4E28EE15DFBA24FA35A00AAC23F3ED34F41E8AB9AE527618)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/3HqTZnmzQyqnYqTuFfcOjA/zh-cn_image_0000002797990860.png?HW-CC-KV=V1&HW-CC-Date=20261201T091907Z&HW-CC-Expire=31536000000&HW-CC-Sign=175DC79D72F962D61FC97621EEB4DFD75627CCC40328EC26EE7098209DCBC5A4)
 
 各个并发实例的LocalHeap是隔离的。SharedHeap是进程级别的堆，可以被所有并发实例共享，但SharedHeap不能引用LocalHeap中的对象。
 

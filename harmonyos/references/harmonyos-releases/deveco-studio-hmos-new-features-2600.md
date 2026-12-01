@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/deveco-stud
 title: 新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 26.0.0 > DevEco Studio（鸿蒙电脑版） > 新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-11-24T12:39:36+08:00
-doc_updated_at: 2026-11-23
-content_hash: sha256:1b4426adb7785f5c7723f35d3d2074c0601538216fd7e4ae54bd722447337254
+scraped_at: 2026-12-01T17:17:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0a27f6eec4867bba2b835b4635f0311db308d4d070e4e8c395d34653b84da9f4
 ---
 
 鸿蒙电脑DevEco Studio提供开发、构建、调试、调优等能力，集成DevEco Code工具，为开发者打造一站式开发体验。和Windows/macOS版DevEco Studio相比，鸿蒙电脑DevEco Studio在部分能力上仍有差异，具体差异请参见[工具能力差异](../harmonyos-guides/ide-hmos-tools-overview.md#section1450195620327)。
@@ -20,7 +20,7 @@ DevEco Studio 26.0.0.221携带的工具列表、支持的API范围及开发态�
 
 | 组件 | 版本 | 说明 |
 | --- | --- | --- |
-| HarmonyOS SDK | HarmonyOS 26.0.0 Release SDK | - |
+| HarmonyOS SDK | HarmonyOS SDK 26.0.0 Release | - |
 | Hvigor | 7.26.11 | 编译构建工具DevEco Hvigor（以下简称Hvigor）。 |
 | ohpm | 6.0.1 | OpenHarmony三方库的包管理工具。 |
 | modelVersion | 26.0.0 | 开发态版本号。 |
@@ -38,7 +38,7 @@ DevEco Studio 26.0.0.221配套使用的命令行工具列表、支持的API范�
 | codelinter | 6.0.140 | 执行代码检查与修复的工具。 |
 | hvigorw | 7.26.11 | 编译构建工具DevEco Hvigor（以下简称Hvigor）。 |
 | ohpm | 6.0.1 | OpenHarmony三方库的包管理工具。 |
-| sdk | HarmonyOS 26.0.0 Release SDK | - |
+| sdk | HarmonyOS SDK 26.0.0 Release | - |
 | modelVersion | 26.0.0 | 开发态版本号。 |
 | [compatibleSdkVersion](../harmonyos-guides/ide-hmos-hvigor-build-profile-app.md#section45865492619) | 最低兼容版本：5.0.0(12) | 标识应用/元服务运行所需兼容的最低SDK版本。 |
 | [compileSdkVersion](../harmonyos-guides/ide-hmos-hvigor-build-profile-app.md#section45865492619) | 26.0.0 | 标识编译应用/元服务所使用的SDK版本。 |
@@ -58,7 +58,7 @@ DevEco Studio 26.0.0.220携带的工具列表、支持的API范围及开发态�
 
 | 组件 | 版本 | 说明 |
 | --- | --- | --- |
-| HarmonyOS SDK | HarmonyOS 26.0.0 Release SDK | - |
+| HarmonyOS SDK | HarmonyOS SDK 26.0.0 Release | - |
 | Hvigor | 7.26.11 | 编译构建工具DevEco Hvigor（以下简称Hvigor）。 |
 | ohpm | 6.0.1 | OpenHarmony三方库的包管理工具。 |
 | modelVersion | 26.0.0 | 开发态版本号。 |
@@ -76,7 +76,7 @@ DevEco Studio 26.0.0.220配套使用的命令行工具列表、支持的API范�
 | codelinter | 6.0.140 | 执行代码检查与修复的工具。 |
 | hvigorw | 7.26.11 | 编译构建工具DevEco Hvigor（以下简称Hvigor）。 |
 | ohpm | 6.0.1 | OpenHarmony三方库的包管理工具。 |
-| sdk | HarmonyOS 26.0.0 Release SDK | - |
+| sdk | HarmonyOS SDK 26.0.0 Release | - |
 | modelVersion | 26.0.0 | 开发态版本号。 |
 | [compatibleSdkVersion](../harmonyos-guides/ide-hmos-hvigor-build-profile-app.md#section45865492619) | 最低兼容版本：5.0.0(12) | 标识应用/元服务运行所需兼容的最低SDK版本。 |
 | [compileSdkVersion](../harmonyos-guides/ide-hmos-hvigor-build-profile-app.md#section45865492619) | 26.0.0 | 标识编译应用/元服务所使用的SDK版本。 |
@@ -97,7 +97,7 @@ DevEco Studio 26.0.0.201携带的工具列表、支持的API范围及开发态�
 
 | 组件 | 版本 | 说明 |
 | --- | --- | --- |
-| HarmonyOS SDK | HarmonyOS 26.0.0 Release SDK | - |
+| HarmonyOS SDK | HarmonyOS SDK 26.0.0 Release | - |
 | Hvigor | 7.26.8 | 编译构建工具DevEco Hvigor（以下简称Hvigor）。 |
 | ohpm | 6.0.1 | OpenHarmony三方库的包管理工具。 |
 | modelVersion | 26.0.0 | 开发态版本号。 |
@@ -115,7 +115,7 @@ DevEco Studio 26.0.0.201配套使用的命令行工具列表、支持的API范�
 | codelinter | 6.0.140 | 执行代码检查与修复的工具。 |
 | hvigorw | 7.26.8 | 编译构建工具DevEco Hvigor（以下简称Hvigor）。 |
 | ohpm | 6.0.1 | OpenHarmony三方库的包管理工具。 |
-| sdk | HarmonyOS 26.0.0 Release SDK | - |
+| sdk | HarmonyOS SDK 26.0.0 Release | - |
 | modelVersion | 26.0.0 | 开发态版本号。 |
 | [compatibleSdkVersion](../harmonyos-guides/ide-hmos-hvigor-build-profile-app.md#section45865492619) | 最低兼容版本：5.0.0(12) | 标识应用/元服务运行所需兼容的最低SDK版本。 |
 | [compileSdkVersion](../harmonyos-guides/ide-hmos-hvigor-build-profile-app.md#section45865492619) | 26.0.0 | 标识编译应用/元服务所使用的SDK版本。 |

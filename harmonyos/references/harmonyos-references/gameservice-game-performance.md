@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservi
 title: GamePerformance
 breadcrumb: API参考 > 应用服务 > Game Service Kit（游戏服务） > C API > 模块 > GamePerformance
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6d7d5dd0b8c0e84308a6e462afd759a4247f7d84efc9aa5b71f4a47386e189f5
+scraped_at: 2026-12-01T17:26:16+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5e9b1fc76e53ea705213e9810cb22ca31b0f0b269f7885bd48563846f35184bc
 ---
 
 ## 概述
@@ -2843,7 +2843,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_ThermalInfoQueryParameters_SetTarg
 | 名称 | 描述 |
 | --- | --- |
 | parameters | 指针指向[GamePerformance\_ThermalInfoQueryParameters](gameservice-game-performance.md#gameperformance_thermalinfoqueryparameters)实例。该值不可以为空，否则将返回错误码401。 |
-| targetThermalLevel | 预测温升趋势的目标温度等级。如果needsPrediction为true，即需要预测温升趋势，将根据该目标温度等级计算返回温度时间裕量和温度趋势。取值请参见[温度等级](gameservice-game-performance.md#hms_gameperformance_thermalinfo_getthermallevel)。 |
+| targetThermalLevel | 预测温升趋势的目标温度等级。如果needsPrediction为true，即需要预测温升趋势，将根据该目标温度等级计算返回温度时间裕量和温度趋势。取值请参见[HMS\_GamePerformance\_ThermalInfo\_GetThermalLevel](gameservice-game-performance.md#hms_gameperformance_thermalinfo_getthermallevel)。 |
 
 **返回：**
 

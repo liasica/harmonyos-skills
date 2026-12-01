@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-vers
 title: ohpm version
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm version
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:46+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:0fc125bf4e2746900b1a53d1022f9674615cf63d2cb4469211f21181f409bf03
+scraped_at: 2026-12-01T17:21:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:1316992c8d48496467e0e69600b929be4f0ab2d575e7aed2eb4c5be384fe9387
 ---
 
 管理模块版本。
@@ -75,14 +75,14 @@ newversion参数应为一个合法的语义化版本，命令会将当前模块�
 ### log\_level
 
 * 默认值：无
-* 类型：String
+* 类型：string
 
 从ohpm 6.0.2.636版本开始，可以在 version 命令后配置--log\_level <string>参数，指定执行当前命令的日志级别（info、debug、warn、error），如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
 ### debug
 
 * 默认值：false
-* 类型：Boolean
+* 类型：boolean
 
 从ohpm 6.0.2.636版本开始，可以在命令后配置--debug参数，指定执行当前命令的日志级别为debug，该配置仅在当前命令行生效，不修改.ohpmrc中的日志级别，如果未指定该值则日志级别为.ohpmrc中配置的log\_level的级别。
 
@@ -96,7 +96,7 @@ ohpm version
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/hnaRhF8CQKei2yAl7Z5GVg/zh-cn_image_0000002808886359.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=7384074017C99E06629F68FBCE2A0F0BF36F26E44A92B38FB06DD5244BE3487A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/xV0TBc2uQ7ye988bz3baKw/zh-cn_image_0000002792862738.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=7373C4DF6E1D1BF4B38BEB26E57A358D9369F4C33A0234E49309B0E993FB006A "点击放大")
 
 接着执行：
 
@@ -106,7 +106,7 @@ ohpm version 1.0.1-beta.1
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/eqtHBKjfQN-vZT5_h_YFeQ/zh-cn_image_0000002808886355.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D417E218F77F72C272ED52E75AB13F95CAF355C038C3F332A7A6897153F6BF8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/64sotMN1Q92SaCVtO3mdCg/zh-cn_image_0000002821742645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=45DC76FD6EB10B28528078160108D77FDDD652A57E3A5263CC35256B5FBCE3E0 "点击放大")
 
 接着执行：
 
@@ -116,4 +116,4 @@ ohpm version major
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/vckJTrDiR7quiyhiNsIBgw/zh-cn_image_0000002808766275.png?HW-CC-KV=V1&HW-CC-Date=20261128T023446Z&HW-CC-Expire=31536000000&HW-CC-Sign=65B9DF8D9609D71B451645B1EF5E0B4E5FAADDD567484F86AEA081B3BF8D046B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/fglLpw2LT4SuskkDCg9nkw/zh-cn_image_0000002792862734.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A71F08CF9AC7866904DB1968C205441EC9D48ED306969C93C8663FCAEFE97EC "点击放大")

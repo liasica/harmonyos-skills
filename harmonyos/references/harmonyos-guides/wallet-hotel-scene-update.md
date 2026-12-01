@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-hotel-
 title: 更新酒店房卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 酒店房卡 > 开发场景 > 更新酒店房卡
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:41+08:00
+scraped_at: 2026-12-01T17:20:51+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:16a28870eab9dbb8cdac5c5775d87c35458cc4bf1f58e3c785c58b0754284a63
+content_hash: sha256:7c44623d425c905035ee71c57815f2a35071b2e1ee7c6f31ca3a0282772ce3d6
 ---
 
 当用户更换房间时，更新钱包中的房卡数据，自动同步为新房间号，无需重新开卡。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/H4wPQieZQqi-ev2MkoW5Xw/zh-cn_image_0000002792878362.png?HW-CC-KV=V1&HW-CC-Date=20261121T011113Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ED4EB73A5C6A4BB478D875E41DB251A48596C721D937E257549D158F012E093)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/2tmmtNH7QSGV1bFkN0vYJQ/zh-cn_image_0000002798153000.png?HW-CC-KV=V1&HW-CC-Date=20261201T092051Z&HW-CC-Expire=31536000000&HW-CC-Sign=927789D4DEC47142F64FB9F1BF581BA32B819E0CB43D52CD0F6863C6196F7E9D)
 
 ## 服务端开发
 

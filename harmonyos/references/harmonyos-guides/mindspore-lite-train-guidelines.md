@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mindspore-lit
 title: 使用MindSpore Lite进行端侧训练 (C/C++)
 breadcrumb: 指南 > AI > MindSpore Lite Kit（昇思推理框架服务） > 模型部署 > 使用MindSpore Lite进行端侧训练 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:48+08:00
+scraped_at: 2026-12-01T17:20:58+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:d1b48aea1dc22d3ad6609445d457efec50dc05c9ea69280848f513820865eda6
+content_hash: sha256:74135ac797bd69c0068565f90daf5d8a3c80b1c8214316a9f1714f37ad84f1c1
 ---
 
 ## 场景介绍
@@ -39,7 +39,7 @@ MindSpore Lite是一款AI引擎，它提供了面向不同硬件设备AI模型�
 
 **图 1** 使用MindSpore Lite进行模型训练的开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/jcx8Mp4zQNiL6Pccv49TWQ/zh-cn_image_0000002821758397.png?HW-CC-KV=V1&HW-CC-Date=20261121T011248Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C9F55D2116A224BBCCC7AF1789936F601F1A8D06B2E19230AD2B77145C8AE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/aULG8jHsRrKuhZTTloMl8Q/zh-cn_image_0000002797993198.png?HW-CC-KV=V1&HW-CC-Date=20261201T092057Z&HW-CC-Expire=31536000000&HW-CC-Sign=83126B7235782B96C8E4802DFCA015FFF02D7BD8AB6BA95F06E60E841E0018A6)
 
 进入主要流程之前需要先引用相关的头文件，并编写函数生成随机的输入，具体如下：
 

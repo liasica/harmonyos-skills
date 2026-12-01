@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audio_vivid.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_audio_vivid.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:22+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:91be76c132f5afe8d6ef7d15e48dfedeaf73e4aba6f580ee634485106226c6f6
+scraped_at: 2026-12-01T17:25:14+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:14a49dc75a17d44281ce3bac7d0ec6ef008bc1404c8883bc08edeae39973ba5b
 ---
 
 ## 概述
@@ -72,8 +72,9 @@ Audio Vivid编码器信号格式枚举。
 | --- | --- |
 | OH\_AUDIO\_VIVID\_SIGNAL\_FORMAT\_MONO = 0 | Audio Vivid信号格式为单声道，编码器接收单声道数据，内部标记声道布局为[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_MONO。 |
 | OH\_AUDIO\_VIVID\_SIGNAL\_FORMAT\_STEREO = 1 | Audio Vivid信号格式为立体声，编码器接收双声道数据，内部标记声道布局为[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_STEREO。 |
-| OH\_AUDIO\_VIVID\_SIGNAL\_FORMAT\_MC = 2 | Audio Vivid信号格式为多声道，编码器支持声道布局[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1POINT2、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1POINT4、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1POINT2、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1POINT4。 |
-| OH\_AUDIO\_VIVID\_SIGNAL\_FORMAT\_MIX = 4 | Audio Vivid信号格式为混合模式，包含声床（Bed）和对象（object）。声床的声道布局支持[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_STEREO、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1POINT2、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1POINT4、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1POINT2、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1POINT4。 |
+| OH\_AUDIO\_VIVID\_SIGNAL\_FORMAT\_MC = 2 | Audio Vivid信号格式为多声道，编码器支持声道布局[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1POINT2、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1POINT4、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1POINT2。 |
+| OH\_AUDIO\_VIVID\_SIGNAL\_FORMAT\_HOA = 3 | Audio Vivid编码HOA（Higher Order Ambisonics）类型标识。该编码模式编码要配置声道类型，支持的声道类型如下：[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_AMB\_ORDER1\_ACN\_N3D、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_AMB\_ORDER1\_ACN\_SN3D、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_AMB\_ORDER2\_ACN\_N3D、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_AMB\_ORDER2\_ACN\_SN3D。声道类型需在编码器配置阶段，通过[OH\_AudioCodec\_Configure](capi-native-avcodec-audiocodec-h.md#oh_audiocodec_configure)设置。  如果配置不支持的声道类型，则返回AV\_ERR\_INVALID\_VAL。  **起始版本：** 26.0.1 |
+| OH\_AUDIO\_VIVID\_SIGNAL\_FORMAT\_MIX = 4 | Audio Vivid信号格式为混合模式，包含声床（Bed）和对象（object）。声床的声道布局支持[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_STEREO、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1POINT2、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_5POINT1POINT4、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1、[OH\_AudioChannelLayout](capi-native-audio-channel-layout-h.md#oh_audiochannellayout).CH\_LAYOUT\_7POINT1POINT2。 |
 
 ## 函数说明
 
@@ -283,7 +284,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_UpdateBaseMeta(OH_AudioVividMetaBuilder *b
 
 约束条件：
 
-* 基础元数据内音频的声床声道数 + 对象数必须小于等于16个。
+基础元数据内音频的声床声道数 + 对象数必须小于等于11个。
 
 **起始版本：** 26.0.0
 
@@ -299,7 +300,7 @@ OH_AVErrCode OH_AudioVividMetaBuilder_UpdateBaseMeta(OH_AudioVividMetaBuilder *b
 
 | 类型 | 说明 |
 | --- | --- |
-| [OH\_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | * AV\_ERR\_OK：执行成功。  * AV\_ERR\_INVALID\_VAL：参数builder、format为空指针或无效。 |
+| [OH\_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | AV\_ERR\_OK：执行成功。  AV\_ERR\_INVALID\_VAL：参数builder为空指针或无效，参数buffer为空指针或参数len无效。 |
 
 ### OH\_AudioVividMetaBuilder\_AddObject()
 
@@ -315,7 +316,7 @@ Audio Vivid元数据构造器内添加一个音频对象。添加音频对象后
 
 约束条件：
 
-* 音频的声床声道数 + 对象数必须小于等于16个。
+音频的声床声道数 + 对象数必须小于等于11个。
 
 **起始版本：** 26.0.0
 

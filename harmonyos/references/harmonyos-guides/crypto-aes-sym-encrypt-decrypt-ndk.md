@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-aes-sy
 title: 使用AES对称密钥加解密(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用AES对称密钥加解密(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7e4af77b5d26bbe87daee53ba99cc133af3a6c21bdd281f685bea1e05b7b49d7
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2f6e0c16db8bdf135460582d41ec10f2bc2e56bbfea25593f4290a63b76e60a7
 ---
 
 对应的算法规格请查看[对称密钥加解密算法规格：AES](crypto-encryption-decryption.md#aes)。
@@ -80,7 +80,7 @@ OH_Crypto_ErrCode doTestAesGcm()
 
     uint8_t aad[8] = {1, 2, 3, 4, 5, 6, 7, 8};
     uint8_t tag[16] = {0};
-    uint8_t iv[12] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4}; // iv使用安全随机数生成
+    uint8_t iv[12] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4};
     Crypto_DataBlob ivData = {.data = iv, .len = sizeof(iv)};
     Crypto_DataBlob aadData = {.data = aad, .len = sizeof(aad)};
     Crypto_DataBlob tagData = {.data = tag, .len = sizeof(tag)};
@@ -244,7 +244,7 @@ OH_Crypto_ErrCode doTestAesCcm()
 
     uint8_t aad[8] = {1, 2, 3, 4, 5, 6, 7, 8};
     uint8_t tag[12] = {0};
-    uint8_t iv[7] = {1, 2, 4, 12, 3, 4, 2}; // iv使用安全随机数生成
+    uint8_t iv[7] = {1, 2, 4, 12, 3, 4, 2};
     Crypto_DataBlob ivData = {.data = iv, .len = sizeof(iv)};
     Crypto_DataBlob aadData = {.data = aad, .len = sizeof(aad)};
     Crypto_DataBlob tagData = {.data = tag, .len = sizeof(tag)};
@@ -372,7 +372,7 @@ OH_Crypto_ErrCode doTestAesCbc()
     Crypto_DataBlob decUpdate = {.data = nullptr, .len = 0};
     char *plainText = const_cast<char *>("this is test!");
     Crypto_DataBlob msgBlob = {.data = (uint8_t *)(plainText), .len = strlen(plainText)};
-    uint8_t iv[16] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4, 3, 1, 0, 10}; // iv使用安全随机数生成
+    uint8_t iv[16] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4, 3, 1, 0, 10};
     Crypto_DataBlob ivBlob = {.data = iv, .len = sizeof(iv)};
     // 生成对称密钥
     OH_Crypto_ErrCode ret = OH_CryptoSymKeyGenerator_Create("AES128", &genCtx);
@@ -599,7 +599,7 @@ OH_Crypto_ErrCode doTestAesGcmSeg()
 
     uint8_t aad[8] = {1, 2, 3, 4, 5, 6, 7, 8};
     uint8_t tagArr[16] = {0};
-    uint8_t iv[12] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4}; // iv使用安全随机数生成
+    uint8_t iv[12] = {1, 2, 4, 12, 3, 4, 2, 3, 3, 2, 0, 4};
     Crypto_DataBlob tag = {.data = nullptr, .len = 0};
     Crypto_DataBlob ivBlob = {.data = iv, .len = sizeof(iv)};
     Crypto_DataBlob aadBlob = {.data = aad, .len = sizeof(aad)};
@@ -613,7 +613,7 @@ OH_Crypto_ErrCode doTestAesGcmSeg()
     int rem = randomLen % blockSize;
     uint8_t cipherText[OH_CRYPTO_MAX_TEST_DATA_LEN] = {0};
     Crypto_DataBlob cipherBlob;
-    
+
     // 生成密钥
     OH_Crypto_ErrCode ret = OH_CryptoSymKeyGenerator_Create("AES128", &genCtx);
     if (ret != CRYPTO_SUCCESS) {
@@ -623,7 +623,7 @@ OH_Crypto_ErrCode doTestAesGcmSeg()
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
-    
+
     // 设置参数
     ret = OH_CryptoSymCipherParams_Create(&params);
     if (ret != CRYPTO_SUCCESS) {
@@ -641,7 +641,7 @@ OH_Crypto_ErrCode doTestAesGcmSeg()
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
-    
+
     // 加密
     ret = OH_CryptoSymCipher_Create("AES128|GCM|PKCS7", &encCtx);
     if (ret != CRYPTO_SUCCESS) {
@@ -651,7 +651,7 @@ OH_Crypto_ErrCode doTestAesGcmSeg()
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
-    
+
     for (int i = 0; i < cnt; i++) {
         msgBlob.len = blockSize;
         ret = OH_CryptoSymCipher_Update(encCtx, &msgBlob, &outUpdate);

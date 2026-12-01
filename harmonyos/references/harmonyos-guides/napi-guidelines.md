@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-guidelin
 title: Node-API开发规范
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API开发规范
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:50+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ffe26eef6bda0c03a0055ff1be591fbece3691eec697627f1a8a3b6b97a324f6
+scraped_at: 2026-12-01T17:20:59+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6105915aaadb5f86f16f31952a728e12747c7961d04cc17572a1c061bc6c433f
 ---
 
 ## 获取JS传入参数及其数量
@@ -371,11 +371,11 @@ extern "C" __attribute__((constructor)) void RegisterModule()
 
 图一
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/KDkSaq6VQMunfwJzmnE-iQ/zh-cn_image_0000002792878518.png?HW-CC-KV=V1&HW-CC-Date=20261121T011249Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02549CDCD47461726DF3BC8995DF3BECBA8015903F7588D532153E3D1552A45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/SycXG9obS96OHjh4CNR75w/zh-cn_image_0000002826513157.png?HW-CC-KV=V1&HW-CC-Date=20261201T092059Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B55B35B4F1599D220CA3C1B138DDFE028AF9F721B1E9293913D0055128FDAB)
 
 图二
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/1fEW2xo1RMqSLPfOrEsB8w/zh-cn_image_0000002821838425.png?HW-CC-KV=V1&HW-CC-Date=20261121T011249Z&HW-CC-Expire=31536000000&HW-CC-Sign=0407CD0F5D7C7E91132E94C6217CEEED848F5411C21CEB54BFC14DC55157CFB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/aU8Hg4rQQy-0ad1p9LuJHQ/zh-cn_image_0000002798153156.png?HW-CC-KV=V1&HW-CC-Date=20261201T092059Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA2157ABA0772C9C15BD2A4ACDB37956875A2EADBAFCCB7CF47BD10AA9FB7DC)
 
 **正确示例**：
 
@@ -528,8 +528,8 @@ napi\_object\_freeze等同于Object.freeze语义，freeze后对象的所有属�
 
 [Native侧子线程与UI主线程通信](native_subthread-to-uimain.md);
 
-[如何在Native侧C++子线程直接调用ArkTS接口，不用通过ArkTS侧触发回调](../harmonyos-faqs-V5/faqs-ndk-8-V5.md);
+[如何在Native侧C++子线程直接调用ArkTS接口，不用通过ArkTS侧触发回调](../harmonyos-faqs/faqs-ndk-8.md);
 
-[napi\_env、napi\_value实例是否可以跨worker线程共享](../harmonyos-faqs-V5/faqs-ndk-55-V5.md);
+[napi\_env、napi\_value实例是否可以跨worker线程共享](../harmonyos-faqs/faqs-ndk-55.md);
 
-[Native如何创建子线程，有什么约束，与主线程如何通信](../harmonyos-faqs-V5/faqs-ndk-68-V5.md).
+[Native如何创建子线程，有什么约束，与主线程如何通信](../harmonyos-faqs/faqs-ndk-68.md).

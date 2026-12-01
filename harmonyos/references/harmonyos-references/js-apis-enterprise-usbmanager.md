@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-e
 title: "@ohos.enterprise.usbManager (USB管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > ArkTS API > @ohos.enterprise.usbManager (USB管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:07c25e75c68e0355d7126de37a137fe1b0b7778b9408a47f12961d0404702e31
+scraped_at: 2026-12-01T17:24:53+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c3779e27f72ea7be8903d28d861ffbb5c7f201bb5f70a9351badfa8f49b5d6f1
 ---
 
 本模块提供USB管理能力。
@@ -44,7 +44,6 @@ addAllowedUsbDevices(admin: Want, usbDeviceIds: Array<UsbDeviceId>): void
 2. 已经通过[setUsbStorageDeviceAccessPolicy](js-apis-enterprise-usbmanager.md#usbmanagersetusbstoragedeviceaccesspolicy)接口设置了USB存储设备访问策略为禁用。
 3. 已经通过[addDisallowedUsbDevices](js-apis-enterprise-usbmanager.md#usbmanageradddisallowedusbdevices14)接口添加了禁止使用的USB设备类型。
 4. 已经通过[addDisallowedPermissiveUsbDevices](js-apis-enterprise-usbmanager.md#usbmanageradddisallowedpermissiveusbdevices)接口添加了禁止使用的USB设备类型。
-5. 已经通过[setExternalStorageInterceptEnable](js-apis-enterprise-usbmanager.md#usbmanagersetexternalstorageinterceptenable)接口启用了外置存储设备挂载拦截。
 
 **说明** 
 
@@ -281,6 +280,8 @@ setUsbStorageDeviceAccessPolicy(admin: Want, usbPolicy: UsbPolicy): void
 
 在多个MDM应用场景下，遵循[从严管控](../harmonyos-guides/mdm-kit-multi-mdm.md#规则1从严管控)规则。严格优先级：禁用 > 只读 > 可读可写。
 
+通过本接口设置USB存储设备访问策略为只读或可读可写后，若后续通过[setExternalStorageInterceptEnable](js-apis-enterprise-usbmanager.md#usbmanagersetexternalstorageinterceptenable)接口启用外置存储设备挂载拦截，并通过[setExternalStorageDeviceMountPolicy](js-apis-enterprise-usbmanager.md#usbmanagersetexternalstoragedevicemountpolicy)接口设置挂载策略，最终生效的为挂载策略。
+
 以下情况下，通过本接口设置USB存储设备访问策略为可读可写/只读，会报策略冲突：
 
 1. 已经通过[setDisallowedPolicy](js-apis-enterprise-restrictions.md#restrictionssetdisallowedpolicydeprecated)接口禁用了设备USB能力。
@@ -474,7 +475,6 @@ addDisallowedUsbDevices(admin: Want, usbDevices: Array<UsbDeviceType>): void
 2. 已经通过[addAllowedUsbDevices](js-apis-enterprise-usbmanager.md#usbmanageraddallowedusbdevices)接口添加了USB设备可用名单。
 3. 已经通过[setDisallowedPolicyForAccount](js-apis-enterprise-restrictions.md#restrictionssetdisallowedpolicyforaccountdeprecated)接口禁用了某用户USB存储设备写入能力。
 4. 已经通过[addDisallowedPermissiveUsbDevices](js-apis-enterprise-usbmanager.md#usbmanageradddisallowedpermissiveusbdevices)接口添加了禁止使用的USB设备类型。
-5. 已经通过[setExternalStorageInterceptEnable](js-apis-enterprise-usbmanager.md#usbmanagersetexternalstorageinterceptenable)接口启用了外置存储设备挂载拦截。
 
 **需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_USB
 
@@ -710,7 +710,6 @@ addDisallowedPermissiveUsbDevices(admin: Want, usbDevices: Array<PermissiveUsbDe
 2. 已经通过[setDisallowedPolicy](js-apis-enterprise-restrictions.md#restrictionssetdisallowedpolicydeprecated)接口禁用了设备USB能力。
 3. 已经通过[addAllowedUsbDevices](js-apis-enterprise-usbmanager.md#usbmanageraddallowedusbdevices)接口添加了USB设备可用名单。
 4. 已经通过[setDisallowedPolicyForAccount](js-apis-enterprise-restrictions.md#restrictionssetdisallowedpolicyforaccountdeprecated)接口禁用了某用户USB存储设备写入能力。
-5. 已经通过[setExternalStorageInterceptEnable](js-apis-enterprise-usbmanager.md#usbmanagersetexternalstorageinterceptenable)接口启用了外置存储设备挂载拦截。
 
 **起始版本：** 26.0.0
 
@@ -1132,7 +1131,7 @@ usbManager.getAllowedOpticalDiscDriveBurnUsbDevices(common.QueryPolicy.SELF).the
 
 setExternalStorageInterceptEnable(enable: boolean): void
 
-设置外置存储设备挂载拦截的启用状态。调用此接口前，此设备必须通过[HEM商用部署](https://developer.huawei.com/business/cn/doc/HEM/hem_user-guide_add-reseller_management-resellerr-0000002469112100)。设置拦截使能成功后，不会影响已经挂载的外置存储设备；新插入的外置存储设备将不再自动挂载，需调用[usbManager.setExternalStorageDeviceMountPolicy](js-apis-enterprise-usbmanager.md#usbmanagersetexternalstoragedevicemountpolicy)接口对其进行挂载。取消拦截使能后，未挂载的外置存储设备需重新插拔才能挂载成功。拦截的外置存储设备仅支持[common.DiskType](js-apis-enterprise-common.md#disktype)对应类型。
+设置外置存储设备挂载拦截的启用状态。调用此接口前，此设备必须通过[HEM商用部署](https://developer.huawei.com/business/cn/doc/HEM/hem_user-guide_add-reseller_management-resellerr-0000002469112100)。设置拦截使能成功后，不会影响已经挂载的外置存储设备；新插入的外置存储设备将不再自动挂载，系统会通过[onUnmountExternalStorageDevice](js-apis-enterpriseadminextensionability.md#onunmountexternalstoragedevice)回调函数（该回调函数无需注册即可触发）上报插入的外置存储设备信息，再通过[usbManager.setExternalStorageDeviceMountPolicy](js-apis-enterprise-usbmanager.md#usbmanagersetexternalstoragedevicemountpolicy)接口对其进行挂载。取消拦截使能后，未挂载的外置存储设备需重新插拔才能挂载成功。拦截的外置存储设备仅支持[common.DiskType](js-apis-enterprise-common.md#disktype)对应类型。
 
 **说明** 
 
@@ -1140,12 +1139,8 @@ setExternalStorageInterceptEnable(enable: boolean): void
 
 以下情况下，启用外置存储设备挂载拦截（enable为true）会报策略冲突：
 
-1. 已经通过[addDisallowedPermissiveUsbDevices](js-apis-enterprise-usbmanager.md#usbmanageradddisallowedpermissiveusbdevices)接口添加了禁止使用的USB设备类型。
-2. 已经通过[addDisallowedUsbDevices](js-apis-enterprise-usbmanager.md#usbmanageradddisallowedusbdevices14)接口添加了禁止使用的USB设备类型。
-3. 已经通过[setDisallowedPolicy](js-apis-enterprise-restrictions.md#restrictionssetdisallowedpolicydeprecated)接口禁用了设备USB能力。
-4. 已经通过[addAllowedUsbDevices](js-apis-enterprise-usbmanager.md#usbmanageraddallowedusbdevices)接口添加了USB设备可用名单。
-5. 已经通过[setDisallowedPolicyForAccount](js-apis-enterprise-restrictions.md#restrictionssetdisallowedpolicyforaccountdeprecated)接口禁用了某用户USB存储设备写入能力。
-6. 已经通过[setUsbStorageDeviceAccessPolicy](js-apis-enterprise-usbmanager.md#usbmanagersetusbstoragedeviceaccesspolicy)接口设置了USB存储设备访问策略为禁用。
+1. 已经通过[setDisallowedPolicy](js-apis-enterprise-restrictions.md#restrictionssetdisallowedpolicy24)接口禁用了设备USB能力。
+2. 已经通过[setUsbStorageDeviceAccessPolicy](js-apis-enterprise-usbmanager.md#usbmanagersetusbstoragedeviceaccesspolicy)接口设置了USB存储设备访问策略为禁用。
 
 **起始版本：** 26.0.1
 

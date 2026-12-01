@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrumen
 title: 仪器测试（Instrument Test）
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 测试框架 > 代码测试 > 仪器测试（Instrument Test）
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:40+08:00
+scraped_at: 2026-12-01T17:21:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b8f089edbda4961060132e8baeaf5f416022c83f9898b1214783425917a646ac
+content_hash: sha256:8b61fc2c14fe28415d970daedc35cae89df74c4b92a069000894dccbdff9836b
 ---
 
 ## 创建ArkTS测试用例
@@ -14,13 +14,13 @@ content_hash: sha256:b8f089edbda4961060132e8baeaf5f416022c83f9898b1214783425917a
 
 1. 在工程目录下打开待测试模块（支持HAP、HAR、HSP模块）下的ets文件，将光标置于代码中任意位置，单击**右键 > Show Context Actions** **> Create Instrument Test**或快捷键**Alt+Enter** **（macOS为Option+Enter）> Create Instrument Test**创建测试类。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/gdcpIevaS7y7mrFZBNhcwA/zh-cn_image_0000002808886859.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=17C9C30787CD3BBC76FC6E3046ABAD7C549CBFFBF48686FBC119795DBD72B819)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/5D-0_aDXSyye-COejLAE7g/zh-cn_image_0000002792863508.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=C47613CE5295485687EE9AC7B20495C3F337D9F206C77F02F9889BA2DE9F695E)
 2. 在弹出的Create Instrument Test窗口，输入或选择如下参数。
    * **Testing library**：测试类型，默认为DECC-ArkTSUnit，JS语言默认为DECC-JSUnit。
    * **ArkTS name**：创建的测试文件名称，测试文件中包含了测试用例。测试文件名称要求在工程目录范围内具有唯一性，仅支持字母、数字、下划线（\_）和点（.）。
    * **Destination package**：测试文件存放的位置，建议存放在待测试模块的test目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Ex08lI6rT1Ki4O0D7AdtHA/zh-cn_image_0000002808766767.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C85D5335B2A0E08815EA66B34F77194FB8AFF37CDE0F9921FAF67E5132C894F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-89DCGHmS2SD-1kMet7_Fg/zh-cn_image_0000002792863482.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2C11A3D28FFFA85BA366AFF226E359183C3F2B08F55EF35CC6C15821D6692F3)
 3. DevEco Studio在ohosTest/ets/test目录下自动生成对应的测试类。在测试类中，DevEco Studio会生成对应方法的用例模板，具体测试代码需要开发者根据业务逻辑进行开发，具体请参考[自动化测试框架使用指导](arkxtest-guidelines.md)。
 
    **说明** 
@@ -43,7 +43,7 @@ content_hash: sha256:b8f089edbda4961060132e8baeaf5f416022c83f9898b1214783425917a
 | **新版本** | **历史版本** |
 |  |  |
 
-1. 创建以下目录或文件，文件内容示例可在[运行Instrument Test测试用例](ide-instrument-test.md#section1574003717165)后，在对应模块的.test/{productName}/intermediates/src/ohosTest（DevEco Studio 6.1.0 Beta1及以上版本）或build/{productName}/intermediates/src/ohosTest（DevEco Studio 6.1.0 Beta1以下版本）下查看，其中productName是当前生效的product，可以通过点击DevEco Studio右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Q6j1xfonTtCQ-Uzu3PB8XQ/zh-cn_image_0000002808766775.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=34D369C2479246EF00740DB9270AE46CCBF2F2F9B5AAD7757CB656827B73E163)图标进行查看。
+1. 创建以下目录或文件，文件内容示例可在[运行Instrument Test测试用例](ide-instrument-test.md#section1574003717165)后，在对应模块的.test/{productName}/intermediates/src/ohosTest（DevEco Studio 6.1.0 Beta1及以上版本）或build/{productName}/intermediates/src/ohosTest（DevEco Studio 6.1.0 Beta1以下版本）下查看，其中productName是当前生效的product，可以通过点击DevEco Studio右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/PQ-xKlVqQUq96g40zqFXnQ/zh-cn_image_0000002793023412.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD2E3CF33D4313A8B98ACF6B42C0BF4805D255CCA79895E80C0F6F04A69EE015)图标进行查看。
    * testability目录 > TestAbility.ets文件
    * testability目录 > pages目录 > Index.ets文件
    * testrunner目录 > OpenHarmonyTestRunner.ets文件
@@ -93,19 +93,19 @@ content_hash: sha256:b8f089edbda4961060132e8baeaf5f416022c83f9898b1214783425917a
 
 * 在工程目录中，单击**右键 > Run '测试文件名称'**，执行测试。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/IUI5VgiYTV2weSAF5NaYaw/zh-cn_image_0000002779407222.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD8B6BACA6ED0FBE9346A16904BD019C540676C18CB5B16D90FC2597ADE20567)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/pId1APUYTDOyEO5Z8A0EHA/zh-cn_image_0000002792863478.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=913ED0AD97B823CC3243F627F1444D27BA2CF44A82FF5DDA9843E4635181DC31)
 * 打开测试文件，单击测试套件左侧按钮。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/rim6mh8yQDiQc-UJreI8SA/zh-cn_image_0000002779567182.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=02E324D76A3ACEB011B74FBAB2776A18408E031F8B6EDD714BF26AC5C5090429)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/p8U65urFR12dRD9Hv7IdgA/zh-cn_image_0000002792863518.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBA578AA2E3869268CF8590E6A1577878310B670DCD8FCC398CFDBD9EF2D154F)
 * 如果要根据自定义的配置执行Instrument Test，在[创建测试用例运行任务](ide-instrument-test.md#section65264166107)后，通过如下方式的其中之一，执行Instrument Test：
   + 在工具栏主菜单单击**Run > Run '测试名称'**。
-  + 在DevEco Studio的右上角，选择测试任务，然后单击右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/HR-H0Ih0R_m7dnzKDchiHQ/zh-cn_image_0000002808766757.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2C10F74595EC4C4BBEE7CC02A288E73AC11CCE83D24AB6D487A3227672FDC2E)按钮，执行Instrument Test。
+  + 在DevEco Studio的右上角，选择测试任务，然后单击右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/w0HxkleSSyGJtAua5ZhLpA/zh-cn_image_0000002792863490.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53E2EA57575C2BCEA10C9B22BAA2D3D0F9E54AA6109B48473AB331964D44A74)按钮，执行Instrument Test。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/mf6D8JcCQfqNfjLrkW37Vw/zh-cn_image_0000002808766783.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=444C0E923933ECA181682452E12D40B9B64599E5BFC4608E0DC593749FB9D21F)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/VwLbUUSFSUuBnmfhWCfbdA/zh-cn_image_0000002792863486.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=038865D0728B92B0B10BA209CED28EAD7C628D22051F00DF86E806653308ABEB)
 
 执行完测试任务后，查看测试结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/6iWWdCswSH-GFp7v5qJqtQ/zh-cn_image_0000002808766779.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA58EA54B3DCD2B5A52AB95BD791BCFE1ACD2C8EAF6DBE8EF57C435DE422C71A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/sJ4AmF1XQNauL246_Dq7RQ/zh-cn_image_0000002792863468.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F02344EE74DCA4A4CDAEB8A1FB67AC181009A7DEA7FC020EABA1B322804A1FD)
 
 ### 调试模式
 
@@ -113,19 +113,19 @@ content_hash: sha256:b8f089edbda4961060132e8baeaf5f416022c83f9898b1214783425917a
 
 以文件级别为例，在添加断点之后，在工程目录中，选中文件，单击**右键 > Debug '测试文件名称'**，以调试模式执行测试任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/d18cb702T3SZZEE0IRLixQ/zh-cn_image_0000002808766777.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FF9A42114390A253707D6A7AEA2ABD33EE98F478325F692658B95D2831A084)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/iAkMLRxrSJ-soghtbp42fA/zh-cn_image_0000002793023432.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=766C45E0EE0C387892B6727F474D9875F47E698C950AD1593AB3688793286ACA)
 
 在断点命中时，下方将出现Debug窗口。开发者可在该窗口中进行断点管理与基础调试能力的可视化操作，在断点命中时可查看当前线程的变量和堆栈信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/4bnGJc3-Sdqf6uxL_KeWHQ/zh-cn_image_0000002779407204.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94C103E54E3C91DD290F16217C0A93502CC781A28C3AC68CEEFD58E924C4408)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ZGHXn00uQFa9WTjHtDnZGQ/zh-cn_image_0000002792863514.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8A6E082C2C172AD576D303FCF3600042FB486089CE8276F57D00F07C993953)
 
 断点命中时，在代码编辑器窗口单击右键，在弹出的菜单中将出现调试模式特有功能，如计算表达式、添加变量监视等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/qs3CogfwRVKqm1OJIRUU2Q/zh-cn_image_0000002779567208.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CBB8131CEB917021C52FE45BFDC69C14AC57FA7C97D628A8CD3D1C11956EF67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/4scM4_SBSuCOCce1X31hDA/zh-cn_image_0000002821743361.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D33F2D368EFF0689DF02C93EA6EB963FF6A4CC615C3E5E009944F3B0C59C1E9)
 
 在跳出所有断点后，测试结束，与运行模式相同，在测试窗口查看测试结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/EkM5a6BKT66hH5Vl4KDdrA/zh-cn_image_0000002808766793.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=F703CB96B3E079022D0F972BD12AFA2FF1B8440E8A691B03B17F2B066D30861E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/qPwSFmq-Seu67wcy50EihQ/zh-cn_image_0000002821743355.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B9F6FDC78654F075A4379F11EE553DBC6A4BC38082A5A19F0B7DA8CA21C27E)
 
 **说明** 
 
@@ -143,22 +143,22 @@ DevEco Studio支持设置调试代码类型，具体请参考[设置调试代码
 
 * 方式一：在工程目录中，选中文件，单击**右键 > Run '测试文件名称' with Coverage**，执行测试。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/sI3L13C3QwiIRRo8oQo7Fw/zh-cn_image_0000002808886841.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E436B9E2FF81FB8A1C95155602CF93E5EEADE47D11041CF2648DF0F5AC565A9)
-* 方式二：在DevEco Studio的右上角，选择测试任务，然后单击右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/oBGCMrgsQJaD3Ge0T0di-w/zh-cn_image_0000002808766785.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D6BF18F350DE5E2C51A9019B4D3C5DFC784B04DB37352DA85FDB87DCDA06AB4)按钮，执行测试。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/PPA5hTb6TjaSe6Lm1X5yQQ/zh-cn_image_0000002793023442.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C314756302CD1FAA076D290E8ABBBA0C9FF73A8F93B5F76056A1E78EB70BA17)
+* 方式二：在DevEco Studio的右上角，选择测试任务，然后单击右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Cks7fQR1TuOo7Lhr6IrjBw/zh-cn_image_0000002821743381.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20B3518EB92313E089F4385000EB75199C1FFDEC63E126E99F041AB34BBE6D6)按钮，执行测试。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/jHBjFHyvSQWxlf6Y22oLOw/zh-cn_image_0000002779407232.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF8C578C80244BFA2E37C837C10111B7E71F5B0923C24B3612DB04786D71DC4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/pG1MRaGdRJOdgV_CvkL_nQ/zh-cn_image_0000002793023466.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2A0414696D30BE651B7C15280D5DB0A0B7BB7CD35527168366E36FF59F13C85)
 
 启动测试后，进行编译构建，底部将出现Cover窗口，构建结束后自动拉起Cover窗口，测试任务结束后，窗口中会打印测试报告的路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/o811rrq9TdSegBVqTHZjSw/zh-cn_image_0000002779407202.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=A32BCD141ACEA1287F6E8739B7D487DEFFB46E1A5CD45FB02AC3AC1ED51819FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/zMXuF12MQoehXxAy1tCGYQ/zh-cn_image_0000002793023484.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D527010B1CA388A1FC79197E927BF735BAE90D12642285DBCB05599209FE932)
 
 点击链接可打开报告，查看ArkTS代码覆盖率详情，关于覆盖率的计算方式请参考[查看覆盖率报告](ide-ui-test.md#section10394362109)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/RXZ9yyKjQ2CkzYWR0uhNMQ/zh-cn_image_0000002808886855.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3E86AD4A4048EF161A578E84A92BA9D3CE9B7CC054BAB91332714DEC3935286)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/kOefU17USBO2cFhKZVmDVA/zh-cn_image_0000002821743429.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=89E56838080B12D2381776E4E89D4C8B645CE8C01DE454D94A982A6B1664C767)
 
 在Cover窗口中，单击rerun按钮可以按照之前的设置，重新执行覆盖率用例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/taTt0t1fQv2BoIwRo3T84g/zh-cn_image_0000002808886839.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F29EF7E391CFEFD2184771E8AB05904C9F4AEC5944B6FD12832A2D06E2C7390)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/cLKW8b2xRGivDk8-1IGU_g/zh-cn_image_0000002792863458.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7917FC713BAB84B85ED3E2A5E393E0857E23533437C2FFAADBFBA4CF146E0E)
 
 ## （可选）自定义测试用例运行任务
 
@@ -167,26 +167,26 @@ DevEco Studio支持设置调试代码类型，具体请参考[设置调试代码
 1. 在工具栏主菜单单击**Run** > **Edit Configurations**进入Run/Debug Configurations界面。
 2. 在**Run/Debug Configurations**界面，单击+按钮，在弹出的下拉菜单中，单击Instrument Test。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/69_Xg01MTcyl1vWDccQJSQ/zh-cn_image_0000002779407212.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E2871ECBDE13AC3C7B0C75C7AED6D79775E2E23E19FD32A64A38E37F6370DB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/8O1CdwKVRO6Qv5sel4e07Q/zh-cn_image_0000002821823425.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAF264F26E2A52024FDC4C34B919C507FA458F34623352F8B4A1C4C544D35C06)
 3. 根据实际情况，配置Instrument Test的运行参数。然后单击**OK**，完成配置。
    * 如果模块依赖共享包，请提前设置HAP安装方式，勾选“**Keep Application Data**”，则表示采用覆盖安装方式，保留应用/元服务缓存数据。
    * 如果工程中HAP/HSP模块直接依赖其他HSP模块（如entry模块依赖HSP模块）或间接依赖其他模块（如entry模块依赖HAR模块，HAR又依赖HSP模块），在测试阶段需要同时安装模块包及其所有依赖模块的包到设备中。此时，可以勾选“**Auto Dependencies**”，测试时会自动将所有依赖的模块都安装到设备上。该选项默认勾选。
    * 如果不涉及UI测试，勾选“**Only OhosTest Package**”，则只会推送OhosTest测试包到设备上，不会推送HAP/HSP包，可以缩短推包时间。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/wpdwyT8YSdecbQ7yAz7F5w/zh-cn_image_0000002779407236.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=894522D37AE1F180015F2CDDE1C9CC308BE505534B5725382E66590BFE010B0F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/IVQaw3NuQO6aeiGygOUAfA/zh-cn_image_0000002821743403.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DF883CB009F8BF3F45D2A0C4BCB8ABEBC8BDD86F2FF75CAD45C82A876C1CAB2)
 
 ### 使用过滤条件筛选待运行的测试用例
 
 1. 在用例编写时，通过配置it的第二个入参，为每个用例添加过滤参数。此参数用于为测试用例添加标注，不添加则参数默认为0表示未被标注。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/36eZvyXoTlGptWbK7VHdAA/zh-cn_image_0000002808766769.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6A80A4C500376336E57CAB108B2A9DCEDAFDF8A7CBCE988F65CE3B19D1E1096)
-2. 打开**Run/Debug Configurations**窗口，点击Test Args![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/-XpYr_caSYW4B_ZG8CF_RQ/zh-cn_image_0000002808766787.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDC7BB3774AA3F8D2FF2CE7D33E27C3C5C7990FBC591075DF86B0ECE4855E19E)，打开**Test Args**界面，添加测试参数。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/TkRHKLB6S6yQGwfsMvTkNw/zh-cn_image_0000002821823411.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A2D7CEF68A7B78C936888FFA0FE8982EAE0B32A220B81F29048D071470F91EA)
+2. 打开**Run/Debug Configurations**窗口，点击Test Args![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/YSM30iLfT7W9TaXpefGygA/zh-cn_image_0000002821743395.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=A783AB7B8AAC83466287B93D86C58E5994A4DCAA12AF7CB4D880BE69835A97F9)，打开**Test Args**界面，添加测试参数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/O8VwkcxFRYGa1_3L4lVJAw/zh-cn_image_0000002779567192.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=9564C47203FDF918AFC4C222C62C48B2D8CDC3F206D18A94B8E7F380E86619EA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/zIctqYGZRAKtW2u41J63RQ/zh-cn_image_0000002821743407.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=7872B5E9316F154FD310652FEB8DBE8207037D64614A7EF3EAB3826FFA4CAC46)
 
    例如将测试参数配置为level=1, size=medium
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/JRC-AS_JRd-aFM1KCMAdOQ/zh-cn_image_0000002779567190.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=5402B17D3103B8D7C4FB44E055E597AE4E8051D52D0EADD839B73FDC360C7E38)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Dms4kx-sRreEuw349FoXRA/zh-cn_image_0000002821823403.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A89BBC969D517C19FDB1D1EB599E413D64045680D0C63D9EA49D09AA8B2C2AF)
 
    **表2** 参数规则参考
 
@@ -197,13 +197,13 @@ DevEco Studio支持设置调试代码类型，具体请参考[设置调试代码
    | testType | 用例测试类型 | "function","performance","power","reliability","security","global","compatibility","user","standard","safety","resilience", 例如：-s testType function |
 3. 完成以上配置后，在运行此项配置对应的测试任务时，只运行过滤后的测试用例。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/g1ADfjHSTB-Tbd9qzrFNTg/zh-cn_image_0000002779407226.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3DCD361C5056D6277803A26D9E2F711A88B303FD6008A0D5FE7B1D14DBA368)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/KqKyVKesS1C2Adliqm_tFg/zh-cn_image_0000002792863470.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3EDA5665001861B33A1FD55EBF2234B2BEF8258E5094F3C5B02B14CA371413A)
 
 ### 设置调试代码类型
 
 点击**Run > Edit Configurations**，打开**Run/Debug Configurations**窗口，选择Instrument Test，点击**Debugger**页签，设置Debug type。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/FEDmTqTKTTOu7V3wOM7f5g/zh-cn_image_0000002779407230.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=869A8E9D750415F1AD059A99D8F05D3B558216AE7293001233AB2252421910FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/bxl_1MVEQ6iibSyrDaXn_Q/zh-cn_image_0000002821743375.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=057DD77D86C38DF1C89540B340F430844CF2D936E3902BD5A58EF5F00E567C10)
 
 调试类型Debug type默认为Detect Automatically，关于各调试类型的说明如下表所示：
 
@@ -224,14 +224,14 @@ Instrument Test针对C/C++方法提供ASan检测能力，关于ASan的介绍请�
 
 1. 在运行/调试配置窗口，选择对应的Instrument Test，点击**Diagnostics**页签，勾选**Address Sanitizer**选项，勾选后，测试包和源码包均开启ASan能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/14UMeticQEqYAvdJsfXv1A/zh-cn_image_0000002808886873.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C68FF3C43923B0DF650882468891059D1B2F60A331C2295277095446BF89D0E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/jgosVl3vRwaDCCl5Pz_Fpg/zh-cn_image_0000002792863494.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACF2791876CF5CB889D4425C43B3D2C5E7192DF6E919C00B93AFD8B6695D9023)
 2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS\_ENABLE\_ASAN=ON”，表示以ASan模式编译so文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/8EXp4GNcQKG55NBE2ziarQ/zh-cn_image_0000002779567210.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=6058A7F2F78AD6D3F493D54C81C9A51A46A84F23BF2538DD59A4E91410D0E42C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/XCM2nYq1QWeMlF0kyHKd6g/zh-cn_image_0000002821823415.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=948B99C93268588FC57B0B0F4305DCC3D871D86501C8D023C5807347159BD8EA)
 3. 运行测试用例。
 4. 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/wNBWeqbKSkaKDp3Li1HGkg/zh-cn_image_0000002808886875.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEBEE9E657B487E6B7A16922C947751793523BCE7E10DEFFC68C79C8AB8A668E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/IQtO9CLcQGKVzvbptRwWNA/zh-cn_image_0000002793023472.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=C817D162D83E29DE315FA421123A43DDB457AECFBAE33A6BE84E6360C75FAAA4)
 
 ## 测试C++代码
 
@@ -252,7 +252,7 @@ Instrument Test针对C/C++方法提供ASan检测能力，关于ASan的介绍请�
 
    DevEco Studio生成的cpp测试目录中不包含C++测试框架，需要开发者自行选择开源测试框架使用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/_4idUbcvRt2yw6oFthQ1Ww/zh-cn_image_0000002779407206.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F9F426CCA3058E9ECDDD2C33B9AA83F6549EE462DA93C92CDB9B826CCEA5F10)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/SOxw2cMFT5-PVIBsWn0qFQ/zh-cn_image_0000002793023488.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CFB9DF58F52A2921CBF46A26D6FD445BA1DABD0A0EE3CD0DFAFC8041C8AEBAB)
 2. 通过ArkTS测试用例拉起C++测试，示例如下。
 
    ```ts
@@ -272,7 +272,7 @@ Instrument Test针对C/C++方法提供ASan检测能力，关于ASan的介绍请�
    ```
 3. 运行testNative测试用例，查看测试结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/0gs-I_e8SFGOFsNBFqIccQ/zh-cn_image_0000002808886861.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=9659B1E0AC930D84EC3F0CBB6E25B4DED4E323EC73707EDE60D9783D72102C00)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/RAsyY0V7QnW1n2DMuZKiug/zh-cn_image_0000002821823419.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=A22405D6548E932770FB81669F9999CF4B9371A9BAE5A81B8A2313053462D848)
 
 ### 收集代码覆盖率
 
@@ -313,15 +313,15 @@ DevEco Studio默认不收集C++代码覆盖率，需要通过以下方式开启�
    ```
 3. 运行覆盖率测试，选中ArkTS测试文件，单击**右键 >** **Run '测试文件名称' with Coverage**，执行测试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/c7Pmwt6_Rn2yXRrex1Tg4Q/zh-cn_image_0000002808886865.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=11FEAFE51CFC21DFEC61544A20E6ECB8307E457A130EE4C03BBB5F5DFFD774E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eYaRC49BRsGBsIH70MbkUA/zh-cn_image_0000002821823371.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7F0209235A3BBF6096404B9F27C38F3C4223117959839818E155C971B33382)
 
    启动测试后，进行编译构建，底部将出现Cover窗口，构建结束后自动拉起Cover窗口，测试任务结束后，窗口中会打印测试报告的路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/A6iFYrDQR8mYSBQB7_jr2A/zh-cn_image_0000002779567194.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=235E96A3A1BE332CA76523E4945DA9C89CD00B6F13671E1C993B25383D6593CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ji5I_05GTIa4UQmONl3CVQ/zh-cn_image_0000002792863448.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=E76A44433C5930DBDA7108F6CC30785FEED1D43C82D0386C5A24FB049E7D2BA5)
 
    点击链接可打开报告，查看C++代码覆盖率详情。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/c2eDvFPUQ6S02KWwDG0WBg/zh-cn_image_0000002808886857.png?HW-CC-KV=V1&HW-CC-Date=20261128T023440Z&HW-CC-Expire=31536000000&HW-CC-Sign=13815092A61CE4BCEDA38EE8CB61C4384A853E103B613E9E82BB4496B80146F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/nM4fnXUUTSasCfc2xXfaYQ/zh-cn_image_0000002821743385.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=79AF1608F027232C4D88B027569B04E26BC6AFA0A05DC45B282426138155EEB0)
 
 ## 使用命令行执行测试
 

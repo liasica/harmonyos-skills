@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/driverextensi
 title: 开发无UI界面基础驱动
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > 扩展外设基础驱动开发 > 开发无UI界面基础驱动
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:22+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:6e1cb52f46237e7c18b56f4104edbf071bcc75cb873b1966ceee50013bea9a1d
+scraped_at: 2026-12-01T17:19:58+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:89aaf2f24784599862379d3dc41e6e77f26b1881f2dc9831dff786d3769c13a0
 ---
 
 ## 场景介绍
@@ -200,9 +200,15 @@ content_hash: sha256:6e1cb52f46237e7c18b56f4104edbf071bcc75cb873b1966ceee50013be
 * ohos.permission.ACCESS\_EXTENSIONAL\_DEVICE\_DRIVER
 
   在module.json5配置文件的requestPermissions标签中[声明权限](declare-permissions.md)后，即可获得授权。
-* ohos.permission.ACCESS\_DDK\_DRIVERS
+* ohos.permission.ACCESS\_DDK\_DRIVERS（API version 18及以上版本，需要申请此权限。）
 
   1. 在module.json5配置文件的requestPermissions标签中[声明权限](declare-permissions.md)。
-  2. HarmonyAppProvision配置文件中，修改acls字段，跨级别申请权限，可参考[申请使用受限权限](declare-permissions-in-acl.md)。
+  2. 在HarmonyOS开发者中心申请"外设驱动访问权限"开放能力：
 
-完成权限配置后，可参考[自动签名](ide-signing-auto.md)对应用进行签名。
+     + 登录[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，选择"开发者管理 > ID、证书和Profile > APP ID > 开放能力管理"。
+     + 在"选择应用"下拉框中，配置对应的应用。
+     + 在下方搜索栏中搜索"外设驱动访问权限"，点击其对应的"申请"。
+
+     详细操作请参考[外设驱动访问权限申请指南](../doccenter-capabilities/driverextensin-permission-request.md)。
+
+     说明： 申请通过后，该能力才会在应用的签名Profile中体现；需重新生成/更新Profile并重新安装应用，权限方可生效。

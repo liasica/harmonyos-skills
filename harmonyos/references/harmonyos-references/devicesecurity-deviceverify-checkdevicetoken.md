@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: 验证deviceToken
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > REST API > 验证deviceToken
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:51+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:5e6f9474603b453fc53496dc5a4394cb7b20fd2f7dab9ebf51611414c0b02152
+scraped_at: 2026-12-01T17:24:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d69729e048e79b0b01676fd360866ebfcd41a50840008243fec1e38ae9b8806f
 ---
 
 ## 功能介绍
@@ -66,7 +66,7 @@ Authorization格式：Bearer后面拼接空格，再拼接获取的鉴权信息�
 
 ## 请求示例
 
-```json
+```text
 post /api/rms/v1/deviceVerify/checkDeviceToken HTTP/1.1
 Host: xxx
 Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---****
@@ -87,7 +87,7 @@ Content-Type: application/json;charset=utf-8
 
 ## 响应示例
 
-```json
+```text
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=utf-8
 

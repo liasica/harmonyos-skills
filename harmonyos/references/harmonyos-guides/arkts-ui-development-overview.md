@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-deve
 title: UI开发（ArkTS声明式开发范式）概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI开发（ArkTS声明式开发范式）概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:00+08:00
-doc_updated_at: 2026-09-17
-content_hash: sha256:34d18398131f62dfd51511ecab9c58cc574fb76055c684bca1975ef42b1cdb5c
+scraped_at: 2026-12-01T17:19:10+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:c385533322c9ae5ded1decd00d97801b6df5c62f68539b36f7a5e52bda1be9b9
 ---
 
 基于ArkTS的声明式开发范式的方舟开发框架是一套开发极简、高性能、支持跨设备的UI开发框架，提供了构建应用UI所必需的能力，主要包括：
@@ -54,7 +54,7 @@ content_hash: sha256:34d18398131f62dfd51511ecab9c58cc574fb76055c684bca1975ef42b1
 
 **图1** 整体架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/0frtITLnQ3GWuBeEvl5BPw/zh-cn_image_0000002793036164.png?HW-CC-KV=V1&HW-CC-Date=20261121T011100Z&HW-CC-Expire=31536000000&HW-CC-Sign=002D2C958487FAFAB3713AA4F72EF92E3A0434093B042FE42755E719F197C29B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/tey8H6v-R4SOq6E-MD3pbg/zh-cn_image_0000002826630757.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E7A7CCB61215D53510D3B941E885B3D411CBF0D70440C0E5D13E2E5DC950037)
 
 * **声明式UI前端**
 
@@ -92,7 +92,7 @@ content_hash: sha256:34d18398131f62dfd51511ecab9c58cc574fb76055c684bca1975ef42b1
 | 使用动画 | 介绍了组件和页面使用动画的典型场景。 | - [属性动画](arkts-attribute-animation-overview.md)  - [转场动画](arkts-transition-overview.md)  - [粒子动画](arkts-particle-animation.md)  - [组件动画](arkts-component-animation.md)  - [动画曲线](arkts-traditional-curve.md)  - [动画衔接](arkts-animation-smoothing.md)  - [动态模糊](arkts-blur-effect.md)  - [帧动画](arkts-animator.md) |
 | 使用自定义能力 | 介绍了自定义能力的基本概念和如何使用自定义能力。 | - [自定义组合](arkts-user-defined-composition.md)  - [自定义节点](arkts-user-defined-node.md)  - [自定义扩展](arkts-user-defined-modifier.md) |
 | UI国际化 | 介绍如何实现应用程序UI界面的国际化，包含资源配置和镜像布局。 | - [UI国际化](arkts-internationalization.md) |
-| 无障碍与适老化 | 介绍了无障碍和适老化的使用场景和使用方法。 | - [支持无障碍](arkts-universal-attributes-accessibility.md)  [支持适老化](arkui-support-for-aging-adaptation.md) |
+| 无障碍与适老化 | 介绍了无障碍和适老化的使用场景和使用方法。 | - [支持无障碍](arkts-universal-attributes-accessibility.md)  - [支持适老化](arkui-support-for-aging-adaptation.md) |
 | 主题设置 | 介绍了应用级和页面级的主题设置能力。 | - [应用深浅色适配](ui-dark-light-color-adaptation.md)  - [设置应用内主题换肤](theme-skinning.md) |
 | UI系统场景化能力 | 介绍了如何使用UIContext中对应的接口获取与实例绑定的对象，以及全屏方式拉起元服务的方法。 | - [使用UI上下文接口操作界面](arkts-global-interface.md)  - [全屏启动元服务组件](arkts-fullscreencomponent.md) |
 

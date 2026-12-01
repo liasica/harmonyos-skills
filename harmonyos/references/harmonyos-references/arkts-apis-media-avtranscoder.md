@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVTranscoder)
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > @ohos.multimedia.media (媒体服务) > Interface (AVTranscoder)
 category: harmonyos-references
-scraped_at: 2026-09-15T07:08:09+08:00
-doc_updated_at: 2026-09-14
-content_hash: sha256:b3e057f557646398950952968d8ad6823fef13f71622ad0aaf7fa651e3284a05
+scraped_at: 2026-12-01T17:25:37+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:bfb76df891e8964ae56dcb30e0ec2b17ea7e3d2bd637c83d347ea27cb0c9390d
 ---
 
 视频转码管理类，用于视频转码。在调用AVTranscoder的方法前，需要先通过[createAVTranscoder()](arkts-apis-media-f.md#mediacreateavtranscoder12)构建一个AVTranscoder实例。
 
-视频转码demo可参考：[视频转码开发指导](../harmonyos-guides/using-avtranscoder-for-transcodering.md)
+视频转码demo可参考：[视频转码开发指导](../harmonyos-guides/using-avtranscoder-for-transcoding.md)
 
 **说明** 
 

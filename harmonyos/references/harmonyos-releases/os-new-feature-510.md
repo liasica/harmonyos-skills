@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/os-new-feat
 title: OS新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.1.0(18) > OS平台能力 > OS新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-09-02T14:58:46+08:00
-doc_updated_at: 2026-08-04
-content_hash: sha256:2c20ed7a1d7e72a249435a0d636ef88d8e5b1873461450aaadeb4f3b3dc53542
+scraped_at: 2026-12-01T17:18:17+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7c58c38bbc563f4136ca876f4cb4a5c345b7bbda99adc1ade3b20cf90a1f8ab5
 ---
 
 ## 关键特性
@@ -142,10 +142,6 @@ HarmonyOS 5.1.0 Release版本重点提供如下的开放能力。全量新增接
 * Kit名称从HiAI Foundation Kit修改为CANN Kit，相关Kit API引用方式同步变更。（[指南](../harmonyos-guides/cannkit-introduction.md)、[API参考](../harmonyos-references/cannkit.md)）
 * 新增支持设置模型加载时的维测选项，用于采集Profiling性能数据。（[API参考](../harmonyos-references/cannkit.md#hms_hiaioptions_setomoptions)）
 
-### Car Kit
-
-导航信息服务支持向地图类应用发起兴趣点（POI）搜索。（[API参考](../harmonyos-references/car-navigationinfomgr.md#commandtype)）
-
 ### Cloud Foundation Kit
 
 云函数、云数据库、云存储服务支持Wearable设备。（[指南](../harmonyos-guides/cloudfoundation-introduction.md#支持的设备)）
@@ -243,7 +239,7 @@ MultipartForm新增boundary分隔符字段，支持开发者在上传多表单�
 
 ### Scan Kit
 
-新增setAutoZoomEnabled接口，支持设置自动变焦。（[API参考](../harmonyos-references/scan-customscan-api.md#setautozoomenabled)）
+新增setAutoZoomEnabled接口，支持设置自动变焦。（[API参考](../doccenter-references/api/scan-customscan-api.md#customscansetautozoomenabled)）
 
 ### Scenario Fusion Kit
 

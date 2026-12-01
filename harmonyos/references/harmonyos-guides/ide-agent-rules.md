@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-agent-rul
 title: 规则（Rules）配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 自定义智能体配置 > 规则（Rules）配置
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:48+08:00
+scraped_at: 2026-12-01T17:21:27+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:6360dfaec76fcfd156c747f2dbd002da7da43940ff41c7831cdcfdd69f8c5ef4
+content_hash: sha256:65248cd2944e05d0201f4e6b58d18047198ba53eea5fc68d5fe0569af12cabc4
 ---
 
 从DevEco Studio 6.0.2 Beta1开始，CodeGenie支持用户配置规则（Rules）。在自定义智能体模型下，智能问答时可生成更加符合Rules规范的代码。规则包括全局级别规则（Global Rules）和工程级别规则（Project Rules）。
@@ -20,31 +20,31 @@ content_hash: sha256:6360dfaec76fcfd156c747f2dbd002da7da43940ff41c7831cdcfdd69f8
 
 ## Global Rules配置
 
-1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gqNaKhCATjOCegwHJuBujw/zh-cn_image_0000002779406532.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6A88B76169517AA61B8B7BB94340D9B169553771369863F8E31553A92D4908)按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ci08WvRvQOKdAovKVPBjIQ/zh-cn_image_0000002779566500.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3FF3851BABBB11B7DB78EA117F6D472DF3B2A9380FCFD029E5D3082C61C2232)按钮，选择**Rules**，进入配置页面。
+1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/WLlAxkNXQ9SH4nXvz9WXjg/zh-cn_image_0000002821742517.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=40510B9137FB547ECB39E8C4BB6E87AF6EEF6CF12839BF7F865923327A44D167)按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/d7F_V_UcTMuykfXgaYgsZQ/zh-cn_image_0000002821822513.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=3304166FD99D8C9F494E9A57DD30EB48D94C977819B4EA24B2FA0CF0CEEA5112)按钮，选择**Rules**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/gU51ATlqRhmgNHMBeJlneA/zh-cn_image_0000002779406524.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=95964806788D0500FF3AB87D35E7C1BEFF7E885A3CF9F353D837DE67BDD3E224)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/w-Hf_sZKSF-UkSLNmF0tmg/zh-cn_image_0000002821742503.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB1AEB8A96D9F32A6905B4302A75A76A45EAB9F10221B8F6D82931CBD9C7AA28)
 2. 选择规则长度限制，包括**Quality first**、**Token efficiency first**，默认为Token efficiency first。DevEco Studio 6.1.0 Beta2版本新增。
    * Quality first：生成代码时遵循更多规则，帮助AI获取更准确答复。
    * Token efficiency first：生成代码时优先考虑Token长度，节省Token数量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/mvZJr13oTQO6TLDKo_uIIQ/zh-cn_image_0000002779566494.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=9648771D9622BC864AFF3CDC72F83682BBF80557CBB5206B41C52B89A68DC11E)
-3. 以有网络环境为例，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/LyKdyKtsTk2ob-eXB6Sn8A/zh-cn_image_0000002779566512.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=128DD540AF83C11470659808A9A85F8CDD6360E8FB5689F7121370FE48BB8500)图标导入规则文件。无网络时操作界面可能存在差异，以实际为准。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/oZxmA01kTl6DzNMZbwip2Q/zh-cn_image_0000002792862608.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=52F9A0DC6EC548C2C6E9F47CAD258DF3830B43E976A48E8CFE3C8F4C92293D76)
+3. 以有网络环境为例，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/kTHbDEXdQXOYyzV3nPxBvA/zh-cn_image_0000002821822505.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE823144309BBEB6B7966FF2A8DAC2A85524E888841D2041313DBCCC4C4C59E5)图标导入规则文件。无网络时操作界面可能存在差异，以实际为准。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/EgYghZyRTgqGqT63l49-0g/zh-cn_image_0000002779566508.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=D79980B014E848A605D807A2FA7920E2ABC29B24327625163E46F0E56F4F663F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/A0BI4BXDQM-0tLE9udixWQ/zh-cn_image_0000002792862592.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3905C92CA6A78C40D1338A04E36D0B3FE8D4BE0B29FFED6D37EE7CADD24DF7A)
 4. 选择和管理规则文件。Global Rules列表全量展示了默认规则（Default rule）、自定义规则（Custom rule）和无规则（No rules），当前仅支持选择其中一个规则。若选择No rules，则全局规则不生效。
-   * 将鼠标悬停在默认规则上，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/TUs2HeWwQ9mz2co5qAWN_A/zh-cn_image_0000002779406520.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=A32584A495BD9AFFF30A996D295DA79D56DD840A0D92A0D452F37596676EC44D)编辑图标，开发者可查看具体规则内容。
+   * 将鼠标悬停在默认规则上，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/WP8AVDGaRe6Z0oFo3f5Fvg/zh-cn_image_0000002793022566.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=7558DC9EF84CC3E8BC01E84EEAB24A058499EC77AC55A9B8F82F357B26886AC8)编辑图标，开发者可查看具体规则内容。
    * 将鼠标悬停在自定义规则上，会出现编辑和删除按钮，方便开发者管理自定义规则。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/a_wgjm8XTOKw0dh8XDa8HQ/zh-cn_image_0000002779406536.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=92DA26AC6899E872F03EB2369C6CDFF5386B68462C15B597E04FA5274A7D711A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/DahQsHMPTYCCqzlv7v7CQQ/zh-cn_image_0000002821822507.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=9729E1956CEEC48EC1469DED1605E40A6BEED5712E42349F40BF5AA5BA5203F6)
 
 ## Project Rules配置
 
-1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/kX5yDIyhSjec7qDd3McLXA/zh-cn_image_0000002808766077.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D0D44397A9E56093DDE11726E6BA9C66144E038F38F873EE6E97FCC47C8C815)按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/C2_x8jrHREqGSq3Iues9Kw/zh-cn_image_0000002779566504.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=352746B31A43692C3389564D329AE0C9AC1DD3444813D4A1B27BE6689878C18E)按钮，选择**Rules**，进入配置页面。
+1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/mhGUpCLoT0u_lTpn4Ee27Q/zh-cn_image_0000002793022572.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2DD76A0F69AE37762959965144FC551FED77BCA8B1DF246331666AD96D69B97)按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ijcNfSkwSpGxWxSqDcpCLw/zh-cn_image_0000002792862594.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=18DA8759B1AEFABE42E56D5C6408B2E28F24E480772C9B7CD5CF46277430FF89)按钮，选择**Rules**，进入配置页面。
 2. 创建或导入Rule文件。
    * 创建Rule文件方法：点击**Create Rule**，工程目录中会新增/.codegenie/project\_rule.md文件，在project\_rule.md文件中输入规则内容。
    * 导入Rule文件方法：点击**Import Rule**，工程目录中会新增/.codegenie/project\_rule.md文件，project\_rule.md文件内容即为导入的规则文件内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/wqLgsFYBTNGX55ws325abw/zh-cn_image_0000002779406516.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=53F160576059E9E442A754FCBFC96DF6202E930B6012F6A9A56A7F703B8A1341)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/3GHv0lP0Tiy0CRlx07VPJQ/zh-cn_image_0000002821742505.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA6280CDE66D2DF52AED564DF52F25EF76061D6034EB8884672B7DACA498144)
 3. 管理规则文件。将鼠标悬停在工程文件上，会出现编辑和删除按钮，方便开发者管理工程规则文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/jjMRUD2SQx6dWy2rE25IhA/zh-cn_image_0000002779406528.png?HW-CC-KV=V1&HW-CC-Date=20261128T023448Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A282EA6D4A7AA22F6FBB4A42B0BF0EB199D539EC0C2B162DAF077AEFDF5D3B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/8opkQxkkRk21_5o0DgtWPQ/zh-cn_image_0000002793022570.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E962389593FC81FDB47584B21AC7DF323512114C987746CFF5F2D3315AFF94E)

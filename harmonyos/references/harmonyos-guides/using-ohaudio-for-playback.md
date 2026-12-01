@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ohaudio
 title: 推荐使用OHAudio开发音频播放功能(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频播放 > 推荐使用OHAudio开发音频播放功能(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:56+08:00
+scraped_at: 2026-12-01T17:20:07+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:aa03ae3cafd609be2d6ddb6fa85a330f71444c8649cc0815707ade1d65838a8d
+content_hash: sha256:3e447dd07ba52541c6b7aec7bede28e0d92f3655fc94f2ab3802bf1a589eaeb8
 ---
 
 OHAudio是系统在API version 10中引入的一套C API，此API在设计上实现归一，同时支持普通音频通路和低时延通路。仅支持PCM格式，适用于依赖Native层实现音频输出功能的场景。
@@ -14,7 +14,7 @@ OHAudio是系统在API version 10中引入的一套C API，此API在设计上实
 
 OHAudio音频播放状态变化示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/PfCwbFC2RuqswYY6yfO_Ew/zh-cn_image_0000002821757465.png?HW-CC-KV=V1&HW-CC-Date=20261121T011156Z&HW-CC-Expire=31536000000&HW-CC-Sign=8976C3DD70C5164A65F530AE9D6813CA6DF036F8A0EA46C6D269FF0AC4A25EDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/aRbkFQWyTWm9A2EZiFCgmw/zh-cn_image_0000002797992264.png?HW-CC-KV=V1&HW-CC-Date=20261201T092007Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F4258086E7A52A27427C3A86782A4AE7BC133AB0FCB242A0F874F900A87B21)
 
 ## 使用入门
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-mvvm-v2
 title: MVVM模式（V2）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > MVVM模式（V2）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:03+08:00
+scraped_at: 2026-12-01T17:19:12+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:3fa0374326fadcc8ffa2da4e5225d0c93e9a9d2cb1bb123f4af2e7c44f0c0de8
+content_hash: sha256:e0f688a50ec56c569359d70fdc6fb396d40ff783eef0062e510dca11a30f53c5
 ---
 
 ## 概述
@@ -998,7 +998,7 @@ struct TodoList {
 
 ### 效果图展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/27B92iJpSNKLnTXcBojvrg/zh-cn_image_0000002821836177.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011102Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E01B6249F47A35A5DB40016AD9AE0AD0618A663AA3180F9FCD932842E3C75F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7gKC_F3vSHag7xAYO974vA/zh-cn_image_0000002798150894.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E43AE01288C37CAD85A789591484F1745A0350D82359B2B5C69F8A73CF7DD7E)
 
 ## 重构代码以符合MVVM架构
 

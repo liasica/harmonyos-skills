@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.connection (网络连接管理)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.connection (网络连接管理)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:15:18+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:d6d71f59ebaf0820370012448f11ca37677d7ff8e5b9b407c6fbce6b558bdff1
+scraped_at: 2026-12-01T17:24:21+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ba28eb449e4a6a4bb6f94891659b03fe012bda2d51d33db20d6135762dd8ffcb
 ---
 
 网络连接管理提供管理网络一些基础能力，包括获取默认激活的网络、获取所有激活网络列表、获取网络能力信息等功能。
@@ -2920,6 +2920,7 @@ unregister(callback: AsyncCallback<void>): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| 201 | Permission denied.  适用版本：8-11 |
 | 401 | Parameter error. |
 | 2100002 | Failed to connect to the service. |
 | 2100003 | System internal error. |

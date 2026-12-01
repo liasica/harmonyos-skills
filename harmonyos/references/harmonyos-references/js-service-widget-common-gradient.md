@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: 渐变样式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 组件通用信息 > 渐变样式
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:25+08:00
+scraped_at: 2026-12-01T17:23:05+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:90b72d303ac7edcd03a29e5fe6046e24a4ef6bc4729c00065ecce97792fb7303
+content_hash: sha256:6dface3b3eaf99b48018517d22218da3349e3f1e6db768cd963c9391c18f7ad6
 ---
 
 组件普遍支持在style或css中设置渐变样式，可以平稳过渡两个或多个指定的颜色。
@@ -57,7 +57,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/owUIN4-ATI6MOZwtbfkDdw/zh-cn_image_0000002821839635.png?HW-CC-KV=V1&HW-CC-Date=20261121T011324Z&HW-CC-Expire=31536000000&HW-CC-Sign=10743DEC37C897D3B15C7D3543D1DDAA286916E185D906F1C6AA5D634939F985)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/e06BTqEGSvq0YW1EFy5RiA/zh-cn_image_0000002798154352.png?HW-CC-KV=V1&HW-CC-Date=20261201T092305Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7E34B7C8064341A1B9D2C694F502E73D213E803FF9699CD93459FFE2311FF3)
 2. 45度夹角渐变。
 
    ```css
@@ -65,7 +65,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    background: linear-gradient(45deg, rgb(255, 0, 0),rgb(0, 255, 0));
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/dabDSwrvT1erlqVvhPFEQQ/zh-cn_image_0000002821759637.png?HW-CC-KV=V1&HW-CC-Date=20261121T011324Z&HW-CC-Expire=31536000000&HW-CC-Sign=1315956FCAFD6F0B54EFF4B98396EF1BF582BA11E177A0BAE4A5424C238A4C6D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/57XbThXMRQacQkl97ko8Cw/zh-cn_image_0000002797994422.png?HW-CC-KV=V1&HW-CC-Date=20261201T092305Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA11EBE4DFBCA92E7720D332747DF3C14A8B7E45A60722DB2375D2076086242E)
 3. 设置方向从左向右渐变。
 
    ```css
@@ -73,7 +73,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    background: linear-gradient(to right, rgb(255, 0, 0) 90px, rgb(0, 255, 0) 60%);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/msON8c7YR22_QmVhgZ3_uA/zh-cn_image_0000002793039704.png?HW-CC-KV=V1&HW-CC-Date=20261121T011324Z&HW-CC-Expire=31536000000&HW-CC-Sign=5172F373B33D1C3BB4DEC8CD69DAD91B468405B2674E8513FF683BFE783C27F5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/g2Z_LSwbRcGBhROlsiDPzQ/zh-cn_image_0000002826634293.png?HW-CC-KV=V1&HW-CC-Date=20261201T092305Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE91E036E594D419DE8FFD126E7EEDEED25A72A64C2154585A2702A1B3F7646)
 4. 重复渐变。
 
    ```css
@@ -81,4 +81,4 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    background: repeating-linear-gradient(to right, rgba(255, 255, 0, 1) 30vp,rgba(0, 0, 255, .5) 60vp);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/k88ko42cTKyD367BifjNHQ/zh-cn_image_0000002792879732.png?HW-CC-KV=V1&HW-CC-Date=20261121T011324Z&HW-CC-Expire=31536000000&HW-CC-Sign=C373E48BA8DCEA486B566F43AC6FBDBA8AD9C9D1765792A9F81703D82BA2E56B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/iOKezz7ITm6xHB5w5Is1uw/zh-cn_image_0000002826514353.png?HW-CC-KV=V1&HW-CC-Date=20261201T092305Z&HW-CC-Expire=31536000000&HW-CC-Sign=02E7B20289BA7F09120091EFE4E293405B4063130680C8CF7D3A78883E0BB4CA)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-custom-
 title: 自定义组件冻结（V2）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 自定义组件 > 自定义组件冻结 > 自定义组件冻结（V2）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:01+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:d1b1bd991b8e857d5b90b08e14d80fa0f7ea033ca05353c0ca3df6f4a4b30094
+scraped_at: 2026-12-01T17:19:11+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:02a3100433159cd405b34f54c189c9560ccb13b130cf09ee208701d010de163a
 ---
 
 当@ComponentV2装饰的自定义组件处于非激活状态时，状态变量将不响应更新，即[@Monitor](arkts-new-monitor.md)不会调用，状态变量关联的节点不会刷新。该冻结机制在复杂UI场景下能显著优化性能，避免非激活组件因状态变量更新进行无效刷新，从而减少资源消耗。通过[freezeWhenInactive](../harmonyos-references/ts-custom-component-parameter.md#componentoptions)属性来决定是否使用冻结功能，不传参数时默认不使用。支持的场景有：[页面路由](../harmonyos-references/js-apis-router.md)、[TabContent](../harmonyos-references/ts-container-tabcontent.md)、[Navigation](../harmonyos-references/ts-basic-components-navigation.md)、[Repeat](../harmonyos-references/ts-rendering-control-repeat.md)。
@@ -34,7 +34,7 @@ content_hash: sha256:d1b1bd991b8e857d5b90b08e14d80fa0f7ea033ca05353c0ca3df6f4a4b
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/UwmaP6AfQ5m_OeoONlZEBw/zh-cn_image_0000002792876228.png?HW-CC-KV=V1&HW-CC-Date=20261121T010937Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB122CECCB2862D8EE42EC279FD1D6645AFD709DA576873244EBE7D5B3C0134)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/_swPVlkaTFqeyGMiQO9eRw/zh-cn_image_0000002826510847.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB0AC5221C38F789A6B35F83B989D6650DF90170163B283D7B2B41175B1565D)
 
 页面1：
 
@@ -109,10 +109,10 @@ struct Page2 {
 
    Trace如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/X6d-qZDaT8ifr-56bQqPuw/zh-cn_image_0000002793036206.png?HW-CC-KV=V1&HW-CC-Date=20261121T010937Z&HW-CC-Expire=31536000000&HW-CC-Sign=39C004CC84C049290265B0B9A7938A5627D0035CF1D000122D68EEFB8CF59221)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/2Zuk5G93RpqPxtZYRJN4nw/zh-cn_image_0000002826630799.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=394642F56D9AF17D189FCC6559C06D59DAFA9E7F5AD52B20A795DBE369D4584C)
 3. 点击Back，页面2被销毁，页面1的状态由inactive变为active。状态变量bookTest的更新被观察到，@Monitor中注册的方法onMessageChange被调用，对应的Text显示内容改变。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/2h7ZKhhvQgSLPFNePUhbpQ/zh-cn_image_0000002792876238.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010937Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1A421156E56DE8CB6F3FBF662BE6F49A424D28491F41799448E710C4774FF94)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/CewASg2CSpCeoUFqQwt2yA/zh-cn_image_0000002826510857.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F61DCB5FF9CF9F95D957E525201C48F5226AAB84A96B44536AE05E2E664AE2F)
 
 ### TabContent
 
@@ -122,7 +122,7 @@ struct Page2 {
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GmpNargYQEuaZRiicrDTKg/zh-cn_image_0000002821836133.png?HW-CC-KV=V1&HW-CC-Date=20261121T010937Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA0651827514ECC91229C0FF7A618B352F26EE95D24B43B73B7AFC44AB4013E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/HQ09TXcTTl-Pd8yMLplDMQ/zh-cn_image_0000002798150850.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=14BDEE8E370EE3BB774A2945AE49A5CAE03FABD1944E7AADA6E6194DEFDEBCDB)
 
 ```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -181,7 +181,7 @@ struct FreezeChild {
 2. 点击tab1切换到另外的TabContent，该TabContent的状态由inactive变为active，对应的@Monitor注册的方法onMessageUpdated被触发。
 3. 再次点击change message更改message的值，仅当前显示的TabContent子组件中@Monitor注册的方法onMessageUpdated被触发。其他inactive的TabContent组件不会触发@Monitor。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/sv9ZbxXiTSqtGIZv52OVng/zh-cn_image_0000002821756133.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010937Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0A95041958ABE7B83ABA606AC29808FB9B30E55324E0A11BB652469BCD69ADB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/F2NqKihdR9eIl9E-4qx4jw/zh-cn_image_0000002797990918.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C80FE6BA1C94D0116ABD448E45B08F9FB6C1FDBE526852266F5138EACF91ABF)
 
 ### Navigation
 
@@ -361,7 +361,7 @@ struct NavigationContentMsgStack {
 9. 再次点击Back Page回到PageOne，此时，PageOneStack节点状态由inactive变为active，其NavigationContentMsgStack子组件中@Monitor注册的方法info被触发。
 10. 再次点击Back Page回到初始页，此时，无任何触发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/g2obuzVXTJOecbha1QUG1g/zh-cn_image_0000002792876230.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010937Z&HW-CC-Expire=31536000000&HW-CC-Sign=62B837EC5C7089F616FDC3AC0E708C404F03295E18A97F35825E9BE52C6F2438)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/JJqoqo-MQVKpgiNUtTeEww/zh-cn_image_0000002826510849.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=34EAF4D4F806315B0C8669543750BCE92EE019E45A4AFDEA7A949679208CFA6C)
 
 ### Repeat
 
@@ -448,7 +448,7 @@ struct ChildComponent {
 
 开启组件冻结（freezeWhenInactive: true），只有剩余节点中@Monitor装饰的方法onBgColorChange被触发，如示例中屏上的5个节点会刷新并打印5条日志，缓存池中的节点则不会。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lPhQqyXXQ4a5Z13LGmgcgw/zh-cn_image_0000002821836143.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010937Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED8347AF4ABBB6896ECB4B4B6C6C9B1AA57F273FC402A7686566054CEA6D8788)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/fChGk382Q3WXoa2fRAun0g/zh-cn_image_0000002798150860.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=67EAE6176F53C94A9150B6F00BDB83A2F47347131D1995FC84BFAF13B9E7DCD8)
 
 ```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -477,7 +477,7 @@ struct ChildComponent1 {
 
 不开启组件冻结（freezeWhenInactive: false，当未指定freezeWhenInactive参数时默认不开启组件冻结），剩余节点和缓存池节点中@Monitor装饰的方法onBgColorChange都会被触发，即会有7个节点会刷新并打印7条日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Wuv6uoXQQZWd5xOQYzhGew/zh-cn_image_0000002821756143.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010937Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05790283AEFF27E02954DF7A0AA10B243656D30255F4146092ECEC5A8478399)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/khyi_-6pQI2d2ahLLILfgw/zh-cn_image_0000002797990928.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5CA91DB92CF32EFF3D4BD868A21A077E2194FA80F1748DF66160509A3C82EEB)
 
 ### 仅子组件开启组件冻结
 
@@ -576,7 +576,7 @@ struct PageB {
 }
 ```
 
-使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/route\_map.json，并替换pageSourceFile为PageB页面的路径，并且在module.json5中添加："routerMap": "$profile:route\_map"。
+使用Navigation时，需要添加配置系统路由表文件src/main/resources/base/profile/router\_map.json，并替换pageSourceFile为PageB页面的路径，并且在module.json5中添加："routerMap": "$profile:router\_map"。
 
 ```json
 {
@@ -931,4 +931,4 @@ struct FreezeBuildNode {
 
 点击change，改变message的值，当前正在显示的TabContent组件中@Monitor注册的方法onMessageChange被触发。未显示的TabContent中的BuilderNode节点下组件的@Monitor方法onMessageChange也被触发，并没有被冻结。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/SEh7tgIrRd-Sx6OTik3eeA/zh-cn_image_0000002821756141.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010937Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AB61B17901B8391B76EBCD163D620F89F90D883E98221E709F426D3E744CE58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/fgO7GFiUSV-krvzGhsolNg/zh-cn_image_0000002797990926.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=7363A8DE1E5291923A514A77F792C97F7467A10EA73889A5998B832736CDEE26)

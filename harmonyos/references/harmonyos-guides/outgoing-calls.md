@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/outgoing-call
 title: 去电场景
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 去电场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:20+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:1b582842791a1f9631364dec2055b8954512279904e9f36679b31ca509dbeb01
+scraped_at: 2026-12-01T17:20:30+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:201906c06c95cc671a4a7a7af4f537761c46bc3124595bd9ea75b17547c116c7
 ---
 
 ## 场景介绍
@@ -30,11 +30,11 @@ content_hash: sha256:1b582842791a1f9631364dec2055b8954512279904e9f36679b31ca509d
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/pH29AoSjS4Kq9_hdDBY1wQ/zh-cn_image_0000002793037912.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011053Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3C43A3C936718FF57936C54EA6F15E6832822623757582C96835E12D88F86A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/7kUPKABsR5CGKvkFK2iUeA/zh-cn_image_0000002826512575.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=931A01DCA7DE2D0C087444FBAB9E16DFB26FEC5ED6976C2FB39406F10D7E9B19)
 
 ## 接口说明
 
-去电场景的接口，由[voipCall](../harmonyos-references/call-voipcall.md)提供。更多接口信息详见[接口文档](../harmonyos-references/call-voipcall.md)。
+去电场景的接口，由[voipCall](../harmonyos-references/call-voipcall.md)提供。
 
 | 接口名 | 描述 |
 | --- | --- |
@@ -96,7 +96,7 @@ content_hash: sha256:1b582842791a1f9631364dec2055b8954512279904e9f36679b31ca509d
 
    **注意** 
 
-   上报去电时，通话状态必须是VOIP\_CALL\_STATE\_DIALING，否则Call Service Kit会认为参数不合法而返回[1007200001错误码](../harmonyos-references/call-error-code.md#section1007200001-参数无效)。
+   上报去电时，通话状态必须是VOIP\_CALL\_STATE\_DIALING，否则Call Service Kit会认为参数不合法而返回[1007200001 参数无效](../harmonyos-references/call-error-code.md#section1007200001-参数无效)。
 4. 如果对端接听，应用需要向Call Service Kit上报通话状态[VOIP\_CALL\_STATE\_ACTIVE](../harmonyos-references/call-voipcall.md#voipcallstate)。系统会更新通话胶囊，开始展示通话计时。
 
    示例代码如下：

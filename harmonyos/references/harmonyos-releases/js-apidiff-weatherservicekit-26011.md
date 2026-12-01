@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-weatherservicekit-26011
 title: Weather Service Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Weather Service Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Weather Service Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:54+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:42+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:4792f4d5e6bee97cc1e5ae0d3baa7bb19010b2392752119008080673c727f2b0
 ---
 

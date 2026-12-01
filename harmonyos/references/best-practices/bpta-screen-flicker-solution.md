@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-screen-fli
 title: 应用闪屏解决方案
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 专项问题解决方案 > 应用闪屏解决方案
 category: best-practices
-scraped_at: 2026-11-24T12:47:52+08:00
+scraped_at: 2026-12-01T17:27:08+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:7734c8ec3bbc0318045772cf3965c088b94c74e476eda1d06a79ef96af154f0e
+content_hash: sha256:a5dbf1178ab3d16b7a14ad2181789d4e1236e84b4927badf6d39d7670b9ca0da
 ---
 
 ## 概述
@@ -25,7 +25,7 @@ content_hash: sha256:7734c8ec3bbc0318045772cf3965c088b94c74e476eda1d06a79ef96af1
 
 连续点击后，图标大小会异常变化，导致闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/vgFLDhsqToeaCQkAwGHx3w/zh-cn_image_0000002229337129.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FA3101F5F69A50175A113501599B7A1B0480F6A3AB120687BE6049F306D6A09 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/pBjFpk6QQOuudNK8VPR5ig/zh-cn_image_0000002229337129.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=2276A7CD1BCDE2526917CAF9687AF6265717C179789637DE2617EC9307E342CE "点击放大")
 
 ```screen
 @Entry
@@ -151,7 +151,7 @@ struct ClickError {
 
 运行效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/RScs0CCkTPyGRMN8sWcfyg/zh-cn_image_0000002229337141.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B3F86EFF0FC0F7B83A0CDAC26A325E4D829B0CA2E562AE235166662A94951A7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/D8Ti5j9tRmenL6Mb8HRlOg/zh-cn_image_0000002229337141.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=407F975E37CB78CC6D9FE364EB92B9B1895B9343E18DE82DBDCE087A953FBCC8 "点击放大")
 
 ### 动画过程中，Tabs页签切换场景下的闪屏问题
 
@@ -159,7 +159,7 @@ struct ClickError {
 
 滑动Tabs组件时，上方标签不能同步更新。下方内容完全切换后，标签闪动跳转，产生闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/M1Q_OZwkTZW-BCGLYgsLJA/zh-cn_image_0000002229451637.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E2957B511C0AEE2AC50632A0A08B870FB904C22D70CE27057DD4A17FB38743B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/jXv5OO-hRJ-0v3J8zjr4iA/zh-cn_image_0000002229451637.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43A2CDF859CE26D5C0FF676B32F7DA820FAB7818518BA2CC527C688C7ED6065 "点击放大")
 
 ```screen
 @Entry
@@ -370,7 +370,7 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
 
 运行效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/9g2J52hBS7GzAeGff4xg1w/zh-cn_image_0000002229337133.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2215F7478871C6D16BE206FB00927418148FA595438D82566C83AEE8FBBEE59A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/46RVYfHjS26N-qRcOrkG-A/zh-cn_image_0000002229337133.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=322679CAADCABCE2796AB3975252CFADDDB4E7889A711E612A9121CF5A88DACD "点击放大")
 
 ### 刷新过程中，ForEach键值生成函数未设置导致的闪屏问题
 
@@ -378,7 +378,7 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
 
 下拉刷新时，应用卡顿，出现闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/6s7x6atsQ42TYM7Z9TMgzQ/zh-cn_image_0000002229337137.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0D5628F0163B6651370BB4D1921E3DCE855F706A89D12249A38A5552EA1969 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/4lsy3urcSDm1eTGkx7cPYQ/zh-cn_image_0000002229337137.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=56BA18BBF869EFB546B8AB0034FC9B549EA91C4458F80FB138A999B326846D3C "点击放大")
 
 ```screen
 @Builder
@@ -448,7 +448,7 @@ private getListView() {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/zubT-90ZT5G78A7cXr7Krw/zh-cn_image_0000002194011344.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044752Z&HW-CC-Expire=31536000000&HW-CC-Sign=D66530C68A8853E73899B5E067173191B35D95C426E3D49A05CA00C8A77B4787 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/yFMxnfv4QP-fHuMHBNEk-A/zh-cn_image_0000002194011344.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C2717D2CE5B7761BEEACB59F62A5B3797CF297BB666121C03E77F73BDAAE1B "点击放大")
 
 ## 总结
 

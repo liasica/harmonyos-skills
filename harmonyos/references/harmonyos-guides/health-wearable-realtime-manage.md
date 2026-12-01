@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-wearab
 title: 管理运动实时数据
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 应用开发 > Wearable应用开发 > 管理运动健康数据 > 管理运动实时数据
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:27+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:ee302e02a2cfb24e1bb6b8ee1e7f6e29abc200c902c56a5b0891dcffdaf638ec
+scraped_at: 2026-12-01T17:20:37+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:12ebeeb0e8c4d5ff7a12d1b2a111778e0d33b695e3bb78efa908050b442e909b
 ---
 
 运动实时数据是指用户在运动过程中由穿戴设备持续采集、并按一定频率实时上报的动态数据。
@@ -104,7 +104,7 @@ content_hash: sha256:ee302e02a2cfb24e1bb6b8ee1e7f6e29abc200c902c56a5b0891dcffdaf
 | averageParallelism | number | 否 | 平均平行率。 |
 | averageSpeed | number | 是 | 平均速度。单位：m/s |
 | avgGForce | number | 是 | 平均G-Force。 |
-| avgTurnFreq | number | 是 | 平均转弯频率。单位：bpm |
+| avgTurnFreq | number | 是 | 平均转弯频率。单位：次/分钟 |
 | carving | number | 否 | 卡宾次数。 |
 | carvingRatio | number | 否 | 卡宾占比。 |
 | distance | number | 是 | 距离统计。单位：m |
@@ -134,7 +134,7 @@ content_hash: sha256:ee302e02a2cfb24e1bb6b8ee1e7f6e29abc200c902c56a5b0891dcffdaf
 | steering | number | 否 | 走刃次数。 |
 | steeringRatio | number | 否 | 走刃占比。 |
 | totalAltitude | number | 是 | 累计爬升。单位：m |
-| totalAvgTurnFreq | number | 是 | 总平均转弯频率。单位：bpm |
+| totalAvgTurnFreq | number | 是 | 总平均转弯频率。单位：次/分钟 |
 | totalDescend | number | 是 | 累计下降。单位：m |
 | totalMidLongTurn | number | 是 | 中长弯总次数。 |
 | totalShortRadiusTurn | number | 是 | 短弯总次数。 |
@@ -158,7 +158,7 @@ content_hash: sha256:ee302e02a2cfb24e1bb6b8ee1e7f6e29abc200c902c56a5b0891dcffdaf
 | averageEdgingSync | number | 否 | 平均立刃同步率。 |
 | averageParallelism | number | 否 | 平均平行率。 |
 | averageSpeed | number | 是 | 平均速度。单位：m/s |
-| avgTurnFreq | number | 是 | 平均转弯频率。单位：bpm |
+| avgTurnFreq | number | 是 | 平均转弯频率。单位：次/分钟 |
 | carving | number | 否 | 卡宾次数。 |
 | carvingRatio | number | 否 | 卡宾占比。 |
 | distance | number | 是 | 距离统计。单位：m |
@@ -182,7 +182,7 @@ content_hash: sha256:ee302e02a2cfb24e1bb6b8ee1e7f6e29abc200c902c56a5b0891dcffdaf
 | skiingTime | number | 是 | 滑行时间。单位：ms |
 | steering | number | 否 | 走刃次数。 |
 | steeringRatio | number | 否 | 走刃占比。 |
-| totalAvgTurnFreq | number | 是 | 总平均转弯频率。单位：bpm |
+| totalAvgTurnFreq | number | 是 | 总平均转弯频率。单位：次/分钟 |
 | totalDescend | number | 是 | 累计下降。单位：m |
 | totalTurnNumber | number | 是 | 总转弯次数。 |
 | turnNumber | number | 是 | 转弯次数。 |
@@ -223,7 +223,7 @@ content_hash: sha256:ee302e02a2cfb24e1bb6b8ee1e7f6e29abc200c902c56a5b0891dcffdaf
 | steeringRatio | number | 否 | 走刃占比。 |
 | totalAltitude | number | 是 | 累计爬升。单位：m |
 | totalDescend | number | 是 | 累计下降。单位：m |
-| totalRise | number | 是 | 累计爬升。单位：m |
+| totalRise | number | 是 | 累计上升。单位：m |
 | turnRoundness | number | 否 | 弯形圆润度。 |
 | turnSymmetry | number | 否 | 弯形对称度。 |
 
@@ -252,8 +252,8 @@ content_hash: sha256:ee302e02a2cfb24e1bb6b8ee1e7f6e29abc200c902c56a5b0891dcffdaf
 | totalMidLongTurn | number | 是 | 中长弯总次数。 |
 | shortRadiusTurn | number | 是 | 短弯次数。 |
 | totalShortRadiusTurn | number | 是 | 短弯总次数。 |
-| avgTurnFreq | number | 是 | 平均转弯频率。单位：bpm |
-| totalAvgTurnFreq | number | 是 | 总平均转弯频率。单位：bpm |
+| avgTurnFreq | number | 是 | 平均转弯频率。单位：次/分钟 |
+| totalAvgTurnFreq | number | 是 | 总平均转弯频率。单位：次/分钟 |
 | avgGForce | number | 是 | 平均G-Force。 |
 | totalAltitude | number | 是 | 累计爬升。单位：m |
 | totalDescend | number | 是 | 累计下降。单位：m |
@@ -306,7 +306,7 @@ content_hash: sha256:ee302e02a2cfb24e1bb6b8ee1e7f6e29abc200c902c56a5b0891dcffdaf
 | step | number | 是 | 步数。 |
 | totalAltitude | number | 是 | 累计爬升。单位：m |
 | totalDescend | number | 是 | 累计下降。单位：m |
-| totalRise | number | 是 | 累计爬升。单位：m |
+| totalRise | number | 是 | 累计上升。单位：m |
 | verticalOscillation | number | 是 | 垂直振幅。单位：cm |
 
 ### 户外骑行
@@ -333,7 +333,7 @@ content_hash: sha256:ee302e02a2cfb24e1bb6b8ee1e7f6e29abc200c902c56a5b0891dcffdaf
 | speed | number | 是 | 速度详情。单位：m/s |
 | totalAltitude | number | 是 | 累计爬升。单位：m |
 | totalDescend | number | 是 | 累计下降。单位：m |
-| totalRise | number | 是 | 累计爬升。单位：m |
+| totalRise | number | 是 | 累计上升。单位：m |
 
 ## 订阅/写入实时运动数据
 

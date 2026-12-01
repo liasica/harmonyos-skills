@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-co
 title: 记忆
 breadcrumb: 指南 > DevEco Code > DevEco Code TUI > 记忆
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:35:00+08:00
+scraped_at: 2026-12-01T17:21:42+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:1708076c6ca8dc0ffd5028e29d523fc73d1ae930c41721073888531b5da2f2f0
+content_hash: sha256:c04dc4ae2a48df3766c1d90afbf348b5118db3c857c2a4cad59d34266bfa0d05
 ---
 
 ## 功能概述
@@ -54,7 +54,7 @@ TTL以记录的最后更新时间开始计算，记忆过期后不会直接删�
 
 通过空格或回车切换启用状态（已启用/已禁用），切换启用状态后需重启生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-06RfN2NSgakSg4FuOgowQ/zh-cn_image_0000002779406802.png?HW-CC-KV=V1&HW-CC-Date=20261128T023500Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DCACE6DDD2D8185344ECB1090CB8BB833F9FA46C88164CE548FA80CC6D1A47F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/qk2lvh9rSc6jHsXgu1AXMA/zh-cn_image_0000002793022770.png?HW-CC-KV=V1&HW-CC-Date=20261201T092141Z&HW-CC-Expire=31536000000&HW-CC-Sign=83FF78CC98C72174447FA7143E1514F2323618038250142024548C1437F744AE)
 
 ## 查看记忆列表
 
@@ -66,7 +66,7 @@ TTL以记录的最后更新时间开始计算，记忆过期后不会直接删�
 
 通过**Ctrl+D**（macOS：**Command+D**）快捷键删除记忆，用户确认后即可删除。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Ll8KmAlES4mW3lNC7mtI9g/zh-cn_image_0000002808886443.png?HW-CC-KV=V1&HW-CC-Date=20261128T023500Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D7FBA402CA0DB928840ACF8B16E08605C6C9FF9C2909C1121CBB8CD5C1161BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/xYYcx3rQTE6YtNFDm49FkA/zh-cn_image_0000002821742711.png?HW-CC-KV=V1&HW-CC-Date=20261201T092141Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7DACFF4B713C0DB8CD730E73F76246E6EE7BE3B2E80889D921006DC1A0D47FF)
 
 ## 触发记忆
 

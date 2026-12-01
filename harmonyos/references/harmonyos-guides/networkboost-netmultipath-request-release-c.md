@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 多网发起和释放(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移(多网并发)（C/C++） > 多网发起和释放(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:d8fc8caf509681cc27de45309b51b6a5643ab2f812a503a6d6f28546dbfe4469
+scraped_at: 2026-12-01T17:19:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:934bf6065f1f2afbd0ae572f24cc10488ac96119805382a3a834f742f32872c3
 ---
 
 从6.0.2(22)开始，支持多网发起和释放。
@@ -62,10 +62,10 @@ content_hash: sha256:d8fc8caf509681cc27de45309b51b6a5643ab2f812a503a6d6f28546dbf
        return ret;
    }
    ```
-4. 当应用业务流程结束，通过ReleasetMultipath接口释放多网。
+4. 当应用业务流程结束，通过ReleaseMultipath接口释放多网。
 
    ```cpp
-   int32_t ReleasetMultipath()
+   int32_t ReleaseMultipath()
    {
        // 释放多网请求
        int32_t ret = HMS_NetworkBoost_ReleaseMultiPath();

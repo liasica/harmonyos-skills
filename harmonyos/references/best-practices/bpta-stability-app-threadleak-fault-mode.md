@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用线程泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 线程泄漏故障模式说明 > 应用线程泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-11-24T12:47:57+08:00
+scraped_at: 2026-12-01T17:27:13+08:00
 doc_updated_at: 2026-09-03
-content_hash: sha256:f4a6a2250a7610b8f2a9a12ecd2c3eb58a91d2773c4d6073cc1072f4ad8942f4
+content_hash: sha256:7e090574b375181330977a46ae29b9d61c1c23a6b95611ae2aca2ef17dd435f7
 ---
 
 ## 概述
@@ -85,17 +85,17 @@ content_hash: sha256:f4a6a2250a7610b8f2a9a12ecd2c3eb58a91d2773c4d6073cc1072f4ad8
    * 单击下图4处选择Created & Existing，筛选申请并且未释放的线程及其调用栈。
    * 如下图5、6处框选的内容所示，可识别出线程数量申请异常的线程及其调用栈。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/1vheJ4cQQMKAD7rKRbax4A/zh-cn_image_0000002729477841.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E7BB61BB93ECACE8F50BF3105E3685433E1382718AF81B0DA1FFD1F37225E40 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/mq_txfNUQym3LE6rI0e8Hg/zh-cn_image_0000002729477841.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=13552C04396CB1CCA46BD10323522904B0FB41E8870FD0F27A32E7C7377580E2 "点击放大")
 5. 结合调用栈可定位至对应业务逻辑，研读业务代码后确认：每次单击“Thread-No-Exit-Leak”按钮，ArkTS层响应单击事件，进而调用Native接口LeakThreadNoExit()批量创建线程；重复单击该按钮后，线程持续堆积，最终引发线程泄漏。
    * ArkTS层函数如下图所示：响应按钮单击动作，调用Native层的LeakThreadNoExit()函数。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/oPJpm65jQ8WWZvdpSXZxnQ/zh-cn_image_0000002729597805.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F2C49505D1B6CC2CD4D969A56852AC63205935FC9F77B70C301CEA8F53BCB1F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/e0aFoZ0OTS2V7DmvOdi1cw/zh-cn_image_0000002729597805.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=36146974C30B4AA1D1E18C99E80CC46AB554FE217DEC1F4C6943A6CF9BD4E97B)
    * Native层LeakThreadNoExit()函数如下图所示：通过分析，该函数接收ArkTS层传入的指定数量参数，每次执行均通过pthread\_create()创建线程，但线程生命周期结束前未调用pthread\_join()完成线程资源回收，存在资源泄漏隐患。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/eB25G_JSTfGEYaCmc59g2Q/zh-cn_image_0000002699878480.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=224BE2A1C67AF6D101C806ADC6166DB1FA71E3D1CF5760FB2858A2A3965B428E)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/wQtMlHdfRRKE-B1eq9hG8A/zh-cn_image_0000002699878480.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D068FFEF7191EDEB3C3C047884384737EA3C759983B2709CC523F665916D256)
    * 线程执行函数ThreadLeakNoExit()如下图所示：函数内部为无限while(1)循环，持续睡眠，不存在任何跳出循环的逻辑，线程启动后会永久运行，无法自行退出销毁。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/u3DysH4gSEu0XNpTSeTRrw/zh-cn_image_0000002699718590.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=F911DE7CC112571D581EF8417196D66BDAC850E3344E4F458E832BE86CD0C659)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/7JrWhaBZQDOD2s23iBUR2A/zh-cn_image_0000002699718590.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=253F0B21918008ABD706A0C04EB9B885C1E274A2366FCB83C3B1E96004979110)
    * 线程依靠死循环常驻进程无法退出，叠加LeakThreadNoExit()缺少线程回收逻辑，反复调用该接口会持续新增常驻线程，线程数量不断上涨，最终引发线程泄漏。
 
 **开发态分析思路**
@@ -104,20 +104,20 @@ content_hash: sha256:f4a6a2250a7610b8f2a9a12ecd2c3eb58a91d2773c4d6073cc1072f4ad8
 
 1. 录制完成获得结果后，单击System Resources中的Threads泳道。观测到线程数量达到1014个，存在异常增长现象，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/v89gKHXmTQOefGQpDSN3EQ/zh-cn_image_0000002729477843.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C17232BBDCAD3726B694A0BE8CA800A38164CA30731D6887AB789115DBFE1BD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/NIaLWylcQqSDACL_KAbeTQ/zh-cn_image_0000002729477843.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CFD3640D3D15C688AAAF338A51CBA3BCEA2AF6429728C6216219F689704FCF7 "点击放大")
 2. 单击下图1处Call Trees按钮，单击下图2处再筛选Created & Existing，可以识别出线程数量申请异常的线程及其调用栈，申请调用栈如下图3处框中所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/fNvXBYAITGqhZ50-Fme2Yw/zh-cn_image_0000002729597807.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B11DDFD6E066F52A0FE05A659526B6AE9D4C446E7BA3CEAD3884495D1E77D4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/1qwRiOGpToeqlbLsV8tY_w/zh-cn_image_0000002729597807.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E0B8301119E2351A108323DAB1E9366FD6ADA147432C3F0B40A14B17CC16361 "点击放大")
 3. 结合调用栈定位对应业务逻辑，研读业务代码后确认：每次单击“Thread-No-Exit-Leak”按钮，ArkTS层响应单击事件，进而调用Native接口LeakThreadNoExit()批量创建线程；重复单击该按钮后，线程持续堆积，最终引发线程泄漏。
    * ArkTS层函数如下图所示：响应按钮单击动作，调用Native层的LeakThreadNoExit()函数。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/a_vePeJPRZe8EqB5dxW6nw/zh-cn_image_0000002699878482.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=20E70A92E1952D9467EE2A8DCED46EC2CDDD89052E0508D9322F0A535CB93D1C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/viehZQpYQHuyfNfW9KwGgg/zh-cn_image_0000002699878482.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=A662EC9D26AFE9940EE7DAE794AE610711C73644184CD84DA943E51841EAAD0B)
    * Native层LeakThreadNoExit()函数如下图所示：通过分析，该函数接收ArkTS层传入的指定数量参数，每次执行均通过pthread\_create()创建线程，但线程生命周期结束前未调用pthread\_join()完成线程资源回收，存在资源泄漏隐患。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/hPKDh7_rSbyArlqfU3-ARA/zh-cn_image_0000002699718592.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=338E437C2ECFAB6794053E5ECBBDF14A78A852527D34F6890C8FBD5D674B08EA)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/dI3oKVw4TIiQE5fCRKLlCQ/zh-cn_image_0000002699718592.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A601A9198105AD3CB36800212D6AA675A3626C4E89303A39AC1323AA94DE0D6)
    * 线程执行函数ThreadLeakNoExit()如下图所示：函数内部为无限while(1)循环，持续睡眠，不存在任何跳出循环的逻辑，线程启动后会永久运行，无法自行退出销毁。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/EAEjozPDTPuYzNKYICxdgQ/zh-cn_image_0000002729477847.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=02501FC53D02AD1CC84BC98D7E45BC3F9E2E1203EE401BEF7501D5A5B002B7CF)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/59w1G87lRkeU9u1zFiKqqw/zh-cn_image_0000002729477847.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F856E1F217E80870BB3E08B7724C5CB50461A04C8240C08D5442B2E9E40409)
    * 线程依靠死循环常驻进程无法退出，叠加LeakThreadNoExit()缺少线程回收逻辑，反复调用该接口会持续新增常驻线程，线程数量不断上涨，最终引发线程泄漏。
 
 **修复建议**
@@ -179,21 +179,21 @@ content_hash: sha256:f4a6a2250a7610b8f2a9a12ecd2c3eb58a91d2773c4d6073cc1072f4ad8
    * 单击下图4处选择Created & Existing，筛选申请并且未释放的线程及其调用栈。
    * 如下图5、6处框选的内容所示，可以识别出线程数量申请异常的线程及其调用栈。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/jT9X1nUHQN-92tLsBaBlUA/zh-cn_image_0000002729597809.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=2634CC934FB5A3413F024EB7AC7A87A1F187B49DC98C3C0CECA0FCB7B5E8D91F "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FaL4httySWC4b47KdoX0Jg/zh-cn_image_0000002729597809.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BD66237771759A88D68C90AD2F10589C5215D185BCD15B0668112E1FE365E66 "点击放大")
 5. 结合调用栈可定位至对应业务逻辑，研读业务代码后确认：每次单击“Blocked-Thread-Leak”按钮，ArkTS层响应单击事件，进而调用Native接口LeakThreadBlocked()批量创建线程；重复单击该按钮后，线程持续堆积，最终引发线程泄漏。
    * ArkTS层函数如下图所示：响应按钮单击动作，调用Native层的LeakThreadBlocked()函数。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/TokNgDi9Tm6XsnIUXuHV1Q/zh-cn_image_0000002699878484.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C927C0BC8C18C55E60CE64695D5D3B5326342278EA4B41E19640BDB20523C1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/G-49iwdSSd-D5OQrv692Jw/zh-cn_image_0000002699878484.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFC20D189799B81726F7B4E608B5DEDB6C05CFB8E984C46940F65286190C9E97)
    * Native层LeakThreadBlocked()函数如下图所示：该方法每次执行都会通过pthread\_create()批量创建ThreadDeadlockA、ThreadDeadlockB线程并记录线程ID，但全程没有调用pthread\_join()回收线程资源。
 
      **说明** 
 
      由pthread\_create()创建的线程默认为joinable属性，若不主动join，即便线程正常结束，系统也不会释放线程资源，存在泄漏风险。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/rhFloYeSTdespOd-Wu9yOw/zh-cn_image_0000002699718594.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4382A8B3631B54896EE491B95E1E7877D4C7A4082C652152656BFFA9CD86E86)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/iWqjLrVfTDmQ-G8TfZ7mfw/zh-cn_image_0000002699718594.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0074E01340F7D3D1B37E9259B346FD2799D70079F7D7D753C126660C7F8BB90)
    * 分析业务线程执行函数ThreadDeadlockA()与ThreadDeadlockB()如下图所示：两个线程采用相反顺序获取g\_mutex\_a、g\_mutex\_b，形成AB-BA锁序冲突进而触发死锁，线程互相等待锁资源，永久阻塞无法退出。同时线程阻塞后栈上lock\_guard对象无法析构释放互斥锁，锁资源也会持续占用。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Cel5IawEQ_26w1eKxgB-dA/zh-cn_image_0000002729477849.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=74279BE018F663FFB60A28D7668AA63C50517418352C8C613B7122DA700F4EAE)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/-1E8qmMYQZiJxEa3CLa5sw/zh-cn_image_0000002729477849.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA26E2675EBB0A293E43CD0FA808926DACDD3D74BED7CDC93E20198F44EFB7F)
    * 死锁造成线程常驻进程无法销毁，叠加LeakThreadBlocked()缺少线程回收逻辑，多次单击按钮调用该接口后，进程内线程数量不断堆积，最终引发线程泄漏。
 
 **开发态分析思路**
@@ -202,20 +202,20 @@ content_hash: sha256:f4a6a2250a7610b8f2a9a12ecd2c3eb58a91d2773c4d6073cc1072f4ad8
 
 1. 录制完成获得结果后，单击System Resources中的Threads泳道，观测到线程数量达到1993个，存在异常增长现象，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/RJ_7T8dTS4KLMcC9NFsAtQ/zh-cn_image_0000002729597811.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=E45E74A2FE34A588368B496C6BD5FDA3BD660F4850B84637252722FB1EFF0229 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-QNvoWUDQvazTliSnRTw4g/zh-cn_image_0000002729597811.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8452F2EA1BFD3C6C5C6736286ACA8AF31C17C720929E0BAEBA344B2529F5CE7E "点击放大")
 2. 单击下图1处Call Trees按钮，单击下图2处再筛选Created & Existing，可以识别出线程数量申请异常的线程及其调用栈，申请调用栈如下图3处框中所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/rkIbtUTKSHK1edpVSfZpHA/zh-cn_image_0000002699878486.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4322741461DCB27930094B3446EA95B7E07BF5A4490831BFD739AC546CC25B5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/0j7bpDoRSK-FspwzPfnMwQ/zh-cn_image_0000002699878486.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=5261A9706469A3585322C04BFAA373C9BD94F31ED53F31DC49CDB612D96452A0 "点击放大")
 3. 结合调用栈可定位至对应业务逻辑，研读业务代码后确认：每次单击“Blocked-Thread-Leak”按钮，ArkTS层响应单击事件，进而调用Native接口LeakThreadBlocked()批量创建线程；重复单击该按钮后，线程持续堆积，最终引发线程泄漏。
    * ArkTS层函数如下图所示：响应按钮单击动作，调用Native层的LeakThreadBlocked()函数。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/bf2SoXIzTVa_rlKdBMj6nw/zh-cn_image_0000002699718596.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BD50A6E9FE566E88EFB4E8BD468713B19F435FB9A07F1A15CD7A0AB7B5AF578)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/SzL8Q-CDSJ-5esXiq5vR8Q/zh-cn_image_0000002699718596.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CAA87693AE6E0A677443490B41F9BF2282E05E6BF2B70420FF7E08C72EDA6ED)
    * Native层LeakThreadBlocked()函数如下图所示：该方法每次执行都会通过pthread\_create()批量创建ThreadDeadlockA、ThreadDeadlockB线程并记录线程ID，但全程没有调用pthread\_join()回收线程资源。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ARlEcedUSrG2S5XLn26SXA/zh-cn_image_0000002729477851.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=511F67F3C7E760163D9810920A4171B143A8F7BAF5245A21B26F080968E3ADC2)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/pywgpPRWQ0mlU2CJKIwUUg/zh-cn_image_0000002729477851.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=17C8432041204BCEACB1268BC465B21AC5CA25F084F506E37F5CFC38BBD2D6D9)
    * 继续分析业务线程执行函数ThreadDeadlockA()与ThreadDeadlockB()如下图所示：两个线程采用相反顺序获取g\_mutex\_a、g\_mutex\_b，形成AB-BA锁序冲突进而触发死锁，线程互相等待锁资源，永久阻塞无法退出。同时线程阻塞后栈上lock\_guard对象无法析构释放互斥锁，锁资源也会持续占用。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/NQl1jrzMT8ycglT6a_QBdQ/zh-cn_image_0000002729597813.png?HW-CC-KV=V1&HW-CC-Date=20261124T044757Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A69B5798CC32AF40D53B8EA9F6FAA97D610AE6B689F02CF244A1460107E5DF9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/S7JF4reYSyexQB5Lj4_8Xw/zh-cn_image_0000002729597813.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=20FDEF9CEFB6FE47A21A3700C68B75A2181D22765EFCDDB2ECF8878553278668)
    * 死锁造成线程常驻进程无法销毁，叠加LeakThreadBlocked()缺少线程回收逻辑，多次单击按钮调用该接口后，进程内线程数量不断堆积，最终引发线程泄漏。
 
 **修复建议**

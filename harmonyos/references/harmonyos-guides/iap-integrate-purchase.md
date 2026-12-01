@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-integrate
 title: 接入购买
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 商品购买 > 消耗型/非消耗型商品购买 > 接入购买
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:28+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2018abec4bea3c064df9c91b7851b4b1f76bb8b03d2f4241b8f1ac42a7d3c6e8
+scraped_at: 2026-12-01T17:20:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:9dc79533652844f822bd20e45c1ddf977efa9e2988c1f3570c117eb814e3d247
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:2018abec4bea3c064df9c91b7851b4b1f76bb8b03d2f4241b8f1ac42a7d
 
 在接入消耗型/非消耗型商品购买能力前，需要提前[配置商品信息](iap-config-product.md)。用户在应用内购买时，应用拉起IAP Kit的收银台，收银台处会展示商品名称、商品价格等信息，用户根据需求完成商品购买。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qTgwyohGRWKlSlMmGidr-g/zh-cn_image_0000002792878036.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE438CC864592D2D754CA531C5202A9B157DFABC9F4EB785D79DBDC74354C912)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4YJ7BBJ8STCPMjNPY0k7wQ/zh-cn_image_0000002798152674.png?HW-CC-KV=V1&HW-CC-Date=20261201T092038Z&HW-CC-Expire=31536000000&HW-CC-Sign=298603227EC27463571F9C63DBA5CF6BA384D5E8859418A43AD91DE6CC55EF31)
 
 ## 提供优惠
 
@@ -37,7 +37,7 @@ content_hash: sha256:2018abec4bea3c064df9c91b7851b4b1f76bb8b03d2f4241b8f1ac42a7d
 
 如下业务流程对于单机应用同样适用。在单机应用中，应用服务器和应用客户端的交互放在应用客户端完成，应用服务器和IAP服务器交互的部分可不处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6WTly3_mQ-m-R177Fq0FHA/zh-cn_image_0000002821837943.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF9E2C5233FF807F51D2910DE9FE7EF22EB5ACA5F9519409F25E9D9DB0C162B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/XZQ8G1MfRxWfBtxPs2zgmA/zh-cn_image_0000002797992746.png?HW-CC-KV=V1&HW-CC-Date=20261201T092038Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B85D1A33C7F074F579AE0463A8CD7304B62FE421C75F5C422498ED4FB778EFD)
 
 **展示商品**
 
@@ -56,14 +56,14 @@ content_hash: sha256:2018abec4bea3c064df9c91b7851b4b1f76bb8b03d2f4241b8f1ac42a7d
 
    1. 用户购买成功时，IAP Kit返回包含订单信息的[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata)数据。
    2. 应用客户端向应用服务器上报[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata)数据。
-   3. 应用服务器需对[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata).jwsPurchaseOrder进行[解码验签](../harmonyos-references/iap-verifying-signature.md#jws解码和验签)，成功后可得到[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload)的JSON字符串。
+   3. 应用服务器需对[PurchaseData](../harmonyos-references/iap-data-model.md#purchasedata).jwsPurchaseOrder进行[解码和验签](../harmonyos-references/iap-verifying-signature.md#jws解码和验签)，成功后可得到[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload)的JSON字符串。
 
    **（建议）方式二：通过服务器接收购买结果**
 
    1. 为了提高安全性，开发者可以接入[服务端关键事件通知](../harmonyos-references/iap-key-event-notifications.md)，在用户购买成功时，IAP服务器将发送订单关键事件通知。
    2. 应用服务器可从NotificationPayload.[NotificationMetaData](../harmonyos-references/iap-key-event-notifications.md#notificationmetadata)中解析出purchaseToken和purchaseOrderId信息，并通过服务端[订单状态查询](../harmonyos-references/iap-query-order-status.md)接口向IAP服务器查询最新的订单信息，进一步确认订单的准确性。
    3. IAP服务器返回订单信息[jwsPurchaseOrder](../harmonyos-references/iap-query-order-status.md#response-body)。
-   4. 应用服务器需对[jwsPurchaseOrder](../harmonyos-references/iap-query-order-status.md#response-body)进行[解码验签](../harmonyos-references/iap-verifying-signature.md#jws解码和验签)，成功后可得到[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload)的JSON字符串。
+   4. 应用服务器需对[jwsPurchaseOrder](../harmonyos-references/iap-query-order-status.md#response-body)进行[解码和验签](../harmonyos-references/iap-verifying-signature.md#jws解码和验签)，成功后可得到[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload)的JSON字符串。
 
 **说明** 
 
@@ -217,13 +217,13 @@ import Logger from '../common/Logger';
 
 **说明** 
 
-1. 为了提高安全性，建议应用服务器接入[服务端关键事件通知](../harmonyos-references/iap-key-event-notifications.md)以接收购买成功结果并通过应用服务器来处理[解码验签](../harmonyos-references/iap-verifying-signature.md#jws解码和验签)、完成购买等操作。
+1. 为了提高安全性，建议应用服务器接入[服务端关键事件通知](../harmonyos-references/iap-key-event-notifications.md)以接收购买成功结果并通过应用服务器来处理[解码和验签](../harmonyos-references/iap-verifying-signature.md#jws解码和验签)、完成购买等操作。
 2. 请务必确保发货成功后再执行完成购买步骤，本步骤可通过请求服务端[订单确认发货](../harmonyos-references/iap-confirm-purchase-for-order.md)接口来确认发货，完成购买流程。
 
 以下内容为**通过客户端接收购买结果**及处理的步骤说明。
 
 1. 当用户购买成功时，应用客户端将接收到一个[CreatePurchaseResult](../harmonyos-references/iap-iap.md#createpurchaseresult)对象，其[purchaseData](../harmonyos-references/iap-data-model.md#purchasedata)字段包括了此次购买的结果信息。
-2. 对[purchaseData](../harmonyos-references/iap-data-model.md#purchasedata).jwsPurchaseOrder进行[解码验签](../harmonyos-references/iap-verifying-signature.md#jws解码和验签)，验证成功可得到[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload)的JSON字符串。建议应用客户端将[purchaseData](../harmonyos-references/iap-data-model.md#purchasedata)发送至应用服务器，在应用服务器执行此操作。
+2. 对[purchaseData](../harmonyos-references/iap-data-model.md#purchasedata).jwsPurchaseOrder进行[解码和验签](../harmonyos-references/iap-verifying-signature.md#jws解码和验签)，验证成功可得到[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload)的JSON字符串。建议应用客户端将[purchaseData](../harmonyos-references/iap-data-model.md#purchasedata)发送至应用服务器，在应用服务器执行此操作。
 3. 验签成功后，如果[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload).purchaseOrderRevocationReasonCode为空，则代表购买成功，即可发放相关权益。
 
    建议先检查此笔订单权益的发放状态，未发放则发放权益，成功后记录[PurchaseOrderPayload](../harmonyos-references/iap-data-model.md#purchaseorderpayload)等信息，用于后续检查权益发放状态。

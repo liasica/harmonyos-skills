@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ProgressButton
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > ProgressButton
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:17+08:00
+scraped_at: 2026-12-01T17:22:55+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:706a8ba86f9a1ef678165bd9c9c8e8152cb2c5b942d954ba208d2c81acfd907e
+content_hash: sha256:6bf2f3d064f5c920e43b63a77cca79170905fd078780c6f6ceca2a60c995fc36
 ---
 
 文本下载按钮，可显示具体下载进度。
@@ -115,7 +115,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Af8Z6JfQQyuLE6zWyRtK3w/zh-cn_image_0000002821759315.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011315Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B9DD9CFFB49E437883354AC8F63DFE79DAE4E11FDD5EA04E7836C58E9D9E265)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Ozg8bARJSB-bGT2jxSBsWg/zh-cn_image_0000002797994102.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B34C10C3F49B3CE4FADC00AC8203E2F858BC58C716C26A3DD36C9216876F4C)
 
 ### 示例2（自定义颜色按钮）
 
@@ -178,7 +178,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/aEdXE6e9RqyxD-gTZ0Wf2A/zh-cn_image_0000002793039384.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011315Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0485A4547276DCB1F8733B9E9CE0E2F9A88BF78AF3AAE402CEBC30BF49CAF5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Yf7uFe7pR6ijoz04FRJihw/zh-cn_image_0000002826633971.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB7FC6ABF3FF946B644EE4125B24D19ACA4AEB273633C63C9FD91950CFA1EA89)
 
 ### 示例3（自定义圆角按钮）
 
@@ -235,4 +235,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/S_wi2LSORcu6OJQ00_EV6w/zh-cn_image_0000002792879410.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011315Z&HW-CC-Expire=31536000000&HW-CC-Sign=442A21B1BCE33B704342CC630BD475B0D8FE0C031462A63559617C3AE8E0F226)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/BpMLh7p_QY6Gole3g_0XAA/zh-cn_image_0000002826514033.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=A88CC14C2774AC0B07741224D6C3B93DF132E2FEC42ACBCEE488B3E7595BD2AC)

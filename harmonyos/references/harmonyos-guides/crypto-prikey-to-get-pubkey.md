@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-prikey
 title: 使用私钥对象获取公钥对象(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用私钥对象获取公钥对象(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:28+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:f06b5838d005bb3d5bb4906345dc824034850fe627497406567de7b1f6427568
+scraped_at: 2026-12-01T17:19:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6ed58e6e2ea4f8b6e4129899bd3a242d7a2b4eb7d94663ca5ff36d06b1cc0e5f
 ---
 
 从API版本23开始，算法库支持从私钥对象中获取公钥对象的操作。
@@ -93,6 +93,7 @@ content_hash: sha256:f06b5838d005bb3d5bb4906345dc824034850fe627497406567de7b1f64
       console.info('result: ' + ret);
     } catch (e) {
       console.error(`get pubkey from prikey failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -162,6 +163,7 @@ content_hash: sha256:f06b5838d005bb3d5bb4906345dc824034850fe627497406567de7b1f64
       console.info('result: ' + ret);
     } catch (e) {
       console.error(`get pubkey from prikey failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

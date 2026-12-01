@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-cl
 title: 快速入门
 breadcrumb: 指南 > DevEco CLI > 快速入门
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:35:01+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0b7f769dad66818c8a1344d4211a6a81edd0c3285f673e607236daa54885931c
+scraped_at: 2026-12-01T17:21:42+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:10d4e89f62338194f807de74dcc838cc1a57b4ddc4e8d4370f05f0793577e0f4
 ---
 
 ## 环境准备
@@ -147,7 +147,7 @@ devecocli update
 
 1. 初始化。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Ys0PjhJcSLGXDce6vOh9TQ/zh-cn_image_0000002808886949.png?HW-CC-KV=V1&HW-CC-Date=20261128T023501Z&HW-CC-Expire=31536000000&HW-CC-Sign=39DC70847AE8DDD4F1054D73F00B15B4F6EAD8DABBF1CE443F2EE2F76FD68445)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/CjH2147gSoWhN3m2Ejz5Xw/zh-cn_image_0000002821743485.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=515A3705DA077A876FC33D9F9B7190BD4F7CEACF2C1EE8DCC5E4F9E1583C7E2C)
 2. 创建一个HarmonyOS应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/DosGOZwjTQ2FZu2wcOhzgw/zh-cn_image_0000002808766869.png?HW-CC-KV=V1&HW-CC-Date=20261128T023501Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9C401E23355E45CBEF507881FA08F238E1D9808EBDAE0D57B0857F2D7F2B7D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/bps3A1eeRf-lgWbNKYSWIQ/zh-cn_image_0000002792863576.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB11ADB97A9CE500D1BE70C6B51B7CDA333505FDB73AF0138EB462F5E799A0DA)

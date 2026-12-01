@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 屏幕类型布局场景
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面布局响应式变化 > 屏幕类型布局场景
 category: best-practices
-scraped_at: 2026-11-24T12:47:47+08:00
+scraped_at: 2026-12-01T17:27:02+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35bb2bd
+content_hash: sha256:0b5da26a617fa63514b403284ce3e08c7443f8c75bb1f9e1702df85b3420e149
 ---
 
 ## 概述
@@ -34,7 +34,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 * [小方形屏](bpta-multi-device-screen-layout.md#section1395830175918)
 * [圆形屏](bpta-multi-device-screen-layout.md#section1298815351411)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nj0jdMwuTmiw-OZOGXOifA/zh-cn_image_0000002743971815.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20E2A63593DFAAB9ECDE8393C80BA31B3BF57C0A7DFC6196EB532D9A061B1C4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/tDeKhndGTXCo85hxRLz5mw/zh-cn_image_0000002743971815.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=7040BEEB9C557088B474E820480BFB8DD9F71FD0C6E40A8539368A1A27EB8861 "点击放大")
 
 上图清晰地展示了各个设备在不同屏幕形态下的断点，这为本文后续的深入探讨提供了坚实的基础。
 
@@ -47,7 +47,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
 超大屏横屏设备横向分辨率通常超过1440vp，具备更强的多任务处理能力，可同时展示多个应用或复杂布局，提升工作效率。典型设备应用开发参考[电脑应用开发](bpta-pc-guide.md)等。适用于文档处理、数据分析、编程开发、内容创作等生产力场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/luWW0PNjRfq10XuPIODlpg/zh-cn_image_0000002321148150.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=7135A53C17C9B8C4A965CD194A7DDE4EF3887A1CB668A994C9DA8544DF61275D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/2DSUhXNYTMCM-9DFBCeMHQ/zh-cn_image_0000002321148150.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAEEBE71DF1AA82F8F4035F91173D391D38A083F3C5AEEA824C61BA2204F536E "点击放大")
 
 ### 断点判断
 
@@ -69,7 +69,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/NiwrxSvcTFyvjzkdFwdBEQ/zh-cn_image_0000002714532878.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=998412A37D9AB1EC3A47DB2ED8AFB99BB56844DD0EF1547BD442AA63C68CBFF6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/WFvv9ZXTTr2M4LCCt9jL5g/zh-cn_image_0000002714532878.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=52455333D62F19D76B6A742FA1ADC0E358574DB135A72D4F3ABF28423A4A4D2B "点击放大")
 * 网格
 
   布局建议：当页面中需要展示较多元素内容时，建议采用重复布局，结合网格实现结构化与多样化的排布方式。
@@ -78,7 +78,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/AJ6_kl1DTO6bGv8S0sU_AA/zh-cn_image_0000002321307946.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E04817C8D0E0E432DF9F31556FBC86AA08A46E47165A7CA2E67D9348DA3A9C3A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/3DY-psMERhWdJ05E2nvTYw/zh-cn_image_0000002321307946.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9CCDA2AE4614D4423D275212CB62188BCF8560582576CDC2EF1A0931A6FC23A "点击放大")
 * 列表
 
   布局建议：为了提高屏幕利用率，在大屏上展示更多的内容信息，可以根据断点展示更多列数实现重复布局。
@@ -87,7 +87,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/zU-hLrKWQcW2WjATmBLhaw/zh-cn_image_0000002355146809.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8650C34976102F1E08DE62D46719BC081B38E8EC5E21AD160563EBCB94E68ED "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/uwKMBqz6QKyLXm4i1LESZg/zh-cn_image_0000002355146809.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=09F4AAE348D26954E5ABD46D1EFEA10671A4B06A86F9792E5292451612F10EAC "点击放大")
 * 三分栏
 
   布局建议：在超大屏横屏设备上，面对具有多级属性的内容，建议采用分栏布局，以清晰展现层级结构，同时提升信息展示密度和用户操作效率。
@@ -96,7 +96,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ztgYSfc4Qiib5Vtjdxi-NA/zh-cn_image_0000002321148158.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ED39D579DD8B61436A2FB25FFDC745AD3D720623B2B971CF4FDC874B39240A9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/DXjeHmT_QTamH48CdNpIiQ/zh-cn_image_0000002321148158.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AEBB6BCEA622CBF0710498392A54E77B0E31C21144E2CA2C3F1F6CA3CCED176 "点击放大")
 
 ## 大屏横屏
 
@@ -104,7 +104,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
 这类屏幕拥有高分辨率，还具备出色的显示细腻度和广阔的可视区域，适合展示更加丰富和多层次的内容。在学习、娱乐或办公等多种应用场景中，这些屏幕能为用户提供更清晰的文字、更完整的界面布局以及更流畅的视觉体验，从而有效提升信息获取效率和使用舒适度，增强工作与学习的专注力及完成效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/mL_9WsE9SpinYieiOMs9pg/zh-cn_image_0000002577262247.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=6941039E346B42F4A51AB703E41FCF11E4F11C7570583E3CE7A1D3B396688093 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/jr8VPMeRTpGgxZH1thHO3Q/zh-cn_image_0000002577262247.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CFC16C8366B186C4B7D9A1F8308FDC6C527FF0F6D9718B62AF3D16EBD935F20 "点击放大")
 
 ### 断点判断
 
@@ -133,7 +133,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Q8v9ooeERwKp_N6ubgTDtA/zh-cn_image_0000002744131779.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=987FF5AB8D7168AF6B62584B0C5873969A5335C71B4169B998994ECB80161745 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/kneQk-IdRXGRufWz3fYhFA/zh-cn_image_0000002744131779.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E99C1E0BAF2F628A4E0ECEEF3F3D1FC186D9C1250310D7FA093015F863107A96 "点击放大")
 
 * 瀑布流
 
@@ -143,7 +143,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/LyU0AzLHQlmHAcjuhxOdpw/zh-cn_image_0000002355146833.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=62CF5FF00A94C508257EB3FB165156B659E407AE2774B6240552B113FBC72E7A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/iwPgsZA7RR2EfSFYcSuTmA/zh-cn_image_0000002355146833.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADBE08CD2146BE29E84030033ACCFDBAC1AB92A5C2F1CA1077988797FE31CBE1 "点击放大")
 * 轮播图
 
   布局建议：多张图片展示的场景下，建议使用轮播图展示图片，采用重复布局的方式，展示重复的元素。
@@ -152,7 +152,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/u0pdKFobTYOI86tIS_McIQ/zh-cn_image_0000002714372914.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=894B25F625DE372581298EBB06C6AF4330C15F00F06212743732DA16737B20C1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Rmcx7c4PRK6xpBn_SDiL9Q/zh-cn_image_0000002714372914.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B339BA38CED0C78721DCC92278CD164523D50398059B6CAB330E4A8B38790D "点击放大")
 * 网格
 
   布局建议：页面中重复内容（如卡片、商品项、文章列表等）的展示方式应根据可用空间进行动态调整。建议采用重复布局，根据不同设备的显示特性自动调整列数、间距与排列方向。
@@ -161,7 +161,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Z38PpDspRgKi4fDUGz9lXQ/zh-cn_image_0000002743971817.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D5BFB2D220F097FAC0B6D8067BF150931A3092E6A2F274298D38BD63F5365EB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/fmTffEX4SKeSEMnENwylHw/zh-cn_image_0000002743971817.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D7F3473997FDCCA0E783B6377DB1402E4179C0A3073147243F92FBD383721D "点击放大")
 * 列表
 
   布局建议：当面临大量重复内容（如商品列表、文章卡片、用户评论等）需要有序展示时，建议采用重复布局，通过统一的样式模板对内容进行结构化排列。
@@ -170,7 +170,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/yxueibyZTumItgkbJ_peOg/zh-cn_image_0000002714532880.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=96459571C5BAD34BF44526D8E876FA2974BE1FA403FF4AB0F1CAC8D7739E2EC8 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/877_x95vSKWrLqw0k2iI5g/zh-cn_image_0000002714532880.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C25EF6CDEFEE973B141AF7009B37B24EEA89199586E87F783AC814BF8D44BED "点击放大")
 * 侧边栏
 
   布局建议：为充分发挥大屏设备在空间展示上的优势，提升信息密度与用户操作效率，建议采用分栏布局，合理划分主内容区与侧边栏区域。
@@ -179,7 +179,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/54cXtqOzShe8Wbwak3ucyg/zh-cn_image_0000002355146849.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D7773F719642C565016638FE1946BE4208AE49332220807461D9EA934FF56A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/lMUTGA2ZSU-QHV3rdynmNQ/zh-cn_image_0000002355146849.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FFCC2E3BE26A99058140AD5DAABAA696EE03A686CD63C7093F93AD2E940DEB0 "点击放大")
 
 * 三分栏
 
@@ -189,7 +189,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/sDPuQcO6QJabCjMAvCqsGQ/zh-cn_image_0000002744131781.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4C58AC7B0666EAD938002DDEE9700FFFB0F63927D0F63C65D282C604BCE57F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/T7WrEARbSEmQG0ejo5jVrA/zh-cn_image_0000002744131781.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=89AE368330710142490E96D5AD86423356111EEEF0F3DC3EAE3E79C0CC014C02 "点击放大")
 * 插图和文字组合布局
 
   布局建议：在需要图文并茂展示的场景下，推荐采用挪移布局，将图片与文字设置为左右分布的形式，使信息传递更加高效直观。
@@ -198,7 +198,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/qudqHxRZQw2t2J5R86mZHQ/zh-cn_image_0000002355266693.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1F8B09592085BFCBCC339628E8697A4E133F119B222017AB3C2822B8EFFD16 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/K2w4-WQjRDqGGXvSL7AI1A/zh-cn_image_0000002355266693.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7479549C7D69829C5EF71B550EB505391EF45321CD186673350DC71C319311E "点击放大")
 
 ## 大屏竖屏
 
@@ -206,7 +206,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
 竖屏模式便于用户聚焦内容流并进行滚动、点击等基础操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/ajw7ezmvQIyGCqqsJmbH3A/zh-cn_image_0000002546822098.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0AACC4529F4DB8C6A7AE997F01BA0758358ABB3B9FB557FAB9C4C96CE740E45 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/babpAj21TGO9dyT-1byM8Q/zh-cn_image_0000002546822098.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB36A89B45BEAC5DAA2C4158F1362910B40032FC5F07B7D905CE32BED677EFA "点击放大")
 
 ### 断点判断
 
@@ -228,7 +228,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/nzilYaJ3QJ6DzpZ9hSNgSQ/zh-cn_image_0000002714533084.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2CF238DB81CB386F75B693DF54DD8D6F3AA61C46A2D7D7687AB4D4E90517FAD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wp_--esJSq2PYX4-AdB6tg/zh-cn_image_0000002714533084.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=0886B277E100B3CC2F8572445FC3EB61F6FC34BE948E83D09000D072AD986E3B "点击放大")
 * 轮播图
 
   布局建议：在大屏竖屏场景下，由于屏幕宽度较大，推荐采用重复布局，多张图片轮播，提升内容密度与用户的浏览效率。
@@ -237,7 +237,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/zcMj7pB8RxegW3cyMYvcKg/zh-cn_image_0000002744131967.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=00ACDD8DEEADC3AB2E951AABACBB1A873045AC1A53BD9F6DFC4C2B8E7E40F5E0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/77zNj0CCQ4eP2jdtWlaavQ/zh-cn_image_0000002744131967.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC59F64B3CDA30C50A4214087AF7AC2271C51F25A991C085D115FFCD260F240 "点击放大")
 * 列表
 
   布局建议：大屏竖屏相较于直板机竖屏具有更大的展示内容区，建议采用重复布局，设置为一行多列或一列多行展示。
@@ -246,7 +246,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zqZ_gLZhSOm9rn_qA6Uq9Q/zh-cn_image_0000002714373112.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A54FCCE33F33F4D0EC52068379643F2ADDBE07239635ED1C6E39BD5D04AF300 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/bG8Mp45aQByXiPeXCJtFbQ/zh-cn_image_0000002714373112.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=817975AC6F45F4B60F2784050BA48EBF89FBE6C0D107460883FDF26DD494B49C "点击放大")
 * 网格
 
   布局建议：大屏竖屏相较于直板机竖屏具有更大的展示内容区，支持设置布局为多行多列展示。
@@ -255,7 +255,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/CyRnvwlJRgagzoyWUIkxSA/zh-cn_image_0000002743972013.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=82268F326ECB955988C0D77A33D8FFBDA76614A1E8CDBA887750D151D552C1CD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/103jXK7CRviS7VfBrjSolA/zh-cn_image_0000002743972013.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E74DFA31EDA2C5DC57FE69744FB76D804E75A77C98CC6409C9E02D61E24A36C1 "点击放大")
 
 ## 大方形屏
 
@@ -263,7 +263,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
 此类屏幕非常适合多任务处理、内容分屏展示以及创作类应用，能够显著提升用户的操作效率与交互体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kCyT0UVTQjG_vZPh-BUygg/zh-cn_image_0000002355146881.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E5E7AA0BB68B36171A52547507EA68568528EA72B55FA8F6E8C060A81E57FC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/3pAEBPhiRxCfgcKMskOwFQ/zh-cn_image_0000002355146881.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A1CA33A2C796726AA986A6AF2C70C4F367B63C7AA066E4A0430BA304592F8F "点击放大")
 
 ### 断点判断
 
@@ -284,7 +284,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/SF4YfhATSeKeOT_vl5SSTQ/zh-cn_image_0000002321148206.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D48456BE4C6EBFC1D569B1D6C29D608826353E87EBECDA48A044CDD3F0BB85 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/sD-9gUdZQMOF2YUEMTFZ8Q/zh-cn_image_0000002321148206.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBC18181BE629CB58C34F5C373AA1D6C890E5870BAED31A5D2A63FC4A82F116 "点击放大")
 * 瀑布流
 
   布局建议：小尺寸屏幕上的单列瀑布流，在大方形屏上采用重复布局，变为多列瀑布流布局，可以提升宽屏设备上的阅读体验。
@@ -293,7 +293,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/aROjqaxlTaeIFBmVucq4Rg/zh-cn_image_0000002355266729.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3E77BB5F556F46F53203CB1148821A3EE5F947B5BE54790FA5E9B3F17148554 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/kIofikFMRzOG3IF7-GrmIA/zh-cn_image_0000002355266729.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC7C907F5330C3A7B98470E3DE56D57B7B374221FA7BD3BC628F8AFF7AE75A5 "点击放大")
 * 网格
 
   布局建议：大方形屏推荐使用重复布局，以多行多列的形式展示重复性信息元素，充分发挥大屏空间优势，提升信息密度与展示效率。
@@ -302,7 +302,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ktqzMzrnSJqCpOR7CR9-Dw/zh-cn_image_0000002321308006.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C109A89AE72C3389EA8DAE2056582FF3A276BB1D2FF384AAC7B79C11D6FCFCA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/WJ3krNZSS_ChZIfWxdoaoQ/zh-cn_image_0000002321308006.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB908EB343515ECAEAFA1517F8262C175702BD4BA0E6F2D880B3891551461AD "点击放大")
 * 列表
 
   布局建议：在大方形屏上，建议使用重复布局，通过“一行多列”或“一列多行”的排布方式展示更多内容，提升信息密度和界面利用率。
@@ -311,7 +311,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Vvp4jxU9SoW627-YdEc4aQ/zh-cn_image_0000002355146889.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD44C2B0AC64781D26E5F56BF6CA524939AEB7F5DD8DEC406C0287440218087 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/-t4f-BHpTViHSaqz_-rSTQ/zh-cn_image_0000002355146889.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0C2FD5B3B242427178E608E17DB397B32B459704E957AA8CF7B1D7E11DA1591 "点击放大")
 * 双栏
 
   布局建议：大方形屏建议采用分栏布局，利用横向空间优势，清晰展示具有层级关系的内容，提升界面组织性和用户操作效率。
@@ -320,7 +320,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/MmD_IzKoTfKNeorQ1yt2yA/zh-cn_image_0000002744293955.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=5302AE1AD6FDE9B0B0E6747B9727D21D3DC6C1583ECCF0B674AF20A7A5635273 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/fl5DfqBOTtilBfAYLhPsug/zh-cn_image_0000002744293955.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B016E061B941B0C7BAF361A74DAAD93875A0284B4469A3CC1E3176DD98B8161D "点击放大")
 * 侧边栏
 
   布局建议：由于大方形屏横向空间充裕，在需要展示更多信息时，建议采用分栏布局，添加侧边栏，以提升界面组织性与信息展示效率。
@@ -329,7 +329,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/M15vKC2rReqvSUA9LWG-nQ/zh-cn_image_0000002355266749.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBFD41B3BE639F9FF67F184CE401F01EB345688E72D962BD85AD05762F016197 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/R_W1c-fITEWqr1wlG8K0ew/zh-cn_image_0000002355266749.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=04D56B8C363CA2F11A359EC2B1719DF7DE78C188C8F4107A53C60C5FD39432ED "点击放大")
 * 插图和文字组合布局
 
   布局建议：在部分小屏上下显示的场景，大方形屏时推荐采用挪移布局，左右分布。
@@ -338,7 +338,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/NXCfZ8WoSZCLMm-n1wPFyQ/zh-cn_image_0000002321308038.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D6E41F1BCF1F3E023A1F14973EF3D234AD64903EB280757417C6ABDC2163B76 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/CZJzNRDiQGW9qqBOyUIv_w/zh-cn_image_0000002321308038.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C69BF70803AC197AA83A9BA44B71B53949FC002DA99A285F7EC5A740DE9E25CC "点击放大")
 
 ## 阔形屏
 
@@ -352,7 +352,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 | --- | --- |
 | 横向断点sm，纵向断点lg | 阔直板（竖向）、Pura X（展开态竖向）、Pura X Max（折叠态竖向） |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/LlNjBxhOTTKdPyL1CeDkLw/zh-cn_image_0000002714376816.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9782C6538242BF51A38D0E88B5396DE3F8EEC8A16314146DD92562C41021204)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/cieXb9M2TfOeDUWbuRg9Xg/zh-cn_image_0000002714376816.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B42DE57B368D9644FDB726C17466BB66036696AC0EEF7BFDD3F467C194FC59D6)
 
 ### 布局设计与实现
 
@@ -364,28 +364,28 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   实现原理：通过[Grid](../harmonyos-references/ts-container-grid.md)组件实现。设置列数（columnsTemplate）属性为3，即可呈现网格的多列效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Jb-tw_IJRbatdLJN1bDpUw/zh-cn_image_0000002714535860.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=69AE961A57194CF48EDB626292BB0DB44CBD841D16B1F9B636AD9C476B97A58D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Bj8H1RJLTIypNI1PNLY0AA/zh-cn_image_0000002714535860.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=065E49D3912E8A3BFA14D1CE439B1659C41943939940E32746FF0DF9B5E08529 "点击放大")
 * 瀑布流
 
   布局建议：阔形屏上横向显示空间充足，建议瀑布流布局2列或3列展示，充分利用更宽的横向宽度。
 
   实现原理：通过[WaterFlow](../harmonyos-references/ts-container-waterflow.md)组件实现。修改列数（columnsTemplate）属性为2，即可呈现瀑布流的多列效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/IgEC_0PxTpyxdde8qeNFRg/zh-cn_image_0000002744294759.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAEEE519B8EEC0262B584639A17684D5E3C48BFADB8D948C9A36D9948D8F777A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/f3JzOkoyRD2zrMYf1rJCqg/zh-cn_image_0000002744294759.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=446D469617846CBB0B51ED49835B49388E55DD17F3BF5637E0F36DB661A55706 "点击放大")
 * 轮播图
 
   布局建议：阔形屏上横向显示空间充足，建议横向显示更多banner（广告图）。
 
   实现原理：通过[Swiper](../harmonyos-references/ts-container-swiper.md)组件实现。设置nextMargin后边距和prevMargin前边距，露出前后banner的一部分。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/f0iip7sPSRCajj0YIFXFFg/zh-cn_image_0000002714375906.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E970CD44CADC934EEA0D8B6C8EE1D267019A11DD383A9E65F4F772ACFEC46D04 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/N4-iX1feQdyjzrQZwkoJ9w/zh-cn_image_0000002714375906.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FE6C781E81CA8EAE52BCD410B89CED5014F4BC95B596537424EAF3B635ED179 "点击放大")
 * 沉浸式浏览（滑动隐藏）
 
   布局建议：上滑时隐藏不必要的标题栏、页签栏等界面元素，实现全屏内容浏览。下滑时，标题栏和页签栏将通过动画逐渐恢复显示。详情可参考小方形屏-[布局设计与实现](bpta-multi-device-screen-layout.md#section13926555601)。
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/l50Aa9AQTEmJxBKVfUGdZA/zh-cn_image_0000002744134791.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E81495D96B2882E635C32105BBAB1393EDEE7B44D5691272172451361F49F7E4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/q0MzbCvZRb-8G-dRmFiJuQ/zh-cn_image_0000002744134791.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=67840948BADD55DD687A179B5EA719F2C68013DEE5FF2F370FB5BAD72889139A "点击放大")
 
 **说明** 
 
@@ -397,7 +397,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
 这种屏幕形态特别适合社交应用、新闻阅读、即时通讯、短视频播放等高频交互场景。由于高度适应移动设备的使用习惯，开发者在设计界面时能够更容易地实现内容的垂直排列和层次展示。此外，直板机竖屏在响应式布局中表现出良好的兼容性，能够灵活适应不同分辨率和设备尺寸，在多设备协同开发中发挥着承上启下的重要作用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/L9swDS-zQq2lG5dWtnYJBA/zh-cn_image_0000002714535862.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B83E74F19AED8B8CDAE43E0981752D646BAD57E47F09F8C8CAFFC6659340A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/emOlTnu0Szi7olNc6ZpiNw/zh-cn_image_0000002714535862.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=F837FDD13D8E7C52307C6C76CCD8D642BCE0951CD71CC95F7D770FEB878CD07D)
 
 ### 断点判断
 
@@ -420,7 +420,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/bcdD3clPRmWLLM9HZKo5dQ/zh-cn_image_0000002321148234.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=73AE355CB30206D2E8061A5E786442954C7DF2695DD07766F8937445FB8894D3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/tGBoSbHTSOyZsq10HRv6HA/zh-cn_image_0000002321148234.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABFC0790897BF1FDFE26852980020C3B9A2C9E73616F3E039E8C63144BED1649 "点击放大")
 * 瀑布流
 
   布局建议：直板机竖屏设备推荐使用重复布局，提升内容展示密度与滚动浏览体验，适用于图集、商品列表、动态卡片等内容密集型场景。
@@ -429,7 +429,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/FExX472iTAOYuwKnxlZToQ/zh-cn_image_0000002355266757.jpg?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFE7141A8F71431471C02F0D3AB851333D2B7A83B5170055F56C9121FCA895B6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Aoa5dcUeTgOhJjZ2-tU8ow/zh-cn_image_0000002355266757.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=89666D901003FC77FA1D3CF6520457FA53BD8BCA9D18627C2816B4CD8753EFDA "点击放大")
 * 插图和文字组合布局
 
   布局建议：插图和文字组合场景在直板机竖屏设备上推荐使用上下布局，按内容优先级从上至下排列，适配小屏显示需求，提升可读性与操作便利性。
@@ -438,7 +438,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/WP96iCcWSz61QCmqVPdkBA/zh-cn_image_0000002321308050.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=262C69B0805CCCFA27E7285913497E4F564CD61BE9F6297AF248A3B999F69307 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/uVw1gvvXQ3uNGmvAoLpJTg/zh-cn_image_0000002321308050.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=00CAEF71C476316D0F622F1A9E07030A8F619397D972A404528585E2D6E9FAD4 "点击放大")
 * 单栏
 
   布局建议：直板机竖屏设备推荐使用单栏布局，按内容顺序垂直排列，提升界面简洁性与用户操作效率。
@@ -447,7 +447,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/OuuZd6v2R_6TohDliJ8fjw/zh-cn_image_0000002355146929.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E152D46144045329B217263684A35CFB7E407D0CF9D026A2A0F0561A12DDB97B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/uXW1DPiGTHyV37pgwtw5EA/zh-cn_image_0000002355146929.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=257ECDAD75CD7395D7414E99F241C96E82890F5A2C048B7A1301469E99AB00D5 "点击放大")
 
 ## 直板机横屏
 
@@ -455,7 +455,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
 在这些设备上，当用户从竖屏切换到横屏模式时，界面布局会自动调整以适应新的屏幕方向，提供更加沉浸的观看体验或更适合阅读和编辑的工作环境。例如，观看电影或电视剧时，横屏模式可以最大化屏幕宽度的使用，减少黑边，增加画面比例；而在编辑文档或电子表格时，横向布局允许同时查看更多的列数据或文本内容，从而提高工作效率。通过这种方式，直板机横屏不仅增加了设备的实用性，也为用户提供了更加灵活多样的使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zcMNAOhHTjqZK-8tSJkMpA/zh-cn_image_0000002744294917.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA1D15EE1A4FE0543C0EAF86149F57D8A1D4867C69E0EE251CC75BC3E051464)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/ZYPor_R7QRulaOs6LOMM3Q/zh-cn_image_0000002744294917.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A814A93935ECEBDC25546712CCF2F373B92086C5DF327B7B83E6D3A5527C5B)
 
 ### 断点判断
 
@@ -485,7 +485,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/iPhxHn8xRhq9X5EldO-1Bg/zh-cn_image_0000002355266777.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=106EA32320E91148B1CFB00AB4FE453CC885C5EB2147110C57AE4A6C25A098E2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/h5mW9GujQRqjFjGtO_OUQA/zh-cn_image_0000002355266777.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=42E4FF7158351357BF3CD80FAF2EEA9F35A7CE23BC8981DDCD70D646AA6B4551 "点击放大")
 * 插图与文字组合布局
 
   布局建议：直板机横屏推荐采用挪移布局，将图片与文字左右排列，合理利用横向空间，提升信息展示效率与界面美观性。
@@ -494,7 +494,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Q26KOtSFRcyBL_YMJlY-CA/zh-cn_image_0000002321308074.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CB2AD72526E5ADD1BB68848B73EDF325C0FA5F27CB0F05A608A8FE0C447302E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/4Bjl3ooCTD6C2At0Y775Lg/zh-cn_image_0000002321308074.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=689AFB03A323166CEA2D2E66D26B95D9C7D793FC178627AF8BFA71C1699E0235 "点击放大")
 * 双栏
 
   布局建议：直板机横屏设备推荐使用分栏布局，将界面划分为左右两部分，充分利用横向空间展示更多信息，提升用户操作效率。
@@ -503,7 +503,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/aVUsBys9QT6bARwlFqfJgw/zh-cn_image_0000002355146953.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5D8F1887F97738DB95D747EC8B97C6B9422471CE24C5E2B647FB3505BE711D7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/c4dj9lfMRNCg1iY2z6-lOA/zh-cn_image_0000002355146953.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=11C2ED4B71777CC004DC691DA0764E6BD82847E832A95FC83DE3A2E0CF80C33A "点击放大")
 
 **说明** 
 
@@ -517,7 +517,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
 由于1:1的屏幕比例和小尺寸屏幕，带来了一定的基础功能适配工作。在实际适配时，主要考虑如何充分利用屏幕空间，提供最佳的用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/R_2lwWBEQy-Dd-bWHaIzcA/zh-cn_image_0000002552883100.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E97A8FDD3426E7891505009E15D3F36E8EB2BBC2AA64411FB390BC46E98026C0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/djE2zTWcTseKtKao6LxClA/zh-cn_image_0000002552883100.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=7154D7B6B586428355D4E19104315F451B28F77DF4392772891232B7B6B483BC "点击放大")
 
 ### 断点判断
 
@@ -535,14 +535,14 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/_p3SUfCuTWeIqvRd2wLwbQ/zh-cn_image_0000002355266801.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E598D69375C55E6426FE7246D0FB4FFC6E07F7C2C4CA3B8421721ABACAB5134C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/oD32P_vQSja2BrlDlvKWLg/zh-cn_image_0000002355266801.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=7025B8D9167C4F727E6D5DDDF6E38795750D04AA41C45ED50BCCA7095E9EE129 "点击放大")
 * **短视频播放页面完整显示，侧边控件支持滑动显示，侧边控件支持滑动**
 
   布局建议：小方形屏展示短视频播放页面，背景图片（视频）需等比例缩放并上下沉浸，上方沉浸至顶部标题栏，下方沉浸至底部页签栏。侧边控件支持滑动，确保页面内容完整显示。
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/mbMm5lsURNiN221wizsrWw/zh-cn_image_0000002445121925.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBE70CEDF7D21ACCF786F3ED9C5FA1E47068423EDEE7601C44019B6E3F373449 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/7VmtrkKyQ9CsRtHZOPbraA/zh-cn_image_0000002445121925.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=247FBCCA642D01A6B5082DAAF7029EC4DE705D578A7774A095B653AE6445CFD5 "点击放大")
 
   实现原理：使用Stack组件控制页面内容显示层级，背景图片上下沉浸，且互相不影响交互事件。[Z序控制](../harmonyos-guides/arkts-layout-development-stack-layout.md#z序控制)从下到上分别是背景图片（视频）区、底部页签区、短视频描述区、侧边控件区、顶部页签区。顶部和底部页签设置内边距padding为topAvoidHeight或bottomAvoidHeight，避让系统规避区。侧边控件区使用Scroll组件自动控制滑动，使用[Blank](../harmonyos-references/ts-basic-components-blank.md)组件和[displayPriority](../harmonyos-references/ts-universal-attributes-layout-constraints.md#displaypriority)属性控制侧边控件区上下两侧的留白，容器高度足够时上下留白，容器高度不足时自动隐藏。
 
@@ -618,7 +618,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/8Zu6kwhLQhul2zsPTv1ksw/zh-cn_image_0000002321308094.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E343006EFF5DE95C9657DBF5B2E7F9D89F30F4A836EEA66E1E5D95408BFF2C24 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/5cE8yoq4SXSV9SHbvxC5cw/zh-cn_image_0000002321308094.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=44BE6FD06BE294D50B8F17FF0B20EF12F49D750B62786A95502C7A32193A9F77 "点击放大")
 
   实现原理：弹框内容区使用scroll组件包裹，且使用[constraintSize](../harmonyos-references/ts-universal-attributes-size.md#constraintsize)约束其高度最大不超过父组件的90%，避免弹框内容截断。
 
@@ -640,7 +640,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/bGGZbRyARweyaSzgChBYvw/zh-cn_image_0000002445161793.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEF8E7CF83F9A5644E939B5B39DB9939A7E7027FE9DCBFE027D6F2E85237A585 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/UdXgKcsvT0KlTQV4ACQv1A/zh-cn_image_0000002445161793.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E223C4C3E72FC7755F519287CBC2F7EFE0266B6AB5ED161D5D3E128FAC33A30 "点击放大")
 
   实现原理：监听滚动行为，滚动时动态调整页面组件的高度和透明度，达到视觉上逐渐显示和隐藏的效果。具体为以下步骤：
 
@@ -814,7 +814,7 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
 轻量级交互：在同一应用程序中，智能穿戴设备应利用其便携性，作为大型屏幕设备的补充和扩展，而不是替代。具体设计时，应考虑智能手表的屏幕尺寸和使用环境，进行简洁界面的定制，确保使用过程顺畅和操作便捷。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/YI8XVGcJQm-UeJufP2aHzw/zh-cn_image_0000002321148278.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3759F9266B6BAAB5789A42D66105EE310427993F5480AE539452742C65F8D30 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1lwmtgybR8G3gcWy0Au-UQ/zh-cn_image_0000002321148278.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA717988C8BEF5C7DAAB666106D10D0838040B43CA56B44717B6A9C83DED0830 "点击放大")
 
 ### 断点判断
 
@@ -834,11 +834,11 @@ content_hash: sha256:0b3261980fb23c0384460a5e51f250774fe94995617381e1f28a1787a35
 
 当显示的内容量超过单屏范围时，为确保用户能够方便、完整地查看所有信息，建议采用横向切屏和垂直切屏的布局策略。通过横向切屏，内容可沿水平方向分布，用户可通过左右滑动浏览额外信息，特别适用于内容宽度较大的情况。此外，垂直切屏允许信息在垂直方向扩展，用户可通过上下滚动访问更多信息，非常适合展示长列表或详细说明。综合应用这两种切屏方法，不仅可有效避免因内容拥挤而引起的视觉混乱，还可提升界面的美观度和用户交互体验，确保每部分内容都能清晰、有序地展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/SS5YORpURdqd33pfK-opgA/zh-cn_image_0000002355266833.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=11BF766BAF7C8D0DE62A8670560A516F9116A2E0849E6CD197EC9A168FE4C068 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/-p13fS_oRQme3KyWHT1b9g/zh-cn_image_0000002355266833.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=61BE473D3DB2F74041069C77C88CED7DC7BDC09B8DCEE243085885FDCC9D2C3B "点击放大")
 
 横向切屏，把更多内容切换至下一屏进行独立布置，以防止内容平铺导致的圆形屏幕边缘的信息丢失。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/jRty-0M3TfOCJRmVolu4TA/zh-cn_image_0000002321308130.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF8B5E794799CBA40241984622585A34744F5FE279E6D52A79DB2094B57C5B5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/rhwJS-UlR3iRg4weOOIsew/zh-cn_image_0000002321308130.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=316A5D7B02F1FED9DB6FAC0C561D357CF5345DF3C15C7AF34E5B4D8FC8ADBECF "点击放大")
 
 垂直切屏，拓展了手表上下信息承载的空间，增强了信息展示的连贯性。
 
@@ -876,11 +876,11 @@ build() {
 
 内容通常需要居中，保证在圆表屏幕下能够正常显示，示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/B8fGeRRPQJifH4ZRQ7OPpA/zh-cn_image_0000002494502253.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3B8C1ED59D12D4B50C67528598E5BFF504719FD1D7B05C63F39F953B4C75A72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/JqiNrC4_RQGBEtIMLw6CuQ/zh-cn_image_0000002494502253.png?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=99DBFCDC92AEEC084A0179E0CD5FA142C713890EAF0C37F701CD80E090F95490 "点击放大")
 
 智能手表页面设计通常包含上下滑动或左右滑动实现页面切换的场景，建议使用手表特有组件ArcSwiper组件，实现手表上页面滑动切换的效果，效果示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/fkQiX8F-S5isxRipfGppbg/zh-cn_image_0000002461462726.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B004C39B395F4C076BFEBE2DAF65EDA0EB848A0400EADA4E30CFE643F97625 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/7BvCh5SWS7qSTPlePRrYKg/zh-cn_image_0000002461462726.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAB1FF02B9D98F21DDD7F641212770FAF432012E6C59E1B21031831D0A636704 "点击放大")
 
 ```screen
 ArcSwiper() {

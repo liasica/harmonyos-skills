@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-bundle
 title: NativeBundle开发指导
 breadcrumb: 指南 > NDK开发 > 代码开发 > 包管理 > NativeBundle开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:53+08:00
+scraped_at: 2026-12-01T17:21:03+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:dbbce608b6c30f46014957f46d043f2698f505920d26a4833649dad3d16512ec
+content_hash: sha256:bd10f72371a8c3c7103b05f3521a81b52e8e8587434995a9b26121f074b077a5
 ---
 
 ## 场景介绍
@@ -31,7 +31,7 @@ content_hash: sha256:dbbce608b6c30f46014957f46d043f2698f505920d26a4833649dad3d16
 
 **1. 创建工程**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/LYrzfHjiRSKpw96P07dmTQ/zh-cn_image_0000002793038506.png?HW-CC-KV=V1&HW-CC-Date=20261121T011252Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F2FAD355E3AB4D229CF4FD0CA619F6AE3A04355B4CF873248CFE856087B6E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/IgkL3HvNQ_6L-EbLcmOh6w/zh-cn_image_0000002826633115.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=B414621125855C8473FC20086D978A3FF6BAFBC43ECD12F01DCC08966A9C0257)
 
 **2. 添加依赖**
 

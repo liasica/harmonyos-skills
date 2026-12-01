@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: ABR功能开发
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏渲染加速服务 > ABR功能开发
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:13+08:00
+scraped_at: 2026-12-01T17:20:24+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:2651977557ba43b52f8a193c60f062f1ff99e1105c3d2480c89ccfc119ed13a8
+content_hash: sha256:6baf4d7adaeaa0c174348ad00827229d105f96435f578d3a0773488dafc88ea5
 ---
 
 ## 业务流程
 
 基于相机运动感知策略的ABR主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/g6XjnQGRSh6m1bJy1shtbA/zh-cn_image_0000002793037782.png?HW-CC-KV=V1&HW-CC-Date=20261121T011212Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D6DC5FC00FABDD897899192502D660A14437D9FA5D63FEED983956F0CB646FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/VHRRDiIUQsqOW1hHt95jhA/zh-cn_image_0000002826632385.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A4F0528A5E402E42A40EB5E9C0BCB0E2DF0D1CC3DEA3495085DA3142B541915)
 
 1. 用户进入ABR适用的游戏场景。
 2. 游戏应用调用[HMS\_ABR\_CreateContext](../harmonyos-references/_graphics_accelerate.md#hms_abr_createcontext)接口并指定图形API类型，创建ABR上下文实例。

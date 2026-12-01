@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS API错误码
 breadcrumb: API参考 > AI > Vision Kit（场景化视觉服务） > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:13+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:529fb0bbc9efb685af9d09d922388338b12ef96b9fee3a3d4310c3354176ebe8
+scraped_at: 2026-12-01T17:26:50+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5758e0680639310716da561c70e7e37e351bd6f777a674a1f93dcdcbda81a736
 ---
 
 **说明** 
@@ -137,8 +137,12 @@ The service is abnormal.
 
 **可能原因**
 
-1. 底层能力绑定失败。
+1. 当前设备不支持AI识图功能。
+2. 系统内存不足,内存操作失误。
+3. 开发者无法处理的系统内部错误，包括但不限于IPC跨进程通信失败、识图服务异常等。
 
 **处理步骤**
 
-请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)方式获取技术支持。
+1. 调用[getImageAnalyzerSupportTypes](ts-image-common.md#getimageanalyzersupporttypes12)查看设备是否支持AI识图功能。
+2. 请重新尝试调用，或者重启手机。
+3. 若以上方式未能有效解决问题，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)方式获取技术支持。

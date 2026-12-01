@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-form-ov
 title: ArkTS卡片概述
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:22+08:00
+scraped_at: 2026-12-01T17:19:32+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:5c7330358be30979b773dc0be8eaf1cb0bfc9bf840133e6cf4eb39632f2a02b3
+content_hash: sha256:af3d4d97c3c40dbdf64ac86325621b428409c30b0253b36a692ef1c99a65c1eb
 ---
 
 以下内容介绍基于ArkTS声明式开发范式语言开发卡片。
@@ -18,7 +18,7 @@ content_hash: sha256:5c7330358be30979b773dc0be8eaf1cb0bfc9bf840133e6cf4eb39632f2
 
    **图1** 卡片工程结构对比
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/CAO7zmaJQwGTtjQ8Oq_vyA/zh-cn_image_0000002821757139.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=78D59E853BBB84D4AC6900984D9BCE1391F1DFF25A155FC107EC45A67D6E98C5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/WvWeLntjRqO0r6ViQyX7NQ/zh-cn_image_0000002797991932.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B864EDBBCBA5B8C6CCD695F07390B98FB2E51330C90587EBB4CA1EF83D3B8C)
 2. 卡片能力增强
 
    * 新增了动效的能力：ArkTS卡片开放了[属性动画](../harmonyos-references/ts-animatorproperty.md)和[显式动画](../harmonyos-references/ts-explicit-animation.md)的能力，使卡片的交互更加友好。
@@ -34,11 +34,11 @@ content_hash: sha256:5c7330358be30979b773dc0be8eaf1cb0bfc9bf840133e6cf4eb39632f2
 
 **图2** ArkTS卡片实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6IL43jsqRFuFg09uNBvCzg/zh-cn_image_0000002793037202.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=858399E67309CDA47223D1F36C417F8D74E59111ED1A690F1F9FCA25CC45213A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/iC0cOMb7SdmHZj-0nnQ7gA/zh-cn_image_0000002826631803.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BB798A01EE7D0E7610D14A649DE9D677C7422E6753CC67A72F852148D7ECEB0)
 
 **图3** ArkTS卡片渲染服务运行原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/h_OhNAkERRWh-qItAy6ttQ/zh-cn_image_0000002792877232.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62B23463061A89C99919363C7C5F04888DE7E9421FB01676562B94BCC27B656)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Pf_FTqeUTfezmXxrPN9vjg/zh-cn_image_0000002826511861.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=933D08861E5B4235FE4A400F59DFEEC871CC2D316A460506A003F57CC80DB58A)
 
 与JS卡片相比，ArkTS卡片支持在卡片中运行逻辑代码，为确保ArkTS卡片发生问题后不影响卡片使用方应用的使用，ArkTS卡片新增了卡片渲染服务用于运行卡片页面代码widget.abc，卡片渲染服务由卡片管理服务管理。卡片使用方的每个卡片组件都对应了卡片渲染服务里的一个渲染实例，同一卡片提供方的渲染实例运行在同一个ArkTS虚拟机运行环境中，不同卡片提供方的渲染实例运行在不同的ArkTS虚拟机运行环境中，通过ArkTS虚拟机运行环境隔离不同卡片提供方卡片之间的资源与状态。开发过程中需要注意的是globalThis对象的使用，相同卡片提供方的卡片globalThis对象是同一个，不同卡片提供方的卡片globalThis对象是不同的。
 
@@ -60,7 +60,7 @@ ArkTS卡片中提供了[postCardAction](../harmonyos-references/js-apis-postcard
 
 **图4** ArkTS事件交互实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/gq2RdBhATl-Mznn-OEJlaw/zh-cn_image_0000002821837139.png?HW-CC-KV=V1&HW-CC-Date=20261121T010957Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A5051CFA767579F1FA6743A4555480F86DCAAC52566C7F71A8C1F734B4B851B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_br-LlBxTD-7SjyaD-4Gew/zh-cn_image_0000002798151864.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30FAD152FFA076C8EEF9AAF3F0EBB8B5C3BA06BD10907EC18A33C6BE2ED9982)
 
 动态卡片事件的主要使用场景如下：
 

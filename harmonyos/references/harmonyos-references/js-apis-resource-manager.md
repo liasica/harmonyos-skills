@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.resourceManager (资源管理)"
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > ArkTS API > @ohos.resourceManager (资源管理)
 category: harmonyos-references
-scraped_at: 2026-10-22T07:08:41+08:00
-doc_updated_at: 2026-10-21
-content_hash: sha256:1009f43c71004381902bbf88cc0f745910e7f060458f54f0751c0af479a01df3
+scraped_at: 2026-12-01T17:23:52+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:f5673125f15853795df83c2f7be7d7fcdd9b413d067e8a09c46fdea2ee170cf9
 ---
 
 本模块提供应用资源和系统资源的访问能力，允许应用根据当前的[Configuration](js-apis-resource-manager.md#configuration)配置，获取最匹配的应用资源或系统资源，支持国际化资源匹配和多设备适配。具体匹配规则参考[资源匹配](../harmonyos-guides/resource-categories-and-access.md#资源匹配)。
@@ -7660,7 +7660,7 @@ getNumber(resource: Resource): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | resource对象对应的数值。  integer类型资源返回资源文件中定义的原始数值。  float类型资源不带单位时返回资源文件中定义的原始数值，带"vp"或"fp"单位时返回转换后的像素(px)值。转换公式：像素值 = 原始数值 × densityPixels。 |
+| number | resource对象对应的数值。integer类型或者float类型均返回资源文件中定义的原始数值。 |
 
 **错误码：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-business-
 title: 多设备商务办公界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备商务办公界面
 category: best-practices
-scraped_at: 2026-11-24T12:47:48+08:00
+scraped_at: 2026-12-01T17:27:02+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:2e87b738cb08397dd86dfc4ea61a425b5c9a376d2e0a3a42a3ddb48aedac7ffd
+content_hash: sha256:13ef8d7a8bf23f605b6174bc2905a051df6632502bdcb3eba343470a970a0daf
 ---
 
 ## 概述
@@ -38,7 +38,7 @@ content_hash: sha256:2e87b738cb08397dd86dfc4ea61a425b5c9a376d2e0a3a42a3ddb48aeda
 
 本示例中的商务办公应用包含入口、备忘录、笔记汇总、笔记、日历等页面。以平板端为例，应用的基本业务逻辑如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/oe6l7rOUTzKkd0c_9yO58w/zh-cn_image_0000002229337365.png?HW-CC-KV=V1&HW-CC-Date=20261124T044746Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFED45E697CF91F9677162DA9D6C099053BCEFCCDB5AD17F183C9091E9977D25 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/1sGSLL0OSfC_PRp0SECSTA/zh-cn_image_0000002229337365.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=52C4850980AB7C73295362AF6F15914DD95990FE7DE25D54ACC33D40FDF02264 "点击放大")
 
 ## 架构设计
 

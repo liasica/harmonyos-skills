@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-docking-s
 title: Web组件对接软键盘
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > Web组件对接软键盘
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:18+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:ea3b60e1205ddcdd1347e96c7881e993915dc3091b5d0ceca773e5161fd0498a
+scraped_at: 2026-12-01T17:19:28+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:ed0352101ccc3f12d56d07cd946390cc12fe1db65c249e07515c0ee5b97dc1a3
 ---
 
 开发者能够通过Web组件对接软键盘，来处理系统软键盘的显示与交互问题，同时实现软键盘的自定义功能。主要有以下场景：
@@ -191,11 +191,11 @@ struct WebComponent {
 
    **图1** Web组件网页默认软键盘避让模式
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/4gzjn_VyT1KCLaKsSRNt2w/zh-cn_image_0000002821757053.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B56432D0DFECDFCF92ACF00FB1E3902E7C059D5CB14FB9045A4B62AF54D5FA6E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/QIxs54YpQA2c1A2l7Y3Wrw/zh-cn_image_0000002797991844.png?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECF34DEEE950BC389CE15F6BE07CCFC58BF2107DC371F52EFEA977EA5B1C0520)
 
    **图2** Web组件网页跟随ArkUI软键盘避让模式
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/eGzQSwjeS4a4V8az4Oa-Xw/zh-cn_image_0000002793037116.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8E2DCBC13B1F8C0585361902E96B22175586668942D735D8BBF3EB5DC9EE396)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/bRIAd0TmT-Cc36bAwIXM_w/zh-cn_image_0000002826631715.png?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=78B91DE6BF15941DDBE7672CF99FEF7AE461131D4779AEEBE428033CE08CFA55)
 2. 在UIContext的键盘避让模式为Offset模式时，应用可通过[WebKeyboardAvoidMode()](../harmonyos-references/arkts-basic-components-web-e.md#webkeyboardavoidmode12)设置ArkWeb组件的键盘避让模式。Web组件的[WebKeyboardAvoidMode()](../harmonyos-references/arkts-basic-components-web-e.md#webkeyboardavoidmode12)接口优先级高于W3C侧virtualKeyboard.overlayContent。
 
    * RESIZE\_VISUAL：仅调整可视视口的大小，而不调整布局视口的大小。
@@ -237,7 +237,7 @@ struct WebComponent {
 
    **图3** Web组件网页自身软键盘避让模式
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/_uIqkgE8Rsis78CHZ5l_Aw/zh-cn_image_0000002792877146.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=504D6928B9E259A53670BA68F16448EBAECDB74DB0361E21977FC2DB67DB6DD7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/f862lQF6Rd-RAR1Bmz3Zow/zh-cn_image_0000002826511775.png?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=042A74323ECC9DDAF4A51ADE592DEE8BB9009DC0E8560290303D50B00F023B3C)
 3. 在软键盘弹出时，为使Web组件不发生避让行为，可通过调用[expandSafeArea()](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#expandsafearea)设置Web组件扩展安全区域。更多详细示例可参考[网页中安全区域计算和避让适配](web-safe-area-insets.md)。
 
    ```typescript
@@ -443,12 +443,12 @@ ArkWeb自定义键盘的示例效果如图4、图5和图6所示。
 
 **图4** ArkWeb自定义键盘数字键盘
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/fxWgbtKuS7e9CBu2As1SrQ/zh-cn_image_0000002821837053.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2567DFE59136D04997975B1948802DA379A4FE5132F0DCF7173E808E393EE7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/UhXj_ml5QZWGa-4ICHWzNQ/zh-cn_image_0000002798151776.png?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D6E8F56C26261C591994974C3EEB89019F4B5F8F6BCA26124ADBE408CE76A97)
 
 **图5** ArkWeb自定义键盘字母键盘
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/K78KISTUTx-82_pdA9X96w/zh-cn_image_0000002821757055.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=188E08B263E89258362632B63FCAD9B3368289A12CC41BEBDD4009F79639585F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/vqF391PtTDOoGS-r6fxt3w/zh-cn_image_0000002797991846.png?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=C16828772EFA804CB5AFE529A96C6E91C2A6D9C14346E83E85995929F8A25C43)
 
 **图6** ArkWeb自定义键盘符号键盘
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/jZ4kgxpWS2qGdkOQzMANWg/zh-cn_image_0000002793037118.png?HW-CC-KV=V1&HW-CC-Date=20261121T011117Z&HW-CC-Expire=31536000000&HW-CC-Sign=F95381ED143FFBA8F597D19551B04061039534B8BB3E19EEAC9708B0DE271D13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/IV5A3ID2T7a0Ml9rgIbHVQ/zh-cn_image_0000002826631717.png?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B25597953C911DB00AB2DBCC80498F6B87A7AB17D66798FDA3020BD92BC36D3)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 指定二进制数据转换非对称密钥对(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定二进制数据转换非对称密钥对(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:28+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:af09517bf35690c7bcff10d021d7e7705ab31a69e5624555376086511bbc33b7
+scraped_at: 2026-12-01T17:19:38+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a9135da7c7b100e00a7e653bbaa50ebb8cedce23e0ac89e7d1f54cb1ab01b2e0
 ---
 
 以RSA、ECC、SM2为例，根据指定的非对称密钥二进制数据，生成非对称密钥对（KeyPair），即将外部或存储的二进制数据转换为算法库的密钥对象，该对象可用于后续的加解密等操作。
@@ -33,24 +33,30 @@ content_hash: sha256:af09517bf35690c7bcff10d021d7e7705ab31a69e5624555376086511bb
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
-  function convertAsyKey() {
-    let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
-    let pkVal =
-      new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129, 137,
-        2, 129, 129, 0, 174, 203, 113, 83, 113, 3, 143, 213, 194, 79, 91, 9, 51, 142, 87, 45, 97, 65, 136, 24, 166, 35, 5,
-        179, 42, 47, 212, 79, 111, 74, 134, 120, 73, 67, 21, 19, 235, 80, 46, 152, 209, 133, 232, 87, 192, 140, 18, 206,
-        27, 106, 106, 169, 106, 46, 135, 111, 118, 32, 129, 27, 89, 255, 183, 116, 247, 38, 12, 7, 238, 77, 151, 167, 6,
-        102, 153, 126, 66, 28, 253, 253, 216, 64, 20, 138, 117, 72, 15, 216, 178, 37, 208, 179, 63, 204, 39, 94, 244, 170,
-        48, 190, 21, 11, 73, 169, 156, 104, 193, 3, 17, 100, 28, 60, 50, 92, 235, 218, 57, 73, 119, 19, 101, 164, 192,
-        161, 197, 106, 105, 73, 2, 3, 1, 0, 1]);
-    let pkBlob: cryptoFramework.DataBlob = { data: pkVal };
-    rsaGenerator.convertKey(pkBlob, null, (err, keyPair) => {
-      if (err) {
-        console.error(`convertKey failed: errCode: ${err.code}, message: ${err.message}`);
-        return;
-      }
-      console.info('convertKey result: success.');
+  function convertAsyKey(): Promise<void> {
+    return new Promise<void>((resolve, reject) => {
+      let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
+      let pkVal =
+        new Uint8Array([48, 129, 159, 48, 13, 6, 9, 42, 134, 72, 134, 247, 13, 1, 1, 1, 5, 0, 3, 129, 141, 0, 48, 129,
+          137, 2, 129, 129, 0, 174, 203, 113, 83, 113, 3, 143, 213, 194, 79, 91, 9, 51, 142, 87, 45, 97, 65, 136, 24, 166,
+          35, 5, 179, 42, 47, 212, 79, 111, 74, 134, 120, 73, 67, 21, 19, 235, 80, 46, 152, 209, 133, 232, 87, 192, 140,
+          18, 206, 27, 106, 106, 169, 106, 46, 135, 111, 118, 32, 129, 27, 89, 255, 183, 116, 247, 38, 12, 7, 238, 77,
+          151, 167, 6, 102, 153, 126, 66, 28, 253, 253, 216, 64, 20, 138, 117, 72, 15, 216, 178, 37, 208, 179, 63, 204,
+          39, 94, 244, 170, 48, 190, 21, 11, 73, 169, 156, 104, 193, 3, 17, 100, 28, 60, 50, 92, 235, 218, 57, 73, 119,
+          19, 101, 164, 192, 161, 197, 106, 105, 73, 2, 3, 1, 0, 1]);
+      let pkBlob: cryptoFramework.DataBlob = { data: pkVal };
+      rsaGenerator.convertKey(pkBlob, null, (err, keyPair) => {
+        if (err) {
+          let e: BusinessError = err as BusinessError;
+          console.error(`convertKey failed: errCode: ${e.code}, message: ${e.message}`);
+          // ...
+          return;
+        }
+        console.info('convertKey result: success.');
+        resolve();
+      });
     });
   }
   ```
@@ -58,6 +64,7 @@ content_hash: sha256:af09517bf35690c7bcff10d021d7e7705ab31a69e5624555376086511bb
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function convertAsyKeySync() {
     let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
@@ -75,8 +82,10 @@ content_hash: sha256:af09517bf35690c7bcff10d021d7e7705ab31a69e5624555376086511bb
       if (keyPair != null) {
         console.info('convertKeySync result: success.');
       }
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -95,25 +104,32 @@ content_hash: sha256:af09517bf35690c7bcff10d021d7e7705ab31a69e5624555376086511bb
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
-  function convertEccAsyKey() {
-    let pubKeyArray =
-      new Uint8Array([48, 89, 48, 19, 6, 7, 42, 134, 72, 206, 61, 2, 1, 6, 8, 42, 134, 72, 206, 61, 3, 1, 7, 3, 66, 0, 4,
-        83, 96, 142, 9, 86, 214, 126, 106, 247, 233, 92, 125, 4, 128, 138, 105, 246, 162, 215, 71, 81, 58, 202, 121, 26,
-        105, 211, 55, 130, 45, 236, 143, 55, 16, 248, 75, 167, 160, 167, 106, 2, 152, 243, 44, 68, 66, 0, 167, 99, 92,
-        235, 215, 159, 239, 28, 106, 124, 171, 34, 145, 124, 174, 57, 92]);
-    let priKeyArray =
-      new Uint8Array([48, 49, 2, 1, 1, 4, 32, 115, 56, 137, 35, 207, 0, 60, 191, 90, 61, 136, 105, 210, 16, 27, 4, 171,
-        57, 10, 61, 123, 40, 189, 28, 34, 207, 236, 22, 45, 223, 10, 189, 160, 10, 6, 8, 42, 134, 72, 206, 61, 3, 1, 7]);
-    let pubKeyBlob: cryptoFramework.DataBlob = { data: pubKeyArray };
-    let priKeyBlob: cryptoFramework.DataBlob = { data: priKeyArray };
-    let generator = cryptoFramework.createAsyKeyGenerator('ECC256');
-    generator.convertKey(pubKeyBlob, priKeyBlob, (error, keyPair) => {
-      if (error) {
-        console.error(`convertKey failed: errCode: ${error.code}, message: ${error.message}`);
-        return;
-      }
-      console.info('convertKey result: success.');
+  function convertEccAsyKey(): Promise<void> {
+    return new Promise<void>((resolve, reject) => {
+      let pubKeyArray =
+        new Uint8Array([48, 89, 48, 19, 6, 7, 42, 134, 72, 206, 61, 2, 1, 6, 8, 42, 134, 72, 206, 61, 3, 1, 7, 3, 66, 0,
+          4, 83, 96, 142, 9, 86, 214, 126, 106, 247, 233, 92, 125, 4, 128, 138, 105, 246, 162, 215, 71, 81, 58, 202, 121,
+          26, 105, 211, 55, 130, 45, 236, 143, 55, 16, 248, 75, 167, 160, 167, 106, 2, 152, 243, 44, 68, 66, 0, 167, 99,
+          92, 235, 215, 159, 239, 28, 106, 124, 171, 34, 145, 124, 174, 57, 92]);
+      let priKeyArray =
+        new Uint8Array([48, 49, 2, 1, 1, 4, 32, 115, 56, 137, 35, 207, 0, 60, 191, 90, 61, 136, 105, 210, 16, 27, 4, 171,
+          57, 10, 61, 123, 40, 189, 28, 34, 207, 236, 22, 45, 223, 10, 189, 160, 10, 6, 8, 42, 134, 72, 206, 61, 3, 1,
+          7]);
+      let pubKeyBlob: cryptoFramework.DataBlob = { data: pubKeyArray };
+      let priKeyBlob: cryptoFramework.DataBlob = { data: priKeyArray };
+      let generator = cryptoFramework.createAsyKeyGenerator('ECC256');
+      generator.convertKey(pubKeyBlob, priKeyBlob, (error, keyPair) => {
+        if (error) {
+          let e: BusinessError = error as BusinessError;
+          console.error(`convertKey failed: errCode: ${e.code}, message: ${e.message}`);
+          // ...
+          return;
+        }
+        console.info('convertKey result: success.');
+        resolve();
+      });
     });
   }
   ```
@@ -121,6 +137,7 @@ content_hash: sha256:af09517bf35690c7bcff10d021d7e7705ab31a69e5624555376086511bb
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function convertEccAsyKeySync() {
     let pubKeyArray =
@@ -139,8 +156,10 @@ content_hash: sha256:af09517bf35690c7bcff10d021d7e7705ab31a69e5624555376086511bb
       if (keyPair != null) {
         console.info('convertKeySync result: success.');
       }
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -152,18 +171,20 @@ content_hash: sha256:af09517bf35690c7bcff10d021d7e7705ab31a69e5624555376086511bb
 获取ECC公钥或私钥二进制数据，封装成[DataBlob](../harmonyos-references/js-apis-cryptoframework.md#datablob)对象再转为ECC密钥格式。示例如下：
 
 1. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'ECC256'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
-2. 调用[PubKey.getEncoded](../harmonyos-references/js-apis-cryptoframework.md#getencoded)获取公钥数据字节流，调用[PriKey.getEncodedDer](../harmonyos-references/js-apis-cryptoframework.md#getencodedder12-1) 并设置参数为'PKCS8'，获取私钥数据的字节流。由此分别获取密钥对象的二进制数据。
-3. 调用[AsyKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，将生成的二进制密钥数据转为非对称密钥对象（KeyPair）。
+2. 调用[AsyKeyGenerator.generateKeyPair](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair)，使用ECC算法生成密钥对。
+3. 调用[PubKey.getEncoded](../harmonyos-references/js-apis-cryptoframework.md#getencoded)获取公钥数据字节流，调用[PriKey.getEncodedDer](../harmonyos-references/js-apis-cryptoframework.md#getencodedder12-1) 并设置参数为'PKCS8'，获取私钥数据的字节流。由此分别获取密钥对象的二进制数据。
+4. 调用[AsyKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，将生成的二进制密钥数据转为非对称密钥对象（KeyPair）。
 
 ```typescript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
 async function main() {
-  // 创建一个AsyKeyGenerator实例
-  let eccGenerator = cryptoFramework.createAsyKeyGenerator('ECC256');
-  // 使用密钥生成器随机生成非对称密钥对
+
   try {
+    // 创建一个AsyKeyGenerator实例
+    let eccGenerator = cryptoFramework.createAsyKeyGenerator('ECC256');
+    // 使用密钥生成器随机生成非对称密钥对
     let keyPair = await eccGenerator.generateKeyPair();
     let pubKey = keyPair.pubKey;
     let priKey = keyPair.priKey;
@@ -171,16 +192,22 @@ async function main() {
     let pubBlob = pubKey.getEncoded();
     let skBlob = priKey.getEncodedDer('PKCS8');
     let generator = cryptoFramework.createAsyKeyGenerator('ECC256');
-    generator.convertKey(pubBlob, skBlob, (error, _keyPair) => {
-      if (error) {
-        console.error(`convertKey failed: errCode: ${error.code}, message: ${error.message}`);
-        return;
-      }
-      console.info('convertKey result: success.');
+    await new Promise<void>((resolve, reject) => {
+      generator.convertKey(pubBlob, skBlob, (error, _keyPair) => {
+        if (error) {
+          let e: BusinessError = error as BusinessError;
+          console.error(`convertKey failed: errCode: ${e.code}, message: ${e.message}`);
+          // ...
+          return;
+        }
+        console.info('convertKey result: success.');
+        resolve();
+      });
     });
   } catch (err) {
     let e: BusinessError = err as BusinessError;
-    console.error(`generateKeyPair failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    console.error(`call failed: errCode: ${e.code}, errMsg: ${e.message}`);
+    // ...
   }
 }
 ```
@@ -199,26 +226,32 @@ async function main() {
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
-  function convertSM2AsyKey() {
-    let pubKeyArray =
-      new Uint8Array([48, 89, 48, 19, 6, 7, 42, 134, 72, 206, 61, 2, 1, 6, 8, 42, 129, 28, 207, 85, 1, 130, 45, 3, 66, 0,
-        4, 90, 3, 58, 157, 190, 248, 76, 7, 132, 200, 151, 208, 112, 230, 96, 140, 90, 238, 211, 155, 128, 109, 248, 40,
-        83, 214, 78, 42, 104, 106, 55, 148, 249, 35, 61, 32, 221, 135, 143, 100, 45, 97, 194, 176, 52, 73, 136, 174, 40,
-        70, 70, 34, 103, 103, 161, 99, 27, 187, 13, 187, 109, 244, 13, 7]);
-    let priKeyArray =
-      new Uint8Array([48, 49, 2, 1, 1, 4, 32, 54, 41, 239, 240, 63, 188, 134, 113, 31, 102, 149, 203, 245, 89, 15, 15, 47,
-        202, 170, 60, 38, 154, 28, 169, 189, 100, 251, 76, 112, 223, 156, 159, 160, 10, 6, 8, 42, 129, 28, 207, 85, 1,
-        130, 45]);
-    let pubKeyBlob: cryptoFramework.DataBlob = { data: pubKeyArray };
-    let priKeyBlob: cryptoFramework.DataBlob = { data: priKeyArray };
-    let generator = cryptoFramework.createAsyKeyGenerator('SM2_256');
-    generator.convertKey(pubKeyBlob, priKeyBlob, (error, keyPair) => {
-      if (error) {
-        console.error(`convertKey failed: errCode: ${error.code}, message: ${error.message}`);
-        return;
-      }
-      console.info('convertKey result: success.');
+  function convertSM2AsyKey(): Promise<void> {
+    return new Promise<void>((resolve, reject) => {
+      let pubKeyArray =
+        new Uint8Array([48, 89, 48, 19, 6, 7, 42, 134, 72, 206, 61, 2, 1, 6, 8, 42, 129, 28, 207, 85, 1, 130, 45, 3, 66,
+          0, 4, 90, 3, 58, 157, 190, 248, 76, 7, 132, 200, 151, 208, 112, 230, 96, 140, 90, 238, 211, 155, 128, 109, 248,
+          40, 83, 214, 78, 42, 104, 106, 55, 148, 249, 35, 61, 32, 221, 135, 143, 100, 45, 97, 194, 176, 52, 73, 136, 174,
+          40, 70, 70, 34, 103, 103, 161, 99, 27, 187, 13, 187, 109, 244, 13, 7]);
+      let priKeyArray =
+        new Uint8Array([48, 49, 2, 1, 1, 4, 32, 54, 41, 239, 240, 63, 188, 134, 113, 31, 102, 149, 203, 245, 89, 15, 15,
+          47, 202, 170, 60, 38, 154, 28, 169, 189, 100, 251, 76, 112, 223, 156, 159, 160, 10, 6, 8, 42, 129, 28, 207, 85,
+          1, 130, 45]);
+      let pubKeyBlob: cryptoFramework.DataBlob = { data: pubKeyArray };
+      let priKeyBlob: cryptoFramework.DataBlob = { data: priKeyArray };
+      let generator = cryptoFramework.createAsyKeyGenerator('SM2_256');
+      generator.convertKey(pubKeyBlob, priKeyBlob, (error, keyPair) => {
+        if (error) {
+          let e: BusinessError = error as BusinessError;
+          console.error(`convertKey failed: errCode: ${e.code}, message: ${e.message}`);
+          // ...
+          return;
+        }
+        console.info('convertKey result: success.');
+        resolve();
+      });
     });
   }
   ```
@@ -247,6 +280,7 @@ async function main() {
       }
     } catch (e) {
       console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

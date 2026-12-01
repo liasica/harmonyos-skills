@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.arkui.componentSnapshot (组件截图)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.componentSnapshot (组件截图)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:54+08:00
+scraped_at: 2026-12-01T17:22:17+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:a7e95c7d844904ac1a212d0719883b4a0405d2c9e701ffc30cc4e781ef374bf8
+content_hash: sha256:3698b07768c151487e6a85a89cbc16ac8d81de528d1c9b84a8024610167920f9
 ---
 
 本模块提供获取组件截图的能力，包括已加载的组件的截图和没有加载的组件的截图。组件截图只能够截取组件大小的区域，如果组件的绘制超出了它的区域，或子组件的绘制超出了父组件的区域，这些在组件区域外绘制的内容不会在截图中呈现。兄弟节点堆叠在组件区域内，截图不会显示兄弟组件。
@@ -108,7 +108,7 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/5556mY2GTDSeK2pw6i74YQ/zh-cn_image_0000002821838485.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=28F8BA7D289BB8753F32C48F4D9E27DEB466C91AAA7D6986BC36EC93436D6673)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Xwkbfat8SPuaJPJqw5lnmw/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=A41EFABA54CA8D12B17A981978E769FAB5BC5319E0561765A945C033A9A93CD1)
 
 ## componentSnapshot.get(deprecated)
 
@@ -194,7 +194,7 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/jemqSnv3SKWSyLkVyeRhvw/zh-cn_image_0000002821838485.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62263AAAB65ECF28FF74D0AC6ADA4E32D8D1DD0EBC49FAECFB0623CCCA77B3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/jr_hRkopQ5GElL1FdSoD-Q/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7C548E81156FAF1CBC5B0D63BF79C98CE977BB45ACC024159BE0DAEC38AB49)
 
 ## componentSnapshot.createFromBuilder(deprecated)
 
@@ -300,7 +300,7 @@ struct OffscreenSnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/V0p3wYmdQey5EAQdZaCysQ/zh-cn_image_0000002821758487.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=673BDE4E0A0AF8919E37301234D9B0D123FC8AF9B987B0AA11F067B23431C7FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/fz8KN1NeQ5WTm06LHiVckg/zh-cn_image_0000002797993290.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=694A485D81B62FEB2F6C026D56AB32FF44E17073F2F182F9D4041FE16A9352CA)
 
 ## componentSnapshot.createFromBuilder(deprecated)
 
@@ -409,7 +409,7 @@ struct OffscreenSnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/MtqWUuYlRByWdL2HAW6RqA/zh-cn_image_0000002821758487.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D17BBA38906AD2B2C108297949AB19375F2199834C410DA332A930810F8CC96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/8SBAcc2qRlKNQGwqAeogUA/zh-cn_image_0000002797993290.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=4256124A65D62C857C98C1035CA21AE8BEFCFEFD07DA1064F7A53CF781DEB52A)
 
 ## componentSnapshot.getSync12+
 
@@ -495,7 +495,7 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/VYFGk6q2Toq6JUWDkPWjuQ/zh-cn_image_0000002821838485.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9031298DAE5373CEB284D4599661311590A96E9321959BA3335716F08A3D2EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/6V2xwtYgSaelKs7bzjRB7Q/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=06E384671D5DA480A899A02F704B8CA13FE3050788054C21491C7A70A93114E0)
 
 ## SnapshotSizeLimitation
 
@@ -590,7 +590,7 @@ struct SnapshotColorModeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/G61gnbZuQfy2u8KDmVDweQ/zh-cn_image_0000002821838485.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=37FA08B7B587F5F6F61B656772C380541ABCD54DD49E7624FC0020BE8B354264)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/zSFiYg3YQ0-8Ptm34Padyg/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=B26FC9AF664B1DC376A01BD2C192FA71258AC1AFF9C13A385DA70A47FAFD1D00)
 
 ## DynamicRangeModeOptions23+
 
@@ -653,7 +653,7 @@ struct SnapshotDynamicRangeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/xUj7JLL8RTK_jkVaO7qzHQ/zh-cn_image_0000002821838485.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=A96263A10A6C4671FBAF60B59263E4FA71F9BDD7B67C71165E054DDCEBF7C2E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/EwEsPpRfSzW-RvqW6pE3fg/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE765E8BCEB755B87CF59A779D23D96405280AD2FCBC5FC990248D30532725AE)
 
 ## SnapshotRegionType15+
 
@@ -771,4 +771,4 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/1m3fwY76TtedRsO2f_BiOA/zh-cn_image_0000002793038550.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011237Z&HW-CC-Expire=31536000000&HW-CC-Sign=15BF48D32088AE97C92AB1B937B03B0FB756C9DE90C521D75D897700AEDC6764)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9fmhiZw8R0mR1AeE6-3HrQ/zh-cn_image_0000002826633161.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7786C6BA1D7C51C475C1AC638FF394B73CE95D957F03B56A396960B0D1BACDA)

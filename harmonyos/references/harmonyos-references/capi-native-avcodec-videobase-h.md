@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avcodec_videobase.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_avcodec_videobase.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:b12d3de8af4e4d51598e8e00192515980218c3b666956467ede16c764798b68f
+scraped_at: 2026-12-01T17:25:14+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:0c682d5279417bb1836403c47b96490076d4ec2fe2688b5471d71b1458bdc146
 ---
 
 ## 概述
@@ -102,7 +102,7 @@ OH_AVErrCode OH_VideoMetadata_AppendRoiString(char **roiStrInOut, OH_AVFormat *f
 
 | 类型 | 说明 |
 | --- | --- |
-| OH\_AVErrCode | AV\_ERR\_OK：表示字符串成功转化并追加。  AV\_ERR\_INVALID\_VAL：表示roiStrInOut指针或format句柄为NULL，或者格式缺少必需的ROI键。  AV\_ERR\_NO\_MEMORY：表示内部内存分配或重新分配失败。 |
+| OH\_AVErrCode | AV\_ERR\_OK：表示字符串成功格式化并追加。  AV\_ERR\_INVALID\_VAL：表示roiStrInOut指针或format句柄为NULL，或者格式缺少必需的ROI键。  AV\_ERR\_NO\_MEMORY：表示内部内存分配或重新分配失败。 |
 
 ### OH\_VideoMetadata\_GetRoiCount()
 

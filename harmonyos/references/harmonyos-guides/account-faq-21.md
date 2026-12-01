@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-faq-2
 title: 60180007 服务端通过Authorization Code无法获取到华为账号一键登录手机号如何解决
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > Account Kit常见问题 > 60180007 服务端通过Authorization Code无法获取到华为账号一键登录手机号如何解决
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:23:10+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:18c9ecd9fa0b33ddb5b57ca256e494107a153dd367145d47198fabe82b5e7e39
+scraped_at: 2026-12-01T17:20:27+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:374c2ea35ad06b2ad7a8a2c18e78c6ecfa152b6c95dfb93be7ea975c957ecc89
 ---
 
 **问题现象**
@@ -20,7 +20,7 @@ content_hash: sha256:18c9ecd9fa0b33ddb5b57ca256e494107a153dd367145d47198fabe82b5
 
 **解决措施**
 
-1. 在获取到的匿名手机号和隐私协议在一键登录页面展示时，登录按钮的[LoginWithHuaweiIDButtonParams.loginType](../harmonyos-references/account-api-component-manager.md#loginwithhuaweiidbuttonparams)属性需设置为LoginType.QUICK\_LOGIN，完整示例代码请参考一键登录[客户端开发](account-phone-unionid-login.md#客户端开发)的步骤**3.展示一键登录页面并获取Authorization Code**。
+1. 在获取到的匿名手机号和隐私协议在一键登录页面展示时，登录按钮的[LoginWithHuaweiIDButtonParams.loginType](../harmonyos-references/account-api-component-manager.md#loginwithhuaweiidbuttonparams)属性需设置为LoginType.QUICK\_LOGIN，完整示例代码请参考一键登录[客户端开发](account-phone-unionid-login.md#客户端开发)的步骤**3.展示登录页面并获取Authorization Code**。
 
    ```typescript
    import { loginComponentManager } from '@kit.AccountKit';
@@ -33,5 +33,5 @@ content_hash: sha256:18c9ecd9fa0b33ddb5b57ca256e494107a153dd367145d47198fabe82b5
    };
    // 将params作为LoginWithHuaweiIDButton组件属性
    ```
-2. 一键登录预取号阶段获取到的Authorization Code不具备用户一键登录数据的授权，因此调用服务器接口报错。请参考一键登录[客户端开发](account-phone-unionid-login.md#客户端开发)的步骤**3.展示一键登录页面并获取Authorization Code**及示例代码，获取正确的Authorization Code。
+2. 一键登录预取号阶段获取到的Authorization Code不具备用户一键登录数据的授权，因此调用服务器接口报错。请参考一键登录[客户端开发](account-phone-unionid-login.md#客户端开发)的步骤**3.展示登录页面并获取Authorization Code**及示例代码，获取正确的Authorization Code。
 3. Authorization Code是获取用户信息的临时凭证，不同场景下的Authorization Code获取到的用户数据也不同，因此在接入华为账号一键登录时，请务必按照[华为账号一键登录（获取手机号和UnionID/OpenID）](account-phone-unionid-login.md)指南流程进行开发。

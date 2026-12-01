@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS API错误码
 breadcrumb: API参考 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:24+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:0614c31dbde8a64b62f6377b822e948e80b7b7f38f27824e59159d4edf7b4571
+scraped_at: 2026-12-01T17:26:13+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7803e34e59082c904d9c37406363d5553b270ac7df37d15e86567a2369cf5e97
 ---
 
 **说明** 
@@ -78,11 +78,13 @@ Parameter error.
 
 **可能原因**
 
-必填参数为空或者参数类型错误。
+1. 必填参数为空或者参数类型错误。
+2. 调用[setWorkspaceProfilePhoto](enterprisespace-spacemanager.md#setworkspaceprofilephoto)接口时，传入的photo参数不是合法的JSON字符串，或者JSON字符串总长度（UTF-8字节数）超过1MB；photo参数中的defaultImg字段不是可被系统图片组件成功解码的Base64图片数据，支持PNG、JPEG等常见格式；photo参数为纯Base64字符串、文件URI或本地路径，不是合法的JSON对象。
 
 **处理步骤**
 
-请确认参数符合要求。
+1. 确认必填参数已传入且参数类型正确。
+2. 调用setWorkspaceProfilePhoto接口时，确认photo参数为合法的JSON字符串，且JSON字符串总长度（UTF-8字节数）不超过1MB；确认defaultImg字段为可被系统图片组件成功解码的Base64图片数据，支持PNG、JPEG等常见格式；确认传入的是JSON对象，而非纯Base64字符串、文件URI或本地路径。
 
 ## 1020400003 工作空间无效
 

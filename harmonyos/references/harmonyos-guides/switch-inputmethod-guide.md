@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/switch-inputm
 title: 切换输入法应用
 breadcrumb: 指南 > 应用框架 > IME Kit（输入法开发服务） > 切换输入法应用
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:27+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:717d6f36d9dbbb5a0acd00068ba45d1c98a22a8b2e2cac3fff92c0fd9e1d2e88
+scraped_at: 2026-12-01T17:19:33+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5d32e67a7d33162787795ebea21e3a0a8feb828ab97557146ab4978669c223e3
 ---
 
 输入法框架服务提供了切换输入法应用的API，支持切换输入法、切换输入法和子类型、切换当前输入法的子类型。
@@ -58,6 +58,8 @@ async switchInputMethod(item: string) {
     for (let i = 0; i < this.inputMethods.length; i++) {
       if (this.inputMethods[i].name === item && item != currentInputMethod.name) { // 判断是目标输入法且不是当前输入法时，切换到该输入法
         await inputMethod.switchInputMethod(this.inputMethods[i]);
+        this.currentInputMethodName = inputMethod.getCurrentInputMethod().name; // 更新当前输入法
+        this.currentInputMethodSubtype = inputMethod.getCurrentInputMethodSubtype().id; // 更新当前子类型
       }
     }
   } catch (err) {
@@ -71,29 +73,17 @@ async switchInputMethod(item: string) {
 
 在已完成一个输入法应用的基础上，当输入法应用是当前输入法时，在输入法应用中使用[switchCurrentInputMethodAndSubtype](../harmonyos-references/js-apis-inputmethod.md#inputmethodswitchcurrentinputmethodandsubtype9)接口，传入目标输入法的[InputMethodProperty](../harmonyos-references/js-apis-inputmethod.md#inputmethodproperty8)，目标输入法的子类型[InputMethodSubtype](../harmonyos-references/js-apis-inputmethod-subtype.md#inputmethodsubtype)信息，即可切换输入法到目标输入法的指定子类型。
 
-```ts
-import { BusinessError } from '@kit.BasicServicesKit';
-import { inputMethod } from '@kit.IMEKit';
-
-export class KeyboardController {
-  async switchInputMethodAndSubtype() {
-    try {
-      let inputMethods: Array<inputMethod.InputMethodProperty> =
-        await inputMethod.getSetting().getInputMethods(true); // 获取已使能的输入法列表
-      let currentInputMethod: inputMethod.InputMethodProperty = inputMethod.getCurrentInputMethod(); // 获取当前输入法
-      for (let i = 0; i < inputMethods.length; i++) {
-        if (inputMethods[i].name != currentInputMethod.name) { // 判断不是当前输入法时，切换到该输入法，实际开发中可以切换到固定输入法
-          let subTypes = await inputMethod.getSetting().listInputMethodSubtype(inputMethods[i]); // 获取目标输入法的子类型
-          if (subTypes.length > 0) {
-            await inputMethod.switchCurrentInputMethodAndSubtype(inputMethods[i], subTypes[0]); // 本示例默认切换到获取的首个子类型
-          }
-          return;
-        }
-      }
-    } catch (err) {
-      let error: BusinessError = err as BusinessError;
-      console.error(`Failed to switchCurrentInputMethodAndSubtype, code: ${err.code}, message: ${err.message}`);
+```typescript
+async switchInputMethodAndSubtype(targetProperty: inputMethod.InputMethodProperty, subtype: InputMethodSubtype) {
+  try {
+    let isSuccess = await inputMethod.switchCurrentInputMethodAndSubtype(targetProperty, subtype); // 切换到目标输入法的指定子类型
+    if (isSuccess) {
+      this.currentInputMethodName = inputMethod.getCurrentInputMethod().name; // 更新当前输入法
+      this.currentInputMethodSubtype = inputMethod.getCurrentInputMethodSubtype().id; // 更新当前子类型
     }
+  } catch (err) {
+    let error: BusinessError = err as BusinessError;
+    console.error(`Failed to switchInputMethodAndSubtype, code: ${error.code}, message: ${error.message}`);
   }
 }
 ```

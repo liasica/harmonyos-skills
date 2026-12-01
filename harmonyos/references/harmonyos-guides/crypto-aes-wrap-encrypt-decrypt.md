@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-aes-wr
 title: 使用AES-WRAP算法对对称密钥加解密(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用AES-WRAP算法对对称密钥加解密(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:29+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:0fb0f3adae7e8ac7270fcbe9d291d0909bd205c68ef01c9ba9c1d4d92f274d5c
+scraped_at: 2026-12-01T17:19:39+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:a30e18292c7c5b7c79ae868393a8e4908f22b7aa56d9685dce950230848d4ea3
 ---
 
 从API版本22开始，算法库支持使用该算法进行加密和解密操作。
@@ -32,6 +32,7 @@ content_hash: sha256:0fb0f3adae7e8ac7270fcbe9d291d0909bd205c68ef01c9ba9c1d4d92f2
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateRandom(len: number) {
     let rand = cryptoFramework.createRandom();
@@ -83,9 +84,12 @@ content_hash: sha256:0fb0f3adae7e8ac7270fcbe9d291d0909bd205c68ef01c9ba9c1d4d92f2
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed.');
+        // ...
       }
     } catch (error) {
-      console.error(`AES Wrap failed: errCode: ${error.code}, message: ${error.message}`);
+      let e: BusinessError = error as BusinessError;
+      console.error(`AES Wrap failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```
@@ -94,6 +98,7 @@ content_hash: sha256:0fb0f3adae7e8ac7270fcbe9d291d0909bd205c68ef01c9ba9c1d4d92f2
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { buffer } from '@kit.ArkTS';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function generateRandom(len: number) {
     let rand = cryptoFramework.createRandom();
@@ -145,9 +150,12 @@ content_hash: sha256:0fb0f3adae7e8ac7270fcbe9d291d0909bd205c68ef01c9ba9c1d4d92f2
         console.info('decrypt plainText: ' + buffer.from(decryptText.data).toString('utf-8'));
       } else {
         console.error('decrypt failed.');
+        // ...
       }
     } catch (error) {
-      console.error(`AES Wrap failed: errCode: ${error.code}, message: ${error.message}`);
+      let e: BusinessError = error as BusinessError;
+      console.error(`AES Wrap failed: errCode: ${e.code}, message: ${e.message}`);
+      // ...
     }
   }
   ```

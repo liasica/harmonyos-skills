@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Row
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 行列与堆叠 > Row
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:04+08:00
+scraped_at: 2026-12-01T17:22:35+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:4551a1ea85e226e976adf4e2f1c9cfa06d9e861c19b04ff3491c7541578958ab
+content_hash: sha256:9b6e44a9e9cc160076ddb529b77b62f41b298b6eab1198bd07e514249ac370ab
 ---
 
 沿水平方向布局的容器，支持设置子组件间距、对齐方式，适用于需要横向排列多个子组件的场景，如工具栏、标签栏、按钮组等。
@@ -252,7 +252,7 @@ struct RowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/IcFroCTfSlOhNJMB26Y3lQ/zh-cn_image_0000002821758725.png?HW-CC-KV=V1&HW-CC-Date=20261121T011254Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEDFE05CEE56DD298BA145BA3EAF39B1765D98D38F9515EE6C60218DF271204B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/fpyv9Q0TQrakS_jc9uTARg/zh-cn_image_0000002797993526.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D1295A5D49DEA52AA14BB4F391A2FC4F77A4C7CFF559A3A8116632612050F6F)
 
 ### 示例2（设置反转属性）
 
@@ -282,4 +282,4 @@ struct RowReverseSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/g8dfjZayS1OaEgOG1wD-HQ/zh-cn_image_0000002793038792.png?HW-CC-KV=V1&HW-CC-Date=20261121T011254Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD847CA9EFCBA4AA4738C72CF14ADBE14A4290D32AFD6ED4F17E261A3AA5645)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qdJXyLJTSpq6d9BDKkHz6A/zh-cn_image_0000002826633397.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3BE5202D1DF417BEA842811BFB67E1137FC442D1036DA29B27C6491E1FC46B)

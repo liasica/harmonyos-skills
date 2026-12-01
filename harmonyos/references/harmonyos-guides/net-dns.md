@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-dns
 title: 使用DNS解析域名
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用DNS解析域名
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:44+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9c3efc86930862fe9c6e399700aecbfff2b4d0ac21d4453b98f5477fa072fe9d
+scraped_at: 2026-12-01T17:19:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:2940882e398c58eb40c5e92cd451f28e478c39845a6f2117dc3a4991fe42b3fc
 ---
 
 ## 场景介绍
@@ -78,6 +78,8 @@ content_hash: sha256:9c3efc86930862fe9c6e399700aecbfff2b4d0ac21d4453b98f5477fa07
            this.ipResult = JSON.stringify(data);
            hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
          });
+     }).catch((error: BusinessError) => {
+       hilog.error(0x0000, 'testTag', `getDefaultNet error: ${JSON.stringify(error)}`);
      });
    }
    ```

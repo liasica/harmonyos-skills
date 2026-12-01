@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-image-to-v
 title: 图片合成视频开发实践
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 图片合成视频开发实践
 category: best-practices
-scraped_at: 2026-11-24T12:47:50+08:00
+scraped_at: 2026-12-01T17:27:05+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:2a250135cc33525f375f1a1f0357450a5252b3b749819e832b2a6f8897d0909d
+content_hash: sha256:5993b35e355890167fdbd3d1d939ec31731f51007311579ddf804a3996fa3898
 ---
 
 ## 概述
@@ -24,13 +24,13 @@ content_hash: sha256:2a250135cc33525f375f1a1f0357450a5252b3b749819e832b2a6f8897d
 
 以将图库中的图片转换为MP4文件为例，本场景展示使用图片和编解码的基础能力来实现图片合成视频的功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/zDtT1ZyuTGqM58lQ1BRueg/zh-cn_image_0000002770178894.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=A368988A02AB289ACE1697C4024136E65F807D9CF5D94C63F44CB73AD8096F42 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/LvZl0pXhQd64fMHcpWueGw/zh-cn_image_0000002770178894.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F70F6C308A16961F556093E6457188F74C0273F1C5716C824D456642D9A343B "点击放大")
 
 ### 实现原理
 
 [Image Kit简介](../harmonyos-guides/image-overview.md)中的[Interface (PixelMap)](../harmonyos-references/arkts-apis-image-pixelmap.md)是用于读取或写入图像数据以及获取图像信息的图像像素类。在图片合成视频的过程中，首先将图片解码为PixelMap，然后使用[Buffer模式](../harmonyos-guides/video-encoding.md#buffer模式)编码，将PixelMap中保存的图像数据复制到编码器的输入buffer中，未压缩的YUV输出成已压缩的视频码流H.264，编码完成后封装成视频文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/19RN0ovsRF-m6_vN9rR3ag/zh-cn_image_0000002497593680.png?HW-CC-KV=V1&HW-CC-Date=20261124T044749Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD1AE6B0F8080C66A5823EDC5515B548D526EF88A76D414B9CE67A6F3275637F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ttvV4s7BSom9Y34Y8k6luQ/zh-cn_image_0000002497593680.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=A811A262E91B50BF1246A6192A1B83F3A7EA9F9A10F5CBDCBEDC98B176B1401E)
 
 如果需要使用[Surface模式](../harmonyos-guides/video-encoding.md#surface模式)编码，将图片解码成PixelMap后，需要先从编码器的NativeWindow申请buffer，然后将PixelMap中保存的图像数据复制到申请的buffer中并提交buffer，编码完成后再封装为视频文件，具体实现可以参考[NativeWindow开发指导 (C/C++)](../harmonyos-guides/native-window-guidelines.md)。
 

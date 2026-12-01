@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiprofiler
 title: hiprofiler
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > hiprofiler
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:56+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:ab5e6e8f9cbdcab83ebb53ec2e42e571313e0d36bc406f80ff3cc64ad62fe9d0
+scraped_at: 2026-12-01T17:20:06+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7092bbc1a6d55df78c7aeb7f34b80acdbbe9253c4ba95cff61a33fe8acd35718
 ---
 
 ## Hiprofiler简介
@@ -29,7 +29,7 @@ Hiprofiler工具对标业界调优工具，并提供更多能力，比如[跨语
 4. hiprofilerd进程将调优数据以proto格式存储到文件，或者实时返回给PC端；
 5. PC端解析数据，生成泳道，展示获取到的调优数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/wsHXKnC5TXW7TCSkV8rWoQ/zh-cn_image_0000002793037518.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD42397F6AF8F33D3B8C8A9273D608BEE5B41008959F3AC4249753AA7BF9678)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/zKmKuAeFTSqzIID94lGPfQ/zh-cn_image_0000002826632121.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E2FD217EBED9FAEC619C615C3D101F70CB15C5CC8BFDF5F76318B498A063215)
 
 ## 命令行说明
 
@@ -158,6 +158,7 @@ hdc shell "bm dump -n com.example.myapplication | grep appProvisionType"
 | async\_stack\_enable | bool | 是否抓取异步栈。  true：表示开启抓取异步栈功能。  false：表示关闭抓取异步栈功能。 | 默认为false。  **说明**：从API version 24开始，支持该参数。 |
 | async\_type | AsyncFlagType | 当前系统支持的异步栈类型。 | async\_stack\_enable为true时，该参数才有效。  默认抓取所有的异步栈。当前支持的类型见表[async\_type参数介绍](hiprofiler.md#async_type参数介绍)。  **说明**：从API version 24开始，支持该参数。 |
 | discard\_destroyed\_traces | bool | 是否丢弃已释放内存的调用栈数据。  true：尽量丢弃已释放的调用栈数据，保留未释放的调用栈数据；  false：保留全部申请和释放内存调用栈数据。  默认为false。 | 设置为true时，可减少被调优应用的性能影响。  注意：  此功能仅在统计周期或文件缓存周期内生效，本插件会尽量匹配并丢弃已释放内存的调用栈数据；如果数据已持久化，则无法丢弃。  在共享内存模式（use\_file\_cache\_mode为false）与详情模式（statistics\_interval为0）同时开启的场景下，将无法丢弃已释放内存调用栈数据。  **说明**：从API版本26.0.0开始，支持该参数。 |
+| native\_orphansnapshots\_enable | bool | 是否开启NativeLeaks（采集不可达内存数据）特性。  true：表示开启NativeLeaks特性。  false：表示关闭NativeLeaks特性。  默认为false。 | [开启NativeLeaks特性](hiprofiler.md#开启nativeleaks特性)后，在调优结束时会将调优期间未释放的堆内存地址信息生成不可达内存快照文件，保存至/data/local/tmp/memleak-native-orphansnapshot-<pid>.txt中，文件名中的pid为目标进程的进程ID，startup\_mode为true时pid为0。  该快照文件为二进制格式，记录了调优期间未释放的堆内存分配地址和大小。可将该快照文件与调优htrace文件配合使用，精确定位可疑泄漏内存的调用栈。  **说明**：  从API版本26.0.0开始，支持该参数。  每次调优开始时会自动清理上一次的不可达内存快照文件。 |
 
 ### restrace\_tag参数介绍
 
@@ -245,7 +246,7 @@ $ hiprofiler_cmd \
 CONFIG
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Kxs5lzUVT0isc2GqBXMEQg/zh-cn_image_0000002792877548.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=55EC7E29F51F88DDBE75F9F39223C8AECDA35A5F175A1E8951DEA23AD901E6A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/fETSYC8tR2OkRqLxEBFAQA/zh-cn_image_0000002826512181.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F6754CC3A64805F3D7599706BE7D57597D8106B80B3D468F22CCE7A4FAB782)
 
 开启dwarf回栈和跨语言回栈（可以展示出native -> js ->native的栈）：
 
@@ -291,7 +292,7 @@ $ hiprofiler_cmd \
 CONFIG
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/hDFUCl_uQpeIeMq-8rI7qQ/zh-cn_image_0000002821837455.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=29021D05FC20EC0FAC17FC2F5574330D8844D93683A99591ADA40221A4EB28A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/7PmT1gVISCihcXHCAu87CQ/zh-cn_image_0000002798152182.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=48B85E39186701D72FAD0D2E077016A2AB0A40AF66ADC18F78C3A3FE7A918400)
 
 开启统计模式，在此模式下，栈数据会周期性展示：
 
@@ -336,7 +337,7 @@ $ hiprofiler_cmd \
 CONFIG
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/orFuoPAkSLyZVuSm5exy9Q/zh-cn_image_0000002821757457.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CC8AF884E2DB50059637E71F7B5E84E5138CA17AC18D77C082D57EC7C2CAE4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/rDZMx47ATIO5UDnUS5pZ5A/zh-cn_image_0000002797992256.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E60A3652524B6CC12E98BB5BE44E6A04959B42861076E698114566357AD50A8)
 
 开启非统计模式，在此模式下，栈数据不会周期性展示：
 
@@ -380,7 +381,7 @@ $ hiprofiler_cmd \
 CONFIG
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/m8YASq6vTau6f950aQymTQ/zh-cn_image_0000002793037520.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A8397B0543B7ADC376FE4BDE1E5ECCB1618845BEED4361CA05F023287B1CD7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/6BLRLxdWRk6aegtfCpUnzg/zh-cn_image_0000002826632123.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA0BC8CC957F7CE6783B0EE931627C763E916EEDD9C11B5E58930FF210ABA130)
 
 ### ftrace plugin插件
 
@@ -437,7 +438,7 @@ CONFIG
 
 点击binder transaction右边的箭头，可以跳转到binder对端的进程或线程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/lqQMNxKuTfqN96ixFbHK5A/zh-cn_image_0000002792877550.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=6952BA505494DAE3B9E2D59F2CA7F8D29FCE464857D665156355BAED46E43FA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/SV_at2jES4iTQd89ebfaug/zh-cn_image_0000002826512183.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1EF661F2C79C7D1F3854AA1C4B75AFE2B1F5E3200F54364B99035E00A061E75)
 
 ### memory plugin插件
 
@@ -542,11 +543,11 @@ CONFIG
 
 此命令读取系统的内存的基本统计信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace命令将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/8fr643zrRQG8QfApQcU-tg/zh-cn_image_0000002821837457.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68C64EF29E1FD7BBD67B41F1E747E9A4E72069054935D8E97AC8C830CB6143F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/DKohip_ITTqV5S5d4K-krg/zh-cn_image_0000002798152184.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=A32769E2C228FBD62C19CF82EDFB8E1B19DF06508B6E2E6049AF656737AFAFBA)
 
 通过DevEco Studio 的工具获得内存的数据：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/-NThQeK5Ssy7pDvxgqB9Og/zh-cn_image_0000002821757459.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AF185FFB2EDE13E730E179678E1A4FC0238F6A327FC12BC19140B325EC4BC8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/w3tPwQ0DQzyIB7W_oguUuw/zh-cn_image_0000002797992258.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=89769B5E5403366FF642F16C71264ED6F5490005C882DD3E6E20A89C236AB4A6)
 
 通过DevEco->profiler->Allocation工具，选择Memory泳道，可以使用profiler的memory plugin功能。上图展示了框选时间段的进程smaps内存信息。
 
@@ -561,7 +562,7 @@ CONFIG
 
 **结果分析**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/iVvyHr_EQFWjjF5ABjcl9g/zh-cn_image_0000002793037522.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=B456C2C8BEC85EDC13AC403DFC9F6B49A225059E84D3C37D813D3DFB53D2002D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2T8djuUaQMy6QDICX5veuA/zh-cn_image_0000002826632125.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2A09DD4E7F0944BD1E730169386E743EFE9C365B3668FC8391F8E2529C4DD1B)
 
 通过DevEco->profiler->real time monitor工具，可以获取相关进程能耗数据。
 
@@ -627,7 +628,7 @@ CONFIG
 
 此命令读取cpu的基本统计信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace命令将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/rx6q_lReQdeeEvuE7P1pwQ/zh-cn_image_0000002792877552.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CC97A8DF9055ACC70FAE9544E95957B05A3F8B5D520A79415AF389F6C9B9F02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/pQQk2hvKQhG2j4vlYPrEgA/zh-cn_image_0000002826512185.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=B230AC19665142E4D25260088CDC858A07B82E3791AC314041126CD7178DACE7)
 
 ### diskio plugin插件
 
@@ -680,7 +681,7 @@ CONFIG
 
 此命令读取disk io的基本统计信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/P8vkAWP-RCCW_4qXQQO4rA/zh-cn_image_0000002821837459.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=F24E212A8B443CD46D5BF5C931CBFABEF71BE3D41F18921936561B45F0128AA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/e7viNwu5ST6bwcz9OvkJZw/zh-cn_image_0000002798152186.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3321D0B379376B37018CE540960FA5B0D88FCC9CD3350F57F6DD9673E9DFF97)
 
 ### hidump plugin插件
 
@@ -697,7 +698,7 @@ CONFIG
 
 该插件暂时不支持smartperf工具方式的trace数据解析，只支持DevEco Studio模式下的trace数据解析。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/tGKKxNxGT6GStfDACjnDsg/zh-cn_image_0000002821757461.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=59406B9298D1FE879A80A9ABFB45E65B9BB191C428F50B2B54EE8D4948AC576A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/-Mm60HV4RRuGNVotMgDFTA/zh-cn_image_0000002797992260.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=607DF5C2869E74106CA0981324D30528585F2FA19E84A65B25046A5B67AF92B0)
 
 ### hisysevent plugin插件
 
@@ -742,7 +743,7 @@ CONFIG
 
 此命令示例抓取所有hisystem event订阅事件信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/yinxuVA9TC22JeLZ3VJNiA/zh-cn_image_0000002793037524.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=70A5474106A59AD63E543257CAD9D397714E865394DF7C6741F0B7FBC12A4C1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/dr1o6E54RiWsBJwwI5R8Gw/zh-cn_image_0000002826632127.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD0D41B6528F52194291E4B032DAE5F506AD18FE84281196F72A36E5DEBDC712)
 
 ### network plugin插件
 
@@ -802,7 +803,7 @@ CONFIG
 
 此命令示例抓取整机网络数据信息。执行命令后，通过hdc file recv /data/local/tmp/hiprofiler\_data.htrace将文件导出到当前目录，然后通过smartperf打开并解析。结果示例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/smq0-WnUQleSnOBVZ4Wj6w/zh-cn_image_0000002792877554.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=045C2BA9FF6C06C67F659F30AFCDD9B6F66D2494AA776DEC824E9B4AD98794FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/-6HWAFtWRzeREYUGTcDp7w/zh-cn_image_0000002826512187.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD7F2EA127B97B00DB04E04EC224933425BCA2912054E1660B4FCB2A8D538DEB)
 
 ### network profiler插件
 
@@ -1201,6 +1202,77 @@ $ hiprofiler_cmd \
 CONFIG
 ```
 
+### 开启NativeLeaks特性
+
+从API版本26.0.0开始支持NativeLeaks（采集不可达内存数据）特性。开启NativeLeaks特性后，在调优结束时会将调优期间未释放的堆内存分配信息生成不可达内存快照文件，保存至/data/local/tmp/memleak-native-orphansnapshot-<pid>.txt中。文件名中的pid为目标进程的进程ID，startup\_mode为true时pid为0。
+
+**说明** 
+
+开启NativeLeaks特性，[native hook插件](hiprofiler.md#native-hook插件)的**native\_orphansnapshots\_enable**参数必须设置为**true**。
+
+```shell
+$ hiprofiler_cmd \
+  -c - \
+  -o /data/local/tmp/hiprofiler_data.htrace \
+  -t 180 \
+  -s \
+  -k \
+<<CONFIG
+ request_id: 1
+ session_config {
+  buffers {
+   pages: 16384
+  }
+ }
+ plugin_configs {
+  plugin_name: "nativehook"
+  sample_interval: 5000
+  config_data {
+   smb_pages: 16384
+   max_stack_depth: 30
+   process_name: "com.example.insight_test_stage"
+   fp_unwind: true
+   blocked: true
+   offline_symbolization: true
+   startup_mode: false
+   statistics_interval: 30
+   js_stack_report: 1
+   max_js_stack_depth: 10
+   use_file_cache_mode: true
+   discard_destroyed_traces: true
+   native_orphansnapshots_enable: true
+  }
+ }
+CONFIG
+```
+
+调优结束后，会在/data/local/tmp/目录下生成两个文件：
+
+* hiprofiler\_data.htrace：包含完整的堆内存分配和释放调用栈数据，可通过smartperf或DevEco Studio解析。
+* memleak-native-orphansnapshot-<pid>.txt：不可达内存快照文件，记录了调优期间未释放的堆内存分配地址和大小。该文件不包含调用栈信息，需与htrace文件配合使用，分析定位可疑泄漏点的调用栈信息。
+
+**注意** 
+
+开启NativeLeaks特性后每次调优开始时会自动清理/data/local/tmp/目录下上一次的memleak-native-orphansnapshot-\*.txt快照文件，仅保留最新一份；文件内容格式为二进制，需要使用十六进制编辑器查看，其中数值为小端字节序编码。
+
+快照文件解析说明：
+
+```tex
+4E 53 4E 41 50 31 2E 30 64 00 00 00 00 00 00 00
+20 C0 E0 8F 5A 00 00 00 20 00 00 00 00 00 00 00
+C0 B7 E0 8F 5A 00 00 00 40 00 00 00 00 00 00 00
+60 80 E0 8F 5A 00 00 00 30 00 00 00 00 00 00 00
+...
+```
+
+第一行的前8个字节4E 53 4E 41 50 31 2E 30，转成字符形式即为“NSNAP1.0”，代表了本文件的版本号，该字段固定不变。
+
+第一行的后8个字节64 00 00 00 00 00 00 00，代表了泄漏点的数量，即0x0000000000000064，转成10进制为100，本次检测到了100个泄漏点，该值会随着上报的节点数量进行变化。
+
+根据检测到的泄漏点数量，第二行开始会展示相对应数量的信息，每16字节为一组。
+
+以第二行为例，前8字节代表地址：0x0000005A8FE0C020，后8字节代表大小：0x0000000000000020，即32个字节。
+
 ## 常见问题
 
 ### 调优出现异常
@@ -1209,7 +1281,7 @@ CONFIG
 
 使用hiprofiler\_cmd命令时，显示Service not started。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/M5Q1BOzBQGGaaj6SxVnDiA/zh-cn_image_0000002821837461.png?HW-CC-KV=V1&HW-CC-Date=20261121T011028Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A5E8DF1888A8BF745751DEB395C830874D1078F3D83BCE31A2378111E7566BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/NwQohBCeSumx0Cd4sbTAXA/zh-cn_image_0000002798152188.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FED128FA49FBF4916074F7E22864E526CCE1D2EE9EA5B59B32D9DC325963D86)
 
 **可能原因&解决方法**
 

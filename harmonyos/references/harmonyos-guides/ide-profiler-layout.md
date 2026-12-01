@@ -3,10 +3,23 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-
 title: 界面布局
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > DevEco Profiler调优工具简介 > 界面布局
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:44+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:6a0188a4d26f4ac4f2910cfdba02ba3aacf4acd2f18bf81276f3c5b4d0115ed7
+scraped_at: 2026-12-01T17:21:24+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:5037fcc3ada9350701bb19e81f958e751693ae7f92295c1af8a6b6152546e05c
 ---
+
+您可以通过如下三种方式打开Profiler：
+
+**说明** 
+
+* DevEco Profiler工具支持[使用USB连接方式](ide-run-device.md#section171436512424)或[使用无线连接方式](ide-run-device.md#section9315596477)的真机设备进行调优分析，不支持模拟器调优。
+* macOS 12及以上系统版本支持使用DevEco Profiler工具。
+
+* 在DevEco Studio顶部菜单栏中选择“View -> Tool Windows -> Profiler”。
+* 在DevEco Studio底部/左侧的工具栏中单击“Profiler”。
+* 使用“Ctrl+Shift+A”（macOS中为双击“Shift”）打开搜索功能，搜索“Profiler”。
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MFbrv-JsS5S-1mv1S0uXSw/zh-cn_image_0000002821743475.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F8A930A6A09F74FF19EE16741432A21E6967B4466B800F7CEBF5A0293C525B9 "点击放大")
 
 DevEco Profiler工具的界面分为两大区域：
 
@@ -18,4 +31,4 @@ DevEco Profiler工具的界面分为两大区域：
 
 ②[数据区](ide-profiler-data.md)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OyrKgDoFR6ay0T9JLuZvCA/zh-cn_image_0000002779567214.png?HW-CC-KV=V1&HW-CC-Date=20261128T023444Z&HW-CC-Expire=31536000000&HW-CC-Sign=F10C17BD33C3C70ACA8497B4435A39C66240C2BF8CB970A1BCCEAE13B17E4BD5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/fr3pPjhgSMuUSI8UYELMQg/zh-cn_image_0000002793023532.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=070697DB55076E5698704B9BDAA83853928F01D62DAE150BA185618AE71AE936 "点击放大")

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 地址越界事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 地址越界事件 > 地址越界事件介绍
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:47+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:38811bd09c2bd15732056317abdd5105747d33567d439c09b2a92c6a5cdec43b
+scraped_at: 2026-12-01T17:20:02+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6eac9e25398a22fe7052d41da72fdd9ffdc82748ffc32c05002ddb9cbbce7b5d
 ---
 
 ## 概述
@@ -47,7 +47,7 @@ content_hash: sha256:38811bd09c2bd15732056317abdd5105747d33567d439c09b2a92c6a5cd
 
 ```ts
 import { hilog, hiAppEvent } from '@kit.PerformanceAnalysisKit';
-import { deviceInfo, BusinessError } from '@kit.BasicServicesKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 let policy: hiAppEvent.EventPolicy = {
     "addressSanitizerPolicy": {

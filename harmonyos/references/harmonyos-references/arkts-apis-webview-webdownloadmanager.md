@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebDownloadManager)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebDownloadManager)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:43+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:4f3da500241dedea75e01c9d62d0a1bcab6005bdc4c7d3151cec688cee785d47
+scraped_at: 2026-12-01T17:23:28+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:41bf839cb7ffd26f517117346619ead2e0662806746e584de4eacf677cde7bf4
 ---
 
 WebDownloadManager是ArkWeb框架下Web组件下载任务的静态管理类，负责管理所有通过Web组件触发的文件下载流程。开发者可以通过该类设置下载委托以接收下载进度回调，以及恢复失败的下载任务。该类的所有方法均为静态方法，在整个应用范围内全局生效。
@@ -32,7 +32,7 @@ static setDownloadDelegate(delegate: WebDownloadDelegate): void
 
 **说明** 
 
-* 在调用本接口前，若尚未创建Web组件且未执行[initializeWebEngine](arkts-apis-webview-webviewcontroller.md#initializewebengine)方法，必须先调用该方法完成Web内核初始化，否则接口调用无效。
+* 在调用本接口前，若Web内核尚未初始化（即未创建Web组件且未调用[initializeWebEngine](arkts-apis-webview-webviewcontroller.md#initializewebengine)），必须先调用[initializeWebEngine](arkts-apis-webview-webviewcontroller.md#initializewebengine)完成初始化，否则接口调用无效。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -139,7 +139,7 @@ static resumeDownload(webDownloadItem: WebDownloadItem): void
 
 **说明** 
 
-* 在调用本接口前，若尚未创建Web组件且未执行initializeWebEngine方法完成Web内核初始化，必须先调用initializeWebEngine方法进行初始化，否则接口调用无效。
+* 在调用本接口前，若Web内核尚未初始化（即未创建Web组件且未调用[initializeWebEngine](arkts-apis-webview-webviewcontroller.md#initializewebengine)），必须先调用[initializeWebEngine](arkts-apis-webview-webviewcontroller.md#initializewebengine)完成初始化，否则接口调用无效。
 * 必须先调用[setDownloadDelegate](arkts-apis-webview-webdownloadmanager.md#setdownloaddelegate11)设置下载委托，否则会抛出错误码17100018。
 
 **系统能力：** SystemCapability.Web.Webview.Core

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetooth.baseProfile (蓝牙baseProfile模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.bluetooth.baseProfile (蓝牙baseProfile模块)
 category: harmonyos-references
-scraped_at: 2026-10-22T07:08:56+08:00
-doc_updated_at: 2026-10-21
-content_hash: sha256:a9d93e8c19a2c70b56eb6f17bc13e0359de2dcd44a5e7ee32c2b94195fb0053d
+scraped_at: 2026-12-01T17:24:10+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fcbac78f987c1a19c807dd582e22b688448c59e0cd286d428592986775a954ce
 ---
 
 本模块提供不同的蓝牙技术协议的基础公共方法，为[A2DP](../harmonyos-guides/terminology.md#a2dp)、[HFP](../harmonyos-guides/terminology.md#hfp)、[PAN](../harmonyos-guides/terminology.md#pan)等蓝牙[Profile](../harmonyos-guides/terminology.md#profile)提供连接状态查询、连接状态订阅与取消订阅等公共能力，适用于需要在应用中统一管理多种蓝牙Profile连接状态的场景。
@@ -48,7 +48,7 @@ type ProfileConnectionState = constant.ProfileConnectionState
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| deviceId | string | 否 | 否 | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 否 | 否 | 对端设备地址，例如："11:22:33:44:55:66"。 |
 | state | [ProfileConnectionState](js-apis-bluetooth-constant.md#profileconnectionstate) | 否 | 否 | Profile连接状态。 |
 | cause12+ | [DisconnectCause](js-apis-bluetooth-baseprofile.md#disconnectcause12) | 否 | 否 | Profile断开连接的原因。 |
 | role | [PanRole](js-apis-bluetooth-baseprofile.md#panrole) | 否 | 是 | 当前对端设备对应的[PAN](../harmonyos-guides/terminology.md#pan)角色。仅PAN Profile连接状态发生变化时返回该字段，非PAN场景下该字段不存在。  **起始版本**：26.0.0 |
@@ -150,7 +150,7 @@ getConnectionState(deviceId: string): ProfileConnectionState
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| deviceId | string | 是 | 对端设备地址，例如："XX:XX:XX:XX:XX:XX"。 |
+| deviceId | string | 是 | 对端设备地址，例如："11:22:33:44:55:66"。 |
 
 **返回值**：
 
@@ -180,7 +180,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 
 try {
     let a2dpSrc = a2dp.createA2dpSrcProfile(); // 以a2dp举例
-    let ret = a2dpSrc.getConnectionState('XX:XX:XX:XX:XX:XX');
+    let ret = a2dpSrc.getConnectionState('11:22:33:44:55:66');
 } catch (err) {
     console.error('errCode: ' + (err as BusinessError).code + ', errMessage: ' + (err as BusinessError).message);
 }

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 部署函数
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云函数 > 部署函数
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:29+08:00
+scraped_at: 2026-12-01T17:21:06+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:a9eb3d6a06417ed55d5b436769a386d712bb6b57eb05c9b54c7a21f2fbc60144
+content_hash: sha256:e87db533887b3fc892c1573bfe74ddcebff1c121886a06bf7b060f1f1805f6a1
 ---
 
 完成函数代码开发后，您可将函数部署到HarmonyOS 开发者中心，支持单个部署和批量部署。
@@ -20,20 +20,20 @@ content_hash: sha256:a9eb3d6a06417ed55d5b436769a386d712bb6b57eb05c9b54c7a21f2fbc
 
    如需批量部署多个函数，右击“cloudfunctions”目录，选择“Deploy Cloud Functions”即可部署该目录下所有函数。如“cloudfunctions”目录下同时存在云函数和云对象，云函数和云对象将会被一起部署到HarmonyOS 开发者中心。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/1Wolv2EyQmemYIOTfVSNxg/zh-cn_image_0000002179498368.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=44AD0B2E59584BB47AFF88C8C5E00B132763384D5BA3C36F91854A16EEC335C1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/B0bwn2ZSQi2wZeskPDcd5A/zh-cn_image_0000002179498368.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B3AE5C95B13B00DD11DD128075DB6EB283FF4F2D79443F0EEF66BE701D9C04)
 2. 您可在底部状态栏右侧查看函数打包与部署进度。
 
    请您耐心等待，直至出现“Deploy successfully”消息，表示当前函数已成功部署。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/pkVZcVJHRU6uDRDXufVXIw/zh-cn_image_0000002179498360.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0375A15A3F187745468E3BCCA70365ABCCC961512545033EEA3466E228B6872)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ygqAVWvSQ5C-BzrUCvuuFg/zh-cn_image_0000002179498360.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=47E0977067D65EA504B69728BA61FC590D699A86377805C18B9D38CE4464CA7C)
 3. 在菜单栏选择“Tools > CloudDev”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/5toXyj-9Q0ycN0Nsqs5cTg/zh-cn_image_0000002214858997.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C5E3B1CD1C0BC7FC2FD468E87A5055E107B43BBD98C0B4387F13AD17CFD3CE9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/zQofPwLYQVyDMAa43aw7Uw/zh-cn_image_0000002214858997.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C361B0716FBDC744E693B71B56B4CA09D0AB57FC6ABBF75758BEDBDC4687B83A)
 4. 在打开的CloudDev面板中，点击“Serverless > Cloud Functions”下的“Go to console”，进入当前项目的云函数服务页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/k__TaQVlQqyn7dMg988w_g/zh-cn_image_0000002214704617.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C1BB1A2D907E399296BB49613142041917172DCBC663723A5F386CAE87DBF0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/CDQL-TIWSGylikiJ35Nztg/zh-cn_image_0000002214704617.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF4661A40B574782341653DA6A1132F8DB772BF937721AEA5FD67A72B5B91461)
 5. 查看到“my-cloud-function”函数已成功部署至HarmonyOS 开发者中心，函数名称与本地工程的函数目录名相同。
 
    部署成功后，您便可以从端侧调用云函数了，具体请参见[在端侧调用云函数](agc-harmonyos-clouddev-invokecloudfunc.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/KXTY602YSzShlN7fPxYkEg/zh-cn_image_0000002179338680.png?HW-CC-KV=V1&HW-CC-Date=20261128T023428Z&HW-CC-Expire=31536000000&HW-CC-Sign=B00A85C7F5827ED95FFBF93B7D2BE9A39EC9D451938522D35F155DC66B3983CC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/UkLYFcbrTeeVnZ0e3E_iFQ/zh-cn_image_0000002179338680.png?HW-CC-KV=V1&HW-CC-Date=20261201T092106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CC6BD64A9814717271B335E0AFCE3B3EDE41A108F2A9C35597F601BB7FF4011)

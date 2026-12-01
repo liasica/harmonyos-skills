@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-pdfkit-26011
 title: PDF Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > PDF Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > PDF Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:53+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:42+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:144e5f90680252dfee9a543ec0967d06c2faed8128da815ebfc62aec3ffbbd8c
 ---
 

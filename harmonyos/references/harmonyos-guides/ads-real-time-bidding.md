@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ads-real-time
 title: 实时竞价
 breadcrumb: 指南 > 应用服务 > Ads Kit（广告服务） > 流量变现服务开发 > 实时竞价
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:52+08:00
-doc_updated_at: 2026-09-01
-content_hash: sha256:9445493bebf0d9af754859c44429f5e7d782fbe5932d14904dc915ad18001d2f
+scraped_at: 2026-12-01T17:20:27+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:7e28c8b73f9ccfb75717631b66207b7b38e6545a6f651ae13c7c7ba38ee81059
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:9445493bebf0d9af754859c44429f5e7d782fbe5932d14904dc915ad180
 
 支持Phone、Tablet、PC/2in1设备。
 
-使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置> 应用和元服务 > 更多应用”查看。
+使用PC/2in1设备时，需要确保设备上智慧营销服务或广告服务的版本在8.4.80.300及以上，版本号可通过选择“设置 > 应用和元服务 > 更多应用”查看。
 
 ## 支持场景
 

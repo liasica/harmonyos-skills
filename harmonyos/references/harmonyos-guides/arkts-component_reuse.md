@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-compone
 title: 自定义组件复用开发实践
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 自定义组件 > 自定义组件复用 > 自定义组件复用开发实践
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:01+08:00
+scraped_at: 2026-12-01T17:19:11+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:4bb8a3060da7dac3bf5327bee5fa215e7827e5042d173b78611de87c08231970
+content_hash: sha256:0e132718e5b6bfa3db1fe02c02546a3f1bac9c07aa4bc7d80f8faafeb614fc0a
 ---
 
 ## 概述
@@ -40,13 +40,13 @@ content_hash: sha256:4bb8a3060da7dac3bf5327bee5fa215e7827e5042d173b78611de87c082
 * [列表项结构类型不同](arkts-component_reuse.md#列表项结构类型不同)
 * [列表项内子组件可拆分组合](arkts-component_reuse.md#列表项内子组件可拆分组合)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Mi9C8ZfxSt-FisIKqjGhmg/zh-cn_image_0000002821756121.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F50371ACA73F2ED2A67D65A8A4A56B22BBBA363A1C65F44DC73C97593624D65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/YyJioFIyQz-Q1bMmnzzq6Q/zh-cn_image_0000002797990906.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=302A5F009634C840DBC6959B672970A555A3FFE1279E4ABBCF27665198BF88A1)
 
 ### 实现原理
 
 ArkUI提供了[@Reusable装饰器](arkts-reusable.md)以实现自定义组件的复用，其原理如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/L_vclE7qS3a_edh9wv3PUw/zh-cn_image_0000002793036186.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7AB10FD054405BD6AD105E17920627FDC14DE23E88F4D37265EF5B42CBFB542)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/iIllo_FVT5GCiFcYl55HHw/zh-cn_image_0000002826630779.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9AE4819E75F1713F010DB807D57BC99968070578E0858686A97090824F81AA)
 
 1. 标记了@Reusable的自定义组件listItem列表项，在滑动出屏幕一定范围后，从组件树上被移除，组件的对象实例被放入CustomNode虚拟结点（与自定义组件一一对应的自定义结点）。
 2. 在不断滑动过程中，列表的RecycleManager将这些CustomNode虚拟结点回收，根据[复用标识](../harmonyos-references/ts-universal-attributes-reuse-id.md)分组，形成CachedRecycleNodes的集合，即视图对象的复用缓存池。
@@ -104,7 +104,7 @@ ArkUI提供了[@Reusable装饰器](arkts-reusable.md)以实现自定义组件的
 
 这种场景下，列表中的每一项都是由相同类型的元素和布局构成，列表项组件可以作为复用逻辑的基本单位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/RspgN0uURAGbM1LFYIl7dw/zh-cn_image_0000002792876218.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=582606A7FD2B8DF939EC5BA9DD4E6B529CE65ECEA52F1E833024098732372625)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/lcHEzb_ISE6DHcvhSn-i-A/zh-cn_image_0000002826510837.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3A14745A2D852644DE489D5157AFDB8368BE1D12803DC3E67A6A7975DCBA47)
 
 实现步骤：
 
@@ -160,7 +160,7 @@ struct ItemView {
 
 这种场景下，列表中会有多种类型的列表项，如下图包含了文本、单图、多图等三种列表项，其布局、组成元素存在一定差异，可以将每种类型的列表项分别作为复用单位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/QfaKN5wjT7ij8LXC36eJqQ/zh-cn_image_0000002821836123.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BF1F5AE0E90F43CD39495A7936D484AEBC4B6EF3006C119311E437BA12F4CC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ZDjT__TPSpmoYVa_cTENVA/zh-cn_image_0000002798150840.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=9161425D108CAD2A8C54DA0E7BC0A5A25F67C9086973A4579DD4F1CE3715FD34)
 
 在滑动的过程中，不同类型的列表项将分别回收进入各自的缓存池，当需要复用时，根据类型找到对应视图缓存进行显示。
 
@@ -223,11 +223,11 @@ struct ThreeImageTypeItemView {
 
 这种情况下，列表项也具有多种结构类型。通过观察可知，列表项内部子组件都是纵向分布排列，相同之处是顶部的文本标题、底部的发布时间，而不同之处是中间的区域部分：有单图、多图、视频三种情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/cPoFgtuITDapGceqlTq-dA/zh-cn_image_0000002821756123.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E108374BDF8994F84E6A80318D8CDEC775E010BEE60D2EC336DDD41678BAFF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/uMHzl1uiTLmy4LBTJBEmKw/zh-cn_image_0000002797990908.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6900A88A95B4BB3F966DA85D62CD85EF7557FDE7ACB5549DF291D7103DE00E9)
 
 因此，可以创建五种复用子组件，通过子组件的选择组合，实现不同类型的列表项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/IuDewS4QRK-Byh99RO1qGw/zh-cn_image_0000002793036188.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=E153D93833F4A2A702759B3E2E8ECA563F5FBFE690A75BFE424EAFD2AC99E5EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/hy3FzOdIQSuPlGUZJFrfWQ/zh-cn_image_0000002826630781.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F9F77D7B45E4215C4292C4D111AF69966DC6201FE72902C9414C3CC033F1EBB)
 
 实现步骤：
 
@@ -438,7 +438,7 @@ struct MiddleVideoView {
 
 应用开发有这种场景：在不同的标题页面中展示数据，每一页面下实现了一个列表，这样在页面切换时，列表与列表之间如果存在结构相同的列表项，就有组件复用的优化可能。例如下图，News、Hot等页签下，绘制了类型相同的列表项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/GADkSTUsTLKWpqdl4Rvwiw/zh-cn_image_0000002792876220.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=6591D87CBDCDAA9504AA79D93748321786664A67D1DD802E0B4D8F5D8813118F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/dWuJ81vSRueZtV9UAKkdXw/zh-cn_image_0000002826510839.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9D5D86B8EC722FE5D3DF585276C7B03A5E91025F3D3159F16CD617FF2E122C1)
 
 ### 实现原理
 
@@ -452,7 +452,7 @@ struct MiddleVideoView {
 
 当前Tabs内容页不支持使用LazyForEach()，只能使用ForEach+TabContent。如果使用ForEach()，Tabs页面显示时会一次性将所有的TabContent创建，TabContent子页面切换时也不会执行aboutToDisappear()，无法回收组件，进而不存在复用优化的可能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/m4tk93x1SW61RH97AS_F9Q/zh-cn_image_0000002821836125.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=65B433915B28F84130579A156C1FAD9AF7002BA9F77121763EAADC809DDCEEB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/SIbZkdN5SuqF2wBUFFqUxg/zh-cn_image_0000002798150842.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=220F4AFD720878DA6614A3229424F54C03C637D63EB78732FFB735CF53EE7B86)
 
 在需要布局自定义组件的位置，使用[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)占位，然后继承[NodeController](../harmonyos-references/js-apis-arkui-nodecontroller.md)实现NodeItem结点类，其内部需要持有[BuilderNode](arkts-user-defined-arktsnode-buildernode.md)实例以实现结点的创建和复用，同时需要持有视图相应的数据对象以更新界面显示。
 
@@ -665,7 +665,7 @@ struct MiddleVideoView {
 
 当组件数量较多，集中预创建本身也耗时较长，容易导致主线程阻塞。ArkUI中提供了[onIdle()接口](../harmonyos-references/arkts-apis-uicontext-framecallback.md#onidle12)，会返回每一帧帧尾的空闲时间，可以将组件预创建分布到每一帧帧尾的空闲时间中执行，这样预创建过程就被平摊在多个周期里执行，避免集中运行的耗时影响，进而优化应用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/gbTUVWmUQS-FzVO25rOdXw/zh-cn_image_0000002821756125.png?HW-CC-KV=V1&HW-CC-Date=20261121T011101Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BDCAD480696592EA894349E4A42A769781364D7C16EF60B4DF7406342DAA96A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/uc1yRQIZR3KsPIhRowynlQ/zh-cn_image_0000002797990910.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=89ABD886E9461611A6CC5022322E8A776ADBFD3C269E22CEF47412C282CFB67E)
 
 **注意** 
 

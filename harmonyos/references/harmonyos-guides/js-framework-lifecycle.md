@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/js-framework-
 title: 生命周期
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 框架说明 > 生命周期
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:13+08:00
+scraped_at: 2026-12-01T17:19:23+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:89a1334269359a4874e772230237cfb7c2fe29a5bbe67415fab5eccf4830c8ed
+content_hash: sha256:8764766fa7670e325b141b939a9154f8e405c30625dc6734b7a1c6f714c5c4a3
 ---
 
 ## 应用生命周期
@@ -39,7 +39,7 @@ content_hash: sha256:89a1334269359a4874e772230237cfb7c2fe29a5bbe67415fab5eccf483
 
 **图1** 生命周期函数调用顺序图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/-JDgX3kQS9Gt3sKhIlSf0Q/zh-cn_image_0000002793036970.png?HW-CC-KV=V1&HW-CC-Date=20261121T010949Z&HW-CC-Expire=31536000000&HW-CC-Sign=0475FA3AC56F0488C5943B205C01F1BCA19C05D1D72BB85F4C13C31C83DADA0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/8CRywSTNSy-JYC-NnfO0Nw/zh-cn_image_0000002826631563.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A90810DAAEB2D484E42EC7FA20A613DEADCBFB31D815EEC810A93A14B5D9343)
 
 ## 示例代码
 

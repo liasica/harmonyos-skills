@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_type_visual.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_type_visual.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:46+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2f8ef33452305903b4241bffd0f7dd2f22cee055d81a833459977f62c3adf7c3
+scraped_at: 2026-12-01T17:23:15+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:658f854d91438b3f6007682c38df4e98004deab7631f8d62b343285fd10ccc33
 ---
 
 ## 概述
@@ -128,7 +128,7 @@ content_hash: sha256:2f8ef33452305903b4241bffd0f7dd2f22cee055d81a833459977f62c3a
 | [ArkUI\_ErrorCode OH\_ArkUI\_MotionPathOptions\_GetRotatable(const ArkUI\_MotionPathOptions\* options, bool\* rotatable)](capi-native-type-visual-h.md#oh_arkui_motionpathoptions_getrotatable) | - | 获取组件是否沿运动路径旋转。 |
 | [OH\_ArkUI\_ShadowOptions\* OH\_ArkUI\_ShadowOptions\_Create()](capi-native-type-visual-h.md#oh_arkui_shadowoptions_create) | - | 创建一个阴影选项对象。在新创建的对象中，模糊半径radius默认值为0，阴影类型type默认值为ARKUI\_SHADOW\_TYPE\_COLOR，阴影颜色color默认值为0xFF000000，x轴偏移量offsetX默认值为0，y轴偏移量offsetY默认值为0，是否填充isFill默认值为false。当该对象不再使用时，请调用[OH\_ArkUI\_ShadowOptions\_Destroy](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy)销毁。 |
 | [void OH\_ArkUI\_ShadowOptions\_Destroy(OH\_ArkUI\_ShadowOptions\* options)](capi-native-type-visual-h.md#oh_arkui_shadowoptions_destroy) | - | 销毁阴影选项对象。 |
-| [ArkUI\_ErrorCode OH\_ArkUI\_ShadowOptions\_SetRadius(OH\_ArkUI\_ShadowOptions\* options, float radius)](capi-native-type-visual-h.md#oh_arkui_shadowoptions_setradius) | - | 设置阴影选项的模糊半径。取值范围：[0, +∞)，单位为vp。传入负数时返回[ARKUI\_ERROR\_CODE\_PARAM\_INVALID](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode)。 |
+| [ArkUI\_ErrorCode OH\_ArkUI\_ShadowOptions\_SetRadius(OH\_ArkUI\_ShadowOptions\* options, float radius)](capi-native-type-visual-h.md#oh_arkui_shadowoptions_setradius) | - | 设置阴影选项的模糊半径。取值范围：(-∞, +∞)，单位为vp。传入负数时返回[ARKUI\_ERROR\_CODE\_PARAM\_INVALID](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode)。 |
 | [ArkUI\_ErrorCode OH\_ArkUI\_ShadowOptions\_GetRadius(OH\_ArkUI\_ShadowOptions\* options, float\* radius)](capi-native-type-visual-h.md#oh_arkui_shadowoptions_getradius) | - | 获取阴影选项的模糊半径。 |
 | [ArkUI\_ErrorCode OH\_ArkUI\_ShadowOptions\_SetType(OH\_ArkUI\_ShadowOptions\* options, ArkUI\_ShadowType type)](capi-native-type-visual-h.md#oh_arkui_shadowoptions_settype) | - | 设置阴影选项的阴影类型。 |
 | [ArkUI\_ErrorCode OH\_ArkUI\_ShadowOptions\_GetType(OH\_ArkUI\_ShadowOptions\* options, ArkUI\_ShadowType\* type)](capi-native-type-visual-h.md#oh_arkui_shadowoptions_gettype) | - | 获取阴影选项的阴影类型。 |
@@ -2049,7 +2049,7 @@ ArkUI_ErrorCode OH_ArkUI_ShadowOptions_GetRadius(OH_ArkUI_ShadowOptions* options
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_ArkUI\_ShadowOptions](capi-arkui-nativemodule-oh-arkui-shadowoptions.md)\* options | 指向[OH\_ArkUI\_ShadowOptions](capi-arkui-nativemodule-oh-arkui-shadowoptions.md)对象的指针。 |
-| float\* radius | 阴影的模糊半径，单位为px。值为0时无模糊效果。 |
+| float\* radius | 阴影的模糊半径，单位为vp。值为0时无模糊效果。 |
 
 **返回：**
 

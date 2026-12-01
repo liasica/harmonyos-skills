@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/task-pool-usa
 title: TaskPool使用规范
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 多线程并发 > TaskPool使用规范
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:57+08:00
-doc_updated_at: 2026-10-26
-content_hash: sha256:f5fda76903e7fdc66631b6957a1520398c30062899ff50900601137a2cfde965
+scraped_at: 2026-12-01T17:19:07+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:369587da81971fd8a22d6efbd9152f0501f2a481e75a1a18490877c8a1d5f5ea
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ content_hash: sha256:f5fda76903e7fdc66631b6957a1520398c30062899ff50900601137a2cf
 
 在工程中导入文件和HAR时，某些文件使用了如[@Observed装饰器和@ObjectLink装饰器：嵌套类对象属性变化](../doccenter-capabilities/arkts-observed-and-objectlink.md)、[AppStorage：应用全局的UI状态存储](../doccenter-capabilities/arkts-appstorage.md)等UI装饰器或状态变量，这些UI装饰器或状态变量即使没有被显式调用也可能会被解析执行。然而目前子线程并不支持UI属性，当解析到这些UI装饰器或状态变量时，会抛出异常并返回，导致本模块的解析会被中断。访问这些包含UI的文件中的某些变量时可能会抛出错误：xxx is not initialized，导致功能失效甚至crash。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/koDRc3vxRlyBAwIvjngfjg/zh-cn_image_0000002821836065.png?HW-CC-KV=V1&HW-CC-Date=20261121T010934Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4A5B89B019358122BA12378818A183905064FF78C8ED6198020F20787FB0BF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/kuFgHrzIRK6-TgHmf0WiVg/zh-cn_image_0000002798150780.png?HW-CC-KV=V1&HW-CC-Date=20261201T091906Z&HW-CC-Expire=31536000000&HW-CC-Sign=39862523EED53645E4A060E3E4B7DBDA0737C62A6FF02C2C2804970E83A17EC6)
 
 另外在一些复杂项目中，即使本模块未发生改动，也可能由于SDK或其他依赖模块发生变更而导致该问题。此类问题排查起来较为困难，因此推荐在开发和迭代阶段就做好相应的约束和验证。
 
@@ -145,7 +145,7 @@ taskpool.execute(correctConcurrentFunc)
 
 因此，当开发者有监听需求时，推荐使用长时任务，主动管理任务所在线程的生命周期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HwGdaWMGRmiNuKWcSLGTew/zh-cn_image_0000002821756065.png?HW-CC-KV=V1&HW-CC-Date=20261121T010934Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D86A6E53D4AE73E10DC7B217892F07964ACA29EAB18B86DF07858094C17C207)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/pQuMnYm5Rdef7xbW66khCQ/zh-cn_image_0000002797990850.png?HW-CC-KV=V1&HW-CC-Date=20261201T091906Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE1B7892A526B70BC382D1D1EB7D1608ACFB1C72C734F57A8A4FC5CDD7461BA2)
 
 **反例**
 
@@ -237,13 +237,13 @@ TaskPool提供了支持TaskPool子线程和宿主线程通信的接口[sendData(
 
 如果有需要，推荐使用emitter，emitter能够方便地实现宿主线程和子线程之间的双向通信。另外emitter的on()接口具有监听性质，在没有取消注册的情况下，能在任意时间被触发，因此需要在LongTask中注册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/va0R1-R6QGiHuMk0Veqcbw/zh-cn_image_0000002793036130.png?HW-CC-KV=V1&HW-CC-Date=20261121T010934Z&HW-CC-Expire=31536000000&HW-CC-Sign=88DB588E7519323ADDDA02636324A333BB8F90AF6F7485670D4E4D2393D9327C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/lp77tRJhSX2_Jfpz74FcOg/zh-cn_image_0000002826630721.png?HW-CC-KV=V1&HW-CC-Date=20261201T091906Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA890368389DEA89B7843A6FDF7CC1580955D9279B5A4196953EA45F84C4E29)
 
 **反例**
 
 实现一个被@Concurrent修饰的并发函数方法，并在其中通过promise异步调用taskpool中的sendData()方法。
 
-```ts
+```typescript
 // Sample3.ets
 @Concurrent
 function wrongConcurrentFunc() {
@@ -253,7 +253,7 @@ function wrongConcurrentFunc() {
       taskpool.Task.sendData();
     } catch (error) {
       let err = error as BusinessError;
-      hilog.warn(0x000, 'testTag', `sendData failed, code=${err.code}, message=${err.message}`);
+      hilog.warn(0x0000, 'testTag', `sendData failed, code=${err.code}, message=${err.message}`);
     }
   })
 }
@@ -261,7 +261,7 @@ function wrongConcurrentFunc() {
 
 创建一个Task，通过onReceiveData()方法接收taskpool通过sendData()方法发送的数据。
 
-```ts
+```typescript
 // Sample3.ets
 let task: taskpool.Task = new taskpool.Task(wrongConcurrentFunc);
 task.onReceiveData(() => {
@@ -273,7 +273,7 @@ taskpool.execute(task)
     taskpool.terminateTask(task);
   })
   .catch((err: BusinessError) => {
-    hilog.error(0x000, 'testTag', `execute failed, code=${err.code}, message=${err.message}`);
+    hilog.error(0x0000, 'testTag', `execute failed, code=${err.code}, message=${err.message}`);
   })
 ```
 
@@ -283,20 +283,22 @@ taskpool.execute(task)
 
 实现一个被@Concurrent修饰的并发函数方法，并在其中通过[emitter.emit()](../doccenter-references/api/js-apis-emitter.md#emitteremit)方法发送数据。
 
-```ts
+```typescript
 // Sample3.ets
 @Concurrent
 function correctConcurrentFunc() {
   let promise = Promise.resolve();
   promise.then(() => {
     emitter.emit("1", { data: { name: "anonymous" } });
+  }).catch((err: BusinessError) => {
+    hilog.warn(0x0000, 'testTag', `emit failed, code=${err.code}, message=${err.message}`);
   })
 }
 ```
 
 创建一个LongTask，并在接收到数据后中断该task。
 
-```ts
+```typescript
 // Sample3.ets
 let task: taskpool.LongTask = new taskpool.LongTask(correctConcurrentFunc);
 emitter.on("1", (data: emitter.EventData) => {
@@ -310,7 +312,7 @@ taskpool.execute(task)
     taskpool.terminateTask(task);
   })
   .catch((err: BusinessError) => {
-    hilog.error(0x000, 'testTag', `execute failed, code=${err.code}, message=${err.message}`);
+    hilog.error(0x0000, 'testTag', `execute failed, code=${err.code}, message=${err.message}`);
   })
 ```
 
@@ -326,7 +328,7 @@ taskpool.execute(task)
 
 在合适的场景下也可以使用[SequenceRunner](../harmonyos-references/js-apis-taskpool.md#sequencerunner11)()等API，以避免短时间内大量任务连续进入任务池，使线程数瞬间提升到最大。主线程连续处理大量任务密集返回时的回调和微任务会阻塞UI，影响用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/BjW5FUKeR5q_Tzwb5b9vrQ/zh-cn_image_0000002792876162.png?HW-CC-KV=V1&HW-CC-Date=20261121T010934Z&HW-CC-Expire=31536000000&HW-CC-Sign=97DAD34BC701955FE6A8813F539798A0460515A0AD158FACF24E56C4564169B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/NV3wtdSDQCyodNMT19o0OA/zh-cn_image_0000002826510781.png?HW-CC-KV=V1&HW-CC-Date=20261201T091906Z&HW-CC-Expire=31536000000&HW-CC-Sign=28B2583932B17E7E77C7F7393236FB0D11478FE2E4CCE31F6A8C6983907C1BDC)
 
 ```ts
 // Sample5.ets

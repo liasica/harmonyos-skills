@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hot-reloa
 title: Hot Reload
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > Hot Reload
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:39+08:00
+scraped_at: 2026-12-01T17:21:17+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:8e40c8c82af0a4c1c98d4a0a4632a0e74e69845781fa4a3d95847175c28740f9
+content_hash: sha256:47a8005b267948e829b75ea51496f8f84575ba8a0a1ca6ff1d6b3014f1077db5
 ---
 
 DevEco Studio提供Hot Reload（热重载）能力，支持开发者在真机或模拟器上运行/调试应用时，修改代码并保存后无需重启应用，在真机或模拟器上即可使用最新的代码，帮助开发者更快速地进行调试。
@@ -87,24 +87,24 @@ Hot Reload不支持卡片，不建议在hotReload模式下执行与卡片相关�
 * **Enable hot restart**：开启热重启。
 * **Enable Apply Changes**：开启Apply Changes。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/bw1kMMEoTh2jiDffcETIew/zh-cn_image_0000002779406638.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=C21248378057A2B99D1029C3DFDCE1EB7235C3979607977C71346C52F5234C2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/bx-JnRWHSyK1XJnv62BH6Q/zh-cn_image_0000002792862724.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF458EB30FE9FC07978DEF38F82CDF30D53091D41DAFF907C4A8825F41BA30B1)
 
 ## 操作步骤
 
 1. 连接真机设备或模拟器。
-2. 在下拉菜单中，将运行/调试配置切换为Hot Reload的配置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/EDOAuUC9QUOpf1yhasL4fQ/zh-cn_image_0000002779566616.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D7EF3805E9338EA5C434F7C9B483FA679D40D160E01B2C759B5868B3E79A63)。
+2. 在下拉菜单中，将运行/调试配置切换为Hot Reload的配置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/QIKV1RYmQUiXTgXDPH6stw/zh-cn_image_0000002821822635.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9AF9A1E249464567CC9858C12CFA73A0D1BD19A1168AF63B3D0083E5044710B)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/GZKzKaN8QkKutQuonprPmw/zh-cn_image_0000002779406640.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=C68FAE28B33F82A65E859803BACF29DDB247CACF0E139C31B5B64BBC9D814A41)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/9C6hycd_TfuSKotwGoen4w/zh-cn_image_0000002821742633.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=A08A1F6BB044B7AF317CC4A614EEFECF7872E5217D65CB930402A5B83891936A)
 3. 运行/调试应用，请参考[使用本地真机运行应用](ide-run-device.md)或[使用模拟器运行应用](ide-run-emulator.md)。
 4. 修改代码后，可以通过如下操作，查看设备上修改后的显示效果。
-   * 方式一：点击Hot Reload![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/RbyY-A8JSXGUYXdF0pezyQ/zh-cn_image_0000002808766205.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5468B074D588C874B94BABF31238A999A537ECB0685727CEE7C69AEBD78A884)按钮：
+   * 方式一：点击Hot Reload![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/qyYcLbT1TIeGyWiljuRSSg/zh-cn_image_0000002793022694.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=59CECCE86C808721A4C1462B58C28F8169F4BEF186246E2E1D9011F75F96F51E)按钮：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/KEN8ax72SwSiCdLoO4iO_g/zh-cn_image_0000002779566620.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A92602778E2666E1C6E9528E8BFD4DB69CBB41A80D9E1C488B1FC48058C9F7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/zolx2tdJRsaInEAFWOCg_w/zh-cn_image_0000002821822633.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=60FDF1F4AFE6FB5E8496906C00423C6AF083477BAFA9DA5928EF780FBD842B22)
    * 方式二：通过快捷键方式触发Hot Reload：需要先在菜单栏点击**File > Settings**（macOS为**DevEco Studio > Preferences/Settings**），选择**Tools > Actions on Save**，勾选**Perform hot reload**，点击**OK**完成设置。修改代码后通过快捷键**Ctrl + S**即可触发Hot Reload。
 
      方式二不支持Apply Changes，如需使用Apply Changes功能，请使用方式一。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/PmjbdP7NRAaL4y8sfiuK9A/zh-cn_image_0000002779406644.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F52BB1A6323988E715D05D12592FE876C7DFB3BB5D39872F32A8453A68553A)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/EJ7F4RLcRgKaTtLJrtrMTg/zh-cn_image_0000002792862728.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F92E7CB702FAC9D0D4BA23E4C35794E5C6F5523B4F60B10FCD8192779FC4175)
 
    成功执行热重载后，控制台会打印以下内容：
 

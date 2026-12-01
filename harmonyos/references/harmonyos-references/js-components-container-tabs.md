@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: tabs
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > tabs
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:21+08:00
+scraped_at: 2026-12-01T17:23:00+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:0dd2f4dd55ab35366cdd561fa06a3ef9446e67be15a1b18b8005eae11797ec7b
+content_hash: sha256:93ebc0bde69f941949c009e9ba23aa00f15e81139db3be6c5312cb3a32787bbf
 ---
 
 **说明** 
@@ -112,4 +112,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/th5YPaeBScC7GzzV-jBY2w/zh-cn_image_0000002821759393.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011320Z&HW-CC-Expire=31536000000&HW-CC-Sign=0244B8634B93713A74903E1240EE111F5C9C9E26A8B131B6DBA7DC28618455BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/4JzW-LSORE-qcBQ8MhAzew/zh-cn_image_0000002797994180.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092300Z&HW-CC-Expire=31536000000&HW-CC-Sign=9258C7BB03F322A3B033CF6D7AA4C349D34014407CA3F2AC0EA7051C0D9B2816)

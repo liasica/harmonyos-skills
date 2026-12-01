@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: Ellipse
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图形绘制 > Ellipse
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:13+08:00
+scraped_at: 2026-12-01T17:22:48+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:87e82780cf13b2bce9e7176affc769eb1232dd88734cf9288adb1158ce423c89
+content_hash: sha256:7d85f5b3eb8fe1fc69ddf09a3dc59082933addbf96c5f56f9b2c3f30401301d3
 ---
 
 椭圆绘制组件。该组件通过设置宽度和高度属性绘制椭圆形状，在给定的矩形区域内渲染椭圆轮廓和填充区域。
@@ -108,7 +108,7 @@ struct EllipseExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/xbxstnb-Ty6DucaDrFZUHQ/zh-cn_image_0000002821839135.png?HW-CC-KV=V1&HW-CC-Date=20261121T011308Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0DF201EB9F9BDE3E507C68D9F2FC32923E2D7E3BF930CE31EA0D0628A57E73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/lUDrs9IYSouOnW7T1cjo7A/zh-cn_image_0000002798153856.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=C59D56461ECA80A9065476ADF129B8FBBE0F09699093F896ED7C68466D088384)
 
 ### 示例2（宽和高使用不同参数类型绘制椭圆）
 
@@ -132,7 +132,7 @@ struct EllipseTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/lEBwvVgRRT68ZECx6nWWgw/zh-cn_image_0000002792879266.png?HW-CC-KV=V1&HW-CC-Date=20261121T011308Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE156119BBC90D99F7C2E79258E06F67EB392466824E917343546C80A470EEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/YxAziGYhQdi94X0T-oq7LA/zh-cn_image_0000002826513893.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EF4B6C7EE91550E08D59143FEC6FF92098F80D0FA226CCB6E50FDDEE3ECF971)
 
 ### 示例3（使用attributeModifier动态设置Ellipse组件的属性）
 
@@ -170,4 +170,4 @@ struct EllipseModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/YJ3nLs9PTdaFXcQJhzL6Zw/zh-cn_image_0000002821839173.png?HW-CC-KV=V1&HW-CC-Date=20261121T011308Z&HW-CC-Expire=31536000000&HW-CC-Sign=E99C88CC82E8B9D7C6B1B2674B4D76CCA107FB24B0D84D539E2AC64694F637E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/mXgle3_TQJWIREzbTQ7izA/zh-cn_image_0000002798153894.png?HW-CC-KV=V1&HW-CC-Date=20261201T092248Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC8D0E6D76BC48D86E07D9B63F96DC190FF1B4A5844B03AF38E4FBBA3E0FC823)

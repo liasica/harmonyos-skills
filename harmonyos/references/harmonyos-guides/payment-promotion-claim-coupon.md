@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-promo
 title: 领券场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 运营工具 > 平台券 > 领券场景
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fb0eee9f2b82fa20326466348f1bf4ef02bd9605a9101580cba1e1c6e1894743
+scraped_at: 2026-12-01T17:20:44+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4fe38080603850dd89110277356292e1c0672bdbda11e0f69d2e9584c4bcad03
 ---
 
 ## 场景介绍
@@ -22,7 +22,7 @@ content_hash: sha256:fb0eee9f2b82fa20326466348f1bf4ef02bd9605a9101580cba1e1c6e18
 
 领券场景展示效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/NfVmWQgZSn6-Jp81UxMJGQ/zh-cn_image_0000002821758131.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA3173E907B6A7CDCAB30F70AF338AE00422F2EB451E707757E0C68871D389B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/w-UTbb7JQfe78S-3DbX-cA/zh-cn_image_0000002826632799.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=82ADAB33A80C12E52808FEFAEBBEE3A8ABCC928CF79C07ACD8E9973AB5634694)
 
 ## 接入流程
 
@@ -35,7 +35,7 @@ content_hash: sha256:fb0eee9f2b82fa20326466348f1bf4ef02bd9605a9101580cba1e1c6e18
 
 关于领券场景的业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/I4MtcKHiRQexyltYbrOu5g/zh-cn_image_0000002793038194.png?HW-CC-KV=V1&HW-CC-Date=20261121T011233Z&HW-CC-Expire=31536000000&HW-CC-Sign=93D9B6D98E1109D59C1D51CF7B18615D4B24812494589E6542DB44F869B721BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/la5MufeDT7uaTZcjAc-0Mw/zh-cn_image_0000002826512857.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4E572CFA313125F35AD6DD37BA7CF7716DD156B8C34B70F3C6A68D5EE7FD848)
 
 1. 用户进入商户服务。
 2. 商户客户端调用Payment Kit客户端的[startPromotionEntryDialog](../harmonyos-references/payment-promotionservice.md#startpromotionentrydialog)拉起活动入口组件。
@@ -56,7 +56,7 @@ content_hash: sha256:fb0eee9f2b82fa20326466348f1bf4ef02bd9605a9101580cba1e1c6e18
 
 ## 接口说明
 
-领券场景需要拉起活动入口组件，涉及接口如下，更详细信息详见[API接口文档](../harmonyos-references/payment-promotionservice.md#startpromotionentrydialog)。
+领券场景需要拉起活动入口组件，涉及接口如下，更详细信息详见[API参考](../harmonyos-references/payment-promotionservice.md#startpromotionentrydialog)。
 
 | 接口名 | 描述 |
 | --- | --- |

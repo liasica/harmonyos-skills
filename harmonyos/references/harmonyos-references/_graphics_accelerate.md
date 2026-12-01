@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_graphics
 title: GraphicsAccelerate
 breadcrumb: API参考 > 图形 > Graphics Accelerate Kit（图形加速服务） > C API > 模块 > GraphicsAccelerate
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:07+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3891d2e7bf79a08e8302e1ada16335b649ba949e7ae2fdc99c73a7790e7b2d37
+scraped_at: 2026-12-01T17:26:04+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:21448e1c7c1e53ad06bc40153131eb6666b3c5251cb1ce39a1ea272348eb7d38
 ---
 
 ## 概述
@@ -22,32 +22,32 @@ content_hash: sha256:3891d2e7bf79a08e8302e1ada16335b649ba949e7ae2fdc99c73a7790e7
 
 | 名称 | 描述 |
 | --- | --- |
-| [abr\_base.h](abr__base_8h.md) | 声明不区分图形API平台的ABR（自适应稳态渲染）接口。 |
-| [abr\_gles.h](abr__gles_8h.md) | 声明OpenGL ES图形API平台的ABR接口。 |
-| [frame\_generation\_base.h](frame__generation__base_8h.md) | 声明不区分图形API平台的超帧接口。 |
-| [frame\_generation\_gles.h](frame__generation__gles_8h.md) | 声明OpenGL ES图形API平台的超帧接口。 |
-| [frame\_generation\_vk.h](frame__generation__vk_8h.md) | 声明Vulkan图形API平台的超帧接口。 |
+| [abr\_base.h](abr-base-8h.md) | 声明不区分图形API平台的ABR（自适应稳态渲染）接口。 |
+| [abr\_gles.h](abr-gles-8h.md) | 声明OpenGL ES图形API平台的ABR接口。 |
+| [frame\_generation\_base.h](frame-generation-base-8h.md) | 声明不区分图形API平台的超帧接口。 |
+| [frame\_generation\_gles.h](frame-generation-gles-8h.md) | 声明OpenGL ES图形API平台的超帧接口。 |
+| [frame\_generation\_vk.h](frame-generation-vk-8h.md) | 声明Vulkan图形API平台的超帧接口。 |
 | [opengtx\_base.h](opengtx__base_8h.md) | 声明不区分OpenGL ES和Vulkan图形API平台的OpenGTX接口。 |
 
 ### 结构体
 
 | 名称 | 描述 |
 | --- | --- |
-| struct [ABR\_Vector3](_a_b_r___vector3.md) | 此结构体描述ABR三维向量。 |
-| struct [ABR\_CameraData](_a_b_r___camera_data.md) | 此结构体描述游戏应用每帧的相机运动数据，ABR会结合相机运动数据自适应调整FrameBuffer（帧缓冲，下文简称Buffer）分辨率因子。 |
-| struct [FG\_Mat4x4](_f_g___mat4x4.md) | 此结构体描述列主序4x4矩阵。列主序是指在连续的线性内存地址中，优先按列遍历矩阵元素。 |
-| struct [FG\_AlgorithmModeInfo](_f_g___algorithm_mode_info.md) | 此结构体描述超帧算法模式信息。 |
-| struct [FG\_Dimension2D](_f_g___dimension2_d.md) | 此结构体描述2D图像分辨率，以px为单位。 |
-| struct [FG\_ResolutionInfo](_f_g___resolution_info.md) | 此结构体描述超帧输入输出图像的分辨率。 |
-| struct [FG\_Vec3D](_f_g___vec3_d.md) | 此结构体描述超帧三维向量。 |
-| struct [FG\_PerFrameExtendedCameraInfo](_f_g___per_frame_extended_camera_info.md) | 此结构体描述相机扩展信息。当视图投影矩阵的平移分量非常大时（超过十万），可以提供更加详细的相机信息以获得更加准确的超帧预测效果。 |
-| struct [FG\_IntegrationInfo](_f_g___intergration_info.md) | 此结构体描述超帧集成的信息。包括送显模式，是否需要额外缓存深度和颜色纹理，以及是否需要翻转颜色纹理。仅在[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时生效。 |
-| struct [FG\_DispatchDescription\_GLES](_f_g___dispatch_description___g_l_e_s.md) | 此结构体描述下发帧生成命令[HMS\_FG\_Dispatch\_GLES](_graphics_accelerate.md#hms_fg_dispatch_gles)需要的参数信息，每一帧都需要进行更新。该接口仅适配OpenGL ES图形API平台。 |
-| struct [FG\_ContextDescription\_VK](_f_g___context_description___v_k.md) | 此结构体描述创建超帧上下文实例[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)所需的属性信息，该接口仅适配Vulkan图形API平台。 |
-| struct [FG\_ImageFormat\_VK](_f_g___image_format___v_k.md) | 此结构体描述超帧输入输出图像的格式信息，该接口仅适配Vulkan图形API平台。 |
-| struct [FG\_ImageSync\_VK](_f_g___image_sync___v_k.md) | 此结构体描述超帧输入输出图像同步状态信息，用于创建超帧图像内存屏障。该接口仅适配Vulkan图形API平台。 |
-| struct [FG\_ImageInfo\_VK](_f_g___image_info___v_k.md) | 此结构体描述超帧输入输出图像信息，该接口仅适配Vulkan图形API平台。 |
-| struct [FG\_DispatchDescription\_VK](_f_g___dispatch_description___v_k.md) | 此结构体描述下发帧生成命令[HMS\_FG\_Dispatch\_VK](_graphics_accelerate.md#hms_fg_dispatch_vk)需要的参数信息，每一帧都需要进行更新。该接口仅适配Vulkan图形API平台。 |
+| struct [ABR\_Vector3](abr-vector3.md) | 此结构体描述ABR三维向量。 |
+| struct [ABR\_CameraData](abr-camera-data.md) | 此结构体描述游戏应用每帧的相机运动数据，ABR会结合相机运动数据自适应调整FrameBuffer（帧缓冲，下文简称Buffer）分辨率因子。 |
+| struct [FG\_Mat4x4](fg-mat4x4.md) | 此结构体描述列主序4x4矩阵。列主序是指在连续的线性内存地址中，优先按列遍历矩阵元素。 |
+| struct [FG\_AlgorithmModeInfo](fg-algorithm-mode-info.md) | 此结构体描述超帧算法模式信息。 |
+| struct [FG\_Dimension2D](fg-dimension2-d.md) | 此结构体描述2D图像分辨率，以px为单位。 |
+| struct [FG\_ResolutionInfo](fg-resolution-info.md) | 此结构体描述超帧输入输出图像的分辨率。 |
+| struct [FG\_Vec3D](fg-vec3-d.md) | 此结构体描述超帧三维向量。 |
+| struct [FG\_PerFrameExtendedCameraInfo](fg-per-frame-extended-camera-info.md) | 此结构体描述相机扩展信息。当视图投影矩阵的平移分量非常大时（超过十万），可以提供更加详细的相机信息以获得更加准确的超帧预测效果。 |
+| struct [FG\_IntegrationInfo](fg-integration-info.md) | 此结构体描述超帧集成的信息。包括送显模式，是否需要额外缓存深度和颜色纹理，以及是否需要翻转颜色纹理。仅在[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时生效。 |
+| struct [FG\_DispatchDescription\_GLES](fg-dispatch-description-gles.md) | 此结构体描述下发帧生成命令[HMS\_FG\_Dispatch\_GLES](_graphics_accelerate.md#hms_fg_dispatch_gles)需要的参数信息，每一帧都需要进行更新。该接口仅适配OpenGL ES图形API平台。 |
+| struct [FG\_ContextDescription\_VK](fg-context-description-vk.md) | 此结构体描述创建超帧上下文实例[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)所需的属性信息，该接口仅适配Vulkan图形API平台。 |
+| struct [FG\_ImageFormat\_VK](fg-image-format-vk.md) | 此结构体描述超帧输入输出图像的格式信息，该接口仅适配Vulkan图形API平台。 |
+| struct [FG\_ImageSync\_VK](fg-image-sync-vk.md) | 此结构体描述超帧输入输出图像同步状态信息，用于创建超帧图像内存屏障。该接口仅适配Vulkan图形API平台。 |
+| struct [FG\_ImageInfo\_VK](fg-image-info-vk.md) | 此结构体描述超帧输入输出图像信息，该接口仅适配Vulkan图形API平台。 |
+| struct [FG\_DispatchDescription\_VK](fg-dispatch-description-vk.md) | 此结构体描述下发帧生成命令[HMS\_FG\_Dispatch\_VK](_graphics_accelerate.md#hms_fg_dispatch_vk)需要的参数信息，每一帧都需要进行更新。该接口仅适配Vulkan图形API平台。 |
 | struct [OpenGTX\_ConfigDescription](_open_g_t_x___config_description.md) | 此结构体描述OpenGTX属性配置。 |
 | struct [OpenGTX\_GameSceneInfo](_open_g_t_x___game_scene_info.md) | 此结构体描述游戏场景信息，游戏应用获取到场景后传递此参数。 |
 | struct [OpenGTX\_FrameRenderInfo](_open_g_t_x___frame_render_info.md) | 此结构体描述帧渲染信息，游戏应用获取到帧属性后传递此参数。该参数中的相机矩阵通常用于优化渲染层降负载方案的画质效果。 |
@@ -62,31 +62,31 @@ content_hash: sha256:3891d2e7bf79a08e8302e1ada16335b649ba949e7ae2fdc99c73a7790e7
 | --- | --- |
 | typedef struct [ABR\_Context](_graphics_accelerate.md#abr_context) [ABR\_Context](_graphics_accelerate.md#abr_context) | 此结构体描述ABR上下文。 |
 | typedef enum [ABR\_RenderAPI\_Type](_graphics_accelerate.md#abr_renderapi_type-1) [ABR\_RenderAPI\_Type](_graphics_accelerate.md#abr_renderapi_type) | 此枚举描述ABR支持的图形API类型。 |
-| typedef struct [ABR\_Vector3](_a_b_r___vector3.md) [ABR\_Vector3](_graphics_accelerate.md#abr_vector3) | 此结构体描述ABR三维向量。 |
-| typedef struct [ABR\_CameraData](_a_b_r___camera_data.md) [ABR\_CameraData](_graphics_accelerate.md#abr_cameradata) | 此结构体描述游戏应用每帧的相机运动数据，ABR会结合相机运动数据自适应调整FrameBuffer（帧缓冲，下文简称Buffer）分辨率因子。 |
+| typedef struct [ABR\_Vector3](abr-vector3.md) [ABR\_Vector3](_graphics_accelerate.md#abr_vector3) | 此结构体描述ABR三维向量。 |
+| typedef struct [ABR\_CameraData](abr-camera-data.md) [ABR\_CameraData](_graphics_accelerate.md#abr_cameradata) | 此结构体描述游戏应用每帧的相机运动数据，ABR会结合相机运动数据自适应调整FrameBuffer（帧缓冲，下文简称Buffer）分辨率因子。 |
 | typedef enum [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode) | 此枚举描述ABR接口调用错误码。 |
-| typedef struct [FG\_Mat4x4](_f_g___mat4x4.md) [FG\_Mat4x4](_graphics_accelerate.md#fg_mat4x4) | 此结构体描述列主序4x4矩阵。列主序是指在连续的线性内存地址中，优先按列遍历矩阵元素。 |
+| typedef struct [FG\_Mat4x4](fg-mat4x4.md) [FG\_Mat4x4](_graphics_accelerate.md#fg_mat4x4) | 此结构体描述列主序4x4矩阵。列主序是指在连续的线性内存地址中，优先按列遍历矩阵元素。 |
 | typedef enum [FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1) [FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode) | 此枚举描述超帧预测算法模式。 |
 | typedef enum [FG\_MeMode](_graphics_accelerate.md#fg_memode-1) [FG\_MeMode](_graphics_accelerate.md#fg_memode) | 此枚举描述超帧运动估计算法模式，支持基础模式和增强模式。 |
 | typedef enum [FG\_PresentMode](_graphics_accelerate.md#fg_presentmode-1) [FG\_PresentMode](_graphics_accelerate.md#fg_presentmode) | 此枚举定义预测帧送显模式，支持游戏端送显预测帧模式和系统端送显预测帧模式。 |
-| typedef struct [FG\_AlgorithmModeInfo](_f_g___algorithm_mode_info.md) [FG\_AlgorithmModeInfo](_graphics_accelerate.md#fg_algorithmmodeinfo) | 此结构体描述超帧算法模式信息。 |
-| typedef struct [FG\_Vec3D](_f_g___vec3_d.md) [FG\_Vec3D](_f_g___vec3_d.md) | 此结构体描述超帧三维向量。 |
-| typedef struct [FG\_PerFrameExtendedCameraInfo](_f_g___per_frame_extended_camera_info.md) [FG\_PerFrameExtendedCameraInfo](_f_g___per_frame_extended_camera_info.md) | 此结构体描述相机扩展信息。当视图投影矩阵的平移分量非常大时（超过十万），可以提供更加详细的相机信息以获得更加准确的超帧预测效果。 |
-| typedef struct [FG\_IntegrationInfo](_f_g___intergration_info.md) | 此结构体描述超帧集成的信息。包括送显模式，是否需要额外缓存深度和颜色纹理，以及是否需要翻转颜色纹理。仅在[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时生效。 |
+| typedef struct [FG\_AlgorithmModeInfo](fg-algorithm-mode-info.md) [FG\_AlgorithmModeInfo](_graphics_accelerate.md#fg_algorithmmodeinfo) | 此结构体描述超帧算法模式信息。 |
+| typedef struct [FG\_Vec3D](fg-vec3-d.md) [FG\_Vec3D](fg-vec3-d.md) | 此结构体描述超帧三维向量。 |
+| typedef struct [FG\_PerFrameExtendedCameraInfo](fg-per-frame-extended-camera-info.md) [FG\_PerFrameExtendedCameraInfo](fg-per-frame-extended-camera-info.md) | 此结构体描述相机扩展信息。当视图投影矩阵的平移分量非常大时（超过十万），可以提供更加详细的相机信息以获得更加准确的超帧预测效果。 |
+| typedef struct [FG\_IntegrationInfo](fg-integration-info.md) | 此结构体描述超帧集成的信息。包括送显模式，是否需要额外缓存深度和颜色纹理，以及是否需要翻转颜色纹理。仅在[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时生效。 |
 | typedef enum [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode) | 此枚举描述超帧接口调用错误码。 |
 | typedef enum [FG\_CvvZSemantic](_graphics_accelerate.md#fg_cvvzsemantic-1) [FG\_CvvZSemantic](_graphics_accelerate.md#fg_cvvzsemantic) | 此枚举描述经过相机投影变换后，齐次裁剪空间Z/W范围及深度测试模式。 |
-| typedef struct [FG\_Dimension2D](_f_g___dimension2_d.md) [FG\_Dimension2D](_graphics_accelerate.md#fg_dimension2d) | 此结构体描述2D图像分辨率，以px为单位。 |
-| typedef struct [FG\_ResolutionInfo](_f_g___resolution_info.md) [FG\_ResolutionInfo](_graphics_accelerate.md#fg_resolutioninfo) | 此结构体描述超帧输入输出图像的分辨率。 |
+| typedef struct [FG\_Dimension2D](fg-dimension2-d.md) [FG\_Dimension2D](_graphics_accelerate.md#fg_dimension2d) | 此结构体描述2D图像分辨率，以px为单位。 |
+| typedef struct [FG\_ResolutionInfo](fg-resolution-info.md) [FG\_ResolutionInfo](_graphics_accelerate.md#fg_resolutioninfo) | 此结构体描述超帧输入输出图像的分辨率。 |
 | typedef struct [FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles) [FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles) | 此结构体描述超帧上下文，该接口仅适配OpenGL ES图形API平台。 |
-| typedef struct [FG\_DispatchDescription\_GLES](_f_g___dispatch_description___g_l_e_s.md) [FG\_DispatchDescription\_GLES](_graphics_accelerate.md#fg_dispatchdescription_gles) | 此结构体描述下发帧生成命令[HMS\_FG\_Dispatch\_GLES](_graphics_accelerate.md#hms_fg_dispatch_gles)需要的参数信息，每一帧都需要进行更新。该接口仅适配OpenGL ES图形API平台。 |
+| typedef struct [FG\_DispatchDescription\_GLES](fg-dispatch-description-gles.md) [FG\_DispatchDescription\_GLES](_graphics_accelerate.md#fg_dispatchdescription_gles) | 此结构体描述下发帧生成命令[HMS\_FG\_Dispatch\_GLES](_graphics_accelerate.md#hms_fg_dispatch_gles)需要的参数信息，每一帧都需要进行更新。该接口仅适配OpenGL ES图形API平台。 |
 | typedef enum [FG\_ImageFormat\_GLES](_graphics_accelerate.md#fg_imageformat_gles-1) [FG\_ImageFormat\_GLES](_graphics_accelerate.md#fg_imageformat_gles) | 此枚举描述真实渲染帧颜色缓冲区和预测帧缓冲区的图像格式。该接口仅适配OpenGL ES图形API平台。 |
 | typedef struct [FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk) [FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk) | 此结构体描述超帧上下文，该接口仅适配Vulkan图形API平台。 |
 | typedef struct [FG\_Image\_VK](_graphics_accelerate.md#fg_image_vk) [FG\_Image\_VK](_graphics_accelerate.md#fg_image_vk) | 超帧输入输出图像结构体，该接口仅适配Vulkan图形API平台。 |
-| typedef struct [FG\_ContextDescription\_VK](_f_g___context_description___v_k.md) [FG\_ContextDescription\_VK](_graphics_accelerate.md#fg_contextdescription_vk) | 此结构体描述创建超帧上下文实例[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)所需的属性信息，该接口仅适配Vulkan图形API平台。 |
-| typedef struct [FG\_ImageFormat\_VK](_f_g___image_format___v_k.md) [FG\_ImageFormat\_VK](_graphics_accelerate.md#fg_imageformat_vk) | 此结构体描述超帧输入输出图像的格式信息，该接口仅适配Vulkan图形API平台。 |
-| typedef struct [FG\_ImageSync\_VK](_f_g___image_sync___v_k.md) [FG\_ImageSync\_VK](_graphics_accelerate.md#fg_imagesync_vk) | 此结构体描述超帧输入输出图像同步状态信息，用于创建超帧图像内存屏障。该接口仅适配Vulkan图形API平台。 |
-| typedef struct [FG\_ImageInfo\_VK](_f_g___image_info___v_k.md) [FG\_ImageInfo\_VK](_graphics_accelerate.md#fg_imageinfo_vk) | 此结构体描述超帧输入输出图像信息，该接口仅适配Vulkan图形API平台。 |
-| typedef struct [FG\_DispatchDescription\_VK](_f_g___dispatch_description___v_k.md) [FG\_DispatchDescription\_VK](_graphics_accelerate.md#fg_dispatchdescription_vk) | 此结构体描述下发帧生成命令[HMS\_FG\_Dispatch\_VK](_graphics_accelerate.md#hms_fg_dispatch_vk)需要的参数信息，每一帧都需要进行更新。该接口仅适配Vulkan图形API平台。 |
+| typedef struct [FG\_ContextDescription\_VK](fg-context-description-vk.md) [FG\_ContextDescription\_VK](_graphics_accelerate.md#fg_contextdescription_vk) | 此结构体描述创建超帧上下文实例[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)所需的属性信息，该接口仅适配Vulkan图形API平台。 |
+| typedef struct [FG\_ImageFormat\_VK](fg-image-format-vk.md) [FG\_ImageFormat\_VK](_graphics_accelerate.md#fg_imageformat_vk) | 此结构体描述超帧输入输出图像的格式信息，该接口仅适配Vulkan图形API平台。 |
+| typedef struct [FG\_ImageSync\_VK](fg-image-sync-vk.md) [FG\_ImageSync\_VK](_graphics_accelerate.md#fg_imagesync_vk) | 此结构体描述超帧输入输出图像同步状态信息，用于创建超帧图像内存屏障。该接口仅适配Vulkan图形API平台。 |
+| typedef struct [FG\_ImageInfo\_VK](fg-image-info-vk.md) [FG\_ImageInfo\_VK](_graphics_accelerate.md#fg_imageinfo_vk) | 此结构体描述超帧输入输出图像信息，该接口仅适配Vulkan图形API平台。 |
+| typedef struct [FG\_DispatchDescription\_VK](fg-dispatch-description-vk.md) [FG\_DispatchDescription\_VK](_graphics_accelerate.md#fg_dispatchdescription_vk) | 此结构体描述下发帧生成命令[HMS\_FG\_Dispatch\_VK](_graphics_accelerate.md#hms_fg_dispatch_vk)需要的参数信息，每一帧都需要进行更新。该接口仅适配Vulkan图形API平台。 |
 | typedef enum [FG\_FeatureType](_graphics_accelerate.md#fg_featuretype-1) [FG\_FeatureType](_graphics_accelerate.md#fg_featuretype) | 此枚举定义超帧的特性类型，根据平台（OPENGL ES，Vulkan）、超帧方式（内插，外插）以及算法等因素划分不同类型。 |
 | typedef enum [OpenGTX\_ErrorCode](_graphics_accelerate.md#opengtx_errorcode-1) [OpenGTX\_ErrorCode](_graphics_accelerate.md#opengtx_errorcode) | 此枚举描述OpenGTX接口调用错误码。 |
 | typedef enum [OpenGTX\_LTPO\_Mode](_graphics_accelerate.md#opengtx_ltpo_mode-1) [OpenGTX\_LTPO\_Mode](_graphics_accelerate.md#opengtx_ltpo_mode) | 此枚举描述OpenGTX\_LTPO模式类型，以控制游戏中的帧率。 |
@@ -136,7 +136,7 @@ content_hash: sha256:3891d2e7bf79a08e8302e1ada16335b649ba949e7ae2fdc99c73a7790e7
 | [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [HMS\_ABR\_Activate](_graphics_accelerate.md#hms_abr_activate)([ABR\_Context](_graphics_accelerate.md#abr_context)\* context) | 激活ABR上下文实例。激活ABR上下文实例前需调用[HMS\_ABR\_SetTargetFps](_graphics_accelerate.md#hms_abr_settargetfps)和[HMS\_ABR\_SetScaleRange](_graphics_accelerate.md#hms_abr_setscalerange)接口进行实例属性的配置，若未正确配置目标帧率或分辨率范围，调用[HMS\_ABR\_Activate](_graphics_accelerate.md#hms_abr_activate)将返回错误码ABR\_CONTEXT\_NOT\_CONFIG。 |
 | [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [HMS\_ABR\_IsActive](_graphics_accelerate.md#hms_abr_isactive)([ABR\_Context](_graphics_accelerate.md#abr_context)\* context, bool\* isActive) | 查询ABR上下文实例是否处于激活状态。 |
 | [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [HMS\_ABR\_Deactivate](_graphics_accelerate.md#hms_abr_deactivate)([ABR\_Context](_graphics_accelerate.md#abr_context)\* context) | 去激活ABR上下文实例，可通过[HMS\_ABR\_Activate](_graphics_accelerate.md#hms_abr_activate)重新激活。 |
-| [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [HMS\_ABR\_UpdateCameraData](_graphics_accelerate.md#hms_abr_updatecameradata)([ABR\_Context](_graphics_accelerate.md#abr_context)\* context, [ABR\_CameraData](_a_b_r___camera_data.md)\* data) | 更新每帧相机运动数据，ABR更新相机运动数据前需调用[HMS\_ABR\_Activate](_graphics_accelerate.md#hms_abr_activate)接口激活ABR上下文实例，在未激活状态下调用此函数，会返回ABR\_CONTEXT\_NOT\_ACTIVE错误码。 |
+| [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [HMS\_ABR\_UpdateCameraData](_graphics_accelerate.md#hms_abr_updatecameradata)([ABR\_Context](_graphics_accelerate.md#abr_context)\* context, [ABR\_CameraData](abr-camera-data.md)\* data) | 更新每帧相机运动数据，ABR更新相机运动数据前需调用[HMS\_ABR\_Activate](_graphics_accelerate.md#hms_abr_activate)接口激活ABR上下文实例，在未激活状态下调用此函数，会返回ABR\_CONTEXT\_NOT\_ACTIVE错误码。 |
 | [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [HMS\_ABR\_GetScale](_graphics_accelerate.md#hms_abr_getscale)([ABR\_Context](_graphics_accelerate.md#abr_context)\* context, float\* scale) | 获取ABR Buffer分辨率因子。 |
 | [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [HMS\_ABR\_GetNextScale](_graphics_accelerate.md#hms_abr_getnextscale)([ABR\_Context](_graphics_accelerate.md#abr_context)\* context, float\* scale) | 获取下一帧的ABR Buffer分辨率因子。 |
 | [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [HMS\_ABR\_DestroyContext](_graphics_accelerate.md#hms_abr_destroycontext)([ABR\_Context](_graphics_accelerate.md#abr_context)\*\* context) | 销毁ABR上下文实例并释放内存资源。 |
@@ -144,34 +144,34 @@ content_hash: sha256:3891d2e7bf79a08e8302e1ada16335b649ba949e7ae2fdc99c73a7790e7
 | [ABR\_ErrorCode](_graphics_accelerate.md#abr_errorcode-1) [HMS\_ABR\_GetScaledTexture\_GLES](_graphics_accelerate.md#hms_abr_getscaledtexture_gles)([ABR\_Context](_graphics_accelerate.md#abr_context)\* context, uint32\_t originTexture, uint32\_t\* scaledTexture) | 根据原始分辨率的GLES纹理索引获取ABR自适应缩放后的GLES纹理索引。调用前需确认原始纹理有效、渲染上下文有效。originTexture为原始纹理ID，该值不能为0，否则无法正确获取scaledTexture，接口功能失效；scaledTexture不能为空指针，否则会返回错误码ABR\_INVALID\_PARAMETER。 |
 | bool [HMS\_FG\_IsFrameGenerationSupported](_graphics_accelerate.md#hms_fg_isframegenerationsupported)([FG\_FeatureType](_graphics_accelerate.md#fg_featuretype) featureType) | 表示当前设备是否支持此类型的超帧功能，不同机型支持的超帧功能不同。以AI超帧特性为例，该接口会判断当前机型是否含有NPU及NPU算力是否满足特性要求，如果不满足则会返回false。 |
 | [FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* [HMS\_FG\_CreateContext\_GLES](_graphics_accelerate.md#hms_fg_createcontext_gles)(void) | 创建超帧上下文实例，调用成功则返回指向[FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)对象的指针，失败返回nullptr。该接口仅适配OpenGL ES图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetAlgorithmMode\_GLES](_graphics_accelerate.md#hms_fg_setalgorithmmode_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_AlgorithmModeInfo](_f_g___algorithm_mode_info.md)\* predictionModeInfo) | 设置超帧预测算法模式和运动估计模式，必选。该接口仅适配OpenGL ES图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetResolution\_GLES](_graphics_accelerate.md#hms_fg_setresolution_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_ResolutionInfo](_f_g___resolution_info.md)\* resolutionInfo) | 设置超帧输入输出图像分辨率，必选。该接口仅适配OpenGL ES图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetAlgorithmMode\_GLES](_graphics_accelerate.md#hms_fg_setalgorithmmode_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_AlgorithmModeInfo](fg-algorithm-mode-info.md)\* predictionModeInfo) | 设置超帧预测算法模式和运动估计模式，必选。该接口仅适配OpenGL ES图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetResolution\_GLES](_graphics_accelerate.md#hms_fg_setresolution_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_ResolutionInfo](fg-resolution-info.md)\* resolutionInfo) | 设置超帧输入输出图像分辨率，必选。该接口仅适配OpenGL ES图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetCvvZSemantic\_GLES](_graphics_accelerate.md#hms_fg_setcvvzsemantic_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, [FG\_CvvZSemantic](_graphics_accelerate.md#fg_cvvzsemantic-1) semantic) | 设置超帧齐次裁剪空间Z/W范围及深度测试函数，可选调用，未调用则默认模式设置为FG\_CVV\_Z\_SEMANTIC\_MINUS\_ONE\_TO\_ONE\_FORWARD\_Z。该接口仅适配OpenGL ES图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetImageFormat\_GLES](_graphics_accelerate.md#hms_fg_setimageformat_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, [FG\_ImageFormat\_GLES](_graphics_accelerate.md#fg_imageformat_gles-1) format) | 设置真实渲染帧颜色缓冲区和预测帧缓冲区的图像格式，可选调用，未调用则模式默认设置为FG\_FORMAT\_R8G8B8A8\_UNORM。该接口仅适配OpenGL ES图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetDepthStencilYDirectionInverted\_GLES](_graphics_accelerate.md#hms_fg_setdepthstencilydirectioninverted_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, bool inverted) | 设置颜色缓冲区相对深度模板缓冲区基于y轴翻转的标志位，可选调用，未调用则默认无翻转。如果渲染管线中颜色缓冲区相对深度模板缓冲区基于y轴翻转了180度，则设为true；如果颜色缓冲区与深度模板缓冲区绘制方向一致则设为false。该接口仅适配OpenGL ES图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_Activate\_GLES](_graphics_accelerate.md#hms_fg_activate_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context) | 激活超帧上下文实例。已激活的超帧实例可调用[HMS\_FG\_Dispatch\_GLES](_graphics_accelerate.md#hms_fg_dispatch_gles)接口生成预测帧，激活超帧上下文实例前必须先调用[HMS\_FG\_SetAlgorithmMode\_GLES](_graphics_accelerate.md#hms_fg_setalgorithmmode_gles)和[HMS\_FG\_SetResolution\_GLES](_graphics_accelerate.md#hms_fg_setresolution_gles)接口完成配置。该接口仅适配OpenGL ES图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_Deactivate\_GLES](_graphics_accelerate.md#hms_fg_deactivate_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context) | 去激活超帧上下文实例，可通过[HMS\_FG\_Activate\_GLES](_graphics_accelerate.md#hms_fg_activate_gles)接口重新激活。该接口仅适配OpenGL ES图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_IsActive\_GLES](_graphics_accelerate.md#hms_fg_isactive_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, bool\* isActive) | 查询超帧上下文实例是否处于激活状态。该接口仅适配OpenGL ES图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_Dispatch\_GLES](_graphics_accelerate.md#hms_fg_dispatch_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_DispatchDescription\_GLES](_f_g___dispatch_description___g_l_e_s.md)\* desc) | 配置帧预测所需的参数信息，生成预测帧，当前处于激活状态时有效，该接口仅适配OpenGL ES图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetExtendedCameraInfo\_GLES](_graphics_accelerate.md#hms_fg_setextendedcamerainfo_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_PerFrameExtendedCameraInfo](_f_g___per_frame_extended_camera_info.md)\* info) | 设置超帧相机扩展属性信息，当视图投影矩阵的平移分量非常大时，提供该信息以获得更加准确的超帧效果。可选调用，该接口仅适配OpenGL ES图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_Dispatch\_GLES](_graphics_accelerate.md#hms_fg_dispatch_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_DispatchDescription\_GLES](fg-dispatch-description-gles.md)\* desc) | 配置帧预测所需的参数信息，生成预测帧，当前处于激活状态时有效，该接口仅适配OpenGL ES图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetExtendedCameraInfo\_GLES](_graphics_accelerate.md#hms_fg_setextendedcamerainfo_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_PerFrameExtendedCameraInfo](fg-per-frame-extended-camera-info.md)\* info) | 设置超帧相机扩展属性信息，当视图投影矩阵的平移分量非常大时，提供该信息以获得更加准确的超帧效果。可选调用，该接口仅适配OpenGL ES图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_DestroyContext\_GLES](_graphics_accelerate.md#hms_fg_destroycontext_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\*\* context) | 销毁超帧上下文实例并释放内存资源。该接口仅适配OpenGL ES图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetIntegrationMode\_GLES](_graphics_accelerate.md#hms_fg_setintegrationmode_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_IntegrationInfo](_f_g___intergration_info.md)\* integrationInfo) | 设置超帧预测的集成信息，当[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时，[FG\_IntegrationInfo](_f_g___intergration_info.md)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配OpenGL ES图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetIntegrationMode\_GLES](_graphics_accelerate.md#hms_fg_setintegrationmode_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, const [FG\_IntegrationInfo](fg-integration-info.md)\* integrationInfo) | 设置超帧预测的集成信息，当[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时，[FG\_IntegrationInfo](fg-integration-info.md)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配OpenGL ES图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetUiPredictionEnabled\_GLES](_graphics_accelerate.md#hms_fg_setuipredictionenabled_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, bool isEnabled) | 选择是否启用UI预测功能，这个功能只能在系统送显模式下启用，在游戏送显模式下无效。该接口仅适配OpenGL ES图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetTargetFps\_GLES](_graphics_accelerate.md#hms_fg_settargetfps_gles)([FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)\* context, int targetFps) | 设置超帧后的目标帧率，这个设置仅在系统送显模式下生效，对游戏送显模式无影响。参数targetFps的取值范围[30, 144]，旨在确保在不同平台上的性能稳定性和用户体验一致性。开发者应根据实际业务场景选择合适的帧率。该接口在游戏初次上架之后生效且仅适配OpenGL ES图形API平台。 |
-| [FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* [HMS\_FG\_CreateContext\_VK](_graphics_accelerate.md#hms_fg_createcontext_vk)(const [FG\_ContextDescription\_VK](_f_g___context_description___v_k.md)\* contextDescription) | 创建超帧上下文实例，调用成功则返回指向[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)对象的指针，失败返回nullptr。该接口仅适配Vulkan图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetAlgorithmMode\_VK](_graphics_accelerate.md#hms_fg_setalgorithmmode_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_AlgorithmModeInfo](_f_g___algorithm_mode_info.md)\* predictionModeInfo) | 设置超帧算法模式，包括预测算法模式和运动估计模式，必选。该接口仅适配Vulkan图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetResolution\_VK](_graphics_accelerate.md#hms_fg_setresolution_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_ResolutionInfo](_f_g___resolution_info.md)\* resolutionInfo) | 设置超帧输入输出图像分辨率，必选。该接口仅适配Vulkan图形API平台。 |
+| [FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* [HMS\_FG\_CreateContext\_VK](_graphics_accelerate.md#hms_fg_createcontext_vk)(const [FG\_ContextDescription\_VK](fg-context-description-vk.md)\* contextDescription) | 创建超帧上下文实例，调用成功则返回指向[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)对象的指针，失败返回nullptr。该接口仅适配Vulkan图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetAlgorithmMode\_VK](_graphics_accelerate.md#hms_fg_setalgorithmmode_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_AlgorithmModeInfo](fg-algorithm-mode-info.md)\* predictionModeInfo) | 设置超帧算法模式，包括预测算法模式和运动估计模式，必选。该接口仅适配Vulkan图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetResolution\_VK](_graphics_accelerate.md#hms_fg_setresolution_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_ResolutionInfo](fg-resolution-info.md)\* resolutionInfo) | 设置超帧输入输出图像分辨率，必选。该接口仅适配Vulkan图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetCvvZSemantic\_VK](_graphics_accelerate.md#hms_fg_setcvvzsemantic_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, [FG\_CvvZSemantic](_graphics_accelerate.md#fg_cvvzsemantic-1) semantic) | 设置超帧齐次裁剪空间Z/W范围及深度测试函数，可选调用，未调用则默认模式设置为FG\_CVV\_Z\_SEMANTIC\_ZERO\_TO\_ONE\_FORWARD\_Z。 该接口仅适配Vulkan图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetImageFormat\_VK](_graphics_accelerate.md#hms_fg_setimageformat_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_ImageFormat\_VK](_f_g___image_format___v_k.md)\* format) | 设置超帧输入输出图像格式，可选调用。未调用则真实帧颜色缓冲区和预测帧缓冲区图像格式默认为VK\_FORMAT\_R8G8B8A8\_UNORM；深度模板缓冲区图像格式默认为VK\_FORMAT\_D24\_UNORM\_S8\_UINT。该接口仅适配Vulkan图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetImageFormat\_VK](_graphics_accelerate.md#hms_fg_setimageformat_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_ImageFormat\_VK](fg-image-format-vk.md)\* format) | 设置超帧输入输出图像格式，可选调用。未调用则真实帧颜色缓冲区和预测帧缓冲区图像格式默认为VK\_FORMAT\_R8G8B8A8\_UNORM；深度模板缓冲区图像格式默认为VK\_FORMAT\_D24\_UNORM\_S8\_UINT。该接口仅适配Vulkan图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetDepthStencilYDirectionInverted\_VK](_graphics_accelerate.md#hms_fg_setdepthstencilydirectioninverted_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, bool inverted) | 设置颜色缓冲区相对深度模板缓冲区是否存在y轴翻转的标志位，可选调用，未调用则默认无翻转。如果渲染管线中颜色缓冲区相对深度模板缓冲区基于y轴翻转了180度，则设为true；如果颜色缓冲区与深度模板缓冲区绘制方向一致则设为false。该接口仅适配Vulkan图形API平台。 |
 | [FG\_Image\_VK](_graphics_accelerate.md#fg_image_vk)\* [HMS\_FG\_CreateImage\_VK](_graphics_accelerate.md#hms_fg_createimage_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, VkImage image, VkImageView view) | 创建超帧输入输出图像实例。真实帧颜色缓冲区、深度模板缓冲区、预测帧缓冲区均需要通过该接口创建对应的图像实例，并传入预测帧生成接口[HMS\_FG\_Dispatch\_VK](_graphics_accelerate.md#hms_fg_dispatch_vk)进行预测帧绘制。该接口将用户提供的图像资源和超帧算法实现之间建立关联且仅适配Vulkan图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_DestroyImage\_VK](_graphics_accelerate.md#hms_fg_destroyimage_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, [FG\_Image\_VK](_graphics_accelerate.md#fg_image_vk)\* image) | 销毁超帧输入输出图像实例，取消对应关联。该接口仅适配Vulkan图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_Activate\_VK](_graphics_accelerate.md#hms_fg_activate_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context) | 激活超帧上下文实例。已激活的超帧实例可调用[HMS\_FG\_Dispatch\_VK](_graphics_accelerate.md#hms_fg_dispatch_vk)接口生成预测帧，激活超帧上下文实例前必须先调用[HMS\_FG\_SetAlgorithmMode\_VK](_graphics_accelerate.md#hms_fg_setalgorithmmode_vk)和[HMS\_FG\_SetResolution\_VK](_graphics_accelerate.md#hms_fg_setresolution_vk)接口完成配置。该接口仅适配Vulkan图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_Deactivate\_VK](_graphics_accelerate.md#hms_fg_deactivate_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context) | 去激活超帧上下文实例，可通过[HMS\_FG\_Activate\_VK](_graphics_accelerate.md#hms_fg_activate_vk)接口重新激活。该接口仅适配Vulkan图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_IsActive\_VK](_graphics_accelerate.md#hms_fg_isactive_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, bool\* isActive) | 查询超帧上下文实例是否处于激活状态。该接口仅适配Vulkan图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_Dispatch\_VK](_graphics_accelerate.md#hms_fg_dispatch_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_DispatchDescription\_VK](_f_g___dispatch_description___v_k.md)\* desc) | 配置帧预测所需的参数信息，生成预测帧，当前处于激活状态时有效，该接口仅适配Vulkan图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_Dispatch\_VK](_graphics_accelerate.md#hms_fg_dispatch_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_DispatchDescription\_VK](fg-dispatch-description-vk.md)\* desc) | 配置帧预测所需的参数信息，生成预测帧，当前处于激活状态时有效，该接口仅适配Vulkan图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_DestroyContext\_VK](_graphics_accelerate.md#hms_fg_destroycontext_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\*\* context) | 销毁超帧上下文实例并释放内存资源，该接口仅适配Vulkan图形API平台。 |
-| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode) [HMS\_FG\_SetIntegrationMode\_VK](_graphics_accelerate.md#hms_fg_setintegrationmode_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_IntegrationInfo](_f_g___intergration_info.md)\* integrationInfo) | 设置超帧预测的集成信息，当[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时，[FG\_IntegrationInfo](_f_g___intergration_info.md)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配Vulkan图形API平台。 |
+| [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode) [HMS\_FG\_SetIntegrationMode\_VK](_graphics_accelerate.md#hms_fg_setintegrationmode_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, const [FG\_IntegrationInfo](fg-integration-info.md)\* integrationInfo) | 设置超帧预测的集成信息，当[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时，[FG\_IntegrationInfo](fg-integration-info.md)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配Vulkan图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetUiPredictionEnabled\_VK](_graphics_accelerate.md#hms_fg_setuipredictionenabled_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, bool isEnabled) | 选择是否启用UI预测功能，这个功能只能在系统送显模式下启用，在游戏送显模式下无效。该接口仅适配Vulkan图形API平台。 |
 | [FG\_ErrorCode](_graphics_accelerate.md#fg_errorcode-1) [HMS\_FG\_SetTargetFps\_VK](_graphics_accelerate.md#hms_fg_settargetfps_vk)([FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)\* context, int targetFps) | 设置超帧后的目标帧率，这个设置仅在系统送显模式下生效，对游戏送显模式无影响。参数targetFps的取值范围[30, 144]，旨在确保在不同平台上的性能稳定性和用户体验一致性。开发者应根据实际业务场景选择合适的帧率。该接口在游戏初次上架之后生效且仅适配Vulkan图形API平台。 |
 | [OpenGTX\_Context](_graphics_accelerate.md#opengtx_context)\* [HMS\_OpenGTX\_CreateContext](_graphics_accelerate.md#hms_opengtx_createcontext)([OpenGTX\_DeviceInfoCallback](_graphics_accelerate.md#opengtx_deviceinfocallback) deviceInfoCallback) | 创建OpenGTX上下文实例，每次调用会新建[OpenGTX\_Context](_graphics_accelerate.md#opengtx_context)对象，并返回指向[OpenGTX\_Context](_graphics_accelerate.md#opengtx_context)对象的指针。 |
@@ -1297,7 +1297,7 @@ ABR_ErrorCode HMS_ABR_UpdateCameraData(ABR_Context* context, ABR_CameraData* dat
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的ABR上下文实例，即指向[ABR\_Context](_graphics_accelerate.md#abr_context)实例的指针，非空，否则返回失败。 |
-| data | 游戏应用每帧的相机运动数据，即指向ABR相机运动数据[ABR\_CameraData](_a_b_r___camera_data.md)的指针，非空，否则返回失败。 |
+| data | 游戏应用每帧的相机运动数据，即指向ABR相机运动数据[ABR\_CameraData](abr-camera-data.md)的指针，非空，否则返回失败。 |
 
 **返回：**
 
@@ -1401,7 +1401,7 @@ FG_Context_VK* HMS_FG_CreateContext_VK(const FG_ContextDescription_VK* contextDe
 
 | 名称 | 描述 |
 | --- | --- |
-| contextDescription | 指向创建超帧上下文实例所需属性信息结构体[FG\_ContextDescription\_VK](_f_g___context_description___v_k.md)对象的指针，不允许为空。 |
+| contextDescription | 指向创建超帧上下文实例所需属性信息结构体[FG\_ContextDescription\_VK](fg-context-description-vk.md)对象的指针，不允许为空。 |
 
 **返回：**
 
@@ -1559,7 +1559,7 @@ FG_ErrorCode HMS_FG_Dispatch_GLES(FG_Context_GLES* context, const FG_DispatchDes
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)对象的指针，不允许为空。 |
-| desc | 下发帧生成命令的参数结构体[FG\_DispatchDescription\_GLES](_f_g___dispatch_description___g_l_e_s.md)的指针，不允许为空，需每帧更新。 |
+| desc | 下发帧生成命令的参数结构体[FG\_DispatchDescription\_GLES](fg-dispatch-description-gles.md)的指针，不允许为空，需每帧更新。 |
 
 **返回：**
 
@@ -1582,7 +1582,7 @@ FG_ErrorCode HMS_FG_SetExtendedCameraInfo_GLES(FG_Context_GLES* context, const F
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)对象的指针，不允许为空。 |
-| info | 指向相机扩展信息结构体[FG\_PerFrameExtendedCameraInfo](_f_g___per_frame_extended_camera_info.md)对象的指针，不允许为空。 |
+| info | 指向相机扩展信息结构体[FG\_PerFrameExtendedCameraInfo](fg-per-frame-extended-camera-info.md)对象的指针，不允许为空。 |
 
 **返回：**
 
@@ -1605,7 +1605,7 @@ FG_ErrorCode HMS_FG_Dispatch_VK(FG_Context_VK* context, const FG_DispatchDescrip
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)对象的指针，不允许为空。 |
-| desc | 下发帧生成命令的参数结构体[FG\_DispatchDescription\_VK](_f_g___dispatch_description___v_k.md)的指针，不允许为空，需每帧更新。 |
+| desc | 下发帧生成命令的参数结构体[FG\_DispatchDescription\_VK](fg-dispatch-description-vk.md)的指针，不允许为空，需每帧更新。 |
 
 **返回：**
 
@@ -1674,7 +1674,7 @@ FG_ErrorCode HMS_FG_SetAlgorithmMode_GLES(FG_Context_GLES* context, const FG_Alg
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)对象的指针，不允许为空。 |
-| predictionModeInfo | 指向超帧算法模式结构体[FG\_AlgorithmModeInfo](_f_g___algorithm_mode_info.md)对象的指针，不允许为空。 |
+| predictionModeInfo | 指向超帧算法模式结构体[FG\_AlgorithmModeInfo](fg-algorithm-mode-info.md)对象的指针，不允许为空。 |
 
 **返回：**
 
@@ -1697,7 +1697,7 @@ FG_ErrorCode HMS_FG_SetAlgorithmMode_VK(FG_Context_VK* context, const FG_Algorit
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)对象的指针，不允许为空。 |
-| predictionModeInfo | 指向超帧算法模式结构体[FG\_AlgorithmModeInfo](_f_g___algorithm_mode_info.md)对象的指针，不允许为空。 |
+| predictionModeInfo | 指向超帧算法模式结构体[FG\_AlgorithmModeInfo](fg-algorithm-mode-info.md)对象的指针，不允许为空。 |
 
 **返回：**
 
@@ -1835,7 +1835,7 @@ FG_ErrorCode HMS_FG_SetImageFormat_VK(FG_Context_VK* context, const FG_ImageForm
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)对象的指针，不允许为空。 |
-| format | 指向超帧输入输出图像格式结构体[FG\_ImageFormat\_VK](_f_g___image_format___v_k.md)对象的指针，不允许为空。 |
+| format | 指向超帧输入输出图像格式结构体[FG\_ImageFormat\_VK](fg-image-format-vk.md)对象的指针，不允许为空。 |
 
 **返回：**
 
@@ -1858,7 +1858,7 @@ FG_ErrorCode HMS_FG_SetResolution_GLES(FG_Context_GLES* context, const FG_Resolu
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)对象的指针，不允许为空。 |
-| resolutionInfo | 指向超帧输入输出图像分辨率结构体[FG\_ResolutionInfo](_f_g___resolution_info.md)对象的指针，不允许为空。 |
+| resolutionInfo | 指向超帧输入输出图像分辨率结构体[FG\_ResolutionInfo](fg-resolution-info.md)对象的指针，不允许为空。 |
 
 **返回：**
 
@@ -1881,7 +1881,7 @@ FG_ErrorCode HMS_FG_SetResolution_VK(FG_Context_VK* context, const FG_Resolution
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)对象的指针，不允许为空。 |
-| resolutionInfo | 指向超帧输入输出图像分辨率结构体[FG\_ResolutionInfo](_f_g___resolution_info.md)对象的指针，不允许为空。 |
+| resolutionInfo | 指向超帧输入输出图像分辨率结构体[FG\_ResolutionInfo](fg-resolution-info.md)对象的指针，不允许为空。 |
 
 **返回：**
 
@@ -1895,7 +1895,7 @@ FG_ErrorCode HMS_FG_SetIntegrationMode_GLES(FG_Context_GLES* context, const FG_I
 
 **描述**
 
-设置超帧预测的集成信息，当[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时，[FG\_IntegrationInfo](_f_g___intergration_info.md)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配OpenGL ES图形API平台。
+设置超帧预测的集成信息，当[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时，[FG\_IntegrationInfo](fg-integration-info.md)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配OpenGL ES图形API平台。
 
 **起始版本：** 5.1.0(18)
 
@@ -1904,7 +1904,7 @@ FG_ErrorCode HMS_FG_SetIntegrationMode_GLES(FG_Context_GLES* context, const FG_I
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_GLES](_graphics_accelerate.md#fg_context_gles)对象的指针，不允许为空。 |
-| integrationInfo | 指向超帧集成信息的结构体[FG\_IntegrationInfo](_f_g___intergration_info.md)对象的指针，不允许为空。 |
+| integrationInfo | 指向超帧集成信息的结构体[FG\_IntegrationInfo](fg-integration-info.md)对象的指针，不允许为空。 |
 
 **返回：**
 
@@ -1918,7 +1918,7 @@ FG_ErrorCode HMS_FG_SetIntegrationMode_VK(FG_Context_VK* context, const FG_Integ
 
 **描述**
 
-设置超帧预测的集成信息，当[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时，[FG\_IntegrationInfo](_f_g___intergration_info.md)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配Vulkan图形API平台。
+设置超帧预测的集成信息，当[FG\_PredictionMode](_graphics_accelerate.md#fg_predictionmode-1)为FG\_PREDICTION\_MODE\_INTERPOLATION时，[FG\_IntegrationInfo](fg-integration-info.md)中的presentMode、textureCachedByGame、needFlipInputColor、needFlipOutputColor成员才会生效。其他情况下这些参数应忽略或设置为默认值。该接口仅适配Vulkan图形API平台。
 
 **起始版本：** 5.1.0(18)
 
@@ -1927,7 +1927,7 @@ FG_ErrorCode HMS_FG_SetIntegrationMode_VK(FG_Context_VK* context, const FG_Integ
 | 名称 | 描述 |
 | --- | --- |
 | context | 已创建的超帧上下文实例，即指向[FG\_Context\_VK](_graphics_accelerate.md#fg_context_vk)对象的指针，不允许为空。 |
-| integrationInfo | 指向超帧集成信息的结构体[FG\_IntegrationInfo](_f_g___intergration_info.md)对象的指针，不允许为空。 |
+| integrationInfo | 指向超帧集成信息的结构体[FG\_IntegrationInfo](fg-integration-info.md)对象的指针，不允许为空。 |
 
 **返回：**
 

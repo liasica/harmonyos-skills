@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-lif
 title: UIAbility组件生命周期
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > UIAbility组件 > UIAbility组件生命周期
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:51+08:00
+scraped_at: 2026-12-01T17:18:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fd3157cecb2c0d3063e53de8b75283cb00de754d6c880ce0003c9c2e223ab1cf
+content_hash: sha256:385c59b974767598c2255c7a666e61223a492cd69cf3835faedda97197ed7a2b
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:fd3157cecb2c0d3063e53de8b75283cb00de754d6c880ce0003c9c2e223
 
 UIAbility的生命周期示意图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/8oNZvgBcQ8S6So1kK_lf6g/zh-cn_image_0000002821836005.png?HW-CC-KV=V1&HW-CC-Date=20261121T011051Z&HW-CC-Expire=31536000000&HW-CC-Sign=39A752801A1943FD8BD2AF7E7E3AE8D687EC8A4BCDF9EC65EA164359CA20DBCD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wCwtlkJhTUuOPuLtX2_OHQ/zh-cn_image_0000002798150718.png?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA4E08F69C97B4BBFBF5697F02E1C71214DEA04869D052876512E21C03010D9)
 
 以下是UIAbility启动到前台和后台两种场景说明，以及生命周期回调流程讲解。
 
@@ -28,7 +28,7 @@ UIAbility的生命周期示意图如下所示。
   1. 当用户通过[UIAbilityContext.startAbilityByCall()](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#startabilitybycall)接口启动一个UIAbility到后台时，系统会依次触发onCreate()、onBackground()（不会执行onWindowStageCreate()生命周期回调）生命周期回调。
   2. 当用户将UIAbility拉到前台，系统会依次触发onNewWant()、onWindowStageCreate()、onForeground()生命周期回调。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/cQ4A_cHAS-iVMJnPmbFFZQ/zh-cn_image_0000002821756005.png?HW-CC-KV=V1&HW-CC-Date=20261121T011051Z&HW-CC-Expire=31536000000&HW-CC-Sign=7117D0CDA56907E67923F9666D635D37BEA9398832B2B4C595F8D5515E25DB69)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vlkx3LvuR7qJ-2UgmNpJMg/zh-cn_image_0000002797990790.png?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=039ACB07436087F08B7543D8F7BCFF8F85058CC28D968F0C7B82E84B113BFE82)
 
 ## 生命周期回调
 

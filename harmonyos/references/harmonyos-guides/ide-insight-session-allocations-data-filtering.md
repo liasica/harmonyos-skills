@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-s
 title: 内存分析数据筛选
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 基础内存：Allocation分析 > 内存分析数据筛选
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:45+08:00
+scraped_at: 2026-12-01T17:21:24+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:c11bd09c2a824ec6f90b96c61317c69f5579b81a080b195a8975592e507e7ccc
+content_hash: sha256:a6015dbb71260127b3872898a1341f90a6e465d38bb4e7e7184a086c8ab77bed
 ---
 
 Allocation分析过程中提供多种数据筛选方式，方便开发者缩小分析范围，更精确地定位问题所在。
@@ -22,7 +22,7 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 * Created & Existing：默认选中，详情区域展示当前框选时间段内分配未释放的内存。
 * Created & Released：详情区域展示当前框选时间段内分配已释放的内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Y3yJQ23HStu0vrug9P824A/zh-cn_image_0000002779567442.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC224EDA24517499FB2989CC0757382887BC43A57CC01E95B31FF94389B796EE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/yDJfZlaBSyqFDHnahtmw9A/zh-cn_image_0000002821823829.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9D74E389746C7C97EA960B5BBA58AB6D577AE8CDA07E0074CDC4116BA03DA4 "点击放大")
 
 ## 通过统计方式筛选
 
@@ -31,19 +31,19 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 * Native Size：详情区域按照对象的内存进行展示。
 * Native Library：详情区域按照对象的so库进行展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/584HNBnfSW6BgJCu0_n4-Q/zh-cn_image_0000002779567440.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB38FDE1354DB243DAE1A60C329C525CE28245AFFF8C92CA9B37603EA38267EC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/HDlSy4oCQSaxv0EIZRP5OQ/zh-cn_image_0000002792863918.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A124A2E0CBB2B78C8E5839631951E7245F59F618CA0606E7E7E55E7065E0C01 "点击放大")
 
 ## 通过so库名筛选
 
 非统计模式下，在All Heap & Anonymous VM泳道、All Heap泳道、All Anonymous VM泳道、System Resources泳道、Graphic Memory泳道的**Allocations List**区域，可以单击**Click to choose**选择要筛选的so库以过滤出与目标so库相关的数据：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/HzmTA6TvSTijsxDddpdd7g/zh-cn_image_0000002779407462.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FF9C76ED1F92021270239BDEE9974F16EFBFB3CC6CCF755633295F31FEF4C2B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/EiX_ZijwSQ-SBhoServf3Q/zh-cn_image_0000002793023870.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A8BF2D575EAD27CB6DDAB8FEEB8A24C51AE269BF0FA4730DF5364BB45D3711 "点击放大")
 
 ## 通过搜索筛选
 
 在All Heap & Anonymous VM泳道、All Heap泳道、All Anonymous VM泳道、System Resources泳道、Graphic Memory泳道的页签中， 根据界面提示信息输入需要搜索的项目，可定位到相关内容位置，使用搜索框的<、>按键可依次显示搜索结果的详细内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ilYdWM8BQJuve3qWgaFaeA/zh-cn_image_0000002808767025.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A6E0196FFE7A9F9DA649FFD0FFC29CAF8377160EBA90C0CD7B042E673B0ED2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/SSF-_G8mS7aIyMHjOpVf1g/zh-cn_image_0000002792863922.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3131C0443359129DF27DAA45B6C14B38B276254B1FF1DA816C4AFFDCA273C01 "点击放大")
 
 ## 筛选内存分配堆栈
 
@@ -66,19 +66,19 @@ Call Trees选择框包含两种过滤条件：
 
   其中每一个类型的亮色和灰色分别代表开发者和系统的代码。其中，亮色代表开发者自定义的代码，灰色代表直接使用系统中代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/GTUeuDH1TFSnFfqmV-JdBw/zh-cn_image_0000002779567436.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE69E265733FA3A3C14E6C59F339E9BC331632E5E290951BA9C3D4A6142F41E3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Bv2xO6uQSuKp5pKAxbnP5g/zh-cn_image_0000002821823821.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=3633B297EE33D5672552A6CF0DA0011EF3731EB9CA5F99F1C20D5F05A53546EF "点击放大")
 
 Constraints选择框也包含了两种过滤条件：
 
 * Count：根据指定的内存申请次数过滤内存分配栈信息；
 * Bytes：根据指定的内存申请大小过滤内存分配栈信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/3JpxKPPxRy2IOfUmbEu9cg/zh-cn_image_0000002808887105.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3928D7524BF21DAE2D21B1085E189F1B0B8AA6BA57E81163EC9C9804DC6007 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/OTguAU3OS1uiEb_ah-K-YA/zh-cn_image_0000002821743825.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBDE8EDE1E428F4F645271762B51BE1336F57C74C5B48F705CE6AB62D958F2D4 "点击放大")
 
 在Call Trees页签的More区域，单击**Heaviest Stack**旁的隐藏按钮可以单独控制是否显示More区域最大内存分配栈中的系统堆栈。System Resources泳道中不包含Bytes字段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/P6rtw3k5QcajeJu2JZPwCA/zh-cn_image_0000002808887099.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=87557C6EF9548E5EC408C3F754A4DBDFBE82EAC6984C98AB46FF687843C5B42A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/RpYGMXbHT4aQywNeOhGkSQ/zh-cn_image_0000002821743819.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=77558894952197F0588F5F935DBF53EE7F042007F999146C8F62CF18F17C4634 "点击放大")
 
 在Call Trees页签，可以通过底部的**Flame Chart**切换到火焰图视图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/u15RxeK6RUywZAj8pHshxA/zh-cn_image_0000002779407464.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A5E9AEB386FC22E1BF722323E8F0218066A54827515EEA99A7E95E8EDEC848A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/pyl_TmN8RjG9LJSFUe6E9w/zh-cn_image_0000002821743817.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BB77DED2309D20A864450C70472911D037D066FCB32E290229E9194D54A5012 "点击放大")

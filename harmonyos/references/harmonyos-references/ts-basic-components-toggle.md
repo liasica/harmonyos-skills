@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Toggle
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > Toggle
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:07+08:00
+scraped_at: 2026-12-01T17:22:40+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:45f528b908573a0463b985135dff927a21d4b3f51227398cd5a2175745911d6e
+content_hash: sha256:8bc0900848d513c50e241af4785453c214b8725f9e12146cfc1f3fe0c086a9b1
 ---
 
 组件提供勾选框样式、状态按钮样式和开关样式，适用于需要快速切换状态或进行单选确认的场景，能够有效提升交互体验与界面的直观性。
@@ -293,7 +293,7 @@ struct ToggleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/1DpXa4XFSGmd3VpHyujYgg/zh-cn_image_0000002792878940.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011257Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0B02C6F7ED314E021C10046A1555955FF09A28BC2CED3AAC2E2FDE13A02CBF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/ob48Od5cTEKUwMSX8EjY_A/zh-cn_image_0000002826513573.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092239Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ED761833375928D6BDB10807E9E3122D0CC36CC64462369EA19F4671BFDF7BA)
 
 ### 示例2（自定义开关类型的样式）
 
@@ -335,7 +335,7 @@ struct ToggleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/3HLpt8axSPW75CKC4EEk0A/zh-cn_image_0000002821838845.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011257Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCBD70799237893AB45A9D3975DC83CF8CD0CBE02E786678E69E0B40B9C4E83F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/7EuR3mUPRQGW6vODui9GyQ/zh-cn_image_0000002798153578.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092239Z&HW-CC-Expire=31536000000&HW-CC-Sign=C75A361CB1F83FB3F7FB25070FA45E7E0309AAD825BC847E5EBF4119930EA53D)
 
 ### 示例3（自定义Toggle样式）
 
@@ -395,7 +395,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/0iLX-pNiTXq9cF0UIn8k7g/zh-cn_image_0000002821758847.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011257Z&HW-CC-Expire=31536000000&HW-CC-Sign=19841CC8C90B4AEC6EA0AB5C33CB2B36412E157A23864F0A2A9ECBD1CE9FA1E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XCU2jtckQ1WO9d1t77GU-w/zh-cn_image_0000002797993644.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092239Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D852BB8BF635A685DA1C21AD391555529541214482BB643A2F78DBCE926F078)
 
 ### 示例4（Toggle沉浸光感效果）
 
@@ -430,8 +430,8 @@ struct ToggleMaterialTest {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/208gKnqbTtO3SyTDY407OQ/zh-cn_image_0000002793038912.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011257Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B59C5F634E306AAA14048A985087B228ECF5336530553C385AB44BB93010C3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/7UkM0breT4erV1uNUo5HZQ/zh-cn_image_0000002826633515.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092239Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACFBE8A12BCB405269A62DB89EC98B5D3D269B63A1EC4B584D2E2C6B0C9EBD4A)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/sl92C_RDRISnp81K0WSp1g/zh-cn_image_0000002792878942.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011257Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53988BCC4A46F0184D974E028EDFF00010041AC441D65AB0B2CF1BC3C70769C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Z4sMOsf5QMyYPaGZ_ZnBIQ/zh-cn_image_0000002826513575.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092239Z&HW-CC-Expire=31536000000&HW-CC-Sign=805B50CF6778BA737C7842BE1B29CAA378DAD5EBE5A35C647187664968158238)

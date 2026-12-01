@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/list-item-com
 title: 列表项组件整体聚焦
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 列表项组件整体聚焦
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:96e1b48955a3ec22b0d470f9b2f7bf0a26dd57fc25323b3660910cacac6ac2c4
+scraped_at: 2026-12-01T17:19:03+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:26f6a3f2a70e6c8097d0440e90bb24628c8cf2db74bfbca6d0fb6ca7e636e13d
 ---
 
 ## 设计场景
@@ -123,7 +123,7 @@ export struct Rule_2_1_13 {
                     .height(20)
                     .width(20)
                     .onChange((isChecked: boolean) => {
-                      console.info('Radio1 status is ' + isChecked);
+                      console.info('Radio2.1 status is ' + isChecked);
 
                     })
                     .id("radiotest1")

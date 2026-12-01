@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 动画样式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 组件通用信息 > 动画样式
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:21+08:00
+scraped_at: 2026-12-01T17:22:59+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:1ae11feb83d467ff849c714f4813a06b8ecb93b4de6f9d75a22bd2539c6ccdb2
+content_hash: sha256:3efa44ccbdc38deeaf4a025d9b2d4367670e9bbd6e4d326de82cc8a1ab3b3167
 ---
 
 **说明** 
@@ -111,7 +111,7 @@ content_hash: sha256:1ae11feb83d467ff849c714f4813a06b8ecb93b4de6f9d75a22bd2539c6
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Bxzbz6E5Q16brxNOqBeX7A/zh-cn_image_0000002792879474.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011318Z&HW-CC-Expire=31536000000&HW-CC-Sign=9363F2CFD64A09D8EF83E3CB7EBBB50443948B5C404AEB927CCD3FB50FEDDD04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/EaQgAMyAQkyfUkJh2mDE1g/zh-cn_image_0000002826514095.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB417D9C904C5153B7399740DBCC4DD2B1FF3FF339CD2897162F4429FD17D070)
 
 ```html
 <!-- xxx.hml -->
@@ -159,7 +159,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/5Fh-lgQYTUG2Ug5sJ_0H8A/zh-cn_image_0000002821839379.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011318Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D8D32453717C1577EAF77DD12F1322A0D52E056825E7D44E993B538DB216919)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/8r0XN7hnQQK_Sdf78hJ4DQ/zh-cn_image_0000002798154096.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5977D0C6B0D22BC49CBFCEADF48B09E29A05A7F77577B86187404320A725050)
 
 ```html
 <!-- xxx.hml -->
@@ -217,7 +217,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/YhxcWYt7T5SCF0JAzxi2lw/zh-cn_image_0000002821759377.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011318Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC184C854D68D647F6B615D72480CCD4C77F69036DD4896D4B37753F5B209C78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/qcAyPcM1T_yGhy56017UeA/zh-cn_image_0000002797994164.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F9C1C34DB094EDB2C86121AADC6F33FFE39D86B841618FE37280BBCF64AC63)
 
 **说明** 
 
@@ -225,4 +225,4 @@ export default {
 
 steps函数的end和start含义如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Njhv_FaIT8eqgrZ49dUUDQ/zh-cn_image_0000002793039450.png?HW-CC-KV=V1&HW-CC-Date=20261121T011318Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0C9E9161759AAE3F5BD13EFC66A4AE04DE04BBD4853B776F7EB18FB4DB32DAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/uIBK3O-uQ0yBke9TgPC_hA/zh-cn_image_0000002826634033.png?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA38FB9DCE09AB9D9E123EF930923084D3A6D955ED4875CFDC260F5B16F808B8)

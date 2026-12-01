@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interac
 title: 添加手势响应
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 添加手势响应
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:11+08:00
+scraped_at: 2026-12-01T17:19:18+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:605509554a94ae7c0011589cf08aca51fffc7b041fb4379f3d931ad5080f3053
+content_hash: sha256:11c667c2a537216b721d72190e20ed23729f07906a4ca094b7df7ad92f3dd27f
 ---
 
 当用户的操作符合某个手势的特征时，系统会将其识别为该手势，这一过程称为手势识别。为了响应某一个手势，需在组件上添加对应的手势对象，以便系统可以收集并进行处理。
@@ -36,19 +36,19 @@ content_hash: sha256:605509554a94ae7c0011589cf08aca51fffc7b041fb4379f3d931ad5080
 
 **场景1:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/EmlQH6d8Sz-u7uwMlemf_Q/zh-cn_image_0000002793036804.png?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=E21F05CEDF42DEB912B554EB1523242572097FFA41E0348DFD8D3AB0370C0539)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ytT6xxsFRHukKg_FL01hvQ/zh-cn_image_0000002826631399.png?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5026D63BEB9178302A36256FC9040E0D2AAF6E5C02A9DE470CCEBFCFC9C2C904)
 
 Pan A与Pan B为相同阈值条件的滑动手势，Pan B为子组件上的，因此优先级高于父组件上的Pan A，Pan B优先响应成功；
 
 **场景2:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/DOr3HfGkRp-xiSnS_Y04ww/zh-cn_image_0000002792876836.png?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0AEAC53D545E0A64960FA5E274D85669C373709DC971E5593FCB084A2CDF176)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/pV01nTEuTb-bSFUnoM424g/zh-cn_image_0000002826511455.png?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB1C3791C24D0F6612DB77D34AB6F3B97C2FD0247C8E7AB1B1718D4018A0EFC4)
 
 Pan A与 Pan B为不同阈值条件的滑动手势，Pan B为子组件上的，优先级高于父组件上的Pan A，但由于Pan A的阈值小，因此在相同的报点序列情况下，Pan A会优先判定成功；但要注意的是，如果移动速度特别快，那么同一个报点的间距可能都可以使Pan A和Pan B成功，那么这时候就会是Pan B竞争成功，因为是B先处理报点。
 
 **场景3:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/MXJUwVQKSby2BJjbdzwbLw/zh-cn_image_0000002821836741.png?HW-CC-KV=V1&HW-CC-Date=20261121T011109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DCE348AD8191161554C1A04C542530F5B5E6409093D76A9C85F8A53A0F13A06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/eKYFSIWfRhOq-yl4MLebaA/zh-cn_image_0000002798151460.png?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F0C61329C2C2E84C10C1306871105AF05DCE2895BE71AD8C89081D9E04B91AA)
 
 以实际操作能够响应的手势为准；
 

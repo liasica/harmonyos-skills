@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_se
 title: 管理应用与Wear Engine服务的连接状态
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 管理应用与Wear Engine服务的连接状态
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:44+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:243a94029cd0d2a31f0b4b08a84d790809e0678fc88d8d183793d556368bfceb
+scraped_at: 2026-12-01T17:19:59+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:b1ed82126575c9454d8d5a1ca95b0322a602e452d727ded4d559a30cd96acab1
 ---
 
 ## 监测应用与Wear Engine服务的连接状态
@@ -24,26 +24,32 @@ content_hash: sha256:243a94029cd0d2a31f0b4b08a84d790809e0678fc88d8d183793d556368
    let callback = () => {
      console.info(`The service destruction event`);
    };
+   // ...
    ```
 3. 调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[on](../harmonyos-references/wearengine_api.md#wearengineon)方法，订阅监听应用与Wear Engine服务的断联事件。
 
    ```typescript
    try {
      wearEngine.on('serviceDie', callback);
+     // ...
      console.info(`Succeeded in subscribing the service destruction event.`);
    } catch (error) {
      const err: BusinessError = error as BusinessError;
+     // ...
      console.error(`Failed to subscribe the service destruction event. Code is ${err.code}, message is ${err.message}`);
    };
    ```
 4. 调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[off](../harmonyos-references/wearengine_api.md#wearengineoff)方法，取消监听应用与Wear Engine服务的断联事件。需要传入订阅监听时的同一个回调函数对象。
 
    ```typescript
+   // ...
    try {
      wearEngine.off('serviceDie', callback);
+     // ...
      console.info(`Succeeded in unsubscribing the service destruction event.`);
    } catch (error) {
      const err: BusinessError = error as BusinessError;
+     // ...
      console.error(`Failed to unsubscribe the service destruction event. Code is ${err.code}, message is ${err.message}`);
    };
    ```
@@ -62,8 +68,10 @@ content_hash: sha256:243a94029cd0d2a31f0b4b08a84d790809e0678fc88d8d183793d556368
 
    ```typescript
    wearEngine.destroy().then(() => {
+     // ...
      console.info(`Succeeded in destroying wear engine channel`);
    }).catch((error: BusinessError) => {
+     // ...
      console.error(`Failed to destroy wear engine channel. Code is ${error.code}, message is ${error.message}`);
    });
    ```

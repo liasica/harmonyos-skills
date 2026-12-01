@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smart-reac
 title: 智感握姿
 breadcrumb: 最佳实践 > 技术创新 > 智能化 > 智感握姿
 category: best-practices
-scraped_at: 2026-11-24T12:47:43+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:d50f795c26d85af5353f9ad61e55f15a3e1696487bc27d186b132c74e7e25c39
+scraped_at: 2026-12-01T17:26:57+08:00
+doc_updated_at: 2026-12-01
+content_hash: sha256:04e797f355ff81e3d9a3753a5747a297a43afac6a4c114a1cefe86aba959fa2f
 ---
 
 随着大屏和折叠屏设备的普及，用户单手握持设备时，拇指难以覆盖整个屏幕区域，尤其是位于屏幕顶部与侧边的交互元素往往难以触及。为有效解决这一痛点，HarmonyOS系统提供了[智感握姿](../design-guides/smart-reachability-0000002556657823.md)能力。该能力能够实时识别用户与设备的交互姿态，应用可据此将核心高频组件动态调整至拇指的可达范围内，从而显著提升单手操作的便捷性。智感握姿示例图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/dKjo5hBzRm6mjMQvGE9aXg/zh-cn_image_0000002594053134.png?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A43D1E372FCCF14F1343703D112F7DD7926B29F0B213E8D426686231084E026 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/uh38ta8_TRmERnlwj-1gKA/zh-cn_image_0000002594053134.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD77662967984EB2040A64906190ACF06EE640736768979D5C0C4A99DD2004B8 "点击放大")
 
 本文将从智感握姿的概念与适用场景出发，结合新闻阅读应用示例，详细讲解如何在HarmonyOS应用中接入智感握姿能力，具体包括组件原生适配与自定义交互感知两种方案。
 
@@ -73,7 +73,7 @@ content_hash: sha256:d50f795c26d85af5353f9ad61e55f15a3e1696487bc27d186b132c74e7e
 
 本示例通过配置HdsTabs的[barOverlap](../harmonyos-references/ui-design-hdstabs.md#baroverlap)属性开启底部悬浮模式，同时启用[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性中的adaptToHandedness参数实现智感握姿自动跟随功能。效果图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Chb5LFKoSy6gzThnOe2fig/zh-cn_image_0000002624492661.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=16D3ED914D965325904E97E29EB39E20986995B842C5395BB050BD638761DD81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/eOgvhK1STJCZmMWxhMn9Xw/zh-cn_image_0000002624492661.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=004B055E2FF0E28EAB5EFAB614E8C8C868265F5BA4F0D06A4E321AE1E48DD1D2)
 
 具体适配方式如下：
 
@@ -119,7 +119,7 @@ HdsTabs({ controller: this.controller }) {
 
 本示例中侧边按钮通过自定义感知握持状态实现智感握姿。效果图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/4qtzvefpS--_LsGRRjzV3g/zh-cn_image_0000002690301446.gif?HW-CC-KV=V1&HW-CC-Date=20261124T044743Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4A2FA7BBD040E6487AB09EF0C1D74D6A09BAF54F3107CDC2CD40DC78552DCD9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/3OdH42HRT2WauhuMUCs7kw/zh-cn_image_0000002690301446.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=69DE2A035BA776E171007AC44E93CB6B4EAFEE7AE08764E1AF30EA8346F498ED "点击放大")
 
 具体适配步骤如下：
 
@@ -189,8 +189,8 @@ HdsTabs({ controller: this.controller }) {
 
    侧边悬浮按钮跟手移动方式为从屏外绕行到对侧，即：先沿当前侧边滑出屏幕外消失，再从对侧屏幕外滑入出现。跟手移动时垂直高度不变，左右侧边距一致。动画实现上设置isFloatingRight和floatingHasAppeared状态变量，分别控制悬浮按钮位置和悬浮按钮首次出场，使用if/else条件渲染左右两个悬浮按钮，配合TransitionEffect.move()实现组件插入/移除时的侧边滑入滑出动画。当isFloatingRight状态切换时：
 
-   * 旧按钮触发退出过渡，沿当前侧边滑出消失
-   * 新按钮触发进入过渡，从对侧屏幕外滑入出现
+   * 旧按钮触发退出过渡，沿当前侧边滑出消失。
+   * 新按钮触发进入过渡，从对侧屏幕外滑入出现。
 
    两个过渡由框架自动同步执行，无需手动管理动画时序。
 

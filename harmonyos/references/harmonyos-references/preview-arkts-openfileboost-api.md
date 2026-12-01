@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/preview-a
 title: openFileBoost（文件打开加速）（已废弃）
 breadcrumb: API参考 > 应用服务 > Preview Kit（文件预览服务） > ArkTS API > openFileBoost（文件打开加速）（已废弃）
 category: harmonyos-references
-scraped_at: 2026-09-10T06:29:39+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:68ed4af63a8935d22d33a820d13c912730c45d1ef6afd97dfb1c67065a8e721b
+scraped_at: 2026-12-01T17:26:37+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:96cf57cca0b558e5425319258da8a93d59030462865131563c77f3dbea29fdd3
 ---
 
 本模块为应用提供文件打开加速状态感知能力。应用可以通过接入对应API，感知文件的加速状态，进而应用可以实现对已加速文件给出独特的UI（user interface）标识等功能，优化用户文件打开体验。
@@ -81,7 +81,7 @@ on(type: 'filePreloadStateChanged', callback: Callback<FilePreloadStatusInfo>): 
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[模块错误码](errorcode-preview.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-preview.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -138,7 +138,7 @@ off(type: 'filePreloadStateChanged', callback?: Callback<FilePreloadStatusInfo>)
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[模块错误码](errorcode-preview.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-preview.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -199,7 +199,7 @@ addFile(file: string): void
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[模块错误码](errorcode-preview.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-preview.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -248,7 +248,7 @@ removeFile(file: string): void
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[模块错误码](errorcode-preview.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-preview.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -294,7 +294,7 @@ queryFilePreloadStatusInfo(file: string): FilePreloadStatusInfo
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[模块错误码](errorcode-preview.md)。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[ArkTS API错误码](errorcode-preview.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |

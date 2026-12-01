@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@arkts.lang (ArkTS语言基础能力)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.lang (ArkTS语言基础能力)
 category: harmonyos-references
-scraped_at: 2026-09-05T06:16:41+08:00
-doc_updated_at: 2026-09-04
-content_hash: sha256:45e8c36c2e0d515f77a356a2c48a83a4ab05f8c5ef9384f374925b942df3a504
+scraped_at: 2026-12-01T17:22:09+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:55f085af5adf2c47201df31d30228f5153c875db000bc3c0a889edefa61309c1
 ---
 
 本模块提供ArkTS语言的基础类型定义，支持跨线程传递数据结构、注解保留策略控制等功能。当前提供ISendable类型、RetentionPolicy枚举类型和Retention注解。
@@ -54,7 +54,7 @@ class CustomData implements lang.ISendable {
 
 ## RetentionPolicy24+
 
-描述[注解](../harmonyos-guides/introduction-to-arkts.md#注解)类型保留策略的枚举类型。其枚举值和[Retention](js-apis-arkts-lang.md#retention24)结合使用，以指定注解的生命周期。
+描述[注解](../harmonyos-guides/arkts-language-guide-annotations.md#注解的定义与作用)类型保留策略的枚举类型。其枚举值和[Retention](js-apis-arkts-lang.md#retention24)结合使用，以指定注解的生命周期。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

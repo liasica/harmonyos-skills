@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-verif
 title: 对返回结果验签
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 对返回结果验签
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:56+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:c6159e97680c07c57bf93ff3c24820c5d36f47c197edad53476125d4305aa6e5
+scraped_at: 2026-12-01T17:26:20+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:247271e555f86ad6eb576d2ae663d26b57108718be2b9e8515c2f7a9127d5f2a
 ---
 
 ## 功能介绍
 
-IAP服务器API返回结果以及服务端关键事件通知返回的是JSON Web Signature （JWS）格式的数据。JWS保证数据在传输过程中的完整性，防止数据被篡改。
+IAP服务器API返回结果以及服务端关键事件通知返回的是JSON Web Signature （JWS）格式的数据。JWS表示的是使用基于JSON的数据结构、通过数字签名或消息认证码（MACs）来保护的内容，保证数据在传输过程中的完整性，防止数据被篡改。
 
 ## JWS结构
 

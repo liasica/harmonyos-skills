@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-update-l
 title: 推送实况窗消息
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 推送场景化消息 > 推送实况窗消息
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:36+08:00
+scraped_at: 2026-12-01T17:20:46+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:60ce50cafef9bc98d1afcbf4ea14f91282c5708bdba62322163ff4d7c0c4208c
+content_hash: sha256:82a7920343ba52cfa7e094392e517fec9d589bda4ef1c4e4473eae9e8337eee5
 ---
 
 ## 场景介绍
@@ -24,7 +24,7 @@ content_hash: sha256:60ce50cafef9bc98d1afcbf4ea14f91282c5708bdba62322163ff4d7c0c
 
 **通过Live View Kit创建实况窗，Push Kit更新与结束实况窗**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/BSyVj024QqyHodkk-FgLGA/zh-cn_image_0000002821838159.png?HW-CC-KV=V1&HW-CC-Date=20261121T011108Z&HW-CC-Expire=31536000000&HW-CC-Sign=36CD3DED5773CDB6B228906E235D03401A65A4224FAF5C523E2DD953D1A92325)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/A44WAxHVTwybGQcunb24eA/zh-cn_image_0000002797992962.png?HW-CC-KV=V1&HW-CC-Date=20261201T092045Z&HW-CC-Expire=31536000000&HW-CC-Sign=203C028248698D87BC238BBAA99CB9C49469D359B36FC702764F3C94074AC087)
 
 1. 使用Push Kit，获取Push Token。
 2. 使用Live View Kit创建实况窗成功后，开发者需要将实况窗id、pushToken、实况窗场景event以及业务服务的相关的状态属性保存到业务服务端。
@@ -32,7 +32,7 @@ content_hash: sha256:60ce50cafef9bc98d1afcbf4ea14f91282c5708bdba62322163ff4d7c0c
 
 **通过Push Kit创建、更新、结束实况窗**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/D9W-fi9QT0CNntGTXp3Dgw/zh-cn_image_0000002821758161.png?HW-CC-KV=V1&HW-CC-Date=20261121T011108Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1662401650F594BE45DB7989DA0813B90C40D6EF400D199402233D5D9518888)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/NBKV27XaQlS6zoutKfxVmA/zh-cn_image_0000002826632829.png?HW-CC-KV=V1&HW-CC-Date=20261201T092045Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED1BB76E53EE7C33A53E6C4A43BB4F7BE1E154A074011E0F50332622EED37D5E)
 
 1. 使用Push Kit，获取Push Token。
 2. 将Push Token保存到业务的服务端。
@@ -40,7 +40,7 @@ content_hash: sha256:60ce50cafef9bc98d1afcbf4ea14f91282c5708bdba62322163ff4d7c0c
 
 **实况窗更新效果示例图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/oRmYcehxQVyOzdtQIqWO-A/zh-cn_image_0000002793038224.png?HW-CC-KV=V1&HW-CC-Date=20261121T011108Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FCF6D2127F31587DDD0E2223E4F93E606284E55894BEB4996A1E67CFCF2555F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Vx2A2X7ZQxWpNV_L2eK4CQ/zh-cn_image_0000002826512887.png?HW-CC-KV=V1&HW-CC-Date=20261201T092045Z&HW-CC-Expire=31536000000&HW-CC-Sign=85B5D68EE098800F93F5E96B73954BA9A34616EBDBCB274474CE9C81AD10C3D4)
 
 **说明** 
 

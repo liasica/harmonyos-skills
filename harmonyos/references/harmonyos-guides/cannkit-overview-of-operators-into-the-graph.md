@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-overv
 title: AscendC算子入图概述
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子部署 > AscendC算子入图（GE图）开发 > AscendC算子入图概述
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:45+08:00
+scraped_at: 2026-12-01T17:20:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5b14980c3a0cf3ce08a2a5a040f5227678293cecf476254e29931e888e4d861f
+content_hash: sha256:a83eb0952bc25a8918e6f4e5a550dc452ea66b25f7f08152c71c14d1683cec18
 ---
 
 图模式是神经网络模型的一种运行模式，在图模式下开发者首先将模型的计算过程构造成一张图，然后通过GE将图下发到Kirin硬件执行。相对于单个算子依次下发的方式，图模式下，GE可以通过计算图优化、多流并行、内存复用、模型下沉等技术手段，加速模型执行效率，减少模型内存占用。
 
 算子入图的开发流程如下图所示，算子工程创建完成后，基于工程代码框架完成算子原型定义、Kernel侧算子实现、Host侧Tiling实现并完成算子入图开发，通过工程编译脚本完成算子的编译部署，之后即可基于图IR执行算子，比如单算子模型执行或者IR构图的方式调用自定义算子。该开发流程以[工程化算子开发](cannkit-overview-of-engineering-operator.md)为基础，除了需要提供[算子实现](cannkit-operator-prototype-definition.md)中的算子实现文件外，还需要额外交付算子入图的代码文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Je5Jb8t3TqOm1_DrzD_O0w/zh-cn_image_0000002821758325.png?HW-CC-KV=V1&HW-CC-Date=20261121T011245Z&HW-CC-Expire=31536000000&HW-CC-Sign=B92BBD38C49858DD251BEC51E5D50BCDF6CEE1F15FC7832C2E3B1F8F88FBB1C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Tfe-k0kgSqifrquIpV9ceg/zh-cn_image_0000002797993126.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2FE8CA00DEBB26931C993ABE70074DE20283BF2260930B2B50EEB558C5BD352)
 
 1. 环境准备。
 

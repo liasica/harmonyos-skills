@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-snapshot-
 title: Snapshot模板基本操作
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 内存泄漏：Snapshot分析 > Snapshot模板基本操作
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:45+08:00
-doc_updated_at: 2026-11-27
-content_hash: sha256:6d2c0a290e434ff44b314c382ae6161d0d498f78d269b9e775d2b11b8a2bc2a8
+scraped_at: 2026-12-01T17:21:25+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:6b2c9d60876d02605c71802ea5db7f00552cd448bb5c45e2cc41c7f165980e79
 ---
 
 ## 功能介绍
@@ -26,10 +26,10 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 
 1. 单击**ArkTS Snapshot**泳道的**options**下拉列表，可以设置是否需要抓取基础类型number的数据。默认不抓取。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/16-gN1E6S_Sp22sDcV4YPg/zh-cn_image_0000002808886943.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A8CF023FAF4B75FC757417B13716D46FE05A6D9C28008BF04DDA6391F38E702)
-2. 开始录制后观察**Memory**泳道的内存使用情况，在需要定位的时刻单击任务左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/DmCXJwiXQy6VfHiZYHkWZw/zh-cn_image_0000002808766865.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=47D32761629CCD548B9F380513A81BB6DA0000970DAE8FAA31499D4035AE586C "点击放大")启动一次快照，一次快照完成后会在**ArkTS Snapshot**泳道出现紫色区块。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/seNdMngURa63XF2Na9Jcqg/zh-cn_image_0000002821743657.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA545A171909B0C3A316BC08CCD7F4D22B933D13A4F4362ED698E62CD2B1FB4)
+2. 开始录制后观察**Memory**泳道的内存使用情况，在需要定位的时刻单击任务左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/lbpcbIa6TFmJlPy8HkkVRg/zh-cn_image_0000002793023716.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=7317D179E359A7DEF124F8C055211A8D9D1F174148ED921ECC10E0090C0847DA "点击放大")启动一次快照，一次快照完成后会在**ArkTS Snapshot**泳道出现紫色区块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/V6KtILouQi2ki3v4PihXtQ/zh-cn_image_0000002808766863.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F8FF6C0CCB5BAAE0097645BD5A491CAF6F2F4ADFE6AEADFFCDB7767820BEA3D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/7K224dHFR4WPQ6sfuyv70w/zh-cn_image_0000002792863754.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9AB4B86AA1CE1CB5E36715A179D3A5F012BD5896955BA96BDD7BC678B81F973 "点击放大")
 
    点选ArkTS Snapshot泳道的紫色区块，**Statistics**区域显示当前快照的详细信息：
 
@@ -40,22 +40,20 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
    * Retained Size：当前对象释放时，总共可以释放的内存大小。
    * Native Size：该对象所引用的Native内存大小。
    * Retained Native Size：当前对象释放时，总共可以释放的Native内存大小。
-   * 带![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/A3URDRQdS_SlOVptQdb9aw/zh-cn_image_0000002779407292.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=018E107FB581CA229A12828E77C494AA74F1D5CFF525A8A67A83B26087461346 "点击放大")标识的对象，表示其为全局对象，可以通过全局window对象直接访问。
+   * 带![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/840tfXp3TiSTzYI4ij93QQ/zh-cn_image_0000002792863728.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=E574760EFCD7116DE5D4F6BE623BBE35E1598ABE18E6133A8E486D27D41B7575 "点击放大")标识的对象，表示其为全局对象，可以通过全局window对象直接访问。
 
    **说明** 
 
-   * 在任务录制过程中，单击分析窗口左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/FPBSSasATuGTpw5dQgjSgw/zh-cn_image_0000002808886929.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0ED377E76B7BDE9093F24B95C7648968771C7B1E55474CCCFAD1EF613DAE83F "点击放大")可启动内存回收机制。
+   * 在任务录制过程中，单击分析窗口左上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/QjW7cE3jQNaZyuPFAXzgDQ/zh-cn_image_0000002792863712.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=336791FDEF011634013990B48989833BA23B24A984BD4453F41F3B774DC6D262 "点击放大")可启动内存回收机制。
    * 当方舟虚拟机的调优对象的某个程序/进程占用的部分内存空间在后续操作中不再被该对象访问时，内存回收机制会自动将这部分空间归还给系统，降低程序错误概率，减少不必要的内存损耗。
 
 ## 比较快照差异
 
 在**ArkTS Snapshot**泳道的**Comparison**区域，点击任一快照作为base，在**CompareTo**下拉框选择的快照作为Target，即可得到两次快照信息的比较结果。比较内容包括新增数、删除数、个数增量、分配大小、释放大小、大小增量等等。通过不断对比，可快速分析和定位内存问题的具体位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Jg4YPT8dS7SJTIKJFFQLWg/zh-cn_image_0000002779567272.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA98367097D858389B30194336E270638FD39D787611ABA1C99F631F301B2E46 "点击放大")
-
 从26.0.1版本开始，**Comparison**区域中**Size Delta(Allocate/Free)**列名称变更为**Shallow Size Delta(Allocate/Free)**，以及新增**Retained Size Delta(Allocate/Free)**列，用于分析持有内存的大小增量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/K4h5XWbYQ-iASNsKzkDfyQ/zh-cn_image_0000002808886915.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9311465A45B2A44A054C442B48784FB024DB6FA5EAAC9B2D82BF49C5F26E085 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/XmhWUhVTSYSMS4KnnRi5VA/zh-cn_image_0000002821823643.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=031EDD9C1B4938579136B6F4CD60901535A0024A1A3D7830F55F24CE4015930A "点击放大")
 
 ## 应用对象名称解析
 
@@ -73,13 +71,13 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 
 * Module：模块信息。
 * Class：属性名称。
-* Path：编译后的源码路径。支持通过点击属性名称旁边的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/HBK2OAVcS_ipwQ7m3qDMGA/zh-cn_image_0000002808886927.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC1323095D13A5EA7FF774544B4CAC7F170F4DA5C2ED435EF2D4F33A856E887)图标直接跳转至工程中的代码位置，方便开发者快速调试。
+* Path：编译后的源码路径。支持通过点击属性名称旁边的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/vXP-R96jQEqLDL8JD0EvfA/zh-cn_image_0000002792863710.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B320DF35B281715BDD37FD941C8C8EAEA0C5D2A6E65D0EF89EEB05B0F48D229)图标直接跳转至工程中的代码位置，方便开发者快速调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/OhpmR5bISsGIz3eXbzcVxg/zh-cn_image_0000002779567278.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC9FAEBFADE10629DF764AC3C24AE78A15A7BE7179D0387845C0C975468D9E07 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/T8QURnAnSoiSRO72exB13w/zh-cn_image_0000002792863746.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=22308B1ABB3145246CC83DFC7EC8C1F8E459BC759FB5B814F29066995F743BE6 "点击放大")
 
 若应用编译模式是release，且启用了源码混淆，方舟应用对象将展示混淆后的数据。支持在Attributes页签查看当前所选应用对象的源码信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/BMbq4Jx1Tu--MimsuoBY4w/zh-cn_image_0000002779407296.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=109008859DEE3900368843B52D9F3D5E571A1E9EE4BEF997AAB25DC74804BAA9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/xonIRewKTQSvCI3hKsk-pA/zh-cn_image_0000002821823645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5BC85FCCE35EE0873B234E66DC48BC52DB1D87C402DEF19F7CF3325FCDB307F "点击放大")
 
 **说明** 
 
@@ -91,19 +89,19 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 
 在**ArkTS Snapshot**泳道的**Statistics**区域和**Comparison**区域中，展开所有实例对象节点，可看到**fields**和**references**，分别表示该实例对象的属性和该实例对象的引用链信息，或者点击实例对象，在右侧**More**区域中查找Fields和References。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/SYxGzKYPRIyN5hGXd5oZ4A/zh-cn_image_0000002808766847.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=7207AF5D6238D0E57BA49F2D3E7B65E418C1BCA5ED675AA2749C45C3A128CAF9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/hbQdkC47T5y9OzVV71YR7Q/zh-cn_image_0000002821743617.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=47D72363EFB73749CE25F5DA7F11C56B3F9A21667BF42B3D0AECBD73C837D993 "点击放大")
 
 ## 节点跳转
 
 在**ArkTS Snapshot**泳道的**Comparison**区域中，查看内存对象、对象属性及其引用链时，若要查看某一对象的详细信息，可以单击该对象所在行行尾的跳转图标跳转至该对象所在的**Statistics**区域并定位至该对象所在的位置，以查看该对象的详细信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/g5h2YK6PQpS3lOcOBLRE7g/zh-cn_image_0000002779407280.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B02640B3A1C9D3A730241703CC196A5C14FF4B8D6B488389912EC241CFB856 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/jL4Ceb-dRfCWdikMbtF5Vw/zh-cn_image_0000002792863744.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=948C0DA7114BF2963F20743109C2D553D769648AF121A8CE16E3A0992BD73485 "点击放大")
 
 ## 历史节点前进和后退
 
 当在ArkTS Snapshot泳道的**Comparison**和**Statistics**之间进行节点跳转后，单击详情区域左下角的左右箭头可以前进或者后退至下一个或上一个历史节点，以便快速在多个历史节点之间跳转查看。当箭头为激活状态时，表示前进/后退功能可用，当箭头为灰色状态时则代表无法使用该功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/APgClQ_HS-y5B5JKRgbN6w/zh-cn_image_0000002808766849.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=732FBD2BECCC4FB3CA88050BBFB7606C4EBD70EE3C30733E0B3EA9D0B699613E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ml-x9uldTZSjWUekf8ClMQ/zh-cn_image_0000002793023680.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBC3ADF840D12BA586A5D957282E6B06EB8C1189EB22D1FB1136B9062944276A "点击放大")
 
 ## 获取节点支配树
 
@@ -111,7 +109,7 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 
 在支配树结构中，若到达目标对象的任何路径都必须经过某节点，则该节点即为其支配者。通过展示从GC Roots到目标实例在支配树上的支配链，系统能够剥离错综复杂的冗余与交叉引用，直接定位到内存泄漏的支配者。断开路径上的支配者即可释放关联内存，从而更精准、高效地解决内存泄漏问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/sCYeir-JR4mitOCR28PwkA/zh-cn_image_0000002779567258.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D136F4DAE765944B777BD535FEFC55C70EF374B826D9E2B1C8B01AACCB244AB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/LG0TjCY7ROal7JUo0i766w/zh-cn_image_0000002793023672.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8B8397B0E511DE8C13DA86E6A55F5740D3147A56DEE94A6ECCCC3787CF8C3B2 "点击放大")
 
 ## 引用链向最小引用距离展开
 
@@ -121,45 +119,45 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 
 选择一个实例节点，系统会计算从GC Roots到选定对象的最短路径，并在右侧**Shortest Paths**页签展示。
 
-从26.0.0版本开始，点击**Shortest Paths**页签左侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/zaawblzVTPGBYMpOe7OBEw/zh-cn_image_0000002779407294.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3422A7CA0F25422781FF8DAB85E0E556DE1A2ABA47951B025E59287011998CB "点击放大")按钮，可将页签中的数据导出到本地进行保存。
+从26.0.0版本开始，点击**Shortest Paths**页签左侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/qx44jAX6SKS8JtzXaHlNdA/zh-cn_image_0000002793023694.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E726018F7DDF46E8650F39711BD34996BC5A47E7B3634A70C4CF33FC87A7B98 "点击放大")按钮，可将页签中的数据导出到本地进行保存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/apmH0vhORbyGZQMGFhKNaw/zh-cn_image_0000002779567246.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DBE6A4397B451B7EF4EC1E530BB374A5C243E1CDE9B8830D8081A57419933A0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/tqc2H8GZSQ6bGUDVYcqFwA/zh-cn_image_0000002792863732.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=B71EB8B82A06D3E293B25A4955682B715D490E367C0DF58716EDAABC8F483092 "点击放大")
 
 从26.0.0版本开始，若应用编译模式为release，且启用了源码混淆，**Constructor**将展示混淆后的源码路径。若调试应用工程存在对应的nameCache文件，点击**Show SourceClassName**按钮，即可显示混淆前的源码路径，否则需要导入调试应用对应的nameCache文件后再点击按钮。
 
-此外，若调试应用工程存在对应的SourceMap文件，点击源码路径旁边的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/8Bv1neWNTWuXgEAWuG1G7w/zh-cn_image_0000002779567276.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=920187053E7AE801741F04A730CD1523B87FC826C7D8FBB49A901736E0B2748B)图标，可直接跳转至工程中的代码位置，方便开发者快速调试，否则需要导入调试应用对应的SourceMap文件后再点击按钮跳转到源码。
+此外，若调试应用工程存在对应的SourceMap文件，点击源码路径旁边的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/lV2N4sgdR1CUAQ1w3e84Dg/zh-cn_image_0000002793023700.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=D331B83226447597F28539F8FF73DA240C32D7672AB53244CD6A1D224F4CD1CB)图标，可直接跳转至工程中的代码位置，方便开发者快速调试，否则需要导入调试应用对应的SourceMap文件后再点击按钮跳转到源码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/sNwl-89zRm2tPpB7efJdfw/zh-cn_image_0000002779407290.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D7DDD33A8B5830C1CCBC72CD8776EC478EA79E5B7B3335385AF5B649635A93 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ciyn5995TeqYL6T3GUd5GA/zh-cn_image_0000002821743625.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=247EAC1870EC9EBDCCEFCF3D216444290723059515B511E651436B093EDF31CA "点击放大")
 
 ### DevEco Studio 6.1.0 Beta2以下版本
 
 选择一个实例节点，底部搜索栏的Path to GC Root按钮呈可点击状态。点击该按钮选择搜索模式并确认，系统会计算从GC Roots到选定对象的最短路径，并在右侧Shortest Paths页签展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/5VJlo71pRWyXjjf4yihh5g/zh-cn_image_0000002808886945.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E7938B8BA37FF5282B142CE0C52B1FEDB99370ED9A185175879D9CBB93ECCF8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/XhXc7V3VRI-5e69aYO3t-w/zh-cn_image_0000002821743659.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F83D363E23A408F57BD4B249C42BF4953E671A6B66D9AE9E6113B537C59919A "点击放大")
 
 目前支持单根路径搜索、指定数量的根路径搜索和展示所有根路径三种搜索模式，默认为单根搜索。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/e0v1fyl-RRmabVrM8zXVgA/zh-cn_image_0000002779567270.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=F582048DCA8B96C7CE8F8423E08C80595C1FF357CC0C9C4E058B11FBDA74B4D5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/KTPz3jUBR3imtCdqles9hw/zh-cn_image_0000002821823631.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DBA114177C573FCE83E5CF6364237329E2A0B760324E72BF51A5DCBDD77B422 "点击放大")
 
 设置完搜索模式后点击OK，右侧more区域会自动跳转至Shortest Paths页面展示搜索结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/M29_4ADYRTC65oAs0USygw/zh-cn_image_0000002779407300.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE1A8F418051CC30120A67D8667A775995EFB70463FFA8895D4685AC31AD2A72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/POD4102uQfqBabelb3T0LA/zh-cn_image_0000002793023708.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACE585A3273E87C71DAA91FBF85C0D1DF0F6F5241180A6428DD4C5D1285C0E8 "点击放大")
 
 ## 合并展示最小引用距离
 
 从DevEco Studio 6.1.1 Beta1版本开始，在**ArkTS Snapshot**泳道的**Statistics**区域中，选中一个构造器或实例结点，点击底部搜索栏的**References**按钮并确认，在右侧**Merged Incoming References**页签可查看该节点构造器下的所有实例到GC Roots的最短路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/7Jg0sbf7Tj2mDKuPUJKWhw/zh-cn_image_0000002808886941.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=22CF11A481E3EA46572AF84267140ACDDADAC37BD73D8B20B0C4359A531362F4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/AiXOANdMSo-tuatwUNsfrg/zh-cn_image_0000002792863748.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=50C20DF0E75A871631A7F42E99120370B59A8A3BE4D4A75298C13002ADA20FF7 "点击放大")
 
 从26.0.1版本开始，在**ArkTS Snapshot**泳道的**Statistics**区域中，选择一个构造器或者按住鼠标左键拖选（或使用快捷键Ctrl+Click，macOS中为Command+Click）多个构造器后，点击底部搜索栏的**References**按钮并确认，在右侧**Merged Shortest Paths**页签可查看构造器下的所有实例到GC Roots的最短路径，或者切换方向查看GC Roots到构造器下所有实例的最短路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/oujpf_bYRrSymvXYUCKOFA/zh-cn_image_0000002808886909.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13B0FE0E7E3C7E32D281E4643AD7B7C6A4698517F97357F921C2E90EDD82FBF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ona6icA0STGtHxMxGrFy3g/zh-cn_image_0000002821743631.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E9B35B17ACF2C865331575E53DEECC299636BFFBFCF4DB724A0C9EA6AFC177 "点击放大")
 
 ## 聚类展示构造器或对象
 
 ### 26.0.1及以上版本
 
-**ArkTS Snapshot**泳道的**Statistics**区域支持的聚类规则、构造器或对象如下。
+**ArkTS Snapshot**泳道的**Statistics**区域和**Comparison**区域支持的聚类规则、构造器或对象如下。
 
 **当前支持的构造器类型包括**：所有构造器节点（GlobalEnv、GlobalObject、HiddenClass(NonMovable)、SourceTextModule、Promise、PromiseRecord、PromiseCapability、(handle)除外）。其中，(handle)中的LocalHandleRoot、GlobalHandleRoot对象支持聚类展示。
 
@@ -207,13 +205,17 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 * [Allocation模板](ide-insight-session-allocations.md)支持Merge Same Name、Merge Native List、Merge Same Name and Native List三种聚类规则。
 * Snapshot模板和[Commemory模板](ide-commemory.md)仅支持Merge Same Name一种聚类规则。
 
-在Statistics区域选择构造器或对象后，底部搜索栏按钮呈可点击状态。点击该按钮并配置聚类规则，展开构造器时将按规则展示。
+在Statistics区域或Comparison区域选择构造器或对象后，底部搜索栏按钮呈可点击状态。点击该按钮并配置聚类规则，展开构造器时将按规则展示，以Statistics区域为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/nl2IEJUeTkOFaR-_Ye0PVw/zh-cn_image_0000002779567264.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=84954D9BEEFA7B8A39291DBE35947AC250B4F727E2440443B2438162E99B890F "点击放大")
+**说明** 
+
+Comparison区域进行聚类时，不单独区分New和Delete对象。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/1V_MUgDFRny8yXpJ45hxyw/zh-cn_image_0000002821743635.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE43C7CD8A938E9F155365EA6CC99F93CD95F012D67E8FBBAA8A48F0DC93658 "点击放大")
 
 选择不支持聚类的构造器节点时，鼠标放在底部按钮旁的问号图标上，会有提示词弹出，提示不支持聚类的原因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/TsjmsN-gQT-XagT9lSHeLg/zh-cn_image_0000002808766825.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=A58A80D9DD6C0ABBA86A05F4F5527B898A9CF1E0376C59A4BCBFC36ADEB4071A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/yN9fYzRET4qaQG7RZO9l3w/zh-cn_image_0000002821743633.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CACDBEB8E271887ED6F5E53E02AD30AE4E7EF0483A89915A2869B9B8174AF20 "点击放大")
 
 ### 26.0.0版本
 
@@ -257,7 +259,7 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 
 选择构造器或对象后，底部搜索栏按钮呈可点击状态。点击该按钮并配置聚类规则，展开构造器时将按规则展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/qnSb_25pTxCuogwMPY3NGw/zh-cn_image_0000002808766831.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=23BBD86BDE799393A381EEFD195E18EF7753222B3259FB4600F1992547646584 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/HeQNdzWPTPatPWk3FaE88g/zh-cn_image_0000002793023710.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8B1476B21AA0161696A62AEC3982E115CF5D8FCEB2680164CFE90DD0FC1BC49 "点击放大")
 
 ## 引用链可视化
 
@@ -265,18 +267,18 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 
 选择一个实例结点或reference引用关系节点后，底部搜索栏的**Visualization**按钮呈可点击状态。点击该按钮，配置搜索模式后，系统会计算该节点周边的引用节点，并跳转到Graph页签进行展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/7YgfnRrXQ2qqFwwbnkZoFw/zh-cn_image_0000002779407302.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA2E03244A59648B5B7F738C217923CE81AAD015D6072FA6009FAC023D22321 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/_n_DoC9xSm2ECD8IQlT6Rw/zh-cn_image_0000002821823661.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9C57E5D9C6981644DD3739C319BCFEEA5B9C11694AFE82C7C71CAF28E9165B "点击放大")
 
 目前支持最多展示30个周边节点，默认展示20个。当前支持以下两种优先级的引用链展开方式：
 
 * Retained Size：按照Retained Size从大到小展示周边节点。
 * Distance：按照Distance从小到大展示周边节点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/vFkbiIRQT1y8emRCaGxOvA/zh-cn_image_0000002779407288.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=675FD952238994E229A4199586EC3B0FDFECA82C48200EA2FCAE4C276C78BDB9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/fBBdSwKNTRKQIBG__5h1ZQ/zh-cn_image_0000002821743637.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=695C3D793C11E6E2EA7CB942C6BE28340C78F4D7D63800011EC800E58461161C "点击放大")
 
 设置完搜索模式后点击OK，底部页签会自动跳转至Graph页面展示搜索结果，红色标示的是中心节点，线段展示连接的两个节点之间的引用关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/bdifctIMTBq7Dxe0vP51Hg/zh-cn_image_0000002779567280.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E17A3576CA20F165CF54DDEB5C783C2817B006D06E3BBED6510EAB28B232B03 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EBgDnbluT5WtiEYJzG2RPw/zh-cn_image_0000002793023712.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=A75663DEC6913882E05770CAEB8FA008C892CC85A5EAF5B6AEC7F7210465B9A4 "点击放大")
 
 支持选中节点，右侧的More区域将展示该节点的详细信息，包括Fields、References、Dominator Paths和Shortest Paths页签。当鼠标悬浮在图形上的节点或线段时，悬浮框将展示对应的详细信息。图形区域支持拖动查看，使用Ctrl+鼠标滚轮可对图形进行缩放。
 
@@ -288,11 +290,11 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 * **Reveal in Statistics**：在Statistics页面中显示该节点。
 * **Clear Diagram**：清空当前图表中的所有内容。且清空底部栏的激活状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/HM5yN6cRSkipOzyfeFeTJQ/zh-cn_image_0000002779567274.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=D05530FA415951466E25D03BE3D258E1CF67808C8A018A262CA88EC1ADB715E8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RgF-b_4PQgKYeVlAgqSWvg/zh-cn_image_0000002793023696.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=56EE3E5ADC6A60FA7E4FF6D179B52318643203F2101D3FDB6F12092778970486 "点击放大")
 
 点击**Show More References**、**Show Path to GC Root**和**Redraw with this node**选项后，单击详情区域左下角的左右箭头，可以前进或者后退至下一个或上一个历史图形，以便在多个（最多三个）可视化图形之间跳转查看。当箭头为激活状态时，表示可用，当箭头为灰色状态时则代表无法使用该功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/-x6A4IaiQX-y7-vVBxkVSQ/zh-cn_image_0000002808766857.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8E9E617E2CC17A56A5BA2F58792441649B098182582E86B36AE5DBB48E3113 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/KAr36IT5QyuD37w7wS1OoQ/zh-cn_image_0000002821743643.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=082D44A0FACED54F9CDA6D751F88C4C89D5F8A107A3554DB3DCF2DB948B0F8CE "点击放大")
 
 ## 搜索内存对象
 
@@ -300,7 +302,7 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 
 从26.0.0版本开始，**Statistics**区域底部搜索框支持通过对象id精确定位目标对象，格式为：@id。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/asMZ6rFyRcCtbfIaSo7dsA/zh-cn_image_0000002808766851.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D7D0ED1A39066DEAF6778820894EB05ABD7C2330813938EF6AF84DEFE81DEE3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/hBcOnGRRQIqJKtE-7u5_DA/zh-cn_image_0000002821823637.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E9E9ECF4968CE06F65E27C90CCF222778B055CB3C5F6BE6DF7CA1755A52431B "点击放大")
 
 ## 离线导入内存快照文件
 
@@ -319,7 +321,7 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 1. 在DevEco Profiler主界面的Create Session区域中，单击**Open File**，导入.heapsnapshot、.rawheap或.jsleaklist文件。
 2. 离线导入文件成功后，在**Leaks**区域展示JSLeakWatcher监控采集到的内存泄漏对象。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/4wM2MOs8QPONo4IzlQtemw/zh-cn_image_0000002808886939.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=37BB94E8A7BC794C088370253A9FE609C4D43C0DC99159B8745B92E617655B9D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/6wLLjxxYRnCXBKuKqUKFNg/zh-cn_image_0000002821823651.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ABF95B43B2FCDD6961F559746CFD940E341B57EB9D34A49614255C2FC9E0341 "点击放大")
 
 ## 解析内存对象
 
@@ -327,8 +329,8 @@ Snapshot模板支持的泳道包括：Memory、ArkTS Snapshot。本文介绍ArkT
 
 文件导入前，Class为y10。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/1IknFOY9TkeHfyLS60wVng/zh-cn_image_0000002779567260.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E377ECA8E1C4A90F2C39D71F65EC818310EF8C18CE142031F8FAB3F02EA5B27 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/3oecPjqjT32ET6bf_7OsYw/zh-cn_image_0000002792863714.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=978AB6C62A3669EA9BB7BD466DFD9ECE9E6C01F566FC61EFE56FBF92D9C6F1C0 "点击放大")
 
-点击工具栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/l_3nIIFeSt-rnhNjoNF1Tw/zh-cn_image_0000002808766855.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B5E6ABFB43F05AD42AA583060DFCDC5FE2D0A87F5D49CEBEF8E35CF92B2ECAF)按钮，导入nameCache文件，Class显示为文件名称TestLaunchPage。
+点击工具栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/YF2NTrFqRz-sFxkkoFElfg/zh-cn_image_0000002792863734.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=85A13536CB0FF848D44BA3D7AD83EAFE6B3A2B14F0F8EB44CA51F89B030FE3FE)按钮，导入nameCache文件，Class显示为文件名称TestLaunchPage。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/lIhYhvJcRhSEla-h3kJDNw/zh-cn_image_0000002808766843.png?HW-CC-KV=V1&HW-CC-Date=20261128T023445Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDB9E4CD24695F23BE8892F85DFFF88B0E27257061203709E1B00EBAAD489F0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/9kMM7NXTRnaMzoeQLSoykg/zh-cn_image_0000002821743629.png?HW-CC-KV=V1&HW-CC-Date=20261201T092124Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC6696075AD40BA11AD8BC52CA15410B77CFEC76898EFAFF053E6FA56F23689 "点击放大")

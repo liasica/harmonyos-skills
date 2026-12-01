@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_receiver_native.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_receiver_native.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:84e5bee0645c061c6809503c6c73afd92db4ef4011a941c20edc8e9de6023b3d
+scraped_at: 2026-12-01T17:25:32+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:40607e46073fe331881dcaea1444d4443208204bf77d27377702419d91ca08d0
 ---
 
 ## 概述
@@ -54,7 +54,7 @@ content_hash: sha256:84e5bee0645c061c6809503c6c73afd92db4ef4011a941c20edc8e9de60
 | [Image\_ErrorCode OH\_ImageReceiverNative\_Release(OH\_ImageReceiverNative\* receiver)](capi-image-receiver-native-h.md#oh_imagereceivernative_release) | - | 释放Native OH\_ImageReceiverNative对象。 |
 | [Image\_ErrorCode OH\_ImageReceiverNative\_OnImageArrive(OH\_ImageReceiverNative \*receiver, OH\_ImageReceiver\_ImageArriveCallback callback, void \*userData)](capi-image-receiver-native-h.md#oh_imagereceivernative_onimagearrive) | - | 注册[OH\_ImageReceiver\_ImageArriveCallback](capi-image-receiver-native-h.md#oh_imagereceiver_imagearrivecallback)回调。 |
 | [Image\_ErrorCode OH\_ImageReceiverNative\_OffImageArrive(OH\_ImageReceiverNative \*receiver, OH\_ImageReceiver\_ImageArriveCallback callback)](capi-image-receiver-native-h.md#oh_imagereceivernative_offimagearrive) | - | 注销[OH\_ImageReceiver\_ImageArriveCallback](capi-image-receiver-native-h.md#oh_imagereceiver_imagearrivecallback)回调。 |
-| [Image\_ErrorCode OH\_ImageReceiverNative\_SetMemoryName(const OH\_ImageReceiverNative\* receiver, const char \*name, uint32\_t size)](capi-image-receiver-native-h.md#oh_imagereceivernative_setmemoryname) | - | 设置OH\_ImageReceiverNative对象的内存名称。仅支持ASCII可见字符，空格、换行、制表符及其他控制字符将被过滤掉。如果过滤后的结果完全由数字组成，将自动添加前缀"ImageReceiver:"。过滤后的名称长度（包括结束符'\0'）不得超过256字节。 |
+| [Image\_ErrorCode OH\_ImageReceiverNative\_SetMemoryName(const OH\_ImageReceiverNative\* receiver, const char \*name, uint32\_t size)](capi-image-receiver-native-h.md#oh_imagereceivernative_setmemoryname) | - | 设置OH\_ImageReceiverNative对象的内存名称。仅支持ASCII可见字符，空格、换行、制表符及其他控制字符将被过滤掉。如果过滤后的结果完全由数字组成，将自动添加前缀"ImageReceiver:"。过滤后的名称长度（包括结束符'\0'）不得超过255字节。 |
 
 ## 函数说明
 
@@ -532,7 +532,7 @@ Image_ErrorCode OH_ImageReceiverNative_SetMemoryName(const OH_ImageReceiverNativ
 
 **描述**
 
-设置OH\_ImageReceiverNative对象的内存名称。仅支持ASCII可见字符，空格、换行、制表符及其他控制字符将被过滤掉。如果过滤后的结果完全由数字组成，将自动添加前缀"ImageReceiver:"。过滤后的名称长度（包括结束符'\0'）不得超过256字节。
+设置OH\_ImageReceiverNative对象的内存名称。仅支持ASCII可见字符，空格、换行、制表符及其他控制字符将被过滤掉。如果过滤后的结果完全由数字组成，将自动添加前缀"ImageReceiver:"。过滤后的名称长度（包括结束符'\0'）不得超过255字节。
 
 **起始版本：** 26.0.1
 
@@ -548,4 +548,4 @@ Image_ErrorCode OH_ImageReceiverNative_SetMemoryName(const OH_ImageReceiverNativ
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：操作成功。  IMAGE\_RECEIVER\_INVALID\_PARAMETER：receiver/name为NULL、size为0、name过滤后无可视字符或过滤后大小超过256字节。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：操作成功。  IMAGE\_RECEIVER\_INVALID\_PARAMETER：receiver/name为NULL、size为0、name过滤后无可视字符或过滤后大小超过255字节。 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-
 title: 设备支持类型
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 使用模拟器运行应用 > 概述 > 设备支持类型
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:53:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:eb7c2ca03ee9c04e1c277a06e4d3f26a61e345e2b92d21b0d5f74dc6a511d793
+scraped_at: 2026-12-01T17:21:16+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:e41423e1344efe7b319c4c00fd47635a041a7d1950da1b3c07ee2422f792f3db
 ---
 
 模拟器在不同系统上支持的设备类型见下表。
@@ -18,7 +18,7 @@ content_hash: sha256:eb7c2ca03ee9c04e1c277a06e4d3f26a61e345e2b92d21b0d5f74dc6a51
 | TripleFold三折叠 |
 | Tablet | Tablet | 仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 |
 | 2in1 | 2in1 | 仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 |
-| 2in1 Foldable | 仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 |
+| 2in1 Foldable | 仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。  从26.0.1版本开始，2in1 Foldable品类下新增MateBook Fold S设备型号。 |
 | Wearable | Wearable | - |
 | WearableKid | - |
 | TV | TV | 仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。 |

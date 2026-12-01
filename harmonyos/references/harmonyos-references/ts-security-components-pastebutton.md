@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-securi
 title: PasteButton
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 安全 > PasteButton
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:15+08:00
+scraped_at: 2026-12-01T17:22:51+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:65e0675ed4504feca9055e545dcffbe54157f6ca41f8efb22d59cd836905bcb4
+content_hash: sha256:0d8da7e4e2ba59434e8322282bee0c9eee723246253e08f4dedae7c6fa3e1d44
 ---
 
 安全控件的粘贴控件。用户点击粘贴控件，应用可以临时获取读取剪贴板权限。
@@ -239,4 +239,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/9wCrFa-nRbqJFTLGWjgzaQ/zh-cn_image_0000002793039316.png?HW-CC-KV=V1&HW-CC-Date=20261121T011310Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D3D4F5B274507289EC76FBDE69288F96FE696069FA98E39DECF9EA0889512BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/CW6hQiNSRr-2eEptzw5zCw/zh-cn_image_0000002826633905.png?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F7770B1EEADD9EC65E16D015162F2BC86D8F4C5938C15CDD3BB5060820AD7F)

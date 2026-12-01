@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/desktop-quick
 title: 应用接入快捷栏
 breadcrumb: 指南 > 系统 > 基础功能 > Desktop Extension Kit（桌面拓展服务） > 应用接入快捷栏
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:46+08:00
+scraped_at: 2026-12-01T17:19:56+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:3c373d96e745338ac36b0804d46eab315783d4a4ffbbdbe2c12ac99f561e7eb7
+content_hash: sha256:b13f63ae4971ba34245d9ee4b974c0d8111eff3b4d7a5d1f854cffc55ff180c4
 ---
 
 应用接入快捷栏之后，可自定义应用的右键菜单分组、应用的窗口分组、应用的图标和进度条。
@@ -18,11 +18,11 @@ content_hash: sha256:3c373d96e745338ac36b0804d46eab315783d4a4ffbbdbe2c12ac99f561
 
 快捷栏指的是PC/2in1设备的屏幕底部的图标区域，具体如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/GOM4094HTJ6qs0wWtrhe1A/zh-cn_image_0000002792877468.png?HW-CC-KV=V1&HW-CC-Date=20261121T011054Z&HW-CC-Expire=31536000000&HW-CC-Sign=21402B69E65337E5D606C44624586BA566A81E26761F3E36F53B379A9676CD4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yY3hhV7ER9eYSCF0pkR8Yw/zh-cn_image_0000002826512101.png?HW-CC-KV=V1&HW-CC-Date=20261201T091955Z&HW-CC-Expire=31536000000&HW-CC-Sign=E338E757B77F867959BBD5BAC703050F5D37D2B702FC8545132E0068B614BFD7)
 
 应用接入快捷栏之后，快捷栏的应用图标菜单会显示应用自定义的菜单项，应用可以添加、删除、更新、查询菜单项，具体效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/qGq9iDrNR8eDyECin4DsEQ/zh-cn_image_0000002821837375.png?HW-CC-KV=V1&HW-CC-Date=20261121T011054Z&HW-CC-Expire=31536000000&HW-CC-Sign=E45518BB0AD991780DAF4FEF452F9ACAF87BC1E22DE96C07ACA4BFCA2DBDB3D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/bYbAhYzXQSaIBKZaaGxgzA/zh-cn_image_0000002798152102.png?HW-CC-KV=V1&HW-CC-Date=20261201T091955Z&HW-CC-Expire=31536000000&HW-CC-Sign=923741CB804BD46D9C13BE25CE200D18D8971E16A7BD45AD0AB44E087BBA34EB)
 
 ## 接口说明
 

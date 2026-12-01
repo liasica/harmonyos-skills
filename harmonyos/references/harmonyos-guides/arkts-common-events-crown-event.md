@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 支持表冠输入事件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 输入设备与事件 > 支持表冠输入事件
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:08+08:00
+scraped_at: 2026-12-01T17:19:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5307ca8ef36947e44e55b8ea464a65640e014da64b3af098ca6ab93d8e0e3a3e
+content_hash: sha256:e90fb15e39ddeb7e55df65c94fb079d2e5393db375823b1e677ae64cd8d0bd3a
 ---
 
 表冠事件从API version 18开始支持，是指通过旋转表冠触发的事件，通过硬件采样频率上报旋转角度的变化。
@@ -102,4 +102,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/IPGk6t4jSMKZKLh0aFf84w/zh-cn_image_0000002821756739.gif?HW-CC-KV=V1&HW-CC-Date=20261121T011108Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC26E1C935B3D78EBDE83E8BD71F5804F82B5AF4A3A0D547B372D78240DD5B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/UdmpFpPCS0aqaDNleIuU3A/zh-cn_image_0000002797991526.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8060067A48BE8E710E3A2D0BC3D33365637A4FFEFAFEC9EA634504DFC0B86709)

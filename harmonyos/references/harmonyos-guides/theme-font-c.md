@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/theme-font-c
 title: 使用主题字体（C/C++）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 字体管理 > 使用主题字体（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:11+08:00
+scraped_at: 2026-12-01T17:20:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:457c77c08f62eea63b4e891a06c1fcbe83b1ec44716fef5117d81d3ea0752f8f
+content_hash: sha256:8c3caee822e1f813de4e9d39231ea09e41318244397dd754aaa0dc94e534a63f
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:457c77c08f62eea63b4e891a06c1fcbe83b1ec44716fef5117d81d3ea07
 
 **图1** 主题字体的切换和使用
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/tsx0q2_tQv-miTMwwHjVDw/zh-cn_image_0000002793037728.jpg?HW-CC-KV=V1&HW-CC-Date=20261121T011211Z&HW-CC-Expire=31536000000&HW-CC-Sign=7172F7788240C4304CDC0B7584C3C6BE944269754BA8C07024AF04A8540E1CBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/IM1Qz025Tt-zYkPwCZim3Q/zh-cn_image_0000002826632331.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=082769AD043F6B02BADAA7D3A715CCF0455764DCF9B2FD0B60BBFA28BAB0CE1B)
 
 针对主题字体的切换使用，应用方应确保订阅主题字体变更事件，当接收字体变更事件后，由应用方主动调用页面刷新才能实现主题字体的切换，否则主题字体只能在重启应用后才生效；主题字体的绘制需要使用OH\_Drawing\_GetFontCollectionGlobalInstance来获取全局字体集对象，仅该接口返回的对象拥有主题字体信息。
 
@@ -97,8 +97,8 @@ content_hash: sha256:457c77c08f62eea63b4e891a06c1fcbe83b1ec44716fef5117d81d3ea07
 
 **图2** 主题字体1的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/NF6i3Q1xSkG49riwiHL_-w/zh-cn_image_0000002821757669.png?HW-CC-KV=V1&HW-CC-Date=20261121T011211Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F30716DF97C7D75F594EB187351830614E8F8549F683810EEAD72165B3ED61F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/cbjyEa3JSZ2ldyTwlzyJgQ/zh-cn_image_0000002797992468.png?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3DF89354BA8ED648F9A5F239AA5B15EDFBDE04CED1D16E3AD5ADA2CB7B641D3)
 
 **图3** 主题字体2的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wBQviQssR7KJcWvQ-miw6Q/zh-cn_image_0000002793037732.png?HW-CC-KV=V1&HW-CC-Date=20261121T011211Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE19B2A8CC8BF0B05377029005C0C1CE1EB4D39D4E1EA0D11C78F01E0F279324)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/MhumJRCxT5mLUa7yOyICVw/zh-cn_image_0000002826632335.png?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BFB2D0A4BA77A9D19BBAB69D75432BAEAD0CFA31B0B172975475CAFD906E837)

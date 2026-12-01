@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-memory-bas
 title: 内存基础知识
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 分析内存占用问题 > 内存基础知识
 category: best-practices
-scraped_at: 2026-11-24T12:47:51+08:00
+scraped_at: 2026-12-01T17:27:07+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:b19da519b0c5c6eb9f7ec95ee166cea85516e401786fe96931635bae79bb6ef4
+content_hash: sha256:f2d4d587a37d9cc25e02970124ba31413eddbf8534ae79ad5f4bbcd9e82136d6
 ---
 
 ## 基本概念
 
 **内存组成关系图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/E_vJbp4ISteOR-gBPrqflg/zh-cn_image_0000002404124981.png?HW-CC-KV=V1&HW-CC-Date=20261124T044751Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1D84F330BFEB43CE8B78A649C4F0117D8A0B49115C207005330CB7EF4FB1D35 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/jgLZVl66Q3CItila85kx2w/zh-cn_image_0000002404124981.png?HW-CC-KV=V1&HW-CC-Date=20261201T092706Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FD62E078DD77C7726212E8A0522A1E3C9CF9FD11238602BEE30E82A072F6E2 "点击放大")
 
 上图展示了内存基础的组成部分（RSS，PSS，VSS，物理内存，Swap）之间的关系,下表对内存各组成部分进行详细介绍。
 
@@ -47,7 +47,7 @@ content_hash: sha256:b19da519b0c5c6eb9f7ec95ee166cea85516e401786fe96931635bae79b
 
 **应用内存组成图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/foTxJt-hQWK7pHXGd5BP4A/zh-cn_image_0000002370405428.png?HW-CC-KV=V1&HW-CC-Date=20261124T044751Z&HW-CC-Expire=31536000000&HW-CC-Sign=346E8126810B4781C558BA1302B59196DA185AAA429AA494BFE2AC9D93D8572E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/sCskcvsJTr6hWHsSI2oUgg/zh-cn_image_0000002370405428.png?HW-CC-KV=V1&HW-CC-Date=20261201T092706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F28DE58F60B882A78BF014999F3745EE39F32D6D2955C0F5B9F5CA15012BC11B "点击放大")
 
 上图展示了应用进程映射的虚拟内存空间基本的组成部分，下表对内存各组成部分进行详细介绍。
 

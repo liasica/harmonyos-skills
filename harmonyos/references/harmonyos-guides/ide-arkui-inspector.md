@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkui-ins
 title: 布局分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 布局分析
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:39+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d86366f95ec88485d32cd1c230eede2f9437f3877ebb64cb394ef1dcae1f3f9c
+scraped_at: 2026-12-01T17:21:18+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:bfbf8763bbe79faf9876bc1731a25b528cc5501a11fce6a64694f9810dae8fb4
 ---
 
 开发者可以使用ArkUI Inspector，在DevEco Studio上查看应用在真机上的UI显示效果，并通过查看多次操作后的界面状态，快速分析定位UI界面存在的问题。
@@ -33,7 +33,6 @@ ArkUI Inspector支持的功能包括：
 
 * 已通过USB或WLAN连接设备。
 * 仅支持Stage工程。
-* 仅支持运行在前台的应用。
 * 仅支持全屏应用。
 * 不支持应用市场上架的发布签名应用。
 
@@ -41,69 +40,69 @@ ArkUI Inspector支持的功能包括：
 
 1. 在菜单栏点击**View > Tool Windows > ArkUI Inspector**，或者在DevEco Studio下方点击**ArkUI Inspector**，打开ArkUI Inspector。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/L-9T5guAS7ikS5ME06CWrQ/zh-cn_image_0000002808886255.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8B066279D34875BFD682A341ECBB22F05FE37250D8945785959477B80E32C9B)
-2. 点击RUN![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/RSKsh8PkTay46szm19NLNw/zh-cn_image_0000002808766167.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=23BDF5C553989C1E4D02B36C0C76120C8859E03CFF284C18E47822F84C69651B)或者DEBUG![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/i-bxXDWUTQKxH6aG2UiC4g/zh-cn_image_0000002779566542.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9F44E1E4E27B905AA4A17784BB9458C23A251F1FC38557FC4123EF2BC5224C)按钮，将应用推送安装到设备上，在设备的应用列表中选择当前显示在前台的UI进程。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/zJDBU4-0S7GfQK3tdZxZFg/zh-cn_image_0000002821822491.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=30EFCFCD89A82E94BEA59E9159C57D95BC9DCE9BE0684B09FD738423CDE7E930)
+2. 点击RUN![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/8N4UZx5eRpaGDBKX2J0NKg/zh-cn_image_0000002821822525.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD349EFF7746CA51510F887C3A9BEFCAB283F2D22566C1BC8C7BD5DDF04E3AED)或者DEBUG![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/yXeJLo5tQ3K0LsBuW49fSg/zh-cn_image_0000002793022600.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=23C236AB891D34482207AEFAF979795463F0C65ABF6E0DE0CA05341AF8DF9D21)按钮，将应用推送安装到设备上，在设备的应用列表中选择当前显示在前台的UI进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/5M4cw36pTNiC205NyBqGAg/zh-cn_image_0000002779566596.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=A19430B9BB3E15EE034711FD5AA79DA75B47463BF2ED93B50654EF281A57196A)
-3. ArkUI Inspector左侧为当前的组件树结构，中间栏显示当前设备的UI界面，右侧在选中组件的情况下为当前组件的属性信息。可以在左侧组件树上或在中间UI界面点击选择组件。当设备上UI发生变化时，可点击中间栏右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/QXYNuc2kR1K5ZCo2f-5Hpw/zh-cn_image_0000002779406624.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F101A4B95F72322A6CDB3A3FD4E615336E1DBA6A5119944478AAB2F605BB4AE)按钮同步设备上的UI效果。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/SZJjfaGDTUiuyNu6E4k3Ew/zh-cn_image_0000002821822477.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=112D96A9B93AA821E3F96FFE5B8871B51E03C4C0586CC3F0BEAD0A26FAFE7E10)
+3. ArkUI Inspector左侧为当前的组件树结构，中间栏显示当前设备的UI界面，右侧在选中组件的情况下为当前组件的属性信息。可以在左侧组件树上或在中间UI界面点击选择组件。当设备上UI发生变化时，可点击中间栏右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/ccj3gJbLR9eWWAiWyPJ9iw/zh-cn_image_0000002792862626.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2A917302D0FFB0EE1125B684D6847E77427C39A8845A1180E6B8A2917D99D5C)按钮同步设备上的UI效果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/dwTaVdvgT4eXLAqELrAf1A/zh-cn_image_0000002779566608.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=712428023B5636F1810698FEA894A111E75A112F3F4B7FF18C11E6DAB7132B86)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/vn75fMpXTqCKlupXdcQMxQ/zh-cn_image_0000002821742501.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F63416D192654C0A6CBE6C6F63DC7A47C4B04831110CA9563DEDF246E8F4586)
 4. 在设备框，点击设备列表的最后一项**Stop inspector**，可断开与设备的连接。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/NhlhXoJkT4SmzE8cy6N6Hg/zh-cn_image_0000002779406582.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=2753641F7F5110F80C81A913212F938A0B9E7C289F1A68E3C576E4FB70E09E47)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/A9oXgx71Q1-hq_YWHsU08Q/zh-cn_image_0000002821742513.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=A317DCBE1C802BC6E17206E2A5886BF6A7F519F9918911DCAEDC64496DDB98D0)
 
 ## 显示组件信息
 
-* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/JLXG_aVdRcqBIaxga46nTQ/zh-cn_image_0000002779566624.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5F0CD281AEA6D5D92A9F83BDF8D64308208C1F3B332BED4D0BE8E43B3AD6D2 "点击放大")，勾选**Show Tree Statistics**，可显示组件树组件信息。
+* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/OVI5yX28R_uVF927Kl1UhA/zh-cn_image_0000002793022562.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=47D106BC3FC3DE19EF2ABC8E7F15B8271FD117EFFEAE5A5E947530C43A9C21F8 "点击放大")，勾选**Show Tree Statistics**，可显示组件树组件信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/c93R5A5rR_CjFpKh5RARBg/zh-cn_image_0000002808766153.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=B694E1AF01AB45E00DA14CC3F0167DFFC9D7204CD760E069B5AC3F3F20F904E6)
-* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/3lYv--HjT5ipOKZIkaXYyw/zh-cn_image_0000002779406602.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=4344D4EFF153A8CB207B199D492A9DB5C0ADC3EFC4A472CE4FE8A70F1098D397 "点击放大")，勾选**Show Hidden Components**，可显示隐藏的组件。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/kuG40KH0TJ-QKJ8Cc5JsaA/zh-cn_image_0000002821822521.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=27ED780C559CD0DD8943E2B89448C395DBA59F6B031D041F76F4BDC22C1CE6E0)
+* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/A7XeCFbxT0uunBF_6wjKCw/zh-cn_image_0000002821822517.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8D45491B4EC615D86E2A39D746B81DCE5AB04171656E41AB825081FD49E99BB "点击放大")，勾选**Show Hidden Components**，可显示隐藏的组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/_9UnwYI5QG6nqi7mpkxQHw/zh-cn_image_0000002808886211.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0386146FE05FB96690E4A1A81EF605C8C6B52C08918E1C1A1E1AA59D50588E1)
-* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/hzM8_KCZQoSp1Kl6WNdAmA/zh-cn_image_0000002808886225.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=345C6F4188C3781DC5104C3D12A51C4DA798D2889DDC7479857CCCF3B8D4245B "点击放大")，勾选**Show Custom Components**，可过滤自定义组件。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/q8lzQ2bETi2XbQIAHuqAgg/zh-cn_image_0000002821822481.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B68994B01D2D768DEC9291EE026DCBFE2F5A9F41CB48494974643AEAA0113C25)
+* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Ryg5TfABTC-jF9zv5ySAFg/zh-cn_image_0000002792862566.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=56E8A47562D3FD916DED53AADBB24B39D5C1B42A1293A8CDC1FAA415DA15BE9D "点击放大")，勾选**Show Custom Components**，可过滤自定义组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/vZeHVYTQSyqLdF85T3JrAg/zh-cn_image_0000002808886269.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C3461D5D7993F46D4A15C82C55D3C64961E7A618D4FDC12F24F05345C03B7E0)
-* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/y5c9zY2JTeCtNIdoxoHEMg/zh-cn_image_0000002808886213.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D27D63225AFE00CB9FE37ECC4FC5F5789FCBB0EC064B508F074B91C02BEBE2 "点击放大")，勾选**Show System Components**，可过滤系统组件。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/iK8AXERrTWWI8lcjLJSuuQ/zh-cn_image_0000002793022560.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD7C090461437366447E115F436C599B9D3890ED9B2645FC526D08B068AECF7E)
+* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Q35UJaV8TPGV6XhCHRDC3w/zh-cn_image_0000002821742525.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B25FE7F916D6EDDE25B5CC4F1B1E87A1AB6BCD4FEBC4A075F310A835DF415D "点击放大")，勾选**Show System Components**，可过滤系统组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/TtevSBjWSmi2ubYOFCWCcg/zh-cn_image_0000002779566564.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=017D36BFA8D9E82940F92309A78E45BBC0109C0470B5F7051B16D4DFC56ABAA2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/suq5XvtgRzSjpcQf6yLlCw/zh-cn_image_0000002821822497.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=584EC8BA884B38CC897E03160D77782DDF89086F1B2687D9F6345F09151143DD)
 
 ## 导入/导出UI界面快照
 
 ArkUI Inspector支持导出及导入应用UI界面快照，脱离设备查看应用UI界面显示效果。
 
-* 在中间栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/5I4b4emNTueGwYuaOq8DYw/zh-cn_image_0000002779406634.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD7FCC4DBC31690C0C28F9EA616B753E87A32BBEC81B2CC2259F9C5562B8FC61)可以导入本地的应用UI界面快照。导入成功后将在DevEco Studio中打开该快照。
-* 在中间栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/-fybeiEkSYG_LzDc8xo1Cg/zh-cn_image_0000002808886281.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=0387AA34E6D2BD2E765B48B9B559A229F7A0BB56D2C8946C2D7B25B117AC12A0)可以将应用UI界面快照导出到本地。导出成功后将默认在DevEco Studio中打开该快照。
+* 在中间栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ssM9IFgTSBWHR0jJIkrjhQ/zh-cn_image_0000002793022534.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7AF0DFEED5A37D26984E66DA0CE746D58D599492014C8CC8A2DCBBC851DE1BE)可以导入本地的应用UI界面快照。导入成功后将在DevEco Studio中打开该快照。
+* 在中间栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/m2tM-KNsTEKQ0OwG3dLj4g/zh-cn_image_0000002792862630.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC6803FCE45B31BE56715A57C5351C7CE7DE9AAFCDF7AF6E1E434A04A47FB6D4)可以将应用UI界面快照导出到本地。导出成功后将默认在DevEco Studio中打开该快照。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Mdyx97BRTZ2CrGpSnAWHKA/zh-cn_image_0000002779566558.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5F0DD5751FF8FE919295FB0BB21FAF63DA0D0723192994427763B31B7B45B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/C8cPNO_7RHe58sLsSjD7JQ/zh-cn_image_0000002793022594.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B9CFA4009487C5D36243B4423E1492DAC2FFEF7EDA68A5827B666DA9336BCC7)
 
 ## UI组件源码跳转
 
 1. 单击**Run > Edit Configurations**，勾选“**Enable DebugLine**”，点击**OK**保存后，重新运行工程，表示开启源码跳转功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/1j8ymEfXSSSjVWwz16mx5A/zh-cn_image_0000002808886275.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B36E7C1E1503D792B0E8E01154B8185752E7AE9381927364480839A25AB3E3D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/2Hvh2qrgTvaf-6E4a5i_mg/zh-cn_image_0000002821822531.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=8841EFD1C659DA3E8FFCF773B2B6A9ED0BACA063B3A79EC0CF49911C835AE4C8)
 2. 在ArkUI Inspector中，选中要进行源码跳转的UI组件，点击右侧的源码跳转，即可跳转到UI组件源码位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/H2mOfKX3R7G1aAQMoyWmEw/zh-cn_image_0000002779566574.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC50CB71FDC7EBBD1B96A99484EB427AAF300D30223A8769C3D0C48F1DE6D805)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/FXwSXvfhRsCCJazS6qdKjQ/zh-cn_image_0000002792862606.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B23C97444BA0997AE3F540A6C33F5D82346CFD71BCF1E58489D7A6191E7292F)
 
 ## 显示布局边框
 
 在UI显示设置上，勾选“**Show Component Border**”，可显示当前页面所有组件的布局信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/SsR6gtcIQAesGd0q7F_W5Q/zh-cn_image_0000002808766141.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB85D8804A33A4F33B5120263A2403E522066E88FCBC6CEB17C8E0249476C336)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/_M5RZ92yQ02S6h1VV4W1DA/zh-cn_image_0000002821742507.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7FB92E7B8C336C87CADFF761DAEEB9C455C69FBFFDC066891F3BA55685F0BF3)
 
 ## 查看UI组件的状态变量
 
 点击自定义组件，可以查看自定义组件的状态变量，以及状态变量影响的下一层组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/_Uwx-GlAR8-BqdKJm0zRxg/zh-cn_image_0000002808766195.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB88B315168ABD01F783CF855F4FD0403F8BEF6E16E0FD68CE1B34C38F32A60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/RT7LA_wOTbK6mA2N3nQVgQ/zh-cn_image_0000002792862590.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F59F333783712252F80D8E22914361888CA30C430A37E8B3E821CFF6902733C)
 
 ## 查看窗口交互事件
 
 从DevEco Studio 6.1.0 Beta1版本开始，支持查看[窗口交互事件](arkts-interaction-capability-overview.md)，包括触屏、鼠标、按键、滚轮、窗口焦点变化事件，帮助开发者定位窗口发生失焦、获焦、重绘等问题。
 
-选择**WindowEvents**页签，点击Start按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/hWZ_0YyZQAGHwC_W66ylUw/zh-cn_image_0000002779406598.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=679C4189152A02CD6B84B2FCEC4B6363FC927E1D6D0D88C9A1616B4EAC74EE63)，开始上报事件消息，包括事件时间戳、窗口ID、事件类型、坐标等，支持按事件类型过滤。点击Stop按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/KQ4BW1ObQJem1wz6Oc3QWQ/zh-cn_image_0000002808886247.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7740101693E526C75B1F6DB075FF1DEA707606AA4F3BD76D80A2079DF9034E1)，即可停止上报事件。
+选择**WindowEvents**页签，点击Start按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/uP_0ooWiSWKgpTsOY4Y0KA/zh-cn_image_0000002793022550.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8B09E2A3F45C368F7BA68E62BA94427B5CB3C285730E45D20891A0A036FC341)，开始上报事件消息，包括事件时间戳、窗口ID、事件类型、坐标等，支持按事件类型过滤。点击Stop按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/CbEESEwVQdCIgI46h4nJDQ/zh-cn_image_0000002821742521.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB3EA7BA6B5CF2F920C5A85AF70FCEAF71F9E20B15A7A3F1B1813A8064D9D542)，即可停止上报事件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/dKd7PXLJT8uBK_xoTSuUjg/zh-cn_image_0000002808766197.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=52D4975F8C8291FB62993A80532CC8784A572FD1F19A8BEA8E31D7A6AC884E55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/sOQ7PXwoSWGVpee5aVsiag/zh-cn_image_0000002821742511.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EACF0CF449FAB0E213DEDD0CBCBE5EFAC2CA1B933A291DA74F13D136DC9BB0A)
 
 ## 3D展开应用
 
@@ -119,9 +118,9 @@ ArkUI Inspector支持将应用按照组件粒度进行3D展开，即UI界面能�
 
 ### 进入3D视图
 
-点击3D View按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/4teIUGWbSqingfD0-0WJfw/zh-cn_image_0000002779406592.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=7656C0A290BA6DFC704141B4BF5B896534A4C9FAABBFC039195B0D039A60DD82)，进入3D视图。首次进入3D视图会加载3D数据，请等待数据加载完成。
+点击3D View按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/2IVe8LujTb-6AwpSKtbzOw/zh-cn_image_0000002792862612.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=265C234E2012D2D70D021C64753020B5A56F1C56491BDA39F89DB386C9D59E62)，进入3D视图。首次进入3D视图会加载3D数据，请等待数据加载完成。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/2lNfMKcDTnOxXQnC2miENA/zh-cn_image_0000002808766191.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4A4316540CF5F38DFE84B159D33DDD63641C28302982A4AE46239274A317591)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ifmoHF2eTG-jKwWe1XMyiA/zh-cn_image_0000002793022546.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=33E3D6E5E8BD54DB78620DACEA7D86B076ABE29AAF6444EB31BDFFFFE37851D9)
 
 ### 基础操作
 
@@ -131,21 +130,21 @@ ArkUI Inspector支持将应用按照组件粒度进行3D展开，即UI界面能�
 
 ### 隐藏前方图层
 
-选中图层后，图层会显示蓝色边框，点击Hide Views in Front按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/6dVj3ImIQqeJNHid3b8HIA/zh-cn_image_0000002779406566.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA40D23240F43D2E4CE8052CD6236E52090ADFCF034AC8EF652A85A62814F28C)，能够隐藏当前选中图层前方（朝向用户）的所有图层，避免不必要图层的干扰。
+选中图层后，图层会显示蓝色边框，点击Hide Views in Front按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/xx0yV5YEQqmUb_6th8bIRw/zh-cn_image_0000002793022538.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C03AECE2D140F018BFD7659BB8E91DEA8DFD2A325A9D952E054FD73B2A403A)，能够隐藏当前选中图层前方（朝向用户）的所有图层，避免不必要图层的干扰。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/GpLEs38oQ9WNM2sPSV6hhA/zh-cn_image_0000002779406588.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=2842737516CA2C174D5ED89C78B2E7FD9E7C1D9F4590249B30A31C297BD1AE5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/mt-yMAj-TiOYbOkdzcyi4w/zh-cn_image_0000002792862598.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=2445D15AB08A92A0334E68C920498A800530ADF1BADCDDC92DCAC46D2636A377)
 
 ### 隐藏后方图层
 
-和隐藏前方图层类似，选中图层后，点击Hide Views Behind按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-hZrieOBTqeh6Hc1dpa7mg/zh-cn_image_0000002779406576.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=59AB1B3C331F15456F4B3BB1CE226E9A879B6E58EA73E8345808669029844728)，能够隐藏当前选中图层后方的所有图层。
+和隐藏前方图层类似，选中图层后，点击Hide Views Behind按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/T28CjX7KRpWZ9PAUn1rvLg/zh-cn_image_0000002792862614.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D7DF36332DA7A9D4B0948D2EAF135F98CA20ACCF938F945A48419A566FB6C97)，能够隐藏当前选中图层后方的所有图层。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/igiuyrU-TX6kpKIXplcK7g/zh-cn_image_0000002808766133.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FC0D0FE4C78CA6769712D96E2CA35C574B7E1D38EECF5AE55DA7EBCDF84FD69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Ys_0m7fyRJaryQydSCk2Ew/zh-cn_image_0000002821822499.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE3F1520B2B0D640A4FF1B1922CD4D969719F8CA2F5B5C5C820A8667224CE57)
 
 ### 恢复隐藏图层
 
-点击Restore Hidden Views按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/cKBlIhnLQ-GP4GXVdMBgDg/zh-cn_image_0000002779566602.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=90410F5D5CD214BA5B836E7F496D66F9869C4F7F040575D0EA97497848264CF8)，能够恢复所有隐藏的前方图层和后方图层。
+点击Restore Hidden Views按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/AgyL4Qr8T76hHXl2byL5mA/zh-cn_image_0000002821742543.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=83C41CA351A4267B5087F01EDA0F2E17AFEFFC69FF962F577C84A5B5BD4A73C1)，能够恢复所有隐藏的前方图层和后方图层。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/9nYtT4s8Slygtf6sC0mjTA/zh-cn_image_0000002779566566.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF39811C055778606B2468553B7DA8F904FCE54E8A03929AC7726A1C8C96B0B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/KsYvbU7pRmGltEzh2gyGrg/zh-cn_image_0000002821822485.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAF0FEC0D7D87C34996E8E82D7E3E475D58F2A5BAA85A0575BB7DC8948C999B3)
 
 ### 切换图层排列顺序
 
@@ -154,42 +153,42 @@ ArkUI Inspector支持将应用按照组件粒度进行3D展开，即UI界面能�
 * id顺序：默认顺序，即渲染的顺序，也是组件真实显示的顺序，图层的遮挡关系和实际应用一致，每个图层显示在一个Z轴平面上，但如果图层数量较多，会导致Z轴过长，操作不方便。
 * 层级顺序：组件树上同一层级的组件，在3D视图中会显示在相同Z轴平面上，能够有效减少3D视图下Z轴长度。
 
-切换方式：点击Switch to Layer Order/Switch to Id Order按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/awJ7iG87QGCggfbGZkIxqw/zh-cn_image_0000002808886251.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A73E8BD0D08588268A361A3429719100A5A15E2A3652A8EC383F1C77A4028CC)，可以将图层的排列顺序分别切换至层级顺序/id顺序。
+切换方式：点击Switch to Layer Order/Switch to Id Order按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/2uAlVHe1TXGCsJ8mL2lTwA/zh-cn_image_0000002821742539.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=6128682CBB29AB2CFE43D5D95E7493378243D022F60F8B92ACB675310B046688)，可以将图层的排列顺序分别切换至层级顺序/id顺序。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Pvdo438WQnKbt4lxuWD8Dw/zh-cn_image_0000002808886219.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C52DB309091763CFA3B0562FED7EE8D8CC1AC9506FBDD7207118D9FA23F1EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/xMkLN4i4R8CweRJ6ZJD5UQ/zh-cn_image_0000002792862584.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA89B242973DDA6B5D7D62D8B94B5556D7397ECA3D738683B67CA659443483ED)
 
 ### 调节图层间距
 
-鼠标悬浮在Adjust the Gap of Layers按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/PlyZaw6-RU2ymwE2L8iqNw/zh-cn_image_0000002808766129.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA4D63FB5E721FD5FF8027A3A7D99C821B5E7C0DEE89300B0FEAF83AC3008455)上，出现一个拖动条，拖动后可调节图层间的距离，范围是0~100px。
+鼠标悬浮在Adjust the Gap of Layers按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/sx3aK0owT-iUn7mnlypPAw/zh-cn_image_0000002793022576.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F02DAECDC2604855EB9367E6B99D24A08125EDF11922AEEE73093F2FEDBBD50)上，出现一个拖动条，拖动后可调节图层间的距离，范围是0~100px。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/lE0e_KYoRIa5vonqEe0JFA/zh-cn_image_0000002808886277.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9D65BEEAC9B463F5E76CECED918076727B96612A3FCB4BABC26E20ED73E1EFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/0i5msSHLQpS5UN96pCkl2g/zh-cn_image_0000002793022544.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=F27F7305D3DA316B8AB944875520A80F5B2F2E4A9A34334CE2FADD11C1073223)
 
 ### 显示/隐藏图层边框
 
-DevEco Studio默认给图层加了边框，此边框并非应用自身边框，便于查看透明图层。点击Hide Border按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/xoMdhBOpQjGtj3i8QzIm5A/zh-cn_image_0000002808886285.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97F07BA1CBDDC24FC1B18A4C38CB286AB350F1AA115AF26732F07DC11E7C59B)或Show Border![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/UXX4DQqdSl6553DPZ4vAtQ/zh-cn_image_0000002779566614.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=67D47D9B0809283846F8CE031698676118815259B4C9EDFB23D7C6E6D1768669)可以隐藏或显示图层边框。
+DevEco Studio默认给图层加了边框，此边框并非应用自身边框，便于查看透明图层。点击Hide Border按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/tvpaHekeRvC5loY221hp8Q/zh-cn_image_0000002792862628.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=741672D711B83F4E7BB8F0FEAD2F1D0E883F8F340F29AB7170CD15C26C40779A)或Show Border![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/woMWuoZSS22NQglyltbFlA/zh-cn_image_0000002821822509.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=107E8E794D3D30882DCFEEB01ED9B1D1679D57EFDE6D1ED4515EBE11C094F893)可以隐藏或显示图层边框。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/g3EP4EoYQQyt1d6Rf-wYcA/zh-cn_image_0000002779406590.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E810BDE341AADC21AE97790C78873B11763DB1B2C784561CD2EDDABE441013FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/OvyfxVpjQ_WHp7AkoaR7PQ/zh-cn_image_0000002793022582.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BE4E53A9E82D8F9A3645B3BFABF305DFA46A6F1501A11634FFFF92CABC5C60)
 
 ### 放大/缩小视图
 
-点击Zoom In按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-ZraStfkS8q0er0FJLhWQA/zh-cn_image_0000002779566546.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=09C8C48F21524280B40E6E983B873C429355160A272F8460E36A5FA7CCE8FE8C)或Zoom Out按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/SbwPjkbsRumR8kArddHvig/zh-cn_image_0000002779406600.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C044C3230F98051116BB97D343B894E8D3E98E1B14ADADD16AC856A4C265ACB)，能够放大或缩小3D视图。
+点击Zoom In按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/c18SWVL0S66rguf2hEWcMg/zh-cn_image_0000002821742531.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F1319ECEB2568D774066E12FAC3AFE3BD7BE3CA31BE6CD397D062578DA6594)或Zoom Out按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Vu9tVuACT6ac-mLU32tQyQ/zh-cn_image_0000002821822501.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=91EF44CC31988C588A8100B6F6FF4B62C645F5F9382DB29303CE9FF6D2A0392C)，能够放大或缩小3D视图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/4mZEK0_CQAmaAGiGqqqtTw/zh-cn_image_0000002779566548.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=B663D2826483CF8FBB79AC19DEB809870B52A45D7E5A3C23991A28A960A30AA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/GeAOUHwwSkSenSQYKUWntQ/zh-cn_image_0000002821742537.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B264894D43FE72BDE18881C35B0340C70070C38161EC7EDEBFB9F41CBC71F7A1)
 
 ### 自适应窗口
 
-点击Zoom to Fit Screen按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/V_T-Bq7GTP-W268snQfMcQ/zh-cn_image_0000002779406626.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E50D07CC4099C91A53AB8EB33F6DA06723AAF67084603735865EFC7C8BA2C80D)，能够自动根据窗口大小，调整3D图层的缩放比例，并使3D视图回到区域中间。
+点击Zoom to Fit Screen按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/lrLUDpLqRFiA7DM65PhtEA/zh-cn_image_0000002821742493.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B844B4A010E1A79723030BD1613D99B6D2E1A6C9BAE3BBF7E8DF3A1F94647CFE)，能够自动根据窗口大小，调整3D图层的缩放比例，并使3D视图回到区域中间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/dNEgYiZLQm2j2cvZdNA7kQ/zh-cn_image_0000002808886261.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=493E183F2E512F0D67DCFEDD7E0042B5A349ED606FD42DC01A83404F5D0EAB3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/PYELA_fcQbSnL5zNAQlL_w/zh-cn_image_0000002792862618.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EF4594BD31FFDEBC6C81483DDAC0B66052EB13212D4B9CC3CC31AB4E33702CA)
 
 ### 切换正面/侧面视图
 
-DevEco Studio默认展示侧面视图，经过复杂的旋转后，可点击Switch to Front View按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ZpzjimLoT5mrk_khpuUDzw/zh-cn_image_0000002779406570.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4436F25A79338FAC91E1EECDEBBCC0BB4F643281C4A95D34FE6BE517D632E25)或Switch to Side View按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/jKvynWrBS7esmWLlwDRtjw/zh-cn_image_0000002808766201.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E082F67C18008F4CE1F112F22D32216C88FF246C84586329B75EEA1C6F180071)，将3D视图自动调整到预设的正面或侧面视角。
+DevEco Studio默认展示侧面视图，经过复杂的旋转后，可点击Switch to Front View按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/0G3NJ6vkRzu5_MBndgH_vg/zh-cn_image_0000002792862622.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=695E881965544CEAE88187BE57338FAF0FF9E98E20151660949E34FA550703E5)或Switch to Side View按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/nELOrIR-Tf-pHTJzPXkPpA/zh-cn_image_0000002793022598.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF11ED0FE62D0539BA4753BB05AF5B471B67033BE28ADB7ACEACB150936D7C1)，将3D视图自动调整到预设的正面或侧面视角。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/8G1NQaboTrW5Ara371O7jg/zh-cn_image_0000002779406616.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=426938810AC8125E6A3CA107F1628094876FEA2D04996CB8C27D328D8B6984B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/cEdtHJ2rTNqVYyJ401pXcQ/zh-cn_image_0000002821822483.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=219E28A3F224E5015BC1C417B402CC788FEC7B4767F1D37D985E6F87C061AE14)
 
 ### 返回2D视图
 
-点击2D View按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/BCS88GvUQLakoIN3_IQC0A/zh-cn_image_0000002808766171.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2FB23310D4AC744506E5529EDCEB18D85F381CAC452AD9FD7A1DF3B8AC428DB)，可切换至2D视图。
+点击2D View按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Ek2Vgl0fTXuPM6r-Z9iJDw/zh-cn_image_0000002793022556.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF3588EFFE579BCCEF08982A02C924F06D930AD02C931CB6B04DC318B3CFB74F)，可切换至2D视图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/MqNIKFrmQm2qtujP84HGjw/zh-cn_image_0000002808766177.png?HW-CC-KV=V1&HW-CC-Date=20261128T023439Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD91A04968CB69E6A93BC990EACAB0693E55949277C1522118CB9AD0FA4E1668)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/TrFKBbJQQN2Cm_Ha6J9WMg/zh-cn_image_0000002821742527.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9BE00D48209C880E9C3F2B4F3B3ECA36C8A646CF5E4098992D943FDA0FDF93)

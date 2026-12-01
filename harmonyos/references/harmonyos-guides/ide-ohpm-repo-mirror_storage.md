@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: ohpm-repo mirror_storage
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 相关命令 > ohpm-repo mirror_storage
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:27+08:00
+scraped_at: 2026-12-01T17:21:05+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:06792b4819db4e58fe9212dc42e4fe15ee6c659262439994b31f343561e46fb4
+content_hash: sha256:141ff3c021217ae6df2b3e1835f67545eab546c678c5cd2dc33a1463f8aaf7ce
 ---
 
 同步sftp存储的包。
@@ -71,4 +71,4 @@ ohpm-repo mirror_storage test_one_sftp test_two_sftp repo_sftp2_mirror_gxy07056@
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/lvlWQlYORPeJl3gnUSPyTg/zh-cn_image_0000002779565402.png?HW-CC-KV=V1&HW-CC-Date=20261128T023427Z&HW-CC-Expire=31536000000&HW-CC-Sign=C161E6CDA1BB1B34E266AF10C34449513C07506A8EB7731BB90B537A43DBB319)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Dduu7TpJT0yrckhOe4O3JQ/zh-cn_image_0000002792863620.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=9835C21B483E8C94DF4C2DC9BC4A03517EF714C2D81A7383CEE94D3C09CC039B)

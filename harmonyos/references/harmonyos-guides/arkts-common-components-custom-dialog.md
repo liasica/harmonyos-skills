@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 基础自定义弹出框 (CustomDialog)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 弹出框 (Dialog) > 基础自定义弹出框 (CustomDialog)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:07+08:00
+scraped_at: 2026-12-01T17:19:17+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:44b1d1a2e1bed287f972242e25b0e2e5c91aebd0f81e4af44a7dd565b8320cd6
+content_hash: sha256:f820e52d8e7aaef2dac7c6fe629367c32be9d1ec1d447feeeceedf7e12b1df07
 ---
 
 CustomDialog是自定义弹出框，可用于广告、中奖、警告、软件更新等与用户交互响应操作。开发者可以通过CustomDialogController类显示自定义弹出框。具体用法请参考[自定义弹窗](../harmonyos-references/ts-methods-custom-dialog-box.md)。
@@ -81,7 +81,7 @@ CustomDialog是自定义弹出框，可用于广告、中奖、警告、软件�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/zw-2og4mQeCAQz8VSRWyOA/zh-cn_image_0000002821836667.png?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=535F877F469873AC872A87033E2D868676FF6992F0501E8460A4598390D368CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/KipB0XClQcmOzRdDML_38g/zh-cn_image_0000002798151386.png?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3B4592CE2EF534223083076C9E1400DF5515C1D5EB5D5C73D28C2C6DFF2226A)
 
 ## 弹出框的交互
 
@@ -156,7 +156,7 @@ CustomDialog是自定义弹出框，可用于广告、中奖、警告、软件�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/6rTOphCsR4e8m7xck5mX4w/zh-cn_image_0000002821756669.png?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=F76CC3C5A7AFC1B98D451D5AFE94E5BF2ABAC5DF93548CC20BBCBC781D79AF98)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/zwN-8hQnRlqSZcv8-P27gQ/zh-cn_image_0000002797991456.png?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8992783F9FA3D3E763A05B4D47F403635517D29F1C6D0F3B98CD6183CD8DC5C)
 3. 可通过弹出框中的按钮实现路由跳转，同时获取跳转页面向当前页传入的参数。
 
    ```typescript
@@ -287,7 +287,7 @@ CustomDialog是自定义弹出框，可用于广告、中奖、警告、软件�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/rhAzMkzmTQKpWc1jneLTNQ/zh-cn_image_0000002793036732.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=C236455D820C614E8E945B4CE263B2D3B05FDA964FF1F3509D963051A461BADF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/JWhXYUKfS8GcX6TdpJflqA/zh-cn_image_0000002826631327.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=12B783187CCF641963EFFEF00AC8F511C3BCD7A8717FA865524585C2A46547A1)
 
 ## 弹出框的动画
 
@@ -351,7 +351,7 @@ export struct DialogAnimationNew {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/moEJedLiQLy6RWI9Sbz2Jg/zh-cn_image_0000002792876764.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=E59F025A9BBF90B9AD6CDD32D8147B3ED7FD026C333B335E469E6B4E9197A4BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/6O1516MtS6mqRI1_2a6dbA/zh-cn_image_0000002826511383.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=591C6191BC170959740B931D47771725FF7D246E19A29E970C5752ADA25C651D)
 
 ## 弹出框的样式
 
@@ -416,7 +416,7 @@ export struct DialogStyleNew {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/CLabJ_gwQ6WpK8WoSVVs9g/zh-cn_image_0000002821836669.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5BF707028EAD79B2C4EA273DF0C95C2F2C071CE76C4E3C16A27021239FBD4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/8_dax9H-QU2dJpRwv57d9Q/zh-cn_image_0000002798151388.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E281928BEF9C78536B20BBCEAD5B150DACE3AC5D3DF90399372EFDCE1AA0768F)
 
 ## 嵌套自定义弹出框
 
@@ -528,7 +528,7 @@ export struct NestDialogNew {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ewP33iZRQrWDRv-59vku-Q/zh-cn_image_0000002821756671.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7842532CE26FFFFBC8532FB463C24FEF9C2E7E1E80DA9006AD11FD118136A8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/f9KNCv4URYmUEBmIRI2BJQ/zh-cn_image_0000002797991458.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDE8B4AA17C2B16CF000ECA7D5F2BCB960708247CE523B28D090BCE12CC32469)
 
 由于自定义弹出框在状态管理侧有父子关系，如果将第二个弹出框定义在第一个弹出框内，那么当父组件（第一个弹出框）被销毁（关闭）时，子组件（第二个弹出框）内无法再继续创建新的组件。
 
@@ -635,7 +635,7 @@ export struct DialogWithPhysicalBack {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/YB8bx41NSbiiK9aNmLxiDw/zh-cn_image_0000002793036734.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=4469EDC781789149F90A6ED7F85251A5DCD9432EA4569016AD1DCB5299430586)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/FNpydnCsQHeptUmRD0TYCw/zh-cn_image_0000002826631329.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=60E45143F145799B6E29FCCD32009DAD038FBF51D73ECDA41A7B5B22694A7F01)
 
 ## 设置弹出框避让软键盘的距离
 
@@ -700,7 +700,7 @@ export struct DialogAvoidSoftKeyboard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/vJCX_XVFTNKQrF_97pKBmA/zh-cn_image_0000002793036730.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF670FA8FCACB79CA3379D7EFD782A0285718BD31ACFBFD26E2B2F5CB466375)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/5OXexvpOT8KgdMIugO_xUw/zh-cn_image_0000002826631325.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=3272F31B2A2E02BA06E98BF1C66AE666CDE9BD9411ADAFFE686DA28E769D2E7C)
 
 ## 获取弹出框的状态
 
@@ -768,4 +768,4 @@ export struct GetDialogStatus {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Ido6IakHTy6-9jFG3hAoAQ/zh-cn_image_0000002792876766.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010944Z&HW-CC-Expire=31536000000&HW-CC-Sign=12FA0CAA08C53617E2013FBFB27C12EB8ECDD757F02C26FEC85DF4362069DE98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/OVP8y1H-TK6hdBhSL4r3hA/zh-cn_image_0000002826511385.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E79B764CF46663BF0F060B31C63913D001E9BB731B9CF7FD2A8FE81A4EC1855)

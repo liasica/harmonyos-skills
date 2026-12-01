@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/proactively-n
 title: 主动通知页面变化
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 主动通知页面变化
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:47:28+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:6a5a614003652539168bba0a8b69da062416e33241332fab89a55f55a8eb826e
+scraped_at: 2026-12-01T17:19:04+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8564e59472f10597cfefa6ff403f53f337f0514999109730ecfa07ae4e52c5c7
 ---
 
 ## 设计场景
@@ -67,7 +67,7 @@ export struct Rule_2_1_16 {
             });
             // 发送主动通知页面变化的事件。
             accessibility.sendAccessibilityEvent(eventInfo).then(() => {
-              console.info(`pageActive event send Successed, customId=Layer_${this.topLayer}.`); // 发送成功日志。
+              console.info(`pageActive event send Successful, customId=Layer_${this.topLayer}.`); // 发送成功日志。
             }).catch((error: BusinessError) => {
               // 捕获事件发送失败（rejected）的异常。
               console.error(`Failed to send pageActive event, code: ${error.code}, message: ${error.message}.`);

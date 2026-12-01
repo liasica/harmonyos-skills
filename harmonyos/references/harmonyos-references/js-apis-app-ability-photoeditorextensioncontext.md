@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: PhotoEditorExtensionContext
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > PhotoEditorExtensionContext
 category: harmonyos-references
-scraped_at: 2026-09-21T06:19:55+08:00
-doc_updated_at: 2026-09-20
-content_hash: sha256:8dd0f6c304d2c924d867fbec6ece01b66be49813af0f5d711b4feb0edd9b0ddf
+scraped_at: 2026-12-01T17:21:51+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:da5220200af10c3fbf19130f15c98bbba1339b86b4b4f1e3ebf87b21f8f3f70e
 ---
 
 PhotoEditorExtensionContext是PhotoEditorExtensionAbility的上下文，继承自ExtensionContext，提供PhotoEditorExtensionAbility的相关配置信息以及保存图片接口。
@@ -115,7 +115,7 @@ struct Index {
 
 ## PhotoEditorExtensionContext.saveEditedContentWithImage
 
-saveEditedContentWithImage(pixeMap: image.PixelMap, option: image.PackingOption): Promise<AbilityResult>
+saveEditedContentWithImage(pixelMap: image.PixelMap, option: image.PackingOption): Promise<AbilityResult>
 
 传入编辑过的图片的PixelMap对象并保存。使用Promise异步回调。
 
@@ -127,7 +127,7 @@ saveEditedContentWithImage(pixeMap: image.PixelMap, option: image.PackingOption)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| pixeMap | [image.PixelMap](arkts-apis-image-pixelmap.md) | 是 | 编辑过的图片image.PixelMap。 |
+| pixelMap | [image.PixelMap](arkts-apis-image-pixelmap.md) | 是 | 编辑过的图片image.PixelMap。 |
 | option | [image.PackingOption](arkts-apis-image-i.md#packingoption) | 是 | 设置打包参数。 |
 
 **返回值：**

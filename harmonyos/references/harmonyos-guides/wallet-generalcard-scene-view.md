@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-genera
 title: 查看通用凭证
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 通用凭证 > 开发场景 > 查看通用凭证
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:42+08:00
+scraped_at: 2026-12-01T17:20:52+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:d2046009bd2a062dc3f27f365c5e9131bcb8dadcb524a5e20906212797445285
+content_hash: sha256:3fa08c9ef3ae976c4fd6b26572145f91a4c3bbea7d4333894d2adb5f7a53e98f
 ---
 
 查询已开通通用凭证的状态并展示，用户可以点击跳转钱包通用凭证详情页，查看和使用更多功能。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/qRgTgroPTReChUc6_QXjYw/zh-cn_image_0000002821838261.png?HW-CC-KV=V1&HW-CC-Date=20261121T011241Z&HW-CC-Expire=31536000000&HW-CC-Sign=A88A30DA8B1CBDFA124065F2B013628B567471049154509272628722A988F761)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zp_BOznWRnOTidoLQGi_LQ/zh-cn_image_0000002797993064.png?HW-CC-KV=V1&HW-CC-Date=20261201T092051Z&HW-CC-Expire=31536000000&HW-CC-Sign=220A0E553E9A9194A11C565D98C4F0DE2441A0EF9D8AD958D30CA44344181707)
 
 ## 客户端开发
 

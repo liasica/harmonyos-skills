@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 创建券批次
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 券批次 > 创建券批次
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:36+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cb00bd63a7a34363e89a343ac16b96ffa88815b457266ca2d8c32871ffa427c3
+scraped_at: 2026-12-01T17:26:36+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:8c123a3b0ad257477e87b9a0d0b60ea56de3794a5fb833187c9a17664a865c2d
 ---
 
 ## 功能介绍
@@ -47,6 +47,7 @@ content_hash: sha256:cb00bd63a7a34363e89a343ac16b96ffa88815b457266ca2d8c32871ffa
 | displayInfo | 是 | [CouponDisplayInfo](payment-model.md#coupondisplayinfo) | 优惠券展示信息。 |
 | couponCodeMode | 否 | String | 券码模式，支持以下枚举：  - MERCHANT\_UPLOAD：导入Code模式，需要[上传券预存Code](payment-api-common-promotion-service-merc-coup-coupbatch-upload.md)。发券时，随机选择一个券码。  - HWPAY\_MODE：自动分配券code，商户不需要预存code  - MERCHANT\_API：调用发券接口时需指定券code |
 | notifyConfig | 否 | [NotifyConfig](payment-model.md#notifyconfig) | 批次操作事件通知商户的appId和Url。当sendEntrance为华为流量场景发券时，该参数必传。 |
+| appendInfo | 否 | [CouponBatchAppendInfo](payment-model.md#couponbatchappendinfo) | 附加信息。 |
 
 ## 请求示例
 

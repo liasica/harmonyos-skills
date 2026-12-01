@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: picker开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > picker开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:14+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:3b5c6289f1ff108becbbbebdd5ecf4023b027d20e2a99a6fc61b50b58a14ba64
+scraped_at: 2026-12-01T17:19:23+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:cec13580fccdeedd63f4c84071a0b9b9ef9a3878f51dfddb4ebbd166dfeada8e
 ---
 
 picker是滑动选择器组件，类型支持普通选择器、日期选择器、时间选择器、时间日期选择器和多列文本选择器。具体用法请参考[picker](../harmonyos-references/js-components-basic-picker.md)。
@@ -33,7 +33,7 @@ picker是滑动选择器组件，类型支持普通选择器、日期选择器�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/-1GnVXmYRg-ji2j_FFviNA/zh-cn_image_0000002792877024.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA61882A091FC7D847CCE9C6EEF47CCC919A1F1D30E0943898FD93210CDCF4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/sWLYPZs3SOmwMSoRYLV2Zg/zh-cn_image_0000002826511649.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8197607922209B8E8F0744F7A3DFB7DB1BFFB6C800D1EED2FF84E4BB2CDCE4F)
 
 ## 设置picker类型
 
@@ -73,7 +73,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/18FLs6Q7SB6rAlocBTwYqg/zh-cn_image_0000002821836931.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9D51EAD995E990A0D566183218170C2AA8D6C42C3BFD814D347E369CA306618)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/agMUXkgDQISnXhEaq-d95A/zh-cn_image_0000002798151650.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=777153CEB75C43EE4BE8E0126FC49C703E1EA96421A3B21C148D0E30E2051A5F)
 
 **说明** 
 
@@ -86,8 +86,8 @@ picker组件的hours属性用于设置时间显示格式，支持12小时制和2
 ```html
 <!-- xxx.hml -->
 <div class="container">
-  <picker id="picker_time" type="time" value="12-hour format" hours="12" onchange="timeonchange"  class="pickertime"></picker>
-  <picker id="picker_time" type="time" value="24-hour format" hours="24" onchange="timeonchange"  class="pickertime"></picker>
+  <picker id="picker_time_12" type="time" value="12-hour format" hours="12" onchange="timeonchange"  class="pickertime"></picker>
+  <picker id="picker_time_24" type="time" value="24-hour format" hours="24" onchange="timeonchange"  class="pickertime"></picker>
 </div>
 ```
 
@@ -108,7 +108,7 @@ picker组件的hours属性用于设置时间显示格式，支持12小时制和2
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/NcwUexipRwiGgvlvMHhcPA/zh-cn_image_0000002821756933.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F42721543D33B63BC0A4C8DEF61A39EA253BB25CDA049D7E11C7D9B3723F5C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/NGhJgbp6SGOhzllZgdO1Sw/zh-cn_image_0000002797991720.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=18EF5EDA21CDCC0D5B581F45D903E6D349C12F0AB25D3015E6FAB3EB10AF4AFA)
 
 **说明** 
 
@@ -165,7 +165,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/TX6xMdODSQ67Hr_2U7hjtQ/zh-cn_image_0000002793036996.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=861FDB0D4AFE9FAD94E008B62CE8471842107D723F464C936A69225F7EE35174)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/I8YqLdmyS1ao6OTX_1Gf-A/zh-cn_image_0000002826631591.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8017E76304961D90507AAC714732F4072E766BFC94B2910D79095B8806B08E9)
 
 ## 场景示例
 
@@ -292,4 +292,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/V_OqdcZFRR-zhj0fa_yakg/zh-cn_image_0000002792877026.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010950Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E4D281750F87ABB36A60AE0703AC15A058EAAC1E4991905BB2224CC5A4554A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/NipXwdWGR1Cx5tVhfskPhw/zh-cn_image_0000002826511651.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8938032E21D4CB1AE3A35A11B736114EA3400D6097805F05D6E4194075B355)

@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/js-apidiff-audiokit-26011
 title: Audio Kit
-breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > Audio Kit
+breadcrumb: 版本说明 > 最新版本(26.0.1) > 26.0.1 > OS平台能力 > API变更清单 > 26.0.1 Beta1引入的API > Audio Kit
 category: harmonyos-releases
-scraped_at: 2026-11-12T09:49:52+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-01T17:17:40+08:00
+doc_updated_at: 2026-11-30
 content_hash: sha256:39cdbc62626a1fc6202f3f4b2521b756018250d24c3d4dc95d2594a51c20fcd0
 ---
 

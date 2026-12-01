@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-filesh
 title: 授权持久化(C/C++)
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 用户文件 > 选择与保存用户文件 > 授权持久化(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a17a068797384de5af132a8486b3055f8f88a349fc3a619cbb725163344528e9
+scraped_at: 2026-12-01T17:19:31+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:4e020797fdda8062aa5d64f44a79f117fdafb6be9254bf9b74c0d1766791f9dc
 ---
 
 ## 场景介绍
@@ -29,6 +29,7 @@ content_hash: sha256:a17a068797384de5af132a8486b3055f8f88a349fc3a619cbb725163344
 
 * 使用文件分享的相关接口，需确认设备具有以下系统能力：SystemCapability.FileManagement.AppFileService.FolderAuthorization。
 * 在调用文件分享的相关接口前，需要申请权限："[ohos.permission.FILE\_ACCESS\_PERSIST](restricted-permissions.md#ohospermissionfile_access_persist)"，申请方式请参考[选择申请权限的方式](determine-application-mode.md)。
+* 从API版本26.0.1开始，新增外接存储介质授权保留机制。当外接存储介质（如U盘、TF卡等）拔出时，该介质下的临时授权会被清除，已持久化的授权记录会被保留（保留期限为30天）。当同一介质再次插入时，系统会自动恢复该介质下已保留的持久化授权至可用状态，无需用户重新授权。具体机制详见[外接存储介质授权保留机制](file-persistpermission.md#外接存储介质授权保留机制)。
 
 ## 开发步骤
 

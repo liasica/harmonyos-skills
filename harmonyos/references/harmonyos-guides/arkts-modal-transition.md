@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-modal-t
 title: 模态转场
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 转场动画 > 模态转场
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:09+08:00
+scraped_at: 2026-12-01T17:19:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a54d9464e2af2116964827ee2089e3ba5bc3f597a4b9cb597fb183c8e681887d
+content_hash: sha256:928791f0e83099d8b1c7609ebf101ece5c6e29076cb32bcdf90ffc2a5065211e
 ---
 
 模态转场是新的界面覆盖在旧的界面上，旧的界面不消失的一种转场方式。
@@ -257,7 +257,7 @@ struct BindContentCoverDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/EFFx-_bITvG1s7j6n2oInQ/zh-cn_image_0000002821836769.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010945Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F12A8E047A7A55DA683DADD95FF0F8DCEAC5356F36EF48FBC93692872BDFDCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/8qBie-vaThqmebzIuyMbdQ/zh-cn_image_0000002798151488.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F54207DD0E1291F5CE534C98E1168C1AB4929A68C6B6B6AD4C09E32FA074F27)
 
 ## 使用bindSheet构建半模态转场效果
 
@@ -374,7 +374,7 @@ struct BindSheetDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/nOxHyKzuQYeqhM-b6DDJfQ/zh-cn_image_0000002821756773.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010945Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA0C5495B67E128CAB38664F8D8E580E68828FD50907451AF996644871BA2EDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/9f8KD7pSRuKJ11bkrCFSgQ/zh-cn_image_0000002797991558.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=18C0FFEDF4312333146CCE2F8E9BB94864B4D11BE31524E7CBC8B1C97C4064BF)
 
 ## 使用bindMenu实现菜单弹出效果
 
@@ -430,7 +430,7 @@ struct BindMenuDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/qhsnwjypTpGysnmThS2QGA/zh-cn_image_0000002793036836.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010945Z&HW-CC-Expire=31536000000&HW-CC-Sign=A18AC041F12E7ED935C3C648F2DC440A9F82BE7501531A4EE14D239A73355994)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/bPKPvT8ZTDCOXfDLs7Rn9A/zh-cn_image_0000002826631429.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC6F7F9EDA7CAA94D72101C8B95376046125A39C050E672DC55681D1C285FBB)
 
 ## 使用bindContextMenu实现菜单弹出效果
 
@@ -511,7 +511,7 @@ struct BindContextMenuDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/oWaZtHzIRpO5s_a2k4kMuw/zh-cn_image_0000002792876866.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010945Z&HW-CC-Expire=31536000000&HW-CC-Sign=137988B590BB9AE907752D07292631A6C83FF103D1161F45D577F739C8C4AC57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/94W-qL9TRm-wBeRnBW8C5A/zh-cn_image_0000002826511487.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6091E500C39DF18E09C978AA344A3A424F79C7FD4086F32B37282BA619BFFA45)
 
 ## 使用bindPopup实现气泡弹窗效果
 
@@ -573,7 +573,7 @@ struct BindPopupDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/saFzRP6ARbqc8dD7YnSBdg/zh-cn_image_0000002821836771.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010945Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED699BD6D2E95CF6F21B83D1C4B74239466F34BD509E7C5F23C24AF973BD14E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/ZFWK5CVPQwCswJEA_LdZhw/zh-cn_image_0000002798151490.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF2647E187AECE437AB6264713DAF7BF446ED55AC6E974A843DF2BD22C582FDC)
 
 ## 使用if实现模态转场
 
@@ -779,4 +779,4 @@ struct ModalTransitionWithIf {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/1Q5DMs_jSp6QDvqaCtEOhg/zh-cn_image_0000002821756775.gif?HW-CC-KV=V1&HW-CC-Date=20261121T010945Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA193B74AAE7C1748A54DE93F1BC10A0EBFE46ECF24F64BDF63355E8BBC291C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/PgsRZyugTWS8iXUmavKdAg/zh-cn_image_0000002797991560.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC47A11E583C2B60D312A5E5B7EBB39AF9D901FDB7FD4C96C26EC81C420A2C34)

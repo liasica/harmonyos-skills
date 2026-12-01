@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf
 title: udmf.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > udmf.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:47+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:6690abd216074a51588604a4ac8d928c07df193d827c02cf410de85cc23fc170
+scraped_at: 2026-12-01T17:22:07+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:fb6df07695f0434a6cd289df01f4cb693241d8f5b25f4b4fb7f70b8e5f4d4c50
 ---
 
 ## 概述
@@ -138,6 +138,7 @@ content_hash: sha256:6690abd216074a51588604a4ac8d928c07df193d827c02cf410de85cc23
 | [void OH\_UdmfDataLoadParams\_Destroy(OH\_UdmfDataLoadParams\* pThis)](capi-udmf-h.md#oh_udmfdataloadparams_destroy) | - | 销毁数据加载参数[OH\_UdmfDataLoadParams](capi-udmf-oh-udmfdataloadparams.md)指针指向的实例对象。 |
 | [void OH\_UdmfDataLoadParams\_SetLoadHandler(OH\_UdmfDataLoadParams\* params, const OH\_Udmf\_DataLoadHandler dataLoadHandler)](capi-udmf-h.md#oh_udmfdataloadparams_setloadhandler) | - | 设置数据加载参数[OH\_UdmfDataLoadParams](capi-udmf-oh-udmfdataloadparams.md)中的数据加载处理函数。 |
 | [void OH\_UdmfDataLoadParams\_SetDataLoadInfo(OH\_UdmfDataLoadParams\* params, OH\_UdmfDataLoadInfo\* dataLoadInfo)](capi-udmf-h.md#oh_udmfdataloadparams_setdataloadinfo) | - | 设置数据加载参数[OH\_UdmfDataLoadParams](capi-udmf-oh-udmfdataloadparams.md)中的数据加载信息。 |
+| [void OH\_UdmfGetDataParams\_SetAcceptableInfo(OH\_UdmfGetDataParams\* params, OH\_UdmfDataLoadInfo\* acceptableInfo)](capi-udmf-h.md#oh_udmfgetdataparams_setacceptableinfo) | - | 设置异步请求参数[OH\_UdmfGetDataParams](capi-udmf-oh-udmfgetdataparams.md)中可接收的数据描述信息。 |
 | [OH\_UdmfDataLoadInfo\* OH\_UdmfDataLoadInfo\_Create()](capi-udmf-h.md#oh_udmfdataloadinfo_create) | - | 创建指向数据加载信息[OH\_UdmfDataLoadInfo](capi-udmf-oh-udmfdataloadinfo.md)实例的指针。  当不再需要使用指针时，请使用[OH\_UdmfDataLoadInfo\_Destroy](capi-udmf-h.md#oh_udmfdataloadinfo_destroy)销毁实例对象，否则会导致内存泄漏。 |
 | [void OH\_UdmfDataLoadInfo\_Destroy(OH\_UdmfDataLoadInfo\* dataLoadInfo)](capi-udmf-h.md#oh_udmfdataloadinfo_destroy) | - | 销毁数据加载信息[OH\_UdmfDataLoadInfo](capi-udmf-oh-udmfdataloadinfo.md)指针指向的实例对象。 |
 | [char\*\* OH\_UdmfDataLoadInfo\_GetTypes(OH\_UdmfDataLoadInfo\* dataLoadInfo, unsigned int\* count)](capi-udmf-h.md#oh_udmfdataloadinfo_gettypes) | - | 从数据加载信息[OH\_UdmfDataLoadInfo](capi-udmf-oh-udmfdataloadinfo.md)中获取数据类型列表。 |
@@ -264,6 +265,12 @@ void OH_UdmfGetDataParams_SetAcceptableInfo(OH_UdmfGetDataParams* params, OH_Udm
 | --- | --- |
 | [OH\_UdmfGetDataParams](capi-udmf-oh-udmfgetdataparams.md)\* params | 表示指向[OH\_UdmfGetDataParams](capi-udmf-oh-udmfgetdataparams.md)实例的指针。 |
 | [OH\_UdmfDataLoadInfo](capi-udmf-oh-udmfdataloadinfo.md)\* acceptableInfo | 表示指向[OH\_UdmfDataLoadInfo](capi-udmf-oh-udmfdataloadinfo.md)实例的指针。 |
+
+**参考：**
+
+[OH\_UdmfGetDataParams](capi-udmf-oh-udmfgetdataparams.md)
+
+[OH\_UdmfDataLoadInfo](capi-udmf-oh-udmfdataloadinfo.md)
 
 ### OH\_UdmfDataLoadParams\_Create()
 
@@ -2320,11 +2327,19 @@ OH_UDMF_Summary *OH_UDMF_CreateSummary(void)
 
 **起始版本：** 26.0.1
 
+**资源释放：** [OH\_UDMF\_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary)
+
 **返回：**
 
 | 类型 | 说明 |
 | --- | --- |
 | [OH\_UDMF\_Summary](capi-udmf-oh-udmf-summary.md) | 如果操作成功，返回一个指向[OH\_UDMF\_Summary](capi-udmf-oh-udmf-summary.md)实例的指针，否则返回nullptr。调用者拥有该实例的所有权。 |
+
+**参考：**
+
+[OH\_UDMF\_Summary](capi-udmf-oh-udmf-summary.md)
+
+[OH\_UDMF\_DestroySummary](capi-udmf-h.md#oh_udmf_destroysummary)
 
 ### OH\_UDMF\_DestroySummary()
 
@@ -2343,6 +2358,12 @@ void OH_UDMF_DestroySummary(OH_UDMF_Summary *summary)
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_UDMF\_Summary](capi-udmf-oh-udmf-summary.md) \*summary | [入参]表示指向[OH\_UDMF\_Summary](capi-udmf-oh-udmf-summary.md)实例的指针。 |
+
+**参考：**
+
+[OH\_UDMF\_Summary](capi-udmf-oh-udmf-summary.md)
+
+[OH\_UDMF\_CreateSummary](capi-udmf-h.md#oh_udmf_createsummary)
 
 ### OH\_UDMF\_GetSummaryOverviewTypes()
 
@@ -2370,6 +2391,14 @@ int OH_UDMF_GetSummaryOverviewTypes(const OH_UDMF_Summary *summary, const char *
 | --- | --- |
 | int | 返回执行的状态代码。  若返回UDMF\_E\_OK，表示执行成功。  若返回UDMF\_E\_INVALID\_PARAM，表示传入了无效参数。具体请参阅错误码定义[Udmf\_ErrCode](capi-udmf-err-code-h.md#udmf_errcode)。 |
 
+**参考：**
+
+[OH\_UDMF\_Summary](capi-udmf-oh-udmf-summary.md)
+
+[OH\_UDMF\_GetSummaryOverviewSize](capi-udmf-h.md#oh_udmf_getsummaryoverviewsize)
+
+[Udmf\_ErrCode](capi-udmf-err-code-h.md#udmf_errcode)
+
 ### OH\_UDMF\_GetSummaryOverviewSize()
 
 ```c
@@ -2395,6 +2424,14 @@ int OH_UDMF_GetSummaryOverviewSize(const OH_UDMF_Summary *summary, const char *t
 | 类型 | 说明 |
 | --- | --- |
 | int | 返回执行的状态代码。  若返回UDMF\_E\_OK，表示执行成功。  若返回UDMF\_E\_INVALID\_PARAM，表示传入了无效参数。  若返回UDMF\_ERR，表示内部数据错误。可能的原因是服务故障或者内存不足等。具体请参阅错误码定义[Udmf\_ErrCode](capi-udmf-err-code-h.md#udmf_errcode)。 |
+
+**参考：**
+
+[OH\_UDMF\_Summary](capi-udmf-oh-udmf-summary.md)
+
+[OH\_UDMF\_GetSummaryOverviewTypes](capi-udmf-h.md#oh_udmf_getsummaryoverviewtypes)
+
+[Udmf\_ErrCode](capi-udmf-err-code-h.md#udmf_errcode)
 
 ### OH\_UDMF\_GetSummaryFilenameExtensions()
 

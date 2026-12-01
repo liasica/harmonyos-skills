@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_text_typography.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_text_typography.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:45+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:342a2c5d27669784c400168c6a3373668115946164761697f927533fc4e3255b
+scraped_at: 2026-12-01T17:25:58+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:d1e72111a012ca90e5c538a00fb5d4f4b33746741248df24c06c839880e43c80
 ---
 
 ## 概述
@@ -162,7 +162,7 @@ content_hash: sha256:342a2c5d27669784c400168c6a3373668115946164761697f927533fc4e
 | [void OH\_Drawing\_DestroyFontDescriptor(OH\_Drawing\_FontDescriptor\* descriptor)](capi-drawing-text-typography-h.md#oh_drawing_destroyfontdescriptor) | 释放字体描述对象占用的内存。 |
 | [OH\_Drawing\_FontParser\* OH\_Drawing\_CreateFontParser(void)](capi-drawing-text-typography-h.md#oh_drawing_createfontparser) | 构造字体解析对象，用于解析系统字体。 |
 | [void OH\_Drawing\_DestroyFontParser(OH\_Drawing\_FontParser\* parser)](capi-drawing-text-typography-h.md#oh_drawing_destroyfontparser) | 释放字体解析对象占用的内存。 |
-| [char\*\* OH\_Drawing\_FontParserGetSystemFontList(OH\_Drawing\_FontParser\* fontParser, size\_t\* num)](capi-drawing-text-typography-h.md#oh_drawing_fontparsergetsystemfontlist) | 获取系统字体名称列表，此接口仅在Phone、PC/2in1设备上支持。 |
+| [char\*\* OH\_Drawing\_FontParserGetSystemFontList(OH\_Drawing\_FontParser\* fontParser, size\_t\* num)](capi-drawing-text-typography-h.md#oh_drawing_fontparsergetsystemfontlist) | 获取系统预置的风格字体名称列表，此接口仅在Phone、PC/2in1设备上支持。 |
 | [void OH\_Drawing\_DestroySystemFontList(char\*\* fontList, size\_t num)](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist) | 释放系统字体名称列表占用的内存。 |
 | [OH\_Drawing\_FontDescriptor\* OH\_Drawing\_FontParserGetFontByName(OH\_Drawing\_FontParser\* fontParser, const char\* name)](capi-drawing-text-typography-h.md#oh_drawing_fontparsergetfontbyname) | 根据传入的系统字体名称获取系统字体的相关信息。仅在Phone、PC/2in1设备上支持，其他设备上调用返回nullptr。 |
 | [OH\_Drawing\_LineMetrics\* OH\_Drawing\_TypographyGetLineMetrics(OH\_Drawing\_Typography\* typography)](capi-drawing-text-typography-h.md#oh_drawing_typographygetlinemetrics) | 获取排版对象的行位置信息，该接口需要在[OH\_Drawing\_TypographyLayout](capi-drawing-text-typography-h.md#oh_drawing_typographylayout)接口调用之后调用。不再需要[OH\_Drawing\_LineMetrics](capi-drawing-oh-drawing-linemetrics.md)时，请使用[OH\_Drawing\_DestroyLineMetrics](capi-drawing-text-typography-h.md#oh_drawing_destroylinemetrics)接口释放该对象的指针。 |
@@ -2833,7 +2833,7 @@ char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser,
 
 **描述**
 
-获取系统字体名称列表。不再需要该列表时，请使用[OH\_Drawing\_DestroySystemFontList](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist)释放内存。此接口仅在Phone、PC/2in1设备上支持。
+获取系统预置的风格字体名称列表。不再需要该列表时，请使用[OH\_Drawing\_DestroySystemFontList](capi-drawing-text-typography-h.md#oh_drawing_destroysystemfontlist)释放内存。此接口仅在Phone、PC/2in1设备上支持。
 
 **系统能力：** SystemCapability.Graphic.Graphic2D.NativeDrawing
 
@@ -2844,13 +2844,13 @@ char** OH_Drawing_FontParserGetSystemFontList(OH_Drawing_FontParser* fontParser,
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_Drawing\_FontParser](capi-drawing-oh-drawing-fontparser.md)\* fontParser | 指向字体解析对象[OH\_Drawing\_FontParser](capi-drawing-oh-drawing-fontparser.md)的指针，由[OH\_Drawing\_CreateFontParser](capi-drawing-text-typography-h.md#oh_drawing_createfontparser)获取。 |
-| size\_t\* num | 返回获取到的系统字体名称数量。 |
+| size\_t\* num | 返回获取到的字体名称数量。 |
 
 **返回：**
 
 | 类型 | 说明 |
 | --- | --- |
-| char\*\* | 返回获取到的系统字体列表。 |
+| char\*\* | 返回获取到的字体名称列表。 |
 
 ### OH\_Drawing\_DestroySystemFontList()
 

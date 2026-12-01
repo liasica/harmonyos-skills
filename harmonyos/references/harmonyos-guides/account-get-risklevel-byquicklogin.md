@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-r
 title: 通过华为账号一键登录获取用户风险等级
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 获取华为账号用户信息 > 获取风险等级 > 通过华为账号一键登录获取用户风险等级
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:81c2bc4eb3e201e4cddf5056f6c7bd9258213b0985fd1e1f384c5d1874909ac6
+scraped_at: 2026-12-01T17:20:26+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:90f8bd6003699e1f617d7c67afef703ae24a16f63acdef276c09db6fdce8ad14
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:81c2bc4eb3e201e4cddf5056f6c7bd9258213b0985fd1e1f384c5d18749
 
 **图1** 华为账号一键登录（用户首次登录应用）获取华为账号风险等级流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RHUaVO58Qb6T17qZ-8hteg/zh-cn_image_0000002821757769.png?HW-CC-KV=V1&HW-CC-Date=20261121T011215Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD2B0CE89A27779F93DE240C2C5AD0F66E8DA844B6968A44C8D33D76708E0F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/vzX0tcriTo6hikcnUMZ9cg/zh-cn_image_0000002826632435.png?HW-CC-KV=V1&HW-CC-Date=20261201T092026Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62EF2E4C511B470970C6AE2DE08F97F8D6445E0AC1FF6CDC62E04287345437A)
 
 1. 参考[华为账号一键登录业务流程](account-phone-unionid-login.md#业务流程)，确保系统账号已登录，匿名手机号获取成功，且用户首次使用华为账号登录应用。（如用户非首次使用华为账号登录，可通过[华为账号其他方式登录获取用户风险等级](account-get-risklevel-on-demand-acquisition.md)来查询华为账号的风险等级）
 2. 调用[LoginWithHuaweiIDButton](../harmonyos-references/account-api-huawei-id-button.md#loginwithhuaweiidbutton)组件，在[LoginWithHuaweiIDButtonParams](../harmonyos-references/account-api-component-manager.md#loginwithhuaweiidbuttonparams)参数中设置风险等级字段标识riskLevel，拉起应用登录页。
@@ -39,31 +39,9 @@ content_hash: sha256:81c2bc4eb3e201e4cddf5056f6c7bd9258213b0985fd1e1f384c5d18749
 ## 开发前提
 
 1. 在进行代码开发前，请确认已完成[一键登录开发前提](account-phone-unionid-login.md#开发前提)工作。
-2. 应用在使用获取风险等级能力之前，需要完成对应的scope权限申请。
+2. 应用在使用获取风险等级能力之前，需要完成“获取用户风险等级”权限申请，请参考[申请账号权限](account-config-permissions.md)完成权限申请。
 
-   scope权限申请审批未完成或未通过，将报错[1001502014 应用未申请scopes或permissions权限](account-faq-2.md)。当前可通过发送邮件至[accountkit@huawei.com](mailto:accountkit@huawei.com)进行申请。
-
-   请提供如下信息进行申请，我们会在1-2个工作日内回复申请结果，请您留意邮箱消息。
-
-   **邮件主题**：【获取风险等级】权限申请
-
-   **邮件正文**：（请在正文中描述下具体希望申请的权限）
-
-   **企业名称**：\*\*\*
-
-   **应用名称**：\*\*\*
-
-   **应用包名**：com.\*\*\*.\*\*\*
-
-   **APP ID**：1\*\*\*\*12
-
-   **Client ID**：1\*\*\*\*14
-
-   **背景介绍**：（请提供应用简单介绍，便于快速了解）
-
-   **使用场景**：（请提供相关使用场景的文字描述、交互流程图或参考交互视频等，可提供类似应用的使用场景进行说明）
-
-   **使用该权限的必要性**：（请提供应用需要该权限和信息的必要性）
+   若权限申请审批未完成或未通过，将报错[1001502014 应用未申请scopes或permissions权限](account-faq-2.md)。
 
 ## 客户端开发
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-vecto
 title: 矢量编程
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子实现 > 矢量编程
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:45+08:00
+scraped_at: 2026-12-01T17:20:54+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2e940bd647819b4890a7a7c16179296767387df964230fd3abd1967fa439c2d0
+content_hash: sha256:d9228395f732e06113daf055a424fc408bffb58eb089bc93f493a0920e9f1c6f
 ---
 
 ## 算子实现流程概述
@@ -14,7 +14,7 @@ content_hash: sha256:2e940bd647819b4890a7a7c16179296767387df964230fd3abd1967fa43
 
 **图1** 矢量算子实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/lofucZsORzShuX9dxUFTCQ/zh-cn_image_0000002821758315.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=14AAD62AF694CA9E4104B4B2467AD5FD227F4B34AB4EB0516BA136F6250CAA99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/m9sdrLmJS06RZVm_89b2bg/zh-cn_image_0000002797993116.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=E084FC0345EAB08CFAD2C898CB8AB57FA45AD6F2D181893693FB0DF4B00E8EE2)
 
 * 算子分析：分析算子的数学表达式、输入、输出以及计算逻辑的实现，明确需要调用的AscendC接口。
 * 核函数定义：定义AscendC算子入口函数。
@@ -38,7 +38,7 @@ content_hash: sha256:2e940bd647819b4890a7a7c16179296767387df964230fd3abd1967fa43
 
    **图2** 算子计算逻辑
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/m0TGW73kQCiwwbAeRRFdWA/zh-cn_image_0000002793038378.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=51381583BDFE89A19643779F4A96C33B710D704F3DCA15A34F3A422EF81F329E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/nav7pI_7To64qoiLszkzlw/zh-cn_image_0000002826632985.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A6305279FE22EA86D4BDB1BCD7D18B462B7C3E96A0B772C4DD24F32FE004A89)
 2. 明确输入和输出。
 
    * Add算子有两个输入：x与y，输出为z。
@@ -105,7 +105,7 @@ content_hash: sha256:2e940bd647819b4890a7a7c16179296767387df964230fd3abd1967fa43
 
 **图3** Add算子实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/9W8QEgvMSHCOtMAAW0Rwmg/zh-cn_image_0000002792878408.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5EA1F0F3C30FCCDCD6E1D903398428845F8D3B1D1323A331073E54E06D1C443)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/5dDDffn-QI-2RrKQmx0i9w/zh-cn_image_0000002826513045.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=8075B817FF6807127284FEF9128358312CA78B4B60F1786051A5122B6FC95F1A)
 
 算子类中主要实现上述流程，包含对外开放的初始化Init函数和核心处理函数Process，Process函数中会对上图中的三个基本任务进行调用；同时包括一些算子实现中会用到的私有成员，比如上图中的Global Tensor和VECIN、VECOUT队列等。KernelAdd算子类具体成员如下。
 
@@ -152,7 +152,7 @@ private:
 
   **图4** 多核并行处理示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/lohq5sEBQxm6UjHPN3JTZQ/zh-cn_image_0000002821838315.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B894476FA3AE69245BC708CCD5553C70B4B2F78AD61256463195F0FDD72BB7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/WfP52rYQQEyobH0AFuBJKg/zh-cn_image_0000002798153046.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BEF10AC97CDDE100456C5CFBC0530A8E0D495A1548A011DF16D0F8D453B16A)
 * 通过Pipe内存管理对象为输入输出Queue分配内存。
 
   比如，为输入x的Queue分配内存，可以通过如下代码段实现：
@@ -167,7 +167,7 @@ private:
 
   **图5** 单核数据切分示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/-NoLqZrJTJWskR5EsO_EeA/zh-cn_image_0000002821758317.png?HW-CC-KV=V1&HW-CC-Date=20261121T011116Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A405272EF1B1631C8FA0D4826E71325E1A77CCDCF021D176F9940B04F43053D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/WCJPKcvzTCiGJ970SxVhyQ/zh-cn_image_0000002797993118.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=A304CAD98345DE9E5D2FB193C4CAF923F1C2E3A6B16F54F1B8E516F8267BB01B)
 
 Kirin9020/Kirin9030/KirinX90系列处理器支持的核数为1（Kirin9050系列支持的核数为4），具体的初始化函数代码如下。
 

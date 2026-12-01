@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-overvie
 title: Image Kit简介
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > Image Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:03+08:00
+scraped_at: 2026-12-01T17:20:14+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:5d2bffb7fe5abcbadd48d4fd66fc4df4ecd24e76a116f23bd08f12130fc2135c
+content_hash: sha256:8be560718443807995c67f6f4c4d3ae1a24680443c536bc86af14f6c858b6a74
 ---
 
 开发者通过调用Image Kit（图片处理服务）提供的接口，可以实现图片的解码、编码、编辑、元数据处理和图片接收等功能。
@@ -51,11 +51,11 @@ Image Kit还提供了读取和[编辑图片EXIF信息](image-tool.md)的能力�
 
 **图1** 图片解码流程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/_of23bQaTTuOM2g9LYHm9Q/zh-cn_image_0000002821837553.png?HW-CC-KV=V1&HW-CC-Date=20261121T011037Z&HW-CC-Expire=31536000000&HW-CC-Sign=1255581353E75323CEE828B2D94EEB1F3710E2540E5503042B277B251E79C1AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/IRVKTSJEQTm5x6zICdghCg/zh-cn_image_0000002798152282.png?HW-CC-KV=V1&HW-CC-Date=20261201T092014Z&HW-CC-Expire=31536000000&HW-CC-Sign=2972FC12D2F86889E4DD2C87F149094A18208DF541D473A9B70962B6D166CB2A)
 
 **图2** 图片编码流程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/q8PmB5KoTE-tZ9zLiOsWIw/zh-cn_image_0000002821757555.png?HW-CC-KV=V1&HW-CC-Date=20261121T011037Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB0958C7FD5AEE178F708F1258C53300023ECD0F446FE25C40B9795BF85AF31B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/r95stNIVRPC2xugmoRDV0Q/zh-cn_image_0000002797992354.png?HW-CC-KV=V1&HW-CC-Date=20261201T092014Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FE34F5024EAA7CEDA15D078592E3B583047A9136CF8DE0082F29AA899606B67)
 
 ## 约束与限制
 

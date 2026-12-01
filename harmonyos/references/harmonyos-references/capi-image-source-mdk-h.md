@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_source_mdk.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_source_mdk.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:09+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:54d9f46f68c41ec1a4b8e8ef68193a965825bab190c02096bb26c50cb435fd58
+scraped_at: 2026-12-01T17:25:33+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:bcbf6130cd84f7ef2e1e7a09b6ace3cc079ba0a66a39d04c8cccaec9aaabd979
 ---
 
 ## 概述
@@ -59,6 +59,7 @@ content_hash: sha256:54d9f46f68c41ec1a4b8e8ef68193a965825bab190c02096bb26c50cb43
 | [int32\_t OH\_ImageSource\_GetFrameCount(const ImageSourceNative\* native, uint32\_t \*res)](capi-image-source-mdk-h.md#oh_imagesource_getframecount) | 从ImageSource中获取帧计数。 |
 | [int32\_t OH\_ImageSource\_GetImageInfo(const ImageSourceNative\* native, int32\_t index, struct OhosImageSourceInfo\* info)](capi-image-source-mdk-h.md#oh_imagesource_getimageinfo) | 通过索引从ImageSource获取图像源信息。 |
 | [int32\_t OH\_ImageSource\_GetImageProperty(const ImageSourceNative\* native, struct OhosImageSourceProperty\* key, struct OhosImageSourceProperty\* value)](capi-image-source-mdk-h.md#oh_imagesource_getimageproperty) | 通过关键字从ImageSource中获取图像源属性。 |
+| [int32\_t OH\_ImageSource\_ModifyImageProperty(const ImageSourceNative\* native, struct OhosImageSourceProperty\* key, struct OhosImageSourceProperty\* value)](capi-image-source-mdk-h.md#oh_imagesource_modifyimageproperty) | 通过关键字为ImageSource修改图像源属性。 |
 | [int32\_t OH\_ImageSource\_UpdateData(const ImageSourceNative\* native, struct OhosImageSourceUpdateData\* data)](capi-image-source-mdk-h.md#oh_imagesource_updatedata) | 为了增量类型的ImageSource更新源数据。 |
 | [int32\_t OH\_ImageSource\_Release(ImageSourceNative\* native)](capi-image-source-mdk-h.md#oh_imagesource_release) | 释放native层图像源 **ImageSourceNative**。 |
 
@@ -360,7 +361,7 @@ int32_t OH_ImageSource_CreatePixelMap(const ImageSourceNative* native,struct Oho
 
 | 类型 | 说明 |
 | --- | --- |
-| int32\_t | 参考[IRNdkErrCode](capi-image-mdk-common-h.md#irndkerrcode)：  IMAGE\_RESULT\_SUCCESS：操作成功。  IMAGE\_RESULT\_BAD\_PARAMETER：参数错误。  IMAGE\_RESULT\_JNI\_ENV\_ABNORMAL：JNI环境异常。  IMAGE\_RESULT\_INVALID\_PARAMETER：参数无效。  IMAGE\_RESULT\_GET\_DATA\_ABNORMAL：获取图片数据异常。  IMAGE\_RESULT\_DECODE\_FAILED：解码失败。  IMAGE\_RESULT\_DECODE\_HEAD\_ABNORMAL：图像解码头错误。  IMAGE\_RESULT\_CREATE\_DECODER\_FAILED：创建解码器失败。  IMAGE\_RESULT\_CREATE\_ENCODER\_FAILED：创建编码器失败。  IMAGE\_RESULT\_CHECK\_FORMAT\_ERROR：检查格式不对。  IMAGE\_RESULT\_THIRDPART\_SKIA\_ERROR：skia错误。  IMAGE\_RESULT\_DATA\_ABNORMAL：输入图片数据错误。  IMAGE\_RESULT\_ERR\_SHAMEM\_NOT\_EXIST：共享内存错误。  IMAGE\_RESULT\_ERR\_SHAMEM\_DATA\_ABNORMAL：共享内存数据异常。  IMAGE\_RESULT\_DECODE\_ABNORMAL：图片解码异常。  IMAGE\_RESULT\_MALLOC\_ABNORMAL：图像错误。  IMAGE\_RESULT\_DATA\_UNSUPPORT：图片初始化错误。  IMAGE\_RESULT\_INIT\_ABNORMAL：图片输入数据错误。  IMAGE\_RESULT\_CROP：裁剪错误。  IMAGE\_RESULT\_UNKNOWN\_FORMAT：图片格式未知。  IMAGE\_RESULT\_PLUGIN\_REGISTER\_FAILED：注册插件失败。  IMAGE\_RESULT\_PLUGIN\_CREATE\_FAILED：创建插件失败。  IMAGE\_RESULT\_ENCODE\_FAILED：增加位图失败。  IMAGE\_RESULT\_HW\_DECODE\_UNSUPPORT：不支持图片硬解码。  IMAGE\_RESULT\_HW\_DECODE\_FAILED：硬解码失败。  IMAGE\_RESULT\_ERR\_IPC：ipc失败。  IMAGE\_RESULT\_INDEX\_INVALID：索引无效。  IMAGE\_RESULT\_ALPHA\_TYPE\_ERROR：Alpha类型错误。  IMAGE\_RESULT\_ALLOCATER\_TYPE\_ERROR：内存分配器类型错误。 |
+| int32\_t | 参考[IRNdkErrCode](capi-image-mdk-common-h.md#irndkerrcode)：  IMAGE\_RESULT\_SUCCESS：操作成功。  IMAGE\_RESULT\_BAD\_PARAMETER：参数错误。  IMAGE\_RESULT\_JNI\_ENV\_ABNORMAL：JNI环境异常。  IMAGE\_RESULT\_INVALID\_PARAMETER：参数无效。  IMAGE\_RESULT\_GET\_DATA\_ABNORMAL：获取图片数据异常。  IMAGE\_RESULT\_DECODE\_FAILED：解码失败。  IMAGE\_RESULT\_DECODE\_HEAD\_ABNORMAL：图像解码头错误。  IMAGE\_RESULT\_CREATE\_DECODER\_FAILED：创建解码器失败。  IMAGE\_RESULT\_CREATE\_ENCODER\_FAILED：创建编码器失败。  IMAGE\_RESULT\_CHECK\_FORMAT\_ERROR：检查格式不对。  IMAGE\_RESULT\_THIRDPART\_SKIA\_ERROR：skia错误。  IMAGE\_RESULT\_DATA\_ABNORMAL：输入图片数据错误。  IMAGE\_RESULT\_ERR\_SHAMEM\_NOT\_EXIST：共享内存错误。  IMAGE\_RESULT\_ERR\_SHAMEM\_DATA\_ABNORMAL：共享内存数据异常。  IMAGE\_RESULT\_DECODE\_ABNORMAL：图片解码异常。  IMAGE\_RESULT\_MALLOC\_ABNORMAL：图像内存分配异常。  IMAGE\_RESULT\_DATA\_UNSUPPORT：图片初始化错误。  IMAGE\_RESULT\_INIT\_ABNORMAL：图片输入数据错误。  IMAGE\_RESULT\_CROP：裁剪错误。  IMAGE\_RESULT\_UNKNOWN\_FORMAT：图片格式未知。  IMAGE\_RESULT\_PLUGIN\_REGISTER\_FAILED：注册插件失败。  IMAGE\_RESULT\_PLUGIN\_CREATE\_FAILED：创建插件失败。  IMAGE\_RESULT\_ENCODE\_FAILED：增加位图失败。  IMAGE\_RESULT\_HW\_DECODE\_UNSUPPORT：不支持图片硬解码。  IMAGE\_RESULT\_HW\_DECODE\_FAILED：硬解码失败。  IMAGE\_RESULT\_ERR\_IPC：ipc失败。  IMAGE\_RESULT\_INDEX\_INVALID：索引无效。  IMAGE\_RESULT\_ALPHA\_TYPE\_ERROR：Alpha类型错误。  IMAGE\_RESULT\_ALLOCATER\_TYPE\_ERROR：内存分配器类型错误。 |
 
 ### OH\_ImageSource\_CreatePixelMapList()
 
@@ -386,7 +387,7 @@ int32_t OH_ImageSource_CreatePixelMapList(const ImageSourceNative* native,struct
 
 | 类型 | 说明 |
 | --- | --- |
-| int32\_t | 参考[IRNdkErrCode](capi-image-mdk-common-h.md#irndkerrcode)：  IMAGE\_RESULT\_SUCCESS：操作成功。  IMAGE\_RESULT\_BAD\_PARAMETER：参数错误。  IMAGE\_RESULT\_JNI\_ENV\_ABNORMAL：JNI环境异常。  IMAGE\_RESULT\_INVALID\_PARAMETER：参数无效。  IMAGE\_RESULT\_GET\_DATA\_ABNORMAL：获取图片数据异常。  IMAGE\_RESULT\_DECODE\_FAILED：解码失败。  IMAGE\_RESULT\_DECODE\_HEAD\_ABNORMAL：图像解码头错误。  IMAGE\_RESULT\_CREATE\_DECODER\_FAILED：创建解码器失败。  IMAGE\_RESULT\_CREATE\_ENCODER\_FAILED：创建编码器失败。  IMAGE\_RESULT\_CHECK\_FORMAT\_ERROR：检查格式不对。  IMAGE\_RESULT\_THIRDPART\_SKIA\_ERROR：skia错误。  IMAGE\_RESULT\_DATA\_ABNORMAL：输入图片数据错误。  IMAGE\_RESULT\_ERR\_SHAMEM\_NOT\_EXIST：共享内存错误。  IMAGE\_RESULT\_ERR\_SHAMEM\_DATA\_ABNORMAL：共享内存数据异常。  IMAGE\_RESULT\_DECODE\_ABNORMAL：图片解码异常。  IMAGE\_RESULT\_MALLOC\_ABNORMAL：图像错误。  IMAGE\_RESULT\_DATA\_UNSUPPORT：图片初始化错误。  IMAGE\_RESULT\_INIT\_ABNORMAL：图片输入数据错误。  IMAGE\_RESULT\_CROP：裁剪错误。  IMAGE\_RESULT\_UNKNOWN\_FORMAT：图片格式未知。  IMAGE\_RESULT\_PLUGIN\_REGISTER\_FAILED：注册插件失败。  IMAGE\_RESULT\_PLUGIN\_CREATE\_FAILED：创建插件失败。  IMAGE\_RESULT\_ENCODE\_FAILED：增加位图失败。  IMAGE\_RESULT\_HW\_DECODE\_UNSUPPORT：不支持图片硬解码。  IMAGE\_RESULT\_HW\_DECODE\_FAILED：硬解码失败。  IMAGE\_RESULT\_ERR\_IPC：ipc失败。  IMAGE\_RESULT\_INDEX\_INVALID：索引无效。  IMAGE\_RESULT\_ALPHA\_TYPE\_ERROR：Alpha类型错误。  IMAGE\_RESULT\_ALLOCATER\_TYPE\_ERROR：内存分配器类型错误。  IMAGE\_RESULT\_DECODE\_EXIF\_UNSUPPORT：解码的EXIF不支持。  IMAGE\_RESULT\_PROPERTY\_NOT\_EXIST：图片属性不存在。 |
+| int32\_t | 参考[IRNdkErrCode](capi-image-mdk-common-h.md#irndkerrcode)：  IMAGE\_RESULT\_SUCCESS：操作成功。  IMAGE\_RESULT\_BAD\_PARAMETER：参数错误。  IMAGE\_RESULT\_JNI\_ENV\_ABNORMAL：JNI环境异常。  IMAGE\_RESULT\_INVALID\_PARAMETER：参数无效。  IMAGE\_RESULT\_GET\_DATA\_ABNORMAL：获取图片数据异常。  IMAGE\_RESULT\_DECODE\_FAILED：解码失败。  IMAGE\_RESULT\_DECODE\_HEAD\_ABNORMAL：图像解码头错误。  IMAGE\_RESULT\_CREATE\_DECODER\_FAILED：创建解码器失败。  IMAGE\_RESULT\_CREATE\_ENCODER\_FAILED：创建编码器失败。  IMAGE\_RESULT\_CHECK\_FORMAT\_ERROR：检查格式不对。  IMAGE\_RESULT\_THIRDPART\_SKIA\_ERROR：skia错误。  IMAGE\_RESULT\_DATA\_ABNORMAL：输入图片数据错误。  IMAGE\_RESULT\_ERR\_SHAMEM\_NOT\_EXIST：共享内存错误。  IMAGE\_RESULT\_ERR\_SHAMEM\_DATA\_ABNORMAL：共享内存数据异常。  IMAGE\_RESULT\_DECODE\_ABNORMAL：图片解码异常。  IMAGE\_RESULT\_MALLOC\_ABNORMAL：图像内存分配异常。  IMAGE\_RESULT\_DATA\_UNSUPPORT：图片初始化错误。  IMAGE\_RESULT\_INIT\_ABNORMAL：图片输入数据错误。  IMAGE\_RESULT\_CROP：裁剪错误。  IMAGE\_RESULT\_UNKNOWN\_FORMAT：图片格式未知。  IMAGE\_RESULT\_PLUGIN\_REGISTER\_FAILED：注册插件失败。  IMAGE\_RESULT\_PLUGIN\_CREATE\_FAILED：创建插件失败。  IMAGE\_RESULT\_ENCODE\_FAILED：增加位图失败。  IMAGE\_RESULT\_HW\_DECODE\_UNSUPPORT：不支持图片硬解码。  IMAGE\_RESULT\_HW\_DECODE\_FAILED：硬解码失败。  IMAGE\_RESULT\_ERR\_IPC：ipc失败。  IMAGE\_RESULT\_INDEX\_INVALID：索引无效。  IMAGE\_RESULT\_ALPHA\_TYPE\_ERROR：Alpha类型错误。  IMAGE\_RESULT\_ALLOCATER\_TYPE\_ERROR：内存分配器类型错误。  IMAGE\_RESULT\_DECODE\_EXIF\_UNSUPPORT：解码的EXIF不支持。  IMAGE\_RESULT\_PROPERTY\_NOT\_EXIST：图片属性不存在。 |
 
 ### OH\_ImageSource\_GetDelayTime()
 

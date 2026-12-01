@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: "@ohos.inputMethodEngine (输入法服务)"
 breadcrumb: API参考 > 应用框架 > IME Kit（输入法开发服务） > ArkTS API > @ohos.inputMethodEngine (输入法服务)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0508235d288ce60f19f34b13d68d64cb90df3b7919db4dbb6e422c5b47a5ed06
+scraped_at: 2026-12-01T17:23:47+08:00
+doc_updated_at: 2026-11-30
+content_hash: sha256:43ddf00f2593c7f65c624ed5ac58358e279def5dfd50467a9a37390fff0ad949
 ---
 
 @ohos.inputMethodEngine模块是面向输入法应用（包括系统输入法和第三方输入法）的服务端API模块，提供了输入法应用与系统输入法框架之间的交互能力。
@@ -5582,7 +5582,7 @@ getBackward(length:number): Promise<string>
 
 **说明** 
 
-从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.getBackward](js-apis-inputmethodengine.md#getbackward9)替代。
+从 API version 8开始支持，从API version 9开始废弃。建议使用[inputMethodEngine.InputClient.getBackward](js-apis-inputmethodengine.md#getbackward9-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.InputMethodFramework
 
