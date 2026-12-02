@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-multi-devi
 title: 如何实现全局悬浮窗功能
 breadcrumb: FAQ > 多设备场景 > 一次开发多端部署 > 常见问题 > 如何实现全局悬浮窗功能
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-07-30
-content_hash: sha256:c582431df2f5c298df66a5741897ce53ebd74d352907137d75af27aac139045b
+scraped_at: 2026-12-03T00:07:47+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:74ebda555a6b760986fde00ed555c1c963276d6aec7a5c644f033709484305d4
 ---
 
 ## 问题现象
@@ -18,13 +18,12 @@ content_hash: sha256:c582431df2f5c298df66a5741897ce53ebd74d352907137d75af27aac13
 * [getMainWindowSync](../harmonyos-references/arkts-apis-window-windowstage.md#getmainwindowsync9)：获取该WindowStage实例下的主窗口，该接口为同步调用。
 * [getWindowAvoidArea](../harmonyos-references/js-apis-arkui-uiextension.md#getwindowavoidarea)：获取宿主应用窗口内容规避的区域；如系统栏区域、刘海屏区域、手势区域、软键盘区域等与宿主窗口内容重叠时，需要宿主窗口内容避让的区域。
 * [createSubWindow](../harmonyos-references/arkts-apis-window-windowstage.md#createsubwindow9)：创建该WindowStage实例下的子窗口，使用callback异步回调。
+* [createSubWindowWithOptions](../harmonyos-references/arkts-apis-window-windowstage.md#createsubwindowwithoptions11)：创建该WindowStage实例下的子窗口，可配置子窗口属性，使用callback异步回调。
 * [moveWindowTo](../harmonyos-references/arkts-apis-window-window.md#movewindowto9)：移动窗口位置，使用callback异步回调。
 * [resize](../harmonyos-references/arkts-apis-window-window.md#resize9)：基于窗口左上角顶点改变当前窗口大小，使用callback异步回调。
 * [showWindow](../harmonyos-references/arkts-apis-window-window.md#showwindow9)：显示当前窗口，使用callback异步回调，支持系统窗口、应用子窗口、模态窗和全局悬浮窗，或将已显示的应用主窗口层级提升至顶部。
-* [gesture](../harmonyos-references/ts-gesture-settings.md#gesture)：绑定手势。
-* [PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md#pangesture-1)：创建滑动手势对象。
-* [startAbility](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#startability)：启动一个UIAbility。使用callback异步回调。仅支持在主线程调用。
-* [window.shiftAppWindowFocus](../harmonyos-references/arkts-apis-window-f.md#windowshiftappwindowfocus11)：在同应用内将窗口焦点从源窗口转移到目标窗口，仅支持应用主窗、子窗范围内的焦点转移。使用Promise异步回调。
+* [gesture](../harmonyos-references/ts-gesture-settings.md#gesture)：绑定手势。[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md#pangesture-1)：创建滑动手势对象。
+* [startAbility](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#startability)：启动一个UIAbility。使用callback异步回调。仅支持在主线程调用。[window.shiftAppWindowFocus](../harmonyos-references/arkts-apis-window-f.md#windowshiftappwindowfocus11)：在同应用内将窗口焦点从源窗口转移到目标窗口，仅支持应用主窗、子窗范围内的焦点转移。使用Promise异步回调。
 * [setWindowDecorVisible](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)：设置窗口标题栏是否可见，对存在标题栏和三键区的窗口形态生效。
 * [setWindowTitleButtonVisible](../harmonyos-references/arkts-apis-window-window.md#setwindowtitlebuttonvisible14)：设置主窗标题栏上的最大化、最小化、关闭按钮是否可见。
 * [setWindowTopmost](../harmonyos-references/arkts-apis-window-window.md#setwindowtopmost14)：应用主窗口调用，用于实现将窗口置于其他应用窗口之上不被遮挡，使用Promise异步回调。
@@ -34,9 +33,10 @@ content_hash: sha256:c582431df2f5c298df66a5741897ce53ebd74d352907137d75af27aac13
 | 方案 | 优缺点 | 适用场景 |
 | --- | --- | --- |
 | 方案一：通过普通子窗口实现。 | 实现简单，不需要申请特殊权限，只能实现应用内悬浮窗。 | 该方案适用于应用内的全局悬浮窗。 |
-| 方案二：通过系统提供的悬浮窗实现。 | 需要申请[ohos.permission.SYSTEM\_FLOAT\_WINDOW](../harmonyos-guides/restricted-permissions.md#ohospermissionsystem_float_window)权限，多人视频通话、屏幕共享特殊场景与功能可申请该权限。 | 该方案适用于应用全局悬浮窗，应用进入后台，悬浮窗显示在桌面上，如多人视频通话、屏幕共享。 |
+| 方案二：通过系统提供的悬浮窗实现。 | 需要申请[ohos.permission.SYSTEM\_FLOAT\_WINDOW](../harmonyos-guides/restricted-permissions.md#ohospermissionsystem_float_window)权限，多人视频通话、屏幕共享特殊场景与功能可申请该权限。当前仅PC/2in1设备应用可申请此权限。 | 该方案适用于应用全局悬浮窗，应用进入后台，悬浮窗显示在桌面上，如多人视频通话、屏幕共享。 |
 | 方案三：通过多UIAbility实现。 | 需申请[ohos.permission.WINDOW\_TOPMOST](../harmonyos-guides/permissions-for-all.md#ohospermissionwindow_topmost)权限，目前仅PC/2in1支持。 | 该方案适用于应用全局悬浮窗，应用进入后台，悬浮窗显示在桌面上。 |
 | 方案四：通过闪控球实现。 | 需申请[ohos.permission.USE\_FLOAT\_BALL](../harmonyos-guides/restricted-permissions.md#ohospermissionuse_float_ball)权限，特殊场景与功能可申请该权限，且需要API20及以上才可使用。 | 该方案适用于应用全局悬浮窗，如跨应用的题目搜索、账单记录、商品比价、翻译等。 |
+| 方案五：通过独立子窗口实现。 | 通过[createSubWindowWithOptions](../harmonyos-references/arkts-apis-window-windowstage.md#createsubwindowwithoptions11)接口创建独立子窗口，需要API 26及以上。 | 该方案适用于需要在桌面上实现多个独立窗口同时存在的场景，如截图贴图。 |
 
 * 方案一：通过普通子窗口实现，通过createSubWindow创建子窗口，再通过PanGesture拖拽手势实时更新子窗口的位置即可实现。
   1. 在EntryAbility.ets中，通过getWindowAvoidArea获取状态栏和导航条区域高度，并通过AppStorage保存windowStage、UIContext、状态栏和导航条区域高度，具体实现如下：
@@ -293,7 +293,7 @@ content_hash: sha256:c582431df2f5c298df66a5741897ce53ebd74d352907137d75af27aac13
 
      效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/pxJW3fqYRKmLojwtPn_4Iw/zh-cn_image_0000002658911737.png?HW-CC-KV=V1&HW-CC-Date=20261112T233214Z&HW-CC-Expire=31536000000&HW-CC-Sign=00609ECDC61B33E39360B89BFCA6F5C3A5D30BF8481F735F3A73892914A89B1B "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/jc7XRUCKT467gib_EWo87w/zh-cn_image_0000002658911737.png?HW-CC-KV=V1&HW-CC-Date=20261202T160747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6DB4414C254395927D8F5DE471C897BB52A0B562A800316732E45F2942B87B3 "点击放大")
 * 方案二：通过系统提供的悬浮窗实现，通过createWindow的创建类型为TYPE\_FLOAT的窗口即可实现。
   1. 新建FloatWindowBySystemApi.ets页面，通过setUIContent、moveWindowTo、resize、showWindow方法分别设置窗口加载的内容页面、位置、大小、窗口的显示，具体实现如下：
 
@@ -419,7 +419,7 @@ content_hash: sha256:c582431df2f5c298df66a5741897ce53ebd74d352907137d75af27aac13
                .margin({ left: 10, top: 10 })
                .width(55)
                .height(55);
-             Text('ArkTS是HarmonyOS主力应用开发语言。')
+             Text('ArkTS是HarmonyOS主力应用语言。')
                .fontSize(15)
                .fontWeight(FontWeight.Bold)
                .margin({ left: 10, top: 10 });
@@ -439,17 +439,13 @@ content_hash: sha256:c582431df2f5c298df66a5741897ce53ebd74d352907137d75af27aac13
        }
      }
      ```
-  3. 在module.json5中添加requestPermissions并新增ohos.permission.SYSTEM\_FLOAT\_WINDOW权限。
+  3. 在module.json5中添加requestPermissions并新增ohos.permission.SYSTEM\_FLOAT\_WINDOW权限。当前仅PC/2in1设备应用可申请此权限。
 
      ```json
      {
-       "name": "ohos.permission.SYSTEM_FLOAT_WINDOW",
-     },
+             "name": "ohos.permission.SYSTEM_FLOAT_WINDOW",
+           },
      ```
-
-     效果如下：
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/b0PNDRFRT9iOqEOMosYmOw/zh-cn_image_0000002628392524.png?HW-CC-KV=V1&HW-CC-Date=20261112T233214Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9D0B08AC18D3CE5CE85E45DCCD55CABC6BA61FEDBE94CDB87ECDB8F20999B9 "点击放大")
 * 方案三：通过多Ability实现，该方案主要通过startAbility拉起UIAbility，并隐藏窗口的标题栏和控制窗口大小和层级来实现。
   1. 新建一个名称为的FloatWindowAbility的UIAbility，通过setWindowDecorVisible隐藏窗口的标题栏，通过setWindowTitleButtonVisible隐藏标题栏上的最大化、最小化、关闭按钮，再通过setWindowTopmost方法设置窗口置顶，具体实现如下：
 
@@ -592,7 +588,95 @@ content_hash: sha256:c582431df2f5c298df66a5741897ce53ebd74d352907137d75af27aac13
 
      效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/kF_c4sdpTS2In20vfZzKfQ/zh-cn_image_0000002658791795.png?HW-CC-KV=V1&HW-CC-Date=20261112T233214Z&HW-CC-Expire=31536000000&HW-CC-Sign=F504215CA49C9DBFC5958C6F83B6E5E17400B73C7E675B0F1AD4194A341E521C "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/SZ8QFYBMQoiRIevaZKYGIw/zh-cn_image_0000002658791795.png?HW-CC-KV=V1&HW-CC-Date=20261202T160747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0BD9E85E6AE6552C45DC50ED07928175D175E2417F9BD0E33C1A2B5B3DF484A "点击放大")
 * 方案四：通过闪控球实现。
 
   闪控球是一种在设备屏幕上悬浮的非全屏应用窗口，为应用提供临时的全局能力，完成跨应用交互，具体实现可参考官网详细开发步骤：[全局闪控球开发指导](../harmonyos-guides/floatingball-guide.md)。
+* 方案五：通过独立子窗口实现。
+
+  通过[createSubWindowWithOptions](../harmonyos-references/arkts-apis-window-windowstage.md#createsubwindowwithoptions11)接口创建子窗口，创建得到的子窗口称为独立子窗口。独立子窗口可以脱离父窗口独立显示在桌面上，适用于截图贴图等需要多个独立窗口同时存在的场景。
+
+  1. 在页面中通过createSubWindowWithOptions创建独立子窗口，再通过setUIContent、moveWindowTo、resize、showWindow方法分别设置窗口加载的内容页面、位置、大小、子窗口显示，具体实现如下：
+
+     ```ts
+     import { window } from '@kit.ArkUI';
+
+     @Entry
+     @Component
+     struct IndependentSubWindowPage {
+       private windowStage: window.WindowStage = AppStorage.get('windowStage') as window.WindowStage;
+
+       build() {
+         Column() {
+           Text('打开独立子窗口')
+             .fontSize(25)
+             .fontWeight(FontWeight.Bold)
+             .onClick(() => {
+               this.createIndependentSubWindow();
+             });
+         }
+         .alignItems(HorizontalAlign.Center)
+         .justifyContent(FlexAlign.Center)
+         .height('100%')
+         .width('100%');
+       }
+
+       createIndependentSubWindow() {
+         // 配置子窗口属性，创建独立子窗口
+         let options: window.SubWindowOptions = {
+           title: 'IndependentSubWindow',
+           decorEnabled: true,
+           zLevelAboveParentLoosened: true,
+         };
+         this.windowStage.createSubWindowWithOptions('IndependentSubWindow', options).then(
+           (windowClass) => {
+             try {
+               // 设置子窗口加载页
+               windowClass.setUIContent('pages/IndependentSubWindowContent');
+               // 设置子窗口左上角坐标
+               windowClass.moveWindowTo(100, 100);
+               // 设置子窗口大小
+               windowClass.resize(this.getUIContext().vp2px(300), this.getUIContext().vp2px(400));
+               // 展示子窗口
+               windowClass.showWindow();
+             } catch (error) {
+             }
+           });
+       }
+     }
+     ```
+  2. 新建IndependentSubWindowContent.ets页面，作为独立子窗口的内容页面，具体实现如下：
+
+     ```ts
+     @Entry
+     @Component
+     struct IndependentSubWindowContent {
+       build() {
+         Column() {
+           Text('独立子窗口内容')
+             .fontSize(20)
+             .fontWeight(FontWeight.Bold);
+         }
+         .width('100%')
+         .height('100%')
+         .justifyContent(FlexAlign.Center)
+         .backgroundColor('#f1f3f5');
+       }
+     }
+     ```
+
+     如需实现多个独立窗口，可参考[如何实现多个独立窗口](faqs-computer-11.md)。
+
+## 常见FAQ
+
+Q：使用全局悬浮窗时，主窗口退出后台后，如何通过点击悬浮窗拉起主窗口？
+
+A：手机设备下目前6.0系统暂不支持通过全局悬浮窗拉起主窗口，建议使用[画中画](../harmonyos-guides/pipwindow-overview.md)功能替代实现。
+
+Q：应用缩小到系统托盘后，无法拉起自定义悬浮窗组件，如何处理？
+
+A：当前[ohos.permission.SYSTEM\_FLOAT\_WINDOW](../harmonyos-guides/restricted-permissions.md#ohospermissionsystem_float_window)权限仅限于PC端的多人视频通话和桌面共享场景开放，录屏场景和手机设备不符合开放要求。可以尝试申请[ohos.permission.USE\_FLOAT\_BALL](../harmonyos-guides/restricted-permissions.md#ohospermissionuse_float_ball)权限（闪控球），并对业务场景的必要性进行说明。
+
+Q：Native应用（如QT应用）在PC/2in1设备上需要悬浮窗与用户交互（如托盘常驻服务弹出非常驻交互窗口），无法申请ohos.permission.SYSTEM\_FLOAT\_WINDOW权限，如何处理？
+
+A：ohos.permission.SYSTEM\_FLOAT\_WINDOW权限仅限PC端多人视频通话和桌面共享场景开放。对于Native应用需要悬浮窗与用户交互的场景，建议使用多UIAbility方案（方案三），申请[ohos.permission.WINDOW\_TOPMOST](../harmonyos-guides/permissions-for-all.md#ohospermissionwindow_topmost)权限，通过[setWindowTopmost](../harmonyos-references/arkts-apis-window-window.md#setwindowtopmost14)方法设置窗口置顶实现悬浮窗效果。若启动页遮挡悬浮窗内容，可调用[removeStartingWindow](../harmonyos-references/arkts-apis-window-windowstage.md#removestartingwindow14)接口移除启动页。

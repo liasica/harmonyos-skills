@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-media-libr
 title: 如何实现动态照片压缩
 breadcrumb: FAQ > 应用框架开发 > 本地数据和文件 > 媒体文件管理（Media Library） > 如何实现动态照片压缩
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:02+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:a06c54cf7846dfa674f550b07d5b73a132f2b7bd6a9e2ff872ed1d04f7cb3c84
+scraped_at: 2026-12-03T00:09:00+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:36795a3ab6608f08572b64bd8d97d3875de4d6aed8908c45182066c46227cb9a
 ---
 
 ## 问题现象
@@ -113,7 +113,7 @@ content_hash: sha256:a06c54cf7846dfa674f550b07d5b73a132f2b7bd6a9e2ff872ed1d04f7c
        }
      });
    ```
-3. 使用[AVTranscoder](../harmonyos-references/arkts-apis-media-avtranscoder.md)对动态照片的视频内容进行编码转换压缩。具体可参考：[使用AVTranscoder实现视频转码](../harmonyos-guides/using-avtranscoder-for-transcodering.md)。
+3. 使用[AVTranscoder](../harmonyos-references/arkts-apis-media-avtranscoder.md)对动态照片的视频内容进行编码转换压缩。具体可参考：[使用AVTranscoder实现视频转码](../harmonyos-guides/using-avtranscoder-for-transcoding.md)。
 
    ```ts
    Button('Pack Video')

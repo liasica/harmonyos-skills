@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-troubleshooting-0011
-title: 沉浸式状态栏显示与避让问题定位
-breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > 沉浸式状态栏显示与避让问题定位
+title: 沉浸式状态栏显示与避让异常问题定位
+breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > 沉浸式状态栏显示与避让异常问题定位
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:a5a812fbc20a7859e07896ac2364f1bbc857e61175017a11d335e1942f69e7f1
+scraped_at: 2026-12-03T00:08:36+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:7d6c13c57dd8c0abe138ebe8a6de694250be5d534b5fb49150f979c7864bd98f
 ---
 
 ## 自由多窗模式关闭后状态栏与页面内容重叠
@@ -14,7 +14,7 @@ content_hash: sha256:a5a812fbc20a7859e07896ac2364f1bbc857e61175017a11d335e1942f6
 
 平板从自由多窗模式退出后，应用页面内容与状态栏有重叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/RjgmcMNeQh2aJw_lsDk8pQ/zh-cn_image_0000002802119577.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF38CE5C055B4628BBE184EA2F81DF84AA2831FEFD63B017045F16860050505A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/KnSwrHyuR7yfQpWG18isOg/zh-cn_image_0000002798798440.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B7FEDE4E3E64319A74D9A50E5BD13B8CDC01533C7F37E4ABAAEEADF4531CD53 "点击放大")
 
 ### 定位过程
 
@@ -181,7 +181,7 @@ struct TabsExample {
 
 如下图所示（左边是正常模式，右边是深色模式）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ERG0adJjQB2Zk8BPP4WTpg/zh-cn_image_0000002802039483.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3655A117A7103E2870551F2DBBE7F1F8595B56E9FCB82E0757445BC5617B1B4 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/fnrQpHuXST-ku0i5SF0nSg/zh-cn_image_0000002772839728.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=515147C4E42AECE0F7B0AB5A3F921FC0F4F028FB852062B446CA5B0BCD604033 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/HEqtnJ0aTcybbg7_Cq8n8g/zh-cn_image_0000002827358421.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=701F828A7C105DC4E0EB60E066ED9FEBDA8E0012C11A73AA974F33B4C690C0C2 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ysCug4QeQoeRjx7DIftvZg/zh-cn_image_0000002798638514.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BAE870DF0B4F3835899DCD55CBE7C117B258207F39F056D941F9375B2B4B637 "点击放大")
 
 沉浸式布局下，若通过setWindowSystemBarProperties接口将状态栏图标颜色（statusBarContentColor）统一设为白色，切换到深色模式时顶部背景变为浅色，白色图标将看不清。
 
@@ -297,7 +297,7 @@ struct StatusExampleDemo {
 
 以下是setSpecificSystemBarEnabled的使用示例，可以单独控制状态栏或导航栏的显示与隐藏：
 
-```screen
+```ts
 import { common } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 
@@ -339,6 +339,266 @@ struct SpecificSystemBarDemo {
           center: { anchor: '__container__', align: VerticalAlign.Center },
           middle: { anchor: '__container__', align: HorizontalAlign.Center }
         })
+    }
+    .height('100%')
+    .width('100%');
+  }
+}
+```
+
+## 跳转页面后未避让状态栏
+
+### 问题现象
+
+多次跳转页面后，页面未避让状态栏，部分内容被状态栏遮挡，影响使用体验。
+
+### 定位过程
+
+* 排查应用代码中statusBarHeight关键字，在进入新页面后是否重新获取并更新statusBarHeight值。
+* 排查应用代码中setWindowLayoutFullScreen关键字，检查是否只使用setWindowLayoutFullScreen(true)设置了沉浸式布局，没有动态重置避让区域。
+* 排查expandSafeArea关键字，查看页面是否使用了expandSafeArea属性，如果使用了，按以下步骤排查。
+  1. 排查页面是否开启剪切模式，部分容器组件（如Tabs、Swiper）默认开启剪切模式（clip(true)）。clip(true)会强制裁剪超出父容器的子组件内容，导致expandSafeArea无法扩展至安全区域。
+  2. 排查Navigation页是否设置了margin/padding，如果设置了margin/padding属性,导致边界和安全区域无法重合，则expandSafeArea失效。
+  3. 排查设置expandSafeArea的组件是否设置了固定宽高尺寸，如height(100)，这会覆盖安全区扩展逻辑，造成expandSafeArea失效。
+
+### 分析结论
+
+* 未在onPageShow生命周期中注册getWindowAvoidArea更新规避区域，导致页面切换时状态栏高度未重新获取。
+* 使用setWindowLayoutFullScreen(true)全局开启沉浸式布局后，但没有在跳转后的二级、三级页面动态重置避让区域，会导致页面内容未避让状态栏。
+* 页面设置的expandSafeArea失效，造成多次跳转页面后未避让状态栏。
+
+### 修改建议
+
+参考[开发应用沉浸式效果](../harmonyos-guides/arkts-develop-apply-immersive-effects.md)及[沉浸式页面实现](../best-practices/bpta-multi-device-window-immersive.md)，主要注意以下几点：
+
+* 使用[Window.getWindowAvoidArea()](../harmonyos-references/arkts-apis-window-window.md#getwindowavoidarea9)方法获取避让区域的高度，据此设置应用页面内容的上下padding实现避让状态栏和导航栏。
+* 使用[getWindowAvoidArea()](../harmonyos-references/arkts-apis-window-window.md#getwindowavoidarea9)接口获取当前布局遮挡区域。
+* 在Ability中注册[on('avoidAreaChange')](../harmonyos-references/arkts-apis-window-window.md#onavoidareachange9)全局系统区域变化监听，动态获取避让区域的实时数据。
+* 确保设置的expandSafeArea属性生效，扩展安全区域。
+  1. 设置了expandSafeArea属性的组件需关闭[clip](../harmonyos-references/ts-universal-attributes-sharp-clipping.md#clip12)剪切模式。
+  2. 设置expandSafeArea属性的组件需与安全区域边界重合，动态调整margin/padding，使组件与安全区域边界重合。
+  3. 设置expandSafeArea属性的组件不建议固定宽高尺寸，建议使用百分比或padding改变组件宽高。
+
+## 自由多窗切换状态栏避让异常
+
+### 问题现象
+
+* 场景一：非自由多窗模式下打开应用窗口后切换到自由多窗模式，界面底部导航栏和页面状态栏会出现留白。
+* 场景二：自由多窗下打开应用窗口，关闭自由多窗，此时界面底部导航栏和顶部状态栏有重叠。
+
+### 定位过程
+
+* 排查应用中是否调用了settings.registerKeyObserver()接口和settings.getValue()接口来获取并监听当前是否切换至自由多窗模式。
+* 排查应用是否实现了沉浸式布局以及根组件中是否设置padding属性用于动态设置状态栏和底部导航栏避让区域。
+* 排查应用是否在监听自由多窗切换模式中动态设置状态栏和底部导航栏避让区域。
+
+### 分析结论
+
+* 应用未调用settings.registerKeyObserver()和settings.getValue()接口来监听自由多窗模式切换状态。
+* 应用虽然使用了沉浸式窗口布局，但未在根组件设置padding属性来处理状态栏和导航栏的避让。
+* 应用中使用了沉浸式效果窗口全屏布局方案，根组件也设置padding属性用于动态设置状态栏和底部导航栏避让区域。但是没有在settings.registerKeyObserver()接口和settings.getValue()接口的回调中判断当前是否开启自由多窗模式来动态设置状态栏和底部导航栏避让区域。
+
+### 修改建议
+
+使用"window\_pcmode\_switch\_status"字段结合settings.registerKeyObserver()接口和settings.getValue()接口来获取并监听当前是否切换至自由多窗模式。当应用开启自由多窗模式时，将根组件设置的padding属性值清空，防止因为开启沉浸式模式界面底部导航栏和页面状态栏有留白。当应用关闭自由多窗模式时，开启沉浸式模式并且根组件动态设置padding属性值用于动态设置状态栏和底部导航栏避让区域，完整代码如下：
+
+```ts
+import { settings } from '@kit.BasicServicesKit';
+import { window } from '@kit.ArkUI';
+
+@Entry
+@Component
+struct TabsExample {
+  private controller: TabsController = new TabsController();
+  @StorageProp('bottomRectHeight')
+  bottomRectHeight: number = 0;
+  @StorageProp('topRectHeight')
+  topRectHeight: number = 0;
+  private context = this.getUIContext().getHostContext();
+
+  aboutToAppear(): void {
+    //初次获取当前的状态
+    this.getMode();
+    // 监听当前是否切换至自由多窗模式
+    settings.registerKeyObserver(this.context, 'window_pcmode_switch_status', settings.domainName.USER_PROPERTY,
+      () => {
+        this.getMode();
+      });
+  }
+
+  getMode() {
+    settings.getValue(this.context, 'window_pcmode_switch_status', settings.domainName.USER_PROPERTY)
+      .then((data) => {
+        if (data) {
+          this.setFullScreen(false);
+          this.topRectHeight = 0;
+          this.bottomRectHeight = 0;
+        } else {
+          this.setFullScreen(true);
+          this.setSafeTop();
+          this.setSafeBottom();
+        }
+      });
+  }
+
+  // 动态设置窗口全屏
+  setFullScreen(value: boolean) {
+    window.getLastWindow(this.context).then(currentWindow => {
+      currentWindow.setWindowLayoutFullScreen(value);
+    });
+  };
+
+  // 设置顶部状态栏避让
+  setSafeTop() {
+    window.getLastWindow(this.context).then(windowClass => {
+      let topType = window.AvoidAreaType.TYPE_SYSTEM;
+      let statusBarArea = windowClass.getWindowAvoidArea(topType);
+      this.topRectHeight = statusBarArea.topRect.height;
+    });
+  }
+
+  // 设置底部导航栏避让
+  setSafeBottom() {
+    window.getLastWindow(this.context).then(windowClass => {
+      let bottomType = window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR;
+      let bottomArea = windowClass.getWindowAvoidArea(bottomType);
+      this.bottomRectHeight = bottomArea.bottomRect.height;
+    });
+  }
+
+  build() {
+    Column() {
+      Tabs({ barPosition: BarPosition.End, controller: this.controller }) {
+        TabContent7Content() {
+          Column() {
+          }.width('100%').height('100%').backgroundColor('#F1F3F5');
+        }.tabBar(BottomTabBarStyle.of($r('sys.media.AI_search'), 'Tab1'));
+
+        TabContent() {
+          Column().width('100%').height('100%').backgroundColor('#F1F3F5');
+E       }.tabBar(BottomTabBarStyle.of($r('sys.media.AI_phone'), 'Tab2'));
+
+        TabContent() {
+          Column().width('100%').height('100%').backgroundColor('#F1F3F5');
+        }.tabBar(Bottom9ottomTabBarStyle.of($r('sys.media.AI_play'), 'Tab3'));
+
+        TabContent() {
+          Column().width('100%').height('100%').backgroundColor('#F1F3F5');
+        }.tabBar(BottomTabBarStyle.of($r('sys.media.AI_playing'), 'Tab4'));
+      }
+      .width('100%')
+      .height('100%')
+      .backgroundColor('#F1F3F5')
+      // top数值与状态栏区域高度保持一致；bottom数值与导航区域高度保持一致
+      .padding({
+        top: this.getUIContext().px2vp(this.topRectHeight),
+        bottom: this.getUIContext().px2vp(this.bottomRectHeight)
+      });
+    }
+    .height('100%')
+    .width('100%');
+  }
+}
+```
+
+通过isInFreeWindowMode和on('freeWindowModeChange')来获取并监听当前是否切换至自由多窗模式，当应用开启自由多窗模式时，将根组件设置的padding属性值清空，防止因为开启沉浸式模式界面底部导航栏和页面状态栏有留白。当应用关闭自由多窗模式时，开启沉浸式模式并且根组件动态设置padding属性值用于动态设置状态栏和底部导航栏避让区域，完整代码如下：
+
+```ts
+import { window } from '@kit.ArkUI';
+
+@Entry
+@Component
+struct Page {
+  private controller: TabsController = new TabsController();
+  @StorageProp('bottomRectHeight')
+  bottomRectHeight: number = 0;
+  @StorageProp('topRectHeight')
+  topRectHeight: number = 0;
+  private context = this.getUIContext().getHostContext();
+
+  aboutToAppear(): void {
+    // 监听当前是否切换至自由多窗模式
+    window.getLastWindow(this.context, (err: BusinessError, data) => {
+      const errCode: number = err.code;
+      if (errCode) {
+        console.error(`Failed to obtain the top window. Cause code: ${err.code}, message: ${err.message}`);
+        return;
+      }
+      let isInFreeWindowMode: boolean = data.isInFreeWindowMode();
+      this.configUIWithFreeWindowMode(isInFreeWindowMode);
+      data.on('freeWindowModeChange', callback);
+
+    });
+    const callback = (isInFreeWindowMode: boolean) => {
+      this.configUIWithFreeWindowMode(isInFreeWindowMode);
+    };
+  }
+
+  configUIWithFreeWindowMode(isFreeWindowMode: boolean) {
+    if (isFreeWindowMode) {
+      this.setFullScreen(false);
+      this.topRectHeight = 0;
+      this.bottomRectHeight = 0;
+    } else {
+      this.setFullScreen(true);
+      this.setSafeTop();
+      this.setSafeBottom();
+    }
+  }
+
+  // 动态设置窗口全屏
+  setFullScreen(value: boolean) {
+    window.getLastWindow(this.context).then(currentWindow => {
+      currentWindow.setWindowLayoutFullScreen(value);
+    });
+  };
+
+  // 设置顶部状态栏避让
+  setSafeTop() {
+    window.getLastWindow(this.context).then(windowClass => {
+      let topType = window.AvoidAreaType.TYPE_SYSTEM;
+      let statusBarArea = windowClass.getWindowAvoidArea(topType);
+      this.topRectHeight = statusBarArea.topRect.height;
+    });
+  }
+
+  // 设置底部导航栏避让
+  setSafeBottom() {
+    window.getLastWindow(this.context).then(windowClass => {
+      let bottomType = window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR;
+      let bottomArea = windowClass.getWindowAvoidArea(bottomType);
+      this.bottomRectHeight = bottomArea.bottomRect.height;
+    });
+  }
+
+  build() {
+    Column() {
+      Tabs({ barPosition: BarPosition.End, controller: this.controller }) {
+        TabContent() {
+          Column() {
+          }.width('100%').height('100%').backgroundColor('#F1F3F5');
+        }.tabBar(BottomTabBarStyle.of($r('sys.media.AI_search'), 'Tab1'));
+
+        TabContent() {
+          Column().width('100%').height('100%').backgroundColor('#F1F3F5');
+        }.tabBar(BottomTabBarStyle.of($r('sys.media.AI_phone'), 'Tab2'));
+
+        TabContent() {
+          Column().width('100%').height('100%').backgroundColor('#F1F3F5');
+        }.tabBar(BottomTabBarStyle.of($r('sys.media.AI_play'), 'Tab3'));
+
+        TabContent() {
+          Column().width('100%').height('100%').backgroundColor('#F1F3F5');
+        }.tabBar(BottomTabBarStyle.of($r('sys.media.AI_playing'), 'Tab4'));
+      }
+      .width('100%')
+      .height('100%')
+      .backgroundColor('#F1F3F5')
+      // top数值与状态栏区域高度保持一致；bottom数值与导航区域高度保持一致
+      .padding({
+        top: this.getUIContext().px2vp(this.topRectHeight),
+        bottom: this.getUIContext().px2vp(this.bottomRectHeight)
+      });
     }
     .height('100%')
     .width('100%');

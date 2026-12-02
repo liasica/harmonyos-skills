@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/signature-servi
 title: 自动签名报错问题定位
 breadcrumb: FAQ > DevEco Studio > 签名服务 > 故障排查 > 自动签名报错问题定位
 category: harmonyos-faqs
-scraped_at: 2026-11-21T09:19:29+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:2d97a7ef9d6c9e72790de85a35eae17a2f6521e2fb76cc304b3d8c025714e9f9
+scraped_at: 2026-12-03T00:09:46+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:ec40b4b337539b4d1d2ef8083c16964b038d18499092bd693928b0c1c9b1f443
 ---
 
 ## 签名配置名称超长或含特殊字符
@@ -86,7 +86,7 @@ HarmonyOS 开发者中心平台对自动化签名使用次数有限制，同一�
 
 签名时在DevEco Studio的build-profile.json5文件中无法生成签名信息或出现如下报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/1U9cE9-BQmmIhJ78A5UydA/zh-cn_image_0000002770285108.png?HW-CC-KV=V1&HW-CC-Date=20261121T011928Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B69AFA49C317061DE26CC8F2A81B3F09FD536447037DD56EAF8349DEAA3A8ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/AMbkojadSKm00aAcMlgP5g/zh-cn_image_0000002770285108.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72E4368C9FC4B9638A16E665001D93353C71CCCCF59D888C3394BD7CE71507D "点击放大")
 
 ### 定位过程
 
@@ -155,13 +155,13 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 1. 关闭自动签名弹窗；
 2. 右键点击电脑右下角时间，选择（调整日期、时间）；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_kOX77r4SdKnkVsYjJ3hbw/zh-cn_image_0000002799525267.png?HW-CC-KV=V1&HW-CC-Date=20261121T011928Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D9A82EF071F638097FD9BDF9BFD4F6263BAE24A3BCDC47DB782A9EBB6F72F0C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ZRczyydhR1-gU8EXNjOTug/zh-cn_image_0000002799525267.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=1265CEC7439FA44712C2CFD941CEB496C9B02527F0276512D1BB4B91B933A7A8 "点击放大")
 3. 点击立即同步；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/aUSOy7qQSrOMA9qerkOp9w/zh-cn_image_0000002770125392.png?HW-CC-KV=V1&HW-CC-Date=20261121T011928Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAB334422CDC42ADFB7BB351A8BDEFB55D8F19D81EECD3475C2D297F98389E5F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/olTc4ymoSVuAnvt8qPV3qw/zh-cn_image_0000002770125392.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3A1D68D814CDEC42B7B63B76A53F743356DC9F7B57702ABF39E20F3871CC39E "点击放大")
 4. 同步完成后会有√。此操作需要电脑联网。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/-BdaP_HDQOqVRU-at8_xmw/zh-cn_image_0000002770125394.png?HW-CC-KV=V1&HW-CC-Date=20261121T011928Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A3B76725B37E379B235A2EA57E4FECFBF647E2606C3E08DC703CD3EC3052BBF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/u3M3m2pFRRmdyJwJ42gxOQ/zh-cn_image_0000002770125394.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=4634446396658D6FE4BFCC4397C8A949378051F479B914FF980C419B1D288E04)
 5. 重新自动签名即可。
 6. 使用Mac电脑开发时，如果以上方法仍未解决问题，需关闭自动同步时间，手动修改系统时间与北京时间一致，精确到秒。
 7. 如果重置时间后仍不能正确签名，有可能是因为VPN把系统时间覆盖了。请检查是否打开或打开过VPN。若有，请重置一下VPN或把VPN的节点设置到国内IP。
@@ -194,7 +194,7 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 
 自动签名失败，无法生成密钥：Error occurred while generating the key. Unable to generate the key.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/h5mXQuxWQh200S7NPBgypQ/zh-cn_image_0000002799525637.png?HW-CC-KV=V1&HW-CC-Date=20261121T011928Z&HW-CC-Expire=31536000000&HW-CC-Sign=515A14E27FE447F73EE94467F3F2F73E902BB40F96687E17FEF359CC5E01D2C8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/pB8WwakVQfuKtURghdI8Aw/zh-cn_image_0000002799525637.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=14358775CD4854738746132B8585A7805206418B37C58D94474F20DF6CA8A873 "点击放大")
 
 ### 定位过程
 
@@ -334,7 +334,7 @@ Unable to create a configuration file due to a missing device. Please ensure the
 
 ### 定位过程
 
-参考错误码：[9568320 签名文件不存在](../harmonyos-guides/bm-tool.md#section9568320-)，检查工程级build-profile.json5是否正确配置签名。
+参考错误码：[9568320 签名文件不存在](../doccenter-capabilities/bm-tool.md#section9568320-签名文件不存在)，检查工程级build-profile.json5是否正确配置签名。
 
 ### 分析结论
 

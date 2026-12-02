@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/account-kit-tro
 title: 华为账号一键登录问题定位
 breadcrumb: FAQ > 应用服务开发 > 华为账号服务（Account Kit） > 故障排查 > 华为账号一键登录问题定位
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:39+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:db73adb9e503fff09cb89b5fa7fc85e87d0e97a649106b2668d53266b322c875
+scraped_at: 2026-12-03T00:09:31+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:3796513b6c0525149cffc5e1f2d321cf3d760353f4c547dcfa4061dcc00a490f
 ---
 
 ## 背景知识
@@ -136,7 +136,7 @@ Failed to request authorization.Code:1001502014,message:The app does not have th
 
 ### 分析结论
 
-如下日志中有明显quickLoginWithHuaweiID success和callback huaweiIDLoginListener，说明华为账号信息已经成功获取，并进入后续回调环节。后续处理逻辑为业务逻辑，且日志打印有"[DID]登录源非法：16"，所以需要排查华为账号信息在后端的业务处理。
+如下日志中有明显quickLoginWithHuaweiID success和callback huaweiIDLoginListener，说明华为账号信息已经成功获取，并进入后续回调环节。后续处理逻辑为业务逻辑，且日志打印有“[DID]登录源非法：16”，所以需要排查华为账号信息在后端的业务处理。
 
 ```txt
 quickLoginWithHuaweiID success
@@ -144,11 +144,11 @@ callback huaweiIDLoginListener
 Succeed in clicking LoginWithHuaweiIDButton.
 这是请求头 9697694a-b678-4e99-ae27-cb0544ee09ca183d29ba03494a7b84307984b7393e9e1752734415t7quq6zpna4vpf18
 这是请求体undefined
-"这是请求头Accept: application/json, text/plain, */*\napp-token: OTY5NzY5NGEtYjY3OC00ZTk5LWFlMjctY2IwNTQ0ZWUwOWNhOjE4M2QyOWJhMDM0OTRhN2I4NDMwNzk4NGI3MzkzZTll\nencSign: a4876208b0134eb95e22ded4deb1b7e8e116c372bd1a67df08d4b16225ac2d53\ntimestamp: 1752734415\nrandomNumber: t7quq6zpna4vpf18"
+“这是请求头Accept: application/json, text/plain, */*\napp-token: OTY5NzY5NGEtYjY3OC00ZTk5LWFlMjctY2IwNTQ0ZWUwOWNhOjE4M2QyOWJhMDM0OTRhN2I4NDMwNzk4NGI3MzkzZTll\nencSign: a4876208b0134eb95e22ded4deb1b7e8e116c372bd1a67df08d4b16225ac2d53\ntimestamp: 1752734415\nrandomNumber: t7quq6zpna4vpf18”
 这是AppToken[object Object]
 加密后的明文:LQr2XOothnGibwv+R/fsLc9lsXa4pqjdlxqGvaDDO+Ni6zWK0v9gdv+HLKSL6oomOImENCMrgEmOp8M8n628KAMnkuUHsbBOw0SNix2dttqgRdrTHYFgk4lc1EpTgaNK/3+YsPUWmTbuo4FoAspyoPoLB4WDRAgssn8As1IeNSdIUyLnW9Iw8IKMZTicOMG0vTd1hKQDUX/3QrQsviH0ta4kKyzy1baD9ytCXNnh7Ydf0Pm2U+GEcLVHd03PCSDbGXWaB7KQ4wAqKBTMhZDGBYp9Lhnj3h2Afmi0hdJijQB3Em9GZoUBx6spiLlWj9/AmIqjcPHY9eyNQpq8Vp7mnnL9rupm4eAITI6XMy3DNpOKa5yTaDL/QMQukpJNvkvr+2HhvAViz31UakNhzi2518BgVT35Ofp04wUQxVHnH0y03xkCmaghlO1kxabywpflmsveKkqOnLAF62fekHWUZA==
 这是请求体undefined
-"这是请求头Accept: application/json, text/plain, */*"
+“这是请求头Accept: application/json, text/plain, */*”
 wpfTag 一键登录返回信息：{
  "code": "0",
  "msg": "请求成功",
@@ -245,11 +245,11 @@ wpfTag 一键登录返回信息：{
 
 ### 分析结论
 
-Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，而Debug包功能正常。日志中1001502009的实际错误信息为"no client\_id in metadata"，即华为账号服务初始化时找不到client\_id。根因是agconnect-services.json配置文件中client\_id字段缺失或为空，以及Release签名证书与HarmonyOS开发者中心后台注册的证书不匹配。Debug包正常是因为Debug使用自动生成的调试签名和调试配置，而Release包需要使用正式签名证书和对应的HarmonyOS开发者中心配置。"点击按钮没反应"是同一根因的另一种表现——按钮组件内部发起的授权请求在初始化阶段即失败，轻则静默无响应，重则通过回调返回内部错误码。
+Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，而Debug包功能正常。日志中1001502009的实际错误信息为“no client\_id in metadata”，即华为账号服务初始化时找不到client\_id。根因是agconnect-services.json配置文件中client\_id字段缺失或为空，以及Release签名证书与HarmonyOS开发者中心后台注册的证书不匹配。Debug包正常是因为Debug使用自动生成的调试签名和调试配置，而Release包需要使用正式签名证书和对应的HarmonyOS开发者中心配置。“点击按钮没反应”是同一根因的另一种表现——按钮组件内部发起的授权请求在初始化阶段即失败，轻则静默无响应，重则通过回调返回内部错误码。
 
 ### 修改建议
 
-1. 登录HarmonyOS开发者中心后台，进入"我的项目"→选择对应项目→"常规"→"应用信息"，确认client\_id和app\_id已正确生成（是应用的client\_id，不是项目的client\_id）。
+1. 登录HarmonyOS开发者中心后台，进入“我的项目”→选择对应项目→“常规”→“应用信息”，确认client\_id和app\_id已正确生成（是应用的client\_id，不是项目的client\_id）。
 2. 从HarmonyOS开发者中心后台下载最新的agconnect-services.json配置文件，替换工程中entry/src/main/resources/rawfile/（或AppScope/resources/rawfile/）下的旧文件，打开文件确认client\_id字段存在且值非空。修复前（client\_id缺失或为空）：
 
    ```json
@@ -271,16 +271,40 @@ Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，�
      }
    }
    ```
-3. 在DevEco Studio中配置Release签名证书：File→Project Structure→Signing Configs→release，填写正式签名证书（.p12）、Profile（.p7b）和Certpath（.cer），确保证书已在HarmonyOS开发者中心后台"用户与访问"→"证书管理"/"Profile管理"中注册，且指纹与本地一致。
+3. 在DevEco Studio中配置Release签名证书：File→Project Structure→Signing Configs→release，填写正式签名证书（.p12）、Profile（.p7b）和Certpath（.cer），确保证书已在HarmonyOS开发者中心后台“用户与访问”→“证书管理”/“Profile管理”中注册，且指纹与本地一致。
 4. 如Release包启用了代码混淆，在obfuscation-rules.txt或consumer-rules.txt中添加keep规则，避免Account Kit相关类被混淆：
 
-   ```txt
+   ```text
    -keep class com.huawei.hms.** { *; }
    -keep class ohos.account.** { *; }
    ```
 5. 重新打Release包安装到真机，点击LoginWithHuaweiIDButton验证是否能正常拉起华为账号授权页并获取authorizationCode。
 
-## 场景十：华为账号一键登录获取的手机号与匿名手机号不符如何解决
+## 场景十：断开电脑后一键登录报错1007900007
+
+### 问题现象
+
+应用连接电脑真机调试时可以正常一键登录，断开电脑后一键登录报错，无法正常登录。
+
+### 定位过程
+
+1. 查看报错日志，获取到错误码1007900007，当前换号请求地址为[127.0.0.1:8080/huawei/quickLogin/getPhoneNumber](http://127.0.0.1:8080/huawei/quickLogin/getPhoneNumber)。
+2. 1007900007为Remote Communication Kit的“无法连接到服务器”错误码，详情可参考[错误码1007900007](../harmonyos-references/errorcode-remote-communication.md)。
+3. 请求地址中的127.0.0.1指向手机本机，连接电脑时通过hdc rport将该端口转发到电脑上的本地Node换号服务，断开电脑后端口转发失效，手机无法连接到该服务。
+
+### 分析结论
+
+问题根因是换号接口仍依赖电脑上的本地Node服务。当前请求地址使用的是127.0.0.1:8080，连接电脑时hdc rport将该端口转发到电脑，本地Node服务可用；断开电脑后端口转发失效，导致无法连接到服务器，报错1007900007。
+
+### 修改建议
+
+1. 在工程中搜索127.0.0.1:8080、localhost:8080或quickLogin/getPhoneNumber，定位换号接口的请求地址配置。
+2. 将现有Node换号服务部署到手机能够访问的服务器，再将客户端请求地址替换为实际的HTTPS服务地址。仅将地址改为电脑局域网IP只能用于临时联调，无法解决断开电脑后独立运行的问题。
+3. 客户端获取一键登录的Authorization Code后传给应用服务端，服务端调用[/oauth2/v6/quickLogin/getPhoneNumber接口](../harmonyos-references/account-api-get-user-info-quicklogin-by-code.md)（请求地址：POST [account-api.cloud.huawei.com/oauth2/v6/quickLogin/getPhoneNumber](https://account-api.cloud.huawei.com/oauth2/v6/quickLogin/getPhoneNumber)）换取手机号、UnionID和OpenID，客户端与服务端的完整开发流程可参考[华为账号一键登录（获取手机号和UnionID/OpenID）](../harmonyos-guides/account-phone-unionid-login.md)。
+4. clientSecret应保存在服务端，不建议写入HAP。一键登录组件返回的Authorization Code有效期为5分钟且只能使用一次，不要使用预取号阶段的Code换取手机号。
+5. FAQ中提供了无服务端时通过RCP模拟服务端请求的示例，但不建议在客户端完成凭证交换，正式业务仍推荐使用服务端，可参考[无后端场景的接入方式及安全限制](../doccenter-dev-faq/faqs-account-13.md)。
+
+## 场景十一：华为账号一键登录获取的手机号与匿名手机号不符如何解决
 
 ### 问题现象
 

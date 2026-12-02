@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: 故障排查
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查
 category: harmonyos-faqs
-scraped_at: 2026-11-27T10:50:46+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:e352ef3d64c178f4a412d068e7a37259ee177f2e184f8ab71e831580742c22bc
+scraped_at: 2026-12-03T00:08:35+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:f5ee2647f7129e5a774bfcac53807ff8ff6b5616c40125bb32e114a95ad8e289
 ---
 
 * **[ArkUI一多适配布局问题定位](arkui-uimana-troubleshooting-0001.md)**
@@ -18,6 +18,6 @@ content_hash: sha256:e352ef3d64c178f4a412d068e7a37259ee177f2e184f8ab71e831580742
 * **[页面跳转后弹窗不关闭问题定位](arkui-uimana-troubleshooting-0008.md)**
 * **[NavDestination首页跳转动画异常问题](arkui-uimana-troubleshooting-0009.md)**
 * **[ArkUI平板分栏显示异常问题定位](arkui-uimana-troubleshooting-0010.md)**
-* **[沉浸式状态栏显示与避让问题定位](arkui-uimana-troubleshooting-0011.md)**
+* **[沉浸式状态栏显示与避让异常问题定位](arkui-uimana-troubleshooting-0011.md)**
 * **[自定义弹窗键盘避让问题定位](arkui-uimana-troubleshooting-0012.md)**
 * **[Tabs组件切换与显示问题定位](arkui-uimana-troubleshooting-0013.md)**

@@ -1,18 +1,18 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/basic-services-kit-faq-0005
-title: 文件下载分享功能常见问题
-breadcrumb: FAQ > 系统开发 > 基础功能 > 基础服务（Basics Service） > 常见问题 > 文件下载分享功能常见问题
+title: 文件下载分享全流程常见问题
+breadcrumb: FAQ > 系统开发 > 基础功能 > 基础服务（Basics Service） > 常见问题 > 文件下载分享全流程常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:f841f7e6ba543ed57cab822384ab26629de1b96829943966ee7bb779b496e0b4
+scraped_at: 2026-12-03T00:09:14+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:aae3d14fc8ad2d34b78bcb1992720f65ed22ee7f6b97a39c0d6cc6bce810b990
 ---
 
 **Q：对于文件下载并分享给三方，是应用开发过程中常见的一类场景，那么，如何实现文件下载并打开分享功能呢？**
 
-A：实现文件下载并打开分享功能可参考如下流程进行：
+**A：**实现文件下载并打开分享功能可参考如下流程进行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/FoG9SlLhSaWxGjWDc5WDSw/zh-cn_image_0000002801512925.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0A107399DBB5F4FC38E5515077E97A048DFA6332AD18674B3A33336A8F81597 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/U4h1d4FCRJWesMNYKMMRsQ/zh-cn_image_0000002827236977.png?HW-CC-KV=V1&HW-CC-Date=20261202T160914Z&HW-CC-Expire=31536000000&HW-CC-Sign=675E776C8115390786F431DDD0E480EA346C76FAFCB1AC258E210524F39EB4B0 "点击放大")
 
 各步骤实现样例参考如下：
 
@@ -199,15 +199,15 @@ downLoad2Share() {
 
 实现效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/c-sZj3RHQE26zHZ2RzzqfA/zh-cn_image_0000002772439048.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FD6A52F72942D45F408ED4FA4828B6FA98A1C9F5C6F356AD353B5316A2B661B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/TiLg4FC6QpO9hhZ1Q-CzuQ/zh-cn_image_0000002798797172.png?HW-CC-KV=V1&HW-CC-Date=20261202T160914Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A2D33251750C5F7B8C1D2952EF2FAC33AB45D6F681E0886BDD47CF20C02D7FC "点击放大")
 
 **Q：文件下载到沙箱失败，报错Invoke downloadFile failed，code is 13400003。**
 
-**A**：在使用request.downloadFile()接口时，需要保证存储下载文件的父级路径必须存在。
+**A：**在使用request.downloadFile()接口时，需要保证存储下载文件的父级路径必须存在。
 
 **Q：使用request.downloadFile()下载文件，使用的非文件后缀结尾的url，下载成功后文件无法查看。**
 
-**A**：使用request.downloadFile()下载后的沙箱文件默认文件名从url的最后一个"/"后截取，使用非文件后缀结尾的url则下载后的沙箱文件不是一个正常的文件名，故无法正常查看。可以在下载任务的配置信息[DownloadConfig](../harmonyos-references/js-apis-request.md#downloadconfig)中设置下载路径filePath，示例代码如下：
+**A：**使用request.downloadFile()下载后的沙箱文件默认文件名从url的最后一个"/"后截取，使用非文件后缀结尾的url则下载后的沙箱文件不是一个正常的文件名，故无法正常查看。可以在下载任务的配置信息[DownloadConfig](../harmonyos-references/js-apis-request.md#downloadconfig)中设置下载路径filePath，示例代码如下：
 
 ```ts
 import { request } from '@kit.BasicServicesKit';
@@ -241,8 +241,33 @@ struct Page {
 
 **Q：使用request.downloadFile下载文件失败后，fs.accessSync判断文件是否存在仍返回true，如何避免误判？**
 
-**A**：request.downloadFile在开始下载时可能会先创建目标文件（或临时文件），若下载中途失败（如网络中断、服务器错误），该文件可能已存在但内容不完整，fs.accessSync不会抛出异常，导致误判文件存在。建议在下载失败的回调中删除该不完整文件，或在下载完成时校验文件大小来确认文件完整性。
+**A：**request.downloadFile在开始下载时可能会先创建目标文件（或临时文件），若下载中途失败（如网络中断、服务器错误），该文件可能已存在但内容不完整，fs.accessSync不会抛出异常，导致误判文件存在。建议在下载失败的回调中删除该不完整文件，或在下载完成时校验文件大小来确认文件完整性。
 
 **Q：下载文件保存到沙箱后，调起分享另存为到本地目录，文件大小为0，如何解决？**
 
-**A**：拼接文件沙箱路径时，若文件名前多了一个"/"（如dirPath + '/' + '/' + fileName），虽然在沙箱中可以正常读写，但分享时无法正常将文件保存或分享给其他应用，导致文件大小为0。应确保路径中文件名前只有一个"/"，正确写法为dirPath + '/' + fileName。
+**A：**拼接文件沙箱路径时，若文件名前多了一个"/"（如dirPath + '/' + '/' + fileName），虽然在沙箱中可以正常读写，但分享时无法正常将文件保存或分享给其他应用，导致文件大小为0。应确保路径中文件名前只有一个"/"，正确写法为dirPath + '/' + fileName。
+
+**Q：在使用request.downloadFile下载完成后保存图片和保存文件，保存的图片是空白图片。示例代码如下：**
+
+```ts
+// 需要手动将url替换为真实服务器的HTTP协议地址
+ let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
+request.downloadFile(context, { url, description: '即将开始下载', filePath: savePath })
+  .then((data: request.DownloadTask) => {
+    let downloadTask: request.DownloadTask = data;
+    downloadTask.on("complete", async () => {
+      let file = fs.openSync(savePath, fs.OpenMode.READ_ONLY);
+      let arrayBuffer = new ArrayBuffer(4096);
+      let readLen = fs.readSync(file.fd, arrayBuffer);
+      let buf = buffer.from(arrayBuffer, 0, readLen);
+      this.saveImage(buf.buffer)
+      fs.closeSync(file);
+    })
+  })
+```
+
+**A：**示例代码中创建了ArrayBuffer使用了固定大小4096，推断是读取的图片过大导致显示空白。使用保存文件的大小初始化ArrayBuffer，比如：let arrayBuffer = new ArrayBuffer(fs.statSync(file.fd).size);
+
+在处理文件读取时，必须确保缓冲区大小能够容纳完整的文件内容，对于未知大小的文件，动态获取文件大小是更安全的做法。
+
+在保存文件时，建议添加错误处理机制，确保文件完整性。

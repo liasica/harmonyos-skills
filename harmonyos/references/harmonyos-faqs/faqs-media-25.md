@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-media-25
 title: 使用AVTranscoder进行视频转码失败
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 媒体（Media ） > 使用AVTranscoder进行视频转码失败
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:44+08:00
-doc_updated_at: 2026-08-13
-content_hash: sha256:27c1cdae34071f5e77a88d80a6a9632338bcefaed8908b433885e5b6d4d5ddca
+scraped_at: 2026-12-03T00:09:24+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:2abee9b68c06f0316af8e6f1763be758706e9ecaf8003fe8203a93e81be9ba2e
 ---
 
 ## 问题现象
@@ -30,7 +30,7 @@ content_hash: sha256:27c1cdae34071f5e77a88d80a6a9632338bcefaed8908b433885e5b6d4d
 IO错误原因通常有：
 
 * 源文件、输出文件配置错误，不可是同一个文件。
-* 目标文件格式错误，当前输出视频文件仅支持mp4，可参考[AVTranscoderConfig.fileFormat](../harmonyos-references/arkts-apis-media-i.md#avtranscoderconfig12)参数说明，核心代码如下，完整代码可[参考官网](../harmonyos-guides/using-avtranscoder-for-transcodering.md)。
+* 目标文件格式错误，当前输出视频文件仅支持mp4，可参考[AVTranscoderConfig.fileFormat](../harmonyos-references/arkts-apis-media-i.md#avtranscoderconfig12)参数说明，核心代码如下，完整代码可[参考官网](../harmonyos-guides/using-avtranscoder-for-transcoding.md)。
 
   ```ts
   private avConfig: media.AVTranscoderConfig = {
@@ -43,7 +43,7 @@ IO错误原因通常有：
     videoFrameHeight: 480, // 视频分辨率的高为480。
   };
   ```
-* 文件路径设置错误，如果使用本地资源转码，必须确认资源文件可用，并使用应用沙箱路径访问对应资源，参考[获取应用文件路径](../harmonyos-guides/application-context-stage.md#获取应用文件路径)。应用沙箱的介绍及如何向应用沙箱推送文件，请参考[应用沙箱目录](../harmonyos-guides/app-sandbox-directory.md)。完整示例代码可以参考[使用AVTranscoder实现视频转码示例工程](../harmonyos-guides/using-avtranscoder-for-transcodering.md#运行示例工程)。
+* 文件路径设置错误，如果使用本地资源转码，必须确认资源文件可用，并使用应用沙箱路径访问对应资源，参考[获取应用文件路径](../harmonyos-guides/application-context-stage.md#获取应用文件路径)。应用沙箱的介绍及如何向应用沙箱推送文件，请参考[应用沙箱目录](../harmonyos-guides/app-sandbox-directory.md)。完整示例代码可以参考[使用AVTranscoder实现视频转码示例工程](../doccenter-capabilities/using-avtranscoder-for-transcoding.md#运行示例工程)。
 
 * **场景二：**视频转码失败并报错：
 
@@ -75,7 +75,7 @@ IO错误原因通常有：
   ```
 * **场景三**：用户媒体相册里的文件怎么转码，需要复制到沙箱再转码吗？
 
-  用户使用[photoViewPicker](../harmonyos-guides/photoaccesshelper-photoviewpicker.md)选择视频文件获取uri后，可通过[fs.opensync](../harmonyos-references/js-apis-file-fs.md#fileioopensync)获取源视频文件fd后直接转码，不用复制到沙箱再转，示例代码如下，完整代码可[参考官网](../harmonyos-guides/using-avtranscoder-for-transcodering.md)。
+  用户使用[photoViewPicker](../harmonyos-guides/photoaccesshelper-photoviewpicker.md)选择视频文件获取uri后，可通过[fs.opensync](../harmonyos-references/js-apis-file-fs.md#fileioopensync)获取源视频文件fd后直接转码，不用复制到沙箱再转，示例代码如下，完整代码可[参考官网](../harmonyos-guides/using-avtranscoder-for-transcoding.md)。
 
   ```ts
   async picture() {
@@ -106,7 +106,7 @@ IO错误原因通常有：
 
 Q：是否支持MOV格式视频转码？
 
-A：支持的，可参考[使用AVTranscoder实现视频转码](../harmonyos-guides/using-avtranscoder-for-transcodering.md)。
+A：支持的，可参考[使用AVTranscoder实现视频转码](../harmonyos-guides/using-avtranscoder-for-transcoding.md)。
 
 Q：参数设置不正常，如目标宽高参数小于源视频宽高，且码率设置远超源视频码率，转码后视频打开后没有画面，宽高分辨率均为0，并且码率也是0，这个压缩后的视频理论上说已经异常了，为什么回调的不是error方法呢？
 

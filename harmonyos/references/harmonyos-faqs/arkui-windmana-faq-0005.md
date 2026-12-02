@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-windmana-faq-0005
-title: 自定义弹窗和子窗口间的层级关系
-breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 常见问题 > 自定义弹窗和子窗口间的层级关系
+title: 自定义弹窗和窗口间的层级关系
+breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 常见问题 > 自定义弹窗和窗口间的层级关系
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-20
-content_hash: sha256:6be18d81a2e1b12254d92505444c4f61fb45611ea8efcd7a4f72a143d19fdc65
+scraped_at: 2026-12-03T00:08:31+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:8ece68d62a3d19f79c7d411ee204095293d7f5b28f3d7de8ce4fc201529d4ee1
 ---
 
 **Q：自定义弹窗和子窗口间的层级关系是怎样的，是否按照唤起顺序叠放？**
@@ -14,17 +14,17 @@ content_hash: sha256:6be18d81a2e1b12254d92505444c4f61fb45611ea8efcd7a4f72a143d19
 
 * 场景一：在主窗口界面先打开子窗口，然后在主窗口界面打开自定义弹窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/XucVgXi-QhiUoq19lEfhIw/zh-cn_image_0000002797216541.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=606247CBA781E50FCD2AB596BBDBD9C9EED6F67126C07B5DF7EA217789E8DEDC "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/dOw-O460R2aaRyutj_f9BA/zh-cn_image_0000002797336521.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=6478EA0DC411AA42073F3852F90A8E084FBE40839B272C1C247B9087DC7A4BFD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jSY-qzc3RJ6oC-o4gXoTDg/zh-cn_image_0000002797216541.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=53FCDC297C1E3CB183206E9C89A67DFE82B23F53C30E0C416282231E83B99E8B "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/vhpwpLS2QUWKEIrJN4HyCw/zh-cn_image_0000002797336521.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8FD332FFD9771875E585E35775976250A4F7B62B5B57EEFA2558BF1D7F3FFFD "点击放大")
 
   此时，两种自定义弹窗的层级都在主窗口之上，子窗口之下，且弹出位置在主窗口中间。
 * 场景二：在主窗口界面先打开子窗口，然后在子窗口界面打开自定义弹窗：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/WUrUo5RTTku9bICnsUZkbQ/zh-cn_image_0000002797336523.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=941EFEE9C156C3995EF7151C6B5FFAF1753B74ED7F0DCC3B7186B37AAA55C7E8 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/MOuwRNyER7CJgwFTyTeN_Q/zh-cn_image_0000002767936596.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=C57977F90270CC414DA75D64595ED3C7DF6FD7DD9130418B339BC38DF73A350B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/j_6ngNKtTLqFAy6couV5Pg/zh-cn_image_0000002797336523.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A410968AF80F0F05E2B28E3A40D5C492B4937FD3CD426D42E6EFAF1AAD1132EA "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/KLq1wgHmSFWtp2b_aupixg/zh-cn_image_0000002767936596.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD536C68AE8B05C62273B7348E8EFBFB22EE506BDD3D6EB6A30CBC527D9600F2 "点击放大")
 
   此时，两种自定义弹窗的层级都在子窗口之上，且弹出位置在子窗口中间。
 * 场景三：在主窗口界面通过一次点击操作，先打开子窗口，然后在一个setTimeout的延时后打开自定义弹窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/dVX8-17CRbSJgZERUTW4zA/zh-cn_image_0000002797336543.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=BED626D32FE3E973BA314EF876C392961034F59F19BA423FDEBDFEE9AFB1BF45 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/RQJ3hXvzRAWV0IBU-r0A4g/zh-cn_image_0000002768056596.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=9014B7229FC040C8B24D75BE097874CB035C1D67DBF4F200EC01AD2DB4912570 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/0TIbSoVyTiqotsLAs_T9Aw/zh-cn_image_0000002797336543.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F5B5B0F0A39548B505D57BF06B70917250A9427D2CD4205AE163C0A52A5D55 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/2f-xQRqwTsWvTVawu8Thow/zh-cn_image_0000002768056596.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEC2727A76C859175D783A96ED104BEB5C89995F07E37634D2F621EBBBF76D7D "点击放大")
 
   此时，基础自定义弹窗的层级在主窗口之上，子窗口之下，且弹出位置在主窗口中间；全局自定义弹窗的层级在子窗口之上，且弹出位置在子窗口中间。
 
@@ -604,3 +604,15 @@ struct SubWindowPage {
   }
   ```
 * 主窗口页面中有一个预约某节目的按钮，节目开始后弹出提示弹窗。如果用户此时在子窗口中进行操作，则焦点在子窗口上，弹窗也会出现在子窗口中，但由于该提示弹窗重要程度较低，我们不希望它弹在子窗口上打断用户的操作。则可以在打开弹窗前先将焦点转移到主窗口上，使其在主窗口上弹出。
+
+**Q：UIExtensionComponent和UIExtensionSurface是什么组件？**
+
+**A**：UIExtensionComponent是ArkUI提供的容器组件，用于在使用方（宿主）应用的页面中嵌入一个来自其他进程的UI界面，它声明式地定义在页面布局中，像一个“窗口占位符”。UIExtensionSurface是UIExtensionComponent的底层渲染表面，负责承载跨进程渲染的图形内容。
+
+**Q：弹窗是否有优先级关系，例如UIExtensionComponent与CustomDialog的优先级？**
+
+**A**：弹窗按优先级从高到低分为三类：第一优先级为系统安全类窗口，例如通知授权弹窗、权限申请弹窗、密码保险箱、系统分享面板；第二优先级为SubWindow子窗口弹窗；第三优先级为应用内弹窗。UIExtensionComponent承载的系统安全类窗口属于第一优先级，CustomDialog等应用内弹窗属于第三优先级。
+
+**Q：CustomDialog没有弹出时为什么不报错？**
+
+**A**：系统对安全类窗口的限制采用静默拦截策略。当系统安全窗口存在时，ArkUI框架会直接丢弃应用弹窗（如[CustomDialog](../harmonyos-guides/arkts-common-components-custom-dialog.md)）的弹出请求。这不是异常情况，而是正常的安全策略执行，框架不会将其视为错误，因此不会抛出异常或返回错误码。

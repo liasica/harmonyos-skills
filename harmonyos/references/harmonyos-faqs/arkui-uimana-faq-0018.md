@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0018
-title: ArkUI页面路由跳转常见问题
-breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > ArkUI页面路由跳转常见问题
+title: ArkUI页面路由常见问题
+breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > ArkUI页面路由常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f6617f07f0f51045a61a88d87f502266a6feee0967011efd238a7333c9b2ade0
+scraped_at: 2026-12-03T00:08:35+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:3dfd6c1c3ee1d2a1dc2e151b6cdd91d6fcc81547da3c8bc96805e6579dfdf1b8
 ---
 
 **Q：HAP如何跳转到HAR模块页面？HAR模块内页面如何跳至HAP模块页面？**
@@ -385,7 +385,7 @@ A：对于router跳转到的页面需要使用Navigation作为根容器，才能
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SA_-5Q0FSpKAISVkSWN-iA/zh-cn_image_0000002795328639.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=530A5DDF8F3A97E77F39B5939E5FD2C367DE967BBBA29291C2D1BE26C00D0F31 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/dyKrBZ2fTn6QqejParrpWA/zh-cn_image_0000002795328639.png?HW-CC-KV=V1&HW-CC-Date=20261202T160834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A167A0A3168F8CF9EC3847FAB1F3FA9B482C1FDB713A9D15373418EC4369E663 "点击放大")
 
 * 场景三：Navigation页面与router页面间的跳转为：入口页面->PageOne->pageTwo->RouterPage->PageThree。
 
@@ -657,7 +657,7 @@ A：对于router跳转到的页面需要使用Navigation作为根容器，才能
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/w68SrbLpRSKhOfKKYhbBSg/zh-cn_image_0000002795485233.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=B06AFF4CD2F6D3890382DDC5E0DA99C7BB6A58ED1F3A5ECDD1C01E3363B86A77 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/bsexhOQyTYWB9-1JYK6jwA/zh-cn_image_0000002795485233.png?HW-CC-KV=V1&HW-CC-Date=20261202T160834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FE1C9D3C8126D39E4231111A76A2BFB99E4D1A6BDE62785ED64A56B5E425DA4 "点击放大")
 
 **Q：页面使用组件导航实现路由跳转，期望自定义一个半屏组件能够始终保持在所有页面的顶部。**
 
@@ -949,7 +949,7 @@ A：在业务体系庞大或复杂的情况下，会将业务拆分成多个子�
 
 新增工程项目后，此时存在一个entry类型的HAP包（作为拉起方），再新增一个feature类型的HAP（被拉起方）。参考不同类型[HAP](../harmonyos-guides/hap-package.md)的说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/SdcZySRzQCSIZj23shER8Q/zh-cn_image_0000002766086698.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC13B9442F81529AB40D6E034ECB5124985AAFE3F953A61F3FD198316BF80A78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/AyvUEUg2STKtDoUt6jZSLg/zh-cn_image_0000002766086698.png?HW-CC-KV=V1&HW-CC-Date=20261202T160834Z&HW-CC-Expire=31536000000&HW-CC-Sign=08F9B5B06B2B386C85F5B96ACC8A9ABB855E2BA184E7790F7E141DB4CCA38163)
 
 1. 拉起方（entry模块）的示例代码如下，请根据实际的HAP信息更新want参数：
 
@@ -1064,7 +1064,7 @@ A：在业务体系庞大或复杂的情况下，会将业务拆分成多个子�
 3. 按照方案的描述修改被拉起方的UIAbility文件（示例中为TargetAbility.ets）的onNewWant方法（若UIAbility文件无此方法，则参照背景知识中介绍自行增加onNewWant即可）。
 4. 分别编译target模块和entry模块，再运行entry模块即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ca5qVfJ-RvmAoMNncnx8Sw/zh-cn_image_0000002766086704.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=9138811B47443F640CB15DAD7320AC33BB0D5BB8B5FB3F37D2AF89FD7F31BA3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/75smI5xtR9m7z3hwfUD2-Q/zh-cn_image_0000002766086704.png?HW-CC-KV=V1&HW-CC-Date=20261202T160834Z&HW-CC-Expire=31536000000&HW-CC-Sign=93377F51D2607F7F60D3C19F94B9CE24C7B2E101EE81AC5309DD067DD9C5DF3A)
 
 **Q：热启动，如何每次启动都重新打开目标页面？**
 
@@ -1084,3 +1084,189 @@ const pathStack = RouterModule.getRouterStatic();
       pathStack.pushPath(pathInfo);
     }
 ```
+
+**Q：使用Navigation进行页面跳转或返回时，页面出现白屏现象，该如何解决？**
+
+场景一：打开应用并加载Navigation页面时，页面显示白屏。
+
+场景二：执行pop或clear返回操作时，页面显示白屏。
+
+场景三：点击跳转后，目标页面显示白屏。
+
+场景四：在平板的分栏模式下，点击左侧导航区域进行跳转后，右侧页面显示白屏。
+
+场景五：使用预览器调试时，Navigation跳转到子页面，子页面显示白屏。
+
+**A**：排查是否设置了Navigation的[hideNavBar](../harmonyos-references/ts-basic-components-navigation.md#hidenavbar9)属性为true。设置为true时，隐藏Navigation的导航页，包括标题栏、内容区和工具栏。如果此时路由栈中存在NavDestination页面，则直接显示栈顶NavDestination页面，反之显示空白。
+
+场景一和场景二：
+
+排查是否设置了Navigation的[hideNavBar](../harmonyos-references/ts-basic-components-navigation.md#hidenavbar9)属性为true。设置为true时，隐藏Navigation的导航页，包括标题栏、内容区和工具栏。如果此时路由栈中存在NavDestination页面，则直接显示栈顶NavDestination页面，反之显示空白。
+
+有以下两种解决方案可供参考：
+
+* 设置hideNavBar属性为false。
+* 在Navigation所在页面的aboutToAppear函数中跳转NavDestination子页，并使用[setInterception](../harmonyos-references/ts-basic-components-navigation.md#setinterception12)设置路由拦截，当通过执行pop/clear操作导致回到NavBar时，跳转至指定NavDestination子页。
+
+HideNavBarPage页面代码如下，Entry页面需在resources/base/profile/main\_pages.json配置，参考[pages标签](../harmonyos-guides/module-configuration-file.md#pages标签)。NavDesOne页面代码和路由表配置见下文的系统路由表的2、3点。
+
+```ts
+@Entry
+@Component
+struct HideNavBarPage {
+  pathStack: NavPathStack = new NavPathStack(); // 导航控制器对象
+
+  aboutToAppear(): void {
+    // 进入主页面时直接 push 一个子页面，这个子页面就作为 APP 的主页面
+    this.pathStack.pushPathByName('NavDesOne', undefined, false); // 注意关闭转场动画效果
+    // 使用路由拦截功能
+    this.pathStack.setInterception({
+      willShow: (from: NavDestinationContext | NavBar, to: NavDestinationContext | NavBar,
+        operation: NavigationOperation, isAnimated: boolean) => {
+        console.info(`${from} ${to} ${operation} ${isAnimated}`);
+        // 如果要返回到主页面，就 push 名为 NavDesOne 的子页面
+        if (to == 'navBar') {
+          // 注意关闭转场动画效果，NavDesOne需自行创建并配置
+          this.pathStack.pushPathByName('NavDesOne', undefined, false);
+        }
+      }
+    });
+  }
+
+  build() {
+    Navigation(this.pathStack) {
+    }
+    .hideNavBar(true) // NavBar页面不显示
+    .height('100%').width('100%');
+  }
+}
+```
+
+场景三和场景四：
+
+排查路由表配置是否正常，可参考[系统路由表](../harmonyos-guides/arkts-navigation-cross-package.md#系统路由表)和[自定义路由表](../harmonyos-guides/arkts-navigation-cross-package.md#自定义路由表)。
+
+* 系统路由表：
+  1. 检查是否在entry模块的src/main/module.json5引用路由表。
+
+     ```json
+     "routerMap": "$profile:route_map",
+     ```
+  2. 检查使用[pushPath](../harmonyos-references/ts-basic-components-navigation.md#pushpath10)等方法跳转时，入参的页面名称需和系统路由表src/main/resources/base/profile/route\_map.json中配置的名称一致，**特别注意大小写**。
+
+     ```json
+     {
+       "routerMap": [
+         {
+           "name": "NavDesOne",
+           "pageSourceFile": "src/main/ets/pages/NavDesOne.ets",
+           "buildFunction": "NavDesBuilder"
+         }
+       ]
+     }
+     ```
+
+     RouterMapDemo页面代码如下，Entry页面需在resources/base/profile/main\_pages.json配置，参考[pages标签](../harmonyos-guides/module-configuration-file.md#pages标签)。
+
+     ```ts
+     @Entry
+     @Component
+     struct RouterMapDemo {
+       pathStack: NavPathStack = new NavPathStack(); // 导航控制器对象
+
+       build() {
+         // 根节点使用Navigation组件
+         Navigation(this.pathStack) { // 将导航控制器对象和Navigation绑定
+           Column({ space: 24 }) {
+             Text('这是Navigation根页面');
+             Button('跳转NavDestination子页')
+               .onClick(() => {
+                 // 通过name（需要和路由表route_map设置的name保持一致）指定子页
+                 this.pathStack.pushPath({ name: 'NavDesOne' }, true);
+               });
+           }.width('100%').height('100%');
+         }
+         .hideToolBar(true) // 隐藏工具栏
+         .height('100%').width('100%');
+       }
+     }
+     ```
+  3. 检查子页面的根节点是否使用NavDestination包裹。子页NavDesOne代码如下：
+
+     ```ts
+     @Builder
+     export function NavDesBuilder() {
+       NavDesOne();
+     }
+
+     @Component
+     struct NavDesOne {
+       pathStack: NavPathStack = new NavPathStack(); // 导航控制器对象
+
+       build() {
+         NavDestination() {
+           Column({ space: 24 }) {
+             Text('Hello World').fontSize(36);
+           }.width('100%').height('100%').justifyContent(FlexAlign.Center);
+         }
+         .onReady((ctx: NavDestinationContext) => {
+           // 通过NavDestination上下文信息获取到导航控制器对象
+           // Navigation及其所有子页的pathStack需保证为同一个
+           this.pathStack = ctx.pathStack;
+         });
+       }
+     }
+     ```
+
+* 自定义路由表：
+  1. 检查是否使用[navDestination](../harmonyos-references/ts-basic-components-navigation.md#navdestination10)注册路由表。
+  2. 检查使用[pushPath](../harmonyos-references/ts-basic-components-navigation.md#pushpath10)等方法跳转时，入参的页面名称需和自定义路由表中配置的名称一致，**特别注意大小写**。
+  3. 检查自定义路由表的函数是否用[@Builder](../harmonyos-guides/arkts-builder.md)装饰。
+  4. 检查子页面的根节点是否使用NavDestination包裹。NavDesMapDemo代码如下，Entry页面需在resources/base/profile/main\_pages.json配置，参考[pages标签](../harmonyos-guides/module-configuration-file.md#pages标签)。NavDesOne代码见上文系统路由表第3点。
+
+  ```ts
+  import { NavDesBuilder } from './NavDesOne'; // 静态import导入页面
+
+  @Entry
+  @Component
+  struct NavDesMapDemo {
+    pathStack: NavPathStack = new NavPathStack(); // 导航控制器对象
+
+    build() {
+      // 根节点使用Navigation组件
+      Navigation(this.pathStack) { // 将导航控制器对象和Navigation绑定
+        Column({ space: 24 }) {
+          Text('这是Navigation根页面');
+          Button('跳转NavDestination子页')
+            .onClick(() => {
+              // 通过name（需要和自定义路由表设置的name保持一致）指定子页
+              this.pathStack.pushPath({ name: 'NavDesOne' }, true);
+            });
+        };
+      }
+      .navDestination(this.pageMap) // 注册路由表
+      .hideToolBar(true) // 隐藏工具栏
+      .height('100%').width('100%');
+    }
+
+    // 自定义路由表：根据子页名称寻址
+    @Builder
+    pageMap(name: string) {
+      if (name === 'NavDesOne') {
+        NavDesBuilder();
+      }
+    }
+  }
+  ```
+
+场景五：
+
+预览器不支持Navigation路由跳转，建议使用模拟器或真机进行调试。
+
+**Q：跳转HAR包页面显示白屏，如何处理？**
+
+**A**：按照上述方案排查，并确认在需要引入三方库的模块的oh-package.json5中设置三方包依赖。参考[引用及管理共享包](../harmonyos-guides/ide-har-import.md)。
+
+**Q：跳转HSP包页面显示白屏，如何处理？**
+
+**A**：按照上述场景三和场景四的方案排查路由表配置，并确认在HAP模块的oh-package.json5中声明HSP依赖。系统路由表方式下，需在HSP模块的module.json5中配置routerMap字段引用路由表，并在路由表中声明页面名称、源文件路径和Builder函数。若使用自定义路由表方式，需在HSP中导出Builder函数，在HAP中导入并通过[navDestination](../harmonyos-references/ts-basic-components-navigation.md#navdestination10)注册。参考[Navigation跨包路由](../harmonyos-guides/arkts-navigation-cross-package.md)。

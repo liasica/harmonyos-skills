@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/map-kit-faq-000
 title: 地图Marker标记全场景常见问题
 breadcrumb: FAQ > 应用服务开发 > 地图服务（Map Kit） > 常见问题 > 地图Marker标记全场景常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-27T10:51:39+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:f9e23fb467991068090ba1bb4de6a66e638e70dd055c8a056b01838220d2457d
+scraped_at: 2026-12-03T00:09:29+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:6cadfd26a3d24e8ddcbd8caf9d645ec28e6a4efce86c7974b07e8b0c22a7cbaa
 ---
 
 **Q：如何在地图上实现多个Marker的效果，多个Marker的样式不同，需要自定义样式？**
@@ -832,5 +832,5 @@ export default new PermissionsRequest();
 
 **A：**处理方式如下：
 
-* 方案一：如果添加的Marker图标相同，通过[addMassPointOverlay](../doccenter-capabilities/api/map-map-mapcomponentcontroller.md#addmasspointoverlay)接口一次性添加海量点图层。
+* 方案一：如果添加的Marker图标相同，通过[addMassPointOverlay](../doccenter-references/api/map-map-mapcomponentcontroller.md#addmasspointoverlay)接口一次性添加海量点图层。
 * 方案二：如果添加的Marker图标不同，可以采用Promise.all并发执行[addMarker](../harmonyos-references/map-map-mapcomponentcontroller.md#addmarker)。但此种方法，在同步执行较多添加Marker操作时，可能导致性能压力较大。建议将待添加的Marker点分批，每批Marker点采用Promise.all并发执行添加操作。

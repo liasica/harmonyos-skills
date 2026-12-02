@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-troub
 title: 智能表表冠旋转事件无响应问题定位
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 故障排查 > 智能表表冠旋转事件无响应问题定位
 category: harmonyos-faqs
-scraped_at: 2026-10-15T07:13:53+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-03T00:08:06+08:00
+doc_updated_at: 2026-12-02
 content_hash: sha256:24eb669b0b4e3cd643296905b3f0857b1ba8265b80a86cb8a8cc5c746d9f4d2d
 ---
 

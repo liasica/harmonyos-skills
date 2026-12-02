@@ -3,23 +3,23 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-
 title: 应用内版本更新实现与问题排查FAQ
 breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 常见问题 > 应用内版本更新实现与问题排查FAQ
 category: harmonyos-faqs
-scraped_at: 2026-11-27T10:51:45+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:fe2fe5aeee3ac4e9a29a552404e03b19a13cfb291dbde9606a3353a991adfb78
+scraped_at: 2026-12-03T00:09:36+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:77f1ba2c7fac9749e4f45383569dc5a9c1701d9c475bc1c9f77050bd0b381b5e
 ---
 
 **Q：应用上架应用市场后，有新的版本更新时，如何实现老版本用户打开应用能提示更新版本？**
 
 A：业务流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/29BN4VOQR02VPMkgkq0GYw/zh-cn_image_0000002792076741.png?HW-CC-KV=V1&HW-CC-Date=20261127T025145Z&HW-CC-Expire=31536000000&HW-CC-Sign=897554626EF697ED15873786F1554DBEA697EBBCF50A6B1794CD5F26AE709F9B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MZth-GJEQdyPRYZduTrJHg/zh-cn_image_0000002792076741.png?HW-CC-KV=V1&HW-CC-Date=20261202T160935Z&HW-CC-Expire=31536000000&HW-CC-Sign=C490DBA86E52000AC2A25A62E0CC785B8A26D5500A493EF982392C6DE3C94818 "点击放大")
 
 1. 应用调用检查更新接口。
 2. 升级服务API返回是否有新版本。
 3. 调用显示升级对话框接口。
 4. 升级服务API向应用返回显示结果。
 
-核心接口有[updateManager.checkAppUpdate](../harmonyos-references/store-updatemanager.md#updatemanagercheckappupdate)和[updateManager.showUpdateDialog](../harmonyos-references/store-updatemanager.md#updatemanagershowupdatedialog)，功能描述如下：
+核心接口有[updateManager.checkAppUpdate](../doccenter-references/api/store-updatemanager.md#updatemanagercheckappupdate)和[updateManager.showUpdateDialog](../harmonyos-references/store-updatemanager.md#updatemanagershowupdatedialog)，功能描述如下：
 
 * checkAppUpdate：检查更新接口，用于检测当前是否有新版本。
 * showUpdateDialog：显示升级对话框接口，用于提示用户进行升级。
@@ -149,9 +149,9 @@ loadProduct接口不支持穿戴设备。
 
 操作步骤：
 
-1. 调用[updateManager.checkAppUpdate](../harmonyos-references/store-updatemanager.md#section10984155711373)接口，检查到有更新。
+1. 调用[updateManager.checkAppUpdate](../doccenter-references/api/store-updatemanager.md#updatemanagercheckappupdate)接口，检查到有更新。
 2. 调用自定义的UI更新弹框[CustomDialog](../harmonyos-references/ts-methods-custom-dialog-box.md)。
-3. 用户点击自定义弹框里的“立即更新”按钮，调用[productViewManager.loadProduct](../harmonyos-references/store-productviewmanager.md#section144826162913)接口展示应用详情页，用户在应用详情页里更新应用。
+3. 用户点击自定义弹框里的“立即更新”按钮，调用[productViewManager.loadProduct](../doccenter-references/api/store-productviewmanager.md#productviewmanagerloadproduct)接口展示应用详情页，用户在应用详情页里更新应用。
 4. 开发者结合自己的业务来监控“以后再说”或“立即更新”按钮，代码中是通过[hilog](../harmonyos-guides/hilog.md)输出日志体现。
 
 **说明** 

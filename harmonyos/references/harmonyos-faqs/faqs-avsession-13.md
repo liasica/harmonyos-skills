@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-avsession-
 title: 如何进行视频压缩
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 音视频编解码（AVCodec） > 如何进行视频压缩
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:33+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:d2352ab26938299fc5febce980ca9fce992b1db3af627fc79ec288450a991640
+scraped_at: 2026-12-03T00:09:26+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:acf96beac55a6135f23202125c747d18b2bd45482751666a79a8a40c69f5e9df
 ---
 
 ## 问题现象
@@ -156,4 +156,4 @@ content_hash: sha256:d2352ab26938299fc5febce980ca9fce992b1db3af627fc79ec288450a9
 
   ArkTS提供了AVTranscoder接口用于视频转码。视频的码率和分辨率是影响视频画质和文件大小的关键因素，通过AVTranscoder进行视频转码，可以实现节省视频存储空间和提高视频文件的设备兼容性。
 
-  AVTranscoder使用方式及常见问题请参考文档：[视频转码](../harmonyos-guides/using-avtranscoder-for-transcodering.md)。
+  AVTranscoder使用方式及常见问题请参考文档：[视频转码](../harmonyos-guides/using-avtranscoder-for-transcoding.md)。

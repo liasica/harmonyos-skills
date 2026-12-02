@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-aspect-imp
 title: 基于Aspect插件库实现切面编程
 breadcrumb: 最佳实践 > 应用框架 > ArkTS语言 > 基于Aspect插件库实现切面编程
 category: best-practices
-scraped_at: 2026-12-01T17:26:59+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:b4a41cb1317fac342cf3a1bbd087a861e088b10bc66530a1b365a77f707cd383
+scraped_at: 2026-12-03T00:07:28+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:5bd368e2bdec28a411fdbb6e077ae83acfa7637815850707482df90422a3afd2
 ---
 
 ## 概述
 
-[Aspect](https://gitcode.com/OpenHarmony-ApplicationTPC/aspect)是面向HarmonyOS应用工程的AOP（面向切面编程）插件库，允许开发者在不修改业务核心代码的情况下，对代码进行增强。在实际开发中，开发者可以使用Aspect来模块化实现生命周期函数插桩、事件监听、API调用替换等通用功能。本文主要以实际开发中的各项场景为例，介绍Aspect插件的最佳实践。如需了解如何安装配置与快速上手，可参考Aspect[Aspect](https://gitcode.com/CPF-ApplicationTPC/aspect)快速开始章节。
+[Aspect](https://gitcode.com/OpenHarmony-ApplicationTPC/aspect)是面向HarmonyOS应用工程的AOP（面向切面编程）插件库，允许开发者在不修改业务核心代码的情况下，对代码进行增强。在实际开发中，开发者可以使用Aspect来模块化实现生命周期函数插桩、事件监听、API调用替换等通用功能。本文主要以实际开发中的各项场景为例，介绍Aspect插件的最佳实践。如需了解如何安装配置与快速上手，可参考[Aspect](https://gitcode.com/CPF-ApplicationTPC/aspect)快速开始章节。
 
 Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_runtime_core/tree/master/libabckit)方舟字节码工具库进行了封装，帮助开发者减少对字节码查找和修改细节内容的关注，提高插桩开发效率。其主要功能特性包括：
 
@@ -36,7 +36,7 @@ Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_run
 
 开发者要使用Aspect插件对HarmonyOS工程进行插桩，需要进行编写切面类和注册切面类两个步骤。其中切面类的编写会因场景不同而略有差异，本文将在[不同应用场景的切面类开发](bpta-aspect-implements-aop.md#section7558828115214)中详细介绍。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/r8urD1wUQ3KL7MGAoiFyAA/zh-cn_image_0000002583560435.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDFB4A6DD7170691B786D86292E9FBB901374EFAD5A9BC2933CE93A081B19FFC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/GhHDzGbCTHm9dRZCPrqgng/zh-cn_image_0000002583560435.png?HW-CC-KV=V1&HW-CC-Date=20261202T160727Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EFF1059BC7EF9C8F749FA3C562A0C60619663E9DA1C93AE8DD863B6EC470CBF "点击放大")
 
 ### 编写切面类
 
@@ -157,7 +157,7 @@ struct CompA {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/-rReSeniRk6snABkqCWbdg/zh-cn_image_0000002553040468.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5088BB2B5B01CEC5CB386AD4FF8050CDB12D3FE21244E7D23D8A53E1A0EEB8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/XVlaVKoeRvS63UKs9qgYlA/zh-cn_image_0000002553040468.png?HW-CC-KV=V1&HW-CC-Date=20261202T160727Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE53FBE2D88AB3BB85A2463A64C490FEEC2076A31FF4C2A10ED9BC1634DF523 "点击放大")
 
 1. 定义类MyDefinitionAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyDefinitionAspect中定义方法addBefore()，使用@Before将其标记为前置插桩切面方法。
@@ -224,7 +224,7 @@ getLocation(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/-2w0T6gKRTCFRWPC6b8DuA/zh-cn_image_0000002583640531.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=C478A04D837FB8DB0454BAD5BC77BCF0235D54FEE84D907EF60AB3725A4BF14C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/aAydfqLkRwu_JCKe32tenA/zh-cn_image_0000002583640531.png?HW-CC-KV=V1&HW-CC-Date=20261202T160727Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4BDF651194323991B541F62C6340AC68DBC83C3AAAE3F111C5FF9E32B273043 "点击放大")
 
 1. 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyCallAspect中定义方法addBefore()，使用@Before将其标记为前置插桩切面方法。
@@ -294,7 +294,7 @@ getLocationAddress(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/9HtyTuchSSKFcVdA8qfmNA/zh-cn_image_0000002552880850.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D15DB52FF6FF0280AB10CEDC3FE9804012D9E3858F8E7FDB405CBDB55A864D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Ah8NGMeWTc2oizi5g5ITZw/zh-cn_image_0000002552880850.png?HW-CC-KV=V1&HW-CC-Date=20261202T160727Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E4506439F988008A6576E8DBC61ABC8AB5600C32C73642E38022D7249A3582 "点击放大")
 
 1. 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyCallAspect中定义方法replaceGetLocation()，使用@Replace将其标记为替换插桩切面方法。
@@ -368,7 +368,7 @@ getLocation(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/BRphdq7lTwOd5ZBUTI4AhQ/zh-cn_image_0000002583560605.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=0633FC677304BDB665E5BDC9D81AFCA35A01D1DF6CF1BAAB39D92C552118E903 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/zYS2MidLTGWXx7Ko0aQmMA/zh-cn_image_0000002583560605.png?HW-CC-KV=V1&HW-CC-Date=20261202T160727Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EE2D20B71F1132D0D1ED53297DA8FB6F6209DE8FAC1701BFE5C73990EBB7478 "点击放大")
 
 1. 定义类MyCallbackAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyCallbackAspect中定义方法getAddress()，使用@Replace将其标记为替换插桩切面方法。
@@ -447,7 +447,7 @@ Button($r('app.string.event_onclick'))
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/HJGrDloUTDOd3uIxU2g45g/zh-cn_image_0000002552881028.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE0746E37175DDFDC97C6BC6003E359D492FF4DDD512BE193737D5A2A277F5AA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/n1dynYazQRmJZKQRVoMpzw/zh-cn_image_0000002552881028.png?HW-CC-KV=V1&HW-CC-Date=20261202T160727Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DBFA22723FA11CA1AAB333F975748C5144A9101253EE6E542B181AB2306D63B "点击放大")
 
 1. 定义类MyEventCallbackAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyEventCallbackAspect中定义方法addBefore()，使用@Before将其标记为前置插桩切面方法，其中切面方法就是实际监听的业务代码。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq
 title: 常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-27T10:50:18+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:09179094f501cc75258b788664434bee9279f3b2eff1906289e461687d848b68
+scraped_at: 2026-12-03T00:08:05+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:705f51b5cf63c2e3e37e402f556a0808bd62f6d95e59fb572a20476ab0fe02c9
 ---
 
 * **[图片多场景加载与缓存问题排查](arkui-kit-faq-0001.md)**
@@ -17,7 +17,7 @@ content_hash: sha256:09179094f501cc75258b788664434bee9279f3b2eff1906289e461687d8
 * **[px2vp单位转换方法及常见问题](arkui-kit-faq-0007.md)**
 * **[Slider组件常见问题](arkui-kit-faq-0008.md)**
 * **[ArkUI-List组件布局与渲染常见问题](arkui-kit-faq-0009.md)**
-* **[bindPopup弹窗常见问题](arkui-kit-faq-0010.md)**
+* **[Popup弹窗常见问题](arkui-kit-faq-0010.md)**
 * **[ArkUI-List组件滚动与滑动常见问题](arkui-kit-faq-0011.md)**
 * **[ArkUI设置图形效果与颜色渐变的常见问题](arkui-kit-faq-0012.md)**
 * **[自定义弹窗弹出或关闭异常如何排查](arkui-kit-faq-0013.md)**
@@ -35,4 +35,4 @@ content_hash: sha256:09179094f501cc75258b788664434bee9279f3b2eff1906289e461687d8
 * **[如何封装Popup组件到SDK](arkui-kit-faq-0025.md)**
 * **[滚动条滑块主题色适配](arkui-kit-faq-0026.md)**
 * **[ForEach与LazyForEach界面不刷新问题排查](arkui-kit-faq-0027.md)**
-* **[解决不同主轴方向的Flex组件嵌套高度不](arkui-kit-faq-0028.md)**
+* **[解决不同主轴方向的Flex组件嵌套高度不一致问题](arkui-kit-faq-0028.md)**

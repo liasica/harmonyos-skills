@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-image-32
 title: 使用PixelMap完成图像变换及常见问题
 breadcrumb: FAQ > 媒体开发 > 拍照和图片 > 图片处理（Image） > 使用PixelMap完成图像变换及常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-21T09:19:03+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:b334ec770a48525b51dba603eea54bb1efd30281ad7f9ab9753dda27e320eb3e
+scraped_at: 2026-12-03T00:09:20+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:4fcda40767e14a61dcb8d0463678a1ff4975c00f7f676606cfd4c8d5240c118d
 ---
 
 ## 问题现象
@@ -85,7 +85,7 @@ content_hash: sha256:b334ec770a48525b51dba603eea54bb1efd30281ad7f9ab9753dda27e32
    }
    ```
 
-更多[图像变换示例效果](../doccenter-capabilities/image-transformation.md#示例代码)。
+更多[图像变换示例效果](../doccenter-capabilities/image-transformation.md)。
 
 ## 常见FAQ
 

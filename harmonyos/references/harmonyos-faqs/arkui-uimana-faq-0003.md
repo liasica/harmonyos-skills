@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-fa
 title: ArkUI动画效果实现与控制常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > ArkUI动画效果实现与控制常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-21T09:18:16+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:42fe5be2916ce5158ec589c26622888c7b00e24f36e027bc2272c166800991c0
+scraped_at: 2026-12-03T00:08:35+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:ca305192113ea6b919b62e3b5951055af68e39b23abd5023ae8a6e9b9dc4eb8f
 ---
 
 **Q：如何实现影视类app首页的内容推荐功能？具体演示如下：**
@@ -399,7 +399,7 @@ struct ReversalIndex {
 
 **Q：图片可以进行镜面翻转吗？**
 
-**A**：请参考[使用PixelMap完成图像变换](../doccenter-capabilities/image-transformation.md#示例代码)。
+**A**：请参考[使用PixelMap完成图像变换](../doccenter-capabilities/image-transformation.md)。
 
 **Q：如何给点击事件添加动画效果，以提升用户的使用体验？**
 

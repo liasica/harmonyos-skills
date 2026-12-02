@@ -1,16 +1,16 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0014
-title: ArkUI-Canvas组件绘制功能常见问题
-breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > ArkUI-Canvas组件绘制功能常见问题
+title: ArkUI Canvas绘制与交互常见问题
+breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > ArkUI Canvas绘制与交互常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a537a05009a45950ac01e74cf031974c64dc145ae24c87919838859ae60e01a4
+scraped_at: 2026-12-03T00:08:35+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:157244b3be020d1f92ac0d41e9311349607e4a46a9fb0327dedd244b896faba9
 ---
 
 **Q：如何使用canvas绘制圆角矩形？**
 
-A：利用[CanvasRenderingContext2D](../harmonyos-references/ts-canvasrenderingcontext2d.md)对象的arc绘制弧形路径，结合lineTo方法绘制直线，参考代码如下：
+**A：**利用[CanvasRenderingContext2D](../harmonyos-references/ts-canvasrenderingcontext2d.md)对象的arc绘制弧形路径，结合lineTo方法绘制直线，参考代码如下：
 
 ```ts
 @Entry
@@ -30,9 +30,7 @@ struct CanvasDrawRoundedRectangle {
 
 **Q：如何基于Canvas实现六边形雷达图以展示不同能力的数据？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/TfhY-quFSCKNEn-mynTBLQ/zh-cn_image_0000002765922228.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=F548BBFBD539A56B1367B1FDDC7C21027ED808EAF3E19D47891A341ABCE5ADD2 "点击放大")
-
-**A**：实现方法如下：
+**A：**实现方法如下：
 
 1. 根据画布的中心点以及雷达图的半径，计算雷达图各点对应的坐标，并将这些坐标点存入positionList中。利用Path2D对象的moveTo方法和lineTo方法绘制折线图，并通过closePath方法闭合路径，最后使用stroke方法绘制边框。整个过程需绘制五个具有不同半径的六边形：
 
@@ -223,7 +221,7 @@ export class PositionModel {
 
 **Q：通过Canvas绘制填充类文本时，如何实现整体文字的对齐方式？例如居中、居右或者居左？**
 
-**A**：实现在Canvas上绘制不同对齐方式的文字，具体方法如下：
+**A：**实现在Canvas上绘制不同对齐方式的文字，具体方法如下：
 
 1. 创建RenderingContextSettings和CanvasRenderingContext2D对象，用于配置和管理Canvas的渲染上下文。同时定义leftText、centerText和rightText三个变量，分别用于展示左对齐、居中对齐和右对齐的文字内容；letterSpacing用于设置字符间距；lineX用于标识参考线的水平位置。
 
@@ -252,6 +250,7 @@ export class PositionModel {
        return totalWidth;
      }
    ```
+
 3. 在Canvas的onReady事件中，首先将画笔颜色设置为蓝色，并绘制一条参考线作为对齐基准。随后，在该事件处理函数中，通过计算确定文本的绘制位置，并利用循环调用fillText方法，依次绘制具有不同对齐方式的文本内容：
    * 左对齐：通过累加每个字符的宽度和间距，确定文字绘制的起始位置。
 
@@ -303,7 +302,7 @@ export class PositionModel {
 
 完整示例参考如下：
 
-```screen
+```ts
 @Entry
 @Component
 struct Index {
@@ -384,23 +383,17 @@ struct Index {
 }
 ```
 
-代码运行效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/SxGw9f0gQi2h-zV8VTHteQ/zh-cn_image_0000002795480725.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDF85D86B209E6DA3C772F94BCF352A504529060A740B4097CBCAE4EFF6895E7 "点击放大")
-
 **Q：将UI组件绘制到Canvas上后，如何截取Canvas获取图片？**
 
-**A**：使用[getPixelMap](../doccenter-references/api/ts-components-canvas-common-method.md#getpixelmap)方法即可。
+**A：**使用[getPixelMap](../harmonyos-references/ts-canvasrenderingcontext2d.md#getpixelmap)方法即可。
 
 **Q：解决方案里的方法能够实现多行文字的对齐效果吗？**
 
-**A**：不能，解决方案是通过绘制参考线，计算和参考线的距离来实现对齐效果，仅供参考，使用多行文字会无法显示完整文字。
+**A：**不能，解决方案是通过绘制参考线，计算和参考线的距离来实现对齐效果，仅供参考，使用多行文字会无法显示完整文字。
 
 **Q：Canvas如何实现橡皮擦效果，清除已绘制的路径？具体演示如下：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Mf3mkS_ERJma1fp9MSMc4Q/zh-cn_image_0000002795480865.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=146F979239C7B26A60C41FE9DE5F735A330CDA7088659F00CE165A3E7C9BD8F6 "点击放大")
-
-**A**：基于图层叠加实现橡皮擦效果，思路如下：
+**A：**基于图层叠加实现橡皮擦效果，思路如下：
 
 1. 用Canvas创建画布，设置属性，如宽高，背景等，并在onReady回调里完成画笔线宽，颜色，绘制路径等初始化。
 2. 在onTouch回调里，根据TouchEvent的枚举类型，在枚举类型为Down时记录绘制路径，Move时实现路径绘制。
@@ -491,7 +484,7 @@ struct CanvasDemo {
 
 **Q：利用Canvas绘制阅读页面，并且支持文字选中弹出菜单，支持点击查看评论，该场景如何实现？**
 
-**A**：该场景可以利用Canvas结合文本模块绘制出段落，然后在Canvas上绑定长按手势实现文字选中以及单击手势实现查看评论，具体步骤如下：
+**A：**该场景可以利用Canvas结合文本模块绘制出段落，然后在Canvas上绑定长按手势实现文字选中以及单击手势实现查看评论，具体步骤如下：
 
 1. 页面初始化时，拆分文本段落：
 
@@ -1130,6 +1123,592 @@ struct CanvasDrawParagraph {
           }
         })
     );
+  }
+}
+```
+
+**Q：如何使用不同的方式绘制圆角矩形？**
+
+**A：**可以通过CanvasRenderingContext2D绘制一个带圆角的矩形。
+
+1. 接口定义：RectSize定义矩形的宽高，RectPosition定义左上角坐标，PositionData整合位置与尺寸。
+2. 组件结构：使用@Entry与@Component装饰器定义CanvasRadiusRect组件，初始化[RenderingContextSettings](../harmonyos-references/ts-canvasrenderingcontext2d.md#renderingcontextsettings)启用抗锯齿，创建CanvasRenderingContext2D实例context用于绘图。
+3. 位置数据：positionList为存储PositionData对象的数组，定义矩形的位置与尺寸。
+4. drawRect绘制方法：接收矩形位置、大小及圆角半径（默认10），使用[beginPath](../harmonyos-references/ts-components-canvas-common-method.md#beginpath)新建路径，从左上角依次绘制四边，并在每个角落使用[arcTo](../harmonyos-references/ts-components-canvas-common-method.md#arcto)方法绘制圆角，最后设置填充颜色，填充路径并关闭。
+
+   ```ts
+   interface RectSize {
+     width: number,
+     height: number
+   }
+
+   interface RectPosition {
+     x: number,
+     y: number
+   }
+
+   interface PositionData {
+     postion: RectPosition,
+     size: RectSize,
+   }
+
+   @Entry
+   @Component
+   struct CanvasRadiusRect {
+     private settings: RenderingContextSettings = new RenderingContextSettings(true);
+     private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+     private positionList: PositionData[] = [
+       {
+         postion: { x: 8, y: 50 },
+         size: { width: 360, height: 185 }
+       }
+     ];
+
+     drawRect(rectPosition: RectPosition, rectSize: RectSize, radius: number = 10) {
+       // 圆角弧度
+       // 左上角坐标x
+       let x = rectPosition.x;
+       // 左上角坐标y
+       let y = rectPosition.y;
+       // 矩形宽
+       let width = rectSize.width;
+       // 矩形高
+       let height = rectSize.height;
+       this.context.beginPath();
+       this.context.moveTo(0, 0);
+       this.context.lineTo(0, this.context.height);
+       this.context.lineTo(this.context.width, this.context.height);
+       this.context.lineTo(this.context.width, 0);
+       this.context.lineTo(0, 0);
+       this.context.moveTo(x + radius, y);
+       this.context.lineTo(x + width - radius, y);
+       this.context.arcTo(x + width, y, x + width, y + radius, radius);
+       this.context.lineTo(x + width, y + height - radius);
+       this.context.arcTo(x + width, y + height, x + width - radius, y + height, radius);
+       this.context.lineTo(x + radius, y + height);
+       this.context.arcTo(x, y + height, x, y + height - radius, radius);
+       this.context.lineTo(x, y + radius);
+       this.context.arcTo(x, y, x + radius, y, radius);
+       this.context.fillStyle = '#aa6ad4d0';
+       this.context.fill();
+       this.context.closePath();
+     }
+
+     build() {
+       Column() {
+         Canvas(this.context)
+           .width('100%')
+           .height('100%')
+           .backgroundColor('#00000000')
+           .onReady(() => {
+             this.drawRect(this.positionList[0]?.postion, this.positionList[0]?.size);
+           });
+       }
+       .height('100%')
+       .width('100%');
+     }
+   }
+   ```
+
+   * 通过使用Polygon实现。
+
+     ```ts
+     @Entry
+     @Component
+     struct PolygonExample {
+       build() {
+         Column({ space: 10 }) {
+           // 在100*100的矩形框中绘制一个四边形，起点(0,0)，经过(0,100)和(100,100)，终点(100,0)。
+           Polygon()
+             .width(100)
+             .height(100)
+             .points([[0, 0], [0, 100], [100, 100], [100, 0]])
+             .strokeWidth(10)
+             .stroke('#99000000')
+             .fill('#99000000')
+             .strokeLineJoin(LineJoinStyle.Round); // 设置边框拐角绘制样式
+         }
+         .width('100%')
+         .margin({ top: 10 });
+       }
+     }
+     ```
+   * 使用roundRect（从API version 20开始支持）创建圆角矩形路径，此方法不会直接渲染内容，如需将圆角矩形绘制到画布上，可以使用fill或stroke方法。具体使用可参考[roundRect](../harmonyos-references/ts-components-canvas-common-method.md#roundrect20)。
+   * 使用ArkGraphics 2D[绘制圆角矩形](../harmonyos-guides/geometric-shape-drawing-arkts.md#绘制圆角矩形)。
+   * 使用C++的OH\_Drawing\_RoundRectCreate()接口[绘制圆角矩形](../harmonyos-guides/geometric-shape-drawing-c.md#绘制圆角矩形)。
+
+     如何使用不同的方式绘制圆角矩形？
+
+   五种方案对比：
+
+   | 方案 | 优缺点 | 适用场景 |
+   | --- | --- | --- |
+   | 方案一 | 使用较复杂，支持通过路径操作实现复杂图形的构建与处理。 | 适用于对图形定制化程度较高，或需要动态更新的复杂应用场景。 |
+   | 方案二 | 使用便捷，但可定制化程度有限。 | 适用于对图形复杂度要求较低的简单绘制场景。 |
+   | 方案三 | 依赖CPU进行绘制，绘制速度相对较慢，因此对绘制性能有较高要求的场景应避免使用离屏绘制。 | 适用于非频繁更新的静态内容。 |
+   | 方案四 | 代码结构简洁，但无法动态计算路径坐标，难以实现复杂图形；渲染引擎直接处理性能较高。 | 适用于对图形复杂度要求不高的简单绘制场景。 |
+   | 方案五 | 使用较复杂，性能较高，但需注意内存管理。 | 适用于对高性能有需求，或需要与Native代码交互的场景。 |
+
+**Q：如何绘制圆角矩形，并在其中居中添加文字？**
+
+**A：**具体步骤如下：
+
+1. 创建一个Path2D路径对象，并在该路径对象中绘制一个圆角矩形。
+2. 使用CanvasRenderingContext2D对象的fill方法对所创建的矩形路径进行填充。
+3. 在CanvasRenderingContext2D对象中，设置[textAlign](../harmonyos-references/ts-components-canvas-common-property.md#textalign)属性为center，[textBaseline](../harmonyos-references/ts-components-canvas-common-property.md#textbaseline)属性为middle，以配置文本的对齐方式和基线类型。
+4. 使用fillText方法将指定文字绘制在圆角矩形中心的指定x、y坐标位置。
+
+   ```ts
+   import { Point } from '@kit.TestKit';
+
+   @Entry
+   @Component
+   struct CanvasRadiusText {
+     private readonly settings: RenderingContextSettings = new RenderingContextSettings(true);
+     private readonly ctx: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+     center: Point = { x: 200, y: 200 };
+     backSize: Size = { width: 200, height: 200 };
+
+     private drawRoundRect(center: Point, size: Size, radius: number) {
+       const x = center.x - size.width / 2;
+       const y = center.y - size.height / 2;
+       let path = new Path2D();
+       path.moveTo(x + radius, y);
+       path.arcTo(x + size.width, y, x + size.width, y + radius, radius);
+       path.arcTo(x + size.width, y + size.height, x + size.width - radius, y + size.height, radius);
+       path.arcTo(x, y + size.height, x, y + radius, radius);
+       path.arcTo(x, y, x + radius, y, radius);
+       path.closePath();
+       this.ctx.fillStyle = '#0097D4';
+       this.ctx.fill(path);
+     }
+
+     private drawText() {
+       let str = 'hello world';
+       this.ctx.font = '30vp';
+       this.ctx.textAlign = 'center';
+       this.ctx.textBaseline = 'middle';
+       let metrics = this.ctx.measureText(str);
+       // 绘制文字显示区域
+       this.ctx.fillStyle = Color.Green;
+       this.ctx.fillRect(this.center.x - metrics.width / 2, this.center.y - metrics.height / 2, metrics.width,
+         metrics.height);
+       // 把文字绘制到背景正中心
+       this.ctx.fillStyle = Color.Black;
+       this.ctx.fillText(str, this.center.x, this.center.y);
+     }
+
+     build() {
+       Stack() {
+         Canvas(this.ctx)
+           .height('100%')
+           .width('100%')
+           .onReady(() => {
+             this.drawRoundRect(this.center, this.backSize, 20);
+             this.drawText();
+           })
+           .backgroundColor('#eee');
+       }.height('100%').width('100%');
+     }
+   }
+   ```
+
+如何绘制圆角矩形，并在其中居中添加文字？
+
+**Q：如何实现绘制圆角矩形的挖空遮罩？**
+
+**A：**具体步骤如下：
+
+1. 根据矩形的坐标位置与尺寸，调用beginPath方法新建一个绘制路径，从矩形的左上角顶点开始，依次绘制四条边；在每个转角处，使用arcTo方法实现圆角效果。
+2. 设置fillStyle属性以定义填充颜色，调用fill方法对路径进行填充，最后通过closePath方法闭合路径，确保图形完整封闭。
+
+   ```ts
+   @Entry
+   @Component
+   struct CanvasMaskDemo {
+     private settings: RenderingContextSettings = new RenderingContextSettings(true);
+     private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+
+     build() {
+       Row() {
+         Column() {
+           Stack() {
+             Image($r('app.media.startIcon')).height(300); // 此处仅为样例，请开发者替换为可用图片
+             Canvas(this.context)
+               .width('100%')
+               .height('100%')
+               .backgroundColor('#00000000')
+               .onReady(() => {
+                 //圆角弧度
+                 let radius = 10;
+                 //左上角坐标x
+                 let x = 100;
+                 //左上角坐标y
+                 let y = 350;
+                 //矩形宽
+                 let width = 100;
+                 //矩形高
+                 let height = 40;
+                 this.context.beginPath();
+                 this.context.moveTo(0, 0);
+                 this.context.lineTo(0, this.context.height);
+                 this.context.lineTo(this.context.width, this.context.height);
+                 this.context.lineTo(this.context.width, 0);
+                 this.context.lineTo(0, 0);
+                 this.context.moveTo(x + radius, y);
+                 this.context.lineTo(x + width - radius, y);
+                 this.context.arcTo(x + width, y, x + width, y + radius, radius);
+                 this.context.lineTo(x + width, y + height - radius);
+                 this.context.arcTo(x + width, y + height, x + width - radius, y + height, radius);
+                 this.context.lineTo(x + radius, y + height);
+                 this.context.arcTo(x, y + height, x, y + height - radius, radius);
+                 this.context.lineTo(x, y + radius);
+                 this.context.arcTo(x, y, x + radius, y, radius);
+                 this.context.fillStyle = '#aa000000';
+                 this.context.fill();
+                 this.context.closePath();
+               });
+           }.width('100%')
+           .height('100%');
+         }
+         .width('100%');
+       }
+       .height('100%');
+     }
+   }
+   ```
+
+如何实现绘制圆角矩形的挖空遮罩？
+
+**Q：如何绘制一边倾斜的进度条，有圆角和渐变色？**
+
+**A：**具体步骤如下：
+
+1. 根据矩形的坐标位置与尺寸，绘制PK条，调用beginPath方法新建一个绘制路径，从矩形的左上角顶点开始，依次绘制四条边；在每个转角处，使用arcTo方法实现圆角效果，调用addColorStop添加底色。
+2. 使用drawImage绘制头像，fillText填充文字。
+
+   ```ts
+   @Entry
+   @Component
+   struct PKBarCanvas {
+     private settings: RenderingContextSettings = new RenderingContextSettings(true);
+     private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+     // ImageBitmap需使能相关开关：模块的build-profile.json5中buildOption>resOptions>copyCodeResource>enable设置为true。
+     private avatarImage: ImageBitmap = new ImageBitmap('common/images/startIcon.png');
+
+     build() {
+       Column() {
+         Canvas(this.context)
+           .width(350)
+           .height(60)
+           .onReady(() => {
+             this.drawPKBar();
+           })
+       }
+       .width('100%')
+       .height('100%')
+       .justifyContent(FlexAlign.Center)
+       .backgroundColor(0x222222)
+     }
+
+     drawPKBar() {
+       const ctx = this.context;
+       const totalWidth = 350;
+       const totalHeight = 60;
+       const cornerRadius = 15;
+       const slopeOffset = 12;
+       const middleGap = 10;
+       // 【新增】左边占比（0.6表示左边占60%，右边占40%，可调整）
+       const leftWidthRatio = 0.6;
+       // 根据比例计算左右分割线的X坐标
+       const splitX = totalWidth * leftWidthRatio;
+
+       // ————————————————1.绘制PK条底色————————————————
+       ctx.clearRect(0, 0, totalWidth, totalHeight);
+
+       // 左边底色（变长）
+       ctx.beginPath();
+       ctx.moveTo(cornerRadius, 0);
+       // 上边线终点改为splitX
+       ctx.lineTo(splitX - (middleGap / 2) + slopeOffset, 0);
+       // 斜边底端X坐标改为splitX
+       ctx.lineTo(splitX - (middleGap / 2) - slopeOffset, totalHeight);
+       ctx.lineTo(cornerRadius, totalHeight);
+       ctx.arcTo(0, totalHeight, 0, totalHeight - cornerRadius, cornerRadius);
+       ctx.lineTo(0, cornerRadius);
+       ctx.arcTo(0, 0, cornerRadius, 0, cornerRadius);
+       ctx.closePath();
+       // 左边渐变终点也改为splitX
+       const leftGradient = ctx.createLinearGradient(0, 0, splitX, 0);
+       leftGradient.addColorStop(0, '#FF416C');
+       leftGradient.addColorStop(1, '#FF4B2B');
+       ctx.fillStyle = leftGradient;
+       ctx.fill();
+
+       // 右边底色（变短）
+       ctx.beginPath();
+       // 起点改为splitX
+       ctx.moveTo(splitX + (middleGap / 2) + slopeOffset, 0);
+       ctx.lineTo(totalWidth - cornerRadius, 0);
+       ctx.arcTo(totalWidth, 0, totalWidth, cornerRadius, cornerRadius);
+       ctx.lineTo(totalWidth, totalHeight - cornerRadius);
+       ctx.arcTo(totalWidth, totalHeight, totalWidth - cornerRadius, totalHeight, cornerRadius);
+       // 下边线终点改为splitX
+       ctx.lineTo(splitX + (middleGap / 2) - slopeOffset, totalHeight);
+       ctx.lineTo(splitX + (middleGap / 2) + slopeOffset, 0);
+       ctx.closePath();
+       // 右边渐变起点也改为splitX
+       const rightGradient = ctx.createLinearGradient(totalWidth, 0, splitX, 0);
+       rightGradient.addColorStop(0, '#00F260');
+       rightGradient.addColorStop(1, '#0575E6');
+       ctx.fillStyle = rightGradient;
+       ctx.fill();
+
+       // ————————————————2.绘制头像和分数————————————————
+       const avatarRadius = 18;
+       const textMargin = 10;
+       const fontSize = 20;
+       const leftScore = '96';
+       const rightScore = '86';
+
+       // 左边头像和分数（位置不变，依然在最左侧）
+       ctx.save();
+       const leftAvatarX = cornerRadius + 5 + avatarRadius;
+       const leftAvatarY = totalHeight / 2;
+       ctx.beginPath();
+       ctx.arc(leftAvatarX, leftAvatarY, avatarRadius, 0, Math.PI * 2);
+       ctx.clip();
+       ctx.drawImage(
+         this.avatarImage,
+         leftAvatarX - avatarRadius,
+         leftAvatarY - avatarRadius,
+         avatarRadius * 2,
+         avatarRadius * 2
+       );
+       ctx.restore();
+       ctx.font = `bold ${fontSize}vp sans-serif`;
+       ctx.fillStyle = '#FFFFFF';
+       ctx.textAlign = 'left';
+       ctx.textBaseline = 'middle';
+       ctx.fillText(leftScore, leftAvatarX + avatarRadius + textMargin, leftAvatarY);
+
+       // 右边头像和分数（位置不变，依然在最右侧）
+       ctx.save();
+       const rightAvatarX = totalWidth - cornerRadius - 5 - avatarRadius;
+       const rightAvatarY = totalHeight / 2;
+       ctx.beginPath();
+       ctx.arc(rightAvatarX, rightAvatarY, avatarRadius, 0, Math.PI * 2);
+       ctx.clip();
+       ctx.drawImage(
+         this.avatarImage,
+         rightAvatarX - avatarRadius,
+         rightAvatarY - avatarRadius,
+         avatarRadius * 2,
+         avatarRadius * 2
+       );
+       ctx.restore();
+       ctx.textAlign = 'right';
+       ctx.fillText(rightScore, rightAvatarX - avatarRadius - textMargin, rightAvatarY);
+     }
+   }
+   ```
+
+如何绘制一边倾斜的进度条，有圆角和渐变色？
+
+**Q：ArkTS中，如何使用Canvas实现圆角矩形边框的进度条效果？**
+
+**A：**使用Canvas，根据进度绘制带有圆角的矩形。具体步骤如下：
+
+1. 通过Canvas组件的大小，计算整个圆角矩形的周长。
+2. 根据当前进度，计算出对应的当前进度条长度。
+3. 使用[beginPath](../harmonyos-references/ts-components-canvas-common-method.md#beginpath)开始新路径，根据当前进度长度，按照顺时针从矩形右上角开始，依次绘制矩形的四条边，并在每个角落使用[arc](../harmonyos-references/ts-components-canvas-common-method.md#arc)方法绘制圆角，最后填充路径并关闭。
+
+完整示例代码如下：
+
+```ts
+@Entry
+@Component
+struct RoundedRectProgress {
+  @State @Watch('drawRoundedRectProgress') progressValue: number = 0; // 进度值(0-100)
+  private intervalId: number = -1;
+  private isStart: boolean = false;
+  private settings: RenderingContextSettings = new RenderingContextSettings(true);
+  private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
+
+  // 绘制圆角矩形边框进度条
+  drawRoundedRectProgress() {
+    let ctx: CanvasRenderingContext2D = this.context;
+    let progress: number = this.progressValue;
+    let width: number = ctx.width;
+    let height: number = ctx.height;
+    const lineWidth = this.getUIContext().vp2px(2); // 进度条宽度
+    const borderRadius = height / 2; // 圆角半径
+    // 清除画布
+    ctx.clearRect(0, 0, width, height);
+    // 计算圆角矩形路径总长度
+    const straightLength = (width - 2 * borderRadius) * 2 + (height - 2 * borderRadius) * 2;
+    const cornerLength = 2 * Math.PI * borderRadius; // 四个角落的总弧长
+    // 总路径长度
+    const totalLength = straightLength + cornerLength;
+    // 当前进度对应的路径长度
+    const currentLength = (progress / 100) * totalLength;
+    // 设置样式
+    ctx.lineWidth = lineWidth;
+    ctx.lineCap = 'round';
+    ctx.strokeStyle = '#ff0a59F7';
+    // 开始绘制路径
+    ctx.beginPath();
+    ctx.moveTo(width - borderRadius, lineWidth / 2);
+    if (currentLength <= cornerLength / 4) { // 进度终点在右上角弧度
+      const angle = (currentLength / (Math.PI * borderRadius / 2)) * (Math.PI / 2);
+      ctx.arc(width - borderRadius, borderRadius, borderRadius - lineWidth / 2, -Math.PI / 2,
+        -Math.PI / 2 + angle, false);
+    } else if (currentLength <= (cornerLength / 4 + height - 2 * borderRadius)) { // 进度终点在右侧竖边
+      ctx.arc(width - borderRadius, borderRadius, borderRadius - lineWidth / 2, -Math.PI / 2, 0, false);
+      const remaining = currentLength - cornerLength / 4;
+      ctx.moveTo(width - lineWidth / 2, borderRadius);
+      ctx.lineTo(width - lineWidth / 2, borderRadius + remaining);
+    } else if (currentLength <= (cornerLength / 2 + height - 2 * borderRadius)) { // 进度终点在右下角弧度
+      ctx.arc(width - borderRadius, borderRadius, borderRadius - lineWidth / 2, -Math.PI / 2, 0, false);
+      ctx.moveTo(width - lineWidth / 2, borderRadius);
+      ctx.lineTo(width - lineWidth / 2, height - borderRadius);
+      const remaining = currentLength - cornerLength / 4 - (height - 2 * borderRadius);
+      const angle = (remaining / (Math.PI * borderRadius / 2)) * (Math.PI / 2);
+      ctx.arc(width - borderRadius, height - borderRadius, borderRadius - lineWidth / 2, 0, angle, false);
+    } else if (currentLength <= (cornerLength / 2 + height - 2 * borderRadius + width - 2 * borderRadius)) { // 进度终点在底边
+      ctx.arc(width - borderRadius, borderRadius, borderRadius - lineWidth / 2, -Math.PI / 2, 0, false);
+      ctx.moveTo(width - lineWidth / 2, borderRadius);
+      ctx.lineTo(width - lineWidth / 2, height - borderRadius);
+      ctx.arc(width - borderRadius, height - borderRadius, borderRadius - lineWidth / 2, 0, Math.PI / 2, false);
+      const remaining = currentLength - (cornerLength / 2 + height - 2 * borderRadius);
+      ctx.moveTo(width - borderRadius, height - lineWidth / 2);
+      ctx.lineTo(width - borderRadius - remaining, height - lineWidth / 2);
+    } else if (currentLength <=
+      (cornerLength * 3 / 4 + height - 2 * borderRadius + width - 2 * borderRadius)) { // 进度终点在左下角弧度
+      ctx.arc(width - borderRadius, borderRadius, borderRadius - lineWidth / 2, -Math.PI / 2, 0, false);
+      ctx.moveTo(width - lineWidth / 2, borderRadius);
+      ctx.lineTo(width - lineWidth / 2, height - borderRadius);
+      ctx.arc(width - borderRadius, height - borderRadius, borderRadius - lineWidth / 2, 0, Math.PI / 2, false);
+      ctx.moveTo(width - borderRadius, height - lineWidth / 2);
+      ctx.lineTo(borderRadius, height - lineWidth / 2);
+      const remaining = currentLength - (cornerLength / 2 + height - 2 * borderRadius + width - 2 * borderRadius);
+      const angle = (remaining / (Math.PI * borderRadius / 2)) * (Math.PI / 2);
+      ctx.arc(borderRadius, height - borderRadius, borderRadius - lineWidth / 2, Math.PI / 2, Math.PI / 2 + angle,
+        false);
+    } else if (currentLength <=
+      (cornerLength * 3 / 4 + 2 * (height - 2 * borderRadius) + width - 2 * borderRadius)) { // 进度终点在左侧竖边
+      ctx.arc(width - borderRadius, borderRadius, borderRadius - lineWidth / 2, -Math.PI / 2, 0, false);
+      ctx.moveTo(width - lineWidth / 2, borderRadius);
+      ctx.lineTo(width - lineWidth / 2, height - borderRadius);
+      ctx.arc(width - borderRadius, height - borderRadius, borderRadius - lineWidth / 2, 0, Math.PI / 2, false);
+      ctx.moveTo(width - borderRadius, height - lineWidth / 2);
+      ctx.lineTo(borderRadius, height - lineWidth / 2);
+      ctx.arc(borderRadius, height - borderRadius, borderRadius - lineWidth / 2, Math.PI / 2, Math.PI, false);
+      const remaining = currentLength - (cornerLength * 3 / 4 + height - 2 * borderRadius + width - 2 * borderRadius);
+      ctx.moveTo(lineWidth / 2, height - borderRadius);
+      ctx.lineTo(lineWidth / 2, height - borderRadius - remaining);
+    } else if (currentLength <=
+      (cornerLength + 2 * (height - 2 * borderRadius) + width - 2 * borderRadius)) { // 进度终点在左上角弧度
+      ctx.arc(width - borderRadius, borderRadius, borderRadius - lineWidth / 2, -Math.PI / 2, 0, false);
+      ctx.moveTo(width - lineWidth / 2, borderRadius);
+      ctx.lineTo(width - lineWidth / 2, height - borderRadius);
+      ctx.arc(width - borderRadius, height - borderRadius, borderRadius - lineWidth / 2, 0, Math.PI / 2, false);
+      ctx.moveTo(width - borderRadius, height - lineWidth / 2);
+      ctx.lineTo(borderRadius, height - lineWidth / 2);
+      ctx.arc(borderRadius, height - borderRadius, borderRadius - lineWidth / 2, Math.PI / 2, Math.PI, false);
+      ctx.moveTo(lineWidth / 2, height - borderRadius);
+      ctx.lineTo(lineWidth / 2, borderRadius);
+      const remaining =
+        currentLength - (cornerLength * 3 / 4 + 2 * (height - 2 * borderRadius) + width - 2 * borderRadius);
+      const angle = (remaining / (Math.PI * borderRadius / 2)) * (Math.PI / 2);
+      ctx.arc(borderRadius, borderRadius, borderRadius - lineWidth / 2, Math.PI, Math.PI + angle, false);
+    } else if (currentLength <= totalLength) { // 进度终点在顶边
+      ctx.arc(width - borderRadius, borderRadius, borderRadius - lineWidth / 2, -Math.PI / 2, 0, false);
+      ctx.moveTo(width - lineWidth / 2, borderRadius);
+      ctx.lineTo(width - lineWidth / 2, height - borderRadius);
+      ctx.arc(width - borderRadius, height - borderRadius, borderRadius - lineWidth / 2, 0, Math.PI / 2, false);
+      ctx.moveTo(width - borderRadius, height - lineWidth / 2);
+      ctx.lineTo(borderRadius, height - lineWidth / 2);
+      ctx.arc(borderRadius, height - borderRadius, borderRadius - lineWidth / 2, Math.PI / 2, Math.PI, false);
+      ctx.moveTo(lineWidth / 2, height - borderRadius);
+      ctx.lineTo(lineWidth / 2, borderRadius);
+      ctx.arc(borderRadius, borderRadius, borderRadius - lineWidth / 2, Math.PI, Math.PI * 3 / 2, false);
+      const remaining = currentLength - (totalLength - width + 2 * borderRadius);
+      ctx.moveTo(borderRadius, lineWidth / 2);
+      ctx.lineTo(borderRadius + remaining, lineWidth / 2);
+    }
+    // 绘制路径
+    ctx.stroke();
+    ctx.closePath();
+  }
+
+  // 动画控制，定时器模拟进度状态
+  startAnimation() {
+    this.intervalId = setInterval(() => {
+      this.progressValue++;
+      if (this.progressValue > 100) {
+        this.progressValue = 0;
+      }
+    }, 100);
+  }
+
+  stopAnimation() {
+    clearInterval(this.intervalId);
+    this.intervalId = -1;
+  }
+
+  build() {
+    Column({ space: 20 }) {
+      // 进度条显示
+      Stack() {
+        Canvas(this.context)
+          .width(200)
+          .height(50)
+          .backgroundColor('#001fb7bc')
+          .onAreaChange(() => {
+            this.drawRoundedRectProgress();
+          })
+          .borderRadius(25)
+        Row() { // 用于显示内容信息
+          Text(`${this.progressValue}` + '%')
+            .fontColor('#e6000000')
+            .fontSize(20)
+        }
+        .width(190)
+        .height(40)
+        .justifyContent(FlexAlign.Center)
+        .backgroundColor('#F1F2F2')
+        .borderRadius(20)
+      }
+      .alignContent(Alignment.Center)
+      .width(200)
+      .height(50)
+      .backgroundColor('#001c1c1c')
+
+      // 控制按钮
+      Row({ space: 10 }) {
+        Button('开始')
+          .onClick(() => {
+            if (this.isStart === false) {
+              this.startAnimation();
+              this.isStart = true;
+            }
+          })
+        Button('暂停')
+          .onClick(() => {
+            if (this.isStart === true) {
+              this.stopAnimation();
+              this.isStart = false;
+            }
+          })
+      }
+      .width('100%')
+      .justifyContent(FlexAlign.Center)
+    }
+    .width('100%')
+    .height('100%')
+    .padding(20)
+    .justifyContent(FlexAlign.Center)
   }
 }
 ```

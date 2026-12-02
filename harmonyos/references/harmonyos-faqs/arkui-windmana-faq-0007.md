@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-windmana-faq-0007
-title: 如何监听窗口大小的变化
-breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 常见问题 > 如何监听窗口大小的变化
+title: 应用窗口大小变化监听常见问题
+breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 常见问题 > 应用窗口大小变化监听常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:53a37deaaa2693ddead582713aec92cdc75a44947078930d99c4436d1fb520c2
+scraped_at: 2026-12-03T00:08:31+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:8d7e5e1e72aff2b08c3d722bd23e423581e96ee50bf53354307b26e135c3268a
 ---
 
 **Q：如何动态监听应用窗口大小的变化？**
@@ -164,7 +164,7 @@ struct Index {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/PdLwrxUVTMapreCxiiVoUw/zh-cn_image_0000002772679744.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C338C3B63FD67949DBD4EF697274EEDE3017E41F40657B08DD6EF2A48C888A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/oDLi3w_IS-OlLFixWXzrwg/zh-cn_image_0000002772679744.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A90DD5AEA357952144CDE24CA428C55037A6D6ECD2C2D816DAD13CDAA50A35 "点击放大")
 
 方案三：通过on('windowSizeChange')方法开启窗口尺寸变化的监听。
 
@@ -250,7 +250,7 @@ struct Index {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/jXphkU_1R_ii0Qt0i3y21g/zh-cn_image_0000002802119573.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B7F16E88D151A0D17A4879C447338693286A4DD84609231DCFD6A48CBD08FA7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/H7SSUft6TQiiU7JL3HYmAQ/zh-cn_image_0000002802119573.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1069F02675E92D00D390224A6971CA9B87BEEA561CACBB64EE6AAAA2BA3186CB "点击放大")
 
 方案四：通过display.on('foldDisplayModeChange')监听折叠屏折叠状态的变化，再通过getLastWindow方法返回的窗口实例中的getGlobalRect方法获取窗口的宽度和高度。该方法适用于折叠屏折叠状态变化时，获取窗口当前的宽度和高度，以达到折叠屏适配的效果。
 
@@ -330,7 +330,7 @@ struct Index {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/K0swCK8sRViD5mOsoice8A/zh-cn_image_0000002802039477.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=860ACF515FACB1BE711F0B0F6FB81CC23B14C448CE188BBD8069886AB4BD3466 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/HxxPZ0k4QF-Ks74yV2BQGg/zh-cn_image_0000002802039477.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2110F0C0C0C3769C9EAD155DFE90ABB56E1334EEEE2B079D140CFC93279FB914 "点击放大")
 
 方案五：通过display.on('foldStatusChange')监听折叠屏折叠状态的变化，再通过getLastWindow方法返回的窗口实例中的getGlobalRect方法获取窗口的宽度和高度。
 
@@ -411,4 +411,112 @@ struct Index {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/b1CtR2GrSx-NMT4L7Y6ONg/zh-cn_image_0000002772839720.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=891DC724EC6906A3437740D6AD04501BAB277A61D9C8F816A34E374336FF1F51 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/EtRcVOwtT6iRijz8-4X8vA/zh-cn_image_0000002772839720.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEEC21F875D203F94C2A945D9875271EB0D462B66A970EB86701C7960836D00B "点击放大")
+
+**Q：Pura X折叠设备布局存在显示问题，需要进行适配，是否有直接判断可折叠的API，便于做适配？**
+
+**A**：处理方式如下：
+
+* 通过屏幕尺寸的方式进行布局适配。
+
+  打开应用时使用[display.getDefaultDisplaySync()](../harmonyos-references/js-apis-display.md#displaygetdefaultdisplaysync9)方法获取屏幕尺寸，然后通过窗口的[on('windowSizeChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowsizechange7)方法实现对窗口尺寸大小变化的监听。示例代码如下：
+* EntryAbility.ets：监听窗口尺寸大小变化，并保存到AppStorage。
+
+  ```ts
+  import {  UIAbility} from '@kit.AbilityKit';
+
+  import { window } from '@kit.ArkUI';
+  import { BusinessError } from '@kit.BasicServicesKit';
+
+  export default class EntryAbility extends UIAbility {
+    onCreate(): void {
+    }
+
+    onDestroy(): void {
+    }
+
+    onWindowStageCreate(windowStage: window.WindowStage): void {
+
+      let windowClass: window.Window | undefined = undefined;
+      try {
+        window.getLastWindow(this.context, (err: BusinessError, data) => {
+          const errCode: number = err.code;
+          if (errCode) {
+            return;
+          }
+          windowClass = data;
+          try {
+            // 对窗口尺寸大小变化的监听
+            windowClass.on('windowSizeChange', (data) => {
+              AppStorage.setOrCreate('width', data.width);
+              AppStorage.setOrCreate('height', data.height);
+            });
+          } catch (exception) {
+          }
+        });
+      } catch (exception) {
+      }
+
+      windowStage.loadContent('pages/Index', (err) => {
+        if (err.code) {
+          return;
+        }
+      });
+    }
+
+    onWindowStageDestroy(): void {
+    }
+
+    onForeground(): void {
+    }
+
+    onBackground(): void {
+    }
+  }
+  ```
+* Index.ets：获取当前屏幕的大小，展示数据。
+
+  ```ts
+  import display from '@ohos.display';
+  import { deviceInfo } from '@kit.BasicServicesKit';
+  let productSeriesInfo: string = deviceInfo.productSeries;
+  console.info('the value of the deviceInfo productSeries is :' + productSeriesInfo);
+  @Entry
+  @Component
+  struct Index {
+    @StorageLink('width') width1: number = 0;
+    @StorageLink('height') height1: number = 0;
+
+    aboutToAppear(): void {
+      let displayClass: display.Display | null = null;
+      displayClass = display.getDefaultDisplaySync();
+      this.width1 = displayClass.width;
+      this.height1 = displayClass.height;
+    }
+
+    build() {
+      Column() {
+        Text(this.width1.toString())
+          .fontSize(50)
+          .fontWeight(FontWeight.Bold)
+
+        Text(this.height1.toString())
+          .fontSize(50)
+          .fontWeight(FontWeight.Bold)
+
+      }
+      .height('100%')
+      .width('100%')
+    }
+  }
+  ```
+
+目前系统未提供直接判断折叠态的单一API，需通过屏幕尺寸变化监听或断点机制间接判断折叠/展开状态。另外，推荐使用断点作为折叠展开态布局判断条件。系统侧设计了横向和纵向断点分别代表窗口宽度和窗口高宽比，页面布局的一多要求使用横向和纵向断点进行判断实现，更多详情请参考[一多断点开发实践](../best-practices/bpta-multi-device-responsive-layout.md#section1532120147301)与[折叠屏开发实践](../best-practices/bpta-foldable-guide.md#section7379849135810)。针对Pura X如何判断折叠展开态，可参考[Pura X开发实践](../best-practices/bpta-purax-guide.md)之【内屏适配】。
+
+**Q：三折叠设备类型标识为手机，是否会因展开态而变成pad？**
+
+**A**：折叠屏设备不会因形态变化（折叠态/展开态）切换设备类型标识。
+
+**Q：内屏（锁屏或非锁屏状态）切换到外屏时，默认显示和解锁后的应用界面接续规则是什么？**
+
+**A**：内屏（锁屏或非锁屏状态）切换到外屏，默认显示为锁屏的亮屏状态。用户解锁后，如果应用已适配外屏，应用界面将接续到外屏。详情参考[开合接续规则](../best-practices/bpta-purax-guide.md#section1159145510419)。

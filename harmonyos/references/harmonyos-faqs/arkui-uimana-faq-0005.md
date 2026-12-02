@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0005
-title: RichEditor组件常见问题
-breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > RichEditor组件常见问题
+title: RichEditor富文本图文编辑常见问题
+breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > RichEditor富文本图文编辑常见问题
 category: harmonyos-faqs
-scraped_at: 2026-10-21T07:11:09+08:00
-doc_updated_at: 2026-10-20
-content_hash: sha256:4872d69e25eca015b710a44e0d3812bd00865ac83f2959023a7196230431d102
+scraped_at: 2026-12-03T00:08:35+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:0c05d915367076be586ca35d4acd918edfb1c3b246a703273c9642915cac981b
 ---
 
 **Q：如何在文本框中实现图片与文字的组合场景，类似于文件符号图片加文件名的组合，并满足点击组合时光标自动后移至组合后面、组合有外间距的诉求？**
@@ -388,6 +388,230 @@ struct richEditorPage {
     }
     .height('100%')
     .width('100%');
+  }
+}
+```
+
+**Q：直播弹幕输入评论功能，在自定义键盘中使用TextArea不支持表情展示，用户体验不佳，希望实现底部模态弹窗评论输入框，支持自定义表情预览展示？**
+
+**A：**实现方式如下：
+
+1. 通过半模态弹窗实现自定义表情UI视图。
+
+2. 使用RichEditor组件实现图文混排输入框功能。
+
+3. 使用[focusControl.requestFocus](../harmonyos-references/ts-universal-attributes-focus.md#requestfocus9)控制输入框获焦，获焦后半模态弹窗时软键盘会自动弹出。
+
+4. 点击自定义表情时通过addImageSpan接口添加到输入框。
+
+完整示例参考如下：
+
+```ts
+import { LengthMetrics } from '@kit.ArkUI';
+
+@Entry
+@Component
+struct RichEditorPage {
+  controller: RichEditorController = new RichEditorController();
+  @State isShow: boolean = false;
+
+  @Builder
+  myBuilder() {
+    Column() {
+      RichEditor({ controller: this.controller }) //绑定自定义键盘
+        .margin(10)
+        .height(50)
+        .backgroundColor(Color.White)
+        .borderRadius(20)
+        .id('RichEditor')
+        .onDidChange((rangeBefore: TextRange, rangeAfter: TextRange) => {
+          console.info(`RichEditor onDidChange rangeBefore: ${JSON.stringify(rangeBefore)} And rangeAfter: ${JSON.stringify(rangeAfter)}`);
+        });
+      Button('点击添加自定义表情')
+        .onClick(() => {
+          this.controller.stopEditing();
+          // $r('app.media.emoji')需要替换为开发者所需的图像资源文件。
+          this.controller.addImageSpan($r('app.media.emoji'), {
+            imageStyle: {
+              size: ['80px', '80px'],
+              layoutStyle: {
+                borderRadius: '50px',
+                margin: '40px'
+              }
+            }
+          });
+        });
+    }
+    .backgroundColor(Color.Orange)
+    .width('100%')
+    .height('100%');
+  }
+
+  build() {
+    Column() {
+      Button('半模态弹框')
+        .onClick(() => {
+          this.isShow = true;
+        })
+        .fontSize(20)
+        .bindSheet($$this.isShow, this.myBuilder(), {
+          height: 450,
+          backgroundColor: Color.Green,
+          showClose: false,
+          radius: { topStart: LengthMetrics.vp(0), topEnd: LengthMetrics.vp(0) },
+          onWillAppear: () => {
+            console.info('BindSheet onWillAppear.');
+            focusControl.requestFocus('RichEditor'); // 使RichEditor获焦
+          },
+          onAppear: () => {
+            console.info('BindSheet onAppear.');
+          },
+          onWillDisappear: () => {
+            console.info('BindSheet onWillDisappear.');
+          },
+          onDisappear: () => {
+            this.isShow = false;
+            console.info('BindSheet onDisappear.');
+          }
+        });
+    }
+    .width('100%')
+    .height('100%');
+  }
+}
+```
+
+**Q：RichEditor组件如何实现文本中插入图片后，图片换行并横向居中的场景？**
+
+**A**：方案一：文本中插入图片后，图片换行并横向居中的场景，可以使用[addBuilderSpan](../harmonyos-references/ts-basic-components-richeditor.md#addbuilderspan11)在RichEditor中添加用户自定义布局（BuilderSpan），自定义布局中设置图片横向居中，并用Text组件设置换行。
+
+```ts
+@Entry
+@Component
+struct BuilderSpanExample {
+  controller: RichEditorController = new RichEditorController();
+  option: RichEditorOptions = { controller: this.controller };
+  private customBuilder: CustomBuilder = undefined;
+
+  @Builder
+  imageTextBuilder() {
+    Row({ space: 2 }) {
+      // $r('app.media.startIcon')需要替换为开发者所需的图像资源文件。
+      Image($r('app.media.startIcon')).width(24).height(24).margin({ left: -5 });
+      Text('\n').fontSize(10);
+    }
+    .width('100%')
+    .height(50)
+    .padding(5)
+    .alignItems(VerticalAlign.Center)
+    .justifyContent(FlexAlign.Center)
+  }
+
+  build() {
+    Column() {
+      Button('addImageTextBuilder')
+        .onClick(() => {
+          let insertOffset = this.controller.getCaretOffset();
+          this.customBuilder = () => {
+            this.imageTextBuilder();
+          };
+          this.controller.addBuilderSpan(this.customBuilder, { offset: insertOffset });
+        })
+      Column() {
+        RichEditor(this.option)
+          .onReady(() => {
+            this.controller.addTextSpan('0123456789',
+              {
+                style:
+                {
+                  fontColor: Color.Orange,
+                  fontSize: 30
+                }
+              });
+          })
+      }
+      .margin({ top: 60 })
+      .borderWidth(1)
+      .borderColor(Color.Red)
+      .width('100%')
+      .height('70%')
+    }
+  }
+}
+```
+
+方案二：文本中插入图片后，图片不换行并横向居中的场景，可以使用addBuilderSpan在RichEditor中添加用户自定义布局（BuilderSpan），自定义布局中设置图片横向居中，并用Text组件设置换行。
+
+```screen
+@Entry
+@Component
+struct Index {
+  controller: RichEditorController = new RichEditorController();
+  option: RichEditorOptions = { controller: this.controller };
+  private customBuilder: CustomBuilder = undefined;
+  uiContext: UIContext = this.getUIContext();
+  @State imageTextHeight: number = 50;
+
+  @Builder
+  imageTextBuilder() {
+    Row({ space: 2 }) {
+      // $r('app.media.startIcon')需要替换为开发者所需的图像资源文件。
+      Image($r('app.media.startIcon')).width(70).height(70).margin({ left: -5 });
+    }
+    .height(this.imageTextHeight)
+    .padding(5)
+    .alignItems(VerticalAlign.Center)
+  }
+
+  build() {
+    Column() {
+      Button('addImageTextBuilder')
+        .onClick(() => {
+          let insertOffset = this.controller.getCaretOffset();
+          this.imageTextHeight = 70;
+          this.customBuilder = () => {
+            this.imageTextBuilder();
+          };
+          this.controller.addBuilderSpan(this.customBuilder, { offset: insertOffset });
+          this.controller.updateSpanStyle({
+            start: insertOffset - 1,
+            end: insertOffset,
+            textStyle: { lineHeight: this.imageTextHeight, halfLeading: true }
+          });
+        });
+
+      Button('addText')
+        .onClick(() => {
+          let insertOffset = this.controller.getCaretOffset();
+          this.controller.addTextSpan('一个测试',
+            {
+              offset: insertOffset,
+              style:
+              {
+                fontColor: Color.Orange,
+                fontSize: 30
+              }
+            });
+        })
+        .margin({ top: 10 })
+      Column() {
+        RichEditor(this.option)
+          .onReady(() => {
+            this.controller.addTextSpan('一个测试',
+              {
+                style:
+                {
+                  fontColor: Color.Orange,
+                  fontSize: 30
+                }
+              });
+          })
+      }
+      .margin({ top: 60 })
+      .width('100%')
+      .height('70%');
+    }
+    .margin({ top: 50 })
   }
 }
 ```

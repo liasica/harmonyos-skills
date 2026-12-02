@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/test-kit-over
 title: Test Kit简介
 breadcrumb: 指南 > 系统 > 调测调优 > Test Kit（应用测试服务） > Test Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:04+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:8ddf32b181fda81a8546cfd08ffb2e9371f080f25a2ad0894ea9688db7152abe
+scraped_at: 2026-12-03T00:00:41+08:00
+doc_updated_at: 2026-12-02
+content_hash: sha256:4009c99a0a0ba8472cf282c4efd72ee824f7ebc67688fee3a4bc2dd64a8fe972
 ---
 
 ## 能力范围
@@ -32,16 +32,6 @@ Test Kit为开发者提供了自动化测试框架，框架提供单元、UI和�
 
 * HiSmartPerf Device性能功耗测试：支持FPS、CPU、GPU、RAM、Temp等指标的实时监测与可视化展示（Device hap端），以及通过Shell命令行方式进行无屏/有屏设备的数据采集与报告生成（Device daemon端），具体使用方法请参考[HiSmartPerf Device使用指导](../doccenter-testing/smartperf-guidelines.md)。
 * wukong稳定性测试：支持Ability的随机事件注入、控件注入、异常捕获、报告生成和对Ability数据遍历截图等特性，具体使用方法请参考[wukong稳定性工具使用指导](../doccenter-testing/wukong-guidelines.md)。
-
-## 约束与限制
-
-### 支持的设备
-
-支持Phone、Tablet、PC/2in1、TV、Wearable、Car设备。
-
-### 支持的国家/地区
-
-请参见版本说明中[各设备支持的国家/地区](../harmonyos-releases/sdk-supported-regions.md)。
 
 ## 模拟器支持情况
 
