@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-b
 title: 常见问题
 breadcrumb: FAQ > DevEco Studio > 编译构建 > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-10-30T07:59:13+08:00
-doc_updated_at: 2026-10-29
-content_hash: sha256:a2e5c4e4428d81c480dbc95e6d443fc9c069de36c5c2e697a2ed2fd1ca9292dc
+scraped_at: 2026-12-05T10:29:43+08:00
+doc_updated_at: 2026-12-04
+content_hash: sha256:69097691513959897d9975826534e5fd6ac22ed63c571c628fb43e21bb08f728
 ---
 
 * **[App加固与代码混淆配置常见问题](compiling-and-building-faq-0001.md)**
@@ -36,7 +36,6 @@ content_hash: sha256:a2e5c4e4428d81c480dbc95e6d443fc9c069de36c5c2e697a2ed2fd1ca9
 * **[编译构建CPU与内存占用过高问题排查](compiling-and-building-faq-0026.md)**
 * **[build-profile.json5配置编译报错问题排查](compiling-and-building-faq-0027.md)**
 * **[编译内存不足报错排查](compiling-and-building-faq-0028.md)**
-* **[流水线搭建sdkmgr下载报错问题排查](compiling-and-building-faq-0029.md)**
 * **[项目工程Native版本配置常见问题](compiling-and-building-faq-0030.md)**
 * **[Native工程长度限制编译报错和告警问题排查](compiling-and-building-faq-0031.md)**
 * **[HAP/HAR/HSP包编译常见问题](compiling-and-building-faq-0032.md)**

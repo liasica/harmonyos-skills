@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/push-kit-faq-00
 title: Push Kit推送服务接入常见错误码和解决方案
 breadcrumb: FAQ > 应用服务开发 > 消息推送服务（Push Kit） > 常见问题 > Push Kit推送服务接入常见错误码和解决方案
 category: harmonyos-faqs
-scraped_at: 2026-11-13T09:06:37+08:00
-doc_updated_at: 2026-11-12
-content_hash: sha256:a05892ae2e0e215d96f81f7ff843bfce82d8f8b484d4e99c9dacda5517ee136b
+scraped_at: 2026-12-05T10:29:37+08:00
+doc_updated_at: 2026-12-04
+content_hash: sha256:4e66b28c0808634d2a27e612f7d91d35f00409fb9b181ac6b798832bbf1f98b8
 ---
 
 **Q：消息推送时产生10009000xx、80xxxxxx等错误码，如何排查？**
@@ -21,9 +21,10 @@ content_hash: sha256:a05892ae2e0e215d96f81f7ff843bfce82d8f8b484d4e99c9dacda5517e
 场景一：REST API业务响应码错误。
 
 * [80200001 认证错误](../doccenter-references/api/push-scenariozed-api-response.md#section80200001-认证错误)，常见于请求头中Authorization参数鉴权失败，建议排查方向：
-  1. 确认用于申请JWT Token的[服务账号密钥](../app/hdc-credential-0000002723016406.md#section3554194116341)凭证中project\_id、[推送请求接口URL](../doccenter-references/api/push-scenariozed-api-request-struct.md)中projectId与应用所属项目ID三者一致。
+  1. 确认用于申请JWT Token的[服务账号密钥](../start/api-0000001062522591.md#section3554194116341)凭证中project\_id、[推送请求接口URL](../doccenter-references/api/push-scenariozed-api-request-struct.md)中projectId与应用所属项目ID三者一致。
   2. 请确认生成JWT Token的正确性后再推送消息，详情参见[基于服务账号生成鉴权令牌](../harmonyos-guides/push-jwt-token.md)。
   3. HarmonyOS 5及以上系统版本使用V3版本的REST API下发消息，鉴权方式只支持JWT Token令牌；不支持Access Token的鉴权方式。
+* 80200003 Access token expired，该报错指的是JWT过期（参考JWT Payload数据中的exp字段），与pushToken无关。请参考[基于服务账号生成鉴权令牌](../harmonyos-guides/push-jwt-token.md)重新生成JWT Token后再发送请求。
 * [80300002 当前应用无权限下发推送消息](../doccenter-references/api/push-scenariozed-api-response.md#section80300002-当前应用无权限下发推送消息)。请确保当前应用所属的项目已开通了推送服务，并基于该项目重新生成鉴权令牌，并重新尝试推送消息。建议排查方向：
   1. 是否已开通推送服务。
   2. 推送请求URL中的projectId与当前应用所属的项目是否一致。

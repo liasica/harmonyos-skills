@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0016
-title: 滚动与滑动组件实现吸顶效果常见问题
-breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > 滚动与滑动组件实现吸顶效果常见问题
+title: 实现列表标题吸顶效果的方式以及常见问题
+breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > 实现列表标题吸顶效果的方式以及常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-20
-content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bdb5216
+scraped_at: 2026-12-05T10:28:10+08:00
+doc_updated_at: 2026-12-04
+content_hash: sha256:34c8a19fd67f00d3dd0a51b45c34137008eb15b9948272267fe72b0577f7f233
 ---
 
 **Q：在HarmonyOS中，如何使用不同的滚动与滑动组件，实现标题吸顶效果？**
@@ -67,7 +67,7 @@ content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bd
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/zeYFvb7tSo-i4DTdVst2Cg/zh-cn_image_0000002797263351.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=3008C4CB8F8AC543195117BA97D32C658F0F30AC9BB38A48A52AA33CD10BEFA6 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/BRqOskCKSUugQ1r2ECHJVQ/zh-cn_image_0000002800404480.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB541EB5B394E3C5B51B4A27DD35B2E8B94A09B47233ED9D412C0CCAD13257F "点击放大")
   2. 方案二：自定义标题的吸顶实现。若要实现Tabs页面切换效果，需要自定义页面切换逻辑。
 
      参考上文中方案一，示例代码如下：
@@ -123,7 +123,7 @@ content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bd
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/RYfB9yqQS-u7rpAq9uYSlQ/zh-cn_image_0000002797144395.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C7800C10E9F4E912CC33F95D3EA568FFB9D95D9EEEBBF80DF21E6203644F3AA "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/V-YVUfIMTgCCU1t5YWIkWQ/zh-cn_image_0000002800244582.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=D60222A9712A290EF174F032985674420AF08ACD5A5AB89D331F8A2C63B065D6 "点击放大")
 
 * 单标题滚动嵌套吸顶效果：
   1. 方案一： 通过nestedScroll属性，实现吸顶效果。由于nestedScroll属性是滚动与滑动组件的通用属性，理论上在滚动组件嵌套的过程中，支持该属性的滚动组件都可以实现吸顶效果。以Tabs组件为例，示例代码如下：
@@ -212,7 +212,7 @@ content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bd
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/GqO2qr7FRgqZFu2sTgWa-w/zh-cn_image_0000002767984428.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DECFD34E9A66AD9F5D85CE6D74E6BDF082D469F30165E11F710ADB28C2FFAC8 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yoVTEJa5RtKam4hCnXFP7Q/zh-cn_image_0000002828804601.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64C96E5C4D263B11CA9CE9BEDE53F6694A921306AD22EEE87BD473A72CDDF9F "点击放大")
 
      **说明** 
 
@@ -335,12 +335,12 @@ content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bd
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/08Myrtg5SguYQbgImNSG0Q/zh-cn_image_0000002797144539.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=031786C013BE38626BA8D634B93137ED107C3B787D97D6A9BE6E08A648572E79 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qafF9zx3RuCLFQOoHZF8PA/zh-cn_image_0000002800244792.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=6035EEAA12CE2E44E647DB10E7C65D9038DC5A2887912C5BEDED10AC550DD2D6 "点击放大")
 
 * 多标题滚动嵌套吸顶效果：
   1. 方案一：通过nestedScroll属性对滚动组件多次滚动嵌套，参考单标题滚动嵌套吸顶效果，示例代码如下：
 
-     ```ts
+     ```screen
      @Entry
      @Component
      struct MultipleTitleSolutionOne {
@@ -464,14 +464,14 @@ content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bd
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/_ALzBt0hRaethSVOi71UdQ/zh-cn_image_0000002767825066.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=0275A662663723FBDB3F97395504DC3E9BD00CCD747D615A4437AB8ACDABD66C "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dZodZtVtSVCsXbUp5kBXMA/zh-cn_image_0000002800244830.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E8BA8219CDEEF4E060D693C5ADDA31A04B1AEF1ABFE5D9B9607EE32256917F0 "点击放大")
   2. 方案二：通过List组件的sticky属性，实现吸顶效果。
 
      常见场景一：header吸顶和footer吸底，该方案仅适用于List组件，具体实施方案参考官方示例：[吸顶/吸底](../harmonyos-references/ts-container-listitemgroup.md#示例1设置吸顶吸底)。
 
      常见场景二：多标题多tab菜单吸顶时，实现滑动时自动切换tab栏。通过onDidScroll方法，监听滚动事件，根据滚动偏移量动态计算当前处于哪个区域，再根据当前区块切换标题内容。示例代码如下：
 
-     ```ts
+     ```screen
      @Entry
      @Component
      struct MultipleTitleSolutionOnePlus {
@@ -568,7 +568,7 @@ content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bd
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Brlb8RJoTvC-g1P1MTfx0w/zh-cn_image_0000002797265351.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=B211563215A66349700D0F3242FA05A188154D7D274E9FA14363F82808C0791C "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/bH4pa_qHTku6uw4suqSrgw/zh-cn_image_0000002828964669.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=61CAE5B4C9F8308BA44FCFA06FA1CF31F5FF46A77DAB65EE4F36DED36641A521 "点击放大")
 * 二级标题滚动嵌套吸顶效果：
 
   第一层吸顶用Scroll嵌套List实现，第二层是利用ListItemGroup的sticky属性实现，示例代码如下：
@@ -671,7 +671,7 @@ content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bd
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/UZN1JOPkQnS8mMaKbrcMPA/zh-cn_image_0000002767985764.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E939C2E910D318E9B15A0AC91904FDD37BAD18A715724AEA80ED80BAD07C03 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/mufG1hQOS9WR3GleAwjQFA/zh-cn_image_0000002828964759.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=74270B5FE6FD29DE1E6B001689A9E5119D31B29EE2B282807FAF007F2F628A60 "点击放大")
 
 * 动态控制二级标题滚动嵌套吸顶效果：
 
@@ -789,7 +789,7 @@ content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bd
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/j4ij4OzVTpKngIbHaG6Q9g/zh-cn_image_0000002767825996.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=A79ADFABC9ABD17EC1D7169DE29CC7DB14DEBF9569D8C74614E4FF2CAC40C387 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ibVsUkHjSDO4ZD3w9fkB0w/zh-cn_image_0000002828804943.png?HW-CC-KV=V1&HW-CC-Date=20261205T022810Z&HW-CC-Expire=31536000000&HW-CC-Sign=74DA683C99DD3C2DA2B9601430045AAFEB7B20C5B8C37A2D4CDEA1DC9D552E59 "点击放大")
 
 **Q：还有其他组件能实现吸顶效果吗？**
 
@@ -798,3 +798,196 @@ content_hash: sha256:6a36cfb6cbfc17aa3c59c3fa7fbc7fd7a5b3108572029686ddd522ef9bd
 **Q：如何实现滑动时吸顶标题组件颜色渐变的效果？**
 
 **A**：可以通过[onDidScroll](../harmonyos-references/ts-container-scrollable-common.md#ondidscroll12)等监听滑动的事件，监听组件的偏移量，从而控制吸顶的标题组件改变透明度、背景颜色等状态。
+
+**Q：期望实现这样一个List列表：**
+
+* 列表内有很多分组ListItemGroup，支持吸顶，最后一个分组可能无法撑满List，希望同样能实现吸顶效果；
+* 当列表滚动至底部后，用户继续向上滑动时，希望随着用户的滑动在列表底部展示“到底啦~~~”提示文本，用户松手后消失。
+
+**A：**实现思路：
+
+* 在最后一个列表分组之后，增加动态调整高度的空白占位块。
+  + 空白占位块的高度=列表高度－最后一个列表组高度。
+
+    ```screen
+    // 列表空白Item填充
+    ListItem().height(this.listHeight - this.lastEmptyItemHeight - 2 * this.spaceHeight)
+    ```
+  + 列表高度和最后一个列表组高度通过onSizeChange()获取。
+* 在空白占位块之后，增加动态调整高度的触底块。
+  + 触底块高度默认0，即默认不展示。
+
+    ```ts
+    // 列表底部触底提示Item
+    ListItem() {
+      Text('到底啦~~~')
+        .width('100%')
+        .fontSize(20)
+        .textAlign(TextAlign.Center);
+    }.height(this.bottomTipHeight);
+    ```
+  + 当手指向上滑动时，触底块高度=向上滑动距离，可设置最大值优化体验。
+  + 当抬起手指后，触底块高度重置为0。
+
+    ```ts
+    .onTouch((event) => {
+      switch (event.type) {
+        case TouchType.Down:
+          // 记录手指初始触摸点，用于计算上滑期间触底提示块的高度
+          this.startTouchY = event.touches[0].y;
+          break;
+        case TouchType.Move:
+          // 手指上滑期间，动态计算触底提示块高度
+          if (this.bottomTipHeight < MAX_BOTTOM_TIP_HEIGHT) {
+            this.bottomTipHeight = Math.min(MAX_BOTTOM_TIP_HEIGHT, this.startTouchY - event.touches[0].y);
+            console.log(`event.touches[0].y: ${event.touches[0].y.toFixed(2)}, this.currentOffsetY: ${this.startTouchY.toFixed(2)}, tipsHeight: ${this.bottomTipHeight.toFixed(2)}`);
+          }
+          break;
+        case TouchType.Up:
+          // 手指抬起后，触底提示块高度重置为0
+          this.getUIContext()?.animateTo({ curve: curves.springMotion() }, () => {
+            this.bottomTipHeight = 0;
+          });
+      }
+    ```
+* 完整代码如下。
+
+  ```ts
+  import { curves } from '@kit.ArkUI';
+
+  // 底部提示块最大高度
+  const MAX_BOTTOM_TIP_HEIGHT = 70;
+
+  /**
+   * 列表吸顶
+   */
+  @Entry
+  @ComponentV2
+  struct Index {
+    @Local bottomTipHeight: number = 0; // 底部提示高度
+    @Local lastEmptyItemHeight: number = 0; // 最后的空白块高度
+    private listHeight: number = 0; // 列表高度
+    private startTouchY: number = 0; // 手指触摸屏幕初始纵轴坐标
+    private spaceHeight: number = 20; // 列表组间距
+    private timeTable: TimeTable[] = [
+      {
+        title: '周一',
+        projects: ['语  文', '数  学', '英  语', '生  物']
+      },
+      {
+        title: '周二',
+        projects: ['地  理', '历  史', '政  治']
+      },
+      {
+        title: '周三',
+        projects: ['物  理', '化  学']
+      },
+      {
+        title: '周四',
+        projects: ['计算机导论', '软件工程', '编译原理', '计算机网络', '计算机组成原理']
+      },
+      {
+        title: '周五',
+        projects: ['HarmonyOS开发实战']
+      }
+    ];
+
+    @Builder
+    itemHead(text: string) {
+      Text(text)
+        .fontSize(20)
+        .backgroundColor(0xAABBCC)
+        .width('100%')
+        .padding(10);
+    }
+
+    @Builder
+    itemFoot(num: number) {
+      Text('今日共 ' + num + ' 门课程')
+        .fontSize(16)
+        .backgroundColor(0xAABBCC)
+        .width('100%')
+        .padding(5);
+    }
+
+    build() {
+      Column() {
+        List({ space: this.spaceHeight }) {
+          // 内容列表组
+          ForEach(this.timeTable, (item: TimeTable, index: number) => {
+            ListItemGroup({ header: this.itemHead(item.title), footer: this.itemFoot(item.projects.length) }) {
+              ForEach(item.projects, (project: string) => {
+                ListItem() {
+                  Text(project)
+                    .width('100%')
+                    .height(100)
+                    .fontSize(20)
+                    .textAlign(TextAlign.Center)
+                    .backgroundColor(0xFFFFFF);
+                };
+              }, (item: string) => item);
+            }
+            .divider({ strokeWidth: 1, color: Color.Blue })
+            .onSizeChange((_oldV, newV) => {
+              // 获取最后一个ListItemGroup高度
+              if (index === this.timeTable.length - 1) {
+                this.lastEmptyItemHeight = newV.height?.valueOf() as number;
+              }
+            });
+          });
+
+          // 列表空白Item填充
+          ListItem().height(this.listHeight - this.lastEmptyItemHeight - 2 * this.spaceHeight)
+
+          // 列表底部触底提示Item
+          ListItem() {
+            Text('到底啦~~~')
+              .width('100%')
+              .fontSize(20)
+              .textAlign(TextAlign.Center);
+          }.height(this.bottomTipHeight);
+        }
+        .edgeEffect(EdgeEffect.None)
+        .onTouch((event) => {
+          switch (event.type) {
+            case TouchType.Down:
+              // 记录手指初始触摸点，用于计算上滑期间触底提示块的高度
+              this.startTouchY = event.touches[0].y;
+              break;
+            case TouchType.Move:
+              // 手指上滑期间，动态计算触底提示块高度
+              if (this.bottomTipHeight < MAX_BOTTOM_TIP_HEIGHT) {
+                this.bottomTipHeight = Math.min(MAX_BOTTOM_TIP_HEIGHT, this.startTouchY - event.touches[0].y);
+                console.log(`event.touches[0].y: ${event.touches[0].y.toFixed(2)}, this.currentOffsetY: ${this.startTouchY.toFixed(2)}, tipsHeight: ${this.bottomTipHeight.toFixed(2)}`);
+              }
+              break;
+            case TouchType.Up:
+              // 手指抬起后，触底提示块高度重置为0
+              this.getUIContext()?.animateTo({ curve: curves.springMotion() }, () => {
+                this.bottomTipHeight = 0;
+              });
+          }
+        })
+        .onSizeChange((_oldV, newV) => {
+          if (newV && newV.height) {
+            this.listHeight = newV.height.valueOf() as number;
+          }
+        })
+        .width('90%')
+        .height('100%')
+        .sticky(StickyStyle.Header)
+        .scrollBar(BarState.Off);
+      }
+      .expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.BOTTOM, SafeAreaEdge.TOP])
+      .width('100%')
+      .height('100%')
+      .backgroundColor(0xDCDCDC)
+      .padding({ top: 5 });
+    }
+  }
+
+  interface TimeTable {
+    title: string;
+    projects: string[];
+  }
+  ```

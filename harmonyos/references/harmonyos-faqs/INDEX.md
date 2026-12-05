@@ -1,6 +1,6 @@
 # FAQ（harmonyos-faqs）
 
-共 4427 篇文档。
+共 4426 篇文档。
 
 - [Context功能使用常见问题](ability-kit-faq-0001.md)
 - [Context类型与关系常见问题](ability-kit-faq-0002.md)
@@ -107,12 +107,12 @@
 - [Slider组件常见问题](arkui-kit-faq-0008.md)
 - [ArkUI-List组件布局与渲染常见问题](arkui-kit-faq-0009.md)
 - [Popup弹窗常见问题](arkui-kit-faq-0010.md)
-- [ArkUI-List组件滚动与滑动常见问题](arkui-kit-faq-0011.md)
+- [List组件滑动与功能实现常见问题](arkui-kit-faq-0011.md)
 - [ArkUI设置图形效果与颜色渐变的常见问题](arkui-kit-faq-0012.md)
 - [自定义弹窗弹出或关闭异常如何排查](arkui-kit-faq-0013.md)
 - [跑马灯效果实现常见问题](arkui-kit-faq-0014.md)
 - [如何使子组件间自适应保持相同间距](arkui-kit-faq-0015.md)
-- [滚动与滑动组件实现吸顶效果常见问题](arkui-kit-faq-0016.md)
+- [实现列表标题吸顶效果的方式以及常见问题](arkui-kit-faq-0016.md)
 - [如何控制TextArea最多显示多少行，超出尺寸的显示滚动条](arkui-kit-faq-0017.md)
 - [Swiper嵌套Scroll组件滑动问题](arkui-kit-faq-0018.md)
 - [ArkUI-Image组件图片显示与处理常见问题](arkui-kit-faq-0019.md)
@@ -285,7 +285,6 @@
 - [编译构建CPU与内存占用过高问题排查](compiling-and-building-faq-0026.md)
 - [build-profile.json5配置编译报错问题排查](compiling-and-building-faq-0027.md)
 - [编译内存不足报错排查](compiling-and-building-faq-0028.md)
-- [流水线搭建sdkmgr下载报错问题排查](compiling-and-building-faq-0029.md)
 - [项目工程Native版本配置常见问题](compiling-and-building-faq-0030.md)
 - [Native工程长度限制编译报错和告警问题排查](compiling-and-building-faq-0031.md)
 - [HAP/HAR/HSP包编译常见问题](compiling-and-building-faq-0032.md)

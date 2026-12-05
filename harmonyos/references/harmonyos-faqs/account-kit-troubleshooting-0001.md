@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/account-kit-tro
 title: 华为账号一键登录问题定位
 breadcrumb: FAQ > 应用服务开发 > 华为账号服务（Account Kit） > 故障排查 > 华为账号一键登录问题定位
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:09:31+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:3796513b6c0525149cffc5e1f2d321cf3d760353f4c547dcfa4061dcc00a490f
+scraped_at: 2026-12-05T10:29:33+08:00
+doc_updated_at: 2026-12-04
+content_hash: sha256:eb4dc6e6389955a66f7e38f64facbdb5b6bee27445ba01f5645e71e0074f397f
 ---
 
 ## 背景知识
@@ -146,7 +146,7 @@ Succeed in clicking LoginWithHuaweiIDButton.
 这是请求体undefined
 “这是请求头Accept: application/json, text/plain, */*\napp-token: OTY5NzY5NGEtYjY3OC00ZTk5LWFlMjctY2IwNTQ0ZWUwOWNhOjE4M2QyOWJhMDM0OTRhN2I4NDMwNzk4NGI3MzkzZTll\nencSign: a4876208b0134eb95e22ded4deb1b7e8e116c372bd1a67df08d4b16225ac2d53\ntimestamp: 1752734415\nrandomNumber: t7quq6zpna4vpf18”
 这是AppToken[object Object]
-加密后的明文:LQr2XOothnGibwv+R/fsLc9lsXa4pqjdlxqGvaDDO+Ni6zWK0v9gdv+HLKSL6oomOImENCMrgEmOp8M8n628KAMnkuUHsbBOw0SNix2dttqgRdrTHYFgk4lc1EpTgaNK/3+YsPUWmTbuo4FoAspyoPoLB4WDRAgssn8As1IeNSdIUyLnW9Iw8IKMZTicOMG0vTd1hKQDUX/3QrQsviH0ta4kKyzy1baD9ytCXNnh7Ydf0Pm2U+GEcLVHd03PCSDbGXWaB7KQ4wAqKBTMhZDGBYp9Lhnj3h2Afmi0hdJijQB3Em9GZoUBx6spiLlWj9/AmIqjcPHY9eyNQpq8Vp7mnnL9rupm4eAITI6XMy3DNpOKa5yTaDL/QMQukpJNvkvr+2HhvAViz31UakNhzi2518BgVT35Ofp04wUQxVHnH0y03xkCmaghlO1kxabywpflmsveKkqOnLAF62fekHWUZA==
+加密后的明文:LQr2XOothnGibwv+R/fsLc9lsXa4pqjdlxqGvaDDO+Ni6zWK0v9gdv+HLKSL6oomOImENCMrgEmOp8M8n628KAMnkuUHsbBOw0SNix2dttqgRdrTHYFgk4lc1EpTgaNK/3+YsPUWmTbuo4FoAspyoPoLB4WDRAgssn8As1IeNSdIUyLnW9Iw8IKMZTicOMG0vTd1hKQDUX/3QrYsviH0ta4kKyzy1baD9ytCXNnh7Ydf0Pm2U+GEcLVHd03PCSDbGXWaB7KQ4wAqKBTMhZDGBYp9Lhnj3h2Afmi0hdJijQB3Em9GZoUBx6spiLlWj9/AmIqjcPHY9eyNQpq8Vp7mnnL9rupm4eAITI6XMy3DNpOKa5yTaDL/QMQukpJNvkvr+2HhvAViz31UakNhzi2518BgVT35Ofp04wUQxVHnH0y03xkCmaghlO1kxabywpflmsveKkqOnLAF62fekHWUZA==
 这是请求体undefined
 “这是请求头Accept: application/json, text/plain, */*”
 wpfTag 一键登录返回信息：{
@@ -313,7 +313,9 @@ Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，�
 ### 定位过程
 
 1. 首先获取到匿名手机号，点击华为账号一键登录按钮获取Authorization Code，将该值传给服务端获取Access Token，再通过Access Token获取华为账号绑定号码和UnionID/OpenID。该流程一一对应，正常不会出现问题。
-2. 根据问题现象分析，考虑该问题在此流程中存在缓存机制，导致获取的手机号与匿名手机号不一致。首先获取到了匿名手机号B，所以获取的Authorization Code的值不会出现问题，由此得知在使用Authorization Code获取Access Token与使用Access Token获取华为账号绑定号码和UnionID/OpenID两个步骤中存在问题。
+2. 根据问题现象分析，考虑该问题在此流程中存在缓存机制，导致获取的手机号与匿名手机号不一致。
+
+   首先获取到了匿名手机号B，所以获取的Authorization Code的值不会出现问题，由此得知在使用Authorization Code获取Access Token与使用Access Token获取华为账号绑定号码和UnionID/OpenID两个步骤中存在问题。
 3. 正常Authorization Code只有5分钟有效期，并且用完一次就会失效，所以着重排查使用Access Token获取华为账号绑定号码和UnionID/OpenID步骤中的Access Token是否存在异常。
 
 ### 分析结论
@@ -323,3 +325,35 @@ Release包点击LoginWithHuaweiIDButton后无反应或回调报错1001502009，�
 ### 修改建议
 
 使用Authorization Code获取Access Token后，应用服务端对缓存中的Access Token与获取的UnionID进行匹配，如果不匹配，则更新为获取的Access Token。
+
+## 场景十二：服务端换取token报错1101/20152
+
+### 问题现象
+
+应用在使用华为账号一键登录时无法登录，客户端返回undefined。
+
+### 定位过程
+
+1. 搜索日志关键字quickLoginWithHuaweiID success，查看日志中是否有调用成功。
+2. 没有调用成功的话需要根据[华为账号一键登录FAQ](faqs-account-1.md)进行排查。
+3. 调用成功后依然无法登录，则需要检查应用服务端日志，若服务端使用Authorization Code向华为账号服务端换取token时返回业务错误码1101/20152，提示“code格式不正确”，错误码说明可参考[Account Kit REST API错误码](../harmonyos-references/account-server-error-code.md)。
+
+### 分析结论
+
+问题根因是Authorization Code格式错误或传输过程中被破坏，华为账号服务端返回业务错误码1101/20152，明确指示“code格式不正确”。华为账号OAuth2.0 token接口要求Content-Type为application/x-www-form-urlencoded，请求体中的每个参数值都必须进行URL编码。code中可能包含/、+、=等特殊字符，若未编码直接拼接，这些字符会被服务端解析为分隔符或空值，导致格式校验失败。常见原因包括：
+
+1. code参数被篡改。
+2. 请求头Content-Type为application/x-www-form-urlencoded，但未对请求体进行URLEncode处理。
+3. code包含特殊字符（如/、+、=），在URL传输中被错误解析。
+
+### 修改建议
+
+1. 应用服务端向华为账号OAuth2.0 token接口发起请求时，请求体中的每个参数值都必须进行URL编码后再拼接，参考代码如下：
+
+   ```java
+   // 构造请求体时，对每个参数值进行URL编码，避免code中的特殊字符被错误解析
+   String body = "grant_type=authorization_code"
+   + "&code=" + URLEncoder.encode(code, "UTF-8")
+   + "&client_id=" + URLEncoder.encode(clientId, "UTF-8");
+   ```
+2. 客户端获取Authorization Code后传给应用服务端，服务端换取token及获取手机号、UnionID/OpenID的完整开发流程可参考[华为账号一键登录（获取手机号和UnionID/OpenID）](../harmonyos-guides/account-phone-unionid-login.md)。

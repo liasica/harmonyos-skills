@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq
 title: 常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:05+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:705f51b5cf63c2e3e37e402f556a0808bd62f6d95e59fb572a20476ab0fe02c9
+scraped_at: 2026-12-05T10:28:10+08:00
+doc_updated_at: 2026-12-04
+content_hash: sha256:9b8f88035ddd272c0a2d9f076bb64cf2cca5ab0bf92f34936eec16f2aad90f83
 ---
 
 * **[图片多场景加载与缓存问题排查](arkui-kit-faq-0001.md)**
@@ -18,15 +18,15 @@ content_hash: sha256:705f51b5cf63c2e3e37e402f556a0808bd62f6d95e59fb572a20476ab0f
 * **[Slider组件常见问题](arkui-kit-faq-0008.md)**
 * **[ArkUI-List组件布局与渲染常见问题](arkui-kit-faq-0009.md)**
 * **[Popup弹窗常见问题](arkui-kit-faq-0010.md)**
-* **[ArkUI-List组件滚动与滑动常见问题](arkui-kit-faq-0011.md)**
+* **[List组件滑动与功能实现常见问题](arkui-kit-faq-0011.md)**
 * **[ArkUI设置图形效果与颜色渐变的常见问题](arkui-kit-faq-0012.md)**
 * **[自定义弹窗弹出或关闭异常如何排查](arkui-kit-faq-0013.md)**
 * **[跑马灯效果实现常见问题](arkui-kit-faq-0014.md)**
 * **[如何使子组件间自适应保持相同间距](arkui-kit-faq-0015.md)**
-* **[滚动与滑动组件实现吸顶效果常见问题](arkui-kit-faq-0016.md)**
+* **[实现列表标题吸顶效果的方式以及常见问题](arkui-kit-faq-0016.md)**
 * **[如何控制TextArea最多显示多少行，超出尺寸的显示滚动条](arkui-kit-faq-0017.md)**
 * **[Swiper嵌套Scroll组件滑动问题](arkui-kit-faq-0018.md)**
-* **[ArkUI-Image组件图片显示与处理常见问题](arkui-kit-faq-0019.md)**
+* **[ArkUI图片加载显示与处理常见问题](arkui-kit-faq-0019.md)**
 * **[Menu菜单使用常见问题](arkui-kit-faq-0020.md)**
 * **[ArkUI事件传递阻断常见问题](arkui-kit-faq-0021.md)**
 * **[ArkUI-Stack组件布局与功能使用常见问题](arkui-kit-faq-0022.md)**

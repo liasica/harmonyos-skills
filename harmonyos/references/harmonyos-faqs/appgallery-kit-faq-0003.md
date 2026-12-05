@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-
 title: HarmonyOS应用上架备案流程与常见问题
 breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 常见问题 > HarmonyOS应用上架备案流程与常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T09:06:38+08:00
-doc_updated_at: 2026-11-12
-content_hash: sha256:f98a03fefad7c21d1271980b073da37e2359a8891eafeb0b34115efcc1840b2e
+scraped_at: 2026-12-05T10:29:38+08:00
+doc_updated_at: 2026-12-04
+content_hash: sha256:c3ead517b49a537e4ef605bad25d0ad9ba58ce24d955324d299e7b013a40eaa0
 ---
 
 **Q：应用上架需要填写备案信息，实际开发者在进行备案过程中可能会遇到各种问题，比如：所有应用必须备案吗，应该怎么备案？备案有哪些渠道，需要提前准备什么信息？如何验证备案完成等等？**
@@ -16,7 +16,7 @@ content_hash: sha256:f98a03fefad7c21d1271980b073da37e2359a8891eafeb0b34115efcc18
    * APP主办者需要在接入商备案系统提交备案材料，由接入商代为备案。常见的接入商有：华为云、阿里云、腾讯云、移动云、天翼云、联通云等。关于如何选择接入商具体还需要根据您所选择的服务器提供商而定。一般来说服务器选择的是哪家接入商，备案可以在同一个接入商网站完成。
    * 一般通用的流程如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/FTxYGxelTV2n2kmnCDv8rA/zh-cn_image_0000002789452703.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC4A48EE6B11689AB174C4FF1D88D8D7F0B241919AB036D709CEE0FEB39EE5B "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/jkEbcCtXQOSS_p3O6PnscA/zh-cn_image_0000002789452703.png?HW-CC-KV=V1&HW-CC-Date=20261205T022937Z&HW-CC-Expire=31536000000&HW-CC-Sign=764C097FADBE25B1170D3525D0E7158CC60E3F1678DDFD244304946854BA99D7 "点击放大")
    * 具体根据不同接入商备案流程不一致，可以参考各大接入商具体流程：
      + [华为云备案指引](https://support.huaweicloud.com/usermanual-icp/zh-cn_topic_0000002127712329.html)
      + [阿里云备案指引](https://help.aliyun.com/zh/icp-filing/basic-icp-service/user-guide/icp-filing-application-overview?spm=a2c4g.11186623.0.0.abb4bcecUMrfca)
@@ -25,42 +25,42 @@ content_hash: sha256:f98a03fefad7c21d1271980b073da37e2359a8891eafeb0b34115efcc18
      + [天翼云备案指引](https://www.ctyun.cn/document/10000037/10747389)
      + [联通云备案指引](https://support.cucloud.cn/document/127/593/756.html?id=756&arcid=1063)
 2. 应用备案特征信息中的公钥和签名怎么获取？
-   * 登录HarmonyOS 开发者中心，点击"证书、APP ID和Profile"，在页面左侧点击"证书"，下载需要备案的HarmonyOS应用/元服务开发者证书。
+   * 登录HarmonyOS开发者中心，点击“证书、APP ID和Profile”，在页面左侧点击“证书”，下载需要备案的HarmonyOS应用/元服务开发者证书。
    * 使用文本编辑器（如记事本）打开已下载的证书，可以看到直接下载的证书链有3段，分别：根证书、中间证书和服务器证书。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/H8YN7CjMRySO7r1lj0wESQ/zh-cn_image_0000002760053992.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EE1C46DCF88AA12C2A4F5126F08BE283E7C70F044D625269D3D099891DA2E79)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/yT87PmW8QHuOIjNflznY6Q/zh-cn_image_0000002760053992.png?HW-CC-KV=V1&HW-CC-Date=20261205T022937Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1B597717B9F14DC2D160430FFE4A34ECED47B26D8DEF4FC79697A0EFFCECB5A)
    * 删除根证书和中间证书，保留服务器证书后，点击保存。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/grdpUbeoQm6XxWToBECDkw/zh-cn_image_0000002759894086.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=433FC8D217EF572638F5E92B938DB4373D3528AC134DABA1F888F38BAA251AAC "点击放大")
-   * 双击打开已保存的证书，点击"详细信息-公钥"，获取APP的公钥信息。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Ja2JkuoqQmGhhh-I-_45wg/zh-cn_image_0000002759894086.png?HW-CC-KV=V1&HW-CC-Date=20261205T022937Z&HW-CC-Expire=31536000000&HW-CC-Sign=10580DE09B63610B664F0D60BF03FCD78CCD8F6AD6F3DAB855AF10868FDEA689 "点击放大")
+   * 双击打开已保存的证书，点击“详细信息-公钥”，获取APP的公钥信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/QcuFUiOkR4S4WoYoU38MpA/zh-cn_image_0000002760055944.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2307D86C261EF3BB2DA7057EB55CABEA95348A471D4CA287BE596940D78BC9A "点击放大")
-   * 双击打开已保存的证书点击"详细信息-指纹"，获取APP的sha1签名信息。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/MATG9jtXT9eo2X_CSrq8Sg/zh-cn_image_0000002760055944.png?HW-CC-KV=V1&HW-CC-Date=20261205T022937Z&HW-CC-Expire=31536000000&HW-CC-Sign=C22D42AA9B368C8D3F885B1D3A769B6D43072ACA7D365938008B1BA58FF908E1 "点击放大")
+   * 双击打开已保存的证书点击“详细信息-指纹”，获取APP的sha1签名信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/FWOdxu0HRXin2DU7FN6SKg/zh-cn_image_0000002759897164.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B5674D7A6C5746FA89C48B779D518B545725F070598FDD945A21B63F8B67BB "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/hv01L-e5S1m3Ch3CnmrRrA/zh-cn_image_0000002759897164.png?HW-CC-KV=V1&HW-CC-Date=20261205T022937Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EF222137E71CA825097188D5259A92D46A1D420989DAD8E1A6DAE9971450730 "点击放大")
 3. 如何校验应用已经完成备案？
    * 接入商网站查询。可以登录接入商网站查询备案进度和结果。
    * 短信通知。备案完成后一般也会通过短信通知给备案信息填写时提供的主办者手机号。
    * 工信部网站查询。可以登录[备案管理系统](https://beian.miit.gov.cn/)查询备案号和域名等信息。
-   * HarmonyOS 开发者中心网站备案校验。登录HarmonyOS 开发者中心网站，左侧导航栏选择"应用上架>版本信息"，右侧页面进入"备案信息"区域，根据备案信息如实填写后，点击"校验证件号"查询。
+   * HarmonyOS开发者中心网站备案校验。登录HarmonyOS开发者中心网站，左侧导航栏选择“应用上架>版本信息”，右侧页面进入“备案信息”区域，根据备案信息如实填写后，点击“校验证件号”查询。
 4. 上架备案信息如何填写？上架备案信息涉及的信息如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/beo7HBSnSBGXPiWTYg85nw/zh-cn_image_0000002789292951.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=9046AE93D6A21D2913B948976EE54FAEBAE2CCD5D08D737F350A5D8B6FACE346 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/sOaOaSz9QzOoXfM3ZnSTRg/zh-cn_image_0000002789292951.png?HW-CC-KV=V1&HW-CC-Date=20261205T022937Z&HW-CC-Expire=31536000000&HW-CC-Sign=975799B2AD0952552ECCAA253F1988AECF74442564D1B8A597D92AF4D4E29E3D "点击放大")
 5. 应用需要备案：APP服务器在中国大陆，且APP需要上架应用市场。
-   * 选择APP类型信息选择"您的APP服务器在中国大陆"。
+   * 选择APP类型信息选择“您的APP服务器在中国大陆”。
    * 主办单位类型，根据备案主办单位的实际情况勾选企业、个人或机构。
    * 主办单位与开发者账号主体是否一致，如您的APP备案主办单位与开发者账号主体一致，请勾选与开发者账号主体一致，此处需注意，勾选主办单位与开发者账号主体一致时，需确保上述主办单位类型勾选正确，否则无法正常完成校验（如您的备案主办单位类型为企业/机构，请勿勾选个人）。
    * 确保提交审核时填写的应用名称、包名与备案时填写的应用名称、包名完全一致。
-   * 在填写"主体证件号"时，要区分"数字5"和"字母S"，"数字1"和"字母I"，"数字0"和"字母O"。
-   * 备案信息填写后，可以点击"校验证件号"查询。
-6. 应用不需要备案：APP服务器不在中国大陆（境外应用）。备案信息勾选"您的APP服务器不在中国大陆"。
+   * 在填写“主体证件号”时，要区分“数字5”和“字母S”，“数字1”和“字母I”，“数字0”和“字母O”。
+   * 备案信息填写后，可以点击“校验证件号”查询。
+6. 应用不需要备案：APP服务器不在中国大陆（境外应用）。备案信息勾选“您的APP服务器不在中国大陆”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/62_8fBOAS5apSfkqSVT-Yg/zh-cn_image_0000002789292955.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=D52405492341F414D5240C7B7C48E02FB9A1B074C6A8324F32DEFA47D50C9C22 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xXot222VTx-qQRv7PQOufA/zh-cn_image_0000002789292955.png?HW-CC-KV=V1&HW-CC-Date=20261205T022937Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F2E41CCA44B18A77CDF02BE412BD806C21526D0D83E615177F02CCC4EABC72 "点击放大")
 
    境外应用定义：由境外主体运营且服务器仅放置在境外的移动互联网应用程序。
-7. 应用不需要备案：单机应用。备案信息勾选"您的APP为单机APP"。
+7. 应用不需要备案：单机应用。备案信息勾选“您的APP为单机APP”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/2faiYKoLTSeSrQUoSMEVyw/zh-cn_image_0000002760054036.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=5646F16D96587D8873E763A96089E92EE5E4635DBA7E1B49DD846CBDA8D82055 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/3xa7oz6vS0-hfHK-K9QIiA/zh-cn_image_0000002760054036.png?HW-CC-KV=V1&HW-CC-Date=20261205T022937Z&HW-CC-Expire=31536000000&HW-CC-Sign=339F1DC827892EF43B2A7C92DBF6B5688AED6081B815CD39AFDABA8A6F38C728 "点击放大")
 
    单机应用定义：未通过连接公共互联网提供互联网信息服务的移动应用程序。
 
@@ -90,7 +90,7 @@ content_hash: sha256:f98a03fefad7c21d1271980b073da37e2359a8891eafeb0b34115efcc18
 
 **Q：应用上架智慧屏幕是否必须视听备案号？**
 
-**A**：所有HarmonyOS Next/5.x智慧屏应用都需申请广电总局视听备案号(HarmonyOS 4.0版本已有备案号也需申请Harmony Next版本备案号)。音、视频类应用还需与牌照方合作对接，若有计费包，需同时对计费包进行备案。
+**A**：所有HarmonyOS Next/5.x智慧屏应用都需申请广电总局视听备案号（HarmonyOS 4.0版本已有备案号也需申请HarmonyOS Next版本备案号）。音、视频类应用还需与牌照方合作对接，若有计费包，需同时对计费包进行备案。
 
 **Q：打开.cer证书获取的指纹是sha1指纹，有些接入商需要提供md5指纹，应该如何获取呢？**
 
@@ -132,16 +132,20 @@ sha1 Fingerprint=15:3E:C8:::::::**:DF:46:F1:53:AF:84:C9:BF:D0:61
 * 工信部终审阶段：初审通过后需在24小时内完成工信部短信验证。短信核验成功后进入通管局审核，耗时2-20个工作日（不同省份差异较大）。
 * 整体时间预估：服务商初审（3-5天）+工信部终审（2-20天），总耗时约5-25个工作日。
 
-**Q：HarmonyOS App开发者账号的主体是A主体，备案到B主体，这种备案方式可以吗？**
+**Q：HarmonyOS APP开发者账号的主体是A主体，备案到B主体，这种备案方式可以吗？**
 
-**A**：应用发布账号主体可以和备案主体不一致，您可以在HarmonyOS 开发者中心应用信息配置页面的"备案信息"栏中勾选"与开发者账号主体不一致"，同时填写APP备案主体（主办单位）B的信息，包括主办单位名称和证件号。
+**A**：应用发布账号主体可以和备案主体不一致，您可以在HarmonyOS开发者中心应用信息配置页面的“备案信息”栏中勾选“与开发者账号主体不一致”，同时填写APP备案主体（主办单位）B的信息，包括主办单位名称和证件号。
 
-**Q：鸿蒙PC应用上架为什么一定要提供ICP备案，其他PC客户端没有这样的要求？**
+**Q：HarmonyOS PC应用上架为什么一定要提供ICP备案，其他PC客户端没有这样的要求？**
 
-**A**：鸿蒙PC应用属于鸿蒙应用，所以需要正常办理APP备案。需参考[APP备案指引](../app/50130.md)。
+**A**：HarmonyOS PC应用属于HarmonyOS应用，所以需要正常办理APP备案。需参考[APP备案指引](../app/50130.md)。
 
 另外，.exe格式的PC应用，需办理ICP备案，ICP备案示例请参考[ICP备案](../doccenter-submission/50111-03.md#section1965119613017)。
 
 **Q：应用未搭建服务器，仅使用联网权限将照片上传至云端，备案信息是否可以选择单机APP？**
 
 **A**：不可以选择单机APP。单机应用定义为未通过连接公共互联网提供互联网信息服务的移动应用程序。应用需要通过网络权限将照片上传至云端，属于通过公共互联网提供互联网信息服务，故不属于单机应用。
+
+**Q：应用仅使用华为云空间同步功能（数据不经过第三方服务器、不收集数据），是否属于需要备案的联网APP，还是属于本地APP（单机应用）？**
+
+**A**：若应用仅接入三方API，可以归为单机应用，建议提审时选择单机应用（无需完成APP备案），审核团队会结合软件包实际功能进行综合判断。
