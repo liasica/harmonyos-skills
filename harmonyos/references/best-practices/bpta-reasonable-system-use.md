@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 后台系统资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台软件资源合理使用 > 后台系统资源合理使用
 category: best-practices
-scraped_at: 2026-10-16T07:06:48+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:1c88d6eaa090cff16327e6fc058ba6cc3afcd58e5dc2b7b247b3e9d15d889805
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:79e31f98868c638523ced14739961bc813b91ba4f757fdd7733ec29f80115325
 ---
 
 无长时任务的应用退至后台后，应释放对应资源，避免阻止系统休眠。
@@ -18,7 +18,7 @@ content_hash: sha256:1c88d6eaa090cff16327e6fc058ba6cc3afcd58e5dc2b7b247b3e9d15d8
 
 ### 应用直接持锁
 
-```screen
+```typescript
 import { runningLock } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -38,15 +38,15 @@ runningLock.create('running_lock_test', runningLock.RunningLockType.BACKGROUND_U
   });
 ```
 
-有关RunningLock开发相关接口的使用，详情可以参考[RunningLock锁](../harmonyos-references/js-apis-runninglock.md)。
+有关RunningLock开发相关接口的使用，详情可以参考[@ohos.runningLock (RunningLock锁)](../harmonyos-references/js-apis-runninglock.md)。
 
 ### 系统帮助应用持锁
 
 使用音频资源时，系统会为应用持锁。如果不释放音频资源，会导致系统持锁不释放。因此，应用在后台应主动释放音频资源。
 
-可参考[合理使用音频资源](bpta-reasonable-audio-use.md)。
+可参考[音频资源合理使用](bpta-reasonable-audio-use.md)。
 
-```screen
+```typescript
 import { UIAbility } from '@kit.AbilityKit';
 import { audio } from '@kit.AudioKit';
 import { BusinessError } from '@kit.BasicServicesKit';

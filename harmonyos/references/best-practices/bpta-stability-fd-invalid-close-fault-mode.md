@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 文件句柄非法关闭故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 文件句柄非法关闭故障模式说明
 category: best-practices
-scraped_at: 2026-12-01T17:27:11+08:00
+scraped_at: 2026-12-08T14:48:51+08:00
 doc_updated_at: 2026-09-03
-content_hash: sha256:c7ec6ee63cbf1bde784ba7c736134db4a90aa7e418b17fc4f9e6f49c99244276
+content_hash: sha256:e187f6fdcc070c9598025512efd9eae09c4acd0df5eed8329471a0bd9d7dfe0e
 ---
 
 ## 根因描述
@@ -96,7 +96,7 @@ content_hash: sha256:c7ec6ee63cbf1bde784ba7c736134db4a90aa7e418b17fc4f9e6f49c992
 
    说明3：由于fd被double-close触发fdsan检测，代码如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/p_GV59OlT1GeeWtxqixS-A/zh-cn_image_0000002729491387.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=886E87D3494EEDC1E6C478340717AE54E4055CCF80AF54483B6E0B4118A18230)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xIa88JdrQWm-L2-nQSUSaw/zh-cn_image_0000002800684916.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=30703596A9E3D86DBEC059CDE23D3F3C233DEB47DECB5B18F4DD69AB134D8270)
 
 **问题结论与总结**
 

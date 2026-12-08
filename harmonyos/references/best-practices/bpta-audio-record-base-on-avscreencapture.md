@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于AVScreenCapture录制音频
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于AVScreenCapture录制音频
 category: best-practices
-scraped_at: 2026-12-01T17:27:00+08:00
+scraped_at: 2026-12-08T14:48:41+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:e8132e1a4f89156e97355a68c23a5f142c8813346650d4196b347e0bd031cd6a
+content_hash: sha256:8c98daf8d1af44498c7956ffa6346c4b79c2521a04fae7692774975bbed5e4c4
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:e8132e1a4f89156e97355a68c23a5f142c8813346650d4196b347e0bd03
 
 基于AVScreenCapture录制音频实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/YeQVLrcDT-2uxd3EIyqLCw/zh-cn_image_0000002524061076.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0824E695F5E522E49822DF89EF89285419AD5E607F4DAEEE1E3A89099EBF7BB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/KkV4cLa4QHO_2HRYuISOjA/zh-cn_image_0000002800685390.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DBB6EC606BA6B1642D5FEE54931B146E4A01F59436B8CEDC8693B4968210F6E "单击放大")
 
 本文的主要内容如下：
 

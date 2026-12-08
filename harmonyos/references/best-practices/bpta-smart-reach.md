@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smart-reac
 title: 智感握姿
 breadcrumb: 最佳实践 > 技术创新 > 智能化 > 智感握姿
 category: best-practices
-scraped_at: 2026-12-01T17:26:57+08:00
+scraped_at: 2026-12-08T14:48:39+08:00
 doc_updated_at: 2026-12-01
-content_hash: sha256:04e797f355ff81e3d9a3753a5747a297a43afac6a4c114a1cefe86aba959fa2f
+content_hash: sha256:521186fe5a947a9ae4dc963f963c8faec69f61d17e1e867ae5dfc14fef8e9759
 ---
 
 随着大屏和折叠屏设备的普及，用户单手握持设备时，拇指难以覆盖整个屏幕区域，尤其是位于屏幕顶部与侧边的交互元素往往难以触及。为有效解决这一痛点，HarmonyOS系统提供了[智感握姿](../design-guides/smart-reachability-0000002556657823.md)能力。该能力能够实时识别用户与设备的交互姿态，应用可据此将核心高频组件动态调整至拇指的可达范围内，从而显著提升单手操作的便捷性。智感握姿示例图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/uh38ta8_TRmERnlwj-1gKA/zh-cn_image_0000002594053134.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD77662967984EB2040A64906190ACF06EE640736768979D5C0C4A99DD2004B8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/FcRHsC0iQ72tnlyYWSN8Wg/zh-cn_image_0000002829085203.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB051E52D47F1B6869CBF1BC4003BB57115D66C65C681A30B6AF9EE422F49E23 "单击放大")
 
 本文将从智感握姿的概念与适用场景出发，结合新闻阅读应用示例，详细讲解如何在HarmonyOS应用中接入智感握姿能力，具体包括组件原生适配与自定义交互感知两种方案。
 
@@ -73,7 +73,7 @@ content_hash: sha256:04e797f355ff81e3d9a3753a5747a297a43afac6a4c114a1cefe86aba95
 
 本示例通过配置HdsTabs的[barOverlap](../harmonyos-references/ui-design-hdstabs.md#baroverlap)属性开启底部悬浮模式，同时启用[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性中的adaptToHandedness参数实现智感握姿自动跟随功能。效果图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/eOgvhK1STJCZmMWxhMn9Xw/zh-cn_image_0000002624492661.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=004B055E2FF0E28EAB5EFAB614E8C8C868265F5BA4F0D06A4E321AE1E48DD1D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/G0N-4RAmR-GtsLyrh_S2fg/zh-cn_image_0000002800685286.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB93A8D5773288BF5CD1A7B425128AE24269ED420509AED04C0E23E76A7D6829)
 
 具体适配方式如下：
 
@@ -119,7 +119,7 @@ HdsTabs({ controller: this.controller }) {
 
 本示例中侧边按钮通过自定义感知握持状态实现智感握姿。效果图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/3OdH42HRT2WauhuMUCs7kw/zh-cn_image_0000002690301446.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=69DE2A035BA776E171007AC44E93CB6B4EAFEE7AE08764E1AF30EA8346F498ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/F1wDLPUlSCGOBIL1VdU3mA/zh-cn_image_0000002800525336.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=85EC15F83E6DD2A7BD74099333C0F2D5C516F944F04CB83DCED60D9D4C6ECE9C "单击放大")
 
 具体适配步骤如下：
 

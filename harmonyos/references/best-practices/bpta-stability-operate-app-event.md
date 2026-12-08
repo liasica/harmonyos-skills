@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用事件
 breadcrumb: 最佳实践 > 稳定性 > 稳定性运维 > 稳定性事件接入 > 应用事件
 category: best-practices
-scraped_at: 2026-10-16T07:06:55+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:00c5d0fa4ccf81340a5c3d0c42bbe7c94c95912582e4e09f87dcd059d3c4ee5e
+scraped_at: 2026-12-08T14:48:56+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:addf37cdcbe0ce4bf9c990f00a0145b8e7a076a2a3363e6a99d872f61728f2e6
 ---
 
 ## 概述
@@ -83,8 +83,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    ```screen
    Button("writeTest").onClick(() => {
      let eventParams: Record<string, number> = { 'clickTime': 100 };
-     let eventInfo: hiAppEvent.AppEventInfo = {
-        domain: "button",
+     let eventInfo: hiAppEvent.AppEventInfo = {domain: "button",
        name: "click",
        eventType: hiAppEvent.EventType.BEHAVIOR,
        params: eventParams,

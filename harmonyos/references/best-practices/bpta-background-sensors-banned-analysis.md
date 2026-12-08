@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-background
 title: 应用退后台禁止使用传感器问题分析
 breadcrumb: 最佳实践 > 功耗 > 应用功耗分析 > 应用退后台禁止使用传感器问题分析
 category: best-practices
-scraped_at: 2026-12-01T17:27:09+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:572ff9d96e4938169ab7fdb9412513fda030a2f01e197cdbce33d159feb9a30e
+scraped_at: 2026-12-08T14:48:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d17ea5536a07b3f815c8aa73811533e157fa98dd8d7b9728420ba6c1e2f23e67
 ---
 
 ## 应用退后台禁止使用传感器介绍
@@ -19,26 +19,31 @@ content_hash: sha256:572ff9d96e4938169ab7fdb9412513fda030a2f01e197cdbce33d159feb
 ### 应用开发调试阶段自检
 
 1. 环境准备：本地配置好日志抓取和日志解析工具
-   * hilogtool：https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog-tool
-   * hilog：https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog
+
+   * hilogtool：<https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog-tool>
+   * hilog：<https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog>
 2. 判断应用内所有界面退后台后，是否存在传感器没有关闭的行为
+
    * 方法一：通过DevEco软件日志栏中实时过滤(搜索栏支持正则匹配搜索)：(bundleName).\*open the sensor|(bundleName).\*close the sensor
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/EENqWW6hQbGN57bRoGijWg/zh-cn_image_0000002555614824.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A6A7F950CCD7775C524C8A60461195F1FF2B9F4608576D362CEC9D32F6B4142 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BI4f-nwSSKCFhF8flmegHQ/zh-cn_image_0000002829302131.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=B603BBE9E4CB1AB873E7FF04EBD9563F2A927615CD68FDD9A69B734B420BAA55)
 
-   * 方法二：本地使用命令行控制台实时过滤日志：hdc shell hilog | grep -i "(bundleName).\*open the sensor\|(bundleName).\*close the sensor"
+   * 方法二：本地使用命令行控制台实时过滤日志：hdc shell hilog | grep -i "(bundleName).\*open the sensor|(bundleName).\*close the sensor"
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/FucI-eiYSm6YRjJyKnDS6w/zh-cn_image_0000002586174413.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3375BC8B18C17410B22770CFE9B94CAAE20DD4E14430E0B7653C42DF945C3E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Ps6fvGQZSKC-3qpFbZf0vw/zh-cn_image_0000002800942258.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B77903FB287A87919F1E18E04CE82BA363E62BFCA70ACC7B0D834B4185E392)
 3. 判断应用在后台是否存在长时任务
+
    * 过滤关键词：suspend\_manager.\*(bundleName)
+
      + 应用后台不存在长时任务
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/4EfcUo_FRkeIZ2wT5A58AQ/zh-cn_image_0000002586294373.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=76205739F06E7616973160A52D33576EDA1014AB39C88D2AE375FA43DA61AC9F "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/KPUWn_XHQ9SowHDdWUPBdA/zh-cn_image_0000002800782330.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F32843333C3EA86BDA8929F7B7D8C77F49151FFDF53D1205C79D302EFAC9CF7)
 
      + 应用后台存在长时任务
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/YXDwEF5xTPm9Qejdc4wcxQ/zh-cn_image_0000002555774456.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5869AC2B8955C372115C21EF8A8DAC3976BDB5355356E8A3806E85EB10D2286 "点击放大")
-4. 如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/giKLNLz4To2LFE-OMvIzcw/zh-cn_image_0000002829342189.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=09AD9A863FFF2BB7D9076D614188600C9A3B32C5A9224344EABE9A2FD09B9691)
+4. 如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源。
+
    * 优化建议：在应用退后台后主动调用sensor.off关闭传感器
 
    ```typescript
@@ -75,43 +80,46 @@ content_hash: sha256:572ff9d96e4938169ab7fdb9412513fda030a2f01e197cdbce33d159feb
 ### 应用上架问题分析
 
 1. 先通过hilog日志判断退后台的时间点。
+
    * 过滤日志关键词：suspend\_msg.\*(bundleName).\*state
      + state 2 表示应用处于前台
      + state 4 表示应用处于后台
 2. 通过所有日志查看哪些传感器在退后台后没有关闭。
+
    * 过滤日志关键词：(bundleName).\*open the sensor|(bundleName).\*close the sensor
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ezuqp-D5TLSNE39_GpVpVA/zh-cn_image_0000002555614826.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC3EE372E6F4B4FF92579C8F522A4CD394121128A8C7283BFEA0B466B3D4063 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Sb1FEEfvQPeVMOzN-B3RGw/zh-cn_image_0000002829302133.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C7C0DEF0951D9B6BE336201287786E710C6AD7AA694F3EEE903B92B01BD580C)
 3. 如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源。
+
    * 优化建议：在应用退后台后主动调用sensor.off关闭传感器
 
-     ```typescript
-     import { UIAbility } from '@kit.AbilityKit';
-     import { sensor } from '@kit.SensorServiceKit';
-     import { BusinessError } from '@kit.BasicServicesKit';
-     export default class EntryAbility extends UIAbility {
-         // ...
-         onForeground(): void {
-           try {
-             //In the foreground, listen to the required type of sensor based on the service requirements
-             sensor.on(sensor.SensorId.ACCELEROMETER, (data: sensor.AccelerometerResponse) => {
-               console.info("Succeeded in obtaining data.x:" + data.x + "y:" + data.y + "z:" + data.z);
-             }, {
-               interval: 100000000
-             });
-         } catch (error) {
-             let err = error as BusinessError;
-             hilog.warn(0x000, 'testTag', `sensor on failed, code=${err.code}, message=${err.message}`);
-         }
-     }
-       onBackground(): void {
+   ```typescript
+   import { UIAbility } from '@kit.AbilityKit';
+   import { sensor } from '@kit.SensorServiceKit';
+   import { BusinessError } from '@kit.BasicServicesKit';
+   export default class EntryAbility extends UIAbility {
+       // ...
+       onForeground(): void {
          try {
-           //The backstage cancels the listening
-           sensor.off(sensor.SensorId.ACCELEROMETER);
-         } catch (error) {
+           //In the foreground, listen to the required type of sensor based on the service requirements
+           sensor.on(sensor.SensorId.ACCELEROMETER, (data: sensor.AccelerometerResponse) => {
+             console.info("Succeeded in obtaining data.x:" + data.x + "y:" + data.y + "z:" + data.z);
+           }, {
+             interval: 100000000
+           });
+       } catch (error) {
            let err = error as BusinessError;
-           hilog.warn(0x000, 'testTag', `sensor off failed, code=${err.code}, message=${err.message}`);
-         }
+           hilog.warn(0x000, 'testTag', `sensor on failed, code=${err.code}, message=${err.message}`);
+       }
+   }
+     onBackground(): void {
+       try {
+         //The backstage cancels the listening
+         sensor.off(sensor.SensorId.ACCELEROMETER);
+       } catch (error) {
+         let err = error as BusinessError;
+         hilog.warn(0x000, 'testTag', `sensor off failed, code=${err.code}, message=${err.message}`);
        }
      }
-     ```
+   }
+   ```

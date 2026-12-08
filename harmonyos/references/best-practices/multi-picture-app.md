@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-picture-a
 title: 多设备图片美化界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备图片美化界面
 category: best-practices
-scraped_at: 2026-12-01T17:27:03+08:00
+scraped_at: 2026-12-08T14:48:44+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:3f86c971d3cd4aff5d154ff389efdd306b34563fa4e814fe850cc659b371ed4e
+content_hash: sha256:810aaa300726e6cab3cb6a84741acf79072b5c56e64e5b5cd5e86992be542066
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:3f86c971d3cd4aff5d154ff389efdd306b34563fa4e814fe850cc659b37
 
 图片美化应用的UX设计可参考社交通讯类多设备响应式设计指南的[拍摄美化类](../design-guides/responsive-design-examples3-0000001746498074.md)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/PfBZcS1ZTGOvqeCoR86Y-w/zh-cn_image_0000002610145561.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=354C474C53B5D60DF90E9448F409F62BFE2A04B37E1BB4F4B72A9F23340B2C1C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/nfJ-StPYQuqMAr96zV0Cqg/zh-cn_image_0000002829085691.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C1857424D3538E57E78009C5B946B911BC3CDE1EC24F3FED69CF287F4BA19A "单击放大")
 
 ## 工程管理
 
@@ -158,7 +158,7 @@ content_hash: sha256:3f86c971d3cd4aff5d154ff389efdd306b34563fa4e814fe850cc659b37
 
 在照片浏览页面，用户可通过双指缩放手势动态调整图片宫格布局的显示大小。双指向外张开时，宫格放大，每行图片数量减少；双指向内捏合时，宫格缩小，每行图片数量增多。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/aTgRW2HJRO-trdeaJDmFuw/zh-cn_image_0000002788551508.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=316FB3BDD43F0D152B426F469714B8942F75DF806B14E9F4E1E00E0CF216FE8E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/AIejBUK0RfGi75O1IExnDQ/zh-cn_image_0000002800685780.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F44D7EBDE464A5302220CDD8ED04EC6F798C5DF34A73BED2845E54D4116CEC5 "单击放大")
 
 使用[PinchGesture](../harmonyos-references/ts-basic-gestures-pinchgesture.md)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](bpta-multi-interaction.md#section182814229423)或[示例代码](multi-picture-app.md#section23671643329)。
 
@@ -182,7 +182,7 @@ content_hash: sha256:3f86c971d3cd4aff5d154ff389efdd306b34563fa4e814fe850cc659b37
 
 图片美化应用的照片浏览页主要用于展示照片及分类导航，以满足用户查看不同相册照片的需求。根据功能设计，将照片浏览页相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/-lktpB1uRvihG3C2Urkd0g/zh-cn_image_0000002754317059.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6FF1926D86B7170881F74BA09CF5575D2A59F9699D1254DFCDC947F6B1B1ABB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/EjR43n1oS9iQBPmWbb1B-A/zh-cn_image_0000002829085699.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=D736AA30A55CE1DEC410B2734ECC534BA15F5082BAA9628618286FBA7CC72E6D "单击放大")
 
 **界面开发**
 
@@ -198,7 +198,7 @@ content_hash: sha256:3f86c971d3cd4aff5d154ff389efdd306b34563fa4e814fe850cc659b37
 
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/_ieCyLpbTbSTgk1C8eT5Xw/zh-cn_image_0000002610065459.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=72C54DDFBBED5141E17049329D027059CB77087F165CC15F20BBCD93A1AA874B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/mPimnGTdSOGFmj7XpGQNPQ/zh-cn_image_0000002829205635.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=9970B87EABEC8921B5AFC0CA1CF299D1F56D945EE6FAFF7C6851571A6A5CBE1F "单击放大")
 
 **界面开发**
 

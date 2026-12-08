@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-news_homep
 title: 首页信息流体验优化
 breadcrumb: 最佳实践 > 行业场景解决方案 > 新闻阅读 > 首页信息流体验优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:04+08:00
+scraped_at: 2026-12-08T14:48:45+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:8a12dc0bf85113e677ca5569cbe808edd49aa696eefc3ab26403203ef41c82a9
+content_hash: sha256:48f04a802086521e557c9ced4dc3e9fb489ea6594fc8bb7f9dbfd910fcc28ee3
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:8a12dc0bf85113e677ca5569cbe808edd49aa696eefc3ab26403203ef41
 
 * 应用的运行效果图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/4xQVM0IfTYuaB7Tp3e1crw/zh-cn_image_0000002193851428.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=1702C062C00D85796129CE94107B17C7AFCD1266F1BA92D74EA2651AD2E35F42 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/NhRrG9vXSSu1SR8SBp26tA/zh-cn_image_0000002800686110.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=5353E84D071B2C6249396F605D45097B66BCAF45E6B14962DF34AFC5A0DB8024 "单击放大")
 
 * 操作流程如下：
   1. 获取地理位置的权限；
@@ -65,7 +65,7 @@ content_hash: sha256:8a12dc0bf85113e677ca5569cbe808edd49aa696eefc3ab26403203ef41
 
 通过添加Tab组件的动效触发事件，实现页面内容切换与页签样式切换的同步效果。具体效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5iAT2FYGRSa_pjWEYzPU4Q/zh-cn_image_0000002229336809.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D97E44E4F62650CE33D6DF27F63D90E2C61B86C08658C006B3B1C44CEFEF3A4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/cIYA4CIGSJ6PiiNY5XMvcQ/zh-cn_image_0000002829086027.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEC1443B6124F1267776E6D9D3EB975F71DC0BE491A766D9A3AF4B091ADB46E8 "单击放大")
 
 * 动效触发事件节点
 
@@ -102,11 +102,11 @@ content_hash: sha256:8a12dc0bf85113e677ca5569cbe808edd49aa696eefc3ab26403203ef41
 
 底部页签样式添加lottie动画，使跳转更加精致流畅。效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/r558LfChRKiJME03rnCg6A/zh-cn_image_0000002229451313.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD43F63352E369DEEC281E11C636A129A4D88B0666A189922ADD8EDFDCB36A1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/EKYW8ETUSQOTYimU4hT0rQ/zh-cn_image_0000002829205965.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=198A995D02EDA541C5C886AC9508F2955686F71F89C5FC30C83762C87E4082D2 "单击放大")
 
 * 底部页签跳转功能时序图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/yEfueRXYQs2_t_ZtpVIGcA/zh-cn_image_0000002194011036.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE17773C94C94517BA428AF7B31ECD886E47B8C110BB706D3E9BD7E2846D9AD9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/sXEG5otvSEykeqY5DJhPQg/zh-cn_image_0000002800526160.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F9381F9F9F92FB31858C104CA4BDC6FC0731AF3A954937CBEACC2D1912FE73 "单击放大")
 
 * TabBar集成lottie动画
 
@@ -216,11 +216,11 @@ content_hash: sha256:8a12dc0bf85113e677ca5569cbe808edd49aa696eefc3ab26403203ef41
 
 通过三方库组件PullToRefresh实现下拉刷新页面和上拉加载更多数据的效果。具体效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/sncbmMx3Rlq36rzhSsei4A/zh-cn_image_0000002229451321.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=11DAFD4A29A0FF14ADC79E15E2D7F4938BC76C05B129989AC8CC1A92EA1C86DD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/sRnWjvvkS5C1NEnri5hkAg/zh-cn_image_0000002800686104.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ADB16595749123A5B89238822229FB4DDEDDF1FCEEFC6B5FFB30997B363325D "单击放大")
 
 * 上拉加载和下拉刷新时序图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/_IQFbyDkRt2u0ewhH4Z-yg/zh-cn_image_0000002229336825.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=4712777BA1A65FD1F24A83812C08185E8C3E9B985B5CEEBAFBEE9264901CA011 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/IwtaoM9YSVWtCpDUAbJo1w/zh-cn_image_0000002829205967.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0F083D923BE2EB878D3A22CD2F617F4F448FC576A21A7019E47383509A4F4E0 "单击放大")
 
 * PullToRefresh组件
 
@@ -274,7 +274,7 @@ content_hash: sha256:8a12dc0bf85113e677ca5569cbe808edd49aa696eefc3ab26403203ef41
 
 使用懒加载实现首页 feed 流的快速渲染和流畅滑动。效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/VxV0KHDXRrO9V3-I42uOFw/zh-cn_image_0000002194011028.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAB823819CBAABDB107BD0AD45BC8DA62026EADD61475A06E31BCFF060A4587B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/BR5E2opQSVuTgKj3a7biGA/zh-cn_image_0000002800526150.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D801D3D06D22BC4A5CD93F6841768B1A4AA9F3B7BEA34F6D43340F9992699F1 "单击放大")
 
 * 懒加载
 
@@ -315,11 +315,11 @@ content_hash: sha256:8a12dc0bf85113e677ca5569cbe808edd49aa696eefc3ab26403203ef41
 
 使用位置服务实现定位功能，AlphabetIndexer组件实现地址首字母定位导航条。效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/VrElqAM_TueoXoBTFeEqJQ/zh-cn_image_0000002229336813.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAE64A0FE4490A26D86344F10C0750C7074FAB1A63D9B234254FF08D05D228AF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/H20bM4LLTuGNo-ZCtIPVGQ/zh-cn_image_0000002800526156.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=19956D1CDAD8D667F5BCB2BBA02BEFDCAD6A1D19B0D8296BCA00E4728DABEEA9 "单击放大")
 
 * 地址选择页效果功能时序图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/gMy0skt_Sv2WMNTN3GFp_w/zh-cn_image_0000002229336833.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2ED3544763098652B40866AAF2036FE369A5EE82E9F4FBAA6377725E0E5A086 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7owrCKRST5qtuPcF8PGcqw/zh-cn_image_0000002800686102.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=F282AE685C8ECA6F31EE0EC9C1D146AFCB817FDC3E725FE4AB565870858C85DF "单击放大")
 
 * 位置服务与索引条导航
 

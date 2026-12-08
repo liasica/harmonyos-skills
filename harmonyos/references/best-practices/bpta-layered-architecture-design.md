@@ -3,21 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-layered-ar
 title: 分层架构设计
 breadcrumb: 最佳实践 > 应用架构 > 分层架构设计
 category: best-practices
-scraped_at: 2026-12-01T17:26:58+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:28ad0e04d8ff97c76b9eb58eded25c50faad8601ac1c0b86d420396942d3a069
+scraped_at: 2026-12-08T14:48:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b3c75c3717f0094ab287ab0ad659c158fa1d69ac7de207b20a34b26a9e99e109
 ---
 
 HarmonyOS 应用的分层架构设计基于一套代码工程，支持华为手机、电脑等1+8全场景设备，实现了“一次开发，多端部署”的开发理念。
 
 HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能力层，构建了清晰、高效、可扩展的设计架构。
 
-本文将从[逻辑模型](bpta-layered-architecture-design.md#section2075132511213)、[开发模型](bpta-layered-architecture-design.md#section1191910571522)和[部署模型](bpta-layered-architecture-design.md#section1117721715317)分别介绍应用分层架构设计规则。
+本文将从[逻辑模型](bpta-layered-architecture-design.md#逻辑模型)、[开发模型](bpta-layered-architecture-design.md#开发模型)和[部署模型](bpta-layered-architecture-design.md#部署模型)分别介绍应用分层架构设计规则。
 
 ## 逻辑模型
 
-**图1** 分层架构逻辑模型  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/1-Q5EvD5SNOX9uLa4YwkkQ/zh-cn_image_0000002229336237.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DC44993A4178CD46F67E152E8AA62A1BF6C7B2920472F3F31C11DB7B10E351D "点击放大")
+**图1** 分层架构逻辑模型
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ssgKqBP6Q8eiu87k76aCew/zh-cn_image_0000002829343913.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=012FEDFACE7B1593C0A992096C3CA864F7B4F8AA2EB8179869F5B8F68F7C39F2)
 
 * **产品定制层**
 
@@ -48,8 +49,9 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 ## 开发模型
 
-**图2** 分层架构开发模型  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/0X46IOSsTMqh4PtChv2aQg/zh-cn_image_0000002194010440.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=F627CB659465153A0E3651A7922C9FDEFA9F4F228D2F06C54D6E88AE3E3C7B40 "点击放大")
+**图2** 分层架构开发模型
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/7KoBQmKKQ9S_TYbWn_Z5og/zh-cn_image_0000002800944000.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=043C7573FA265A078AC74B372A94DBA6B7A466C632CFC49F39ACDEAB999AD57D)
 
 * **产品定制层**
 
@@ -68,8 +70,9 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 ## 部署模型
 
-**图3** 分层架构部署模型（不同设备的定制）  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/PWjmj6naTDivJem8dVMIDw/zh-cn_image_0000002229450717.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=D88051131C8E55D02AB5520AD9C23B004AF8C5C4662EAEF79A3DE57A31C0A799 "点击放大")
+**图3** 分层架构部署模型（不同设备的定制）
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/a5IBqkdVQmeCGG_xoVL6TA/zh-cn_image_0000002800784054.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=9784E35939BC7549C0A46887084EA8A0725C2337F8157CBF65DE7BB82317412C)
 
 应用程序（.app文件）在流水线或应用市场上被解包为N个Entry类型的HAP和N个Feature类型的HAP，根据设备类型和使用场景部署到不同设备，实现多端统一用户体验。
 

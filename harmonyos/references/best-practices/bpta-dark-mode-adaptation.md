@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dark-mode-
 title: 深色模式适配
 breadcrumb: 最佳实践 > 主题与样式 > 深色模式适配
 category: best-practices
-scraped_at: 2026-12-01T17:26:58+08:00
+scraped_at: 2026-12-08T14:48:40+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:188ee9ad5924a7f58f91ceec3d6a435fd9f97deb579cd1b9d83998f7a9878735
+content_hash: sha256:9f132c2bc6f3bf783143b60478715abcc435ffd43ead1af47fe11e1ea3c4e26c
 ---
 
 ## 概述
@@ -31,7 +31,7 @@ content_hash: sha256:188ee9ad5924a7f58f91ceec3d6a435fd9f97deb579cd1b9d83998f7a98
 一般情况下深浅色模式切换不会导致应用界面产生结构上的变化，而是保持应用界面结构一致的同时展示不同的主题配色、配图等，使得整个应用在切换到深色模式后依然保持自然美观。以下为深色模式适配的UX示例。
 
 **图1** 深色模式适配UX示例图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/OK0LWu7hRzC2RkJu21C5fw/zh-cn_image_0000002229450789.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA400D40E0ED7FFEC1B5298D087BD57E316EDC87AF8810893A8478FD1EC02DE1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ayepKD2HRV6d4f4YDKrMbg/zh-cn_image_0000002829086511.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB80B1368C28F47D62B925BEB225B2AB4CC00E621B5681BCCE40E7EC8E24F62 "单击放大")
 
 从图1中可以看到，在应用进行深色模式适配过程中主要的适配项有[颜色资源适配](bpta-dark-mode-adaptation.md#section1292642062514)、[媒体资源适配](bpta-dark-mode-adaptation.md#section07671855272)、[状态栏适配](bpta-dark-mode-adaptation.md#section1618831013284)，除此之外若应用内使用了Web组件加载Web页面，那么还需实现[Web页面适配深色模式](bpta-dark-mode-adaptation.md#section157048320276)。
 
@@ -192,7 +192,7 @@ content_hash: sha256:188ee9ad5924a7f58f91ceec3d6a435fd9f97deb579cd1b9d83998f7a98
 状态栏适配即在深浅色模式下，采用不同的状态栏背景色与字体颜色。若应用未启用沉浸式布局（[Immersive Layout：沉浸式布局](../doccenter-capabilities/window-terminology.md#immersive-layout沉浸式布局)），那么默认情况下，浅色模式下状态栏为白底黑字，深色模式下状态栏为黑底白字。当应用启用了沉浸式，状态栏背景色与应用背景色保持一致，而状态栏文字默认在浅色模式下显示黑色，在深色模式下切换成白色。此时如果应用在浅色模式下设置了偏暗的背景或在深色模式下设置了偏亮的背景，都会造成状态栏背景色与状态栏字体颜色对比度过低而显示异常。错误效果示例见图2。
 
 **图2** 状态栏适配错误效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/kYxOogyWSDO7wwAMHxvzqA/zh-cn_image_0000002193850908.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=483A5E7787AFC8AAB399DC9244F22F7681C1F25AECF42348A6BB02DA02DE0A83 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/c0-vmyQuR2Cm2O7Eyab-jg/zh-cn_image_0000002829206453.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE39536F83D1AB40D1BC139D0D57F428FAE3F0F15260B56B613F856281B26AAD "单击放大")
 
 上述错误效果的主要问题在于页面的背景色固定为黑色，当系统切换到浅色模式后，状态栏文字默认切换到黑色，此时状态栏背景色与文字颜色一致，对比度过低，于是状态栏中的文字就不可见了，此类问题对应解决方案有以下两种。
 
@@ -284,7 +284,7 @@ content_hash: sha256:188ee9ad5924a7f58f91ceec3d6a435fd9f97deb579cd1b9d83998f7a98
      ```
 
 **图3** 状态栏适配深色模式后效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Wow3cpZjQZ2SrTY6zC-6Xg/zh-cn_image_0000002229450793.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=864384920BEF706EC393450707BFACC9080C43AC8C5FC93359F652B577DBE2BC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/igfpsRGGTomaXKUR5VXMyw/zh-cn_image_0000002800686596.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=57231F9A4C010D06467CDDAAE2425AC113B529F99C92F8B9F2513F3BFAE016C9 "单击放大")
 
 ### Web页面适配深色模式
 

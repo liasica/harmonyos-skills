@@ -1,6 +1,6 @@
 # HarmonyOS 文档全量索引
 
-共 16693 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
+共 16695 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
 
 ## 版本说明（`harmonyos-releases`）— 1317 篇
 
@@ -11776,7 +11776,7 @@
 - [XEngine](harmonyos-references/xengine-kit-xengine.md)
 - [zlib](harmonyos-references/zlib.md)
 
-## 最佳实践（`best-practices`）— 489 篇
+## 最佳实践（`best-practices`）— 491 篇
 
 - [电脑异形窗口](best-practices/bpta-2in1-window-shape.md)
 - [基于AbcKitTS实现字节码插桩](best-practices/bpta-abckitts-implements-instrumentation.md)
@@ -11903,6 +11903,7 @@
 - [基于StateStore的全局状态管理](best-practices/bpta-global-state-management-state-store.md)
 - [基于ScrollComponents实现网格](best-practices/bpta-grid-based-on-scrollcomponents.md)
 - [基于DialogHub的通用弹窗](best-practices/bpta-hadss_dialoghub.md)
+- [弹窗的响应式变化](best-practices/bpta-half-modal-responsive.md)
 - [运维态高效处理DMA资源泄漏](best-practices/bpta-handling-dma-resource-leaks.md)
 - [运维态高效处理GPU内核泄漏](best-practices/bpta-handling-gpu-kernel-leaks.md)
 - [运维态高效处理线程泄漏](best-practices/bpta-handling-thread-leaks.md)
@@ -11958,6 +11959,7 @@
 - [智慧屏应用开发](best-practices/bpta-matetv-guide.md)
 - [三折叠应用开发](best-practices/bpta-matext-guide.md)
 - [内存泄漏类问题检测方法概述](best-practices/bpta-mem-leak-detection-overview.md)
+- [内存防劣化分析](best-practices/bpta-memory-anti-regression.md)
 - [内存基础知识](best-practices/bpta-memory-basic-knowledge.md)
 - [应用内存占用优化](best-practices/bpta-memory-optimization.md)
 - [模块化设计](best-practices/bpta-modular-design.md)

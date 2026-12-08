@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 后台上传下载合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台软件资源合理使用 > 后台上传下载合理使用
 category: best-practices
-scraped_at: 2026-10-16T07:06:48+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c73a9e914e0a07cdb9f1126a2d8e93992473e7fe3f05fccfc99d686b8a42cf05
 ---
 

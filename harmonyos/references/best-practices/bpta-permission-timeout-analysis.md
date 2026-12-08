@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission
 title: 分析任务执行超时问题
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 分析任务执行超时问题
 category: best-practices
-scraped_at: 2026-11-10T10:42:07+08:00
-doc_updated_at: 2026-11-09
+scraped_at: 2026-12-08T14:48:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8a9042db803270d2d1df6661ff552296619cd68a023942d51a40fe898f91dd34
 ---
 

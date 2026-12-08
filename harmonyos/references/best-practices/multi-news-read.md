@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-news-read
 title: 多设备新闻阅读界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备新闻阅读界面
 category: best-practices
-scraped_at: 2026-12-01T17:27:03+08:00
+scraped_at: 2026-12-08T14:48:43+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:c8b7f02b1eb060e29ab90228edf7cd03704977c58890e4231973e7ff3055abc2
+content_hash: sha256:17521b1457ffdb76908f4071aa3c3bf7063e7e32710952faa092b2cc83e7a6ae
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:c8b7f02b1eb060e29ab90228edf7cd03704977c58890e4231973e7ff305
 
 新闻阅读应用的UX设计可参考[新闻阅读类](../design-guides/responsive-design-examples4-0000001746657290.md)设计指南。应用在直板机上采用单列纵向布局，在折叠屏和平板上以双列栅格展示，在电脑上采用侧边栏加内容区的分栏布局。多设备新闻阅读界面在不同设备形态下的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PBNqAqKMRE-6Nct3LBPsGA/zh-cn_image_0000002693047956.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF37F69F6D5488FA60FDE6C2BED748D57FC507639265F5C42CEC3DAD3D15F0A9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/NWThBrhES0qxYxddJ6cdNA/zh-cn_image_0000002800686080.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9FEE625EC62EB34C492CE0918789FD22FB8003F949199237E683758CE412653 "单击放大")
 
 ## 工程管理
 
@@ -164,7 +164,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端首页推荐页的页签栏展示在左侧，右侧承载内容区。效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/8zzVnRz4T4ywcRbnBE2MAA/zh-cn_image_0000002722887399.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB7F3F81BA5534CE0E83D9D47CEFE3E646AD1FA889B9845BC85E643540CC502B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZivDj78pTpW899xmIWF2VQ/zh-cn_image_0000002829205935.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=C598BCA811D7C1B37FC9C6D80FA1099DD38125C89D922AF07D5638E8659CF8B3 "单击放大")
 
 **界面开发**
 
@@ -180,7 +180,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端新闻详情页左侧为新闻内容、右侧展示评论区，底部嵌入工具栏。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/n2rvt0x8QoO2t0DYCSAc5g/zh-cn_image_0000002693207824.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=40E6373A5A110AE6FE5DE5011214E384DA90AF5119929E0096D52108B33842C7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-YW7KyLbQSO2fSg9F79DwA/zh-cn_image_0000002829085991.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D3049A314CB2EE27C9214BB3763E23D15CA8F0044ABF677914726EA9C711CD9 "单击放大")
 
 **界面开发**
 

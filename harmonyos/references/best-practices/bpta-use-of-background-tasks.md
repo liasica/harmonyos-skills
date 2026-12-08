@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-use-of-bac
 title: 后台任务合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台任务合理使用
 category: best-practices
-scraped_at: 2026-10-29T08:03:24+08:00
-doc_updated_at: 2026-10-28
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bab90947f2a0f3172b967f0d3890461673359784973b6f3abff78c96c94c3dcc
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-waterflow-
 title: 瀑布流加载丢帧优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 瀑布流加载丢帧优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:3ac7c770107a64f380694e16aad5273e80a7b6cbea34969029fff558df4c4d7c
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7a53e492392ae404e543ee18d79b26fc1dce90a4ec1402e5810f5aa41c8f0849
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:3ac7c770107a64f380694e16aad5273e80a7b6cbea34969029fff558df4
 
 先看一下组件示例代码中瀑布流的基本用法：
 
-```screen
+```typescript
 build() {
   Column({ space: 2 }) {
     // eslint-disable-next-line @performance/waterflow-data-preload-check
@@ -85,11 +85,11 @@ build() {
 
 **瀑布流组件加载流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/1fHz_21PRdm1iIPrLbjyHw/zh-cn_image_0000002194010900.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B739167FB75373F76BACF744A44190CB0859A8B95D2F404A59D16FE94EA7F740)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/m8lnrZZOSDaHdlXVrKPLJw/zh-cn_image_0000002829303377.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=5249982ADC919852331E7E0E0A663B28DD220D7422D2AE63161F51BA107EEAF6)
 
 示例如下：
 
-```screen
+```typescript
 WaterFlow({ footer: this.footStyle, scroller: this.waterFlowScroller }) {
   LazyForEach(this.waterFlowListData.getData(), (item: WaterFlowData, index: number) => {
     FlowItem() {
@@ -135,7 +135,7 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
 
 **图1** 瀑布流页面卡片宽高计算逻辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/k8CrpgkcQKWux7gRNXw8tg/zh-cn_image_0000002194010908.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=E88BB57F4EE315A6DEE2DDDE1AA4BC1242678E864231EC16CA2B5DFF2737CA1F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/u37X-Nl5Sh6iEV9XcpeM_A/zh-cn_image_0000002800943496.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FF2444F979FB12B1D7AFA90D08293DC0123A4F00FF74F3FB4EE3F0190CE7631)
 
 如上图所示，两列瀑布流卡片的宽度 = （屏幕宽度 - 2 \* 组件外边距（margin） - 瀑布流组件内边距（gap））/ 2。
 
@@ -143,7 +143,7 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
 
 瀑布流卡片中描述性的高度titleHeight根据标题长度不同需设置不同的高度，其计算逻辑如下代码所示：
 
-```screen
+```typescript
 getTitleHeight(title: string): number {
   let textWidth: number = this.getUIContext().getMeasureUtils().measureText({
     textContent: title,
@@ -162,13 +162,13 @@ getTitleHeight(title: string): number {
 
 **整体效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/tK4ERJcOQsGO0am0lcoYsQ/zh-cn_image_0000002194010904.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A76DE1C35D217FD328355B693EA8D5BB4E760523663EFD3EF93E33A1E674B659 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/U5XkadYtT9C0JhlKc2RWiQ/zh-cn_image_0000002800783568.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DC71175B11E3224E38F272C863230A2502C86262250ED4AC22B3ACE84C24555)
 
 下表为通过网络请求500条数据加载渲染，测试获得的数据（数据测试方式采用技术从左向右累加测试的）：
 
 **表1** 500条数据加载性能优化对比
 
-| **性能指标** | **ForEach** | **LazyForEach** | **缓存数据项** | **组件复用** | **固定宽高** |
+| 性能指标 | ForEach | LazyForEach | 缓存数据项 | 组件复用 | 固定宽高 |
 | --- | --- | --- | --- | --- | --- |
 | 首次渲染时间 | 1346ms | 756ms | 752ms | 760ms | 761ms |
 | 丢帧率 | 2.20% | 1.00% | 0.50% | 0.2% | 0.00% |

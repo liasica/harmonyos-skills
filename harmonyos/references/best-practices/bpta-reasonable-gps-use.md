@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: GPS资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台硬件资源合理使用 > GPS资源合理使用
 category: best-practices
-scraped_at: 2026-10-16T07:06:48+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9d267a6d8a0b8f9a4d3900f2729a52e660d511db71ae3fc78018d3dec8f867ac
 ---
 

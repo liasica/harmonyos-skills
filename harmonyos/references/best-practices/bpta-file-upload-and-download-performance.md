@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-file-uploa
 title: 文件上传下载优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 资源与存储优化 > 文件上传下载优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:f02afad237e50873c5fedc3c3c915cdef953537ae542f130c66ce877a0cea517
+scraped_at: 2026-12-08T14:48:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:f010031b23f75e48e63cac1edbbe7aa458d5d351ab841f9bf44550924e326c9f
 ---
 
 ## 概述
@@ -33,8 +33,9 @@ content_hash: sha256:f02afad237e50873c5fedc3c3c915cdef953537ae542f130c66ce877a0c
 
 使用request模块执行下载的任务，具有四种运行状态：初始任务、就绪任务、挂起任务、待网任务。可以通过create()创建任务，start()开始任务，pause()挂起任务，resume()恢复任务，remove()移除任务，stop()停止任务，任务结果有final-failed任务失败，final-completed下载完成，recoverable-failed重试失败，并支持查询任务状态，具体流程如下图所示：
 
-**图1** 模块流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/bVaShTl_SZq_QJBunSSUTQ/zh-cn_image_0000002229451197.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=E21829F1BD12470498A7E19FBB3E51F9BB8D2223C0313046898EE5E368C218A3 "点击放大")
+**图1** 模块流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/7AI7crKDQV6k6_TTR1yPqQ/zh-cn_image_0000002800783572.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02759F95EF4B193C0227BA28A88A32F8647D0635D436D9BD014945710006D2C)
 
 ## 常见场景和解决方案
 
@@ -69,8 +70,9 @@ content_hash: sha256:f02afad237e50873c5fedc3c3c915cdef953537ae542f130c66ce877a0c
 | ... | ... | ... |
 | 100 | 5276 | 3906 |
 
-**图2** 上传数量和耗时对比图表  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/B6aCMiQESfaSEohxH4odIQ/zh-cn_image_0000002193851324.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=21455DF50441BCAD34002A4048CE7EAF9D05961D8FE921C4AFDEAA61F1D267B6 "点击放大")
+**图2** 上传数量和耗时对比图表
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/xMLMuofiQv-DOhY2UsUJww/zh-cn_image_0000002829343431.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=089594ECC00D100EC9C9FE706B07C30DD6850B774CF4297C4BC8B8875D7237DC)
 
 由于上传耗时受网络状态影响较大，结果取多次测量的最小值。尽管如此，数据仍显示优化前的耗时呈线性增长，而压缩优化后的耗时在上传文件数量较少时变化不明显，甚至因额外的压缩处理而增加耗时。然而，随着上传照片数量的增加，优化后的耗时与优化前的差距逐渐增大，优化效果更加显著。
 
@@ -78,56 +80,58 @@ content_hash: sha256:f02afad237e50873c5fedc3c3c915cdef953537ae542f130c66ce877a0c
 
 1. 导入相关模块:
 
-   ```typescript
-   import { common } from '@kit.AbilityKit';
-   import { fileIo } from '@kit.CoreFileKit';
-   import { BusinessError, zlib } from '@kit.BasicServicesKit';
-   import { hilog } from '@kit.PerformanceAnalysisKit';
-   ```
-2. 创建压缩上传相关类:
+```typescript
+import { common } from '@kit.AbilityKit';
+import { fileIo } from '@kit.CoreFileKit';
+import { BusinessError, zlib } from '@kit.BasicServicesKit';
+import { hilog } from '@kit.PerformanceAnalysisKit';
+```
 
-   ```typescript
-   class ZipUpload {
-     // Uri stored before creating the task
-     private waitList: Array<string> = [];
-     // Files that need to be uploaded uri
-     private fileUris: Array<string> = [];
-     // ...
-   }
-   ```
-3. 建立用于接收图库图片的临时文件夹，并将整个临时文件夹打包添加到待上传list内:
+1. 创建压缩上传相关类:
 
-   ```typescript
-   // Data compression processing
-   async zipUploadFiles(fileUris: Array<string>): Promise<void> {
-     try {
-       this.context = this.getUIContext().getHostContext() as common.UIAbilityContext;
-       let cacheDir = this.context.cacheDir;
-       let tempDir = fileIo.mkdtempSync(`${cacheDir}/XXXXXX`);
-       // Put the uri obtained from the library picture into fileUris and copy it to the temporary folder.
-       for (let i = 0; i < fileUris.length; i++) {
-         let fileName = fileUris[i].split('/').pop();
-         let resourceFile: fileIo.File = fileIo.openSync(fileUris[i], fileIo.OpenMode.READ_ONLY);
-         fileIo.copyFileSync(resourceFile.fd, `${tempDir}/${fileName}`, 0);
-         fileIo.closeSync(resourceFile);
-       }
-       // File compression, package the previously generated temporary folder into test.zip
-       let options: zlib.Options = {
-         level: zlib.CompressLevel.COMPRESS_LEVEL_DEFAULT_COMPRESSION,
-         memLevel: zlib.MemLevel.MEM_LEVEL_DEFAULT,
-         strategy: zlib.CompressStrategy.COMPRESS_STRATEGY_DEFAULT_STRATEGY
-       };
-       let data = await zlib.compressFile(tempDir, `${cacheDir}/test.zip`, options);
-       // Delete temporary folders
-       fileIo.rmdirSync(tempDir);
-       // Put the generated zip package into the transmission queue.
-       this.waitList.push(`${cacheDir}/test.zip`);
-     } catch (err) {
-       let error = err as BusinessError;
-       hilog.error(0x0000, 'FileUploadAndDownloadSlow', `zipUploadFiles error ${error.code} ${error.message}`);
-     }
-   }
-   ```
+```typescript
+class ZipUpload {
+  // Uri stored before creating the task
+  private waitList: Array<string> = [];
+  // Files that need to be uploaded uri
+  private fileUris: Array<string> = [];
+  // ...
+}
+```
+
+1. 建立用于接收图库图片的临时文件夹，并将整个临时文件夹打包添加到待上传list内:
+
+```typescript
+// Data compression processing
+async zipUploadFiles(fileUris: Array<string>): Promise<void> {
+  try {
+    this.context = this.getUIContext().getHostContext() as common.UIAbilityContext;
+    let cacheDir = this.context.cacheDir;
+    let tempDir = fileIo.mkdtempSync(`${cacheDir}/XXXXXX`);
+    // Put the uri obtained from the library picture into fileUris and copy it to the temporary folder.
+    for (let i = 0; i < fileUris.length; i++) {
+      let fileName = fileUris[i].split('/').pop();
+      let resourceFile: fileIo.File = fileIo.openSync(fileUris[i], fileIo.OpenMode.READ_ONLY);
+      fileIo.copyFileSync(resourceFile.fd, `${tempDir}/${fileName}`, 0);
+      fileIo.closeSync(resourceFile);
+    }
+    // File compression, package the previously generated temporary folder into test.zip
+    let options: zlib.Options = {
+      level: zlib.CompressLevel.COMPRESS_LEVEL_DEFAULT_COMPRESSION,
+      memLevel: zlib.MemLevel.MEM_LEVEL_DEFAULT,
+      strategy: zlib.CompressStrategy.COMPRESS_STRATEGY_DEFAULT_STRATEGY
+    };
+    let data = await zlib.compressFile(tempDir, `${cacheDir}/test.zip`, options);
+    // Delete temporary folders
+    fileIo.rmdirSync(tempDir);
+    // Put the generated zip package into the transmission queue.
+    this.waitList.push(`${cacheDir}/test.zip`);
+  } catch (err) {
+    let error = err as BusinessError;
+    hilog.error(0x0000, 'FileUploadAndDownloadSlow', `zipUploadFiles error ${error.code} ${error.message}`);
+  }
+}
+```
 
 ### 断点续传
 
@@ -150,106 +154,112 @@ content_hash: sha256:f02afad237e50873c5fedc3c3c915cdef953537ae542f130c66ce877a0c
 
 ### 文件上传
 
-本文使用request模块中的**request.agent****()**任务托管接口，自动实现暂停、继续、重试等操作，无需手动分片和记录分片信息。流程图如下：
+本文使用request模块中的**request.agent()** 任务托管接口，自动实现暂停、继续、重试等操作，无需手动分片和记录分片信息。流程图如下：
 
-**图3** 断点续传上传流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/w-uiRxh6TgOGY-whEAw3gA/zh-cn_image_0000002193851312.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA222486966C71669452CA8017470004CDB088F573040321B79F25D2FB389777 "点击放大")
+**图3** 断点续传上传流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/jgRm6l4PR4eB9zenjh3yjA/zh-cn_image_0000002829303383.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFF1C183085F5D448C112D25A1E9975A334A6EEE4222D249DB5510594FAEF44D)
 
 1. 导入相关模块:
 
-   ```typescript
-   import { common } from '@kit.AbilityKit';
-   import { BusinessError, request } from '@kit.BasicServicesKit';
-   ```
-2. 创建相关上传类:
+```typescript
+import { common } from '@kit.AbilityKit';
+import { BusinessError, request } from '@kit.BasicServicesKit';
+```
 
-   ```typescript
-   class Upload {
-     // ...
-     private backgroundTask: request.agent.Task | undefined = undefined;
-     private waitList: Array<string> = [];
-     // ...
-   }
-   ```
-3. 配置Config，创建后台上传任务:
+1. 创建相关上传类:
 
-   ```typescript
-   private config: request.agent.Config = {
-     action: request.agent.Action.UPLOAD,
-     headers: HEADER,
-     url: '',
-     mode: request.agent.Mode.FOREGROUND,
-     method: 'POST',
-     title: 'upload',
-     network: request.agent.Network.ANY,
-     data: [],
-     token: UPLOAD_TOKEN
-   }
-   // ...
-   async createBackgroundTask(fileUris: Array<string>) {
-     if (this.context === undefined) {
-       return;
-     }
-     this.config.url = await urlUtils.getUrl(this.context);
-     this.config.data = await this.getFilesAndData(this.context.cacheDir, fileUris);
-     this.config.mode = request.agent.Mode.BACKGROUND;
-     try {
-       this.backgroundTask = await request.agent.create(this.context, this.config);
-       await this.backgroundTask.start();
-       let state = AppStorage.get<number>('backTaskState');
-       if (state === BackgroundTaskState.PAUSE) {
-         await this.backgroundTask.pause();
-       }
-       logger.info(TAG, `createBackgroundTask success`);
-     } catch (err) {
-       logger.error(TAG, `task  err, err  = ${JSON.stringify(err)}`);
-     }
-   }
+```typescript
+class Upload {
+  // ...
+  private backgroundTask: request.agent.Task | undefined = undefined;
+  private waitList: Array<string> = [];
+  // ...
+}
+```
 
-   // ...
-   private async getFilesAndData(cacheDir: string, fileUris: Array<string>): Promise<Array<request.agent.FormItem>> {
-     // ...
-   }
-   ```
-4. 任务开始:
+1. 配置Config，创建后台上传任务:
 
-   ```typescript
-   await this.backgroundTask.start();
-   ```
-5. 任务暂停，可以暂停正在等待/正在运行/正在重试的任务:
+```typescript
+private config: request.agent.Config = {
+  action: request.agent.Action.UPLOAD,
+  headers: HEADER,
+  url: '',
+  mode: request.agent.Mode.FOREGROUND,
+  method: 'POST',
+  title: 'upload',
+  network: request.agent.Network.ANY,
+  data: [],
+  token: UPLOAD_TOKEN
+}
+// ...
+async createBackgroundTask(fileUris: Array<string>) {
+  if (this.context === undefined) {
+    return;
+  }
+  this.config.url = await urlUtils.getUrl(this.context);
+  this.config.data = await this.getFilesAndData(this.context.cacheDir, fileUris);
+  this.config.mode = request.agent.Mode.BACKGROUND;
+  try {
+    this.backgroundTask = await request.agent.create(this.context, this.config);
+    await this.backgroundTask.start();
+    let state = AppStorage.get<number>('backTaskState');
+    if (state === BackgroundTaskState.PAUSE) {
+      await this.backgroundTask.pause();
+    }
+    logger.info(TAG, `createBackgroundTask success`);
+  } catch (err) {
+    logger.error(TAG, `task  err, err  = ${JSON.stringify(err)}`);
+  }
+}
 
-   ```typescript
-   async pause() {
-     logger.info(TAG, 'pause');
-     if (this.backgroundTask === undefined) {
-       return;
-     }
-     try {
-       await this.backgroundTask.pause();
-     } catch (err) {
-       logger.error(TAG, `pause fail,err= ${JSON.stringify(err)}`);
-     }
-   }
-   ```
-6. 任务继续，已暂停的任务可被resume恢复:
+// ...
+private async getFilesAndData(cacheDir: string, fileUris: Array<string>): Promise<Array<request.agent.FormItem>> {
+  // ...
+}
+```
 
-   ```typescript
-   async resume() {
-     logger.info(TAG, 'resume');
-     if (this.backgroundTask === undefined) {
-       return;
-     }
-     try {
-       await this.backgroundTask.resume();
-     } catch (err) {
-       logger.error(TAG, `resume fail,err= ${JSON.stringify(err)}`);
-     }
-   }
-   ```
+1. 任务开始:
+
+```typescript
+await this.backgroundTask.start();
+```
+
+1. 任务暂停，可以暂停正在等待/正在运行/正在重试的任务:
+
+```typescript
+async pause() {
+  logger.info(TAG, 'pause');
+  if (this.backgroundTask === undefined) {
+    return;
+  }
+  try {
+    await this.backgroundTask.pause();
+  } catch (err) {
+    logger.error(TAG, `pause fail,err= ${JSON.stringify(err)}`);
+  }
+}
+```
+
+1. 任务继续，已暂停的任务可被resume恢复:
+
+```typescript
+async resume() {
+  logger.info(TAG, 'resume');
+  if (this.backgroundTask === undefined) {
+    return;
+  }
+  try {
+    await this.backgroundTask.resume();
+  } catch (err) {
+    logger.error(TAG, `resume fail,err= ${JSON.stringify(err)}`);
+  }
+}
+```
 
 ### 文件下载
 
-对于大文件断点续传下载，可以直接调用**request.agent****()**接口。该接口的断点续传功能基于HTTP协议Header中的Range字段实现。在任务暂停并重启时，会自动设置Header中的Range字段，无需额外配置。
+对于大文件断点续传下载，可以直接调用\*\*request.agent()\*\*接口。该接口的断点续传功能基于HTTP协议Header中的Range字段实现。在任务暂停并重启时，会自动设置Header中的Range字段，无需额外配置。
 
 **Range简介**
 
@@ -259,7 +269,7 @@ Range的格式通常是Range: <unit>=<start>-<end>，其中<unit>表示范围所
 
 Range语法如下:
 
-```screen
+```typescript
 // Indicates from range-start to the end of the file.
 Range: <unit>=<range-start>-
 // Indicates from range-start to range-end.
@@ -285,56 +295,59 @@ Range: bytes=1024-
 
 1. 导入模块:
 
-   ```typescript
-   import { common } from '@kit.AbilityKit';
-   import { BusinessError, request } from '@kit.BasicServicesKit';
-   ```
-2. 创建下载类:
+```typescript
+import { common } from '@kit.AbilityKit';
+import { BusinessError, request } from '@kit.BasicServicesKit';
+```
 
-   ```typescript
-   class RequestDownload {
-     // ...
-     private waitList: Array<string[]> = [];
-     private downloadTask: request.agent.Task | undefined = undefined;
-     // ...
-   }
-   ```
-3. 配置Config，创建后台下载任务:
+1. 创建下载类:
 
-   ```typescript
-   async createBackgroundTask(downloadList: Array<string[]>) {
-     if (this.context === undefined) {
-       return;
-     }
-     for (let i = 0; i < downloadList.length; i++) {
-       try {
-         let splitUrl = downloadList[i][1].split('//')[1].split('/');
-         let downloadConfig: request.agent.Config = {
-           action: request.agent.Action.DOWNLOAD,
-           url: downloadList[i][1],
-           method: 'POST',
-           title: 'download',
-           mode: request.agent.Mode.BACKGROUND,
-           network: request.agent.Network.ANY,
-           saveas: `./${downloadList[i][0]}/${splitUrl[splitUrl.length-1]}`,
-           overwrite: true,
-           gauge: true
-         }
-         let downTask = await request.agent.create(this.context, downloadConfig);
-         await downTask.start();
-       } catch (error) {
-         let err = error as BusinessError;
-         logger.error(TAG, `task  err code=${err.code}, message=${err.message}`);
-         this.waitList.push(downloadList[i]);
-       }
-     }
-   }
-   ```
-4. 任务开始:
+```typescript
+class RequestDownload {
+  // ...
+  private waitList: Array<string[]> = [];
+  private downloadTask: request.agent.Task | undefined = undefined;
+  // ...
+}
+```
 
-   ```typescript
-   await downTask.start();
-   ```
+1. 配置Config，创建后台下载任务:
+
+```typescript
+async createBackgroundTask(downloadList: Array<string[]>) {
+  if (this.context === undefined) {
+    return;
+  }
+  for (let i = 0; i < downloadList.length; i++) {
+    try {
+      let splitUrl = downloadList[i][1].split('//')[1].split('/');
+      let downloadConfig: request.agent.Config = {
+        action: request.agent.Action.DOWNLOAD,
+        url: downloadList[i][1],
+        method: 'POST',
+        title: 'download',
+        mode: request.agent.Mode.BACKGROUND,
+        network: request.agent.Network.ANY,
+        saveas: `./${downloadList[i][0]}/${splitUrl[splitUrl.length-1]}`,
+        overwrite: true,
+        gauge: true
+      }
+      let downTask = await request.agent.create(this.context, downloadConfig);
+      await downTask.start();
+    } catch (error) {
+      let err = error as BusinessError;
+      logger.error(TAG, `task  err code=${err.code}, message=${err.message}`);
+      this.waitList.push(downloadList[i]);
+    }
+  }
+}
+```
+
+1. 任务开始:
+
+```typescript
+await downTask.start();
+```
 
 **说明** 
 
@@ -346,7 +359,7 @@ Range: bytes=1024-
 
 以具体场景为例，下图是常见的多文件下载列表：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/97ZKpQ8uSHGnireXQzVzzA/zh-cn_image_0000002229451201.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=609687D15365D4BAEA39E3DDBA97B661965E94F268090B3A93D254B0160FBDF8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/0FqREf3uRU6GL8U8sgesCg/zh-cn_image_0000002800943502.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=4549B9B02031DE172157DF549E04FD7B47A0215190217963005645373A26147A)
 
 进入页面后，点击“全部开始”按钮，启动所有文件的下载任务。点击“全部暂停”按钮，暂停所有文件的下载任务。再次点击“全部开始”按钮，可重新启动未完成的下载任务。下载完成的文件将保存在应用的缓存路径下。如果下载失败，通常是因为网络不稳定，点击“全部开始”按钮可重新下载。
 
@@ -354,129 +367,137 @@ Range: bytes=1024-
 
 1. 配置下载参数。下载任务需对应配置一套下载参数request.agent.Config。本例中使用downloadConfig方法配置下载文件的URL，实际业务中按需调整。
 
-   ```typescript
-   function downloadConfig(downloadUrl: string): request.agent.Config {
-     const config: request.agent.Config = {
-       action: request.agent.Action.DOWNLOAD,
-       url: downloadUrl,
-       overwrite: true,
-       method: 'GET',
-       saveas: './',
-       mode: request.agent.Mode.BACKGROUND,
-       gauge: true,
-       retry: false
-     };
-     return config;
-   }
-   ```
-2. 创建多个文件下载监听实例。每个文件下载监听需配置下载参数，创建下载任务，注册任务监听，启动下载任务。多文件下载监听中，每个下载任务需注册独立的监听回调。示例中，通过封装自定义组件FileDownloadItem，在每个FileDownloadItem中创建各自的下载任务和监听回调，实现多文件下载监听。
+```typescript
+function downloadConfig(downloadUrl: string): request.agent.Config {
+  const config: request.agent.Config = {
+    action: request.agent.Action.DOWNLOAD,
+    url: downloadUrl,
+    overwrite: true,
+    method: 'GET',
+    saveas: './',
+    mode: request.agent.Mode.BACKGROUND,
+    gauge: true,
+    retry: false
+  };
+  return config;
+}
+```
 
-   ```typescript
-   ForEach(this.downloadConfigArray, (item: request.agent.Config) => {
-     ListItem() {
-       FileDownloadItem({
-         downloadConfig: item,
-         isStartAllDownload: this.isStartAllDownload,
-         downloadCount: this.downloadCount,
-         downloadFailCount: this.downloadFailCount
-       })
-     }
-   }, (item: request.agent.Config) => JSON.stringify(item))
-   ```
-3. 创建下载任务并注册相关监听。本例中，在每个 `FileDownloadItem` 中使用 `request.agent.create()` 创建下载任务。下载任务创建成功后，注册以下回调：下载完成、下载失败、进度更新、暂停、重新启动以及响应头数据。在相应的回调中，获取当前文件的下载状态等数据。
+1. 创建多个文件下载监听实例。每个文件下载监听需配置下载参数，创建下载任务，注册任务监听，启动下载任务。多文件下载监听中，每个下载任务需注册独立的监听回调。示例中，通过封装自定义组件FileDownloadItem，在每个FileDownloadItem中创建各自的下载任务和监听回调，实现多文件下载监听。
 
-   ```typescript
-   request.agent.create(context, this.downloadConfig).then((task: request.agent.Task) => {
-     task.on('completed', this.completedCallback);
-     task.on('failed', this.failedCallback);
-     task.on('pause', this.pauseCallback);
-     task.on('resume', this.resumeCallback);
-     task.on('progress', this.progressCallback);
-     task.on('response', this.responseCallback);
-
-     task.start().then(() => {
-       this.downloadTask = task;
-     }).catch((err: Error) => {
-       hilog.error(0x0000, TAG, 'task start error:', err);
-     })
-   }).catch((err: Error) => {
-     hilog.error(0x0000, TAG, 'create error:', err);
-   });
-   ```
-
-   ```typescript
-   private completedCallback = (progress: request.agent.Progress) => {
-     this.textState = $r("app.string.download_completed");
-     if (this.sFileSize === -1) {
-       this.sFileSize = this.sCurrentDownloadSize
-       this.nCurrentDownloadSize = 1;
-     }
-     this.downloadCount--;
-   }
-   ```
-4. 启动下载任务。本例在每个FileDownloadItem中使用task.start()方法启动各自的下载任务。此外，start()方法也可以启动一个已失败或已停止的下载任务，从上次的进度开始续传。
-
-   ```typescript
-   task.start().then(() => {
-     this.downloadTask = task;
-   }).catch((err: Error) => {
-     hilog.error(0x0000, TAG, 'task start error:', err);
+```typescript
+ForEach(this.downloadConfigArray, (item: request.agent.Config, index: number) => {
+  ListItem() {
+    FileDownloadItem({
+      downloadConfig: item,
+      isStartAllDownload: this.isStartAllDownload,
+      downloadCount: this.downloadCount,
+      downloadFailCount: this.downloadFailCount,
+      onDownloadStateChange: (isDownloading: boolean) => {
+        this.downloadItemStates[index] = isDownloading;
+        this.updateAllButtonState();
+      }
    })
-   ```
-5. 管理下载任务。在每个FileDownloadItem中，根据下载任务的状态，使用task.pause()和task.resume()方法分别控制任务的暂停和恢复。
+  }
+}, (item: request.agent.Config, index: number) => JSON.stringify(item) + index)
+```
 
-   ```typescript
-   pauseOrResumeDownload(): void {
-     if (this.downloadTask) {
-       request.agent.show(this.downloadTask.tid, (err: Error, taskInfo: request.agent.TaskInfo) => {
-         if (err) {
-           hilog.error(0x0000, TAG, 'agent show error:', err);
-           return;
-         }
-         if (taskInfo.progress.state === request.agent.State.PAUSED) {
-           this.resumeDownload();
-         } else {
-           this.pauseDownload();
-         }
-       });
-     }
-   }
+1. 创建下载任务并注册相关监听。本例中，在每个 FileDownloadItem 中使用 request.agent.create() 创建下载任务。下载任务创建成功后，注册以下回调：下载完成、下载失败、进度更新、暂停、重新启动以及响应头数据。在相应的回调中，获取当前文件的下载状态等数据。
 
-   pauseDownload(): void {
-     if (this.downloadTask) {
-       request.agent.show(this.downloadTask.tid, (err: Error, taskInfo: request.agent.TaskInfo) => {
-         if (err) {
-           hilog.error(0x0000, TAG, 'agent show error:', err);
-           return;
-         }
-         if (this.downloadTask && (taskInfo.progress.state === request.agent.State.WAITING || taskInfo.progress.state
-           === request.agent.State.RUNNING || taskInfo.progress.state === request.agent.State.RETRYING)) {
-           this.downloadTask.pause().then(() => {
-           }).catch((err: Error) => {
-             hilog.error(0x0000, TAG, 'task pause error:', err);
-           });
-         }
-       });
-     }
-   }
+```typescript
+request.agent.create(context, this.downloadConfig).then((task: request.agent.Task) => {
+  task.on('completed', this.completedCallback);
+  task.on('failed', this.failedCallback);
+  task.on('pause', this.pauseCallback);
+  task.on('resume', this.resumeCallback);
+  task.on('progress', this.progressCallback);
+  task.on('response', this.responseCallback);
 
-   resumeDownload(): void {
-     if (this.downloadTask) {
-       request.agent.show(this.downloadTask.tid, (err: Error, taskInfo: request.agent.TaskInfo) => {
-         if (err) {
-           hilog.error(0x0000, TAG, 'agent show error:', err);
-           return;
-         }
-         if (this.downloadTask && taskInfo.progress.state === request.agent.State.PAUSED) {
-           this.downloadTask.resume().then(() => {
-           }).catch((err: Error) => {
-             hilog.error(0x0000, TAG, 'task resume error:', err);
-           });
-         }
-       });
-     }
-   }
-   ```
+  task.start().then(() => {
+    this.downloadTask = task;
+  }).catch((err: Error) => {
+    hilog.error(0x0000, TAG, 'task start error:', err);
+  })
+}).catch((err: Error) => {
+  hilog.error(0x0000, TAG, 'create error:', err);
+});
+```
+
+```typescript
+private completedCallback = (progress: request.agent.Progress) => {
+  this.textState = $r("app.string.download_completed");
+  if (this.sFileSize === -1) {
+    this.sFileSize = this.sCurrentDownloadSize
+    this.nCurrentDownloadSize = 1;
+  }
+  this.downloadCount--;
+}
+```
+
+1. 启动下载任务。本例在每个FileDownloadItem中使用task.start()方法启动各自的下载任务。此外，start()方法也可以启动一个已失败或已停止的下载任务，从上次的进度开始续传。
+
+```typescript
+task.start().then(() => {
+  this.downloadTask = task;
+}).catch((err: Error) => {
+  hilog.error(0x0000, TAG, 'task start error:', err);
+})
+```
+
+1. 管理下载任务。在每个FileDownloadItem中，根据下载任务的状态，使用task.pause()和task.resume()方法分别控制任务的暂停和恢复。
+
+```typescript
+pauseOrResumeDownload(): void {
+  if (this.downloadTask) {
+    request.agent.show(this.downloadTask.tid, (err: Error, taskInfo: request.agent.TaskInfo) => {
+      if (err) {
+        hilog.error(0x0000, TAG, 'agent show error:', err);
+        return;
+      }
+      if (taskInfo.progress.state === request.agent.State.PAUSED) {
+        this.resumeDownload();
+      } else {
+        this.pauseDownload();
+      }
+    });
+  }
+}
+
+pauseDownload(): void {
+  if (this.downloadTask) {
+    request.agent.show(this.downloadTask.tid, (err: Error, taskInfo: request.agent.TaskInfo) => {
+      if (err) {
+        hilog.error(0x0000, TAG, 'agent show error:', err);
+        return;
+      }
+      if (this.downloadTask && (taskInfo.progress.state === request.agent.State.WAITING || taskInfo.progress.state
+        === request.agent.State.RUNNING || taskInfo.progress.state === request.agent.State.RETRYING)) {
+        this.downloadTask.pause().then(() => {
+        }).catch((err: Error) => {
+          hilog.error(0x0000, TAG, 'task pause error:', err);
+        });
+      }
+    });
+  }
+}
+
+resumeDownload(): void {
+  if (this.downloadTask) {
+    request.agent.show(this.downloadTask.tid, (err: Error, taskInfo: request.agent.TaskInfo) => {
+      if (err) {
+        hilog.error(0x0000, TAG, 'agent show error:', err);
+        return;
+      }
+      if (this.downloadTask && taskInfo.progress.state === request.agent.State.PAUSED) {
+        this.downloadTask.resume().then(() => {
+        }).catch((err: Error) => {
+          hilog.error(0x0000, TAG, 'task resume error:', err);
+        });
+      }
+    });
+  }
+}
+```
 
 ## 示例代码
 

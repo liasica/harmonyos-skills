@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 传感器资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台硬件资源合理使用 > 传感器资源合理使用
 category: best-practices
-scraped_at: 2026-10-16T07:06:48+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:437e05716128e26c3ecb35f59cce9ffae3378841a1dc513e7d04d66c41514a2f
 ---
 

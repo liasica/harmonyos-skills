@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 蓝牙资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台硬件资源合理使用 > 蓝牙资源合理使用
 category: best-practices
-scraped_at: 2026-10-29T08:03:24+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:85cd71ab7deda4f52738a865b0ddab305f38193a25bca8c3776f09c6c21a4ba2
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d55c11ac3edf4ab5fe854adcf2faec5ecdc3dbb7b30f49628245b0e360885194
 ---
 
 无长时任务的应用退到后台时，不允许进行蓝牙扫描。
@@ -16,7 +16,7 @@ content_hash: sha256:85cd71ab7deda4f52738a865b0ddab305f38193a25bca8c3776f09c6c21
 
 ## 示例
 
-```screen
+```typescript
 import { UIAbility } from '@kit.AbilityKit';
 import { ble } from '@kit.ConnectivityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';

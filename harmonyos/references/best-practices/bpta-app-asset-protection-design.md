@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-asset-
 title: 应用资产保护设计
 breadcrumb: 最佳实践 > 安全设计 > 应用资产保护设计
 category: best-practices
-scraped_at: 2026-12-01T17:27:16+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:2b7d07b3cb59aa02bb3fcf81bc82b9f6dfb004244fa7ce86a558d7e39f0a6451
+scraped_at: 2026-12-08T14:48:56+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:34b75160db3587d3fe8a0c6bce671690aad33d77f0f4d8714fb0e584e7c314ff
 ---
 
 ## 概述
@@ -18,9 +18,8 @@ HarmonyOS应用资产包括代码、用户数据、安全密钥。数据库资�
 
 在当前APP开发过程中遇到的实际资产保护业务场景中，总结出以下典型场景，可供更多APP参考，设计资产保护业务方案：
 
-|  |  |  |
-| --- | --- | --- |
 | **场景编号** | **资产保护场景** | **简述** |
+| --- | --- | --- |
 | 1 | 保护应用代码 | 保护应用代码是为了防止恶意攻击者进行反向工程和盗用。未受保护的代码可能被攻击者获取、修改、复制或分发，导致知识产权被侵犯或应用程序被用于恶意目的，如盗取用户个人信息或进行其他违法活动。 |
 | 2 | 保护用户数据 | 用户数据包括个人信息、账户信息、交易记录、位置信息等。若未妥善保护，攻击者可能获取并恶意使用这些数据，如盗取身份信息、银行账户信息等。此外，用户数据保护是监管要求的重点，不当保护会损害应用及HarmonyOS系统的用户口碑。 |
 | 3 | 保护应用密钥 | 密钥用于加密和解密数据。密钥泄露导致数据泄露和安全问题。 |
@@ -31,7 +30,7 @@ HarmonyOS应用资产包括代码、用户数据、安全密钥。数据库资�
 
 HarmonyOS安全能力全景图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/mabDeBFxT1GnGaGEG-muxQ/zh-cn_image_0000002194010336.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A28D1485502B258C57ACB226D4643E1EFEA7B73B38086B084DBA979BC1FE162 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/R3UHUDCDT8m8Owydq6SBpQ/zh-cn_image_0000002800782018.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B1749783CD6146B1C37FB72D36745A4D773203657AF874E9CF616741327D63E)
 
 **系统安全：**
 
@@ -51,7 +50,7 @@ HarmonyOS应用是自身应用资产的责任方。应用需要按需使用Harmo
 
 移动应用的代码安全非常重要。DevEco Studio默认提供代码混淆能力。混淆后的JS、TS、ArkTS代码难以逆向分析。混淆功能支持对类、方法等名称进行混淆。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/_eo1cwVxS1qkFn5T-l81zQ/zh-cn_image_0000002193850752.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1DEDFEAEDB4B990573255C02ECE7BC613BB443575074CCD941B8943AFC7905C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/38FaCvoUTHyNwAYtywinjQ/zh-cn_image_0000002829301825.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=379FD19FF1B91F4C1D2E1224ECE7A62DF549716A34E0A73C4B8298C0F7765CC7)
 
 代码混淆方案基于源码混淆。源码转换为抽象语法树（AST），在AST上进行作用域和符号分析。混淆名称和属性，移除日志打印代码，合并语句，压缩代码体积。这些操作在保证运行时性能不变的前提下，有效保护开发者核心知识产权。
 
@@ -91,7 +90,7 @@ console['log']('' + getAgeInfo());
 
 HarmonyOS系统提供端到端的应用代码保护机制。该机制以系统安全为基础，构建内核级应用生命周期内的代码安全保护能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/VCnbyaOrQ1OxLwvHQu-wCQ/zh-cn_image_0000002193850744.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=47DD4BED7399BB77792371761DB91CBCC79EBFB3A66B382FCC9C6439C0FEA0C0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/YrblLbCmTvqxjRgKtoLYXw/zh-cn_image_0000002829341877.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79F55FF92AEB1246054F5C2C22B101C871AE453798D46EE4AE8D297B6F9621E)
 
 开发者向应用市场提交上架申请。应用市场审核后，对上架应用进行代码加密。应用在设备上安装时，安装文件仍处于加密状态，有效保护应用程序。应用程序启动时，内核加载的文件按页解密执行。应用加密采用标准AES加密算法，提高应用程序的安全性。
 
@@ -111,7 +110,7 @@ HarmonyOS系统使用根CA对应用程序安装包进行签名校验，应用安
 
 关键资产存储（Asset Store）提供关键敏感隐私数据的本地加密存储。应用可以将高安全敏感的关键资产短数据（如APP账号密码、银行卡号等）在本地加密存储。加密密钥存储在安全的隔离区，只有合法应用才能访问并解密这些数据。具体的架构如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Imdf5hgFT7WpcmX_MbzYwQ/zh-cn_image_0000002193850760.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=F623AC04A82CBE9FC0897F41B8729DC843CEA11B851D05D5022757317E37685A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/mxpXTrMDTwa-lobXFyqXsw/zh-cn_image_0000002800941950.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4B1AD2592E33D8FAA528EDB6E9DD34C41EB71559496F40E64902E188E6DCC88)
 
 除此之外，关键资产存储还支持以下安全措施：
 
@@ -133,7 +132,7 @@ HUKS的核心安全设计如下：
 
 密钥会话是HUKS中承载密钥使用的基础，主要用于初始化密钥信息和缓存业务数据。数据的密码学运算和密钥密文的加解密都在HUKS Core中进行，以确保密钥明文和运算过程的安全。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/YDAxsJ74SyikWh7p8ZAt4g/zh-cn_image_0000002229336137.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC08BE719167E7D75A0DF8D12AD4A35C7A0405BC79492461C59301877F612B8B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/_nMpT2IORU-cFNUnbBwRdg/zh-cn_image_0000002800782020.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=47D0C393165766C358766EA89347C237767615C98CECE0228AEC390AEACAD277)
 
 ## 应用资产保护设计
 
@@ -172,9 +171,7 @@ HarmonyOS系统整体代码资产保护策略：
 DevEco Studio提供高阶混淆能力，开发者可通过以下步骤配置：
 
 1. 打开Stage模型的ArkTS工程。
-
 2. 打开模块级build-profile.json5文件，在obfuscation字段下配置混淆规则。
-
 3. 在混淆规则文件中，files字段配置混淆规则文件路径，高级混淆能力通过将混淆规则写入混淆规则文件实现。
 
 在混淆规则文件中，开发者可以写混淆选项和保留选项，具体的混淆选项参考[混淆配置](../harmonyos-guides/source-obfuscation-apply-code.md#混淆配置)，使用第三方安全加固厂商加固请参考[使用第三方加固](../harmonyos-guides/source-obfuscation-apply-code.md#使用第三方加固)。
@@ -199,22 +196,20 @@ HarmonyOS在系统提供的应用代码保护机制之外，同时也兼容三�
 
 应用代码保护是系统应用安全的基本能力。不同垂类的应用对应用安全加固的要求和实现方式存在差异。以安全性要求最高的金融类应用为例，可以参考以下HarmonyOS应用的实际保护案例：
 
-|  |  |  |
-| --- | --- | --- |
 | **混淆** | 基础混淆 | 使用HarmonyOS官方Arkguard默认配置 |
-| 增强混淆 | 第三方提供，建议在安全要求较高的场景中选择开启，提高应用代码资产保护的纵深防御能力 |
+| --- | --- | --- |
+| **混淆** | 增强混淆 | 第三方提供，建议在安全要求较高的场景中选择开启，提高应用代码资产保护的纵深防御能力 |
 | **加密（应用市场）** | 代码加密 | 默认支持，需要上架时选择开启 |
 | **加壳** | 加壳 | **禁止** |
 | **其他加固** | 防调试 | 在HarmonyOS系统的基础上，第三方提供增强 |
-| 防篡改 | 在HarmonyOS系统基础上，三方提供增强 |
+| **其他加固** | 防篡改 | 在HarmonyOS系统基础上，三方提供增强 |
 
 **与业界方案特殊差异说明**
 
 平台的应用安全机制和生态情况不同，因此应用加固方案也有所不同。具体区别如下：
 
-|  |  |
-| --- | --- |
 | **操作系统** | **应用自保护策略** |
+| --- | --- |
 | HarmonyOS | 应用加密（建议） + 基础混淆 + 高级混淆（三方提供商业源码级别的混淆工具，安全要求高的场景建议，但需要满足上架审核要求） |
 | 其他 | 加壳（主要）/应用加密（主要）+ 普通混淆/高级混淆（商业源码级别的混淆工具，但需要满足上架审核要求） |
 
@@ -228,7 +223,7 @@ HarmonyOS在系统提供的应用代码保护机制之外，同时也兼容三�
 
 在HarmonyOS系统中，普通用户数据通过每个应用独立的应用沙箱进行隔离。应用沙箱保护机制确保应用无法访问除自身文件目录之外的其他应用或用户的数据。此外，所有应用的目录可见范围均经过权限隔离，仅自身和部分系统进程有权限访问，未授权的第三方应用无法访问。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/f1ajySyxQJWbWlT30x7hyA/zh-cn_image_0000002194010332.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A133B3C38CB4DD3ADC186F72B70946B4F04D83C5D3AEFFF9AF3BE9BAA3B2187C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/-2_P1m7sTK24VOJYQuEh6g/zh-cn_image_0000002829301827.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=800BA9AD067F12EA85F351A622E35863BC9AD8038C84CB52B92ACE5DB33E08CE)
 
 除此之外，对于一些更加敏感的用户数据，如用户口令、身份证号、银行卡号等，HarmonyOS系统还提供关键资产存储服务，关键资产的安全存储，依赖底层的TEE可信执行环境。具体来说，关键资产的加/解密操作以及访问控制校验，都在安全环境中完成，即使系统被攻破，也能保证用户敏感数据不发生泄露。详细方案可以参考[Asset Store Kit简介](../harmonyos-guides/asset-store-kit-overview.md)。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-data-s
 title: 应用数据安全
 breadcrumb: 最佳实践 > 安全设计 > 应用数据安全
 category: best-practices
-scraped_at: 2026-12-01T17:27:16+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:82df4a219f7dd7d588435ab0d5ca487913a0212424c5434c1234cc0582cdc0f4
+scraped_at: 2026-12-08T14:48:55+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9bdc0fde7f9e10dc717535ec4a6f4525d59a329231c7abece5992d605986ece9
 ---
 
 ## 概述
@@ -17,6 +17,7 @@ HarmonyOS提供系统安全、DevEco Studio工具安全和应用安全生态三�
 * 在系统安全层面，HarmonyOS通过完整性保护、漏洞防利用和安全可信环境等技术，支持应用的安全运行，保证业务的安全可靠。
 * 在DevEco Studio和工具层面，生态开发者提供的应用来自不同的开发者，用途各异。除了优质的生态应用外，还存在恶意牟利、黑产、诈骗、恶意营销广告推广（如恶意弹框）等各种风险应用。为确保生态应用的安全、纯净和可控，HarmonyOS将构建端到端的安全可控生态模式。
 * 在应用安全生态方面，HarmonyOS通过多种软硬件基础设施保障应用的安全性。具体措施包括实现敏感数据存储和用户隐私保护：
+
   + 敏感数据等级划分：通过设备和数据等级划分，保护用户数据安全，确保分布式设备间数据正确流动。
   + 文件分级保护：应用根据数据安全等级，保存到系统加密目录，确保数据安全。
   + 关键资产数据加密保护：提供基于TEE的安全保护和管理API，开发者无需关注底层实现。
@@ -34,7 +35,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 根据设备安全能力，如是否有TEE和安全存储芯片等，将设备安全等级分为SL1、SL2、SL3、SL4和SL5五个等级。例如，智能穿戴设备通常为低安全的SL1设备，手机和平板通常为高安全的设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/XY6viNApTO2ySnmY4-cO0Q/zh-cn_image_0000002229450445.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A4B38F458574EEE6727C84FC8101D2551E908D84891513697C6F6C8D0DEA22D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NzOedIPjQE6WB0ajY5BkBQ/zh-cn_image_0000002829341879.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=80BA537AFE746A2B9FE3BC797AFD1C78546391896A0AA08D887DF076F243563F)
 
 设备从SL1到SL5分级，在完整性保护、加密及数据保护、权限及访问控制、可信执行环境和漏洞防利用这几个维度对应的安全能力要求逐渐提高。
 
@@ -44,26 +45,26 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 **表1** 个人数据分类表
 
-| 个人数据分类 | | 数据分级 | 举例 |
+| 个人数据分类 | 个人数据分类 | 数据分级 | 举例 |
 | --- | --- | --- | --- |
 | 个人/敏感数据 | 关键资产数据 | 严重 | 口令、认证Token、密保问题答案 |
-| 个人种族数据 | 种族血统 |
-| 权威社会识别标识 | 高 | 身份证号码、军官证、社会/保险保障号码（社会号码）、驾照、护照号码、签证授权编号 |
-| 负向名誉数据 | 犯罪记录（刑事、民事犯罪和诉讼记录）、服刑记录、纪律处分 |
-| 健康数据 | 健康数据（身高、体重、体脂、血压、血糖、心率等）、医疗记录 |
-| 家居控制数据 | 家居控制、汽车反向控制、手机投屏后反向控制等 |
-| 年龄生辰数据 | 中 | 年龄，出生日期 |
-| 虚拟网络身份标识 | 华为帐号、宽带帐号、其他网络帐号（电话号码、邮箱） |
-| 一般社会识别标识 | 姓名 |
-| 个人多媒体数据 | 照片、视频、录音、文字、日历日程、备忘录文本等 |
-| 一般注册信息 | 低 | 昵称、头像、性别、国籍、出生地、教育背景、专业背景等 |
-| 正向名誉数据 | 专业成就 |
+| 个人/敏感数据 | 个人种族数据 | 严重 | 种族血统 |
+| 个人/敏感数据 | 权威社会识别标识 | 高 | 身份证号码、军官证、社会/保险保障号码（社会号码）、驾照、护照号码、签证授权编号 |
+| 个人/敏感数据 | 负向名誉数据 | 高 | 犯罪记录（刑事、民事犯罪和诉讼记录）、服刑记录、纪律处分 |
+| 个人/敏感数据 | 健康数据 | 高 | 健康数据（身高、体重、体脂、血压、血糖、心率等）、医疗记录 |
+| 个人/敏感数据 | 家居控制数据 | 高 | 家居控制、汽车反向控制、手机投屏后反向控制等 |
+| 个人/敏感数据 | 年龄生辰数据 | 中 | 年龄，出生日期 |
+| 个人/敏感数据 | 虚拟网络身份标识 | 中 | 华为帐号、宽带帐号、其他网络帐号（电话号码、邮箱） |
+| 个人/敏感数据 | 一般社会识别标识 | 中 | 姓名 |
+| 个人/敏感数据 | 个人多媒体数据 | 中 | 照片、视频、录音、文字、日历日程、备忘录文本等 |
+| 个人/敏感数据 | 一般注册信息 | 低 | 昵称、头像、性别、国籍、出生地、教育背景、专业背景等 |
+| 个人/敏感数据 | 正向名誉数据 | 低 | 专业成就 |
 | 非个人数据 | 非个人数据 | 公开 | 匿名化处理后的个人数据 |
-| 非个人数据 | 系统、设备信息中公开发布的数据，如：TCB模块的版本信息、完整性度量值、访问控制策略数据的完整性度量值、策略数据本身等 |
+| 非个人数据 | 非个人数据 | 公开 | 系统、设备信息中公开发布的数据，如：TCB模块的版本信息、完整性度量值、访问控制策略数据的完整性度量值、策略数据本身等 |
 
 除了对数据进行内容分类，开发者还需遵守相关法律法规，例如通用数据保护条例（GDPR）和个人信息保护法，以保护用户隐私和数据安全。具体的数据分类图如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/tNF8ggKwQv6Jsx7SCqPAGA/zh-cn_image_0000002229335969.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=4777FD870ABBFFDDEAAB7272AB1DEA7562B55B2E36038765E88896E761C0480E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QnUf8tzzRba6iUpBLYfYLA/zh-cn_image_0000002800941952.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4ED07B5C093870A4B0F408804182B456ED18028173A46FDC976971FA318D036)
 
 按照个人数据分类分级规范要求，可将数据分为S1、S2、S3、S4四个安全等级。
 
@@ -107,7 +108,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 分级数据文件路径使用应用通用文件路径，获取路径代码如下：
 
-```screen
+```typescript
 getEl2Path(): void {
   let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
   context.area = contextConstant.AreaMode.EL2;
@@ -118,7 +119,7 @@ getEl2Path(): void {
 
 需要获取el1的路径时，修改AreaMode。代码如下：
 
-```screen
+```typescript
 getEl1Path(): void {
   let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
   context.area = contextConstant.AreaMode.EL1;
@@ -158,7 +159,7 @@ getEl1Path(): void {
 
 **图1** 场景设计图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/YKYxHRJCRh-dd4GrvgZGCQ/zh-cn_image_0000002651598502.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD9CB8F2DF30E8B12924DA6AEFF15292318B89006C36E579839D8BFA68C38741 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nufy2gvFTZinWlEeXwAC7w/zh-cn_image_0000002800782022.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E288E6CB0B2E0DEDDB9FDD644A24D510149BBD782CFFC63913CE6CD51231BB)
 
 ### 场景开发
 
@@ -181,9 +182,9 @@ getEl1Path(): void {
 
 * 分级加密数据读写
 
-参考[分级数据保护](bpta-app-data-security.md#section1433616432387)中代码获取到数据路径后按正常的文件读写即可，以下是文件读写的代码：
+参考[分级数据保护](bpta-app-data-security.md#分级数据保护)中代码获取到数据路径后按正常的文件读写即可，以下是文件读写的代码：
 
-```screen
+```typescript
 function writeFile(filePath: string, data: string): void {
   try {
     let file = fileIo.openSync(filePath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
@@ -225,7 +226,7 @@ function readFile(filePath: string): string {
 
 在生成算法key的配置函数中，需要指定算法类型HUKS\_ALG\_AES、算法key的大小以及密钥用途。
 
-```screen
+```typescript
 function GetAesGenerateProperties(): Array<huks.HuksParam> {
   let properties: Array<huks.HuksParam> = [{
     tag: huks.HuksTag.HUKS_TAG_ALGORITHM,
@@ -252,7 +253,7 @@ HUKS\_TAG\_PADDING填充模式有三种。
 
 HUKS\_TAG\_BLOCK\_MODE有7种分组模式。对于CBC、CTR、OFB、CFB模式，仅使用HUKS\_TAG\_IV加解密参数。对于GCM、CCM模式，需要设置HUKS\_TAG\_NONCE、HUKS\_TAG\_ASSOCIATED\_DATA，并配置HUKS\_TAG\_IV。
 
-```screen
+```typescript
 function GetAesEncryptProperties(): Array<huks.HuksParam> {
   let properties: Array<huks.HuksParam> = [{
     tag: huks.HuksTag.HUKS_TAG_ALGORITHM,
@@ -279,7 +280,7 @@ function GetAesEncryptProperties(): Array<huks.HuksParam> {
 
 解密函数的算法规格应与加密算法的配置一致，但需将密钥用途设置为解密。
 
-```screen
+```typescript
 function GetAesDecryptProperties(): Array<huks.HuksParam> {
   let properties: Array<huks.HuksParam> = [{
     tag: huks.HuksTag.HUKS_TAG_ALGORITHM,
@@ -306,7 +307,7 @@ function GetAesDecryptProperties(): Array<huks.HuksParam> {
 
 完成上述配置后，调用生成算法的key函数。
 
-```screen
+```typescript
 async function GenerateAesKey(): Promise<void> {
   let genProperties = GetAesGenerateProperties();
   let options: huks.HuksOptions = {
@@ -324,7 +325,7 @@ async function GenerateAesKey(): Promise<void> {
 
 生成算法密钥后即可进行加解密。加解密过程中，先获取相应配置，然后调用initSession()和finishSession()完成操作。
 
-```screen
+```typescript
 async function EncryptData(): Promise<void> {
   let encryptProperties = GetAesEncryptProperties();
   let options: huks.HuksOptions = {

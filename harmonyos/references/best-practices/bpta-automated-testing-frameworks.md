@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-automated-
 title: 自动化测试框架开发实践
 breadcrumb: 最佳实践 > 测试框架 > 自动化测试框架开发实践
 category: best-practices
-scraped_at: 2026-12-01T17:27:16+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1ccb6d54
+scraped_at: 2026-12-08T14:48:56+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b252f0a4f58fd33861535ac5e457a607659a43466db87aa0a53498dae84798a0
 ---
 
 ## 概述
@@ -14,13 +14,13 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
 该框架涵盖单元测试框架（[单元测试框架使用指导](../harmonyos-guides/unittest-guidelines.md)）、UI测试框架（[UI测试框架使用指导](../harmonyos-guides/uitest-guidelines.md)）和白盒性能测试框架（[白盒性能测试框架使用指导](../harmonyos-guides/perftest-guideline.md)）。
 
-* 单元测试框架：是自动化测试框架的基础底座，UI测试脚本和性能测试脚本需基于单元测试框架进行开发，用于定义测试用例及验证执行结果。
+* 单元测试框架：是自动化测试框架基础底座，UI测试脚本和性能测试脚本需基于单元测试框架进行开发，用于定义测试用例及验证执行结果。
 * UI测试框架：调用[@ohos.UiTest](../harmonyos-references/js-apis-uitest.md)接口进行UI界面查找和模拟操作。
 * 白盒性能测试框架：调用[@ohos.test.PerfTest](../harmonyos-references/js-apis-perftest.md)接口采集和度量测试应用内指定逻辑执行时的基础性能数据。
 
 本文介绍了单元测试框架和UI测试框架的实现。旨在帮助开发者了解和掌握自动化测试框架的开发流程与实现细节。关键步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/oTnxiJfiSnqZG6BhuKGpow/zh-cn_image_0000002515546966.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=682AD9067DBF7C20DA50C230904AF7A37B1B2FE2ECC0834D3EC818FAE75EF2D8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/hKsCmp-6S9G_dXzNqPvCvA/zh-cn_image_0000002829344073.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=09F59418515B914773FF03AF3AA2960A7DFE70E88AFFB51BEBC5F6C92B7BBF4B)
 
 ## 场景案例
 
@@ -32,7 +32,7 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
 * **单元测试**
 
-  使用单元测试框架通过Mock隔离被测代码与外部依赖。在无需启动完整应用的前提下，对应用逻辑（如工具函数、业务服务等）进行快速、隔离、可重复的验证。本文采用该框架的以下特性来实现单元测试：
+  使用单元测试框架通过Mock隔离被测代码与外部依赖，在无需启动完整应用的前提下，对应用逻辑（如工具函数、业务服务等）进行快速、隔离、可重复的验证。本文采用该框架的以下特性来实现单元测试：
 
   | 特性 | 使用说明 | 使用场景 |
   | --- | --- | --- |
@@ -40,10 +40,9 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
   | [断言能力](../harmonyos-guides/unittest-guidelines.md#断言能力) | 使用如assertEqual等断言接口判断检验实际值是否等于预期值。 | 检验函数功能是否正常。 |
   | [Mock能力](../harmonyos-guides/unittest-guidelines.md#mock能力) | 使用Mock能力，Mock自定义对象的函数。 | 函数依赖外部资源或复杂逻辑，如：依赖网络请求返回值。 |
   | [数据驱动](../harmonyos-guides/unittest-guidelines.md#数据驱动) | 使用数据驱动能力，对测试套或者测试用例执行若干次。 | 多个测试用例或测试套有相同类型参数，如：进行压力测试。 |
-
 * **UI测试**
 
-  通过[DevEco Testing](../harmonyos-guides/deveco-testing.md)的UIViewer获取屏幕坐标点信息。并使用UI测试框架接口对指定坐标点或指定控件注入模拟的输入事件（如点击、滑动等），实现界面交互和验证的自动化。本文针对不同UI测试场景提供如下实现方案：
+  通过[DevEco Testing](../harmonyos-guides/deveco-testing.md)的UIViewer获取屏幕坐标点信息，并使用UI测试框架接口对指定坐标点或指定控件注入模拟的输入事件（如点击、滑动等），实现界面交互和验证的自动化。本文针对不同UI测试场景提供如下实现方案：
 
   | 场景 | 实现方案 |
   | --- | --- |
@@ -55,7 +54,7 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
   UI测试流程图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/9bBrKwjhTxC1GASQ1--Lfg/zh-cn_image_0000002515387058.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE24CBEABD090DAF5CB56ECB53FFD66C7BDB4D0236E54693841C213147EC4C53 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KGys3hkDSy-dotOMcvznVA/zh-cn_image_0000002829304017.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D67B3CA79C9354F99B81EEB9D629B3845EBE85C9FA636F9AD077AE20AA695D5)
 
 ### 开发步骤
 
@@ -77,14 +76,14 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
      ```
    * 方案二：在应用工程的[oh-package.json5](../harmonyos-guides/ide-oh-package-json5.md)文件的devDependencies中配置版本号，然后点击编辑器窗口上方的“Sync Now”同步工程，即可使用对应版本的框架功能。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/oI68iGiFRgSLxc-ERVQVdw/zh-cn_image_0000002554811799.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB6FC77180B26BC06C33A10F4FADCA31FD5C1DAD92C88838114404022AADAEE4)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/jDQiidCuSbmjgF1OSd_uiQ/zh-cn_image_0000002800944156.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0EC9E3529C9ADDF3010E1BADA2BA27CCEED544F0070D9A2D0210E5ACEEC066)
 3. 新建测试脚本
 
    参考[创建ArkTS测试用例](../harmonyos-guides/ide-instrument-test.md#section36049271219)，导入所需的单元测试框架能力（[单元测试框架能力使用说明](../harmonyos-guides/unittest-guidelines.md#单元测试框架能力使用说明)）及其他测试脚本中依赖的接口，[编写单元测试脚本](../harmonyos-guides/unittest-guidelines.md#编写单元测试脚本)。
 
    启动被测试页面，检查设备显示的页面是否为预期页面。流程图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fJ1roB5aQ8C46hBF4PzY3w/zh-cn_image_0000002547066887.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=11F1CE2F2C617ED11896593BB7448C4CC2654045A56FCE913888A3878C626CEC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/F2W_g8_aTzqZG23D15xO3A/zh-cn_image_0000002800784212.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6C20605B94A943EE41D9B03B4F0E70F735C0E2AF8ECE405CBA2B43C2C92860F)
 
    在自动化测试中，常用[基础流程能力](../harmonyos-guides/unittest-guidelines.md#基础流程能力)的it定义测试用例，其参数如下：
 
@@ -96,7 +95,7 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
    使用it创建测试用例后，通过[@ohos.app.ability.abilityDelegatorRegistry(AbilityDelegatorRegistry)](../harmonyos-references/js-apis-app-ability-abilitydelegatorregistry.md)获取应用包名，构造want启动对象、调用[startAbility()](../harmonyos-references/js-apis-inner-application-abilitydelegator.md#startability-1)启动应用。在应用加载完成后，调用[getCurrentTopAbility()](../harmonyos-references/js-apis-inner-application-abilitydelegator.md#getcurrenttopability-1)获取设备上前台显示页面，并使用expect()（[基础流程能力](../harmonyos-guides/unittest-guidelines.md#基础流程能力)）和assertEqual()（[断言能力](../harmonyos-guides/unittest-guidelines.md#断言能力)）断言当前页面是否为预期启动页面。
 
-   ```screen
+   ```typescript
    const delegator: abilityDelegatorRegistry.AbilityDelegator = abilityDelegatorRegistry.getAbilityDelegator();
 
    export default function UITest() {
@@ -130,6 +129,7 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
    }
    ```
 4. 编写单元测试用例
+
    * [基础流程能力](../harmonyos-guides/unittest-guidelines.md#基础流程能力)
 
      使用基础流程能力[beforeAll()](../harmonyos-guides/unittest-guidelines.md#基础流程能力)定义预置条件，[afterAll()](../harmonyos-guides/unittest-guidelines.md#基础流程能力)定义清理条件。预置条件在所有测试用例开始前执行一次，清理条件在所有测试用例结束后执行一次。
@@ -213,11 +213,11 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
      数据驱动需要使用Ability能力，可参考[自定义Ability和Resources](../harmonyos-guides/ide-instrument-test.md#section760061533)。文件内容示例可在[运行测试用例](../harmonyos-guides/ide-instrument-test.md#section14415226122419)后，在对应模块的build/{productName}/intermediates/src/ohosTest下查看。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Bo8E77CWSU6oppZ3qSfyhw/zh-cn_image_0000002504491476.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCA45AA97C522BE06E8C6742C4CE5E21384D145EF57A176043DA551F68E3B829)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/U9aTI-S0St6GkYwGWNsdpQ/zh-cn_image_0000002829344075.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBE79220A35326BF54161792E1AB3CC59F4B547C7E6C0984402721A8F163FEA4)
 
      定义Ability后需要在module.json5文件中补充配置字段mainElement、pages和abilities。关于字段的具体说明，请参考[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)。
 
-     ```json
+     ```json5
      {
        "module": {
          "name": "entry_test",
@@ -252,7 +252,7 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
      数据驱动能力依据测试数据配置，驱动测试用例的执行次数及每次执行时的参数传递，使用时依赖data.json配置文件。
 
-     ```json
+     ```json5
      {
        "suites": [
          {
@@ -287,7 +287,7 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
      Stage模型在测试工程中的TestAbility目录下TestAbility.ets文件中导入data.json，并在文件中的Hypium.hypiumTest()函数执行前设置参数数据。
 
-     ```screen
+     ```typescript
      export default class TestAbility extends UIAbility {
        abilityDelegator: abilityDelegatorRegistry.AbilityDelegator;
 
@@ -312,7 +312,7 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
      在data.json文件配置的测试套（MainViewModelTest）中定义测试用例，测试用例名称应与配置文件中items下的it名称一致。
 
-     ```screen
+     ```typescript
      interface DataDriverParam {
        name: string,
        value: number
@@ -414,7 +414,7 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
 自动化测试实现效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/-Ne9QWW-Tp2ADDBEG-QoeA/zh-cn_image_0000002536291283.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3FED424C66919C8DEEBDA550CEEC0FC9E94C5AA305C3A43B352156885137C90 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zfeyKlWQSpWUtcqP4Hme7Q/zh-cn_image_0000002829304019.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=8281C44A34EACBC81972CFA6B25910779D5FF35CE0A4BAE58CE8C04CB6131E20)
 
 ## 常见问题
 
@@ -424,7 +424,7 @@ content_hash: sha256:8867be66a4550e62247d7c5533782438ddc02d942e6187d75496817f1cc
 
 使用[assertInstanceOf()](../harmonyos-guides/unittest-guidelines.md#断言能力)检验自定义数据类型，脚本运行时报错“Error in getFirstGridData, [object Object] is [object Object]not ItemData”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3sydvP5UQfasuiUuSGu9OQ/zh-cn_image_0000002536411247.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=46C88CA998A44C263615F94BD73244C4E188994DDD7F920BA8F08D36A6014C77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/HyX0S6ryTeGjBbNVio54dw/zh-cn_image_0000002800944158.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D2EB07247901F2FFCCCF765AB7C593C1103F1ED2AD512C4E23E5D50D2638A2)
 
 **可能原因**
 

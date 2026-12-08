@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-spatiality
 title: 沉浸光感
 breadcrumb: 最佳实践 > 技术创新 > 空间化 > 沉浸光感
 category: best-practices
-scraped_at: 2026-12-01T17:26:56+08:00
+scraped_at: 2026-12-08T14:48:38+08:00
 doc_updated_at: 2026-12-01
-content_hash: sha256:2f08099fd9fba5c603456fd08701b7f35dfd3b2b4c90b8518f592e21ae1a27a7
+content_hash: sha256:43013b0e75e6219e29ac8ed810ec7c6f76bc65675ff1e969670fd1a6a57ac252
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:2f08099fd9fba5c603456fd08701b7f35dfd3b2b4c90b8518f592e21ae1
 
 [沉浸光感](../harmonyos-guides/arkts-immersive-light-sense.md)是空间化视觉的基石，为组件（标题栏、导航栏、工具栏等）提供三种视觉效果：内容相关的毛玻璃模糊、按压状态的弹性光效反馈、以及滑动过程的透明度渐变。悬浮组件则是空间化的交互载体，底部导航栏从传统的贴底色块变为悬浮圆角胶囊，配合MiniBar折叠展开、智感握姿左右跟随等能力，让交互更加自然流畅。空间化的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/e8JgoXglSGiSr9BUaR075g/zh-cn_image_0000002594475428.png?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=56BA9C68016C961A148B999D5375B3D0989E5CC136EAEFD6138043B6C2327220 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/h1t98cE7Qg-HRpZ3w5X9Fg/zh-cn_image_0000002800685012.png?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=191EE6A0793E4F7CD819A7CF1DA69F34BE56A1AA43DF4CBF0C2A9FA3CD427A9A "单击放大")
 
 本文将从沉浸光感的基础概念切入，重点围绕首眼沉浸光感、自适应悬浮导航与智感握姿智能交互三大应用场景，系统介绍如何在HarmonyOS应用中快速接入沉浸光感能力。
 
@@ -35,7 +35,7 @@ content_hash: sha256:2f08099fd9fba5c603456fd08701b7f35dfd3b2b4c90b8518f592e21ae1
 
 沉浸光感视觉示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CsoLfiWCT1eWwcQeTTRVYg/zh-cn_image_0000002594053198.png?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=44C586D8E60F083228F50E73C0B4C3C0279359671B8235A2C2E5C5AE26FCA87A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/2osfsYDXS7WvcKN6-sawXA/zh-cn_image_0000002800685006.png?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=2074E3645946D2C27626CBD816313CE327EC0B6762A004BF3B2B68A1C8E1C36E "单击放大")
 
 ### 沉浸光感的档位
 
@@ -105,7 +105,7 @@ content_hash: sha256:2f08099fd9fba5c603456fd08701b7f35dfd3b2b4c90b8518f592e21ae1
 
 标题栏是沉浸光感最直观的体现。沉浸光感标题栏示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/aQNOxCRSS7iU-foWqm43Cg/zh-cn_image_0000002624492723.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=626AAB6F5DDD0AE9BF5A2055FE432960BA9BC41BDB566FC4C134B276C1EEB08E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/DvcIy7zzSJeZOP49b4hA6A/zh-cn_image_0000002829204849.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=754B61DB666E59D76D4D10F8EC1AC58107A13445CDB55B7C3548F9DE36CA890E "单击放大")
 
 * 标题栏使用材质
 
@@ -143,14 +143,14 @@ content_hash: sha256:2f08099fd9fba5c603456fd08701b7f35dfd3b2b4c90b8518f592e21ae1
 
   悬浮导航示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/LfTRQAVjTl-vOOC53msPig/zh-cn_image_0000002594213114.png?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=3717001202BAE71F7AC59A30F4549AD33C29E87F3AFBDB35FAD638F446BCA784 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/EkD2QUUeQeeQUvnpN4QlHg/zh-cn_image_0000002800684992.png?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D196CFCE6FBDDAEFC8A0C07FC94A707410643C8D7802513CD575F9BD57237A06 "单击放大")
 * 设置沉浸光感效果
 
   悬浮导航栏的沉浸光感效果可通过barFloatingStyle中的systemMaterialEffect属性进行配置，其中materialType用于定义材质风格，materialLevel则控制材质强度。
 
   沉浸光感示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/A_HdwylaS5KmYf24VMnibg/zh-cn_image_0000002624612573.png?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EA908AAABB8894F8767AFC41476214F5F896BECD2BBD017D00A888DDB7BA022 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/-kVhZ4WeTiWK5r4kO3cHkg/zh-cn_image_0000002829204851.png?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAD1ADE1833DE8CE3E88C5B51442BC94BD6615C7DC9B435E421CBF3CE8CFB5E3 "单击放大")
 * 沉浸式MiniBar
 
   针对悬浮导航的多功能场景，例如音乐播放等需同时展示底部导航和播放控制的场景，HdsTabs提供了MiniBar能力，即在底部导航栏中嵌入一个可折叠展开的[迷你栏](../harmonyos-guides/ui-design-hds-tabs-bar-floating.md#迷你栏)。
@@ -160,7 +160,7 @@ content_hash: sha256:2f08099fd9fba5c603456fd08701b7f35dfd3b2b4c90b8518f592e21ae1
 
   MiniBar示意图如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4IujLH-yRkqbKSM5Ei8qQw/zh-cn_image_0000002594053200.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=2763B0408CFB3DD65366A931D544C2C61729CCF1C41C36D2DA9206B1D2EF991E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/hdaB7g4bQHWAdApXnVwPdA/zh-cn_image_0000002829084899.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=6990F20AAE9BB09F83B5B06F8B4398458B6FC94292F3539A9125F949F04F94EC)
 
 ### 内容区域组件适配
 
@@ -176,7 +176,7 @@ content_hash: sha256:2f08099fd9fba5c603456fd08701b7f35dfd3b2b4c90b8518f592e21ae1
 
 效果示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Q3KZx3u0TOCbQPA8gR7mTQ/zh-cn_image_0000002624492725.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05E32794326239A24495552C77B0596A9EC1DB861512437A28CF1082DF7C314)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/N9jAY8L2Srep8u6HziB7Ig/zh-cn_image_0000002829204855.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C848E065F79A57B1EB374DB265BD36F234BF27159B4C91EAAB8538ED49296ED2)
 
 ## 场景一：应用首眼沉浸光感
 
@@ -310,7 +310,7 @@ content_hash: sha256:2f08099fd9fba5c603456fd08701b7f35dfd3b2b4c90b8518f592e21ae1
 
 菜单栏沉浸光感适配的核心是通过封装版本兼容的材质工具类，实现API级别的平滑过渡。菜单栏沉浸光感效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/DCIAwN8PQ7yL_4GdHjhCsw/zh-cn_image_0000002624951609.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092654Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D15056FB2D7A1CCFB2FF1B4D9D0DC859322B8A545FDA10EA3FA7AE1D353D3C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/jZu_jm4yT02wCHK6ES4JXg/zh-cn_image_0000002800685014.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=274020BD8B61012E2A4144F790B15B7793D8C2CD2205DA792FDC6974B06D587B "单击放大")
 
 * 材质工具类封装
 

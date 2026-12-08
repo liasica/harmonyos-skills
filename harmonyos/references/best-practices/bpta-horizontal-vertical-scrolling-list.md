@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-horizontal
 title: 基于List和Scroller实现双向滚动列表
 breadcrumb: 最佳实践 > 行业场景解决方案 > 新闻阅读 > 基于List和Scroller实现双向滚动列表
 category: best-practices
-scraped_at: 2026-12-01T17:27:05+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:650330cca73e9cdb11ecf6c68d839289bbd3357eb51400dc9bfa8c22d1b8fcae
+scraped_at: 2026-12-08T14:48:45+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:46112fc4701b5d8ec2e094d8b8dbf2c870c8868743a9f89c3c47c3865de23c7d
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:650330cca73e9cdb11ecf6c68d839289bbd3357eb51400dc9bfa8c22d1b
 
 然而，当表格需要同时支持纵向和横向滚动（下文简称为双向滚动）时，单一列表组件无法满足需求。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/FSCgR1pkSD6MWHrZmC2oNw/zh-cn_image_0000002683157325.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD2CE2D79BBEFD2DADE4BD1F23F3407F4384E4FEB5148C0AE9BCE5A7B4C69B2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/5MNIZ3ZpQQK19tkEKCaISA/zh-cn_image_0000002829085609.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=24CF5E3D118394CFDE89B7CB6C6A0626BE7FC32196059351ECC5A6432EB87BEC "单击放大")
 
 本文基于List组件和Scroller控制器，封装核心组件[DualScrollTable](https://gitcode.com/HarmonyOS_Samples/DualScrollList/blob/master/tableview/src/main/ets/components/DualScrollTable.ets)（双向滚动列表组件）。提供满足基础功能的双向滚动列表解决方案，助力开发者快速实现表格双向滚动功能。
 
@@ -38,7 +38,7 @@ content_hash: sha256:650330cca73e9cdb11ecf6c68d839289bbd3357eb51400dc9bfa8c22d1b
 
 列表整体布局结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/FF86ZliLQ9izoN6QIcPc0A/zh-cn_image_0000002652957852.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=41744539EEE390DCF1CA123638BCF46F64308FF2E34A7FCB0BDBB4E66D301280 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/vQw8NBS6RP-Peb-qK7-siQ/zh-cn_image_0000002800525744.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=93AF79B671928591183F913CA58D196453D3B51BCF5BB42FD15DF017F75C1B88 "单击放大")
 
 ### 关键API和模块介绍
 
@@ -52,7 +52,7 @@ content_hash: sha256:650330cca73e9cdb11ecf6c68d839289bbd3357eb51400dc9bfa8c22d1b
 
 同步滚动时序图，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/hLOzii45TZS89WBllCav5w/zh-cn_image_0000002653117762.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B295A99B8C1F9EF322830F2B0FB5E3631F528B822A12C09DCBF9E0A055F764BC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/uqkoFYejTl-lpFZzeoDpVA/zh-cn_image_0000002800525746.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=84476CCFFAE86D363AF4E1949CE883BBC32FD6A465C521CFD2E310700E61481B "单击放大")
 
 * 横向滚动TopList时，通过[onScrollFrameBegin()](../harmonyos-references/ts-container-list.md#onscrollframebegin9)回调方法拦截滚动偏移量，调用RightList的[scrollTo()](../harmonyos-references/ts-container-scroll.md#scrollto)方法同步横向滚动。
 * 横向滚动RightList时，通过[onScrollFrameBegin()](../harmonyos-references/ts-container-list.md#onscrollframebegin9)回调方法拦截滚动偏移量，调用TopList的[scrollTo()](../harmonyos-references/ts-container-scroll.md#scrollto)方法同步横向滚动。
@@ -118,7 +118,7 @@ export class TableRow {
 }
 ```
 
-在DualScrollTable中定义TableSceneConfig接口用于自定义表格样式，包括是否显示分割线、表格宽高等。
+在DualScrollTable中定义TableSceneConfig()接口用于自定义表格样式，包括是否显示分割线、表格宽高等。
 
 ```screen
 /**
@@ -500,7 +500,7 @@ export class BaseTableViewModel {
 
 在股票行情场景中，多只股票的最新价、涨跌额、涨跌幅等指标需要横向排列展示。该场景不启用分组标题和列分割线，表格布局尺寸更紧凑。股票信息表如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/R7fKAUDYRjuE8ghDBm-K8Q/zh-cn_image_0000002682997519.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA3B158692C1BEDFB05D707B63351C903B1C1BA8261306F8B8FB01638CBE261E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/g08Gf8jdQ4m8GY3f8R6tMg/zh-cn_image_0000002829205555.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=1986BD393315EA608E1EABD3501096031F873AE5E9ADD48667BD3724F2971B3A "单击放大")
 
 ### 开发步骤
 
@@ -637,7 +637,7 @@ export class BaseTableViewModel {
 
 左侧参数名称与右侧数据行纵向同步滚动，顶部车型名称与底部数据列横向同步滚动。汽车参数表如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/DJpa9vpEQgikseu-gBO8zQ/zh-cn_image_0000002683157331.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A2A4CC79C28127343B3D0639910952C4EE5D014FDAB765A90B63C511CA9A71E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/07JKiduhQL2hbYJbkI560w/zh-cn_image_0000002800685698.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=896E343787A4F91B4C66DB35B56CC2B5B2437E120834D45BFBB33F7EEF5269A0 "单击放大")
 
 ### 开发步骤
 
@@ -742,7 +742,7 @@ export class BaseTableViewModel {
 
 本示例通过Frame分析结果显示，卡顿帧数为0，滚动过程流畅，无卡顿或掉帧现象。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/RJtyanhOSSezbsyqRiLQ1A/zh-cn_image_0000002652957856.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C35D2CDA483D37AA90770522271DDC61BCD61E4DDBB58CEAAE924EF0FBA4AE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/-jFt3x7BRyGJiLReDA1U8g/zh-cn_image_0000002829085613.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=55BC4BE00BC9A43D67FFC49CCA95652161C6351B666C458B15CAE3565689D67C "单击放大")
 
 ## 示例代码
 

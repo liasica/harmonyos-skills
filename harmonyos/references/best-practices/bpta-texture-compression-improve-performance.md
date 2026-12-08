@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-texture-co
 title: 图片资源加载优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 资源与存储优化 > 图片资源加载优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:36e25e56ad863d8acc45fead189c7ab352caff8d55bf21248a095e0ebeaf613f
+scraped_at: 2026-12-08T14:48:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1135744d33e0f7d3e73464dd0da3b3de68a312085551b37912bb6a5cfa223190
 ---
 
 ## 概述
@@ -24,13 +24,13 @@ content_hash: sha256:36e25e56ad863d8acc45fead189c7ab352caff8d55bf21248a095e0ebea
 
 预置图片在不使用纹理压缩时，需要先经CPU解码生成PixelMap，再上传给GPU生成纹理。此过程耗时较长。开发者可使用纹理压缩技术，在编译构建阶段提前完成CPU解码和纹理生成，以减少CPU处理图片的时间。纹理压缩需在编译文件中配置相关属性，构建时根据配置找到预置图片，转换生成纹理码流，并进行超压缩编码生成超压缩码流。编译完成后进入运行态，进行超压缩解码生成纹理码流，GPU读取纹理码流后进行渲染显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/LOyRc5rtSeulRkH1xIyGVQ/zh-cn_image_0000002484161165.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AC0138875FF561DE3FFC4029277E5B3450337FDAF229DDB9FE1AC2E9316178F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Sa6DBQb5TkePxxH8O__iRw/zh-cn_image_0000002800783578.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=74D1A76ED0E2737F8CC1AE87845BFA39C12654D88B619E62C95AC25B8E11396C)
 
 纹理压缩在编译构建中对预置图片进行处理。首先在编辑器的编译文件中配置纹理压缩参数。根据配置参数，hvigor读取待压缩的文件资源，构造[restool工具](../harmonyos-guides/restool.md)命令解析并生成资源文件列表。然后遍历文件列表，将待转换文件转码为纹理格式。已转换的资源文件不再打包到构建产物中。最后将纹理文件和未转换的文件一起构建生成资源产物。
 
 编译构建资源文件开启纹理压缩时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/x4pmg5oiTYykmF2nzWM1cg/zh-cn_image_0000002484041709.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=A75855C839CC5B92B8EA527C68DC3FEDCF962DFFDC7859A5BBD984998DD3C7AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/h8Dnn0e-Rgy84Y2s-Rc8hA/zh-cn_image_0000002829343437.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=30AC0BB931ECE0BA1A6D75E5B3D45FCE9DFD4410A532EDADA1295B79439614B6)
 
 **说明** 
 
@@ -40,7 +40,7 @@ content_hash: sha256:36e25e56ad863d8acc45fead189c7ab352caff8d55bf21248a095e0ebea
 
 由于图片格式无法直接被GPU渲染，需要CPU解码后上传到GPU，这会消耗一定时间。当一个页面同时渲染一定数量的预置图片时，可能会导致图片完成时延增加。以下是一个Tab栏切换的示例，当向右滑动切换到tab2页面时，新页面通过横列布局加载40张.png格式和40张.jpg格式的预置图片。对比开启和关闭纹理压缩两种情况，图片完成时延有显著差异。未开启纹理压缩情况下切换过程的效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/coa1x1-BQDa6CeU0yjNuCw/zh-cn_image_0000002451514896.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=B92E00D46FD5068606FEF9E885BECB6A36C8320A081A608D32F72829142D9B02 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/pIVakJsWTo6SkSDi0RlgaA/zh-cn_image_0000002829303389.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=094049E8E1E7DF01BAFB0B92042D0376BAC7B1F1BCBCC2EAF40050B304EC1F35)
 
 在不使用纹理压缩的情况下，当向右滑动切换到tab2页面时，由于新页面包含多张预置图片需要加载，可能会导致部分图片加载延迟，出现显示白块的情况。
 
@@ -58,7 +58,7 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 基本编译配置项的类型及说明可参考[compression](../harmonyos-guides/ide-hvigor-build-profile.md#section2095319147103)。纹理压缩配置的示例代码如下：
 
-```screen
+```json
 "buildOption": {
   "resOptions": {
     "compression": {
@@ -106,6 +106,7 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 1. 文件过滤配置参数filters：当工程级和模块级同时配置时，优先按模块级的过滤条件匹配。若模块级匹配成功，忽略工程级的过滤条件；若模块级未匹配成功，继续按工程级的条件匹配。
 2. 转换类型type：
+
    * astc（Adaptive Scalable Texture Compression）：自适应可变纹理压缩，一种对GPU友好的纹理格式，可在设备侧更快地显示，有更少的内存占用。
    * sut（Super compression for Texture）：纹理超压缩，一种对GPU友好的纹理格式，可在设备侧更快地显示，有更少的内存占用，相比astc具备更大压缩率和更少ROM占用。
 3. size（按大小匹配）和resolution（按分辨率匹配）：注意size一维数组和resolution二维数组的区别。
@@ -114,13 +115,13 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 按分辨率匹配时，匹配分辨率的宽高值是二维数组。下图左侧表示分辨率小于2048×2048的所有图片，右侧表示分辨率小于1024×1024的图片和分辨率大于1024×1024且小于2048×2048的图片。虽然两种写法看似相同，但其取值范围并不一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Nm4ZGpvKTLON0cJn9K2fMQ/zh-cn_image_0000002474118625.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA203F8920B28034288D39A7704F8DC96F73EF7822FBB674C4AD90F6E3CB87ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/nFXPKirUQ3-BtTJiiWZKZg/zh-cn_image_0000002800943508.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7669ED0033CD9B0F051B3BC3058676BA0FF5BD8CB6568BD19DCB1B455EF7C8)
 
 **编译执行**
 
 配置相关参数后，执行项目编译构建。编译过程中，hvigor根据配置参数获取预置图片，通过转码部件进行纹理压缩并打包。纹理压缩后的Tab栏切换效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/H_Qk2gl7QgKiF3cTWh_M1Q/zh-cn_image_0000002484595545.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=21BE9654C34D363AE2E1721B21DA9748D5D1492B1D8F7971285763A187A58751 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ENLStzOtR96XsUk_E9y7mA/zh-cn_image_0000002800783580.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC13869CDF1C4F08173405725E7EC212825A65D8ACA20263A75440DF8839D22D)
 
 通过效果图可以看出，使用纹理压缩时，切换到tab2页面后，图片立即显示，没有延迟或白块出现。
 
@@ -132,7 +133,7 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 纹理压缩的主要收益是将预置图片转换为纹理格式，直接被GPU读取，降低CPU和DDR的负载，加快图片加载速度。在Tab栏切换示例中，预置图片分别以原图（.png）、纹理超压缩（.sut）和自适应可变纹理压缩（.astc）三种方式测试，图片读取耗时如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/2d69Gb7QS9apgs3C49sedw/zh-cn_image_0000002651423776.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DFA4EBA11380C6B7F2EC1E8501BF44FD9F8E3F6653674EC186228C8ACC8200B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Jsye4adIR4mZPZJNPm-cyQ/zh-cn_image_0000002829343439.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B05245968A38D2F030A2D211C073C26F43230B779EB62B1A49162388E9CE17)
 
 统计以上H:CreateImagePixelMap的耗时得到下表：
 
@@ -146,11 +147,11 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 在对比加载图片的耗时后，使用Tab栏切换示例测试内存大小，查看纹理压缩前后的内存占用情况。相关数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/vCy7o7bhTfuoNGKH19afOA/zh-cn_image_0000002474038453.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=133A53F92EF17C75E544C13467B8FCCF645CD85ABB5EEC52A3AA57210CBCF047 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/jJip1GfXQJKDb9jwy-hitg/zh-cn_image_0000002829303391.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=82BF83614DAAE87F9825591654601F8BA0FF75BB675D0EB94CE106E5021FC1F3)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ajvhGcliSaSLCGPyQQzcCw/zh-cn_image_0000002474118629.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE2A220B5F9D63DE6A6F19283CB52E30338FA3719DDF0596293D3EB3A4D6152B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Ittl3zZoTpqyDitR8o49tA/zh-cn_image_0000002800943510.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CEBD3710EBC7C765DCA0288B367050B83B91C10AE231582F787CDCA24599639)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/TT1E2EsKSui1iejF4dAASg/zh-cn_image_0000002440558608.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=701C487B43F8C9A564DF619EBE9C272E8906C1E5693A621ECB238B35BB0277C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/t6xbT6e-TKm35EJ48rPuOQ/zh-cn_image_0000002800783582.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=589D98198326F6B527663BE56F683DD8067428981537893D208D2877A412FF37)
 
 统计纹理压缩开启前后的内存占用大小数据如下表：
 
@@ -196,14 +197,14 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 * 优化使用前的图片资源：
 
-  预压缩到实际UI尺寸，包括[使用图像编辑工具压缩](bpta-texture-compression-improve-performance.md#section16467122642119)、[GIF图片降低分辨率](bpta-texture-compression-improve-performance.md#section1797994818210)；
+  预压缩到实际UI尺寸，包括[使用图像编辑工具压缩](bpta-texture-compression-improve-performance.md#使用图像编辑工具压缩)、[GIF图片降低分辨率](bpta-texture-compression-improve-performance.md#gif图片降低分辨率)；
 
-  [使用CDN优化网络图片资源](bpta-texture-compression-improve-performance.md#section91581551143319)；
+  [使用CDN优化网络图片资源](bpta-texture-compression-improve-performance.md#使用cdn优化网络图片资源)；
 
-  [优先使用.webp图片](bpta-texture-compression-improve-performance.md#section574283918342)。
+  [优先使用.webp图片](bpta-texture-compression-improve-performance.md#优先使用webp图片)。
 * 优化使用中的图片资源：
 
-  [使用autoresize对Image组件进行降采样](bpta-texture-compression-improve-performance.md#section14375239203519)。
+  [使用autoresize对Image组件进行降采样](bpta-texture-compression-improve-performance.md#使用autoresize对image组件进行降采样)。
 
 ### 使用图像编辑工具压缩
 
@@ -215,13 +216,13 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 使用-s设置图片的分辨率，例如，将一个GIF图片的分辨率降低，宽高设置为90x90像素，可以使用如下命令：
 
-```screen
+```bash
 ffmpeg -i input.gif -s 90x90 -y output.gif （设置宽高均为90像素）
 ```
 
 或者使用-vf参数配合scale过滤器，设置宽为90像素，高度自动等比例缩放。
 
-```screen
+```bash
 ffmpeg -i input.gif -vf "scale=90:-1" -y output.gif
 ```
 
@@ -235,13 +236,13 @@ ffmpeg -i input.gif -vf "scale=90:-1" -y output.gif
 
 例如，在网页或App中有一个头像显示区域，大小为80\*80px，此时有一张4180\*4180的大图，若直接通过代码缩放到80\*80显示，会出现内存占用高、解码慢、滚动卡顿的问题；正确的做法是，提前将图片压缩并缩放为80\*80的小图，然后再进行加载显示。对比压缩前和压缩后两种情况，图片完成时延有显著差异。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/I1YOLPBvTyif9CFIVLZa-A/zh-cn_image_0000002651583686.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD1C9F266522B5FF6B5EC503D302BC0DD4B786E8121CAAB1A5FA6F0F6EBF0DAC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/o0X4OTOGRzquXH7rymNXJA/zh-cn_image_0000002829343441.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C16C57F959E8BC71E1BE04E06934546D8FDB143EA019F940D70BDD5410826B2)
 
 **耗时对比**
 
 点击切换示例测试耗时时长，查看压缩前后的图片读取耗时情况。相关数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/F15zt7ZBReSUDulFBwa2FA/zh-cn_image_0000002474038457.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F665B7269E0E2541216599CA0CA40523A7CE065B29CF0E5238530574556722 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/MO6bD0uAQAa4wxvs36Yorw/zh-cn_image_0000002474118633.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=F684AD7B3405F7ACD8A783D77C1747C795FD99F7697ACD58BD669564BC2563D3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/znNRQw0VTxOqMLWnZNHaZg/zh-cn_image_0000002829303393.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1FF2AA0B2E92763CB48937E5758EDBC0C4B897F1A9DC0A73E6198E847932D3E)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/CZ5Yw0znQb-OK-vITmXejw/zh-cn_image_0000002800943512.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C1F5255908282B9234157E2C357DA947E55255C5241EDCFBE0B3B71EFFB551D)
 
 统计预压缩到实际UI尺寸前后的图片解码耗时数据如下表：
 
@@ -256,9 +257,9 @@ ffmpeg -i input.gif -vf "scale=90:-1" -y output.gif
 
 点击切换示例测试内存大小，查看压缩前后的内存占用情况。相关数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/3GpHQWUYQqeIWS0hC9JJ3Q/zh-cn_image_0000002440558612.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=51BA818B4220D3152281F5A1C94D552BCF62905308A9DF8214798D0118903F63 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Q1SLO6afQ7-K1oqL4cWsHQ/zh-cn_image_0000002800783584.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2E204C10FE86C99D83A0D79C16D8856B1648EA18E7CFBAE239623EA577A3ED5)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/CSq6y3qxQSeq9I75bxBs3g/zh-cn_image_0000002440718516.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=72D06072980B98305225076D21E098A82D4EF8348454A5F1488C955C066FD31D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/YAgakNNoSB6c0FFfGn5IWQ/zh-cn_image_0000002829343443.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03F77D2066EAF4D4FAB29CC09523673E8B1C26BAB84AA112A7D5BB884CE588C)
 
 统计预压缩到实际UI尺寸前后的内存占用大小数据如下表：
 
@@ -283,9 +284,9 @@ ffmpeg -i input.gif -vf "scale=90:-1" -y output.gif
 * q：图片质量
 * format：输出格式（如webp、jpeg）
 
-例如，有一个URL为"https://your-cdn-url.com/path/to/image.jpg"的网络图片，需要返回一个宽度为200，高度为150，采用cover裁剪方式，质量（图片清晰度等综合指标）为85%，并且转换为.webp格式的图片。可参考以下方式实现。
+例如，有一个URL为"[https://your-cdn-url.com/path/to/image.jpg\"的网络图片，需要返回一个宽度为200，高度为150，采用cover裁剪方式，质量（图片清晰度等综合指标）为85%，并且转换为.webp格式的图片。可参考以下方式实现。](https://your-cdn-url.com/path/to/image.jpg%5C%22%E7%9A%84%E7%BD%91%E7%BB%9C%E5%9B%BE%E7%89%87%EF%BC%8C%E9%9C%80%E8%A6%81%E8%BF%94%E5%9B%9E%E4%B8%80%E4%B8%AA%E5%AE%BD%E5%BA%A6%E4%B8%BA200%EF%BC%8C%E9%AB%98%E5%BA%A6%E4%B8%BA150%EF%BC%8C%E9%87%87%E7%94%A8cover%E8%A3%81%E5%89%AA%E6%96%B9%E5%BC%8F%EF%BC%8C%E8%B4%A8%E9%87%8F%EF%BC%88%E5%9B%BE%E7%89%87%E6%B8%85%E6%99%B0%E5%BA%A6%E7%AD%89%E7%BB%BC%E5%90%88%E6%8C%87%E6%A0%87%EF%BC%89%E4%B8%BA85%%EF%BC%8C%E5%B9%B6%E4%B8%94%E8%BD%AC%E6%8D%A2%E4%B8%BA.webp%E6%A0%BC%E5%BC%8F%E7%9A%84%E5%9B%BE%E7%89%87%E3%80%82%E5%8F%AF%E5%8F%82%E8%80%83%E4%BB%A5%E4%B8%8B%E6%96%B9%E5%BC%8F%E5%AE%9E%E7%8E%B0%E3%80%82)
 
-```screen
+```typescript
 // It needs to be replaced with the image resource address required by the developer.
 private imgUrl = 'https://******.com/path/to/image.jpg?w=200&h=150&fit=cover&q=85&format=webp';
 
@@ -324,7 +325,7 @@ build() {
 
 autoResize适用于需要组件尺寸动态适配的场景。例如，在响应页面内容变化或设备形态差异（如不同屏幕尺寸、折叠屏展开/收起）时，图片需要根据父容器尺寸自动缩放，使用autoResize可避免图片溢出或留白，提升界面自适应能力。通过给Image组件设置[autoResize](../harmonyos-references/ts-basic-components-image.md#autoresize)为true时，组件会根据显示区域的尺寸决定用于绘制的图源尺寸，有利于减少内存占用。
 
-```screen
+```typescript
 Image(this.imageUrl)
   .width(300)
   .height(200)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-locate-app
 title: 开发态快速定位应用崩溃
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用崩溃类问题分析 > 开发态快速定位应用崩溃
 category: best-practices
-scraped_at: 2026-12-01T17:27:13+08:00
+scraped_at: 2026-12-08T14:48:54+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:e186a735ea7794d7ac5eecb2e82ba4226073678b7253f355080272fe27a8e9f5
+content_hash: sha256:40f42f13404842f7c6d5058adc148f35662542e1ef9e243de4e2d2046a89db74
 ---
 
 ## 概述
@@ -48,7 +48,7 @@ content_hash: sha256:e186a735ea7794d7ac5eecb2e82ba4226073678b7253f355080272fe27a
 
 通过上述流程，HWASan与BinXO可高效定位内存越界等底层崩溃，为复杂崩溃问题的排查提供标准化操作路径，详细流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/7t0YnYlTT8OqTG2KaDBnFw/zh-cn_image_0000002701362583.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E8E88EC68FF11B1E97FB987B3EEB3D7C036CF016BD0C5C4D2AE091D2A239A9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ekgsvROrQk6z4lA3CVZlZA/zh-cn_image_0000002829206265.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=C584DFD9BAF4524EE5455045ABB52D551E94176C1B5D34875FBCA75B2237F2DA)
 
 ## 数组越界案例
 
@@ -65,15 +65,15 @@ content_hash: sha256:e186a735ea7794d7ac5eecb2e82ba4226073678b7253f355080272fe27a
 
    1、设置Build Mode为debug模式打开DevEco Studio，以debug模式运行示例工程，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/0LhalDD-Q_6MWHLYuwqV_Q/zh-cn_image_0000002671482890.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2834D847357C86387EAAD5F8C7ECCDB6D9AAED866CCD766B4B3EE007CFF97C0D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Ft7xvtdjTL6WjhgnIpVlcQ/zh-cn_image_0000002829086319.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F57D5454FE20BBFA50ADC61BF68F155A4F7B4A17B864D093842A77E6D71660F)
 
    2、运行应用，反复滑动图片触发索引值超出范围，索引值大于7或者小于0的时候会低概率使应用崩溃产生CppCrash日志，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/ikEDBNDnSlS2RllWQB0gDQ/zh-cn_image_0000002671642752.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC6E8DDE2AC52B8AB148BAFD1D1700C0FFE958E4BD2E414F5ED8D1D8315377D5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/tzFgsg28TZmi5W1XUb2dlQ/zh-cn_image_0000002800686398.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=F10D11CA8A23723B3ABB8E7CE9E4CF44DC3E7F594A9DE794320EC10D48D43BCE "单击放大")
 
    3、分析CppCrash日志，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/P5zrlGbXSjCMH4Hb6TSftQ/zh-cn_image_0000002701242495.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E4F92E678AD3F00AAD798732B32C1A99A802FB774505466C11B59FC0C7D7DB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/1bvd6qJfTeaVjYmCmaiXtg/zh-cn_image_0000002829086315.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=B281F7266053F4B691D1113B056B7B50F297A7A4856E9B05A78AB582C19A2615 "单击放大")
 
    应用出现“SIGSEGV(SEGV\_MAPERR)”信号，表示访问了无效内存地址。该类崩溃通常由以下内存操作错误引发：
 
@@ -87,36 +87,36 @@ content_hash: sha256:e186a735ea7794d7ac5eecb2e82ba4226073678b7253f355080272fe27a
 
    1、开启HWASan工具，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/HSZoWQ3uTliBlG4nnSDr8A/zh-cn_image_0000002701362591.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=12527B16DDC283B885E40E7095B979702817C3B8C917E3E7D3880805C60BBE3D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/YAn5_cTGT-2uA0M23HPeEA/zh-cn_image_0000002829206257.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=E377A5ECCCDA8669026F80891B8A493F97A6B85726BE118D948363250C9D09AF)
 
    2、运行应用，左滑图片超出索引（>7），应用必崩溃（HWASan工具会立即捕获本地代码数组越界访问），触发HWASan日志，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xvBqSOmeT1yPz64uBZn2iQ/zh-cn_image_0000002671482902.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=633F05AD7CC0A251F8097FBB3B399A3562B0E686D05CC3ED8077C1A855C54001 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/UDANjmrQQs-JEhCPoykmgw/zh-cn_image_0000002829086317.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=330CB2631DD5D5FF3D4B7B660062DE7E2D919D272C4D094AA00B1213EB075C23 "单击放大")
 
    3、分析HWASan日志，日志中显示堆栈信息，并且蓝色链接单击跳转到具体踩内存的方法中，方便开发者定位修改，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/GHC4RKiKQBizryPQ36vdhw/zh-cn_image_0000002671642766.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9115B1B4EB913826A033533A6280527C9B6E588426A6870EFFA083236CCBBB7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/lngDNM3UT0uqxn8n_DZ-lg/zh-cn_image_0000002800526450.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=D29C2B63500A2B65CCBD5C986BC442B8B0B75BEC7610BA02E515C46F654EC8F3)
 
    4、重新运行应用，右滑图片超出索引（<0），应用低概率崩溃（HWASan工具不会立即捕获三方库so中的数组越界访问），崩溃产生HWASan日志，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/_IZzGCPJRZGiCbuAmgw2Qg/zh-cn_image_0000002701242503.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AEE4D656BED2ED4FB737FB5D47352268EF6022644BA926383AD20648E5B8CDA "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/rwLocufGSk2ysJ-ldQiWgg/zh-cn_image_0000002800686402.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7A4DABFBC847ADB47D954AA69A89C53D8E98F3D209E254ED7F624EE2B2B7A89 "单击放大")
 
    5、分析HWASan日志时发现，其输出的堆栈信息无法有效定位到具体的越界访问代码行。原因在于，HWASan工具对第三方动态库（so）中的数组越界错误，往往不能即时捕获；即便捕获到异常，生成的日志也因堆栈信息不完整或缺乏符号解析，难以协助开发者追溯问题源头，具体现象如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/K4sdG8NbQyS5JLO5lIwXAw/zh-cn_image_0000002701362603.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEC351A3ABF872A2F37757A5F157C1FBF01EBBA3AB72FFA7FD6C915C428B9F56 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Sv94gYZSSkGSrI03qaxJhg/zh-cn_image_0000002800686400.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F202AF23493E416D5A5B76FF234D76123D09C03254FA19978CEA43CDA05B18 "单击放大")
 3. 使用BinXO工具分析
 
    1、在HWASan基础上打开BinXO开关，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/c3UkdR4nT62xRjTizYKJeg/zh-cn_image_0000002671482910.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62876F29D7E4D128325A4CB4DC49DD240A521183AF59E940E73A263A16F2C94)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/U1uNZf8FSF2zmXscV1EImQ/zh-cn_image_0000002829086311.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9F79BFD7EF8D6782C4001E595292DCFDBB050D708ED1430B31A019EC0390F5B)
 
    2、重新运行应用，右滑图片超出索引（<0），应用必崩溃（BinXO工具会立即捕获三方库so中数组越界访问），触发HWASan日志，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/bHE4tQUOSje_X2lINZTDBQ/zh-cn_image_0000002671642770.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=C559C4AF680A2C326BDC631ED21B6DC0BFCF7E4A8C57C3B73D9F40228B35ED40 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/6qGBHuxnQCyWdylGlqdNRQ/zh-cn_image_0000002800526444.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E8FF344FB7B0BB108D3825C1837644433843AF18FA4887BE3753BDC035AC65 "单击放大")
 
    3、分析HWASan日志，日志中显示堆栈信息，并且蓝色链接单击跳转到具体踩内存的方法中，方便开发者定位修改，堆栈第0帧是调用的三方库so信息，第1帧蓝色链接单击跳转到具体踩内存的方法，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/T-JRTDsmRiayVVMTIE5ukg/zh-cn_image_0000002701242505.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1728E03E9808EF41286056F79E5A54DA1AADE5B94A2F9BE083D4E2DBA255468)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/uHZlXQwsTw2RGqnkWMMDTg/zh-cn_image_0000002800686396.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B961B282F5B9C0A92674F72B9C9E85258C7CC3A2CC08F636C1638A8DAE80B0)
 
 ## 代码分析与优化
 

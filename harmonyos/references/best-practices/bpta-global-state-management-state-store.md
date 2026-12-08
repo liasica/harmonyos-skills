@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-global-sta
 title: 基于StateStore的全局状态管理
 breadcrumb: 最佳实践 > 声明式语法 > 基于StateStore的全局状态管理
 category: best-practices
-scraped_at: 2026-12-01T17:26:58+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:d858ce09c94f7bf2a413a6039c9750979f20c28f9f38ce1cb8ed2493601c41e6
+scraped_at: 2026-12-08T14:48:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:f196ebab00c846a5d382cf4db0a1dee2f03bfa1be77d31398c6bf8fa2e275a70
 ---
 
 ## 概述
@@ -28,15 +28,15 @@ StateStore提供了下列功能特性：
 
 **图1** 待办列表效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/htZoj78qRJCCMBBxusoDZw/zh-cn_image_0000002194011108.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E97462369935B2E3C54160B1B5D9E63069B55E0CE0D3EE095D9E1C4B6A6D25B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yxRJOlbvRXyqxsixLHo56w/zh-cn_image_0000002829205557.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BF352E53390B0352B53E8036A007BC45564FAD2D0358591AD2E66C20761B39B "单击放大")
 
 新增和删除功能按钮分别位于两个兄弟组件中。在开发时，父组件需要维护一个listDatas列表，并通过@Link装饰器实现数据的双向同步，从而实现兄弟组件之间的状态同步。删除功能和新增功能逻辑分别由两个子组件处理，但是这两个组件都需要引入与UI渲染无关的listDatas数据，造成了状态与UI的高耦合。使得状态管理变得复杂，难以维护和扩展。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/IUr8DnxWRlqYZDhVsLdqpw/zh-cn_image_0000002194011116.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=05C664052B139D98537AAF1ACFC8189BCAFFC3FD9260747E13A82CF392614A8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/5LcsBWgST2mX8TfqT5A_2A/zh-cn_image_0000002800685694.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7260F0F2684B2B206A52E4D2CBE2E02C0611954B4C24495F3A7E4C5CA402B25)
 
 引入StateStore库后，开发者可以将listDatas数据存储在全局仓库（Store）中，组件从Store中获取数据进行UI渲染，并通过向Store发送事件来更新数据。这样，状态更新逻辑被集中管理，组件无需额外引入状态进行逻辑处理，从而实现了状态与UI的低耦合。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/SLMA5JbRRL-ziyXeS9QIbg/zh-cn_image_0000002194011104.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB7D1978C207E6CAE119A47BA6658D1DA549D1433A28C257C321229985F4853)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/p1q2CEN1S_O-o7A7CsH00g/zh-cn_image_0000002829085611.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9A05065DACEAB2C0BEEE4BA16956270D50CDD87C036787B17AABABCB13EF569)
 
 ## 实现原理
 
@@ -52,13 +52,13 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图2** **运行原理图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/9CpsKlftTISjFyfBesuwkg/zh-cn_image_0000002194011124.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB58BCB649A85E446D0A220DA9730EFA66075B267B4FEB83768456C121BBB2F9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/45a2d989TIiQHeIT3K6l_A/zh-cn_image_0000002829085617.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=940EA5659A051D9E716CB0A969FF09789705D0E3EDCF9CD978DF6EE4CD5A9C84 "单击放大")
 
 **核心概念解释**
 
 * View：视图层
 
-  View构成了用户界面，它包含了丰富的页面UI组件，并响应用户操作。当用户和UI进行交互时，View会通过dispatch方法分发Action事件，从而触发状态更新的流程。
+  View构成了用户界面，它包含了丰富的页面UI组件，并响应用户操作。当用户和UI进行交互时，View会通过dispatch()方法分发Action事件，从而触发状态更新的流程。
 * Store：状态管理仓库
 
   Store作为状态管理的核心，主要向外部提供两个关键方法：getState()和dispatch(action)。getState()方法允许外部获取当前的状态信息，而dispatch(action)方法则用于接收并处理来自UI的Action事件。
@@ -67,7 +67,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
   Reducer是一个专门负责状态刷新逻辑的函数。它会根据传入的Action事件指令，对状态进行更新。每一个Action事件都携带着特定的指令，Reducer会根据这些指令来精确地修改状态。
 * Dispatch：事件分发方法
 
-  Dispatch是UI侧与Store进行交互的桥梁，也是UI侧触发状态更新的唯一途径。UI侧通过调用Dispatch方法，将封装了事件类型的Action对象发送到Store，从而触发后续的状态更新流程。
+  Dispatch是UI侧与Store进行交互的桥梁，也是UI侧触发状态更新的唯一途径。UI侧通过调用Dispatch()方法，将封装了事件类型的Action对象发送到Store，从而触发后续的状态更新流程。
 * Action：事件描述对象
 
   Action是一个用于描述指示发生了何种事件的对象。它包含了两个重要的属性：type和payload。type属性用于标识事件的类型，而payload属性则携带了事件相关的具体数据。通过这两个属性，Action能够完整地描述一个事件，并引导Reducer进行状态更新。
@@ -90,7 +90,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    开发者需要定义状态处理函数，该函数类型为Reducer。该函数负责根据业务逻辑来更新数据。
 3. **创建状态管理仓库**
 
-   为了集中管理状态更新，开发者使用StateStore.createStore方法来创建一个状态管理仓库（即Store对象）。在调用createStore方法时，需要传入业务数据的对象实例和业务逻辑函数，以便为Store对象绑定相应的**初始状态**和**Reducer**。
+   为了集中管理状态更新，开发者使用StateStore.createStore()方法来创建一个状态管理仓库（即Store对象）。在调用createStore()方法时，需要传入业务数据的对象实例和业务逻辑函数，以便为Store对象绑定相应的**初始状态**和**Reducer**。
 4. **组件UI的初始渲染**
 
    在组件内部，开发者通过调用Store对象的getState()方法来获取业务数据，并据此编写UI结构。这样，组件即可根据获取到的数据进行渲染。
@@ -115,7 +115,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图3** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/AjS-91IdRKGQzH7-wVAzAw/zh-cn_image_0000002194011120.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A939CD47A57F02BAB8EF654D5AD88E99C0E13CFCC6CF89041091CEF6680189E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/V82EULCVRRSaGmoI5BWifQ/zh-cn_image_0000002829205559.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=7123D83EB32DE9C40DF152FEC29DC9B5801914F45FC43950F8902DE213BAC972 "单击放大")
 
 ### 开发步骤
 
@@ -220,7 +220,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    * 通过getState()拿到Store中的状态数据。
    * 使用dispatch()派发一个状态更新事件来刷新UI。
 
-   如下例子中：Index组件内，通过getState()方法获取状态数据并绑定UI，通过dispatch触发GetTodoList事件获取全量数据并更新状态；TodoItem子组件中通过dispatch方法派发一个CompleteTodoItem事件来改变全局状态，将当前项设置为已完成。
+   如下例子中：Index组件内，通过getState()方法获取状态数据并绑定UI，通过dispatch()方法触发GetTodoList事件获取全量数据并更新状态；TodoItem子组件中通过dispatch()方法派发一个CompleteTodoItem事件来改变全局状态，将当前项设置为已完成。
 
    ```screen
    @Entry
@@ -297,7 +297,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图4** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/8JMmzlzTSj21F4W_V9f-JQ/zh-cn_image_0000002229336913.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=F75DDED963B51B0FBFAA051983DCD72BD91EA377BAAB13E925DF22A9097645AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/23P_joijT1KNB7_J0lvsLQ/zh-cn_image_0000002800525750.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB2DEEC182159AEC9A3DE41910057CD8DEECCBFE5E2FD228C9A647A2569BE3C)
 
 上图效果图中，用户点击同步数据库按钮，子线程去读写数据库，同时更新进度条。
 
@@ -323,9 +323,9 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
    ```
 2. 定义子线程操作函数并发送SendableAction
 
-   通过StateStore.createSendableAction方法定义一个sendableAction事件，它的作用与Action的作用一致，在子线程中需要使用taskpool的sendData发送一个sendableAction事件。
+   通过StateStore.createSendableAction()方法定义一个sendableAction事件，它的作用与Action的作用一致。在子线程中需要使用taskpool的sendData()方法发送一个sendableAction事件。
 
-   createSendableAction方法接受三个参数分别是：
+   createSendableAction()方法接受三个参数分别是：
 
    * storeId: string，必选参数，用于描述当前的sendableAction事件需要操作的数据仓库。
    * type: string，必选参数，用于描述当前的sendableAction的事件类型，需要在reducer中有对应的类型逻辑事件。
@@ -430,11 +430,11 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 在本节中，我们将通过日志埋点场景，展示如何利用中间件优雅地扩展状态管理功能。
 
 **图5** **日志效果图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/KF9wlUDGQKSjTlXfNGfjsQ/zh-cn_image_0000002194011100.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEF5EFDB038C7DF5407F1780A37A9D405460ABD57803B9793ED152264DF40045 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/sFuUP-o8Qaiy5Uohiq434A/zh-cn_image_0000002800685700.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCE71D2CBBD92C2FA607A046C3FCFC1FC9964790E8A9D5966DF6796B9022EFDC "单击放大")
 
 **图6** **中间件执行流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Git55HWVSFmvwAcmhBx8mg/zh-cn_image_0000002229451401.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E0018DEF121394FEEF48103C89A883A5BB5420CFE1CCC13E0AB1B7BBF46B24E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/p2j-YF6TQtGMoHuD2VriRA/zh-cn_image_0000002800685696.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=6299636176E7FF87FC8CE226CA9F3CE1747C77DD9B72DCBDA8935D6748F53B4B)
 
 ### 开发步骤
 

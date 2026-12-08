@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 数据竞争异常访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 数据竞争异常访问故障模式说明
 category: best-practices
-scraped_at: 2026-12-01T17:27:12+08:00
+scraped_at: 2026-12-08T14:48:52+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:e0e7dbd5c82882f58a5ec4edc2a97e50735a9e7c7b92ef6268dce916b958cc9d
+content_hash: sha256:b287d7b6f704fa117157193bc4550b1519e87ff459b23560b4bf0e698b1b0deb
 ---
 
 多个线程在未正确同步的情况下同时访问共享资源，可能引发数据竞争和并发访问异常。多个线程对同一数据进行读写操作时，可能导致数据状态异常或程序运行结果不确定，严重时甚至引发应用崩溃。由于线程执行时序导致该问题通常具有偶现性，难以稳定复现。[使能TSan](bpta-stability-tsan-detection.md#section14181102916475)（ThreadSanitizer）后，可记录冲突访问线程及其调用栈。本文结合典型案例，展示此类问题的日志特征与定位方法，具体包括：
@@ -97,7 +97,7 @@ content_hash: sha256:e0e7dbd5c82882f58a5ec4edc2a97e50735a9e7c7b92ef6268dce916b95
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，分别对日志中线程T56和线程T58的调用栈帧（重点关注各线程调用栈中的 #0、#1 帧）地址信息进行符号解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/4F04OnfORIGBcQlSaXE5nQ/zh-cn_image_0000002699732134.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF2AEF6C587108D788B01D1CF681125D124F779B2168CFC4F16AE0C4E3336D63)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/WH2ouQZ5QJmP0Hrwtc_M7w/zh-cn_image_0000002800685092.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=022D2A03ADB247475E1FEBDBEE0215D20A5B818D1A1406B160C85D30441DF26A)
 
    a. 代码第143行：创建多个线程共享访问全局变量DataRaceGlobal。
 
@@ -197,7 +197,7 @@ content_hash: sha256:e0e7dbd5c82882f58a5ec4edc2a97e50735a9e7c7b92ef6268dce916b95
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/AjIkvm5pQ_mait2OEpj1rA/zh-cn_image_0000002729491391.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=D943A8943F05E53E14E2F094F877F6D016F1B8A5776C4AF276C87D5D10AF2083 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/9gpVQQ63TRyZuJJlCTO-og/zh-cn_image_0000002800525144.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=A855836B91691F3528626914CE7A77508D413960BC4AB3B5D044B03C85FB706F "单击放大")
 
    a. 代码第126行：线程1执行obj->F()，通过基类指针调用派生类虚函数。由于虚函数调用依赖对象内部的 vptr，需要读取对象内存中的虚函数表指针信息。
 
@@ -268,7 +268,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/Bbk2L07HQyuO8aXQS8qMrw/zh-cn_image_0000002699892018.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D47DD908D65BB6A46F6B0CA01830F6719DD8E5EC41D165FCF2469956C95C15 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/8fDC7nCrRrCkeyODGySwNw/zh-cn_image_0000002829085009.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDE5E0A11201ED2D48C74BBBD31A324CA2D135882931E2A4F22187BB67BCDEF5 "单击放大")
 
    a. 代码第236行：线程1调用非线程安全容器std::vector的读写操作push\_back()。
 
@@ -339,7 +339,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/DzUVN-WDTEaCkBjrc8UUxg/zh-cn_image_0000002729611345.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=509B401913C0BE747AB6E38367C92BBAEB591FCDE7D1D08FD349B7CBCA2DE786 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/K-kB_syITbSQ8VKbmpOPVA/zh-cn_image_0000002829204959.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=F89252B745EAC6A34800EF995340E351043F6CF317011260072AF86836C20B63 "单击放大")
 
    a. 代码第279行：线程1依赖容器迭代器进行读取。
 
@@ -440,7 +440,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/PAzD20VYRN-nVU8UT53-TA/zh-cn_image_0000002699732136.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=EADE529E174181E9FA59EBE8A9D9093DD39DD846B21BCE6906FD7A6D16DFABFC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/jZAibp7aSAaw4x-Sosi_sg/zh-cn_image_0000002800685094.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=75A03346167E1CB7E11767746267990F75792B78E0CE0DBCFDD1BB9055103B2C "单击放大")
 
    a. 代码第88行：Previous write of size 8栈顶位置。
 
@@ -514,7 +514,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，对调用栈中的#0、#1和#2栈帧信息进行符号解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/jjE1fpywRze1Qm9xWuTlyQ/zh-cn_image_0000002729491393.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=18D341DDB2BB9EED6E9F21336ED15F3D5AA0E2357FA39C2FD9C7EE521C3A5147)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rrs1PLnSR12zwZDm_VoYsQ/zh-cn_image_0000002829204957.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=3694E2868412B824DDDA4465D636CCEAFC5640D06384019C5CEEDD4495040263)
 
    第63行代码表示信号处理函数破坏主程序原本的errno状态，errno是用于保存最近一次系统调用或库函数失败原因的错误码。如果信号处理函数修改了errno，会覆盖主程序原本有效的错误信息。
 
@@ -585,7 +585,7 @@ MyHandler中errno = 1的赋值破坏了错误码errno的设计用途，导致被
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析#1，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MAyYbC-aTJSphdXMrmrQIA/zh-cn_image_0000002699892020.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BB1A204B40889985680EB9C3FBE730AD86BB84D328DD57841EF30EB18249FEF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/_OnPmWmURKazBJaXQBqkWQ/zh-cn_image_0000002829085015.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE269D4A8514A6FBAA500097994CF8BA4EBE8C1EDF1130CA8B9665DCAB211C49 "单击放大")
 
    a. 代码第56行：调用了malloc()函数。
 
@@ -671,7 +671,7 @@ MyHandler中errno = 1的赋值破坏了错误码errno的设计用途，导致被
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析#1，#2定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Nobtx5AARb64MEDeeFRp6A/zh-cn_image_0000002729611347.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC2B86D0E135ADC3BDFD36EDF075E95974C3CE5EC421C36D1A912B1EC763DA7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/oLImJue-QQ2mol8mC-Nc7w/zh-cn_image_0000002800685100.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=40CC6A1C90671FDF9791F7EBC9BCCDFA8833077E2F85136F0CE9AAA333F3BA18 "单击放大")
 
    a. 代码第43行：执行第一次local\_lock.unlock()后，互斥锁已处于未锁定状态。
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-performanc
 title: 滑动丢帧类问题检测方法
 breadcrumb: 最佳实践 > 性能 > 性能检测 > 运行态性能检测 > 滑动丢帧类问题检测方法
 category: best-practices
-scraped_at: 2026-09-16T06:55:06+08:00
-doc_updated_at: 2026-09-15
+scraped_at: 2026-12-08T14:48:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f7f0d57c6577fd4803702bc602f374b3bdcd6cba9f06f1453b484f8c34fb7414
 ---
 

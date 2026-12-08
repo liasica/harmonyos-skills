@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-2in1-windo
 title: 电脑异形窗口
 breadcrumb: 最佳实践 > 应用框架 > 窗口与屏幕管理 > 电脑异形窗口
 category: best-practices
-scraped_at: 2026-12-01T17:26:59+08:00
+scraped_at: 2026-12-08T14:48:40+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:e6522f20a0ee60c577b55886ec93bd9fdb90cd1a14e4f0207be07d7de9e4e4a1
+content_hash: sha256:f61e2335af5bfdaa937cfabece02167df7b3334a1b575dbe7dd9b88e648c096a
 ---
 
 ## 概述
@@ -177,10 +177,10 @@ content_hash: sha256:e6522f20a0ee60c577b55886ec93bd9fdb90cd1a14e4f0207be07d7de9e
 ### 实现效果
 
 **图1** 圆形子窗口效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/mrtC7jrnRtuXh_xGXTkc3A/zh-cn_image_0000002229337273.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEEB7053CAEF8608BC4241B75722E51777B5344A60A12876624FF172FE301084 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/oc3A1IExSE-4-U7PullRMA/zh-cn_image_0000002829086139.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=746AA8DF720614E6648A5EE40B40ED8532754ADA0524BCAD2748481885B8463B "单击放大")
 
 **图2** 三角形子窗口效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4t7v5HznS5yWJFHTF8eAzw/zh-cn_image_0000002194011476.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A5940CF307D9F034F9C103E623E9AEB7013608B2973F6C9A7F18A11517576EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/D5uomB3WQOi7zo70sFakRA/zh-cn_image_0000002800526274.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD2C33484DB7C29413B67B9BCA9BC640EF2DD2399959AE613ECF4D64E0D29A44 "单击放大")
 
 ## 不规则形状窗口
 
@@ -189,7 +189,7 @@ content_hash: sha256:e6522f20a0ee60c577b55886ec93bd9fdb90cd1a14e4f0207be07d7de9e
 待开发的异形窗口，呈现出不规则的形状。这种情况通常先由设计人员提供图形文件，开发人员以文件为输入，基于ArkUI提供的图片处理能力，转化为相应的形状掩码，最后实现不规则的窗口形状。
 
 **图3** 不规则示例图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/UciLkl7HSKaG3aFd2oiCvQ/zh-cn_image_0000002229451765.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD4105DD194454487F1C9660110EA3870DF82CAC2752CA0DFE2023A9E3CF58F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/N0dcWQVBTbCEUfNqg6DdFA/zh-cn_image_0000002829206081.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=9719FA1A626EACD435704A5643F931CF99C68EF0BCCFEEF3FBA1D5634085DD5C)
 
 本节以上图为例说明不规则形状窗口的实现过程。
 
@@ -297,7 +297,7 @@ content_hash: sha256:e6522f20a0ee60c577b55886ec93bd9fdb90cd1a14e4f0207be07d7de9e
 ### 实现效果
 
 **图4** 不规则形状子窗口效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/7xsccFViQx-nBXk9Pct1uA/zh-cn_image_0000002193851884.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBECDF6166FA1FEEA717FE1159A8AE7327AA49CEF413AF733E2E1E9341C934DC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/eJaSfl3gQhe-kzY8Bj3cXA/zh-cn_image_0000002829206079.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=50C4D62C83697D44991C86A9A81D67D353B6D8B98CDF3A0C7EEF96465B1CDAAB "单击放大")
 
 ## **示例代码**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-s
 title: 应用冻屏类问题案例
 breadcrumb: 最佳实践 > 稳定性 > 稳定性案例 > 应用冻屏类问题案例
 category: best-practices
-scraped_at: 2026-12-01T17:27:15+08:00
+scraped_at: 2026-12-08T14:48:56+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:a6ed097342825537754b94f4099176c886bdb998c5fbe594aa58ea240fc1bf07
+content_hash: sha256:9dc63641dd5ce995f7e745b5796315b027ba55c2be8a52b706583425d173fcce
 ---
 
 ## ThreadBlock类问题案例-未正确使用锁
@@ -362,15 +362,15 @@ Tid:2918, Name:example.sceneboard
 
 首先找到上报APP\_INPUT\_BLOCK的时间点，大约在13:40:59.448。事件上报完后，dfx将卡死的scb杀掉。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Whh4j1meSgON7xzMIhcctA/zh-cn_image_0000002370565628.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BD78DB77A00F472C975C9232CE7CC17023D8C0278477DCBB2672B42CEF0E466)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/W9FCc-K7TNeOM8_EFLytPg/zh-cn_image_0000002800525722.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=186B86206B0BAF70248B251D5CD9F4D17BE9236BB0E8243069711E8D97B807BE)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/2hUREDZwRKe5R65bzg91Dg/zh-cn_image_0000002404125265.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA46B8C6134FF48A9E3F223244269047700FF9FE02BF732EB630658BAAD73E0)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/FLNrWN9gSb-hjX5Uke2_vQ/zh-cn_image_0000002829085591.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C6DD0E8A7FB418996D3BA29D78639394A2A3DE361E3122BF96DF382EECD7DE4)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/DLcWz9sGSGGTIS5Xzx2GJA/zh-cn_image_0000002411349608.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4EA1302217C2E4D2C26B50E66F6BAAE4C5E3A112FA0585ED2D428CA56919D73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/2Mci431WQfS3vnAM70RFxQ/zh-cn_image_0000002829205531.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0D7103E2EF98335A3BA5CD302D0437CFCA0688F37FEDDD96739916A9D9C93B5)
 
 查看对应时间点的trace：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/jj4mhLUPR4ywgmV08DX33Q/zh-cn_image_0000002404045457.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C380AEC0219405591C58365C9FAED5675CD8BADB349D8548D2B56AB904A7412)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/KZMDC38STN6NOrcQ6wG-nw/zh-cn_image_0000002800525724.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BD4840FFE70DB534EFD3C0C7BFF07516D10A7F7B8A912E6DC9DF77C7CE9C2C9)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
 
 对应领域排查后发现：swiperPage上将themeStyle加入到了key里面，key变化就会触发控件新建流程。
 
@@ -543,7 +543,7 @@ Tid:5235, Name:edialibrarydata
 
 查看对应时间点的流水信息：进程调用datashare加载云图后卡死，与堆栈信息吻合。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/eLhc1KMMTdibhA_4UyKOgg/zh-cn_image_0000002370565632.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A43E69B5361AA86A0D3433A5839F91C916CD5B7EBE1374720D1A3B3943BE659)查看具体代码：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WbkHaojaQJKgKnV0WjvmZw/zh-cn_image_0000002800685674.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=37BE7B93643F3B3A31BD93314FB233CA015FE17C6A1D90BFE6625CA8DAC081FD)查看具体代码：
 
 在循环中同步加载fileUri是不合理的，当弱网环境或者同时加载大量数据时，极易出现卡死情况，应用侧需进行整改。
 

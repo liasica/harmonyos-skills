@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pre-connec
 title: 冷启网络预建链
 breadcrumb: 最佳实践 > 技术创新 > 通讯 > 冷启网络预建链
 category: best-practices
-scraped_at: 2026-12-01T17:26:57+08:00
+scraped_at: 2026-12-08T14:48:39+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:a7414b49a656588f2eddc912a46d345c4d365739bb121012f2a381f864c6e30f
+content_hash: sha256:b16246a10a59b2ea6a236f24e1e67faaffff5075b88d5eb4633b3a08db105e2f
 ---
 
 ## 概述
@@ -24,7 +24,7 @@ content_hash: sha256:a7414b49a656588f2eddc912a46d345c4d365739bb121012f2a381f864c
 
 使用预建链请求与未使用预建链请求时序对比图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/xr2v13DdRKWLRc-Mn4AmgQ/zh-cn_image_0000002594079346.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=45D0FF1C9B1EDA9251AD6415A49B3B44D29348568B482B4D147A520455F008EF "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-wbi9x_XSha-ip4PfCIO_A/zh-cn_image_0000002624518875.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E8ADE862936207878CC1E889C85765C681AEC668528F8A5AE055683EFE6174 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/bwaCdTO2T8mvL-Pg3auxvA/zh-cn_image_0000002829085703.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEEC1DC768433D15C4C3BE288A90279E740401E244C6C617B912494AC6EA313E "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/cF21rJvnSte-ZbI2JGX4sw/zh-cn_image_0000002800685790.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E6EC521805ECFBFD1C551E793917AD92B56F376A356D3970CA31300A6FE657 "单击放大")
 
 ## 冷启动网络预热
 
@@ -66,7 +66,7 @@ try {
 
 在应用启动时，使用预建链请求与非预建链正常请求对比：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/uRtzl_S3TwGQAR6azuZdxQ/zh-cn_image_0000002594239264.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=0821F06331AAF8C3565AA7AE95DA35293A6C4FFEB1131249BC094D15A1809F08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2Z3CpwseTAyrTvIqgIZGiQ/zh-cn_image_0000002829085705.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=94F8248FA286C8D36B555C5F992A62AEB4F817B61BE9233FE0EBDCF8574DE018)
 
 2.连接复用获取数据：当实际数据请求发起时，直接复用预建链阶段已建立的连接，跳过连接建立过程，实现向目标服务器动态预取数据，以优化资源加载。
 
@@ -95,7 +95,7 @@ try {
 
 从应用启动到发起请求获取数据内容，使用预建链技术与正常请求对比：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Y8bvdAHWRzmmJ89YLCg4WQ/zh-cn_image_0000002624638731.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD9E58847A8EE8D673F61DFF0DAFEC21823FAA84BE782ADB215865C337651B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/IK0tznpCSYGVkFtpm_b0GA/zh-cn_image_0000002800525844.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=311DC684F44742311951D25514579DB1A93D968D6677DB87BA9BAB612ED42478)
 
 ## 常见问题
 

@@ -3,15 +3,15 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用DevEco Testing进行稳定性测试
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 稳定性测试 > 使用DevEco Testing进行稳定性测试
 category: best-practices
-scraped_at: 2026-12-01T17:27:11+08:00
+scraped_at: 2026-12-08T14:48:51+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:7f0308f70c83da55478d0958697f61b5b0f95b6a353934107e5309c31adb4de4
+content_hash: sha256:a2ece286a929a20cf64b7146a5e5235b44e62d7c7959e245d0445c616d2bb3f9
 ---
 
 本文介绍DevEco Testing为HarmonyOS NEXT应用开发者提供的稳定性测试服务，涵盖稳定性基础质量测试和应用探索测试。稳定性基础质量测试依据HarmonyOS NEXT稳定性测试建议，提供应用稳定性基础检测能力，帮助开发者快速上手稳定性测试。应用探索测试采用基于专家经验的智能遍历方法，驱动测试高效执行，构建应用专属测试模型，帮助开发者有效识别应用故障。
 
 **图1**   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/DwIIeMQ6TFig5XKWFR1LxQ/zh-cn_image_0000002792090977.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=39EAA699A138587CED8958F1DF36FE59BF5745EFBCEB3C0FE6AF59D6FC2C9366 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/TQGKTVA-Rfa7UM6Xnt7lIQ/zh-cn_image_0000002829086519.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2E66BC3EDE509A7D2F1C1FEE95D8BEB399D554BEE920BDDE6DA749E7D97D6CE "单击放大")
 
 ## 稳定性基础质量测试
 
@@ -21,7 +21,7 @@ content_hash: sha256:7f0308f70c83da55478d0958697f61b5b0f95b6a353934107e5309c31ad
 
 进入DevEco Testing客户端，在左侧菜单栏选择“测试服务”，点击“稳定性基础质量测试”服务卡片，即进入任务创建界面。按需配置任务参数，点击创建任务即开始测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Sh6aDX8lQW-lmb9AmLZR4g/zh-cn_image_0000002475040597.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2A947F2199747AA6BD0A623343473D31E9372AB1606F47E406BACFE5F3C2B41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/MtH7VAUGTl2kz2xKldZU8g/zh-cn_image_0000002800686608.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBFF34C1CE9CBD4C48DA947AC992D960A7D910EBF32EC1F21587B00F95DB0F31)
 
 任务名称：用于标识任务，工具会根据时间生成默认任务名，支持自定义修改。
 
@@ -45,7 +45,7 @@ content_hash: sha256:7f0308f70c83da55478d0958697f61b5b0f95b6a353934107e5309c31ad
 
 创建任务后，将会跳转到执行页，进入测试环境初始化阶段。待测试环境初始化完成，待测应用被启动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jlRamre2SiqVUafZsEnKIw/zh-cn_image_0000002475126385.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF3082537A075ED0835B3E838725FB44297407FBB6F8C5B210B715F5287D4C03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/pJrOWyJgTnGJiWLo3abhLA/zh-cn_image_0000002829206465.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=18FBCBFFCF07AC1E0D2B4B11ED4BCC381A0DCFD4EA6A53E56A2C80CAD62E5483)
 
 测试过程中，在测试页面可以看到测试进度、检测状态、实时投屏及执行日志。
 
@@ -55,13 +55,13 @@ content_hash: sha256:7f0308f70c83da55478d0958697f61b5b0f95b6a353934107e5309c31ad
 
 任务信息中，可查看当前应用信息、任务执行时长及详细的环境参数（配置信息及环境信息），点击打开目录按钮支持导出HTML的报告文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/P_xhb3TKTyir2w4n6wpl-w/zh-cn_image_0000002475127285.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE650C907ACDD068B794666EB5734D11F4BC0382B95E192967C0792842DC0463)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/1y5SlgIBRYWSRPTA5nSV8A/zh-cn_image_0000002800526650.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA8CB7FAE1165F027FD850E160F9CBD9F423D4370D683B181820F88515988840)
 
 测试概览中，包含结果统计及检测规则，可直观查看本次任务中，测试项检测结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/nzJMM3UgTLGV4ClTfqW5ig/zh-cn_image_0000002441728014.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9938E84BB54FBC0A089AD535F70F8FA9EAB6CE6D94C41B7978248D94A3C8D7)检测不通过或检测异常的规则项，点击查看详情即可查看异常问题详情，包含检测项概览、测试截图、问题列表。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/f3BvRB_NTEqWJjs9Yqa7vA/zh-cn_image_0000002800686610.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=A03B8A86D4AD3A764A327BF410795DD1A0C9E4485D94CAF1981ACF835380D73E)检测不通过或检测异常的规则项，点击查看详情即可查看异常问题详情，包含检测项概览、测试截图、问题列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/2O-WjUVsSlSCx0Ve820r7Q/zh-cn_image_0000002475048409.png?HW-CC-KV=V1&HW-CC-Date=20261201T092711Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4136D23662564891102F1008EC89E965C44C89FBE50D430B4E15504DDACA95D)点击查看按钮，支持查看测试过程中的日志，用户可结合问题描述及日志详情进一步分析。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/VrzqOZs2RQGNNiXcarh18w/zh-cn_image_0000002829206467.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADBB7640A6B166F156FA0A4D1F096C45F2B472EC1388A38535DFE4292C85CB20)点击查看按钮，支持查看测试过程中的日志，用户可结合问题描述及日志详情进一步分析。
 
 **说明** 
 

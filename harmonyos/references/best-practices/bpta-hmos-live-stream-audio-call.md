@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hmos-live-
 title: 基于媒体能力实现直播连麦功能
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 基于媒体能力实现直播连麦功能
 category: best-practices
-scraped_at: 2026-12-01T17:27:05+08:00
+scraped_at: 2026-12-08T14:48:45+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:19aac858e5d0e9000b181ed47dc7fa51c00c9580dc2e489cd5a2eb78e6f1c3af
+content_hash: sha256:09775e20cb649e9a0c47a73f718bf94ad4c773bed1ce4ae7da0749c40a5e4298
 ---
 
 ## 概述
@@ -16,13 +16,13 @@ content_hash: sha256:19aac858e5d0e9000b181ed47dc7fa51c00c9580dc2e489cd5a2eb78e6f
 
 因此，本文将聚焦于客户端开播侧的音视频流解码播放，详细介绍对应的技术实现方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播连麦系统的处理链路可参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/dnsH_4uuQ4CPWOpm5wi2lQ/zh-cn_image_0000002765180728.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAE19454A743DAF352F0390452E6C649538EEA8302C7B2AFE01A0013BB358744 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/c0V4D1rWQ3W3-Hk7_Zomow/zh-cn_image_0000002800525268.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AA043C786077E520B0957C41BAFC287EFD3C2E236824D27DEBD8D7DBD576896 "单击放大")
 
 ## 直播连麦架构
 
 以两路主播连麦场景为例，云端、应用客户端及系统的分层技术架构图如下图所示。实际直播场景支持多路连麦，每一路客户端的技术方案和基本原理均相似。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/AI-oe-pdQdO0Ju1R1l4LsQ/zh-cn_image_0000002518209536.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=61CA7FA5257D8C2EEF5058F34A253D959FA061CAD382E5CF623FF74894495E2E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/oKeL4iuaTtG5ml7TsJafxw/zh-cn_image_0000002829205079.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=6665F59382A2844D32F4287F3B89CE7992F80B4EA52AEDED6A71D86FE5AE67E5 "单击放大")
 
 由上图可见，直播连麦的整个流程可以分为**“发起连麦”**、**“连麦建立”** 和 **“观众观看”**三个主要阶段。
 
@@ -42,7 +42,7 @@ content_hash: sha256:19aac858e5d0e9000b181ed47dc7fa51c00c9580dc2e489cd5a2eb78e6f
 
 主播1客户端从云端拉取主播2的视频码流（通常为H.264或H.265格式）并解码，与连麦UI布局XComponent创建的Surface ID关联后，即可直接渲染上屏显示。其原理示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/dHaMEfozT_SGCfazu9_vfw/zh-cn_image_0000002518369668.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C8B27AC5EA6969F88EA001889E14D0B13C165F0F0082E3A1EAEF55DF39EBCB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/BEBcP3SGQjSCg_BxBlgWHQ/zh-cn_image_0000002829085135.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=02C3DC92D67C9B8A382E12F43ACCEB35B794104E5AA86CFB96B7A3AF1020D491 "单击放大")
 
 ### 开发步骤
 

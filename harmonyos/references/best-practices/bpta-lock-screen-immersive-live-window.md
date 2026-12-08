@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-lock-scree
 title: 锁屏沉浸实况窗
 breadcrumb: 最佳实践 > 行业场景解决方案 > 出行导航 > 锁屏沉浸实况窗
 category: best-practices
-scraped_at: 2026-12-01T17:27:06+08:00
+scraped_at: 2026-12-08T14:48:46+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:d777ae6b09570e39ec7a02fde91aa902fafd99abd32504b5c46d06ee750ab6ba
+content_hash: sha256:40d5139bec48ecd99c33f29a6d2ef666522bc1883a8cbd458bb015875aa18425
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:d777ae6b09570e39ec7a02fde91aa902fafd99abd32504b5c46d06ee750
 
 **图1** 用户获取实时信息界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/m7dKIW6wRYKSQrJCrCOqvg/zh-cn_image_0000002484414413.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D0577D761A7B447D07A0087FA7ED1557BA410B71AE3C60FDD43F9B1C8C942F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/g4NuD6_bQ3yXum2bQ0TgOQ/zh-cn_image_0000002829206221.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9D606C96F5CE2B98F71E0B0313CC0FA624B3F425C2BEB9A0EBC695EDB112E8 "单击放大")
 
 当用户退出主界面操作后，可通过下拉通知栏或点击胶囊态实况窗快速获取导航概要；当设备进入锁屏状态时，将进一步展示沉浸式锁屏实况窗界面。这种设计可实现实时获取当前信息，既保证了核心业务流的持续可视化，又实现了用户注意力资源的智能分配。
 
@@ -24,7 +24,7 @@ content_hash: sha256:d777ae6b09570e39ec7a02fde91aa902fafd99abd32504b5c46d06ee750
 
 **图2** 在锁屏页面点击实况窗打开锁屏沉浸实况窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OGZ_7LJDTJOqPJ2vUTNBqg/zh-cn_image_0000002484415005.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C2A5CA4E321A07BA1EC5BAD3B3D4D62C3D6FAF521C02307F6D6A89064300549 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/x5llT0gNRTmQ4XPUum0UKQ/zh-cn_image_0000002800686358.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=F445016AC2DB1332CEC4494CE7726489AA79C3E1E6FD1B5A0AC9B746B543146D "单击放大")
 
 锁屏沉浸实况窗的创建依赖于实况窗功能，用户需要点击实况窗展开完整锁屏沉浸实况窗卡片。因此创建锁屏沉浸实况窗的应用需要申请实况窗权限和锁屏沉浸实况窗权限，详情请参考Live View Kit（实况窗服务）的[开发准备](../harmonyos-guides/liveview-preparations.md)。
 
@@ -34,7 +34,7 @@ content_hash: sha256:d777ae6b09570e39ec7a02fde91aa902fafd99abd32504b5c46d06ee750
 
 **图3** 车道级导航锁屏沉浸实况窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/3E5YidaoQjWpeazbVvnnBQ/zh-cn_image_0000002484291273.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F301DB174C314DC871F432C5882115522B4A98AE4EBCCC536A1B2DEB173BAB7E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/YMcdWO2pQMqfklmT3xnl-g/zh-cn_image_0000002829206219.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5ACBF56E85BF8A893712B139116023403EFDD46F4F438FF3F73AB4656B5019C "单击放大")
 
 由于锁屏状态的特殊性，锁屏沉浸实况窗通常为被动更新，因此需要有合理的更新策略。以车道级导航为例，当用户的车辆所在车道发生变化时，应更新车道信息，并定期更新导航信息，以保持锁屏沉浸实况窗内容的新鲜感和实时性，确保用户能够持续获取信息并合理分配注意力资源。
 
@@ -42,7 +42,7 @@ content_hash: sha256:d777ae6b09570e39ec7a02fde91aa902fafd99abd32504b5c46d06ee750
 
 **图****4 锁屏沉浸实况窗架构图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/NOvCjyHfRxW7uKIQ-SOc-Q/zh-cn_image_0000002309310946.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=452E1A57200F619FC2250D242D4004F664349E7BBD5F21438BA6D2D745B1B6E9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/rlRlyJkuRJC-9dhx5Hws4g/zh-cn_image_0000002800686354.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B970AE962C4C0CC9866AD7D9B6354B0415DE866D987E4DA4F26ECD1FE860A2 "单击放大")
 
 锁屏沉浸实况窗的创建和更新依赖于[Live View Kit（实况窗服务）](../harmonyos-guides/live-view-kit-guide.md)，具体流程如下：
 
@@ -134,7 +134,7 @@ content_hash: sha256:d777ae6b09570e39ec7a02fde91aa902fafd99abd32504b5c46d06ee750
 
 **图5** 锁屏沉浸实况窗实时更新
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/qB9jrLHOS-qwgb9tv__xew/zh-cn_image_0000002484410785.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBAC37052FB9D826C43AF730F21E853E10FC716BE0B2718F5AF64515BDB3A5ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/GLnWoIuZTXy_0VIwhaTfMQ/zh-cn_image_0000002800686352.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD06146419C9B0EB22E60D232CD968C64C4D588ADAD578680A9DAFB44AC4F461 "单击放大")
 
 ### 开发步骤
 
@@ -156,7 +156,7 @@ content_hash: sha256:d777ae6b09570e39ec7a02fde91aa902fafd99abd32504b5c46d06ee750
 
 **图6** 锁屏沉浸实况窗实时更新时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/xYOdNnerQmy8NlpqdXlAjA/zh-cn_image_0000002343349997.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FDF3740B255BA2866B5CB9FB23B962FF2C91E94C31D010A3089B65D445B7B60 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/DEH6UCHmSlyUhMk0o9L7NQ/zh-cn_image_0000002800526406.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC21EF1C811934F242EC0A88A5DE748C727160F8BDE4799C68968BCCCC8DD441 "单击放大")
 
 1. 申请后台长时任务，确保在后台能够发布公共事件以传递更新数据。
    * 在申请后台长时任务之前，需确认应用已在module.json5中声明后台运行权限。
@@ -352,7 +352,7 @@ content_hash: sha256:d777ae6b09570e39ec7a02fde91aa902fafd99abd32504b5c46d06ee750
 
 **图7** 手机折叠态和展开态锁屏沉浸实况窗对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/rBVFzrM2QZ-d76zekaHszQ/zh-cn_image_0000002451295374.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=A79BF92519B1CD676C6B772E0D1FD987C8B92CC8EB3D04DE3161EED656DB2DE7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ichvLzoLQD-NsuWHxJZKqQ/zh-cn_image_0000002829086271.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B1E43C6DC1ABBFF8C0EE1AF59F6E3BF8849ECD01EECC9ED4EBBB0144A2D7CE7 "单击放大")
 
 为了适配不同尺寸的实况卡片和多样化的设备形态，沉浸式实况展示应采用自适应的多断点布局方案，以确保在各种产品上能够实现自适应布局。可以参考[断点](bpta-multi-device-responsive-layout.md#section1532120147301)。
 

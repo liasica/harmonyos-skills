@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-memory-bas
 title: 内存基础知识
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 分析内存占用问题 > 内存基础知识
 category: best-practices
-scraped_at: 2026-12-01T17:27:07+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:f2d4d587a37d9cc25e02970124ba31413eddbf8534ae79ad5f4bbcd9e82136d6
+scraped_at: 2026-12-08T14:48:47+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:4ce6d8a6e57a92178752c1f53170c42fe89ea5f891d75ceacaed26c1e5e5b8a0
 ---
 
 ## 基本概念
 
 **内存组成关系图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/jgLZVl66Q3CItila85kx2w/zh-cn_image_0000002404124981.png?HW-CC-KV=V1&HW-CC-Date=20261201T092706Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FD62E078DD77C7726212E8A0522A1E3C9CF9FD11238602BEE30E82A072F6E2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FLfn-MMtS1GbO8CPILeBLw/zh-cn_image_0000002829343331.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=E55097353CBED36928CA177FA2B7956F9821924B7AB2896DD3200FFB026AF27C)
 
 上图展示了内存基础的组成部分（RSS，PSS，VSS，物理内存，Swap）之间的关系,下表对内存各组成部分进行详细介绍。
 
@@ -47,7 +47,7 @@ content_hash: sha256:f2d4d587a37d9cc25e02970124ba31413eddbf8534ae79ad5f4bbcd9e82
 
 **应用内存组成图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/sCskcvsJTr6hWHsSI2oUgg/zh-cn_image_0000002370405428.png?HW-CC-KV=V1&HW-CC-Date=20261201T092706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F28DE58F60B882A78BF014999F3745EE39F32D6D2955C0F5B9F5CA15012BC11B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/7KjMX37lT8O5Bx2dkaBhAw/zh-cn_image_0000002829303283.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CE4C3C20479F932C055402200312A845FA364CDDB8418E61770AD8ADF370B6)
 
 上图展示了应用进程映射的虚拟内存空间基本的组成部分，下表对内存各组成部分进行详细介绍。
 
@@ -56,7 +56,7 @@ content_hash: sha256:f2d4d587a37d9cc25e02970124ba31413eddbf8534ae79ad5f4bbcd9e82
 | 栈（Stack） | 存放函数调用栈帧，包括局部变量、参数、返回地址等。 | 每次函数调用时自动分配，函数返回后自动释放。 | 增长方向：向低地址增长。  限制：默认大小有限（通常几MB），过深递归可能导致栈溢出。 |
 | mmap分配区域 | 用于文件映射、匿名映射、共享内存、大块内存分配等。 | 使用mmap系统调用时； 使用malloc分配大块内存（超过阈值）时； 使用shmget创建共享内存； 使用mmap映射文件内容到内存进行读写。 | 优点：灵活，支持按需加载、共享访问。 |
 | 共享库（Shared Libraries） | 加载动态链接库（如 libc.so，libpthread.so）。 | 程序启动时由动态链接器加载，程序运行时通过dlopen加载。 | 特点：多个进程可以共享同一份物理页（节省内存）。包含在mmap分配区域。 |
-| 堆（Heap） | 动态分配内存，用于malloc，calloc，new 等操作。 | 在运行过程中根据程序需求动态扩展。 | 增长方向： 向高地址增长。  管理方式: 通过brk和sbrk系统调用来调整堆顶。 |
+| 堆（Heap） | 动态分配内存，用于malloc，calloc，new 等操作。 | 在运行过程中根据程序需求动态扩展。 | 增长方向： 向高地址增长。  管理方式： 通过brk和sbrk系统调用来调整堆顶。 |
 | Heap Alloc | 已被分配并正在使用的堆内存大小。 | 每当程序显式地请求内存（例如通过new关键字或类似的内存分配函数）并且成功获得所需内存时，即视为已分配内存的一部分。 | 直接反映了应用程序当前实际使用的堆内存量。 |
 | Heap Free | 已在堆中分配但尚未被使用的内存。 | 初始分配时，整个可用堆空间被视为“自由”的。随着程序运行，部分自由内存被占用，剩余未被使用的部分即为Heap Free。 | 这部分内存可供后续分配使用，但如果长时间未被利用，则可能造成浪费。 |
 | ArkTS Heap | 由ArkTS管理的堆内存。它主要用于存储对象实例、变量等动态数据。 | ArkTS代码分配的堆内存。 | - |

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-archit
 title: 架构概览
 breadcrumb: 最佳实践 > 应用架构 > 架构概览
 category: best-practices
-scraped_at: 2026-09-02T15:03:15+08:00
-doc_updated_at: 2026-08-10
+scraped_at: 2026-12-08T14:48:39+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7b64bf91b8c9d5f76acc259ce875bd6f7d235bcd926de9e3d084057632a1fe91
 ---
 

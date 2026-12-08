@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distribute
 title: 跨设备剪贴板
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 跨设备剪贴板
 category: best-practices
-scraped_at: 2026-12-01T17:26:56+08:00
+scraped_at: 2026-12-08T14:48:38+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:e8f24c1f6d0f0b0a158dd8f03057d6b961ce6d0aab5264e59dd7e2ca7f51f1c7
+content_hash: sha256:85a57b764b6c135e61ba27c56f193ccfff7b5f94e7d1297743aa5d0236307816
 ---
 
 剪贴板分为本地剪贴板和跨设备剪贴板，本地剪贴板提供设备内的内容复制粘贴，跨设备剪贴板提供跨设备的内容复制粘贴。
@@ -14,11 +14,11 @@ content_hash: sha256:e8f24c1f6d0f0b0a158dd8f03057d6b961ce6d0aab5264e59dd7e2ca7f5
 
 当开发者正在开发一款浏览器类应用，或是备忘录、笔记、邮件等富文本编辑类应用时，均可接入跨设备剪贴板，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ok40dt2eRKix-P8guYbwUA/zh-cn_image_0000002757092113.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB466A7F070EC398B95DA9C77038F775E97A863148F4E5692965DDEE88E9D7DE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/_KA_rm55RTibxwt47z4u2Q/zh-cn_image_0000002800685138.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=0500D2F4329DB2044466E7F763119EDA0B36FDD3536E553503C9C93FFE02F4B4 "单击放大")
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/zog-2JfoTlm9IxKMIwJe3w/zh-cn_image_0000002563685436.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5AFA8CF599E47F2B3D13997F5C0BFBA11A0C948AAA03844E5C7195792F11CF6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/FYTKQWQ2SOuPo9x3_JNXVg/zh-cn_image_0000002800685140.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E4B4A4F9A529B08FF42A070E7D1B650DCE79FA2558E39F10AED29BBE3E4FAEB "单击放大")
 
 1. 用户在设备A复制数据。
 

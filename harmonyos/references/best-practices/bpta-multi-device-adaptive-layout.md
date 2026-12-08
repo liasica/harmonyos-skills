@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 自适应布局
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 界面元素自适应变化 > 自适应布局
 category: best-practices
-scraped_at: 2026-12-01T17:27:01+08:00
+scraped_at: 2026-12-08T14:48:42+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:7c6fa6c78e46042b3c71e63d272b9f3e258917e20b6ea37cb081ed5d63e855ee
+content_hash: sha256:53e872e51ab36d0d20ea5dccf0853f00e68e1b574e2b0fdefbc743c4687d4d07
 ---
 
 针对常见的开发场景，方舟开发框架提炼了七种自适应布局能力，这些布局可以独立使用，也可多种布局叠加使用。
@@ -54,7 +54,7 @@ content_hash: sha256:7c6fa6c78e46042b3c71e63d272b9f3e258917e20b6ea37cb081ed5d63e
 * 当父容器的尺寸大于600vp时，父容器中多余的空间全部分配给中间内容区。
 * 当父容器的尺寸小于600vp时，左右两侧的留白区按照“1:1”的比例收缩（即平均分配父容器的不足空间）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/VL2Hjyk1S3KG8NuyjNICrA/zh-cn_image_0000002768365066.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D50992567FD82724105C67A1AB5388BE609CB6181A0A2CD9DE091DC00895B95 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Wv5IKW9FSgmsKAtPO_8sZA/zh-cn_image_0000002829085629.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=87C9FCDC5E1CFA387FE12EA9C1ACCA4F43A07B042237B24F18670B85424892C9 "单击放大")
 
 ```typescript
 @Entry
@@ -115,7 +115,7 @@ struct FlexibleCapability1 {
 
 文字和开关的尺寸固定，仅有中间空白区域（Blank组件）随父容器尺寸变化而伸缩。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/0dzfQhhOTlSqOSvp6gnhbA/zh-cn_image_0000002768205236.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F3D1136B5FAED1B9A29B795A89C8309F4DCE346D720D019C3F6E87DB4A2219 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/lnSOt-LHSXe326xPnr2H7g/zh-cn_image_0000002800525760.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=6866D54CE97E7714B451F5C2160C457BD7EB36A2F40946823902B851804E2ABE "单击放大")
 
 ```typescript
 @Entry
@@ -182,7 +182,7 @@ struct FlexibleCapability2 {
 
 父容器尺寸变化过程中，图标及文字的尺寸不变，图标间的间距及图标离左右边缘的距离同时均等改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/pbCeyfeiREOZN-Gm3K0F1w/zh-cn_image_0000002797525223.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBE65062C18AE5CAE97DDF1E19DA3384FFF153C9DC6128FEBC60F1B96E4DCFCF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/FqaXG6KXQ--octh3YX8WzA/zh-cn_image_0000002829205567.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=795D976174787F1513247B9B8CB3EF825C1EDD4EBFE76E7A616608BF5DCD104E "单击放大")
 
 ```typescript
 @Entry
@@ -285,7 +285,7 @@ layoutWeight存在使用限制，所以实际使用过程中大多通过将子�
 
 将三个按钮的.layoutWeight(1)分别替换为.width('33%')、.width('34%')、.width('33%')，也可以实现与当前同样的显示效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/D7UI5iazS9KinZikItiryA/zh-cn_image_0000002797525315.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3E7B5DAE77237DC8A7CB1851A5E191D78EDC6BBC004A063DA18344C479F6DF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/qlrJJ0v5TcivGwJBLo7K5A/zh-cn_image_0000002829205563.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84DE7FB240DA03099F3E9781B21296FB966CF2B64FE32638EB6E6D4C70918E2 "单击放大")
 
 ```typescript
 @Entry
@@ -370,7 +370,7 @@ struct ProportionCapability {
 
 为方便查看效果，示例中特意给Column组件加了边框。可以看到Column组件随着其Flex父组件尺寸变化而缩放的过程中，始终保持预设的宽高比，其中的图片也始终正常显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/U2EdQ30ATjmGmnv109czEg/zh-cn_image_0000002768205538.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=A593E0DA4A49CB39E3B8B27C9B36994F9108900D8140EDBE755BF6547498FB46 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Qbb7ossCRaeo8fDAES06jA/zh-cn_image_0000002829085621.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=350AE8666CF33E6C5B716E0BB037631C327A0790CD5C5F54EC9F069F0396F0B7 "单击放大")
 
 ```typescript
 @Entry
@@ -461,7 +461,7 @@ struct ScaleCapability {
 
 分别通过List组件实现及通过Scroll组件配合Row组件实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/WgPtEUuFS5qPEU-4uKOyRg/zh-cn_image_0000002797525681.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F0F375A515DB4B470B137E5D313896D5C717DFF1F216B8785D70467EA79BF3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/TG8XBQPES-eoiSXUCUg59w/zh-cn_image_0000002829085627.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=7190FE26C651436525959F2F197C73373A70D3C1417A2B0FA9525811DA85D998 "单击放大")
 
 （1）通过List组件实现。
 
@@ -610,7 +610,7 @@ struct ExtensionCapability1 {
 
 父容器尺寸发生变化时，其子元素按照预设的优先级显示或隐藏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Dtf73_V2QcanOhW9Y_lSdg/zh-cn_image_0000002768365876.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE800549C968425F4D2894E5CF97E58CC0B81233E1FD8F83BDD22493B07EEEA7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/i6pcKtRSQ1mAgaTMtqNKyw/zh-cn_image_0000002829085623.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=27FDDE2A4EF954B95CD21805003B36939A1D64FBD052D03A2EC6071448A00E9E "单击放大")
 
 ```typescript
 @Entry
@@ -716,7 +716,7 @@ struct HiddenCapability {
 
 父容器中的图片尺寸固定，当父容器尺寸发生变化，其中的内容做自适应换行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/QI8DubE_S4SX0unI3LSi6Q/zh-cn_image_0000002797528317.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092700Z&HW-CC-Expire=31536000000&HW-CC-Sign=514559362CDF1558489ACB95B9893D9C72783F9DA8357B624C7B02D50A2BC8EA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/TcXmh_vrSVqM5fPiNv3uMQ/zh-cn_image_0000002800685710.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A783666B5E300DE1057A284409F4057C8DBEE973C953424BE34EA19C31D28A9 "单击放大")
 
 ```typescript
 @Entry

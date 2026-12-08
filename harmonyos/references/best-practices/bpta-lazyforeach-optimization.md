@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-lazyforeac
 title: 懒加载优化性能
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 懒加载优化性能
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:d826e805f955f8b20345f776bbc13f8edbffb426f930eccf6dc2e9fa9e2062e2
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:98a9f7a71b4147db9f3366c0f5c3174015fd0b47e31200d2642996fa3a63a3a4
 ---
 
 ## 概述
@@ -28,8 +28,9 @@ content_hash: sha256:d826e805f955f8b20345f776bbc13f8edbffb426f930eccf6dc2e9fa9e2
 
   其数据加载、组件树挂载、页面渲染的示意图如下所示：
 
-  **图1** ForEach渲染过程示意图  
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zbcCXxbQRWOj6k64w6hA9w/zh-cn_image_0000002194010368.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B705C20F1A35606A27399E09BB965DBA17B6BC5E97558DF7001B88C4F5A9E880 "点击放大")
+  **图1** ForEach渲染过程示意图
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/bfbGanuGSgqKXDsQ6FJJEA/zh-cn_image_0000002829303357.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C0420B68C4431D1108384368C723A590E9B48F2BB3BA2AD9728B1048E5ACC25)
 
   如果列表数据较少，数据一次性全量加载不是性能瓶颈时，可以直接使用ForEach；但是当数据量大、组件结构复杂的情况下ForEach会出现性能瓶颈。这是因为要一次性加载所有的列表数据，创建所有组件节点并完成组件树的构建，在数据量大时会非常耗时，从而导致页面启动时间过长。另外，屏幕可视区外的组件虽然不会显示在屏幕上，但是仍然会占用内存。在系统处于高负载的情况下，更容易出现性能问题，极限情况下甚至会导致应用异常退出。
 * 数据懒加载
@@ -44,7 +45,7 @@ content_hash: sha256:d826e805f955f8b20345f776bbc13f8edbffb426f930eccf6dc2e9fa9e2
 
   **图2** LazyForEach渲染过程示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/g4iRMyylQ7mzlQT0g4U5qA/zh-cn_image_0000002229450649.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=3715C197E0E6C4C3BB9BE00CFE4CF99028D3708F48F07F07FAAB54F2DEE4F2DC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/siXAyfIdTiWR-glekVOExg/zh-cn_image_0000002800943476.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=D366A398882F255597AFD0C15ECD57042317977E9037B65685F27DB0BFEDDA9C)
 
 LazyForEach实现了按需加载，针对列表数据量大、列表组件复杂的场景，减少了页面首次启动时一次性加载数据的时间消耗，减少了内存峰值。不过在长列表滑动的过程中，因为需要根据用户的滑动行为不断地加载新的内容，这需要进行额外的数据请求和处理，会增加滑动时的计算量，从而对性能产生一定的影响。然而，合理使用LazyForEach的按需加载能力，通过在滑动停止或达到某个阈值时才进行加载，可以减少不必要的计算和请求，从而提高性能，给用户带来更好的体验。总之，在实现按需加载的场景中，需要综合考虑性能和用户体验的平衡，合理地优化加载逻辑和渲染方式，以提升整体的性能表现。
 
@@ -72,12 +73,12 @@ LazyForEach作为常见的渲染控制的方式之一，常用的使用场景有
 
 cachedCount可与以下数据渲染方式配合使用：
 
-* LazyForEach：cachedCount控制可视区域外预加载的列表项数量，只在LazyForEach中生效。
-* Repeat：cachedCount同样生效，且存在两层含义——容器级cachedCount控制可视区域外预加载数量，模板级cachedCount（在.template()的TemplateOptions中设置）控制模板节点复用缓存池大小。
+* LazyForEach: cachedCount控制可视区域外预加载的列表项数量，只在LazyForEach中生效。
+* Repeat: cachedCount同样生效，且存在两层含义——容器级cachedCount控制可视区域外预加载数量，模板级cachedCount（在.template()的TemplateOptions中设置）控制模板节点复用缓存池大小。
 
 cachedCount的使用方法如下所示。
 
-```screen
+```typescript
 // Used in conjunction with LazyForEach
 List() {
   LazyForEach(this.data, (item: string) => {
@@ -123,7 +124,7 @@ List() {
 
 在混合布局中，容器内部包含不同的组件树。这种场景常见于电商首页、社交媒体等复杂应用，其中可能同时存在图片卡片、视频卡片、文本列表等多种异构组件类型。它们的渲染逻辑、数据结构和交互方式各不相同，对性能优化提出了更高要求。
 
-1.针对多组件的快速滑动的场景，滑动过程中可能出现上一次渲染内容的“残影”问题。建议在自定义组件上标记@Reusable（参考：[@ReusableV2装饰器：V2组件复用](../harmonyos-guides/arkts-new-reusablev2.md)）以启用组件复用机制，同时需要在[aboutToReuse](../harmonyos-references/ts-custom-component-new-lifecycle.md#abouttoreuse)生命周期回调中妥善处理组件状态的重置逻辑，确保组件在被复用时能够正确展示新数据。
+1.针对多组件的快速滑动的场景，滑动过程中可能出现上一次渲染内容的“残影”问题。建议在自定义组件上标记@Reusable（参考：[@ReusableV2装饰器：V2组件复用](../doccenter-capabilities/arkts-new-reusablev2.md)）以启用组件复用机制，同时需要在[aboutToReuse](../doccenter-references/api/ts-custom-component-new-lifecycle.md#abouttoreuse)生命周期回调中妥善处理组件状态的重置逻辑，确保组件在被复用时能够正确展示新数据。
 
 2.针对不同类型的组件，建议为其分配不同的reuseId标识。当新数据需要渲染时，复用机制会优先在对应reuseId的缓存池中查找空闲组件实例。这样可以确保复用的组件与待渲染数据的类型相匹配，避免因组件结构不一致而触发不必要的销毁与重建流程，从而减少性能开销和潜在的界面卡顿。
 
@@ -146,7 +147,7 @@ List() {
 
 1. 通过日志观察键值、子组件创建的情况，参考如下所示。开发者需要留意日志中是否出现相同的键值、子组件出现的次数与实际不符等情况。
 
-   ```screen
+   ```typescript
    LazyForEach(this.data, (lazyForEachItem: string) => {
      ListItem() {
        Row() {
@@ -164,7 +165,7 @@ List() {
    ```
 2. 通过Profiler调优工具抓取Trace，可以判断子组件创建的次数。如下图所示，在该帧中出现大量的BuildLazyItem切片，每一次BuildLazyItem对应一次子组件的创建，对比数量可知LazyForEach按需加载失效。关于调优的内容可参考[性能分析](bpta-optimization-tool-practice.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/liY0AX8_REGY_igBW0d2gg/zh-cn_image_0000002194010376.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=94FBB6C65A0C9C7793E7D25504207DA295A7C377C870B9D796EB382B8B079B6C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/fzAsD9KjTui2-JjxFjpOHg/zh-cn_image_0000002800783548.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=B88F8A00C1B679FD996EC2CD9254F43F1482DF38850F6671962AB0A1C9E4E1DE)
 3. 通过HiDumper查看组件信息，判断组件的渲染情况。关于HiDumper的内容可参考[hidumper](../harmonyos-guides/hidumper.md)。
 
 ### 混合布局中懒加载失效场景
@@ -228,7 +229,7 @@ struct Index {
 
 ### Scroll嵌套List导致按需加载失效
 
-当Scroll容器嵌套List组件加载长列表时，若不指定List的宽高尺寸，则默认加载全部ListItem，导致按需加载失效，甚至会导致应用卡顿、崩溃，详细案例可参考[布局优化指导](../harmonyos-guides/arkts-layout-optimization-guidance.md)。
+当Scroll容器嵌套List组件加载长列表时，若不指定List的宽高尺寸，则默认加载全部ListItem，导致按需加载失效，甚至会导致应用卡顿、崩溃，详细案例可参考[布局优化指导](bpta-improve-layout-performance.md)。
 
 ### GridItem未设置高度导致按需加载失效
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-foldable-g
 title: 双折叠应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 手机 > 双折叠应用开发
 category: best-practices
-scraped_at: 2026-12-01T17:27:04+08:00
+scraped_at: 2026-12-08T14:48:44+08:00
 doc_updated_at: 2026-09-15
-content_hash: sha256:c05340e2788d61305844042a0e25cea497e2c1a001ee77c4772ac3506d1164bb
+content_hash: sha256:d4326342b658c41a36ecfca0fdfae5cd8979b0072cbe2bacab5d0914d832cdbc
 ---
 
 相对于直板机，双折叠有以下明显特点：
@@ -146,17 +146,17 @@ content_hash: sha256:c05340e2788d61305844042a0e25cea497e2c1a001ee77c4772ac3506d1
 
 1. **智感握姿**：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，自适应调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/zqVxNnnySdeLog6AeXGK8g/zh-cn_image_0000002585466362.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAEFB71487194AA72B9788390C54BAA138338C19F3F764F1D2F56672D8046A4C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/80AoH3KQTvu4yFtI9QS5Uw/zh-cn_image_0000002829086217.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FCECB666127BC5E65F55181572E314003D322E68F6314F1D89E4C89AE5AC96B "单击放大")
 
    通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](../harmonyos-references/js-apis-awareness-motion.md#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
 2. **跟手弹框**：为了减少用户操作路径过长的情况，在折叠态和展开态可通过跟手弹框进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/5LHaEMJmQG-cmb_M6MigAw/zh-cn_image_0000002585626308.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0471AC03B512BDF0964243F10C9599646D6F2E4683752C9D15FCBB267D1F1C7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/jHb6CxwhR7u8sezwptBQnQ/zh-cn_image_0000002800526356.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=50D19FB7E1F09A04198642E889438925356113A7860127892B8BFDE5468686EC "单击放大")
 
    构建UI布局时，可通过条件表达式判断：当横向断点为sm时，使用普通居中弹框；否则，使用跟手弹框[PopoverDialog](../harmonyos-references/ohos-arkui-advanced-dialog.md#popoverdialog14)，提升大屏设备的操作效率。
 3. **跟手半模态**：在折叠态，半模态窗口通常从屏幕底部弹出；在展开态，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/pXP3VB7BQ4er2cMvKZm6VA/zh-cn_image_0000002615986035.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EFF56D9909022F0638E98499D0F125036CDB71691F938CA728A9584837060BF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/dJwcphHURT-Gu9xzHUdO1w/zh-cn_image_0000002829086233.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=09F84CD15330356536F52EC95C208A42816DE5E7B047380E8B2F54CBAB637882 "单击放大")
 
    使用[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部半模态弹窗，其他设备则自动适配为跟手半模态弹窗。
 
@@ -164,7 +164,7 @@ content_hash: sha256:c05340e2788d61305844042a0e25cea497e2c1a001ee77c4772ac3506d1
 
 双折叠展开态时可切换至悬停态。悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。悬停态的实现方案可参考[折叠屏悬停态](bpta-folded-hover.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ud0-_jvNTqGH2IAB5qZtpA/zh-cn_image_0000002616066165.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=7610417141BFDE5930819EEF0EED517BADB1D3D2C70147E8247DE4A60A2DAB28 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/v2anmkPsTvaNoBUrQ5pv9w/zh-cn_image_0000002800526372.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F363660BD73AF0F2287ECA0F79A2A162AFEA747D4A5FC2681F23F660B69EA7 "单击放大")
 
 ### 开合适配
 
@@ -174,19 +174,19 @@ content_hash: sha256:c05340e2788d61305844042a0e25cea497e2c1a001ee77c4772ac3506d1
 
 在双折叠设备上，可以借助[HdsTabs](../harmonyos-references/ui-design-hdstabs.md)组件的[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性实现悬浮导航栏，可适配各类形态切换场景，充分释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](../harmonyos-references/ui-design-hdstabs.md#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](../harmonyos-references/ui-design-hdstabs.md#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，适配展开态的分区操作，同时保障折叠态和展开态下交互逻辑统一，降低用户切换成本，有效提升操作效率与使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/i2q-CGXJTfSweTLFmbzv_Q/zh-cn_image_0000002585466424.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBE5815AF53B8CF04CCA92532E3B59E68E906F9CD5FFE8E4D87EB13AD7138DB4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/QBnnpQ70TWyTe4QgIT-BQA/zh-cn_image_0000002800686296.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B772E053B7C25A21A3C5350B2F86A48A41D0CA804F8960DEB3DBCCC3DD605FE "单击放大")
 
 ### 视频自适应沉浸
 
 双折叠设备可以切换折叠态和展开态，且窗口模式可以转换分屏、悬浮窗，为避免视频播放画面在形态切换时出现拉伸、裁剪、显示比例错乱等问题，可采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，充分利用大屏开阔视野，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](bpta-multi-device-screen-diff.md#section1452572513130)章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/tiy0ijiYSP-L01LdGtHWmQ/zh-cn_image_0000002585626364.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=E75E1AED9E165B73114EA9DF66F07120D563EE1D1AC8CF1AEA074EC2ED2D1064 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/pN1fjV9EQL2kz6Ss_q7Ttg/zh-cn_image_0000002800526362.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=079D15BB08483EA9A75E38F237779EC486D47BB85C1E9FF0BA6CEC2960971667 "单击放大")
 
 ### 全景多窗
 
 [全景多窗](../harmonyos-guides/multi-window-intro.md#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。双折叠可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/PWjIOq3bQK-5pymeI_tzlQ/zh-cn_image_0000002615986079.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8D2B511384782FE74F9B3BD080012F2FEA46752F479748E38FE49951825187 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/IChslCFZTbuu45QXJmq6tw/zh-cn_image_0000002829206175.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=143A3B0828A18829C9FEFE37B2085481A66881DA94D615AC09295AEC8A1795F7 "单击放大")
 
 ## 设备常见适配问题
 

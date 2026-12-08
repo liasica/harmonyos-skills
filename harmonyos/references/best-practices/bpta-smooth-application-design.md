@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-app
 title: 性能体验设计
 breadcrumb: 最佳实践 > 性能 > 性能体验设计
 category: best-practices
-scraped_at: 2026-12-01T17:27:06+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c57beb
+scraped_at: 2026-12-08T14:48:46+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9c153d5cdd948a8f08acf3861a6c8924bd1428c07cbefe005ad88157394e4e7f
 ---
 
 ## 概述
@@ -30,8 +30,9 @@ content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c
 
 通过这些设计流程，不仅能提高用户满意度和忠诚度，还能降低应用风险，提升用户好感，增强市场竞争力。接下来，将首先介绍用户感知的整体指标和测评方法，然后分别阐述交互流畅体验和视觉流畅体验的设计原则及评价指标。
 
-**图1** 感知流畅性示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Ne0KYljVQTuzyWvJJaqSCA/zh-cn_image_0000002194011640.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=97CCAD9875362961233CDD8E904326782BA4ADCFDEF52062310FD17B79C4E61D "点击放大")
+**图1** 感知流畅性示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/84KKnwd_S4O3riD51IdIIw/zh-cn_image_0000002800783378.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B736BD452A4A9EA5E460CC1B28D443B53A196A481DF43E050D887BF52DB448B)
 
 ## 用户体验设计
 
@@ -39,7 +40,7 @@ content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c
 
 在交互体验设计中，关注用户界面直观性、操作便捷性和系统响应速度。在视觉体验设计中，注重产品外观、动画效果和色彩搭配，创造愉悦的视觉效果。
 
-在移动终端应用开发中，完成时延是指用户操作移动终端时，从输入触控指令到界面完全刷新结束并达到可以阅读的稳定状态所用时间，包括响应时延、动效时长以及加载完成时延。完成时延在用户体验设计中扮演着关键的角色，直接影响用户对产品的满意度和使用体验。其中，响应时延是评测交互流畅体验的关键指标，将在《[交互流畅体验设计](bpta-smooth-application-design.md#section1552815191113)》中展开详解。动效时长、加载完成时延是评测视觉流畅体验的关键，动效时长由三方应用根据实际场景设计，并由三方应用进行保障；加载完成时延将在《[视觉流畅体验设计](bpta-smooth-application-design.md#section1374318811135)》中展开详解。
+在移动终端应用开发中，完成时延是指用户操作移动终端时，从输入触控指令到界面完全刷新结束并达到可以阅读的稳定状态所用时间，包括响应时延、动效时长以及加载完成时延。完成时延在用户体验设计中扮演着关键的角色，直接影响用户对产品的满意度和使用体验。其中，响应时延是评测交互流畅体验的关键指标，将在《[交互流畅体验设计](bpta-smooth-application-design.md#交互流畅体验设计)》中展开详解。动效时长、加载完成时延是评测视觉流畅体验的关键，动效时长由三方应用根据实际场景设计，并由三方应用进行保障；加载完成时延将在《[视觉流畅体验设计](bpta-smooth-application-design.md#视觉流畅体验设计)》中展开详解。
 
 ## 流畅评测指标
 
@@ -50,17 +51,16 @@ content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c
 | 一级指标 | 二级指标 | 推荐指标 |
 | --- | --- | --- |
 | 完成时延 | 控件响应完成时延 | t完成时延≤600ms |
-| 控件出现完成时延 |
-| 第三方应用启动完成时延 | t完成时延≤1100ms |
-| 第三方应用页面切换完成时延 |
-| 应用内点击操作完成时延 | t完成时延≤900ms |
+| 完成时延 | 控件出现完成时延 | t完成时延≤600ms |
+| 完成时延 | 第三方应用启动完成时延 | t完成时延≤1100ms |
+| 完成时延 | 第三方应用页面切换完成时延 | t完成时延≤1100ms |
+| 完成时延 | 应用内点击操作完成时延 | t完成时延≤900ms |
 
 **说明** 
 
 表格中名词解释：
 
 * 第三方应用：指由独立开发者或公司开发并提供的应用程序，通过应用商店或其他渠道下载安装，如社交媒体应用、游戏、工具类应用等。
-
 * 控件出现：用户触发调用机制后，控件在界面中显示的过程。
 * 控件响应：针对控件进行特定操作时，控件通过形状、颜色、位置变化等方式给予反馈。
 
@@ -71,9 +71,9 @@ content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c
 | 一级指标 | 二级指标 | 启动方式 | 示例任务 |
 | --- | --- | --- | --- |
 | 完成时延 | 第三方应用启动 | 冷启动 | 社交软件启动、支付软件启动等 |
-| 第三方应用页面切换 | 首次启动 | 消息列表进入对话详情 |
-| 控件出现完成时延 | 首次启动 | 输入法键盘弹出 |
-| 控件响应完成时延 | 首次启动 | 设置打开蓝牙 |
+| 完成时延 | 第三方应用页面切换 | 首次启动 | 消息列表进入对话详情 |
+| 完成时延 | 控件出现完成时延 | 首次启动 | 输入法键盘弹出 |
+| 完成时延 | 控件响应完成时延 | 首次启动 | 设置打开蓝牙 |
 
 **说明** 
 
@@ -83,8 +83,9 @@ content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c
 
 根据完成时延进行评测并优化，优化前后对比图如下所示。
 
-**图2** 应用启动优化前后对比图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HwF-n4QVTTOpEspmjTKy9A/zh-cn_image_0000002193852052.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7797C1A139BB8F9527F85F73F06FBD0918AD1EA118FB82044300221D39A1DD1 "点击放大")
+**图2** 应用启动优化前后对比图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/a7G_PiLBREqJu4SuAW8l3g/zh-cn_image_0000002829343237.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4652D1D50CA0459099A0CC0942799D04307F3D8648D479CF8E6A782C8090C7)
 
 ## 交互流畅体验设计
 
@@ -125,10 +126,10 @@ content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c
 | 一级指标 | 二级指标 | 推荐指标 |
 | --- | --- | --- |
 | 点击响应时延 | 应用启动响应时延 | t响应时延≤100ms |
-| 页面切换响应时延 |
-| 控件出现响应时延 |
+| 点击响应时延 | 页面切换响应时延 | t响应时延≤100ms |
+| 点击响应时延 | 控件出现响应时延 | t响应时延≤100ms |
 | 滑动响应时延 | 抛滑响应时延 | t响应时延≤80ms |
-| 拖滑响应时延 | t响应时延≤60ms |
+| 滑动响应时延 | 拖滑响应时延 | t响应时延≤60ms |
 
 响应时延推荐测试的场景任务见表。
 
@@ -137,10 +138,10 @@ content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c
 | 一级指标 | 二级指标 | 启动方式 | 示例任务 |
 | --- | --- | --- | --- |
 | 点击响应时延 | 应用启动响应时延 | 冷启动 | 三方应用启动 |
-| 页面切换响应时延 | 首次启动 | 三方应用页面跳转 |
-| 控件出现响应时延 | 首次启动 | 短消息对话内输入法键盘弹出 |
+| 点击响应时延 | 页面切换响应时延 | 首次启动 | 三方应用页面跳转 |
+| 点击响应时延 | 控件出现响应时延 | 首次启动 | 短消息对话内输入法键盘弹出 |
 | 滑动响应时延 | 抛滑 | 首次启动 | 列表上下抛滑 |
-| 拖滑 | 首次启动 | 列表上下拖滑 |
+| 滑动响应时延 | 拖滑 | 首次启动 | 列表上下拖滑 |
 
 ## 视觉流畅体验设计
 
@@ -206,8 +207,9 @@ content_hash: sha256:12e1e407179ad4efb27bc18f3fc250722ef55f49becd68dd13be8a1025c
 
 根据最大连续丢帧数的评测指标进行优化，优化前后对比图如下所示。
 
-**图3** 最大连续丢帧数优化前后对比图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/dzKdnuT5REisb6kvD_fY6w/zh-cn_image_0000002194011636.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=324E763AB37BED039E106DF69D214484FD8743D0D58A3078E2588D8D6FE7F665 "点击放大")
+**图3** 最大连续丢帧数优化前后对比图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/GuZSe6emSBCFk1gWhrvw-w/zh-cn_image_0000002829303189.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8483CF1F497AF3C3ED940BDA740DB57CA56C58895B22E5B0B6C6838982786D3)
 
 ## 总结
 

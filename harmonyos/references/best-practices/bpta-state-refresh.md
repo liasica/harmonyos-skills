@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-state-refr
 title: 状态刷新控制
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 状态刷新控制
 category: best-practices
-scraped_at: 2026-12-01T17:27:07+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:7210a891797cf9eaf5323f136df4b101b348f436fbf2506bcff3760e60297506
+scraped_at: 2026-12-08T14:48:47+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:4b127d5df0a37ad9ec4cdd033146575e8001e635e35ea470b880bea0de5a374e
 ---
 
-在声明式UI编程范式中，UI是应用程序状态的函数，应用程序状态的修改会更新相应的UI界面。ArkUI采用了MVVM模式作为UI范式，其中ViewModel将数据与视图绑定在一起，更新数据的时候直接更新视图。具体参考，[MVVM模式（V1）](../harmonyos-guides/arkts-mvvm.md)和[MVVM模式（V2）](../doccenter-capabilities/arkts-mvvm-v2.md)。
+在声明式UI编程范式中，UI是应用程序状态的函数，应用程序状态的修改会更新相应的UI界面。ArkUI采用了MVVM模式作为UI范式，其中ViewModel将数据与视图绑定在一起，更新数据的时候直接更新视图。具体参考，[MVVM模式（V1）](../harmonyos-guides/arkts-mvvm.md)和[MVVM模式（V2）](../doccenter-capabilities/arkts-mvvm-v2.md)。原理如下图所示：
 
-**图1** ArkUI的MVVM模式f
+**图1** ArkUI的MVVM模式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/KTR4aI6DTWK8eKCMkUtosg/zh-cn_image_0000002229336545.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4AD56C2D936AB6BE5F8413A16471EB4FBD826281462A4B309D69503FF66CE4B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/NRmEpCLiQqKKh0jivdXmTA/zh-cn_image_0000002829303293.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD5EB0F57CA60F763A721F1800F45B8579DC0FD805D2C7807C6217D29D4C3C01)
 
 ArkUI提供了一系列装饰器实现ViewModel的能力，如[@Prop装饰器：父子单向同步](../harmonyos-guides/arkts-prop.md)、[@Link装饰器：父子双向同步](../harmonyos-guides/arkts-link.md)、[@Provide装饰器和@Consume装饰器：与后代组件双向同步](../harmonyos-guides/arkts-provide-and-consume.md)、[LocalStorage：页面级UI状态存储](../harmonyos-guides/arkts-localstorage.md)等。当自定义组件内变量被装饰器装饰时变为状态变量，状态变量的改变会引起UI的渲染刷新。
 
@@ -26,7 +26,6 @@ ArkUI提供了一系列装饰器实现ViewModel的能力，如[@Prop装饰器：
 ## 最小化状态共享范围
 
 * 状态变量使用范围不当，可能会带来组件冗余刷新导致的性能问题，具体可参考[组件冗余刷新解决方案](bpta-redundancy-refresh-guide.md)。
-
 * 在没有强烈的业务需求下，尽可能按照状态需要共享的最小范围选择合适的装饰器实现最小化状态共享范围。应用开发过程中，按照组件颗粒度，状态一般分为组件内独享的状态和组件间需要共享的状态。
 
 ## 减少不必要的参数层层传递
@@ -45,5 +44,5 @@ ArkUI提供了一系列装饰器实现ViewModel的能力，如[@Prop装饰器：
 
 在多个组件依赖同一数据源时，直接关联数据源会导致每次数据源变化都刷新所有组件。为精准控制组件刷新，可采取以下策略：
 
-* 在组件中使用[@Watch装饰器：状态变量更改通知](../doccenter-capabilities/arkts-watch.md)，当数据变化时执行业务逻辑，确保只有满足条件的组件进行刷新。
+* 在组件中[@Watch装饰器：状态变量更改通知](../doccenter-capabilities/arkts-watch.md)，当数据变化时执行业务逻辑，确保只有满足条件的组件进行刷新。
 * 当组件关系复杂或跨越层级过多时，推荐使用[EventHub](../harmonyos-references/js-apis-inner-application-eventhub.md)或者[Emitter](../doccenter-references/api/js-apis-emitter.md#emitter22)实现自定义事件发布订阅。当数据源改变时发布事件，依赖该数据源的组件通过订阅事件来获取数据源的改变，完成业务逻辑的处理，从而实现组件的精准刷新。

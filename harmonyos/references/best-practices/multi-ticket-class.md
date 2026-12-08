@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-ticket-cl
 title: 多设备股票类界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备股票类界面
 category: best-practices
-scraped_at: 2026-12-01T17:27:02+08:00
+scraped_at: 2026-12-08T14:48:43+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:966abaabde0c5e85489bbcdf135dff167e9016630dc265307ffb079cfe38fe4e
+content_hash: sha256:75c8728c67d12259f622ac003d7eba0a57459f13f5677235112ea602f4ed5875
 ---
 
 ## 概述
@@ -36,7 +36,7 @@ content_hash: sha256:966abaabde0c5e85489bbcdf135dff167e9016630dc265307ffb079cfe3
 
 股票类应用的UX设计可参考金融理财类多设备响应式设计指南的[自选股](../design-guides/responsive-design-examples6-0000001793536905.md#section0732192812391)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/l__08ps0RfGyWYq-voQhzA/zh-cn_image_0000002579631774.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF74FA2553DD685EE0A633ECCA25045CA7AEEBE3F92A6482AA31622E973DBA0C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ehqDGDeUQMe_4t8jOs_ciA/zh-cn_image_0000002829085345.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=40B18D31D05F52BE819772FCF55AC450E06AA335B7A749E68D5CCD91B0A85F86 "单击放大")
 
 ## 工程管理
 
@@ -424,7 +424,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 * 将电脑端自选股页划分为四个部分，效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/lakMbwKwQJ6Iaa6cZnbUJQ/zh-cn_image_0000002610071557.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=9348AB6047CB7DA7135550F2BE8F6B8A1311E9747EC7711BD5802C584E70E0D0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/FYDZqNGsSlu3Ka0F4YgMfA/zh-cn_image_0000002800525466.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=C824EF3302CAD9FCD71B9873D8641C468CC96808D809AD2003B1277615E1B8D6 "单击放大")
 
 * 对各个区域使用的多种能力进行分析，实现方案如下表：
 
@@ -441,7 +441,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 * 将电脑端股票详情页划分为五个部分，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/N7pgcxIUSXaPzmGtiCzwpg/zh-cn_image_0000002579631780.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA016DCF26C9218B2D7023423796BD42933CF3CA1D9BAA013E0472E42E0633B1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/UyVdOmtdTOaIuemrGq8gZg/zh-cn_image_0000002800525470.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=B59E53BCFFA746B11026E1FE4B4CB5FD4A8A25475BBD237E6F6965F3B5DC63E8 "单击放大")
 
 * 对各区域使用的能力进行分析，实现方案如表所示：
 

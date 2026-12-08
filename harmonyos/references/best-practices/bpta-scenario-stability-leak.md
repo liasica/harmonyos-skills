@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-s
 title: 资源泄漏类问题案例
 breadcrumb: 最佳实践 > 稳定性 > 稳定性案例 > 资源泄漏类问题案例
 category: best-practices
-scraped_at: 2026-12-01T17:27:15+08:00
+scraped_at: 2026-12-08T14:48:55+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:1a392c1499c6af8a2626db01af921a166bcb3df76554efc646dcc8946ffce235
+content_hash: sha256:ee88680bef5a2fda1fdb57c97021e84b751b58602798b6833a08277ad681c2ed
 ---
 
 本文按照[其他资源泄漏问题分析方法](bpta-stability-leak-way.md)的流程展开，以实际案例的形式指导开发者如何从泄漏维测日志出发，分析、定位具体泄漏点。开发者可阅读[Resource Leak（资源泄漏）检测](../harmonyos-guides/resource-leak-guidelines.md)了解系统检测资源泄漏问题的机制与日志规格。
@@ -24,7 +24,7 @@ content_hash: sha256:1a392c1499c6af8a2626db01af921a166bcb3df76554efc646dcc8946ff
 
 代码中定时器没有增加停止逻辑导致组件一直没有释放，出现泄漏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/TA6RAF42Sgi2zISuyJFOMQ/zh-cn_image_0000002404125249.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D61A6DDE3B1DD27B761EBE42A06F0BE41E68CA19A43B7176726EBAA8BF1CAE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/DQFsCdFiQ9GnoEsz4MKJ5A/zh-cn_image_0000002800686486.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C03D73E5ABAF6A63CBB9A9C5DB013B5B9D784C3C57B74D122324227F99D55A0)
 
 ### 分析思路
 
@@ -34,7 +34,7 @@ content_hash: sha256:1a392c1499c6af8a2626db01af921a166bcb3df76554efc646dcc8946ff
 
 某应用AppIconCalendar对象大量泄漏触发虚拟机OOM，打开heapdump（堆内存转储文件），按照RetainedSize排序后发现AppIconCalendarEvent.ts18对象存在307.54MB，该对象及其引用的内存占用81%内存**。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/qquSb-OwTESD_CmU-TXz0w/zh-cn_image_0000002370405704.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DE889587EFCEB2A0EA9C82D1B779F946EDEB648DF45F97E26F9FD22A9D30C3F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/WZGDWJhrTfq3Ruw61yFbVw/zh-cn_image_0000002829086411.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF820CC4156608226F335F810073DF2B4925D2AB2B3EDB8EF8131759537EDDF7 "单击放大")
 
 结合代码分析**：**这两个定时器没有停止逻辑导致组件对象一直未析构。
 
@@ -80,22 +80,22 @@ void DemoCase(int length)
 
 1. 某应用发生PSS泄漏，分析采样文件，发现峰值内存TopPssMemory为2.9GB左右，且内存一直增长。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/mBnGs2ulTW2z1_Ggdim8_A/zh-cn_image_0000002404045437.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC90A05FF4379913717B4A0A74F97D0585A069EE67F38FA2C8694145ABD2FCA7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3AVKMkNwRpC-WY9oZkzmwQ/zh-cn_image_0000002829086405.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FFC46DC833CA505DDCA05F1D382C0BDE398D9D0B57F0F095969F8D4595229E)
 2. 分析smaps日志，发现本例当前应用jemalloc（内存分配器）大小2.6GB（Pss 1.5GB + SwapPss 1.1GB），占总内存的90%+，因此怀疑堆内存泄漏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Is5K5TrmTVC9biG6kr-6Bg/zh-cn_image_0000002370565616.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BC88A02B7ECBC1EB30DCCFBFC55B2D7C9A036B96DDF0F18B6A708E6E43A0CC6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/od7cZgAARH-vA7SAvMUujQ/zh-cn_image_0000002829206347.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=C016B407F6C718AC2FA2512832B73FC5F203190EA6103AC450B40FFF60FE0E66)
 3. 按照[其他资源泄漏问题分析方法](bpta-stability-leak-way.md)基于NMD（Native Memory Dump）和profiler继续分析：
 
    观察NMD信息发现，size=12582912字节的内存块占用最多（allocated值最大），优先怀疑该内存块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/DbF-YFr9S6q6KoT1JHNolA/zh-cn_image_0000002404125253.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74641E77B60164939ABE410198F0ED0CA486529956EF7DC2DAF74597E126035)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/C7bGsF12RZ6DSXxMlco-Jw/zh-cn_image_0000002800686494.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=44706E709EA09A5B794019762A3BFF066AFD4641D3EE7CCD05C814B65E473E93)
 4. 分析profiler日志：
    * 方法一：将获取到的profiler文件导入DevEco Studio Profiler插件中进行分析，通过将profile框选All Heap，解析profiler，选择Created & Existing，内存块会按照占用比例排序，此处展开的栈中，存在内存占用比例为98%的可疑点，展开可疑点发现其中大头是“operator new(unsigned long)”申请了89次。此时，将步骤3中NMD找到的size=12582912字节的内存块乘以89再对齐是GB单位，大小恰好是1.04G左右，由此可确认进程的真正泄漏点。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/yFh7lzX3QMenyUt-37EzUA/zh-cn_image_0000002370405708.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF1C071102F525819693744A90FE21E795A456FF5BD639A93AADE80BB301A2A "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/OncByvtfQXO8jHUMbFRokQ/zh-cn_image_0000002829086407.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35323EF7809F5261B9E6D365D4D21658D0A6F02CABF2F95AE7A0A0F80A3A78A "单击放大")
    * 方法二：本地搭建[Smartperf-Host](https://gitcode.com/openharmony-sig/smartperf)环境，并导入profiler日志进行解析，框选All Heap，解析profiler，选择Created & Existing，在搜索框中搜索12582912字节，并查看调用栈，确认泄漏点。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/PEuxpmtRRlu7E-bbza9g0g/zh-cn_image_0000002404045445.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=D62066D03903D4B46237E429CE54DF190151BC9A3638B12C7F23C38A04AEA5E0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/6xNiuhXNRKGMvDhUwIp7Dw/zh-cn_image_0000002800686488.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=69031B6616A5D4DA94ECFEDFEBBFED3D6CC1518710138CFE18AA59EC4BB12431)
 5. 分析代码：bitmapBuffer new后只在异常分支释放了内存，主分支未释放。
 
 ### 修复方法
@@ -120,13 +120,13 @@ void DemoCase(int length)
 
 1. 分析sample文件，可确认整机ION内存在16:37-16:52期间内存波动较明显。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/cVHpdxH-TTChAyXaHffA6A/zh-cn_image_0000002370565620.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3311D58F39BB684D0803CE913D47C656BA1AD9DCA41050B777FC75E2090DEBA5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/c1_-DqMQTd2wvVgLdKyM2A/zh-cn_image_0000002800526536.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACBF847F8DDA00BBDC39C50A1647EF4579F774F2FE6263F5FB3F87F75A3510F8)
 2. 根据memleak-kernel-[module]-0-[timestamp].txt中ION节点信息，看到上报进程process7的ION内存占用3.3G，基本可以确定第一步中的内存增长时间段就是process7进程泄漏时间段。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/8k2VK4aNS2ijincFHaBT7Q/zh-cn_image_0000002404125257.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=89001243EF9F36BBEC495CCCDBC62675E98731A4926ACC0543DB507236F57AE5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/XU23AlnBQruNvQq0IL5TsQ/zh-cn_image_0000002800526544.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C16CA72C8D82FEB60878C63F9D46D3F44BEB40FDF913552D4D7FFB0DA53686)
 3. 进一步查看process7进程详细ION内存信息，主要是192512000和48128000 bytes大小的内存块占用，再结合内存增长时间段的日志，以及这些buffer都设定了pixelmap name，确认是ImageEditorCallback存在ION泄漏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/jwyAM1BoTzOKhIC9vdk2Tg/zh-cn_image_0000002370405712.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ECA11D84AEE1132CE18285D0A5D9D949309CBD0BC95A370CF6B3E4AD2E9B7CB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Tuas3gtQTBi4dOHXui9EjQ/zh-cn_image_0000002800686496.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F0E79DAD10646445B4E66605C97AB2EB650FB98C8470F59105FE031763FCC0)
 4. 根据pixelmap name已确定创建pixelmap的位置（由于开发者已通过[setMemoryNameSync()](https://gitcode.com/openharmony/docs/blob/c897489afd3a7403adfff79f20b8596ca05f7bcf/zh-cn/application-dev/reference/apis-image-kit/js-apis-image.md#setmemorynamesync13)接口接入能力，所以能快速定位到pixelmap创建位置），查看相关代码确认问题根因：创建pixelmap后未关闭句柄。
 
 ### 修复方法
@@ -201,19 +201,19 @@ END
 3. 获取这些so的符号表（libfdleak\_tracker.so是维测用的so，可忽略），通过[llvm-symbolizer - convert addresses into source code locations](https://llvm.org/docs/CommandGuide/llvm-symbolizer.html)获取调用栈。
 4. 对应的代码调用顺序如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/utNkisn6SwG_RUkrXpuoIQ/zh-cn_image_0000002404045449.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=9546A45CF05A24A3E63EEA94CCC59DC5F3FC1E59C72D0773837254553DD2AE28)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/obXhpLt8T-6i6ecuL1Imfg/zh-cn_image_0000002829206351.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=902629339D9A72FB0EC3EEF77EAD9FA57A65341667C54490D992EC25F81008AD)
 
    dlopen获取的句柄的位置如下，fd存在saProfile，需要进一步查看saProfile的释放时机。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/kfn0tbQuRqe8dbQyxAd13w/zh-cn_image_0000002370565624.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF0ED6C88AF627B83FE9BA634D41021B5D32F430F90C1363BC1FFB39FF75FD4E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/cdLYDbFbR9qMNKBPGZZoMw/zh-cn_image_0000002800686490.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2854D139A626E6DD87F1D6151B932FD121ACF5C22ED52BCEA94081B86AEB3E "单击放大")
 
    搜索saProfile的释放位置，发现只有在ParseUtil对象析构时才会释放fd资源。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/LGADS6MHQsWOlJgY3dxhnw/zh-cn_image_0000002404125261.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=07CF78A4E5227606162AE8891A5D053C270D571DD004E2806F7DF10A0777AE04 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/wXCpS7C5TKGoezeIVzbWQA/zh-cn_image_0000002829086409.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=962F110415A2F884E6CFC9586A5C115A911EC78FF42E07012EF76895428FBA10 "单击放大")
 
    找到调用者的位置，发现定义了一个类内的私有变量，而这个类的对象一直没析构，导致profileParser\_一直没析构，从而导致fd资源一直未释放。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/s9AxWyZ2T6WP_VTBbB298w/zh-cn_image_0000002370405716.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C9F3CF79A4C0B002427AF7B3E98A220F791D3E394559BF9E79F4B2BDF5AFF4F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Bk05ENGWTKWBrlcBLY7YQQ/zh-cn_image_0000002800686492.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=D914CD918335BA20DC871C47FBE82E2119D5A5CEBCB65F1FD2E940B5E0B09A9C)
 
 ### 修复方法
 
@@ -269,7 +269,7 @@ Top 10 Thread Name:
 1. HttpClient.getRequestSize()接口判断当前是否还有未结束的请求
 2. HttpClient.releaseHttpClient()接口释放线程
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/aI9IRdHDSSSfxppWPO5YUw/zh-cn_image_0000002404045453.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=35F974EBC00DC4A0464F53072EA4192C470CAFBB9FED849311A547D255D6DA56)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/_n4poTEFTzavBx9YksYEvw/zh-cn_image_0000002829206349.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=20338665EA1D85CE09EF7B3246F24822A376BE80CCD37D43707ACB9380775E9C)
 
 ### 建议与总结
 

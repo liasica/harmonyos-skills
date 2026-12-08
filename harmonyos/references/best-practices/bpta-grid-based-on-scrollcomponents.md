@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-grid-based
 title: 基于ScrollComponents实现网格
 breadcrumb: 最佳实践 > 布局与弹窗 > 基于ScrollComponents实现网格
 category: best-practices
-scraped_at: 2026-12-01T17:26:58+08:00
+scraped_at: 2026-12-08T14:48:40+08:00
 doc_updated_at: 2026-12-01
-content_hash: sha256:e4d7cb05f08ea6a76182b38e891360caa6cbcda7001d33d716f119c84b64bb45
+content_hash: sha256:38cade716d59705e3ca19ba4dd3c74ed16f8030b4c9d3af20b3bafe0c9dc43d4
 ---
 
 ## 概述
@@ -35,7 +35,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 如图1是RecyclerView整体流程图，当节点从可视区移除时，NodeAdapter会通知视图管理器将组件回收，经NodeFactory回收处理之后，组件最终被存入到组件复用池。当节点需要创建时，NodeAdapter通知视图管理器开始创建，NodeFactory会向复用池请求复用节点，获取到节点之后经过一系列更新组件、组件拼接之后返回，最后由NodeAdapter将节点添加到可视区。
 
 **图1** RecyclerView整体流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/I1aLFBg5TNeXt7yKCMSypw/zh-cn_image_0000002390335989.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BC63342F65682FD10CE21C96A2B9AD7168A35842A901C3175B92B039203551B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/VDMnxtrbS9Kn6WE07ZqR8A/zh-cn_image_0000002800525150.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED7CAABF8BC4B5713095F34F871AF17C532B6403E54F76016AD5D686B4B2F2F1 "单击放大")
 
 ### 开发流程
 
@@ -189,12 +189,12 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
       如果复用的单元格组件结构基本相同，存在部分差异，差异的部分会复用失效。ScrollComponents提供了PartReuse来保证命中组件复用。
 
       **图2** 可拆分组件复用创建流程图  
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/2Zaug_xuTYyZEm8ZWUMg0w/zh-cn_image_0000002356815874.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=F131B28A507098C847919E392E9BE20EEA554033C15DDCC53EAE095EAF50633E "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/VKjLt-UzRsqh1Vb6_5-TJg/zh-cn_image_0000002800685098.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9D7DD05ED2AC49AEA6FD03C47D38C52C234D938D4C9F3B7B357632C142D3AF "单击放大")
 
       开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
 
       **图3** 日志效果图  
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/_EnTwMIPSi6Dr1z6Gc-jqw/zh-cn_image_0000002390415913.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=88458153F4E8D42B6A5F6C2F18AE88978BA1AB8FAD30ADCD2A399A286EBAE76B "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/WZDjsracQb6kiXe6Lkzo8w/zh-cn_image_0000002829085011.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=9432CBDA985A1BA26CE8EDB3315B2F70C24D029FE0564DAE00D6B27E4FC0453B "单击放大")
 
       子组件1：
 
@@ -469,12 +469,12 @@ public aboutToAppear(): void {
 @Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长
 
 **图4** @Reusable测试结果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Q67A-mN1Qpa5Pn_8RUszTw/zh-cn_image_0000002356655986.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B541A9CA5FAE382179C392C654B80B268083601E13910FAFCF4EF1E81A50C99 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MOZlK9vNR-q4Rcf9uaGICQ/zh-cn_image_0000002829085017.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF008E79F075711FFAFC43C6CBEC6D9B835CC4AD2F76A6F009947664DF99A145 "单击放大")
 
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
 
 **图5** ScrollComponents测试结果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/zLm_x_6YSEW8p3Rb7nJAjg/zh-cn_image_0000002390336069.png?HW-CC-KV=V1&HW-CC-Date=20261201T092658Z&HW-CC-Expire=31536000000&HW-CC-Sign=102C1F7AEF8FBC7E33DC649B8AF9505573697CC58A6A5646C2369C631A353B16 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Zz2x4f0aQlqUciZvz1ox_w/zh-cn_image_0000002829204967.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=794A33D72FE2492D78596EF0172AEA4B64EF0C3F0591EE33ED4956C6CBBE448B "单击放大")
 
 **表1**
 

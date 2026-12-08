@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 应用时延优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 应用启动与响应优化 > 应用时延优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:5523f433ef6298ca53ea7ee4f318cc241f74521d1d93600662b9de4c1b0451ff
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8ecbf1f28251ed229816b9d83d8d63df0f3d6ebb94bdf61c6d6b0b0d5e5a3f40
 ---
 
 ## 应用时延概述
@@ -14,11 +14,13 @@ content_hash: sha256:5523f433ef6298ca53ea7ee4f318cc241f74521d1d93600662b9de4c1b0
 
 在一定时延水平以上，时延越短越好，当时延小于一定水平后，用户的流畅体验不再继续提升。建议应用或元服务内点击操作响应时延应≤100ms，应用或元服务内点击操作完成时延≤900ms，更多体验建议，请参考指南[应用性能体验建议](../harmonyos-guides/performance-experience-suggestions.md)。本文将给出时延问题常见优化方案。
 
-**图1** 点击完成起止点示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/oZJHpbnxQW67Z3WCm9nTYg/zh-cn_image_0000002229337521.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB131E9768A41558478878864E3C2A5E1185BE9118623A864B7FF0C377742A2B "点击放大")
+**图1** 点击完成起止点示意图
 
-**图2** 页面转场过程解析  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/dz11fGAkQMyzJ1NRAjaihA/zh-cn_image_0000002229452017.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=081750513DF7820874D7381D22FB254FFCE9F5D5CC4DC6E1E9452D648CCE0DAD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/P2O-f59gRkKXv10AcIzsMA/zh-cn_image_0000002800783512.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4797DA921539A65BBC570C87DE863C090BB3426705BF770B7A547B18E7FDA1F)
+
+**图2** 页面转场过程解析
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WOpxtWHHSb6hPTtRcSC8PQ/zh-cn_image_0000002829343371.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=409508C29233D043EF19970608CEBD077F2FFA191AB714AB3154F0E6020A6D14)
 
 ## 常见时延问题优化方案
 
@@ -32,25 +34,26 @@ content_hash: sha256:5523f433ef6298ca53ea7ee4f318cc241f74521d1d93600662b9de4c1b0
 
 **图3** 留言箱列表界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-iAEZ-GpScefNWoUn32ldg/zh-cn_image_0000002229337533.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=553FD84F00B23F1B5380B001C7C35C788F0B3B5CAEBDE708219BC4473A5D3531 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7vFoNcnoTdOl2hnBL5TUXQ/zh-cn_image_0000002829303323.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=6865983447501D890E05EAA1A29A7A68F678F80840DF680B14B203187E063194)
 
 分解关系结构后，单个子项界面由6个构成元素组成，元素排列以线性风格为主，使用的组件包括Image、Badge和Text。
 
 **图4** 单个ListItem界面示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/JCGmOvnjTRSJropdC5S-1w/zh-cn_image_0000002193852136.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6DBDDF4EED8436EB87D3FDBE6291D88F0844DCB629F6697B7E0FCB6134546EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JQLpSBXYRpO_ZSSMSaUGOQ/zh-cn_image_0000002800943442.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D9A74E6CA78BB21813453EE35D8A8836E1A3846FBF3D1BD0AD9F551A94C304)
 
 **具体实现**
 
 * 熟悉弹性布局的开发者，得到需求后会第一时间使用Flex容器实现。界面主体呈线性结构，使用Flex作为包裹父容器，依次将横向纵向的元素添加进去，并设置其样式属性。通过DevEco Studio内置ArkUI Inspector工具，得到布局代码对应的视图树。实现结果从根节点到元素叶子节点最深处有6层，组件数目为15。这种实现方式，由于Flex容器默认情况下存在shrink等行为，绘制时会二次布局，造成页面渲染上的性能劣化。
 * 接下来采用相对布局优化实现。先将左侧头像添加到容器中，然后锚定其位置，逐一在右侧添加其他元素。实现结果使用工具观察，发现层级相对减少，最终实现的层级是3层。同时，借助相对布局，子元素结构扁平化，容器也相对减少，进一步优化了页面的构建渲染时间。
 
-**图5** Flex布局下的界面层级关系  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pFdwq-eqREKR_R-THvYhCQ/zh-cn_image_0000002229452013.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FB0731692FA3A0FCE11E5C5CEEE4E4FB9C91207275C943F536A92B4BB6CFEED)
+**图5** Flex布局下的界面层级关系
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/U4AWVGS2Ryal8Uatsevokg/zh-cn_image_0000002800783514.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=15CBEB820AC0453FD8AD03092A7AB0082E12C8B3D0C6DD9AF2AAC00337F5A2D4)
 
 **图6** 相对布局下的界面层级关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/PbpZiMZtR_WRgLqr0jkPQg/zh-cn_image_0000002229452029.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B25287E208630F5FEF9859FB283E549BE24DA5DC156889969B396D0062EBB0A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/h8IWiKxtT1ud0x40VXsdBA/zh-cn_image_0000002829343373.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C190B1E5DBC4B322F9A97E77C2571EB42A99DD38356B229201D570955200C9)
 
 **统计分析**
 
@@ -98,7 +101,7 @@ content_hash: sha256:5523f433ef6298ca53ea7ee4f318cc241f74521d1d93600662b9de4c1b0
 
 在目标页面的aboutToAppear()中，使用TaskPool启动子线程加载城市数据，实现并发：
 
-```screen
+```typescript
 @Concurrent
 function computeTask(): string[] {
   let array: string[] = []
@@ -160,7 +163,7 @@ struct CityList {
 
 修改前代码：
 
-```screen
+```typescript
 for (let i = 0; i < count; i++) {
   let tmp: AccountData = {
     id: 0,
@@ -181,7 +184,7 @@ for (let i = 0; i < count; i++) {
 
 修改后代码：
 
-```screen
+```typescript
 const idIndex = resultSet.getColumnIndex("id");
 const accountTypeIndex = resultSet.getColumnIndex("accountType");
 const typeTextIndex = resultSet.getColumnIndex("typeText");
@@ -255,7 +258,7 @@ let previewOutput: camera.PhotoOutput;
 
 启动setTimeout异步延迟操作，在200毫秒后调用release释放并关闭相机。通过“停止拍摄进程>并发执行：暂停并释放相机会话>关闭和释放预览及拍照的输入输出对象>清空相机管理对象”的过程，确保应用程序在不再使用相机时能够有效管理并回收所有相机资源。移除await关键字应用于相机资源释放操作，允许异步并发执行，减少主线程阻塞，提升应用性能和响应速度。
 
-```screen
+```typescript
 let cameraOutput: camera.PreviewOutput;
 let cameraInput: camera.CameraInput;
 let captureSession: camera.PhotoSession;
@@ -355,11 +358,11 @@ struct PanGestureExample {
 
 利用Profiler工具分析得到的trace图，重点关注两个trace标签：DispatchTouchEvent表示点击事件，PanGesture表示事件响应。追踪流程从应用侧的DispatchTouchEvent（type=0，表示手指接触屏幕）标签开始，到PanGesture（事件响应）的变化，整个过程耗时145.1毫秒。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/R8fBl3HMRgyqn0mVN1HcOA/zh-cn_image_0000002229337529.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D69CABEDD6FD626BBEDF52FAB9011783A3033A0D04F7B13283B9FBD98581CD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/zveNuLKHRlav7_EBkYLn_Q/zh-cn_image_0000002829303325.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=894D3AAAB90EE0B4C9C74F372D4D3AE168349AF13797E85CF8AB95F4B2DD39AE)
 
 日志关注从应用接收TouchDown事件到pan识别的耗时，该过程耗时127ms。注：日志信息和trace图非同一时间获取，性能数据存在差异，提供的数值仅供参考。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ri7-Fwx2QXK6rj7sasZNhw/zh-cn_image_0000002229452021.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=23319360455B3815AA46B0859BB93CC2745AD2321432966E635710D534F4E3BF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/oTAZH1vhReC7bjYn0EFY-Q/zh-cn_image_0000002800943444.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=8789716CE075CE8B532A84380A6EA25D82F9C15B0F5BD3CE32ADBF96C8689796)
 
 针对该组件，其拖动手势识别距离可以调整到更合适的数值，这里优化后，指定触发拖动手势事件的最小拖动距离为4vp，代码如下：
 
@@ -372,11 +375,11 @@ Button('修改PanGesture触发条件')
 
 同样采用Profiler工具分析trace图，得到对应耗时38.4ms
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/G6z36rXZRDmU_SScFbM1uw/zh-cn_image_0000002194011720.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F71ADD73354BB83193365316EB62E7117CA44BD320C437E28ACE3E8376FD9CD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/p25r03SfTiO6Jk5i2XSUaQ/zh-cn_image_0000002800783516.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=299025E4381BB8E09188D3E50D5CB65B0E7DAC8EC8F7AD64635D819F6FF876C7)
 
 对应日志过程耗时42ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/WcinKIqtTXKxCOyPG1lOPQ/zh-cn_image_0000002229452025.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7404B3DEDBE4FEBE777478FC2730CADA79C3B8C5D76E04988A412C14F2D295 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/OtO61cVPSTSx-IRFmOEbbQ/zh-cn_image_0000002829343375.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B3BE887B6754B4FD3524DFE2990A63280D5A1DCEDCEFD1BAA6C1CF24A260BEA)
 
 **性能比对**
 
@@ -401,7 +404,7 @@ Button('修改PanGesture触发条件')
 
 **图7** 场景实例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/emvfjh0_TOmF6_ivdHg3dw/zh-cn_image_0000002193852132.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=D584261D2ED4D30EBA457C9A24A4254A29D2E5E18F871860CCF38B1D5F46294D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/aQVgGA3mSxGl8LT1mGGqPA/zh-cn_image_0000002829303327.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42B833A42D71B3568349D2109F2FE1F92BEED9B83C8AE8904E1E89938803003)
 
 **具体实现**
 
@@ -499,7 +502,7 @@ build() {
 
 1. [Tabs](../harmonyos-references/ts-container-tabs.md)组件设置TabContent切换动画时长，即[animationDuration](../harmonyos-references/ts-container-tabs.md#animationduration)属性。
 2. [Swiper](../harmonyos-references/ts-container-swiper.md)组件设置子组件切换动画时长，即[duration](../harmonyos-references/ts-container-swiper.md#duration)属性。
-3. [页面间转场 (pageTransition)](../harmonyos-references/ts-page-transition-animation.md)设置转场动画时长，即[PageTransitionOptions对象说明](../harmonyos-references/ts-page-transition-animation.md#pagetransitionoptions对象说明)对象中的duration字段。
+3. （[页面间转场 (pageTransition)](../harmonyos-references/ts-page-transition-animation.md)）设置转场动画时长，即[PageTransitionOptions对象说明](../harmonyos-references/ts-page-transition-animation.md#pagetransitionoptions对象说明)对象中的duration字段。
 
 使用Tabs组件进行页面切换时，当不设置BottomTabBarStyle时默认[animationDuration](../harmonyos-references/ts-container-tabs.md#animationduration)属性有300ms的动画时长，当该属性值设置过长时会导致完成时延变大。接下来将该属性值分别设置为100ms与1000ms来探究animationDuration属性对完成时延的影响。
 
@@ -568,7 +571,7 @@ struct TabsPositiveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/FVOMfL_UT4uKAFGtmBr_Bw/zh-cn_image_0000002229337537.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ED6B07D080757F7EE752804D3CFC2FB9257FE0BB825980C3C2F60C632D94D4A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/yBdHczEMS7yGeHOq-pFOfQ/zh-cn_image_0000002800943446.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=A13F07CDBE2CEC214F460A657467D49FAFF236D5431C57DB967FF317B3B4ACCB)
 
 实验二：设置animationDuration为1000ms
 
@@ -599,7 +602,7 @@ struct TabsNegativeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/CC5i6mAySqyiYIYxZhN9tA/zh-cn_image_0000002229337525.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=91796E51DD962FB64F167B8357A6ECB18881595BA22AE6BEE421AFDC892BDD30 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/7Pg_HnX5SpqdH0TIO6dfOg/zh-cn_image_0000002800783518.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C7769F3ED667869DBA94C3E1066CCF34CDB5E0CEA70DDF30659634237B8BD1)
 
 **表7** 运行效果图
 

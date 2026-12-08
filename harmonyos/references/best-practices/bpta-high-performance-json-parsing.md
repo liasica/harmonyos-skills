@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-high-perfo
 title: 高性能JSON解析
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 对象序列化性能优化 > 高性能JSON解析
 category: best-practices
-scraped_at: 2026-12-01T17:27:09+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:0b926328476206774f089c79a7cf309537546b7782b445465e9c3e3b06bbc130
+scraped_at: 2026-12-08T14:48:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fe57296967a7ecfd190f3910d70e562e9d3c76d4a746cb51d6f8c0a96db1155a
 ---
 
 ## 概述
@@ -37,19 +37,23 @@ content_hash: sha256:0b926328476206774f089c79a7cf309537546b7782b445465e9c3e3b06b
 TurboTransJSON采用编译器代码生成的方式，当开发者使用TurboTransJSON提供的装饰器及hvigor插件时，插件会根据开发者自定义类型及装饰器配置，生成自定义类型对应的序列化器代码。
 
 1. 装饰器与元数据收集
+
    * 开发者通过装饰器声明类与属性的序列化规则（别名、必填、忽略、生成Sendable版本的类等）。
    * 插件在编译期抽取结构化元数据，进行一致性校验并生成序列化/反序列化模板。
 2. 代码生成
+
    * 基于模板生成对象读写代码，避免运行时反射与字符串查找。
 3. 更新类引用路径
+
    * 插件在编译期间重新生成相应的序列化类；同步更新源代码中自定义类的引用路径。
 
 ### 开发步骤
 
 1. 引入TurboTransJSONPlugin和TurboTransJSON三方库。
+
    * 插件引入，在工程根目录hvigor/hvigor-config.json5文件内加入如下配置：
 
-     ```screen
+     ```json
      "dependencies": {
        // ...
        "@hadss/turbo-trans-json-plugin": "latest"
@@ -62,7 +66,7 @@ TurboTransJSON采用编译器代码生成的方式，当开发者使用TurboTran
      ```
 2. 插件生效还需在工程根目录hvigorfile.ts添加相关插件配置，参考如下：
 
-   ```screen
+   ```typescript
    import { turboTransJsonPlugin } from '@hadss/turbo-trans-json-plugin';
 
    export default {
@@ -75,7 +79,7 @@ TurboTransJSON采用编译器代码生成的方式，当开发者使用TurboTran
    ```
 3. 给自定义类添加@Serializable装饰器，标记为自定义序列化类。
 
-   ```screen
+   ```typescript
    import { Serializable } from '@hadss/turbo-trans-core';
 
    @Serializable()
@@ -92,7 +96,7 @@ TurboTransJSON采用编译器代码生成的方式，当开发者使用TurboTran
    该命令会扫描项目中使用@Serializable注解的模块，自动配置build-profile.json5文件并生成序列化器代码。
 5. 获取网络数据后，可使用TJSON提供的fromBuffer()或fromString()方法进行反序列化，生成相应的业务对象。
 
-   ```screen
+   ```typescript
    const response = await session.fetch(request);
    if (response && response.body) {
      this.person = TJSON.fromBuffer<Person>(response.body, Person);
@@ -118,7 +122,7 @@ TurboTransJSON在跨线程数据传输方面采用了以下优化策略：
 
 1. 向TurboTransJSON提供的@Serializable装饰器添加generateSendable: true属性。
 
-   ```screen
+   ```typescript
    import { Serializable } from '@hadss/turbo-trans-core';
 
    @Serializable({ generateSendable: true })
@@ -128,7 +132,7 @@ TurboTransJSON在跨线程数据传输方面采用了以下优化策略：
    ```
 2. 定义子线程执行方法，在子线程内创建原始对象并使用toSendable()方法，将原始对象转换为Sendable对象，并返回给主线程。使用引用方式跨线程传输数据，避免序列化和反序列化耗时，同时防止破坏对象结构。
 
-   ```screen
+   ```typescript
    // The buf parameter only demonstrates TJSON's serialization and deserialization capabilities for ArrayBuffer type
    @Concurrent
    function childThreadTask(buf: ArrayBuffer): lang.ISendable | undefined {
@@ -141,7 +145,7 @@ TurboTransJSON在跨线程数据传输方面采用了以下优化策略：
    在工程编译之后，PersonWithSendable引用会指向插件生成的类，该类包含toSendable()方法。
 3. 通过实例化对象调用toOrigin()方法将子线程返回的Senable对象转换为开发者自定义对象。
 
-   ```screen
+   ```typescript
    const scores = TJSON.toBuffer([10, 20, 30], { classKey: 'Array', genericTypes: ['number']});
    const task: taskpool.Task = new taskpool.Task(childThreadTask, scores);
    const data = await taskpool.execute(task);
@@ -166,20 +170,20 @@ TurboTransJSON库在大文件解析方面采用了以下技术：
 
 1. 通过toJsonNodeFromBuffer()或toJsonNodeFromString()方法，将ArrayBuffer数据或JSON字符串转换为JsonNode对象。
 
-   ```screen
+   ```typescript
    // this.json.buffer is read citylots.json buffer
    let jsonNode = TJSON.toJsonNodeFromBuffer(buffer);
    ```
 2. 通过JsonNode提供的JsonPointer局部访问功能，调用JsonNode的at()方法读取当前需解析的部分。
 
-   ```screen
+   ```typescript
    // json structure {features: [{ ... }]}
    const featureJsonNode = jsonNode.at('/features/0');
    ```
 
    或者使用get()获取子节点，使用此方法前需先判断jsonNode的类型，该方法仅适用于JSON\_ARRAY和JSON\_OBJECT类型。
 
-   ```screen
+   ```typescript
    private get(methodParam: string): ResourceStr {
      if (this.jsonNode.jsonType() === JsonNodeType.JSON_OBJECT) {
        const obj = this.jsonNode.jsonObject();
@@ -202,7 +206,7 @@ TurboTransJSON库在大文件解析方面采用了以下技术：
 
    CityLots类型定义：
 
-   ```screen
+   ```typescript
    @Serializable()
    export class CityLots {
      // ...
@@ -211,7 +215,7 @@ TurboTransJSON库在大文件解析方面采用了以下技术：
 
    使用TJSON.fromJsonNode()方法将JsonNode转化为业务对象：
 
-   ```screen
+   ```typescript
    if (featureJsonNode.jsonType() === JsonNodeType.JSON_OBJECT) {
      const cityLots = TJSON.fromJsonNode<CityLots>(featureJsonNode, CityLots);
      // ...
@@ -240,7 +244,7 @@ TurboTransJSON库在大文件解析方面采用了以下技术：
 | large json | 52.06MB/s | 9.51MB/s | 44.36MB/s |
 | huge json | 86.40MB/s | 18.90MB/s | 116.10MB/s |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/5ozVDCfqQg-N2Xwf4j2vRA/zh-cn_image_0000002501490386.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CDEC78D78906DCC05CC59B1ACA681381F03EE68AE533E490B1CDC9C8D8C4008 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/8DnLh1lqTimiy5Z43sEDkw/zh-cn_image_0000002829343427.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=17F81CC9FDCDCC6EBF2C7E4E28BB0CBF8E16FF0990FDBEA68B76118B1F349EAE)
 
 **反序列化性能对比**
 
@@ -251,7 +255,7 @@ TurboTransJSON库在大文件解析方面采用了以下技术：
 | large json | 82.39MB/s | 57.49MB/s | 68.81MB/s |
 | huge json | 170.10MB/s | 140.40MB/s | 207.90MB/s |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ed9IUt9yRM-76fHfTTaTuw/zh-cn_image_0000002501330544.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E1F4E2F0E5D668F55076E8CB41F2F990F730B04E55334E7CD6C238F66CE52B2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/jRnreEMgT3yRJyyrRecqbw/zh-cn_image_0000002829303379.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A69526B43D5E7EF4D4BA8F0AE30B581A73379082519A0768EE68ACAEEFC7191)
 
 通过上述比对数据发现：
 

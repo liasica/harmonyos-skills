@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 文件映射过大导致内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > RSS内存泄漏故障模式说明 > 文件映射过大导致内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-01T17:27:12+08:00
+scraped_at: 2026-12-08T14:48:53+08:00
 doc_updated_at: 2026-09-03
-content_hash: sha256:751e9b79cbd0b534282e6f345cfac3800c514606e58b6154bdad0d11eb7637e4
+content_hash: sha256:9d940cb55f18c4998eae4374f272d944a59e2c4665b1070a746270897f05c881
 ---
 
 ## 概述
@@ -76,10 +76,10 @@ content_hash: sha256:751e9b79cbd0b534282e6f345cfac3800c514606e58b6154bdad0d11eb7
 4. 根据上述信息可初步定界当前RSS内存泄漏故障为文件映射-HAP包过大。
 5. 参考[内存栈日志获取方法](bpta-stability-rssleak-fault-mode-overreview.md#section18531162841113)获取内存栈日志后，将日志导入DevEco Studio，参考[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)选中All Anonymous VM泳道，按照Bytes从大到小排序找到异常申请的内存及其调用栈，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/HRtSQjtDRUC6HlUmRqI0_g/zh-cn_image_0000002729611089.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=3883BAB29224DB8A6BEBF595CD2354B3C238D2642F3815F2C47B26D1D0C917D3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ADppJiLMR9C394GxvdSL_A/zh-cn_image_0000002800525882.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E617770C9B697C2DCCFA37BC9B9819606519E3F197DA7D99DA1F180C2FED7D "单击放大")
 6. 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/gKol_uI0SZyroAmk1Ns3WQ/zh-cn_image_0000002699891762.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B52CE93FF0C3B4A53A750D5B9587A149B8A79753688FFFDA559C06B84DE3D96 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/64zK0L1zSOCmu7VSd23mPw/zh-cn_image_0000002829085741.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A81AFE8F2CA350E38548F2DCDEEED2B2C61EF947ECEED69A322A889F065C4ED "单击放大")
 
 **开发态分析思路**
 
@@ -88,10 +88,10 @@ content_hash: sha256:751e9b79cbd0b534282e6f345cfac3800c514606e58b6154bdad0d11eb7
 1. 启动录制后，遍历可疑的泄漏场景以复现RSS内存泄漏问题。
 2. 单击下图1处选择All Anonymous VM泳道，单击下图2处Call Trees查看内存申请调用栈，找到异常增长内存点及其申请调用栈如下图3处所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/g8X0_dOnTkC0H0r9XnGrvg/zh-cn_image_0000002699731876.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD22039FF60B5ADE16BAB150011FA9524D34A9F2AA91683619BEFC4CED30E26 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/CoErVufoToeMQV2ylyEang/zh-cn_image_0000002800685826.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BBF7FE20BFFB16F100F3C18B264202512BF80100A415A21E1F3F7B7D706660F "单击放大")
 3. 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/SelnINPuRpa4KsN9OKfFNg/zh-cn_image_0000002729491131.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=EECEA673B7E8575BA94B514065AC24422554CAE9407462AD00741155D31857A7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/M8akq6BJSqiVHLzhUJiMcg/zh-cn_image_0000002829085743.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=3842B4A1152C3215C66CE191D377E67EAC8A4DA89BC0C2E6A2A4F7B604CAF59B "单击放大")
 
 **修复建议**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-implement-
 title: 基于Canvas实现录像回放时间轴
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 基于Canvas实现录像回放时间轴
 category: best-practices
-scraped_at: 2026-12-01T17:27:05+08:00
+scraped_at: 2026-12-08T14:48:46+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:0dc46512de6abe7360119b5fd13d52bcf09d2300042e6766b10b166e827a7680
+content_hash: sha256:d5b27445ddc64589bee934819c026ebf49bb91563fa4a350e85c363f57797a1a
 ---
 
 ## **概述**
@@ -30,7 +30,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
 刻度线绘制主要将时间戳转换为Canvas像素坐标。例如，开发者自定义刻度间隔的宽度为intervalWidth（如intervalWidth = 10vp），相同长度的时间间隔对应10分钟，实现“固定时间对应固定像素”的精准映射，确保任意时间戳均能通过公式计算出唯一的画布坐标。
 
 **图1** 时间-像素映射示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/JRgD9lrfT5KPmOcWVIzlQQ/zh-cn_image_0000002478758526.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C00A1A4FFE2AED8D4423B98BFFBDCC0771619404819BD3FBB0917BC093D0DAA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/LtLPwgdKSRaIvlnriEs-kg/zh-cn_image_0000002829205245.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF3E92FB427B1824E3A2EBF74E4605B1C31EFDF63CFFD0D07F58EE62974ED01 "单击放大")
 
 ### 开发流程
 
@@ -215,7 +215,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
    * 边界限制：设置最小（10vp）和最大（180vp）缩放阈值，避免过度缩放。
 
    **图2** 缩放时间轴示意图  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/zD0K-xxST5OW_q7N1i4aZA/zh-cn_image_0000002478598550.png?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29BEB83B93846682466F864AB9F00F6BEA69A5B34A3D38CD47A130299A436EB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/eJpV0KtcS2CJX7U7dvt-Uw/zh-cn_image_0000002800525432.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E683D233CFA87062475ADF3D9A90A1876000CA909017D92A574DC13F441DD60 "单击放大")
 
    ```screen
    // Update per-division width
@@ -305,7 +305,7 @@ TimeBarView时间轴与视频播放联动，滑动时间轴可快速定位至目
 滑动停止时，若时间轴中线对应的时间点在录像片段有效时间内，视频立即跳转并继续播放；若处于两端录像间的空白区域，系统自动跳转至最近的录像起始时间点，避免无画面时段，提高效率。时间轴滑动存在硬性边界限制，用户试图将时间轴向右滑动至所有录像片段的最末端（即最新一段录像的结束时间）时，将无法继续拖动，防止超出录像数据范围导致播放异常。
 
 **图3** 效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/SLNUuau5QTSoUvzq_rAJzQ/zh-cn_image_0000002510798495.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092705Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF031756B94514DFCDE270C97027C6FA9FF922493399370B8DEBC3BA995196C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/_5xWayDKQniahTxi6Uq5Iw/zh-cn_image_0000002829205247.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD442A6CDAB10D8CDB1BE2ECC2AEFE959B42203004BC6E1900C8207800FCF9E2 "单击放大")
 
 ### 开发步骤
 

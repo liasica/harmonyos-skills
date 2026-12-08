@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pc-guide
 title: 电脑应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 电脑 > 电脑应用开发
 category: best-practices
-scraped_at: 2026-12-01T17:27:04+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:f77618b286e97397b21f8ff605f6c29c1be44592d9eb7365a5cd32e73bd205f0
+scraped_at: 2026-12-08T14:48:45+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:36bd4f1871d882a77a06452a7f09d66f1a3be8888d123e8a5d4375893413de08
 ---
 
 ## 概述
@@ -84,7 +84,7 @@ content_hash: sha256:f77618b286e97397b21f8ff605f6c29c1be44592d9eb7365a5cd32e73bd
 
 ### 性能优化
 
-电脑应用的性能优化，直接关系到用户体验、运行效率和硬件资源利用率。HarmonyOS为开发者提供[DevEco Profiler](bpta-optimization-overview.md#section2012922312284)工具，可实现全维度性能监控（CPU/GPU/内存/帧率/能耗/网络等），并支持代码级问题定位分析，协助开发者快速发现并优化性能瓶颈。性能工具使用指导可参考[性能调优工具简介](../harmonyos-guides/ide-insight-description.md)，性能场景优化案例可参考[性能场景优化案例](bpta-scenario-performance-optimization.md)。
+电脑应用的性能优化，直接关系到用户体验、运行效率和硬件资源利用率。HarmonyOS为开发者提供[DevEco Profiler](bpta-optimization-overview.md#deveco-profiler)工具，可实现全维度性能监控（CPU/GPU/内存/帧率/能耗/网络等），并支持代码级问题定位分析，协助开发者快速发现并优化性能瓶颈。性能工具使用指导可参考[性能调优工具简介](../harmonyos-guides/ide-insight-description.md)，性能场景优化案例可参考[性能场景优化案例](bpta-scenario-performance-optimization.md)。
 
 对于电脑中的关键线程，可以通过提升任务调度优先级，确保其获得充足的连续执行时长和资源，从而保障应用流畅运行，优化用户体验。详情可参考[高负载场景线程优先级设置](bpta-thread-priority-setting.md)。
 
@@ -210,10 +210,10 @@ content_hash: sha256:f77618b286e97397b21f8ff605f6c29c1be44592d9eb7365a5cd32e73bd
 
 * 若应用支持横屏，将以固定大小的横屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为1:1）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/P9fo1wj0Tvmg28ypidfDfg/zh-cn_image_0000002789073566.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBF4092D7D38060FAE652C83CC94F5B316E7E2FB2C67FC97440CD1938F61D0A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/sN50AkGOS0mqwvMA1fB8hA/zh-cn_image_0000002800686094.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97289ADD00F63E439D21F8F87B3EA5247A96107E3E4EC8AAF799D09AE0DA44E)
 * 若应用仅支持竖屏，则以固定大小的竖屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为9:18）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/kFfVCOo3RaayxJiOFRAxbg/zh-cn_image_0000002818072977.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=B867B81F4931405982BF76D5FDF848932FB9A401A03333BA4F127D260B69BA29)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/YUfIPANZSoyRorbMfuHs2Q/zh-cn_image_0000002829205959.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CC0B3F0BDC65D3EB049211E64EC4972A29E670484889C87D0887575943151F4)
 
 **说明** 
 
@@ -245,13 +245,13 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
 应用安装后，可进入设置->显示和亮度->应用显示布局，将应用显示比例调整为原始比例，即可退出兼容模式，方便开发者调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Jzjm6dTvSFqox6d4hFk6OA/zh-cn_image_0000002788913636.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=51AF7674AE76ED0F9B45AA8FF2755559A5B797036BE9B8679E576D9DC4614DE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/JnGznQPlSweJm9ZAIgg8EA/zh-cn_image_0000002800686098.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=C322B5102A51702E4E45AD594E29BF00F67A7669031334F10B0A6ED639D0BF6E)
 
 ### 兼容运行上架配置
 
 应用上架时，在基本信息中勾选“兼容分发到PC/2in1的AppGallery”选项，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/OSyvbpDEQOm4ReYkoD03RQ/zh-cn_image_0000002817953051.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=F16A2A1797146F26481DE301D9470E17E2A56827B222D07F3B77581941035CEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/GdG9fHQaQzi98qtjz6A4RQ/zh-cn_image_0000002829086021.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=59FA4CBF9D79AA2DA4B583C0F4DC8352FA432B1C42475EC197FC144F063B1084)
 
 **说明** 
 
@@ -283,7 +283,7 @@ Entry Module所依赖的module同名配置文件也需要同步修改。
 
   由于手机与电脑操作方式存在差异，部分页面未提供返回按钮：手机端可通过屏幕边缘向内滑动返回上一页，电脑端无该手势操作。为此电脑系统在应用窗口界面增设返回键，模拟边缘侧滑返回的交互效果，效果如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/yYhJN08HQoGaE0uOiI803w/zh-cn_image_0000002789073568.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA41CAC8A076E547479411C88BF423139DFAA7B715F3DF1FEB8EE3C343010BFB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/2wiyvjh8Rnq21C62EiAEtA/zh-cn_image_0000002800686096.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=44756F9DC45166BE14C3BA4A63ECED6DEE526339B0F7A1044AC32023F9AAE7E8)
 * 安全键盘的差异
 
   电脑设备自带物理键盘，在安全登录场景中，若应用基于私有安全键盘SDK开发，用户通过物理键盘输入密码时，可能出现密码明文显示、无法输入、输入后无法提交等问题。对于上述情况，建议采用如下方案进行优化。

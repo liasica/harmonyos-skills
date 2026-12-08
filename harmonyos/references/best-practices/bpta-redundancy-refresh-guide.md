@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-redundancy
 title: 组件冗余刷新解决方案
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 组件冗余刷新解决方案
 category: best-practices
-scraped_at: 2026-12-01T17:27:07+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:b77626906a590f645d91f9632578c40865afa6ff9ab725479a5e4c9272c99cbb
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1674f9b3f2b7df54caa2887736684ff26929b60183f6583e173de4756dead4c1
 ---
 
 ## 简介
@@ -154,7 +154,7 @@ struct DFXStateBeforeOptimization {
 
 **图1** 修改代码前点击Scale按钮和Move按钮时运行动图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/gw5lOkUhTDS7qf455YRYeA/zh-cn_image_0000002229451917.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B73A2285279AE978FDBD690F25E42E1AA19263849BAA7AB7AAF404B1246A81B0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/0Q3ycfIxS4e-33x03_PkIw/zh-cn_image_0000002829343409.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C1F642987076CAE2A59575D8C2507EF2658856A6B901950C263D8BC8D08A963)
 
 点击Move按钮的时候SpecialImage组件却发生了旋转动画，这就造成了冗余刷新。
 
@@ -163,7 +163,6 @@ struct DFXStateBeforeOptimization {
 下面通过这个示例代码结合hidumper工具来介绍冗余刷新的问题定位。
 
 1. 首先在设备上打开应用，进入ComponentA组件所在的页面。
-
 2. 使用以下命令获取示例应用的窗口Id。当前运行的示例应用包名为performancelibrary，可以在输出结果中找到对应窗口名performancelibrary0的WinId，即为应用的窗口Id。或者当应用正处于前台运行时，Focus window的值就是应用的窗口Id。此处示例应用的窗口Id为11，后面的流程中使用的命令都需要指定窗口Id。
 
 ```screen
@@ -172,9 +171,9 @@ hdc shell "hidumper -s WindowManagerService -a '-a'"
 
 **图2** 命令行获取应用窗口Id运行界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ZKCQRVlVThO10g8EvUHzkw/zh-cn_image_0000002194011628.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB897EB82BA426781E19EC8C89D4CF1882DC0082E058C819ABA1203AE1F0D528 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Mb6x4e87QRuLDl87fwc4GQ/zh-cn_image_0000002829303361.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=44C1CF24F874A93ADF6E4F44C45C4D29B52C7834B1240A661DF8805FFE297474)
 
-3. 基于上一步获取的窗口Id 11，使用-viewHierarchy命令携带-r 参数递归打印应用的自定义组件树。
+1. 基于上一步获取的窗口Id 11，使用-viewHierarchy命令携带-r 参数递归打印应用的自定义组件树。
 
 ```screen
 hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -viewHierarchy -r'"
@@ -193,7 +192,7 @@ hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -viewHierarchy -r'
 
 从结果中找到目标组件ComponentA，后面括号中的内容即为组件ComponentA的节点Id 6。
 
-4. 使用命令-stateVariables携带参数-viewId（参数的值为ComponentA的节点Id）获取自定义组件ComponentA中的状态变量信息。
+1. 使用命令-stateVariables携带参数-viewId（参数的值为ComponentA的节点Id）获取自定义组件ComponentA中的状态变量信息。
 
 ```screen
 hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -stateVariables -viewId=6'"
@@ -217,7 +216,7 @@ hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -stateVariables -v
 
 结果显示ComponentA拥有@Link类型的状态变量uiStyle。每条状态变量的详细信息都包含状态变量的所属组件、同步对象和关联组件。
 
-5. 以状态变量uiStyle为例。
+1. 以状态变量uiStyle为例。
 
 ① Sync peers表示uiStyle在自定义组件SpecialImage中存在@Link类型的状态变量specialImageUiStyle订阅数据变化。
 
@@ -385,7 +384,7 @@ struct DFXStateAfterOptimization {
 
 **图3** 修改代码后点击Scale按钮和Move按钮时运行动图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dV6BsppsSSONxciavOFMBg/zh-cn_image_0000002193852044.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=69E442690CCABF67CD142526CB6371E64DFB276FEE9DAEC3446317F77831666F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/huvtKvTlQc6oAKpUKvRQaw/zh-cn_image_0000002800943480.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B9D721254C17B289A9038758D46DB890C5C6ACFD0F9A569CF426F8DA7511D6)
 
 可以使用上文步骤再次获取ComponentA组件的状态变量信息如下，可以看到ComponentA中状态变量scaleStyle影响组件SpecialImage[8]和Image[18]，状态变量translateStyle影响组件Column[9]，translateStyle的变化不会再导致SpecialImage的刷新。
 

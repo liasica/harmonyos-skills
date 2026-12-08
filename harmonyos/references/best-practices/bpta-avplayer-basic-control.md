@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-avplayer-b
 title: 基于AVPlayer基础播控实践
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 基于AVPlayer播放视频系列开发实践 > 基于AVPlayer基础播控实践
 category: best-practices
-scraped_at: 2026-12-01T17:27:00+08:00
+scraped_at: 2026-12-08T14:48:41+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:3aec09725fccff4ee6fc4b9e11f2de73adf136175c04c4aee1ce88fe8e75280b
+content_hash: sha256:2c0fcf3d3abb13740e388a7a897c4489666e452d393fdeaccdacf5cf067123b0
 ---
 
 ## 概述
@@ -61,7 +61,7 @@ content_hash: sha256:3aec09725fccff4ee6fc4b9e11f2de73adf136175c04c4aee1ce88fe8e7
 
 进度条是视频应用的一个基础能力，可以通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/AxTgAjEwSUeCb02C_zRBgw/zh-cn_image_0000002453067562.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=C15B44B8E831E3886F9317E0526447ADC698814CE68130123A579910F1152306 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/MPNt6pBWT_Wf3wtIGND96Q/zh-cn_image_0000002800685176.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A152BFB8336E703193259BCA0B661525160105400D923478215A3CBE5EE8BD3 "单击放大")
 
 ### 实现原理
 
@@ -107,7 +107,7 @@ Slider({
 
 通过界面按钮快捷切换视频播放静音状态，实现一键开启或关闭静音，提升媒体播放的交互便捷性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/fLvI6Mr9RxmmkllLQ8MbxA/zh-cn_image_0000002486107325.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BC0E30597D27DDFA6E108AFAA3028EF2C7854B0F4383012E616821637B23D00 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/04290jWoQYqWiXYp8WuigQ/zh-cn_image_0000002829205037.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CFD8CA138C6C89B70B5C02801CB1D4A24EE1D6B6B9A028DED1F2D96245B036 "单击放大")
 
 ### 实现原理
 
@@ -196,10 +196,10 @@ this.avPlayer.on('stateChange', async (state) => {
 点击按钮即可弹出设置弹窗，可选择"拉伸至与窗口等大"模式，视频拉伸至与窗口等大，适合需要充分利用显示区域且对比例变化不敏感的场景；选择"缩放至最短边填满窗口"模式，视频将保持原始宽高比并以最短边为基准进行缩放，适合需要保持画面比例不变的场景。
 
 **图1** 拉伸至与窗口等大模式  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/EB9pZxlPShCx71Y5RE4zdA/zh-cn_image_0000002452907970.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A10F3037A6FBB92E7E34AA94A1A63004A771C3B1884358F78E63DD055E479611 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/SSTjWARaR1WjtoEC_6vt5A/zh-cn_image_0000002829085095.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=422C736BDC8ED08C8F2E2E4019E18C4117A8A39813E1B6176A41C9863F02426E "单击放大")
 
 **图2** 缩放至最短边填满窗口  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/LqTaTLTIQPSIIairIFIgpA/zh-cn_image_0000002485947349.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=191FBCC0FD90DF0501779A40BA464762EF60E064A9E6648E4A127D90DC302770 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/haM-aDwnQtWjVBStpyCovA/zh-cn_image_0000002800685172.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=1267421D05F727FC1FAA4CD6F9A271C09C3AF6F80E90D6F638DF8F8510B4319A "单击放大")
 
 ### 实现原理
 
@@ -284,7 +284,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 通过点击按钮选择预设倍速实现倍速设置，为用户提供灵活的视频播放速率控制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Xorp9XZzQeWrSGiD--fFMg/zh-cn_image_0000002453067566.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E1701A73383FEFDBE495761BF99636733B4C5EBEA606AD0495E7167EBC7531E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/u9Xa_9krQWSQ73eG38nTOA/zh-cn_image_0000002829205035.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4259811B829C49FB52E9B4141DCBD0B5ACA06515814D9783B73F65B94E4625D "单击放大")
 
 ### 实现原理
 
@@ -398,7 +398,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 滑动调节音量是一项非常实用的功能，它允许用户在不离开视频播放界面的情况下快速调整音量，以获得更好的观看体验。该功能位于窗口左侧，通过上下滑动手势即可调整音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/2D5FfoUsSBS_e63zAfD5dA/zh-cn_image_0000002486107329.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=45EDB21271DEEE8C3A65F78FF973774ACD80A898065AB94796550BBDD2ACB1B9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/WQialRiMSTGjcKeBtLgf3Q/zh-cn_image_0000002800525222.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=453DED93B6025CE585A4D64B6BD339B0EEC9CEF4FAE1C01E9A98816939861244 "单击放大")
 
 ### 实现原理
 
@@ -460,7 +460,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 在视频播放前，用户可设置外挂字幕文件，字幕将精准同步显示于视频画面下方，并可以通过按钮切换字幕语言，提升观看体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/MfBA_csnRYaaxFDFLjo7_w/zh-cn_image_0000002452907974.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=6458CFB8E9B36FE25C072449D5D10219574C08D762455D272DCEC37B8B98E23D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/3hrLPYyaT3Wy5xRLmZrngw/zh-cn_image_0000002800525224.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7FCF593A11C8707DA49D9A59DB0AC4F5DCF7216BF5414BB9BC6811057A1216C "单击放大")
 
 ### 实现原理
 

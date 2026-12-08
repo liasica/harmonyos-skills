@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-performanc
 title: 启动耗时类问题检测方法
 breadcrumb: 最佳实践 > 性能 > 性能检测 > 运行态性能检测 > 启动耗时类问题检测方法
 category: best-practices
-scraped_at: 2026-09-16T06:55:06+08:00
-doc_updated_at: 2026-09-15
+scraped_at: 2026-12-08T14:48:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f6ae942f65f4b3ee4aa05d0f2073ec0b485df76f6949fd797e697cefb7ec0d95
 ---
 

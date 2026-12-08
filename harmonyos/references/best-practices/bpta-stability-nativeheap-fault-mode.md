@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: NativeHeap堆过大导致内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > RSS内存泄漏故障模式说明 > NativeHeap堆过大导致内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-01T17:27:12+08:00
+scraped_at: 2026-12-08T14:48:53+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:d7628badd96fb93fc582a282cc858ca6ac9544ebb2bab7037eabb17779226557
+content_hash: sha256:ee341c1ffa3ae37165d0e46efd8295e792d0f5a915af9225ee8c1e746abc698c
 ---
 
 ## 概述
@@ -50,7 +50,7 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
   ```
 * 根据[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)找到NativeHeap内存调用栈后，计算每份内存的Bytes/Count，筛选符合可疑size范围的内存调用栈，并通过调用栈进一步确认泄漏位置。每个内存调用栈申请的总内存Bytes与申请次数count，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/gA7AQgN_SfWMcMJCHCQZlA/zh-cn_image_0000002680624044.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=F62B1D78490DEAFC2DDB4AD4437A6B5EC5792A6EC2E25012B2CE156F8D293C8E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0HkrrvK8QmWug-Rc3gnDmg/zh-cn_image_0000002829086523.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=478D2ACB088AB3A7578E0234C4813EEF5627C7EB11A1C23EBF495BEC1B20EED1 "单击放大")
 
 ### 开发态问题分析思路
 
@@ -141,10 +141,10 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
   + 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
   + 找到内存申请异常的内存及其调用栈，如下图⑤处框选的内容。从框选的内容中可以看出这份内存栈共申请了6次，总共申请了2.25GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/sMdUmy9PQhac6eViminKLw/zh-cn_image_0000002710303807.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=B56429D7E087488951113181CAC2B241041978A7FFAAD88455111E72A06266B3 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Rj0_67GeQ_eUG_qwEv2s_w/zh-cn_image_0000002800686606.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CF98D846746AF8972510070C4DCAE0E7A7FED4BA3CE920F265FD771BEE970FE "单击放大")
 * 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/8MELvt_7S_uWfuIWo_K-8Q/zh-cn_image_0000002680464162.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE2E0C7937668B3E946925106239AE067BFF15279179DA63900AB32916D83D98 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/wHWqYiAhT7--iFslOPXepA/zh-cn_image_0000002800526648.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BA04DC72F97410CA6097B71D54EA63BF91D17DDF3365FDA7275A1639F062ED4 "单击放大")
 
 **开发态分析思路**
 
@@ -152,13 +152,13 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
 
 * 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/cHT_8ajnQSiq7tUB-8fT4g/zh-cn_image_0000002710143971.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB48315A9204939D31D01C9AE2FB3A029F46000F1E3B67A4CC7736CF09EC4F11 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/tJPagrC_RNalS-OwJeXirw/zh-cn_image_0000002829206463.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F501A742E5B52BA53414FF94D5185C2887C3225506D18286ED0F22E632E4190 "单击放大")
 * 单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ErOe7IcXQbqouss9mG7XIg/zh-cn_image_0000002680624056.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=B13A68230B5A2BF0C9F97C5661AFE2CB5DF94405C4702FDBDE2A045C9A6F2FDA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4sxP2SupT2mhjvIAGL6gcQ/zh-cn_image_0000002800526652.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0CFD95EA3AA95FF7ADDE1757EB04E352F9FDD311AE38510C69EF4C9B476FA7 "单击放大")
 * 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/4uQLGB4pSOeO2ZsRtPKIYQ/zh-cn_image_0000002710303817.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A51B6B560E499E43868CA09440AEDF9E639C5D15D3D4FACABDDD511379614BB4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/8tEj1bhxRwuWkdElv6NE5A/zh-cn_image_0000002829086521.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB2305D0C6E560CA6CB43BDCB471C618C5D864CBEF40E46C57F3C2C0AE6A889 "单击放大")
 
 **修复建议**
 

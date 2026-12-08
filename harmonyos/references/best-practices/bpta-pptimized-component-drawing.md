@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pptimized-
 title: 组件绘制优化
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 组件绘制优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:07+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:2dbbe096f230259d27ac2d89e216875ba32e19934c7dfd316d495755a27fd5ce
+scraped_at: 2026-12-08T14:48:47+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:4a62337a0a0bc33c61a8401c1bac27b780605468c5a3dab618f8b7a33e4d7f63
 ---
 
 应用启动性能与FrameNode树的节点数量及属性相关，建议采取以下UI组件优化方案：
@@ -14,7 +14,7 @@ content_hash: sha256:2dbbe096f230259d27ac2d89e216875ba32e19934c7dfd316d495755a27
 
 **图1** 自定义组件生命周期流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/xKIaYgUBRLOIg0dzeP5Jhg/zh-cn_image_0000002375296885.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=6107CFA98F9FA944A36D0A9E9781C4654364137317C9556BF5D42A5D48E88A09 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/2YX62P26TkqluchZVk3MwQ/zh-cn_image_0000002829343341.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD1564F17B05023FD53D40D0370D556CEA2DB5B74EEDD7DB5FF6A3DE517DA4B)
 
 自定义组件生命周期如上图所示。创建完成后，在执行build函数前，将先调用aboutToAppear()生命周期回调函数。此时若执行耗时操作，将阻塞UI渲染，增加UI主线程负担。因此，应避免在自定义组件的生命周期内执行高耗时操作。具体原理可参考[自定义组件生命周期](../harmonyos-guides/arkts-page-custom-components-lifecycle.md)。具体优化案例请参阅[避免在自定义组件的生命周期内执行高耗时操作](../doccenter-app-quality/bpta-ui-component-performance-optimization.md#section18755173594714)。
 
@@ -24,4 +24,4 @@ content_hash: sha256:2dbbe096f230259d27ac2d89e216875ba32e19934c7dfd316d495755a27
 
 ## 减少布局计算
 
-当组件的宽高不需要自适应时，建议在UI描述中明确指定组件的宽高数值。如果组件外部的容器尺寸发生变化，例如在拖拽缩放等场景下，组件本身的宽高固定，理论上该组件在布局阶段不会参与Measure阶段，节点中已保存了相应的大小信息。如果组件内容较多，由于避免了整体的测算过程，性能将显著提升。具体优化案例，请参阅[利用布局边界减少布局计算](../harmonyos-guides/arkts-layout-optimization-guidance.md#利用布局边界减少布局计算)、[Scroll嵌套List场景下，给定List组件宽高](../doccenter-capabilities/arkts-layout-optimization-guidance.md#scroll嵌套list场景下给定list组件宽高)**。**
+当组件的宽高不需要自适应时，建议在UI描述中明确指定组件的宽高数值。如果组件外部的容器尺寸发生变化，例如在拖拽缩放等场景下，组件本身的宽高固定，理论上该组件在布局阶段不会参与Measure阶段，节点中已保存了相应的大小信息。如果组件内容较多，由于避免了整体的测算过程，性能将显著提升。具体优化案例，请参阅[利用布局边界减少布局计算](../harmonyos-guides/arkts-layout-optimization-guidance.md#利用布局边界减少布局计算)、[Scroll嵌套List场景下，给定List组件宽高](../doccenter-capabilities/arkts-layout-optimization-guidance.md#scroll嵌套list场景下给定list组件宽高)。

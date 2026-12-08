@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ltpo-descr
 title: 基于LTPO的低功耗设计
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 基于LTPO的低功耗设计
 category: best-practices
-scraped_at: 2026-12-01T17:27:09+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:19403035d41cf70745cac0eb023ecbf0c4cf7fe52f73ec334630a40a7818c101
+scraped_at: 2026-12-08T14:48:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:044de49c5c2e6d53f8a04518ef9538eaa413b94dc2fb58056174d0d2433d6732
 ---
 
 ## 概述
@@ -38,9 +38,8 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 **策略建议**
 
-|  |  |  |
-| --- | --- | --- |
 | **类型** | **类型描述** | **帧率建议（案例）** |
+| --- | --- | --- |
 | 高帧率场景 | 基本全屏的非持续动效 | 应用启动，退出，窗口转场动效，拖动窗口移动动效：90~120Hz |
 | 中等帧率场景 | 变化区域大的持续型动效，非全屏的手势动效与转场动效 | 视频内弹幕，小说自动翻页动效：60Hz  QQ首页左滑某一行消息动效:60Hz  微信右上角点击“+”号弹出应用内子窗口动效:60~120Hz  抖音内滑动切换视频，图库滑动切换图片动效：60Hz |
 | 低帧率场景 | 小区域动效，微动效 | 小视频右下角转盘动效：15~30Hz  页面刷新加载转圈动效:20~30Hz  滑动列表右侧拖动条消失动效:15~30Hz  复杂微动效，根据实际效果调整帧率 |
@@ -52,23 +51,21 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开开发者模式中的"显示刷新频率"开关。具体操作：设置中搜索"开发者" -> "显示刷新频率"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/t_sh0tn-QnmQeTpqH0otPQ/zh-cn_image_0000002194009772.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF4DAE4FC57035BF97DE0163B6984FCD934E233A60C3B6F2167160D9E46D877) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/XdwWnMi_S7mqTKUJvvYPBw/zh-cn_image_0000002229335585.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF4A49CCF25810FC2BC982CDDD5FB83C477E749AA047D4D56C6C915CEE5FE16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/VAZtK1FqSveL3oTuCVaNGQ/zh-cn_image_0000002829302165.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=641AC9E8B3B7A725FF56B80E4591D0FD76AB3C5E09DCB28C80A1EF2E47340010) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/8ulTYOBPS9Ker2qkR8c1Xw/zh-cn_image_0000002800942292.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=984EBCF94ECA8A3011B27EC6DBBD51E6FD526ED1C2810AE243409528EA000AAB)
 
 ### Profiler工具测试手机功耗
 
 1. 启动程序，并将其部署安装到真实手机上。
-
 2. 打开工具Profiler，并按图示选择需要监控的设备、app、进程。未启动app会出现设备、app等选项为空的情况，此时不能进行Profiler性能分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/iVXiSwDAS4yRJXiSQffPdQ/zh-cn_image_0000002229335569.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E63F6F8F7FCC564A31E473104DF6A26E2EEEC913D0D94EA1A96DE72DF417FC9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/jwVey_r1SGWVmk14sT3zTA/zh-cn_image_0000002800782364.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=C20D357F3A14BA6F3C35A76EC9F9B134CB37997F1788EB53E23054924C15507D)
 
 图中的黄色折线展示整机的电量消耗，斜率为正表示设备耗电，斜率为负表示设备充电。
 
-3. 点击会话区“Realtime Monitor”页签上的启动按钮，控制实时监控界面的录制状态。
+1. 点击会话区“Realtime Monitor”页签上的启动按钮，控制实时监控界面的录制状态。
+2. 将鼠标悬浮在关注的泳道数据上时，界面上会显示当前时间点的时间标线和详细数据的Tooltips。当鼠标悬浮在时间轴上时，实时监控页面内的所有泳道均会以Tooltips显示该时刻的数据。
 
-4. 将鼠标悬浮在关注的泳道数据上时，界面上会显示当前时间点的时间标线和详细数据的Tooltips。当鼠标悬浮在时间轴上时，实时监控页面内的所有泳道均会以Tooltips显示该时刻的数据。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/DtRZabN_RwW278gPtx-H7w/zh-cn_image_0000002194009788.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA7DFC7F9CCA85976298B17D0970F39854EB7B1C23B3FA12C51950A659F6476 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/I-vVWuTJR02rLyhWK-v4aA/zh-cn_image_0000002829342223.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=287C5726910E9B6DE0559A68D5453DA9403F414C0C3F63C4AFE4074ED0444389)
 
 本文采用的测试方式是让应用运行30秒，每3秒记录一次功耗数据，取设备从第6秒到第21秒的5个节点的平均功耗。此时设备已平稳运行，功耗也趋于稳定。
 
@@ -96,7 +93,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5jAwkfKdSte3c62OD3pgSQ/zh-cn_image_0000002229335581.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEB6F694982127D340B666EF25DD41C51D4489073741B22C4601A889008F23C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/0PApT4-sTLO6uAxthxxdEg/zh-cn_image_0000002829302167.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2F0145A458C772EE6C8C4A0B8B12ED1B476BF808CA83DEFA6EC3EC46EF10FB0)
 
 **功耗对比**
 
@@ -108,7 +105,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开手机屏幕刷新率设置，可以查看刷新率变化。使用Profiler工具，可以查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/RA8_hFYnRu20Gpyk49SYYw/zh-cn_image_0000002229450069.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B330D03420CDC0CCB26C7581082B6712E99CFBF880D20DDACD35D58CA566688 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/_H2WM9L4T76D0XhXk6TYDA/zh-cn_image_0000002800942294.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=C30FBF6F249ACE4E0AC95EDCE30DA56BA4C407B2BF737528B357595EEB7EBA63)
 
 从图中可以发现，当屏幕刷新率降低时，功耗也会降低。
 
@@ -118,25 +115,25 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 首先，导入模块。
 
-```screen
+```typescript
 import { displaySync } from '@kit.ArkGraphics2D';
 import { NUM_1, NUM_25, NUM_40 } from '../constant/Constant';
 ```
 
 定义并构建DisplaySync对象。
 
-```screen
-private backDisplaySyncSlow?: displaySync.DisplaySync = undefined;
-private backDisplaySyncFast?: displaySync.DisplaySync = undefined;
+```typescript
+private backDisplaySyncSlow: displaySync.DisplaySync | undefined = undefined;
+private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
 ```
 
 定义图片组件，添加旋转方法。
 
-```screen
+```typescript
 Row() {
   Image($r('app.media.avatar'))
-    .height(NUM_40)
-    .width(NUM_40);
+    .height(40)
+    .width(40)
 }
 .rotate({
   x: 0,
@@ -145,12 +142,12 @@ Row() {
   centerX: '50%',
   centerY: '50%',
   angle: this.rotateAngle
-});
+})
 ```
 
 使用DisplaySync实例设置帧率并注册订阅函数。
 
-```screen
+```typescript
 let range: ExpectedFrameRateRange = {
   expected: 30,
   min: 0,
@@ -161,18 +158,18 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 全部代码实现如下
 
-```screen
+```typescript
 import { displaySync } from '@kit.ArkGraphics2D';
 import { NUM_1, NUM_25, NUM_40 } from '../constant/Constant';
 
 @Entry
 @Component
 struct Index {
-  @State drawFirstSize: number = NUM_25;
-  @State rotateAngle: number = NUM_1;
-  @State drawSecondSize: number = NUM_25;
-  private backDisplaySyncSlow?: displaySync.DisplaySync = undefined;
-  private backDisplaySyncFast?: displaySync.DisplaySync = undefined;
+  @State drawFirstSize: number = 25;
+  @State rotateAngle: number = 1;
+  @State drawSecondSize: number = 25;
+  private backDisplaySyncSlow: displaySync.DisplaySync | undefined = undefined;
+  private backDisplaySyncFast: displaySync.DisplaySync | undefined = undefined;
   private isBigger30: boolean = true;
 
   aboutToDisappear() {
@@ -186,7 +183,7 @@ struct Index {
     }
   }
 
-  CreateDisplaySyncSlow(): void {
+  CreateDisplaySyncSlow() {
     // Defining the Desired Drawing Frame Rate
     this.backDisplaySyncSlow = displaySync.create(); // Creating a DisplaySync Instance
     let range: ExpectedFrameRateRange = {
@@ -196,26 +193,26 @@ struct Index {
     };
     this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame rate
 
-    let draw30 = (intervalInfo: displaySync.IntervalInfo): void => {
+    let draw30 = (intervalInfo: displaySync.IntervalInfo) => {
       if (this.isBigger30) {
         this.rotateAngle += 1;
       } else {
         this.rotateAngle -= 1;
-        if (this.rotateAngle < NUM_25) {
+        if (this.rotateAngle < 25) {
           this.isBigger30 = true;
         }
       }
     };
 
-    this.backDisplaySyncSlow.on('frame', draw30); // Subscribing to frame events and registering subscription functions
+    this.backDisplaySyncSlow.on("frame", draw30); // Subscribing to frame events and registering subscription functions
   }
 
   build() {
     Column() {
       Row() {
         Image($r('app.media.avatar'))
-          .height(NUM_40)
-          .width(NUM_40);
+          .height(40)
+          .width(40)
       }
       .rotate({
         x: 0,
@@ -224,7 +221,7 @@ struct Index {
         centerX: '50%',
         centerY: '50%',
         angle: this.rotateAngle
-      });
+      })
 
       Row() {
         Button('Start')
@@ -235,16 +232,16 @@ struct Index {
             if (this.backDisplaySyncSlow) {
               this.backDisplaySyncSlow.start(); // DisplaySync enable off
             }
-          });
-      };
-    };
+          })
+      }
+    }
   }
 }
 ```
 
 上述代码中，设置DisplaySync的可变帧率ExpectedFrameRateRange可以让系统调整屏幕刷新率。若要取消设置可变帧率，可注释以下代码：
 
-```screen
+```typescript
 let range: ExpectedFrameRateRange = {
   expected: 30,
   min: 0,
@@ -263,7 +260,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ZHMwOPsAQOGhZXi_ISJJVg/zh-cn_image_0000002193850184.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=3348CD2DCB3B5A5D6B93BE9BDE3F0CBF56BD8E5954618A7D21AD8457FAEEF4DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/pMmTfWT8QJuL1WZB9G3wVg/zh-cn_image_0000002800782366.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=590897F664A12BAF829E017D8EFCCCC47CA71A877F1A8543A59CFF71480B18F9)
 
 **功耗对比**
 
@@ -275,7 +272,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 开启手机帧率设置，查看帧率变化；使用Profiler工具，查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/3MBro4aAR6-ETt-ixDduTg/zh-cn_image_0000002229450057.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=A57933539012C7F510B5FFC0F59FCB0D4858FFDAEEEFBF83D8CDB1E671CAFC5A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/AtXIQs-xQjyB4Ih-xsX7Qg/zh-cn_image_0000002829342225.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=38411F5EC1109C4C48F7AF498ADC3279B8DDDD2BDB3E8DD1CEE61572379F77F8)
 
 屏幕刷新率降低时，功耗也会降低。
 
@@ -285,7 +282,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 在滑动条中添加onVisibleAreaChange事件，并在回调函数中将滑块的当前值增加到100。
 
-```screen
+```typescript
 Slider({ value: this.curTime, min: 0, max: 100 })
   .enabled(false)
   .height(NUM_4)

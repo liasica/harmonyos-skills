@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/low-power-consu
 title: 不可见组件低功耗建议
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 不可见组件低功耗建议
 category: best-practices
-scraped_at: 2026-12-01T17:27:10+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:b62e359992e6697f2ffa02e14c821e4278ba05e065c9524e51cb5fd8a5d9ad89
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:85cc471c25cfc1c1681d83c5ed32647e47983f4f5d93c95dd770636ef7523707
 ---
 
 ## 概述
@@ -19,16 +19,16 @@ content_hash: sha256:b62e359992e6697f2ffa02e14c821e4278ba05e065c9524e51cb5fd8a5d
 * 未被遮挡：组件本身没有被兄弟节点遮挡，且父组件没有被其他父组件遮挡
 * visible：开发者并未主动设置visibility为Hidden
 
-在开发层级复杂、组件结构较深的应用页面时，组件的显示与隐藏往往受到多种因素的影响，在HarmonyOS中已对一些常见的不可见组件刷新问题进行兜底，例如组件在应用切后台（[onBackground](../harmonyos-guides/uiability-lifecycle.md#onbackground)()）、组件析构（[aboutToDisappear](../harmonyos-references/ts-custom-component-lifecycle.md#abouttodisappear)()）等生命周期事件中，会终止组件的各种行为来保证功耗。但在另一些情况下，当组件已经实际不在屏幕上显示后，组件仍可能继续产生绘制任务，并引发不同程度的刷新问题和冗余绘制问题，以下是一些依赖三方参与适配的场景：
+在开发层级复杂、组件结构较深的应用页面时，组件的显示与隐藏往往受到多种因素的影响，在HarmonyOS中已对一些常见的不可见组件刷新问题进行兜底，例如组件在应用切后台（[onBackground()](../harmonyos-guides/uiability-lifecycle.md#onbackground)）、组件析构（[aboutToDisappear()](../harmonyos-references/ts-custom-component-lifecycle.md#abouttodisappear)）等生命周期事件中，会终止组件的各种行为来保证功耗。但在另一些情况下，当组件已经实际不在屏幕上显示后，组件仍可能继续产生绘制任务，并引发不同程度的刷新问题和冗余绘制问题，以下是一些依赖三方参与适配的场景：
 
 * 开发者使用ImageAnimator、Canvas、XComponent、Video等组件，由于这些组件的绘制效果通常由开发者所配置的控制器来控制，当系统感知到该组件并非可见时，三方实现的自定义控制器以及与该组件相关自定义绘制进程任务无法被系统兜底停止。
 * 一个正常的动效组件不可见后，但仍挂载在组件树上，组件并未被析构。例如一个长列表滚动场景，当一个动效组件短暂被划出屏幕外时，该组件仍有在下一个时机重新绘制刷新的可能，需要继承被划出前的构建状态与播放进度。此情况下，系统不会抑制组件的刷新行为。
 * 组件本身位于屏幕范围内，但由于页面特殊结构，被另一级页面或组件完全遮蔽了，考虑到用户实际的操作需求，以及上层组件可能存在透明度、模糊效果等因素，系统不会终止被遮挡组件的行为，依赖三方开发者感知这种遮蔽事件，来控制被遮挡组件停止刷新。
 * 动效组件如Video、Web等组件，在已经卸载ArkUI树后，依然在执行解码、web render等业务导致Buffer持续空转。一方面开发者需确保组件在离线状态下构建时，渲染控制器为不播放，另一方面需要开发者确保当组件卸载时，停止正在执行的渲染控制器。
 
-为了帮助开发者定位到存在空跑问题的组件，在当前系统中已经开放了[前台不可见动效问题分析](bpta-frontend-invisible-animation-analysis.md)。本文将着重介绍Vsync冗余信号、UI刷新问题以及Buffer自绘制三类问题中的UI刷新问题。开发者可进一步通过[布局分析](../harmonyos-guides/ide-arkui-inspector.md)较为直观且方便的查看ArkUI组件树结构以及关键的变量信息，勾选打开第四项，Show Hidden Components，可以使得开发者找到更多隐藏但未被析构的组件。
+为了帮助开发者定位到存在空跑问题的组件，在当前系统中已经开放了[前台不可见动效问题分析](../doccenter-app-quality/bpta-frontend-invisible-animation-analysis.md)。本文将着重介绍Vsync冗余信号、UI刷新问题以及Buffer自绘制三类问题中的UI刷新问题。开发者可进一步通过[布局分析](../harmonyos-guides/ide-arkui-inspector.md)较为直观且方便的查看ArkUI组件树结构以及关键的变量信息，勾选打开第四项，Show Hidden Components，可以使得开发者找到更多隐藏但未被析构的组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/2uKLVtj2QIucNoIhUtgURw/zh-cn_image_0000002375069378.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A781F022311993D4F4F0020DA4137739986C313B9986E903C4579008AB3BC4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/fYOGCLUSRe2MC7-AlyUfng/zh-cn_image_0000002800942308.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=915660BF89777C79D07B1B6B31029FA83BA2197C63F9E7D783D1FD3B02A83955)
 
 以下是一些常见的引起空跑的情况。
 
@@ -36,15 +36,15 @@ content_hash: sha256:b62e359992e6697f2ffa02e14c821e4278ba05e065c9524e51cb5fd8a5d
 
 | 问题大类 | 可能空跑的情况 |
 | --- | --- |
-| 组件可见属性 | * 位置：动画位于屏幕外。 * visibility：动画进入Hidden。 * zIndex：动画被Z轴遮挡。 |
-| 页面结构 | * 页面跳转：Tab、Navigation跳转但原页面组件并未停止活动。 * Refresh：自定义Refresh动效。 * 弹窗：Dialog动效。 |
-| 离线节点 | * If/Else：条件渲染。 * 节点离线Build：懒加载、预加载。 |
+| 组件可见属性 | - 位置：动画位于屏幕外。  - visibility：动画进入Hidden。  - zIndex：动画被Z轴遮挡。 |
+| 页面结构 | - 页面跳转：Tab、Navigation跳转但原页面组件并未停止活动。  - Refresh：自定义Refresh动效。  - 弹窗：Dialog动效。 |
+| 离线节点 | - If/Else：条件渲染。  - 节点离线Build：懒加载、预加载。 |
 
 ## 组件可见属性
 
 ### 概述
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ynlTwHYlQ4q3Gt-jf6O0_Q/zh-cn_image_0000002374909522.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CF60E43FDC7F412E070947CD1C74034E2E99E575673E11259232DCAF04D46F8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/kDFlQo1-RWyYZ6EeQStgpg/zh-cn_image_0000002800782380.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=8993A83C5ACE17FD4F3F51BCD9771C23C155759FBADE1AE45A3E9EB7381E2A15)
 
 对于一个动效组件而言，会影响组件可见与否的属性有以下几种：
 
@@ -58,21 +58,21 @@ content_hash: sha256:b62e359992e6697f2ffa02e14c821e4278ba05e065c9524e51cb5fd8a5d
 
 **组件位置**：如下图，“1”处所示的Button组件是视频竖向播放时的点赞组件进入Hidden状态的组件，当用户点击视频全屏时，页面会切换为横屏，原本处于屏幕内的点赞组件变成屏幕外。由于此时该组件依然位于该页面的前台，开发者可能仍有业务需要运行，且组件依然可能在下一个时机重新显示，故而系统并不会因此阻止该组件正在进行的行为。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/jQTn79Q9SU6L55aUbT5aFA/zh-cn_image_0000002408589053.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4C9F851AD0E3D78E1442395BFABBBB08ABC54D601AD35E029592C5ACD173C87 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/OU3-ot7sRwSqPiibVwL4og/zh-cn_image_0000002829342239.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BBEF8A0BCDE9F72440F812CDD1FA44BD2763FE7969CE8FAA69B522ADF4683F3)
 
 **visibility**：当组件或其所属的根页面的visibility属性设置为Hidden时，该组件实际上被视为不可见。如图所示，“1”处标注的组件位于应用的首页（非当前页面），此时ArkUI会提示该组件不在屏幕显示范围内。进入Hidden状态后，大多数系统组件会因系统限制而停止刷新，但对于具有独立动画控制器的动效组件，仍需第三方主动控制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/LTlXUxngSmyjmQsx8Iefmw/zh-cn_image_0000002408628893.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=957B18906A33C69847DE1E13DB15F41E44BD22AB6C2F91F1A3D155B47045E6B9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ydyhilStQ1CwqAHBCjnHRQ/zh-cn_image_0000002829302183.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=D859E2DAEE884E66B7A5FA968FF4A932CCA6377B734B673A22CC294DC17A7C31)
 
 进一步查看该组件对应的NavDestination，可以发现该页面的visibility属性已被置为Hidden，这是由于Navigation跳转后，会将非栈首的页面视作不可见，后续该页面下所有的组件，在遍历可见性时，均可以感知到其根页面已进入Hidden状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/kL7bC9lXRLWwR45kFRpXRg/zh-cn_image_0000002375069394.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C5448A88DCEA9AE21514BAFE53E0344EE29A5AF9F62FDD878D181AEAA3605B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/6PypE2TqRKmIWvXYKbAwMg/zh-cn_image_0000002800942310.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DAA5BE4C2F11C34D18C239F37539EEEE4F70ED99A52E86B37ED219D38A19FE8)
 
 ### 开发参考
 
 * 接入可见性回调让动效组件能[组件可见区域变化事件](../harmonyos-references/ts-universal-component-visible-area-change-event.md)，此方法适用于绝大多数页面跳转、页面内滑动浏览的可见性检测。开发者可将动效组件的控制器、播放状态等变量与可见性回调绑定，当检测到组件的可见性达到阈值，控制组件在完全可见时播放，完全不可见时停止。该回调所返回的可见面积值currentRatio，可以视作当前组件显示在屏幕范围内的面积占比，当组件的位置、visibility等属性变化时均可通过该接口感知到，开发示例如下：
 
-  ```screen
+  ```typescript
   @Component
   struct MyImageAnimator {
     @State running: boolean = false;
@@ -96,11 +96,11 @@ content_hash: sha256:b62e359992e6697f2ffa02e14c821e4278ba05e065c9524e51cb5fd8a5d
         .state(this.running ? AnimationStatus.Running : AnimationStatus.Paused)
         .onVisibleAreaChange([0.0, 1.0], (isExpanding: boolean, currentRatio: number) => {
           if (isExpanding && currentRatio >= 1.0) {
-              hilog.info(0x0000, 'VisibleAreaChange', `Component is fully visible. currentRatio: ${currentRatio}`);
+              hilog.info(0x0000, 'Sample', `Component is fully visible. currentRatio: ${currentRatio}`);
               this.running = true;
           }
           if (!isExpanding && currentRatio <= 0.0) {
-              hilog.info(0x0000, 'VisibleAreaChange', `Component is fully invisible. currentRatio: ${currentRatio}`);
+              hilog.info(0x0000, 'Sample', `Component is fully invisible. currentRatio: ${currentRatio}`);
               this.running = false;
           }
         });
@@ -115,10 +115,9 @@ content_hash: sha256:b62e359992e6697f2ffa02e14c821e4278ba05e065c9524e51cb5fd8a5d
   1. 绑定父组件减小注册量：可将接口注册在父组件上，父组件内的多个动效组件统一响应父组件的回调结果。
   2. 检查组件封装结构是否过深，尽可能减少空容器的使用，并考虑使用Builder等方式精简组件结构。
   3. 使用onVisibleAreaApproximateChange()：相比于onVisibleAreaChange()每帧进行可见性计算，该接口支持设置expectedUpdateInterval，按照指定的时间间隔触发回调，优化可见性计算次数。
-
 * visibility属性主要由ArkUI在页面跳转时统一控制，以及部分场景下开发者需要主动进行控制。进入Hidden状态的组件既没有脱离ArkUI树，也不会被析构，仅在展示时会被跳过，所以Hidden状态的组件仍然可以执行各类动画以及响应组件刷新事件。倘若开发者主动进行了visibility设置，需保证组件Hidden后无持续性动画行为。开发者可通过变量传递的方式进行控制，确保Hidden与播放状态暂停同时出现，规避空跑问题，参考如下：
 
-  ```screen
+  ```typescript
   @Component
   struct VisibilityExample {
     // State to control animation visibility
@@ -149,7 +148,6 @@ content_hash: sha256:b62e359992e6697f2ffa02e14c821e4278ba05e065c9524e51cb5fd8a5d
     }
   }
   ```
-
 * zIndex主要由三方开发者控制，实际应用场景较少。即便接入了可见性回调，在计算可见性时组件也不会感知到自身被Z轴遮挡。被Z轴遮挡的组件，仍然可能有部分内容显示在屏幕上，或需要在被遮蔽时执行自身行为，故而系统并不会抑制Z轴遮挡组件的刷新行为。开发者如果使用了Z序控制，需留意该遮蔽事件是否会持续较长时间，被遮蔽的组件是否会有持续性的动效行为产生，根据实际需求来控制组件行为，规避空跑问题。
 
 ## 页面结构
@@ -162,32 +160,36 @@ ArkUI Inspector不仅可以帮助开发者分析组件的详细信息， 也可�
 
 [Navigation](../harmonyos-references/ts-basic-components-navigation.md)是当前HarmonyOS中常见的跳转页面方式，用户每进入新页面时，都会将页面以NavDestination页面结构形式入栈，从页面返回时最先销毁退出栈顶页面。开发者可在组件结构的NavigationContent下查找并列的NavDestination子页面查看栈关系。如下图，“1”处NavBarContent对应首页，“2”处为首页点击推荐后进入的二级页面，“3”处为当前界面。Navigation在进入新页面时，上一级页面不会析构，但visibility将进入Hidden状态，页面内组件可通过不可见回调感知到不可见行为。由于用户可能通过返回到上一级页面继续执行逻辑，系统允许上一级页面逻辑继续执行。但开发者需通过可见性感知，停止动效组件的刷新行为。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/xvLTXNqHQpyoYQcn7HTjRQ/zh-cn_image_0000002374909538.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C7CFEF578424AC624F55213B06BD2829AE82FFFBF0455F37BF059BEAD8769C8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/5mgf-NowTUGlc8wqA-lDDw/zh-cn_image_0000002800782382.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D27BC1440452A1F948BD8914C7D31BCF09762F53ACCFD78244577A93F9FC363)
 
 ### Tabs
 
 与Navigation的栈结构不同，[Tabs](../harmonyos-references/ts-container-tabs.md)是一种平铺的列表结构，由一个Swiper串联起各个平级的TabContent。默认情况下，Tabs只会Build第一个TabContent实例，如下图所示，“1”处的TabContent下方组件已成功Build，但另外3个TabContent此时处于空壳状态，下方并无ArkUI组件实例挂载。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ZLPREOClQfqz5LFEmUwyIA/zh-cn_image_0000002408589073.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F0760588A3DEE1513B469B96FE2C4C0D485C40B2B42ABE3954C9ECD67AEF712 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/XNT8U0-QQ-SONQZAcGsR3A/zh-cn_image_0000002829342241.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3EEC4D17858DA779EDE0810A557DB041894785AC029CF75C9DF969DA2E4277)
 
-逐个点击Tab，切换页面至“yellow”，可以发现此时前面两个TabContent页面的组件实例已创建，上一个TabContent的组件会因Tab的默认滑动动效而在挂载在屏幕侧面。值得注意的是，Tab默认开启的切换动效会构建路径中的所有TabContent，例如在从第一个Tab点击最后一个Tab时，中间的两个TabContent也会完成构建的操作。除此之外，Tab可通过[preloadItems](../harmonyos-references/ts-container-tabs.md#preloaditems12)预加载指定TabContent，开发者需留意在build预加载的TabContent时，需要确保预加载页面的动效、动画等组件初始状态为不播放。
+逐个点击Tab，切换页面至“yellow”，可以发现此时前面两个TabContent页面的组件实例已创建，上一个TabContent的组件会因Tab的默认滑动动效而在挂载在屏幕侧面。值得注意的是，Tab默认开启的切换动效会构建路径中的所有TabContent，例如在从第一个Tab点击最后一个Tab时，中间的两个TabContent也会完成构建的操作。除此之外，Tab可通过[preloadItems()](../harmonyos-references/ts-container-tabs.md#preloaditems12)预加载指定TabContent，开发者需留意在build预加载的TabContent时，需要确保预加载页面的动效、动画等组件初始状态为不播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/tk2OXDfvRNWrD1RDaveKkQ/zh-cn_image_0000002408628913.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E6E7B0BDC3F30FA26BC8DCBEB5C59FE212C2F5E14FB14CC22FA17BB4EF6CCE1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/3Fm9sPWWS6q2BeJTo8_f9A/zh-cn_image_0000002829302185.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FF070BAD894404D5D8AA078820F7876EB6FE3973B9A9C18F8460BC6478FFC08)
 
 ### Refresh
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/aR6oQ1hKQi-zNm-cMg3ckg/zh-cn_image_0000002375069410.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34182B20F8EE21FE4098281DF9ED570599F48C2F9AE31B3B3CA1D56AED793EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/C1YcTUACTv6B4mKznYRUHg/zh-cn_image_0000002800942312.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1F97F7A08772A3B8C6CA7CE679BA166FF67F030DD4D9A64ADC2FD601BB7136D)
 
-Refresh是一种较为特殊的页面结构，许多开发者会通过[示例3自定义刷新区域显示内容-builder](../harmonyos-references/ts-container-refresh.md#示例3自定义刷新区域显示内容-builder)来实现自定义的刷新显示效果，通常而言，被创建好的动效组件大小可能会大于其父组件所在范围。如上图所示，通过Builder创建的apng动图，外侧的容器与动图本体Canvas不相交，Canvas实例被下层列表组件遮挡，仅在下拉列表后才会显现。在此情况下，用不可见回调等可见性方法将难以准确判断，推荐开发者使用Refresh自身的状态监听回调[onStateChange](../harmonyos-references/ts-container-refresh.md#onstatechange)，当监听到Refresh的下拉状态[RefreshStatus枚举说明](../harmonyos-references/ts-container-refresh.md#refreshstatus枚举说明)为1、2、3时，表明Refresh处于下拉中或回弹中的状态，可以让动画播放，其余时间动画均需控制停止。下面给出了一个常见的控制写法，确保自定义的动画控制器状态与RefreshStatus绑定，且初始状态为不播放。
+Refresh是一种较为特殊的页面结构，许多开发者会通过[示例3（自定义刷新区域显示内容-builder）](../harmonyos-references/ts-container-refresh.md#示例3自定义刷新区域显示内容-builder)来实现自定义的刷新显示效果，通常而言，被创建好的动效组件大小可能会大于其父组件所在范围。如上图所示，通过Builder创建的apng动图，外侧的容器与动图本体Canvas不相交，Canvas实例被下层列表组件遮挡，仅在下拉列表后才会显现。在此情况下，用不可见回调等可见性方法将难以准确判断，推荐开发者使用Refresh自身的状态监听回调[onStateChange](../harmonyos-references/ts-container-refresh.md#onstatechange)，当监听到Refresh的下拉状态[RefreshStatus枚举说明](../harmonyos-references/ts-container-refresh.md#refreshstatus枚举说明)为1、2、3时，表明Refresh处于下拉中或回弹中的状态，可以让动画播放，其余时间动画均需控制停止。下面给出了一个常见的控制写法，确保自定义的动画控制器状态与RefreshStatus绑定，且初始状态为不播放。
 
-```screen
+```typescript
 .onStateChange((refreshStatus: RefreshStatus) => {
+    // status = 0 ： 默认未下拉
+    // status = 1、2：下拉中
+    // status = 3：下拉完成，回弹中
+    // status = 4：刷新结束，返回初始状态
   if (refreshStatus >= 1 && refreshStatus < 4) {
     this.controller.play();
   } else {
     this.controller.stop();
   }
-  hilog.info(0x0000, 'testTag', 'Refresh onStateChange state is ' + refreshStatus);
+  hilog.info(0x0000, 'testTag', 'Refresh onStatueChange state is ' + refreshStatus);
 })
 ```
 
@@ -212,7 +214,7 @@ Refresh是一种较为特殊的页面结构，许多开发者会通过[示例3�
 
 [懒加载优化性能](bpta-lazyforeach-optimization.md)广泛用于List、Waterflow、Grid等列表结构，通过懒加载挂载显示的组件们无需一次性全量构建，而是在一定可视范围内动态按需构建组件，搭配组件复用优化方法，浏览时延表现会更好，功耗也收益显著。但开发者需谨慎处理离线动效组件的动画状态控制，预防通过懒加载生成的离线组件产生额外负载。如下图，在一个使用了LazyForEach实现懒加载的列表结构中，当CacheCount不为0时，意味着除了当前的ListItem外，还会额外离线创建一些ListItem用于加载。这些离线加载的列表项不会显示在ArkUI Inspector中，但会在需要显示时挂载上树。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/ASAXvSodSQG6P1i7XZa3CA/zh-cn_image_0000002408589085.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=B162F6A93C3D9DB165AEEABEBA5962F89213D531852A7669B5A5985E9AADDF0E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/KJvynjq0T2em2XKpflgEZw/zh-cn_image_0000002800782384.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A4A0616D1D5849C4A38E6C966B1314911E14558E041F6705225F718D5613FB3)
 
 在上图所示的页面中，设置LazyForEach的CacheCount为10，此时一共有7个列表项位于屏幕内，分别对每个列表项的aboutToAppear()、onDidBuild()以及onVisibleAreaChange()进行监听并输出log，结果如下图：
 
@@ -220,13 +222,13 @@ Refresh是一种较为特殊的页面结构，许多开发者会通过[示例3�
 * “2”处信息表明：列表项Build完成后，将对7个ListItem注册onVisibleAreaChange()回调，返回结果为组件可见于屏幕
 * “3”处信息表明：位于CacheCount的10个离线ListItem完成aboutToAppear()和onDidBuild()，但因为此时节点并未挂载在ArkUI树上，不会产生可见性的回调
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/u-UAvNB8RICgSz2OVYxNSw/zh-cn_image_0000002408628921.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=823017EAEE8CF13A6DC222F5FEF12B910C0688C15073DCBDF708815CB5EEE8A1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QOhhbnIBQQyuotYb1I5-SA/zh-cn_image_0000002829342243.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8FABE05CF372CA1DA89963052DC3ECA8797C1D18E3E6FC25BF9529F0ED5764)
 
 这一结果可以表明，离线组件在完成build时，组件由于没有任何相关的父子关系作参考，onVisibleAreaChange()回调函数不会返回结果，开发者在控制离线组件的动效启停需通过其他方式来进行。建议开发者将懒加载组件中的动画初始状态设置为不播放，当组件挂载上树并进入可见状态时，通过可见性回调让其正常播放。
 
 ### 预加载
 
-[资源提前加载](bpta-preloading-resources.md)对性能收益显著，但开发者同样需要确保预加载内容不造成功耗问题。多数情况下，开发者同样可以给组件添加可见性回调管控动效和渲染业务。对于Web、地图等首帧渲染时延要求较高的场景，开发者可以监听组件完成首帧渲染的时机，在组件完成首帧渲染后立刻停止渲染，确保不产生功耗问题。如果仍有自渲染业务空跑，开发者可参考[Buffer低功耗优化](bpta-buffer-power-optimization.md)进行定位和优化。
+[资源提前加载](bpta-preloading-resources.md)对性能收益显著，但开发者同样需要确保预加载内容不造成功耗问题。多数情况下，开发者同样可以给组件添加可见性回调管控动效和渲染业务。对于Web、地图等首帧渲染时延要求较高的场景，开发者可以监听组件完成首帧渲染的时机，在组件完成首帧渲染后立刻停止渲染，确保不产生功耗问题。如果仍有自渲染业务空跑，开发者可参考[Buffer低功耗优化](../doccenter-app-quality/bpta-buffer-power-optimization.md)进行定位和优化。
 
 ## 总结
 

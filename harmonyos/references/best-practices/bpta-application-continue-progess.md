@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 常见接续场景案例
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 跨端迁移 > 常见接续场景案例
 category: best-practices
-scraped_at: 2026-12-01T17:26:56+08:00
+scraped_at: 2026-12-08T14:48:38+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:9be2edfe0644108bf5b3c2513470ec6db71f521c4cb40287ec1efff219ba646d
+content_hash: sha256:28eb39cd482131c691e5ce15543aeca6914f6146166b3bae8ad0b21900a554b1
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:9be2edfe0644108bf5b3c2513470ec6db71f521c4cb40287ec1efff219b
 
 接续过程底层依赖分布式框架和软总线，开发者只需要启用接续、保存数据和恢复数据，具体运作机制可参考：[运作机制](bpta-continue-cast.md#section1218874218264)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/sfFEIyt-T0GAn12xAZ9OxA/zh-cn_image_0000002622048193.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDAFE6A38AE7120B441C036B48B4491EEC5F6E3DE592C559D39389B00557DC3C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/0N6lZevQTOCDmjxmo49k-Q/zh-cn_image_0000002829205267.png?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8926E9953ACC80D4BCED3E796888D6D476345DB50CC57886C76DF685E078FA9 "单击放大")
 
 ## 开发流程
 
@@ -147,7 +147,7 @@ content_hash: sha256:9be2edfe0644108bf5b3c2513470ec6db71f521c4cb40287ec1efff219b
 
 在社交媒体、新闻资讯等应用中，用户经常需要浏览长列表内容。当用户滚动到列表的某个位置后，可能会切换设备，且切换后希望自动恢复到之前的滚动位置，避免重复操作。开发者可以利用接续能力提升此类场景的用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ORPx0URZTdKarO3nWzzBPw/zh-cn_image_0000002591568722.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E01E047A9DD56CCFAD815457EF871F282944A56A09BEAFBC84EAF404386032 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/2247HQKITkmpkac3HbtQSg/zh-cn_image_0000002829205269.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=903F6B4684FD5B1F90B7EBBE2299DE1ACF473CF5F0689F6388A03301BD25B534 "单击放大")
 
 ### 实现原理
 
@@ -162,7 +162,7 @@ WaterFlow({ footer: this.footStyle, scroller: this.waterFlowScroller }) {
 
 然而，该方法存在局限性，具体支持的场景和版本详见[分布式迁移标识](../harmonyos-references/ts-universal-attributes-restoreid.md)的说明。若需在开发中进行更多自定义设置以提升用户体验，可参考以下步骤。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/b3lu8MYjTzeUeznWTHjWMg/zh-cn_image_0000002622128325.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B585873E15648BF5BB0AEC27AF6B8DE08E62643F5F1C9A76903A7C41E81ABB7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/uFd080seQgGUz8GGZfchkQ/zh-cn_image_0000002829085323.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C07FF5AD8B5DC0CA1A924C10F4D1F97666B600ACE2F1837314CB1A41A7E1237 "单击放大")
 
 ### 开发步骤
 
@@ -198,13 +198,13 @@ WaterFlow({ footer: this.footStyle, scroller: this.waterFlowScroller }) {
 
 在视频播放场景中，用户可能会在观看视频的过程中切换至其他设备，例如从手机切换到平板/PC等大屏设备。用户切换设备后期望能从之前的播放位置继续观看而非重新开始播放。针对此类场景，开发者可以通过接续功能提升用户观看体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Oz6TVjrxQDm0AN805Nec-w/zh-cn_image_0000002591728656.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8647126A0420A034AC36EDFE5070641A0AFABD0EA326729227440314E9A6E80 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/DXP4Wv42RtKZJTX3ZhVXIA/zh-cn_image_0000002829205265.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=50BB2F652F389FAE42FCED22F90295FCF8E76C3346B4BD166CF7349DF91535C6 "单击放大")
 
 ### 实现原理
 
 媒体播放接续的内容主要包括播放列表中的集数、播放状态和进度。此外，还可以接续其他播放设置，以进一步提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/C9xq5MTqQeWTmcq3xjBHnw/zh-cn_image_0000002622048215.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=A20A23406B10F075516E81667E2E5FDE72A642E66EBEC5E5CC2E9A987A39673A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/wfoS_TuEQm-OVH7PG9Rn4w/zh-cn_image_0000002800525452.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE4C766DA88020D833E64D6E94AE5531DA88CF0FC31C513CD8638BDEADB19ED2 "单击放大")
 
 ### 开发步骤
 
@@ -238,13 +238,13 @@ WaterFlow({ footer: this.footStyle, scroller: this.waterFlowScroller }) {
 
 在Web网页浏览场景中，用户可能会在浏览网页的过程中切换至其他设备。用户切换后期望能恢复到之前的网页URL和滚动位置，以保持浏览上下文的连续性。针对此类场景，开发者可以利用接续功能，进一步提升用户的浏览体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/I748_5MnRmCwYVXPnhJoOg/zh-cn_image_0000002591568746.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=43ECF4472B95A12F74B51D694FEE924E46AD613E9B3ACDC2983B88A875F90D0D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/KpEeUMpbSqe2TDuh0y5xUg/zh-cn_image_0000002800525454.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1C0DDB92757B88100BA04A0722067863FB9D4ADF8FF124031604C9EF2A651E "单击放大")
 
 ### 实现原理
 
 系统提供的Web组件用于在应用程序中展示Web页面内容。当Web组件加载大量信息时，保持浏览进度的连续性尤为重要。为了实现内容的连续展示，需要像处理长列表一样，通过传递当前的滚动位置来维持这一连续性。这可以通过使用[runJavaScript()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#runjavascript)接口来获取和恢复滚动位置来实现。具体步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/yx1w_9ihQMmxp9G62-JG2w/zh-cn_image_0000002622128349.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6BA68A8D81F83324B9C164DABF2D9168DF30B2D2A030DF50E3A036A8AA0912A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/wQqRrR50S7qm8a7Aq0tYAw/zh-cn_image_0000002800525456.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=95DE519683CE605327046F292EEA80FD4D9AE8362E6EE1D0C23D6BF56A7A6B3C "单击放大")
 
 ### 开发步骤
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-link-betwe
 title: 应用间跳转实践概览
 breadcrumb: 最佳实践 > 应用框架 > 程序框架 > 应用间跳转实践概览
 category: best-practices
-scraped_at: 2026-12-01T17:26:59+08:00
+scraped_at: 2026-12-08T14:48:40+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:7e295f95b6e5659c0ac02ef1b1428ce3461b9d816694513556ddbb77d7db0579
+content_hash: sha256:b7934e9482057de2a8c5a18ac2268b4d2fcc0ee75328c6312cda3a6b8bdc5de8
 ---
 
 ## 概述
@@ -36,7 +36,7 @@ content_hash: sha256:7e295f95b6e5659c0ac02ef1b1428ce3461b9d816694513556ddbb77d7d
 2. 好友B点击链接后，直接打开社交应用并定位到该篇文章，而非应用首页。
 
 **图1** 用户B点击链接跳转到详情页的效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/JfyMq6QkS-a4Zkmq2MueOw/zh-cn_image_0000002284820634.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD36DD3147083096C7A7072EC6F0A8FEC26F731A9ED65D8783660699876FE69E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/rQGsqghqTOi4A2TtDvgokw/zh-cn_image_0000002800686202.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=A803A310304D5F600776BDA7D042BEDAFC3AC90A8350484C042883EB491B8756 "单击放大")
 
 通过系统分享面板，将包含App Linking（请参考[App Linking Kit简介](../doccenter-capabilities/applinking-introduction.md)）的链接分享给好友，实现一键直达原内容。详细请参见[社交分享跳转](../harmonyos-guides/social-sharing-redirection.md)。
 
@@ -48,7 +48,7 @@ content_hash: sha256:7e295f95b6e5659c0ac02ef1b1428ce3461b9d816694513556ddbb77d7d
 2. 点击广告后直接打开电商应用并跳转至促销活动页面，用户无需在应用内搜索或导航，大幅提升下单转化率。
 
 **图2** 点击视频应用广告跳转汽车商城应用详情  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/mFMecE3yRCi-1BaGTCk0bQ/zh-cn_image_0000002319316925.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D3F0D308A9731C6F65F9CDA516DE41BC7E8AE23763666E78C8C665C6A382F8E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/W13w82xQQKynxxX6j9FaSw/zh-cn_image_0000002829206063.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A039D4F2B052F6FD6FDF0E061E2F21A53FC3CA1FFCB8A4740F6F14EFFFA434 "单击放大")
 
 通过App Linking实现从广告链接到应用特定页面的精准跳转，提高营销转化率。详细请参见[广告跳转](../harmonyos-guides/ad-redirection.md)。
 
@@ -62,7 +62,7 @@ content_hash: sha256:7e295f95b6e5659c0ac02ef1b1428ce3461b9d816694513556ddbb77d7d
 
 **图3** 点击聊天界面电话号码拉起系统拨号界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/2eHMgaUURt-9VrDcrcfLWw/zh-cn_image_0000002314187250.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE8BB06A62E3C5984ACDD498D69FD7F4F43B937075FBC260A2207324A346B92C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/tXvlF2u6QVS6Pl8211O29w/zh-cn_image_0000002829086121.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=8249A2B375C70B23041C0CAA356279089BAE783273FDFD2BADA93AD612C721D4 "单击放大")
 
 通过系统的文本识别能力，识别其中的特殊文本，从而实现从文本到功能的直接跳转。详细请参见[特殊文本识别跳转](../harmonyos-guides/special-text-recognition-redirection.md)。
 
@@ -84,7 +84,7 @@ content_hash: sha256:7e295f95b6e5659c0ac02ef1b1428ce3461b9d816694513556ddbb77d7d
 * 直达应用市场：[通过直达应用市场能力跳转至应用市场下载详情页](../harmonyos-guides/applinking-direct-to-ag.md)，未安装应用时可跳转至应用市场应用详情页。
 * 延迟链接：[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)，支持应用安装后恢复之前的跳转意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/zxnvjxalQBaTXaTOQJet7g/zh-cn_image_0000002319469989.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=10DE682B5892ECD9AD12F32A8177645C51F89584234510A0B9D0606F9DEF60D6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/lRzrJgHMQ7umpDthxv_4Tw/zh-cn_image_0000002829086119.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43F7CB07F1EE28494DAB477B04A7E9BCFAA8CBD6A9B80223F6767615A6650D4 "单击放大")
 
 基于安全性和用户体验的全面考量，建议优先采用App Linking技术。与Deep Linking相比，App Linking提供了更高的安全性，避免了仿冒风险，并提升了用户在应用间跳转时的整体使用体验。
 

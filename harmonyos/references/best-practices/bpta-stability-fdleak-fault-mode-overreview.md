@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 句柄泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 句柄泄漏故障模式说明 > 句柄泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-01T17:27:13+08:00
+scraped_at: 2026-12-08T14:48:54+08:00
 doc_updated_at: 2026-09-03
-content_hash: sha256:2cbf86c1842cfe5b5d96a6165cfc068db8a489941e8c744bcd28a6c6a2d366de
+content_hash: sha256:eb4ae2df93138248f9e14946c7084f0378bb0e083f52e3b1449d25c8dab8631e
 ---
 
 系统会监控进程句柄数量，当进程持有的句柄数量超过阈值，系统会抓取维测并对异常应用进行管控。本文旨在介绍句柄泄漏检测机制，并提供开发态与运维态的问题分析思路。此外，本文还提供句柄泄漏问题分析与定位实践系列文章，旨在系统梳理句柄泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的句柄资源使用习惯。文章如下：
@@ -134,7 +134,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 6. 单击想要排查的句柄，展开其调用栈，如下图6处。
 7. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/qZL0nmD-RCaGsQ4Ict6Uag/zh-cn_image_0000002729611109.png?HW-CC-KV=V1&HW-CC-Date=20261201T092713Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A46836A74D0022EFC00294CDE264F0111449CAB2BC333A0D2F6C069993F9B58)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/M0-N9EGLQZmIEIwQurKCLg/zh-cn_image_0000002829085843.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=46ECB7086AD0C3F0D19B40A55D1991DE1D7B369F15370EA9E47A35191C902C70)
 
 ## 开发态分析方法
 

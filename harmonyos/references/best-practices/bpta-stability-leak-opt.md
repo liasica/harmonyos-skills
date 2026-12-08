@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 资源泄漏类问题优化建议
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 资源泄漏类问题优化建议
 category: best-practices
-scraped_at: 2026-12-01T17:27:15+08:00
+scraped_at: 2026-12-08T14:48:55+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:63c36fab728b1e543495775b2a0e5e799a5870e02494a176b677f7d528d06106
+content_hash: sha256:b392c6fbf59dd81e7b10c366971b5e436eef2ea5c9c6b82beb48dda91a7c0732
 ---
 
 ## 内存泄漏问题优化建议
@@ -158,15 +158,15 @@ NATIVE层API：**[OH\_PixelmapNative\_SetMemoryName()](../harmonyos-references/c
 
 修改方法示例**：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/li_5B7-EQ4SGmhw0z-PX3A/zh-cn_image_0000002370405688.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB5610282DF7B8D46C8E702028473A5F6F38E77C6596F8BFCC2989E8E66BC50D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/aedWLodASFyFU4eAmEQJlw/zh-cn_image_0000002829086387.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E11F106939AEB347455931BE763DE75E9EEB25ED85B13FB351926EB990F496B "单击放大")
 
 ashmem日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/GLREa7IkRXO_yP7z_ftHuw/zh-cn_image_0000002404045417.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=165D88A8B5899550DD2780AE36E32EEA235C693AFA220CCBDC75E5AA452C4424 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/jlufsWKxRqOMyzVmT_QqzA/zh-cn_image_0000002800686468.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D01B96A6D8BE720D873D5C5260DB54FE8EDA193E7B88062E6C12C49F882693F "单击放大")
 
 ION日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/PzTRcvrxT2WcY3ho-sQ8lw/zh-cn_image_0000002370565600.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F61560FBAAC4AFA6029BBDE2EF1B3D85262D0DCD600F9A90FA05B14B3E9B4AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/CpcHofKpTIOTkHJaAf9pcw/zh-cn_image_0000002829206331.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF79ADB43CACB846E13560E6C237EA711B8C82ADD166C54183C3FF206A88DAA "单击放大")
 
 ## 句柄泄漏问题优化建议
 

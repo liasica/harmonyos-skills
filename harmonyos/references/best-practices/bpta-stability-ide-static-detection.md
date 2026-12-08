@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用DevEco Studio静态检测编码规范
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 稳定性编码规范 > 使用DevEco Studio静态检测编码规范
 category: best-practices
-scraped_at: 2026-12-01T17:27:15+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:b2c042e1062053ed4cb126e21eb14b5bb833686a630dc56ef635bd528237c274
+scraped_at: 2026-12-08T14:48:55+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:47bb6d3ccadb9c99f957e910f14470946ef460636c814a31290dfa57faa42612
 ---
 
 ## 使用Clang-Tidy检测
@@ -16,11 +16,11 @@ DevEco Studio集成了开源的Clang-Tidy。
 
 1. 开发者可以在Setting -> Editor -> Inspections页面，选择CPP -> clang-tidy的配置页进行Clang-Tidy checks配置，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/O3ErY1yUTcCVsi1Y-owTaQ/zh-cn_image_0000002194009836.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B6BE945A27DA56AD9E8C0366DC83641C43187BBA7A5F76CE2FE5C1A9E1E2D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/NWkXRZmlTkWp3oQuSeBLvQ/zh-cn_image_0000002800525600.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=38D1C1E5CE60B9CDD8073FDF760BB043CD03323049B36C7199A7484891FC7C37)
 
 2. 开发者可以在Setting -> Languages & Frameworks -> C/C++中进行Clang-Tidy Checks配置，勾选“Use clang-tidy via clangd to enable the following checks”，然后配置规则，如下图所示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Pml-oxDxSP6acc8jyrwwRw/zh-cn_image_0000002229335633.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C4D826B6FBF5B25E6426FB0B12E14A91441779295215AC48C2FFA40EB6471C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Gf9d0ehQQOiB5tv9qcxzoQ/zh-cn_image_0000002829205407.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BB063450B3930643FE21AC556AC7FD94DBEF555131A3C38CA14677D2BB0E495)
 
 配置参考文档：
 
@@ -31,25 +31,25 @@ DevEco Studio集成了开源的Clang-Tidy。
 1. 需触发按钮Code -> Inspect Code -> Analyze
 
 **图1**   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/0JTB9VvwSFOKGNQpSfSh7Q/zh-cn_image_0000002797413431.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC67379A5E2B51F9BAE3CF09182F9C981CA9587697C012FC94EFAFEAAE53EB57 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/VsZQq7h0TbuvDmbEz0RJWA/zh-cn_image_0000002800525584.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6BB89AB89E6C5A11B88F4C56BB6F9F0D36EBECC4F54A594E1F4FA1904D3925F "单击放大")
 
 默认检查规则如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/SgCfa6QpQ_yk9FISmw_5yg/zh-cn_image_0000002229335613.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC06BBD028AB4951551B4A816244AF3B0D5F6CFF379C2C4A5DFF8E058359EF94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/-FELEP41TQOQko6Vs0VkGg/zh-cn_image_0000002829085465.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ED90773EAD518479AFB261C403350287D248415D4B7E06FB908CCFE07AC75A0)
 
 2. 实时触发的规则如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HZXlSNN1TRSYtpdcJj0JAQ/zh-cn_image_0000002229450133.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DE25760CCA7D63197AFBEA933CDC7D0C8107B32CB2F56C8CCE05B7197E30311)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Gww2kidbTCWKCp7A9x3JKA/zh-cn_image_0000002829205395.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E641717CB2D225978A0DDE45B14724AC4982EAACADD0C3D20A73DF6007806A22)
 
 **DevEco Studio默认检查规则检查示例**
 
 1. 手动检查代码，示例中不符合检查规则“clang-analyzer-huawei-InfiniteLoopChecker”
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/0fbQwSz9R6qlTzQBO4IdaQ/zh-cn_image_0000002193850236.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAD1CD5FBBCC4369CFC0C99923422C1440FD655D332942A350A336B369ECF650)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/SD9AahyhThWZZ9iKlGpFyw/zh-cn_image_0000002800685544.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAA19F6E600C7CE1236DE450F4B768F9722064C6E6A0DCD73E2FCAD8597BCD2A)
 
 2. 实时检查，示例中不符合检查规则“misc-unused-local-variable”
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/1YMjX55DQ0q1pTDyKPjzbQ/zh-cn_image_0000002194009820.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=91AA09430BC18EE94BFF627C7FB471D8766E0BBC05D22CF2D3F2849C630FF518)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/E1FS-ge_Sw-Mz1lKJntZbw/zh-cn_image_0000002800525604.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A936DE9C6AE9DE874DED1E471E48CE008973822102A9C0C4B459327700FF22C)
 
 **默认配置检查内容**
 
@@ -82,11 +82,11 @@ DevEco Studio集成了Code Linter，用于针对ArkTS/TS代码进行最佳实践
 
 在已打开的代码编辑器窗口中，单击右键选择Code Linter，或在工程管理窗口中选中单个或多个文件/目录，右键选择Code Linter > Full Linter执行全量代码检查。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/-pKxysViTZeP2-SeJmZmsQ/zh-cn_image_0000002194009856.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=500673CBDAF3A3785603276898AF9AD2073C3BDE1C7978161C6F19713432098A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/36aOaxfpSUGHO-73fwhoWA/zh-cn_image_0000002829205413.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=414C49313D181C018B32B50EA467087ED958CAE19671E74E910AB958A689BB74)
 
 如需对Git工程中的增量文件（新增、修改、重命名）进行检查，可在commit界面右下角点击齿轮图标，选择Code Linter - Incremental Check执行增量检查。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/zCGd4QofTmyBiBnas0kj7w/zh-cn_image_0000002193850228.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3B0957AC48A80140FAD1897A4CA61042D9257DDA997F3D7C3B97635C61EDB31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/JACzOrfqR62U9NRr_kajvw/zh-cn_image_0000002829085457.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=22386E497BADB1BE76E6CC293A0E501B110838AFA59B06B3DA40663638A197B1)
 
 **说明** 
 
@@ -129,53 +129,53 @@ overrides：针对工程根目录下的部分特定目录或文件，可以配�
 
 ```screen
 {
-  "files":   // 用于表示配置适用的文件范围的glob模式数组。在没有指定的情况下，应用默认配置
+  "files":   // A glob pattern array used to represent the file range applicable to the configuration. Apply default configuration without specification
   [
-    "**/*.js", // 字符串类型
+    "**/*.js", // String type
     "**/*.ts"
   ],
-  "ignore":  // 一个表示配置对象不应适用的文件的glob模式数组。如果没有指定，配置对象将适用于所有由files匹配的文件
+  "ignore":  // A glob pattern array representing files that the configuration object should not be applicable to. If not specified, the configuration object will apply to all files matched by files
   [
-    "build/**/*",    // 字符串类型
+    "build/**/*",    // String type
     "node_modules/**/*"
   ],
-  "ruleSet":       // 设置检查待应用的规则集
+  "ruleSet":       // Set the rule set for checking to be applied
   [
-    "plugin:@typescript-eslint/recommended"    // 快捷批量引入的规则集, 枚举类型：plugin:@typescript-eslint/all, plugin:@typescript-eslint/recommended, plugin:@cross-device-app-dev/all, plugin:@cross-device-app-dev/recommended等
+    "plugin:@typescript-eslint/recommended"    // Quick batch import rule set, enumeration type: plugin:@typescript-eslint/all, plugin:@typescript-eslint/recommended, plugin:@cross-device-app-dev/all, plugin:@cross-device-app-dev/recommended etc.
   ],
-  "rules":         // 可以对ruleSet配置的规则集中特定的某些规则进行修改、去使能, 或者新增规则集以外的规则；ruleSet和rules共同确定了代码检查所应用的规则
+  "rules":         // Specific rules in the rule set configured by ruleSet can be modified, disabled, or added outside of the rule set; RuleSet and rules jointly determine the rules applied for code checking
   {
-    "@typescript-eslint/no-explicit-any":  // ruleId后面跟数组时, 第一个元素为告警级别, 后面的对象元素为规则特定开关配置
+    "@typescript-eslint/no-explicit-any":  // When ruleId is followed by an array, the first element is the alarm level, and the following object elements are rule specific switch configurations
     [
-      "error",              // 告警级别: 枚举类型, 支持配置为suggestion, error, warn, off
+      "error",              // Alarm level: enumeration type, supports configuration as suggestion, error, warn, off
       {
-        "ignoreRestArgs": true   // 规则特定的开关配置, 为可选项, 不同规则其下层的配置项不同
+        "ignoreRestArgs": true   // Specific switch configurations for rules are optional, and different rules have different configuration items at the lower level
       }
     ],
-    "@typescript-eslint/explicit-function-return-type": 2,   // ruleId后面跟单独一个数字时, 表示仅设置告警级别, 枚举值为: 3(suggestion), 2(error), 1(warn), 0(off)
-    "@typescript-eslint/no-unsafe-return": "warn"            // ruleId后面跟单独一个字符串时, 表示仅设置告警级别, 枚举值为: suggestion, error, warn, off
+    "@typescript-eslint/explicit-function-return-type": 2,   // When ruleId is followed by a single number, it indicates that only the alarm level is set. The enumeration values are: 3(suggestion), 2(error), 1(warn), 0(off)
+    "@typescript-eslint/no-unsafe-return": "warn"            // When ruleId is followed by a separate string, it indicates that only the alarm level is set, and the enumeration values are: suggestion, error, warn, off
   },
-  "overrides":      // 针对特定的目录或文件采用定制化的规则配置
+  "overrides":      // Customize rule configuration for specific directories or files
   [
     {
-      "files":   // 指定需要定制化配置规则的文件或目录
+      "files":   // Specify the files or directories that require customized configuration rules
       [
-        "entry/**/*.ts"   // 字符串类型
+        "entry/**/*.ts"   // String type
       ],
       "excluded":
       [
-       "entry/**/*.test.js" // 指定需要排除的目录或文件, 被排除的目录或文件不会按照定制化的规则配置被检查; 字符串类型
+       "entry/**/*.test.js" // Specify the directories or files that need to be excluded, and the excluded directories or files will not be checked according to customized rule configurations; String type
       ],
-      "rules":   // 支持对overrides外公共配置的规则进行修改、去使能, 或者新增公共配置以外的规则; 该配置将覆盖公共配置
+      "rules":   // Support modifying, disabling, or adding rules for public configurations outside of overlaps; This configuration will override the public configuration
       {
-        "@typescript-eslint/explicit-function-return-type":  // ruleId: 枚举类型
+        "@typescript-eslint/explicit-function-return-type":  // ruleId: enumeration type
         [
-          "warn",     // 告警级别: 枚举类型, 支持配置为error, warn, off; 覆盖公共配置, explicit-function-return-type告警级别为warn
+          "warn",     // Alarm level: enumeration type, supports configuration as error, warn, off; Covering public configuration, explicit function return type alarm level is warn
           {
-             allowExpressions: true    // 规则特定的开关配置, 为可选项, 不同规则其下层的配置项不同
+             allowExpressions: true    // Specific switch configurations for rules are optional, and different rules have different configuration items at the lower level
           }
         ],
-        "@typescript-eslint/no-unsafe-return": "off"   // 覆盖公共配置, 不检查no-unsafe-return规则
+        "@typescript-eslint/no-unsafe-return": "off"   // Covering public configurations without checking the no unsafe return rule
       }
     }
   ]
@@ -186,21 +186,21 @@ overrides：针对工程根目录下的部分特定目录或文件，可以配�
 
 扫描完成后，在底部工具面板查看检查结果。勾选Defects中的告警等级，查看对应告警信息。双击告警结果，跳转到代码缺陷位置。选中告警结果时，右侧Defect Description窗口显示规则详细说明。搜索规则时，可设定全词匹配和大小写敏感。
 
-单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/60hy0RYrQ0urJNTI9UZsOw/zh-cn_image_0000002194009816.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E8357D1F6F206A3A02BD66D1DAFCC3D47412ACE3BD3F723C67191AA2AA0A557)图标，查看可修复的代码规则，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/0Otk-rfbTjyOppYCvwcL-w/zh-cn_image_0000002229335641.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=39F9637316AC3C6D1501D563852F2606B0462882F7201111E7593F803CE636D2)代码修复图标，可以一键式批量修复告警，并刷新检查结果。
+单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ZvJUkZGDSKWjpytmPb4yHw/zh-cn_image_0000002829205411.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5F988843D2D01E42FB305617867582E4F0A9E77F70A6C8425D706716C289B9F)图标，查看可修复的代码规则，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/BVE294ZQSQyRBugrDGKsAA/zh-cn_image_0000002800685546.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=04747D9E780BF7A11D7183206F11B5B4931F7C7296D5AB5B5555CED0C072FF55)代码修复图标，可以一键式批量修复告警，并刷新检查结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Z96wOvxZT9aK_nrWTAGy4g/zh-cn_image_0000002194009860.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=98905632DB19DD6D78B49FA1B6194869E804C65C6826691C175DAE04C4896790)屏蔽告警信息：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/0YGfoi--SWCQobl-GBzltw/zh-cn_image_0000002800685538.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=A332311F0D15148634AE10B5D16637A323AB03BD6262F850F577E1617F8B0129)屏蔽告警信息：
 
-* 在某些特殊场景下，若扫描结果中出现误报，点击单条告警结果后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/eiQQFp55Q-eF-OBGuPwCwg/zh-cn_image_0000002193850240.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E51BD4C1D818A31A58E0F7F81DD8E153336D0A0798A3020B72E5B008370C70DC)Ignore图标，可以忽略对告警所在行的code linter检查；或勾选文件名称或多条待屏蔽的告警，点击左侧工具面板Ignore图标批量执行操作；
+* 在某些特殊场景下，若扫描结果中出现误报，点击单条告警结果后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/kh9gpHWcQ3y_ofHS_ORYBg/zh-cn_image_0000002800685558.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=D69CF9AD87556FFF73BFF6474013ACF1AD550925FF31313F50B7606D8974324D)Ignore图标，可以忽略对告警所在行的code linter检查；或勾选文件名称或多条待屏蔽的告警，点击左侧工具面板Ignore图标批量执行操作；
 * 在文件顶部添加注释/\* eslint-disable \*/可以屏蔽整个文件执行code linter检查，在eslint-disable后加入一个或多个以逗号分隔的规则Id，可以屏蔽具体检查规则；
 * 在需要忽略检查的代码块前后分别添加/\* eslint-disable \*/和/\* eslint-enable \*/添加注释信息，再执行Code Linter，将不再显示该代码块扫描结果；在待屏蔽的代码行前一行添加/\* eslint-disable-next-line \*/，也可屏蔽对该代码行的codelinter检查。
 
 如需恢复忽略的报错信息，删除该行上方的注释，然后重新执行Code Linter检查。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/vAMbBm80R1qj6jE4rOj0fA/zh-cn_image_0000002194009844.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E912CD36BB558601FF35B6CEAF69BA603BD2BB089F1219BB627EBE3F9B0E7967)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/VJvRu5niT-ae1rhWKj2WhA/zh-cn_image_0000002829085471.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=57757BEB0194BE5B8C94866885C0AF22CC84C9414FEEC1513A49464D7B05D8C5)
 
-导出检查结果：点击工具面板左侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/N49gpwMkQgKGloZwJsXp9A/zh-cn_image_0000002229450101.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ED6883D64DC2CE7EBB3DEBFF809743AADD3B2F72FD373B348AF71622766610D)导出按钮，即可导出检查结果到excel文件，包含告警所在行，告警明细，告警级别等信息。
+导出检查结果：点击工具面板左侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/NIPl91tGQDi7IHWleKeTRQ/zh-cn_image_0000002829205399.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD2B4E86C9B118AB103B52C7FF9B76A10C6948690DF03730C6394167228511CC)导出按钮，即可导出检查结果到excel文件，包含告警所在行，告警明细，告警级别等信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/VhLBTE1tRD6hV9f4vFWhQQ/zh-cn_image_0000002229450125.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=73024EA232E7A3E679FF2C86498A64CBB2BA5BB51FFCC2A51F2D79F02F92E4D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/zO1JHtbkRFmIVELJQ79EZA/zh-cn_image_0000002829085459.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=54069267DCC647C34FB3FCCC75ACC093E66EDA264D123B9FF62954142716B690)
 
 **实践说明**
 
@@ -226,15 +226,15 @@ Foo.bar();
 {
   "rules": {
     "@typescript-eslint/no-restricted-syntax": [
-      // 告警级别: 枚举类型, 支持配置为error, warn, off
+      // Alarm level: enumeration type, supports configuration as error, warn, off
       "error",
       {
-        // selector属性必选，配置要禁用的语法
-        // 可通过特定DSL筛选待限制的语句，CallExpression表示方法调用表达式，后面的中括号里面是筛选条件（根据语法树Node节点来确定）
-        // 其中callee.object.name根据指定的名称筛选调用方法的对象（class，namespace或module），以上示例中为"Foo"
-        // callee.property.name则根据指定的名称筛选被调用的方法，以上示例中为"bar"
+        // The selector attribute is required, configure the syntax to be disabled
+        // Specific DSL can be used to filter statements to be restricted. CallExpression represents the method call expression, and the filtering criteria are in parentheses (determined by the syntax tree Node node)
+        // Among them, callee.object.name filters the objects (class, namespace, or module) that call the method based on the specified name, which is "Foo" in the above example
+        // callee.property.namefilters the called methods based on the specified name, which is "bar" in the above example
         "selector": "CallExpression[callee.object.name='Foo'][callee.property.name='bar']",
-        // message属性可选，配置要展示的报错信息
+        // The message attribute is optional, configure the error message to be displayed
         "message": "Foo.bar() is not allowed"
       }
     ]
@@ -250,7 +250,7 @@ Foo.bar();
 
 对pages/Index.ets文件进行代码检查，结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ahlfy7RbSMOCJaPRP4589g/zh-cn_image_0000002194009852.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3C3507CA8C2848BBF3A3B5829CA3C514CB482E8C7DF263CAF5B304489FADE3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/7lmeWnBxRNWrpXgVKQDIDA/zh-cn_image_0000002800525582.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B401B9D8519B981CFA49E7E403BF4E3CED6BD7141531C796F1A693AB59E4CE3)
 
 **示例2：对类名Foo的命名风格校验**
 
@@ -272,15 +272,15 @@ class foo {    //Here is an example of a naming style error, where foo is the in
     "@typescript-eslint/naming-convention": [
       "error",
       {
-        // selector属性必选，配置要检查的语法，这里配置的class表示检查自定义组件名
+        // The selector attribute is required, configure the syntax to be checked, and the class configured here represents checking custom component names
         "selector": "class",
-        // format属性必选，配置期望的命名风格，支持枚举值，这里配置的PascalCase表示大驼峰风格
+        // The format attribute is required, configure the expected naming style, support enumeration values, and the PascalCase configured here represents the camel hump style
         "format": ["PascalCase"],
-        // custom属性可选，配置用户自定义的命名风格
+        // Optional custom attribute, configure user-defined naming style
         "custom": {
-          // regex属性必选，配置具体的正则
+          // Regex attribute is required, configure specific regularization
           "regex": "^[a-zA-Z]+$",
-          // match属性必选，配置为true表示正则未命中时报错；配置为false表示正则命中时报错
+          // The match attribute is mandatory, configured as true to indicate an error when a regular miss occurs; Set to false to indicate a regular hit report error
           "match": true
         }
       }
@@ -310,7 +310,7 @@ class foo {    //Here is an example of a naming style error, where foo is the in
 
 对pages/Index.ets文件执行代码检查，显示检查结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/lIUqYmmUQrKkf8vI3mpqvQ/zh-cn_image_0000002229335649.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6689B115E6FFF50F588356B0CC57ADFCFF812443CB0E9C765CD31C187BF0648)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Ps66ROXkSGazZ8nMp7S0AA/zh-cn_image_0000002800525598.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=88D2D96438080011792DCEEE3DA79437C6D96FFD88B24E6F849BE40002485FC6)
 
 **示例3：检查代码文件的命名风格**
 
@@ -324,12 +324,12 @@ class foo {    //Here is an example of a naming style error, where foo is the in
 {
   "rules": {
     "@hw-stylistic/file-naming-convention": [
-      // 告警级别：枚举类型，支持配置为error，warn，off
+      // Alarm level: enumeration type, supports configuration as error, warn, off
       "error",
       {
-        // selector属性可选，支持配置为code或者resources
-        // code表示检查代码文件的命名风格
-        // resources表示检查资源文件的命名风格
+        // The selector property is optional and can be configured as code or resources
+        // Code represents checking the naming style of code files
+        // Resources represents checking the naming style of resource files
         "selector": "code"
       }
     ]
@@ -345,4 +345,4 @@ class foo {    //Here is an example of a naming style error, where foo is the in
 
 对pages/test.ets文件执行代码检查，显示检查结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/191317gSQAavdecpoQ7IBA/zh-cn_image_0000002229450117.png?HW-CC-KV=V1&HW-CC-Date=20261201T092714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B588F9209C86AC9A52F0BB717C43F5023BE787B14024E179C7EAC38B9EDCB6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/X0ebQfnhRDy9v7AM4g77CQ/zh-cn_image_0000002829085461.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EEF5DC28D9AD7A8C09D73C2401FB5363736CBF3380A2EC1B18A6E6F3542E843)

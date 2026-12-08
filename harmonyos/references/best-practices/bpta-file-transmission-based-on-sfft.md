@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-file-trans
 title: 基于SFFT的大文件高速并发传输
 breadcrumb: 最佳实践 > 网络 > 基于SFFT的大文件高速并发传输
 category: best-practices
-scraped_at: 2026-12-01T17:26:59+08:00
+scraped_at: 2026-12-08T14:48:41+08:00
 doc_updated_at: 2026-11-24
-content_hash: sha256:3f8b46713259b98d836c6e75e04f91f80dde49479fd5b4cf4e790e3e71cb11ef
+content_hash: sha256:429b94c3628fd3f4e23df3f7c6d906ad1e8dbe05247c090a80dcfe7725d30962
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:3f8b46713259b98d836c6e75e04f91f80dde49479fd5b4cf4e790e3e71c
 
 多线程下载是一种通过同时开启多个线程，并行下载文件不同部分的文件传输特性，能够充分利用带宽资源，显著提升下载速度，尤其适用于下载大文件或在网络带宽受限的环境下下载文件。其核心原理是将文件分割为多个小块，由多个线程同时下载这些部分，并发写入到本地文件中，从而实现高效、稳定的下载。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vRoXPiJdSRStbrgCKlyHMw/zh-cn_image_0000002236694464.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA4A252A9C8114B535FC956CF487D708AAD493CDE867C6D71A13784D7C54050 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/LXV0eYnPSWifrDpW0qgdPQ/zh-cn_image_0000002800525382.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E6F27130A14C29E5E43ABE6012873F0B561434BFF4AB9C0F5845922B5418AD5 "单击放大")
 
 ### 实现原理
 
@@ -76,7 +76,7 @@ SFFT三方库使用RCP发送HTTP请求，因此使用了以下权限。权限设
 
 当使用SFFT进行大文件多线程下载时，下载速率相比于单线程下的普通下载，可以得到明显地提升。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/bffN9hqWTBG9oJ8eXC71xw/zh-cn_image_0000002271813645.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAAE774FEBC1E534B75AA3ED2AB94F8F42C1928B57A55E164DB9419C1C198F21 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/M7pT4TGYQzWuXv7ThNMTTA/zh-cn_image_0000002800685338.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=7515207AD8ABD60D447B40F80DC9C37CA3E744FCE6174FE6A1303532F30B68C2 "单击放大")
 
 ## 分片上传
 
@@ -84,7 +84,7 @@ SFFT三方库使用RCP发送HTTP请求，因此使用了以下权限。权限设
 
 分片上传是一种将本地大文件分成多个小块（分片）后，分别上传的特性，可提升传输效率并减少网络波动的影响。若某个分片上传失败，只需重传该分片，无需重新上传整个文件。结合断点续传技术，即使传输被中断也能继续上传，确保上传过程的稳定性，特别适合复杂的网络环境。分片上传需要服务端支持将多个小文件合并成完整文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/p9RiqtFbTqechAqxU1a_Vw/zh-cn_image_0000002271853533.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=D78C4B96566CCAEEF3D50DB0B5BE9C0B8D3DBD2A327300F31705395F0A0AE04C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/UIPrjkK9QTiFuJmta9gYfw/zh-cn_image_0000002800525380.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=CACB8B878D08AE1D255AC5C2DFD75FD6DEED3ABD7E7A0FC3B7406F6F0F8F9B09 "单击放大")
 
 ### 实现原理
 
@@ -130,7 +130,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 当使用SFFT进行大文件分片上传时，上传速率相比于不使用分片上传，可以得到明显地提升。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/dttG9aIZTXysMVVnblhYuA/zh-cn_image_0000002236854260.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEE434DBD9AD8697A9DD85CAABDA26D0671311BDC2C4CCDB4A7862FD2E089589 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/t5yT3VcmRNGbkZYGUU9UwQ/zh-cn_image_0000002829205187.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A1754E6F236430A3779E9BE1E4FA7C9FC1447AA9826F4167037C88CCA5DA0FA "单击放大")
 
 ## 断点续传/断点续下
 
@@ -146,7 +146,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 在SFFT中，断点续下基于上述多线程下载原理，结合关系型数据库[@ohos.data.relationalStore(关系型数据库)](../harmonyos-references/js-apis-data-relationalstore.md)实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/ihOYUpyNSlmTco14oss9KA/zh-cn_image_0000002236694468.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A61F21C5A4A3950700133DC316EA8441834A9E00C4303E87DFBB68BAFF48789D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/PbtHi7OmSqWXamqV59VkWw/zh-cn_image_0000002829205205.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA472CB15E1FB2224E872CC9E13D2216EE36AB40A1046AABB113336925CF5D85 "单击放大")
 
 当使用断点续下时：
 
@@ -159,7 +159,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 在SFFT中，断点续传基于上述分片上传原理，结合RDB实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/UpLFaMPMTPW-Mubkxu3OcQ/zh-cn_image_0000002271813649.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=8485F8EC0B371ED0110A099A565B03DF973E2402D005FC807753F082EAD53443 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/mrfPrm16S5aMfiwLRNjEHQ/zh-cn_image_0000002800685346.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB773A2D2C8C97DCF6C88DCC82585781D5316D0467EBE6173771B2BF8512017E "单击放大")
 
 当使用断点续传时：
 
@@ -269,7 +269,7 @@ SFFT基于RCP实现了分片上传，实现步骤如下：
 
 当使用SFFT进行大文件传输时，应用能在网络条件恢复时自动重新连接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/IEuxty6iQmaVU32sRHIB_Q/zh-cn_image_0000002236694472.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CA76A5A298D0B26DB13BF80EE14FE03AE6536DC6262528FF43E66B9B386E4CA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/vTSOH1LRTvKJukIKNowqLA/zh-cn_image_0000002829085245.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=65AE1FA9D4F15B253759B9E30A89DBBFA9BB66162201913AFF4A4B45CA778BF7 "单击放大")
 
 ## 服务端要求
 

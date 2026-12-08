@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-privac
 title: 应用隐私保护
 breadcrumb: 最佳实践 > 安全设计 > 应用隐私保护
 category: best-practices
-scraped_at: 2026-12-01T17:27:16+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:5249f827f1999861fda0f91759b2c9ede85d0e8bcf7de0dbe437a7ac620bb397
+scraped_at: 2026-12-08T14:48:56+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:2733c3798c138019276f0b3654fb76c21bd39b5ed7c996e118ee967170e272cb
 ---
 
 ## 概述
@@ -17,8 +17,8 @@ content_hash: sha256:5249f827f1999861fda0f91759b2c9ede85d0e8bcf7de0dbe437a7ac620
 为了应用隐私保护，开发者需要了解以下基本信息：
 
 1. 什么是隐私数据：根据个人数据的敏感程度，个人数据分为敏感个人数据和一般个人数据。健康、性生活、个人基因、宗教信仰、生物体征等属于敏感数据。
-2. [隐私保护的原则](bpta-app-privacy-protection.md#section137983974814)。
-3. 隐私保护的措施：隐私保护的一些建议和方法，以及隐私保护的一些[最佳实践](bpta-app-privacy-protection.md#section182128512489)。
+2. [隐私保护的原则](bpta-app-privacy-protection.md#隐私保护的原则)。
+3. 隐私保护的措施：隐私保护的一些建议和方法，以及隐私保护的一些[最佳实践](bpta-app-privacy-protection.md#隐私保护最佳实践)。
 
 ## 隐私保护的原则
 
@@ -106,13 +106,13 @@ content_hash: sha256:5249f827f1999861fda0f91759b2c9ede85d0e8bcf7de0dbe437a7ac620
 
 **图1** 权限申请弹窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/-RJ3lqSDSoGWNNWZEvqS6A/zh-cn_image_0000002681797507.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=68BDCB1A081C4DF231DA7039F4E1424F9D4D10677595D0BEF6CB250A49FF1EBE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/iNGXDoiXSR2chSOlQp1jaw/zh-cn_image_0000002829301829.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1186038618ED597AB5A595AE1DFE5A7A2EFD7354AF3717EE098C07D180D1FED)
 
 接下来介绍模糊位置申请的实现方法：
 
 1. 在module.json5配置文件中声明ohos.permission.APPROXIMATELY\_LOCATION权限。
 
-   ```screen
+   ```json
    {
      "module": {
        // ...
@@ -134,7 +134,7 @@ content_hash: sha256:5249f827f1999861fda0f91759b2c9ede85d0e8bcf7de0dbe437a7ac620
    ```
 2. 在需要使用位置信息的代码块中，动态申请 ohos.permission.APPROXIMATELY\_LOCATION权限。
 
-   ```screen
+   ```typescript
    const accessManager = abilityAccessCtrl.createAtManager();
 
        accessManager.requestPermissionsFromUser(this.getUIContext().getHostContext(),
@@ -160,7 +160,7 @@ content_hash: sha256:5249f827f1999861fda0f91759b2c9ede85d0e8bcf7de0dbe437a7ac620
    ```
 3. 获取位置信息的接口相同，但模糊定位和精确定位的返回结果精确度不同。
 
-   ```screen
+   ```typescript
    let requestInfo: geoLocationManager.LocationRequest = {
      'priority': geoLocationManager.LocationRequestPriority.FIRST_FIX,
      'scenario': geoLocationManager.LocationRequestScenario.UNSET,
@@ -186,13 +186,13 @@ content_hash: sha256:5249f827f1999861fda0f91759b2c9ede85d0e8bcf7de0dbe437a7ac620
 
 应用获取“存储”权限后，能够读取手机内部存储上的所有文件，包括所有照片，这会带来隐私风险：它可能在用户不知情的情况下，分析文件和图片，泄露用户隐私。
 
-用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API9版本之后引入了@ohos.file.picker (选择器)，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
+用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API9版本之后引入了@ohos.file.picker，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/OKLf2GmEQ2WhskbfGL4Fdg/zh-cn_image_0000002193851256.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4082994E77F81E23004B0D818C8021CE1C9D77ABFFE341588E0AACB5BA76A34 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XJMJTBEDQwiB4AA9oe6brA/zh-cn_image_0000002829341881.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C71FD75E4EC155A416159D21CEC5BEE8DB387C5CBACED6EED4F90477F45BC3)
 
 示例代码如下：
 
-```screen
+```typescript
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -237,7 +237,7 @@ struct PickerDemo {
 
 在module.json5配置文件中声明相机权限，并在reason字段中说明使用目的。
 
-```screen
+```json
 {
   "module": {
     // ...
@@ -271,7 +271,7 @@ struct PickerDemo {
 
 在扫码组件的点击事件中动态申请相机权限。
 
-```screen
+```typescript
 accessManager.requestPermissionsFromUser(this.getUIContext().getHostContext(), ['ohos.permission.CAMERA'])
   .then((data) => {
     let grantStatus: Array<number> = data.authResults;

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-vdeocast
 title: 视频投播
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 视频投播
 category: best-practices
-scraped_at: 2026-12-01T17:26:56+08:00
+scraped_at: 2026-12-08T14:48:39+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:e89a3a0d0de036a4bb78896d7cd1482e76a7c79cf2e162d0773bcb6ae0cedfcc
+content_hash: sha256:7564795dd9105ce5c463383785400681c8f8dda0266cc7bb112db778db79019f
 ---
 
 ## 概述
@@ -29,7 +29,7 @@ content_hash: sha256:e89a3a0d0de036a4bb78896d7cd1482e76a7c79cf2e162d0773bcb6ae0c
 
 **体验视频**
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/c3/v3/8p-w4F4VTA-5hZejE4xMdA/zh-cn_media_0000002311894292.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=D252D280275449DEFEF89D3920E1D01094F4816F255D481ACB607213A3D21FD4)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/c4/v3/iBzrTt3eRZqYJRKXtq_4mw/zh-cn_media_0000002829086439.mp4?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=7109A4982A87C89479048A4EC43C8CAC8112E1415F25A6E991EC9AE75B9CFDB0)
 
 **用户体验路径**
 
@@ -52,7 +52,7 @@ content_hash: sha256:e89a3a0d0de036a4bb78896d7cd1482e76a7c79cf2e162d0773bcb6ae0c
 
 投播功能通过AVSession建立设备连接，由AVCastController控制远端播放。详见[运作机制](../harmonyos-guides/distributed-playback-overview.md#运作机制)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/qNcaib2uRyybZIySWyDC5Q/zh-cn_image_0000002345973089.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C7CFEF0136CA289FAFD9FFC9975B14973DABD5F7623267BE9D38F83A74C68B5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/USrAMRhXRKSEBp2TX91tHw/zh-cn_image_0000002829086435.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=4790EA5B6548F5CCE3B309BC08FB2A9A2496828D1F8A15A366AAA3E9AA3F1B4D "单击放大")
 
 ## 模块设计
 
@@ -64,13 +64,13 @@ content_hash: sha256:e89a3a0d0de036a4bb78896d7cd1482e76a7c79cf2e162d0773bcb6ae0c
 
 完成投播功能，建议参考如下流程接入，其中本端视频显示和控制可参考[视频播放（Video）](../doccenter-capabilities/arkts-common-components-video-player.md)组件、[使用AVPlayer播放视频(ArkTS)](../harmonyos-guides/video-playback.md)、[使用AVPlayer播放视频(C/C++)](../harmonyos-guides/using-ndk-avplayer-for-video-playback.md)等视频实现方案根据功能诉求自行实现，本文从接入播控中心进行介绍。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/tT0US-8pTfCNN7phn1WL4w/zh-cn_image_0000002345853277.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BD72E74613FD0F7458EA4D3219CC9D998484C2ACB2E5159DD3AC8E6A494D303 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/OH2pRuqAQD6DltAO1jFXKg/zh-cn_image_0000002829086445.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC86CA30E90BF7628A9FE15945C3C29CE1533FE4A891B00FDFC5DE7617DEF38 "单击放大")
 
 ## 接入播控中心
 
 投播功能依赖于播控中心，因此必须接入播控中心才能实现投播功能。播控中心不仅能够控制本端设备的播放，还能控制远端设备的播放。本章节将简要介绍应用接入播控中心的开发流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/A-Ouyco3TsKGxP_lE223YQ/zh-cn_image_0000002346524017.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1466F71FB90EC057877366C0408A02176F5A9F59D2F4B6D9B194D6CFFC64E85 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/wz4gVOjTQb2WePG_XYtizA/zh-cn_image_0000002800686532.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=13D6A0AA3E758C77EC9BADF17C47657F39560FEB106FB385B24D00D11546C667 "单击放大")
 
 ### 媒体会话初始化
 
@@ -149,13 +149,13 @@ this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
 
 在完成创建投播后，远端设备即可正常播放视频，本端会停止播放并页面跳转。
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/14/v3/HYNNFlfESxWyfdVHdyeOyA/zh-cn_media_0000002311894304.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=46E0A5A9AF257B888A5827F53F254649FFCB3A7906C52D9ECAED18A4984A4193)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/28/v3/A3KGfTjNRdeMGYVxIWRCvQ/zh-cn_media_0000002800686530.mp4?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0412BC918233EDA27B945E956B4EC8921AE28CC1A6470658112C9306F6B1CCE)
 
 创建投播时需要setExtras()告知系统可投播、绘制AVCastPicker、videosession监听设备改变事件，用户点击AVCastPicker组件后会弹出设备选择半模态，在选择设备后，应用需要设置投播媒体信息，调用prepare、start启动播放。时序图如下，具体实现见开发步骤：
 
 **时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/rB2_NKUPRcq71TJuRNQRxg/zh-cn_image_0000002345973101.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=29A3766B5D87547B5B982C20F01EC63658E6F0613C730A0506B3F952FD90A7D9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/3MOKFvewSlCdHr95UEcw-w/zh-cn_image_0000002800686526.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=08D5AAA9C09487CA426D00156A71F9AF1BF3F0815311404639D8E61B2D920E20 "单击放大")
 
 **开发步骤**
 
@@ -168,7 +168,7 @@ this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
    ```
 2. 绘制AVCastPicker，AVCastPicker是投播组件，点击后系统会弹出设备选择半模态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ufdVrykSRo-a3wlVxbQiMA/zh-cn_image_0000002473018785.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=B98F8F3216560A7F15615A597DA0A7284ABABA9C723C1C660DC7BA42CC61C2DE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/dDzyg9dcS3-OXrFVyd4agw/zh-cn_image_0000002829086447.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CD2CC3929950C55C90DF24AAF472DD6E26F17A637F18BFECAA60BE763815685 "单击放大")
 
    ```typescript
    AVCastPicker({
@@ -289,13 +289,13 @@ this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
 
 ### 设备切换
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/8f/v3/22bNi2v4TAS9bFZzvcQLDA/zh-cn_media_0000002312054100.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD9564727758C2A130689A4DDE3C13E6AC2989E3918FF312589A37C42C62ABE3)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/c4/v3/6iYs8F0uTI-TiLzJyBc5WQ/zh-cn_media_0000002800686534.mp4?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A71643D04310DA250B3938D781FD8BBF9DA9BD4BD402967A35937671F23D950D)
 
 设备切换依赖于videosession监听设备改变事件，可以通过stopCasting终止投播切换设备，也可以通过[avCastPicker.select()](../harmonyos-references/arkts-apis-avsession-avcastpickerhelper.md#select14)进行切换。均会触发[videoSession.on('outputDeviceChange')](../harmonyos-references/arkts-apis-avsession-avsession.md#onoutputdevicechange10)事件，当切换到远端设备播放，本端应该跳转到遥控器界面，当切换回本端设备播放，应当停止投播并跳转到视频播放页面。应用时序图如下，具体实现见开发步骤。
 
 **时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/LJm05FfuR3u98GPhmHcGLA/zh-cn_image_0000002311894312.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD9919CBB8470468F77985828910D2AC6153A8F8F4FF58CBA05D6EAD9591442B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/KpZC9jUkQ16U-C5HRjjHSA/zh-cn_image_0000002800686520.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF4FFB3A715256C18C7CB88FFD12253A0672B7159933453065EC3A06622BC59A "单击放大")
 
 **开发步骤**
 
@@ -354,13 +354,13 @@ try {
 
 ### 远端视频状态回传本端
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/a6/v3/SxYRTNdfRN27AjgPxcEC1A/zh-cn_media_0000002345973105.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1BA30E83E80BCA7AC0245657C0018C77D3C652E67622905F621F0F8B8EFBA9D)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/d0/v3/MwOTIeviSYWYPqAkljH2Pg/zh-cn_media_0000002829086437.mp4?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C9D4EFEA2566025F23B5D687C719D7B87EE6BFE70025159D42D98B16CC90DD3)
 
 当视频在远端设备播放时，为了控制远端视频的播放，应用需要监听远端视频播放状态并同步显示本端，通过远端设备或本端播控中心控制，都会直接改变远端设备的播放状态，并触发[avCastController.on('playbackStateChange')](../harmonyos-references/arkts-apis-avsession-avcastcontroller.md#onplaybackstatechange10)。应用时序图如下，具体实现见开发步骤。
 
 **时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/PyYbdPYtTDeDDMXtGOAsfg/zh-cn_image_0000002345853289.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=E70955FBE7EE2895160005FFBB1F1718C5F50A899D47255E1055B08C05ED8CB4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/k4XfKh8DQVmeZ3UZz_--BA/zh-cn_image_0000002829086449.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=4940DD4230F3E176B9A9B7E6147C2839A90859D975C35E225B2DE79462B30D67 "单击放大")
 
 **开发步骤**
 
@@ -392,11 +392,11 @@ export class VideoCastController {
 
 ### 本端控制远端设备状态
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/a8/v3/6eT_85AYQruL3Z6e4XRF4g/zh-cn_media_0000002312054104.mp4?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB81FD6974FBA5CF2241915908D405822A5A12AD66EE0725D552F28C9792B12)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/6a/v3/5asseUEBQJuwGkaXuzG_ig/zh-cn_media_0000002800686528.mp4?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A42123A5DB4CB462B823ACE04A99D339F0B4E930F2E58CF4F785F360317EA52)
 
 **时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/es0d2yboSbmcEyKPJ-InXg/zh-cn_image_0000002311894316.png?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=A05DB257B08CA93F7425E1E8C580962D4E153F171138ADFC8A117A2F229019D9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/9peZULPcTEina4OuV_60PA/zh-cn_image_0000002829086433.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=58F7AC11762FA23C55113D91C9BBE9AEE4BB138147B36454C82B866F7B210AA2 "单击放大")
 
 **开发步骤**
 
@@ -460,7 +460,7 @@ public async setAVCastSpeed(speed: media.PlaybackSpeed) {
 
 建议应用集成悬浮球快捷控制功能，便于用户快速返回投播页面进行操作控制，实现效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/KBUZjlimT0a6kn3QDi0g_g/zh-cn_image_0000002346644421.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092655Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE92AB003D90CEFF265880AF7A21921FD69A6CD60589E5F53D27B38FF8CE7C94 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/YusGOIRwR5eKlnBLNnJezw/zh-cn_image_0000002800686524.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=04B60F77C9A19183AC3AB45262053703F3FEE98E435D22326D25A6EE157FC7A5 "单击放大")
 
 可以通过为页面设置浮层实现。
 

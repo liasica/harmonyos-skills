@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ui-skip-an
 title: 应用UI进程空跑问题分析
 breadcrumb: 最佳实践 > 功耗 > 应用功耗分析 > 应用UI进程空跑问题分析
 category: best-practices
-scraped_at: 2026-12-01T17:27:09+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:611aa8c321bf6af9cf1641e6381084ab4f660b653a5daaddbe93cabd3d552e95
+scraped_at: 2026-12-08T14:48:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1206fb42d5d5951d7378f25c56bb17350686db5dda4560b9430b5f11d40ceee7
 ---
 
 ## 应用UI进程空跑介绍
@@ -14,15 +14,15 @@ content_hash: sha256:611aa8c321bf6af9cf1641e6381084ab4f660b653a5daaddbe93cabd3d5
 
 如下图所示，为一个UI空跑的trace示例，图中应用主线程powerdemon以90Hz刷新，但在高亮框选区域，render\_service线程对应的帧未刷新，表明期间应用主线程powerdemon未递交有效绘制指令给render\_service进行绘制，产生空帧。这些空帧通常由应用注册帧回调但实际无节点脏区引起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/0YVDqaGqTtyjh9qQICNYnA/zh-cn_image_0000002555774310.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA657497BFAF7D6901072648262C9865C65B0B18181F2DEC191E4ED09102D549 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/FZAl9sGQROaeNdSOz7PGuQ/zh-cn_image_0000002800782350.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=C668672C8827C85215594C67F10EC640A859C4D144DC583CDD9361B950F8B544)
 
 开发者可进一步在空跑帧中搜索“FlushMessages”，如下图所示，当“FlushMessages”下方存在“UI skip”时，表示该帧未递交任何绘制指令，属于UI空跑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/C4nqfWxFRbecCFedc3l0xg/zh-cn_image_0000002586294233.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=62CBCF69933DFC63EBB54DB858D0BCA83C6B4E609D5A662F8A7E78FB20F6EC97 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a5CN_lA8SjW6YnkVlulaXw/zh-cn_image_0000002829342209.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FEDC90769D95F1D1B5C79B98E6021F1B79D120E271A8B1EA1F0250B8AF54B64)
 
-对比下图的非UI空跑场景，“FlushMessages”下方发现“H:MarshRSTransactionData cmdCount: 2, transactionFlag:[22766,879]”字样时，可确认该帧有绘制指令递交，将引起下一帧render\_service的RS树准备工作。其中22766表示下发绘制指令的线程ID，879表示帧数据的索引，“cmdCount:2”表示绘制指令数量为2，有两个arkui节点在该帧被触发脏区刷新。
+对比下图的非UI空跑场景，“FlushMessages”下方发现“H:MarshRSTransactionData cmdCount: 2, transactionFlag:[22766,879]”字样时，可确认该帧有绘制指令递交，将引起下一帧render\_service的RS树准备工作。其中22766表示下发绘制指令的线程ID，879表示帧数据的索引，“cmdCount:2”表示绘制指令数量为2，有两个arkui节点在该帧被标脏触发脏区刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/miU2X3xhSJi8TCsVzoFLIQ/zh-cn_image_0000002555614690.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B059241CEAB1AA2E19148306A6ECFE56813FC8ADC11DC43A3E1E3A2D9CE4CF0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/IJIXktUiQ9anj1SrunjoFg/zh-cn_image_0000002829302153.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=C785DE09811DFFBE55D70351AB5E327582958AF0539C6617836EF73A9C2FD8E0)
 
 ## 分析思路
 
@@ -36,7 +36,7 @@ Type[0]：Animator
 
 Type[1]：Xcomponent
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/gPXlGlygQr2Y_9s8qXUpDw/zh-cn_image_0000002586174287.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E91FBA7F7F10749D2BF826DE3E94E7DD06A36310826AA360EFDA61FB1F9519C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/0Lcr-tUeSrCDqzHwgrgNQA/zh-cn_image_0000002800942280.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=836DEA8136E148A0F8DC797AA846376B4DCDA6EB17CE2C6E880E129F1F7032A1)
 
 ### 使用Profiler的Energy工具分析（推荐）
 
@@ -51,13 +51,12 @@ Type[1]：Xcomponent
 
    图中① AnomalyType: 异常类型，② Anomaly Reason: 异常原因，③ Anomaly Count: 异常帧的数量，④ More: 异常帧。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Ixjzil_5QrincV0LXiLlzQ/zh-cn_image_0000002555774312.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=12B0F369D63D32CC53CD6CAFBE4D545C0A865684AC1B95115B758CEC284D1FAA "点击放大")
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/AzrPTnzsSiaqd1txa-xOzg/zh-cn_image_0000002800782352.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=C799F065934602DEA66E4C7F11973B9CC8E7C099C6A0F0B2635D859B6D252083)
 3. 查看单帧详情信息
 
    在More栏，点击其中一帧，在应用的主线程泳道，查看H:DisplaySyncId关键字的Trace，依据Type确认根因类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Oh98MjcnTQC6Ft49vkx-zw/zh-cn_image_0000002586294237.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF07DB11D7C36AB3A9CE4A5739ADB7EC24AB452B941CF886F856C15C5DBF7E70 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/NqKXj_NNSWKyEDFYD8E2hw/zh-cn_image_0000002829342211.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=478AAAF6B0972E7B880E3AC9DF5509DFD82848B9FC61A6DF65F3674857E68E9E)
 
 ## 常见故障根因
 
@@ -65,14 +64,14 @@ Type[1]：Xcomponent
 
 Animator是一种依赖DisplaySync机制产生UI刷新的动画机制。如下图“1”处所示，“jsAnimator onframe, duration: 5000, curve: ease, id:1”表明，该动效持续时间为5000ms，动效曲线为ease，Animator的ID为1。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/BUj5cYoFRKq3xT5rn4D65Q/zh-cn_image_0000002555614692.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=411DC10D2B25A3A34D4DDC07DBFFBBBF76AE55A995BF984FAA64DA945775F59C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/t3v0vKckT2azVJGfgVeMkQ/zh-cn_image_0000002829302155.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=17C84AAA47A2C23FD72DF415FBA38F08A216A2F4BC1AD61C1D8C57FE59DF3332)
 
 开启hdc shell param set persist.ace.debug.enabled 1开关后，如果该Animator导致实际的组件属性更新，下方会有打印信息如下：
 
 * H:ViewPU.viewPropertyHasChanged MyAnimatorTest wid 1 6 0 false
 * H:ViewPU.viewPropertyHasChanged MyAnimatorTest hei 1 6 1 false
 
-重点关注其中提到的MyAnimatorTest、wid与hei三处信息，这表明该Animator的执行在MyAnimatorTest组件上进行，受影响的状态变量为wid与hei。此外，下图标志“2”“3”“4”处会打印组件脏区刷新、FlushTask以及SendCommand的信息，证实了该Animator的效果在递交绘制指令时，是通过组件变量wid、hei更新来完成的。
+重点关注其中提到的MyAnimatorTest、wid与、hei三处信息，这表明该Animator的执行在MyAnimatorTest组件上进行，受影响的状态变量为wid与hei。此外，下图标志“2”“3”“4”处会打印组件脏区刷新、FlushTask以及SendCommand的信息，证实了该Animator的效果在递交绘制指令时，是通过组件变量wid、hei更新来完成的。
 
 **注意** 
 
@@ -83,100 +82,100 @@ Animator发生空跑的主要根因是，组件被析构或进入不可见状态
 1. 确保组件析构时，Animator执行finish，并置空，可有效规避空跑问题与内存泄漏风险。
 2. 组件添加可见性回调，Animator默认不播放，当且仅当组件位于可见状态时，执行play。
 
-```screen
+```typescript
 let expectedFrameRate: ExpectedFrameRateRange = {
-  min: 0,
-  max: 120,
-  expected: 30
+min: 0,
+max: 120,
+expected: 30
 }
 
 @Component
 export struct MyAnimatorTest {
-  private TAG: string = '[AnimatorTest]'
-  private backAnimator: AnimatorResult | undefined = undefined
-  private flag: boolean = false
-  @State wid: number = 100
-  @State hei: number = 100
+private TAG: string = '[AnimatorTest]'
+private backAnimator: AnimatorResult | undefined = undefined
+private flag: boolean = false
+@State wid: number = 100
+@State hei: number = 100
 
-  create() {
-    this.backAnimator = this.getUIContext()?.createAnimator({
-      // 建议使用 this.getUIContext().createAnimator()接口
-      duration: 5000,
-      easing: 'ease',
-      delay: 0,
-      fill: 'forwards',
-      direction: 'normal',
-      iterations: 1,
-      begin: 100, //动画插值起点
-      end: 200, //动画插值终点
-    })
-    this.backAnimator.setExpectedFrameRateRange(expectedFrameRate)
-    this.backAnimator.onFinish = () => {
-      this.flag = true
-      console.info(this.TAG, 'backAnimator onFinish')
-    }
-    this.backAnimator.onRepeat = () => {
-      console.info(this.TAG, 'backAnimator repeat')
-    }
-    this.backAnimator.onCancel = () => {
-      console.info(this.TAG, 'backAnimator cancel')
-    }
-    this.backAnimator.onFrame = (value: number) => {
-      this.wid = value
-      this.hei = value
-    }
+create() {
+  this.backAnimator = this.getUIContext()?.createAnimator({
+    // 建议使用 this.getUIContext().createAnimator()接口
+    duration: 5000,
+    easing: "ease",
+    delay: 0,
+    fill: "forwards",
+    direction: "normal",
+    iterations: 1,
+    begin: 100, //动画插值起点
+    end: 200, //动画插值终点
+  })
+  this.backAnimator.setExpectedFrameRateRange(expectedFrameRate)
+  this.backAnimator.onFinish = () => {
+    this.flag = true
+    console.info(this.TAG, 'backAnimator onFinish')
   }
-
-  aboutToDisappear() {
-    // 由于backAnimator在onframe中引用了this, this中保存了backAnimator，
-    // 在自定义组件消失时应该将保存在组件中的backAnimator置空，避免内存泄漏
-    this.backAnimator?.finish();
-    this.backAnimator = undefined;
+  this.backAnimator.onRepeat = () => {
+    console.info(this.TAG, 'backAnimator repeat')
   }
+  this.backAnimator.onCancel = () => {
+    console.info(this.TAG, 'backAnimator cancel')
+  }
+  this.backAnimator.onFrame = (value: number) => {
+    this.wid = value
+    this.hei = value
+  }
+}
 
-  build() {
+aboutToDisappear() {
+  // 由于backAnimator在onframe中引用了this, this中保存了backAnimator，
+  // 在自定义组件消失时应该将保存在组件中的backAnimator置空，避免内存泄漏
+  this.backAnimator?.finish();
+  this.backAnimator = undefined;
+}
+
+build() {
+  Column() {
     Column() {
-      Column() {
-        Column()
-          .width(this.wid)
-          .height(this.hei)
-          .backgroundColor(Color.Red)
-          .onVisibleAreaChange([0.0, 1.0], (isExpanding: boolean, currentRatio: number) => {
-            if (!isExpanding && currentRatio <= 0.0) {
-              console.info('Component is completely invisible.')
-              this.backAnimator?.pause()
+      Column()
+        .width(this.wid)
+        .height(this.hei)
+        .backgroundColor(Color.Red)
+        .onVisibleAreaChange([0.0, 1.0], (isExpanding: boolean, currentRatio: number) => {
+          if (!isExpanding && currentRatio <= 0.0) {
+            console.info('Component is completely invisible.')
+            this.backAnimator?.pause()
+          }
+        })
+    }
+    .width('100%')
+    .height(300)
+
+    Column() {
+      Row() {
+        Button('create')
+          .fontSize(30)
+          .fontColor(Color.Black)
+          .onClick(() => {
+            this.create()
+          })
+      }
+      .padding(10)
+
+      Row() {
+        Button('play')
+          .fontSize(30)
+          .fontColor(Color.Black)
+          .onClick(() => {
+            this.flag = false
+            if (this.backAnimator) {
+              this.backAnimator.play()
             }
           })
       }
-      .width('100%')
-      .height(300)
-
-      Column() {
-        Row() {
-          Button('create')
-            .fontSize(30)
-            .fontColor(Color.Black)
-            .onClick(() => {
-              this.create()
-            })
-        }
-        .padding(10)
-
-        Row() {
-          Button('play')
-            .fontSize(30)
-            .fontColor(Color.Black)
-            .onClick(() => {
-              this.flag = false
-              if (this.backAnimator) {
-                this.backAnimator.play()
-              }
-            })
-        }
-        .padding(10)
-      }
+      .padding(10)
     }
   }
+}
 }
 ```
 
@@ -187,5 +186,4 @@ DisplaySync支持开发者以[请求UI绘制帧率](../harmonyos-guides/displays
 推荐的优化措施：
 
 1. 若开发者希望注册监听窗口帧率变化用于分析UI卡顿、丢帧、FPS监控等场景，建议通过接入ohos.window提供的[on('frameMetricsMeasured')](../harmonyos-references/arkts-apis-window-window.md#onframemetricsmeasured22)接口，该接口仅在客户端UI内容发生重绘时（如页面切换、与可响应组件交互、设置背景色和透明度等）触发注册的回调。
-
-2. 在使用DisplaySync实现自定义动画、独立的UI绘制控制等场景时，需做好生命周期管理，具体优化方案参照[Vsync低功耗优化](bpta-vsync-power-optimization.md)。
+2. 在使用DisplaySync实现自定义动画、独立的UI绘制控制等场景时，需做好生命周期管理，具体优化方案参照[Vsync低功耗优化](../doccenter-app-quality/bpta-vsync-power-optimization.md)。

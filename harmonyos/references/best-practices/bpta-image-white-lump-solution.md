@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-image-whit
 title: Image白块解决方案
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 专项问题解决方案 > Image白块解决方案
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:1db028959555bf54f80787a2f5b4fb1b916a6d2e82cb161eb1480a491caa2e30
+scraped_at: 2026-12-08T14:48:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fffcda32f1297192053cbea73417c51b05dbceedb770e0a10f5f55576a215f27
 ---
 
 ## 概述
@@ -17,13 +17,13 @@ content_hash: sha256:1db028959555bf54f80787a2f5b4fb1b916a6d2e82cb161eb1480a491ca
 * 预下载阶段：在组件创建前（如父页面初始化时），将网络图片通过[@ohos.file.fs (文件管理)](../harmonyos-references/js-apis-file-fs.md)进行提前缓存。
 * 缓存复用阶段：当Image组件加载时，首先检查应用沙箱是否存在缓存。若存在，则直接读取缓存数据；若不存在，再发起网络请求。非首次请求时，该机制可避免重复下载，从而缩短白块持续时间。
 
-**图1** Image加载网络图片两种方式对比  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/sk12stClQVyj8dGDFZo7EQ/zh-cn_image_0000002429762245.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F28E04DD2946EB900FD122470C3C47F890CD7E26AD9B136217E48D3819AA5A0 "点击放大")
+**图1** Image加载网络图片两种方式对比
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/zePL58XnTMOYklHqR6pBRA/zh-cn_image_0000002829303395.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E028F31D7668546ACD80DE7E9ED321DB5291CC713FF86EF901658F5E49A9081)
 
 **说明** 
 
 1. 开发者在使用Image加载较大的网络图片时，网络下载推荐使用HTTP工具提前预下载，参考链接：[使用HTTP访问网络](../harmonyos-guides/http-request.md)。
-
 2. 在预下载之后，开发者可根据业务自行选择数据处理方式，如将预下载后得到的ArrayBuffer转成BASE64、使用应用沙箱提前缓存、直接转PixelMap、或是业务上自行处理ArrayBuffer等多种方式灵活处理数据后，传给Image组件。
 
 当子页面需要加载很大的网络图片时，可以在父页面提前将网络数据预下载到应用沙箱中，子组件加载时从沙箱中读取，减少白块出现时长。
@@ -38,7 +38,7 @@ content_hash: sha256:1db028959555bf54f80787a2f5b4fb1b916a6d2e82cb161eb1480a491ca
 
 使用Image组件直接加载网络地址。
 
-```screen
+```typescript
 @Builder
 export function PageOneBuilder() {
   PageOne();
@@ -72,7 +72,6 @@ export struct PageOne {
 **说明** 
 
 * 使用Image直接加载网络图片时，可以使用.alt()的方式，在网络图片加载成功前使用占位图，避免白块出现时长过长，优化用户体验。
-
 * 使用网络图片时，需要申请权限ohos.permission.INTERNET。具体申请方式请参考[声明权限](../harmonyos-guides/declare-permissions.md)。
 
 ### 【优化后】：通过预下载的方式
@@ -81,11 +80,11 @@ export struct PageOne {
 
 **图2** 使用预下载的方式，由开发者灵活地处理网络图片，减少白块出现时长
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/bncRO2PCRaOsO8Nk5tU96A/zh-cn_image_0000002651406702.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2B2DAB329DED256F342D13C3FC7EFDC6B67DE8F68D19B06D562C7D8D0B5A96 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/UIlmUKNHSqirEdiQkEIt8A/zh-cn_image_0000002800943514.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4FFF6D628DE6F73C119F9ADBD3099C047736AA5A108D510CA680676B12F4A45)
 
 1. 在父组件里aboutToAppear()中提前发起网络请求，当父页面点击按钮跳转子页面PageOne，此时触发读取应用沙箱中已缓存解码的网络图片请求并存储。非首次点击时，不再重复调用getPixMap()，避免每次点击都从沙箱里读取文件。
 
-   ```screen
+   ```typescript
    import { fileIo } from '@kit.CoreFileKit';
    import { image } from '@kit.ImageKit';
    import { common } from '@kit.AbilityKit';
@@ -171,7 +170,7 @@ export struct PageOne {
    ```
 2. 在NetRequest.ets中定义网络请求httpRequest()，通过fileIo.access()检查文件是否存在，当文件存在时不再重复请求，并写入沙箱中。
 
-   ```screen
+   ```typescript
    import { http } from '@kit.NetworkKit';
    import { BusinessError } from '@kit.BasicServicesKit';
    import { fileIo } from '@kit.CoreFileKit';
@@ -226,7 +225,7 @@ export struct PageOne {
    ```
 3. 在子组件中通过在子页面的Image中传入被[@LocalStorageLink](../harmonyos-guides/arkts-localstorage.md#localstoragelink)修饰的变量imageData进行数据刷新，图片送显。
 
-   ```screen
+   ```typescript
    @Builder
    export function PageOneBuilder() {
      PageOne();
@@ -259,7 +258,7 @@ export struct PageOne {
 
 ## 性能分析
 
-下面使用trace对优化前后性能进行对比分析。开发者可以通过使用[DevEco Profiler](bpta-optimization-overview.md#section2012922312284)工具来抓捕trace图并识别分析应用中的性能问题。
+下面使用trace对优化前后性能进行对比分析。开发者可以通过使用[DevEco Profiler](bpta-optimization-overview.md#deveco-profiler)工具来抓捕trace图并识别分析应用中的性能问题。
 
 【优化前】
 
@@ -267,7 +266,7 @@ export struct PageOne {
 
 **图3** 直接使用Image加载网络数据
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qudn4x8ITn6p-v-2w-smjQ/zh-cn_image_0000002681606227.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=209605291D98023E9DBAF6B66A60D363175581C5F42D44C082AF7DEB53CE2665 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/6IQi-O3vQjCfSnDrYcdYuA/zh-cn_image_0000002800783586.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=88647ADB2A0418BAB503CAA6A2F4A2DA030BC235D72F51BB9F7E6F75246A76D3)
 
 【优化后】
 
@@ -275,7 +274,7 @@ export struct PageOne {
 
 **图4** 使用预下载的方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/JML1rkkcQKGY30ihy2yK1A/zh-cn_image_0000002651566612.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=861F88F88D19992A7F8CD935877C3113E4B17947B57CF842FF9E0FF1FB66E17B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/2y4Fw5C_ShaYvdjqEv_3DQ/zh-cn_image_0000002829343445.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F58678293435CA5E8F8C2B42375F9C657598B89F22DCACC24ADA4080E17DEF)
 
 **说明** 
 

@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-com
 title: ArkWeb组件安全开发
 breadcrumb: 最佳实践 > 应用安全 > ArkWeb组件安全开发
 category: best-practices
-scraped_at: 2026-11-10T10:42:07+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:879a97715702280a499ffb5755075f48a9cbe730794ae67a5d7352beb68546f3
+scraped_at: 2026-12-08T14:48:47+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9ba509e2c32789fa5a6a15f4e40944ed26bc7877df8a62116814a5d937d78eef
 ---
 
 ## 概述
 
 ### 目标
 
-本文旨在指导应用开发者在Hybrid混合应用开发模式下安全地使用ArkWeb组件。Hybrid混合开发指，开发者通过Web H5技术构建可动态加载与渲染的页面（如商品推广、隐私政策等），并通过应用内置的ArkWeb组件进行展示。同时，开发者可依托[JSBridge](../doccenter-app-quality/bpta-web-develop-optimization.md#section58781855115017)的能力，让Web页面能够方便地使用应用原生功能，例如获取地理位置、调用摄像头甚至移动支付等功能。
+本文旨在指导应用开发者在Hybrid混合应用开发模式下安全地使用ArkWeb组件。Hybrid混合开发指，开发者通过Web H5技术构建可动态加载与渲染的页面（如商品推广、隐私政策等），并通过应用内置的ArkWeb组件进行展示。同时，开发者可依托[JSBridge](../doccenter-app-quality/bpta-web-develop-optimization.md#jsbridge)的能力，让Web页面能够方便地使用应用原生功能，例如获取地理位置、调用摄像头甚至移动支付等功能。
 
 该模式在提升开发灵活性与Web交互能力的同时，也使大量敏感能力暴露至Web侧，显著扩大攻击面。此外，诸如跨站脚本攻击、身份混淆、明文数据传输等常见Web漏洞，会进一步削弱混合应用的整体安全性，增加了恶意代码注入、权限滥用、敏感信息泄露等高危风险的发生概率。
 
-因此，本文基于大量真实漏洞案例，为应用开发者提供了若干关于ArkWeb安全开发的最佳实践，涵盖[安全的Web资源访问](bpta-arkweb-component-security.md#section37021234194614)、[恰当的权限管控](bpta-arkweb-component-security.md#section18547133101712)、[确保敏感数据传输安全](bpta-arkweb-component-security.md#section74092496444)三种典型开发场景，以系统性提升应用的整体安全水平。
+因此，本文基于大量真实漏洞案例，为应用开发者提供了若干关于ArkWeb安全开发的最佳实践，涵盖[安全的Web资源访问](bpta-arkweb-component-security.md#安全的web资源访问)、[恰当的权限管控](bpta-arkweb-component-security.md#恰当的权限管控)、[确保敏感数据传输安全](bpta-arkweb-component-security.md#确保敏感数据的传输安全)三种典型开发场景，以系统性提升应用的整体安全水平。
 
 ### 适用范围
 
@@ -101,7 +101,7 @@ struct WebComponent {
 
 **【反例】**
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -170,7 +170,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
 
 index.html内容如下：
 
-```
+```html
 <html>
 <meta charset="UTF-8">
 <body>
@@ -219,7 +219,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
 
 **【描述】**
 
-通过[OnInterceptRequestEvent](../harmonyos-references/arkts-basic-components-web-i.md#oninterceptrequestevent12)拦截URL资源访问，可以定制返回状态、内容等Response报文。若应用需要通过[getRequestUrl()](../harmonyos-references/arkts-basic-components-web-webresourcerequest.md#getrequesturl)打开本地文件，务必对URL进行路径检查，并判断是否存在路径遍历符号“../”，防止目录穿越。
+通过[OnInterceptRequestEvent()](../harmonyos-references/arkts-basic-components-web-i.md#oninterceptrequestevent12)拦截URL资源访问，可以定制返回状态、内容等Response报文。若应用需要通过[getRequestUrl()](../harmonyos-references/arkts-basic-components-web-webresourcerequest.md#getrequesturl)打开本地文件，务必对URL进行路径检查，并判断是否存在路径遍历符号“../”，防止目录穿越。
 
 **【风险说明】**
 
@@ -340,7 +340,7 @@ Web({ src: 'www.huawei.com', controller: this.controller })
 
 如果在SSL校验出错时忽略SSL错误并继续加载，容易导致中间人攻击等风险。
 
-**例外情况：**用于加载全网URL的应用（例如浏览器）可以例外，但需要在页面显式告知用户待加载页面存在安全风险。
+**例外情况：** 用于加载全网URL的应用（例如浏览器）可以例外，但需要在页面显式告知用户待加载页面存在安全风险。
 
 **【反例】**
 
@@ -731,7 +731,7 @@ struct WebComponent {
 
 index.html内容如下：
 
-```
+```html
 <html>
 <head>
     <meta charset="UTF-8">
@@ -973,7 +973,7 @@ struct WebComponent {
 
 index.html内容如下：
 
-```
+```html
 <html>
 <meta charset="UTF-8">
 <body>
@@ -1006,7 +1006,7 @@ Hello world!
 
 **【反例】**
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -1037,7 +1037,7 @@ struct WebComponent {
 
 **【正例】**
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';

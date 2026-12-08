@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-improve-ru
 title: 运行效率提高
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 运行效率提高
 category: best-practices
-scraped_at: 2026-12-01T17:27:07+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:015418f1e2922b751a2dab78eb3c2bb064e251ccc9347dbaef4174c5eed853f5
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c662844f1369c7d037ed5088a5797bcf4d81de376d20a9d697965d525aaf6bb2
 ---
 
 在开发过程中，优化影响性能的代码片段，以提高运行效率。以下实践总结了一些高性能的写法和建议：
@@ -78,7 +78,7 @@ struct Index {
 }
 ```
 
-```screen
+```typescript
 // library\src\main\ets\Animals.ets
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -145,7 +145,7 @@ oh-package.json如下增加模块依赖library包：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Eh_zopcIQGy5wHb5fvuaBg/zh-cn_image_0000002515417448.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE012FFC6DC9243A69F11C86FB5E7393AF3E7240D7298C5A063B78107015E5C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/bKHFsw_yR1GQw3mKHmUf2A/zh-cn_image_0000002829303291.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=E84E8DCBF804DB1705E4A4EFFAD567CE7CA79B4969100986B38C67DD213FE2A2)
 
 **使用路径展开**
 
@@ -184,4 +184,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/tuzXMu2zRSacHvm31DbU6g/zh-cn_image_0000002515577362.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E61C07FCDAAF2047C09CEA17B1F7D120C795C2F6FDC5EE78B8BB3AE3FC776C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HtrPtLVTTWqYAzyuBs0LNw/zh-cn_image_0000002800943410.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=00EAC6C6BBD35F3722C1249E2CC123A3A3B4BDBE7CEE31D62E9B23CC9CF9E820)

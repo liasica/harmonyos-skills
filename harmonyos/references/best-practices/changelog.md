@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/changelog
 title: 最佳实践文档变更说明
 breadcrumb: 最佳实践 > 文档变更说明 > 最佳实践文档变更说明
 category: best-practices
-scraped_at: 2026-12-01T17:27:16+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:5ce713c309c0e7e7a6caf709f5608aa4220f6e8df4e9ddee230fcd9219c84d5a
+scraped_at: 2026-12-08T14:48:56+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:16e2830781bd7a67ee3e32be1916f92b6d4bff62c030c61e334f338e9d599359
 ---
 
 ## 2026年9月
@@ -93,7 +93,7 @@ content_hash: sha256:5ce713c309c0e7e7a6caf709f5608aa4220f6e8df4e9ddee230fcd9219c
 * Native侧跨HAR/HSP模块接口调用：内容已迁移至[指南>基础入门>开发基础知识>典型场景的开发指导>Native侧跨HAR/HSP模块接口调用](../harmonyos-guides/native-cross-har-hsp-interface-call.md)。
 * 社交分享跳转：内容已迁移至[指南>应用框架>Ability Kit（程序框架服务）>应用间跳转>应用间跳转典型场景>社交分享跳转](../harmonyos-guides/social-sharing-redirection.md)。
 * 广告跳转：内容已迁移至[指南>应用框架>Ability Kit（程序框架服务）>应用间跳转>应用间跳转典型场景>广告跳转](../harmonyos-guides/ad-redirection.md)。
-* 特殊文本识别跳转：容已迁移至[指南>应用框架>Ability Kit（程序框架服务）>应用间跳转>应用间跳转典型场景>特殊文本识别跳转](../harmonyos-guides/special-text-recognition-redirection.md)。
+* 特殊文本识别跳转：内容已迁移至[指南>应用框架>Ability Kit（程序框架服务）>应用间跳转>应用间跳转典型场景>特殊文本识别跳转](../harmonyos-guides/special-text-recognition-redirection.md)。
 * Web和应用的跳转与拉起：内容已迁移至[指南>应用框架>Ability Kit（程序框架服务）>应用间跳转>应用间跳转典型场景>Web和应用的跳转与拉起](../harmonyos-guides/navigating-between-web-and-apps.md)。
 
 **媒体**
@@ -367,7 +367,7 @@ content_hash: sha256:5ce713c309c0e7e7a6caf709f5608aa4220f6e8df4e9ddee230fcd9219c
 
 **性能**
 
-* [Web帧率问题分析](bpta-web-frame-rate-performance-analysis.md)：介绍了三方应用在滑动时产生丢帧现象的常见原因，并提供了相应的解决方案。
+* [Web帧率问题分析](../doccenter-app-quality/bpta-web-frame-rate-performance-analysis.md)：介绍了三方应用在滑动时产生丢帧现象的常见原因，并提供了相应的解决方案。
 
 **稳定性**
 
@@ -399,7 +399,7 @@ content_hash: sha256:5ce713c309c0e7e7a6caf709f5608aa4220f6e8df4e9ddee230fcd9219c
 **功耗**
 
 * [应用UI进程空跑问题分析](bpta-ui-skip-analysis.md)：介绍了什么是应用UI进程空跑、应用UI进程空跑的分析思路和常见故障根因。
-* [自渲染图层未使用硬件合成问题分析](bpta-hwc-self-rendering-layer-analysis.md)：介绍了如何实现自渲染图层使用硬件合成、问题定位和常见问题根因。
+* [自渲染图层未使用硬件合成问题分析](../doccenter-app-quality/bpta-hwc-self-rendering-layer-analysis.md)：介绍了如何实现自渲染图层使用硬件合成、问题定位和常见问题根因。
 * [应用退后台禁止使用传感器问题分析](bpta-background-sensors-banned-analysis.md)：介绍了为何应用退后台禁止使用传感器和问题定位流程。
 
 ### 优化文档
@@ -465,7 +465,7 @@ content_hash: sha256:5ce713c309c0e7e7a6caf709f5608aa4220f6e8df4e9ddee230fcd9219c
 
 **性能**
 
-* [高性能Protobuf解析](bpta-high-performance-protobuf-parsing.md)：介绍了以TurboTransProtobuf框架为核心，围绕Protobuf序列化和反序列化的典型场景，包括其使用要点及性能优势。
+* [高性能Protobuf解析](../doccenter-app-quality/bpta-high-performance-protobuf-parsing.md)：介绍了以TurboTransProtobuf框架为核心，围绕Protobuf序列化和反序列化的典型场景，包括其使用要点及性能优势。
 
 ### 优化文档
 
@@ -910,7 +910,7 @@ content_hash: sha256:5ce713c309c0e7e7a6caf709f5608aa4220f6e8df4e9ddee230fcd9219c
 **变更效果**
 
 **图1** 最佳实践目录变更前后对比   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/qEGFxcxeQUCjWka7OrL_Ew/zh-cn_image_0000002307192376.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=514ADA59EA80F9BF6F90BB764D6644A891927574E8DEE6FEBE6DFC52BFF0BF5A "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/VRxlq4Y_SaKWUj2qHZyeXw/zh-cn_image_0000002800685326.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3BD13B06983F56E107C64A6C8598FE2769F2F55CDCE935518D8204DE99EA92B "单击放大")
 
 ### 新增文档
 
@@ -1107,7 +1107,7 @@ content_hash: sha256:5ce713c309c0e7e7a6caf709f5608aa4220f6e8df4e9ddee230fcd9219c
 
 **图2** 最佳实践目录变更
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/vhsmVweMTx2I11erR-mcgg/zh-cn_image_0000002318291885.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D3895BD31392EDEAA612840E5D2FDBC2FB017E1D3F2115A384FD4224063AC0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/6zV1bPQgTPmdO2-n6yauHw/zh-cn_image_0000002800525366.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF2789BBF2440FEA7BA98ED693468CCDA153DB923F1DD60E2D9491AA7C0C112 "单击放大")
 
 ### 新增文档
 
@@ -1259,7 +1259,7 @@ content_hash: sha256:5ce713c309c0e7e7a6caf709f5608aa4220f6e8df4e9ddee230fcd9219c
 * 原“常见性能优化场景”章节更名为“性能场景优化案例”，修改文档标题，提升查找的准确性和效率。
 
   **图3** 最佳实践性能目录变更对比   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/w55REoWXTHqTxReKM2A_iQ/zh-cn_image_0000002283692304.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=17E358E739F24D5F0AC550FD809F4D2DCFE60751AD74D42CD27167B3F600EE65 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/7uAm2y-ER-OFLxYwQ7kHFQ/zh-cn_image_0000002800685328.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=055B8DB8E3D314A379305184F02F729C8F90D46D394C41BBF3C53960DDD598B6 "单击放大")
 
 ### 新增文档
 

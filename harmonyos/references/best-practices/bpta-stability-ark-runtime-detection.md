@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 方舟多线程检测
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 方舟类问题检测 > 方舟多线程检测
 category: best-practices
-scraped_at: 2026-12-01T17:27:11+08:00
+scraped_at: 2026-12-08T14:48:51+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:cac0618f70fc843cc5902f3be9c968374628e4fae4309d65a3e0e685f0c2eb43
+content_hash: sha256:19192080a51752a203a6567b8c33e82d50607989e738fe94c8079d33ccca6f57
 ---
 
 ## 概述
@@ -112,7 +112,7 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 
   点击**Run > Edit Configurations >** **Diagnostics**，勾选**Multi Thread Check**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/dfuGHp26SZ2vdcUzTuWPBQ/zh-cn_image_0000002404045317.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DEDAC0AA9F0C9BE505F0AD00BE87AAD004024E1B8024095E213836D1B716E85)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/gAx-FcWGQsKLHuPOkfZ8sA/zh-cn_image_0000002800526456.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42BD1ACCAC39A18D01AFEF9129CB8D1886502D88F2326E371FB7B9D05282C61)
 
 * **方式二**
 
@@ -134,4 +134,4 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 
 若fatal信息为Fatal: ecma\_vm cannot run in multi-thread! thread:20296 currentThread:19953，则发生了多线程安全问题，意为：当前线程号为19953，而使用的JavaScript线程是20296创建出来的，跨线程使用VM。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/MWP0QLwWThatsnZNkllgXQ/zh-cn_image_0000002504986012.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15CD3ACE14A23200A2C0F7C9C56B50D7EE240A34F9F04095F9CDF608AB26EB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0V4aCsLhSPyEC7zb6ggxnQ/zh-cn_image_0000002829086323.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2EE7CAC34535954B30619555057987A1E25757539374352CD7F79BC2C6F4245)

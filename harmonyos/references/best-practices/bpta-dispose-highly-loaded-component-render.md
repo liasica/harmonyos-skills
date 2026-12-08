@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dispose-hi
 title: 高负载场景分帧渲染
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 高负载场景分帧渲染
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:da85eba0a2053cf71af7ccdd2b19e0e5777ab1b48530963acb6bc9b1fd35713c
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:0f3d046177a94b0d1722d9ab7e57bc3fa65e6b48ca88869ddfb41d85e493dc0d
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:da85eba0a2053cf71af7ccdd2b19e0e5777ab1b48530963acb6bc9b1fd3
 
 单帧内绘制多个特点各不相同的组件时，会同时创建数量较多的Graphics Pipelines，引发后续整个Flush阶段的耗时延长，从而导致单帧耗时超长。对于这种单帧内组件负载重、加载数据多和绘制耗时长的问题场景，开发者可以根据实际的业务逻辑、应用页面布局和数据量，提前计算规划出需要通过多少帧完成加载以及每帧具体加载的数据。应用页面实际加载绘制的时候，结合页面的布局，使用帧回调监听修改状态变量或补充数据到数据结构等方式，对每一帧需要处理的渲染数据进行计算和设置，保证每一帧内只处理提前设置好的数据。通过预先设置的帧回调监听，组件加载时可直接基于状态变量或数据结构实现分帧加载。这样就达到了原本在一帧中加载的数据分到多帧加载的目的，有效减少了首帧的耗时，避免首帧卡顿现象的出现。如下图所示，将一帧数据拆分到三帧示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/KPAEf4omQb6hy0_vWvqEqw/zh-cn_image_0000002229450329.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=130F3D8E5A15F0B978738E937832793808BCA91205FF78C7AC2A6FA9ADA68013)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/uDukL1SRSPSPrXgw-KfoGg/zh-cn_image_0000002829303347.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F38415C414D9019309AB5F59B4F4074CC12C16B504913E55D0986D863DC4A0)
 
 ### 具体实现
 
@@ -35,13 +35,13 @@ content_hash: sha256:da85eba0a2053cf71af7ccdd2b19e0e5777ab1b48530963acb6bc9b1fd3
 
 具体操作流程如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cVcQnzymSWeBLNx46au9iA/zh-cn_image_0000002651423328.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A450A68B8F4CF837FDC157108BCAF40AFC76D5288DF8197626C71BF9C7021DDF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/2yTQk5cHTsuDIt_No-H-xw/zh-cn_image_0000002800943466.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=8597C7E86622888A74FA02E2638C29ABB03BC24EC9616B176930D6941FEFF938)
 
 ## 转场场景
 
 由于业务需求，从当前页面进入一个新页面时，会有转场动画播放，并且在动画首帧中加载新页面所需要的数据。如果数据量较多，那么动画首帧的响应时延就会变长，导致后面动画帧延迟播放的情况。从一个页面到新页面转场流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/RqfdFUm-R7Kmpss_oTyoYg/zh-cn_image_0000002229450337.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=21499F589F0B41316060A64ABF59CE674474797014AA4D4FE1BDC999062B4BB2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/crJj8RGvTiG73b2WO7XgZg/zh-cn_image_0000002800783538.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4ED93B7DDC338A8D704BF0A0C3F2BA06FD3128A35F6A5C14B03A0C20423B5D8)
 
 ### 解决思路
 
@@ -51,17 +51,17 @@ content_hash: sha256:da85eba0a2053cf71af7ccdd2b19e0e5777ab1b48530963acb6bc9b1fd3
 
 转场场景效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/HsYGuaGqQGC-tT5Run9krg/zh-cn_image_0000002681782837.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=24FA286C7175DE1FBBACFC7683EDEBDBC0B59E0570155771BD16F1E0759CD721 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/tg3KAUTKTe61s-wP1sHW_g/zh-cn_image_0000002829343397.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD5565792C0DE2045722ADEDA4E6076164964EB760CEC3D684624BD8B571FF51)
 
 在分帧前会在转场动画的首帧将层叠组件和列表可见区域与缓存区域的数据全部加载，而分帧后在首帧加载层叠组件和列表前两项的数据，在第二帧加载缓存区域的列表数据。分帧前后示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/tKKr8YYmRx2diisNZdHshA/zh-cn_image_0000002229450333.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A837789109D6A0FE170B11D48EDE334EB5062CF44ABFED14695ABFC7E09B5E02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/HnYKGWLwSNCXzcGsS4Gtqg/zh-cn_image_0000002829303349.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=0662E71FDAA26008C4FB35CE85293BB7010BA6EE5AF22EDDD18D453277C0D1EC)
 
 ### 常规代码
 
 通常情况下，在自定义列表组件中一次性加载全部数据，更新所有的列表项。
 
-```screen
+```typescript
 @Component
 export struct TransitionScene {
   private productData: ProductDetailSource = new ProductDetailSource();
@@ -85,7 +85,7 @@ export struct TransitionScene {
 
 这段代码里，在组件即将出现时回调aboutToAppear()接口，将数据放入productData中，并通过瀑布流加载。编译运行后，可以通过Trace图看到，转场动画的首帧耗时21ms左右，这是因为在点击进入页面时将数据全部放入瀑布流，在235970帧中需要计算每个子组件的尺寸，导致了响应时间增长。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/diVqsB8cTCONROiJ8ER-CA/zh-cn_image_0000002681623015.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=08471C56A93AD4B7CF9070B2BC39059E0EFDFB964B41591147283233DAE687FD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ZwybDXbmSLCwS4pkK7cufQ/zh-cn_image_0000002800943468.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=05028FCAB9BA52C9995E4D01538EC4F1A0E36C00249F89076C019F951C376250)
 
 **说明** 
 
@@ -98,7 +98,7 @@ export struct TransitionScene {
 
 在aboutToAppear()接口中添加displaySync的帧回调，并将数据拆分进行加载。
 
-```screen
+```typescript
 @Entry
 @Component
 struct TransitionScene {
@@ -173,7 +173,7 @@ struct TransitionScene {
 
 在这段代码中，aboutToAppear()接口中并没有一次性加载全部数据，而是将数据拆分，在帧回调中分成2次进行加载，编译运行后，通过Trace图可以看到，动画首帧的耗时是12ms。相较于优化前的代码，不再是首帧占据大量的时间，而是将耗时分摊到了后面的动画帧中。当数据量更大时，可以将数据进行更多次拆分，将不会直接出现在屏幕上的数据放到第二帧或者第三帧中进行加载，降低首帧的响应时延。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/8RnOO4f8Rs6I022IPW8CsA/zh-cn_image_0000002651583242.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A2696A95A750167DB23D0A4BB95ECE926F90602EECC2469D44B4B3A55AF8501 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/QFrwjbf8RnCtEIYpFlSWDQ/zh-cn_image_0000002800783540.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F4361599A9E74727A382C7F72A6CA09DCD28596F2C657C27209B02E5DE5D3F1)
 
 对使用分帧前后进行分析，得到的数据如下表所示：
 
@@ -198,17 +198,17 @@ struct TransitionScene {
 
 滑动场景效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ye6sRvTpTVCbyXdrnXzkZA/zh-cn_image_0000002651423330.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D105EC082F630E22DFFBA59C75E0D56B1E5603D0B07C93F1DD3F1FA56530863 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/h2mq5EsoQE6Mdo2LrIAyDA/zh-cn_image_0000002829343399.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B2BB6AD2ECA039CA1BCFA1DBA45F6D6B1923FDC7E0F09F84C5E03AD1858FC87)
 
 分帧前后示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/ojP6jywhQOeLjJb3a8AhKw/zh-cn_image_0000002229450313.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C019895C4283BB84C66EE9161ED797A0C87945668B24CA199ECB9AC1EBC97DF2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cfOJIGv5Q_6qkd0on6kI4Q/zh-cn_image_0000002829303351.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BA1B98DE9750DD67F46ED3E62FABFA797B18CFA41BD1161E13B012A03B5F9ED)
 
 ### 常规代码
 
 通常情况下，会在aboutToReuse()中设置新的数据，并一次性绘制所有的组件。
 
-```screen
+```typescript
 @Reusable
 @Component
 export struct DateItemView {
@@ -240,7 +240,7 @@ export struct DateItemView {
 
 在上面的代码中，通过组件复用，在ItemView的aboutToReuse()接口中，将一个月的数据直接设置到状态变量monthItem中，这样下面的Flex就会收到状态变量变更的消息通知，从而刷新组件中的数据。编译运行后，进入日历页面，然后滑动列表到最底端，分析下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/UwhpFgYpQLiAEhTt05iHNw/zh-cn_image_0000002681782839.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=737B0A5EA62FEC5E1EC2CE8F7D21F424BF51E6D307F5ADB98B484EFD44A9309F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/fY-Z3QIISaS1C9PrrjwtXQ/zh-cn_image_0000002800943470.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=B161BC66C3E9B243E7FC41B4A1140E9EA8B314EA3AF94FBCD83D4B6D3D1ADA38)
 
 * 选中Actual Timeline（render\_service）标签中的146272后，可以看到它所关联到的位置是Actual Timeline（example.display）标签中的209136和209137，即RenderService层出现的异常情况是由应用层中前面两帧里面的操作引起的。
 * 通过标记2的标签可以看到，在209135中调用了aboutToReuse接口，此时系统开始了组件复用的绘制操作，在aboutToReuse接口将一个月的所有数据全部放入了当前被复用的组件中，并更新了所有用于显示日期的Text组件中的数据（标记3，diffIndexArray.length：35，表示有35个不同的元素），这就导致209136需要计算35个子组件的尺寸（标记1），从而引起146272的绘制时间延长。
@@ -252,7 +252,7 @@ export struct DateItemView {
 
 首先，需要在ItemView中第一次使用时创建displaySync对象，设置期望帧率，添加帧回调的监听，然后进行启动。
 
-```screen
+```typescript
 @Reusable
 @Component
 export struct DateItemView {
@@ -279,7 +279,7 @@ export struct DateItemView {
 
 然后，在监听中添加更新数据的代码。这里将每个月的数据更新拆分开来，第一步用来更新月份数据和计算总的执行步骤，最后一步将计数数据清空，方便下一次数据的写入，其余需要执行步骤的多少根据每次加载数据量会有所改变。
 
-```screen
+```typescript
 if (this.temp.length > 0) {
   if (this.step === 0) {
     // Step 1: Add the monthly data and calculate the maximum number of frames required to complete the data operation.
@@ -311,7 +311,7 @@ if (this.temp.length > 0) {
 
 最后，在aboutToReuse接口中将数据放入数组中，用于帧回调中开始执行数据更新。
 
-```screen
+```typescript
 aboutToReuse(params: Record<string, Object>): void {
   hiTraceMeter.startTrace('reuse_' + (params.monthItem as Month).month, 1);
   this.temp.push(params.monthItem as Month);
@@ -325,13 +325,13 @@ aboutToReuse(params: Record<string, Object>): void {
 
 结合代码可以看到，在211620中放入了5天的日期数据，由于前一帧（211619）只是设置了2条数据，并且只有1条会更新，所以这一帧的绘制时间也不会超时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ANZOSi7zRpuuOVvM3egPEw/zh-cn_image_0000002229450345.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD434889CB84B60544BA98A8BF6FE21E7BD2D0B9B2638E17C9C969EEAA913989 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/dIqeeJYcT5iftPSwKsYf6Q/zh-cn_image_0000002800783542.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=163B91910916671C6178F2991ED20B20300A3BB8DF76056EBEC0C8ECB2766E75)
 
 和前一帧（211620）一样，此帧（211621）中更新了5天的日期数据，并且会重新测量上一帧中更新数据的5个Text组件尺寸（标记1），而其余的组件由于数据并没有变动，所以测量被略过了（标记2）。
 
 后面的帧是类似的，每次只会放入5天的数据，并且更新上一帧中设置的数据所关联的Text组件。由于每次更新的组件数量较少，每帧基本上都能在规定的时间内（1秒120帧，即8ms一帧）绘制完成，所以延长帧就会较少。这样不论列表中数据多还是少，都不会引起掉帧现象的发生。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/GgMOmlbmQZWO_MeRG6dJyA/zh-cn_image_0000002681623017.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4D353BAC5DD91E366566BF9A824C7CD58BFBE27D8EED51BEE5906B7A2E42ABF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/aExBWVL9Tu6MnqqdRzTCGQ/zh-cn_image_0000002829343401.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC1FE2F66CBF33C66FB127A06A77EA2DAD92C7592AFEAED4A6D1671153C2C75)
 
 **表2** 使用分帧前后对比
 
@@ -340,7 +340,7 @@ aboutToReuse(params: Record<string, Object>): void {
 | 渲染帧率 | 113fps | 120fps |
 | 丢帧率 | 5.8% | 0% |
 
-在使用displaySync时不建议将ExpectedFrameRateRange中的expected、min、max都设置为120，否则会干扰系统的可变帧率机制运行，产生不必要的负载，进而影响到整机的性能和功耗，详情请参考[场景策略建议](bpta-ltpo-description.md#section12516101118180)。
+在使用displaySync时不建议将ExpectedFrameRateRange中的expected、min、max都设置为120，否则会干扰系统的可变帧率机制运行，产生不必要的负载，进而影响到整机的性能和功耗，详情请参考[场景策略建议](bpta-ltpo-description.md#场景策略建议)。
 
 ## 总结
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-laye
 title: 视频场景图层低功耗建议
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 视频场景图层低功耗建议
 category: best-practices
-scraped_at: 2026-12-01T17:27:09+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:0e15ac724b1cb6336b12840dc4d9151ccf1eaddbae92277e76847a43da6d2993
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:db93bb246398f4e86fe6416058f4f4dbe43946ce4cffa8ab9086c36cd480f4cb
 ---
 
 ## 建议
@@ -25,8 +25,8 @@ XComponent({ id: 'XComponentId', type: 'surface', libraryname: 'entry' })
 
 ## 调测验证
 
-图层抓取命令为**hdc shell hidumper -s 10 -a allInfo。**图层的信息如下，通过查看LayerInfo中的Surface个数，可以得出图层个数。
+图层抓取命令为**hdc shell hidumper -s 10 -a allInfo。** 图层的信息如下，通过查看LayerInfo中的Surface个数，可以得出图层个数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/MM7Rd3qwTy-J1QJFCFFZnw/zh-cn_image_0000002229336393.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EE21D423A01D147A7DB47CE1504FAC8CC711F6231C5B3BB467A8D206FED3164 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/5SeqEOdTQzeCwPV9fw10Jw/zh-cn_image_0000002800942306.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEE22902B9002A70523F95DE3F7EA4C6C9F452815915EC4EB3B945668391CCF6)
 
 上图所示为一个没有弹幕的视频场景，共有4个图层，其中系统的图层2个（RCDTopSurfaceNode和RCDBottomSurfaceNode），三方应用图层2个，符合三方应用图层个数要求。

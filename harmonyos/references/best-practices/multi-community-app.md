@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-community
 title: 多设备社区评论界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备社区评论界面
 category: best-practices
-scraped_at: 2026-12-01T17:27:02+08:00
+scraped_at: 2026-12-08T14:48:43+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:3093840222fad0986de27756560194ee81c442a3634289ad5285d82ee143217b
+content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917d382a
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:3093840222fad0986de27756560194ee81c442a3634289ad5285d82ee14
 
 应用的UX设计可参考[社交通讯类](../design-guides/responsive-design-examples2-0000001793536901.md)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/svyH47OWTImX4o-JQYI1RQ/zh-cn_image_0000002591828652.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8E1A98B18FE286A4BCC651AEAA3CE50779DFE8A3BDF3710FCB155F5462E38A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/pdOBgQVfTj-_I7vKMJfQZA/zh-cn_image_0000002829205641.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E160DE4E01A1B277E5C8CED2F935FC2DABA95433D240237DA55AE7FE3D91CE "单击放大")
 
 ## 工程管理
 
@@ -191,7 +191,7 @@ content_hash: sha256:3093840222fad0986de27756560194ee81c442a3634289ad5285d82ee14
 
 社区评论应用首页作为业务入口，关注页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/99-etFnRRU6x8RSoR6QjJQ/zh-cn_image_0000002622348223.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5D4B5AA0FB948B0362316BBE684C8E70618F8FAFF987DFBD809EE879FD96F0A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Cs22eYAiTqSlOHlqT_rSRA/zh-cn_image_0000002800685786.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=72700A27FC161289D97F77B798F43AA3835DE5BDB978321C4367948D3A00CDEB "单击放大")
 
 **界面开发**
 
@@ -208,7 +208,7 @@ content_hash: sha256:3093840222fad0986de27756560194ee81c442a3634289ad5285d82ee14
 
 热点页用于展示当前实时热点内容。根据功能设计，热点页相关内容划分为3个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/TS8ZeYDzRM-nAtkIXpvSOQ/zh-cn_image_0000002591988552.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E4D37607055EEE86DDCB59EEB50AFE92ECCF0017AB41EAB8F1CF683BAB6FD79 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/OxsAyDZ2T0CXDgov47Z7sg/zh-cn_image_0000002829205639.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=8362D6D6F87B20062969BC5A24A2D762FB51486CCCF41EE19248527C5CFF8DAD "单击放大")
 
 **界面开发**
 
@@ -224,7 +224,7 @@ content_hash: sha256:3093840222fad0986de27756560194ee81c442a3634289ad5285d82ee14
 
 根据功能设计，社交详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/cxgsKTuvQlKj0EkWXudI8g/zh-cn_image_0000002622308087.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=E937DCA9256989E9F03B963C5E171F0D200FC227D730AFB8098E4D7E86D75282 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/SRpg2PjyTFWhHsppNGWDtA/zh-cn_image_0000002800525838.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=D01EF73BDD4A6AD040B3CA1E5332673F51B3C611909588D5BF1872E4A6060A71 "单击放大")
 
 **界面开发**
 
@@ -242,7 +242,7 @@ content_hash: sha256:3093840222fad0986de27756560194ee81c442a3634289ad5285d82ee14
 
 图片详情页相关内容划分为1个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TxC0OEUeSE2HtdfomTSi2Q/zh-cn_image_0000002591828660.png?HW-CC-KV=V1&HW-CC-Date=20261201T092702Z&HW-CC-Expire=31536000000&HW-CC-Sign=A203E2D7EED7BF83F6E1FF35238804086F9412AC162F04304B6518FFF65CFCE9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/uOfwOYrLSLWWFT7SgUFGYg/zh-cn_image_0000002800525832.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=298507E76873D1568B752D40BA6D44601C12B155CE23C9B645B57FA1737EB861 "单击放大")
 
 **界面开发**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-custom-hvi
 title: 定制hvigor插件
 breadcrumb: 最佳实践 > 编译构建 > 定制hvigor插件
 category: best-practices
-scraped_at: 2026-12-01T17:27:15+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:31911fa92aef8b8ec91a0e4ecfdfe302f0e711025046f4c9210a474df604bc63
+scraped_at: 2026-12-08T14:48:55+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a7ac90300479ad16426b4de9929847a581bc8f2ffc54b3918cad5f2f4e4976d2
 ---
 
 ## 概述
@@ -26,22 +26,22 @@ content_hash: sha256:31911fa92aef8b8ec91a0e4ecfdfe302f0e711025046f4c9210a474df60
 
 具体到应用场景上，定制插件可以根据不同的构建需求调整编译产物属性，从而实现灵活的构建管理。
 
-本文以[自定义编译产物的文件名及路径](bpta-custom-hvigor-plugin.md#section1748957151410)为案例来介绍如何定制hvigor插件。
+本文以[自定义编译产物的文件名及路径](bpta-custom-hvigor-plugin.md#自定义编译产物的文件名及路径)为案例来介绍如何定制hvigor插件。
 
 ### 基本概念
 
 定制hvigor插件开发时，涉及以下概念：
 
-* **hvigor**：基于TS实现的构建任务编排工具，主要提供任务管理机制，包括任务注册编排、工程模型管理、配置管理等关键能力，详细内容请参考hvigor的[概述](../doccenter-deveco-studio/ide-hvigor.md)。
-* **[hvigor-ohos-plugin](../harmonyos-guides/ide-hvigor-life-cycle.md#section199818016213)**：hvigor默认提供的构建插件，利用hvigor的任务编排机制实现应用/元服务构建任务流的执行，完成HAP/App的构建打包，应用于应用/元服务的构建。
-* **Task**：即构建任务，作为hvigor构建过程中的基本工作单元，构建项目的具体工作由Task描述表达，比如源码编译任务，打包任务或签名任务等。每一种任务的执行逻辑由plugin插件提供，详细内容请参考[任务与任务依赖图](../doccenter-deveco-studio/ide-hvigor-life-cycle.md#section194191858161220)。
+* **hvigor** ：基于TS实现的构建任务编排工具，主要提供任务管理机制，包括任务注册编排、工程模型管理、配置管理等关键能力，详细内容请参考hvigor的[概述](../harmonyos-guides/ide-hvigor.md)。
+* **[hvigor-ohos-plugin](../harmonyos-guides/ide-hvigor-life-cycle.md#section199818016213)** ：hvigor默认提供的构建插件，利用hvigor的任务编排机制实现应用/元服务构建任务流的执行，完成HAP/App的构建打包，应用于应用/元服务的构建。
+* **Task** ：即构建任务，作为hvigor构建过程中的基本工作单元，构建项目的具体工作由Task描述表达，比如源码编译任务，打包任务或签名任务等。每一种任务的执行逻辑由plugin插件提供，详细内容请参考[任务与任务依赖图](../harmonyos-guides/ide-hvigor-life-cycle.md#section194191858161220)。
 * 编译产物：即工程/模块编译后的目标，是项目打包生成的用于依赖或运行的包文件，包括[HAP](../harmonyos-guides/hap-package.md)（应用安装运行的基本单位）、[HAR](../harmonyos-guides/har-package.md)（静态共享包）、[HSP](../harmonyos-guides/in-app-hsp.md)（动态共享包）以及App（可上架的完整应用程序）等多种类型。
 
 ## 实现原理
 
 定制hvigor插件，就是在编译构建的过程中插入开发者需要的自定义任务，将这些自定义任务抽象后封装成可复用的部分，通过输出plugin插件的目标形式，实现编译构建个性化逻辑的复用和共享分发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/fGS10vxoTRu93ReOqCAa-w/zh-cn_image_0000002229335981.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9AD37BA671E31CD5E3E345BA744BFDF78A82E4636625F2B9A17F2A1825076BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/23msu4YbSMyFJUt8slN0Bw/zh-cn_image_0000002829303929.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=69FC4C589536E6B7017F8ACE752D61E63C5D66EE7D5BE0BF822609CDC835B26D)
 
 如上图所示，hvigor插件的工作原理：
 
@@ -85,6 +85,7 @@ hvigor主要提供了两种方式以实现插件的开发：
 
 1. [初始化typescript项目](../harmonyos-guides/ide-hvigor-plugin.md#section1243715533156)：配置npm环境，安装typescript依赖，新建一个npm项目做为插件的工程。
 2. [开发插件](../harmonyos-guides/ide-hvigor-plugin.md#section627771916612)：对插件项目配置HarmonyOS镜像仓库，安装hvigor开发依赖，然后进行插件开发，以下是该场景的插件逻辑实现。
+
    1. 在新建的custom-plugin.ts文件中，编写任务函数renameHarTask()。
    2. 在函数中注册自定义任务，使用pluginContext.registerTask()方法。
    3. 通过taskContext得到modulePath（模块路径）、moduleName（模块文件名），拼装得到编译产物的原始文件路径。
@@ -93,7 +94,7 @@ hvigor主要提供了两种方式以实现插件的开发：
 
    插件代码示例如下：
 
-   ```screen
+   ```typescript
    import fs from 'fs';
    import path from 'path';
 
@@ -148,6 +149,7 @@ hvigor主要提供了两种方式以实现插件的开发：
    }
    ```
 3. 共享插件：有两种方式可选。
+
    * [发布插件](../harmonyos-guides/ide-hvigor-plugin.md#section855411147)：插件遵循npm发布规范，将其打包后发布到公共或自建的镜像仓库中。
    * 共享离线包：将插件工程压缩打包后分享出去。
 4. [使用插件](../harmonyos-guides/ide-hvigor-plugin.md#section60171414358)：在工程中的hvigor/hvigor-config.json5文件"dependencies"节点下添加插件依赖，例如"@bpta/custom\_plugin": "1.0.0"，然后执行DevEco Studio菜单File -> Sync and Refresh Project进行工程同步后，在模块中的hvigorfile.ts导入并使用插件方法。参考如下：
@@ -163,4 +165,4 @@ hvigor主要提供了两种方式以实现插件的开发：
    ```
 5. 执行Build -> Make Module编译，编译产物的文件名被修改为“name-version-author.har”的组成形式，同时生成路径从default目录改到了target目录下。结果如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/v7ekj6-NR0qoTKZWwpGttw/zh-cn_image_0000002229335985.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF2D072EC485E5458D1798155EB929F911A4C14DCCBFE8923C4AAE3E29771319 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/TVCVDUuYRc-jslaatQmzmA/zh-cn_image_0000002800944072.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=4453F78F113DFB2618B76E13B0B3031D5C748945904EB9B99956911C9068761C)

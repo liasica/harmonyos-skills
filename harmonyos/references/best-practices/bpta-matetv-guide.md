@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-matetv-gui
 title: 智慧屏应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 智慧屏 > 智慧屏应用开发
 category: best-practices
-scraped_at: 2026-12-01T17:27:04+08:00
+scraped_at: 2026-12-08T14:48:45+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:9b0a3a9fc65e514f1f05da4fc4f055af476f8376f745aad24cc9f9d77f63d607
+content_hash: sha256:6fb834788adb3fb20bb475c46dbac4f1f3aae73953bf822c25205f0f8d282a99
 ---
 
 华为智慧屏作为家居场景下的核心设备，致力于为家庭用户带来更加智慧、沉浸、无缝的娱乐体验，是HarmonyOS 1+8设备全场景一体化体验中不可或缺的部分。具有以下突出特点：
@@ -65,7 +65,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 采用光标指向交互时，使用的是灵犀指向遥控器，相比传统的焦点导航遥控器，点选方式更加轻松自如。操控方式如同激光笔，可精准指向并选中目标，无需逐级切换图标，所指即所得，高效便捷、操控流畅。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/jOxR2YxFSMWBzF5Y437_iQ/zh-cn_image_0000002585626848.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=93EC13DE095331433553359F436C29273A50878511518B3BF6A682F1862535DD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ffaInwyXSgO9AoJv569pJg/zh-cn_image_0000002800685894.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=D107E1C8044359CF023817BEE33DEB55CCF087475BE72AB689C445D3E3A3471E "单击放大")
 
 以下是对灵犀指向遥控按键的说明：
 

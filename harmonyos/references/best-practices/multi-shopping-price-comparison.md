@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-shopping-
 title: 多设备购物比价界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备购物比价界面
 category: best-practices
-scraped_at: 2026-12-01T17:27:02+08:00
+scraped_at: 2026-12-08T14:48:43+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:625ab5fe29da620bed8243ea3d9e54514b3e0afecb4b9031870c1f0318754d68
+content_hash: sha256:ee26bcc87d58690396290ee68f5f71b727093a733d8a4fe4207b523b75077438
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:625ab5fe29da620bed8243ea3d9e54514b3e0afecb4b9031870c1f03187
 
 购物比价应用的UX设计可参考[电商购物类](../design-guides/responsive-design-examples5-0000001930419478.md)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/TYBI8tnCQmCBFxbPEwPV3w/zh-cn_image_0000002591755542.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=99DE87A0179AFDC9F6912F5D9C149E2C9293A274141A869775C0E4527A0E8680 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/DfRG1YFKSGGtDmuJlQVB9Q/zh-cn_image_0000002829206105.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F4EB7671685B34DC67793D71CBD6E4C83F01EABF27C30C31CC086FF9F3D7E3 "单击放大")
 
 ## 工程管理
 
@@ -187,7 +187,7 @@ content_hash: sha256:625ab5fe29da620bed8243ea3d9e54514b3e0afecb4b9031870c1f03187
 
 商品详情页在折叠屏上提供分屏功能，满足用户同时查看两个商品详细参数进行比价的需求。分屏功能通过创建新的UIAbility并设置窗口显示为分屏模式实现。分屏后，左右屏幕的宽度比例为1:1。双折叠上的效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/faQEeiL3RIOIFnoqELIIFQ/zh-cn_image_0000002622155223.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=266D97FAE870968633EE58E022A9CF86935FEF9DD1C2038305E0D187266796E1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/n0kA2rNmQby8EnQNzhceMg/zh-cn_image_0000002800526298.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBA70B7E4BE080DAF1C144AC88C0FD9C652FA7E73A8CCAF87B28C16DBC076629 "单击放大")
 
 ### 商品支付页
 
@@ -245,7 +245,7 @@ content_hash: sha256:625ab5fe29da620bed8243ea3d9e54514b3e0afecb4b9031870c1f03187
 
 ### 首页
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/NOD_NhsDSpmEHAaW1JilIA/zh-cn_image_0000002591595638.png?HW-CC-KV=V1&HW-CC-Date=20261201T092701Z&HW-CC-Expire=31536000000&HW-CC-Sign=043A95FCFB052918FC6B4B62EB40D6E94724E243A41BC119409F0F904B3AAFDB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/YQeDb0hnQPOdfHAv3TcLsw/zh-cn_image_0000002800526286.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=75EA97C8E8CDCA6B45A7A2CE53D031870ADF16BD190D500DD841256924C7AA8A "单击放大")
 
 使用[Navigation](../harmonyos-references/ts-basic-components-navigation.md)代替[HdsTabs](../harmonyos-references/ui-design-hdstabs.md)作为导航，其余feature层代码复用，自由窗口的布局会复用断点进行适配，可以使自由窗口无论何时都有较好的布局效果。
 

@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-power-basi
 title: 功耗基础质量测试
 breadcrumb: 最佳实践 > 功耗 > 应用功耗检测 > 开发态功耗检测 > 功耗基础质量测试
 category: best-practices
-scraped_at: 2026-12-01T17:27:09+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:f89553a678d2e69f5bf2d436ad783ab1ea0cbdfeffc47d48525743f273ee7288
+scraped_at: 2026-12-08T14:48:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:86be1c7cd41c77d84e2dc0fa403a198f54edcd6ce77dd3258b9e7796119b4c1f
 ---
 
-功耗基础质量测试用于保障HarmonyOS应用功耗质量和体验满足商用要求，识别应用存在的明显功耗异常。应用上架时，应用市场也会进行功耗基础质量测试，以避免应用上架后因高耗电导致设备快速发热、续航缩短等严重问题。常用的工具包括DevEco Studio开发工具中Tools->[AppAnalyzer](../doccenter-app-quality/bpta-performance-detection.md#section135451444171)、[DevEco Testing](../harmonyos-guides/deveco-testing.md)。建议开发者在应用上架前自行进行基础质量测试，以提高上架效率。
+功耗基础质量测试用于保障HarmonyOS应用功耗质量和体验满足商用要求，识别应用存在的明显功耗异常。应用上架时，应用市场也会进行功耗基础质量测试，以避免应用上架后因高耗电导致设备快速发热、续航缩短等严重问题。常用工具包括DevEco Studio中Tools->[AppAnalyzer](../doccenter-app-quality/bpta-performance-detection.md#appanalyzer)和[DevEco Testing](../harmonyos-guides/deveco-testing.md)。建议开发者在应用上架前自行进行基础质量测试，以提高上架效率。
 
 在应用开发过程中，由于未及时释放资源或接口不合理的使用等因素，常常会出现如下典型的功耗问题。
 
@@ -24,11 +24,11 @@ content_hash: sha256:f89553a678d2e69f5bf2d436ad783ab1ea0cbdfeffc47d48525743f273e
 
 测试完成后，功耗测试报告如下图所示，客观呈现了前后台功耗管控规则整体达成情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/7IhFfJmJQNae9ljNdQ6s8g/zh-cn_image_0000002370565348.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1B484AA68D5B4264BCA53945C2A4F2AA9ACE99582C46159969A0642F4888339 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/pmkAOalITwm2uMEo00UocA/zh-cn_image_0000002829342245.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6D50A983EE69AA9B3C7BBFDF9F1B56CBD6EC87E8EBBB5BEC767C9F415E426B)
 
 其中，检测未通过项和异常项可以进一步查询详细的测试数据与日志，用户可通过测试过程截图进行问题复现，查看日志进行问题分析定位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/SbnCExkxR9S0XfV2arH0pQ/zh-cn_image_0000002372036910.png?HW-CC-KV=V1&HW-CC-Date=20261201T092709Z&HW-CC-Expire=31536000000&HW-CC-Sign=46DAB5EA9FD6C8DED4720F60AE0E1E760A494F3CA5B38841F2B5AD069B3A19C3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/rWBnh7ecTlyIiBnr_NZ2mQ/zh-cn_image_0000002829302189.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9549BFE7D9372FD625A09AD5F9E8A10B8D1427A5C693144560573829A13B2F)
 
 **注意** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-concurrent
 title: 并行化性能优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 并行化性能优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:09+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:cc5dbe44036b17d8d9e0ae2701e755b92418fe063e0124c61c04dcaa755ca04c
+scraped_at: 2026-12-08T14:48:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:0f70daeada7bb77a5e5e4b4a291d64b740b81f9447f9042ef972ba26fc44f00a
 ---
 
 ## 概述
@@ -32,13 +32,13 @@ content_hash: sha256:cc5dbe44036b17d8d9e0ae2701e755b92418fe063e0124c61c04dcaa755
 
 某应用首页的业务逻辑如下图所示：首先从网络端获取数据，解析数据，生成数据类，随后与业务对象结合以渲染页面。上述业务逻辑均在主线程执行（耗时100ms+），由于主线程阻塞时间较长，导致出现丢帧现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/fz1caRY1T1WSx-s_dxmhLg/zh-cn_image_0000002547101027.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9139DBE90B8C415CB062B8CD39A841426DACEAB291A5B5867CF2466A6FAE3AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/fAMMdOtQQDyDo6iAN3mteA/zh-cn_image_0000002800943448.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC639CAEFFC97D7388F63B1654EBE1BFF23AADF91B133AADB11DB1E97B530374)
 
 ### 实现原理
 
 **逻辑迁移到子线程的改造**：上述业务逻辑中，网络库下载JSON字符串、解析及生成Model数据类这三个阶段均涉及数据操作，且无需在主线程中执行，因此可将上述业务逻辑迁移到子线程中。优化后整体流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/j-1TYQXJSaCh4gpYzEfaUA/zh-cn_image_0000002515421200.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=C83A8C6ED13C5C9017B0CE95D9650A7997013F1A4118B2689DECDF54B39020A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XxNAXQw0TfOC4n_6z-OeBg/zh-cn_image_0000002800783520.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=1576555A7D20483B8971124CFDCD33EB45F94D96C7262136DF3FC50E56937B5A)
 
 **数据进行线程间共享改造**：业务逻辑迁移到子线程后，为避免跨线程通信导致的数据拷贝消耗，可基于Sendable思想，将通信数据改造成多线程间共享对象。由于UI逻辑无法在子线程中执行，实际操作中需将数据结构解耦，分离数据与UI。将数据抽取为Sendable类，剥离UI相关部分，从而在子线程中完成数据的请求、解析和生成。
 
@@ -48,7 +48,7 @@ content_hash: sha256:cc5dbe44036b17d8d9e0ae2701e755b92418fe063e0124c61c04dcaa755
 
 应用业务逻辑为：首先生成LightArtDocument对象。该对象作为组件树的上下文，包含树结构和方法等信息。接着，通过LightArtDocument记录的节点和方法，递归生成树，即对LightArtUIComponent填充数据，形成数据模型。最后递归生成LightArtViewModel。因此，数据结构中存在互相持有及数据与UI耦合的情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/vvfAjZG4QIG7jrG11x-ecQ/zh-cn_image_0000002515581110.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6E999E61BE17769FAD7FF812C1C7975371FB20872D4A8146BE4289F5BA9D0F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/4alB8B5bQW2X5juXJHWi3w/zh-cn_image_0000002829343379.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB1896E7BBEF3D3B7CDEF074C28CDF431A8297FE1FB0DCE2C16A24197F7FBAE2)
 
 针对上述三大主要结构的整改，主要是将数据生成部分迁移至子线程，在子线程中完成数据下载与解析，并封装成Sendable数据，返回主线程后将数据组装到UI中进行渲染。
 
@@ -113,7 +113,7 @@ export class LightArtDataComponentType implements ISerializableType<LightArtData
     let ans = new LightArtDataComponent();
     ans.mergeFrom(jsonObj);
     return ans;
-  }  
+  }
   public static instance: LightArtDataComponentType = new LightArtDataComponentType();
 }
 ```
@@ -122,16 +122,15 @@ export class LightArtDataComponentType implements ISerializableType<LightArtData
 
 优化前，数据下载至解析生成Model数据类的耗时有130ms+。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/yRdl-GJKQCehAnDMGpSq8Q/zh-cn_image_0000002547181033.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=961E58C39EFFDFE3C7BB75EE3A2AA74F5CB411C33C42A26C0174AE7A7D2A31E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/VU9tO3ahSDaimAHD2qgLjw/zh-cn_image_0000002829303331.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2427C0F4DA5C7D670C6258C70A25D5DB460B19574A9A2E61EC42C9DBAA32C63)
 
 优化后，数据下载至解析生成Model数据类的操作已全部移至子线程执行，主线程耗时下降至40ms，共优化90ms+。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/5gvOA49HRZWtS-MWtmQdkw/zh-cn_image_0000002547101029.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D3DE195E00334D6B649CD71692304A954649335368C7EB14BCFFF3D5D5622D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/5RlrFld0Ra6LNB7mUntOiQ/zh-cn_image_0000002800943450.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=44711904DAC9BAC0F9ED0628D1118FB14A2A0C95DA408937B17EBFCEE3723413)
 
 **说明** 
 
 1. Sendable对象及其成员必须均为Sendable类型。
-
 2. 若类中包含非Sendable属性，可将该类拆分，将支持Sendable的属性组合成一个Sendable类，挂载于该类上，再进行序列化传递。
 
 ## 数据网络请求并行化
@@ -147,7 +146,7 @@ export class LightArtDataComponentType implements ISerializableType<LightArtData
 1. 在子线程范围1进行改造：如果Network下发的数据为JSON格式，且网络库能够将数据以ArrayBuffer形式返回，则可以在此范围内进行改造。改造时，可使用ASON.[parse()](../harmonyos-references/arkts-apis-arkts-utils-ason.md#parse)将Network下发的字符串反序列化成可共享的JSON对象。还需对部分Model对象进行Sendable处理，使其能够在子线程中完成JSON对象到Model对象的转换。
 2. 在子线程范围2进行改造：在此改造范围内，网络请求需在子线程发起，因此网络请求所需的全局对象数据必须在子线程中可访问，这部分数据需进行相应的Sendable改造。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/EoSSTFrrQcaVnPOghAxLSw/zh-cn_image_0000002515421202.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=1832C95548E582601247E6C33766BECBD3FF1DAFA0088EDC9B56C703148B3729)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/anUGXF8kSWWbHxjFIsPzjw/zh-cn_image_0000002800783522.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BF49ABA3789450CC3A0D8937ABA88217A630A10D9FCDF3103BC7412B59D481C)
 
 其次，在改造过程中，应先尝试并行化改造，再考虑Sendable改造。仅在需要跨线程传递方法或传递较大对象时，才需进行Sendable改造。
 
@@ -225,7 +224,6 @@ TS/JS（ArkTS默认继承了这种行为）多线程之间默认内存隔离，�
      public static instance: AxiosGlobalConfig = new AxiosGlobalConfig();
    }
    ```
-
 2. 结合配置类生成Axios对象。
 
    ```typescript
@@ -266,7 +264,6 @@ TS/JS（ArkTS默认继承了这种行为）多线程之间默认内存隔离，�
      return axios;
    }
    ```
-
 3. 对相关类进行Sendable改造。
 
    ```typescript
@@ -298,7 +295,6 @@ TS/JS（ArkTS默认继承了这种行为）多线程之间默认内存隔离，�
      }
    }
    ```
-
 4. 在子线程中执行相关逻辑。
 
    结合TaskPool，使Axios在主线程初始化，并在子线程中执行相关逻辑。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-component-
 title: 组件嵌套优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 组件嵌套优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:14ce28b80d3f7c29234c1e0b91d769210172c66a701b57b47447356650e06d8f
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:3db0cca49aa0108d61d8c10c2dfb60dc2f59e7a904694105ea858933c710b451
 ---
 
 本文通过原理概念、优化场景和实践数据对比三个角度，详细介绍了组件嵌套的优化，着重从优化场景角度为开发者阐明组件嵌套的优化场景以及优化策略。
@@ -16,7 +16,7 @@ content_hash: sha256:14ce28b80d3f7c29234c1e0b91d769210172c66a701b57b47447356650e
 
 ### ArkUI框架执行流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/8oHytAktROetK0CHeAkhxg/zh-cn_image_0000002427576872.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35ED115E90B0DEFAD98C8F1C94489516B2304A106EDF958241F4BEEE202F132 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4ODS5KrhTtWuX99QuLEZpA/zh-cn_image_0000002829303345.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEFE873A3468352E333703E75816408E5D8ADBB0F2F5E4691B7EE64B5A8D12DD)
 
 如上图所示，可以看到ArkUI框架的执行顺序：
 
@@ -26,7 +26,7 @@ content_hash: sha256:14ce28b80d3f7c29234c1e0b91d769210172c66a701b57b47447356650e
 
 ### 自定义组件的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/V0OZdK9zSQmrxMR2bAOWHA/zh-cn_image_0000002229451945.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90083AB98F8DAACADFFE5171DDEA4216712A433B1126A65A30E77BEAE9E893D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/a2zl0D9ISD2xl4UhN9Nd6g/zh-cn_image_0000002800943464.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFF8A8117DF94DB7D937FE08D4BFDE92D44A8B680AF41AC0A8FBAC51E3C97B16)
 
 如上图所示，自定义组件创建完成之后，在build函数执行之前，将先执行aboutToAppear()生命周期回调函数。执行完build函数后，还会有一些事件监听函数，例如可以使用onPageShow监听页面显示事件，onPageHide函数可以监听页面隐藏事件。最终在自定义组件析构销毁前执行aboutToDisappear函数。
 
@@ -94,16 +94,17 @@ export function example1(){
 }
 ```
 
-具体可以参考[优先使用@Builder方法代替自定义组件](bpta-ui-component-performance-optimization.md#section18773182614502)。
+具体可以参考[优先使用@Builder方法代替自定义组件](bpta-ui-component-performance-optimization.md#优先使用builder方法代替自定义组件)。
 
 ### 减少自定义组件产生多余节点
 
 自定义组件自身为非渲染节点，仅是组件树和状态数据的组合，常规使用自定义组件时并不会产生多余的节点。但是给自定义组件添加属性后，会将自定义组件作为一个整体节点进行处理。对内部的组件树进行操作，如背景色绘制、圆角绘制等都会作用在该节点上。
 
-通过DevEco Studio内置ArkUI Inspector工具，查看组件树结构可以看到，相比使用@Builder方法，组件树多一个自定义组件节点，所以[优先使用@Builder方法代替自定义组件](bpta-ui-component-performance-optimization.md#section18773182614502)减少了自定义组件节点数量。而给自定义组件添加属性，会在自定义组件外部会创建一个“\_\_Common\_\_”类型的节点，如下图所示。为了避免这类“\_\_Common\_\_”节点的创建，可以将自定义组件的属性移至内部，或者动态设置自定义组件的属性。减少自定义组件产生多余节点，可以使总节点数量降低，从而提升性能。
+通过DevEco Studio内置ArkUI Inspector工具，查看组件树结构可以看到，相比使用@Builder方法，组件树多一个自定义组件节点，所以[优先使用@Builder方法代替自定义组件](bpta-ui-component-performance-optimization.md#优先使用builder方法代替自定义组件)减少了自定义组件节点数量。而给自定义组件添加属性，会在自定义组件外部会创建一个“\_\_Common\_\_”类型的节点，如下图所示。为了避免这类“\_\_Common\_\_”节点的创建，可以将自定义组件的属性移至内部，或者动态设置自定义组件的属性。减少自定义组件产生多余节点，可以使总节点数量降低，从而提升性能。
 
-**图1** 自定义组件树变化示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/tvsRiS-FTfmOglOQ4ObpLw/zh-cn_image_0000002229337457.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A866BFC882639FDE4BA3071F321EEC3139890807A5B51DE88D91BD57C321D225 "点击放大")
+**图1** 自定义组件树变化示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/iLExK38qQOy1fICeA0TT9Q/zh-cn_image_0000002800783536.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FFE4F0BF79A0CC8959C0E153040E62E0673318112C6162B500729F9D74A7964)
 
 **将自定义组件的属性移至内部**
 
@@ -253,8 +254,9 @@ export struct example2 {
 
 在实现文本浮层、按压遮罩或颜色叠加等场景时，通常会采用Stack布局嵌套组件的方式。实际上有些场景直接使用组件属性或借助系统API的能力就能实现，例如使用[overlay](../harmonyos-references/ts-universal-attributes-overlay.md#overlay)属性可以实现浮层场景，使用[ColorMetrics](../harmonyos-references/js-apis-arkui-graphics.md#colormetrics12)可以实现颜色叠加效果。直接使用组件属性的方式可以减少Stack布局嵌套组件的使用，从而减少嵌套组件带来的节点数。以文本浮层场景为例，如下图所示，使用overlay属性实现文本浮层比Stack组件嵌套方式少了一层Stack节点。开发这一类场景时，推荐优先使用组件属性代替嵌套组件。
 
-**图2** 使用组件属性代替嵌套组件示意图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/4DX--PokS0W8lsGOyeHCHg/zh-cn_image_0000002194011652.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=949F50BB98E1A98D5E1AEC60065928C37C8D707839B14521AEAD917A71304617 "点击放大")
+**图2** 使用组件属性代替嵌套组件示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/0hwR0hUeQfG-buUo2WJvAQ/zh-cn_image_0000002829343395.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C094417CB5516ED3CE642EBDEC912C14DA02E14865A10C256F08C217633A449)
 
 **使用overlay属性实现浮层**
 
@@ -303,7 +305,7 @@ struct OverlayExample {
 }
 ```
 
-**使用****ColorMetrics****实现****颜色叠加**
+**使用ColorMetrics实现颜色叠加**
 
 系统通过[ColorMetrics](../harmonyos-references/js-apis-arkui-graphics.md#colormetrics12)接口提供了颜色计算能力，可以用于颜色叠加显示的场景。同样，与Stack布局嵌套组件的方式相比，直接使用ColorMetrics能力可以减少Stack层的布局节点，具体优化示例如下所示。
 

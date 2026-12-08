@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用TSan检测线程问题
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 线程并发类问题检测 > 使用TSan检测线程问题
 category: best-practices
-scraped_at: 2026-12-01T17:27:10+08:00
+scraped_at: 2026-12-08T14:48:51+08:00
 doc_updated_at: 2026-05-30
-content_hash: sha256:b34247772f1c444955aaa7dfdf27a96630fef05b21fd4055ddb0cdb3e955ef49
+content_hash: sha256:d6ab547b18c85afbebfcb4107ea462896fb95d1351e992a6b81a8147d344588c
 ---
 
 ## 原理概述
@@ -60,10 +60,10 @@ TSan能够检测出如下问题：
 
 1. 点击**Run > Edit Configurations >** **Diagnostics**，勾选**Thread Sanitizer**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Yvmbsc68RyWodO6bybNeAw/zh-cn_image_0000002370405548.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=10FA9D0FBC77FDD39A9422E32F5830B7DFB8DB6103CC745A8F4E1C1EBFA849FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/mAduEPJmTe-8vOHBpVbPpA/zh-cn_image_0000002800686214.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E5A9FC5B22480A33D07CAF876054A1205B9CF4A8E6E5FA6CC5A91993A9FA484)
 2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS\_ENABLE\_TSAN=ON”，表示以TSan模式编译so文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/kzCm94kTQo6z3Y5WS8O8LQ/zh-cn_image_0000002404045261.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=A332E018DC0C4C175AFB67EB07EB4017C933D06F33D91F17221051838FFC90F3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/sTnJosw_TGaRH_SczIb-8g/zh-cn_image_0000002829086123.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEE298D3BD033090297F21A79764F5EA016855499F7E71C461C1C40148D60415)
 
 **流水线场景**
 
@@ -81,12 +81,12 @@ hvigorw [taskNames...] ohos-debug-tsan=true  <options>
 
 1. 修改工程目录下AppScope/app.json5，添加TSan配置开关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ap7gRyMpQi6fEZV7mFReew/zh-cn_image_0000002370565432.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=01EBB1DDA509DEE3F08007A3577F6D6F336DC076A258FE9406A8E1A9E42988D2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/-XPGKgV4RIKwyGSHzRIpjw/zh-cn_image_0000002829086129.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B1A998638AD59E4065F63AB5656D6484808FB9832BEBB03E93C6A380932D3F)
 2. 设置模块级构建TSan插桩。
 
    在需要使能TSan的模块中，通过添加构建参数开启TSan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/YyGZp6YNSJSL1YJDwksXJA/zh-cn_image_0000002404125101.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=27738F53395D16D098E2568BBE869A86A9E1A8E40A9C81B70571EDD679A22A47)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mAVnpuNOQZOWC0UoHFlJkQ/zh-cn_image_0000002829086131.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A271E8088F8E8E9BA6CC6D075F07A4C86852A3B2A80A8FFA6710B7947C1739B)
 
 **流水线场景**
 
@@ -144,7 +144,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/RP3ToRudQoKpmx5ZUQNtVw/zh-cn_image_0000002537311043.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA235DD9DF105F2DF086E386B1164437F6515E6EC916ABC4DAF5DF592035095)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/xSSJkxj1T4yxWB5jmNts-w/zh-cn_image_0000002800526262.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B1A3E9FEDA8B73C70E63953DD9B7DB647E639EA425E98C3D430C7673103C6E1)
 
 **修改方法**
 
@@ -222,7 +222,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Jt9VKZb2Q4q6EHNZvXI-DA/zh-cn_image_0000002537431253.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9E5915D9E010A6969E660699CA2CAC19BDFBF6C91C4F81C6D2D03699691CB54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/9Qd0YmkjRmqgamXpef-TYw/zh-cn_image_0000002800526260.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=C965992ADCFCD31858B510E41A2AFA6A593B33F448C893D2AA1E78C589A197CB)
 
 **修改方法**
 
@@ -285,7 +285,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/otVEaJgxRjqxfsV8k8vwHg/zh-cn_image_0000002537431429.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1666321883DF0D4B69DE26F46848F96EBF9EACCDF37984AE8C05A5B654A2F0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/dgd8TyTuTz-58P2JV_8cfA/zh-cn_image_0000002829206075.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=D41559CEC3329C68F1C62197FAF5905D30D996D915D9561E4E88D6840DFF611D)
 
 **修改方法**
 
@@ -355,7 +355,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/FwpUQwX4RPS9bsQlyS-ovw/zh-cn_image_0000002505631712.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D0EC5205B90D04CDD44C800E12606A7D577910F7E08937405DFAD6B0F0DBE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/BF0XPf1IRP6ewH0JFnao1g/zh-cn_image_0000002800686206.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B3A835B047834B9E73FCC5FC0C7243FE1CE02309BE29727836839E06421DFEC)
 
 **修改方法**
 
@@ -415,7 +415,7 @@ static napi_value Add(napi_env env, napi_callback_info info)
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置**。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-vbcFZsDRFSZNGb3bdTY5w/zh-cn_image_0000002537311831.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E18005102BAE3354C02895F81204F5D34819748AA70157E651E1466FFB3CA55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/H7iYMyVGRue6drk-jLOkVg/zh-cn_image_0000002829206067.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=4993E1E156E86F5871D2B2DCDB6868A78764C6D179B9DD29FEF659320FC7F44A)
 
 **修改方法**
 
@@ -466,7 +466,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ar3dyQ6iRx-XWDAwwneHSA/zh-cn_image_0000002505472236.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=74858F4DF591D85875E5E80A21D871C8A6C95654D42EC693E7E63CB87AD170CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/HFuLSJtsSxOYKyC5CcaDgg/zh-cn_image_0000002829086127.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=4912E0AADED564A9E2AA016028280F5ACAAACBB952E4DD7553A22A9435AC2D91)
 
 **修改方法**
 

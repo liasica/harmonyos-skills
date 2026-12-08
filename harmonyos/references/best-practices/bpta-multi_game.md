@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi_game
 title: 多设备游戏界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备游戏界面
 category: best-practices
-scraped_at: 2026-12-01T17:27:03+08:00
+scraped_at: 2026-12-08T14:48:44+08:00
 doc_updated_at: 2026-08-10
-content_hash: sha256:a3ace03fc3e5b4ff334de0f6885295d2b3c07a38a4e5a1aa0c01692f8524f76d
+content_hash: sha256:b40e8a5b106a37a34b41cf0608c3826a76a98f70a0b8996801576b784c12e5e8
 ---
 
 ## 概述
@@ -227,7 +227,7 @@ void AppNapi::OnSurfaceChanged(OH_NativeXComponent* component, void* window)
 
 为了获得更好的游戏体验，游戏应用不仅需要设置沉浸式界面，还需要扩展布局并隐藏避让区，即隐藏状态栏和导航条（示意图所示的导航条在真实使用场景下已隐藏）。界面元素示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/R2qQggxOReKTaoPLeJ0tmA/zh-cn_image_0000002276709524.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A1F267D3708776E9CFC5545A1627F47F25F92EC17D72E774A39499DCB7D45F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/6S0w4kaeRxaFdat_CCIx1g/zh-cn_image_0000002800685090.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=2352951C5F043360AA992D9A946AE910261EA6E3574EAE0BD9D78BAD5B391FC8 "单击放大")
 
 在这样的场景下，挖孔区（即摄像头区域）可能会遮挡部分页面信息或用户操作按钮。因此，为了优化用户体验，操作按钮需要移动到挖孔区的另一侧，同时避免侧边出现大量留白，需要获取挖孔区域并进行相应的避让设计。具体步骤分为以下三步：
 

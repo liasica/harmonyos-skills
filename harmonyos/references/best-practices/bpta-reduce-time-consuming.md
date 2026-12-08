@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reduce-tim
 title: 耗时操作减少
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 耗时操作减少
 category: best-practices
-scraped_at: 2026-04-28T08:22:27+08:00
-doc_updated_at: 2026-03-12
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:31b33e5e267487e8778d535d557a99bb81c89503d1042b2553f16e6fb7501800
 ---
 

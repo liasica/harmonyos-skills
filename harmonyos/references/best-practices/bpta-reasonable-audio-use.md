@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 音频资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台硬件资源合理使用 > 音频资源合理使用
 category: best-practices
-scraped_at: 2026-10-16T07:06:48+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:83466398636286cb9625bfab67fabd3d8685e1094fbd9824ef44684dc3fb08ec
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:5ff6d0cb2735518d50b5036e129b6c8a1e4d3a8ded0d7c41d53775a639baa4f5
 ---
 
 无长时任务的应用退到后台时，禁止使用麦克风和扬声器。
@@ -95,7 +95,7 @@ ret=OH_AudioRenderer_Stop(audioRenderer);
 
 ### 播音场景（SoundPool）
 
-```screen
+```typescript
 import { fileIo } from '@kit.CoreFileKit';
 import { media } from '@kit.MediaKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -133,7 +133,7 @@ const SoundPool = async () => {
 
 ### 录音场景
 
-```screen
+```typescript
 import { UIAbility } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { audio } from '@kit.AudioKit';

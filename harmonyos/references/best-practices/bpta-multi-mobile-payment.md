@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-mobi
 title: 多设备移动支付界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备移动支付界面
 category: best-practices
-scraped_at: 2026-12-01T17:27:03+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:6543624937d6a7bfdb05ed6af860d0c245ef999a58df20af86a83afde64fbb27
+scraped_at: 2026-12-08T14:48:44+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:484fe4587e897c84e1ee9bd7fa2a0ce062c42b3587fc8c9ab6dd8ce6f0342b90
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:6543624937d6a7bfdb05ed6af860d0c245ef999a58df20af86a83afde64
 
 移动支付应用的UX设计可参考[移动支付类](../design-guides/mobile-payment-0000001957421613.md)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/jhS9-dBXTzSxE38mxDYPng/zh-cn_image_0000002583509660.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1058AA6CEE4F37C2B34DA0C0ABEC46EC00E64627714951414D69AF84E312B5F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/TdLz1Xf3RmeTBEz8qyo5lQ/zh-cn_image_0000002800525808.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=A235601E8718C1C3D9CD8F8A08B3FB127A4026F32288F27AE57EC80E3DA45E26 "单击放大")
 
 ## 工程管理
 
@@ -147,7 +147,7 @@ content_hash: sha256:6543624937d6a7bfdb05ed6af860d0c245ef999a58df20af86a83afde64
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 底部页签 | 使用[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)组件实现，通过[HdsTabsFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#hdstabsfloatingstyle)属性设置页签栏的悬浮样式。 |
+| 1 | 底部页签 | 使用[HdsTabs（底部页签）](../harmonyos-references/ui-design-hdstabs.md)组件实现，通过[HdsTabsFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#hdstabsfloatingstyle)属性设置页签栏的悬浮样式。 |
 | 2 | 城市及搜索框 | 通过[Blank](../harmonyos-references/ts-basic-components-blank.md)组件填充中间空白区域，实现[拉伸能力](../harmonyos-guides-V5/adaptive-layout-V5.md#拉伸能力)。 |
 | 3 | 金刚区 | 通过监听[断点](bpta-multi-device-responsive-layout.md#section1532120147301)变化改变快捷功能的形态，在横向断点为sm时呈现上下布局，大于sm时呈现左右布局。同时结合[占比能力](../harmonyos-guides-V5/adaptive-layout-V5.md#占比能力)，使其在左右布局时随着窗口的宽度变化而变化。 |
 | 4 | 功能入口合集 | 采用[重复布局](bpta-multi-device-page-layout.md#section381193213517)结合断点监听，在横向断点为sm，功能呈现为2行4列；横向断点为md时，呈现为2行6列；横向断点为lg或xl时，呈现为2行8列。 |
@@ -212,7 +212,7 @@ content_hash: sha256:6543624937d6a7bfdb05ed6af860d0c245ef999a58df20af86a83afde64
 
 **功能开发**
 
-二维码通过[generateBarcode (码图生成)](../harmonyos-references/scan-generatebarcode.md)能力实现，需要设备具备码图生成能力，所以在开发时，需要通过[canIUse](../harmonyos-references/js-apis-syscap.md#caniuse)接口进行判断，防止因设备不兼容导致功能异常或崩溃。
+二维码通过[generateBarcode（码图生成）](../harmonyos-references/scan-generatebarcode.md)能力实现，需要设备具备码图生成能力，所以在开发时，需要通过[canIUse](../harmonyos-references/js-apis-syscap.md#caniuse)接口进行判断，防止因设备不兼容导致功能异常或崩溃。
 
 ## 电脑端页面
 
@@ -231,7 +231,7 @@ content_hash: sha256:6543624937d6a7bfdb05ed6af860d0c245ef999a58df20af86a83afde64
 
 电脑端推荐页与移动端推荐页内容基本一致，差异点在于，移动端使用底部页签进行内容视图切换，电脑端使用侧边栏进行切换。按照模块，将推荐页相关内容划分为2个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/BDRIxaPeQOO_oxz3KsHvhw/zh-cn_image_0000002614029343.png?HW-CC-KV=V1&HW-CC-Date=20261201T092703Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8902A6DC3AD86885DCE53F88BB43318612FE1A96B146AE6B29EFAC059575E3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/fOeyCFoJSNyK0f5lRj8sUw/zh-cn_image_0000002829205613.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=E50213C409AAE6AF7E6DEFEAFEA8ED893C36F611F72A5F4480AAC7F7FB6EA54C "单击放大")
 
 **界面开发**
 

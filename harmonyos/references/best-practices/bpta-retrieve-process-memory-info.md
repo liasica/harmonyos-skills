@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-retrieve-p
 title: 获取进程内存信息
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 分析内存占用问题 > 获取进程内存信息
 category: best-practices
-scraped_at: 2026-12-01T17:27:06+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:1409e642d169bc0c06c84494eba09cb115642e6f3da49ea35f6320cd37805a4e
+scraped_at: 2026-12-08T14:48:47+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7def484a740b94294bc16a61d329efbb61ea42844bd7606079dc018bd85b0c95
 ---
 
 ## 通过HiDumper查看内存信息
@@ -14,12 +14,12 @@ content_hash: sha256:1409e642d169bc0c06c84494eba09cb115642e6f3da49ea35f6320cd378
 
 1. 打开示例应用，运行 hdc shell "hidumper -s WindowManagerService -a '-a'"获取到当前应用的pid。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-BPjfauQS8ObW_CZUo3Now/zh-cn_image_0000002404045153.png?HW-CC-KV=V1&HW-CC-Date=20261201T092706Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5BBC67843ED2C1C79C861AF9194E900DAC311B7D0276BC56BE1D9A373119CFC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/hUaQ2-jiScydi743Yiv_Jw/zh-cn_image_0000002800783478.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=591BA147CB3F10F5E6E358A8B19305ACCD8B0EA255B6C76A4123AC61267CA458)
 2. 输入 hdc shell "hidumper --mem [Pid]" ，并将命令中的 [Pid] 换成当前应用的Pid，就可以获取到示例应用的内存信息了
 
 一般情况下，开发者只需要关注PSS （Proportional Set Size，实际使用物理内存）Total一列的数据，即示例应用实际使用的物理内存。如下图所示，应用总共占用了26279KB的内存，主要包括ArkTS Heap（ArkTS堆内存）的4712KB以及Native Heap的13164KB。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/TlaGEBLNSz2ViaTH_ObbNg/zh-cn_image_0000002370565324.png?HW-CC-KV=V1&HW-CC-Date=20261201T092706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85EAB65D1B93138C8DC6BD01CA52DCFF78EA22A0A8131879EBF3FFE521E9F49 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/eJcjtFmPQ4mR12QfzRObMQ/zh-cn_image_0000002829343337.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F8A0A899A530E91F3C43281D4236EB187F612AE6891574B78E381EA65084396)
 
 ## 通过代码获取应用内存信息
 
@@ -27,10 +27,9 @@ content_hash: sha256:1409e642d169bc0c06c84494eba09cb115642e6f3da49ea35f6320cd378
 
 ## 使用onMemoryLevel()监听内存变化
 
-[onMemoryLevel](../doccenter-references/api/js-apis-app-ability-abilitystage.md#onmemorylevel)是HarmonyOS提供监听系统内存变化的接口，开发者可以通过onMemoryLevel()监听内存变化，从而调整应用的内存。onMemoryLevel()回调包括三种方式，分别为[AbilityStage](../harmonyos-references/js-apis-app-ability-abilitystage.md#abilitystage)、[Ability.onMemoryLevel](../harmonyos-references/js-apis-app-ability-ability.md#abilityonmemorylevel)、[EnvironmentCallback](../doccenter-references/api/js-apis-app-ability-environmentcallback.md#environmentcallback)。
+[onMemoryLevel()](../doccenter-references/api/js-apis-app-ability-abilitystage.md#onmemorylevel)是HarmonyOS提供监听系统内存变化的接口，开发者可以通过onMemoryLevel()监听内存变化，从而调整应用的内存。onMemoryLevel()回调包括三种方式，分别为[AbilityStage](../harmonyos-references/js-apis-app-ability-abilitystage.md#abilitystage)、[Ability.onMemoryLevel](../harmonyos-references/js-apis-app-ability-ability.md#abilityonmemorylevel)、[EnvironmentCallback](../doccenter-references/api/js-apis-app-ability-environmentcallback.md#environmentcallback)。
 
 * AbilityStage：当HAP中的代码首次被加载到进程中的时候，系统会先创建AbilityStage实例，系统决定调整内存时，再回调AbilityStage实例的onMemoryLevel()方法。
-
 * UIAbility：Ability是UIAbility的基类，在Ability中，提供系统内存变化的回调方法。
 * EnvironmentCallback：EnvironmentCallback模块提供应用上下文ApplicationContext对系统环境变化监听回调的能力。
 
@@ -41,7 +40,7 @@ MemoryLevel分为MEMORY\_LEVEL\_MODERATE、MEMORY\_LEVEL\_LOW和MEMORY\_LEVEL\_C
 | 等级 | 值 | 说明 |
 | --- | --- | --- |
 | MEMORY\_LEVEL\_MODERATE | 0 | 系统内存适中。系统可能会开始根据LRU缓存规则杀死进程。 |
-| MEMORY\_LEVEL\_LOW | 1 | 系统内存比较低。此时应释放不必要的资源以提升系统性能。 |
+| MEMORY\_LEVEL\_LOW | 1 | 系统内存比较低。此时应释放不必要的资源以提升系统的性能。 |
 | MEMORY\_LEVEL\_CRITICAL | 2 | 系统内存很低。此时应当尽可能地去释放任何不必要的资源，因为系统可能会终止所有缓存中的进程，并且开始杀掉应当保持运行的进程，比如后台运行的服务。 |
 
 **说明** 

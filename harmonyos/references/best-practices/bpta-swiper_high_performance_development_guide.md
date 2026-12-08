@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-swiper_hig
 title: Swiper组件加载丢帧优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > Swiper组件加载丢帧优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:54312685ffc791eb420e408da77b7cc90993f5ffa61d5a609d54a0e442f5e8ed
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c67910e83ebcb073a7ff96fdbb07bb6ab1608c922ad7f9693e54064d534bef22
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:54312685ffc791eb420e408da77b7cc90993f5ffa61d5a609d54a0e442f
 
 ### 原理介绍
 
-懒加载从提供的数据源按需迭代数据，并在每次迭代过程中创建相应的组件，Swiper采用懒加载进行数据懒加载，在布局时会根据可视区域按需创建Swiper子组件，并在Swiper子组件滑出可视区域外时销毁以降低内存占用。Swiper组件的开发，属于滑动容器加载的一种场景，其LazyForEach懒加载原理可参考：[懒加载](bpta-best-practices-long-list.md#section182645364229)。
+懒加载从提供的数据源按需迭代数据，并在每次迭代过程中创建相应的组件，Swiper采用懒加载方式加载数据，在布局时会根据可视区域按需创建Swiper子组件，并在Swiper子组件滑出可视区域外时销毁以降低内存占用。Swiper组件的开发，属于滑动容器加载的一种场景，其LazyForEach懒加载原理可参考：[懒加载](bpta-best-practices-long-list.md#section182645364229)。
 
 ### 场景案例
 
@@ -58,39 +58,39 @@ Swiper主页面核心代码如下：
 
 * 使用ForEach加载页面
 
-  ```typescript
-  aboutToAppear(): void {
-    for (let i = 0; i < 1000; i++) {
-      this.list.push(i);
-      this.data.addData(i, i);
-    }
+```typescript
+aboutToAppear(): void {
+  for (let i = 0; i < 1000; i++) {
+    this.list.push(i);
+    this.data.addData(i, i);
   }
+}
 
-  build() {
-    Column() {
-      Swiper(this.swiperController) {
-        ForEach(this.list, (item: number, index: number) => {
-          SwiperItem({ myIndex: index })
-            .width('100%')
-            .height("100%")
-        }, (item: string) => item)
-      }
-      // ...
+build() {
+  Column() {
+    Swiper(this.swiperController) {
+      ForEach(this.list, (item: number, index: number) => {
+        SwiperItem({ myIndex: index })
+          .width('100%')
+          .height("100%")
+      }, (item: string) => item)
     }
-    .width('100%')
-    .margin({ top: 5 })
+    // ...
   }
-  ```
+  .width('100%')
+  .margin({ top: 5 })
+}
+```
 
 * 使用LazyForEach加载页面
 
-  ```typescript
-  Swiper(this.swiperController) {
-    LazyForEach(this.dataSource, (item: Question) => {
-      QuestionSwiperItem({ itemData: item })
-    }, (item: Question) => item.id)
-  }
-  ```
+```typescript
+Swiper(this.swiperController) {
+  LazyForEach(this.dataSource, (item: Question) => {
+    QuestionSwiperItem({ itemData: item })
+  }, (item: Question) => item.id)
+}
+```
 
 **表1** 当总题量为1000时，ForEach与LazyForEach的性能对比
 
@@ -194,15 +194,16 @@ struct TestCodeTwo {
 }
 ```
 
-为了测试不同缓存数量对性能的影响，将cachedCount的值分别设置为 1、2、4、8。基于案例程序，测试不同缓存数量对帧率和内存占用的影响。
+为了测试不同缓存数量对性能的影响，将cachedCount的值分别设置为1、2、4、8。基于案例程序，测试不同缓存数量对帧率和内存占用的影响。
 
 **表2** 不同cachedCount数量下的性能数据对比
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 缓存数量 | 1 | 2 | 4 | 8 |
-| 丢帧率 | 3.0% | 3.3% | 3.1% | 3.0% |
-| 独占内存 | 64.36MB | 117.39MB | 214.32MB | 377.38MB |
+| 缓存数量 | 丢帧率 | 独占内存 |
+| --- | --- | --- |
+| 1 | 3.0% | 64.36MB |
+| 2 | 3.3% | 117.39MB |
+| 4 | 3.1% | 214.32MB |
+| 8 | 3.0% | 377.38MB |
 
 根据测试结果，随着cachedCount的增加，应用的内存占用呈线性增长，但帧率没有显著提升。
 
@@ -263,77 +264,80 @@ Swiper主页面核心代码：
 
 * 不提前加载数据
 
-  ```typescript
-  @Entry
-  @Component
-  struct NoPreLoadData {
-    private dataSrc: PixelMapDataSource = new PixelMapDataSource();
+```typescript
+@Entry
+@Component
+struct NoPreLoadData {
+  private dataSrc: PixelMapDataSource = new PixelMapDataSource();
 
-    aboutToAppear(): void {
-      for (let i = 0; i < 20; i++) {
-        this.dataSrc.addData(i, []);
-      }
-    }
-
-    build() {
-      Column({ space: 5 }) {
-        Swiper() {
-          LazyForEach(this.dataSrc, (item: PixelMap[], index: number) => {
-            SwiperItem({
-              myIndex: index,
-              dataSource: this.dataSrc
-            });
-          }, (item: number, index: number) => index.toString());
-        }
-        // ...
-      }
-      .width('100%')
-      .margin({ top: 5 })
+  aboutToAppear(): void {
+    for (let i = 0; i < 20; i++) {
+      this.dataSrc.addData(i, []);
     }
   }
-  ```
+
+  build() {
+    Column({ space: 5 }) {
+      Swiper() {
+        LazyForEach(this.dataSrc, (item: PixelMap[], index: number) => {
+          SwiperItem({
+            myIndex: index,
+            dataSource: this.dataSrc
+          });
+        }, (item: number, index: number) => index.toString());
+      }
+      // ...
+    }
+    .width('100%')
+    .margin({ top: 5 })
+  }
+}
+```
 
 * 提前加载数据
 
-  ```typescript
-  Swiper() {
-    LazyForEach(this.swiperDataSource, (item: SwiperData) => {
-      PreloadSwiperItem({ swiperData: item })
-    }, (item: SwiperData) => item.index.toString())
-  }
-  .cachedCount(1)
-  // ...
-  .onAnimationStart((index: number, targetIndex: number) => {
-    if (targetIndex < this.swiperDataSource.totalCount() - 2) {
-      let swiperData = this.swiperDataSource.getData(targetIndex + 2);
-      if (swiperData.pixelMap) {
-        return;
-      } else {
-        // Simulation data download
-        ImageUtils.getPixelMap(IMAGE_URL, (pixelMap: PixelMap) => {
-          swiperData.pixelMap = pixelMap;
-        });
-      }
+```typescript
+Swiper() {
+  LazyForEach(this.swiperDataSource, (item: SwiperData) => {
+    PreloadSwiperItem({ swiperData: item })
+  }, (item: SwiperData) => item.index.toString())
+}
+.cachedCount(1)
+// ...
+.onAnimationStart((index: number, targetIndex: number) => {
+  if (targetIndex < this.swiperDataSource.totalCount() - 2) {
+    let swiperData = this.swiperDataSource.getData(targetIndex + 2);
+    if (swiperData.pixelMap) {
+      return;
+    } else {
+      // Simulation data download
+      ImageUtils.getPixelMap(IMAGE_URL, (pixelMap: PixelMap) => {
+        swiperData.pixelMap = pixelMap;
+      });
     }
-  })
-  ```
+  }
+})
+```
 
 性能分析：
 
 如图1所示，不使用onAnimationStart回调提前加载数据，通过自定义打点标签“H:noPreLoadData”，可以看出SwiperItem节点的构建耗时50ms左右。
 
-**图1** 没有提前加载数据的打点信息  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/lqFkdsRjSU2YGVvRqK5AFw/zh-cn_image_0000002193850808.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B9DB8D2C84C0D4F2C481DD32540F028C78A876AE411AFC5E7D27607EDE979F0 "点击放大")
+**图1** 没有提前加载数据的打点信息
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/059IJPGBQcGqG8FY_T9TBQ/zh-cn_image_0000002800783552.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5DFB24D73A2010188C1AA14058C741F4F3692997C733CFF18D3208C56D0151)
 
 如图2所示，采用onAnimationStart回调提前加载数据，通过自定义打点标签“H:preLoadData”，可以看出SwiperItem节点的构建耗时2ms左右。
 
-**图2** 使用了提前加载数据的打点信息  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/lAX7Z0zCTpGfUpdBdXxXsg/zh-cn_image_0000002194010396.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4C008191245EE6C1861BA33211D10F93BE95E4DE3E218557A92B3721CC98C40 "点击放大")
+**图2** 使用了提前加载数据的打点信息
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/LAyP7bTFQ3qtL1fbBNZiVQ/zh-cn_image_0000002829343411.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=456A07423EB0BF57A05588D827296C9392BE9FF94C2BB7E26873B58F2DF0FA71)
 
 观察“H:noPreLoadData”时间段的详细trace图，可以发现预加载构建SwiperItem时，aboutToAppear生命周期回调加载图片资源占用48毫秒。
 
-**图3** “H:noPreLoadData”时间段的trace详细信息  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/AVlcw1_OSl2hLOODbd7V9A/zh-cn_image_0000002229450669.png?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5639188C966ADE396CCABA92DD51BD1A75D834E30E71DD0583F26429DA735842 "点击放大")
+**图3** “H:noPreLoadData”时间段的trace详细信息
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/PD2SlYbZSz27Sj-ffzoxXg/zh-cn_image_0000002829303363.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=D139DAAC857922B7002F6B8C816AF65BEC1AE815C0598DD09473F2444DE836F7)
 
 使用onAnimationStart回调接口提前加载后续范围内子组件所需资源，能够减少cachedCount范围内子组件节点的加载时间。
 

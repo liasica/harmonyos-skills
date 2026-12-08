@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-karaoke-si
 title: K歌解决方案
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > K歌解决方案
 category: best-practices
-scraped_at: 2026-12-01T17:27:05+08:00
+scraped_at: 2026-12-08T14:48:46+08:00
 doc_updated_at: 2026-09-02
-content_hash: sha256:a210e11cf50f3e024dc11bbf88a663953b39967b709db19607ae4d182e60bdd5
+content_hash: sha256:7258e18997990ba20a907c0d67252d46c0fac1920cad7f2af4aea03f16cd014c
 ---
 
 ## 概述
@@ -31,7 +31,7 @@ K歌各功能的实现方式如下表所示：
 
 在K歌时，单击首页中的原唱和伴奏按钮，可以实时选择播放带人声的原版音乐或者播放纯伴奏音乐。单击首页面底部的音量按钮，弹出音量设置面板，通过设置伴奏音量可以调整播放器的音量。伴奏音量设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/dKvWONEuTJaxM4gScjy5gw/zh-cn_image_0000002654119836.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DB9840B36CC0409AB271BA7BAA337C434859D61F2AAD56111E912249685CFD0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/C9j6Y_GlRZGqhxVpLLMXzA/zh-cn_image_0000002800526102.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC207332B46B469D3C8023A7E2BD590478B6C36FC2DA622048CF2CB72AE3D2E1 "单击放大")
 
 ### 实现原理
 
@@ -110,7 +110,7 @@ g_position = position;
 
 K歌过程中需要录制麦克风采集的音频数据，用于后续人声和伴奏的混音合成、耳返以及K歌文件的保存。单击首页面底部的录制按钮，开始录音采集。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/uK7Dh-KVRpymCGVmCPxrpA/zh-cn_image_0000002653959926.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A88F99FC61114BE35CA1EF2B263A904C6FFD9350A94433ED98CDCF1B965343 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/EypYFD-PT26MQRWa6VJQ1Q/zh-cn_image_0000002829085967.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=58B003575315D1ABD8E963AC6DB64AA1EA973A5A760117D99163E86FC50AFFE9 "单击放大")
 
 ### 实现原理
 
@@ -182,7 +182,7 @@ await this.audioCapturer.start();
 
 录音后将人声和伴奏混音并合成一个文件，文件可以直接预览、导出或发布。单击首页面底部的音量按钮，弹出音量设置面板，打开混录模式，可以启用混音合成功能。混录模式设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/9yPqOMQNSc64YA2CUeC39A/zh-cn_image_0000002684119549.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F8BF4D9A3AF2958597A4012DFD34F47C6639E0E9547B619D5944A9891034FC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/mhbG-syDTmWsAjVVZXnNPg/zh-cn_image_0000002800686054.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=C12B4D915398BC4D8FF2834AF32C5D1603F95E8DE81A11F0E984E50C07C2B3CA "单击放大")
 
 ### 实现原理
 
@@ -294,7 +294,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 耳返是指通过耳机系统将音频实时传输到耳机中，让使用者能够听到自己的声音、伴奏或其它需要的信息。在K歌类应用中，将录制的人声和背景音乐实时传输到耳机中，使用户通过反馈即时调整，获得更好的使用体验。单击首页面底部的音量按钮，弹出音量设置面板，可以在耳返模式中设置硬件耳返、软件耳返，可以调节耳返音量。耳返设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/tTae-tcWT42GmrGitZkQrg/zh-cn_image_0000002684279371.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=8185239BE31AC666E61F711A70D9974A1A9FEE593BAC883EE38F24322D3B169D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/PV5CMqXeQlyTfDEUFxHY0Q/zh-cn_image_0000002829085965.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=994D36B210B2CE7EA558E1B60179E9254BA251BC5E2F675C3614E064B0771F84 "单击放大")
 
 ### 实现原理
 
@@ -418,7 +418,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 混响是K歌核心音频美化功能，通过模拟不同的环境效果，让声音更饱满通透。单击首页面底部的音效按钮，弹出音效设置面板，可以选择不同的混响音效。音效设置面板如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/E7o9pt0-QOeVziyCXZPiSA/zh-cn_image_0000002654119838.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD92976ED4FE21CE53CA5CC7903257FEFF3B355D74CDAAE86AE399930A4E97BF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/k_z4W0JcThyXos-JdBReWA/zh-cn_image_0000002800686050.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6365042C6848F462046A6BCA5185A1ABA243ADC376FAD42B4F0A62BE16281B7 "单击放大")
 
 ### 实现原理
 
@@ -466,7 +466,7 @@ setReverbEffect(preset: audio.AudioLoopbackReverbPreset): void {
 
 单击首页面底部的设备按钮，弹出设备面板，用于显示设备连接状态。设备面板如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ejtfpwUfSqahH5WvmTearg/zh-cn_image_0000002653959928.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3F2114B9C909ED51E60052053F03B9734701C1CE1AF646584E41282A023140 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/W39dWu0eTYuft6kZ2tKsmA/zh-cn_image_0000002800686048.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=642D471B73422D183FDDB31B1BBAF4A954E1905CF76B625E42CF74E8A45F81F8 "单击放大")
 
 ### 实现原理
 

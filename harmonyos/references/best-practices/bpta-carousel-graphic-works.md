@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-carousel-g
 title: 使用Swiper组件实现轮播图
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 使用Swiper组件实现轮播图
 category: best-practices
-scraped_at: 2026-12-01T17:27:04+08:00
+scraped_at: 2026-12-08T14:48:46+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:2a7ceb25814e72c6def12766e9f25e0879b3b768acc99baebebf31cb6dbe7f70
+content_hash: sha256:fe3222c768f26ceb72e70b1020f0802229fcaa1f27bb2dbfa8ff5666f39652a3
 ---
 
 ## 概述
@@ -29,7 +29,7 @@ content_hash: sha256:2a7ceb25814e72c6def12766e9f25e0879b3b768acc99baebebf31cb6db
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pQSV5951QMG9J4g1mjg6Xg/zh-cn_image_0000002396390305.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=9966EEC5976CE2360C9743BB4F7AA982A60F2A2B08BFD4F1D88D8D77170B4E46 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/WW9MXuIFR-CgL4QufrDKVQ/zh-cn_image_0000002800686614.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8244B4AC61B4A38FB15B4EC35D76EEFDE1AACB8DED833AD0A88C49091A27FE5 "单击放大")
 
 ### 实现原理
 
@@ -68,7 +68,7 @@ content_hash: sha256:2a7ceb25814e72c6def12766e9f25e0879b3b768acc99baebebf31cb6db
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/9lutEwwvTWqQIuRe_2g_3A/zh-cn_image_0000002362872296.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1301575D53C172D8659FA9A114B6B4F809B65FC38B88CB6A19217486FE12E98)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/OnvWZ-xVQhSEVoRg9q7aLA/zh-cn_image_0000002800526658.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A4AB9B2FA1D014DF3EE742DE6549282E6386D75697146E81E0F35FF28F1ACF)
 2. 创建进度条自定义组件progressComponent。代码中，this.progressData为图片集合的数组，this.currentIndex为当前播放的图片在图片集合数组中的索引，index为进度条对应的图片在图片集合数组中的索引。当this.currentIndex > index时，表示图片集合数组中索引0-index的进度条都是已完成状态。
 
    ```typescript
@@ -104,7 +104,7 @@ content_hash: sha256:2a7ceb25814e72c6def12766e9f25e0879b3b768acc99baebebf31cb6db
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/YTF5euteTQ-M4JACmkec_g/zh-cn_image_0000002396272325.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8183405077F2D29C9707F4BB88066EF2CAABE6200401D744A19D7FCC73F5903)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/hkX_MR8cS2i6TWOpQq0WdA/zh-cn_image_0000002800686616.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=420EC63D0A934F413235B421801D1C51F4488E0AA225613F4A67A303A13BCC14)
 3. 设置autoPlay属性为.autoPlay(this.slide ? false : true)，滑动切换图片后，关闭自动轮播与循环轮播。此时，开发者需要给Swiper组件添加[onGestureSwipe](../harmonyos-references/ts-container-swiper.md#ongestureswipe10)事件，来判断页面是否跟手滑动。其中slide为布尔值，用来判断页面是否跟手滑动。默认值为false，当页面跟手滑动时，slide的值为true。当进行滑动切换时，autoPlay、loop属性的取值为false，即关闭自动轮播与循环播放功能。若想实现滑动图片后仍自动循环轮播，直接去掉slide相关代码片段即可。
 
    ```screen
@@ -121,7 +121,7 @@ content_hash: sha256:2a7ceb25814e72c6def12766e9f25e0879b3b768acc99baebebf31cb6db
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/9pT7-JTPQi6Mt_2pqQ8Ezw/zh-cn_image_0000002362712392.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=E323F3A77B9BE6BE47F290AE52A7789A811C49D5B2D6C2D60382416198EDCFB4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/EwcON1ZHSdauaa_E4ybEow/zh-cn_image_0000002829086531.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D93DEF5919CD3E7745128514001541B3CF7FCB18FEDE4FF011659471711DE8 "单击放大")
 4. 适配折叠屏，在aboutToAppear生命周期函数中获取设备是否可折叠，并且同时获取折叠状态，通过设备类型以及折叠状态设置Swiper的宽高值。同时绑定change回调事件，当页面变化时，触发回调实时刷新折叠状态值。
 
    ```typescript
@@ -166,7 +166,7 @@ content_hash: sha256:2a7ceb25814e72c6def12766e9f25e0879b3b768acc99baebebf31cb6db
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/9Fd2tpNpQrO7G1zUJQ6bHQ/zh-cn_image_0000002362716188.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6809E0C896B7EEA09E31C2F10ECC40869D3333FE10C16923E56D0F76A6269EE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/dflOC5zQRMah9Hn0RjHWzQ/zh-cn_image_0000002829086529.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D731056C099D18ECBFD8B516E4CE5FB359E013227DC4F2E5B11F7572BC2C6A "单击放大")
 
 ### 实现原理
 

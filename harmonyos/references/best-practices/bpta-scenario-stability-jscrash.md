@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-s
 title: JS Crash类问题案例
 breadcrumb: 最佳实践 > 稳定性 > 稳定性案例 > 应用异常退出类问题案例 > JS Crash类问题案例
 category: best-practices
-scraped_at: 2026-12-01T17:27:16+08:00
+scraped_at: 2026-12-08T14:48:56+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:ca7046e7874e3ab17b1162a4545ed163fb589b5f92a861facad0f3df953b2ee1
+content_hash: sha256:5722c70b821c14f4580dc412320194e767113c7a54ebb75d1fcf2e815dfda1af
 ---
 
 本文将基于当前开发者所遇到的高频JS Crash故障进行案例介绍。开发者可阅读[应用崩溃类问题检测方法](bpta-stability-runtime-crash-detection.md)了解系统检测JS Crash问题的原理和机制，阅读[JS Crash类问题分析方法](bpta-stability-app-crash-js-way.md)了解分析JS Crash问题的一般步骤。
@@ -453,7 +453,7 @@ throw new Error("TEST JS ERROR")
 
 通过DevEco Studio的FaultLog工具可收集到此类异常日志，其中JS异常栈信息可直接定位到抛异常的代码位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/AaKuBF6FQhuLCtK201Y0ZQ/zh-cn_image_0000002370565640.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=F31185B9EBEBF82DC4FBB6DE1728870AF063C03D6459DE32E4F4897B5A264162)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/K-LeIbh9RRiJu0VZd9yOwg/zh-cn_image_0000002829206055.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA90E1558C8B43C20B894BB7FA7B6767615E205DE65FEBFEF588BB5808B71DDD)
 
 这类问题可通过故障日志定位到具体的代码行，检视上下文来分析问题即可。
 
@@ -570,13 +570,13 @@ Cannot get SourceMap info, dump raw stack:
 
    在方舟虚拟机采用的是标记清除法回收内存，内存是通过维护一棵树来管理的，这颗树的根节点被称为GC Root，ArkTs对象只要被挂载到这颗树上则说明该对象存活。很多刚接触内存的同学可能会对GC Root产生误解，认为挂在GC Root上的对象是需要被回收的，而根节点之所以叫GC Root是因为标记清楚法在标记阶段，垃圾收集器从GC Root开始遍历。所有从GC Root可达的对象都会被标记为“存活”。在清除阶段，垃圾收集器会扫描内存中的所有对象。如果某个对象没有在标记阶段被标记为存活，那么该对象就是“垃圾”，可以被回收。垃圾收集器会释放这些未标记对象所占用的内存空间。每次GC都是从根节点开始，所以根节点被称为GC Root。该树的快照如图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/lSFlk040S0O0Zrt1wXkjeA/zh-cn_image_0000002425122964.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=8290795EFBE016C1A43CD55CD78BF5D6E8AA2A13B42A9893D03B2C1A73DC3D2A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/URYFwHrtQ_SHhIbi-Ah-Zg/zh-cn_image_0000002829206057.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC82B343AC1CDB1A26428B6265781A3DECCC0A61B49CA98348BBBF4609FF0B6)
 
    ArkTs的对象是存在引用和被引用关系的，图中箭头指向的都是被引用对象，所有存活的对象都直接或间接被GC Root所引用，从GC Root到被引用对象的路径为该对象的引用链。因此，解决内存泄漏的关键就是在于将对象的引用链在合适的地方（结合业务判断）断开。
 
    * 如下图，distance为1的时候为js\_proxy，没有被具体的应用的jsobject对象持有，下面就介绍下这些对象如何分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/sAv4xch9RR6CZwQiaczvTQ/zh-cn_image_0000002425282796.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=0042B2D2C8EE0537BCDD1DBC912BDA548DA6A650899327F5C0260394C1D0B708 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/8P7q6sFOQJy_XH7pNESrkg/zh-cn_image_0000002800526246.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD87F5F85AF6043996C6B666FD48A68F76AE3B4C07121DE5D216369CB9EF3EDD "单击放大")
 
 **场景构造：**
 
@@ -638,15 +638,15 @@ static napi_value TestLeak(napi_env env, napi_callback_info info) {
 
 demo构造完成后，下面进行堆快照测试，在不点击前拍摄一个堆快照，点击7次后再拍摄一个堆快照，然后对比Snapshot1和Snapshot2看一下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/c2LsN8X6QiGmyXTNpPUe9A/zh-cn_image_0000002458681541.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB236DCD8B4025F93CB8C6DA74DA72B0858282FC014A7EE8E6D23533038D4C0A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/bJRUsmKiRk2rKBjeHMNoaQ/zh-cn_image_0000002800526248.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EE1EB0DA0FC6839E2D2DDABBD2A214367B832B75C4809D1FC4625EE9E5AD2B "单击放大")
 
 在两个快照对比的结果中，我们可以看到Proxy的Delta（New/Delete）显示为7/0，这表示有7个对象被创建，但均未被释放。再进一步查看Proxy相关的属性，展开它的fields，可以看到它的target是一个叫testYY的function，它的handler是一个JSObject。通过这两个属性，就可以结合应用代码分析这个Proxy在哪创建的，在哪传入native的，再分析native的函数哪里存在内存泄漏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ldaEH8otR_e2pM6eYNrOnQ/zh-cn_image_0000002497762978.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=91B9CE6C029E1949E405C9E7B2EA1ED2CC13AD93E180F09E2DDEB0B56EF80C9E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/GLryXbF7SwyHfzHWMAepBQ/zh-cn_image_0000002829206053.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C90852693799F60E7D0E8E25AC9C285962695BCE8BE45DDBE47684861CA9B1C "单击放大")
 
 下面查看testYY的引用链，testYY被Proxy持有，这与背景中的引用链相符，只是该引用链较长，未在testYY中调用其他方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3S4KG1ukQciKoAjzaofrsg/zh-cn_image_0000002425122976.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8E952EBAEFF6B11738546E9C97626661D2AADC90D4AC0A05B8D8837421A1530 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Kv9GhQ4oQMG4KIisPLNT_Q/zh-cn_image_0000002800526250.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=13E03C36956B949C4886ADB457936546463B4BC394BD430C983AF624DF8DFEF9 "单击放大")
 
 ### 建议与总结
 

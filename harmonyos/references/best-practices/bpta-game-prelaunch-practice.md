@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-game-prela
 title: 游戏预启动
 breadcrumb: 最佳实践 > 场景创新 > 游戏 > 游戏预启动
 category: best-practices
-scraped_at: 2026-12-01T17:26:58+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:38f31ba9d6e53d6622d7f50e3d8ecb59b0cc4fdac8fed7b61f0063592dd469cb
+scraped_at: 2026-12-08T14:48:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8624e23690185990e1b5e72cec4faae0671407db947cfae78acfdb7d57e95c0c
 ---
 
 ## 概述
@@ -22,11 +22,11 @@ content_hash: sha256:38f31ba9d6e53d6622d7f50e3d8ecb59b0cc4fdac8fed7b61f0063592dd
 
 冷启动效果如图所示。用户点击图标后，需依次经过Logo展示、健康游戏公告展示和资源加载等流程才能进入登录界面，启动时间约12s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/cZiyPj9YSjGzrII0Y-IoeA/zh-cn_image_0000002594529170.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=A426D0F574B261920D15382F5F2C0E1E778FBB1E1C8B50599162A6EFD452CA84 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0pgWYJ4gSHaL0YlaKnZ1vw/zh-cn_image_0000002800526054.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AC1FCF495FCCCA92A565D41C9C5376CDADC5F984678D6A7223E1AE3162E0D9D "单击放大")
 
 预启动效果如图所示。用户点击游戏后，展示健康游戏公告后直接进入登录界面，并提示“启动加速中”，启动时间约3s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/ZM6qxSouSZy5Vq7igrxyyQ/zh-cn_image_0000002624889501.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5C2D62EE5FDD8BAB41B477760E781F623F659F1B9449143593269A876024FE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/c76xQ0gKSSq2G12bHlTqMQ/zh-cn_image_0000002800686006.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=05A46892982F9B3D3172C07F69D3B60076B6B34741029D50BFA62C6AB07E3377 "单击放大")
 
 ## 开发步骤
 
@@ -69,7 +69,7 @@ onCreate(want: Want, _launchParam: AbilityConstant.LaunchParam): void {
 }
 ```
 
-2. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至 ArkTS 侧，调用相应的启动加速接口完成状态同步。
+2. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至ArkTS侧，调用相应的启动加速接口完成状态同步。
 
 ```typescript
 static async completeLaunch(context: Context) {

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-play
 title: 音频播放无声问题定位指导
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 音频播放无声问题定位指导
 category: best-practices
-scraped_at: 2026-12-01T17:27:05+08:00
+scraped_at: 2026-12-08T14:48:46+08:00
 doc_updated_at: 2026-09-02
-content_hash: sha256:4fb055d15dd14b4defa16361c33a03dd95496cabd6aaf9c10813bb5ac4e876aa
+content_hash: sha256:f33a04422f88bd5462a53b6f37457a65ebc585a249e541fddfb0b3d07c7b9d1e
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:4fb055d15dd14b4defa16361c33a03dd95496cabd6aaf9c10813bb5ac4e
 
 音频渲染流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/4onYkCVsTIm-yPTG2mlVPA/zh-cn_image_0000002703506142.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=694DAB747239C66D3742F36B90B6E1966D41A4FBB6C355F67812122FA2B1AAC9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/94XzqERuT6aYwpLeUX8T1w/zh-cn_image_0000002829085133.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8A62410B89C4BB1CE7E9EE377D60735198A2CF634A312411FA72357B8D4A66E "单击放大")
 
 * 应用（Application）：用户或上层软件发起音频播放请求的起点。
 * AudioRenderer：应用层的音频渲染接口，负责将音频数据传递给下层模块。
@@ -226,7 +226,7 @@ pause
    ```
 3. 针对数据读取异常的情况，可通过可视化PCM dump数据来进行佐证，发现应用给过来的数据有问题。如下图所示PCM音频数据中确实有一段无声：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/yDGxDCGaTyiXB9Gz-ck4yw/zh-cn_image_0000002733345335.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8AE0C5C6856D785D125A9FDD7B75F5697A6D05D6FCF8F3A2E0D8537567C459D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/bH53lM_QSmSGxbP_mKHmaQ/zh-cn_image_0000002800685216.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=33D503C06C0D1A2C0D1D4BDFA6FF322E7CEB8394996C9BE5F7B2936673AAC136 "单击放大")
 
 ### AudioRenderer异常释放导致播放无声
 
@@ -252,7 +252,7 @@ pause
    ```
 2. 同时，可以通过trace日志进一步佐证AudioRenderer实例异常释放（可选操作）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/6SsBCmyZT-mRxKcJ70iWDg/zh-cn_image_0000002703666060.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6CCE57811B3218D55648A0B4A5EE0259BAEEF351C5DA3D91BDDC266963A913 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/K6zlHS1SS5CG-Samy_6u5g/zh-cn_image_0000002829205077.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD14A47A58067ED17800A99CE633B7B7ED7D0BE46BF895C801D61860F571C71F "单击放大")
 
 ### 焦点冲突导致设备切换后无声
 

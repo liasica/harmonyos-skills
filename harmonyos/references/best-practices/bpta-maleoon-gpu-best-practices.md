@@ -3,21 +3,21 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-maleoon-gp
 title: 马良GPU渲染优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 马良GPU渲染优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:e3412f100bbf44f8c1f78b365ef37a2fdf727268ff9a37fabfe057eac371d602
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b2892367161c90fdce0a177a3ee6cecf43877caa419ad7e6a5d59cbbd0235d64
 ---
 
 ## 概述
 
-本文档主要指导开发者如何在马良（Maleoon）GPU上达到最佳的性能表现，只针对Maleoon GPU的优化实践，帮助开发者高效完成渲染任务，如果想要达成该目标，首先需要通过[Graphics Profiler](../Tools-Guides/overview-0000001050741459.md)等GPU分析工具，找到当前的能效瓶颈点，并遵循以下两个基本优化原则进行性能调优。本文所有优化建议，都将围绕这两个基本优化原则展开。
+本文档主要指导开发者如何在马良（Maleoon）GPU上达到最佳的性能表现，只针对Maleoon GPU的优化实践，帮助开发者高效完成渲染任务，如果想要达成该目标，首先需要通过[Graphics Profiler使用指导](../Tools-Guides/graphic-usage-guide-0000001678525281.md)等GPU分析工具，找到当前的能效瓶颈点，并遵循以下两个基本优化原则进行性能调优。本文所有优化建议，都将围绕这两个基本优化原则展开。
 
 1. 结合Maleoon GPU的软硬件架构，让驱动和硬件各模块并发执行，使芯片能力充分释放出来。
 2. 利用硬件能力高效执行任务，从而降低芯片负载。
 
 图形渲染的基本流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/WJWV4J2ETGeaLI6Bdaj0Rw/zh-cn_image_0000002229450553.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC13B8DC66D33A1FDBE23B03EE3157DC4F0106A36749C9FE9083DB36B7289FCE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/n_xUNzQiSNu_Vb7fBnxacw/zh-cn_image_0000002829343407.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=44EDC6575B5C8065E1C354029A5B6754271E2CF39786F71E871EE1A9D6F7BF22)
 
 **说明** 
 
@@ -41,7 +41,7 @@ vkAllocateMemory为了避免分配的内存没有真正被渲染线程使用，�
 
 根据资源需求，选择最为匹配的内存类型进行内存分配，相同类型的memory按照用户实际需求一次分配大块size用于不同类型的资源（比如index buffer、vertex buffer及uniform buffer），可以提升内存申请的效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/KdKaQHfMTke3uBrmSzG1Bg/zh-cn_image_0000002229336081.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0679EEFFB51A6AAACA34E4CCE9D555021D29E55E5BB63441E322428BABB36FDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/5TOzdGcCRwOODF2R5d93DQ/zh-cn_image_0000002829303359.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB36BDFA6AD792805C51C0757E4E0224C3906B3BEE4AF43F07FF3FC48D4147EC)
 
 * vkFreeMemory一定要与vkAllocateMemory成对使用，避免内存泄漏。
 * 绑定的memory资源尽量分时复用。
@@ -51,7 +51,7 @@ vkAllocateMemory为了避免分配的内存没有真正被渲染线程使用，�
 
 频繁使用vkAllocateMemory。设备内存申请次数支持的最大数量可以通过maxMemoryAllocationCount limits属性获取。
 
-**2. D****evice Memory访问**
+**2. Device Memory访问**
 
 **说明** 
 
@@ -60,23 +60,22 @@ vkAllocateMemory为了避免分配的内存没有真正被渲染线程使用，�
 按照spec描述的内存类型范围支持4种类型：
 
 * VK\_MEMORY\_PROPERTY\_DEVICE\_LOCAL\_BIT | VK\_MEMORY\_PROPERTY\_HOST\_VISIBLE\_BIT | VK\_MEMORY\_PROPERTY\_HOST\_COHERENT\_BIT
-
 * VK\_MEMORY\_PROPERTY\_DEVICE\_LOCAL\_BIT | VK\_MEMORY\_PROPERTY\_HOST\_VISIBLE\_BIT | VK\_MEMORY\_PROPERTY\_HOST\_CACHED\_BIT
-
 * VK\_MEMORY\_PROPERTY\_DEVICE\_LOCAL\_BIT | VK\_MEMORY\_PROPERTY\_LAZILY\_ALLOCATED\_BIT
-
 * VK\_MEMORY\_PROPERTY\_DEVICE\_LOCAL\_BIT | VK\_MEMORY\_PROPERTY\_PROTECTED\_BIT
 
 对于不同类型的memory资源，有不同的使用方法：
 
 * DEVICE\_LOCAL | HOST\_VISIBLE | HOST\_COHERENT类型：属于CPU non-cache的内存，最好是用于CPU只写的资源。
 * DEVICE\_LOCAL | HOST\_VISIBLE | HOST\_CACHED类型：HOST\_CACHED内存的访问要考虑一致性问题，该类型内存写操作后要使用如下接口进行cache同步操作：
+
   + vkFlushMappedMemoryRanges：CPU修改对GPU可见，CPU到GPU的同步。
   + vkInvalidateMappedMemoryRanges：GPU对memory的更新对CPU可见，GPU到CPU的同步。
 
   以上这两个操作对性能都有一定的消耗。
 * DEVICE\_LOCAL | LAZILY\_ALLOCATED类型：此种类型的内存允许只分配虚拟地址空间而不分配物理页，如果存在内存访问，则按需分配更多的物理页，支持内存增长。
 * DEVICE\_LOCAL | PROTECTED类型：Protected Flag将内存分成了Protected device memory和Unprotected device memory两种。
+
   + Protected device memory只对device（即GPU）可见，对host（即CPU）不可见。
   + Unprotected device memory对device可见，也可以对host可见，取决于host visible属性。
 
@@ -104,7 +103,7 @@ Pipeline是整个渲染过程的状态集合，包括可编程的shader和不可
 
 * 在shader中如果需要用同一个sampler对同一个纹理多次采样的结果进行加权处理（比如模糊处理）并且权值和坐标是都mediump，建议可以使用base采样坐标加多组偏移的方式进行采样，并且用一层for循环进行多次采样加权操作。base采样坐标、偏移值和加权值需要是uniform，例如编译时常量或者来自uniform buffer（循环次数为编译时常量，最大为64）。
 
-  ```screen
+  ```cpp
   vec2 baseCoord = vec2(0.0);
   vec2 offset[4] = {...};
   float weight[4] = {...};
@@ -185,11 +184,9 @@ Command buffer usage flags会影响command buffer的执行性能。当使用了S
 * 使用shader相同，资源不同
 
   所使用的vertex buffers或者texture等资源变化，这些draw可以通过合并vertex buffer或使用texture arrays等方式来合并。
-
 * 使用shader和Mesh相同
 
   通常绘制石头、树、灌木丛等情况，游戏会使用多个相同几何形状的instance去绘制，这种情况建议使用instance draw来完成。
-
 * 使用Multi-Draw indirect功能
 
 **【不推荐】**
@@ -223,7 +220,7 @@ InstanceID经常会参与uniform buffer索引值的计算，此种情况下，Ma
 
 原始shader：
 
-```screen
+```cpp
 struct UnityType {
   vec4 MemberA[4];
   vec4 MemberB[4];
@@ -240,7 +237,7 @@ void main() {
 
 推荐shader：
 
-```screen
+```cpp
 struct UnityType {
     vec4 MemberA[4];
 };
@@ -373,7 +370,7 @@ shader中texture prefetch需要满足以下条件：
 * 采样坐标为输入变量。如果在fragment shader中包含采样操作，其采样坐标是输入变量与立即数或输入变量与uniform线性运算的结果，可以尝试将线性运算放到vertex shader中执行，详见以下【示例】。
 * 以下采样函数支持texture prefetch。
 
-  |  |
+  | 采样函数 |
   | --- |
   | gvec4 texture(gsampler2D sampler, vec2 P, [float bias]);  bias is imm value or some other uniform variable |
   | gvec4 textureLod(gsampler2D sampler, vec2 P, float lod);  lod is imm value or some other uniform variable |
@@ -551,6 +548,7 @@ Maleoon GPU上，Blend可以通过Fixed Function（硬件加速）的方式，�
 
   仅适用于Maleoon 910 GPU。
 * App本身不需要使能blend时，如果color attachment为以下format时，建议VkPipelineColorBlendAttachmentState::colorWriteMask配置成0xf，并且fragment shader中对应attachment输出color的四个通道都有赋值。
+
   + A2R10G10B10\_UINT\_PACK32
   + A2R10G10B10\_SINT\_PACK32
   + A2B10G10R10\_UINT\_PACK32
@@ -573,8 +571,8 @@ Maleoon GPU上，Blend可以通过Fixed Function（硬件加速）的方式，�
   **说明** 
 
   仅适用于Maleoon 910 GPU。
-
 * App本身需要开启blend时，color attachment为以下format：
+
   + R32\_SFLOAT
   + R32G32\_SFLOAT
   + R32G32B32\_SFLOAT
@@ -584,7 +582,6 @@ Maleoon GPU上，Blend可以通过Fixed Function（硬件加速）的方式，�
   + R16G16B16\_SNORM
   + R16G16B16A16\_UNORM
 * 对于不透明的primitive，使能blend。
-
 * Shader中大量使用EXT\_shader\_framebuffer\_fetch，会影响GPU的执行效率。建议开发者识别如果是Maleoon GPU时，请关闭framebuffer fetch功能。
 
   **说明** 
@@ -685,7 +682,6 @@ Kernel算子是OpenCL的核心模块，算子的写法会影响OpenCL程序的�
   native_sqrt();
   half_sqrt();
   ```
-
 * 编译优化选项
 
   对于精度不高，计算单元负载大的场景，可以使用-cl-fast-relaxed-math。
@@ -699,6 +695,7 @@ Kernel算子是OpenCL的核心模块，算子的写法会影响OpenCL程序的�
 
   使用向量化的逻辑提升数据加载的效率和EU的指令数目，可以考虑vload16()等操作。
 * 使用正确的数据类型
+
   + 使用尽可能小的数据类型，使得加载的数据量小。
   + 如果精度允许，可以使用ushort或者uchar等替换int等类型。
 * OpenCL算子中临时变量尽可能集中，防止寄存器的溢出
@@ -765,6 +762,7 @@ HEBC是Maleoon GPU独有的硬件压缩算法，纹理的数据以无损的压�
 * Image tiling必须为optimal。
 * Image type必须为IMAGE\_TYPE\_2D。
 * Image usage只能包含以下取值：
+
   + IMAGE\_USAGE\_COLOR\_ATTACHMENT\_BIT
   + IMAGE\_USAGE\_DEPTH\_STENCIL\_ATTACHMENT\_BIT
   + IMAGE\_USAGE\_SAMPLED\_BIT
@@ -953,7 +951,7 @@ vkCmdEndRenderPass()；
 
 Job的执行顺序如下图所示，可见graphics jobs之间存在较大空隙，compute和graphics jobs为串行执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QRkQNL2AQ-eIVif1VD8yfg/zh-cn_image_0000002194010276.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B2E6A0B6D1CB4168A39C02126D1C5AC877DA390A938B1FFCC99DEC655D8922A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/ZC05PwyHRCuzrDiRkNnRKQ/zh-cn_image_0000002800943478.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=69508843B123062FFFA91EE7CB99F3410C3A958904238B0ED823776519272420)
 
 为了避免以上情况出现，compute执行时，尽量让可以并行的graphics任务与compute同时执行。API序列如下所示：
 
@@ -974,7 +972,7 @@ vkCmdEndRenderPass();
 
 Job的执行顺序如下图所示，此时compute和graphics jobs可以并发执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/xusDGnF-QbKZCcI2YQqNkg/zh-cn_image_0000002193850692.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092707Z&HW-CC-Expire=31536000000&HW-CC-Sign=872CC7756F041AD439C19CB5D1BCC5019EDB83E0416131F2BD9B15B365638FB8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/zbSPtejAS0yUIvfzLWR41w/zh-cn_image_0000002800783550.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=698FCBE3FE0B8D82E91F0F7CEDB00E0EA6213226CC86CE0F736BC5B6E0309B11)
 
 **【不推荐】**
 
@@ -1014,6 +1012,7 @@ Maleoon GPU硬件支持在满足以下条件时，允许后面的subpass按照�
   仅适用于Maleoon 910 GPU。
 * 非multiview和multilayer场景。
 * SrcAccessMask和dstAccessMask只包含以下BIT:
+
   + INPUT\_ATTACHMENT\_READ\_BIT
   + COLOR\_ATTACHMENT\_READ\_BIT
   + COLOR\_ATTACHMENT\_WRITE\_BIT

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: APM能力建设
 breadcrumb: 最佳实践 > 稳定性 > 稳定性运维 > APM能力建设
 category: best-practices
-scraped_at: 2026-12-01T17:27:15+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:2c4ecd83266121795e9d1d4a6da40f259fe7b16d4963de1d513e73c4a5187005
+scraped_at: 2026-12-08T14:48:55+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:907f2f4fc68b2472b09d8f1dc990f37878f7c2c20683deb29555fc14321bb3c4
 ---
 
 APM作为应用性能管理平台，可线上监控应用质量。系统提供采集质量数据的能力，开发者可以收集这类数据构建APM平台。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/n1lc6whTTMSTP_IMFAG0Sg/zh-cn_image_0000002404125277.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=04CCC99E564CE98132466B373E29993737876AE9F188E5F12D4BBE9775CBD086 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/HEvorMeDTGKMHWVTSihaaA/zh-cn_image_0000002829086087.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=003126C1BEDBDCB64A60FA34C7D808FDF36B1A38E9C80A995E21FA563D06E33E "单击放大")
 
 本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](../doccenter-references/api/js-apis-hiviewdfx-hiappevent.md)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
 
@@ -52,7 +52,7 @@ external\_log返回的路径是沙箱目录，非真实物理路径，应用有�
 
 原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/a0vE4fU2S--f3OyUZdK3ag/zh-cn_image_0000002382129722.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E047DBF4B2B37496286B41980E07611C12FC3DC09BBF70585EBB6CA16EFDF9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/rKRGwutxSEm1Vp_IQeeDZA/zh-cn_image_0000002829086083.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB69D9CDD3B7D4DF025D38A0CA2674FDC7C0BD22929F3920FD4F3D482FBE8711 "单击放大")
 
 **说明** 
 
@@ -89,9 +89,9 @@ import { BusinessError } from '@kit.BasicServicesKit';
 let params: Record<string, hiAppEvent.ParamType> = {
   "test_data": 100,
 };
-/* 添加崩溃事件的自定义参数 */
-// domain.OS表示操作系统级事件
-// event.APP_CRASH指定订阅崩溃事件类型
+/* Add custom parameters for crash events */
+// domain.OS represents operating system level events
+// event.APP_CRASH specifies the type of subscription crash event
 hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRASH).then(() => {
   hilog.info(0x0000, 'testTag', `HiAppEvent success to set event param`);
 }).catch((err: BusinessError) => {
@@ -103,7 +103,7 @@ hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRAS
 
 以崩溃采集为例，可参考如下设计：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/t5MHXjYRQhSLnTL8BXs3kQ/zh-cn_image_0000002404045473.png?HW-CC-KV=V1&HW-CC-Date=20261201T092715Z&HW-CC-Expire=31536000000&HW-CC-Sign=5107B6285381E78B842EEB56A70D0E60B2E415A398FDE8AAB279DA748053C9D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dQmA0ho-TPO3ckwIYrmbAw/zh-cn_image_0000002829206027.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=A496D62EB6C121CB310B32F5800BFBCE435A87CE902B369716E44E6F378D4BDB)
 
 1. APM代码早于业务代码。
 2. 应用启动阶段注册ErrorManager()，可以捕获JS异常，发生JsError崩溃时进程不会退出。参考[错误管理开发指导](../doccenter-capabilities/errormanager-guidelines.md)。

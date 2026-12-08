@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 应用埋点
 breadcrumb: 最佳实践 > 应用架构 > 应用埋点
 category: best-practices
-scraped_at: 2026-12-01T17:26:58+08:00
+scraped_at: 2026-12-08T14:48:40+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:e15ec4a1020d77ec6cc86d5c8e9e0a2e3494943bb91b1da7cfa53f3e9a73ffdc
+content_hash: sha256:cb42599bf26fe579caa275149eaf2d291bc4b58404756349d45955c58eb7cb93
 ---
 
 ## 概述
@@ -33,7 +33,7 @@ content_hash: sha256:e15ec4a1020d77ec6cc86d5c8e9e0a2e3494943bb91b1da7cfa53f3e9a7
 
 接下来会从（1）组件动态绑定埋点数据；（2）点击埋点方案；（3）曝光埋点方案；（4）页面埋点方案四部分介绍。整体方案使用全局无感监听能力[Class (UIObserver)](../doccenter-references/api/arkts-apis-uicontext-uiobserver.md)和[setOnVisibleAreaApproximateChange](../harmonyos-references/ts-uicommonevent.md#setonvisibleareaapproximatechange)属性实现埋点功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/oSjN4al5TBeHD65vIUTwMg/zh-cn_image_0000002194010920.png?HW-CC-KV=V1&HW-CC-Date=20261201T092657Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8511BC6FCC9C39EDCDA5B9D6E359A843E8F0FA9E169A51E20C7541F94070956 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/abgziRg_Se6UwWbVaNaxSQ/zh-cn_image_0000002800685752.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=78412D26696E51F5883B77782C292D6803D86200A438C868821E3506A565FC0C "单击放大")
 
 ### 绑定埋点数据
 

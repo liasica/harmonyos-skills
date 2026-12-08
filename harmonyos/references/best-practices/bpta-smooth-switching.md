@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-swi
 title: 在线短视频流畅切换
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 在线短视频流畅切换
 category: best-practices
-scraped_at: 2026-12-01T17:27:04+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:2ce999a21b753d3c06521b6fe2f36a0e448d91a9fee6eb63cbbfed50aafec212
+scraped_at: 2026-12-08T14:48:45+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b3af05f8932aa8326cc4340070e1395d52a1ddcfad8e89f8fd49d630518f4cac
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:2ce999a21b753d3c06521b6fe2f36a0e448d91a9fee6eb63cbbfed50aaf
 
 **图1** **在线短视频滑动切换效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/TPIOHV5gSy2ieSLPant2MQ/zh-cn_image_0000002229336849.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=E583445D5AC4BC0B74105BA82BFCE5ED703E41EDDCE88F235B972533191790FC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/SjRDLMn8QQ-hXv7U7uumVA/zh-cn_image_0000002800526002.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFD6C8D3846E8BECB2CC3091B626189A0A589D10483009A3CFF2D58E35FE5FF5 "单击放大")
 
 ## 场景说明
 
@@ -97,13 +97,13 @@ AVPlayer：
 
 **图2** **功能时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2nGDJAvfSg-nRhW5y4s0ZQ/zh-cn_image_0000002193851456.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3D9D25BE0C9D7C5FE9AAFED0FE349762848CCD3F302AB0C903EF854269F023F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/UKK5AaT6S6KGpJ4t0E_f9w/zh-cn_image_0000002800525998.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=02D26E6D8CC0A24FDB84FD698570E01FB00DD17C7F29D4939273268C4DFCCE78 "单击放大")
 
 ### 在线短视频快速切换
 
 **图3** **实现流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/PddZLZVjTECjKNx_GcvllQ/zh-cn_image_0000002229336837.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B65496FFCDA26AD8BC8DA3416F1087604CC8EBDD55C8B9414B99419A5149273F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ghhYpC5EQIa9lcs1iBPJvQ/zh-cn_image_0000002829205809.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF8B5E75166891F38E921738BBE8C00A913C4AD18E65C0F9B26FE8A86BDD312A "单击放大")
 
 **关键点**
 
@@ -120,7 +120,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 在通过Swiper切换时，会根据当前轮询滑动的窗口索引index到缓存池中找到对应的视频（prepared阶段），直接进行播放，从而提高切换性能。
 
 **图4** **视频懒加载示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/EhLLRB6qS6aZWnR5c9_Cqg/zh-cn_image_0000002229451329.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D05F88A235382CB5F54439E60531C0E624651E97B598FF2696936E6023369CA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/FPfrmOcISW6VxZwj1fKXow/zh-cn_image_0000002829205811.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBF77E469F46C84E232F616DCDCE3118AC8E408EE688A66309F80F6E1BCB8F46 "单击放大")
 
 **异步视频预加载**
 
@@ -129,12 +129,12 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 （1）本地播放一个短视频的耗时。
 
 **图5** **单视频加载示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/DkayR44XQjSLjxNnlKzOMA/zh-cn_image_0000002229336853.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C7E446FC78D1CD7C7ED4D3598A69770FD48FF79C1330CC78D882D9FE0F8DEBB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/FldX3K-eRR6Sq-O4xEzgEg/zh-cn_image_0000002829205807.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=473CB86FC91FCF672DD8D1D26896AD100086F5D5860504D6A4E0765A50DFDBA6 "单击放大")
 
 （2）播放视频A时，提前预加载视频B。切换短视频时，可以立即播放已预加载的视频B，从而减少切换时间，提升切换性能。
 
 **图6** **异步视频预加载示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/sVSgBbtvQtKwBo4clwTKBA/zh-cn_image_0000002229451333.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=E085333E59157EF530E17D29D3AA92733EF83174310AC961C97CD0C7223013BF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/g9afSJMYRwWFRjGZ7weILQ/zh-cn_image_0000002800526000.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE4CE490EB3BB3BB126E5A28E935C8417482054AD5E4D732E7874059E9852F9D "单击放大")
 
 **视频播放预启动接力**
 
@@ -147,7 +147,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 视频播放预启动接力：这种预加载机制的工作方式类似于接力赛跑。为了尽快完成接力，当第一个选手接近终点时，第二个选手会提前起跑并与第一个选手完美交接接力棒，从而减少整个接力赛的时间。短视频切换也是如此，如下图所示：
 
 **图7** **视频播放预启动接力****示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Yo1Yn_e6SOydwNyZ0mB_3A/zh-cn_image_0000002229336841.png?HW-CC-KV=V1&HW-CC-Date=20261201T092704Z&HW-CC-Expire=31536000000&HW-CC-Sign=467DEF979ABE42291B3ED840EFCE696B29B10054F14C85794DAC3AB17FFA6124 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/NGtVbZT1SaCyTPclZyoysA/zh-cn_image_0000002800526004.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=28568114A486CC2361C13129D51471078A55EDDDE2C0742F1EFB40CC6755130A "单击放大")
 
 **开发步骤**
 

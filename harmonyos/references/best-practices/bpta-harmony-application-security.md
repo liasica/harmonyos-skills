@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-harmony-ap
 title: 应用安全编码实践
 breadcrumb: 最佳实践 > 应用安全 > 应用安全编码实践
 category: best-practices
-scraped_at: 2026-11-10T10:42:07+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:f1f2ebe5486fc11d9a12892255f44d919f77c558499faabb7c8a38b08668d420
+scraped_at: 2026-12-08T14:48:47+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:093edab6631d9ee2253b38a8f6a7a41f022a40e0823394171a24d9d6e76ce876
 ---
 
 ## 概述
@@ -28,22 +28,32 @@ content_hash: sha256:f1f2ebe5486fc11d9a12892255f44d919f77c558499faabb7c8a38b0866
 
 **错误示例：**
 
-```screen
-"name": "PrivacyErrorAbility",
-"srcEntry": "./ets/privacyerrorability/PrivacyErrorAbility.ets",
-"description": "$string:PrivacyErrorAbility_desc",
-"exported": true,
+```json5
+// module.json5
+"abilities": [
+  {
+    "name": "PrivacyAbility",
+    "srcEntry": "./ets/privacyability/PrivacyAbility.ts",
+    "description": "$string:PrivacyAbility_desc",
+    "exported": true
+  }
+]
 ```
 
 PrivacyAbility 是一个不对外交互的组件，但设置exported属性为true后，任何应用都能访问该组件。
 
 **正确示例：**
 
-```screen
-"name": "PrivacyAbility",
-"srcEntry": "./ets/privacyability/PrivacyAbility.ets",
-"description": "$string:PrivacyAbility_desc",
-"exported": false,
+```json5
+// module.json5
+"abilities": [
+  {
+    "name": "PrivacyAbility",
+    "srcEntry": "./ets/privacyability/PrivacyAbility.ts",
+    "description": "$string:PrivacyAbility_desc",
+    "exported": false
+  }
+]
 ```
 
 ### 对外交互的应用组件应设置合理的访问权限
@@ -62,19 +72,19 @@ PrivacyAbility 是一个不对外交互的组件，但设置exported属性为tru
 
 3）导致权限提升，例如：可以执行原本需要system权限的操作。
 
-**例外情况：**必须对外提供且无利用风险的应用组件，可以不设置权限。
+**例外情况：** 必须对外提供且无利用风险的应用组件，可以不设置权限。
 
 **错误示例：**
 
-```screen
+```json5
 // module.json5
 "abilities": [
-    {
-        "name": "ContactDataAbility",
-        "srcEntry": "./ets/DataAbility/DataAbility.ts",
-        "description": "$string: DataAbility_desc",
-        "exported": true
-    }
+  {
+    "name": "ContactDataAbility",
+    "srcEntry": "./ets/DataAbility/DataAbility.ts",
+    "description": "$string: DataAbility_desc",
+    "exported": true
+  }
 ]
 ```
 
@@ -82,16 +92,16 @@ PrivacyAbility 是一个不对外交互的组件，但设置exported属性为tru
 
 **正确示例：**
 
-```screen
+```json5
 // module.json5
 "abilities": [
-    {
-        "name": "ContactDataAbility",
-        "srcEntry": "./ets/DataAbility/DataAbility.ts",
-        "description": "$string: DataAbility_desc",
-        "exported": true,
-        "permissions": ["ohos.permission.READ_CONTACTS"]
-    }
+  {
+    "name": "ContactDataAbility",
+    "srcEntry": "./ets/DataAbility/DataAbility.ts",
+    "description": "$string: DataAbility_desc",
+    "exported": true,
+    "permissions": ["ohos.permission.READ_CONTACTS"]
+  }
 ]
 ```
 
@@ -101,7 +111,7 @@ PrivacyAbility 是一个不对外交互的组件，但设置exported属性为tru
 
 **错误示例：**
 
-```screen
+```typescript
 import { Want } from '@kit.AbilityKit';
 // ...
     let wantInfo:Want = {
@@ -119,11 +129,11 @@ import { Want } from '@kit.AbilityKit';
     }
 ```
 
-通过示例代码中的action:"ability.want.test" 可以隐式启动组件。如果恶意应用也声明了相同的action，隐式调用时将显示一个列表供用户选择。如果用户选择了恶意应用，该应用可能会获取传递的敏感信息。
+通过示例代码中的action: "ability.want.test" 可以隐式启动组件。如果恶意应用也声明了相同的action，隐式调用时将显示一个列表供用户选择。如果用户选择了恶意应用，该应用可能会获取传递的敏感信息。
 
 **正确示例：**
 
-```screen
+```typescript
 import { Want } from '@kit.AbilityKit';
 // ...
     let wantInfo:Want = {
@@ -159,7 +169,7 @@ import { Want } from '@kit.AbilityKit';
 
 在口令输入、转账支付页面中设置隐私属性，防止截屏/录屏：
 
-```screen
+```typescript
 import { window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -211,7 +221,7 @@ struct Index {
 
 **错误示例：**
 
-```screen
+```typescript
 import { commonEventManager } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -234,7 +244,7 @@ function publishEventWithData() {
 
 **正确示例：**
 
-```screen
+```typescript
 import { commonEventManager } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -254,7 +264,7 @@ function publishEventWithData() {
 }
 ```
 
-通过subscriberPermissions字段设置接收权限，发布者要求订阅者具有“ohos.permission.READ\_CONTACTS”权限，才能接收携带联系人数据的公共事件。
+通过subscriberPermissions字段设置接收权限，发布者要求订阅者具有“ohos.permission.READ\_CONTACTS””权限，才能接收携带联系人数据的公共事件。
 
 ### 建议对涉及敏感功能的公共事件进行访问权限控制
 
@@ -264,7 +274,7 @@ function publishEventWithData() {
 
 **错误示例：**
 
-```screen
+```typescript
 import { commonEventManager } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -304,7 +314,7 @@ try {
 
 **正确示例：**
 
-```screen
+```typescript
 import { commonEventManager } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -351,7 +361,7 @@ try {
 
 3）导致权限提升，例如：进行原本需要system权限的操作。
 
-**例外情况：**必须对外提供且无利用风险的应用公共事件，可以不设置权限。
+**例外情况：** 必须对外提供且无利用风险的应用公共事件，可以不设置权限。
 
 ## WebView安全
 
@@ -363,7 +373,7 @@ Web组件或WebController均可以加载URL或页面。如果加载的URL或页�
 
 **正确示例：**
 
-```screen
+```typescript
 import { uri } from '@kit.ArkTS';
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -409,13 +419,13 @@ struct WebComponent {
 }
 ```
 
-**例外：**如果应用本身是提供URL加载能力的，譬如浏览器等，可以例外。但是要注意，如果应用也提供了敏感的JS接口，要注意防范可能的被恶意调用的风险。
+**例外：** 如果应用本身是提供URL加载能力的，譬如浏览器等，可以例外。但是要注意，如果应用也提供了敏感的JS接口，要注意防范可能的被恶意调用的风险。
 
 ### 避免加载不可信的JavaScript脚本
 
 WebController提供了runJavaScript()和runJavaScriptExt()函数用于异步执行JavaScript脚本，并通过回调方式返回脚本执行的结果。以runJavaScript为例：
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -448,7 +458,7 @@ struct WebComponent {
 
 加载的index.html文件内容如下：
 
-```screen
+```html
 <!DOCTYPE html>
 <html>
 <meta charset="utf-8">
@@ -470,7 +480,7 @@ Hello world!
 
 **正确示例：**
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -510,7 +520,7 @@ struct WebComponent {
 
 **错误示例：**
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -548,7 +558,7 @@ mixedMode设置是否允许加载超文本传输协议（HTTP）和超文本传�
 
 **错误示例：**
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -567,7 +577,7 @@ struct WebComponent {
 
 应该去掉此配置项，或者选择MixedMode.None模式。
 
-**例外：**对于提供特定业务的应用可以例外，例如浏览器。
+**例外：** 对于提供特定业务的应用可以例外，例如浏览器。
 
 ### 避免在SSL校验出错时继续加载页面
 
@@ -575,7 +585,7 @@ onSslErrorEventReceive()回调函数用于通知用户加载资源时发生SSL�
 
 当Web组件通过SSL协议进行网络请求时，默认情况下，如果底层Web组件校验服务端返回的证书或协议出错，则应取消请求，以避免中间人攻击风险。
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -598,7 +608,7 @@ struct WebComponent {
 
 **错误示例：**
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -619,7 +629,7 @@ struct WebComponent {
 
 如果在SSL校验出错时直接调用handleConfirm()函数，页面将忽略SSL错误并继续加载，从而导致中间人攻击等风险。
 
-**例外：**对于浏览器等用于加载URL的应用可以例外，但需要在页面显式告知用户待加载页面存在安全风险。
+**例外：** 对于浏览器等用于加载URL的应用可以例外，但需要在页面显式告知用户待加载页面存在安全风险。
 
 ### 避免在用户同意前返回位置信息
 
@@ -627,7 +637,7 @@ geolocationAccess开关用于配置是否开启地理位置权限，默认开启
 
 无使用场景时，显式禁用geolocationAccess()。存在使用场景时，需在onGeolocationShow()回调内先弹框提示用户，经用户确认和同意后才能返回位置信息，否则存在隐私泄露风险。
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -643,7 +653,7 @@ struct WebComponent {
           if (event === undefined) {
             return;
           }
-          this.getUIContext().showAlertDialog({
+          AlertDialog.show({
             title: 'title',
             message: 'text',
             confirm: {
@@ -664,7 +674,7 @@ struct WebComponent {
 
 **错误示例：**
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -697,7 +707,7 @@ struct WebComponent {
 
 **错误示例：**
 
-```screen
+```typescript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -741,7 +751,7 @@ struct Index {
 
 H5攻击界面：
 
-```screen
+```html
 <!DOCTYPE html>
 <html>
 <meta charset="utf-8">
@@ -764,13 +774,13 @@ Hello js call ets interface!
 
 为了降低全局认证凭据ST或AT丢失带来的安全风险，推荐以下两种方法：
 
-**第一种方法：**在加载URL页面前，校验当前页面的URL是否在白名单内，仅允许白名单内的URL调用。要同时校验协议、域名、PATH等，白名单范围控制的越小越安全。
+**第一种方法：** 在加载URL页面前，校验当前页面的URL是否在白名单内，仅允许白名单内的URL调用。要同时校验协议、域名、PATH等，白名单范围控制的越小越安全。
 
 校验方法可使用如下API格式化相关URL，跟预置的数据进行比较。
 
 1. 使用URI库进行URL格式化，准确获取URL各字段值，并校验这些值是否在业务预置的白名单内。
 
-```screen
+```typescript
 // Index.ets
 import { uri } from '@kit.ArkTS';
 import { webview } from '@kit.ArkWeb';
@@ -836,9 +846,9 @@ struct Index {
 }
 ```
 
-2. 使用URL库进行URL格式化，准确获取URL各字段值并校验是否在业务预置的白名单内。
+1. 使用URL库进行URL格式化，准确获取URL各字段值并校验是否在业务预置的白名单内。
 
-```screen
+```typescript
 // Index.ets
 import { url } from '@kit.ArkTS';
 import { webview } from '@kit.ArkWeb';
@@ -904,7 +914,7 @@ struct Index {
 }
 ```
 
-**第二种方法：**针对H5页面申请一个新的H5Token，并严格限定此H5Token可以调用的云服务业务接口在最小范围内。
+**第二种方法：** 针对H5页面申请一个新的H5Token，并严格限定此H5Token可以调用的云服务业务接口在最小范围内。
 
 ## 数据传递安全
 
@@ -916,7 +926,7 @@ struct Index {
 
 1. 在使用Want的数据属性之前，先判断其是否为null或undefined，确保访问的对象属性存在。
 
-```screen
+```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { UIAbility, Want, AbilityConstant } from '@kit.AbilityKit';
 
@@ -943,9 +953,9 @@ export default class EntryAbility extends UIAbility {
 }
 ```
 
-2. 使用Want的数据前，进行try...catch异常捕获，以防止应用崩溃，并且可以定位问题。
+1. 使用Want的数据前，进行try...catch异常捕获，以防止应用崩溃，并且可以定位问题。
 
-```screen
+```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { UIAbility, Want, AbilityConstant } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -995,7 +1005,7 @@ export default class EntryAbility extends UIAbility {
 
 在不同场景下，获取Want的方式如下：
 
-```screen
+```typescript
 // Application life cycle:
 // @ohos.application.AbilityStage.d.ts
 onAcceptWant(want: Want): string;
@@ -1029,7 +1039,7 @@ HarmonyOS上querySql和executeSql会被用于拼接SQL语句的执行。
 
 **错误示例：**
 
-```screen
+```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
 import { relationalStore } from '@kit.ArkData'
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -1075,7 +1085,7 @@ function exesql(sql: string) {
 
 将内容存放入剪贴板的方法有SystemPasteboard类中的setPasteData()方法。
 
-**例外：**如果是用户自己主动以剪切板作为中转，拷贝数据，则不受此规则约束。
+**例外：** 如果是用户自己主动以剪切板作为中转，拷贝数据，则不受此规则约束。
 
 ### 避免使用未校验的外部数据拼接文件路径
 
@@ -1083,7 +1093,7 @@ HarmonyOS系统对文件存储进行了沙箱隔离。内部存储的文件仅�
 
 在对文件进行读、写、下载、删除等操作时，如果使用外部输入拼接文件路径，攻击者可能注入恶意字符（如../）进行跨目录攻击，导致数据泄露或应用拒绝服务等安全问题。因此，拼接路径前需校验外部输入，确保其不包含恶意字符。
 
-```screen
+```typescript
 // The fileName is from external
 function readFile(fileName: string) {
   let filePath = '/data/storage/';
@@ -1107,34 +1117,7 @@ function readFile(fileName: string) {
 
 **错误示例：**
 
-```screen
-// app.json5
-{
-    "app": {
-        "bundleName": "com.application.music",
-        "vendor": "application",
-        "versionCode": 1,
-        "versionName": "1.0",
-        "minCompatibleVersionCode": 1,
-        "minAPIVersion": 7,
-        "targetAPIVersion": 8,
-        "apiReleaseType": "Release",
-        "debug": false,
-        "icon": "$media:app_icon",
-        "label": "$string:app_name",
-        "description": "$string:description_application",
-        "distributedNotificationEnabled": true,
-        "entityType": "game",
-        "car": {
-            "apiCompatibleVersion": 8
-        }
-    }
-}
-```
-
-**正确示例：**
-
-```screen
+```json5
 // app.json5
 {
     "app": {
@@ -1159,18 +1142,45 @@ function readFile(fileName: string) {
 }
 ```
 
+**正确示例：**
+
+```json5
+// app.json5
+{
+    "app": {
+        "bundleName": "com.application.music",
+        "vendor": "application",
+        "versionCode": 1,
+        "versionName": "1.0",
+        "minCompatibleVersionCode": 1,
+        "minAPIVersion": 7,
+        "targetAPIVersion": 8,
+        "apiReleaseType": "Release",
+        "debug": false,
+        "icon": "$media:app_icon",
+        "label": "$string:app_name",
+        "description": "$string:description_application",
+        "distributedNotificationEnabled": true,
+        "entityType": "game",
+        "car": {
+            "apiCompatibleVersion": 8
+        }
+    }
+}
+```
+
 ### 建议发布的软件包进行代码混淆
 
 鸿蒙应用软件包（HAP、HAR、HSP）可以被反编译。配置代码混淆，增加攻击者分析代码的难度。
 
 **正确示例，开启属性混淆例子：**
 
-```screen
+```text
 # Define project specific obfuscation rules here.
 # You can include the obfuscation configuration files in the current module's build-profile.json5.
 #
 # For more details, see
-#   https://gitee.com/openharmony/arkcompiler_ets_frontend/blob/master/arkguard/README.md
+#   https://gitcode.com/openharmony/arkcompiler_ets_frontend/blob/master/arkguard/README.md
    
 # Obfuscation options:
 # -disable-obfuscation: disable all obfuscations
@@ -1224,7 +1234,7 @@ function readFile(fileName: string) {
 
 **错误示例：**
 
-```screen
+```text
 10-11 17:51:53 WARN  - Missing parameter: outproof
 10-11 17:51:53 INFO  - Find Hap Signing Block success, version: 3, block count: 2
 10-11 17:51:54 INFO  - +++++++++++++++++++++++++++certificate #0 +++++++++++++++++++++++++++++++
@@ -1234,8 +1244,8 @@ function readFile(fileName: string) {
 
 **正确示例：**
 
-```screen
-10-11 17:51:54 INFO  - Issuer: CN=OpenHarmony Application CA, OU=OpenHarmony Team, O=OpenHarmony, C=CN  
+```text
+10-11 17:51:54 INFO  - Issuer: CN=OpenHarmony Application CA, OU=OpenHarmony Team, O=OpenHarmony, C=CN
 10-11 17:52:21 WARN  - Missing parameter: outproof
 10-11 17:52:21 INFO  - Find Hap Signing Block success, version: 3, block count: 2
 10-11 17:52:21 INFO  - +++++++++++++++++++++++++++certificate #0 +++++++++++++++++++++++++++++++

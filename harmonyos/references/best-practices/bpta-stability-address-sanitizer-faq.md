@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 适配常见问题
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 适配常见问题
 category: best-practices
-scraped_at: 2026-12-01T17:27:10+08:00
+scraped_at: 2026-12-08T14:48:50+08:00
 doc_updated_at: 2026-12-01
-content_hash: sha256:5faf60bf1d37861106e9aa8c904e2c4b40dc4ac42fbd17022b305ed024368428
+content_hash: sha256:bc7f232aee20c0b682a8799b85781493471d3db28cc3453bc41529a5e4316e5e
 ---
 
 ## HWASan napi int64转换时存在精度丢失
@@ -35,7 +35,7 @@ Thread: T0 0x005a00002000 stack: [0x007ed30ba000,0x007ed38b9000) sz: 8384512 tls
 
 开启HWASan后，使用BinXO对无源码C/C++动态库进行插桩时，编译日志中可能出现BinXO相关告警，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/aHAaMEynQQ6czPc73f-2iw/zh-cn_image_0000002797298753.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=001BD1BA375DDAE21321F559F3DE5E1EBD15EDAC21E82AEF3698BE0BE9FDC249 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/zLCuYdMbTF-r6E1DQeEl3g/zh-cn_image_0000002800686144.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=91466A321172F4FEC477ABD230408D9C5CF618FA000E74E092647F8CC1F688F5 "单击放大")
 
 此类告警不会直接阻塞编译。对于无法完成插桩的动态库，工具会自动跳过该文件，不影响其他符合条件的动态库继续插桩。具体告警说明如下：
 
@@ -68,11 +68,11 @@ llvm-readelf -SW libxxx.so | findstr debug
 
 有输出：带debug段，以libtest.so为例，命令输出如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/P4SzH1AKSOCBuHnVvmoCew/zh-cn_image_0000002824217269.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1C5A7D261261539BC4B722FFA13200BD8B4039A1CD5828D0C55F6706894C526 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/yPDBbftSQu-9HHn-0MOpnA/zh-cn_image_0000002800526198.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E90FE93747200FB3321E471611308B123661CFD2D4974074F5EA4BF09738B0E "单击放大")
 
 无输出：不带debug段，以libtest.so为例，命令无输出，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/sWum_Bw3SgKfjo8hr8F0hw/zh-cn_image_0000002824177351.png?HW-CC-KV=V1&HW-CC-Date=20261201T092710Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA2F6002F22F8D538853C915BCD735A01430D5106F618C6CFE92F133680A2E18 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Q9y4Zlh3RsK8kuy6ynkQxA/zh-cn_image_0000002829206007.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ACAAB58C4B675C643622DEB77DA0A5238381ACECBA4BDBC926429ECB81BC131 "单击放大")
 
 **带debug段**：用llvm-strip清除debug段。
 

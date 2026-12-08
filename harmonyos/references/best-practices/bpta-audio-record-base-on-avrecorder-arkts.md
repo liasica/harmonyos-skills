@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于AVRecorder录制格式化音频（ArkTS）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于AVRecorder录制格式化音频（ArkTS）
 category: best-practices
-scraped_at: 2026-12-01T17:27:00+08:00
+scraped_at: 2026-12-08T14:48:41+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:eefc773b19b524ba3741425e31c6c7d4b0e437cf73da3effad2af638ae15241d
+content_hash: sha256:929600a65d16240f3146489297a93e748be030fdc2dfacce46e7a6caa9f6dc48
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:eefc773b19b524ba3741425e31c6c7d4b0e437cf73da3effad2af638ae1
 
 基于[Interface (AVRecorder)](../harmonyos-references/arkts-apis-media-avrecorder.md)录制格式化音频（ArkTS）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BCm04ThbSZyWmEaHpHVmQg/zh-cn_image_0000002524061074.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=9739C505C5A0F9B424A1848A876C99099A72529537A5D7F798D3784E34516F74 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ELwF6Tj5QQWxYAGZqAq1GQ/zh-cn_image_0000002829204781.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=404C826752FD1BAE5AFF2B199805EA9A98D37377D9A56CACA8E5C8626D79B082 "单击放大")
 
 本文的主要内容如下：
 
@@ -30,7 +30,7 @@ content_hash: sha256:eefc773b19b524ba3741425e31c6c7d4b0e437cf73da3effad2af638ae1
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/u_EZqLg9Rpaw6Fpc1KRwuQ/zh-cn_image_0000002555220983.png?HW-CC-KV=V1&HW-CC-Date=20261201T092659Z&HW-CC-Expire=31536000000&HW-CC-Sign=54C8C71EFFC4557C242B70BC6E5DB3CB786A371AE22EF5A123C1178FB6D619D9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ABxEFhsZS06m6pLlJb0hZw/zh-cn_image_0000002800684918.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC73D4E65A30128876E53BB8E1CBE7B876071A44C47217ED0A2B49D9CBFDEB31 "单击放大")
 
 ### 开发步骤
 

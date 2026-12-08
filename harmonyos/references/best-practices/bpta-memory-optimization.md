@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-memory-opt
 title: 应用内存占用优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 资源与存储优化 > 应用内存占用优化
 category: best-practices
-scraped_at: 2026-12-01T17:27:08+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:814c7d491d29859e373adbba845a7804f697841816b43dfbaed5d014041b4a6c
+scraped_at: 2026-12-08T14:48:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:21503793818592f1384043e5efb8e23caeea1c30ceb4a73c88287ec28377e137
 ---
 
 ## 概述
 
-随着用户功能的增加，应用逐渐变得复杂，占用的内存也在增加。由于内存是系统中的稀缺资源，当应用程序占用过多内存时，系统可能会频繁进行内存回收和重新分配，导致应用性能下降，甚至出现崩溃和卡顿。因此，降低应用内存占用对于整个系统至关重要。既能提升应用性能和响应速度，也能节省系统资源、提升设备运行效率并延长设备续航时间。开发者在应用开发过程中应注重内存管理，采取措施减少内存占用，优化应用性能和用户体验。
+随着用户功能的增加，应用逐渐变得复杂，占用的内存也在增加。由于内存是系统中的稀缺资源，当应用程序占用过多内存时，系统可能会频繁进行内存回收和重新分配，导致应用性能下降，甚至出现崩溃和卡顿。因此，降低应用内存占用对整个系统至关重要：它既能提升应用性能与响应速度，也能节省系统资源、提高设备运行效率并延长续航。开发者在应用开发过程中应注重内存管理，采取措施减少内存占用，优化应用性能和用户体验。
 
 HarmonyOS提供了一些内存管理的工具和接口，帮助开发者有效地管理内存资源：
 
@@ -27,13 +27,12 @@ HarmonyOS提供了一些内存管理的工具和接口，帮助开发者有效�
 onMemoryLevel()是 HarmonyOS 提供的用于监听系统内存变化的接口，通过该接口，开发者可以调整应用内存。onMemoryLevel()回调包括三种方式：AbilityStage、UIAbility 和 EnvironmentCallback。
 
 * AbilityStage：系统首次加载HAP中的代码到进程时，会创建AbilityStage实例。当系统需要调整内存时，会回调AbilityStage实例的onMemoryLevel()方法。
-
 * UIAbility：UIAbility是ArkUI中用于展示UI的组件容器，提供系统内存变化的回调方法。
 * EnvironmentCallback：EnvironmentCallback模块提供对系统环境变化的监听回调能力。
 
-MemoryLevel分为 MEMORY\_LEVEL\_MODERATE、MEMORY\_LEVEL\_LOW 和 MEMORY\_LEVEL\_CRITICAL 三种。
+MemoryLevel分为MEMORY\_LEVEL\_MODERATE、MEMORY\_LEVEL\_LOW和MEMORY\_LEVEL\_CRITICAL三种。
 
-* MEMORY\_LEVEL\_MODERATE 表示当前系统内存压力适中，应用可以正常运行且受到的影响较小。
+* MEMORY\_LEVEL\_MODERATE表示当前系统内存压力适中，应用可以正常运行且受到的影响较小。
 * MEMORY\_LEVEL\_LOW表示当前系统内存较低，应用应释放不必要的内存资源，避免系统卡顿。
 * MEMORY\_LEVEL\_CRITICAL表示当前系统内存非常紧张，应用应尽可能释放更多资源，确保系统稳定性和性能。
 
@@ -61,8 +60,9 @@ LRUCache是ArkTS中常用的缓存工具，基于LRU算法实现。它主要用�
 
 LRUCache通过LinkedHashMap来实现LRU。LinkedHashMap继承于HashMap，HashMap用于快速查找数据，LinkedHashMap双向链表用于记录数据的顺序关系。因此，对于get()、put()、remove()等操作，LinkedHashMap除了包含HashMap的功能，还需要实现调整Entry顺序链表的工作。其数据结构如下图所示：
 
-**图1** LRUCache的LinkedHashMap数据结构图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ANKsrre_Qm6l6UslIhNyHA/zh-cn_image_0000002193852104.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB5E60358EF5841DE15C9A580405400C470FB91395106829F119EC8EA67A6B9F "点击放大")
+**图1** LRUCache的LinkedHashMap数据结构图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Okx-vNONTNGAfbkTVhTjqg/zh-cn_image_0000002800783574.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=31EDAB3ED51A260734F400542743070F30D8F3F5592BF40971C380ED8D8D8D70)
 
 LruCache中将LinkedHashMap的顺序设置为LRU顺序，链表头部的对象为近期最少用到的对象。常用的方法及其说明如下所示：
 
@@ -231,7 +231,7 @@ export default class EntryAbility extends UIAbility {
 
 aboutToDisappear函数会在组件销毁前执行。如下示例所示，在完成网络管理的网络连接模块使用后，取消订阅默认网络状态变化的通知。
 
-```screen
+```typescript
 import { connection } from '@kit.NetworkKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { Logger } from '../utils/Logger';
@@ -345,7 +345,6 @@ struct Index {
       let error = err as BusinessError;
       Logger.error('createNetConnection error:' + error.message);
     }
-    this.netCon = connection.createNetConnection();
     this.netStateMessage += '连接';
     this.netCon.register((error) => {
       if (error) {
@@ -405,19 +404,21 @@ struct Index {
 
 访问Purgeable内存的流程如下图所示。首先，判断Purgeable内存的数据是否已被回收。如果已回收，需重建数据。访问Purgeable内存时，其引用计数refcnt加1；访问结束后，refcnt减1。当refcnt为0时，Purgeable内存可被系统回收。
 
-**图2** Purgeable内存访问流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/_tKYw64ITGK9k5vPDNpjbw/zh-cn_image_0000002229451973.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C8FB6F1F41EE9BFE39BEA96820EA98202EE6FD180CFBB8F60CFD52EF65DACC6)
+**图2** Purgeable内存访问流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/2mi8VdSjT5qRp7htp4W-bw/zh-cn_image_0000002829343433.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=C00F544C336394B00F7DB85585B4CE7C7332A1EB79988E2EE415CDB890E0FA30)
 
 Purgeable内存回收流程图如下所示。当引用计数为0时，丢弃Purgeable内存中的数据，并标记为已回收。
 
-**图3** Purgeable内存回收流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/nMaPCW6aRqyRxmPVPOhJxg/zh-cn_image_0000002194011688.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=92C4BF1730AF7F24BB6C3FE9585348AD22FCD774CCF1046161C4AA8B8704807C)
+**图3** Purgeable内存回收流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/rOHgTEH2R46EQ7n2jc39PQ/zh-cn_image_0000002829303385.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D85FD689E86836D61874D9C670F122EF50F46E18AC98CE491C5A9F71E29272D)
 
 ### 参考案例
 
 在CMakeLists.txt文件中引入Purgeable对应的动态链接库libpurgeable\_memory\_ndk.z.so，具体如下所示：
 
-```screen
+```txt
 # the minimum version of CMake.
 cmake_minimum_required(VERSION 3.4.1)
 project(MyNativeApplication)
@@ -523,18 +524,18 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
 
 一张全屏的图片，不同分辨率的内存占用大小如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/v9xoeCfwT4C1K9LH3bayfQ/zh-cn_image_0000002193852108.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB47F47F9AD90955A92D646C93E724E428B7630A9391DD384E50D89CE6E8C70 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/plJySfhZQSi5yxzgzlXVWQ/zh-cn_image_0000002800943504.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F4CC4E29C77C96C912F4A920622177097E18841D06202C64CD06C11907B2D7)
 
 由上图可以看出，对于页面多、图片多、效果丰富的资源密集型应用，内存容易达到较高水平。当应用的内存占用超过系统设定的阈值（例如4GB，不同系统的阈值可能不同）时，系统可能会认为应用存在严重的内存问题，并可能强制终止该应用进程，以保证设备系统的稳定性和性能。为了避免应用被系统终止，开发者可以考虑以下两点：
 
 1. 优化资源使用：通过合理设置图片源文件大小，合理使用内存资源，减少图片所占应用内存。
-2. [布局优化](bpta-best-practices-long-list.md#section155051250172217)：通过减少布局嵌套层级，减少过度绘制可以产生较大的性能收益。
+2. [布局优化](bpta-best-practices-long-list.md#布局优化)：通过减少布局嵌套层级，减少过度绘制可以产生较大的性能收益。
 
 本章节指导开发者合理设置图片源文件大小，优化内存使用，减少图片占用的应用内存。
 
 ### 避免加载超过显示尺寸的图片
 
-```screen
+```typescript
 Column() {
   Image($r('app.media.image'))
     .width("500px")
@@ -548,7 +549,7 @@ Column() {
 
 组件实际需要的尺寸为500\*500，所需内存约为1M。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/vAu9huilTRGNztlZu1Qhyg/zh-cn_image_0000002194011684.png?HW-CC-KV=V1&HW-CC-Date=20261201T092708Z&HW-CC-Expire=31536000000&HW-CC-Sign=F15625E691425AF35F07E0BBA0EAA6279A40319706FA70292B0F7D5D2A312C6D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/uE02AmWBQ7CXAUb8Nm4ubw/zh-cn_image_0000002800783576.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=47312E0E89846FCAA0E4330183F61A5A112500C64BB158F52582FE72955847FE)
 
 当图片尺寸超过控件显示区域时，图片会被裁剪或缩放。频繁的裁剪和缩放不仅会降低视图效果，还会浪费内存，增加功耗。为了节省内存，开发者可以手动调整源文件的尺寸，使其与组件大小一致。这样可以避免不必要的内存浪费，并提高应用程序的性能和效率。开发者可以使用图像处理工具来调整图像尺寸，进一步节省内存空间。
 

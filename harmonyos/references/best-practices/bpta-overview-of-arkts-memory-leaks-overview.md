@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-o
 title: ArkTS内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkTS内存泄漏故障模式说明 > ArkTS内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-01T17:27:12+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:626389ca41d8398cfd23616b56dba0dac9f5cf3eb0f57e4ea696faaa4c45ef2d
+scraped_at: 2026-12-08T14:48:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9cd76f8882a2ea44604540c3e24c4202e8d2ca2dddd20d5310553520debfaed3
 ---
 
 ## 概述
@@ -160,7 +160,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](bpta-overview-of-arkts-memory-leaks-overview.md#section14558183832315)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/GeGj1Wm8QOSQdBrLfGH7tg/zh-cn_image_0000002729464439.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=59FF0478C683BB8BB4DE1B46DE7BAAC849CCC26CBE1788A388B414710D4638B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/qHh_298FTbm33dSm-RtY4w/zh-cn_image_0000002800525330.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=97583590078FBFE6AB3CF2D58708658FA61A5E1B47472D610D3E64CF6EF208F7)
 
 3. **进一步确认泄漏根因或堆栈**：
 
@@ -177,7 +177,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 3. 单击3处设置录制配置项。
 4. 在设置中关闭统计模式，打开录制异步栈，选择如下图4所示LocalHandle/GlobalHandle。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/F89M5XK9QOyni9H2H577BQ/zh-cn_image_0000002699865068.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACB693CAF4BF92B62772F8FF113E23EA35B578F20F3A1EA8B0326BA59EC5ACB4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/KLU4VqgAQU-BH5ue3eDO9Q/zh-cn_image_0000002829205141.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6DF396C113952458C20472F0BF8278DFC8A10C8420DE54BC7D01A5787D19F5 "单击放大")
 
 2. 开始录制Allocation会话，操作应用的泄漏场景。
 
@@ -189,7 +189,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 4. 下图4处显示的Category代表调用栈类别，GlobalHandle会标注Native(G)，LocalHandle会标注Native(L)。
 5. 选中下图5处ArkTS Object List，可以看到该调用栈申请的ArkTS对象，单击对应的跳转按钮可以跳转回2处内存快照中对应的ArkTS对象。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/CjBEOPY_Q6mOzXMXpDN2-Q/zh-cn_image_0000002729584399.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E9F906DE44CDFFD786708461EC433867AC2CC80DD4943E4A11105FAD0D57D11 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/61RswGLWQ-mx08d26qP8-w/zh-cn_image_0000002800525328.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C08B8D65FBCEE26840EAEB7FB27EC4ABAD9B75193687106991A87E922853A93 "单击放大")
 
 ## 运维态内存泄漏分析
 
@@ -204,7 +204,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 应用OOM时会产生崩溃日志，重点关注[日志规格](../harmonyos-guides/jscrash-guidelines.md#日志规格)中的几个关键字段。日志中Error name显示故障类型，OOM时显示OutOfMemoryError；Error message显示错误信息，里面会有导致崩溃的申请内存的大小，崩溃的堆类型等信息；Stacktrace表示导致崩溃的故障堆栈信息。崩溃日志示例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/VZYGnBMGT-SxOOVsQA_2Eg/zh-cn_image_0000002699705180.png?HW-CC-KV=V1&HW-CC-Date=20261201T092712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7FEB4CB0551998D5DA3D4A639B967D911C4D2547B386E28722FEB67DA7575A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/3TgzAwqeRzmUmUKCWqvkmg/zh-cn_image_0000002829085199.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A761407F4987E2FB2509346FCAAF6D85A5A75C9858B0EB173E4408FCDA5874E)
 
 **rawheap文件**
 
@@ -227,4 +227,4 @@ OOM触发后，可在/data/log/reliability/resource\_leak/memory\_leak目录下�
 
 通过泄漏对象的名字，属性名和文件名等信息，参考对应故障模式文档，找到相关业务逻辑和场景。若能确认内存泄漏的业务逻辑和场景后，可以尝试场景复现，通过开发态流程分析。
 
-具体分析思路，可参考ArkTS/JS内存[分析思路](bpta-arkts-js-memory-analysis.md#section3880144118139)。
+具体分析思路，可参考ArkTS/JS内存[分析思路](bpta-arkts-js-memory-analysis.md#分析思路)。

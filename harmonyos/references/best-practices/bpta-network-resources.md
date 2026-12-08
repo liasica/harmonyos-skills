@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-network-re
 title: 网络资源低功耗建议
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 前台资源合理使用 > 网络资源低功耗建议
 category: best-practices
-scraped_at: 2026-09-02T14:53:45+08:00
-doc_updated_at: 2026-03-12
+scraped_at: 2026-12-08T14:48:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a3cb4aa723a7119714ddeda4ef693ea7761957350fa8f8663b5de7fc89259b71
 ---
 
