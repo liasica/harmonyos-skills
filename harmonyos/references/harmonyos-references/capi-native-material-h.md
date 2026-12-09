@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_material.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_material.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:08+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:701f1fa67341a41ec101002a4a5b73026dc6f61472f5ad4d4682a21d93b2c2c7
 ---
 

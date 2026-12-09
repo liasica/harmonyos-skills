@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-attribu
 title: 实现属性动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 属性动画 > 实现属性动画
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:19+08:00
+scraped_at: 2026-12-09T12:37:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:52d6ae9fdcaa51a2cf3def56b51061d0b6d7afb082fa0ec45cf8dd7d556c77e5
+content_hash: sha256:e298bdad5e78b2d81cb0db4aa8848471b0de2caeb5912ad09e63c177b8373d7a
 ---
 
 通过可动画属性改变引起UI上产生的连续视觉效果，即为属性动画。属性动画是最基础易懂的动画，ArkUI提供三种动画接口[animateTo](../harmonyos-references/arkts-apis-uicontext-uicontext.md#animateto)、[animation](../harmonyos-references/ts-animatorproperty.md)和[keyframeAnimateTo](../harmonyos-references/ts-keyframeanimateto.md)驱动组件属性按照动画曲线等动画参数进行连续的变化，产生属性动画。
@@ -87,7 +87,7 @@ struct attrAnimateToDemo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/3GyiemloSqu28-7pK-Kd4A/zh-cn_image_0000002797991554.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=29E2665A033ABF900A9EE84556A8076DD3F0C6616643DA4637B7F175393CD495)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/goOZyD_5S_-a_q6QqYRlag/zh-cn_image_0000002801146962.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F12024860ACE89316D932D3A1D2F6E82A8B1B9F4EA7A4EFBE6342D2C0C67C9E)
 
 ## 使用animation产生属性动画
 
@@ -150,7 +150,7 @@ struct attrAnimationDemo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tmr4UNKlScmGlXBcSaPxow/zh-cn_image_0000002826631425.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F90DCBBEF7445A0B373A46C63E9AFE4B0EEBA41B100812BBE2A0DF605BD9DFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/G7PcHqwZS0CuOoSFWpBKhQ/zh-cn_image_0000002829706817.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=1376BCF4D461A69D534222A20CA68DD9B346F5BBA5C651F1753227286A7801D4)
 
 ## 使用keyframeAnimateTo产生属性动画
 
@@ -227,7 +227,7 @@ struct KeyframeAnimateToDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/NRVCIbsrQv2qHqBYyLCWTw/zh-cn_image_0000002826511483.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=73ACA468539611ECAD7ECD1A51EAFA51A6D9784B57F88039088954634CA16ACA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/C2GRJRLiQPWv3OQEaikKSQ/zh-cn_image_0000002829746761.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=11CAE09C6877EF6BFAA9ED89B4092434F3ED48BCECBB92F1D201561D4361E4B4)
 
 **说明** 
 

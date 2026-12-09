@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_display_soloist.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > native_display_soloist.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:43+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:72189ceec773bc382a93d1433855a4208e84e3c0b4609d2b426a39f61e4ad429
 ---
 

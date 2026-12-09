@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: Sideloading（侧载安全管控）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > ArkTS API错误码 > Sideloading（侧载安全管控）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:22+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4b7382e93a5f9e7aebd1de31b40a18f9cedf692de3eb36a8ceb5e7953930ddf7
 ---
 

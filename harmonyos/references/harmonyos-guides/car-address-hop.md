@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-address-h
 title: 地址流转至车机
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 实现车机导航流转 > 地址流转至车机
 category: harmonyos-guides
-scraped_at: 2026-11-04T08:29:54+08:00
-doc_updated_at: 2026-07-28
-content_hash: sha256:b960693c10e8fa2212e0d1ac6a00675b52d6ade8ef364eb720734afd437b9860
+scraped_at: 2026-12-09T12:38:07+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:bfc745d9f5a1e293746fe90d7500a68e3e7c25b6a9cdd62605c6a7a4d1902851
 ---
 
 将手机应用的地址文本流转至车机指定地图应用的能力。
@@ -14,7 +14,7 @@ content_hash: sha256:b960693c10e8fa2212e0d1ac6a00675b52d6ade8ef364eb720734afd437
 
 碰一碰地址流转：用户在手机地址文本页面与车机中控屏指定区域碰一碰后，将手机上的地址数据流转至车机的地图应用，发起地址搜索。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/x8i7fMtmQlSBs6G5c60ZSw/zh-cn_image_0000002779850832.png)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/yu-_QHYGT-G9YNTK6p1hSw/zh-cn_image_0000002801307542.png?HW-CC-KV=V1&HW-CC-Date=20261209T043807Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFB7406185FE06961BB5D0C652B4B3F53CB903FE84F36EE6E49F75F46DD63890)
 
 ## 接口说明
 

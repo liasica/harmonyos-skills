@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 附属节点错误码
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > 错误码 > UI界面 > 附属节点错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:11cfbe40c91922f9dba069016507ddc522249b43e93baadd9fcf05b6eab3273d
 ---
 

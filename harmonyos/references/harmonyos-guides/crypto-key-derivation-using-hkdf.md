@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-de
 title: 使用HKDF进行密钥派生(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥派生 > 使用HKDF进行密钥派生(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:b6ed1f339890e6a97b47298820db513a7fe711131d11ef7ede1cf0572f9d1ab2
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1de2ec69a00c5b918b88c587799056e337a72e70ea0edac49ce4bae0b6a3315e
 ---
 
 对应算法规格请查看[密钥派生算法规格：HKDF](crypto-key-derivation-overview.md#hkdf算法)。
@@ -23,8 +23,8 @@ content_hash: sha256:b6ed1f339890e6a97b47298820db513a7fe711131d11ef7ede1cf0572f9
    * salt：盐值。
    * info：可选的上下文与应用相关信息，可以传空，但不可不传，用于扩展短密钥。
    * keySize：目标密钥的字节长度，需要为正整数。
-2. 调用[cryptoFramework.createKdf](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekdf11)，指定字符串参数'HKDF|SHA256|EXTRACT\_AND\_EXPAND'，创建密钥派生算法为HKDF、HMAC函数摘要算法为SHA256、模式为提取和扩展的密钥派生函数对象（Kdf）。
-3. 输入HKDFSpec对象，调用[Kdf.generateSecret](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)进行密钥派生。
+2. 调用[cryptoFramework.createKdf()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekdf11)，指定字符串参数'HKDF|SHA256|EXTRACT\_AND\_EXPAND'，创建密钥派生算法为HKDF、HMAC函数摘要算法为SHA256、模式为提取和扩展的密钥派生函数对象（Kdf）。
+3. 输入HKDFSpec对象，调用[Kdf.generateSecret()](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)进行密钥派生。
 
    Kdf.generateSecret的多种调用形式如表所示。
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-date-
 title: 延迟订阅续订日期
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 延迟订阅续订日期
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:20+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:201cd79619f660c35f88523deb2d1db47e2efba79d854b9770190a8a5d23c7e4
 ---
 

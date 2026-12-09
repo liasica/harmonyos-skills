@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-
 title: fast_ads_concurrent_hashmap.h
 breadcrumb: API参考 > 系统 > 基础功能 > FAST Kit（算法加速服务） > C API > 头文件和结构体 > 头文件 > fast_ads_concurrent_hashmap.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:06+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2649a4febcc9c59a25ba816b1e33161ab31bb2af81d859cd0b3dff742b7a9109
 ---
 

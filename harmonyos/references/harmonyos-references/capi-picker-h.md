@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pick
 title: picker.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > picker.h
 category: harmonyos-references
-scraped_at: 2026-11-19T09:51:37+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:41:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:222f2afb8292a536da75faee07ad2b671ad5b8e4e82d7d0b50b27ac397dfc821
 ---
 

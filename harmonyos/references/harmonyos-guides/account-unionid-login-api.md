@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-union
 title: 使用自定义按钮登录
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 登录 > 华为账号登录（获取UnionID/OpenID） > 使用自定义按钮登录
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:26+08:00
+scraped_at: 2026-12-09T12:38:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4a6fbf4a68f99ce079636d6a2ae5f5ec504e5204a6c95db5f24f4db525188229
+content_hash: sha256:ad752d12ccd2e674d362b2dd754f399f2c5acdb1f51f722e7b131aad0614a1fb
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:4a6fbf4a68f99ce079636d6a2ae5f5ec504e5204a6c95db5f24f4db5251
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/bzIcw6DNTEG6X-_ghkqR1A/zh-cn_image_0000002797992562.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C21700B0C60B04C735095DE5ABF6CC32DE3A37E4B0933FDA022CB6FD2AFA13B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/nmRbfy-VT_GzoWtR7MzZ-g/zh-cn_image_0000002801147980.png?HW-CC-KV=V1&HW-CC-Date=20261209T043833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FEC596F01F5155F5E168BF46F4D8CD7B6B6ABDF391C2FE5D0824ADEB83A4B49)
 
 流程说明：
 

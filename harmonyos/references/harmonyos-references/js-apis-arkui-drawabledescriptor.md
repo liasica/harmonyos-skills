@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.arkui.drawableDescriptor (DrawableDescriptor)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.drawableDescriptor (DrawableDescriptor)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:52:08+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:40:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f6a5f2e63229f3424c569d8327628be7c12503c21c0114e4a5298f285fb82031
 ---
 

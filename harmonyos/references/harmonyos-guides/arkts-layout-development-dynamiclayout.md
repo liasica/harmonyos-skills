@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 动态布局 (DynamicLayout)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 组件布局 > 构建布局 > 动态布局 (DynamicLayout)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:15+08:00
+scraped_at: 2026-12-09T12:37:31+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:815c30c91d857faf247380acc99a98511f580effd7b936ea8bad1ca7cf47d7a4
+content_hash: sha256:e663bc1484483fd7d921d9569594a07373a9c71fd75eed4f9f7f1cfea1fcabb4
 ---
 
 ## 概述
@@ -64,7 +64,7 @@ struct CreateDynamicLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/kZRekq1xSQ2_KPCvsT0E-A/zh-cn_image_0000002798151156.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F80DA713362369B52706F7377EF101C18C416CDC570C37DF23A763F3D2A74F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/06m68Za_TNyQXOMheLA66g/zh-cn_image_0000002801306576.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA43F0161B2D135973C8DC555AAD5AF34054696ACD121C62DEBF0A32346122D)
 
 ## 内置布局算法
 
@@ -145,7 +145,7 @@ struct RowLayoutExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/LvQwrQp2RRmj-ZI6S6G_qQ/zh-cn_image_0000002797991228.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=D004828CF262656629DE8E2EB8D4F199136922DCC65F6116B4974CBB054B9CE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/57foLvKlSXWXg27i-Tyi3A/zh-cn_image_0000002801146634.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7719DCACF2CEF582ACA91483E416C041749F4473F858E51941F1B8761A5F6BCC)
 
 ### ColumnLayoutAlgorithm
 
@@ -222,7 +222,7 @@ struct ColumnLayoutExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/uZ3lGkYAQYKKYgR3Gigvqg/zh-cn_image_0000002826631097.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=479B02CB7475B69CA52D5EE604D164D2B139BFE567C8A466690CB616B0D36188)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/YIOCsgWoRkytAxOAmZ0rww/zh-cn_image_0000002829706491.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E6A51444A02937013B6CB8C840B70874BCDBE6A8EB85BB3E534DA8C2A53E03)
 
 ### StackLayoutAlgorithm
 
@@ -293,7 +293,7 @@ struct StackLayoutExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Rl28AUu8SYux8cfyYdOLeQ/zh-cn_image_0000002826511155.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B9E9BE016DEE486E9C95FA091E58ADB518230B08CBE606BA31A12CC9575B9CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/nQnORtC0T5-v1q-LpJQhVQ/zh-cn_image_0000002829746435.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FAFE8A2C5A961B4A60816CABB77DC8E60D5214169D09969653217EB8B581A5C)
 
 ### GridLayoutAlgorithm
 
@@ -399,7 +399,7 @@ struct GridLayoutExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/mH91sywmQ5qRJQ55f8P3Ug/zh-cn_image_0000002798151158.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FEECD5CFC5588436B41E2FFE40A78F6D6C1B0C911D00258A10BCD196F10845C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/LFrw5JlESLyuT2GNkzPHzw/zh-cn_image_0000002801306578.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EA3B8ED2E9470A2465A21CADAC5B3527A742A5D2A642E447A33489E5C38FF83)
 
 ## 自定义布局算法
 
@@ -501,7 +501,7 @@ struct CustomLayoutBasic {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/vzGtqCARS0mUAuWsfSZXug/zh-cn_image_0000002797991230.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EBDD6ED530D0175AC9D47FE290486389313563305523E9860E49B636277BE92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ACnoPF_IRniHYOxnizyr0A/zh-cn_image_0000002801146636.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB0FF3B61011D7B4823029509746129F4E10B0151D0BA72D2FF9C238499AD0B8)
 
 ### 瀑布流布局
 
@@ -664,7 +664,7 @@ interface Product {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/n3Sz0R_QQ9C6ICnxPqZjmg/zh-cn_image_0000002826631099.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=949CE59EDA36B82AE09DD3F637DDBC72E3E5BC8DEB62CECCDE26E357334638BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Xy0dQBVeSTm_1j257Tuchg/zh-cn_image_0000002829706493.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=511E84D4E28C764487C50B9A051554EAB8D2BAE69F86E317A2CA436FFC4A7976)
 
 ### 网格布局
 
@@ -819,7 +819,7 @@ struct GridLayoutExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/2fZ8UG2CQ9W3TlnZNa4RMQ/zh-cn_image_0000002826511157.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=C648C941451522C5AC1A068A49E3232C019827A28CDFF24D48A7EFD3B0AA5384)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/WDmEiDJMTFmljyzPrHSitg/zh-cn_image_0000002829746437.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FEC9CD8846A3C794516F61FC8F97BC8D652A5C0C26A1FC2C7E22CF8FF28E691)
 
 ### 标签云布局
 
@@ -968,7 +968,7 @@ struct TagCloudExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Gd_ibNA5S1ihGmzlvM9nQQ/zh-cn_image_0000002798151160.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=45728F9BA66569BA7FF7CA30843D425CAEDDA4F84F27998DE8CA58391C746A6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/1Q-GqPWwRzKC2EK11D_ldQ/zh-cn_image_0000002801306580.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC79C447D12737B183AD8F7C1120FF3B2273CF68BE3795286C9F81DE65E4138)
 
 ## 切换布局算法
 
@@ -1107,7 +1107,7 @@ struct StatePreservationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/CWgLOCyRRTGYsCMN6XyvxQ/zh-cn_image_0000002797991232.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=D69487F353A468E6B43020C3C6129CB7A015FDBC60653B19C3941CBBD4D53045)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/VwGTapoXRH2EBUBLxAWLqQ/zh-cn_image_0000002801146638.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=742B31D3AA2E91E43055D5D65EF193D1A0BDAEA014CDDE29FBFC071CAFE01894)
 
 DynamicLayout支持以下几种方式触发重新布局：
 
@@ -1223,7 +1223,7 @@ DynamicLayout支持以下几种方式触发重新布局：
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/uR00x5GGTcmLyYcrhG7Ing/zh-cn_image_0000002826631101.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=780A5AE32263AC267A4BE647BB7F26AA2F844C08E3408A658BFD6488B182A314)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/wJGZJqcySvybYwnMJJwRnw/zh-cn_image_0000002829706495.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D06C73CFF707CF52A73F424778A8F954C445AD9FBC50E9CBF131B0E6251BAC4)
 * 通过条件运算符切换布局算法。
 
   开发者可以使用条件运算符，根据状态变量的值选择合适的布局算法。
@@ -1276,7 +1276,7 @@ DynamicLayout支持以下几种方式触发重新布局：
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/H-PMvinzQBeAJqcclGFlIQ/zh-cn_image_0000002826511159.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=451C106504CB345AC07AF9D442BEB3BDF33EE608FD97F493EF7ACCFD103FB970)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/OvM3PorzRrCTXS8JZ4bZtA/zh-cn_image_0000002829746439.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E09BA49539912A1E9556C0954386AECE2D23C1096AA41434C820B2C9CD858A)
 * 通过修改算法属性触发重新布局。
 
   布局算法类使用[@ObservedV2](arkts-new-observedv2-and-trace.md)装饰，布局算法成员属性使用[@Trace](arkts-new-observedv2-and-trace.md)装饰，修改属性值可以触发DynamicLayout组件重新布局。
@@ -1344,7 +1344,7 @@ DynamicLayout支持以下几种方式触发重新布局：
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/SsIEJhwzTImxvIkEhgwpNg/zh-cn_image_0000002798151162.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=005A3B3496EF0B5C928C8F24DF80DAFC8135FD9CC07006710C9A041FA51B5941)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/cfvgTCftQc-WyCa5FlU29Q/zh-cn_image_0000002801306582.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A24CA2951E89C7EE452EF9F06F39FCF7AF6F52CBBE7447658AA245C3CFD3D90)
 * 响应式布局算法切换。
 
   开发者可以结合[mediaquery](../harmonyos-references/arkts-apis-uicontext-mediaquery.md)接口监听屏幕方向变化，自动切换商品列表的布局方式。竖屏时使用列表视图（每行一个商品），横屏时使用网格视图（2x2网格布局）。
@@ -1495,4 +1495,4 @@ DynamicLayout支持以下几种方式触发重新布局：
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/J_R4d47NRh6fsuGYHDeciQ/zh-cn_image_0000002797991234.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=E97F89EE781ACD5E1887189349D9B3E652D2B472C83270E518B6E1AD0DD62763)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/akeqNYT3RlGvLsY0tvg8XQ/zh-cn_image_0000002801146640.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D0D63EE10704E620A5E51E17DB49B585E934634B1C72A3F4B98FB36440999CE)

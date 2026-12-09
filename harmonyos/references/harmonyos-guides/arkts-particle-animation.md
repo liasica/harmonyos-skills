@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-particl
 title: 粒子动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 粒子动画
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:19+08:00
+scraped_at: 2026-12-09T12:37:34+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:06d4b5d7bf469fb07d19c782ca3c7a56e04c7ed53856bb9adc1851e525e7c838
+content_hash: sha256:8ed993df3d88266a14a4d89c3688e32615a8f820a6c7435b92ef3ac11ede0c68
 ---
 
 [粒子动画](../harmonyos-references/ts-particle-animation.md)是通过在限定区域内随机生成大量粒子的运动，进而组合成的动画效果，通过Particle组件来实现。动画的基本构成元素为单个粒子，这些粒子可以表现为圆点或图片等形式。开发者能够通过对粒子在颜色、透明度、大小、速度、加速度、自旋角度等多个维度上的动态变化做动画，以营造特定的氛围，例如模拟下雪场景时，飘舞的雪花实际上是由一个个雪花粒子的动画效果所构成。
@@ -42,7 +42,7 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/1-MNUAgySe2xwjea6Ss1oQ/zh-cn_image_0000002826631441.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=085D3E1F8E8317BE3D05997249548D66B3EFCD2F4E24F13AF3FBA972DD269BA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/RsKeYU15RXORnHmHA_ZZ1A/zh-cn_image_0000002829706833.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8E41FD80E5020F14A33EFA490589C803C460ECA6921F6B23F18E033C4F21EBB)
 
 ## 实现粒子发射器
 
@@ -63,7 +63,7 @@ Particle(...).width(300).height(300).emitter(this.emitterProperties) // 动态�
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/tJ-sHWvaSjCm1Dihz7BoWg/zh-cn_image_0000002826511499.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBF978DDBADAD1F4691A661A3E397E33251F0EA33CDCE8A479DE2D5EE863761F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Cck1AIujQN-3D4hpLaN-Bg/zh-cn_image_0000002829746777.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C1EB45B6A457F75D99BE80DB08D4F7F75F85B818683B6194C130011EA772A01)
 
 ## 设置粒子颜色
 
@@ -78,7 +78,7 @@ color: {
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/5VJtVtl1Qm2qCHKxP_y1vw/zh-cn_image_0000002798151504.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B0B10FE3C98047827C569089F5EFD6029EB0FD67D5DF8F6B3D5505F647140A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/pM8rFo09QKilpL6vl5m-XA/zh-cn_image_0000002801306924.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EEA683015CA883BC7FF60F272E1E26E0CA940EDEB5796E8C6C7C2D0B68CD048)
 
 ## 粒子的生命周期
 
@@ -102,7 +102,7 @@ color: {
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/R-RWGw7oSEKD0_t_7c1vIA/zh-cn_image_0000002797991572.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F1743998E6013E0F9037E3A3F2F039BE9C1B350A4D097D7A192606C39612584)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/DjRPjCSAQIifWtpT9oyN6g/zh-cn_image_0000002801146980.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A0DC637CAA8ED9939812D69367B30A1CF9DB811DC4C524D995FE72C02AA5372)
 
 ## 设置粒子扰动场
 
@@ -157,4 +157,4 @@ Particle({ particles: [
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/XBc8WHv_R5qAoLmVlP9SVA/zh-cn_image_0000002826631443.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A54C8CEA79D6F0820DAA4E1214599E972046E429627266E26ED3A8B7523F3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/hg_n3TvGS6uQBJOYNPsKig/zh-cn_image_0000002829706835.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D126EE1D62A657240B348B4635FC69F2B17C29F3CA213BBEB71B284D870D66D)

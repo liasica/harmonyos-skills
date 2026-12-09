@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-comm
 title: common_attributes.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > common_attributes.h
 category: harmonyos-references
-scraped_at: 2026-10-01T07:37:23+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:40:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e24f32fdf2c981bcc253bc4326563be2f0866eb4134bfa99619ca7bb47f0c223
 ---
 

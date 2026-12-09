@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: OH_NativeBundle_ElementName
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > C API > 结构体 > OH_NativeBundle_ElementName
 category: harmonyos-references
-scraped_at: 2026-10-22T07:07:06+08:00
-doc_updated_at: 2026-10-21
+scraped_at: 2026-12-09T12:39:52+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:248aa9d950876a35b91732cb25c246239d2e357f18a792a9974c9d867d11a637
 ---
 

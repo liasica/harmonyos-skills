@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 输入框类组件通用接口
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > 输入框类组件通用接口
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:02+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:40:36+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9e75311b11cb65aa0558266e5d726466266428d278a5173691d57d89af272355
 ---
 

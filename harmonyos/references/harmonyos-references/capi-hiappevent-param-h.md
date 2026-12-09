@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hiap
 title: hiappevent_param.h
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 头文件 > hiappevent_param.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:27:55+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:42:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9499df3c22aa11021fa5aa148a87bf306271282f8a1114043e6c724916481c08
 ---
 

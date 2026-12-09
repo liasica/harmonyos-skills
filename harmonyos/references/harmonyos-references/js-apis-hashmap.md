@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.util.HashMap (非线性容器HashMap)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.HashMap (非线性容器HashMap)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:47+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:11bb3e45dd3ff958d00826a8e8b8477e96a60bc68634f1ae89d86d9c0652ea76
 ---
 

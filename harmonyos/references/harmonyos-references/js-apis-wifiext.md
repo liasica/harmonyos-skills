@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-w
 title: "@ohos.wifiext (WLAN扩展接口)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 已停止维护的接口 > @ohos.wifiext (WLAN扩展接口)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:52:34+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:42:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7c33ad207adbe8aa965feee54b577893fc86aa880aa12eed5ec90e8858c9050d
 ---
 

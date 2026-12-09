@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 通过sysRefundOrderNo查询退款订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 支付并签约 > 查询退款订单 > 通过sysRefundOrderNo查询退款订单信息
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9de9c49041260c0b72446588714ece7bd91fe40e4fc6c4cddadf71b74e8bdd70
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 前景属性设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 前景属性设置
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:31+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:84a061bb7e004961162790027bcae745eb421003815bcb7a9789603b4fa48c47
+scraped_at: 2026-12-09T12:40:25+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d0466287721962f5d7ad1e70845a966a5131f3e8c27c5c2197976073a6c264d9
 ---
 
 设置组件的前景属性，通过模糊半径参数对组件前景内容应用模糊效果。
@@ -78,4 +78,4 @@ struct Index {
 
 radius表示模糊半径，数值越大，效果越模糊。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ncTYE123Sl-IsNcblsJWkQ/zh-cn_image_0000002826633311.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C119A1DFB699B67FC869B3B8E3F1561527EFF0DD4FC4EF710C99411EB0DC44E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/_sI59OQFTWysCbjRdnIxmg/zh-cn_image_0000002829708711.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EF91ECB6075C1D9D4537F5EA31EC8D3F42641D77A963ED3E049ADDF4568F860)

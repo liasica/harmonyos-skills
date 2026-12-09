@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsListItemCard (列表卡片)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsListItemCard (列表卡片)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:54+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:f432f222f61fd9425d77e081b2d15c1474000cc5624199fe5659689f4d8fbff7
+scraped_at: 2026-12-09T12:41:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:941095589b03f6d1983d855c9f099db45592414f3f1864e5c93d01bbb1f341d5
 ---
 
 本模块提供一个HdsListItemCard组件，提升视觉体验，统一组件风格样式，应用使用HdsListItemCard组件实现多设备上的系统列表样式。
@@ -1729,4 +1729,4 @@ struct HdsListItemCardExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/BzyvQbqtSQqVwIR3jQv1gA/zh-cn_image_0000002797994534.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092352Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC4BCF8B2A37C54A637370B67050C5A591A0D6238997399DCF1F5800D0FD586)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/KSfIL0f6SL6RXNMGkLXjvg/zh-cn_image_0000002801149940.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044139Z&HW-CC-Expire=31536000000&HW-CC-Sign=7014B717533AD03C3D806B8198036AB610FF60FF2D686E5338BB07B192AF1936)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-spring-
 title: 弹簧曲线
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画曲线 > 弹簧曲线
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:19+08:00
+scraped_at: 2026-12-09T12:37:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0a1b6c03bae2006b61a940e7133cde7fcd029296d45f09920ca2ff83e885c590
+content_hash: sha256:f9df473551f4a62f9e8cd65fe454d3d73b352bf055b0e4f2f6d85075bbdf6548
 ---
 
 阻尼弹簧曲线（以下简称弹簧曲线）对应的阻尼弹簧系统中，偏离平衡位置的物体一方面受到弹簧形变产生的反向作用力，被迫发生振动。另一方面，阻尼的存在为物体振动提供阻力。除阻尼为0的特殊情况，物体在振动过程中振幅不断减小，且最终趋于0，其轨迹对应的动画曲线自然连续。
@@ -141,4 +141,4 @@ export struct SpringCurve {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/nA4AgXWbRHCNM1Oowtp4Kg/zh-cn_image_0000002826511503.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=610F8E217C806EF7F055CBD2704981E7955F85D8BE36412350312EDD0864084B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/xwWZdAYCR_W-ENH_dGax6A/zh-cn_image_0000002829746781.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=56FAA9CE27A40DB38CCAF25C1AC6B21C81D329651E1ACC71033638F38E33C3D2)

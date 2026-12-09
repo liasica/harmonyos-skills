@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: OH_ArkUI_BackgroundColorStyle
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > OH_ArkUI_BackgroundColorStyle
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:52+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:acee42e6f486cb550c91bba1129813757d45626e9f87c8d85dd61a739e4721a3
 ---
 

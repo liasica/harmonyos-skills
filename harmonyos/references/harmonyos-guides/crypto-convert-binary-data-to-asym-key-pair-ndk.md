@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 指定二进制数据转换非对称密钥对(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定二进制数据转换非对称密钥对(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d3a875ec67e76362ad44c53a89fe5c401189bef295b5d971298ad1834f836421
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1467324be5aff5f1531b8173b8bf23d077066062eba405588d76cc5d9f1478b6
 ---
 
 以RSA、ECC、SM2为例，根据指定的非对称密钥二进制数据，生成非对称密钥对（OH\_CryptoKeyPair），即将外部或存储的二进制数据转换为算法库的密钥对象，该对象可用于后续的加解密等操作。
@@ -30,10 +30,10 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 1. 获取RSA公钥或私钥二进制数据，封装成[Crypto\_DataBlob](../harmonyos-references/capi-cryptocommonapi-crypto-datablob.md)。
 
    公钥和私钥可单独传入，此处示例传入公钥。
-2. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024'，创建密钥算法为RSA1024、素数个数为2的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
+2. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024'，创建密钥算法为RSA1024、素数个数为2的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
 
    生成RSA非对称密钥时，默认素数为2。
-3. 调用[OH\_CryptoAsymKeyGenerator\_Convert](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入二进制密钥数据，生成非对称密钥对象（OH\_CryptoKeyPair）。
+3. 调用[OH\_CryptoAsymKeyGenerator\_Convert()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入二进制密钥数据，生成非对称密钥对象（OH\_CryptoKeyPair）。
 
 * 以下以生成RSA密钥对为例：
 
@@ -42,7 +42,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
   #include "CryptoArchitectureKit/crypto_asym_key.h"
   #include "file.h"
 
-  OH_Crypto_ErrCode doTestDataConvertAsymKey()
+  OH_Crypto_ErrCode DoTestDataConvertAsymKey()
   {
       OH_CryptoAsymKeyGenerator *ctx = nullptr;
       OH_Crypto_ErrCode ret;
@@ -83,8 +83,8 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 1. 获取ECC公钥或私钥二进制数据，封装成[Crypto\_DataBlob](../harmonyos-references/capi-cryptocommonapi-crypto-datablob.md)。
 
    公钥和私钥可单独传入，此处示例传入公钥和私钥。
-2. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'ECC256'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
-3. 调用[OH\_CryptoAsymKeyGenerator\_Convert](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入公钥二进制和私钥二进制，生成非对称密钥对象（OH\_CryptoKeyPair）。
+2. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'ECC256'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
+3. 调用[OH\_CryptoAsymKeyGenerator\_Convert()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入公钥二进制和私钥二进制，生成非对称密钥对象（OH\_CryptoKeyPair）。
 
 * 以下以生成ECC密钥对为例：
 
@@ -93,7 +93,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
   #include "CryptoArchitectureKit/crypto_asym_key.h"
   #include "file.h"
 
-  OH_Crypto_ErrCode doAsymEccConvert()
+  OH_Crypto_ErrCode DoAsymEccConvert()
   {
       OH_CryptoAsymKeyGenerator *ctx = nullptr;
       OH_Crypto_ErrCode ret;
@@ -135,8 +135,8 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 1. 获取SM2公钥或私钥二进制数据，封装成[Crypto\_DataBlob](../harmonyos-references/capi-cryptocommonapi-crypto-datablob.md)。
 
    公钥和私钥可单独传入，此处示例传入公钥和私钥。
-2. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'SM2\_256'，创建密钥算法为SM2、密钥长度为256位的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
-3. 调用[OH\_CryptoAsymKeyGenerator\_Convert](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入公钥二进制和私钥二进制，生成非对称密钥对象（OH\_CryptoKeyPair）。
+2. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'SM2\_256'，创建密钥算法为SM2、密钥长度为256位的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
+3. 调用[OH\_CryptoAsymKeyGenerator\_Convert()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入公钥二进制和私钥二进制，生成非对称密钥对象（OH\_CryptoKeyPair）。
 
 * 以生成SM2密钥对为例：
 
@@ -145,7 +145,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
   #include "CryptoArchitectureKit/crypto_asym_key.h"
   #include "file.h"
 
-  OH_Crypto_ErrCode doAsymSm2Convert()
+  OH_Crypto_ErrCode DoAsymSm2Convert()
   {
       OH_CryptoAsymKeyGenerator *ctx = nullptr;
       OH_CryptoKeyPair *dupKeyPair = nullptr;

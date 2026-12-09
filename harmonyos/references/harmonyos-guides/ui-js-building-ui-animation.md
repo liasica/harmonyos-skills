@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-buildin
 title: 动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 构建用户界面 > 动画
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:23+08:00
+scraped_at: 2026-12-09T12:37:37+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:7b6d3c998045f4aecd3333ca613aa436843bc24067a46150579e07f016c106f2
+content_hash: sha256:8b56ed334049351feaf70abf108bdbefb93458826258672d5f38e3d3a9949633
 ---
 
 动画分为[静态动画](ui-js-building-ui-animation.md#静态动画)和[连续动画](ui-js-building-ui-animation.md#连续动画)。
@@ -65,7 +65,7 @@ content_hash: sha256:7b6d3c998045f4aecd3333ca613aa436843bc24067a46150579e07f016c
 
 **图1** 静态动画效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/5XnF07SAQnyHCqzVbQ6yDA/zh-cn_image_0000002826511627.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A435AD2B2220E97DE5064CCEE69D5AF8AE346984E52A6F92F016E760BCF2C70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AF_aSIXTTe-DdFZIwvRUxA/zh-cn_image_0000002829746899.png?HW-CC-KV=V1&HW-CC-Date=20261209T043737Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A76AC37E695AAA3B0EABB3107D3993175A98C622302DA0644E8B56FDF862027)
 
 ## 连续动画
 
@@ -159,4 +159,4 @@ export default {
 
 **图2** 连续动画效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/_cqHjLA8TuWObNaVcXO4XQ/zh-cn_image_0000002798151628.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A0E44DD022DE4B9993FF26F35751955F6A447F72882A3AFD6EF729DE36F8FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/bHFD_BBkS3-MADcl-PhJhg/zh-cn_image_0000002801307048.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043737Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FAE38EAC356DE759966850F13175AB091B4082E22F2E9103376E6DC898CE5FE)

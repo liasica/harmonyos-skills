@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Stack
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 行列与堆叠 > Stack
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:35+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:d09157dcb54c9af0241471414d1b2cad6ccb3778a81a8ca0d01c3ae1d72f31a7
+scraped_at: 2026-12-09T12:40:28+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:97b724f6aa3606e41cada94a233e97558dd3fdacf02785815c241180846d0366
 ---
 
 堆叠容器，子组件按照顺序依次入栈，后一个子组件覆盖前一个子组件。堆叠顺序基于子组件在父容器中的声明顺序，后声明的子组件具有更高的渲染层级，在视觉上覆盖前面的子组件。适用于需要层叠布局的场景，如页面上的悬浮按钮或提示信息、图片或视频上覆盖文字标签、多层叠加的弹窗或对话框等。相比使用多个容器嵌套实现层叠效果，Stack提供了更简洁高效的解决方案。
@@ -134,4 +134,4 @@ struct StackExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/1nrKPe4QSdSPvi5yMrvyFw/zh-cn_image_0000002826513457.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=04E9825E9904FC5EE688CFF460E0EE46F7C3BA6282DB3DAF48242A5000272598)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/OGEgls5_QRG6M10W3d8yag/zh-cn_image_0000002829748743.png?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA6210F4B90C33C696814D6E273DA9CF82F05938C95B15FC0E2734A521427EE6)

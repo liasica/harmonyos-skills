@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ArcButton
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > ArcButton
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f50751fee08a27af6c18c6021cd70a60b0cdd76587d667d7a3232c3a074530e5
+scraped_at: 2026-12-09T12:40:34+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:cdde875c93c833c996e251e2825da439c92bcbff6891f8a3dc2cfc4340af0def
 ---
 
 弧形按钮组件提供强调、常规、自定义等样式按钮，推荐用于圆形屏幕的设备。
@@ -272,7 +272,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/JzQuLnwmTY2sQnih0qN4Ug/zh-cn_image_0000002826633553.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E0F595F315D9E21C6C966C73257FE53017C82949DF860CA834C12073CE7F1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/kSfqqmMkSQSlcoI-gjP5uA/zh-cn_image_0000002829708953.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044032Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD99FF09E4D02033495E82CA07F4D094DD1AD348EFC9C4D8CF878E2044424C0)
 
 ### 示例2 (设置设备进度条按钮)
 
@@ -363,4 +363,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/9OqzsG4iQHKhlVnqjGu17A/zh-cn_image_0000002826513613.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B0B92F74277701E0DDE5317061945669689FE983E5923CE8D19187B1B05A7E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/oOGg9su6QXmoj0FoSXXbow/zh-cn_image_0000002829748899.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29E73750CC420BBCF9708B40ACBAFE99FDE9100CF642F6B294D4F56E0AA69EC)

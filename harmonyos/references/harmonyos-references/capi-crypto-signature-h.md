@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_signature.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_signature.h
 category: harmonyos-references
-scraped_at: 2026-09-24T06:53:27+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:9ef31a517868df1f9a2ffddbaf6924c06db8c1161b300267088969e389eec92f
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:03096032578c465e60dcef0d73b2e7c296f65d0fab7df4c7a2d000ee74b1d3b2
 ---
 
 ## 概述
@@ -42,27 +42,27 @@ content_hash: sha256:9ef31a517868df1f9a2ffddbaf6924c06db8c1161b300267088969e389e
 
 | 名称 | 描述 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode OH\_CryptoVerify\_Create(const char \*algoName, OH\_CryptoVerify \*\*verify)](capi-crypto-signature-h.md#oh_cryptoverify_create) | 根据给定的算法名称创建验签上下文。  注意：创建的资源必须通过[OH\_CryptoVerify\_Destroy](capi-crypto-signature-h.md#oh_cryptoverify_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoVerify\_Create(const char \*algoName, OH\_CryptoVerify \*\*verify)](capi-crypto-signature-h.md#oh_cryptoverify_create) | 根据给定的算法名称创建验签上下文。  注意：创建的资源必须通过[OH\_CryptoVerify\_Destroy()](capi-crypto-signature-h.md#oh_cryptoverify_destroy)销毁。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoVerify\_Init(OH\_CryptoVerify \*ctx, OH\_CryptoPubKey \*pubKey)](capi-crypto-signature-h.md#oh_cryptoverify_init) | 使用给定的公钥初始化验签上下文。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoVerify\_Update(OH\_CryptoVerify \*ctx, Crypto\_DataBlob \*in)](capi-crypto-signature-h.md#oh_cryptoverify_update) | 追加待验签的消息数据。 |
 | [bool OH\_CryptoVerify\_Final(OH\_CryptoVerify \*ctx, Crypto\_DataBlob \*in, Crypto\_DataBlob \*signData)](capi-crypto-signature-h.md#oh_cryptoverify_final) | 验签消息数据。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoVerify\_Recover(OH\_CryptoVerify \*ctx, Crypto\_DataBlob \*signData, Crypto\_DataBlob \*rawSignData)](capi-crypto-signature-h.md#oh_cryptoverify_recover) | 恢复签名数据，仅支持RSA算法。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放rawSignData内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoVerify\_Recover(OH\_CryptoVerify \*ctx, Crypto\_DataBlob \*signData, Crypto\_DataBlob \*rawSignData)](capi-crypto-signature-h.md#oh_cryptoverify_recover) | 恢复签名数据，仅支持RSA算法。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放rawSignData内存。 |
 | [const char \*OH\_CryptoVerify\_GetAlgoName(OH\_CryptoVerify \*ctx)](capi-crypto-signature-h.md#oh_cryptoverify_getalgoname) | 获取验签上下文的算法名称。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoVerify\_SetParam(OH\_CryptoVerify \*ctx, CryptoSignature\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-signature-h.md#oh_cryptoverify_setparam) | 设置验签上下文的指定参数。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoVerify\_GetParam(OH\_CryptoVerify \*ctx, CryptoSignature\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-signature-h.md#oh_cryptoverify_getparam) | 获取验签上下文的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoVerify\_GetParam(OH\_CryptoVerify \*ctx, CryptoSignature\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-signature-h.md#oh_cryptoverify_getparam) | 获取验签上下文的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
 | [void OH\_CryptoVerify\_Destroy(OH\_CryptoVerify \*ctx)](capi-crypto-signature-h.md#oh_cryptoverify_destroy) | 销毁验签上下文。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSign\_Create(const char \*algoName, OH\_CryptoSign \*\*sign)](capi-crypto-signature-h.md#oh_cryptosign_create) | 根据给定的算法名称创建签名上下文。  注意：创建的资源必须通过[OH\_CryptoSign\_Destroy](capi-crypto-signature-h.md#oh_cryptosign_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSign\_Create(const char \*algoName, OH\_CryptoSign \*\*sign)](capi-crypto-signature-h.md#oh_cryptosign_create) | 根据给定的算法名称创建签名上下文。  注意：创建的资源必须通过[OH\_CryptoSign\_Destroy()](capi-crypto-signature-h.md#oh_cryptosign_destroy)销毁。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoSign\_Init(OH\_CryptoSign \*ctx, OH\_CryptoPrivKey \*privKey)](capi-crypto-signature-h.md#oh_cryptosign_init) | 初始化签名上下文。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoSign\_Update(OH\_CryptoSign \*ctx, const Crypto\_DataBlob \*in)](capi-crypto-signature-h.md#oh_cryptosign_update) | 更新待签名的数据。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSign\_Final(OH\_CryptoSign \*ctx, const Crypto\_DataBlob \*in, Crypto\_DataBlob \*out)](capi-crypto-signature-h.md#oh_cryptosign_final) | 结束签名操作。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSign\_Final(OH\_CryptoSign \*ctx, const Crypto\_DataBlob \*in, Crypto\_DataBlob \*out)](capi-crypto-signature-h.md#oh_cryptosign_final) | 结束签名操作。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [const char \*OH\_CryptoSign\_GetAlgoName(OH\_CryptoSign \*ctx)](capi-crypto-signature-h.md#oh_cryptosign_getalgoname) | 获取签名上下文的算法名称。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoSign\_SetParam(OH\_CryptoSign \*ctx, CryptoSignature\_ParamType type, const Crypto\_DataBlob \*value)](capi-crypto-signature-h.md#oh_cryptosign_setparam) | 设置签名上下文的指定参数。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSign\_GetParam(OH\_CryptoSign \*ctx, CryptoSignature\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-signature-h.md#oh_cryptosign_getparam) | 获取签名上下文的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSign\_GetParam(OH\_CryptoSign \*ctx, CryptoSignature\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-signature-h.md#oh_cryptosign_getparam) | 获取签名上下文的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
 | [void OH\_CryptoSign\_Destroy(OH\_CryptoSign \*ctx)](capi-crypto-signature-h.md#oh_cryptosign_destroy) | 销毁签名上下文。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoEccSignatureSpec\_Create(Crypto\_DataBlob \*eccSignature, OH\_CryptoEccSignatureSpec \*\*spec)](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_create) | 创建ECC签名规格，同时支持SM2签名。  注意：创建的资源必须通过[OH\_CryptoEccSignatureSpec\_Destroy](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_destroy)销毁。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoEccSignatureSpec\_GetRAndS(OH\_CryptoEccSignatureSpec \*spec, Crypto\_DataBlob \*r, Crypto\_DataBlob \*s)](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands) | 获取ECC签名规格中的r和s值。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放r和s内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoEccSignatureSpec\_Create(Crypto\_DataBlob \*eccSignature, OH\_CryptoEccSignatureSpec \*\*spec)](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_create) | 创建ECC签名规格，同时支持SM2签名。  注意：创建的资源必须通过[OH\_CryptoEccSignatureSpec\_Destroy()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoEccSignatureSpec\_GetRAndS(OH\_CryptoEccSignatureSpec \*spec, Crypto\_DataBlob \*r, Crypto\_DataBlob \*s)](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands) | 获取ECC签名规格中的r和s值。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放r和s内存。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoEccSignatureSpec\_SetRAndS(OH\_CryptoEccSignatureSpec \*spec, Crypto\_DataBlob \*r, Crypto\_DataBlob \*s)](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands) | 设置ECC签名规格中的r和s值。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoEccSignatureSpec\_Encode(OH\_CryptoEccSignatureSpec \*spec, Crypto\_DataBlob \*out)](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode) | 将ECC签名规格编码为DER格式的签名数据。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoEccSignatureSpec\_Encode(OH\_CryptoEccSignatureSpec \*spec, Crypto\_DataBlob \*out)](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode) | 将ECC签名规格编码为DER格式的签名数据。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [void OH\_CryptoEccSignatureSpec\_Destroy(OH\_CryptoEccSignatureSpec \*spec)](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_destroy) | 销毁ECC签名规格。 |
 
 ## 枚举类型说明
@@ -100,7 +100,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Create(const char *algoName, OH_CryptoVerify *
 
 根据给定的算法名称创建验签上下文。
 
-注意：创建的资源必须通过[OH\_CryptoVerify\_Destroy](capi-crypto-signature-h.md#oh_cryptoverify_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoVerify\_Destroy()](capi-crypto-signature-h.md#oh_cryptoverify_destroy)销毁。
 
 **起始版本：** 12
 
@@ -119,7 +119,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Create(const char *algoName, OH_CryptoVerify *
 
 **参考：**
 
-[OH\_CryptoVerify\_Init](capi-crypto-signature-h.md#oh_cryptoverify_init) 使用给定的公钥初始化验签上下文。
+[OH\_CryptoVerify\_Init()](capi-crypto-signature-h.md#oh_cryptoverify_init) 使用给定的公钥初始化验签上下文。
 
 ### OH\_CryptoVerify\_Init()
 
@@ -148,11 +148,11 @@ OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify *ctx, OH_CryptoPubKey *pu
 
 **参考：**
 
-[OH\_CryptoVerify\_Update](capi-crypto-signature-h.md#oh_cryptoverify_update) 追加待验签的消息数据。
+[OH\_CryptoVerify\_Update()](capi-crypto-signature-h.md#oh_cryptoverify_update) 追加待验签的消息数据。
 
-[OH\_CryptoVerify\_Final](capi-crypto-signature-h.md#oh_cryptoverify_final) 验签消息数据。
+[OH\_CryptoVerify\_Final()](capi-crypto-signature-h.md#oh_cryptoverify_final) 验签消息数据。
 
-[OH\_CryptoVerify\_Recover](capi-crypto-signature-h.md#oh_cryptoverify_recover) 恢复签名数据。
+[OH\_CryptoVerify\_Recover()](capi-crypto-signature-h.md#oh_cryptoverify_recover) 恢复签名数据。
 
 ### OH\_CryptoVerify\_Update()
 
@@ -181,7 +181,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify *ctx, Crypto_DataBlob *
 
 **参考：**
 
-[OH\_CryptoVerify\_Final](capi-crypto-signature-h.md#oh_cryptoverify_final) 验签消息数据。
+[OH\_CryptoVerify\_Final()](capi-crypto-signature-h.md#oh_cryptoverify_final) 验签消息数据。
 
 ### OH\_CryptoVerify\_Final()
 
@@ -200,7 +200,7 @@ bool OH_CryptoVerify_Final(OH_CryptoVerify *ctx, Crypto_DataBlob *in, Crypto_Dat
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_CryptoVerify](capi-cryptosignatureapi-oh-cryptoverify.md) \*ctx | [in] 验签上下文。不能为NULL。 |
-| [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待验签的数据。如果数据已通过[OH\_CryptoVerify\_Update](capi-crypto-signature-h.md#oh_cryptoverify_update)接口更新了所有数据，此参数可以为NULL。 |
+| [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待验签的数据。如果数据已通过[OH\_CryptoVerify\_Update()](capi-crypto-signature-h.md#oh_cryptoverify_update)接口更新了所有数据，此参数可以为NULL。 |
 | [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*signData | [in] 签名数据。不能为NULL。 |
 
 **返回：**
@@ -219,7 +219,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify *ctx, Crypto_DataBlob 
 
 恢复签名数据，仅支持RSA算法。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放rawSignData内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放rawSignData内存。
 
 **起始版本：** 12
 
@@ -297,7 +297,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify *ctx, CryptoSignature
 
 获取验签上下文的指定参数。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
 
 **起始版本：** 12
 
@@ -343,7 +343,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Create(const char *algoName, OH_CryptoSign **sig
 
 根据给定的算法名称创建签名上下文。
 
-注意：创建的资源必须通过[OH\_CryptoSign\_Destroy](capi-crypto-signature-h.md#oh_cryptosign_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoSign\_Destroy()](capi-crypto-signature-h.md#oh_cryptosign_destroy)销毁。
 
 **起始版本：** 20
 
@@ -362,7 +362,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Create(const char *algoName, OH_CryptoSign **sig
 
 **参考：**
 
-[OH\_CryptoSign\_Init](capi-crypto-signature-h.md#oh_cryptosign_init) 初始化签名上下文。
+[OH\_CryptoSign\_Init()](capi-crypto-signature-h.md#oh_cryptosign_init) 初始化签名上下文。
 
 ### OH\_CryptoSign\_Init()
 
@@ -391,9 +391,9 @@ OH_Crypto_ErrCode OH_CryptoSign_Init(OH_CryptoSign *ctx, OH_CryptoPrivKey *privK
 
 **参考：**
 
-[OH\_CryptoSign\_Update](capi-crypto-signature-h.md#oh_cryptosign_update) 更新待签名的数据。
+[OH\_CryptoSign\_Update()](capi-crypto-signature-h.md#oh_cryptosign_update) 更新待签名的数据。
 
-[OH\_CryptoSign\_Final](capi-crypto-signature-h.md#oh_cryptosign_final) 结束签名操作。
+[OH\_CryptoSign\_Final()](capi-crypto-signature-h.md#oh_cryptosign_final) 结束签名操作。
 
 ### OH\_CryptoSign\_Update()
 
@@ -422,7 +422,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Update(OH_CryptoSign *ctx, const Crypto_DataBlob
 
 **参考：**
 
-[OH\_CryptoSign\_Final](capi-crypto-signature-h.md#oh_cryptosign_final) 结束签名操作。
+[OH\_CryptoSign\_Final()](capi-crypto-signature-h.md#oh_cryptosign_final) 结束签名操作。
 
 ### OH\_CryptoSign\_Final()
 
@@ -434,7 +434,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign *ctx, const Crypto_DataBlob 
 
 结束签名操作。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 20
 
@@ -443,7 +443,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign *ctx, const Crypto_DataBlob 
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_CryptoSign](capi-cryptosignatureapi-oh-cryptosign.md) \*ctx | [in] 签名上下文。不能为NULL。 |
-| [const Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待签名的数据。如果数据已通过[OH\_CryptoSign\_Update](capi-crypto-signature-h.md#oh_cryptosign_update)接口更新了所有数据，此参数可以为NULL。 |
+| [const Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待签名的数据。如果数据已通过[OH\_CryptoSign\_Update()](capi-crypto-signature-h.md#oh_cryptosign_update)接口更新了所有数据，此参数可以为NULL。 |
 | [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] 指向用于存储签名结果的Crypto\_DataBlob结构体的指针。不能为NULL。调用前需将out初始化为{0}，不要预分配out->data内存。 |
 
 **返回：**
@@ -512,7 +512,7 @@ OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign *ctx, CryptoSignature_Par
 
 获取签名上下文的指定参数。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
 
 **起始版本：** 20
 
@@ -558,7 +558,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob *eccSignature
 
 创建ECC签名规格，同时支持SM2签名。
 
-注意：创建的资源必须通过[OH\_CryptoEccSignatureSpec\_Destroy](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoEccSignatureSpec\_Destroy()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_destroy)销毁。
 
 **起始版本：** 20
 
@@ -577,9 +577,9 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob *eccSignature
 
 **参考：**
 
-[OH\_CryptoEccSignatureSpec\_GetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands) 获取ECC签名规格中的r和s值。
+[OH\_CryptoEccSignatureSpec\_GetRAndS()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_getrands) 获取ECC签名规格中的r和s值。
 
-[OH\_CryptoEccSignatureSpec\_SetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands) 设置ECC签名规格中的r和s值。
+[OH\_CryptoEccSignatureSpec\_SetRAndS()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands) 设置ECC签名规格中的r和s值。
 
 ### OH\_CryptoEccSignatureSpec\_GetRAndS()
 
@@ -591,7 +591,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec *
 
 获取ECC签名规格中的r和s值。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放r和s内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放r和s内存。
 
 **起始版本：** 20
 
@@ -637,7 +637,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec *
 
 **参考：**
 
-[OH\_CryptoEccSignatureSpec\_Encode](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode) 将ECC签名规格编码为DER格式的签名数据。
+[OH\_CryptoEccSignatureSpec\_Encode()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_encode) 将ECC签名规格编码为DER格式的签名数据。
 
 ### OH\_CryptoEccSignatureSpec\_Encode()
 
@@ -649,7 +649,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *sp
 
 将ECC签名规格编码为DER格式的签名数据。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 20
 
@@ -664,7 +664,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *sp
 
 | 类型 | 说明 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | CRYPTO\_SUCCESS：操作成功。  CRYPTO\_PARAMETER\_CHECK\_FAILED：spec或out为NULL，或尚未通过[OH\_CryptoEccSignatureSpec\_SetRAndS](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands)设置r和s值。  CRYPTO\_NOT\_SUPPORTED：不支持的操作或算法。  CRYPTO\_MEMORY\_ERROR：内存分配失败。  CRYPTO\_OPERTION\_ERROR：编码失败。 |
+| [OH\_Crypto\_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | CRYPTO\_SUCCESS：操作成功。  CRYPTO\_PARAMETER\_CHECK\_FAILED：spec或out为NULL，或尚未通过[OH\_CryptoEccSignatureSpec\_SetRAndS()](capi-crypto-signature-h.md#oh_cryptoeccsignaturespec_setrands)设置r和s值。  CRYPTO\_NOT\_SUPPORTED：不支持的操作或算法。  CRYPTO\_MEMORY\_ERROR：内存分配失败。  CRYPTO\_OPERTION\_ERROR：编码失败。 |
 
 ### OH\_CryptoEccSignatureSpec\_Destroy()
 

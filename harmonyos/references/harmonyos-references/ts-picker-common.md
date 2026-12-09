@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-picker
 title: 选择器（Picker）公共接口
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > 选择器（Picker）公共接口
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:01+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:66722fafe05af1615fde5bfb821d3b93228b70dc0143f87d6e44e2cd6f5ac497
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-tran
 title: transient_task_api.h
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > C API > 头文件 > transient_task_api.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:30+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9619beba33cbe898eb0c75a25bbf573e1d20428688b749321045a2fcb635fe26
 ---
 

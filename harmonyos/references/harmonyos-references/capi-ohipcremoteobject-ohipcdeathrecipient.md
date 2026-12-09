@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohip
 title: OHIPCDeathRecipient
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 结构体 > OHIPCDeathRecipient
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:56+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5d6e3322fae8ac179823e5796468a9547f1ac1c2c5097fa920a3c97a8dce89bb
 ---
 

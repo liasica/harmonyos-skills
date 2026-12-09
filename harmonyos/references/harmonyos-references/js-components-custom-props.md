@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 数据传递与处理
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 自定义组件 > 数据传递与处理
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3165d221cb0d1e7aa868e9b652e59ce4d37bf822883f353e0fd4df7411786f47
 ---
 

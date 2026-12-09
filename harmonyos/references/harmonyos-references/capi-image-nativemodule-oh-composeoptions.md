@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OH_ComposeOptions
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OH_ComposeOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:58+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:80e999654146ba63c348aab63c612532774675ae01bdf386b6d63d0cb31303c6
 ---
 

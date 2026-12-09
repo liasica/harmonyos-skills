@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rawf
 title: rawfile
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > C API > 模块 > rawfile
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:04+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:37+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:dad735a63273f2986c6c1297ba61a10ac9fd1f4e016bda5750acafb8b33764fc
 ---
 

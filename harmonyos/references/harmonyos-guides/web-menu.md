@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-menu
 title: 使用Web组件菜单处理网页内容
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 处理网页内容 > 使用Web组件菜单处理网页内容
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:29+08:00
+scraped_at: 2026-12-09T12:37:42+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a0891b9d8e8756a0aacc3c434aa201d6d666ec2c301d266e10123ac7297a4b89
+content_hash: sha256:dda0ab0162a3b7f9bc1e060d3204cc20d63a4c9cd0e66bec265af7c26bfd4a36
 ---
 
 菜单作为用户交互的关键组件，其作用是构建清晰的导航体系，通过结构化布局展示功能入口，使用户能够迅速找到目标内容或执行操作。作为人机交互的重要枢纽，它显著提升了Web组件的可访问性和用户体验，是应用设计中必不可少的部分。Web组件菜单类型包括[文本选中菜单](web-menu.md#文本选中菜单)、[上下文菜单](web-menu.md#上下文菜单)和[自定义菜单](web-menu.md#自定义菜单)，应用可根据具体需求灵活选择。
@@ -108,7 +108,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/_WPtbdLqR5q3FgoOUsL10Q/zh-cn_image_0000002797991868.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=2406869D9E4C6CB31568A478036F64C0EC19FEFB1522C2058521212D824B5744)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/cBh7jvFgSCmaFkxGyUsasg/zh-cn_image_0000002801147268.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=3314204FA6EDABCE72605B140ADFDE3C98A98F1F1DE7AF816BB1AA8A578FD4B1)
 
 ## 上下文菜单
 
@@ -256,7 +256,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/K95EevSNRteYF5tcemuqnw/zh-cn_image_0000002826631739.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=6637B1885722E1DF82B00960723A85E4A7DA47125AEF055E735C5F7790B9B44F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/dKgaDHlqT-6xrHXu9q8e5w/zh-cn_image_0000002829707127.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A825DCE1EB834D99BC2610193BEA2962BB8D362141C0E15EA620D2DC5F496F)
 
 ### 关闭上下文菜单
 
@@ -369,7 +369,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/3hQxCAldRJ-zPwcifj-wjA/zh-cn_image_0000002826511799.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=33763370AD905195708608B6A56F0E5F7B115DF4634642252D8D0E90B830A927)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/iERHt0qYR5WHwUgmd_4Ugg/zh-cn_image_0000002829747067.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE8A8803D8499F53891FAB93CA2239A74103B73ADF9026E0D0DB3E79D0F749B4)
 
 自API version 20起，支持绑定长按超链接菜单。可以为图片和链接绑定不同的自定义菜单。
 
@@ -568,7 +568,7 @@ html示例
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/40NMC3wARbqfN6-sTHj2ZQ/zh-cn_image_0000002798151802.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=369D3A74780F221E8E7726E4C55A27C2B3AEA65377719133C757B920BC0E1923)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/nvm87QeERMa0UJ4sGwnkcw/zh-cn_image_0000002801307216.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=781483543E32963C3048AFA535A086E57BEA00054B3F92C759E2AD05312EA8D3)
 
 ## Web菜单保存图片
 
@@ -724,7 +724,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/GYzxI39DQcCJhuJx-PbTxw/zh-cn_image_0000002797991870.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=85D518C20A354F919E7F96ECF6812493846A06F1A18FD7A291E26C75D83CE909)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/L_LmP3-LTI6sL0mkfnvxLQ/zh-cn_image_0000002801147270.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D5228657AA8B178FC57F0A0D179E6547CEBFF6B6A680A8FDFF0238B6B1EE0F)
 
 ## Web菜单获取选中文本
 
@@ -821,7 +821,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/AB8hm83IQJuqnhSDq-ijIA/zh-cn_image_0000002826631741.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F8E0CC37F0C05D5165E9928CEA7E330803D474CED5AD666EB2B32D24E174137)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/tymypcuBQN-RYXeyUdfFBw/zh-cn_image_0000002829707129.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE2797673767583910A0E90BDD2F8E548DE9D25308FEEB4A421F87586F9213E)
 
 ## 常见问题
 
@@ -874,7 +874,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/LZjQ-TA5RbKWJ1OGJw9FBQ/zh-cn_image_0000002826511801.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=74DD2E3CB82BED926CAEA50ABC305DDB292D354886C170DBD0CC18679AF4077B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ySRVtxvJTlCsPVwWPFJ5Fw/zh-cn_image_0000002829747069.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B6B806F0B6BA4BEE387D6345EFF414ABA08EEE25F387B4891DB623E92A68C8)
 
 ### 出现选区时手柄菜单不显示
 
@@ -1025,4 +1025,4 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/C3HktixbRXKls1rd06Ckfg/zh-cn_image_0000002798151804.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F06E429B2CA5DB8C26C45C27DD7A0DC49341AD0428493C5B3DCABBACC6F2C04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/pK9YLC88Q4KVnuLCyP1Cig/zh-cn_image_0000002801307218.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=8898A27448B20A3A32C1F0B4263453FBF4D04D89F6D13C4649356661078DB179)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/nearlink-
 title: cdsm（星闪合作设备集合管理能力）
 breadcrumb: API参考 > 系统 > 网络 > NearLink Kit（星闪服务） > ArkTS API > cdsm（星闪合作设备集合管理能力）
 category: harmonyos-references
-scraped_at: 2026-10-17T06:46:44+08:00
-doc_updated_at: 2026-10-16
+scraped_at: 2026-12-09T12:42:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fb24f41f72bf52120a68fffdc18a403fa667b9c3341ef13c2a884c05f87d0ef6
 ---
 

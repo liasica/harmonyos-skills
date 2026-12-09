@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: "@Builder装饰器：自定义构建函数"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 自定义组件 > 组件扩展装饰器 > @Builder装饰器：自定义构建函数
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:08+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:df109ddab4492f80eaac2a77ba3ad579f13b2fec3e9f3ab4ec101d8426a504e9
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-nested-sc
 title: Web组件嵌套滚动
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > Web组件嵌套滚动
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:27+08:00
+scraped_at: 2026-12-09T12:37:41+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3325efa81421e4149c9cdfc3f5f6b3ccb874dd20d2506a8c74d4ba077fe170b4
+content_hash: sha256:4b3fb04f32880a018657e8b909585925a994ef9742e847726a75bdca42216edb
 ---
 
 Web组件嵌套滚动的典型应用场景为，在页面中，多个独立区域需进行滚动，当用户滚动Web区域内容时，可联动其他滚动区域，实现上下左右全方位滑动页面的嵌套滚动体验。内嵌于可滚动容器（[Grid](../harmonyos-references/ts-container-grid.md)、[List](../harmonyos-references/ts-container-list.md)、[Scroll](../harmonyos-references/ts-container-scroll.md)、[Swiper](../harmonyos-references/ts-container-swiper.md)、[Tabs](../harmonyos-references/ts-container-tabs.md)、[WaterFlow](../harmonyos-references/ts-container-waterflow.md)、[Refresh](../harmonyos-references/ts-container-refresh.md)、[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)）中的Web组件，接收到滑动手势事件后，需要设置ArkUI的[NestedScrollMode](../harmonyos-references/ts-appendix-enums.md#nestedscrollmode10)枚举属性，实现Web组件与ArkUI可滚动容器的嵌套滚动。
@@ -104,7 +104,7 @@ struct NestedScroll {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/pUCzXF9MRUWQJtVahuLSYg/zh-cn_image_0000002826631713.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DDF4453BDB5C43D55702F37DCE642A1F82E436BE1CD6EA3F544F897C0F7D92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/jDRRuMDiR4Chx44GoOUwqA/zh-cn_image_0000002829707101.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043741Z&HW-CC-Expire=31536000000&HW-CC-Sign=59CF2BA4779BB178C3561EE049CE0A722C32CDCBE49B97F0EBEDBC4A465C8280)
 
 ## 使用nestedScroll常见问题
 
@@ -337,7 +337,7 @@ struct Index {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/wEgP9jBpTUqIECp8_o312Q/zh-cn_image_0000002826511773.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=2194FE3E2D3BBD169E64345D2A6C8D56DEC9B11390863800101A568B745F202C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/e11m9GnvTYiaN0W2Z-K0uQ/zh-cn_image_0000002829747041.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043741Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C755DF7B29E93EEC6E296120877F7D6FFC1DE2C1B64EEBEF4B6F992F021DBB)
 
 ## 示例代码
 

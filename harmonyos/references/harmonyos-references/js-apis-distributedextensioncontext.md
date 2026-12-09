@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.application.DistributedExtensionContext (协同Extension上下文)"
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > ArkTS API > @ohos.application.DistributedExtensionContext (协同Extension上下文)
 category: harmonyos-references
-scraped_at: 2026-09-05T06:18:53+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:41:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c92cd9aa51a627ddac9db76a6d9aa5eca6fc722e9a7fe50d9263a26489ef6ac6
 ---
 

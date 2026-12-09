@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 访问控制错误码
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > 错误码 > 访问控制错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:38+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:935ccf256cf9f78e81b7c5bff0d0de9a71cb7846927d6b9fb38ff4da1483ba2a
 ---
 

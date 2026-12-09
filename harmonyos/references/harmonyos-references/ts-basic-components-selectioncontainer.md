@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: SelectionContainer
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > SelectionContainer
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:45+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:759dcdb88baf4b9f6aaf5a9fb24d0cdd478d89fc903f3934db683730a85fbbd4
+scraped_at: 2026-12-09T12:40:35+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:96caee58b7b352a8884300d69a8719d5176ecf5683c69c5ffee13858fae43bc3
 ---
 
 SelectionContainer组件用于为多个文本节点提供跨节点文本选中、复制及菜单扩展能力，支持统一配置选中文本的手柄颜色和高亮颜色，支持灵活的文本拼接策略，支持自定义选择菜单和扩展菜单选项。适用于需要跨多个Text组件实现文本连续选中、统一复制、样式自定义及菜单扩展的场景，解决了多Text组件场景下文本选择体验割裂的问题，提升了用户在复杂文本布局中的交互体验。
@@ -492,7 +492,7 @@ struct SelectionContainerExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/ZsliTNbZRHilQse3FR8vHg/zh-cn_image_0000002826513711.png?HW-CC-KV=V1&HW-CC-Date=20261201T092244Z&HW-CC-Expire=31536000000&HW-CC-Sign=72EA19F00E33D823D2DBF88FBF8E64C1DEA0C8FD10AE54F090428E1E2940A2C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MyFoUmpOS1Gmkm759hbYqA/zh-cn_image_0000002829748997.png?HW-CC-KV=V1&HW-CC-Date=20261209T044034Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AE77387A743B5EB1731F822F16106A2D3DB5BBB575248B75C46E05F6A0EF72C)
 
 ### 示例2（绑定自定义选择菜单）
 
@@ -591,7 +591,7 @@ struct SelectionContainerExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LN4E0km9RWONjakYHpObsw/zh-cn_image_0000002798153716.png?HW-CC-KV=V1&HW-CC-Date=20261201T092244Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C7D9B2BCAFB216CA55982F09EA53252FB1E6FFC900B07D0E7B73A9294DDDC3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/-vg7-9wAR5yS76tE0I3VQw/zh-cn_image_0000002801309142.png?HW-CC-KV=V1&HW-CC-Date=20261209T044034Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B3671E10FA761D83403732DD230E79ED1575EED5C024FC28A4D29BFED43023B)
 
 ### 示例3（扩展菜单选项）
 
@@ -734,7 +734,7 @@ struct SelectionContainerExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/nqqbbImZSSaDtGRGOmXs3A/zh-cn_image_0000002797993782.png?HW-CC-KV=V1&HW-CC-Date=20261201T092244Z&HW-CC-Expire=31536000000&HW-CC-Sign=886F04A4BD7CC28F3F6099D27F70E96A65165F21A0FFE64A11BE530F654EF35E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TMISHgPUSOGS_RTJINhH7g/zh-cn_image_0000002801149198.png?HW-CC-KV=V1&HW-CC-Date=20261209T044034Z&HW-CC-Expire=31536000000&HW-CC-Sign=51AE145614C760502648D58FB551B9B6C905A4578A5F80F7C8A0DBC2A89A8C87)
 
 ### 示例4（通过控制器关闭选择菜单与清除文本选中）
 
@@ -791,4 +791,4 @@ struct SelectionContainerControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/678gfvUuTF2mg7_F_lIlAA/zh-cn_image_0000002826633653.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092244Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CCA0C688BAA930BBB6C9B81EE0830D579F284714CDD69C952DA3CE74F710480)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/bnEtvlOBS-OmDzWI2jBdIw/zh-cn_image_0000002829709053.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044034Z&HW-CC-Expire=31536000000&HW-CC-Sign=075ADF64EE1474DDC4F6F5C1DDC926A9298700FD894689F7F5B20EAFAB52CA63)

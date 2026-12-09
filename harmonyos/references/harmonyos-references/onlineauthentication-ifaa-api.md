@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/onlineaut
 title: IFAA
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > IFAA
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:11+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:78fba8a28034965ee7b1b004c07038c680c572fc9838b359ae23396a815c871c
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.contact (联系人)"
 breadcrumb: API参考 > 应用服务 > Contacts Kit（联系人服务） > ArkTS API > @ohos.contact (联系人)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:13+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1f3e6e2d480b72fcb87c1b17edc2c42cc38f4436d767ae9e59b821917f78dca7
 ---
 

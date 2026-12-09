@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-comput
 title: 消息认证码计算CMAC(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息认证码计算 > 消息认证码计算CMAC(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7d2b9c6d2e9b9e1145441fe6faa770ddadf74d3350dc47553c0d2a9247c3266a
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fc5501d30574718f8e05a33115acbcf4a1b6eddd5fc26c2f77adfc2b0ecf4867
 ---
 
 CMAC通过使用分组密码（如AES）和一个密钥来生成认证码，确保消息在传输过程中未被篡改。
@@ -24,13 +24,13 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ### CMAC（一次性传入）
 
-1. 调用[OH\_CryptoSymKeyGenerator\_Create](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_create)、[OH\_CryptoSymKeyGenerator\_Generate](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate)生成密钥算法为AES128的对称密钥（symKey）。
-2. 调用[OH\_CryptoMac\_Create](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_create)，指定字符串参数'CMAC'，创建MAC算法为CMAC的MAC生成器。
-3. 调用[OH\_CryptoMac\_SetParam](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_setparam)，指定参数CRYPTO\_MAC\_CIPHER\_NAME\_STR，设置分组密码算法名称。
-4. 调用[OH\_CryptoMac\_Init](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_init)，指定共享对称密钥（symKey），初始化MAC对象。
-5. 调用[OH\_CryptoMac\_Update](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_update)，传入自定义消息，进行消息认证码计算。
-6. 调用[OH\_CryptoMac\_Final](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_final)，获取MAC计算结果。
-7. 调用[OH\_CryptoMac\_GetLength](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_getlength)，获取MAC消息认证码的长度，单位为字节。
+1. 调用[OH\_CryptoSymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_create)、[OH\_CryptoSymKeyGenerator\_Generate()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate)生成密钥算法为AES128的对称密钥（symKey）。
+2. 调用[OH\_CryptoMac\_Create()](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_create)，指定字符串参数'CMAC'，创建MAC算法为CMAC的MAC生成器。
+3. 调用[OH\_CryptoMac\_SetParam()](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_setparam)，指定参数CRYPTO\_MAC\_CIPHER\_NAME\_STR，设置分组密码算法名称。
+4. 调用[OH\_CryptoMac\_Init()](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_init)，指定共享对称密钥（symKey），初始化MAC对象。
+5. 调用[OH\_CryptoMac\_Update()](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_update)，传入自定义消息，进行消息认证码计算。
+6. 调用[OH\_CryptoMac\_Final()](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_final)，获取MAC计算结果。
+7. 调用[OH\_CryptoMac\_GetLength()](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_getlength)，获取MAC消息认证码的长度，单位为字节。
 
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
@@ -116,7 +116,7 @@ static OH_Crypto_ErrCode FinalizeCmac(OH_CryptoMac *ctx, Crypto_DataBlob *out, u
     return CRYPTO_SUCCESS;
 }
 
-OH_Crypto_ErrCode doTestCmacOnce()
+OH_Crypto_ErrCode DoTestCmacOnce()
 {
     OH_CryptoSymKey *keyCtx = nullptr;
     OH_CryptoMac *ctx = nullptr;
@@ -162,7 +162,7 @@ cleanup:
 
 ### CMAC（分段传入）
 
-与一次性传入的步骤基本相同，区别在于多次调用[OH\_CryptoMac\_Update](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_update)来处理分段数据。
+与一次性传入的步骤基本相同，区别在于多次调用[OH\_CryptoMac\_Update()](../harmonyos-references/capi-crypto-mac-h.md#oh_cryptomac_update)来处理分段数据。
 
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
@@ -254,7 +254,7 @@ static OH_Crypto_ErrCode FinalizeCmac(OH_CryptoMac *ctx, Crypto_DataBlob *out, u
     return CRYPTO_SUCCESS;
 }
 
-OH_Crypto_ErrCode doTestCmacBySegments()
+OH_Crypto_ErrCode DoTestCmacBySegments()
 {
     OH_CryptoSymKey *keyCtx = nullptr;
     OH_CryptoMac *ctx = nullptr;

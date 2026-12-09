@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: FullScreenLaunchComponent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > FullScreenLaunchComponent
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:54+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f037a146b899ddcf349d8d93e98f62fcdc2992cab67df693ac3fc3c133f6e712
 ---
 

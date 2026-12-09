@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hidebug (Debug调试)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hidebug (Debug调试)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:02+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:298aa5840132a859d764799a966b854f4fcae001f8337b8c85d9207efb9f4e95
 ---
 

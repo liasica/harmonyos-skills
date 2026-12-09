@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 鼠标事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 基础输入事件 > 鼠标事件
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:29+08:00
-doc_updated_at: 2026-09-14
-content_hash: sha256:ee510893c9b742ab3157ce42e98e67a4e958767e909025c6410631b615afb349
+scraped_at: 2026-12-09T12:40:23+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:79aa696158cf5c9b8b01333a0d9e4c588a58b5c6d3e420a3cb982107d04abb59
 ---
 
 鼠标事件用于监听组件上的鼠标点击、移动等交互，可获取鼠标按键、动作、坐标、历史点等事件信息，适用于需要处理鼠标交互、绘制轨迹、手势识别或优化输入响应体验的场景。在鼠标的单个动作触发多个事件时，事件的顺序是固定的，鼠标事件默认冒泡。
@@ -240,7 +240,7 @@ struct MouseEventExample {
 
 鼠标点击时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ciA3T2GsRty-pAP49cNTkg/zh-cn_image_0000002826513307.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092228Z&HW-CC-Expire=31536000000&HW-CC-Sign=87642CBA953E6B0B1577BB3250E9BE5E51E7818950A982C9C6371C9E68BB1CDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/2Y4HqQSnTROGDI0acC4yYQ/zh-cn_image_0000002829748593.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044022Z&HW-CC-Expire=31536000000&HW-CC-Sign=401C18DC9620673DBE5F1D820B778D5F027858D2C3737CF76ABE83FC0558EE83)
 
 ### 示例2（获取当前帧历史点）
 
@@ -321,4 +321,4 @@ struct GetCurrentLocalPositionExample {
 
 鼠标触发事件时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/MMbiZNrvQkmObVi337POaA/zh-cn_image_0000002798153308.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092228Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB8FA9B552DF859480989D0F71CFACA752E93BE34E056E88616838A1D820E2BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/AXWq0_7bTYqC9phmpogLNA/zh-cn_image_0000002801308738.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044022Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B238EA86B361D4AB6DB91F42B1AE25A7FF4569D51A1114C0DEDE0F4D12308CF)

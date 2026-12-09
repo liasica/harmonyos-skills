@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___cl
 title: Rcp_ClientCertificate
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > C API > 结构体 > Rcp_ClientCertificate
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:58+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5814daeadc1cdaff3b5cbbe9fd54939bec6257aab016f7ef6a04449a2a07dee9
 ---
 

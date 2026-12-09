@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_DialogDismissEvent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_DialogDismissEvent
 category: harmonyos-references
-scraped_at: 2026-10-01T07:37:36+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:41:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:284ccee61807ce7a695aa4a87dfede4febcbadb67733f3bbe7e11df9f104bffd
 ---
 

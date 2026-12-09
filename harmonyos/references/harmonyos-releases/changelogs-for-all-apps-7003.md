@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: 针对所有应用的变更
 breadcrumb: 版本说明 > 更多版本 > 26.0.0 > OS平台能力 > OS平台行为变更说明 > 26.0.0 Release引入的行为变更 > 针对所有应用的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:17:43+08:00
+scraped_at: 2026-12-09T12:36:10+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:d40566eaa6c2ade4f463caf58dc336ed4b69df9d49cc30ce37c5e4b8a12dd15b
+content_hash: sha256:73f75143c290afdbfd69dd7dd7a5431addf31df34a007186e79d52e8b9bf4f5f
 ---
 
 ## Ability Kit
@@ -253,11 +253,11 @@ struct MaterialScopeExample {
 
 变更前，Column组件通过systemMaterial设置了沉浸光感，沉浸光感效果生效。示例图片如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/5KkGEboJQMW521EdqbbOow/zh-cn_image_0000002744123695.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB417A47267BE1B2CD7F4C51A27D16FC42D187633A64D4FD91671E98E16B8A68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/WFnIJnozQJebdkQ6pUZydg/zh-cn_image_0000002744123695.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043610Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2401255CC43757E611E5296433A0A3723C2A5E2ED324DA23257EA720422BB4F)
 
 变更后，Column组件通过systemMaterial设置了沉浸光感，由于不处于生效范围内，沉浸光感效果不生效。示例图片如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/OApfuCTSSsuwJ9VLwmVIRw/zh-cn_image_0000002714364828.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=68F0C58C5562F3DEBBD1C88595D58CE770216ED8E0E77878C862D932F893E0DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/lwFU4VkPRGu3Fv0XdVKxUQ/zh-cn_image_0000002714364828.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043610Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5E25DF74AC8DF5A05E9A46E901DE90C002ED5AE8EF22DB7BBCAA959D358CA7)
 
 **起始 API Level**
 
@@ -354,11 +354,11 @@ struct MaterialScopeExample {
 
   在自定义组件中，为Column组件设置了沉浸光感，处于生效范围外，沉浸光感效果不生效。示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ITP2YvlHSQOIg3_hZ8fPqw/zh-cn_image_0000002743963725.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE2EA053E2D59A7C7E5941DD9169F378EC17CE534B0DAE68051C19231A9A7FC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gGY_EfgVTD-YV_AOteMSxA/zh-cn_image_0000002743963725.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043610Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B5527B157518EBA1423E11AD3776E38FB0955C787BCE449AA2946F0308F9174)
 
   在Navigation标题栏中，为Column组件设置了沉浸光感，处于生效范围内，沉浸光感效果生效。示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/KvKo7m0WSu2YIIEh2m3F9Q/zh-cn_image_0000002714524792.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B855139FF6E5FAC33FEDEA98A39D3AC25C71C7877BF787892BB570FAC33D2F5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/CeQDYlK1QcevP8dqGU9ZGQ/zh-cn_image_0000002714524792.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043610Z&HW-CC-Expire=31536000000&HW-CC-Sign=E79D926E78E57A8F22E74CCE25990346C40DEDDEB060FB088F1B145420747515)
 * 底部TabBar适配指导
 
   以下示例展示了将Column组件放置于底部TabBar，使得通过systemMaterial设置的沉浸光感效果生效。
@@ -456,11 +456,11 @@ struct MaterialScopeExample {
 
   在自定义组件中，为Column组件设置了沉浸光感，处于生效范围外，沉浸光感效果不生效。示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/m8syfKHSQuWh_NbumaYIPg/zh-cn_image_0000002744123697.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A78B6997AA11E0F3CBBB3AA10A75847738AD367BEEC91C1C2A18E8D72EE29FA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/bSgG3lquQReUN_mcMvvDSw/zh-cn_image_0000002744123697.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043610Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA320FCAF97C8944B8659729C4AAE1A03E9DC4DCAB1DEEF8A0AF0127AC3A106)
 
   在底部TabBar中，为Column组件设置了沉浸光感，处于生效范围内，沉浸光感效果生效。示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/fxciydyQRKu7az9vfxGHcA/zh-cn_image_0000002714364830.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA23EFCF58B904F17003BDC2CC241E5A6215083CA2C4C4A93EA47C000289A85A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Pcc6L_tEQNa9wunBP0T4xw/zh-cn_image_0000002714364830.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043610Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA882077227CFAF26F645306BE7A1C26B75CBDC4E0CE582A4877C4E52077CA61)
 * 弹窗类组件沉浸光感使用示例
 
   由于不处于Navigation/NavDestination标题栏或横向Tabs中barPosition为BarPosition.End的底部TabBar内，因此以下两个场景，设置于背板的沉浸光感效果不会生效：
@@ -533,7 +533,7 @@ struct MaterialScopeExample {
 
   使用CustomDialog的systemMaterial属性开启弹窗的沉浸光感效果，示例图片如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/hjE37o2rRTuMQal7s_kz_Q/zh-cn_image_0000002743963727.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091742Z&HW-CC-Expire=31536000000&HW-CC-Sign=09ED767BFDF652A0C08EA5B1410D493F922C66532F5431DC1108B897EFFFCCCD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mLulpbpIRYCly1ZAqHkVDg/zh-cn_image_0000002743963727.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043610Z&HW-CC-Expire=31536000000&HW-CC-Sign=461ABD69D3D107FF9F78DA2D5376800B611C323D7318B3CE71983587B70C2E0D)
 
 ## Core File Kit
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.agent.AgentExtensionAbility (智能体扩展组件)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.agent.AgentExtensionAbility (智能体扩展组件)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:46+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:813dafc43840ccb423a597862303ce6a0aa7e0141f5bddbfbdb3a577d2328ccb
+scraped_at: 2026-12-09T12:39:46+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:48dc0275608ccf46ca7bd2c0b48d40645c3590dc2c2dcb50e0cfd9595f2dfb1d
 ---
 
 AgentExtensionAbility继承自[ExtensionAbility](js-apis-app-ability-extensionability.md)，提供智能体扩展能力，包括智能体服务的创建、销毁、连接、断开的生命周期回调接口，以及接收客户端所发送数据和安全认证的回调接口。
@@ -30,7 +30,7 @@ import { AgentExtensionAbility } from '@kit.AbilityKit';
 
 **图1** AgentExtensionAbility生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/gIv3KyIYS5m9-oVF6CAo6g/zh-cn_image_0000002826513211.png?HW-CC-KV=V1&HW-CC-Date=20261201T092146Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F21214B4E95680C5D8228E3BDD74443CE1CA2A43FA3C7655B3F18D2D11BD1B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_dhZQbd3TOKnrfGS0PwTyw/zh-cn_image_0000002829748497.png?HW-CC-KV=V1&HW-CC-Date=20261209T043945Z&HW-CC-Expire=31536000000&HW-CC-Sign=85CB54D47DB55E500F02D0DCF6E2801BDD6B0F2888C2355DD19BB2FB6882E48C)
 
 * **onCreate**
 

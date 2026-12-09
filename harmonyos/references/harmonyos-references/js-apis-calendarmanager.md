@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.calendarManager (日程管理能力)"
 breadcrumb: API参考 > 应用服务 > Calendar Kit（日历服务） > ArkTS API > @ohos.calendarManager (日程管理能力)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:14+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4690474a59feb73823e6455917ec1786fb22db86ac17e75b2c5480a95f88ba27
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohav
 title: AVSession_DeviceInfo
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 结构体 > AVSession_DeviceInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:50+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a70ba8ee96cdd32492b62ab0a9c26cd25b02dda0e476f0a49d744be2c7deb28c
 ---
 

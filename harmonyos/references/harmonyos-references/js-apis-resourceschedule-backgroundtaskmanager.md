@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.resourceschedule.backgroundTaskManager (后台任务管理)"
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > ArkTS API > @ohos.resourceschedule.backgroundTaskManager (后台任务管理)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:36+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:970753e7d29915a0408024b9d428b76fea4ebf67b87be11bf5bb1875ad218ef4
 ---
 

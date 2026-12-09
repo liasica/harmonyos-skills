@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohav
 title: AVSession_PlaybackPosition
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 结构体 > AVSession_PlaybackPosition
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d2a781e181d39972d33e6025ce9d7231ad818204ec56227fa4a419cba4a74fd7
 ---
 

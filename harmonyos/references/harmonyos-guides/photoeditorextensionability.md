@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/photoeditorex
 title: 拉起图片编辑类应用（startAbilityByType）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起图片编辑类应用（startAbilityByType）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:02+08:00
+scraped_at: 2026-12-09T12:37:19+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:a519b6d7cf3bca779bdc99004654d0576b310ee4b1a5cd59064dd93d27adac41
+content_hash: sha256:ae025ed998fbcec13efdedd480dbd07b2e3d7f85bddbea4de355bf999a5116f5
 ---
 
 ## 使用场景
@@ -14,7 +14,7 @@ content_hash: sha256:a519b6d7cf3bca779bdc99004654d0576b310ee4b1a5cd59064dd93d27a
 
 流程示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/ZIHcrU7MSbePLyGr6y9MUw/zh-cn_image_0000002826630689.png?HW-CC-KV=V1&HW-CC-Date=20261201T091901Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A008D27BCA6F5B3A96A412918F1FBD05ABE7DC295BA385C06FA7499322FBF7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/HFqdcf4vRy-DVkIDC47eIQ/zh-cn_image_0000002829706083.png?HW-CC-KV=V1&HW-CC-Date=20261209T043719Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D5FFA7692FDE724857541966B5B4A9A85750203DE2AE0DE13CBB5DA955893B)
 
 例如：用户在图库App中选择编辑图片时，图库App可以通过startAbilityByType拉起图片编辑类应用扩展面板。用户可以从已实现PhotoEditorExtensionAbility应用中选择一款，并进行图片编辑。
 

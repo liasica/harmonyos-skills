@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_sym_cipher.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_sym_cipher.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:56+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:eed011c0335038fafe1707edbde22b00ef36360bc3f1540100803f1cd941a862
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:e2800334d02adf4dc1c5df05c8a90e67df94cb41047e6fa011eb4c74d2cf587c
 ---
 
 ## 概述
@@ -41,13 +41,13 @@ content_hash: sha256:eed011c0335038fafe1707edbde22b00ef36360bc3f1540100803f1cd94
 
 | 名称 | 描述 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode OH\_CryptoSymCipherParams\_Create(OH\_CryptoSymCipherParams \*\*params)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_create) | 创建对称密钥加解密参数。  注意：创建的资源必须通过[OH\_CryptoSymCipherParams\_Destroy](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSymCipherParams\_Create(OH\_CryptoSymCipherParams \*\*params)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_create) | 创建对称密钥加解密参数。  注意：创建的资源必须通过[OH\_CryptoSymCipherParams\_Destroy()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy)销毁。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoSymCipherParams\_SetParam(OH\_CryptoSymCipherParams \*params, CryptoSymCipher\_ParamsType paramsType, Crypto\_DataBlob \*value)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam) | 设置加解密参数。 |
 | [void OH\_CryptoSymCipherParams\_Destroy(OH\_CryptoSymCipherParams \*params)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy) | 销毁加解密参数。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSymCipher\_Create(const char \*algoName, OH\_CryptoSymCipher \*\*ctx)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create) | 根据给定的算法名称创建对称密钥加解密上下文。  注意：创建的资源必须通过[OH\_CryptoSymCipher\_Destroy](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSymCipher\_Create(const char \*algoName, OH\_CryptoSymCipher \*\*ctx)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create) | 根据给定的算法名称创建对称密钥加解密上下文。  注意：创建的资源必须通过[OH\_CryptoSymCipher\_Destroy()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)销毁。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoSymCipher\_Init(OH\_CryptoSymCipher \*ctx, Crypto\_CipherMode mod, OH\_CryptoSymKey \*key, OH\_CryptoSymCipherParams \*params)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init) | 使用给定的加解密模式、密钥和参数初始化加解密操作。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSymCipher\_Update(OH\_CryptoSymCipher \*ctx, Crypto\_DataBlob \*in, Crypto\_DataBlob \*out)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update) | 更新加解密数据，输出已加密或已解密的数据。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSymCipher\_Final(OH\_CryptoSymCipher \*ctx, Crypto\_DataBlob \*in, Crypto\_DataBlob \*out)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final) | 结束加解密操作，输出最终结果。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSymCipher\_Update(OH\_CryptoSymCipher \*ctx, Crypto\_DataBlob \*in, Crypto\_DataBlob \*out)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update) | 更新加解密数据，输出已加密或已解密的数据。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSymCipher\_Final(OH\_CryptoSymCipher \*ctx, Crypto\_DataBlob \*in, Crypto\_DataBlob \*out)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final) | 结束加解密操作，输出最终结果。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [const char \*OH\_CryptoSymCipher\_GetAlgoName(OH\_CryptoSymCipher \*ctx)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_getalgoname) | 获取对称密钥加解密算法名称。 |
 | [void OH\_CryptoSymCipher\_Destroy(OH\_CryptoSymCipher \*ctx)](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy) | 销毁对称密钥加解密上下文。 |
 
@@ -83,7 +83,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_Create(OH_CryptoSymCipherParams **par
 
 创建对称密钥加解密参数。
 
-注意：创建的资源必须通过[OH\_CryptoSymCipherParams\_Destroy](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoSymCipherParams\_Destroy()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy)销毁。
 
 **起始版本：** 12
 
@@ -101,7 +101,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_Create(OH_CryptoSymCipherParams **par
 
 **参考：**
 
-[OH\_CryptoSymCipherParams\_SetParam](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam) 设置加解密参数。
+[OH\_CryptoSymCipherParams\_SetParam()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam) 设置加解密参数。
 
 ### OH\_CryptoSymCipherParams\_SetParam()
 
@@ -121,7 +121,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *pa
 | --- | --- |
 | [OH\_CryptoSymCipherParams](capi-cryptosymcipherapi-oh-cryptosymcipherparams.md) \*params | [in] 加解密参数。不能为NULL。 |
 | [CryptoSymCipher\_ParamsType](capi-crypto-sym-cipher-h.md#cryptosymcipher_paramstype) paramsType | [in] 设置的加解密参数类型。 |
-| [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*value | [in] 参数值。本接口为浅拷贝，不会复制value中的数据。 调用者必须确保value指向的内存在[OH\_CryptoSymCipher\_Init](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)调用完成前保持有效。不能为NULL。 |
+| [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*value | [in] 参数值。本接口为浅拷贝，不会复制value中的数据。 调用者必须确保value指向的内存在[OH\_CryptoSymCipher\_Init()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)调用完成前保持有效。不能为NULL。 |
 
 **返回：**
 
@@ -157,7 +157,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char *algoName, OH_CryptoSymCi
 
 根据给定的算法名称创建对称密钥加解密上下文。
 
-注意：创建的资源必须通过[OH\_CryptoSymCipher\_Destroy](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoSymCipher\_Destroy()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)销毁。
 
 **起始版本：** 12
 
@@ -176,7 +176,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char *algoName, OH_CryptoSymCi
 
 **参考：**
 
-[OH\_CryptoSymCipher\_Init](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init) 使用给定的加解密模式、密钥和参数初始化加解密操作。
+[OH\_CryptoSymCipher\_Init()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init) 使用给定的加解密模式、密钥和参数初始化加解密操作。
 
 ### OH\_CryptoSymCipher\_Init()
 
@@ -207,9 +207,9 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_Cipher
 
 **参考：**
 
-[OH\_CryptoSymCipher\_Update](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update) 更新加解密数据，输出已加密或已解密的数据。
+[OH\_CryptoSymCipher\_Update()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update) 更新加解密数据，输出已加密或已解密的数据。
 
-[OH\_CryptoSymCipher\_Final](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final) 结束加解密操作，输出最终结果。
+[OH\_CryptoSymCipher\_Final()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final) 结束加解密操作，输出最终结果。
 
 ### OH\_CryptoSymCipher\_Update()
 
@@ -221,7 +221,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_Data
 
 更新加解密数据，输出已加密或已解密的数据。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 12
 
@@ -241,7 +241,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_Data
 
 **参考：**
 
-[OH\_CryptoSymCipher\_Final](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final) 结束加解密操作，输出最终结果。
+[OH\_CryptoSymCipher\_Final()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final) 结束加解密操作，输出最终结果。
 
 ### OH\_CryptoSymCipher\_Final()
 
@@ -253,7 +253,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataB
 
 结束加解密操作，输出最终结果。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 12
 
@@ -262,7 +262,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataB
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_CryptoSymCipher](capi-cryptosymcipherapi-oh-cryptosymcipher.md) \*ctx | [in] 对称密钥加解密上下文。不能为NULL。 |
-| [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待加密或解密的数据。如果数据已通过[OH\_CryptoSymCipher\_Update](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)接口更新了所有数据，此参数可以为NULL。 |
+| [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*in | [in] 待加密或解密的数据。如果数据已通过[OH\_CryptoSymCipher\_Update()](capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)接口更新了所有数据，此参数可以为NULL。 |
 | [Crypto\_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] 指向用于存储最终结果的Crypto\_DataBlob结构体的指针。不能为NULL。调用前需将out初始化为{0}，不要预分配out->data内存。 |
 
 **返回：**

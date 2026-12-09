@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/reader-book-i
 title: 获取书籍信息
 breadcrumb: 指南 > 应用服务 > Reader Kit（阅读服务） > 书籍内容解析 > 获取书籍信息
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:47+08:00
+scraped_at: 2026-12-09T12:38:51+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:2b2d8f50c2c59acff2de69f1ac949063efb19124018f7a2482379bf9bcd00c54
+content_hash: sha256:33f91a8a3c3e698f05f32a506c13128fd8d1ac62c4437ed5f92dca5726c9c5a0
 ---
 
 在导入本地书籍到书架时，开发者需通过[DocumentViewPicker](../harmonyos-references/js-apis-file-picker.md#documentviewpicker)先将书籍文件导入到[应用沙箱目录](app-sandbox-directory.md)，然后利用解析能力获取书籍信息，包括书封、书名及作者等，以完成书架内容的展示。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/h-vTl_BoRPmx86ffFRWClg/zh-cn_image_0000002797992982.png?HW-CC-KV=V1&HW-CC-Date=20261201T092047Z&HW-CC-Expire=31536000000&HW-CC-Sign=28B024B0454469C2F38021A48CC6723A944C0DECF6745E4441EC206D316CE70A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/IXsKQcr6QByRC_Mw6DSQyw/zh-cn_image_0000002801148400.png?HW-CC-KV=V1&HW-CC-Date=20261209T043851Z&HW-CC-Expire=31536000000&HW-CC-Sign=9006C828141DB62A8B235D9851B1C6C1DB8AD631BB15FFF0CB37D5ED16357E03)
 
 ## 接口说明
 

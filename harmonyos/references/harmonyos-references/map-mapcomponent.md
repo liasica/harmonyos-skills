@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-mapco
 title: MapComponent（地图组件）
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS组件 > MapComponent（地图组件）
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:00+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:099cae27e62cbd68a7ab01694b253b4c917ac7d4ebb2d026d8bade8c8f1ac1fd
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 输入法框架错误码
 breadcrumb: API参考 > 应用框架 > IME Kit（输入法开发服务） > 错误码 > 输入法框架错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:36+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:32+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5d642ded65ee9663fff7aa98b5bccdc59956afd8d95f0ad7d3f82003a8f88ca9
 ---
 

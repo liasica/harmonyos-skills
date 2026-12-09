@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-inpu
 title: input
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > C API > 模块 > input
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:47+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:81e222094aee77f549db9f306de44129ab5114a39f9d58361b0d41c0843c51d8
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_image.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > native_image.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:44+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:33+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:aa85b3eeaf6ad2c13346318dfa3eb807da5a781b9dac5b4637b25769dafcc641
 ---
 

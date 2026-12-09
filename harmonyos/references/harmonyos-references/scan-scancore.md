@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scan-scan
 title: scanCore (扫码公共信息)
 breadcrumb: API参考 > 媒体 > Scan Kit（统一扫码服务） > ArkTS API > scanCore (扫码公共信息)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:52+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:33bc037270974d9b6783bc5f01b270f4dd78ea192dd180885cb0da15039fe811
 ---
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-extend
 title: "@Extend装饰器：定义扩展组件样式"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > @Extend装饰器：定义扩展组件样式
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:11+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:c4f85b9e95b192babb52a34597cbf3edd004e949ebfa84f69e18d1553e020fc2
+scraped_at: 2026-12-09T12:37:27+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:57b1c7d0feafbdfd38bcbebeacafde5bfedac5a13385b62849a95e7f63df5086
 ---
 
 在前文的示例中，可以使用[@Styles](arkts-style.md)复用样式，在@Styles的基础上，我们提供了[@Extend](../harmonyos-references/ts-custom-component-decorator-extend.md#extend)，用于扩展组件样式。
 
 **说明** 
 
-从API version 9开始支持。
+从API version 7开始支持。
 
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
 
@@ -59,7 +59,7 @@ content_hash: sha256:c4f85b9e95b192babb52a34597cbf3edd004e949ebfa84f69e18d1553e0
     .fancy()
   }
   ```
-* 和@Styles不同，@Extend装饰的方法支持传入参数，调用遵循TS方法传值调用。
+* 和@Styles不同，@Extend装饰的方法支持传入参数，调用遵循TS方法传值调用规则。
 
   ```typescript
   // xxx.ets
@@ -139,7 +139,7 @@ content_hash: sha256:c4f85b9e95b192babb52a34597cbf3edd004e949ebfa84f69e18d1553e0
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/L4NC1JJdReSf96Zi1SZefA/zh-cn_image_0000002826630823.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=27130C17EA55AAEBB4C1B265992FB4DF9F53DFAA9707E2B5C3ECABC334CD4C39)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ZXLiVycaQaKmyuhXefonow/zh-cn_image_0000002829706215.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD031BC5DA7862D030F89ACDF29656285A87CB9B9B4749756A7F04AED1423777)
 
 ## 限制条件
 
@@ -307,7 +307,7 @@ struct FancyUse {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/2rKJ0HC5SK6JjuCx_CYQTw/zh-cn_image_0000002826510881.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=A75EEFDA95F5C0AF2FD928447DC20A1EDC8E192859047814B83C01DB4C87DB54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Iq8nF1ERSPmot6Uec5xZrw/zh-cn_image_0000002829746159.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=055D874F2C2CB1CC560E4D2AFFBC531949E2CEA341364BD22C2F7F344FC2F38C)
 
 使用@Extend将样式组合复用，示例如下。
 

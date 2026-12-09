@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cust
 title: custom_span.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > custom_span.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:20+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:41:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9214db58c570ae891115a3d4f27fbfa60009371772b897238e2cdef2d5eef941
 ---
 

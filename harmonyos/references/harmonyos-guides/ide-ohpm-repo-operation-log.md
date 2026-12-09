@@ -3,26 +3,26 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: 操作日志
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 页面功能介绍 > 操作日志
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:05+08:00
+scraped_at: 2026-12-09T12:39:07+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:ae14bb9878fb5f5900b9854e45c5aca1334930fa1c399ea3aa268df0dd55a822
+content_hash: sha256:420d57417a80df726954f4b1cf89898d59e87c5a00b22ede36ad379e1cf12359
 ---
 
 操作日志界面显示用户通过ohpm-repo管理界面进行的所有操作，以及通过ohpm命令行工具执行publish，unpublish和dist-tags等相关命令所记录的日志。操作日志界面分为两个部分：第一部分为筛选条件，第二部分是展示符合筛选条件的数据。
 
 操作日志的数据每隔一天会定时清除，默认保留100天内的操作日志数据，数据保留时间可通过config.yaml中配置项[operation\_log\_retention](ide-ohpm-repo-configuration.md#li38847353322)设定。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/CdE206xeTq6zXIpz8sO2zQ/zh-cn_image_0000002793023496.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DEA92F212191048058DFB5DDBFBBF19468213D9D4CA0B0A511B59F93BE8585A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Kppgl698TDWUNuU1ZvYdog/zh-cn_image_0000002793023496.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=61EB7410841F8E238EF5816E6159225CBDEDFD4CD364148B0D50447F9700D9B9 "单击放大")
 
 数据筛选：操作日志的数据筛选类别有五类，分别为：用户类型，事件类型，操作类型，操作时间区间和操作对象的用户名。
 
 * 用户类型：分为系统管理员用户和普通用户，当选中普通用户时，只会显示普通用户的操作日志信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/CQ4Vn26tSJiLdHkJDp8aaA/zh-cn_image_0000002821823447.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B3AD9C19671F98AD5ABF49E0D45C605ED33BD10BDDF91A4691FD147DDBE22F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/2L8xygteROKTxv1Fr3hDmA/zh-cn_image_0000002821823447.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A821DE378F592B58188EDAB9D65245559FC2B7CF4EB62F1C9DDEA13D3C382F "单击放大")
 * 事件类型：六种事件类型包括用户管理、仓库管理、包权限管理、认证管理、组织管理、系统设置。通过选择事件类型进行日志的筛选。
   + 例如当事件类型选择用户管理中的新增用户时，操作日志界面仅显示事件类型为新增用户的日志信息。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/R4NdYlmcRSSXJro1eWAWKg/zh-cn_image_0000002821743431.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE7BED326A2FA8348A8C5976FBDB7C7681E4297F26B61A68909B2C3D8D1857D "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Sn48IITKTeWVDv2bkT7cIg/zh-cn_image_0000002821743431.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=818D9AC9E051916FCC3AC6E4E5043C170A195C2F349EEE3ADE49525011D57004 "单击放大")
   + 事件类型具体内容见下表：当选择一级事件类型时，将自动包含所有二级事件类型和三级事件类型；当选择二级事件类型时，自动包含所有三级事件类型。
 
     | 一级事件类型 | 二级事件类型 | 三级事件类型 |
@@ -70,10 +70,10 @@ content_hash: sha256:ae14bb9878fb5f5900b9854e45c5aca1334930fa1c399ea3aa268df0dd5
     | 更新系统安全配置 | - |
   + 操作结果：选择成功/失败进行筛选。如操作结果选择失败，操作日志页面结果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/9Zv0dqA9TsiE-Xe125-7lw/zh-cn_image_0000002821743445.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=79084948FE3FFA95E92BBB61E8B337567AEC164B2077639F2B7839F8B1A884FC "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Kk3Tspp0RNqgvMFWEojO6A/zh-cn_image_0000002821743445.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D20D72AE97BCBB8121411C20C7CCA9BB94750D9F1D79A3922CF933501986013 "单击放大")
   + 操作时间区间：选中操作时间的区间进行筛选。如区间时间选择在2026.6.27到2026.7.4，操作日志页面结果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/-P2y1rmUT_uGeQnYbSrAgw/zh-cn_image_0000002793023506.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=543B74EBC35E4276CAAE438D792FF0248A21A4871B1B812DD568523CDD2735C6 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Fn88hJzeQXm7t7SmU54sAA/zh-cn_image_0000002793023506.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC4635DE34F2060372901665D490AACD879D12D7A1B313B20B8B1AC89729AA3D "单击放大")
   + 操作对象用户名：输入操作对象用户名进行筛选。如输入用户名为user，操作日志页面结果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Id00fjEdQKisJixMWEYHIg/zh-cn_image_0000002792863524.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AE56DF2055EB94734E9A41F16CEF6DCF04FFE15FD183C4CB28B7B8080C8FFAF "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/2NG1aPEvRVSpeOhEz2sdMQ/zh-cn_image_0000002792863524.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=02508E234DAE2D183CCC346D5BFD97517D824EAA715FBD6B153F76DCB9F9A74C "单击放大")

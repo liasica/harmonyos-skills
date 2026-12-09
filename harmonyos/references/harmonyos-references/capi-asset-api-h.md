@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asse
 title: asset_api.h
 breadcrumb: API参考 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > C API > 头文件 > asset_api.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:45+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:7d78ef52f760b8bdb9def2d1bf1359fa9fc85c1139dd54fa3d027f9feb383981
+scraped_at: 2026-12-09T12:41:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9e228d11418a54885c31844c7a674433dd6ccf75db81d86428783ea63b898322
 ---
 
 ## 概述
@@ -138,7 +138,7 @@ int32_t OH_Asset_PreQuery(const Asset_Attr *query, uint32_t queryCnt, Asset_Blob
 | --- | --- |
 | const [Asset\_Attr](capi-assettype-asset-attr.md) \*query | 关键资产的查询条件。 |
 | uint32\_t queryCnt | 关键资产查询条件的个数。 |
-| [Asset\_Blob](capi-assettype-asset-blob.md) \*challenge | 挑战值，在后续调用[OH\_Asset\_Query](capi-asset-api-h.md#oh_asset_query)时使用。 |
+| [Asset\_Blob](capi-assettype-asset-blob.md) \*challenge | 挑战值，在后续调用[OH\_Asset\_Query()](capi-asset-api-h.md#oh_asset_query)时使用。 |
 
 **返回：**
 
@@ -188,7 +188,7 @@ int32_t OH_Asset_PostQuery(const Asset_Attr *handle, uint32_t handleCnt)
 
 | 参数项 | 描述 |
 | --- | --- |
-| const [Asset\_Attr](capi-assettype-asset-attr.md) \*handle | 待处理的查询句柄，当前包含[OH\_Asset\_PreQuery](capi-asset-api-h.md#oh_asset_prequery)执行成功返回的挑战值。 |
+| const [Asset\_Attr](capi-assettype-asset-attr.md) \*handle | 待处理的查询句柄，当前包含[OH\_Asset\_PreQuery()](capi-asset-api-h.md#oh_asset_prequery)执行成功返回的挑战值。 |
 | uint32\_t handleCnt | 句柄属性集合中元素的个数。 |
 
 **返回：**
@@ -239,7 +239,7 @@ Asset_Attr *OH_Asset_ParseAttr(const Asset_Result *result, Asset_Tag tag)
 
 | 参数项 | 描述 |
 | --- | --- |
-| const [Asset\_Result](capi-assettype-asset-result.md) \*result | 从[OH\_Asset\_Query](capi-asset-api-h.md#oh_asset_query)中获取的查询结果。 |
+| const [Asset\_Result](capi-assettype-asset-result.md) \*result | 从[OH\_Asset\_Query()](capi-asset-api-h.md#oh_asset_query)中获取的查询结果。 |
 | [Asset\_Tag](capi-asset-type-h.md#asset_tag) tag | 待获取的属性标签。 |
 
 **返回：**
@@ -264,7 +264,7 @@ void OH_Asset_FreeBlob(Asset_Blob *blob)
 
 | 参数项 | 描述 |
 | --- | --- |
-| [Asset\_Blob](capi-assettype-asset-blob.md) \*blob | 从[OH\_Asset\_PreQuery](capi-asset-api-h.md#oh_asset_prequery)获取的挑战值。 |
+| [Asset\_Blob](capi-assettype-asset-blob.md) \*blob | 从[OH\_Asset\_PreQuery()](capi-asset-api-h.md#oh_asset_prequery)获取的挑战值。 |
 
 ### OH\_Asset\_FreeResultSet()
 
@@ -282,4 +282,4 @@ void OH_Asset_FreeResultSet(Asset_ResultSet *resultSet)
 
 | 参数项 | 描述 |
 | --- | --- |
-| [Asset\_ResultSet](capi-assettype-asset-resultset.md) \*resultSet | 从[OH\_Asset\_Query](capi-asset-api-h.md#oh_asset_query)得到的查询结果列表。 |
+| [Asset\_ResultSet](capi-assettype-asset-resultset.md) \*resultSet | 从[OH\_Asset\_Query()](capi-asset-api-h.md#oh_asset_query)得到的查询结果列表。 |

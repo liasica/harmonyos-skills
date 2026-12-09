@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-bin
 title: 应用程序包集成bin文件（PC/2in1）
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 典型场景的开发指导 > 应用程序包集成bin文件（PC/2in1）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:57+08:00
+scraped_at: 2026-12-09T12:37:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0a7340128035a335b41248c20f538f1ff58e8b8857881731ab0c333d99b72f49
+content_hash: sha256:a6256de0b89707900c49d1d8f29902f3caf111522418ded969059e07bb0ce8e0
 ---
 
 从API版本24开始，HAP包支持集成、加载并独立运行bin文件，有效拓展了应用的能力边界。开发者可在标准HAP应用内嵌入各类平台二进制工具与可执行程序，依托HarmonyOS运行时环境完成程序调度、脚本解析与任务执行，弥补无法直接调用本地化二进制工具的短板。基于此能力，应用可实现外部脚本解析、第三方工具调用等扩展功能；同时，bin文件的运行全程受系统安全机制管控，兼顾功能拓展性与系统安全性。
@@ -141,7 +141,7 @@ bin文件被拉起后，如需使用受保护的系统能力，应独立声明�
 
 例如，需要将HAP部署在abi类型为arm64-v8a的PC/2in1设备上时，bin文件EXAMPLE应放置在如下目录：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/GIHVjhKWQCyFYBNGY2dong/zh-cn_image_0000002798150706.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD2925B624C6E6B02202A8329BBE567DEE2CC0932234519BEFA066349FFFD0F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/rrUouGCwQOCqoF8OngHevQ/zh-cn_image_0000002801146180.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=10D8B043462AFD3B2400184877F4B7FB089256CD564ECF577AB93E7E47F931C4)
 
 在[module.json5](module-configuration-file.md)中配置[executablebinarypaths标签](module-configuration-file.md#executablebinarypaths标签)，用于声明HAP中包含的可执行bin文件。该标签配置bin文件的路径，为相对路径，必须以libs/{abi}/为前缀，其中{abi}为设备CPU架构类型（如arm64-v8a、x86\_64、armeabi-v7a）：
 

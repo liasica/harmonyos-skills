@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_bitmap.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_bitmap.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:602050de9308a560354a32eea6bd6ae0425b0813ee7739be68b1d1c99febde3c
 ---
 

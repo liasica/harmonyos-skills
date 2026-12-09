@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Functions
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > @ohos.multimedia.media (媒体服务) > Functions
 category: harmonyos-references
-scraped_at: 2026-10-31T07:38:16+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:43:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:79e99475b11db4c0d5241695805109a3314be91f485a1138e946d14ff9dc1fda
 ---
 

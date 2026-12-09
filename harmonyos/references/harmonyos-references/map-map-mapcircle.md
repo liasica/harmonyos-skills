@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-m
 title: Interface (MapCircle)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (MapCircle)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:58+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7197e280b10cefbd4ddad74943e14174db8243def683b90b5a6af60c3192eed3
 ---
 

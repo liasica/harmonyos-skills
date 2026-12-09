@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (VideoOutput)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (VideoOutput)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:32+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:40eed6a5421d7cd901bff384c4df0dec2d1e0d90f2f17dc9d9856857ce93394c
 ---
 

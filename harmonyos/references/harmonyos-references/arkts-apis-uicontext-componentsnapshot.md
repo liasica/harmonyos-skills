@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (ComponentSnapshot)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (ComponentSnapshot)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:18+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:d106b3f34b19eaf2ce7205b996888809b72870a8ce710f91b3d7a3225d3cdbc7
+scraped_at: 2026-12-09T12:40:15+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:2f09aa4bbc653f6e006528ee39d6f00ee7238947f53614bb5b667be2886375d5
 ---
 
 提供获取组件截图的能力，包括已加载组件和未加载组件的截图，适用于需要获取组件渲染结果用于展示或后续处理的场景。
@@ -93,7 +93,7 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/FBhoC7WvQMev-TVC3IAeJw/zh-cn_image_0000002826513225.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092217Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A9FFCAD1B3E143F4CBF3968305227A544C3FF17754BA7254E2121475624C721)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/DFu8shZIQ0qec49rc-jDDg/zh-cn_image_0000002829748511.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FC99E5002B937AF8802EA98E8DFCD5ED2AD79E98B522F8EC8DF800B39C0870C)
 
 ## get12+
 

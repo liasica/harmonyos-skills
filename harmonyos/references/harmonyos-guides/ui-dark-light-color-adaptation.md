@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-dark-light
 title: 应用深浅色适配
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 主题设置 > 应用深浅色适配
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:21+08:00
+scraped_at: 2026-12-09T12:37:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:200f67920b825932271c6d29c042ef222d048da6de6c5b7a08841e76c52527ff
+content_hash: sha256:d31360de3e111718ab21e44cabbea232130d4531050035f09fa419c5ddc93f69
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:200f67920b825932271c6d29c042ef222d048da6de6c5b7a08841e76c52
 
      图1 resources目录结构示意
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/OTRblZgHT82xyAEe3HuemQ/zh-cn_image_0000002826511571.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DB0A6D246B3684E7178EE18DA6A88FA6B5CFB817E2EAF8FBEC9371B2007B8A3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/h0j7zIf5STu6jvDjzZfeXg/zh-cn_image_0000002829746845.png?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FDF84F14588BF0941157D4D71026F62F6E1291A7A8580589E1FF2B11E11D8D7)
 
      例如，开发者可在这两个color.json中定义同名配色定义并赋予不同的色值。
 
@@ -195,7 +195,7 @@ onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
    * 如果应用工程dark目录下有深色资源，则系统组件在深色模式下会自动切换成为深色。
    * 如果应用工程dark目录下没有任何深色资源，则系统组件在深色模式下仍会保持浅色体验。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/9WKBS0BUR0autQIOEKQCfQ/zh-cn_image_0000002798151572.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACC4DFAC3985E57025BD236A1E3F5C12103C2B49F5B4CD336BC02AA59CC6BDF)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-Qm8W_rCSY-IIXcad7X2HA/zh-cn_image_0000002801306992.png?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D969FAFF0C40E7661CAA1D572FDDC18AB427CF8907E2B232163E1486C8A3E51)
 
 如果应用全部都是由系统组件/系统颜色开发，且想要跟随系统切换深浅色模式时，请参考以下示例修改代码来保证应用体验。
 

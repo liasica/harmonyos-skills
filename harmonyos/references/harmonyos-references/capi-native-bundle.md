@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: Native_Bundle
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > C API > 模块 > Native_Bundle
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:06+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:51+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c220bc0ea80cdb5879bad39437501285c4a90e2d96ad9c8f9815599d4ac7f648
 ---
 

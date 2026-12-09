@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-commo
 title: 混合支付场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 通用收银台接入 > 混合支付场景
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:43+08:00
+scraped_at: 2026-12-09T12:38:48+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7235b340622a88e82e02e3066e771d671ea88b7295c06eb022695de16c51996a
+content_hash: sha256:fd904b5c5182a86a31f33366807625f3e39e83b3f62add813ad2b33b602584f2
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:7235b340622a88e82e02e3066e771d671ea88b7295c06eb022695de16c5
 
 通用收银台混合支付页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/kQaxt-f4Q9yxUebNdNJ-Rw/zh-cn_image_0000002826512849.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=796C6B15BCC31845DFA82F51D280C02001E3041965F1ACF81D8B1D2619555F57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/rSed6gK1RqyqlhMoc-TiQQ/zh-cn_image_0000002829748139.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8F3C35526DF426190B81CDA4383FB38C2BF37B68D45D7C5B1B4F46CFC4E4BE7)
 
 ## 接入流程
 
@@ -34,7 +34,7 @@ content_hash: sha256:7235b340622a88e82e02e3066e771d671ea88b7295c06eb022695de16c5
 
 混合支付模式，收银台上用户可选择华为支付或三方支付方式支付。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/pnJ0rj1nTk6d-E0tYrA3JQ/zh-cn_image_0000002798152854.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=17F7DAFAC221DAC7A006C4ED96C769D57064BEC4F4A882453E98F641C4018B30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OqGxl46JQA2JVUkZ05ovYg/zh-cn_image_0000002801308284.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=6196F726542C6029EF1D7E7CFF3E69C4D027485682260E34EAED7F9C90124048)
 
 1. 商户客户端请求商户服务器创建订单。
 2. 商户服务器按照商户模型调用Payment Kit服务端[直连商户预下单](../harmonyos-references/payment-prepay.md)或[平台类商户/服务商预下单](../harmonyos-references/payment-agent-prepay.md)接口。

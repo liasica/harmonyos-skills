@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___dn
 title: Rcp_DnsServers
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > C API > 结构体 > Rcp_DnsServers
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:58+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5e7002d0d1e16c4c23c7e337d107056d9fd347c97d4b8a21e4c59b10678d8495
 ---
 

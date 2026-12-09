@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: OH_ArkUI_LineSpacingStyle
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > OH_ArkUI_LineSpacingStyle
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:52+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e5aa13b45ba38f2139629c16e4889caf32d970fdee224159f4e94e82869a6f71
 ---
 

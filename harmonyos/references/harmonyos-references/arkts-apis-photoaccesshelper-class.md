@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Classes (其他)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Classes (其他)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:44+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c44d481b56aa8dbf0192520fb807595cfbc14632e9f70c61d08fd5baca03fe79
 ---
 

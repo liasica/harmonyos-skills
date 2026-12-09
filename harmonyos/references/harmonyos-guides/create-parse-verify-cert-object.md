@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-parse-
 title: 证书对象的创建、解析和校验
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书对象的创建、解析和校验
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:1bebf1c862f86ca240533ac743e025efff6474428966c132afd39f2293a79c2a
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c84b480785cae982c74667cf341889c7208e6f6cc75408a74eae3789092a1c50
 ---
 
 以校验证书有效性为例，完成证书对象的创建、解析和校验。
@@ -17,12 +17,12 @@ content_hash: sha256:1bebf1c862f86ca240533ac743e025efff6474428966c132afd39f2293a
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 基于已有的X.509证书数据，调用[cert.createX509Cert](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建证书对象。
+2. 基于已有的X.509证书数据，调用[cert.createX509Cert()](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建证书对象。
 3. 解析证书的字段信息。
 
    此处以获取证书版本、证书序列号、证书颁发者名称、证书主体名称、证书对象的字符串类型数据为例，更多字段信息获取接口请查看API参考文档[X509Cert](../harmonyos-references/js-apis-cert.md#x509cert)。
-4. 调用[X509Cert.getPublicKey](../harmonyos-references/js-apis-cert.md#getpublickey)获取证书中的公钥，并调用[X509Cert.verify](../harmonyos-references/js-apis-cert.md#verify)校验签名。示例为自验签场景，因此获取的是本证书中的公钥。应用须结合自身场景获取用于验签的公钥。
-5. 调用[X509Cert.checkValidityWithDate](../harmonyos-references/js-apis-cert.md#checkvaliditywithdate)校验证书有效期。入参date用于确认此日期是否在X.509证书有效期内。
+4. 调用[X509Cert.getPublicKey()](../harmonyos-references/js-apis-cert.md#getpublickey)获取证书中的公钥，并调用[X509Cert.verify()](../harmonyos-references/js-apis-cert.md#verify)校验签名。示例为自验签场景，因此获取的是本证书中的公钥。应用须结合自身场景获取用于验签的公钥。
+5. 调用[X509Cert.checkValidityWithDate()](../harmonyos-references/js-apis-cert.md#checkvaliditywithdate)校验证书有效期。入参date用于确认此日期是否在X.509证书有效期内。
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';

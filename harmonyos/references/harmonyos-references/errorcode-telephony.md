@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 电话子系统错误码
 breadcrumb: API参考 > 系统 > 网络 > Telephony Kit（蜂窝通信服务） > 错误码 > 电话子系统错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:00+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:42:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:12b8a2c28e65a748d3d64730a9fa11cce5803eba4999e267ef77ea55c730005f
 ---
 

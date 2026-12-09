@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebCookieManager)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebCookieManager)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:43+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:473c72333547caad4298303f4a0d57cfa3db55dfa1b969c476ed1b30a7e5015f
+scraped_at: 2026-12-09T12:41:18+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:267ca21944fbc075dc26c808a3811910c5555c6c7bc1b27d6ad4f3c599e8ad35
 ---
 
 WebCookieManager是Web组件的cookie管理器，提供对Web组件中cookie的全局管理能力。开发者通过该类可以实现cookie的获取、设置、保存、清除以及权限控制等操作。该类的所有方法均为静态方法，应用中的所有Web组件共享一个WebCookieManager实例。cookie的格式遵循[RFC6265](https://www.rfc-editor.org/info/rfc6265/)标准。
@@ -237,7 +237,7 @@ static fetchCookie(url: string): Promise<string>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<string> | Promise实例，用于获取指定URL对应的cookies。 |
+| Promise<string> | Promise对象，用于获取指定URL对应的cookies。 |
 
 **错误码：**
 
@@ -301,7 +301,7 @@ static fetchCookie(url: string, incognito: boolean): Promise<string>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<string> | Promise实例，用于获取指定URL对应的cookies。 |
+| Promise<string> | Promise对象，用于获取指定URL对应的cookies。 |
 
 **错误码：**
 
@@ -702,7 +702,7 @@ static configCookie(url: string, value: string): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<void> | Promise实例，用于获取指定URL设置单个cookie值是否成功。 |
+| Promise<void> | Promise对象，用于获取指定URL设置单个cookie值是否成功。 |
 
 **错误码：**
 
@@ -778,7 +778,7 @@ static configCookie(url: string, value: string, incognito: boolean, includeHttpO
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<void> | Promise实例，用于获取指定URL设置单个cookie值是否成功。 |
+| Promise<void> | Promise对象，用于获取指定URL设置单个cookie值是否成功。 |
 
 **错误码：**
 
@@ -939,7 +939,7 @@ static saveCookieAsync(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<void> | Promise实例，用于获取cookies是否成功保存。 |
+| Promise<void> | Promise对象，用于获取cookies是否成功保存。 |
 
 **错误码：**
 
@@ -1306,7 +1306,7 @@ static clearAllCookies(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<void> | Promise实例，用于获取清除所有cookies是否成功。 |
+| Promise<void> | Promise对象，用于获取清除所有cookies是否成功。 |
 
 **错误码：**
 
@@ -1443,7 +1443,7 @@ static clearSessionCookie(): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise<void> | Promise实例，用于获取清除所有会话cookies是否成功。 |
+| Promise<void> | Promise对象，用于获取清除所有会话cookies是否成功。 |
 
 **错误码：**
 

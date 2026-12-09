@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.insightIntent (意图框架基础定义)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.insightIntent (意图框架基础定义)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:46+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:39:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:319b9ae317d9c7fd31a0fa487fefff5ae8be97c9773dd34893e4fc0bdaf3d7ab
 ---
 

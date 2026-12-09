@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-sync
 title: 同步（备份恢复）关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 同步（备份恢复）关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e741453b9855ac19b56c79a52b0f17221e1b8a06f9d8905644cc7b5b1d60ece3
+scraped_at: 2026-12-09T12:37:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:823a367c507138362d712d28bda563299c36b4ae5096314071e97e7b1b8a56b0
 ---
 
 ## 新增支持同步的关键资产
@@ -55,7 +55,7 @@ content_hash: sha256:e741453b9855ac19b56c79a52b0f17221e1b8a06f9d8905644cc7b5b1d6
 
 ### 接口介绍
 
-通过API文档查看查询关键资产同步结果接口[asset.querySyncResult](../harmonyos-references/js-apis-asset.md#assetquerysyncresult20)。
+从API版本20开始，系统提供异步接口[asset.querySyncResult()](../harmonyos-references/js-apis-asset.md#assetquerysyncresult20)以便开发者查询关键资产同步结果。
 
 在查询关键资产同步结果时，关键资产属性的内容（AssetMap）参数如下表所示。
 

@@ -1,10 +1,10 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mechanic-glossary
-title: 术语
-breadcrumb: 指南 > 系统 > 硬件 > Mechanic Kit（机械设备管理服务） > 术语
+title: Mechanic Kit术语
+breadcrumb: 指南 > 系统 > 硬件 > Mechanic Kit（机械设备管理服务） > Mechanic Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:38+08:00
-doc_updated_at: 2026-08-07
+scraped_at: 2026-12-09T12:38:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1633dd15184efe9e8270b3750fe02526821e81f7b1ac9eea5959f936b72a7822
 ---
 

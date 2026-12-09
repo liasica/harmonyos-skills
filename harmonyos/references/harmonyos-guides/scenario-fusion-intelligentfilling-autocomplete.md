@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: 自动补全地址表单所在地区
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 自动补全地址表单所在地区
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:48+08:00
+scraped_at: 2026-12-09T12:38:52+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:feaaeaef7ccd84bac1fe92793c0e568dded9aa130186980fab5cdebb1a9687dd
+content_hash: sha256:71e831b3cc416f897789a6d7e64bd90abdab2e0ab54217b25c5ef38d2eff0112
 ---
 
 在填写地址表单场景时，当应用使用了所在地区的省市区选择器，需要开发者对表单中的地址字段进行开发。
@@ -20,7 +20,7 @@ content_hash: sha256:feaaeaef7ccd84bac1fe92793c0e568dded9aa130186980fab5cdebb1a9
 
 地址表单中的所在地区能根据详细地址内容自动补全，当补全内容不符合预期时，可通过地址选择器进行修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/OW-6FB4QSiaGIzHGrVsV1A/zh-cn_image_0000002826512923.png?HW-CC-KV=V1&HW-CC-Date=20261201T092047Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2A289633F43B1BAE7089D752DEC984E555FCE24869C69C4AC129D4DCBC9691)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/MrJC-OcATmSob0iEc7pmuQ/zh-cn_image_0000002829748213.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDBC62F57B1C14D59C4E3CCE6E839E733B5A0268DC3ED74B9C3A19F39464144D)
 
 ## 示例代码
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-image-
 title: 图像类型定义
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图片与视频 > 图像类型定义
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:04+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:37+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f4b0ec70014fc64a14733f810614a5681f6cab7a8af35c3707d3b1cdfce45d25
 ---
 

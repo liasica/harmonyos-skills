@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 指定PEM格式字符串数据转换非对称密钥对(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定PEM格式字符串数据转换非对称密钥对(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:39+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:83f2a67e8f58ce2d958ccdff358c21d021c9ed7055108f84483f9e3f7b7420d0
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1ef102f9c020648d8f4e72a274c5ebb126d212c503f7fe81170ab2bbb432d25f
 ---
 
 以RSA为例，根据指定的非对称密钥字符串数据，生成非对称密钥对（OH\_CryptoKeyPair）。
@@ -27,11 +27,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 对应的算法规格请查看[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)。
 
-1. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
+1. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
 
    生成RSA非对称密钥时，默认素数为2，此处省略了参数PRIMES\_2。
-2. 调用[OH\_CryptoAsymKeyGenerator\_Convert](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入二进制密钥数据，生成非对称密钥对对象（OH\_CryptoKeyPair）。
-3. 调用[OH\_CryptoPubKey\_Encode](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptopubkey_encode)，将非对称密钥对象中的公钥转换成PKCS #1或X.509格式。
+2. 调用[OH\_CryptoAsymKeyGenerator\_Convert()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入二进制密钥数据，生成非对称密钥对对象（OH\_CryptoKeyPair）。
+3. 调用[OH\_CryptoPubKey\_Encode()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptopubkey_encode)，将非对称密钥对象中的公钥转换成PKCS #1或X.509格式。
 
 * 以下以生成RSA密钥对为例：
 
@@ -40,7 +40,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
   #include "CryptoArchitectureKit/crypto_asym_key.h"
   #include "file.h"
 
-  OH_Crypto_ErrCode doTestPemDataConvertAsymKey()
+  OH_Crypto_ErrCode DoTestPemDataConvertAsymKey()
   {
       OH_CryptoAsymKeyGenerator *ctx = nullptr;
       OH_Crypto_ErrCode ret;

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-uicomm
 title: 设置事件回调
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 公共定义 > 设置事件回调
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:11+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6c5b122497ef4f4f3743e24e2e116291cc1e67faa8451889da1f65df3f5f27a8
 ---
 

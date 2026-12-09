@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 使用硬件熵源生成安全随机数(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 随机数 > 使用硬件熵源生成安全随机数(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:2e0eed0e3834aca1d56c1dadc86085d36d3289ccb7fe2b71958a1f9a2ebf93d1
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b986a265c84d46f0a7ab2c075d2d7674f416a23dd3c40e5840b407048c29266b
 ---
 
 从API版本21开始，可以选择使用硬件熵源生成安全随机数。
@@ -49,18 +49,18 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 开发步骤
 
-1. 调用[OH\_CryptoRand\_Create](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_create)，创建随机数生成器。
-2. 调用[OH\_CryptoRand\_EnableHardwareEntropy](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_enablehardwareentropy)，开启硬件熵源。
-3. （可选）调用[OH\_CryptoRand\_SetSeed](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_setseed)，为随机数生成器设置种子。
-4. 调用[OH\_CryptoRand\_GenerateRandom](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_generaterandom)，生成指定长度的安全随机数。指定字节长度范围为1~INT\_MAX。
-5. 调用[OH\_CryptoRand\_GetAlgoName](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_getalgoname)，获取随机数生成器使用的算法名称。
+1. 调用[OH\_CryptoRand\_Create()](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_create)，创建随机数生成器。
+2. 调用[OH\_CryptoRand\_EnableHardwareEntropy()](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_enablehardwareentropy)，开启硬件熵源。
+3. （可选）调用[OH\_CryptoRand\_SetSeed()](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_setseed)，为随机数生成器设置种子。
+4. 调用[OH\_CryptoRand\_GenerateRandom()](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_generaterandom)，生成指定长度的安全随机数。指定字节长度范围为1~INT\_MAX。
+5. 调用[OH\_CryptoRand\_GetAlgoName()](../harmonyos-references/capi-crypto-rand-h.md#oh_cryptorand_getalgoname)，获取随机数生成器使用的算法名称。
 
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
 #include <cstdio>
 #include "file.h"
 
-OH_Crypto_ErrCode doTestHardwareRandomNumber()
+OH_Crypto_ErrCode DoTestHardwareRandomNumber()
 {
     // 创建随机数生成器。
     OH_CryptoRand *rand = nullptr;

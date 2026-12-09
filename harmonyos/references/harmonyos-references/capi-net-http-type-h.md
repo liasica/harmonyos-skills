@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-
 title: net_http_type.h
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 头文件 > net_http_type.h
 category: harmonyos-references
-scraped_at: 2026-10-31T07:37:01+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:42:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3d8bc48026f732495471da9d39aed85e07626c067f443e3868f98b21f3102c5e
 ---
 

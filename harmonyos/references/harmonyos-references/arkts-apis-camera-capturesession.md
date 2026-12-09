@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: 废弃的Interface (CaptureSession, deprecated)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > 废弃的Interface (CaptureSession, deprecated)
 category: harmonyos-references
-scraped_at: 2026-10-01T07:39:27+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:43:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e0736ee9591b50afefac2234c0bcea83d6928209431bef58b532648854fa790f
 ---
 

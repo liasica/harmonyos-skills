@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 涉诈剧本检测
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 业务风险检测 > 涉诈剧本检测
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:44+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:463b9581c057f19748d524bb8a996c988226491df4e60964e82302b49dcef2ca
+scraped_at: 2026-12-09T12:37:55+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:57b11620312c0923dd910547922f92aa3ae3d7e63bf8370318bf79665af11007
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:463b9581c057f19748d524bb8a996c988226491df4e60964e82302b49dc
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_0ImwLCtRIOjo6oKdDHH7w/zh-cn_image_0000002797992100.png?HW-CC-KV=V1&HW-CC-Date=20261201T091943Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC7FFF662310BF218EBF7158B2CF8C3A4A60607403777B3223D1CED43A7CC034)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/5vJdY7jIS3uZ9CCt-jezrg/zh-cn_image_0000002801147494.png?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F5B55A595806A83DF8A8D224EA397F15070B617B305858E92784755FB333521)
 
 **流程说明：**
 
@@ -185,7 +185,7 @@ content_hash: sha256:463b9581c057f19748d524bb8a996c988226491df4e60964e82302b49dc
       | phishing | 过去一段时间设备上发生了涉诈信息引导行为。命中一个或多个下面的风险因子：  近期接听过涉诈电话  近期接收到诈骗短信  近期访问涉诈网址 |
       | malware | 过去一段时间设备上安装/运行的应用可能成为诈骗分子使用的工具。命中一个或多个下面的风险因子：  近期安装过/正在运行小众聊天类APP  近期安装过/正在运行投资理财类APP  近期安装过/正在运行视频会议类APP |
       | interdiction | 当前设备上存在阻碍用户接听电话的行为。命中一个或多个下面的风险因子：  近期开启过呼叫转移  近期开启过飞行模式  当前处于在电话语音中 |
-      | control | 当前设备上是否存在被操控的风险。命中一个或多个下面的风险因子：  当前启用了共享屏幕 |
+      | control | 当前设备上是否存在被操控的风险。命中一个或多个下面的风险因子：  当前启用了共享屏幕、投屏或录屏 |
 
       | level值 | 含义 |
       | --- | --- |
@@ -204,4 +204,4 @@ content_hash: sha256:463b9581c057f19748d524bb8a996c988226491df4e60964e82302b49dc
       | inFlightMode | 近期开启过飞行模式 |
       | callForward | 近期开启过呼叫转移 |
       | videoCalling | 当前处于在电话语音中 |
-      | screenSharing | 当前启用了共享屏幕 |
+      | screenSharing | 当前启用了共享屏幕、投屏或录屏 |

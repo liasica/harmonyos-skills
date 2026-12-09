@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.abilityLifecycleCallback (UIAbility生命周期回调监听器)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.abilityLifecycleCallback (UIAbility生命周期回调监听器)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:32+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fab0a3223533ecf39bc1924d040ced94cb5cba7742de97f7310eb9bc770abc3d
 ---
 

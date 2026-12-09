@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avscreen_capture_base.h
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 头文件 > native_avscreen_capture_base.h
 category: harmonyos-references
-scraped_at: 2026-11-14T08:52:54+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:43:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1096c04912c2c4cbd00a7de3ae8fe268cf8210a6ce49e557b84e0382020cc9a4
 ---
 

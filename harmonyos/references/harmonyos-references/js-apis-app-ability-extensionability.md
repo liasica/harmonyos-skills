@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.ExtensionAbility (扩展能力基类)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.ExtensionAbility (扩展能力基类)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:51:42+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:39:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:25b8623237536509c5fa381424a6fae07a312dc5da805489015d81b754056f54
 ---
 

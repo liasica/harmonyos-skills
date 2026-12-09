@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-stat
 title: status.h
 breadcrumb: API参考 > AI > MindSpore Lite Kit（昇思推理框架服务） > C API > 头文件 > status.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:11+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:264bc910e31e89f37c0c3aaedf3191e8a7a0529405d250dad88e12de1b487b74
 ---
 

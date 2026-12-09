@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.batteryInfo (电量信息)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.batteryInfo (电量信息)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:52:50+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:b58e890783456a178a55815604d5f58c21bd1f0ef8c83207be9b3063e5f32b7e
+scraped_at: 2026-12-09T12:42:17+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d9b67188ecdbccce9d745947517e296ed7317a333d6f8d46e5d47c538575eb84
 ---
 
 该模块主要提供电池状态和充放电状态的查询接口。
@@ -29,13 +29,13 @@ import {batteryInfo} from '@kit.BasicServicesKit';
 | 名称 | 类型 | 只读 | 说明 |
 | --- | --- | --- | --- |
 | batterySOC | number | 是 | 表示当前设备剩余电池电量百分比，取值范围是[0，100]。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| chargingStatus | [BatteryChargeState](js-apis-battery-info.md#batterychargestate) | 是 | 表示当前设备电池的充电状态。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
-| healthStatus | [BatteryHealthState](js-apis-battery-info.md#batteryhealthstate) | 是 | 表示当前设备电池的健康状态。 |
-| pluggedType | [BatteryPluggedType](js-apis-battery-info.md#batterypluggedtype) | 是 | 表示当前设备连接的充电器类型。 |
+| chargingStatus | [BatteryChargeState](js-apis-battery-info.md#batterychargestate) | 是 | 表示当前设备电池的充电状态。返回枚举值以外的值表示获取当前设备电池的充电状态失败。  **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 |
+| healthStatus | [BatteryHealthState](js-apis-battery-info.md#batteryhealthstate) | 是 | 表示当前设备电池的健康状态。返回枚举值以外的值表示获取当前设备电池的健康状态失败。 |
+| pluggedType | [BatteryPluggedType](js-apis-battery-info.md#batterypluggedtype) | 是 | 表示当前设备连接的充电器类型。返回枚举值以外的值表示获取当前设备连接的充电器类型失败。 |
 | voltage | number | 是 | 表示当前设备电池的电压，单位微伏。 |
 | technology | string | 是 | 表示当前设备电池的技术型号。 |
 | batteryTemperature | number | 是 | 表示当前设备电池的温度，单位0.1摄氏度。 |
-| isBatteryPresent7+ | boolean | 是 | 表示当前设备是否支持电池或者电池是否在位。true表示支持电池或电池在位，false表示不支持电池或电池不在位，默认为true。 |
+| isBatteryPresent7+ | boolean | 是 | 表示当前设备是否支持电池或者电池是否在位。true表示支持电池或电池在位，false表示不支持电池或电池不在位。 |
 | batteryCapacityLevel9+ | [BatteryCapacityLevel](js-apis-battery-info.md#batterycapacitylevel9) | 是 | 表示当前设备电池电量的等级。 |
 | nowCurrent12+ | number | 是 | 表示当前设备电池的电流，单位毫安。 |
 

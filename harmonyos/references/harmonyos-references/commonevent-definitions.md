@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/commoneve
 title: 系统公共事件定义
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 已停止维护的接口 > 系统公共事件定义
 category: harmonyos-references
-scraped_at: 2026-11-14T08:52:01+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:42:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b0d3adf393269ddcb71f00549e1197ee5d40d0d7a70ba49c334b052b85ac52f9
 ---
 

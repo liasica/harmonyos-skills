@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OhosImageDecodingOps
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OhosImageDecodingOps
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:768a9e3995bd70c66a8b165f0b3f6018f8099e8de6f629ae4a3675a48c83f14d
 ---
 

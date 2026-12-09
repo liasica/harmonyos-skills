@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (WindowStage)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.window (窗口) > Interface (WindowStage)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:50:00+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:40:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:53cec0d630b0c7ed094dcb65a185ff28894305f9330dcac1f47aa01b2dd0bfe4
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsSideMenu (侧边菜单)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsSideMenu (侧边菜单)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:53+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:105f1a6f1f03a539f5544582d158171a9506b1c557764c3741fa6eac1e25e69b
+scraped_at: 2026-12-09T12:41:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ebec425c87a4f1c8797a8e3735b76ce195814a6c965013dd63f4aa8435aafb96
 ---
 
 本模块提供一种菜单栏样式组件。设置侧边栏对应的一级菜单和二级菜单，并显示其新消息数量。
@@ -360,4 +360,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/l7ZYvxTyRQmSnwANYUG4cw/zh-cn_image_0000002826514459.png?HW-CC-KV=V1&HW-CC-Date=20261201T092352Z&HW-CC-Expire=31536000000&HW-CC-Sign=A72AD7820446E3351667D5F41104D9017A8F681062556057AEEE83AD27E2F4C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/bW-_OA3ZQ1q4uWYfGxFDUg/zh-cn_image_0000002829749733.png?HW-CC-KV=V1&HW-CC-Date=20261209T044139Z&HW-CC-Expire=31536000000&HW-CC-Sign=3750CF427CCAE1688D22497AB882FB1D3278B6E31F2C34BDBDABB5A7CC26176E)

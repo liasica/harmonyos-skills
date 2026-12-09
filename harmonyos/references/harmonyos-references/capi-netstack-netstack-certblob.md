@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nets
 title: NetStack_CertBlob
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 结构体 > NetStack_CertBlob
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:56+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d0668ca9cb356231498caf90d3f4fc87268fd157207f9e2340e2d471c9bca736
 ---
 

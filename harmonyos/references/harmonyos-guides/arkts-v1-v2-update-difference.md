@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-u
 title: 状态管理V1和V2更新机制差异
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1和V2更新机制差异
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:11+08:00
+scraped_at: 2026-12-09T12:37:27+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:97cc4ed69375a7cba5b4f97ab6cf873fd700006bd100f0891bfec2e583894361
+content_hash: sha256:acefff0705d5bd5acbe469acf9d19d3316ab9d0dbb70ffe6fd827458143833ae
 ---
 
 ## V1状态管理演进到V2状态管理背景
@@ -147,7 +147,7 @@ Button('Change state variable')
 
 如下图所示，展示V1和V2组件状态变量更新差异的流程图，相比V1状态管理，V2状态管理在状态变量变化时，会异步标脏组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/vPulM_8STvW6eGyYS-Swjw/zh-cn_image_0000002797990960.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=04BB849739BDA6841C182202575515116F0741121C30346FD642ED2CDA1AEA3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/hkjWQJ9CRWi3C-dvAkafwg/zh-cn_image_0000002801146366.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=61D63FEE24F1ADF4F4049B96E8F43A3672B3AAE658B0D5F6F9572C611668187E)
 
 ### V1组件的更新
 

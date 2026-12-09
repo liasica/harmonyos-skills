@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ipc-
 title: ipc_cremote_object.h
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 头文件 > ipc_cremote_object.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:55+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:14f15977e422e31ba03ee91818703a2634ee502a88bb908b22cdfa5e12048aa7
 ---
 

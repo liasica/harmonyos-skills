@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (BackPressActionProposal)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (BackPressActionProposal)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:19+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:200486670398e83e9ffbb6dae58f403be7306cfae0e973b0e4938546b2aad358
+scraped_at: 2026-12-09T12:40:15+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ba5152e8e547a0e68466d6cb9f80757ed0e4bb1762c8812bc2cc0cf203a863fb
 ---
 
 智慧手势返回动作处理。当通过[registerMonitor](arkts-apis-uicontext-smartgesturecontroller.md#registermonitor)接口动态自定义智慧手势行为时，设置返回值[Class (GestureHandlingResolution)](arkts-apis-uicontext-gesturehandlingresolution.md)的selectedProposal为该类型对象，会返回上一页面。
@@ -93,4 +93,4 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/WLWjhdOqQ5S5TH6CG8T4Xw/zh-cn_image_0000002826513237.png?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=177B1B6A08B39146A8D859A028BFC422756844D4CACEA3804FEF6057F6EF19C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/oNlqvpVCRmSfXXZ7cRsX3g/zh-cn_image_0000002829748523.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED431EE86370CFAC50DFC4D1C95111C5EB36FB95A9FF271B989AF1B6D12D7EB2)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audio_device_enhance_manager.h
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 头文件 > native_audio_device_enhance_manager.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:20+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d9b3cb69fa4e72233dc7170e7311518fd4516fb1af1e0dd89cfc5058626cbe50
 ---
 

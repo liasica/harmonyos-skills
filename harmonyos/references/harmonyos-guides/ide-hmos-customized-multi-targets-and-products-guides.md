@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-cust
 title: 能力说明
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置构建流程 > 配置多目标产物 > 能力说明
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:38+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:77e2ec674c9f5d2c8818d70c023d2963dbd2635f0a6a1e5fed1434bbbf9395de
+scraped_at: 2026-12-09T12:39:37+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:78815011b7432d57772c467beb49740d8ea0740e6f70e734fc15793d3f54bceb
 ---
 
 通常情况下，应用厂商会根据不同的部署环境，不同的目标人群，不同的运行环境等，将同一个应用定制为不同的版本，如国内版、国际版、普通版、VIP版、免费版、付费版等。针对以上场景，鸿蒙电脑DevEco Studio支持通过少量的代码配置以实例化不同的差异版本，在编译构建过程中实现一个应用构建出不同的目标产物版本，从而实现源代码、资源文件等的高效复用。
@@ -386,7 +386,7 @@ struct Index {
       {
         "name": "default",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
       }
     ],
@@ -768,17 +768,17 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
     { 
       "name": "default", 
       "signingConfig": "default", 
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
     }, 
     { 
       "name": "productA", 
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
     }, 
     { 
       "name": "productB", 
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
     } 
   ], 
@@ -805,7 +805,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
       { 
         "name": "default", 
         "signingConfig": "default", 
-        "compatibleSdkVersion": "26.0.0", 
+        "compatibleSdkVersion": "26.0.1", 
         "runtimeOS": "HarmonyOS", 
         "output": { 
           "artifactName": "customizedProductOutputName-1.0.0"  //产物名称为customizedProductOutputName-1.0.0
@@ -814,7 +814,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
       }, 
       { 
         "name": "productA", 
-        "compatibleSdkVersion": "26.0.0", 
+        "compatibleSdkVersion": "26.0.1", 
         "runtimeOS": "HarmonyOS", 
         "output": { 
           "artifactName": "customizedProductOutputNameA-1.0.0"  //产物名称为customizedProductOutputNameA-1.0.0
@@ -823,7 +823,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
       }, 
       { 
         "name": "productB", 
-        "compatibleSdkVersion": "26.0.0", 
+        "compatibleSdkVersion": "26.0.1", 
         "runtimeOS": "HarmonyOS", 
         "output": { 
           "artifactName": "customizedProductOutputNameB-1.0.0" //产物名称为customizedProductOutputNameB-1.0.0
@@ -856,21 +856,21 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
     { 
       "name": "default", 
       "signingConfig": "default",
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
       "bundleName": "com.example00.com"  //定义default的bundleName信息 
     }, 
     { 
       "name": "productA", 
       "signingConfig": "default", 
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
       "bundleName": "com.example01.com"  //定义productA的bundleName信息
     }, 
     { 
       "name": "productB", 
       "signingConfig": "default",
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
       "bundleName": "com.example02.com"  //定义productB的bundleName信息 
     } 
@@ -902,7 +902,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
     { 
       "name": "default", 
       "signingConfig": "default",
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
       "bundleName": "com.example00.com",   
       "bundleType": "app" //定义default的bundleType信息 
@@ -910,7 +910,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
     { 
       "name": "productA", 
       "signingConfig": "default",
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
       "bundleName": "com.example01.com",    
       "bundleType": "atomicService"  //定义productA的bundleType信息 
@@ -918,7 +918,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
     { 
       "name": "productB", 
       "signingConfig": "default",
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
       "bundleName": "com.example02.com",    
       "bundleType": "atomicService"  //定义productB的bundleType信息 
@@ -941,7 +941,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 通常情况下，您首先需要在签名配置界面或工程的build-profile.json5文件中配置签名信息。例如在**文件 > 项目结构 > Project/Product**界面，分别配置default、productA和productB的签名信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/1I4Eop6ITwSC_7K0WrYDTA/zh-cn_image_0000002791841028.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB46F50F99844FD7176A58984933EAEFD5F802BA6B840EF9375D3E500134706B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/m2zawNopRnu3Fb84AnEgbA/zh-cn_image_0000002827191251.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=105E28F84A6CE7094B24F8126D24D3B4FC058BDF2D321C118612416B854517B8)
 
 签名信息配置完成后，再添加各个product对应的签名文件，示例如下所示：
 
@@ -954,21 +954,21 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
     { 
       "name": "default", 
       "signingConfig": "default", //定义default的签名文件信息
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
       "bundleName": "com.example00.com"  
     }, 
     { 
       "name": "productA", 
       "signingConfig": "productA", //定义productA的签名文件信息
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
       "bundleName": "com.example01.com"  
     }, 
     { 
       "name": "productB", 
       "signingConfig": "productB", //定义productB的签名文件信息
-      "compatibleSdkVersion": "26.0.0", 
+      "compatibleSdkVersion": "26.0.1", 
       "runtimeOS": "HarmonyOS", 
       "bundleName": "com.example02.com" 
     } 
@@ -1000,7 +1000,7 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
       {
         "name": "default",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "icon":"$media:default_icon", //定义default的icon
         "label":"$string:default_name", //定义default的label
@@ -1008,14 +1008,14 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
       {
         "name": "productA",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "icon":"$media:productA_icon", //定义productA的icon
         "label":"$string:productA_name", //定义productA的label
       },
       {
         "name": "productB",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "icon":"$media:productB_icon", //定义productB的icon
         "label":"$string:productB_name",  //定义productB的label
@@ -1049,21 +1049,21 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
       { 
         "name": "default", 
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0", 
+        "compatibleSdkVersion": "26.0.1", 
         "runtimeOS": "HarmonyOS", 
         "bundleName": "com.example00.com"  
       }, 
       { 
         "name": "productA", 
         "signingConfig": "productA",
-        "compatibleSdkVersion": "26.0.0", 
+        "compatibleSdkVersion": "26.0.1", 
         "runtimeOS": "HarmonyOS", 
         "bundleName": "com.example01.com"  
       }, 
       { 
         "name": "productB", 
         "signingConfig": "productB",  
-        "compatibleSdkVersion": "26.0.0", 
+        "compatibleSdkVersion": "26.0.1", 
         "runtimeOS": "HarmonyOS", 
         "bundleName": "com.example02.com" 
       } 
@@ -1101,13 +1101,13 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
 
 每个target对应一个HAP，每个product对应一个APP包，在编译构建时，如果存在多product或多target时，您可以指定编译具体的包。
 
-单击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/ek4Labw-Sk6NDNu9Mjhqbw/zh-cn_image_0000002792001000.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=53971FED0384C7E1800ADEB99E9A37B23F5EC705E3EB47F0C1C8CEE90E195650)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/MvpV3lWoT-muOm1LybYh_A/zh-cn_image_0000002791841026.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EBD7CBDFA59F6C2873B59F026E079BC443F116B097CE162A4363C3DCB69A534)，选择**Product配置**，指定需要打包的**Product**及**Target**，然后单击**应用**保存。例如选择"ProductA"中，entry模块对应的"free" Target。
+单击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Cj2yM2JlQ1-JDyfo4fZ0Wg/zh-cn_image_0000002798751328.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=E969019CFAF0DD5B2DF1C70A526B7CC91FB7A116A93E65E0FA71BD768C1D88B6)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Itor1rbMQ2-hnAz8HUDf7w/zh-cn_image_0000002827031301.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=31B8047F171B3599571AF0E582446CB5ADDA65127F22678AB1C026ED4A6162FE)，选择**Product配置**，指定需要打包的**Product**及**Target**，然后单击**应用**保存。例如选择"ProductA"中，entry模块对应的"free" Target。
 
 * **Product**：选择需要构建的APP包。
 * **构建模式**：选择[构建模式](ide-hmos-hvigor-compilation-options-customizing-guide.md#section192461528194916)。
 * **Target****选择**：选择各个模块的Target，该Target需要包含在定义的Product中才能选择，如果未包含则显示"No Target to apply"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/kNxdvBLnQceaWKjot7E6Kw/zh-cn_image_0000002820720969.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=77131DFCBC7BB34E67E578B2E2C63BDFB0DCAA3544586DA09AC36BA910727A25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/sA_3ogSwQZKy6qC5tiM0YA/zh-cn_image_0000002827191255.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2C4BA6C97678EA13F22FCDA0AF39D8451055FC802448D4DC47332ED85AB4C5B)
 
 然后执行编译构建APP/HAP的任务：
 
@@ -1116,17 +1116,17 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
 
 如果想将某个模块下的指定target打包生成HAP，可以在工程目录中，右键点击模块，选择**构建模块**，此时DevEco Studio将构建生成模块下指定target对应的包。例如，按照上述配置，此时DevEco Studio将构建生成entry模块下free的HAP。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/tdDM3OwER3KfZFtu12SCGQ/zh-cn_image_0000002820680963.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=316697E4186BD1E005EE26CE2DADCA18EE401BB0196E9C23FF87EEA8D2197BD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/6zg1zX6jSiy7yc3HVu72cw/zh-cn_image_0000002827031305.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=F28D3C3A47E467AB2F578688C021DD67394A6285ED1697BC8CEDA6141247DE00)
 
 ## 调试和运行指定的Target
 
-使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/kez-LZK_Tn2Wt8RUIsVc3Q/zh-cn_image_0000002820680957.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=A08943F694F0FC25B59CD1F014F4F18EDAE9EFDF1246BEFBFAC17BF5A65F997D)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/cu3avFPNQCSZibimNoyiCA/zh-cn_image_0000002820720963.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1320DDA3069876932A263DD82987EB44FD96B75A2EA291F2F3AB713B79B703)，选择**Product配置**，指定需要调试或运行的**Product**下对应的模块**Target**。
+使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/6cojJP6tStSQpCkY4hF89g/zh-cn_image_0000002798751326.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C1419EF73738099F81157FAAC789FCAE44AA46E7891C16CAC32700494EE4957)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/WQ7737Y1S5yMGg66ShQtXg/zh-cn_image_0000002798591408.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8DB8DC3EB1DBB743B3682897508E0F7D28127F40B45C6194E0642128D1C5C80)，选择**Product配置**，指定需要调试或运行的**Product**下对应的模块**Target**。
 
 **说明** 
 
 在选择需要调试或运行的target时，需要注意选择该target所属的Product，否则将找不到可调试和运行的target。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/i-ROLdN6T4ClZ8x_qC54kA/zh-cn_image_0000002792000998.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1F09C2CFD33ED1D299069AD88FBBA7CD8559E5FA020FC7B9181714D3845DBDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/nAra9IdCRZOUbW0O1gcyLQ/zh-cn_image_0000002798591410.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=40F9B0C9F0EBF4F0D85FAFE323B5ADF695856420E463125DE50F32AE06F3A1D7)
 
 ## 多产物构建target
 
@@ -1172,7 +1172,7 @@ products中的icon和label字段在编译时会替换[app.json5](app-configurati
 
 多个target的优先级顺序为：align target > 命令行指定模块target > 父级模块target > fallback target > default。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/Z0uWFNy9SyGpcnXHrx2kwQ/zh-cn_image_0000002820680961.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD55DF91F2E738215DFD619CD26A1F953F70ADA575BEA7099BD5FCEE1A5405B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/hIbW0vyZTSGpqgCKgXp0Hg/zh-cn_image_0000002827191253.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=F08110D8DABCC9BA050568EE48D55637C124F7581854FC457CBA147A5C56884D)
 
 举例说明：
 

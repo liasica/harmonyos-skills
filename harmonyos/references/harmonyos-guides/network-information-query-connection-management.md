@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/network-infor
 title: 网络信息查询与连接管理
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 连接网络 > 连接网络开发实践 > 网络信息查询与连接管理
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:51+08:00
+scraped_at: 2026-12-09T12:38:02+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d51e741232ab140adad963f53b19d95cccd6b64b2e5de79dddff010c778fc34d
+content_hash: sha256:943db70f0e72c9c18a8e883b82451ce20e4d997a1c61be75722c1aedf98b4068
 ---
 
 ## 概述
@@ -26,13 +26,13 @@ content_hash: sha256:d51e741232ab140adad963f53b19d95cccd6b64b2e5de79dddff010c778
 
 **图 1** 连接到指定网络效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/vIRiFyHgTuW-rZP-qh9zBA/zh-cn_image_0000002797992146.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=04B064B0EDA19D827450A489D508139E5BC351CDE1ABC899F00BB63EE5C66B73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/CXCsyPLHSjeU1eM-GJJw3g/zh-cn_image_0000002801147540.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=32444371201BA9FEE597F9712A8D90051BD1D9276B92A0D34934E00497D61183)
 
 ### 实现方案
 
 连接到指定Wi-Fi场景主要通过[@ohos.wifiManager (WLAN)](../harmonyos-references/js-apis-wifimanager.md)模块结合[@ohos.net.connection (网络连接管理)](../harmonyos-references/js-apis-net-connection.md)模块相关API来实现。通过@ohos.wifiManager模块检查Wi-Fi是否启用，获取系统扫描的Wi-Fi列表，选中指定Wi-Fi后发起连接请求；通过@ohos.net.connection模块检测网络连通性，判断是否需要进行登录认证（如 Portal 认证）才能正常访问网络。流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/IilT9LeWQXGUw82Ci4yFMA/zh-cn_image_0000002826632015.png?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD3D37B97415340D0056B1FAF05A462E775E184E6D89189437BD4C8E8BA176A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/aFiSpumSSPWuoIQvL7fG9Q/zh-cn_image_0000002829707399.png?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=62A465FC27A114417947588C2AC6F38138B5FE8F12642AFDD2873D7CD63B9963)
 
 ### 开发步骤
 
@@ -274,7 +274,7 @@ content_hash: sha256:d51e741232ab140adad963f53b19d95cccd6b64b2e5de79dddff010c778
 
    从Wi-Fi切换为蜂窝网络后视频播放场景效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/3D_5grPXRO60zeiVQ048fg/zh-cn_image_0000002826512075.png?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9FFE9C238D5E439348F7ADDDC9BA91244F3C1ECAB50A0D024400E374C9E206E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hMGI3EDdT8Guv1FBnTFZEg/zh-cn_image_0000002829747341.png?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=2416C323E844D41D25CBD70E488A1CE77C2231CDA29465185468270F0DE7B596)
 3. 订阅网络丢失事件。
 
    通过[on('netLost')](../harmonyos-references/js-apis-net-connection.md#onnetlost)方法可以订阅网络丢失的事件通知，使用Toast提示用户网络已断开。
@@ -290,7 +290,7 @@ content_hash: sha256:d51e741232ab140adad963f53b19d95cccd6b64b2e5de79dddff010c778
 
    网络断开时效果图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/457wKaEBQkWOlKs21-0dTg/zh-cn_image_0000002798152076.png?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D0EB8055E97D65F02DA9D278ECC94A4FFCFA24BEACC29860AF3756232169EF7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/HZi4inwDRq-Suuwv-ns6Tw/zh-cn_image_0000002801307490.png?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEA20F45E1F7EA8BFB15AD867D7050196F0620D8A309D1C06492633DAB1656D1)
 
    当网络断开时，将继续播放视频缓存；缓存播放完毕后，将触发Video组件的onError方法。若此时网络仍未连接，需提示用户检查网络。
 
@@ -309,7 +309,7 @@ content_hash: sha256:d51e741232ab140adad963f53b19d95cccd6b64b2e5de79dddff010c778
 
    播放错误时效果图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/TKq6AXXBRPON-OLqi4JhRw/zh-cn_image_0000002797992148.png?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2ED792A8D0E685C6AC84BC6C6D85EC97EF3571F1B43F354CAEF91C302FC1807)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bK8QHRqBQfO8zsc5k7G3cQ/zh-cn_image_0000002801147542.png?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0001D982A5ED44FB6CDC8A695EBD2AA8B9BB95537C85521D8CE2A8FD76554C28)
 4. 订阅网络状态变化通知。
 
    接下来需要调用[register()](../harmonyos-references/js-apis-net-connection.md#register)接口，用来订阅指定的网络状态变化通知，该接口需在on()方法调用之后使用。例如，若指定的网络可用，将触发on('netAvailable')、on('netCapabilitiesChange')回调；若超时时间内网络不可用，将触发on('netUnavailable')回调。若断网，将触发on('netLost')回调。
@@ -371,7 +371,7 @@ content_hash: sha256:d51e741232ab140adad963f53b19d95cccd6b64b2e5de79dddff010c778
 
 **图 2** 获取Wi-Fi MAC地址效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/98aol1npRAWn6tqhlj-gmA/zh-cn_image_0000002826632017.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34F99F1BE5BE448608B8968EEFA5B1BA21F540D52978433CB7776FBE65E67C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/9uD9-AqFRdqMj9p3JbiF8g/zh-cn_image_0000002829707401.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4670DD8DE66805975BE7191D498A256C9C1930F724E2ADD803AF5C33462CA1BB)
 
 ### 实现方案
 
@@ -523,7 +523,7 @@ content_hash: sha256:d51e741232ab140adad963f53b19d95cccd6b64b2e5de79dddff010c778
 * 蜂窝网络信号强度
 * 网络时延
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/rWKELGzhRAyL68kPIuhZ2Q/zh-cn_image_0000002826512077.png?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8BAC459241B091E1D3FA001B9B52D9302351435F71186AEB828998F96181043)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/MKXwVHslQF--hHEA9KaIsA/zh-cn_image_0000002829747343.png?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F3D208FF6BC876117741BD33DF1E5A9C4A9A8F6317251E533344520CC83C86)
 
 ### 实现方案
 

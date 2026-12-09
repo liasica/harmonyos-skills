@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.application.formInfo (formInfo)"
 breadcrumb: API参考 > 应用框架 > Form Kit（卡片开发服务） > 已停止维护的接口 > @ohos.application.formInfo (formInfo)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:31+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:59cb07eb117b079c9e6a053872613c913f403f50fd1d39f77c6a7577a10952ad
 ---
 

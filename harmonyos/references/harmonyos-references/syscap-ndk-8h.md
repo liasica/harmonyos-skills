@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/syscap-nd
 title: syscap_ndk.h
 breadcrumb: API参考 > 公共基础能力 > C API > 头文件 > syscap_ndk.h
 category: harmonyos-references
-scraped_at: 2026-10-31T07:39:32+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d15499fdb367e458b17450ff6fad4126020175fb80a78d7a94c2ab6bff89db47
 ---
 

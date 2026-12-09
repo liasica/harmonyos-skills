@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-store-k
 title: Asset Store Kit简介
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:37+08:00
-doc_updated_at: 2026-10-30
-content_hash: sha256:e488eb65a7d89d20a80c9867202a6959f9e0ad2401e76ef10cf8a6ee9a48f358
+scraped_at: 2026-12-09T12:37:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:93dda6f0fd2c5a1e427754ba85fe369e484861ddca0b2814fee0d569aeea08f3
 ---
 
 Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短敏感数据的安全存储及管理功能。这类短敏感数据包括但不限于密码类（账号/密码）、Token类（应用凭据）以及其他关键明文（如银行卡号）等长度较短的敏感信息。
@@ -18,7 +18,7 @@ Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短
 
 ASSET数据存储结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/o3lnYSemQAC2iZkDonygqA/zh-cn_image_0000002797992064.png?HW-CC-KV=V1&HW-CC-Date=20261201T091937Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9E0060772D5904087CF734C54B5FF1B2A5AD20F030C146B9284549465DBC6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/IsRyPkbLRL2vJWFgH6IbKA/zh-cn_image_0000002801147458.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B37B6620CDFD05BD36890163FCC7B0F0A3E395C0A96A7131D8934C13AD8FBCA)
 
 ## 基本概念
 
@@ -81,7 +81,7 @@ ASSET数据存储结构如下图所示：
 
 关键资产有且仅有以下删除时机：
 
-* 业务主动调用remove删除关键资产时，删除符合条件的数据。详见[删除关键资产(ArkTS)](asset-js-remove.md)/[删除关键资产(C/C++)](asset-native-remove.md)开发指导。
+* 业务主动调用[remove()](../harmonyos-references/js-apis-asset.md#assetremove)删除关键资产时，删除符合条件的数据。详见[删除关键资产(ArkTS)](asset-js-remove.md)/[删除关键资产(C/C++)](asset-native-remove.md)开发指导。
 * 应用卸载时，关键资产存储服务会清除对应的数据。[IS\_PERSISTENT](../harmonyos-references/js-apis-asset.md#tag)属性设置为true的数据将保留。
   + 对于API版本21及之后版本：清除存储在ASSET中的非群组数据。群组数据仅在群组内所有应用卸载时清除。
   + 对于API版本20及之前版本：清除存储在ASSET中的非群组和群组数据。

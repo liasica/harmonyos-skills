@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-sid
 title: 设置overlay模式的侧边栏
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 侧边栏样式 > 设置overlay模式的侧边栏
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:35+08:00
+scraped_at: 2026-12-09T12:37:47+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:eec65ea1fb853732d2ad0f900a0397c43665c58aac709e39683b739ed6d9a845
+content_hash: sha256:972a0a204b925d8a0a7fffc0faab15d29b6608a6a0db72f4170e3d3ab1b99311
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:eec65ea1fb853732d2ad0f900a0397c43665c58aac709e39683b739ed6d
 
 [HdsSideBar (侧边栏)](../harmonyos-references/ui-design-hdssidebar.md)提供可以显示和隐藏的侧边栏容器，通过子组件定义侧边栏和内容区，第一个子组件表示侧边栏，第二个子组件表示内容区，通过设置[sideBarContainerType](../harmonyos-references/ts-container-sidebarcontainer.md#sidebarcontainertype枚举说明)的值为SideBarContainerType.Overlay，使得当前HdsSideBar为悬浮样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cwC3gLeORtORPX7-hzLduQ/zh-cn_image_0000002798151956.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F8CAC09EEBA4D45F1133958318A85943C973E534E5F3FD2588831E7729EB647)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/8ZhWmuLAS_u70zJPy1pxPw/zh-cn_image_0000002801307370.png?HW-CC-KV=V1&HW-CC-Date=20261209T043747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D81B22D12A97BA3DD3F6DCF1BFAEDA529873AD6E3E88449B33A3BBB7F2B6FA)
 
 ## 开发步骤
 
@@ -27,7 +27,7 @@ content_hash: sha256:eec65ea1fb853732d2ad0f900a0397c43665c58aac709e39683b739ed6d
 
    将图片资源，放到entry/src/main/resources/base/media下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/sUoDblACToW5FKZOD-ptVg/zh-cn_image_0000002797992028.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4CD90E1F062DC9A261507E7CA91AC7CD6B3ED4BC4C6680AA4926C1227827ADE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/O-cMWj0WRsuc3wbcP0ClAQ/zh-cn_image_0000002801147422.png?HW-CC-KV=V1&HW-CC-Date=20261209T043747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9286524BE613D6DD615B1379AB622230C8BE577A051F6909C5340AAE33094CA9)
 3. 创建HdsSideBar侧边栏组件，设置展开模式为overlay。
 
    ```typescript

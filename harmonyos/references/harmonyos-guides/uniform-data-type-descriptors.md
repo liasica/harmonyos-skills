@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-
 title: 标准化数据类型 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 标准化数据定义 > 标准化数据类型 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:04+08:00
+scraped_at: 2026-12-09T12:37:21+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:83ecf877d65c461029d416ce59abba7bd59c5bf49b17b73e07b238725ec52b66
+content_hash: sha256:72e7fba5180820831c943779087db964119c404ab4913b92755019f171ef461e
 ---
 
 ## 场景介绍
@@ -39,11 +39,11 @@ UTD中定义的标准化数据类型在设计原则上按物理和逻辑分为�
 
 **图1** 物理标准化数据类型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/GL6dtS3_Q_K91IRLnlDuZg/zh-cn_image_0000002826630711.png?HW-CC-KV=V1&HW-CC-Date=20261201T091904Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8229047E7BE5AB23785B7E6F113AFDAA4962310450FB477BD0ECB7914DC5580)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/aFs5GV1XTmutE58vRvn9lQ/zh-cn_image_0000002829706105.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=30EA8F758075437375C9E8C5032B3E127767ED552C85B94838A0B4DE3CEAE677)
 
 **图2** 逻辑标准化数据类型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ET63oO1mQsORafM58qm8Mg/zh-cn_image_0000002826510769.png?HW-CC-KV=V1&HW-CC-Date=20261201T091904Z&HW-CC-Expire=31536000000&HW-CC-Sign=A61F015B43124640B50208176095315A488C8860E92F35DD2C02DD015132C88A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/_tE9cdQDReKh4S04ewyugw/zh-cn_image_0000002829746049.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=C93308FD1253CB70C0766B93DF3E26270339D8DCC13EA53FA07C8C6CC8370EB7)
 
 ## 标准化数据类型的定义
 

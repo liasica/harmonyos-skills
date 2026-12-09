@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-spmd-
 title: SPMD模型
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 基本概念 > 编程模型 > SPMD模型
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:54+08:00
+scraped_at: 2026-12-09T12:38:58+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4f3919a6e66126b3ed0f8d872b5a349edbdb068e6dca31bdcfb530044c6245d6
+content_hash: sha256:f296415f0ed0b08a4200f2919ced8d87004a8e504c5b372a757ca50a16882015
 ---
 
 AscendC算子编程是SPMD(Single-Program Multiple-Data)编程，SPMD是一种常用的并行计算的方法，是提高计算速度的有效手段。
@@ -14,13 +14,13 @@ AscendC算子编程是SPMD(Single-Program Multiple-Data)编程，SPMD是一种�
 
 **图1** SPMD数据并行示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/3yrsH2ooSAOfvLDuRTGWxA/zh-cn_image_0000002826513033.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4E8D158B71873E0CE4C711414D8E64D127199D67B0DB3CF4DC5CCE57346CBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/IhAVuIwFQSS-KKOoL5nMMw/zh-cn_image_0000002829748321.png?HW-CC-KV=V1&HW-CC-Date=20261209T043857Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8DCE6619427F0574AA9C2434A25BF42FAF6348DB63C38BAA7467F43283E3ECF)
 
 具体到AscendC编程模型中的应用，是将需要处理的数据拆分并同时在多个计算核心（类比于上文介绍中的多个进程）上运行，从而获取更高的性能。多个AI Core共享相同的指令代码，每个核上的运行实例唯一的区别是block\_idx不同，每个核通过不同的block\_idx来识别自己的身份。block的概念类似于上文中进程的概念，block\_idx就是标识进程唯一性的进程ID。并行计算过程如下图所示。
 
 **图2** SPMD并行计算示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZVKrYVpqT2O4LwjH0HIQhQ/zh-cn_image_0000002798153034.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=4731B9A1E5AB0BAA78A4FEC4E0468A509552F4DE9B40E751A9F94DA508D1C4BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/jIYPiT7aTq2TTdGgGzu8oA/zh-cn_image_0000002801308464.png?HW-CC-KV=V1&HW-CC-Date=20261209T043857Z&HW-CC-Expire=31536000000&HW-CC-Sign=828BE6BC8BE43BAA3020786BD21CD1AC2CD9527D90AC67F1A48118087837418D)
 
 下面的代码片段取自于AscendC Add算子的实现代码，算子被调用时，所有的计算核心都执行相同的实现代码，入口函数的入参也是相同的。每个核上处理的数据地址需要在起始地址上增加[GetBlockIdx](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/api_list.md)\*BLOCK\_LENGTH（每个block处理的数据长度）的偏移来获取。这样也就实现了多核并行计算的数据切分。
 

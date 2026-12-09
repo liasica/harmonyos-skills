@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (NativeMediaPlayerHandler)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Interface (NativeMediaPlayerHandler)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:27+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:823f4d6f9b90a8cf9774a957a463f3f5a35edb8d5f26c401c1ab2b8b7f393e43
 ---
 

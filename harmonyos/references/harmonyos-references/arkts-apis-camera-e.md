@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Enums
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Enums
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f382ac1e753f6f1c68cf4a818d57883ba2d56dc3aaa65276f12a4bc398705750
 ---
 

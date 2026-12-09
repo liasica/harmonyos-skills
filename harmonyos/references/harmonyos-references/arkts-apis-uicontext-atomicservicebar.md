@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AtomicServiceBar)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Interface (AtomicServiceBar)
 category: harmonyos-references
-scraped_at: 2026-09-18T06:47:58+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:40:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:db261534194dfb88e09d43b1b1ae2989b481f000f99dc1d528eae9906afb6b48
 ---
 

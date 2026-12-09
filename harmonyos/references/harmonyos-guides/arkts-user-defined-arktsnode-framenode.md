@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 自定义组件节点 (FrameNode)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义节点 > 自定义组件节点 (FrameNode)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cff8b149a3cc6af7236fd71674266f9657b13a45dc5196f0a54358dc95a972be
+scraped_at: 2026-12-09T12:37:35+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b94cfb60e7109cf9f071a44f5ab86bf2e0519767557df5c62c251770908478e2
 ---
 
 ## 概述
 
 对于拥有自定义前端的第三方框架（如JSON、XML、DOM树等），需将特定的DSL转换为ArkUI的声明式描述。如下图描述了JSON定义的前端框架和ArkUI声明式描述的对应关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/4L54k2sCTZa_Bh3s7DFnVw/zh-cn_image_0000002826511533.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=C93B1989A7849BD0673A21EF898CA7003ABDF4699FABE83D62CA72B794198032)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/7L4UCB8nRnKUEdj6KzAgjQ/zh-cn_image_0000002829746809.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=275F8BE5450332CDEF84D35A9D76802C3D11B38A75A96D9CAAAFEC11D9034EDA)
 
 上述转换过程需要依赖额外的数据驱动，绑定至[Builder](arkts-builder.md)中，较为复杂且性能欠佳。这类框架通常依赖于ArkUI的布局、事件处理、基础的节点操作和自定义能力。大部分组件通过自定义实现，但需结合使用部分系统组件以实现混合显示，如下图示例既使用了[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)的自定义方法进行绘制，又使用了系统组件[Column](../harmonyos-references/ts-container-column.md)及其子组件[Text](../harmonyos-references/ts-basic-components-text.md)，通过[BuilderNode](../harmonyos-references/js-apis-arkui-buildernode.md)的方式将其挂载到根节点的FrameNode上混合显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ZMg2_wTHS4ydDZ8LT1jwgg/zh-cn_image_0000002798151536.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=9100C75C27E6B1EA53D85D3A4C79523529BEA7A3EA7BB06B1EB43C59071176DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/urHyaKB2SXGoYzxR3MRWqQ/zh-cn_image_0000002801306956.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFBD3B3798B305BCC5F619992766EDCECDF2028A08E139A91ACE643A59A923B5)
 
 [FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)的设计初衷正是为了解决上述转换问题。FrameNode表示组件树中的实体节点，与自定义占位容器组件[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)相配合，实现在占位容器内构建一棵自定义的节点树。该节点树支持动态操作，如节点的增加、修改和删除。基础的FrameNode具备设置通用属性和事件回调的功能，同时提供完整的自定义能力，涵盖自定义测量、布局和绘制等方面。
 
@@ -435,7 +435,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/nimrc0C-R0Od16rhz_vzsA/zh-cn_image_0000002797991604.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=459CC3F0E5A5FBE44E2059F44BBC926817EABB87453FF5B46CD7AF329B251DB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/u13wEhVKSQeMX3PM-2fM7A/zh-cn_image_0000002801147012.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=8078B817E258401E100E01CEE8537D0151C631A1D33D98A2468D54DBD7EDD64A)
 
 ## 设置节点通用属性和事件回调
 
@@ -819,7 +819,7 @@ FrameNode提供了查询节点相对窗口、父组件以及屏幕位置偏移�
 
 [getPositionToWindow](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontowindow12)，[getPositionToParent](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoparent12)，[getPositionToScreen](../harmonyos-references/js-apis-arkui-framenode.md#getpositiontoscreen12)三个接口获取到的位置信息关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/U8exAXXoTEGM4_NiabHRAQ/zh-cn_image_0000002826631477.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=683021701E7C1AC217C5593AF5D4682509410FD8DF4D064DEF910318610D9914)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/243sDltkR7ybQxU1AIeYVg/zh-cn_image_0000002829706867.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=76FC9B6AC6D1C612AF309B5C1AC76633DB00292754988AC88056D698E566DD8B)
 
 ```typescript
 import { NodeController, FrameNode, UIContext } from '@kit.ArkUI';
@@ -1349,7 +1349,7 @@ class MyNodeController extends NodeController {
   // 销毁所有自定义节点
   disposeFrameNode(): void {
     if (this.rootNode !== null && this.builderNode !== null) {
-      hilog.info(0x0000, `${TEST_TAG} disposeFrameNode`, 'isCLicked');
+      hilog.info(0x0000, `${TEST_TAG} disposeFrameNode`, 'isClicked');
       this.rootNode.removeChild(this.builderNode.getFrameNode());
       this.builderNode.dispose();
 
@@ -2099,7 +2099,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/7TbJ6s3jRHOvymGJLjikQQ/zh-cn_image_0000002826511535.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=11EBB7F31300720CDFAE9906E826B4B681B837F9E62803D6FEF0373B64C79752)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/eJeN-vNXS0OYO3bg3TfKUw/zh-cn_image_0000002829746811.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D3740BEE1063614F853B11597AFD2B66F40DAC69CA353E619A30630C60954C)
 
 ## 更新当前帧节点
 
@@ -2199,7 +2199,7 @@ struct ListNodeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/8fRVPW0NSOKVOSN75k61xg/zh-cn_image_0000002798151538.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DFE3212D30DAC8ADBEC901D948BCB703B04528EAF1D6142E4EEAF501D0A2A80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KctQ_8i3SMmEKmT-tQHuIg/zh-cn_image_0000002801306958.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7010A4B0B4B44E8F0ABBBEF154D0D5096B36058E3CE490944D40BBA45B6E1E3)
 
 ## 判断节点是否处于渲染状态
 
@@ -2270,4 +2270,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/2JQyjXrZTiGi_vd3a2OeYw/zh-cn_image_0000002797991606.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=D63FE14284576787757A23F1B8DE976DC50C3C2593231407BEA7E16C38CE19C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/5eOAoVGxQHyA5julvrmwHA/zh-cn_image_0000002801147014.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D15A0FFE8355A97AAFF9BE55144B8230AA77804B52CEA511F94AAE28CC7403CE)

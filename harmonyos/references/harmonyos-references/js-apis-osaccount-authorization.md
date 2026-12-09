@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-o
 title: "@ohos.account.osAccount.authorization (系统账号授权管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 账号管理 > @ohos.account.osAccount.authorization (系统账号授权管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:50+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2dffa897a2e3d09e94c33ec844a7318be626e97927b84b6d218cee031050e5ec
 ---
 

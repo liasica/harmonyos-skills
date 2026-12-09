@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hide
 title: hidebug_type.h
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 头文件 > hidebug_type.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:16+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:26ecc5a36e801cea224f0bd0b746a2935905a310435c32250415f2cb618f76ab
 ---
 

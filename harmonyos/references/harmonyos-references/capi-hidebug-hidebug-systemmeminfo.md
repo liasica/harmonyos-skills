@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hide
 title: HiDebug_SystemMemInfo
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 结构体 > HiDebug_SystemMemInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:17+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:40c6ae65d8fddf8d4d9bbf3e0953126b5927dc710992a0a738f20b47d9139dda
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-p
 title: oh_preferences_option.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > oh_preferences_option.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:04+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:50f1458a61905bc189d109dde85749e8cdb8640894035628711f04ce97208a71
 ---
 

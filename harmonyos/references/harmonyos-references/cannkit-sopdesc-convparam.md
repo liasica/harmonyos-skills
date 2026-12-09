@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit-s
 title: HiAISingleOpDescriptor_ConvolutionParam
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 头文件和结构体 > 结构体 > HiAISingleOpDescriptor_ConvolutionParam
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:19eddc3156f24b3a67b7eeee8677530ff5fe0acd1767aef8b023d21e2556db6f
 ---
 

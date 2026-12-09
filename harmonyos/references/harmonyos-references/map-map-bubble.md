@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-b
 title: Interface (Bubble)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (Bubble)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:58+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3057a11fa43b48294844b6d987a17bd8b2d8ac73e5a291dd56a40356bc7c113f
 ---
 

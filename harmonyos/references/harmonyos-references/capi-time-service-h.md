@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-time
 title: time_service.h
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 头文件 > time_service.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:05+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5cd4b4d3e9fd8903cb61e49f38be9d8dcd5fbfccdcecb4741ba57a5f71b2e0c0
 ---
 

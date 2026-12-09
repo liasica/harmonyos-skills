@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 指定密钥参数生成非对称密钥对(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定密钥参数生成非对称密钥对(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:38+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:65fbabb4be04fd709a0621388a5a1d3b1badb5401b643509548f016dcc401b77
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:88159ecbaadde7ccde1b854c6034838f7d758a3fab53893e732f846c8b6593f4
 ---
 
 以RSA、ECC、SM2为例，根据指定的密钥参数，生成非对称密钥对（KeyPair），并获取密钥参数属性。
@@ -24,9 +24,9 @@ content_hash: sha256:65fbabb4be04fd709a0621388a5a1d3b1badb5401b643509548f016dcc4
 2. 创建[RSAPubKeySpec](../harmonyos-references/js-apis-cryptoframework.md#rsapubkeyspec10)对象，用于指定RSA算法中公钥包含的参数（n, pk）。
 
    RSAPubKeySpec是AsyKeySpec的子类。通过参数algName指定算法'RSA'；指定密钥参数类型AsyKeySpecType.PUBLIC\_KEY\_SPEC，表示是公钥中包含的参数。
-3. 调用[cryptoFramework.createAsyKeyGeneratorBySpec](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygeneratorbyspec10)，将RSAPubKeySpec对象传入，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
-4. 调用[AsyKeyGeneratorBySpec.generatePubKey](../harmonyos-references/js-apis-cryptoframework.md#generatepubkey10)，获得指定的公钥（PubKey）。
-5. 调用[PubKey.getAsyKeySpec](../harmonyos-references/js-apis-cryptoframework.md#getasykeyspec10)，获取模数n和公钥pk（即公钥指数e）。
+3. 调用[cryptoFramework.createAsyKeyGeneratorBySpec()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygeneratorbyspec10)，将RSAPubKeySpec对象传入，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
+4. 调用[AsyKeyGeneratorBySpec.generatePubKey()](../harmonyos-references/js-apis-cryptoframework.md#generatepubkey10)，获得指定的公钥（PubKey）。
+5. 调用[PubKey.getAsyKeySpec()](../harmonyos-references/js-apis-cryptoframework.md#getasykeyspec10)，获取模数n和公钥pk（即公钥指数e）。
 
 * 以使用callback方式根据密钥参数生成RSA公钥为例：
 
@@ -107,7 +107,7 @@ content_hash: sha256:65fbabb4be04fd709a0621388a5a1d3b1badb5401b643509548f016dcc4
     });
   }
   ```
-* 同步返回结果（调用方法[generatePubKeySync](../harmonyos-references/js-apis-cryptoframework.md#generatepubkeysync12)）：
+* 同步返回结果（调用方法[generatePubKeySync()](../harmonyos-references/js-apis-cryptoframework.md#generatepubkeysync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -198,9 +198,9 @@ content_hash: sha256:65fbabb4be04fd709a0621388a5a1d3b1badb5401b643509548f016dcc4
    ECCCommonParamsSpec是AsyKeySpec的子类。需要通过参数algName指定算法'ECC'；指定密钥参数类型AsyKeySpecType.COMMON\_PARAMS\_SPEC，表示是公私钥中包含的公共参数。
 
    使用密钥参数生成密钥时，bigint类型参数需采用大端字节序输入，且值应为正数以满足数学运算要求。
-2. 调用[cryptoFramework.createAsyKeyGeneratorBySpec](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygeneratorbyspec10)，将ECCCommonParamsSpec对象传入，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
-3. 调用[AsyKeyGeneratorBySpec.generateKeyPair](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair10)，得到随机生成的密钥对（KeyPair）。
-4. 分别传入密钥对中的私钥和公钥，调用[PriKey.getAsyKeySpec](../harmonyos-references/js-apis-cryptoframework.md#getasykeyspec10-1)、[PubKey.getAsyKeySpec](../harmonyos-references/js-apis-cryptoframework.md#getasykeyspec10)，获取ECC算法中私钥和公钥的各种密钥参数。
+2. 调用[cryptoFramework.createAsyKeyGeneratorBySpec()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygeneratorbyspec10)，将ECCCommonParamsSpec对象传入，创建非对称密钥生成器（AsyKeyGeneratorBySpec）。
+3. 调用[AsyKeyGeneratorBySpec.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair10)，得到随机生成的密钥对（KeyPair）。
+4. 分别传入密钥对中的私钥和公钥，调用[PriKey.getAsyKeySpec()](../harmonyos-references/js-apis-cryptoframework.md#getasykeyspec10-1)、[PubKey.getAsyKeySpec()](../harmonyos-references/js-apis-cryptoframework.md#getasykeyspec10)，获取ECC算法中私钥和公钥的各种密钥参数。
 
 * 以使用Promise方式根据密钥参数生成ECC密钥为例：
 
@@ -302,7 +302,7 @@ content_hash: sha256:65fbabb4be04fd709a0621388a5a1d3b1badb5401b643509548f016dcc4
     }
   }
   ```
-* 同步返回结果（调用方法[generateKeyPairSync](../harmonyos-references/js-apis-cryptoframework.md#generatekeypairsync12)）：
+* 同步返回结果（调用方法[generateKeyPairSync()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypairsync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -411,13 +411,13 @@ content_hash: sha256:65fbabb4be04fd709a0621388a5a1d3b1badb5401b643509548f016dcc4
 
 对应的算法规格请查看[非对称密钥生成和转换规格：SM2](crypto-key-generation-conversion.md#sm2)。
 
-1. 构造[ECCCommonParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#ecccommonparamsspec10)对象，用于指定非对称公共密钥参数。根据[genECCCommonParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#genecccommonparamsspec11)接口传入相应的NID字符串名称生成相应的非对称公共密钥参数。
+1. 构造[ECCCommonParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#ecccommonparamsspec10)对象，用于指定非对称公共密钥参数。根据[genECCCommonParamsSpec()](../harmonyos-references/js-apis-cryptoframework.md#genecccommonparamsspec11)接口传入相应的NID字符串名称生成相应的非对称公共密钥参数。
 
    使用密钥参数生成密钥时，bigint类型参数需采用大端字节序输入，且值应为正数以满足数学运算要求。
 2. 创建[ECCKeyPairSpec](../harmonyos-references/js-apis-cryptoframework.md#ecckeypairspec10)对象，并且algName设置为SM2，用于指定SM2算法中密钥对包含的参数。
-3. 调用[cryptoFramework.createAsyKeyGeneratorBySpec](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygeneratorbyspec10)，将ECCKeyPairSpec对象传入，创建非对称密钥生成器。
-4. 调用[AsyKeyGeneratorBySpec.generateKeyPair](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair10)，得到各项数据与密钥参数一致的密钥对（KeyPair）。
-5. 调用[PriKey.getAsyKeySpec](../harmonyos-references/js-apis-cryptoframework.md#getasykeyspec10-1)，获取SM2算法中椭圆曲线参数。
+3. 调用[cryptoFramework.createAsyKeyGeneratorBySpec()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygeneratorbyspec10)，将ECCKeyPairSpec对象传入，创建非对称密钥生成器。
+4. 调用[AsyKeyGeneratorBySpec.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair10)，得到各项数据与密钥参数一致的密钥对（KeyPair）。
+5. 调用[PriKey.getAsyKeySpec()](../harmonyos-references/js-apis-cryptoframework.md#getasykeyspec10-1)，获取SM2算法中椭圆曲线参数。
 
 * 以使用Promise方式根据椭圆曲线名生成SM2密钥为例：
 
@@ -454,7 +454,7 @@ content_hash: sha256:65fbabb4be04fd709a0621388a5a1d3b1badb5401b643509548f016dcc4
     }
   }
   ```
-* 同步返回结果（调用方法[generateKeyPairSync](../harmonyos-references/js-apis-cryptoframework.md#generatekeypairsync12)）：
+* 同步返回结果（调用方法[generateKeyPairSync()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypairsync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';

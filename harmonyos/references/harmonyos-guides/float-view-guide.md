@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/float-view-gu
 title: 闪控窗开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口类型 > 闪控窗开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:25+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:2a70fbde9dffe4fc18f61397807bb3bc84f2a7a6e2b971b6e5ea22040934b24d
+scraped_at: 2026-12-09T12:37:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:121445b131bb3c305163054bbd621f6dfa8482394923fbad5fb48c4b4061ff9a
 ---
 
 ## 场景介绍
@@ -89,6 +89,12 @@ content_hash: sha256:2a70fbde9dffe4fc18f61397807bb3bc84f2a7a6e2b971b6e5ea2204093
    }
    ```
 2. 导入模块、声明闪控窗控制器并声明页面视图组件。
+
+   ```typescript
+   import { BusinessError } from '@kit.BasicServicesKit';
+   import { floatView, window } from '@kit.ArkUI';
+   import { abilityAccessCtrl, bundleManager, common, Permissions } from '@kit.AbilityKit';
+   ```
 
    ```typescript
    // 声明闪控窗控制器
@@ -187,7 +193,7 @@ content_hash: sha256:2a70fbde9dffe4fc18f61397807bb3bc84f2a7a6e2b971b6e5ea2204093
 闪控窗可与闪控球绑定使用，实现以下能力：
 
 * 绑定成功后，调用任一控制器的启动接口均会同时创建闪控窗窗口和闪控球窗口，同一时刻仅展示其中一个窗口。
-* 绑定成功后，闪控窗窗口与闪控球窗口支持用户点击触发的互相切换, 点击闪控球不会触发click回调。
+* 绑定成功后，闪控窗窗口与闪控球窗口支持用户点击触发的互相切换，点击闪控球不会触发click回调。
 * 绑定成功后，调用任一控制器的停止接口会同时销毁闪控窗窗口和闪控球窗口。
 
 绑定需要同时具有ohos.permission.USE\_FLOAT\_BALL和ohos.permission.FLOAT\_VIEW权限。
@@ -227,6 +233,12 @@ content_hash: sha256:2a70fbde9dffe4fc18f61397807bb3bc84f2a7a6e2b971b6e5ea2204093
    }
    ```
 3. 导入模块并声明闪控窗控制器和闪控球控制器，声明页面视图组件。
+
+   ```typescript
+   import { BusinessError } from '@kit.BasicServicesKit';
+   import { floatingBall, window, floatView } from '@kit.ArkUI';
+   import { abilityAccessCtrl, bundleManager, common, Permissions } from '@kit.AbilityKit';
+   ```
 
    ```typescript
    // 声明闪控窗控制器
@@ -279,7 +291,7 @@ content_hash: sha256:2a70fbde9dffe4fc18f61397807bb3bc84f2a7a6e2b971b6e5ea2204093
      this.registerLimitsChangeCallback();
      await this.bindControllersAndStart();
    }
-   // Bind状态创建复杂场景悬浮窗，否则创建plain悬浮窗
+   // Bind状态创建复杂场景闪控窗，否则创建plain闪控窗
    async bindFloatViewAndBall(): Promise<void> {
      this.bindState = BindState.BIND;
      this.statusText = '当前状态: 绑定';
@@ -411,7 +423,7 @@ content_hash: sha256:2a70fbde9dffe4fc18f61397807bb3bc84f2a7a6e2b971b6e5ea2204093
        console.info(TAG + `getDlpHideInfo success. ${JSON.stringify(dlpAntiPeepStatus)}`);
        return dlpAntiPeepStatus;
      } catch (err) {
-       console.info(TAG + `getDlpHideInfo failed. ${JSON.stringify(err)}`);
+       console.error(TAG + `getDlpHideInfo failed. ${JSON.stringify(err)}`);
        return -1;
      }
    }

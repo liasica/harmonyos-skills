@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: TrustedAuthentication （数字盾服务）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > ArkTS API错误码 > TrustedAuthentication （数字盾服务）
 category: harmonyos-references
-scraped_at: 2026-10-11T07:25:49+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:41:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1aca778585fee73ed54f4eb954a35352344b14f2289a9b274bbbc2889fa0da59
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___tr
 title: Rcp_TransferRange
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > C API > 结构体 > Rcp_TransferRange
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7b2049712e57a25d173742f70b349b9377fd852bc54650fae59a95328311d4ee
 ---
 

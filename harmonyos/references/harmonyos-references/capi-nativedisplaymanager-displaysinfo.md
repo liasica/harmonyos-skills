@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: NativeDisplayManager_DisplaysInfo
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > NativeDisplayManager_DisplaysInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:24+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6da4bb06bd05b6321433c573808b8fc683b2aa058b383d0fe14160ee81c6a05c
 ---
 

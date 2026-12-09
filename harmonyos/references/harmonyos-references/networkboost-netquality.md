@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/networkbo
 title: netQuality（网络质量）
 breadcrumb: API参考 > 系统 > 网络 > Network Boost Kit（网络加速服务） > ArkTS API > netQuality（网络质量）
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:22+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:40c4f3b9193ee6df5fa63cdca7ec3138d1cd58bcd4f7c79cc43fcf170261601c
 ---
 

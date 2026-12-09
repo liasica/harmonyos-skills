@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: Want
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 已停止维护的接口 > ability > Want
 category: harmonyos-references
-scraped_at: 2026-09-15T07:04:07+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:39:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3c84ab50c5f848e96181bd5f6a357b4f577b50a7e56a20dfab9fa833b4b17dd2
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (ComponentUtils)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (ComponentUtils)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:49+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:220000796418afee26eda8898f3a251da5f4f4c43a937c7691c12e2575bbb807
 ---
 

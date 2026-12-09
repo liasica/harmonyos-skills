@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 特效绘制合并
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 特效绘制合并
 category: harmonyos-references
-scraped_at: 2026-10-27T07:41:17+08:00
-doc_updated_at: 2026-10-26
+scraped_at: 2026-12-09T12:40:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:20c54731ead68c8347a0857c19c4b3e9b31779c22a64334cf972f1538b631e7e
 ---
 

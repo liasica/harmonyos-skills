@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS API错误码
 breadcrumb: API参考 > 媒体 > Scan Kit（统一扫码服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:52+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e8fb2ddfb07ecfaa432051f9b0a5f8dac861e45d3643b019d39a19b00ebd2698
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pageswitch-lo
 title: 页面切换日志
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > 通用日志 > 页面切换日志
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:00+08:00
+scraped_at: 2026-12-09T12:38:10+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:e85d65bebb9919d0c9eda71db5551de038b3fd652c503831e7afb5f421ff670b
+content_hash: sha256:d96bc5b940375a915be75371cf3dce8c1b41b1e8049ab5a178e4802d899de0af
 ---
 
 ## 简介
@@ -16,7 +16,7 @@ content_hash: sha256:e85d65bebb9919d0c9eda71db5551de038b3fd652c503831e7afb5f421f
 
 三方应用通过订阅故障事件和使能记录页面切换日志来获取故障发生时的页面切换日志信息，其实现原理如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/bTNcwd0CSI6IBqtBOQxAeA/zh-cn_image_0000002797992230.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B73CD4F672847FBC195A929CFCEEABC83FBFBF2B1613857C0CC847332631B01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/IOwamEA-S_-pWfaVy6zvgA/zh-cn_image_0000002801147636.png?HW-CC-KV=V1&HW-CC-Date=20261209T043810Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B8B83324A005A2512A3746308F2364DF7780B097C74846451B9A3E09537529D)
 
 详细步骤如下：
 

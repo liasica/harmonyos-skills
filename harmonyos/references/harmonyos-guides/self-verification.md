@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/self-verifica
 title: 开发者自验证
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用数据备份恢复 > 设备升级应用数据迁移适配指导 > 验证应用数据迁移 > 开发者自验证
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:31+08:00
+scraped_at: 2026-12-09T12:37:44+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:08479d75e0d50887ee4c72511e49082f1036d964cca83dc03e0563d53868dbea
+content_hash: sha256:74827cd589349c4bee808904eaa37623c5d68e7a12b0687b4d1ed39496368148
 ---
 
 ## 简介
@@ -49,12 +49,12 @@ content_hash: sha256:08479d75e0d50887ee4c72511e49082f1036d964cca83dc03e0563d5386
    当前终端设备支持识别NTFS格式的外部存储设备，请使用NTFS格式的外部存储设备连接终端设备。
 2. 在终端设备中，打开“文件管理”应用，长按选中外部存储设备中的“{APK包名}.zip”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JhBNZWZvTIasXKiPx3TuwQ/zh-cn_image_0000002798151840.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B96B4EDE4EF5131F65CEC26169FF722A36DE35964C1067CBA2B0B1C6E5BE47B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/L66lmWRHQjueQUhYTStzAg/zh-cn_image_0000002801307254.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=11AA9D777CC87EF5153610995D848A15271063AB76C1C3D0EB925E5375F6F0E4)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Md0iebdnQcazbc9p_91STA/zh-cn_image_0000002797991910.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=97BFF7E43EABB1524AA1542CEDFAEE7BB0C2E21FB564A97CDB9AD9F24234D014)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/PPYvISbWRQWylGjunPnpOQ/zh-cn_image_0000002801147308.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF3F3407E8E93AFB97A6EF0AB08CE4680B473D1AA9EA11C961631333929A423)
 3. 单击“复制”按钮，将数据复制到文件管理器的“下载”目录下，作为后续自验证的测试数据源。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/0jMnADdxTSqrFa4GJTtsUQ/zh-cn_image_0000002826631781.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=863C9AD3B5DA7F8443861CB351A047859E390E023D775C70F7F884C1B6E07237) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/PWCqOTtGRKaNUFH9wf3xXQ/zh-cn_image_0000002826511839.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A71CD748207925177EA0204194BDEED66284D6463C30BE498ED717815E29D4C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/6doVVFKuQqWbL1Mj-3SV6Q/zh-cn_image_0000002829707167.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA079941D4E24A11AD42478B9A6C5F29CF26287BCEADBC0F251717AB6D08CCA7) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Kc_8d_rERD-jAnO-MLDl2Q/zh-cn_image_0000002829747107.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C825DD22CA8641F041B2E4BDCF31ACBF8C290A9CC48281FE6097FF0DE83E6D)
 
 ## HarmonyOS NEXT上模拟验证应用数据迁移
 
@@ -71,24 +71,24 @@ content_hash: sha256:08479d75e0d50887ee4c72511e49082f1036d964cca83dc03e0563d5386
    “迁移调试”工具版本查看方式：**设置**>**应用和元服务**>**MigrateTool**>**版本**
 2. 打开迁移调试工具。迁移调试工具图标如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/LUoALqmbS2qISdH3U3MfMA/zh-cn_image_0000002798151842.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=08262E4C328DAEBB1DFD9A10C600CFC90EACFF83747DB705A01D5EE7701A3AA8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/okC-Hqz5TzeiBCmNVY1uqA/zh-cn_image_0000002801307256.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=61C1411AAE988F3838FD3755890EBC6E6F94408B465A6D2CC122F29183B05805)
 3. 在“迁移工具”应用的首页，开发者通过单击“选择”按钮进入设备文件管理界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/eeOslBq9RnG15eS8E1FReA/zh-cn_image_0000002797991912.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AFE35AA3B1DF5632EEFD50334A8672CC8543CAF04F2144EED69B21744460F0F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/HwqITj2bQbC91RNJXPNk9A/zh-cn_image_0000002801147310.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABC9E96BA4884C41B5C95DA43B3AFDE6DD810FB1B312830FF7646AEDA45064E3)
 4. 在设备文件管理界面，单击“浏览”按钮，进入浏览手机内部存储界面。单击“我的手机”，根据之前导入数据的路径，进入手机存储的相应路径，选择需要导入的APK应用数据zip包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/mTFaWXsnS4iEnJeDK3fsfw/zh-cn_image_0000002826631783.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=7412F9FED4EB400A8BB412AE9A6E9F65D4D0E81090AB2FB4617823C137292163) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/9UEPFSCDSYmAZCXZPaXqfg/zh-cn_image_0000002826511841.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCE451DAEDF00A71FDF60EBB613A67A21B672D2188213B98917663E8948CF044)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/mjTlPuFMSfOE2dqtC2w2ow/zh-cn_image_0000002829707169.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=E428B42A121B69B6EBC7ED8A851FF9478F798E2CDDE91C98D371A956F7EE6BFE) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/UOZ_eD9yQ4Onm4H_xyTZoQ/zh-cn_image_0000002829747109.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=25753BF3D6B6FB4A2DE37F695EA62BB4733DFD057CBD5CA6E88C18A2F194FFB4)
 5. 单击需要导入的APK应用数据zip包后，会返回“迁移调试”工具首页，已选择的需要导入的APK应用数据会显示在第一栏中。选择好需要导入的APK应用数据后，单击“请输入应用包名”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/c5Z11_ngTmaWOTTAntJSrg/zh-cn_image_0000002798151844.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0560DBEAD06363A4F98C10E77D1C6940736567D4AA8C23D465B4440284FBCEB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/uRWVYQ-SS8ymKEu_G3kp4w/zh-cn_image_0000002801307258.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE330E95DA8A6F0FA1C6DCADB9FE36A2F2C53D3D9980EAAD726A0DA7D1843C55)
 6. 输入需要验证的目标HarmonyOS应用包名，目标HarmonyOS应用会显示在“迁移调试”工具首页的第二栏中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/IQNukCQORVKuFj0pM3G9XQ/zh-cn_image_0000002797991914.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=76622A62FA133F71585C487F93B48DEB278166DFF65BBD754B126A907A866BFE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/pqj_rsXGSael88Mr9cPuGw/zh-cn_image_0000002801147312.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=63875DFAB5D49234E94C759F260AD173888579F70AD014EBF24F2A52A1BD5160)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ITBwIBH5QYCRehypULy_tQ/zh-cn_image_0000002826631785.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AA1E2D1C77433F57A03C3B0E21E392FABB8DE1AEBA983CB0E5C8E6F1C50CF15)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/kXPf6EYFSNGxCLcTrja6bw/zh-cn_image_0000002829707171.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=2667E94C18274AD130C3788C10C8A7AF785B6C63F16F5E311B9D76AFED2A0142)
 7. 选择需要导入的APK数据和目标HarmonyOS应用后，单击“启动迁移”按钮，开始模拟数据迁移，页面切换为数据优化界面，应用数据迁移的进度在数据迁移进度条中显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/XAboOKC8T-qsGIsHhHqyLw/zh-cn_image_0000002797991914.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=622750DB7EFDFC504AEC12E7B109059DD0CF3F29AF9374DDDCAA13BDB0102101) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/HTuuD8WgR8uP-fDva6r1OQ/zh-cn_image_0000002826511843.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F30B2969C769F2BCD79BD023A96E2804403D6C1CC2F946A30628CFF0DC9159A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/lmNrqgD_SdW6-bIlP57Tvw/zh-cn_image_0000002801147312.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=4896EDABAC7DF38308FF9865A0C6F001E1BAFE7B4C6B97145A8F217621FEA713) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/I8QglblwSg2fUGePFj9zrw/zh-cn_image_0000002829747111.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C1B764BB78DAF8EEC1107281D87E5A96E52EF852EBE3A8F2E6385BFCE625754)
 8. 应用数据迁移完成之后，数据迁移进度条上方显示“已优化完成”，进度更新为100%。数据迁移成功的情况下，界面中无异常提示。单击“完成”按钮，切换回“迁移调试”工具首页，在下方的“迁移日志”版块中显示详细迁移信息。result字段表示数据迁移结果，costTime字段表示数据迁移时长（单位ms）。
 
    **注意** 
@@ -97,7 +97,7 @@ content_hash: sha256:08479d75e0d50887ee4c72511e49082f1036d964cca83dc03e0563d5386
 
    **2、单个应用数据迁移执行超过十五分钟，超过设定的单个应用最长数据迁移时间，会导致任务执行失败。开发者需要优化应用BackupExtensionAbility的代码实现，在十五分钟内完成应用数据迁移。**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/_dR-SK86SoWxMAM93oCJGQ/zh-cn_image_0000002798151846.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=9782E65EBF486418DF64DAE1D9C28F4549F2D9ACBC4F343494C4C16C61D87C1E) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/idWM23OLQ3ei8Z85Of-WaA/zh-cn_image_0000002797991916.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=93F74758E84337BF55D381EB77AA70510F4792C2E318E5048F37D2302F541F67)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/BUSGo_mvQrGUC5yvVo5Dhg/zh-cn_image_0000002801307260.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ADBA51C99C8DB646FDA16EC93951950E8B3687464966B5B34BFECDD7C0429A9) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/2D8Jm8CZSEK-1qCoKX7xcw/zh-cn_image_0000002801147314.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=F373486B31FC202D8C604E6D1BD1ED76E7358F1FB65AA998651F0F92C6322A52)
 9. 数据迁移失败的情况下，应用图标上方的状态显示“优化失败”。单击“完成”按钮，切换回“迁移工具”应用首页，在下方的“迁移日志”版块中显示详细迁移信息。result字段表示数据迁移结果，costTime字段表示数据迁移时长（单位ms）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/gZcFkvB9QKS2q4_zIlqZsQ/zh-cn_image_0000002826631787.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=7620BD0D5D91CC7DD6A0ABF77E6A367F7FED442A35502784EC137B41C001291F) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/DdV682ywStKgpYMx42vWAA/zh-cn_image_0000002826511845.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A0FDA6BEED603D9CCD71F761A947B7F9E7B6A6CEF392BD00858B300619DAF8B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/45ehM7ExQ46IKsb7Yv2Ukw/zh-cn_image_0000002829707173.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D6CF3B0BDD41F223F585DACB5F8E964D0EC4C5CD15414B4AE6F1F1ADA7D9319) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6iGMA-w8Qo6utJCXpRwphg/zh-cn_image_0000002829747113.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=825CC380FA1838216A2704C387E290CF13A6F206C6BDB1090CFFA9D4705549D3)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audiostream_base.h
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 头文件 > native_audiostream_base.h
 category: harmonyos-references
-scraped_at: 2026-11-19T09:53:27+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:21b50c8ac768ddd134968d6288ca5daa1a6e9642609b3b9f1edccaf479bcc483
+scraped_at: 2026-12-09T12:42:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:95ae928ef83d2f84ca53e1cea722835255a52ad794d4e6b49bb7db7b08568ef5
 ---
 
 ## 概述
@@ -56,7 +56,7 @@ content_hash: sha256:21b50c8ac768ddd134968d6288ca5daa1a6e9642609b3b9f1edccaf479b
 | [OH\_AudioStream\_AudioEffectMode](capi-native-audiostream-base-h.md#oh_audiostream_audioeffectmode) | OH\_AudioStream\_AudioEffectMode | 定义音效模式。 |
 | [OH\_AudioStream\_FastStatus](capi-native-audiostream-base-h.md#oh_audiostream_faststatus) | OH\_AudioStream\_FastStatus | 定义低时延状态。 |
 | [OH\_AudioStream\_DeviceChangeReason](capi-native-audiostream-base-h.md#oh_audiostream_devicechangereason) | OH\_AudioStream\_DeviceChangeReason | 流设备变更原因。 |
-| [OH\_AudioStream\_PrivacyType](capi-native-audiostream-base-h.md#oh_audiostream_privacytype) | OH\_AudioStream\_PrivacyType | 用于标识对应播放音频流是否支持被其他应用录制。 |
+| [OH\_AudioStream\_PrivacyType](capi-native-audiostream-base-h.md#oh_audiostream_privacytype) | OH\_AudioStream\_PrivacyType | 用于标识对应播放音频流是否允许被其他应用录制，以及是否允许通过屏幕投射。 |
 | [OH\_AudioData\_Callback\_Result](capi-native-audiostream-base-h.md#oh_audiodata_callback_result) | OH\_AudioData\_Callback\_Result | 定义音频数据回调结果。 |
 | [OH\_AudioStream\_LatencyType](capi-native-audiostream-base-h.md#oh_audiostream_latencytype) | OH\_AudioStream\_LatencyType | 定义音频时延类型。 |
 | [OH\_AudioStream\_PlaybackCaptureMode](capi-native-audiostream-base-h.md#oh_audiostream_playbackcapturemode) | OH\_AudioStream\_PlaybackCaptureMode | 表示内录（录制设备内部应用的声音）的过滤类型，每种过滤类型可录制不同的播放流类型。该API最初仅对特定系统应用可用，从API版本26.0.0开始，支持任意应用使用。 |
@@ -432,15 +432,15 @@ enum OH_AudioStream_PrivacyType
 
 **描述**
 
-用于标识对应播放音频流是否支持被其他应用录制。
+用于标识播放音频流是否允许被其他应用录制、是否允许通过屏幕投射。
 
 **起始版本：** 12
 
 | 枚举项 | 描述 |
 | --- | --- |
-| AUDIO\_STREAM\_PRIVACY\_TYPE\_PUBLIC = 0 | 表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流。 |
+| AUDIO\_STREAM\_PRIVACY\_TYPE\_PUBLIC = 0 | 表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流，为默认值。媒体类音频（如[AUDIOSTREAM\_USAGE\_MUSIC](capi-native-audiostream-base-h.md#oh_audiostream_usage)、[AUDIOSTREAM\_USAGE\_MOVIE](capi-native-audiostream-base-h.md#oh_audiostream_usage)、[AUDIOSTREAM\_USAGE\_GAME](capi-native-audiostream-base-h.md#oh_audiostream_usage)、[AUDIOSTREAM\_USAGE\_AUDIOBOOK](capi-native-audiostream-base-h.md#oh_audiostream_usage)）可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如[AUDIOSTREAM\_USAGE\_VOICE\_COMMUNICATION](capi-native-audiostream-base-h.md#oh_audiostream_usage)、[AUDIOSTREAM\_USAGE\_VIDEO\_COMMUNICATION](capi-native-audiostream-base-h.md#oh_audiostream_usage)），这些VoIP类音频流也不会被屏幕投射。 |
 | AUDIO\_STREAM\_PRIVACY\_TYPE\_PRIVATE = 1 | 表示音频流不可以被其他应用录制或屏幕投射。 |
-| AUDIO\_STREAM\_PRIVACY\_TYPE\_SHARED = 2 | 表示音频流可以被屏幕投射，包含隐私类型的流。  例如，在PRIVACY\_TYPE\_PUBLIC策略下，[AUDIOSTREAM\_USAGE\_VOICE\_COMMUNICATION](capi-native-audiostream-base-h.md#oh_audiostream_usage)类型音频流不会被屏幕投射。然而，在PRIVACY\_TYPE\_SHARED策略下，这些音频流将会允许被屏幕投射。  **起始版本：** 21 |
+| AUDIO\_STREAM\_PRIVACY\_TYPE\_SHARED21+ = 2 | 表示音频流可以被屏幕投射，包含隐私类型的流。仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频（如[AUDIOSTREAM\_USAGE\_VOICE\_COMMUNICATION](capi-native-audiostream-base-h.md#oh_audiostream_usage)、[AUDIOSTREAM\_USAGE\_VIDEO\_COMMUNICATION](capi-native-audiostream-base-h.md#oh_audiostream_usage)）可以被屏幕投射，但不可以被其他应用录制。 |
 
 ### OH\_AudioData\_Callback\_Result
 

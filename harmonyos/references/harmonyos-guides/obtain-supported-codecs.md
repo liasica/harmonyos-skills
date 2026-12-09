@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/obtain-suppor
 title: 获取支持的编解码能力
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 获取支持的编解码能力
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:09+08:00
+scraped_at: 2026-12-09T12:38:19+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:a2fa5b44d1157985d92cdc949e86b5fb9984a68e64f2dbdc3946112bc816dac2
+content_hash: sha256:0e4e9213061112a8949927ca576daf666e8c8b1b4281be6519f6bc0daadb0cb5
 ---
 
 因来源、编解码协议及设备能力的不同，导致不同设备上可用的编解码器及其能力存在差异。
@@ -579,7 +579,7 @@ bool isSupported = OH_AVCapability_AreProfileAndLevelSupported(capability, AVC_P
 
 根据视频高度计算最大视频宽度的公式如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/4WtAiW6fSl2Je7-kSSfG6g/zh-cn_image_0000002826512205.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=B98A58410AA11FE9338E9DB82A0BB6B433B61AC96CECCF225D053B1C29AED2E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/pfeJRu9SSRmlDl9ydOwkwA/zh-cn_image_0000002829747485.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD76811C0E50EDB8685AB6792427D629EE91BA1381F617B48EACFE40EE48FB5)
 
 MaxMBsPerFrameLevelLimits表示协议限定的编解码器最大每帧宏块数，MaxMBsPerFrameSubmit表示编解码器上报的最大每帧宏块数，实际生效的每帧最大宏块数（MaxMBsPerFrame）取这两者的最小值。在此基础上，结合给定的视频高度（height）以及单个宏块的宽和高（MBWidth和MBHeight，通常为16），即可推算得出该高度下所支持的最大视频宽度（maxWidth）。
 
@@ -687,7 +687,7 @@ if (ret != AV_ERR_OK || widthRange.maxVal <= 0) {
 
 根据视频的宽度和高度，计算最大帧率的公式如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/JUe3KUvUTa-hiAzCIniuCw/zh-cn_image_0000002798152206.png?HW-CC-KV=V1&HW-CC-Date=20261201T092009Z&HW-CC-Expire=31536000000&HW-CC-Sign=035B8F7E7A6C27E730C309FB62518E987896897780C756B68DEBCBC22BF7606D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/g4jaSI3WRuyWIsdkJFRBmg/zh-cn_image_0000002801307634.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=F378AD806326557EBD4963892B53552E357ACB233092DA412B16F1EED8A6E4EF)
 
 MaxMBsPerSecondLevelLimits表示协议限定的编解码器最大每秒宏块数，MaxMBsPerSecondSubmit表示编解码器上报的最大每秒宏块数，实际能力取这两者的最小值。
 

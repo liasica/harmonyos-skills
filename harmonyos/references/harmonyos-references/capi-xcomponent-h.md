@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-xcom
 title: xcomponent.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > xcomponent.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:22+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1a6d605fc20e05b1b1f1f99f8582e013b55d326d43cb344404d23274eb9f2814
 ---
 

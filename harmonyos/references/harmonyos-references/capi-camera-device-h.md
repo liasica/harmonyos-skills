@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-came
 title: camera_device.h
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > C API > 头文件 > camera_device.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:33+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:30b7bde410e618d797fda5d2b21e2d8f5be264d24b7840399816c8f5a1953d3f
 ---
 

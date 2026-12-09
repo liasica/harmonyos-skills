@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-co
 title: 配置Skill
 breadcrumb: 指南 > DevEco Code > DevEco Code Plugin > 操作指南 > 配置Skill
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:42+08:00
+scraped_at: 2026-12-09T12:39:41+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:6dee51576ad137623649b7b6846ef7a32edfd2ec59bf01023f168611aef81bd6
+content_hash: sha256:314e13c7c9900a113d44d1236ef64ad8110d0c152b39197d2c37cb55a5b4bfe5
 ---
 
 在日常工作中，我们经常需要处理重复性任务，如调整文档结构、撰写周报告等，每次都需要输入格式要求、偏好、操作流程，这种模式不仅耗时，也容易遗漏关键细节。Skill是一份标准化的操作指导教程，用于规范DevEco Code处理任务时的思考方式、执行步骤、输出格式及注意事项。开发者只需要定义一次，DevEco Code便能在后续的每次对话中自动识别并应用，实现“一次定义，长期稳定复用”。
@@ -60,15 +60,15 @@ metadata:选填
 
 ## 操作步骤
 
-1. 点击DevEco Code界面**Menu**中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zYVy-4rBQ8OVsBNKiYPDpw/zh-cn_image_0000002821823627.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=32BB231B86CC89944CF855185A49C487BC93EF7AC2FB0473BA15E63469BA2616 "点击放大")Skill卡片，或点击菜单栏**File > Setti**n**gs > AI > Skills**（鸿蒙电脑版DevEco Code为**File > Settings > Extensions > AI > Deveco Code Setting > Skills**），进入配置页面。
+1. 点击DevEco Code界面**Menu**中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/1l1kIIJzRuK-4NncNHs8tw/zh-cn_image_0000002821823627.png?HW-CC-KV=V1&HW-CC-Date=20261209T043940Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD7B93110ACD040DD37A0AC53E08A96D6677ABF2180DCC342514437763BBED6 "单击放大")Skill卡片，或点击菜单栏**File > Setti**n**gs > AI > Skills**（鸿蒙电脑版DevEco Code为**File > Settings > Extensions > AI > Deveco Code Setting > Skills**），进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/EVCWe7OpShKgsQVaMu15cA/zh-cn_image_0000002792863722.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=70400308F2FF080DD97C7DC4795804A2C89C9D3DA003BB2A6FF4768CE3BF5582)
-2. 在**Global Skills**或**Project Skills**下，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/lh7jy1YOTR2E1u10y8ASgQ/zh-cn_image_0000002793023678.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED76B919D4A8F9C10D6A0C0C258F6FA7FBD4E3C071E7FEDE7ABD123F1AC0FCA9)导入Skill文件夹或文件夹的压缩包（.zip格式），点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/UcJ73It0Q7mdmztupuNDXw/zh-cn_image_0000002793023688.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=74B1E6953A2EA88E4E8BB42FCBFD985DDB1B074D1C380FBC0E685918F109A0F1)删除。SKILL.md的父目录为技能根目录。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/U3ipYqOKSW2vr2h_wEAPwQ/zh-cn_image_0000002792863722.png?HW-CC-KV=V1&HW-CC-Date=20261209T043940Z&HW-CC-Expire=31536000000&HW-CC-Sign=1428793F37FC7B09ED89C257D0EEA0F6C42EBBF38C6315E41C6D80B601ABBCBB)
+2. 在**Global Skills**或**Project Skills**下，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/V7HVtL9ISw-xmypGZ_qTqg/zh-cn_image_0000002793023678.png?HW-CC-KV=V1&HW-CC-Date=20261209T043940Z&HW-CC-Expire=31536000000&HW-CC-Sign=25011197D808B944FAFADA571ECAC7D5B5F9B792DDF5B369AD0978BBEA9F1DAD)导入Skill文件夹或文件夹的压缩包（.zip格式），点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/7ylgpHB8QeGH7nygjrQ3ug/zh-cn_image_0000002793023688.png?HW-CC-KV=V1&HW-CC-Date=20261209T043940Z&HW-CC-Expire=31536000000&HW-CC-Sign=777C760F650BE38A5DAB5E04C74655D091C3C27248FB7C6C425BFB8D1671AD70)删除。SKILL.md的父目录为技能根目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ZqTe6-QXTVWwlkCJ1X7C5Q/zh-cn_image_0000002821823623.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=923A9E532A38C517F301651A6E01A5D8BAE7BAA4EFEC73D84DD2BF48FE99446F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/f9-EE_QQRbCrx2JRvplVmA/zh-cn_image_0000002821823623.png?HW-CC-KV=V1&HW-CC-Date=20261209T043940Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57E4EFF23AAF68894E8C9723FA5882CAD84B472574187B728C8F9C3C5D49457 "单击放大")
 3. 在**Global Skills**和**Project Skills**列表中，显示已导入的技能信息，包括启用状态、技能名称、描述信息（最多显示60字符）。鸿蒙电脑版DevEco Code不支持禁用/启用功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/v99hUhiZTPSvmagWZMw9mA/zh-cn_image_0000002821743623.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C020361113B2EE7D6443D8F485BA0E8798E0EC153F0CB858DDFB5A83EF426C4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/omyi5NRfRTaAPZZMP4AA-A/zh-cn_image_0000002821743623.png?HW-CC-KV=V1&HW-CC-Date=20261209T043940Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EBD0ED2B83507B9996583E76E54F3A0669C1E507B95C2CC50E76CB8E38FC890 "单击放大")
 4. 返回DevEco Code，在输入框输入"**/**"可以查看所有的Skills，选择对应Skill后进行问答。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/3g_BRBkDS8mXlhq4jLBedw/zh-cn_image_0000002792863720.png?HW-CC-KV=V1&HW-CC-Date=20261201T092142Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8AA77DEA437A42E2DF1C8504823D4CB482B9385EA9B0956C5E679407331AEE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/HREU93HxR6q2Jh9jo_UFVw/zh-cn_image_0000002792863720.png?HW-CC-KV=V1&HW-CC-Date=20261209T043940Z&HW-CC-Expire=31536000000&HW-CC-Sign=A38504A5961CDB668F3A7B168F4FA251EE57864C0291CFCAE4D9943CF7C4832D "单击放大")

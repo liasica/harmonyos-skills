@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-clipboard
 title: 使用Web组件与系统剪贴板交互处理网页内容
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 处理网页内容 > 使用Web组件与系统剪贴板交互处理网页内容
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:28+08:00
+scraped_at: 2026-12-09T12:37:42+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7c5a5c0793c60eace30ec19efc7f3ef4e9c36b778ad8d519b4b5f740f404f435
+content_hash: sha256:a510d8f92427d801684be4ae3dc15aeb9a5253d9ed4c9851234360188e1f8f69
 ---
 
 开发者能够通过Web组件和系统剪贴板进行交互，实现各种类型数据的复制和粘贴。支持通过[菜单](web-menu.md)、键盘快捷键以及[W3C剪贴板接口](https://www.w3.org/TR/clipboard-apis/)对网页内容执行剪切、复制和粘贴操作。
@@ -196,7 +196,7 @@ module.json5权限配置：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Sbk5NoatTbyXKPExHjb7NA/zh-cn_image_0000002797991872.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACF015A1C1AB7893154584FE803EC09BFD9C1E7779E54BB8B7C36A90E58E6B72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/u8SxSW2iTn2flpy5Y2nCtg/zh-cn_image_0000002801147272.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CCDA568F929D68D345C64C9AFAC1C4C8F7FAAB9F205FE52325CCB51FD481657)
 
 ## 通过W3C剪贴板事件接口与系统剪贴板交互
 
@@ -279,7 +279,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/hZMtGWDYQQi-uMmTwaTQow/zh-cn_image_0000002826631743.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=F78C165588C896EDFA13698CA6C0AD53F44AEFEA0B504BCEFFF5708E9055BBD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/JNCcLuA-T2aM_Pf7TWcH8Q/zh-cn_image_0000002829707131.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7C50DD9EF1613C26A0FCF88F2223F0ACDA8766C3FF46078AF64AA02F6A3215)
 
 ## 设置剪贴板复制范围选项
 

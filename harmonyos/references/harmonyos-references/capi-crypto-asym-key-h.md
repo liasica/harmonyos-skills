@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_asym_key.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_asym_key.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:57+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:69efeb00d3acb23f6cb39faa33044376938c38b538b2b92d143ac30af2c52228
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c74307b4d0218402d870019bf0086d4100e0ee9b1e3a7bdc2c1bdc4d73f03d2b
 ---
 
 ## 概述
@@ -50,36 +50,36 @@ content_hash: sha256:69efeb00d3acb23f6cb39faa33044376938c38b538b2b92d143ac30af2c
 
 | 名称 | 描述 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGenerator\_Create(const char \*algoName, OH\_CryptoAsymKeyGenerator \*\*ctx)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create) | 根据给定的算法名称创建非对称密钥生成器。  注意：创建的资源必须通过[OH\_CryptoAsymKeyGenerator\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_destroy)销毁。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGenerator\_Generate(OH\_CryptoAsymKeyGenerator \*ctx, OH\_CryptoKeyPair \*\*keyCtx)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate) | 生成非对称密钥对。注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)销毁keyCtx内存。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGenerator\_Convert(OH\_CryptoAsymKeyGenerator \*ctx, Crypto\_EncodingType type, Crypto\_DataBlob \*pubKeyData, Crypto\_DataBlob \*priKeyData, OH\_CryptoKeyPair \*\*keyCtx)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) | 将非对称密钥数据转换为密钥对。  注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)销毁keyCtx内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGenerator\_Create(const char \*algoName, OH\_CryptoAsymKeyGenerator \*\*ctx)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create) | 根据给定的算法名称创建非对称密钥生成器。  注意：创建的资源必须通过[OH\_CryptoAsymKeyGenerator\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGenerator\_Generate(OH\_CryptoAsymKeyGenerator \*ctx, OH\_CryptoKeyPair \*\*keyCtx)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate) | 生成非对称密钥对。注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)销毁keyCtx内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGenerator\_Convert(OH\_CryptoAsymKeyGenerator \*ctx, Crypto\_EncodingType type, Crypto\_DataBlob \*pubKeyData, Crypto\_DataBlob \*priKeyData, OH\_CryptoKeyPair \*\*keyCtx)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) | 将非对称密钥数据转换为密钥对。  注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)销毁keyCtx内存。 |
 | [const char \*OH\_CryptoAsymKeyGenerator\_GetAlgoName(OH\_CryptoAsymKeyGenerator \*ctx)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_getalgoname) | 获取非对称密钥生成器的算法名称。 |
 | [void OH\_CryptoAsymKeyGenerator\_Destroy(OH\_CryptoAsymKeyGenerator \*ctx)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_destroy) | 销毁非对称密钥生成器。 |
 | [void OH\_CryptoKeyPair\_Destroy(OH\_CryptoKeyPair \*keyCtx)](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy) | 销毁密钥对。 |
 | [OH\_CryptoPubKey \*OH\_CryptoKeyPair\_GetPubKey(OH\_CryptoKeyPair \*keyCtx)](capi-crypto-asym-key-h.md#oh_cryptokeypair_getpubkey) | 获取密钥对中的公钥。 |
 | [OH\_CryptoPrivKey \*OH\_CryptoKeyPair\_GetPrivKey(OH\_CryptoKeyPair \*keyCtx)](capi-crypto-asym-key-h.md#oh_cryptokeypair_getprivkey) | 获取密钥对中的私钥。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoPubKey\_Encode(OH\_CryptoPubKey \*key, Crypto\_EncodingType type, const char \*encodingStandard, Crypto\_DataBlob \*out)](capi-crypto-asym-key-h.md#oh_cryptopubkey_encode) | 对公钥进行编码。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoPubKey\_GetParam(OH\_CryptoPubKey \*key, CryptoAsymKey\_ParamType item, Crypto\_DataBlob \*value)](capi-crypto-asym-key-h.md#oh_cryptopubkey_getparam) | 获取公钥的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGenerator\_SetPassword(OH\_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32\_t passwordLen)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_setpassword) | 设置非对称密钥生成器的密码。如果需要使用[OH\_CryptoAsymKeyGenerator\_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法设置密码。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoPrivKeyEncodingParams\_Create(OH\_CryptoPrivKeyEncodingParams \*\*ctx)](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_create) | 创建私钥编码参数。  注意：创建的资源必须通过[OH\_CryptoPrivKeyEncodingParams\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoPubKey\_Encode(OH\_CryptoPubKey \*key, Crypto\_EncodingType type, const char \*encodingStandard, Crypto\_DataBlob \*out)](capi-crypto-asym-key-h.md#oh_cryptopubkey_encode) | 对公钥进行编码。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoPubKey\_GetParam(OH\_CryptoPubKey \*key, CryptoAsymKey\_ParamType item, Crypto\_DataBlob \*value)](capi-crypto-asym-key-h.md#oh_cryptopubkey_getparam) | 获取公钥的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGenerator\_SetPassword(OH\_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32\_t passwordLen)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_setpassword) | 设置非对称密钥生成器的密码。如果需要使用[OH\_CryptoAsymKeyGenerator\_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法设置密码。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoPrivKeyEncodingParams\_Create(OH\_CryptoPrivKeyEncodingParams \*\*ctx)](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_create) | 创建私钥编码参数。  注意：创建的资源必须通过[OH\_CryptoPrivKeyEncodingParams\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_destroy)销毁。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoPrivKeyEncodingParams\_SetParam(OH\_CryptoPrivKeyEncodingParams \*ctx, CryptoPrivKeyEncoding\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam) | 设置私钥编码参数。 |
 | [void OH\_CryptoPrivKeyEncodingParams\_Destroy(OH\_CryptoPrivKeyEncodingParams \*ctx)](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_destroy) | 销毁私钥编码参数。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoPrivKey\_Encode(OH\_CryptoPrivKey \*key, Crypto\_EncodingType type, const char \*encodingStandard, OH\_CryptoPrivKeyEncodingParams \*params, Crypto\_DataBlob \*out)](capi-crypto-asym-key-h.md#oh_cryptoprivkey_encode) | 对私钥进行编码。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoPrivKey\_GetParam(OH\_CryptoPrivKey \*key, CryptoAsymKey\_ParamType item, Crypto\_DataBlob \*value)](capi-crypto-asym-key-h.md#oh_cryptoprivkey_getparam) | 获取私钥的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_GenEcCommonParamsSpec(const char \*curveName, OH\_CryptoAsymKeySpec \*\*spec)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_geneccommonparamsspec) | 生成EC通用参数规格。  注意：使用完成后必须通过[OH\_CryptoAsymKeySpec\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁spec内存。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_GenDhCommonParamsSpec(int pLen, int skLen, OH\_CryptoAsymKeySpec \*\*spec)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_gendhcommonparamsspec) | 生成DH通用参数规格。  注意：使用完成后必须通过[OH\_CryptoAsymKeySpec\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁spec内存。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_Create(const char \*algoName, CryptoAsymKeySpec\_Type type, OH\_CryptoAsymKeySpec \*\*spec)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_create) | 根据给定的算法名称和规格类型创建非对称密钥规格。  注意：创建的资源必须通过[OH\_CryptoAsymKeySpec\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoPrivKey\_Encode(OH\_CryptoPrivKey \*key, Crypto\_EncodingType type, const char \*encodingStandard, OH\_CryptoPrivKeyEncodingParams \*params, Crypto\_DataBlob \*out)](capi-crypto-asym-key-h.md#oh_cryptoprivkey_encode) | 对私钥进行编码。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoPrivKey\_GetParam(OH\_CryptoPrivKey \*key, CryptoAsymKey\_ParamType item, Crypto\_DataBlob \*value)](capi-crypto-asym-key-h.md#oh_cryptoprivkey_getparam) | 获取私钥的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_GenEcCommonParamsSpec(const char \*curveName, OH\_CryptoAsymKeySpec \*\*spec)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_geneccommonparamsspec) | 生成EC通用参数规格。  注意：使用完成后必须通过[OH\_CryptoAsymKeySpec\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁spec内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_GenDhCommonParamsSpec(int pLen, int skLen, OH\_CryptoAsymKeySpec \*\*spec)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_gendhcommonparamsspec) | 生成DH通用参数规格。  注意：使用完成后必须通过[OH\_CryptoAsymKeySpec\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁spec内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_Create(const char \*algoName, CryptoAsymKeySpec\_Type type, OH\_CryptoAsymKeySpec \*\*spec)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_create) | 根据给定的算法名称和规格类型创建非对称密钥规格。  注意：创建的资源必须通过[OH\_CryptoAsymKeySpec\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_SetParam(OH\_CryptoAsymKeySpec \*spec, CryptoAsymKey\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_setparam) | 设置非对称密钥规格的指定参数。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_SetCommonParamsSpec(OH\_CryptoAsymKeySpec \*spec, OH\_CryptoAsymKeySpec \*commonParamsSpec)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_setcommonparamsspec) | 将通用参数规格设置到非对称密钥规格中。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_GetParam(OH\_CryptoAsymKeySpec \*spec, CryptoAsymKey\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_getparam) | 获取非对称密钥规格的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeySpec\_GetParam(OH\_CryptoAsymKeySpec \*spec, CryptoAsymKey\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_getparam) | 获取非对称密钥规格的指定参数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。 |
 | [void OH\_CryptoAsymKeySpec\_Destroy(OH\_CryptoAsymKeySpec \*spec)](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy) | 销毁非对称密钥规格。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGeneratorWithSpec\_Create(OH\_CryptoAsymKeySpec \*keySpec, OH\_CryptoAsymKeyGeneratorWithSpec \*\*generator)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_create) | 根据非对称密钥规格创建密钥生成器。  注意：创建的资源必须通过[OH\_CryptoAsymKeyGeneratorWithSpec\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_destroy)销毁。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGeneratorWithSpec\_GenKeyPair(OH\_CryptoAsymKeyGeneratorWithSpec \*generator, OH\_CryptoKeyPair \*\*keyPair)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair) | 根据非对称密钥规格生成密钥对。  注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)释放keyPair内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGeneratorWithSpec\_Create(OH\_CryptoAsymKeySpec \*keySpec, OH\_CryptoAsymKeyGeneratorWithSpec \*\*generator)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_create) | 根据非对称密钥规格创建密钥生成器。  注意：创建的资源必须通过[OH\_CryptoAsymKeyGeneratorWithSpec\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymKeyGeneratorWithSpec\_GenKeyPair(OH\_CryptoAsymKeyGeneratorWithSpec \*generator, OH\_CryptoKeyPair \*\*keyPair)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair) | 根据非对称密钥规格生成密钥对。  注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)释放keyPair内存。 |
 | [void OH\_CryptoAsymKeyGeneratorWithSpec\_Destroy(OH\_CryptoAsymKeyGeneratorWithSpec \*generator)](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_destroy) | 销毁根据规格创建的非对称密钥生成器。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoEcPoint\_Create(const char \*curveName, Crypto\_DataBlob \*ecKeyData, OH\_CryptoEcPoint \*\*point)](capi-crypto-asym-key-h.md#oh_cryptoecpoint_create) | 创建椭圆曲线点。  注意：创建的资源必须通过[OH\_CryptoEcPoint\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoecpoint_destroy)销毁。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoEcPoint\_GetCoordinate(OH\_CryptoEcPoint \*point, Crypto\_DataBlob \*x, Crypto\_DataBlob \*y)](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate) | 获取椭圆曲线点的x和y坐标。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放x和y内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoEcPoint\_Create(const char \*curveName, Crypto\_DataBlob \*ecKeyData, OH\_CryptoEcPoint \*\*point)](capi-crypto-asym-key-h.md#oh_cryptoecpoint_create) | 创建椭圆曲线点。  注意：创建的资源必须通过[OH\_CryptoEcPoint\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoEcPoint\_GetCoordinate(OH\_CryptoEcPoint \*point, Crypto\_DataBlob \*x, Crypto\_DataBlob \*y)](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate) | 获取椭圆曲线点的x和y坐标。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放x和y内存。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoEcPoint\_SetCoordinate(OH\_CryptoEcPoint \*point, Crypto\_DataBlob \*x, Crypto\_DataBlob \*y)](capi-crypto-asym-key-h.md#oh_cryptoecpoint_setcoordinate) | 设置椭圆曲线点的x和y坐标。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoEcPoint\_Encode(OH\_CryptoEcPoint \*point, const char \*format, Crypto\_DataBlob \*out)](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode) | 将椭圆曲线点编码为指定格式。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoEcPoint\_Encode(OH\_CryptoEcPoint \*point, const char \*format, Crypto\_DataBlob \*out)](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode) | 将椭圆曲线点编码为指定格式。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [void OH\_CryptoEcPoint\_Destroy(OH\_CryptoEcPoint \*point)](capi-crypto-asym-key-h.md#oh_cryptoecpoint_destroy) | 销毁椭圆曲线点。 |
 
 ## 枚举类型说明
@@ -161,7 +161,7 @@ enum CryptoPrivKeyEncoding_ParamType
 | 枚举项 | 描述 |
 | --- | --- |
 | CRYPTO\_PRIVATE\_KEY\_ENCODING\_PASSWORD\_STR = 0 | 表示密码字符串。 |
-| CRYPTO\_PRIVATE\_KEY\_ENCODING\_SYMMETRIC\_CIPHER\_STR = 1 | 对称加密算法名称，通过[OH\_CryptoPrivKeyEncodingParams\_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)设置。取值："DES-EDE3-CBC"、"AES-128-CBC"、"AES-192-CBC"、"AES-256-CBC"。 |
+| CRYPTO\_PRIVATE\_KEY\_ENCODING\_SYMMETRIC\_CIPHER\_STR = 1 | 对称加密算法名称，通过[OH\_CryptoPrivKeyEncodingParams\_SetParam()](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)设置。取值："DES-EDE3-CBC"、"AES-128-CBC"、"AES-192-CBC"、"AES-256-CBC"。 |
 
 ### CryptoAsymKeySpec\_Type
 
@@ -194,7 +194,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char *algoName, OH_Cryp
 
 根据给定的算法名称创建非对称密钥生成器。
 
-注意：创建的资源必须通过[OH\_CryptoAsymKeyGenerator\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoAsymKeyGenerator\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_destroy)销毁。
 
 **起始版本：** 12
 
@@ -213,9 +213,9 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char *algoName, OH_Cryp
 
 **参考：**
 
-[OH\_CryptoAsymKeyGenerator\_Generate](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate) 生成非对称密钥对。
+[OH\_CryptoAsymKeyGenerator\_Generate()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate) 生成非对称密钥对。
 
-[OH\_CryptoAsymKeyGenerator\_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) 将非对称密钥数据转换为密钥对。
+[OH\_CryptoAsymKeyGenerator\_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) 将非对称密钥数据转换为密钥对。
 
 ### OH\_CryptoAsymKeyGenerator\_Generate()
 
@@ -227,7 +227,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *
 
 生成非对称密钥对。
 
-注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)销毁keyCtx内存。
+注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)销毁keyCtx内存。
 
 **起始版本：** 12
 
@@ -254,7 +254,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *c
 
 将非对称密钥数据转换为密钥对。
 
-注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)销毁keyCtx内存。
+注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)销毁keyCtx内存。
 
 **起始版本：** 12
 
@@ -392,7 +392,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingTy
 
 对公钥进行编码。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 12
 
@@ -421,7 +421,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_P
 
 获取公钥的指定参数。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
 
 **起始版本：** 12
 
@@ -447,7 +447,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerato
 
 **描述**
 
-设置非对称密钥生成器的密码。如果需要使用[OH\_CryptoAsymKeyGenerator\_Convert](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法设置密码。
+设置非对称密钥生成器的密码。如果需要使用[OH\_CryptoAsymKeyGenerator\_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法设置密码。
 
 **起始版本：** 20
 
@@ -475,7 +475,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncoding
 
 创建私钥编码参数。
 
-注意：创建的资源必须通过[OH\_CryptoPrivKeyEncodingParams\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoPrivKeyEncodingParams\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_destroy)销毁。
 
 **起始版本：** 20
 
@@ -493,7 +493,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncoding
 
 **参考：**
 
-[OH\_CryptoPrivKeyEncodingParams\_SetParam](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam) 设置私钥编码参数。
+[OH\_CryptoPrivKeyEncodingParams\_SetParam()](capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam) 设置私钥编码参数。
 
 ### OH\_CryptoPrivKeyEncodingParams\_SetParam()
 
@@ -549,7 +549,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_Encoding
 
 对私钥进行编码。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 20
 
@@ -579,7 +579,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey
 
 获取私钥的指定参数。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
 
 **起始版本：** 20
 
@@ -607,7 +607,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char *curveNa
 
 生成EC通用参数规格。
 
-注意：使用完成后必须通过[OH\_CryptoAsymKeySpec\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁spec内存。
+注意：使用完成后必须通过[OH\_CryptoAsymKeySpec\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁spec内存。
 
 **起始版本：** 20
 
@@ -634,7 +634,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen
 
 生成DH通用参数规格。
 
-注意：使用完成后必须通过[OH\_CryptoAsymKeySpec\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁spec内存。
+注意：使用完成后必须通过[OH\_CryptoAsymKeySpec\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁spec内存。
 
 **起始版本：** 20
 
@@ -662,7 +662,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_Create(const char *algoName, CryptoAsymKe
 
 根据给定的算法名称和规格类型创建非对称密钥规格。
 
-注意：创建的资源必须通过[OH\_CryptoAsymKeySpec\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoAsymKeySpec\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeyspec_destroy)销毁。
 
 **起始版本：** 20
 
@@ -741,7 +741,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, Cryp
 
 获取非对称密钥规格的指定参数。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放value内存。
 
 **起始版本：** 20
 
@@ -787,7 +787,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec 
 
 根据非对称密钥规格创建密钥生成器。
 
-注意：创建的资源必须通过[OH\_CryptoAsymKeyGeneratorWithSpec\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoAsymKeyGeneratorWithSpec\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_destroy)销毁。
 
 **起始版本：** 20
 
@@ -806,7 +806,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec 
 
 **参考：**
 
-[OH\_CryptoAsymKeyGeneratorWithSpec\_GenKeyPair](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair) 根据非对称密钥规格生成密钥对。
+[OH\_CryptoAsymKeyGeneratorWithSpec\_GenKeyPair()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygeneratorwithspec_genkeypair) 根据非对称密钥规格生成密钥对。
 
 ### OH\_CryptoAsymKeyGeneratorWithSpec\_GenKeyPair()
 
@@ -818,7 +818,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyG
 
 根据非对称密钥规格生成密钥对。
 
-注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)释放keyPair内存。
+注意：使用完成后必须通过[OH\_CryptoKeyPair\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptokeypair_destroy)释放keyPair内存。
 
 **起始版本：** 20
 
@@ -863,7 +863,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Create(const char *curveName, Crypto_DataBlob
 
 创建椭圆曲线点。
 
-注意：创建的资源必须通过[OH\_CryptoEcPoint\_Destroy](capi-crypto-asym-key-h.md#oh_cryptoecpoint_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoEcPoint\_Destroy()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_destroy)销毁。
 
 **起始版本：** 20
 
@@ -883,9 +883,9 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Create(const char *curveName, Crypto_DataBlob
 
 **参考：**
 
-[OH\_CryptoEcPoint\_GetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate) 获取椭圆曲线点的x和y坐标。
+[OH\_CryptoEcPoint\_GetCoordinate()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_getcoordinate) 获取椭圆曲线点的x和y坐标。
 
-[OH\_CryptoEcPoint\_SetCoordinate](capi-crypto-asym-key-h.md#oh_cryptoecpoint_setcoordinate) 设置椭圆曲线点的x和y坐标。
+[OH\_CryptoEcPoint\_SetCoordinate()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_setcoordinate) 设置椭圆曲线点的x和y坐标。
 
 ### OH\_CryptoEcPoint\_GetCoordinate()
 
@@ -897,7 +897,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto
 
 获取椭圆曲线点的x和y坐标。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放x和y内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放x和y内存。
 
 **起始版本：** 20
 
@@ -943,7 +943,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint *point, Crypto
 
 **参考：**
 
-[OH\_CryptoEcPoint\_Encode](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode) 将椭圆曲线点编码为指定格式。
+[OH\_CryptoEcPoint\_Encode()](capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode) 将椭圆曲线点编码为指定格式。
 
 ### OH\_CryptoEcPoint\_Encode()
 
@@ -955,7 +955,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *f
 
 将椭圆曲线点编码为指定格式。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 20
 

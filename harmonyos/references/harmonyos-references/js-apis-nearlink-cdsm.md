@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.nearlink.cdsm (星闪合作设备集合管理能力)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.nearlink.cdsm (星闪合作设备集合管理能力)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:585dd3bb631a2e73fd659301e2ad1d5eeeecfea09ba312691e72dba0c4cd2182
 ---
 

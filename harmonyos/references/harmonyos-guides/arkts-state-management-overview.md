@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-m
 title: 状态管理概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:11+08:00
+scraped_at: 2026-12-09T12:37:27+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:a67440fdf6933c1618ef630418e44ee354594279ff35249d7c05df18736a6e1e
+content_hash: sha256:ee3c5b8acef2f494841d1a852b44d355db0d68cbbd66cadd339d41ee94062bd4
 ---
 
 在前文的描述中，构建的页面主要为静态界面。如果要构建一个动态的、有交互的界面，就需要引入“状态”的概念。
 
 **图1** 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/jOSzq2nvQnqh9fP4iHVY6g/zh-cn_image_0000002826510815.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D251B96891FA3B159A42BDC731CB7019665068493DBA326DB1343346F5CB9D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/3GoX-TrFTEe3PM0i0-vE5Q/zh-cn_image_0000002829746093.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=589F4234C0FA5967AC1B153ACB9E696A286D994673A78F1340861378D7F36098)
 
 上面的示例中，用户与应用程序的交互触发了文本状态变更，状态变更引起了UI渲染，UI从“Hello World”变更为“Hello ArkUI”。
 
@@ -20,7 +20,7 @@ content_hash: sha256:a67440fdf6933c1618ef630418e44ee354594279ff35249d7c05df18736
 
 自定义组件中的变量，必须使用装饰器装饰，才能成为状态变量，状态变量的改变会引起UI的渲染刷新。如果不使用状态变量，UI只能在初始化时渲染，后续将不会再刷新。下图展示了State和View（UI）之间的关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vdGtiqVRRl-fELekz0PyKw/zh-cn_image_0000002826630827.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=46A6B6BA048004BE4973E8C453F1F72A42F8EDFEC05CB18D4A2654234E461F58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/2kJ-mOGgTWSDfF2-mPoeYw/zh-cn_image_0000002829706219.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=6529B8B6F7F47E27F07E602CD5E636DDE15AF48119A76DEF86719FF7E3AD80A5)
 
 * View(UI)：UI渲染，指将build方法内的UI描述和@Builder装饰的方法内的UI描述映射到界面。
 * State：状态，指驱动UI更新的数据。通过触发组件的事件方法，改变状态数据。状态数据的改变，引起UI的重新渲染。
@@ -54,7 +54,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 
 图示如下，具体装饰器的介绍，可详见[管理组件拥有的状态](arkts-v1-component-state-management.md)和[管理应用拥有的状态](arkts-v1-application-state-management.md)。开发者可以利用这些能力来实现数据和UI的联动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Zv1ryoXPTJeDvJANLWYnqw/zh-cn_image_0000002826510885.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=41357363B41290DE1D4043D92EE453120BD6F9591D9FAE945509190B97A5B77D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/zzyQp-S0RDaFamC80SAZZQ/zh-cn_image_0000002829746163.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=466E986DA5641A8B25DB80AE2A74E89B91FA7EEBA108D5869C30914A908457B5)
 
 上图中，Components部分的装饰器为组件级别的状态管理，Application部分为应用的状态管理。开发者可以通过[@StorageLink](arkts-appstorage.md#storagelink)/[@LocalStorageLink](arkts-localstorage.md#localstoragelink)实现应用和组件状态的双向同步，通过[@StorageProp](arkts-appstorage.md#storageprop)/[@LocalStorageProp](arkts-localstorage.md#localstorageprop)实现应用和组件状态的单向同步。
 
@@ -96,7 +96,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 * 在更改对象中属性以及更改数组中元素的场景下存在冗余更新的问题。
 * 装饰器间配合使用限制多，不易用。组件中没有明确状态变量的输入与输出，不利于组件化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/TqTe9-w2TAS7nuLC82y23Q/zh-cn_image_0000002798150888.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=D07A2D085309F6B7EEE9D472F214AD907F8EB770DF04956314DD876AD392CC9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1NWsRNtkRHivViGujplwMw/zh-cn_image_0000002801306308.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=309DD6E16E9C11C9688FE90F8B042D065209CBE6C911663AD611DF6F8CB93E7A)
 
 状态管理V2增强了数据的观察能力，使数据本身可观察。更改数据时，会触发相应视图的更新。相较于状态管理V1，状态管理V2有如下优点：
 
@@ -105,7 +105,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 * 支持对象中属性级精准更新及数组中元素的最小化更新。
 * 装饰器易用性高、拓展性强，在组件中明确输入与输出，有利于组件化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/g5Ad8TqlQiCQn3-oxhcElA/zh-cn_image_0000002797990958.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA80D3A5C70C445FFA7D06089BB8660A451D95A55DFDE725EC32FA029FC3DB51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Y-hn-MxfQ32wRHRO5h48_w/zh-cn_image_0000002801146364.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=E41F60B5E5771D3E3F524A2364977C95D1FD5453BEF053B799AE8C77118ACE22)
 
 ### 装饰器总览
 

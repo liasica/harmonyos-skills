@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-m
 title: Interface (MarkerClusterInfo)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (MarkerClusterInfo)
 category: harmonyos-references
-scraped_at: 2026-09-05T06:21:10+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:43:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d8c9689a20c3efc079328c953db66a1df8c355afe86c3ea06defb09d67c2b359
 ---
 

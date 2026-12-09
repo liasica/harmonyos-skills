@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interfaces (其他)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.window (窗口) > Interfaces (其他)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:26+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:4fc67157e796e98d8cdbe81194f735aed08c06c7d0b7317218a34a3cf2ff49eb
+scraped_at: 2026-12-09T12:40:21+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9ffd5b469a326ddb2d3efd1abc365f0fef8478b8881742494fdc7047a84bbc0c
 ---
 
 **说明** 
@@ -141,7 +141,7 @@ content_hash: sha256:4fc67157e796e98d8cdbe81194f735aed08c06c7d0b7317218a34a3cf2f
 
 示意图展示了leftRect、topRect、rightRect、bottomRect的含义。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/9qsl0uLCTOmjyG9C_HbZkQ/zh-cn_image_0000002798153304.png?HW-CC-KV=V1&HW-CC-Date=20261201T092223Z&HW-CC-Expire=31536000000&HW-CC-Sign=556F87A62E668F8B70EC6F9AABB7C9210858D344DACE60E4802A635D713DF453)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/CMIsQLIDQRqaKAVg7-uy4w/zh-cn_image_0000002801308734.png?HW-CC-KV=V1&HW-CC-Date=20261209T044018Z&HW-CC-Expire=31536000000&HW-CC-Sign=892101B1DE64FC6EEADEBA404B015A540E69E2048F7AA6AAD16097745E653F5C)
 
 ## UIEnvAvoidAreaVP23+
 

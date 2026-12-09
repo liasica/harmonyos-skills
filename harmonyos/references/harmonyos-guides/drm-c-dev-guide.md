@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-c-dev-gui
 title: 数字版权保护(C/C++)
 breadcrumb: 指南 > 媒体 > DRM Kit（数字版权保护服务） > 数字版权保护(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:05+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ac988ebb3479d77b56789be94d57351156d74a91870609776dc0c8935f827d51
+scraped_at: 2026-12-09T12:38:22+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7599539ab4e40f3fedd0bac0ae153e28c28dfaf89f15eb0cef761c2fa94b97a7
 ---
 
 ## 功能介绍
@@ -30,9 +30,13 @@ DRM Kit提供MediaKeySystem实现DRM证书管理、DRM许可证管理功能，�
    ```
 2. 在CMake脚本中链接动态库。
 
-   ```txt
-   target_link_libraries(PUBLIC libnative_drm.so)
+   ```cmake
+   target_link_libraries(sample PUBLIC libnative_drm.so)
    ```
+
+   **说明** 
+
+   上述“sample”字样仅为示例，此处由调用者根据实际工程目录自定义。
 3. 获取设备支持的DRM解决方案名称和唯一标识的列表。
 
    ```

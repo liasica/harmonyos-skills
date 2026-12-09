@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-phot
 title: photo_native.h
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > C API > 头文件 > photo_native.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:33+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:378bd3b861da4c90c41ffca0cc4c7ec0d4de051e583f8558f4ed04c56d2306f1
 ---
 

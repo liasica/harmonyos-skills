@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-comput
 title: 消息认证码计算HMAC(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息认证码计算 > 消息认证码计算HMAC(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:0199c5544f6af9bf5c4e96d1a843c5972b5872435acdd4684fcfb18b7793b34e
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:27f0f2125898d4c112ed059f2521449f9846792565cbeb6c13ec60ed5e4abdce
 ---
 
 HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成固定长度的消息认证码，用于检验报文的完整性。HMAC在消息摘要算法基础上增加密钥输入，确保信息正确性。
@@ -18,14 +18,14 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
 
 ### HMAC（一次性传入）
 
-1. 调用[cryptoFramework.createMac](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac)，指定摘要算法SHA256，生成消息认证码实例（Mac）。
-2. 调用[cryptoFramework.createSymKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
+1. 调用[cryptoFramework.createMac()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac)，指定摘要算法SHA256，生成消息认证码实例（Mac）。
+2. 调用[cryptoFramework.createSymKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
 
    详细开发指导请参考[指定二进制数据生成对称密钥](crypto-convert-binary-data-to-sym-key.md)。
-3. 调用[Mac.init](../harmonyos-references/js-apis-cryptoframework.md#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
-4. 调用[Mac.update](../harmonyos-references/js-apis-cryptoframework.md#update-8)，传入自定义消息，进行消息认证码计算。单次update长度没有限制。
-5. 调用[Mac.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-2)，获取Mac计算结果。
-6. 调用[Mac.getMacLength](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac消息认证码的长度，单位为字节。
+3. 调用[Mac.init()](../harmonyos-references/js-apis-cryptoframework.md#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
+4. 调用[Mac.update()](../harmonyos-references/js-apis-cryptoframework.md#update-8)，传入自定义消息，进行消息认证码计算。单次update长度没有限制。
+5. 调用[Mac.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-2)，获取Mac计算结果。
+6. 调用[Mac.getMacLength()](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac消息认证码的长度，单位为字节。
 
 * 以使用await方式一次性传入数据，获取消息认证码计算结果为例：
 
@@ -104,14 +104,14 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
 
 ### 分段HMAC
 
-1. 调用[cryptoFramework.createMac](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac)，指定摘要算法SHA256，生成消息认证码实例（Mac）。
-2. 调用[cryptoFramework.createSymKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
+1. 调用[cryptoFramework.createMac()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac)，指定摘要算法SHA256，生成消息认证码实例（Mac）。
+2. 调用[cryptoFramework.createSymKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
 
    生成对称密钥的开发指导，请参考[指定二进制数据生成对称密钥](crypto-convert-binary-data-to-sym-key.md)。
-3. 调用[Mac.init](../harmonyos-references/js-apis-cryptoframework.md#init-7)，指定共享对称密钥（SymKey），初始化Mac对象。
-4. 传入自定义消息，将一次传入数据量设置为20字节，多次调用[Mac.update](../harmonyos-references/js-apis-cryptoframework.md#update-9)，进行消息认证码计算。
-5. 调用[Mac.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-3)，获取Mac计算结果。
-6. 调用[Mac.getMacLength](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac消息认证码的长度，单位为字节。
+3. 调用[Mac.init()](../harmonyos-references/js-apis-cryptoframework.md#init-7)，指定共享对称密钥（SymKey），初始化Mac对象。
+4. 传入自定义消息，将一次传入数据量设置为20字节，多次调用[Mac.update()](../harmonyos-references/js-apis-cryptoframework.md#update-9)，进行消息认证码计算。
+5. 调用[Mac.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-3)，获取Mac计算结果。
+6. 调用[Mac.getMacLength()](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac消息认证码的长度，单位为字节。
 
 * 使用await方式分段传入数据，获取消息认证码计算结果。
 
@@ -202,14 +202,14 @@ HMAC使用指定的摘要算法，以共享密钥和消息作为输入，生成�
 
 ### HMAC（HmacSpec作为参数传入）
 
-1. 调用[cryptoFramework.createMac](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac)，指定消息认证码算法HMAC，指定摘要算法SHA256，生成消息认证码实例（Mac）。
-2. 调用[cryptoFramework.createSymKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
+1. 调用[cryptoFramework.createMac()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac)，指定消息认证码算法HMAC，指定摘要算法SHA256，生成消息认证码实例（Mac）。
+2. 调用[cryptoFramework.createSymKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为HMAC的对称密钥（SymKey）。
 
    参考[指定二进制数据生成对称密钥](crypto-convert-binary-data-to-sym-key.md)。
-3. 调用[Mac.init](../harmonyos-references/js-apis-cryptoframework.md#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
-4. 调用[Mac.update](../harmonyos-references/js-apis-cryptoframework.md#update-8)，传入自定义消息，进行消息认证码计算。单次update长度没有限制。
-5. 调用[Mac.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-2)，获取Mac计算结果。
-6. 调用[Mac.getMacLength](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac消息认证码的长度，单位为字节。
+3. 调用[Mac.init()](../harmonyos-references/js-apis-cryptoframework.md#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
+4. 调用[Mac.update()](../harmonyos-references/js-apis-cryptoframework.md#update-8)，传入自定义消息，进行消息认证码计算。单次update长度没有限制。
+5. 调用[Mac.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-2)，获取Mac计算结果。
+6. 调用[Mac.getMacLength()](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac消息认证码的长度，单位为字节。
 
 * 以使用await方式一次性传入数据，获取消息认证码计算结果为例：
 

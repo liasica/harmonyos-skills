@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-
 title: 跨设备协同通知概述
 breadcrumb: 指南 > 应用服务 > Notification Kit（用户通知服务） > 跨设备协同通知 > 跨设备协同通知概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:42+08:00
+scraped_at: 2026-12-09T12:38:47+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:e8048a9d6393d09a902caaef0978530027ba6208ed2f3ce023e972ae58f0f0cd
+content_hash: sha256:eecf015ac2228f3224fca8471fb87beba762595ec70de498817c795e0cd418bc
 ---
 
 [跨设备协同](notification-glossary.md#cross-device-collaboration跨设备协同)通知旨在以手机为中心，实现与手表等其他设备的通知消息协同交互。典型场景如下：
@@ -22,4 +22,4 @@ content_hash: sha256:e8048a9d6393d09a902caaef0978530027ba6208ed2f3ce023e972ae58f
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/-W83H_VbTLWQKBfmdCkV6A/zh-cn_image_0000002826512817.png?HW-CC-KV=V1&HW-CC-Date=20261201T092042Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E59164FA6AF7DE9FAE170A08D05D39A565B0170A21102540E7D314F55D4972F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/CvANXpTPRVqnyiNMuEljTA/zh-cn_image_0000002829748107.png?HW-CC-KV=V1&HW-CC-Date=20261209T043847Z&HW-CC-Expire=31536000000&HW-CC-Sign=376C7D28E42050364878B1BDFDA83D275B2BEFFC8A3A4CFE2FC19EFB7A9E8F9F)

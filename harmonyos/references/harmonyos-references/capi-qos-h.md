@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-qos-
 title: qos.h
 breadcrumb: API参考 > 系统 > 基础功能 > Kernel Enhance Kit（内核增强能力） > C API > 头文件 > qos.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:11+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:de1ea340b48913fa497d02972cfe27204668bbb680f59d0eacbb1df7bd4e0d6f
 ---
 

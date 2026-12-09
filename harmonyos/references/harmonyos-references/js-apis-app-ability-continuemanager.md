@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.continueManager (跨端迁移)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 通用能力的接口(推荐) > @ohos.app.ability.continueManager (跨端迁移)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:15ac8f5e479d6d4e8d7188c2abb4d0ddbbda5d99bb812662ce2dca78cd8d96fa
 ---
 

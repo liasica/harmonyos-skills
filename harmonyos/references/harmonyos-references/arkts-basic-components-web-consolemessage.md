@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Class (ConsoleMessage)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Class (ConsoleMessage)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:28+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:80f0701409a900babeb37771da61e96377bcae03d5814f3129f6da634d0c141f
 ---
 

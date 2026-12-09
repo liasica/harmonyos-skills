@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-compon
 title: Canvas
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > Canvas
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:48+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:517c370d9fdf340b7604ab2f60dc56ad91ff3be412dcf21cb281569d1e13841c
+scraped_at: 2026-12-09T12:40:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:73748927843cf154d06cdf1cfb59230a68df9655624775f188db5cb1b74b2441
 ---
 
 提供画布组件，用于自定义绘制图形。
@@ -206,7 +206,7 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ogZ3K_9FQViODovam2Ebrg/zh-cn_image_0000002798153834.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=7853A64B6AEAC62559E69AA5F4D9EFF99EF56C3406DD61FE4F6054830238A47D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/9dU2XVwkRlijQUI3Nu6ctw/zh-cn_image_0000002801309262.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=24FE06FF38505907B9A447A864BB4FDA9C8FA22F1F1C31799BA1409529C1AB65)
 
 ### 示例2（使用DrawingRenderingContext中的方法）
 
@@ -236,7 +236,7 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/wqew4q8sTyG8kjwsEfKowg/zh-cn_image_0000002797993900.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=F64BA3D4E2554A6673C8DC4127E35FC0FD75EA3D0E0F59FF6C8C3AD576FD8BFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/BkK09iYVQ7mhcQSjJtGPYQ/zh-cn_image_0000002801149318.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EFBD97CA823528EBD6ECF57908E25F2A60BBF41D940AF1E865C610A9B39EA76)
 
 ### 示例3（使用attributeModifier动态设置Canvas组件的属性及方法）
 
@@ -324,7 +324,7 @@ struct attributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/KHVtR_LaRqeb-2u0tCt8xw/zh-cn_image_0000002826633771.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=15C67609AF18460D6F6C501CE51A29EEAD84C795BC254ABEC5CC84F15BBCFA58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/attGq4BeSaW90vZN69IPfg/zh-cn_image_0000002829709171.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3C9DFB0A9D42824213B32767B4F295521C4CFB2E20CDBA03800240243B9243)
 
 ### 示例4（创建不缓存指令Canvas并进行绘制）
 
@@ -372,4 +372,4 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/NLKtb6QeQpGLIwyIHJYqXA/zh-cn_image_0000002826513833.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC84B38DFF1DCBA8B0C509858ED5EEA373475393D971B95DF4D6A7A3ABC1E48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/axbnh6FzRwC4TxTFRPJncw/zh-cn_image_0000002829749117.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A12C54C24101247A544AC41AA29C3FE06D7CE1900B47AEF4AF188A8714F0CC0)

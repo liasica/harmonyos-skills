@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: LoopObserver
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > LoopObserver
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:35+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:48+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:dc63fefaf557b72a64ca929abe989ee8a96af5f81bc5b4b8b07571d80ddc9f3a
 ---
 

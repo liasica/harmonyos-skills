@@ -3,17 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-opera
 title: AscendC算子工程编译
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子实现 > AscendC算子工程开发 > AscendC算子工程编译安装 > AscendC算子工程编译
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:55+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:68b74faada8749089699b0c0c2bd19d4128cce61326d1398dc2a141c299ecb33
+scraped_at: 2026-12-09T12:38:58+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:09b59d7901e14be57013f8a8254272da057c5b5b75c897fb7976c032dce90510
 ---
 
 算子kernel侧和host侧实现开发完成后，需要对算子工程进行编译，将自定义算子部署到ATC工具中，详细的编译操作包括：
 
 * 编译AscendC算子kernel侧代码实现文件\*.cpp，分为源码发布和二进制发布两种方式。
 
-  + **源码发布：** 不对算子kernel侧实现进行编译，保留算子kernel源码文件\*.cpp。该方式可以支持模型的离线编译场景。
-  + **二进制发布：** 对算子kernel侧实现进行编译，生成描述算子相关信息的json文件\*.json和算子二进制文件\*.o。算子调用时，如果需要直接调用算子二进制，则使用该编译方式，当前暂不支持该方式进行部署。
+  + **源码发布**：不对算子kernel侧实现进行编译，保留算子kernel源码文件\*.cpp。该方式可以支持模型的离线编译场景。
+  + **二进制发布**：对算子kernel侧实现进行编译，生成描述算子相关信息的json文件\*.json和算子二进制文件\*.o。算子调用时，如果需要直接调用算子二进制，则使用该编译方式，当前暂不支持该方式进行部署。
 * 编译AscendC算子host侧代码实现文件\*.cpp、\*.h。
 
   + 将原型定义和shape推导实现编译成算子原型定义动态库libcustom\_op.so，并生成算子原型对外接口op\_proto.h。
@@ -23,7 +23,7 @@ content_hash: sha256:68b74faada8749089699b0c0c2bd19d4128cce61326d1398dc2a141c299
 
 **图1** 算子工程编译示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/JxYFkatUSvCRdb6d1sg-EA/zh-cn_image_0000002798153054.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA9AA6CE9D957E401B53BEF6FC739680CDC380EAF439963432836CB4C7538FBB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/SjwwAMVJR7SBTfPQ2Sufpg/zh-cn_image_0000002801308484.png?HW-CC-KV=V1&HW-CC-Date=20261209T043858Z&HW-CC-Expire=31536000000&HW-CC-Sign=153927EEC1638BF30371ACA4696810CEDF65C1542891FC49F23FF82DCD64A4FB)
 
 ## 编译步骤
 

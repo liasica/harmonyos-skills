@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: AnimateTo使用迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > AnimateTo使用迁移
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:13+08:00
+scraped_at: 2026-12-09T12:37:29+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:fd625cb2b1587fb467a5ab0256641865a35861628e901f119eb823d156e3bc2e
+content_hash: sha256:8ebe31adce239545152172b12861b0e5f77ddae54b4039e713c840633ffa892e
 ---
 
 在状态管理从V1迁移至V2的过程中，[animateTo](../harmonyos-references/arkts-apis-uicontext-uicontext.md#animateto)执行动画前如需修改状态变量，可参考本文档的适配方案。
@@ -52,7 +52,7 @@ struct Index {
 
 预期动画效果：绿色矩形从长宽100变为200，字符串从Hello World变为Hello ArkUI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/nGnhILgFTzCzBtKGjvK7Qg/zh-cn_image_0000002797991018.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCBEB7B5790C4DF585FFC7DFEB797DA37EF1B18114F7F6368DE8A866C5B3F747)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/cTJVh7LRT2-mp-CBPmtlGQ/zh-cn_image_0000002801146426.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6F1A46B4B92C285B3A781509DA9E2CEF2E00F190840BA78B32DC0B41CB2179)
 
 **V1迁移V2**
 
@@ -94,7 +94,7 @@ struct Index {
 
 由于当前animateTo与V2的刷新机制不兼容，执行动画前的额外修改未生效，实际显示的动画效果如下图所示：绿色矩形从长宽50变为200，字符串从Hello变为Hello ArkUI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/TEfFXPSrQ5WK515J3DYQtw/zh-cn_image_0000002798150948.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB2164002164AE62EB8301538ECB21BE2C31864A68F65606EB861AFFFBC9962)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/rccERO6LSMSAuVb_lfzANQ/zh-cn_image_0000002801306368.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A2EDB901D606A339BCEC18881E2CC7B8193CA9D93D5784C28FC31BD1A8AED1)
 
 ## 迁移方案
 

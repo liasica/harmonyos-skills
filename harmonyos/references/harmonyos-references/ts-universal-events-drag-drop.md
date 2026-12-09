@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 拖拽事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 交互响应事件 > 拖拽事件
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:29+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:c582c7cdec5a0faa4920a0ee5c875933433af608e4da53f1a25e0002fc1ea475
+scraped_at: 2026-12-09T12:40:24+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:de948b9affad932fbea8bcb81a93021c408186d657b473063e90a30c9c169bf3
 ---
 
 拖拽事件是指在用户界面中，当用户拖动某个对象（如文件、控件或元素）时触发的一系列事件。这些事件允许开发者自定义拖拽行为，实现诸如拖放、调整位置等功能。
@@ -1153,7 +1153,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/xk3BDVy1ThmLeMK_piQopg/zh-cn_image_0000002826513313.png?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A44E4788B381F6A3916E19C9CFD8E2ECC4BEB8CD4FF265BED281D510A9CC11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/tGMimRF_Toqh7UeMAK9vqA/zh-cn_image_0000002829748597.png?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFBA2D2374F360CD4829DA05B37DECC1C0FDD80E75844B7EA0A6DFB8C3BA56AD)
 
 ### 示例2（自定义落位动效）
 
@@ -1238,7 +1238,7 @@ struct DropAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/aFVIoZYhSjuTtYSTOIWoZA/zh-cn_image_0000002798153312.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CC4683B5B023916B8432F0946601A8FE0195CB8E99540BE350A0BD1E3D2188)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/V_LzKOANS7qX6FXGukIfPg/zh-cn_image_0000002801308742.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=19BEC23CE82B372823E8083120445C7E55A7EE85B76523C15DB3CD6B3C3A0AB3)
 
 ### 示例3（拖拽异步获取数据）
 
@@ -1539,7 +1539,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/iyLf3JK1QZeTPL8KoDRJMA/zh-cn_image_0000002797993384.png?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=412FE136D87391D16851B1AC851270ADD659C0270E1217AF66D90D396A98987C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/_JyyJeu_RKyeb8Vd6O6mKQ/zh-cn_image_0000002801148800.png?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=39179C91738526B84F8869649EBC27CCEB74D19BAEEA0F093C614134D6B6C87D)
 
 ### 示例5（获取包名和是否是跨设备）
 
@@ -1622,7 +1622,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/wloCgrKkQdKr2MJOX4hsBw/zh-cn_image_0000002826633255.png?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=96AC6F60967034D5130E9739551B63686F0EE16BCCA2F0A76D07A350FEBDD2FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/iyGlEMDmQGKbvjfpV3Sqjw/zh-cn_image_0000002829708655.png?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=93160C0B09A8BE3CE5C99B63605BA2451238511F960CF3A3EAB3AEC1DA2170A3)
 
 ### 示例6（拖拽支持悬停检测）
 
@@ -1706,7 +1706,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/I8xk0FruQT-kVzIYzEnUKg/zh-cn_image_0000002826513315.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=1600BC0DBF1AF0AA1BF01CD255B6426F93B833A70626FBA5F0AC732A90CDF1D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/W1nh9FC0QWi9yasQ7bHUEw/zh-cn_image_0000002829748599.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0CFAEDB56E672598570F9EA57AC3E64E211D8E5EEE9A7990F95FB521FDA9162)
 
 ### 示例7（拖起方延迟提供数据）
 
@@ -1861,7 +1861,7 @@ struct VideoExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/aW39r0KDSJuMOk3BUR8oXQ/zh-cn_image_0000002798153314.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81CAF0FC84C4BFDDF57AF765F6FCD74C24A7A318247E99C5361C8CAE109F7F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/cxP5cFrYQZy6wJ2e-tHO-g/zh-cn_image_0000002801308744.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=18C0504C1A844C1006E5C38D231D43B64433DE824E2DF244AB597401FD369051)
 
 ### 示例8（拖拽自动隐藏指定组件）
 
@@ -1987,4 +1987,4 @@ struct DragEventAutoHideSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zPIpdnCJSZqJME5wUSWxpw/zh-cn_image_0000002797993386.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=D87C6783D538E59ADEE56481B80757BA5EB5F0186BBCD0478B595656F1EBD561)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/4iWozc6zQqSV4Og00A-Wrw/zh-cn_image_0000002801148802.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00396D5D798F3CE2365163C0219B46E3E9C4C61C0D059CDDA43D7F9A4DA6D92)

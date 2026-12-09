@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-m
 title: Interface (MapEventManager)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (MapEventManager)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:27+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e24e2dd1746eddbe6e57e42f933779d501b8ee4fb15e1ee97abbd86f5ad36723
 ---
 

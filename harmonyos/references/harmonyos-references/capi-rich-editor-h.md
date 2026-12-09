@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rich
 title: rich_editor.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > rich_editor.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:20+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8c3833a3f4813ad59edf33ff69bc24379f9c0987edf70263c685c1eeb4b28d7c
 ---
 

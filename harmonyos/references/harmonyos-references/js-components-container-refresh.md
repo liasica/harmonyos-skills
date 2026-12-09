@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: refresh
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > refresh
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:00+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:ef2084cdca12f4eb4c38c67ece2c42ebed406255dbe1e60cd3c50b70ac0362c9
+scraped_at: 2026-12-09T12:40:51+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ec7a1444ae85cd4d35f06311e17befce1d5d1be423b06179c5464d3d71431d63
 ---
 
 **说明** 
@@ -140,4 +140,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/PnaZUXZeTRmrPLKKh5Vz9w/zh-cn_image_0000002797994178.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092300Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5FA21C6D4D74FDA4FD608D7F2099D2F658B3286A829581461F24D47669DD3FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/eaktChdjTSKsJV-jsTiePg/zh-cn_image_0000002801149590.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044051Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A29651B2A636BC07ACEBF6C77F5AE86361515A6FA7695AECC9419962F66BC58)

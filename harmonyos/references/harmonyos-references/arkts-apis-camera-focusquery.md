@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (FocusQuery)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (FocusQuery)
 category: harmonyos-references
-scraped_at: 2026-10-01T07:39:25+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:43:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:93a6fc087a8c069858b06f2d6c77e5eb569239b42197f0910dbc1e73768c0b46
 ---
 

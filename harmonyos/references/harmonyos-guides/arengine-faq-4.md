@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-faq-
 title: 某些特殊场景下（如附近存在磁场干扰、手机发烫或扫描到重复纹理等），出现平面漂移或者位姿数据跳变现象
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > AR Engine常见问题 > 某些特殊场景下（如附近存在磁场干扰、手机发烫或扫描到重复纹理等），出现平面漂移或者位姿数据跳变现象
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:20+08:00
+scraped_at: 2026-12-09T12:38:28+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:75d6b0b85017f2f77392dab45feb5a22e313f0c7efee9381d1d3445aa9dbe2a6
+content_hash: sha256:41b2fe1613cd50d85fa51b5a3818416f46c200fb7a8e390d27a50636a02ca87f
 ---
 
 ## 现象描述
@@ -14,7 +14,7 @@ content_hash: sha256:75d6b0b85017f2f77392dab45feb5a22e313f0c7efee9381d1d3445aa9d
 
 **图1** 重复纹理的地板
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mT1dg5BzSVyiCSiJ_9BuSw/zh-cn_image_0000002797992416.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092020Z&HW-CC-Expire=31536000000&HW-CC-Sign=F59F0816C5AD6041D2794CF5B0905FFF2657FA1ABA2E9310895FD0298703FAE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/X7u0mKmYQuqTiCfa1auzQw/zh-cn_image_0000002801147828.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=461E0C177A1DA73508905249999EC7F228AF718798B80F527EA7FE23369D4350)
 
 ## 可能原因
 
@@ -28,4 +28,4 @@ AR Engine通过获取到的加速度计传感器和磁力计传感器的信息�
 
 **计算运动速度**：x,y,z为在t时刻的位姿数据的位移量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/tVls4OBaQgWrPFPEUZLmVw/zh-cn_image_0000002826632283.png?HW-CC-KV=V1&HW-CC-Date=20261201T092020Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B331595B35E26A3FB8A6C5B31A9308D70CDB43B9DB22BBB37B88C5B7D5676B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/NHnXLLiNRU6wzbZp392zIQ/zh-cn_image_0000002829707685.png?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A904853E0995C9C81E97B40E6CE41DF7A2634D65D585FFF6A04C9BE5871645B)

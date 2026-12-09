@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Array)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Class (Array)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:49+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4b64dcee0f51ca8507a6bdccce67610b00845719fbcfa50ae3f204c189029075
 ---
 

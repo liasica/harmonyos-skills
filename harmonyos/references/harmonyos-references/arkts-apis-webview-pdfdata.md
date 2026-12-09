@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (PdfData)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (PdfData)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:26+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2ef2b069880c237105b65fae7a3d872a017e59f3e1574e519b494b0a89cf8009
 ---
 

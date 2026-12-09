@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avsc
 title: OH_PrivacyProtectInfo
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 结构体 > OH_PrivacyProtectInfo
 category: harmonyos-references
-scraped_at: 2026-09-25T07:13:24+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:43:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e5b87200bfae25bcb44130f8563a10546b5c5600cc18748d5153faa509677094
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_color_space_manager.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > native_color_space_manager.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:df8e16b96881de77698c351b31167f3900c62ec16e8dafaf68b6bcd096f79f54
 ---
 

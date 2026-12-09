@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-text
 title: text.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > text.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:47+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:92281df9d0d929d7b00f63ce71ac06912642f5cca5486a1b6b2fada4f9c315ac
 ---
 

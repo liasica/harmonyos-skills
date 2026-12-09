@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 实现游戏预启动
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏启动加速服务 > 游戏预启动 > 实现游戏预启动
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:24+08:00
+scraped_at: 2026-12-09T12:38:31+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:af520f0efda86c0aa6b349e5cf5aa14d955b2246d11c98c51604641895b207c1
+content_hash: sha256:fff1651f8fc588db67e55a81def6d124aabecc7e09e0549e459a3f98e120bb24
 ---
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/RlNoDSIVQxerRAicXCMcAA/zh-cn_image_0000002826512463.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2DB90AE6EE8043F3266011F1C36F830A53CE25BDA46197BCFC5724C5A42300)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/LH-hdb3USdCGtkB1hBITOw/zh-cn_image_0000002829747751.png?HW-CC-KV=V1&HW-CC-Date=20261209T043831Z&HW-CC-Expire=31536000000&HW-CC-Sign=257FF3878EA1FC0E738EB8D9F440917D38CAA808D72EDBCFAD9827C771D1DA3C)
 
 1. 游戏启动加速服务根据用户的使用习惯，在系统资源充足时提前加载游戏。
 2. UIAbility的[onCreate](../harmonyos-references/js-apis-app-ability-uiability.md#oncreate)生命周期回调中会通过[want.parameters](../harmonyos-references/js-apis-app-ability-want.md#want)携带启动参数，若参数ohos.params.gamePrelaunch为true，则表示当前UIAbility是由游戏预启动运行的，开发者需记录该启动原因，为后续通知系统游戏启动完成做判断。

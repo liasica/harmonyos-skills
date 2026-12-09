@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pixe
 title: pixelmap_native.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > pixelmap_native.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:41+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ecc325ee4f88afb0a15e92fd591d23d149171643e56580aa268825326047af51
 ---
 

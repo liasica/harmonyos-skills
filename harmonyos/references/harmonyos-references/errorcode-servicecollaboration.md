@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 错误码
 breadcrumb: API参考 > 系统 > 网络 > Service Collaboration Kit（协同服务） > 错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bc7ccac41714a2adfe34f4cc9424491fdc17fa492c8117ac325512e392e310f6
 ---
 

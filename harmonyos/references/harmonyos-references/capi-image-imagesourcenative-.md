@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: ImageSourceNative_
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > ImageSourceNative_
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:58+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:26aa51c22b31d4c3c9efc8f3acba194becacba2289eea6943938ba6c107df288
 ---
 

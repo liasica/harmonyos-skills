@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.application.Configuration (Configuration)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 已停止维护的接口 > @ohos.application.Configuration (Configuration)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:36+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8e16cacd5e1f9f6610902e33e142c7086124d0a73cc7992b19740570ba0e1ec0
 ---
 

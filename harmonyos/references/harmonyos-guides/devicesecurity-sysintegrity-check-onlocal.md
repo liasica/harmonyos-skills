@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 本地系统完整性检测
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全检测 > 本地系统完整性检测
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
+scraped_at: 2026-12-09T12:37:54+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:6d77398e19bc67ba43539018dab38305dc05972bf3d0d0b42014c7f415bb8786
+content_hash: sha256:e057efddd180f69959ee3a637ce614c89bd7a8cccc1ebb2872b52f5dce5277e1
 ---
 
 ## 场景介绍
@@ -25,7 +25,7 @@ content_hash: sha256:6d77398e19bc67ba43539018dab38305dc05972bf3d0d0b42014c7f415b
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Bk5cMVoYTIiRcoJX75E-fQ/zh-cn_image_0000002798152012.png?HW-CC-KV=V1&HW-CC-Date=20261201T091942Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4978E9D7BCEF4E9771996BCED2DD79ECB3A5D689521E468150EA47D7815D24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/qzxbgl85Rwm8DN0LS0jiPg/zh-cn_image_0000002801307426.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A288D005953F100B77A305BD249490604F081E4D46986CDD9244375D025336BC)
 
 **流程说明：**
 

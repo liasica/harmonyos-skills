@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 启动本地云函数
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云函数 > （可选）通过端云一体化开发工程调试本地云函数 > 启动本地云函数
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:31+08:00
+scraped_at: 2026-12-09T12:38:37+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:ec52a2f02e8456bd123f329584be5837c682a5d20e675b0f75a9be349218aea8
+content_hash: sha256:b272de1059d4a4dfd204e3f5797442c58ec401d79a0a9805ecd440b720b4a2c2
 ---
 
 请按照如下步骤启动本地云函数：
@@ -23,4 +23,4 @@ content_hash: sha256:ec52a2f02e8456bd123f329584be5837c682a5d20e675b0f75a9be34921
 
    完整示例代码请参见[函数示例](cloudfoundation-develop-function-nodejs.md#函数示例)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/yfHI5tk5R-a6CQlZfA_q0g/zh-cn_image_0000002798152606.png?HW-CC-KV=V1&HW-CC-Date=20261201T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=14FBD6FA7401224041902E6AEA1CBBA02D7864F2C74976032318DC1C4E16029B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/_DKWHsrCSQeOysy-fiIBxw/zh-cn_image_0000002801308036.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=604A8365B632B4D9287AF41E4F14D5F749433E15306453C5963D7296C392C1F0)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-medi
 title: media_access_helper_capi.h
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > C API > 头文件 > media_access_helper_capi.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:38+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b837809340a548aa5c63b865bd3d85aa9aaba99a970583396ecedcc1242d016c
 ---
 

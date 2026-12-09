@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-scre
 title: 截屏
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 应用调试 > 截屏
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:36+08:00
+scraped_at: 2026-12-09T12:39:35+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:b5da2768c66d134f2eb1b64f74f606b22f487839db55b542b822fb67f5649404
+content_hash: sha256:ca9b4b05bb3b4956b0e5e87762ab5d080a2a7c948d55d2411e183922090dbac1
 ---
 
 在调试过程中，可以通过多种方式截取屏幕截图。
@@ -13,10 +13,10 @@ content_hash: sha256:b5da2768c66d134f2eb1b64f74f606b22f487839db55b542b822fb67f56
 ## 通过DevEco Studio截屏
 
 1. 连接真机设备。
-2. 点击鸿蒙电脑DevEco Studio底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Dk9SeMVOQyu46xMiZwnmaA/zh-cn_image_0000002792000896.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2EBD437E95C7E0B1D9A52DAB552CEBD34C53CD51E5B563A2510AE266EE4CD3C "点击放大")图标打开日志面板，选择HiLog。
-3. 点击左侧工具栏中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/IZ_aaIckSR2BpDnbMXq5yQ/zh-cn_image_0000002791840930.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=B95A22B732D0E37ACA3BFA9FD01ED35C50CC0981958A6BCE6556295952892488 "点击放大")，选择保存路径后即可截取屏幕截图。
+2. 点击鸿蒙电脑DevEco Studio底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/gxmGjFMHTkyz7FrLtAa3-w/zh-cn_image_0000002798591418.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=276977FDBC0ACF7C4B6DE7500EB6BCEFC03DB71A0C3C4D0E04B544A9A3495FFE "单击放大")图标打开日志面板，选择HiLog。
+3. 点击左侧工具栏中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/6siF_IMsSXyIVU7I7ytF9A/zh-cn_image_0000002827031311.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C238322888CCC8C4979B4FCBA754D83BD736076E45B22AB81D63B80F2691EF3 "单击放大")，选择保存路径后即可截取屏幕截图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/KLNbu97QSIiVrKW_dGeGIg/zh-cn_image_0000002820720865.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=5504C84A84FFAAB9D4DFDE78627C8369643E5E0D66A2F38082FB7BC4F618ADA9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/mQUrkXKKQIiEGldOJ4R3Xg/zh-cn_image_0000002798751336.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A582BA48C044ED8D762CBC14B4DC6C5C27F17AE3CF5EF87059E0BA371C3BBA4)
 
 ## 通过命令行方式截屏
 

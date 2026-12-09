@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Types
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Types
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:26+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:42936d36d9ca8859488f020aa7782f2ae74dc4b24dc206a02486f34bb0cc2f66
 ---
 

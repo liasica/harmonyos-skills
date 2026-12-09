@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-remo
 title: RemoteNotificationExtensionAbility（通知扩展Ability）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > RemoteNotificationExtensionAbility（通知扩展Ability）
 category: harmonyos-references
-scraped_at: 2026-10-15T07:12:42+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:44:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a023674cab00514fe805285833aeee921cc25e94943b418422b8dad6bf01a452
 ---
 

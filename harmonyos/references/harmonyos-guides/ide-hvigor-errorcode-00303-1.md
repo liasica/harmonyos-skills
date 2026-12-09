@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-er
 title: 配置错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 配置错误码
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:24+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:581db9bf34bd7a919d1daf92a034db1f6c9fafd439b6a7bebbe1af1939dee31c
+scraped_at: 2026-12-09T12:39:24+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1cf3ca5bed153a1a296c6ac3633a9098b1fcc25129eb6f20a9d394eda415bfbc
 ---
 
 ## 00303002 找不到某个任务对应的模块
@@ -736,7 +736,7 @@ Invalid key: XXX in parameterFile.at YYY.
 
 **错误信息**
 
-The key: XXX in parameterFile is invalid, only support at(@), slashe(/), letters, digits, dots(.), hyphens(-), and underscores(\_). For details, see the package name verification rules.
+The key: XXX in parameterFile is invalid, only support at(@), slash(/), letters, digits, dots(.), hyphens(-), and underscores(\_). For details, see the package name verification rules.
 
 **错误描述**
 

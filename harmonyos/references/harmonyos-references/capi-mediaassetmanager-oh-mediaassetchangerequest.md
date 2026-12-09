@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-medi
 title: OH_MediaAssetChangeRequest
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > C API > 结构体 > OH_MediaAssetChangeRequest
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:03+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3dc124e8356d93b9a290b8b7b910d2ff1c29fca6337426e2376f316008ee269a
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 查询回调通知地址
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 券批次 > 查询回调通知地址
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:61b7a6858fa13f430a2a521194c9ac54a7ba43a92d6c2ba95e61ca63d712c3d7
 ---
 

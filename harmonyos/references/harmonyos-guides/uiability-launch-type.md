@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-lau
 title: UIAbility组件启动模式
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > UIAbility组件 > UIAbility组件启动模式
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:00+08:00
+scraped_at: 2026-12-09T12:37:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3e74d075e13e516a1fc77858d88d6e6e297d1e09861c82f761c5a711b4538cb7
+content_hash: sha256:1b5c297e052e9abd94856a279405db8b079b0e6961dc728827e4c6275bbcac70
 ---
 
 [UIAbility](../harmonyos-references/js-apis-app-ability-uiability.md)的启动模式是指UIAbility实例在启动时的不同呈现状态。针对不同的业务场景，系统提供了三种启动模式：
@@ -26,7 +26,7 @@ singleton启动模式为单实例模式，也是默认情况下的启动模式�
 
 **图1** 单实例模式演示效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/LGyW_ImPTyuNNzQhkfoMtA/zh-cn_image_0000002826630661.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=F23A32BF89ECC5D046DD1D58EF10535D4197AC3D687A72989DC71C1DF8DBF4CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/3xyRN6TuTISAjd2Um77JdA/zh-cn_image_0000002829706055.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043717Z&HW-CC-Expire=31536000000&HW-CC-Sign=D914D6A86106A8456872B0A7831FB5CC4AEA85D8E21D187E7D7F4B6FC1591B2B)
 
 **说明** 
 
@@ -56,7 +56,7 @@ multiton启动模式为多实例模式，每次调用[startAbility()](../harmony
 
 **图2** 多实例模式演示效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ru5Hzpl7Q5a9_s9nZp2n_g/zh-cn_image_0000002826510719.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=17109BF7695050151B51BA69CB6CC56638B47C1FBB6F756925F566CCFE4C08A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/JcOk8AzFRlq7FEdRT89u1g/zh-cn_image_0000002829745999.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043717Z&HW-CC-Expire=31536000000&HW-CC-Sign=A51D6CF522DEDD9E104B1DE017CEEDCC3B4CA34A2899011E827E11D737DE1EF3)
 
 multiton启动模式的开发使用，在[module.json5配置文件](module-configuration-file.md)中的launchType字段配置为multiton即可。
 
@@ -82,7 +82,7 @@ specified启动模式为指定实例模式，针对一些特殊场景使用（�
 
 **图3** 指定实例启动模式原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/MGUCaI8_RourMOPZKX3tHQ/zh-cn_image_0000002798150720.png?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=7717A025674ABED2A2FD1D5162CCCABA601F209363E6BDC0F4ABCFC98F6B173D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/8HFthXFnTjmdJ0nvfRUeoQ/zh-cn_image_0000002801306144.png?HW-CC-KV=V1&HW-CC-Date=20261209T043717Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE3700BB337C20E6F59D9A276BD949FF734EAEEE7269A1B48DDF35D3B096E858)
 
 假设应用有两个[UIAbility](../harmonyos-references/js-apis-app-ability-uiability.md)实例，即EntryAbility和SpecifiedAbility。EntryAbility以specified模式启动SpecifiedAbility。基本原理如下：
 
@@ -94,7 +94,7 @@ specified启动模式为指定实例模式，针对一些特殊场景使用（�
 
 **图4** 指定实例模式演示效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/HsBiC7akSoehW5nLmgOJ6g/zh-cn_image_0000002797990792.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A31D62E2CE0402EFC58F83D02BD60E925F099E6525372C8C1887FD67CA78D7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8olu3NZfRP2L2Eieu_rKFA/zh-cn_image_0000002801146198.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043717Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A224EB532F03FB2BB079BAE864EF13C0524AC85F37B165641D2B308DE5C3A0)
 
 1. 在SpecifiedAbility中，需要将[module.json5配置文件](module-configuration-file.md)的launchType字段配置为specified。
 

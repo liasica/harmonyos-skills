@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-guidelin
 title: Node-API开发规范
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API开发规范
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:59+08:00
+scraped_at: 2026-12-09T12:39:02+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:6105915aaadb5f86f16f31952a728e12747c7961d04cc17572a1c061bc6c433f
+content_hash: sha256:faed29d06c98302550fbf0a76f0dd80b95f0df2ab993e53d3c857732e7e8dc12
 ---
 
 ## 获取JS传入参数及其数量
@@ -371,11 +371,11 @@ extern "C" __attribute__((constructor)) void RegisterModule()
 
 图一
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/SycXG9obS96OHjh4CNR75w/zh-cn_image_0000002826513157.png?HW-CC-KV=V1&HW-CC-Date=20261201T092059Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B55B35B4F1599D220CA3C1B138DDFE028AF9F721B1E9293913D0055128FDAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/mOs1UMQ1SfewGPgM3XRihQ/zh-cn_image_0000002829748443.png?HW-CC-KV=V1&HW-CC-Date=20261209T043902Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B10BA1EC00D6167BA2B46FF2E5D6AADAB681D80AF80BF3404B0A21C9547C20A)
 
 图二
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/aU8Hg4rQQy-0ad1p9LuJHQ/zh-cn_image_0000002798153156.png?HW-CC-KV=V1&HW-CC-Date=20261201T092059Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA2157ABA0772C9C15BD2A4ACDB37956875A2EADBAFCCB7CF47BD10AA9FB7DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/kg3VipaGQOefXsvTybuqKQ/zh-cn_image_0000002801308588.png?HW-CC-KV=V1&HW-CC-Date=20261209T043902Z&HW-CC-Expire=31536000000&HW-CC-Sign=39AAD6DC78518FBB0D2CC82ED138F0A7BABDB9704B068C7B22DEFE54D02C9A44)
 
 **正确示例**：
 

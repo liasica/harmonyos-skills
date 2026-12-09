@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-imag
 title: 图片风控
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > REST API > 图片风控
 category: harmonyos-references
-scraped_at: 2026-09-18T06:52:11+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:44:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c0b0a38482d00212754bc66d286694672de0f3f2384ae43ead1c7db0ba004b00
 ---
 

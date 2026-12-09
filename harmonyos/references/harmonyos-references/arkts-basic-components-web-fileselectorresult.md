@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Class (FileSelectorResult)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Class (FileSelectorResult)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:28+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a216503b2e38de28a9a0d18fe5557fea3dc3abe1ccaceb55ce1045b8e0a941d4
 ---
 

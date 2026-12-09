@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 自定义绘制修改器 (DrawModifier)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义绘制 > 自定义绘制修改器 (DrawModifier)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1b34e4a50c9e1a59c91e5c8a1e81cf9052eac06bfa0f2a1f467f20afd74747fd
+scraped_at: 2026-12-09T12:37:35+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:5cc538b9b6e76d77803f9b309c66d4b8c849dd84ca135e736944487f77f07952
 ---
 
 ## 概述
@@ -23,7 +23,7 @@ declare class DrawModifier {
 
   drawFront?(drawContext: DrawContext): void;
 
-  drawForeground?(drawContext: DrawContext): void;
+  drawForeground(drawContext: DrawContext): void;
 
   drawOverlay(drawContext: DrawContext): void;
 
@@ -33,7 +33,7 @@ declare class DrawModifier {
 
 DrawModifier可设置遮罩层前景（[drawOverlay](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawoverlay23)）、前景（[drawForeground](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawforeground20)）、内容前景（[drawFront](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawfront)）、内容（[drawContent](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawcontent)）和内容背景（[drawBehind](../harmonyos-references/ts-universal-attributes-draw-modifier.md#drawbehind)）的绘制方法，开发者需要重载这些方法，并通过[Canvas](arkts-drawing-customization-on-canvas.md)的接口进行自定义绘制。自定义绘制层级图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/mvc_jwcAQUOEzYh7ThXlMg/zh-cn_image_0000002826631501.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=81B4015711746401D8C556BFF01EE89263D99E580C6B8A8D65C3ECE097A8B4F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/uZQ-lONcTOqtBsKi9hokBw/zh-cn_image_0000002829706891.png?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=140EFFA67B19773762EC43CBF090283D331CAC81DBB752A94CA2C580D866B8CB)
 
 DrawModifier还提供主动触发重绘的方法[invalidate](../harmonyos-references/ts-universal-attributes-draw-modifier.md#invalidate)，该接口开发者无需也无法重载，调用会触发所绑定组件的重绘。
 
@@ -177,7 +177,7 @@ struct DrawModifierExample {
       end: 2
     });
     this.drawAnimator.onFrame = (value: number) => {
-      hilog.info(LOG_PRINT_DOMAIN, PREFIX, 'frame value = %{public}', value);
+      hilog.info(LOG_PRINT_DOMAIN, PREFIX, 'frame value = %{public}d', value);
       const tempModifier = self.modifier as MyFullDrawModifier | MyFrontDrawModifier;
       tempModifier.scaleX = Math.abs(value - 1);
       tempModifier.scaleY = Math.abs(value - 1);
@@ -250,7 +250,7 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/lpHUNY13Td2EfR4ovdP4ow/zh-cn_image_0000002826511561.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=31CAA2655B965A7242F59AD2CD32448DEC5624C1B9E1155CFB99F6310921AB53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/7PcRvcmaTTaom-sAdKzGwQ/zh-cn_image_0000002829746835.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=75D7549E7560B7215802E617BC4B467FC3A3BF4E4A5C4A1DBFD7F1E13200621C)
 
 ## 通过drawForeground进行自定义绘制
 
@@ -315,7 +315,7 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/feK17sYKSSSbtu8p-W87pw/zh-cn_image_0000002798151562.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A448C6911368561F902533BB2ECFDA8AA54750C44996AF3B2F726D9E0D940322)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/AHEHGa59RCSyUAD8egVaxw/zh-cn_image_0000002801306982.png?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C734E45E89E78FE0C9FB84980740C9AF73CFCF27AFD000485148E894060CB5)
 
 ## 调整自定义绘制Canvas的变换矩阵
 
@@ -414,7 +414,7 @@ class MyDrawModifier extends DrawModifier {
 @Component
 struct Index {
   myDrawModifier: MyDrawModifier = new MyDrawModifier();
-  myDrawModifier1: MyDrawModifier = new MyDrawModifier1();
+  myDrawModifier1: MyDrawModifier1 = new MyDrawModifier1();
 
   build() {
     Row() {
@@ -438,4 +438,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/cRqhmersSMaImsXGW721wg/zh-cn_image_0000002797991634.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9BA616FEB6C678CE38C4401F758B38BFA4B49C99DFD80E98C68E17164729A71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/CEoRSxRoTZuTjxRmE3f5ug/zh-cn_image_0000002801147038.png?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=4920117DFBCA01FBA99EC65A1C29186C535AD0B1AA4BF2C1315BAB07F6432793)

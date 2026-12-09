@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-inpu
 title: InputMethod_CursorInfo
 breadcrumb: API参考 > 应用框架 > IME Kit（输入法开发服务） > C API > 结构体 > InputMethod_CursorInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:02+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:31+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1a9b92add9634467b6c6c9b13f975dddb78095bc1595547d4417577cd805502e
 ---
 

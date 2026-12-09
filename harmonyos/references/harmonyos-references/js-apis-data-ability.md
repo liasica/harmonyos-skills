@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.dataAbility (DataAbility谓词)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.dataAbility (DataAbility谓词)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:38+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:39:55+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7a0d3287148497440b8484c08dd0490f8f68145a9cabb240dc6adbedd48ff079
 ---
 

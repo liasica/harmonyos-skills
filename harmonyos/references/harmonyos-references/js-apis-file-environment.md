@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.file.environment (目录环境能力)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.file.environment (目录环境能力)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:02+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:41:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a6831001c7f8346bb0829ea517b4868b4c1aa339c3ea1c8634b0b65f7b5f8a82
 ---
 

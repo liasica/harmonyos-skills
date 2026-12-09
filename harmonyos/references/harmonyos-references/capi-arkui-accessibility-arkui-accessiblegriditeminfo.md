@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_AccessibleGridItemInfo
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_AccessibleGridItemInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:23+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:26c3842217409eee2ea684c6ebfe0424f25aa37bcc0b3335d5e5084910a7d74d
 ---
 

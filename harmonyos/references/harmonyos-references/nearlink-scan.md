@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/nearlink-
 title: scan（星闪扫描能力）
 breadcrumb: API参考 > 系统 > 网络 > NearLink Kit（星闪服务） > ArkTS API > scan（星闪扫描能力）
 category: harmonyos-references
-scraped_at: 2026-10-17T06:46:40+08:00
-doc_updated_at: 2026-10-16
+scraped_at: 2026-12-09T12:42:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cde0eb07d9bf93e4646c9f05f95d77c9e073e202c17d10413c02871b26bd4ae7
 ---
 

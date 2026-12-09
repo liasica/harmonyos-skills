@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-superlaun
 title: 超级桌面应用接入分布式相机
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 超级桌面应用接入分布式相机
 category: harmonyos-guides
-scraped_at: 2026-04-28T07:44:37+08:00
-doc_updated_at: 2026-04-20
+scraped_at: 2026-12-09T12:38:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bc971362c510824bcfb50c605ace9c427fff82f60391364541e614f9feaf80b8
 ---
 

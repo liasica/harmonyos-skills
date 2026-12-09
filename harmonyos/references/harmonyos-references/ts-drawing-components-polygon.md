@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: Polygon
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图形绘制 > Polygon
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:49+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:071fd1bb478f8212bbe2c068f015d00b74cb46926e17b4645f99294c54e99b77
+scraped_at: 2026-12-09T12:40:41+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:56444e3396155699b014bb597391beda9854e05fb17d3b4bad4858aa1230b30a
 ---
 
 多边形绘制组件。该组件通过设置顶点坐标列表来定义多边形的形状，支持填充颜色、边框样式等属性配置。组件采用二维坐标系统，按照顶点顺序依次连接形成封闭多边形区域。适用于绘制三角形、四边形、五边形等自定义多边形形状，以及实现图表、图标等需要多边形元素的可视化场景。
@@ -138,7 +138,7 @@ struct PolygonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/U5aozZULRTO3skRSOuaS6w/zh-cn_image_0000002797993964.png?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=D69223716CBD272C328FC23ABFCA6E7DFEE55B1DD741BCDEAC2E6F638AC5C079)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/wnB-M1xcTDGVoq8TkPOYNQ/zh-cn_image_0000002801149382.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D8203D3962D6A818231D0521800419D993DDC3AD3CAF12C461516BD8BB7C024)
 
 ### 示例2（宽和高使用不同参数类型绘制多边形）
 
@@ -169,7 +169,7 @@ struct PolygonTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/BovDTK9TTcy7qDHRCVysEw/zh-cn_image_0000002826633835.png?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B80AFDB90F271B3E81B6C0B8F17555D869780227F1D3D04AFD2264A41CAE63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/FB4bqpt9TviRbo7XFglZrw/zh-cn_image_0000002829709235.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0F4D2246B00562F90244D5A832BCF6EC3219708655E4E433BD3A134B5CBD2E)
 
 ### 示例3（使用attributeModifier动态设置Polygon组件的属性）
 
@@ -212,4 +212,4 @@ struct PolygonModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/zE4sLFcKQB-emPUyPiCxkA/zh-cn_image_0000002826513899.png?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C71BFC85EEAE42E7280F8CBA783E42AB783BA857CA6E4D9706D2E8442D4129B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/x6E4L1v8QJah9gd-h4N2Tg/zh-cn_image_0000002829749181.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=B38A6C905A6F9BB9B53F8005E93A272CE37D87DDD5D6F459D33C5D6B4C87373A)

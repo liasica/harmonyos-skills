@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 动态SymbolGlyphModifier属性设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 动态属性与自定义 > 动态SymbolGlyphModifier属性设置
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:33+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:44dd25b6f75811cc5bb51b391f07a9e725b04c3c40a582f15f38ccc8b490596c
+scraped_at: 2026-12-09T12:40:26+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d08555bf222494084ffe903891f3464ac385a8b288d9b89be844307817b77b82
 ---
 
 SymbolGlyphModifier用于动态设置SymbolGlyph组件的属性和样式，支持使用if/else语句根据条件动态调整组件样式，适用于需要根据应用状态或用户交互动态改变图标外观的场景。[SymbolGlyph](ts-basic-components-symbolglyph.md)是一个用于展示图标符号的组件。
@@ -83,4 +83,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/orw5rHE4QbW9TnCuuLfEhA/zh-cn_image_0000002826513439.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=97AE3E474FEC88A0C58D8D3D80FBD02DF33A59CAFBC8D509BF8D6AF1D25FD470)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/e6BKeh6DSgiDIwsRdbMs0A/zh-cn_image_0000002829748725.png?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=6488C9E86B0E22AB84F4EAB6A8EE408E50466B5A7B1A233231CED565683EB34E)

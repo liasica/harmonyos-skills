@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-order
 title: 根据交易号查询订单状态信息
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 根据交易号查询订单状态信息
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:56+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:86a21b362d9a50fc857f0b7e4e6ffdf65c64f18bc3b59d214acca90210a14563
 ---
 

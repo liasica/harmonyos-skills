@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-animati
 title: 动画衔接
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画衔接
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:19+08:00
+scraped_at: 2026-12-09T12:37:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:70725c9bee12f9558d554814891eb865b564795ee4ab11604c4de849296104b9
+content_hash: sha256:853392b2442358798a7d8a3c85599c71434b835c2eeb5d955a9e4784f64b41f4
 ---
 
 UI界面除了运行动画之外，还承载着与用户进行实时交互的功能。当用户行为根据意图变化发生改变时，UI界面应做到即时响应。例如用户在应用启动过程中，上滑退出，那么启动动画应该立即过渡到退出动画，而不应该等启动动画完成后再退出，从而减少用户等待时间。对于桌面翻页类从跟手到离手触发动画的场景，离手后动画的初始速度应继承手势速度，避免由于速度不连续导致停顿感的产生。针对以上场景，系统已提供动画与动画、手势与动画之间的衔接能力，保证各类场景下动画平稳光滑地过渡的同时，尽可能降低开发难度。
@@ -65,7 +65,7 @@ struct AnimationToAnimationDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ObDZatIxSfmdZljkgtg5cg/zh-cn_image_0000002798151508.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B983E1FCE82B013D8D75814D51F6FCF4334BC36DAAB7E767D5B39BA6CE29D138)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/8GBNb6F5ShqY6ETvBYx0QA/zh-cn_image_0000002801306928.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF713A88EA1381B473CF820D8EC08F33C3743EAB40BE20B645ED1DE889D855F6)
 
 ## 手势与动画的衔接
 
@@ -141,4 +141,4 @@ struct SpringMotionDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/YUKGCwiQSQinxHSL8BDunQ/zh-cn_image_0000002797991576.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=28E5280C0F2D8608B4C6166334062D114CCB8D493AE70881CB5986F413EA1D52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/PIZlzZySSVuX_Yo9AfNxlQ/zh-cn_image_0000002801146984.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7D3CB2EBB07DF6826C03B8353B7FAF5FC3A86417D06D3C6BDF5E41FB1459563)

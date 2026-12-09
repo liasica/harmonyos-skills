@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-s
 title: oh_sensor_type.h
 breadcrumb: API参考 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > C API > 头文件 > oh_sensor_type.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:39+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2ed2988010b050703be2ce3f0d9c4876a6199ff25b492b4e1a62d1c1f1e75fcf
 ---
 

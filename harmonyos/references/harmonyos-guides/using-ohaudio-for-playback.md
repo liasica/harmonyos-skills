@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ohaudio
 title: 推荐使用OHAudio开发音频播放功能(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频播放 > 推荐使用OHAudio开发音频播放功能(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:07+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3e447dd07ba52541c6b7aec7bede28e0d92f3655fc94f2ab3802bf1a589eaeb8
+scraped_at: 2026-12-09T12:38:16+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:0dabba72475b060f0cbeebe60b34182beaab2fca045a11f9fcb23cd929267014
 ---
 
 OHAudio是系统在API version 10中引入的一套C API，此API在设计上实现归一，同时支持普通音频通路和低时延通路。仅支持PCM格式，适用于依赖Native层实现音频输出功能的场景。
@@ -14,7 +14,7 @@ OHAudio是系统在API version 10中引入的一套C API，此API在设计上实
 
 OHAudio音频播放状态变化示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/aRbkFQWyTWm9A2EZiFCgmw/zh-cn_image_0000002797992264.png?HW-CC-KV=V1&HW-CC-Date=20261201T092007Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F4258086E7A52A27427C3A86782A4AE7BC133AB0FCB242A0F874F900A87B21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/wd3rCvkRSQmVm8N1OGTJYw/zh-cn_image_0000002801147670.png?HW-CC-KV=V1&HW-CC-Date=20261209T043816Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A63BD3F7CE6BB51E3FE1FA5A57289A1171C7C524FEEB92DC23EF43E1BBBA7DD)
 
 ## 使用入门
 
@@ -268,6 +268,20 @@ int32_t MyOnWriteDataWithMetadata_New(
     // 设置同时写入PCM数据和元数据的回调。
     OH_AudioStreamBuilder_SetWriteDataWithMetadataCallback(builder, metadataCallback, nullptr);
 ```
+
+### 配置音频隐私类型
+
+音频隐私类型[OH\_AudioStream\_PrivacyType](../harmonyos-references/capi-native-audiostream-base-h.md#oh_audiostream_privacytype)用于控制其他应用直接录制本应用播放的音频流（内录），以及音频随屏幕投射输出到远端设备。音频流[OH\_AudioStream\_Usage](../harmonyos-references/capi-native-audiostream-base-h.md#oh_audiostream_usage)的用途也会影响上述行为。下文以使用OHAudio播放音频为例说明。
+
+从API版本12开始，可以调用[OH\_AudioStreamBuilder\_SetRendererPrivacy()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setrendererprivacy)设置隐私类型。需要在调用[OH\_AudioStreamBuilder\_GenerateRenderer()](../harmonyos-references/capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generaterenderer)创建输出音频流实例前完成设置，并检查返回值是否为AUDIOSTREAM\_SUCCESS。媒体类音频无需关注隐私类型，使用默认值AUDIO\_STREAM\_PRIVACY\_TYPE\_PUBLIC即可。在屏幕投射的游戏直播场景中，如需投射VoIP类音频，将该音频流的隐私类型设置为AUDIO\_STREAM\_PRIVACY\_TYPE\_SHARED。投射VoIP（Voice over IP，网络语音通话）类音频可能涉及通话内容等个人信息，开发者需要结合业务场景做好用户授权与隐私保护。AUDIO\_STREAM\_PRIVACY\_TYPE\_PRIVATE适用于需要禁止音频被其他应用录制或屏幕投射的场景。
+
+各隐私类型的录制与投射行为如下。
+
+| 隐私类型 | 是否可被其他应用录制 | 是否允许屏幕投射 | 说明 |
+| --- | --- | --- | --- |
+| AUDIO\_STREAM\_PRIVACY\_TYPE\_PUBLIC | 是 | 是 | 默认隐私类型。媒体类音频可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如AUDIOSTREAM\_USAGE\_VOICE\_COMMUNICATION、AUDIOSTREAM\_USAGE\_VIDEO\_COMMUNICATION），这些VoIP类音频流也不会被屏幕投射。 |
+| AUDIO\_STREAM\_PRIVACY\_TYPE\_PRIVATE | 否 | 否 | 音频流不可以被其他应用录制或屏幕投射。 |
+| AUDIO\_STREAM\_PRIVACY\_TYPE\_SHARED | 媒体类音频：是  VoIP类音频：否 | 是 | 仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频可以被屏幕投射，但不可以被其他应用录制。  从API版本21开始支持。 |
 
 ## 注意事项
 

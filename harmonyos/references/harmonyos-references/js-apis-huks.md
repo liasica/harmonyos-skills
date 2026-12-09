@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.security.huks (通用密钥库系统)"
 breadcrumb: API参考 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > ArkTS API > @ohos.security.huks (通用密钥库系统)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:29+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ea30db27c19268cdaaf1d690c722d788b4cbe5d7d9a832696c616e2b8c5625c3
 ---
 

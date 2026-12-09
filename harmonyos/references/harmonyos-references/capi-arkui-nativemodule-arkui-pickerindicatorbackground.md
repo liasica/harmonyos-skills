@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_PickerIndicatorBackground
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_PickerIndicatorBackground
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5d289bd3c76a9e19a5e077f39919a4139b785a52123d219959214d03203eeada
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.notificationManager (NotificationManager模块)"
 breadcrumb: API参考 > 应用服务 > Notification Kit（用户通知服务） > ArkTS API > @ohos.notificationManager (NotificationManager模块)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:41+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:44:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6e144155237863cc166e532c9c6d30580e6eefc4689e6a59c8c6926ff7cd4834
 ---
 

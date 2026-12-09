@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.commonEventManager (公共事件模块)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 进程线程通信 > @ohos.commonEventManager (公共事件模块)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:52:00+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:42:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:887376d430970e79e8592e05e882010f4a3d9e284135a469f7ebc54e26a7c866
 ---
 

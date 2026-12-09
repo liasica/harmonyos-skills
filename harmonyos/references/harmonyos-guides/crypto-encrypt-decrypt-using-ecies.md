@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-encryp
 title: 使用ECIES混合加解密(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用ECIES混合加解密(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1d510643ad8c5dc52272bb3aa0978dc83db288982dd18ae5e6dba31f46a0369b
+scraped_at: 2026-12-09T12:37:51+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:412d68600e9bb1c6739a480bc0550bd3fbb3bf08ed506b5e7a92475e2b8bc762
 ---
 
 从API版本26.0.0开始，支持ECIES算法，ECIES是一种基于椭圆曲线密码学的加密算法。
@@ -21,24 +21,24 @@ content_hash: sha256:1d510643ad8c5dc52272bb3aa0978dc83db288982dd18ae5e6dba31f46a
 
 ### 加密
 
-1. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair)，使用ECC算法生成密钥对。
-2. 调用[cryptoFramework.createKeyAgreement](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekeyagreement)和[KeyAgreement.generateSecret](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
-3. X963KDF密钥派生，调用[cryptoFramework.createKdf](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekdf11)和[Kdf.generateSecret](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
-4. 调用[cryptoFramework.createCipher](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatecipher)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成加密操作。
-5. 调用[Cipher.init](../harmonyos-references/js-apis-cryptoframework.md#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT\_MODE），指定加密密钥（SymKey）和GCM模式对应的加密参数（GcmParamsSpec），初始化加密Cipher实例。
-6. 调用[Cipher.update](../harmonyos-references/js-apis-cryptoframework.md#update-1)，更新数据（明文）。
-7. 调用[Cipher.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)，获取加密后的数据。
+1. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair)，使用ECC算法生成密钥对。
+2. 调用[cryptoFramework.createKeyAgreement()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekeyagreement)和[KeyAgreement.generateSecret()](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
+3. X963KDF密钥派生，调用[cryptoFramework.createKdf()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekdf11)和[Kdf.generateSecret()](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
+4. 调用[cryptoFramework.createCipher()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatecipher)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成加密操作。
+5. 调用[Cipher.init()](../harmonyos-references/js-apis-cryptoframework.md#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT\_MODE），指定加密密钥（SymKey）和GCM模式对应的加密参数（GcmParamsSpec），初始化加密Cipher实例。
+6. 调用[Cipher.update()](../harmonyos-references/js-apis-cryptoframework.md#update-1)，更新数据（明文）。
+7. 调用[Cipher.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)，获取加密后的数据。
 8. 读取[GcmParamsSpec](../harmonyos-references/js-apis-cryptoframework.md#gcmparamsspec).authTag作为解密的认证信息。
 
 ### 解密
 
-1. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair)，使用ECC算法生成密钥对。
-2. 调用[cryptoFramework.createKeyAgreement](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekeyagreement)和[KeyAgreement.generateSecret](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
-3. X963KDF密钥派生，调用[cryptoFramework.createKdf](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekdf11)和[Kdf.generateSecret](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
-4. 调用[cryptoFramework.createCipher](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatecipher)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成解密操作。
-5. 调用[Cipher.init](../harmonyos-references/js-apis-cryptoframework.md#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT\_MODE），指定解密密钥（SymKey）和GCM模式对应的解密参数（GcmParamsSpec），初始化解密Cipher实例。
-6. 调用[Cipher.update](../harmonyos-references/js-apis-cryptoframework.md#update-1)，更新数据（密文）。
-7. 调用[Cipher.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)，获取解密后的数据。
+1. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair)，使用ECC算法生成密钥对。
+2. 调用[cryptoFramework.createKeyAgreement()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekeyagreement)和[KeyAgreement.generateSecret()](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
+3. X963KDF密钥派生，调用[cryptoFramework.createKdf()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatekdf11)和[Kdf.generateSecret()](../harmonyos-references/js-apis-cryptoframework.md#generatesecret11)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
+4. 调用[cryptoFramework.createCipher()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatecipher)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成解密操作。
+5. 调用[Cipher.init()](../harmonyos-references/js-apis-cryptoframework.md#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT\_MODE），指定解密密钥（SymKey）和GCM模式对应的解密参数（GcmParamsSpec），初始化解密Cipher实例。
+6. 调用[Cipher.update()](../harmonyos-references/js-apis-cryptoframework.md#update-1)，更新数据（密文）。
+7. 调用[Cipher.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)，获取解密后的数据。
 
 ### 示例代码
 
@@ -111,7 +111,11 @@ content_hash: sha256:1d510643ad8c5dc52272bb3aa0978dc83db288982dd18ae5e6dba31f46a
       // AES-GCM对称解密
       let cipher: cryptoFramework.Cipher = cryptoFramework.createCipher('AES128|GCM');
       await cipher.init(cryptoFramework.CryptoMode.DECRYPT_MODE, symKey, gcmParams);
-      let plainText: cryptoFramework.DataBlob = await cipher.doFinal(cipherText);
+      let plainText: cryptoFramework.DataBlob = await cipher.update(cipherText);
+      let decryptData: cryptoFramework.DataBlob = await cipher.doFinal(null);
+      if (decryptData === null) {
+        console.info('AES-GCM decrypt result: success, decryptData is null.');
+      }
       return plainText;
     }
 
@@ -217,7 +221,11 @@ content_hash: sha256:1d510643ad8c5dc52272bb3aa0978dc83db288982dd18ae5e6dba31f46a
       // AES-GCM对称解密
       let cipher: cryptoFramework.Cipher = cryptoFramework.createCipher('AES128|GCM');
       cipher.initSync(cryptoFramework.CryptoMode.DECRYPT_MODE, symKey, gcmParams);
-      let plainText: cryptoFramework.DataBlob = cipher.doFinalSync(cipherText);
+      let plainText: cryptoFramework.DataBlob = cipher.updateSync(cipherText);
+      let decryptData: cryptoFramework.DataBlob = cipher.doFinalSync(null);
+      if (decryptData === null) {
+        console.info('AES-GCM decrypt result: success, decryptData is null.');
+      }
       return plainText;
     }
 

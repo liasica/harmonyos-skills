@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-inpu
 title: InputMethod_PrivateCommand
 breadcrumb: API参考 > 应用框架 > IME Kit（输入法开发服务） > C API > 结构体 > InputMethod_PrivateCommand
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:02+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:31+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fbeb4c0cc84d6b73ec4834f0e912d37d891deabdfb2061b81cd9f82b061cfdd8
 ---
 

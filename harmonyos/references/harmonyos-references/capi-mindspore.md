@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-mind
 title: MindSpore
 breadcrumb: API参考 > AI > MindSpore Lite Kit（昇思推理框架服务） > C API > 模块 > MindSpore
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:188c8c1cc6561905ada50bf401cc4b8c7f1df22fe04e3d548cf0b244245d1c61
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 规格错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 规格错误码
 category: harmonyos-guides
-scraped_at: 2026-11-07T08:02:41+08:00
-doc_updated_at: 2026-11-06
-content_hash: sha256:a69f24d1733126f485b6a08bcd3548286be44c1c35cdbfacd6217a16d7295da5
+scraped_at: 2026-12-09T12:39:38+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:f9a83624dfcd31f28077e028ee9e321b6f3d75c3f7db06105fcb82b668e06b77
 ---
 
 ## 00306001 文件路径长度超过最大限制
@@ -51,9 +51,8 @@ The Node directory and node name cannot contain Chinese characters.
 
 **错误信息**
 
-The compatibleSDKVersion XXX cannot be smaller than YYY declared in library ZZZ或
-
-The project's compatibleSdkVersion: XXX cannot be lower than the minimum compatible version YYY required by the dependencies: ZZZ.
+1. The compatibleSDKVersion XXX cannot be smaller than YYY declared in library ZZZ.
+2. The project's compatibleSdkVersion: XXX cannot be lower than the minimum compatible version YYY required by the dependencies: ZZZ.
 
 **错误描述**
 
@@ -529,22 +528,37 @@ FA模型的模块依赖了Stage模型的库或模块。
 
 **错误信息**
 
-In HarmonyOS configuration mode, the value of compileSdkVersion/compatibleSdkVersion/targetSdkVersion must be M.S.F when API level is 10 or later, Example: '4.0.0(10)'; In OpenHarmony configuration mode, the value of compileSdkVersion/compatibleSdkVersion/targetSdkVersion must be a number when API level is 10 or later, Example: 10.
+In HarmonyOS configuration:
+
+- For API versions 10 to 25, the value of compatibleSdkVersion/targetSdkVersion must be a string (for example, '5.0.0(12)').
+
+- For API version 26 and later, the value of compatibleSdkVersion/targetSdkVersion must be a string (for example, '26.0.0').
+
+In OpenHarmony configuration:
+
+- For API versions 10 to 25, the value of compileSdkVersion/compatibleSdkVersion/targetSdkVersion must be a numeric value (for example, 12).
+
+- For API version 26 and later, the value of compileSdkVersion/compatibleSdkVersion/targetSdkVersion must be a string (for example,'26.0.0').
 
 **错误描述**
 
-当API版本为10或以上时，compileSdkVersion/compatibleSdkVersion/targetSdkVersion的格式要求：
+在HarmonyOS配置中：
 
-* 在HarmonyOS配置模式下，必须使用M.S.F格式，例如 '4.0.0(10)'。
-* 在OpenHarmony配置模式下，必须使用数值格式，例如10。
+* 当API版本为10~25时，compatibleSdkVersion/targetSdkVersion是字符串类型，例如'5.0.0(12)'。
+* 当API版本为26及以上时，compatibleSdkVersion/targetSdkVersion是字符串类型，例如'26.0.0'。
+
+在OpenHarmony配置中：
+
+* 当API版本为10~25时，compileSdkVersion/compatibleSdkVersion/targetSdkVersion是数值类型，例如12。
+* 当API版本为26及以上时，compileSdkVersion/compatibleSdkVersion/targetSdkVersion是字符串类型，例如'26.0.0'。
 
 **可能原因**
 
-compileSdkVersion/compatibleSdkVersion/targetSdkVersion字段的格式不符合要求。
+compileSdkVersion/compatibleSdkVersion/targetSdkVersion字段的值类型不符合要求。
 
 **处理步骤**
 
-检查工程级build-profile.json5文件，确保以上字段的格式符合要求。
+检查工程级build-profile.json5文件，确保以上字段的值类型符合要求。
 
 ## 00306043 JS模块不允许依赖ArkTS库
 

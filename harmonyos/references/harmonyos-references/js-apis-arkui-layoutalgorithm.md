@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: LayoutAlgorithm
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > arkui > LayoutAlgorithm
 category: harmonyos-references
-scraped_at: 2026-09-10T06:25:08+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:40:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:97da1ef06dbd57731d34d0bc8db4e3c18f3183c77ce5f14a49a313de0e297121
 ---
 

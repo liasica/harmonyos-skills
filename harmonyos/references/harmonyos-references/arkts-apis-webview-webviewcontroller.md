@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebviewController)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebviewController)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:30+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:62e4c7cb67aebf25c443444eec1da4edba24b2caa50760b6a12f8f7d5494a302
+scraped_at: 2026-12-09T12:41:19+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:21fba3eddd9ef7038cffa4360346a4142a0ebb72c6d97ea9c39b7643f3e98c19
 ---
 
 WebviewController是Web组件各种行为的核心控制器，提供网页加载与导航控制、JavaScript交互、生命周期、滚动控制、页面缩放与内容查找、消息端口通信、缓存与证书管理等广泛功能。一个WebviewController对象只能控制一个Web组件，且必须在Web组件和WebviewController绑定后，才能调用WebviewController上的方法（静态方法除外）。
@@ -10613,7 +10613,7 @@ setSiteIsolationMode(mode: SiteIsolationMode): void
 
 设置站点隔离模式。站点隔离机制将不同源的网站隔离在不同的渲染进程中，减少跨域攻击面。例如：PC等设备上，在未启用站点隔离模式时，原有进程模型是每一个Tab对应一个渲染进程，开启站点隔离后，一个Tab下不同源的Iframe可在独立的渲染进程中运行。
 
-对于仅加载可信网页的第三方应用，可以关闭此功能，以提升性能并减少内存占用，同时减少跨域访问的拦截。默认值根据不同的设备而定，PC/Table采用严格站点隔离[SiteIsolationMode.STRICT](arkts-apis-webview-e.md#siteisolationmode21)，Phone默认部分站点隔离[SiteIsolationMode.PARTIAL](arkts-apis-webview-e.md#siteisolationmode21)。[坚盾守护模式](../harmonyos-guides/web-secure-shield-mode.md)下采用严格站点隔离。
+对于仅加载可信网页的第三方应用，可以关闭此功能，以提升性能并减少内存占用，同时减少跨域访问的拦截。默认值根据不同的设备而定，PC/Tablet采用严格站点隔离[SiteIsolationMode.STRICT](arkts-apis-webview-e.md#siteisolationmode21)，Phone默认部分站点隔离[SiteIsolationMode.PARTIAL](arkts-apis-webview-e.md#siteisolationmode21)。[坚盾守护模式](../harmonyos-guides/web-secure-shield-mode.md)下采用严格站点隔离。
 
 **说明** 
 

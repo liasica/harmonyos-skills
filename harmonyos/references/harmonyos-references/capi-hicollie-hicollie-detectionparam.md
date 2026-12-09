@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hico
 title: HiCollie_DetectionParam
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 结构体 > HiCollie_DetectionParam
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:16+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9f2b4143ea630083bcb73478a19ff1e2268bde42e301bd5d62cf2b1fecb263f6
 ---
 

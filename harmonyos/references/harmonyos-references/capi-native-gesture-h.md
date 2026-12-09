@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_gesture.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_gesture.h
 category: harmonyos-references
-scraped_at: 2026-11-19T09:51:29+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:40:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f5bbb325d603b859f611ece22fdfe55868fdbe375db89391c5424baf10f387a6
 ---
 

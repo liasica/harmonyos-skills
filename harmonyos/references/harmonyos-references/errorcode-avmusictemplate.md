@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 音频模板错误码
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > 错误码 > 音频模板错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8e40b36f94afff9a59816d7b2419e46aa46431043d5049e81f19f260f9d72b80
 ---
 

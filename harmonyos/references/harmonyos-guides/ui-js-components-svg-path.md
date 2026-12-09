@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: 绘制路径
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > svg开发指导 > 绘制路径
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:24+08:00
+scraped_at: 2026-12-09T12:37:38+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:9568560ed3d59e40520a59820f379f594f46afbcf72a3573c1e5528964a54030
+content_hash: sha256:aab8effc05474c403824f8658df23278aadf484223c69243ac4885411a864e66
 ---
 
 [svg](../harmonyos-references/js-components-svg.md)组件绘制路径时，通过Path中的M（起点）、H（水平线）、a（绘制弧形到指定位置）路径控制指令，并填充颜色实现饼状图效果。
@@ -34,7 +34,7 @@ content_hash: sha256:9568560ed3d59e40520a59820f379f594f46afbcf72a3573c1e5528964a
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/OhfieckUTU2HMyTRPKzoYQ/zh-cn_image_0000002797991756.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF882048551D7B9AE1FE2BC4E2C6C1062D55CA7FE2AE613D9F94D249E5234F95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ZVnVHRPGSHy2UHKgIU6AzA/zh-cn_image_0000002801147158.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=68AEE5DAF5BF08CE4D23A33004CEF492A618C098717DC1B6D3A5B9A60D233181)
 
 **说明** 
 

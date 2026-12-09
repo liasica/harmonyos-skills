@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2
 title: FIDO2_PublicKeyCredentialCreationOptions
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > C API > 结构体 > FIDO2_PublicKeyCredentialCreationOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:45+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:2106ec15332ea47c14799363f6a3f0afefd2e31ca9dc1dd82a55552ec30f2c46
+scraped_at: 2026-12-09T12:41:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:4e8908f4e9cb9c1a2346d3865b840512d897f762173b42ed249f94ae54355f7a
 ---
 
 ## 概述
@@ -27,7 +27,7 @@ content_hash: sha256:2106ec15332ea47c14799363f6a3f0afefd2e31ca9dc1dd82a55552ec30
 | [FIDO2\_PublicKeyCredentialRpEntity](_f_i_d_o2___public_key_credential_rp_entity.md) [rp](_f_i_d_o2___public_key_credential_creation_options.md#rp) | 创建新凭据时的依赖方属性。 |
 | [FIDO2\_PublicKeyCredentialUserEntity](_f_i_d_o2___public_key_credential_user_entity.md) [user](_f_i_d_o2___public_key_credential_creation_options.md#user) | 创建新凭据时用户的属性。 |
 | [Uint8Buff](_uint8_buff.md) [challenge](_f_i_d_o2___public_key_credential_creation_options.md#challenge) | 挑战值。 |
-| [FIDO2\_CredentialCreationOptionArray](_f_i_d_o2___credential_creation_option_array.md) [pubKeyCredParams](_f_i_d_o2___public_key_credential_creation_options.md#pubkeycredparams) | 认证凭据的附加参数数组。 |
+| [FIDO2\_CredentialCreationOptionArray](_f_i_d_o2___credential_creation_option_array.md) [pubKeyCredParams](_f_i_d_o2___public_key_credential_creation_options.md#pubkeycredparams) | PublicKey凭证参数列表。 |
 | uint32\_t [timeout](_f_i_d_o2___public_key_credential_creation_options.md#timeout) | 超时时间。单位为ms。默认为300000（5分钟），限制为0到600000（10分钟）。可选。 |
 | [FIDO2\_PublicKeyCredentialDescriptorArray](_f_i_d_o2___public_key_credential_descriptor_array.md) [excludeCredentials](_f_i_d_o2___public_key_credential_creation_options.md#excludecredentials) | FIDO服务器已注册的凭据列表。默认值为[]。可选。 |
 | [FIDO2\_AuthenticatorSelectionCriteria](_f_i_d_o2___authenticator_selection_criteria.md) [authenticatorSelection](_f_i_d_o2___public_key_credential_creation_options.md#authenticatorselection) | 身份认证器相关配置项。 |
@@ -116,7 +116,7 @@ FIDO2_CredentialCreationOptionArray FIDO2_PublicKeyCredentialCreationOptions::pu
 
 **描述**
 
-认证凭据的附加参数数组。
+PublicKey凭证参数列表。
 
 ### rp
 

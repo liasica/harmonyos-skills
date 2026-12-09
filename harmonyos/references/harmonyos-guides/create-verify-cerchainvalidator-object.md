@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-verify
 title: 证书链校验器对象的创建和校验
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书链校验器对象的创建和校验
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:7aa7ea2793e9d7af971bdabecfe829c68fc6f15f806d6c3440a384a3952d4b6f
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:bbb242a82d5734b4e4fa9582ffe024f8061efc60212c1891c2c8508c30c76435
 ---
 
 证书链是由一组证书组成的证书集合，以图中样例证书文件为例，即可放在一个证书链中。
 
 样例中可以看到GlobalSign自签名了证书，GlobalSign也签发了GlobalSign RSA OV SSL CA 2018的证书，GlobalSign RSA OV SSL CA 2018又签发了第三级证书。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0s8hj4p7Q_CJRAY7eCK7FA/zh-cn_image_0000002798152000.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=914C1E69318DE5E3888A0855FD1C7F1AAF71378D0D58A547E9DE8BAC0DFF78E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/4JWnlPkTRpe5HL73jrCm9w/zh-cn_image_0000002801307414.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C50D28A6CD928B27CB71AE21FB22AAAC5ACD0BD0CBCFA970EEEF3B4F4690051B)
 
 开发者可以参考示例将已有的多个证书构建出证书链数据。
 
@@ -23,11 +23,11 @@ content_hash: sha256:7aa7ea2793e9d7af971bdabecfe829c68fc6f15f806d6c3440a384a3952
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 调用[cert.createCertChainValidator](../harmonyos-references/js-apis-cert.md#certcreatecertchainvalidator)创建证书链校验器对象。
+2. 调用[cert.createCertChainValidator()](../harmonyos-references/js-apis-cert.md#certcreatecertchainvalidator)创建证书链校验器对象。
 3. 基于已有的证书数据，创建证书链数据对象[CertChainData](../harmonyos-references/js-apis-cert.md#certchaindata)。
 
    证书算法库框架提供了证书链校验器对象可用于校验证书链，以验证信任链根源，但待校验的证书链数据对象应符合证书链数据对象的数据结构定义[CertChainData](../harmonyos-references/js-apis-cert.md#certchaindata)。
-4. 调用[CertChainValidator.validate](../harmonyos-references/js-apis-cert.md#validate)校验证书链数据。
+4. 调用[CertChainValidator.validate()](../harmonyos-references/js-apis-cert.md#validate)校验证书链数据。
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';

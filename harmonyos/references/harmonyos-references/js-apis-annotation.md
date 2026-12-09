@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.annotation (注解)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 其他 > @ohos.annotation (注解)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:51:59+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:42:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3ea48268bf99c0014e7a6d2bbf39b75f6843ced58cdc090a8d71326ccb5b4035
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/call-voip
 title: voipCallControl (VoIP通话控制)
 breadcrumb: API参考 > 应用服务 > Call Service Kit（通话服务） > ArkTS API > voipCallControl (VoIP通话控制)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:14+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ec2c9e36082d784f99e545ed4db74bf8051e1a98fb03bcafef602d62daa8944d
 ---
 

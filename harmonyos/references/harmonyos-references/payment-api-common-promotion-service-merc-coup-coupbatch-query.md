@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 查询券批次详情
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 券批次 > 查询券批次详情
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:25f4fd8e16e9cfacf36d058301530aa930a3bca3724dd384d166b6d7189c0aab
 ---
 

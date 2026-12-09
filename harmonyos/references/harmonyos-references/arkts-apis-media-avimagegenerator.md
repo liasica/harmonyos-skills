@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVImageGenerator)
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > @ohos.multimedia.media (媒体服务) > Interface (AVImageGenerator)
 category: harmonyos-references
-scraped_at: 2026-10-01T07:39:39+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:43:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3c52d7d3faa864a8622d7366d1d2c7e329805f2fe5ba78ac301b39959bf865bd
 ---
 

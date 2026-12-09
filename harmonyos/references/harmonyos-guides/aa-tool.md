@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/aa-tool
 title: aa工具
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > aa工具
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:04+08:00
+scraped_at: 2026-12-09T12:38:14+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5a67e429e03fdc44e9561c70dbf31f1abc162a6ca5f1ccd167179ff2f4541f8b
+content_hash: sha256:64c8984343ef60725397b858dd3796b30c1b1f12904419371d0125993fcb6095
 ---
 
 Ability assistant（Ability助手，简称为aa），是用于启动应用和启动测试用例的工具，为开发者提供基本的应用调试和测试能力，例如启动应用组件、强制停止进程、打印应用组件相关信息等。
@@ -267,21 +267,21 @@ aa dump命令从API version 7开始支持，从API version 9废弃，替换命�
 aa dump -a
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/zXQWAtSdQOiCexdWCHSIKA/zh-cn_image_0000002826512165.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD09BE56D0DF9B97D03343980A53EBBD01C8B64FEB7AB3C49C01838540CEA61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/pAhoxvuFSg2CrPjI0Zg6YQ/zh-cn_image_0000002829747443.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DB5C0EF3B798EF3F6F66CDB2759DA153487BFA0CF4A6F3EF7F261D397AA4C77)
 
 ```bash
 # 打印所有任务链
 aa dump -l
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/btGDXTgNRJiH7yedEXrvYA/zh-cn_image_0000002798152166.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F335B49E6BE5BEF9A1B1AFD1F105E03D222B610361F7FDD02E5CDAFDCEA440)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/NaB2_svRTkmX8WD1UuVGkA/zh-cn_image_0000002801307592.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AC6759F7DA61308B000F38F8F20D6DEAB7BA5FB4B3F6D7368E1BBE71D572AF8)
 
 ```bash
 # 打印指定应用组件详细信息
 aa dump -i 105
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/wBvuy6T_Qu-10dB-Nj7rMg/zh-cn_image_0000002797992240.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC93CB9B687196EEEC32E614293F695BE45DC1EFA8732828B12576D15BD511E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/F9GfPHGKRzupWNY1yxVq0Q/zh-cn_image_0000002801147646.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=432369EF0CAC464635FD6E6CA59EDB1A75C39B678B5D8306B40F7273F1EA75EE)
 
 ## 强制停止进程命令（force-stop）
 

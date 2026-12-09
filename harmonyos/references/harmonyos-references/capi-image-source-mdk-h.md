@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_source_mdk.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_source_mdk.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:33+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bcbf6130cd84f7ef2e1e7a09b6ace3cc079ba0a66a39d04c8cccaec9aaabd979
 ---
 

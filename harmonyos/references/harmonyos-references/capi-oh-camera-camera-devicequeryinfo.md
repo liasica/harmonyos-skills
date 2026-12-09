@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-c
 title: Camera_DeviceQueryInfo
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > C API > 结构体 > Camera_DeviceQueryInfo
 category: harmonyos-references
-scraped_at: 2026-10-01T07:39:28+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:43:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3df5fda83c2aa8bec0491bda9fa903d92d813df9f40ab4f132b03fc4bdf20b86
 ---
 

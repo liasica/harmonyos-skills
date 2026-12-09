@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-
 title: 即时反馈（Toast）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 即时反馈（Toast）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:17+08:00
+scraped_at: 2026-12-09T12:37:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:45cd740a1a5bfe91150d7e8685fbacd5ce39b7a883f9643a0d322f68cba848ee
+content_hash: sha256:b5967e3f6019227a455c008c8df208df7610da97ddaa780f6737ae65b273efee
 ---
 
 即时反馈（Toast）是一种临时性的消息提示框，用于向用户显示简短的操作反馈或状态信息。​它通常在屏幕的底部或顶部短暂弹出，随后在一段时间后自动消失。即时反馈的主要目的是提供简洁、不打扰的信息反馈，避免干扰用户当前的操作流程。
@@ -103,7 +103,7 @@ export struct DefaultAndTopToastExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/LPypZS-hT9OFwdHnmZ5_Pw/zh-cn_image_0000002826511407.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=551644A2C5A18E0AB9B400CD1967AAB81F7EB0CEA4006B532D1DA6703A209C0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/hJB--_MXQ9OqxLylWROwvA/zh-cn_image_0000002829746687.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CDFD57710820DB99546E83834C3363CBC087CC418BC7D45BEAE8C9CDAC26142)
 
 ## 创建即时反馈
 
@@ -144,7 +144,7 @@ export struct CreateToastExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Kezo1hrgSMqBILuuSncOeA/zh-cn_image_0000002798151412.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=B87DF5B58C7C768CC48E17A5B3CEB9AC5B492E74AB7E5F3721B11E7667317EA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/jHK7hpZIRiG4oDRhGUXmgg/zh-cn_image_0000002801306834.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD8D71F720EE97CA3E5059F0F45F86B62DEA6831195E85DAB6C1341132FB8933)
 
 ## 显示和关闭即时反馈
 
@@ -204,4 +204,4 @@ export struct OpenCloseToastExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Q5VhunAySkedKA8GdCg11Q/zh-cn_image_0000002797991482.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F36AEF41930E09469E76BA06DBD199B7260D851B72F7D232A906ACBDD43B3B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/QHujPpfUQCmr0c3AUlYafg/zh-cn_image_0000002801146890.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E9A016819DE2BEE23143D26F09489A500AA482BA5C8FE23832D3349A1E77D9E)

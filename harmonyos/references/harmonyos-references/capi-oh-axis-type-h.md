@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-a
 title: oh_axis_type.h
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > C API > 头文件 > oh_axis_type.h
 category: harmonyos-references
-scraped_at: 2026-09-18T06:50:21+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:42:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c499611a76ba896c1e7779b679adbded1b59ddc63ae02019248ff754b24abb34
 ---
 

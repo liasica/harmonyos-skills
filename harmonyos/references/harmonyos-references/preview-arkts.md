@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/preview-a
 title: filePreview（文件预览）
 breadcrumb: API参考 > 应用服务 > Preview Kit（文件预览服务） > ArkTS API > filePreview（文件预览）
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b8c06e5f6e7f474b137ab8796cb7abe82c086eda6619aa005a15ade41d8c547f
 ---
 

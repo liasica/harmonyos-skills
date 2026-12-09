@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 输入事件注入错误码
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > 错误码 > 输入事件注入错误码
 category: harmonyos-references
-scraped_at: 2026-09-25T07:12:23+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:42:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:15ed658544bfb7bdb032d8bce9cb616bb48dbbc65cb137da5b89f5ae907c9458
 ---
 

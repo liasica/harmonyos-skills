@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 概述
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 预加载 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:31+08:00
+scraped_at: 2026-12-09T12:38:38+08:00
 doc_updated_at: 2026-06-12
-content_hash: sha256:612f65382044c6da8c1e835926fa043d847d45bab19b6ff55a20d8cf1741081a
+content_hash: sha256:fd4a3b5cdedd1881ee2cc62d82febb932da55badac0a545b762d0718172dec33
 ---
 
 从5.0.3(15)版本开始，新增支持安装预加载和周期性预加载功能；从6.1.0(23)版本开始，新增支持跳链安装预加载功能。
@@ -30,7 +30,7 @@ content_hash: sha256:612f65382044c6da8c1e835926fa043d847d45bab19b6ff55a20d8cf174
 2. 预加载服务将获取的数据在本地进行缓存。
 3. 应用使用获取的缓存数据，进行页面渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/uih04MoEQnuyMdX09GFm4g/zh-cn_image_0000002797992680.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=61FC2CF8B251D4EF71130B8B0DE9C5F4DBCD06FE68C2A94B26A790E0F052D2B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/gC8dUkwpSbiOwauivue4sg/zh-cn_image_0000002801148098.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E7D46B849DDB7BC3B3F0CA688DB00EB3E7D5DA34A74C8D89A6FEDCD32906A9D)
 
 ## 典型应用场景
 
@@ -38,13 +38,13 @@ content_hash: sha256:612f65382044c6da8c1e835926fa043d847d45bab19b6ff55a20d8cf174
 
 在应用启动前或初始化阶段，为避免出现首页内容加载慢、白屏等情况，开发者可以使用预加载将一些必要的资源，例如图片、音频、视频或数据文件，提前加载到本地进行缓存。用户首次访问应用时，可直接从缓存中获取数据，这样就减少了从服务器重新下载资源的时间，提升了应用首开速度，从而提高用户留存率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/z-tzdJHyQA23PDKDD0v67w/zh-cn_image_0000002826632547.png?HW-CC-KV=V1&HW-CC-Date=20261201T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC79981BA9CFA4FD394458080FCE7EE79731F7DA093D888521504A3B8CF5E46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/R1bUDQ2_RKacQ2TZkoY7Rg/zh-cn_image_0000002829707953.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5107E33CD4B5AD542AEDF8C3153A0C5A0F3DC8073CA4AA876710AB197BF6E95)
 
 ### 实现节日主题即发即现
 
 很多应用会在节日更换特定主题内容进行活动营销，用户打开应用时需要从服务器上获取相关资源来呈现内容，可能会造成页面加载速度较慢而导致用户体验不佳。开发者可以使用预加载，在节日活动开始前通过周期性的数据拉取提前将主题资源获取到本地，活动开始用户访问时直接从本地获取即可，减少了网络请求的时间和带宽消耗，从而能够更快地展示节日主题，实现即发即现的效果，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/nboxvYIzSAqDnqj9fjJh3A/zh-cn_image_0000002826512607.png?HW-CC-KV=V1&HW-CC-Date=20261201T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CADD89F17C6F6020E8FBFEE63B7DCF83EFFF7C590C58EDB385E08098D1980E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/sTFOzNxnRO2JWsAXUFnSaw/zh-cn_image_0000002829747895.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3995748A36BF9ECA6B3165206EB87E7D3748A5B63C99333585FE5E956F9712E9)
 
 ## 约束与限制
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 自定义节点错误码
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > 错误码 > UI界面 > 自定义节点错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:00ba3d2a52e1b9fc5cf597f65483152d7681bca593ef31fc4fd738ac637f3ed4
 ---
 

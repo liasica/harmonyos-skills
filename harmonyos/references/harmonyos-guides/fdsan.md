@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fdsan
 title: fdsan使用指导
 breadcrumb: 指南 > NDK开发 > 代码开发 > C/C++标准库 > fdsan使用指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:59+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:37a10f91fa6a55e5bb9deb52a8cdfa9af77b77e1cc377817e025233cbe49c4b0
+scraped_at: 2026-12-09T12:39:02+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:85196f00361ae504ca2ae9d8eca33d384cc39a5d57c25adae4e41252c6ca93c5
 ---
 
 ## 功能介绍
@@ -24,7 +24,7 @@ value用于标识实际的owner tag。
 
 tag构成图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Zh3WiLQTS8mSFa0LBZvDYQ/zh-cn_image_0000002826513155.png?HW-CC-KV=V1&HW-CC-Date=20261201T092059Z&HW-CC-Expire=31536000000&HW-CC-Sign=705F867742713A3D49BDCC6E47288FBFEF08A666DE1EEE9B61CB7F09C37D918A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/UeEGT9SWRNyEleCdGtr7RA/zh-cn_image_0000002829748441.png?HW-CC-KV=V1&HW-CC-Date=20261209T043902Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFA3BBE4DB7C9E3414B78A6F8E237CF677500E1C916E0F5DAFFDD6EA0566CB4)
 
 ## 接口说明
 
@@ -74,7 +74,7 @@ uint64_t fdsan_create_owner_tag(enum fdsan_owner_type type, uint64_t tag);
 | FDSAN\_OWNER\_TYPE\_FILE | 默认普通文件对应的type值，使用fopen或fdopen打开的文件具有该类型。 |
 | FDSAN\_OWNER\_TYPE\_DIRECTORY | 默认文件夹对应的type值，使用opendir或fdopendir打开的文件具有该类型。 |
 | FDSAN\_OWNER\_TYPE\_UNIQUE\_FD | 默认unique\_fd对应的type值，保留暂未使用。 |
-| FDSAN\_OWNER\_TYPE\_ZIPARCHIVE | 默认zip压缩文件对应的type值，保留暂未使用。 |
+| FDSAN\_OWNER\_TYPE\_ZIP\_ARCHIVE | 默认zip压缩文件对应的type值，保留暂未使用。 |
 
 **返回值：** 返回创建的tag，可以用于fdsan\_exchange\_owner\_tag函数的输入。
 
@@ -223,7 +223,7 @@ int main()
 
 上述代码中的good\_write函数会打开一个文件并写入一些字符串，而bad\_close函数中也会打开一个文件同时包含double-close问题，这两个线程同时运行执行情况如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/MDAVhWiZQvCenAI_yon3ZQ/zh-cn_image_0000002798153154.png?HW-CC-KV=V1&HW-CC-Date=20261201T092059Z&HW-CC-Expire=31536000000&HW-CC-Sign=3272F94805853179512A4DF58DCF31DABEE9CBFB4D5C3510DC526499FFEF774B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_xNm8FCaRve4llVqmxozTg/zh-cn_image_0000002801308586.png?HW-CC-KV=V1&HW-CC-Date=20261209T043902Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDA1701A01F15C0E0FE26E6CD2906631981AA6858FD7A263BC622FC43366C444)
 
 由于每次open返回的文件描述符（fd）是顺序分配的，进入主函数后第一个可用的fd是43。在bad\_close 函数中，第一次open返回的fd也是43。关闭之后，43变成可用的fd。在good\_write函数中，open返回了第一个可用的fd，即43。然而，由于bad\_close函数中存在重复关闭问题，错误地关闭了另一个线程中打开的文件，导致写入失败。
 
@@ -324,7 +324,7 @@ Tid:39450, Name:xample.dfx_test
 | failed to exchange ownership of file descriptor: fd <fd> is unowned, was expected to be owned by <owner> | exchange时fd已无属主 | fd已被关闭后仍尝试以原属主tag调用fdsan\_exchange\_owner\_tag，属于use-after-close |
 | failed to exchange ownership of file descriptor: fd <fd>, was owned by <owner1>, was expected to be owned by <owner2> | exchange时属主不匹配 | fd的所有权已被其他对象接管，再尝试以原属主tag调用fdsan\_exchange\_owner\_tag |
 
-OpenFiles列出所有打开的文件
+OpenFiles列出所有打开的文件。
 
 **字段说明：**
 
@@ -513,7 +513,7 @@ void good_write()
 
 **fd快速回收导致报错指向错误属主：** 当线程A关闭一个fd后，该fd可能立即被线程B回收并绑定新的tag。此时如果线程A（或系统中其他模块）对该fd执行了非法close或double close，fdsan报错信息中显示的owner将是线程B的tag，而非原始属主的信息。这并不意味着线程B的tag设置有误，而是当前进程内其他业务逻辑存在非法close或double close的问题。
 
-**检测与执行的竞态窗口：** fdsan\_close\_with\_tag内部在"校验tag"与"执行close"之间存在极小的时间窗口。在多线程并发场景下，fd可能在该窗口内被回收并重新分配给其他线程，导致校验结果指向的属主并非当前fd的实际使用者。
+**检测与执行的竞态窗口：** fdsan\_close\_with\_tag内部在“校验tag”与“执行close”之间存在极小的时间窗口。在多线程并发场景下，fd可能在该窗口内被回收并重新分配给其他线程，导致校验结果指向的属主并非当前fd的实际使用者。
 
 **排查建议：** 当看到fdsan报错时，不应直接认定日志中显示的owner就是问题的直接责任方。建议结合fd的生命周期、调用栈信息以及系统中其他模块对fd的使用情况进行综合排查，确认是否存在其他模块的非法close或double close行为。
 

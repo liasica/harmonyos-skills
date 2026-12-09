@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: "@ohos.web.netErrorList (ArkWeb网络协议栈错误列表)"
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.netErrorList (ArkWeb网络协议栈错误列表)
 category: harmonyos-references
-scraped_at: 2026-10-31T07:36:08+08:00
-doc_updated_at: 2026-10-30
-content_hash: sha256:bb532cc8834bb21373f69e040f1e853f10b6bd5ac624e54697569c7939ee462a
+scraped_at: 2026-12-09T12:41:19+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:68251f89674c732a2a8540058e552f81d9bd3e521785c9a19082c4ea58ceaa9d
 ---
 
 ArkWeb的网络协议栈错误列表，错误码直接映射Chromium错误码[net\_error\_list.h](https://chromium.googlesource.com/chromium/src.git/+/refs/heads/main/net/base/net_error_list.h)，可在网络请求异常时基于标准化错误码快速定位问题、统一错误处理，提升排查效率。
@@ -129,15 +129,15 @@ ArkWeb的网络协议栈错误列表
 | ERR\_TLS13\_DOWNGRADE\_DETECTED | -180 | TLS 1.3已启用，但已协商更低的版本，服务器返回一个值，表示它支持TLS 1.3。这是TLS 1.3中安全检查的一部分，但也可能表明用户使用了一个有问题的TLS-terminating代理。 |
 | ERR\_SSL\_KEY\_USAGE\_INCOMPATIBLE | -181 | 服务器的证书具有与协商的TLS密钥交换方法不兼容的keyUsage扩展。 |
 | ERR\_INVALID\_ECH\_CONFIG\_LIST | -182 | 无法解析通过DNS获取的ECHConfigList。 |
-| ERR\_ECH\_NOT\_NEGOTIATED | -183 | ECH已启用，但服务器无法解密加密的ClientHello。 |
+| ERR\_ECH\_NOT\_NEGOTIATED | -183 | ECH（Encrypted Client Hello，加密客户端Hello）已启用，但服务器无法解密加密的ClientHello。 |
 | ERR\_ECH\_FALLBACK\_CERTIFICATE\_INVALID | -184 | ECH已启用，服务器无法解密加密的ClientHello，并且没有提供对公用名称有效的证书。 |
 | ERR\_CERT\_COMMON\_NAME\_INVALID | -200 | 服务器响应时使用的证书的公用名称与主机名不匹配。这可能意味着：1.攻击者已将本端的流量重定向到他们的服务器，并提供了他们知道私钥的证书。2.服务器配置错误，使用错误的证书进行响应。3.用户在无线网络上，并被重定向到网络的登录页面。4.操作系统使用了DNS搜索后缀，服务器在地址栏中没有缩写名称的证书。 |
 | ERR\_CERT\_DATE\_INVALID | -201 | 证书已过期。这可能意味着：1.攻击者正在出示一个旧证书，他们已设法获得该证书的私钥。2.服务器配置错误，没有提供有效的证书。3.设备的时钟错了。 |
 | ERR\_CERT\_AUTHORITY\_INVALID | -202 | 未信任的证书签发机构。这可能意味着：1.攻击者已将真实的证书替换为包含其公钥并由其同伙签名的证书。2.服务器操作员拥有来自本端不知道但应该信任的CA的合法证书。3.服务器提供了一个自签名证书，无法抵御主动攻击者。 |
 | ERR\_CERT\_CONTAINS\_ERRORS | -203 | 证书中包含错误。 |
-| ERR\_CERT\_NO\_REVOCATION\_MECHANISM | -204 | 证书无撤销机制，实际上，此证书不能被吊销。 |
+| ERR\_CERT\_NO\_REVOCATION\_MECHANISM | -204 | 证书无吊销机制，实际上，此证书不能被吊销。 |
 | ERR\_CERT\_UNABLE\_TO\_CHECK\_REVOCATION | -205 | 此网站的安全证书的吊销信息不可用。这可能意味着：1.一个攻击者破坏了证书中的私钥，并阻止了本端发现证书已被吊销的尝试。2.证书未被吊销，但吊销服务器正忙或不可用。 |
-| ERR\_CERT\_REVOKED | -206 | 证书已撤销。本端有能力忽略这个错误，但这可能不是本端应该做的事情。 |
+| ERR\_CERT\_REVOKED | -206 | 证书已吊销。本端有能力忽略这个错误，但这可能不是本端应该做的事情。 |
 | ERR\_CERT\_INVALID | -207 | 证书无效。 |
 | ERR\_CERT\_WEAK\_SIGNATURE\_ALGORITHM | -208 | 服务器使用弱签名算法签名的证书作为响应。 |
 | ERR\_CERT\_NON\_UNIQUE\_NAME | -210 | 证书中指定的域名不是唯一的。 |
@@ -156,11 +156,11 @@ ArkWeb的网络协议栈错误列表
 | ERR\_TOO\_MANY\_REDIRECTS | -310 | 重定向过多。 |
 | ERR\_UNSAFE\_REDIRECT | -311 | 不安全的重定向。 |
 | ERR\_UNSAFE\_PORT | -312 | 不安全的端口。 |
-| ERR\_INVALID\_RESPONSE | -320 | 非法返回。 |
+| ERR\_INVALID\_RESPONSE | -320 | 非法响应。 |
 | ERR\_INVALID\_CHUNKED\_ENCODING | -321 | 分块传输编码错误。 |
 | ERR\_METHOD\_UNSUPPORTED | -322 | 方法不支持。 |
 | ERR\_UNEXPECTED\_PROXY\_AUTH | -323 | 意外的代理身份验证。 |
-| ERR\_EMPTY\_RESPONSE | -324 | 空返回错误。 |
+| ERR\_EMPTY\_RESPONSE | -324 | 空响应错误。 |
 | ERR\_RESPONSE\_HEADERS\_TOO\_BIG | -325 | HTTP响应标头过大。 |
 | ERR\_PAC\_SCRIPT\_FAILED | -327 | PAC 脚本错误。 |
 | ERR\_REQUEST\_RANGE\_NOT\_SATISFIABLE | -328 | 请求范围不可满足。 |

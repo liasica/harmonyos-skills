@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-l
 title: "@ohos.bundle.launcherBundleManager (launcherBundleManager模块)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 通用能力的接口(推荐) > @ohos.bundle.launcherBundleManager (launcherBundleManager模块)
 category: harmonyos-references
-scraped_at: 2026-10-11T07:23:33+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:39:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0322a3dda4edbb864b61b07fa7ce31215f8cc38e26c757b4138f60902c5437df
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-type
 title: type_def.h
 breadcrumb: API参考 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > C API > 头文件 > type_def.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:07+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9ae426104e3204f22b6cd0a744673aa11b1672b163b258963b13c0d4be71cf2d
 ---
 

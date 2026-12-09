@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: 通过Authorization Code获取GroupUnionID
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > REST API > 扩展能力 > 通过Authorization Code获取GroupUnionID
 category: harmonyos-references
-scraped_at: 2026-10-29T08:02:33+08:00
-doc_updated_at: 2026-10-28
+scraped_at: 2026-12-09T12:43:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e79df05a59e733a6401e2430f4f646c21dc50fe6817e7d75d7f2d58a2db5741b
 ---
 

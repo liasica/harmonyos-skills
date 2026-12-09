@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@system.router (页面路由)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 已停止维护的接口 > @system.router (页面路由)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:28+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:bc3ff3c18ba980ac18c5c074b58890a3495fb5f2e76cf8c1f8443fa544679a7a
+scraped_at: 2026-12-09T12:40:23+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7665026cf13908173e40e078d994a43794d64a1c2a4bcad8eea77ac2f0a8e2f1
 ---
 
 通过不同的uri访问不同的页面。
@@ -598,4 +598,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/reb-6McRQ7-5K-0LS0Eikw/zh-cn_image_0000002826513305.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092228Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA2208895BB5741CE54818346F757DFD5ADF4A2388AD01DA565EFE248463B29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/zxtNsxVgRQKyDVlza0AqSQ/zh-cn_image_0000002829748591.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044022Z&HW-CC-Expire=31536000000&HW-CC-Sign=B122CD956C7AFCF610B1094C8FA9F53DCD732B9D9D365154257B06360A6978FB)

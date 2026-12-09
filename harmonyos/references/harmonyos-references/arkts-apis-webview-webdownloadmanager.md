@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebDownloadManager)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebDownloadManager)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:28+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:41bf839cb7ffd26f517117346619ead2e0662806746e584de4eacf677cde7bf4
 ---
 

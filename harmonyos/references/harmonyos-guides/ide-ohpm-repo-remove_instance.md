@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: ohpm-repo remove_instance
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 相关命令 > ohpm-repo remove_instance
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:04+08:00
+scraped_at: 2026-12-09T12:39:07+08:00
 doc_updated_at: 2026-01-27
-content_hash: sha256:bfe6874c7b7ec23e8b6e7811274cf0c3c9d4cfb7addac0528393e47c46f8a36f
+content_hash: sha256:bc3ae222767a3b9bfc7369ea5edd0cc1ed76b68204e3f0feff217949230dd255
 ---
 
 删除本机实例信息。
@@ -35,4 +35,4 @@ ohpm-repo remove_instance
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/1qVyI0hCRUCQ_ZLYkeHTAA/zh-cn_image_0000002793023542.png?HW-CC-KV=V1&HW-CC-Date=20261201T092104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5774E64CDD5B0A3A7D2C6DBB4C9309A2D1F73A8D4E7E3421E6E61F00E918EE2C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/PR2cxaJ2T7KFt8ZXRgy0jQ/zh-cn_image_0000002793023542.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=6217BD92A6836F94CCCE1A1D1E8F7C46A5CABA8ABF0859C9983AFA77A8413A4E "单击放大")

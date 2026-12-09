@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-remo
 title: 删除关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 删除关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:912dbca94f996146f4fa0980e93dedb3d48e0c64e52f24172466406c7570d9ce
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:98fadbc44a524908fef747e56976f3f655792963525bad6e69d230cd85956776
 ---
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产删除接口的详细说明：异步接口[remove(query: AssetMap)](../harmonyos-references/js-apis-asset.md#assetremove)、同步接口[removeSync(query: AssetMap)](../harmonyos-references/js-apis-asset.md#assetremovesync12)。
+开发者可以查阅API文档，获取关键资产删除接口的详细说明：异步接口[remove()](../harmonyos-references/js-apis-asset.md#assetremove)、同步接口[removeSync()](../harmonyos-references/js-apis-asset.md#assetremovesync12)。
 
 在删除关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 

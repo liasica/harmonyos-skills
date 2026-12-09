@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: 获取实名信息
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > REST API > 实名认证 > 获取实名信息
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:11+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0090465b64fc49066b1d26dcd7090cbf726d2adb03fbd131edd3c02414842560
 ---
 

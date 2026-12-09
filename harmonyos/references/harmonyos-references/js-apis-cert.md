@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.security.cert (证书模块)"
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > ArkTS API > @ohos.security.cert (证书模块)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:07+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:1bd990fa1b36d20041c15799057fb50b5171f062abd97c45321cb817a1d11b64
+scraped_at: 2026-12-09T12:41:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:636630d38a5926d3be1ba62a11e9f9b13ef178fed4f8a9612801a347b27d82d1
 ---
 
 证书算法库框架提供证书相关接口。其中，依赖加解密算法库框架的基础算法能力的部分，详细接口说明可参考[@ohos.security.cryptoFramework (加解密算法库框架)](js-apis-cryptoframework.md)。
@@ -1518,7 +1518,7 @@ getSerialNumber() : number
 
 **说明** 
 
-从API版本9开始支持，从API版本10开始废弃，建议使用[getCertSerialNumber](js-apis-cert.md#getcertserialnumber10)替代。
+从API版本9开始支持，从API版本10开始废弃，建议使用[getCertSerialNumber()](js-apis-cert.md#getcertserialnumber10)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4033,7 +4033,7 @@ createX509Crl(inStream : EncodingBlob, callback : AsyncCallback<X509Crl>) : void
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL](js-apis-cert.md#certcreatex509crl11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL()](js-apis-cert.md#certcreatex509crl11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4101,7 +4101,7 @@ createX509Crl(inStream : EncodingBlob) : Promise<X509Crl>
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL](js-apis-cert.md#certcreatex509crl11-1)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL()](js-apis-cert.md#certcreatex509crl11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4317,7 +4317,7 @@ isRevoked(cert : X509Cert) : boolean
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.isRevoked](js-apis-cert.md#isrevoked11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.isRevoked()](js-apis-cert.md#isrevoked11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4419,7 +4419,7 @@ getType() : string
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getType](js-apis-cert.md#gettype11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getType()](js-apis-cert.md#gettype11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4478,7 +4478,7 @@ getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded](js-apis-cert.md#getencoded11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded()](js-apis-cert.md#getencoded11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4553,7 +4553,7 @@ getEncoded() : Promise<EncodingBlob>
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded](js-apis-cert.md#getencoded11-1)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded()](js-apis-cert.md#getencoded11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4625,7 +4625,7 @@ verify(key : cryptoFramework.PubKey, callback : AsyncCallback<void>) : void
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify](js-apis-cert.md#verify11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify()](js-apis-cert.md#verify11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4778,7 +4778,7 @@ verify(key : cryptoFramework.PubKey) : Promise<void>
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify](js-apis-cert.md#verify11-1)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify()](js-apis-cert.md#verify11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4932,7 +4932,7 @@ getVersion() : number
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getVersion](js-apis-cert.md#getversion11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getVersion()](js-apis-cert.md#getversion11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4991,7 +4991,7 @@ getIssuerName() : DataBlob
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getIssuerName](js-apis-cert.md#getissuername11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getIssuerName()](js-apis-cert.md#getissuername11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5066,7 +5066,7 @@ getLastUpdate() : string
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getLastUpdate](js-apis-cert.md#getlastupdate11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getLastUpdate()](js-apis-cert.md#getlastupdate11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5141,7 +5141,7 @@ getNextUpdate() : string
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getNextUpdate](js-apis-cert.md#getnextupdate11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getNextUpdate()](js-apis-cert.md#getnextupdate11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5216,7 +5216,7 @@ getRevokedCert(serialNumber : number) : X509CrlEntry
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCert](js-apis-cert.md#getrevokedcert11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCert()](js-apis-cert.md#getrevokedcert11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5297,7 +5297,7 @@ getRevokedCertWithCert(cert : X509Cert) : X509CrlEntry
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCertWithCert](js-apis-cert.md#getrevokedcertwithcert11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCertWithCert()](js-apis-cert.md#getrevokedcertwithcert11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5414,7 +5414,7 @@ getRevokedCerts(callback : AsyncCallback<Array<X509CrlEntry>>) : void
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts](js-apis-cert.md#getrevokedcerts11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts()](js-apis-cert.md#getrevokedcerts11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5488,7 +5488,7 @@ getRevokedCerts() : Promise<Array<X509CrlEntry>>
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts](js-apis-cert.md#getrevokedcerts11-1)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts()](js-apis-cert.md#getrevokedcerts11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5559,7 +5559,7 @@ getTbsInfo() : DataBlob
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getTBSInfo](js-apis-cert.md#gettbsinfo11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getTBSInfo()](js-apis-cert.md#gettbsinfo11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5634,7 +5634,7 @@ getSignature() : DataBlob
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignature](js-apis-cert.md#getsignature11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignature()](js-apis-cert.md#getsignature11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5709,7 +5709,7 @@ getSignatureAlgName() : string
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgName](js-apis-cert.md#getsignaturealgname11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgName()](js-apis-cert.md#getsignaturealgname11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5784,7 +5784,7 @@ getSignatureAlgOid() : string
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgOid](js-apis-cert.md#getsignaturealgoid11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgOid()](js-apis-cert.md#getsignaturealgoid11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5859,7 +5859,7 @@ getSignatureAlgParams() : DataBlob
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgParams](js-apis-cert.md#getsignaturealgparams11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgParams()](js-apis-cert.md#getsignaturealgparams11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8227,7 +8227,7 @@ validate(certChain : CertChainData, callback : AsyncCallback<void>) : void
 
 表示校验X.509证书链。使用callback异步回调。
 
-由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate](js-apis-cert.md#checkvaliditywithdate)方法进行检查。详见[证书规格](../harmonyos-guides/certificate-framework-overview.md#证书规格)。
+由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate()](js-apis-cert.md#checkvaliditywithdate)方法进行检查。详见[证书规格](../harmonyos-guides/certificate-framework-overview.md#证书规格)。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8356,7 +8356,7 @@ validate(certChain : CertChainData) : Promise<void>
 
 表示校验X.509证书链。使用Promise异步回调。
 
-由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate](js-apis-cert.md#checkvaliditywithdate)方法进行检查。详见[证书规格](../harmonyos-guides/certificate-framework-overview.md#证书规格)。
+由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate()](js-apis-cert.md#checkvaliditywithdate)方法进行检查。详见[证书规格](../harmonyos-guides/certificate-framework-overview.md#证书规格)。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8682,7 +8682,7 @@ getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded](js-apis-cert.md#getencoded11-2)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded()](js-apis-cert.md#getencoded11-2)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8765,7 +8765,7 @@ getEncoded() : Promise<EncodingBlob>
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded](js-apis-cert.md#getencoded11-3)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded()](js-apis-cert.md#getencoded11-3)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8846,7 +8846,7 @@ getSerialNumber() : number
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getSerialNumber](js-apis-cert.md#getserialnumber11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getSerialNumber()](js-apis-cert.md#getserialnumber11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8913,7 +8913,7 @@ getCertIssuer() : DataBlob
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getCertIssuer](js-apis-cert.md#getcertissuer11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getCertIssuer()](js-apis-cert.md#getcertissuer11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -8990,7 +8990,7 @@ getRevocationDate() : string
 
 **说明** 
 
-从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getRevocationDate](js-apis-cert.md#getrevocationdate11)替代。
+从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getRevocationDate()](js-apis-cert.md#getrevocationdate11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 

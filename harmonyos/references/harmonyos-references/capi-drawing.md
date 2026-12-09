@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: Drawing
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 模块 > Drawing
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:52+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cad83f5fc0192f6aa6ffa644d93ae8141574defa1723ef25c7d561899ba83603
 ---
 

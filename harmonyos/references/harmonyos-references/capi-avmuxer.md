@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avmu
 title: AVMuxer
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 模块 > AVMuxer
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:46+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:670a692a2a8069e4dcbc9a39ee29c858ebf730a1d08441931eede92fb232f03b
 ---
 

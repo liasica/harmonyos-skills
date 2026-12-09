@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ipc-
 title: ipc_kit.h
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 头文件 > ipc_kit.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:47+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3ff3e4549fc04fa171516f1a06f385fa39beb323c63d9539b711a11b660e8072
 ---
 

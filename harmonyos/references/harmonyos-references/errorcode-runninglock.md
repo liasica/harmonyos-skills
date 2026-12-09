@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: RunningLock锁错误码
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 错误码 > RunningLock锁错误码
 category: harmonyos-references
-scraped_at: 2026-09-10T06:27:34+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:42:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3dfcc120aaf41bda3aa6f4bebbe6c23d7a14a1c82e6ee67948b22bf12d7fc96b
 ---
 

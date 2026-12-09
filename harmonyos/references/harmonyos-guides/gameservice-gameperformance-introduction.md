@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 概述
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:33+08:00
+scraped_at: 2026-12-09T12:38:39+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a8836d0fbde44d5bb25143396894f7327e7e19bf114ee7363cf1a5054a78ed72
+content_hash: sha256:f846f1d378d7f9b4b55fdd4551338cd5dc38367f1941c671b2dfd295308a75df
 ---
 
 ## 功能说明
@@ -14,7 +14,7 @@ content_hash: sha256:a8836d0fbde44d5bb25143396894f7327e7e19bf114ee7363cf1a5054a7
 
 游戏场景感知提供API接口，帮助开发者快速实现游戏与系统的交互，开发者通过游戏场景感知，可以完成向系统发送游戏信息以及从系统获取设备状态信息两大动作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/v1v7gCJnR-u1CQ3NLv-e7g/zh-cn_image_0000002797992718.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D75167100D2A38CB8D2D5B7C0172DA0952E47EF3C91A41D04DBDCC0A7637D17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/6J0y2j8URxuzEF8L_oOfeA/zh-cn_image_0000002801148134.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C6168FB9C35953ABA5FA3B1D0946BF9A52584BFB76042AEDB01341AD89C1D2D)
 
 ## 场景介绍
 

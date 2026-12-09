@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ad-redirectio
 title: 广告跳转
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 应用间跳转典型场景 > 广告跳转
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:01+08:00
+scraped_at: 2026-12-09T12:37:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:025003c17aaadcf00f27ec2d34c9834c6e2baa3113b6da9be361784489af1070
+content_hash: sha256:b863c8057ccede4f1a4d7262db3c3f270777b81398971ca9e32331408970cfed
 ---
 
 ## 概述
@@ -25,7 +25,7 @@ content_hash: sha256:025003c17aaadcf00f27ec2d34c9834c6e2baa3113b6da9be361784489a
 
 广告跳转的流程图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/7cKNbrgpRu2y26IKKS8vOA/zh-cn_image_0000002826510755.png?HW-CC-KV=V1&HW-CC-Date=20261201T091901Z&HW-CC-Expire=31536000000&HW-CC-Sign=B96B8A1032C3F512A41BA3582EA35E69E51EA4DC65C502F72206D352D905B6E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/G2Vh23txSyWX022uWjCmbQ/zh-cn_image_0000002829746035.png?HW-CC-KV=V1&HW-CC-Date=20261209T043719Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA52FB95F6851673EDF9463D5BAACB17E295606253F788D9AF3A162AB40794C)
 
 跳转过程基于App Linking能力，分为几种情况：
 

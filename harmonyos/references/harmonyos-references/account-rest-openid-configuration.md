@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-r
 title: 获取OpenID Connect配置公开信息
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > REST API > 扩展能力 > 获取OpenID Connect配置公开信息
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:11+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:70f01d4292e666a6f2b664e91732fb7383e7b893bcb6ea5b02a77829b5c00d83
 ---
 

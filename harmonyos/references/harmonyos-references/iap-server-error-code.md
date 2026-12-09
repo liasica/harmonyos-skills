@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-serve
 title: REST API错误码
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > REST API错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:22+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:826d16848092aa8be0c539978db3f60b72d8fbbe286182e49d5d30503d96115b
 ---
 

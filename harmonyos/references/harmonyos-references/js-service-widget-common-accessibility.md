@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: 无障碍
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 组件通用信息 > 无障碍
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:10a1979ba90c4223bea9d06ce256a591c2df0cfe0a0d13786ddffbad473ee8e7
 ---
 

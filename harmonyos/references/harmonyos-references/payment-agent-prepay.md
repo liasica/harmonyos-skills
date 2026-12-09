@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 预下单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 基础支付 > 预下单
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:34+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cc3e3499e277a89226a50ffdd736e68eeb12e596117a1fa7b64748b24e389c25
 ---
 

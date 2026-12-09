@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprisespa
 title: 工作空间配置
 breadcrumb: 指南 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > 空间管理 > 工作空间配置
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:32+08:00
+scraped_at: 2026-12-09T12:38:39+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:a27926375a2002b97389adb89739a993b85c23de3ff473758e63204254dd6eb2
+content_hash: sha256:12552c5aa4e39cb287e57c49fa6bab1f01cfc9b928c220d2a19c41186b6e1a80
 ---
 
 从API版本6.0.0(20)开始，支持设置工作空间信息、资料照片的能力。
@@ -16,7 +16,7 @@ content_hash: sha256:a27926375a2002b97389adb89739a993b85c23de3ff473758e63204254d
 
 ## 场景介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/eJRJwitAS0OBB18g9ZMAcg/zh-cn_image_0000002826632565.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3484F21017319DFAF2263A0F4F634B5E78C1323420FCA30B685E5AFFF526EFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/XxpMrxvCSh2rc9B1CVngEw/zh-cn_image_0000002829707971.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EF586C49F6CB4D9F6774E9F45A1B309932156661AFE77C9925172EC5FDA5183)
 
 Enterprise Space Kit为应用提供自定义工作空间显示属性的能力。企业可以设置工作空间的域信息、资料照片、本地名称和状态栏图标，以满足企业个性化定制需求。
 

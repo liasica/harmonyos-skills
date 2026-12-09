@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: 自定义组件使用说明
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 自定义组件使用说明
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:15+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3bb64334cc441ae748bffc07b7386563bd6985e24f519e92a44cb0618b48355a
 ---
 

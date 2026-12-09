@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-e
 title: "@ohos.events.emitter (Emitter)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 进程线程通信 > @ohos.events.emitter (Emitter)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:52:00+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:42:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ea7a0a43ca2f97713723ccbae84f4ebc3be2c969790c0f2d0aaa020dacb23586
 ---
 

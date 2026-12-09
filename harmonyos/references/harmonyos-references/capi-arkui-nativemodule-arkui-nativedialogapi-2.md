@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_NativeDialogAPI_2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_NativeDialogAPI_2
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:23+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f5348a9336f07b1ae1790a4fd6a03c85ec6c2a3fd2813bd97ba5d18a1ebfd071
 ---
 

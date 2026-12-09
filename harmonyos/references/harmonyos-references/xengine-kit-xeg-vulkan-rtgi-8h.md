@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-k
 title: xeg_vulkan_rtgi.h
 breadcrumb: API参考 > 图形 > XEngine Kit（GPU加速引擎服务） > C API > 头文件和结构体 > 头文件 > xeg_vulkan_rtgi.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:48+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:39+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3eb5adc0c686671a9b87db36736240508a049b38803056cc834dd67015f7f519
 ---
 

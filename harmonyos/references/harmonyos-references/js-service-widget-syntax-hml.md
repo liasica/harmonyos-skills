@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: HML语法参考
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 框架说明 > 语法 > HML语法参考
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:036a4c5d11b07e590800aa8f5aba22a92ef1fa3c47e560d9b20dc0223caca0d3
 ---
 

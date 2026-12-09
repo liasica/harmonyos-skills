@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: SideBarContainer
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 栅格与分栏 > SideBarContainer
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:35+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:a103e0ca21b1b69c175ac1384d84780bffb041c704b01d11c29be781c13f8794
+scraped_at: 2026-12-09T12:40:28+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a0aaaef8d2bc1daf48c1f4850d0b24b50c8bd93bbe12f6cfc0b7c104f659c81e
 ---
 
 提供侧边栏可以显示和隐藏的容器，通过子组件定义侧边栏和内容区，第一个子组件表示侧边栏，第二个子组件表示内容区。支持侧边栏导航布局场景，通过控制按钮或手势切换侧边栏显隐，可提升应用导航效率。
@@ -500,4 +500,4 @@ struct SideBarContainerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/1pFIE0JbRsKmQDshrvlV8Q/zh-cn_image_0000002826633409.png?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=71489929E4F6113A768928A5B4208FE08B669665AF377F00BAF5FE8C9197EC27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/iZmnORnfTt2pwStaQ4o5NA/zh-cn_image_0000002829708809.png?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A98FE3831F498A60CEBFF3DB084C48FCF86DE258DFD326280C32D0C0C01938)

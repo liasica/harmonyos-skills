@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 资源缺失错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 资源缺失错误码
 category: harmonyos-guides
-scraped_at: 2026-10-09T08:15:36+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:8e5b612315b4210ab32e918283377b9b16e2455b866c809ea278343f36f80af5
+scraped_at: 2026-12-09T12:39:38+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:db45347441e2af83959fb486c222f2db1e0eac2f29df99f2407982196d2a0a89
 ---
 
 ## 00304001 启动框架配置文件不存在
@@ -317,7 +317,7 @@ pkgName没有在项目中定义，或者定义的位置不正确。
 
 **处理步骤**
 
-确保module.json5文件中routerMap下的PageSourceFile字段以"src/"开头，并指向正确的相对路径。
+确保module.json5文件中routerMap下的pageSourceFile字段以src/开头，并指向正确的相对路径。
 
 ## 00304020 找不到源路径
 
@@ -619,7 +619,7 @@ XXX is not exist, Failed to pack the tgz package.
 
 **错误描述**
 
-找不到名为XXX的文件或目录，无法成功打包.tgz 文件。
+找不到名为XXX的文件或目录，无法成功打包.tgz文件。
 
 **可能原因**
 

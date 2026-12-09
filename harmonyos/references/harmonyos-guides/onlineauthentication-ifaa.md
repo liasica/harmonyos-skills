@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/onlineauthent
 title: IFAA免密认证
 breadcrumb: 指南 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > 免密认证 > IFAA免密认证
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:45+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:1032be3614770487d91a66e01734ba40e67d8a991560a4fbf0dc2d1b1283f979
+scraped_at: 2026-12-09T12:37:56+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ad4e9c1e57b09d7891c0cedfdf9ee4ab8494db688e476f854ff4a0520d7888d2
 ---
 
 ## 场景介绍
@@ -39,7 +39,7 @@ content_hash: sha256:1032be3614770487d91a66e01734ba40e67d8a991560a4fbf0dc2d1b128
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/R36rSVmmSSaoWKLQj_u4Dw/zh-cn_image_0000002826512037.png?HW-CC-KV=V1&HW-CC-Date=20261201T091945Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D0AB214DA3A7494AAC6CC39E6A52CFDF13621A21F2C10FC4489DB6798A71FFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/v1yfmVDkRT-MucuKvub22A/zh-cn_image_0000002829747301.png?HW-CC-KV=V1&HW-CC-Date=20261209T043756Z&HW-CC-Expire=31536000000&HW-CC-Sign=C654CDB75C1889BDE74FB65307A077A4F6BE8B9242BA585A9E00E4CEEA8B6F01)
 
 **注册流程说明：**
 
@@ -95,7 +95,7 @@ content_hash: sha256:1032be3614770487d91a66e01734ba40e67d8a991560a4fbf0dc2d1b128
      console.error(`Failed to get anonymous id. Code is ${err.code}, message is ${err.message}`);
    }
    try {
-     // 开发者需使用getAnonymousIdSync从服务端获取签名后的开通数据
+     // 开发者需使用getAnonymousIdSync获取匿名化ID，并从服务端获取签名后的开通数据
      // 开发者将开通数据（IIFAA协议的TLV格式）转换为Uint8Array，得到tlvRegisterFp，再使用ifaa.register接口。
      let registerPromise: Promise<Uint8Array> = ifaa.register(tlvRegisterFp);
      registerPromise.then(registerResult => {
@@ -124,7 +124,7 @@ content_hash: sha256:1032be3614770487d91a66e01734ba40e67d8a991560a4fbf0dc2d1b128
      console.error(`Failed to get anonymous id. Code is ${err.code}, message is ${err.message}`);
    }
 
-   // 开发者需使用getAnonymousIdSync从服务端获取签名后的认证数据
+   // 开发者需使用getAnonymousIdSync获取匿名化ID，并从服务端获取签名后的认证数据
    // 获取此次免密支付的challenge
    let ifaaChallenge: Uint8Array = new Uint8Array([0]);
    try {

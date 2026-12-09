@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdrvivid2sdr
 title: 视频解码支持HDRVivid2SDR
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > HDR Vivid能力 > 视频解码支持HDRVivid2SDR
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:10+08:00
+scraped_at: 2026-12-09T12:38:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ed65e750462eb28504057d885d6ee120f6c3a8002b71b140bb14d4cdd3f97c0c
+content_hash: sha256:d4eef1ae9ab756e34a8a941c3695aa60d135f0b3a2b98fa4e05879b395f9b9e7
 ---
 
 在视频分享或者编辑场景时，开发者有时需要将HDR Vivid视频转换为SDR视频，可以调用AVCodec能力实现该功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/yDkUZi10Tm2m-HctfZ8MnA/zh-cn_image_0000002826512219.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E83DE0AEFA8B0FEB01CA4D0816EB92293348E3C89CD4685F352E1F046693E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/MNXnK2ziTa6unCM81uNZuA/zh-cn_image_0000002829747499.png?HW-CC-KV=V1&HW-CC-Date=20261209T043819Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E7DDBA23AB489DB2A6DCD34F3B2219AA6600E47DEF092E776810D460E89EF38)
 
 ## 限制约束
 

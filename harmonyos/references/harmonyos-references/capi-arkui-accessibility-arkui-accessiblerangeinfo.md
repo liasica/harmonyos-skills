@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_AccessibleRangeInfo
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_AccessibleRangeInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:23+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:763a51d79ce3cbda72926c465be4d637088dd1a4ad0d7fbb0b48bf52ecda1025
 ---
 

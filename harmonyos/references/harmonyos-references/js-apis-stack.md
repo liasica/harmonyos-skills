@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.util.Stack (线性容器Stack)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.Stack (线性容器Stack)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:48+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2d50e6624b413807f9125603e87b37252267858e7f23820cae57a53bd0f20ffd
 ---
 

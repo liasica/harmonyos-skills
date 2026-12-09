@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit-h
 title: hiai_aipp_param.h
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 头文件和结构体 > 头文件 > hiai_aipp_param.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d02633dbde40d7af46c6a283b625eec036603decf8b7b6670056b50bfa5b19ef
 ---
 

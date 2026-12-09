@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: CommonEventPublishData
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 进程线程通信 > commonEvent > CommonEventPublishData
 category: harmonyos-references
-scraped_at: 2026-11-14T08:51:59+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:42:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a052c7741f1f3ac81d8c3c498e119a64fed15e7c5bd92cd31e373b82ea406d9a
 ---
 

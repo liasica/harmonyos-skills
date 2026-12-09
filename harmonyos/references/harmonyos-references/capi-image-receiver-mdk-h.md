@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_receiver_mdk.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_receiver_mdk.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:34+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0e3e5be956193befde208f2e5d72872f57162c2d1058a53d3bc1c3843cfe0053
 ---
 

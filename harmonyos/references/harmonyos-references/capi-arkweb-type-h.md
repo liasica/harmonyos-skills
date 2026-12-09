@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkw
 title: arkweb_type.h
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 头文件 > arkweb_type.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1de4b85ea14e3b14724e476b0d0b28192c26af189870e0a2f3c8cf375e753abb
 ---
 

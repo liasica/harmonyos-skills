@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-app-page-
 title: 建立应用侧与前端页面数据通道
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 在应用中使用前端页面JavaScript > 建立应用侧与前端页面数据通道
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:22+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6dc3c8e77c85f45fa14b01fc22be9b9e5c8015abc73fa401bb799c4c2489f135
+scraped_at: 2026-12-09T12:37:41+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:117e113b5c5c71e8c183062d9c20b87c5dee0d0230493101e72cc4ef9e2a826b
 ---
 
 前端页面和应用侧之间可以用[createWebMessagePorts()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#createwebmessageports)接口创建消息端口来实现两端的通信。
@@ -169,7 +169,7 @@ content_hash: sha256:6dc3c8e77c85f45fa14b01fc22be9b9e5c8015abc73fa401bb799c4c248
 
 ## 常见问题
 
-### 为什么H5向应用侧发送消息接收不到？
+### H5向应用侧发送消息接收不到
 
 检查传递的数据类型是否正确，WebMessage支持的数据类型有string和ArrayBuffer。
 
@@ -186,6 +186,6 @@ content_hash: sha256:6dc3c8e77c85f45fa14b01fc22be9b9e5c8015abc73fa401bb799c4c248
   }
 ```
 
-### onControllerAttached与javaScriptOnDocumentStart的执行顺序是什么？
+### onControllerAttached与javaScriptOnDocumentStart的执行顺序
 
 [javaScriptOnDocumentStart](../harmonyos-references/arkts-basic-components-web-attributes.md#javascriptondocumentstart11)在[onControllerAttached](../harmonyos-references/arkts-basic-components-web-events.md#oncontrollerattached10)之后执行。

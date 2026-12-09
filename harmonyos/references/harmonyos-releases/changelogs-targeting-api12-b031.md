@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: 针对API 12应用的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.0(12) > OS平台能力 > 接口行为变更说明 > HarmonyOS NEXT Developer Beta2引入的接口行为变更 > 针对API 12应用的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:29+08:00
+scraped_at: 2026-12-09T12:36:52+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:fa6e318fca4a1ff346cf64357ff94771e15c18b44a4718ffa62bc3872a8f20e0
+content_hash: sha256:e4cebb69b1c77ad5b09e3d0145ad8ff14c449b3cba395fe6978d57eef3f13405
 ---
 
 ## Ability Kit
@@ -591,7 +591,7 @@ struct SubHeaderExample {
 
 在PC/2in1设备下，全屏状态下的状态栏显示控制由系统布局约束，无需再调用接口去控制状态栏的显示和隐藏。即设置的setWindowSystemBarEnable、setSystemBarEnable在PC/2in1设备上不生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hZkRWJA9RCagVQS3yoTRqw/zh-cn_image_0000001993261849.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=B31C31EA42E8338B24BF4B13D49FA7B8104EB336BD9B9FE2DBF0FA4B52FE55C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SwIEDYSSTxCn-IDZQKCTlw/zh-cn_image_0000001993261849.png?HW-CC-KV=V1&HW-CC-Date=20261209T043651Z&HW-CC-Expire=31536000000&HW-CC-Sign=322B372E823A744CAD09F6582A88D3AAFCA0856D62C54FB3636F6D5F07B46430)
 
 **变更影响**
 

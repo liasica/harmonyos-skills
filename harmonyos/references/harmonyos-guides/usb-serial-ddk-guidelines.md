@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/usb-serial-dd
 title: 开发适用串口协议的设备驱动
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > 扩展外设专项驱动开发 > 开发适用串口协议的设备驱动
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:58+08:00
+scraped_at: 2026-12-09T12:38:08+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:dabb658a16dfedcf5d387dac6a70a886ce1b5971268de9dd55c895357434f99a
+content_hash: sha256:2a4eeead72363ef200f23f58114074fa9069a53cc87e4cc88ea1be4b007b54d1
 ---
 
 ## 简介
@@ -41,7 +41,7 @@ content_hash: sha256:dabb658a16dfedcf5d387dac6a70a886ce1b5971268de9dd55c89535743
 
 **图1** USBSerialDDK调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/T02etN8JTBq_9C5t1oPn9g/zh-cn_image_0000002798152126.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDDBFC9730A5511F9580541BCBE50F62AE2475C5BB8CDE9533DB44C5CD85A63B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/bbxBDn6oRAyodDQ26pCqDQ/zh-cn_image_0000002829707461.png?HW-CC-KV=V1&HW-CC-Date=20261209T043807Z&HW-CC-Expire=31536000000&HW-CC-Sign=17DFAC676702D6E46853F3FEA00DE63D9F19A5872869138F6781B02640203583)
 
 ### 约束与限制
 

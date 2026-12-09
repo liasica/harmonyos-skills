@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Types
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Types
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:49+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c894c233582d42c351c486c29d322d5e26a8289769509773651c90042b36ed9c
 ---
 

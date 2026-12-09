@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: 动态修改ContentType值
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 动态修改ContentType值
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:48+08:00
+scraped_at: 2026-12-09T12:38:52+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:36cc9ec621f90b8060b9ade789bf4c59334cac3eed5f54b164943e57f8077ab1
+content_hash: sha256:0f57e212f12c123b3750a8adc5bcd5c7e36cf990c6f7881e39524da48bfabf19
 ---
 
 在填写实名信息表单的场景，表单中存在身份证和其他证件输入，其中，多种证件号共用一个输入框，ContentType.ID\_CARD\_NUMBER目前只支持身份证号的推荐、填充，不支持其他类型的证件，需要开发者根据输入场景动态配置输入框的ContentType，只在身份证号输入场景下使用ContentType.ID\_CARD\_NUMBER。
 
 ## 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/pu6C4NilQn2163MSyTN-sA/zh-cn_image_0000002826632865.png?HW-CC-KV=V1&HW-CC-Date=20261201T092047Z&HW-CC-Expire=31536000000&HW-CC-Sign=284FEE33F3321048625BC7D83814552E7EE36D00C381CFF8ED6214B5FF29B5D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/nuZ9iG8SQiud9XCbtLQyHA/zh-cn_image_0000002829708271.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF4A1DD495B280ED63909D37B05569AD313D9C06DB9A45D9B2B6A1723E5BF78)
 
 ## 示例代码
 

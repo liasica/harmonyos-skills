@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-unpu
 title: ohpm unpublish
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm unpublish
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:26+08:00
+scraped_at: 2026-12-09T12:39:26+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:ac2cd86a8f6078481537a075052e363d26add89dbd88187e746601d45d2b18c4
+content_hash: sha256:f54a5ab62684ad249723ca5d4494f2af360b62322d0b329ec8642d95f7eb48f3
 ---
 
 下架已发布的三方库。
@@ -101,4 +101,4 @@ ohpm unpublish demo@1.0.0 -f
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Hlf9yLarRCa8HPM6OKcz4g/zh-cn_image_0000002793023772.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=78A4AD94CECA6ADC7705A855B8B3B15454B7D32A46F1AB9E5928DFE4A129093A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RGzj5SjKT7KDJuPptmC2Ig/zh-cn_image_0000002793023772.png?HW-CC-KV=V1&HW-CC-Date=20261209T043926Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA5ADA743879AA9B62D5D629B0DBF8332FEBF27C22ED4AAC926AFABB111D764 "单击放大")

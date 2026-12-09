@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: MenuItemGroup
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 菜单 > MenuItemGroup
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:06+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f61ca247b86b2d3a1c87cfb895bcfd61cfa02e375b6e584590a52d7bea9c19e3
 ---
 

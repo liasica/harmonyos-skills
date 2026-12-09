@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_Context
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_Context
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:49+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7abdc75ac0d7bda0540aa2620578d4ea3173b34d4abebebd4d7f85c67cb848bd
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/appgaller
 title: module_install_v2.h
 breadcrumb: API参考 > 应用服务 > AppGallery Kit（应用市场服务） > C API > 头文件 > module_install_v2.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:13+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2f6a575be45eaccc07a4e15a953146c228bac5b0b1334c76407ad0b21e84382f
 ---
 

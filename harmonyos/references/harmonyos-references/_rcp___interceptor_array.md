@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___in
 title: Rcp_InterceptorArray
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > C API > 结构体 > Rcp_InterceptorArray
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:544a32df3a542b5f028a38ec95eeebf92cc703040c68df04c1b717e7c7b52feb
 ---
 

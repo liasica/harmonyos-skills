@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: paymentService (鸿蒙支付服务)
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > ArkTS API > paymentService (鸿蒙支付服务)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:32+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:527a3676b18f84606c0b6715f8afd7435c118d60aedf3ad6824883ba8f572f08
 ---
 

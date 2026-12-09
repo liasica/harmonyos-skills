@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: 模块描述
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > @ohos.multimedia.media (媒体服务) > 模块描述
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:314d3f596e65386260d5d99d3d97523eb19979e490cfde6291a866908ba9467b
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/environmental
 title: 环境准备
 breadcrumb: 指南 > 系统 > 硬件 > Driver Development Kit（驱动开发服务） > 环境准备
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:57+08:00
+scraped_at: 2026-12-09T12:38:07+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:bfb301c555d4fe5ce2173182cabd9aec23f2e64d3afb919c03d9387589dc0bd3
+content_hash: sha256:ff956696c062f27b15a0407dc369d0a4ba7f9b1fd37ef74f19d1a7eb7e97e34d
 ---
 
 ## 开发工具及配置
@@ -31,7 +31,7 @@ DevEco Studio作为驱动开发工具，是进行驱动开发的必备条件之�
 
 检查DevEco Studio是否已连接上HarmonyOS设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/xfHgE9_oQS6-bySEteLasQ/zh-cn_image_0000002826512123.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=51F6FC7DFCA4FB7DF2C3CD1190B36809A9EA2C607309835C2028D682BC7BA4C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/2RII5CceR8KM4xTUANXQOw/zh-cn_image_0000002801147600.png?HW-CC-KV=V1&HW-CC-Date=20261209T043807Z&HW-CC-Expire=31536000000&HW-CC-Sign=C25C2051ACC14DF22DAE8FE4E4DFC425850892B6CE88F12DDC7F36C522637A9A)
 
 ## HDC配置
 

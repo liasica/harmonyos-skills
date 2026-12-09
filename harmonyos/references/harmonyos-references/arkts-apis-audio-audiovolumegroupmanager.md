@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AudioVolumeGroupManager)
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > @ohos.multimedia.audio (音频管理) > Interface (AudioVolumeGroupManager)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:18+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:48+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:99519c4b3b034028d562bb5b9d15c7aee1f16c42c26eed6ad864a8f0e5c9d1dc
 ---
 

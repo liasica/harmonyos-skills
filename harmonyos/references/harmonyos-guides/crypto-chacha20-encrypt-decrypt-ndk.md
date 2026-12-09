@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-chacha
 title: 使用ChaCha20对称密钥加解密(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用ChaCha20对称密钥加解密(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:39+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:193eab5f7835cde41560a80fd4a090ec86e3a6ba0a890728d8777bc77bb51452
+scraped_at: 2026-12-09T12:37:51+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c9fbcf364fd5324e32b92aec3ca3cc7b87a46b5ad904e5d08f390096c076cdae
 ---
 
 从API版本22开始，算法库支持该算法。
@@ -24,31 +24,31 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 **创建对象**
 
-调用[OH\_CryptoSymKeyGenerator\_Create](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_create)、[OH\_CryptoSymKeyGenerator\_Generate](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate)，生成密钥算法为ChaCha20的对称密钥（OH\_CryptoSymKey）。
+调用[OH\_CryptoSymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_create)、[OH\_CryptoSymKeyGenerator\_Generate()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate)，生成密钥算法为ChaCha20的对称密钥（OH\_CryptoSymKey）。
 
 如何生成ChaCha20对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：ChaCha20](crypto-key-generation-conversion.md#chacha20)和[随机生成对称密钥](crypto-generate-sym-key-randomly-ndk.md)理解。参考文档与示例可能存在入参差异，请注意区分。
 
 **加密**
 
-1. 调用[OH\_CryptoSymCipher\_Create](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20'，创建对称密钥类型为ChaCha20的Cipher实例，用于完成加密操作。
-2. 调用[OH\_CryptoSymCipherParams\_Create](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_create)创建参数对象，调用[OH\_CryptoSymCipherParams\_SetParam](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)设置对应的加密参数。
-3. 调用[OH\_CryptoSymCipher\_Init](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO\_ENCRYPT\_MODE），指定加密密钥（OH\_CryptoSymKey）和对应的加密参数（OH\_CryptoSymCipherParams），初始化加密Cipher实例。
-4. 调用[OH\_CryptoSymCipher\_Update](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（明文）。
-5. 调用[OH\_CryptoSymCipher\_Final](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取加密后的数据。
+1. 调用[OH\_CryptoSymCipher\_Create()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20'，创建对称密钥类型为ChaCha20的Cipher实例，用于完成加密操作。
+2. 调用[OH\_CryptoSymCipherParams\_Create()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_create)创建参数对象，调用[OH\_CryptoSymCipherParams\_SetParam()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)设置对应的加密参数。
+3. 调用[OH\_CryptoSymCipher\_Init()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO\_ENCRYPT\_MODE），指定加密密钥（OH\_CryptoSymKey）和对应的加密参数（OH\_CryptoSymCipherParams），初始化加密Cipher实例。
+4. 调用[OH\_CryptoSymCipher\_Update()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（明文）。
+5. 调用[OH\_CryptoSymCipher\_Final()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取加密后的数据。
 
    **说明** 
 
    由于已使用update传入数据，此处data传入null。
 
    final输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
-6. 调用[OH\_CryptoSymKeyGenerator\_Destroy](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)、[OH\_CryptoSymCipher\_Destroy](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)、[OH\_CryptoSymCipherParams\_Destroy](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy)销毁各对象。
+6. 调用[OH\_CryptoSymKeyGenerator\_Destroy()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)、[OH\_CryptoSymCipher\_Destroy()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)、[OH\_CryptoSymCipherParams\_Destroy()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy)销毁各对象。
 
 **解密**
 
-1. 调用[OH\_CryptoSymCipher\_Create](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20'，创建对称密钥类型为ChaCha20的Cipher实例，用于完成解密操作。
-2. 调用[OH\_CryptoSymCipher\_Init](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO\_DECRYPT\_MODE），指定解密密钥（OH\_CryptoSymKey）和对应的解密参数（OH\_CryptoSymCipherParams），初始化解密Cipher实例。
-3. 调用[OH\_CryptoSymCipher\_Update](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（密文）。
-4. 调用[OH\_CryptoSymCipher\_Final](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取解密后的数据。
+1. 调用[OH\_CryptoSymCipher\_Create()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20'，创建对称密钥类型为ChaCha20的Cipher实例，用于完成解密操作。
+2. 调用[OH\_CryptoSymCipher\_Init()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO\_DECRYPT\_MODE），指定解密密钥（OH\_CryptoSymKey）和对应的解密参数（OH\_CryptoSymCipherParams），初始化解密Cipher实例。
+3. 调用[OH\_CryptoSymCipher\_Update()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（密文）。
+4. 调用[OH\_CryptoSymCipher\_Final()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取解密后的数据。
 
 ```
 #include "CryptoArchitectureKit/crypto_common.h"
@@ -57,7 +57,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #include "file.h"
 
 // 参数赋值函数
-static OH_Crypto_ErrCode doChaCha20SetParams(Crypto_DataBlob *ivBlob, OH_CryptoSymCipherParams **params)
+static OH_Crypto_ErrCode DoChaCha20SetParams(Crypto_DataBlob *ivBlob, OH_CryptoSymCipherParams **params)
 {
     OH_Crypto_ErrCode ret = OH_CryptoSymCipherParams_Create(params);
     if (ret != CRYPTO_SUCCESS) {
@@ -73,10 +73,11 @@ static OH_Crypto_ErrCode doChaCha20SetParams(Crypto_DataBlob *ivBlob, OH_CryptoS
 }
 
 // 加密函数
-static OH_Crypto_ErrCode doChaCha20Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
+static OH_Crypto_ErrCode DoChaCha20Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
     Crypto_DataBlob *msgBlob, Crypto_DataBlob *encData)
 {
     OH_CryptoSymCipher *encCtx = nullptr;
+    Crypto_DataBlob finalOut = {.data = nullptr, .len = 0};
     OH_Crypto_ErrCode ret = OH_CryptoSymCipher_Create("ChaCha20", &encCtx);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
@@ -85,21 +86,28 @@ static OH_Crypto_ErrCode doChaCha20Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSym
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
-    ret = OH_CryptoSymCipher_Final(encCtx, msgBlob, encData);
+    ret = OH_CryptoSymCipher_Update(encCtx, msgBlob, encData);
+    if (ret != CRYPTO_SUCCESS) {
+        goto end;
+    }
+    // 加密数据已通过update传入，此处data传入null。
+    ret = OH_CryptoSymCipher_Final(encCtx, nullptr, &finalOut);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
 end:
+    OH_Crypto_FreeDataBlob(&finalOut);
     OH_CryptoSymCipher_Destroy(encCtx);
     return ret;
 }
 
 // 解密函数
-static OH_Crypto_ErrCode doChaCha20Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
+static OH_Crypto_ErrCode DoChaCha20Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
     Crypto_DataBlob *encData, Crypto_DataBlob *decData)
 {
     OH_CryptoSymCipher *decCtx = nullptr;
+    Crypto_DataBlob finalOut = {.data = nullptr, .len = 0};
     OH_Crypto_ErrCode ret = OH_CryptoSymCipher_Create("ChaCha20", &decCtx);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
@@ -108,17 +116,23 @@ static OH_Crypto_ErrCode doChaCha20Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSym
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
-    ret = OH_CryptoSymCipher_Final(decCtx, encData, decData);
+    ret = OH_CryptoSymCipher_Update(decCtx, encData, decData);
+    if (ret != CRYPTO_SUCCESS) {
+        goto end;
+    }
+    // 解密数据已通过update传入，此处data传入null。
+    ret = OH_CryptoSymCipher_Final(decCtx, nullptr, &finalOut);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
 end:
+    OH_Crypto_FreeDataBlob(&finalOut);
     OH_CryptoSymCipher_Destroy(decCtx);
     return ret;
 }
 
-OH_Crypto_ErrCode doTestChaCha20()
+OH_Crypto_ErrCode DoTestChaCha20()
 {
     OH_CryptoSymKeyGenerator *genCtx = nullptr;
     OH_CryptoSymKey *keyCtx = nullptr;
@@ -140,19 +154,19 @@ OH_Crypto_ErrCode doTestChaCha20()
     }
 
     // 参数赋值。
-    ret = doChaCha20SetParams(&ivBlob, &params);
+    ret = DoChaCha20SetParams(&ivBlob, &params);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
     // 加密。
-    ret = doChaCha20Encrypt(keyCtx, params, &msgBlob, &encData);
+    ret = DoChaCha20Encrypt(keyCtx, params, &msgBlob, &encData);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
     // 解密。
-    ret = doChaCha20Decrypt(keyCtx, params, &encData, &decData);
+    ret = DoChaCha20Decrypt(keyCtx, params, &encData, &decData);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
@@ -171,32 +185,32 @@ end:
 
 **创建对象**
 
-调用[OH\_CryptoSymKeyGenerator\_Create](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_create)、[OH\_CryptoSymKeyGenerator\_Generate](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate)，生成密钥算法为ChaCha20的对称密钥（OH\_CryptoSymKey）。
+调用[OH\_CryptoSymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_create)、[OH\_CryptoSymKeyGenerator\_Generate()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate)，生成密钥算法为ChaCha20的对称密钥（OH\_CryptoSymKey）。
 
 如何生成ChaCha20对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：ChaCha20](crypto-key-generation-conversion.md#chacha20)和[随机生成对称密钥](crypto-generate-sym-key-randomly-ndk.md)理解。参考文档与示例可能存在入参差异，请注意区分。
 
 **加密**
 
-1. 调用[OH\_CryptoSymCipher\_Create](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20|Poly1305'，创建对称密钥类型为ChaCha20、模式为Poly1305的Cipher实例，用于完成加密操作。
-2. 调用[OH\_CryptoSymCipherParams\_Create](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_create)创建参数对象，调用[OH\_CryptoSymCipherParams\_SetParam](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)设置对应的加密参数。
-3. 调用[OH\_CryptoSymCipher\_Init](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO\_ENCRYPT\_MODE），指定加密密钥（OH\_CryptoSymKey）和Poly1305模式对应的加密参数（OH\_CryptoSymCipherParams），初始化加密Cipher实例。
-4. 调用[OH\_CryptoSymCipher\_Update](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（明文）。
-5. 调用[OH\_CryptoSymCipher\_Final](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取加密后的数据。
+1. 调用[OH\_CryptoSymCipher\_Create()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20|Poly1305'，创建对称密钥类型为ChaCha20、模式为Poly1305的Cipher实例，用于完成加密操作。
+2. 调用[OH\_CryptoSymCipherParams\_Create()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_create)创建参数对象，调用[OH\_CryptoSymCipherParams\_SetParam()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)设置对应的加密参数。
+3. 调用[OH\_CryptoSymCipher\_Init()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO\_ENCRYPT\_MODE），指定加密密钥（OH\_CryptoSymKey）和Poly1305模式对应的加密参数（OH\_CryptoSymCipherParams），初始化加密Cipher实例。
+4. 调用[OH\_CryptoSymCipher\_Update()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（明文）。
+5. 调用[OH\_CryptoSymCipher\_Final()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取加密后的数据。
 
    **说明** 
 
    由于已使用update传入数据，此处data传入null。
 
    final输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
-6. 使用[OH\_CryptoSymCipherParams\_Create](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_create)创建Params，使用[OH\_CryptoSymCipherParams\_SetParam](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)设置authTag，作为解密的认证信息。在Poly1305模式下，需要从加密后的数据中取出末尾16字节，作为解密时初始化的认证信息。
-7. 调用[OH\_CryptoSymKeyGenerator\_Destroy](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)、[OH\_CryptoSymCipher\_Destroy](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)、[OH\_CryptoSymCipherParams\_Destroy](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy)销毁各对象。
+6. 使用[OH\_CryptoSymCipherParams\_Create()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_create)创建Params，使用[OH\_CryptoSymCipherParams\_SetParam()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_setparam)设置authTag，作为解密的认证信息。在Poly1305模式下，需要从加密后的数据中取出末尾16字节，作为解密时初始化的认证信息。
+7. 调用[OH\_CryptoSymKeyGenerator\_Destroy()](../harmonyos-references/capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)、[OH\_CryptoSymCipher\_Destroy()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_destroy)、[OH\_CryptoSymCipherParams\_Destroy()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipherparams_destroy)销毁各对象。
 
 **解密**
 
-1. 调用[OH\_CryptoSymCipher\_Create](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20|Poly1305'，创建对称密钥类型为ChaCha20、模式为Poly1305的Cipher实例，用于完成解密操作。
-2. 调用[OH\_CryptoSymCipher\_Init](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO\_DECRYPT\_MODE），指定解密密钥（OH\_CryptoSymKey）和Poly1305模式对应的解密参数（OH\_CryptoSymCipherParams），初始化解密Cipher实例。
-3. 调用[OH\_CryptoSymCipher\_Update](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（密文）。
-4. 调用[OH\_CryptoSymCipher\_Final](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取解密后的数据。
+1. 调用[OH\_CryptoSymCipher\_Create()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'ChaCha20|Poly1305'，创建对称密钥类型为ChaCha20、模式为Poly1305的Cipher实例，用于完成解密操作。
+2. 调用[OH\_CryptoSymCipher\_Init()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO\_DECRYPT\_MODE），指定解密密钥（OH\_CryptoSymKey）和Poly1305模式对应的解密参数（OH\_CryptoSymCipherParams），初始化解密Cipher实例。
+3. 调用[OH\_CryptoSymCipher\_Update()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（密文）。
+4. 调用[OH\_CryptoSymCipher\_Final()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取解密后的数据。
 
 ```
 #include "CryptoArchitectureKit/crypto_common.h"
@@ -205,7 +219,7 @@ end:
 #include "file.h"
 
 // 参数赋值函数
-static OH_Crypto_ErrCode doChaCha20Poly1305SetParams(Crypto_DataBlob *ivData, Crypto_DataBlob *aadData,
+static OH_Crypto_ErrCode DoChaCha20Poly1305SetParams(Crypto_DataBlob *ivData, Crypto_DataBlob *aadData,
     Crypto_DataBlob *tagData, OH_CryptoSymCipherParams **params)
 {
     OH_Crypto_ErrCode ret = OH_CryptoSymCipherParams_Create(params);
@@ -233,7 +247,7 @@ end:
 }
 
 // 加密函数
-static OH_Crypto_ErrCode doChaCha20Poly1305Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
+static OH_Crypto_ErrCode DoChaCha20Poly1305Encrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
     Crypto_DataBlob *msgBlob, Crypto_DataBlob *outUpdate, Crypto_DataBlob *tagOutPut)
 {
     OH_CryptoSymCipher *encCtx = nullptr;
@@ -260,7 +274,7 @@ end:
 }
 
 // 解密函数
-static OH_Crypto_ErrCode doChaCha20Poly1305Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
+static OH_Crypto_ErrCode DoChaCha20Poly1305Decrypt(OH_CryptoSymKey *keyCtx, OH_CryptoSymCipherParams *params,
     Crypto_DataBlob *tagOutPut, Crypto_DataBlob *outUpdate, Crypto_DataBlob *decUpdate)
 {
     OH_CryptoSymCipher *decCtx = nullptr;
@@ -286,7 +300,7 @@ end:
     return ret;
 }
 
-OH_Crypto_ErrCode doTestChaCha20Poly1305()
+OH_Crypto_ErrCode DoTestChaCha20Poly1305()
 {
     OH_CryptoSymKeyGenerator *genCtx = nullptr;
     OH_CryptoSymKey *keyCtx = nullptr;
@@ -314,19 +328,19 @@ OH_Crypto_ErrCode doTestChaCha20Poly1305()
     }
 
     // 参数赋值。
-    ret = doChaCha20Poly1305SetParams(&ivData, &aadData, &tagData, &params);
+    ret = DoChaCha20Poly1305SetParams(&ivData, &aadData, &tagData, &params);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
     // 加密。
-    ret = doChaCha20Poly1305Encrypt(keyCtx, params, &msgBlob, &outUpdate, &tagOutPut);
+    ret = DoChaCha20Poly1305Encrypt(keyCtx, params, &msgBlob, &outUpdate, &tagOutPut);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }
 
     // 解密。
-    ret = doChaCha20Poly1305Decrypt(keyCtx, params, &tagOutPut, &outUpdate, &decUpdate);
+    ret = DoChaCha20Poly1305Decrypt(keyCtx, params, &tagOutPut, &outUpdate, &decUpdate);
     if (ret != CRYPTO_SUCCESS) {
         goto end;
     }

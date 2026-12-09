@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: TSC错误码介绍
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > 错误码 > TSC错误码介绍
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:55+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:432acca849a94cc721ae9fc805eb6f82d8d5642e2b52c17e69d805cba9ea5df3
+scraped_at: 2026-12-09T12:40:12+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:809e429af2377ddc8f448d55bb8569aa893a39f32121494a91e5f8a28db3247d
 ---
 
 TSC（TypeScript Compiler）的错误码以105开头，是TSC编译流程中的报错提示，会在编辑器、控制台或日志文件中显示输出错误码和相对应的报错描述。
 
 ## 10505001 TSC原生报错
 
-TSC原生报错：以001结尾，是TSC检查中已有的原生报错规则。在TSC的编译流程中，常见的TSC原生报错原因包括：关键字或符号的缺失、多个默认导出、赋值类型与接收类型不一致、js文件接口声明缺失等。这些问题通常是未按照[ArkTS语言规范](../harmonyos-guides/introduction-to-arkts.md)编写代码导致的，开发者可以根据报错描述修改代码。
+TSC原生报错：以001结尾，是TSC检查中已有的原生报错规则。在TSC的编译流程中，常见的TSC原生报错原因包括：关键字或符号的缺失、多个默认导出、赋值类型与接收类型不一致、js文件接口声明缺失等。这些问题通常是未按照[ArkTS语言规范](../doccenter-getting-started/arkts-language-guide.md)编写代码导致的，开发者可以根据报错描述修改代码。
 
 ### 关键字或符号的缺失
 

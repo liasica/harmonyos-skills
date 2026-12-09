@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/complex-text-
 title: 复杂文本绘制与显示（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 文本绘制与显示 > 复杂文本绘制与显示（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:22+08:00
+scraped_at: 2026-12-09T12:38:30+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:efc4c1b2144e04ce5af8712f9792f1fef8bf4d013f481f751716a6b269abd54d
+content_hash: sha256:41575c64d828563eaf90b0fd693b8853b882f5787fc23e7c51778e86a017967c
 ---
 
 在进行文本绘制时，可以通过选择合适的字体、大小和颜色完成简单文本的绘制与显示；此外，还支持通过设置其他丰富的样式、语言、段落等进行复杂文本的绘制。
@@ -75,7 +75,7 @@ content_hash: sha256:efc4c1b2144e04ce5af8712f9792f1fef8bf4d013f481f751716a6b269a
 
 ### 效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/IfOVwflLSRylurr1a_V5OA/zh-cn_image_0000002797992470.png?HW-CC-KV=V1&HW-CC-Date=20261201T092022Z&HW-CC-Expire=31536000000&HW-CC-Sign=66E0FAC329E3B0C2F265590381530D469F1566DEEAAB9E650997B02F2C7A05C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/96rMXX4ORcCBdYTtMd7Sqw/zh-cn_image_0000002801147886.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C24C1FAC10BCF3E1DA7CBF574E5D798F47EFF6181345F6670DA2B849A4AB870)
 
 ## 多行文本绘制与显示
 

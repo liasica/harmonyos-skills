@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (SecurityParams)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (SecurityParams)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:26+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:66f8f04f8917a7857bfbdd61c38b15348573b3f6aa4b3bd7d4feab5313640e68
 ---
 

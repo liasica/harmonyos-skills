@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-t
 title: "@ohos.telephony.data (蜂窝数据)"
 breadcrumb: API参考 > 系统 > 网络 > Telephony Kit（蜂窝通信服务） > ArkTS API > @ohos.telephony.data (蜂窝数据)
 category: harmonyos-references
-scraped_at: 2026-10-31T07:37:09+08:00
-doc_updated_at: 2026-10-30
-content_hash: sha256:352d609292e37851961006e94ddaa15eb6e34e378c0bd009a2ae397da25f6990
+scraped_at: 2026-12-09T12:42:15+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:41e39a86a01da6ddf5ae0842b955b7558acd772a9eb631349718af0a8a8d5656
 ---
 
 蜂窝数据提供了移动数据管理能力，包括获取默认移动数据的SIM卡、获取蜂窝数据业务的上下行数据流状态、蜂窝数据业务链路连接状态，以及检查蜂窝数据业务和漫游是否启用等。
@@ -146,7 +146,10 @@ getCellularDataFlowType(): Promise<DataFlowType>
 
 获取蜂窝网络的数据流类型（对应信号栏旁边的上下行箭头），使用Promise方式作为异步方法。
 
-**需要权限**：ohos.permission.GET\_NETWORK\_INFO
+**需要权限**：
+
+* API版本22之前：N/A
+* API版本22+：ohos.permission.GET\_NETWORK\_INFO
 
 **系统能力**：SystemCapability.Telephony.CellularData
 

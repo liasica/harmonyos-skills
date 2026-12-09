@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: NativeWindowBuffer
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 结构体 > NativeWindowBuffer
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:36+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0719c763be2230a920d904593cd0b979e0f8e34fb6c08755e057c9a2bfb1d1e4
 ---
 

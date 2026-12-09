@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.security.cryptoFramework (加解密算法库框架)"
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > ArkTS API > @ohos.security.cryptoFramework (加解密算法库框架)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:58+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:fd314a808201aa521cbeb6d36d18bdb7c107a06880b8ce539075d0cfd3eede06
+scraped_at: 2026-12-09T12:41:43+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:f4c956c23d853bbb781c9d3a7bb2c3b6db19ca671d2b5853f09c7745a1362a83
 ---
 
 提供统一的密码算法库加解密接口，以屏蔽底层硬件和算法库。
@@ -183,7 +183,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
 在使用AeadParamsSpec加密时：
 
 * 若加密时指定了tagLen，解密时必须传入相同长度。
-* 当前使用AeadParamsSpec参数，CCM模式下[update](js-apis-cryptoframework.md#update)与[doFinal](js-apis-cryptoframework.md#dofinal)只能调用其中一个进行加密或者解密。且每个方法只能调用一次。
+* 当前使用AeadParamsSpec参数，CCM模式下[update()](js-apis-cryptoframework.md#update)与[doFinal()](js-apis-cryptoframework.md#dofinal)只能调用其中一个进行加密或者解密。且每个方法只能调用一次。
 * 对于AES算法的GCM模式与SM4算法的GCM模式，tagLen仅支持4、8、12、13、14、15、16，若不填则默认为16。
 * 对于AES算法的CCM模式，tagLen仅支持4、6、8、10、12、14、16，若不填则默认为12。
 * 对于ChaCha20算法的Poly1305模式，tagLen仅支持16。
@@ -296,14 +296,14 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
-| COMMON\_PARAMS\_SPEC | 0 | 表示公私钥中包含的公共参数。使用此类型的参数可以调用[generateKeyPair](js-apis-cryptoframework.md#generatekeypair10)随机生成密钥对。 |
-| PRIVATE\_KEY\_SPEC | 1 | 表示私钥中包含的参数。使用此类型的参数可以调用[generatePriKey](js-apis-cryptoframework.md#generateprikey10)生成指定的私钥。 |
-| PUBLIC\_KEY\_SPEC | 2 | 表示公钥中包含的参数。使用此类型的参数可以调用[generatePubKey](js-apis-cryptoframework.md#generatepubkey10)生成指定的公钥。 |
-| KEY\_PAIR\_SPEC | 3 | 表示公私钥中包含的全量参数。使用此类型的参数可以调用[generateKeyPair](js-apis-cryptoframework.md#generatekeypair10)生成指定的密钥对。 |
+| COMMON\_PARAMS\_SPEC | 0 | 表示公私钥中包含的公共参数。使用此类型的参数可以调用[generateKeyPair()](js-apis-cryptoframework.md#generatekeypair10)随机生成密钥对。 |
+| PRIVATE\_KEY\_SPEC | 1 | 表示私钥中包含的参数。使用此类型的参数可以调用[generatePriKey()](js-apis-cryptoframework.md#generateprikey10)生成指定的私钥。 |
+| PUBLIC\_KEY\_SPEC | 2 | 表示公钥中包含的参数。使用此类型的参数可以调用[generatePubKey()](js-apis-cryptoframework.md#generatepubkey10)生成指定的公钥。 |
+| KEY\_PAIR\_SPEC | 3 | 表示公私钥中包含的全量参数。使用此类型的参数可以调用[generateKeyPair()](js-apis-cryptoframework.md#generatekeypair10)生成指定的密钥对。 |
 
 ## CipherSpecItem10+
 
-表示加解密参数的枚举。这些参数支持通过[setCipherSpec](js-apis-cryptoframework.md#setcipherspec10)接口设置，通过[getCipherSpec](js-apis-cryptoframework.md#getcipherspec10)接口获取。
+表示加解密参数的枚举。这些参数支持通过[setCipherSpec()](js-apis-cryptoframework.md#setcipherspec10)接口设置，通过[getCipherSpec()](js-apis-cryptoframework.md#getcipherspec10)接口获取。
 
 当前只支持RSA算法和SM2算法，详细规格请参考[加解密规格](../harmonyos-guides/crypto-encryption-decryption.md)。
 
@@ -319,7 +319,7 @@ iv（Initialization Vector，初始化向量）是用于对称加密模式（如
 
 ## SignSpecItem10+
 
-表示签名验签参数的枚举。这些参数支持通过[setSignSpec](js-apis-cryptoframework.md#setsignspec10)、[setVerifySpec](js-apis-cryptoframework.md#setverifyspec10)接口设置，通过[getSignSpec](js-apis-cryptoframework.md#getsignspec10)、[getVerifySpec](js-apis-cryptoframework.md#getverifyspec10)接口获取。
+表示签名验签参数的枚举。这些参数支持通过[setSignSpec()](js-apis-cryptoframework.md#setsignspec10)、[setVerifySpec()](js-apis-cryptoframework.md#setverifyspec10)接口设置，通过[getSignSpec()](js-apis-cryptoframework.md#getsignspec10)、[getVerifySpec()](js-apis-cryptoframework.md#getverifyspec10)接口获取。
 
 当前只支持RSA算法和SM2算法，从API版本26.0.0开始，支持ML-DSA算法。详细规格请参考[签名验签规格](../harmonyos-guides/crypto-sign-sig-verify-overview.md)。
 
@@ -2160,7 +2160,7 @@ try {
 
 ## SymKeyGenerator
 
-对称密钥生成器接口，定义生成对称密钥的方法。调用前，需通过[createSymKeyGenerator](js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)方法创建一个SymKeyGenerator实例。
+对称密钥生成器接口，定义生成对称密钥的方法。调用前，需通过[createSymKeyGenerator()](js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)方法创建一个SymKeyGenerator实例。
 
 ### 属性
 
@@ -2185,7 +2185,7 @@ generateSymKey(callback: AsyncCallback<SymKey>): void
 
 **说明** 
 
-对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如256位的密钥数据）。如果未指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKey](js-apis-cryptoframework.md#convertkey)方式生成对称密钥数据。
+对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如256位的密钥数据）。如果未指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKey()](js-apis-cryptoframework.md#convertkey)方式生成对称密钥数据。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -2281,7 +2281,7 @@ generateSymKeySync(): SymKey
 
 对于HMAC算法的对称密钥，如果已经在创建对称密钥生成器时指定了具体哈希算法（如指定"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如指定"HMAC|SHA256"会随机生成256位的密钥数据）。
 
-如果在创建对称密钥生成器时没有指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKeySync](js-apis-cryptoframework.md#convertkeysync12)方式生成对称密钥数据。
+如果在创建对称密钥生成器时没有指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKeySync()](js-apis-cryptoframework.md#convertkeysync12)方式生成对称密钥数据。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -2562,7 +2562,7 @@ try {
 
 ## AsyKeyGenerator
 
-非对称密钥生成器接口，定义生成非对称密钥的方法。调用前，需通过[createAsyKeyGenerator](js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)方法创建一个AsyKeyGenerator实例。
+非对称密钥生成器接口，定义生成非对称密钥的方法。调用前，需通过[createAsyKeyGenerator()](js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)方法创建一个AsyKeyGenerator实例。
 
 ### 属性
 
@@ -3128,7 +3128,7 @@ convertPemKeySync(pubKey: string | null, priKey: string | null): KeyPair
 
 **说明** 
 
-convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey](js-apis-cryptoframework.md#convertpemkey12)接口说明。
+convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey()](js-apis-cryptoframework.md#convertpemkey12)接口说明。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -3211,7 +3211,7 @@ convertPemKeySync(pubKey: string | null, priKey: string | null, password: string
 
 **说明** 
 
-convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey](js-apis-cryptoframework.md#convertpemkey18)接口说明。
+convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey()](js-apis-cryptoframework.md#convertpemkey18)接口说明。
 
 **元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
@@ -4477,7 +4477,7 @@ init(opMode: CryptoMode, key: Key, params: ParamsSpec, callback: AsyncCallback<v
 
 初始化加解密的[cipher](js-apis-cryptoframework.md#cipher)对象。使用callback异步回调。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
 
-必须在使用[createCipher](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4513,7 +4513,7 @@ init(opMode: CryptoMode, key: Key, params: ParamsSpec | null, callback: AsyncCal
 
 初始化加解密的[cipher](js-apis-cryptoframework.md#cipher)对象，使用callback异步回调获取结果。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
 
-必须在使用[createCipher](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4549,7 +4549,7 @@ init(opMode: CryptoMode, key: Key, params: ParamsSpec): Promise<void>
 
 初始化加解密的cipher对象。使用Promise异步回调。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
 
-必须在使用[createCipher](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4590,7 +4590,7 @@ init(opMode: CryptoMode, key: Key, params: ParamsSpec | null): Promise<void>
 
 初始化加解密的cipher对象。使用Promise异步回调。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
 
-必须在使用[createCipher](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4631,7 +4631,7 @@ initSync(opMode: CryptoMode, key: Key, params: ParamsSpec | null): void
 
 初始化加解密的[cipher](js-apis-cryptoframework.md#cipher)对象，此API以同步方式返回结果。initSync、updateSync、doFinalSync为三段式接口，需要成组使用。其中initSync和doFinalSync必选，updateSync可选。
 
-必须在使用[createCipher](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)创建[Cipher](js-apis-cryptoframework.md#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4673,7 +4673,7 @@ update(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 
    可以理解为update只要凑满一个新的分组就会有输出，如果没有凑满则此次update输出为null，将当前未被加解密的数据留着，等下一次update或doFinal传入数据时，拼接起来继续凑分组。
 
-   最后doFinal时，会将剩下的未加解密的数据根据[createCipher](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)时设置的填充模式进行填充，补齐到分组的整数倍长度，再输出剩余的加解密结果。
+   最后doFinal时，会将剩下的未加解密的数据根据[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)时设置的填充模式进行填充，补齐到分组的整数倍长度，再输出剩余的加解密结果。
 
    对于可以将分组密码转化为流模式实现的模式，还可能出现密文长度与明文长度相同的情况。
 2. 根据数据量，可以不调用update（即init完成后直接调用doFinal）或多次调用update。
@@ -4726,7 +4726,7 @@ update(data: DataBlob): Promise<DataBlob>
 
    可以理解为，update只要凑满一个新的分组就会有输出，如果没有凑满则此次update输出为null，把当前还没被加/解密的数据留着，等下一次update/doFinal传入数据的时候，拼接起来继续凑分组。
 
-   最后doFinal的时候，会把剩下的还没加/解密的数据，根据[createCipher](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)时设置的padding模式进行填充，补齐到分组的整数倍长度，再输出剩余加解密结果。
+   最后doFinal的时候，会把剩下的还没加/解密的数据，根据[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher)时设置的padding模式进行填充，补齐到分组的整数倍长度，再输出剩余加解密结果。
 
    而对于可以将分组密码转化为流模式实现的模式，还可能出现密文长度和明文长度相同的情况等。）
 2. 根据数据量，可以不调用update（即init完成后直接调用doFinal）或多次调用update。
@@ -4842,7 +4842,7 @@ doFinal(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 
 doFinal(data: DataBlob | null, callback: AsyncCallback<DataBlob>): void
 
-（1）在对称加解密中doFinal用于处理剩余数据和本次传入的数据，并最终结束加密或解密操作，使用callback异步回调函数获取加密或解密后的数据。如果数据量较小，可以在 doFinal 中一次性传入数据，而不使用update；如果在本次加解密流程中已经使用[update](js-apis-cryptoframework.md#update)传入过数据，可以在doFinal的data参数处传入null。根据对称加解密的模式不同，doFinal的输出有以下区别：
+（1）在对称加解密中doFinal用于处理剩余数据和本次传入的数据，并最终结束加密或解密操作，使用callback异步回调函数获取加密或解密后的数据。如果数据量较小，可以在 doFinal 中一次性传入数据，而不使用update；如果在本次加解密流程中已经使用[update()](js-apis-cryptoframework.md#update)传入过数据，可以在doFinal的data参数处传入null。根据对称加解密的模式不同，doFinal的输出有以下区别：
 
 * 在GCM和CCM模式的对称加密中，一次加密流程中，将每次update和doFinal的结果拼接起来，会得到“密文 + authTag”。GCM模式下，authTag为末尾的16字节；CCM模式下，authTag为末尾的12字节。其余部分均为密文。如果doFinal的data参数传入null，则doFinal的结果就是authTag。解密时，authTag需要填入[GcmParamsSpec](js-apis-cryptoframework.md#gcmparamsspec)或[CcmParamsSpec](js-apis-cryptoframework.md#ccmparamsspec)，密文作为解密时的data参数。
 * 对于其他模式的对称加解密及GCM和CCM模式的对称解密：每次加/解密流程中，update和doFinal的结果拼接起来，得到完整的明文或密文。
@@ -5126,7 +5126,7 @@ doFinalSync(data: DataBlob | null): DataBlob
 
 （1）在对称加解密中，doFinalSync用于处理剩余数据和本次传入的数据，最后结束加密或者解密数据操作，使用同步方式获取加密或者解密数据。
 
-如果数据量较小，可以在doFinalSync中一次性传入数据，而不使用updateSync。如果在本次加解密流程中已经使用[updateSync](js-apis-cryptoframework.md#updatesync12)传入过数据，可以在doFinalSync的data参数处传入null。
+如果数据量较小，可以在doFinalSync中一次性传入数据，而不使用updateSync。如果在本次加解密流程中已经使用[updateSync()](js-apis-cryptoframework.md#updatesync12)传入过数据，可以在doFinalSync的data参数处传入null。
 
 根据对称加解密的模式不同，doFinalSync的输出有以下区别：
 
@@ -5230,7 +5230,7 @@ async function cipherBySync() {
 
 setCipherSpec(itemType: CipherSpecItem, itemValue: Uint8Array): void
 
-设置加解密参数。常用的加解密参数直接通过[createCipher](js-apis-cryptoframework.md#cryptoframeworkcreatecipher) 来指定，剩余参数通过本接口指定。当前只支持RSA算法。
+设置加解密参数。常用的加解密参数直接通过[createCipher()](js-apis-cryptoframework.md#cryptoframeworkcreatecipher) 来指定，剩余参数通过本接口指定。当前只支持RSA算法。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -5526,7 +5526,7 @@ update(data: DataBlob, callback: AsyncCallback<void>): void
 
 **说明** 
 
-根据数据量，可以不调用update（即[init](js-apis-cryptoframework.md#init-2)完成后直接调用[sign](js-apis-cryptoframework.md#sign-1)）或多次调用update。
+根据数据量，可以不调用update（即[init()](js-apis-cryptoframework.md#init-2)完成后直接调用[sign()](js-apis-cryptoframework.md#sign-1)）或多次调用update。
 
 算法库目前没有对update（单次或累计）的数据量设置大小限制，建议对于大数据量的签名操作，采用多次update的方式传入数据，避免一次性申请过大内存。
 
@@ -5572,7 +5572,7 @@ update(data: DataBlob): Promise<void>
 
 **说明** 
 
-根据数据量，可以不调用update（即[init](js-apis-cryptoframework.md#init-3)完成后直接调用[sign](js-apis-cryptoframework.md#sign-2)）或多次调用update。
+根据数据量，可以不调用update（即[init()](js-apis-cryptoframework.md#init-3)完成后直接调用[sign()](js-apis-cryptoframework.md#sign-2)）或多次调用update。
 
 算法库不对单次或累计的update数据量设置大小限制。建议在处理大数据量的签名操作时，采用多次update方式传入数据，以避免一次性申请过多内存。
 
@@ -5623,7 +5623,7 @@ updateSync(data: DataBlob): void
 
 **说明** 
 
-根据数据量，可以不调用updateSync（即[initSync](js-apis-cryptoframework.md#initsync12-1)完成后直接调用[signSync](js-apis-cryptoframework.md#signsync12)）或多次调用updateSync。
+根据数据量，可以不调用updateSync（即[initSync()](js-apis-cryptoframework.md#initsync12-1)完成后直接调用[signSync()](js-apis-cryptoframework.md#signsync12)）或多次调用updateSync。
 
 算法库目前没有对updateSync（单次或累计）的数据量设置大小限制，建议对于大数据量的签名操作，采用多次updateSync的方式传入数据，避免一次性申请过大内存。
 
@@ -6055,7 +6055,7 @@ function signBySync() {
 
 setSignSpec(itemType: SignSpecItem, itemValue: number): void
 
-设置签名参数。常用签名参数可通过 [createSign](js-apis-cryptoframework.md#cryptoframeworkcreatesign) 指定，其他参数则通过本接口设置。
+设置签名参数。常用签名参数可通过 [createSign()](js-apis-cryptoframework.md#cryptoframeworkcreatesign) 指定，其他参数则通过本接口设置。
 
 当前仅支持RSA算法、SM2算法，从API版本11开始，支持SM2算法设置签名参数。
 
@@ -6089,7 +6089,7 @@ setSignSpec(itemType: SignSpecItem, itemValue: number): void
 
 setSignSpec(itemType: SignSpecItem, itemValue: number | Uint8Array): void
 
-设置签名参数。常用签名参数可通过 [createSign](js-apis-cryptoframework.md#cryptoframeworkcreatesign) 指定，其他参数则通过本接口设置。
+设置签名参数。常用签名参数可通过 [createSign()](js-apis-cryptoframework.md#cryptoframeworkcreatesign) 指定，其他参数则通过本接口设置。
 
 当前仅支持RSA算法、SM2算法，从API版本11开始，支持SM2算法设置签名参数。
 
@@ -6143,7 +6143,7 @@ function testSetSignSpec() {
 
 setSignSpec(itemType: SignSpecItem, itemValue: number | Uint8Array | boolean): void
 
-设置签名参数。签名算法字符串参数在[createSign](js-apis-cryptoframework.md#cryptoframeworkcreatesign)时指定；ML-DSA特有的参数（如是否确定性签名、是否使用外部μ哈希模式和上下文字符串）通过本接口设置。
+设置签名参数。签名算法字符串参数在[createSign()](js-apis-cryptoframework.md#cryptoframeworkcreatesign)时指定；ML-DSA特有的参数（如是否确定性签名、是否使用外部μ哈希模式和上下文字符串）通过本接口设置。
 
 **起始版本：** 26.0.0
 
@@ -6427,11 +6427,11 @@ update(data: DataBlob, callback: AsyncCallback<void>): void
 
 追加待验签数据，使用callback异步回调完成更新。
 
-必须在对[Verify](js-apis-cryptoframework.md#verify)实例使用[init](js-apis-cryptoframework.md#init-4)初始化后，才能使用本函数。
+必须在对[Verify](js-apis-cryptoframework.md#verify)实例使用[init()](js-apis-cryptoframework.md#init-4)初始化后，才能使用本函数。
 
 **说明** 
 
-根据数据量，可以不调用update（即[init](js-apis-cryptoframework.md#init-4)完成后直接调用[verify](js-apis-cryptoframework.md#verify-1)）或多次调用update。
+根据数据量，可以不调用update（即[init()](js-apis-cryptoframework.md#init-4)完成后直接调用[verify()](js-apis-cryptoframework.md#verify-1)）或多次调用update。
 
 算法库目前没有对update（单次或累计）的数据量设置大小限制，建议对于大数据量的验签操作，采用多次update的方式传入数据，避免一次性申请过大内存。
 
@@ -6477,7 +6477,7 @@ update(data: DataBlob): Promise<void>
 
 **说明** 
 
-根据数据量，可以不调用update（即[init](js-apis-cryptoframework.md#init-5)完成后直接调用[verify](js-apis-cryptoframework.md#verify-2)）或多次调用update。
+根据数据量，可以不调用update（即[init()](js-apis-cryptoframework.md#init-5)完成后直接调用[verify()](js-apis-cryptoframework.md#verify-2)）或多次调用update。
 
 算法库目前没有对update（单次或累计）的数据量设置大小限制，建议对于大数据量的验签操作，采用多次update的方式传入数据，避免一次性申请过大内存。
 
@@ -6528,7 +6528,7 @@ updateSync(data: DataBlob): void
 
 **说明** 
 
-根据数据量，可以不调用updateSync（即[initSync](js-apis-cryptoframework.md#initsync12-2)完成后直接调用[verifySync](js-apis-cryptoframework.md#verifysync12)）或多次调用updateSync。
+根据数据量，可以不调用updateSync（即[initSync()](js-apis-cryptoframework.md#initsync12-2)完成后直接调用[verifySync()](js-apis-cryptoframework.md#verifysync12)）或多次调用updateSync。
 
 算法库目前没有对updateSync（单次或累计）的数据量设置大小限制，建议对于大数据量的验签操作，采用多次updateSync的方式传入数据，避免一次性申请过大内存。
 
@@ -7149,7 +7149,7 @@ recoverSync(signatureData: DataBlob): DataBlob | null
 
 setVerifySpec(itemType: SignSpecItem, itemValue: number): void
 
-设置验签参数。常用的验签参数直接通过[createVerify](js-apis-cryptoframework.md#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
+设置验签参数。常用的验签参数直接通过[createVerify()](js-apis-cryptoframework.md#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
 
 支持RSA算法和SM2算法，从API版本11开始，支持SM2算法设置验签参数。
 
@@ -7185,7 +7185,7 @@ setVerifySpec(itemType: SignSpecItem, itemValue: number): void
 
 setVerifySpec(itemType: SignSpecItem, itemValue: number | Uint8Array): void
 
-设置验签参数。常用的验签参数直接通过[createVerify](js-apis-cryptoframework.md#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
+设置验签参数。常用的验签参数直接通过[createVerify()](js-apis-cryptoframework.md#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
 
 支持RSA算法和SM2算法，从API版本11开始，支持SM2算法设置验签参数。
 
@@ -7241,7 +7241,7 @@ function testSetVerifySpec() {
 
 setVerifySpec(itemType: SignSpecItem, itemValue: number | Uint8Array | boolean): void
 
-设置验签参数。验签算法字符串参数在[createVerify](js-apis-cryptoframework.md#cryptoframeworkcreateverify)时指定；ML-DSA特有的参数（如是否使用外部μ哈希模式和上下文字符串）通过本接口设置。
+设置验签参数。验签算法字符串参数在[createVerify()](js-apis-cryptoframework.md#cryptoframeworkcreateverify)时指定；ML-DSA特有的参数（如是否使用外部μ哈希模式和上下文字符串）通过本接口设置。
 
 验签的参数应当与签名的参数保持一致。
 
@@ -7641,7 +7641,7 @@ try {
 
 ## Md
 
-消息摘要接口，定义计算消息摘要的方法。调用前，需通过[createMd](js-apis-cryptoframework.md#cryptoframeworkcreatemd)方法创建一个Md实例。
+消息摘要接口，定义计算消息摘要的方法。调用前，需通过[createMd()](js-apis-cryptoframework.md#cryptoframeworkcreatemd)方法创建一个Md实例。
 
 ### 属性
 
@@ -8252,7 +8252,7 @@ try {
 
 ## Mac
 
-消息认证码接口，定义基于对称密钥计算消息认证码的方法。调用前，需通过[createMac](js-apis-cryptoframework.md#cryptoframeworkcreatemac)方法创建一个Mac实例。
+消息认证码接口，定义基于对称密钥计算消息认证码的方法。调用前，需通过[createMac()](js-apis-cryptoframework.md#cryptoframeworkcreatemac)方法创建一个Mac实例。
 
 ### 属性
 
@@ -8275,9 +8275,9 @@ init(key: SymKey, callback: AsyncCallback<void>): void
 
 **说明** 
 
-建议通过[HMAC密钥生成规格](../harmonyos-guides/crypto-key-generation-conversion.md#hmac)创建对称密钥生成器，调用[generateSymKey](js-apis-cryptoframework.md#generatesymkey)随机生成对称密钥或调用[convertKey](js-apis-cryptoframework.md#convertkey)传入与密钥规格长度一致的二进制密钥数据生成密钥。
+建议通过[HMAC密钥生成规格](../harmonyos-guides/crypto-key-generation-conversion.md#hmac)创建对称密钥生成器，调用[generateSymKey()](js-apis-cryptoframework.md#generatesymkey)随机生成对称密钥或调用[convertKey()](js-apis-cryptoframework.md#convertkey)传入与密钥规格长度一致的二进制密钥数据生成密钥。
 
-当指定“HMAC”生成对称密钥生成器时，仅支持调用[convertKey](js-apis-cryptoframework.md#convertkey)传入长度在[1,4096]范围内（单位为bytes）的任意二进制密钥数据生成密钥。
+当指定“HMAC”生成对称密钥生成器时，仅支持调用[convertKey()](js-apis-cryptoframework.md#convertkey)传入长度在[1,4096]范围内（单位为bytes）的任意二进制密钥数据生成密钥。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8757,7 +8757,7 @@ try {
 
 ## Random
 
-随机数接口，定义随机数生成的方法。调用前，需通过[createRandom](js-apis-cryptoframework.md#cryptoframeworkcreaterandom)创建一个Random实例。
+随机数接口，定义随机数生成的方法。调用前，需通过[createRandom()](js-apis-cryptoframework.md#cryptoframeworkcreaterandom)创建一个Random实例。
 
 ### 属性
 
@@ -9228,7 +9228,7 @@ try {
 
 ## Kdf11+
 
-密钥派生函数（KDF）接口，定义基于密钥派生参数派生密钥的方法。调用前，需通过[createKdf](js-apis-cryptoframework.md#cryptoframeworkcreatekdf11)方法构造此实例。
+密钥派生函数（KDF）接口，定义基于密钥派生参数派生密钥的方法。调用前，需通过[createKdf()](js-apis-cryptoframework.md#cryptoframeworkcreatekdf11)方法构造此实例。
 
 ### 属性
 
@@ -9750,7 +9750,7 @@ encapsulateSync(pubKey: PubKey, ikme: Uint8Array | null): KemEncapResult
 
 **说明** 
 
-建议优先使用异步接口[encapsulate](js-apis-cryptoframework.md#encapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
+建议优先使用异步接口[encapsulate()](js-apis-cryptoframework.md#encapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
 
 **起始版本：** 26.0.0
 
@@ -9874,7 +9874,7 @@ decapsulateSync(priKey: PriKey, wrappedKey: Uint8Array): Uint8Array
 
 **说明** 
 
-建议优先使用异步接口[decapsulate](js-apis-cryptoframework.md#decapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
+建议优先使用异步接口[decapsulate()](js-apis-cryptoframework.md#decapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
 
 **起始版本：** 26.0.0
 

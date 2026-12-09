@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-verify
 title: 证书链对象的创建和校验
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书链对象的创建和校验
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:61655b752bc4a9ac0b2bf9ee5a56ce174fb2ce4de0e46694dd48bb7c22039136
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8e7da869b5903d20254c9ddcf20769462f229382f958057597e0405bf3cc8c54
 ---
 
 以校验证书链为例，完成证书链对象的创建，获取证书链中的证书列表以及使用信任锚对证书链进行校验。
@@ -17,9 +17,9 @@ content_hash: sha256:61655b752bc4a9ac0b2bf9ee5a56ce174fb2ce4de0e46694dd48bb7c220
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 基于已有的证书数据，调用[cert.createX509CertChain](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11)创建X.509证书链对象，并返回结果。
-3. 调用[x509CertChain.getCertList](../harmonyos-references/js-apis-cert.md#getcertlist11)获取证书链中的X.509证书列表。
-4. 调用[x509CertChain.validate](../harmonyos-references/js-apis-cert.md#validate11)使用校验参数校验证书链并返回结果。
+2. 基于已有的证书数据，调用[cert.createX509CertChain()](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11)创建X.509证书链对象，并返回结果。
+3. 调用[x509CertChain.getCertList()](../harmonyos-references/js-apis-cert.md#getcertlist11)获取证书链中的X.509证书列表。
+4. 调用[x509CertChain.validate()](../harmonyos-references/js-apis-cert.md#validate11)使用校验参数校验证书链并返回结果。
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';

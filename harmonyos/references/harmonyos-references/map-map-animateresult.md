@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-a
 title: Interface (AnimateResult)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (AnimateResult)
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:22+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f99c68f917998197e460ab88d4afc951f4e212b2a6a61c83e36f8d5ebc936fef
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.ActionExtensionAbility (支持业务操作自定义的ExtensionAbility组件)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.ActionExtensionAbility (支持业务操作自定义的ExtensionAbility组件)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:32+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:620e3c1541569b6cdc34305b4a52e4d68815a2a1c2228f0531b299e7751fe16e
 ---
 

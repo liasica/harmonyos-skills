@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.multimedia.audioHaptic (音振协同)"
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > @ohos.multimedia.audioHaptic (音振协同)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:53:24+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:42:48+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:34b52a796291d7e14e67ef0d3a11987241eb777a9316663b5650b7ee0d99bd93
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-
 title: "@Event：规范组件输出"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > 状态管理V2装饰器 > @Event：规范组件输出
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0cbea0894298b3c16ea726852a42005e85826715cfc1b3a44f8f519c197583f6
 ---
 

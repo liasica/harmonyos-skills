@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-styled-st
 title: 使用属性字符串
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 使用文本 > 使用属性字符串
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:21+08:00
+scraped_at: 2026-12-09T12:37:37+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b0801d18f0f6232877238b775b9ca532067f6fcbe24a7e65fc1f4ca5f9db78bb
+content_hash: sha256:c079a0e76477b830c780a0dd6dddebcfb2bd1b82dc02851d5fde601ca7b8859b
 ---
 
 部分框架或应用具备自研的文字排版能力，在移植时，其文字排版能力会被对接到[方舟2D图形服务的文本引擎](complex-text-c.md)。为了避免开发者重复开发文本组件，Text组件可以通过[ArkUI\_NodeAttributeType](../harmonyos-references/capi-native-node-h.md#arkui_nodeattributetype)中的NODE\_TEXT\_CONTENT\_WITH\_STYLED\_STRING属性，使用格式化字符串对象设置文本内容属性，直接渲染方舟文本引擎生成的文本。
@@ -18,7 +18,7 @@ content_hash: sha256:b0801d18f0f6232877238b775b9ca532067f6fcbe24a7e65fc1f4ca5f9d
 
 下图展示了 NODE\_TEXT\_CONTENT\_WITH\_STYLED\_STRING 接口的主要使用流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/flnMOWBZSH-TrWVLWaAthg/zh-cn_image_0000002797991678.png?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=24980FA36917C37DA18FF8C20FBE0C0BC00C1BF8E242627178FB4809A2CC342C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/rXPfoT8eQC6-WzliJcqTRQ/zh-cn_image_0000002801147082.png?HW-CC-KV=V1&HW-CC-Date=20261209T043736Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2252F32F33D9C70E91A6D52B495D4FE4108DA5552539DEFBEAE589A4D409C5B)
 
 ## 创建StyledString对象
 
@@ -98,7 +98,7 @@ OH_ArkUI_StyledString_AddText(styledString, "World!");
 OH_ArkUI_StyledString_PopTextStyle(styledString);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Z7iJPzkwQYWN6r7qWW1oTA/zh-cn_image_0000002826631547.png?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3E47D56F421EDD9C58E4BFA7ECA8D0FFA02B493845AE7FB2047CE2EE39843BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Y27ZKQ3fT3eeQncXZ34uxg/zh-cn_image_0000002829706939.png?HW-CC-KV=V1&HW-CC-Date=20261209T043736Z&HW-CC-Expire=31536000000&HW-CC-Sign=683252B5A2627C98B442B4AAB4D58D4215F9E2AC0A87BC643986B91FACFF5AFD)
 
 ## 添加占位符
 

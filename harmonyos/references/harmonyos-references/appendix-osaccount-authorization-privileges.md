@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/appendix-
 title: 系统账号特权列表
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 账号管理 > 系统账号特权列表
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:50+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:06bf9527253faef312cdf88fa0d19ffde8d300cca703e544eaf093be74ece0e7
 ---
 

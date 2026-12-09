@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: Media错误码
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > 错误码 > Media错误码
 category: harmonyos-references
-scraped_at: 2026-09-24T06:54:54+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:43:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:29be5775052455019ae3b7cc618c703150dd499ecace04150357cae2debffdb1
 ---
 

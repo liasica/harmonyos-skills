@@ -3,27 +3,27 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/system-share-
 title: 概述
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 系统分享 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:49+08:00
+scraped_at: 2026-12-09T12:38:53+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:5da5e5bacb6d61a36b15ef5f5299547c3b625f8a6976da28bb03199929b68b39
+content_hash: sha256:412458542640c75494f12559bc8a7b435959e99406201237604e7dee36d7a2cb
 ---
 
 ## 场景介绍
 
 在手机设备中，分享框通过模态弹窗方式被拉起，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Mldq28NsRi6zbn0BLI1s4w/zh-cn_image_0000002826632885.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFCDF011B9D00FCAA596F60C58CC1C98B4372B6F30F7B4FDF35D175D1CAFBC58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/jtdTlsgvRBWKTU3sbg98hQ/zh-cn_image_0000002829708291.png?HW-CC-KV=V1&HW-CC-Date=20261209T043853Z&HW-CC-Expire=31536000000&HW-CC-Sign=947081397F5B144241FD50005390CD95421B27AE45F8E944B444F45F15EBF225)
 
 在2in1设备上分享框通过Popup形式展示，效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/F_mYyWatQrK-7J5x8e1IUQ/zh-cn_image_0000002826512943.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=F366F179B6B70843A1183038BDFEAFDC0D5DDC630CF5C915714699F8814F8C6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/6xcg_wTiTg63v4oWgci-cQ/zh-cn_image_0000002829748233.png?HW-CC-KV=V1&HW-CC-Date=20261209T043853Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EA52240B6A6AE680AF2C8B71292FBC29E4A6ECD5D0372A7ED0B0851F53F56EA)
 
 1. 宿主应用可以分享一段文本、一个文件或一条备忘录到其他应用。
 2. 宿主应用可以分享多个内容，如文本、图片等到其他应用。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/1Jb8dBFITkSPzOzo3TkOWw/zh-cn_image_0000002798152948.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=471E1630EFEA04E4D1625582A1EC0F17C89AA72A66ED1CAE0465DDA3B06CB416)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pPmbJHMkQU-a2oZ7kdHogQ/zh-cn_image_0000002801308378.png?HW-CC-KV=V1&HW-CC-Date=20261209T043853Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE2CB13097E63FAB42B3F9AABCC4B3488CE80772D55E31B1B5740CD0DFBAFAE0)
 
 流程说明：
 

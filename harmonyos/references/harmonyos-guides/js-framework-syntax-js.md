@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/js-framework-
 title: JS语法参考
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 框架说明 > 语法 > JS语法参考
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:23+08:00
+scraped_at: 2026-12-09T12:37:37+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b810e2eff1bc2181cbce46767bcb79fdc0642815bd6675319c46b500098a4bf3
+content_hash: sha256:8c14bab8d44888e715807e2a4bab01be3a2d62afe3011fcd3c58eda37f7d6b86
 ---
 
 JS文件用来定义HML页面的业务逻辑，支持ECMA规范的JavaScript语言。基于JavaScript语言的动态化能力，可以使应用更加富有表现力，具备更加灵活的设计能力。下面讲述JS文件的编译和运行的支持情况。
@@ -224,7 +224,7 @@ JS文件用来定义HML页面的业务逻辑，支持ECMA规范的JavaScript语�
    };
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/c9LgKr1JSRi6PMn0vXHkig/zh-cn_image_0000002826511623.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEB77D5313121753826D0CBDF8E47AC6454EAC0C3FF0254D54AACF32C3297C8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/KwJ9QDkGR22lgYcqB6EdVQ/zh-cn_image_0000002829746895.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043737Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA8A63340A87E659A4756330FE1FB4CC7EDC0C68818256F894F27ED79BEA52A7)
 
 ## 获取ViewModel
 
@@ -250,7 +250,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/i7Ywy1mwSae_H0mxOxNybQ/zh-cn_image_0000002798151624.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD70DEA60A1139D9F0FD304B8321A3855D1176BA74ED3EA416CD06BCE8E6CAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/oM8V70S0RmiTZHAZI_RAcw/zh-cn_image_0000002801307044.png?HW-CC-KV=V1&HW-CC-Date=20261209T043737Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D44565B8F5CBBE8D81690FB697EFAC3FDC302030CEFD55436765F3EDA5D85F6)
 
 自定义parent组件：
 
@@ -308,4 +308,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/nJoQtQWYQV6UfFLHxT4UMA/zh-cn_image_0000002797991694.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD2781595021F41DF25C41A4339A36931A0C412D6C692D209D9D3AB201DB7F70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/rvo8IKT3SwSYvszz89Gcxw/zh-cn_image_0000002801147098.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043737Z&HW-CC-Expire=31536000000&HW-CC-Sign=47E05C23346DBCB3DD4E09789DED354C10048366D165724D3F4945D62424A90E)

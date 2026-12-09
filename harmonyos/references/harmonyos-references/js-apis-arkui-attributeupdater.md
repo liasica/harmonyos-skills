@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: AttributeUpdater
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > arkui > AttributeUpdater
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:23+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:125dca104045957b4c44db3e1f30865f5251346802d754f5511e5d2c30404a98
+scraped_at: 2026-12-09T12:40:18+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:38e86b554d8adf297250bf6015b1584cf4d323dd1a4a87de9bafed73bf7bc56c
 ---
 
 将属性直接设置给组件，无需标记为状态变量即可直接触发UI更新。适用于需要在不定义状态变量的情况下动态更新组件属性的场景，如动态修改组件构造参数、避免为一次性属性更新定义状态变量等。
@@ -148,7 +148,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/sYCkSoITTl2l4K3-UEGrxQ/zh-cn_image_0000002826513301.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092223Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EBC5D9271BC2E60EF0286000B0AD28BFE0F8427B07B06446C32837E2BFC8BB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/3mZL_CL4ToGoO--fHZOh2Q/zh-cn_image_0000002829748587.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CA4084D97FF56F96A08B907D4C83A85E01ABF20BFA0784CA55E6E4CE0EDE24E)
 
 ### attribute
 
@@ -203,7 +203,7 @@ struct UpdaterDemo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/JgjBWbJpSfC_aoVRZlrYUw/zh-cn_image_0000002798153302.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092223Z&HW-CC-Expire=31536000000&HW-CC-Sign=16D0A96481349D2DB740FB19DF4BE2E7646CF66AA08BCC31E371078E56A36148)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/WU_4NpOWTOeHHjA1Z-J6HA/zh-cn_image_0000002801308732.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=B85A7F67BA8B299F53AACC4EC0D37438AC53B86473027FE388260AFC17D8CDD9)
 
 ### 属性
 
@@ -252,7 +252,7 @@ struct AttributeDemo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/eAXhhfvpT-CfuVj0abgb1A/zh-cn_image_0000002797993374.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092223Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DA2E0A79786999B267FCA1317A54D6AC30455EFA73DA667018B88A7E0D09E44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/uzAj_plWTz-C4u5uRQGmAQ/zh-cn_image_0000002801148790.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE5AB3D0EC06001F8546B64F74A771AA4657A9F6639864FAE4F484BB4449D6E2)
 
 ### onComponentChanged
 
@@ -319,4 +319,4 @@ struct UpdaterDemo4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/A-_GBoq6Sqi5JO-52xkAnQ/zh-cn_image_0000002826633245.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092223Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA1EE9DDA86FCCCC3FEB298A72792CD18EB48654E255E6DE341AC0AA030F5F29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/U9F3t9xgT1-S0h_qRo76Ew/zh-cn_image_0000002829708645.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=55DC3F2C237FC639C16A9F94FA4CB02BD2C3A38D96AB7B3FFE5C66A47EFFAB34)

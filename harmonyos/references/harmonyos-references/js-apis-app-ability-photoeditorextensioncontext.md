@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: PhotoEditorExtensionContext
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > PhotoEditorExtensionContext
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:51+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:da5220200af10c3fbf19130f15c98bbba1339b86b4b4f1e3ebf87b21f8f3f70e
 ---
 

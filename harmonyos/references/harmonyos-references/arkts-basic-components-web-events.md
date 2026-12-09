@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: 事件
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > 事件
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:33+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:867f1c782142028196af9e54e3fafe0698e6d09ae587d6873930a06859762b02
 ---
 

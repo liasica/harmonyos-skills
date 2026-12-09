@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: OH_ArkUI_TextEditorSelectionMenuOptions
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > OH_ArkUI_TextEditorSelectionMenuOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:52+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:db54c0246c4e16f647eff48c6871ced0c3ef5d20c19a48bd4c54053a5e273721
 ---
 

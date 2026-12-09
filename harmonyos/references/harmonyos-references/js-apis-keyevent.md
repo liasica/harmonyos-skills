@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-k
 title: "@ohos.multimodalInput.keyEvent (按键输入事件)"
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > ArkTS API > @ohos.multimodalInput.keyEvent (按键输入事件)
 category: harmonyos-references
-scraped_at: 2026-09-18T06:50:20+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:42:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a6e611a77c574f61487066770541dc380d7b8f093756fd1893d7a72dd7722949
 ---
 

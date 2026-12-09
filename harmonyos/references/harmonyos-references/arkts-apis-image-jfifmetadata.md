@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (JfifMetadata)
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > ArkTS API > @ohos.multimedia.image (图片处理) > Class (JfifMetadata)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:06+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:43:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:932cf40b3719fd9dd39dc731acb44b681775c0077a94b37b3e3479fafe2310e5
 ---
 

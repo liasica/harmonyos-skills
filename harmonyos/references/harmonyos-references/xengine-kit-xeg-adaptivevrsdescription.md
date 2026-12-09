@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-k
 title: XEG_AdaptiveVRSDescription
 breadcrumb: API参考 > 图形 > XEngine Kit（GPU加速引擎服务） > C API > 头文件和结构体 > 结构体 > XEG_AdaptiveVRSDescription
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:49+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:40+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:274e3f5bd218165c98a97d98ca0b09eba4a55a2398e7546cdcef96ee5bc5b611
 ---
 

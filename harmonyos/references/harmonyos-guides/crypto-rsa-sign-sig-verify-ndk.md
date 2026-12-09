@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-si
 title: 使用RSA密钥对签名验签(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签 > 使用RSA密钥对签名验签(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:40+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:ce82e2ece0c610c345837afd41c02ab539ef3f7f8aa989070c6e6eed40f18945
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:696d1a514a5f7c2afc967ebd3f0baf31f84a6a9bf46d306fd1e485fb53ab4273
 ---
 
 对应的算法规格请查看[签名验签算法规格：RSA](crypto-sign-sig-verify-overview.md#rsa)。
@@ -22,11 +22,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 **签名开发步骤**
 
-1. 调用[OH\_CryptoSign\_Create](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，创建Sign实例，用于完成签名操作。
-2. 调用[OH\_CryptoSign\_Init](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_init)，使用私钥（OH\_CryptoPrivKey）初始化Sign实例。
-3. 调用[OH\_CryptoSign\_Update](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH\_CryptoSign\_Final接口一次性传入。
-4. 调用[OH\_CryptoSign\_Final](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_final)，获取签名后的数据。
-5. 调用[OH\_CryptoSign\_Destroy](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_destroy)释放内存。
+1. 调用[OH\_CryptoSign\_Create()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，创建Sign实例，用于完成签名操作。
+2. 调用[OH\_CryptoSign\_Init()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_init)，使用私钥（OH\_CryptoPrivKey）初始化Sign实例。
+3. 调用[OH\_CryptoSign\_Update()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH\_CryptoSign\_Final接口一次性传入。
+4. 调用[OH\_CryptoSign\_Final()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_final)，获取签名后的数据。
+5. 调用[OH\_CryptoSign\_Destroy()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_destroy)释放内存。
 
 ```
 #include "CryptoArchitectureKit/crypto_common.h"
@@ -102,15 +102,15 @@ bool DoTestRsaSignature()
 
 **验签开发步骤**
 
-1. 调用[OH\_CryptoVerify\_Create](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
-2. 调用[OH\_CryptoVerify\_Init](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
-3. 调用[OH\_CryptoVerify\_Update](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_update)，传入待验证的数据。
+1. 调用[OH\_CryptoVerify\_Create()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
+2. 调用[OH\_CryptoVerify\_Init()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
+3. 调用[OH\_CryptoVerify\_Update()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_update)，传入待验证的数据。
 
    当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH\_CryptoVerify\_Final接口一次性传入。
 
-   * 当待验签的数据较短时，可以在init完成后直接调用[OH\_CryptoVerify\_Final](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)。
+   * 当待验签的数据较短时，可以在init完成后直接调用[OH\_CryptoVerify\_Final()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)。
    * 当数据量较大时，可以多次调用update，即[分段验签](crypto-rsa-sign-sig-verify-ndk.md#使用rsa密钥对pkcs1模式分段签名验签)。
-4. 调用[OH\_CryptoVerify\_Final](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)，对数据进行验签。
+4. 调用[OH\_CryptoVerify\_Final()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)，对数据进行验签。
 
 ```
 #include "signing_signature_verification.h"
@@ -204,9 +204,9 @@ bool DoTestRsaVerify()
 
 **开发步骤**
 
-1. 调用[OH\_CryptoVerify\_Create](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256|Recover'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
-2. 调用[OH\_CryptoVerify\_Init](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
-3. 调用[OH\_CryptoVerify\_Recover](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_recover)，对数据进行签名恢复。
+1. 调用[OH\_CryptoVerify\_Create()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256|Recover'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
+2. 调用[OH\_CryptoVerify\_Init()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
+3. 调用[OH\_CryptoVerify\_Recover()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_recover)，对数据进行签名恢复。
 
 ```
 #include "signing_signature_verification.h"
@@ -298,11 +298,11 @@ OH_Crypto_ErrCode DoTestRsaSignatureRecover()
 
 **签名开发步骤**
 
-1. 调用[OH\_CryptoSign\_Create](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，创建Sign实例，用于完成签名操作。
-2. 调用[OH\_CryptoSign\_Init](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_init)，使用私钥（OH\_CryptoPrivKey）初始化Sign实例。
-3. 调用[OH\_CryptoSign\_Update](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH\_CryptoSign\_Final接口一次性传入。
-4. 调用[OH\_CryptoSign\_Final](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_final)，获取签名后的数据。
-5. 调用[OH\_CryptoSign\_Destroy](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_destroy)释放内存。
+1. 调用[OH\_CryptoSign\_Create()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，创建Sign实例，用于完成签名操作。
+2. 调用[OH\_CryptoSign\_Init()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_init)，使用私钥（OH\_CryptoPrivKey）初始化Sign实例。
+3. 调用[OH\_CryptoSign\_Update()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH\_CryptoSign\_Final接口一次性传入。
+4. 调用[OH\_CryptoSign\_Final()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_final)，获取签名后的数据。
+5. 调用[OH\_CryptoSign\_Destroy()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_destroy)释放内存。
 
 ```
 #include "CryptoArchitectureKit/crypto_common.h"
@@ -400,10 +400,10 @@ bool DoTestRsaSignatureSeg()
 
 **验签开发步骤**
 
-1. 调用[OH\_CryptoVerify\_Create](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
-2. 调用[OH\_CryptoVerify\_Init](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
-3. 调用[OH\_CryptoVerify\_Update](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH\_CryptoVerify\_Final接口一次性传入。
-4. 调用[OH\_CryptoVerify\_Final](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)，对数据进行验签。
+1. 调用[OH\_CryptoVerify\_Create()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'RSA1024|PKCS1|SHA256'，与签名的Sign实例保持一致。创建Verify实例，用于完成验签操作。
+2. 调用[OH\_CryptoVerify\_Init()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
+3. 调用[OH\_CryptoVerify\_Update()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH\_CryptoVerify\_Final接口一次性传入。
+4. 调用[OH\_CryptoVerify\_Final()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)，对数据进行验签。
 
 ```
 #include "signing_signature_verification.h"
@@ -525,11 +525,11 @@ bool DoTestRsaSignatureVerifySeg()
 
 **签名开发步骤**
 
-1. 调用[OH\_CryptoSign\_Create](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_create)，指定字符串参数'RSA2048|PSS|SHA256|MGF1\_SHA256'，创建非对称密钥类型为RSA2048、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1\_SHA256的Sign实例，用于完成签名操作。
-2. 调用[OH\_CryptoSign\_Init](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_init)，使用私钥（OH\_CryptoPrivKey）初始化Sign实例。
-3. 调用[OH\_CryptoSign\_Update](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH\_CryptoSign\_Final接口一次性传入。
-4. 调用[OH\_CryptoSign\_Final](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_final)，获取签名后的数据。
-5. 调用[OH\_CryptoSign\_Destroy](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_destroy)释放内存。
+1. 调用[OH\_CryptoSign\_Create()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_create)，指定字符串参数'RSA2048|PSS|SHA256|MGF1\_SHA256'，创建非对称密钥类型为RSA2048、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1\_SHA256的Sign实例，用于完成签名操作。
+2. 调用[OH\_CryptoSign\_Init()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_init)，使用私钥（OH\_CryptoPrivKey）初始化Sign实例。
+3. 调用[OH\_CryptoSign\_Update()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH\_CryptoSign\_Final接口一次性传入。
+4. 调用[OH\_CryptoSign\_Final()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_final)，获取签名后的数据。
+5. 调用[OH\_CryptoSign\_Destroy()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_destroy)释放内存。
 
 ```
 #include "CryptoArchitectureKit/crypto_common.h"
@@ -605,10 +605,10 @@ bool DoTestRsaPssSignSeg()
 
 **验签开发步骤**
 
-1. 调用[OH\_CryptoVerify\_Create](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'RSA2048|PSS|SHA256|MGF1\_SHA256'，创建非对称密钥类型为RSA2048、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1\_SHA256的Verify实例，用于完成验签操作。
-2. 调用[OH\_CryptoVerify\_Init](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
-3. 调用[OH\_CryptoVerify\_Update](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH\_CryptoVerify\_Final接口一次性传入。
-4. 调用[OH\_CryptoVerify\_Final](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)，对数据进行验签。
+1. 调用[OH\_CryptoVerify\_Create()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'RSA2048|PSS|SHA256|MGF1\_SHA256'，创建非对称密钥类型为RSA2048、填充模式为PSS、摘要算法为SHA256、掩码算法为MGF1\_SHA256的Verify实例，用于完成验签操作。
+2. 调用[OH\_CryptoVerify\_Init()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
+3. 调用[OH\_CryptoVerify\_Update()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH\_CryptoVerify\_Final接口一次性传入。
+4. 调用[OH\_CryptoVerify\_Final()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)，对数据进行验签。
 
 ```
 #include "signing_signature_verification.h"

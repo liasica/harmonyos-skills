@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohip
 title: OHIPCRemoteStub
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 结构体 > OHIPCRemoteStub
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:56+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:30d02ada89ec690d5659098cfd0c98fe95c48a5fafce74a4306f742eede364bb
 ---
 

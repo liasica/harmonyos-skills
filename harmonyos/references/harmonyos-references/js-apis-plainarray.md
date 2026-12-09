@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.util.PlainArray (非线性容器PlainArray)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.PlainArray (非线性容器PlainArray)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:47+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:72da7b60f8094c2b143a832e47be695a2ceb78635d377d172e2ca61c45660ddd
 ---
 

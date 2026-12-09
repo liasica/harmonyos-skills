@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 通过mercOrderNo查询订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 基础支付 > 查询支付订单 > 通过mercOrderNo查询订单信息
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:04+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c2ba43f6753801a0019ca38c1ae768f7a368591f02692ce78245b8419dafc026
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: backgroundTaskManager错误码
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > 错误码 > backgroundTaskManager错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:03+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:55cb1bc8059ce565b7207d5d0e89bad343ae92ec506f88e310330665e8c9da2e
 ---
 

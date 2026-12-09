@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-prikey
 title: 使用私钥对象获取公钥对象(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用私钥对象获取公钥对象(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:38+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:6ed58e6e2ea4f8b6e4129899bd3a242d7a2b4eb7d94663ca5ff36d06b1cc0e5f
+scraped_at: 2026-12-09T12:37:51+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:61dc116da9df42a01edae3830af83a9b147b0d51f21da9504d1863b671482b0b
 ---
 
 从API版本23开始，算法库支持从私钥对象中获取公钥对象的操作。
@@ -16,21 +16,22 @@ content_hash: sha256:6ed58e6e2ea4f8b6e4129899bd3a242d7a2b4eb7d94663ca5ff36d06b1c
 
 ## 开发步骤
 
-1. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
+1. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
 
    生成RSA非对称密钥时，默认素数为2，此处省略了参数PRIMES\_2。
-2. 调用[AsyKeyGenerator.convertKeySync](../harmonyos-references/js-apis-cryptoframework.md#convertkeysync12-1)，传入私钥的二进制数据，生成非对称密钥对象（KeyPair）。
+2. 调用[AsyKeyGenerator.convertKeySync()](../harmonyos-references/js-apis-cryptoframework.md#convertkeysync12-1)，传入私钥的二进制数据，生成非对称密钥对象（KeyPair）。
 
    KeyPair对象中包括公钥PubKey、私钥PriKey。
-3. 调用[PubKey.getEncoded](../harmonyos-references/js-apis-cryptoframework.md#getencoded)获取KeyPair中公钥对象的二进制数据。
-4. 调用[PriKey.getPubKey](../harmonyos-references/js-apis-cryptoframework.md#getpubkey23)从私钥中获取公钥对象为PubKey。
-5. 调用[PubKey.getEncoded](../harmonyos-references/js-apis-cryptoframework.md#getencoded)获取PubKey对象的二进制数据。
+3. 调用[PubKey.getEncoded()](../harmonyos-references/js-apis-cryptoframework.md#getencoded)获取KeyPair中公钥对象的二进制数据。
+4. 调用[PriKey.getPubKey()](../harmonyos-references/js-apis-cryptoframework.md#getpubkey23)从私钥中获取公钥对象为PubKey。
+5. 调用[PubKey.getEncoded()](../harmonyos-references/js-apis-cryptoframework.md#getencoded)获取PubKey对象的二进制数据。
 6. 比较两个公钥对象的二进制数据。
 
-* 以异步方式生成RSA密钥对为例（调用方法[getPubKey](../harmonyos-references/js-apis-cryptoframework.md#getpubkey23)）：
+* 以异步方式生成RSA密钥对为例（调用方法[getPubKey()](../harmonyos-references/js-apis-cryptoframework.md#getpubkey23)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
   import { buffer } from '@kit.ArkTS';
 
   function compareUint8Array(a: Uint8Array, b: Uint8Array): boolean {
@@ -91,16 +92,18 @@ content_hash: sha256:6ed58e6e2ea4f8b6e4129899bd3a242d7a2b4eb7d94663ca5ff36d06b1c
       console.info('pk1 bin data: ' + pkBlob.data);
       let ret: boolean = compareUint8Array(pkBlob.data, expectPkdata);
       console.info('result: ' + ret);
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`get pubkey from prikey failed: errCode: ${e.code}, message: ${e.message}`);
       // ...
     }
   }
   ```
-* 以同步方式生成RSA密钥对为例（调用方法[getPubKeySync](../harmonyos-references/js-apis-cryptoframework.md#getpubkeysync23)）：
+* 以同步方式生成RSA密钥对为例（调用方法[getPubKeySync()](../harmonyos-references/js-apis-cryptoframework.md#getpubkeysync23)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
   import { buffer } from '@kit.ArkTS';
 
   function compareUint8Array(a: Uint8Array, b: Uint8Array): boolean {
@@ -161,7 +164,8 @@ content_hash: sha256:6ed58e6e2ea4f8b6e4129899bd3a242d7a2b4eb7d94663ca5ff36d06b1c
       console.info('pk1 bin data: ' + pkBlob.data);
       let ret: boolean = compareUint8Array(pkBlob.data, expectPkdata);
       console.info('result: ' + ret);
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`get pubkey from prikey failed: errCode: ${e.code}, message: ${e.message}`);
       // ...
     }

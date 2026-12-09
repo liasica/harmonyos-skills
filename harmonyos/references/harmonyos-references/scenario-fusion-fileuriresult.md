@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scenario-
 title: fileUriService（文件路径转换API）
 breadcrumb: API参考 > 应用服务 > Scenario Fusion Kit（融合场景服务） > ArkTS API > fileUriService（文件路径转换API）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:40+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d6a4ee5bb038651be20794015b21a69028bfede53b7835f42491c17b04fd6808
 ---
 

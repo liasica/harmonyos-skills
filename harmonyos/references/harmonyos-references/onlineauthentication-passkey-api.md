@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/onlineaut
 title: 通行密钥
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > 通行密钥
 category: harmonyos-references
-scraped_at: 2026-09-25T07:11:31+08:00
-doc_updated_at: 2026-09-24
-content_hash: sha256:ea2ef09e776df63391b595c8862934223b80db4f0423fbb01f009bab3b19a55f
+scraped_at: 2026-12-09T12:41:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:cebc30f386a1d27dc57427e62de26de8c1c868976e1ad9df657cf612c70dbdba
 ---
 
 本模块主要提供了以下能力：
@@ -38,7 +38,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | attestationObject | Uint8Array | 是 | 否 | 注册凭证的响应报文中，用于向服务器证明新生成密钥对合法性的数据结构。 |
-| clientDataJson | Uint8Array | 是 | 否 | 获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。 |
+| clientDataJson | Uint8Array | 是 | 否 | 获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。其中，origin为ohos:app-id:应用签名公钥的base64编码。 |
 | publicKeyAlgorithm | [Algorithm](onlineauthentication-passkey-api.md#algorithm) | 否 | 否 | 密码算法。 |
 | publicKey | Uint8Array | 否 | 是 | 注册时生成的公钥数据，包含公钥算法类型和密钥参数，用于服务器保存并后续验证认证签名。默认值为空。 |
 | authenticatorData | Uint8Array | 否 | 否 | 认证器数据，包含依赖方ID哈希、用户存在/已验证标志位、签名计数器、凭证数据等信息，用于验证认证响应的合法性。 |
@@ -58,7 +58,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| clientDataJson | string | 否 | 否 | 获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。长度限制0到4096。 |
+| clientDataJson | string | 否 | 否 | 获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。其中，origin为ohos:app-id:应用签名公钥的base64编码。长度限制0到4096。 |
 | authenticatorData | string | 否 | 否 | 认证器数据，包含依赖方ID哈希、用户存在/已验证标志位、签名计数器、凭证数据等信息，用于验证认证响应的合法性。长度限制0到4096。 |
 | transports | Array<string> | 否 | 否 | 定义身份认证器访问类型，取值范围为[AuthenticatorTransport](onlineauthentication-passkey-api.md#authenticatortransport)枚举。 |
 | publicKey | string | 否 | 是 | 注册时生成的公钥数据，包含公钥算法类型和密钥参数，用于服务器保存并后续验证认证签名。默认值为空。长度限制0到4096。 |
@@ -91,7 +91,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| clientDataJson | string | 否 | 否 | 客户端数据。长度限制0到4096。 |
+| clientDataJson | string | 否 | 否 | 客户端数据，origin为ohos:app-id:应用签名公钥的base64编码。长度限制0到4096。 |
 | authenticatorData | string | 否 | 否 | 认证器数据，包含依赖方ID哈希、用户存在/已验证标志位、签名计数器、凭证数据等信息，用于验证认证响应的合法性。长度限制0到4096。 |
 | signature | string | 否 | 否 | FIDO2认证的签名信息。长度限制0到4096。 |
 | userHandle | string | 否 | 是 | 用户句柄。默认值为空。长度限制0到4096。 |
@@ -113,7 +113,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 | authenticatorData | Uint8Array | 是 | 否 | 认证器数据，包含依赖方ID哈希、用户存在/已验证标志位、签名计数器、凭证数据等信息，用于验证认证响应的合法性。 |
 | signature | Uint8Array | 是 | 否 | FIDO2认证的签名信息。 |
 | userHandle | Uint8Array | 是 | 是 | 用户句柄。默认值为空。 |
-| clientDataJson | Uint8Array | 是 | 否 | 客户端数据。 |
+| clientDataJson | Uint8Array | 是 | 否 | 客户端数据，origin为ohos:app-id:应用签名公钥的base64编码。 |
 
 ## AuthenticationExtensionsClientOutputs
 
@@ -187,10 +187,10 @@ import { BusinessError } from '@kit.BasicServicesKit';
 | challenge | Uint8Array | 否 | 否 | 挑战值。 |
 | timeout | number | 否 | 是 | 超时时间。单位为ms。默认为300000（5分钟），限制为0到600000（10分钟）。 |
 | rpId | string | 否 | 是 | 依赖方标识。默认值为空。长度限制0到512。 |
-| allowCredentials | Array<[PublicKeyCredentialDescriptor](onlineauthentication-passkey-api.md#publickeycredentialdescriptor)> | 否 | 是 | 认证凭据的附加参数列表。默认值为空。 |
-| userVerification | [UserVerificationRequirement](onlineauthentication-passkey-api.md#userverificationrequirement) | 否 | 是 | 用户认证需求枚举。默认值为FIDO2\_PREFERRED。 |
+| allowCredentials | Array<[PublicKeyCredentialDescriptor](onlineauthentication-passkey-api.md#publickeycredentialdescriptor)> | 否 | 是 | 允许的凭据列表。默认值为空。 |
+| userVerification | [UserVerificationRequirement](onlineauthentication-passkey-api.md#userverificationrequirement) | 否 | 是 | 用户认证需求枚举。默认值为preferred。 |
 | hints | Array<[PublicKeyCredentialHint](onlineauthentication-passkey-api.md#publickeycredentialhint)> | 否 | 是 | 认证方式指示。默认值为[]。 |
-| extensions | Map<string, Object> | 否 | 是 | 扩展名必须是表示Map<string，Object> object的JSON字符串。默认值为空。 |
+| extensions | Map<string, Object> | 否 | 是 | 扩展参数。默认值为空。 |
 
 ## PublicKeyAssertionCredential
 
@@ -512,7 +512,7 @@ Token binding协议，用于客户端与依赖方通信。
 
 ## PublicKeyCredentialParameters
 
-认证凭据的附加参数。
+PublicKey凭证参数。
 
 **元服务API：** 从版本6.0.0(20)开始，该接口支持在元服务中使用。
 
@@ -559,8 +559,8 @@ Token binding协议，用于客户端与依赖方通信。
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| id | string | 否 | 是 | 凭据的标识符。默认值为空。长度限制0到512。 |
-| name | string | 否 | 否 | 用户名。长度限制0到512。 |
+| id | string | 否 | 是 | 依赖方标识符。默认值为空。长度限制0到512。 |
+| name | string | 否 | 否 | 依赖方名称。长度限制0到512。 |
 
 ## PublicKeyCredentialCreationOptions
 

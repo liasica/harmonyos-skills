@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: 模块描述
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.utils (ArkTS工具库) > 模块描述
 category: harmonyos-references
-scraped_at: 2026-09-21T06:20:17+08:00
-doc_updated_at: 2026-09-20
+scraped_at: 2026-12-09T12:40:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cb532dc2b7c050bdf438ffa031eacb42f8fcf2452883e52040b1711bd0d4bbab
 ---
 

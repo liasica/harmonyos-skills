@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏负载自适应（C/C++）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（C/C++） > 设置游戏负载自适应（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2691fd8fc80d74432797c29f47a6aab0f3baef1fa52b7a8ae682c7db1e9a4d8a
+scraped_at: 2026-12-09T12:38:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:90fdc952767479134c08e25600ae4251a475150c97ff60242c8d3e13dff37b76
 ---
 
 从5.0.0(12)版本开始，游戏场景感知服务支持负载自适应能力。
@@ -15,7 +15,7 @@ content_hash: sha256:2691fd8fc80d74432797c29f47a6aab0f3baef1fa52b7a8ae682c7db1e9
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/f2GEpmTcRf-Oy92kfnNIDQ/zh-cn_image_0000002826632591.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D92C89576EC3B38ECF4FC1A8E1F7E1F9823E034A9D4E4138EDBA3EEDC9B34D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/jSsZ4RzIRpyFHNfdSStHtg/zh-cn_image_0000002829707995.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E234A832E9EA1572E46C552479B2E33BC10CC03307E1A97E204D76B669859CEF)
 
 1. 游戏启动后调用[HMS\_GamePerformance\_Init()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[HMS\_GamePerformance\_RegisterThermalLevelChangedCallback()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_registerthermallevelchangedcallback)接口注册设备状态变化事件监听，订阅设备状态变化通知。
@@ -87,20 +87,21 @@ target_link_libraries(entry PUBLIC libgame_performance.z.so)
 
 HMS\_GamePerformance\_Init接口是调用其他接口的前提，如果未初始化或初始化失败，将无法调用其他接口。
 
-```c
+```
 // 创建初始化参数
 GamePerformance_InitParameters *initParameters = NULL;
 HMS_GamePerformance_CreateInitParameters(&initParameters);
 
 // 设置参数，所有SetXXX接口的第二个参数均为示例，请替换成实际参数
-GamePerformance_ErrorCode appVersionSetCode = HMS_GamePerformance_InitParameters_SetAppVersion(initParameters, "1.0");
+GamePerformance_ErrorCode appVersionSetCode =
+    HMS_GamePerformance_InitParameters_SetAppVersion(initParameters, "1.0");
 
 // 所有SetXXX接口，如果参数设置错误，将会返回错误码401；为确保参数设置无误，建议接收返回值并判断错误码
 if (appVersionSetCode != GAME_PERFORMANCE_SUCCESS) {
     // 异常处理
 }
 HMS_GamePerformance_InitParameters_SetBundleName(initParameters, "com.example.demo");
- 
+
 // 初始化
 GamePerformance_ErrorCode ret = HMS_GamePerformance_Init(initParameters);
 if (ret != GAME_PERFORMANCE_SUCCESS) {
@@ -115,11 +116,11 @@ HMS_GamePerformance_DestroyInitParameters(&initParameters);
 
 调用[HMS\_GamePerformance\_RegisterThermalLevelChangedCallback()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_registerthermallevelchangedcallback)接口可以注册温度变化回调，获取设备状态信息的通知，包括温度相关信息、GPU负载和CPU负载信息。
 
-```c
+```
 // 定义回调函数
 static void onThermalLevelChanged(GamePerformance_DeviceInfo *deviceInfo, void *userData) {
     // 获取GPU负载等级（须订阅设备信息类型：GAME_PERFORMANCE_DEVICEINFO_TYPE_GPU）
-    (void) userData;
+    (void)userData;
     GamePerformance_GpuInfo *gpuInfo = NULL;
     HMS_GamePerformance_DeviceInfo_GetGpuInfo(deviceInfo, &gpuInfo);
     int32_t gpuloadLevel = -1;
@@ -169,7 +170,8 @@ static void onThermalLevelChanged(GamePerformance_DeviceInfo *deviceInfo, void *
 void registerCallback() {
     // 按需订阅设备信息类型
     int size = 2; // 订阅的设备信息类型的数量，即下文array数组的长度
-    GamePerformance_DeviceInfoType **array = (GamePerformance_DeviceInfoType **)malloc(sizeof(GamePerformance_DeviceInfoType *) * size);
+    GamePerformance_DeviceInfoType **array =
+        (GamePerformance_DeviceInfoType **)malloc(sizeof(GamePerformance_DeviceInfoType *) * size);
     if (array == NULL) {
         // 异常处理
     }
@@ -218,7 +220,7 @@ if (ret != GAME_PERFORMANCE_SUCCESS) {
 
 初始化成功后，可以通过调用[HMS\_GamePerformance\_UpdatePackageInfo()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_updatepackageinfo)接口上报游戏包信息。
 
-```c
+```
 GamePerformance_PackageInfo *packageInfo = NULL;
 HMS_GamePerformance_CreatePackageInfo(&packageInfo);
 
@@ -246,7 +248,7 @@ HMS_GamePerformance_DestroyPackageInfo(&packageInfo);
 
 初始化成功后，可以通过调用[HMS\_GamePerformance\_UpdateConfigInfo()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_updateconfiginfo)接口上报游戏配置信息。
 
-```c
+```
 GamePerformance_ConfigInfo *configInfo = NULL;
 HMS_GamePerformance_CreateConfigInfo(&configInfo);
 
@@ -403,6 +405,8 @@ HMS_GamePerformance_DestroyGpuInfo(&gpuInfo);
 
 ### 查询CPU性能信息
 
+从API版本6.0.2(22)开始，游戏场景感知服务支持通过主动查询获取设备CPU性能信息。
+
 除订阅设备状态变化的方式外，也可以通过调用[HMS\_GamePerformance\_QueryCpuInfo()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_querycpuinfo)接口主动查询设备CPU性能信息。
 
 ```c
@@ -426,7 +430,7 @@ HMS_GamePerformance_DestroyCpuInfo(&cpuInfo);
 
 除订阅设备状态变化的方式外，也可以通过调用[HMS\_GamePerformance\_QueryThermalInfo()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_querythermalinfo)接口主动查询设备温控档位、温升趋势、当前的工作电流、系统建议的工作电流和系统建议的最大工作电流。
 
-```c
+```
 // 查询温度和温升趋势
 GamePerformance_ThermalInfo *thermalInfo = NULL;
 GamePerformance_ThermalInfoQueryParameters *parameters = NULL;

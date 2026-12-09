@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-project-s
 title: 工程目录结构介绍
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 工程目录结构介绍
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:04+08:00
+scraped_at: 2026-12-09T12:39:06+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:1071a10c57c0f85454da5759c087d4d9842601bcee932fa44708fb52eef26370
+content_hash: sha256:eb76856f37bc42230169c3042654907d72d5ddec7f75f26380c9acc60ebf46f2
 ---
 
 ## ArkTS工程目录结构（Stage模型）
 
 ArkTS Stage模型支持API Version 10及以上版本，其工程目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/uID0DMs1SmC5fFyJ4oKRmg/zh-cn_image_0000002793022800.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=45EE0A6592FEBB0017FC7B3C083E35DC5C8D45EBAF90058FDE74E995D4D31BCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/PJqK5o8wQ8aktfuoc0r8vA/zh-cn_image_0000002793022800.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=862033CA8A28AF0A1A54142D92038E4953B8D6DD2B075B105758475C070DCD2E)
 
 * **AppScope > app.json5**：应用的全局配置信息。
 * **entry：**应用/元服务模块，编译构建生成一个HAP。
@@ -46,7 +46,7 @@ ArkTS Stage模型支持API Version 10及以上版本，其工程目录结构如�
 
 C++ Stage模型支持API Version 10以上版本，支持使用ArkTS和C++进行开发，其工程目录结构如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/wwu_jBhUTDaMn3nZ1nbELg/zh-cn_image_0000002792862828.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=C10ED54DC17B0DB0EA36B7E3D424F77FD627300097B3E3C2FC040E3F39EAA23B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/SUBNc-1qQkC3LO_EXwpkpA/zh-cn_image_0000002792862828.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=C840D3EB026D1929C8F52D9299941FEE283FB2AE001EEDC9DF37FA0362765F61)
 
 * **entry**：应用模块，编译构建生成一个HAP。
   + **libs > {abi}**：用于存放.so文件，此目录下.so文件默认打包到产物包中。其中，{abi}为设备CPU架构类型（如arm64-v8a）。
@@ -80,7 +80,7 @@ C++ Stage模型支持API Version 10以上版本，支持使用ArkTS和C++进行�
 
 JS工程只支持FA模型，其工程目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/g1DFqcIuRFe08DhA9NmtfA/zh-cn_image_0000002793022798.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=7750A1951087EA09CE606B3C531CFCB3A7E61E5AF8FAFF541F3559FE6E7FBB9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/8Sfe_qgHSmSdKWWUAZ2spg/zh-cn_image_0000002793022798.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=A47F8C2A75448061F6DF5941C169A6FF01D0FD32CB4769323A246F1E568223DF)
 
 * **entry：**应用/元服务模块，编译构建生成一个HAP。
   + **src > main > js**：用于存放js源码。
@@ -106,7 +106,7 @@ JS工程只支持FA模型，其工程目录结构如下图所示：
 
 从26.0.1版本开始，支持创建C++工程FA模型，其工程目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/MXp2pvIhS8StptCHZmr-KA/zh-cn_image_0000002821742735.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E1F11B3E6CA38509650026462C699641CF85EF66952C288253456B09F3FEC99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/lfqbZHrsRs6cOkbqdoh3rA/zh-cn_image_0000002821742735.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F22C4BBC2BDADC54D612C4B4897316C5733709E78237A4DF795440A05C7737)
 
 * **entry：**应用/元服务模块，编译构建生成一个HAP。
   + **src > main > cpp**：应用so的代码存放目录，应用逻辑实现位置。

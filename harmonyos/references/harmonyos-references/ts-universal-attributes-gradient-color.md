@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 颜色渐变
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 颜色渐变
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:31+08:00
-doc_updated_at: 2026-09-20
-content_hash: sha256:19703d0e667efdc3487d3bc80143d52d04d61c173983ec7bccb234c6bb73bd86
+scraped_at: 2026-12-09T12:40:25+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:5c0126a393ea17cf1f6bdcaa3c3a2aed43aef0fa400321f310943d7f67aa45eb
 ---
 
 设置组件的颜色渐变效果。
@@ -288,7 +288,7 @@ struct ColorGradientExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/H1uBGHCrQP6cI5K_VfsGSA/zh-cn_image_0000002798153370.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B05DA5FE12D2AAE9F64EE0FD5D8DDEAEE6BB448E28932DF942A000D605B7C41E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/56DmTpiFRxmfzHGh3JqNTA/zh-cn_image_0000002801308798.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=D985C3B6A61298A749DA0CDAA746A6CDCFDC2769C7DF530AC6A9251EF6588536)
 
 ### 示例2（颜色按旋转角度渐变）
 
@@ -351,7 +351,7 @@ struct ColorGradientExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/FPr7ykujSNOMrd1tCTDjSQ/zh-cn_image_0000002797993438.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FCE19396808993F2136B630C81C6641EFA7EE1620EE667A672C32AFEA8D9C07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ZT5F12pRRg2VyaTrXYleBA/zh-cn_image_0000002801148854.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1F59B0525EB83AE63E22578309BF872C7E1543294EC14EE6B0227F6FC9F1840)
 
 ### 示例3（颜色按径向渐变）
 
@@ -390,4 +390,4 @@ struct ColorGradientExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/a5bKxlFnSnKLgmD3TLBCQA/zh-cn_image_0000002826633309.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E133DBE86C2B05AC3647C37AECFD3B18F39C1EAFC8FD2EABB765BEFF6D8D75F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/fD-2bUaOS4urbiB3gRNoyA/zh-cn_image_0000002829708709.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=239D34761BD2F1832A341DAAD421C01EC00F871984ECD9EF5D989E103262BDEF)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: 针对API 12应用的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.0(12) > OS平台能力 > 接口行为变更说明 > HarmonyOS NEXT Developer Beta3引入的接口行为变更 > 针对API 12应用的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:29+08:00
+scraped_at: 2026-12-09T12:36:51+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:30260fdff4d9801f112b334461634c2f67a401b612920c4c38169eb09c0eb0aa
+content_hash: sha256:140235efe5cafbabd5a5644b6948ecf1a83ed9cd578e7fc978901e4c77fc1b1d
 ---
 
 ## ArkTS
@@ -214,7 +214,7 @@ API 11：RenderNode的clipToFrame设为false不生效，超出节点大小范围
 
 API 12及以上版本：RenderNode的clipToFrame设为false时，超出节点大小范围的子节点内容不会被剪裁。为保证变更前后clipToFrame的默认行为一致，开发者在未显式设置clipToFrame属性的情况下，clipToFrame默认值变更为true。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/sl3woOhUQ8C0FkR1Y871AQ/zh-cn_image_0000001971091670.png?HW-CC-KV=V1&HW-CC-Date=20261201T091828Z&HW-CC-Expire=31536000000&HW-CC-Sign=881B952797E7B735D73792F693B5F44044272046BDD9CB6781492AF865345C13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ec0hbgseRsiHBBAE0GCI4Q/zh-cn_image_0000001971091670.png?HW-CC-KV=V1&HW-CC-Date=20261209T043650Z&HW-CC-Expire=31536000000&HW-CC-Sign=02F5779B2AEC8498D02DE92D0678869971CDE9485B88C76B169A2582BF91C646)
 
 **起始API Level**
 
@@ -564,13 +564,13 @@ totalCount表示UI显示的数据个数。当0 < totalCount < arr.length时，�
 
 将arr.length设置为10，totalCount设置为5。显示效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/rVhbkj79S4OdO2i8rNKqjA/zh-cn_image_0000002007771985.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T091828Z&HW-CC-Expire=31536000000&HW-CC-Sign=B77B3B2959E04F3DAF16718D9DF2FD11FAA0CDCF1CAACCDAC5CE76373849FABE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/90ckIj9cSf6Vacp8FZyIHw/zh-cn_image_0000002007771985.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T043650Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E3C53AC3BA60F1FFA3C79DF103712C58A6860A7697DE2EB75403BC3E3293F5C)
 
 变更后：Repeat设置totalCount属性时，如果totalCount小于数据长度，显示的数据个数为totalCount值。
 
 将arr.length设置为10，totalCount设置为5。显示效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/btgHnh_IRk6GH5GtIQvl5g/zh-cn_image_0000002007731453.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T091828Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C628E087AD6C66EC1EBBA6176B7FC08ED771BEBEC77DF492AE9D4878783B8C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SfPK49hzQ5O5Wr-IDow7Yw/zh-cn_image_0000002007731453.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T043650Z&HW-CC-Expire=31536000000&HW-CC-Sign=D16C060C5C1EF9AB7FA3BC91DC79E617A1603ED7501AA6746B96FE78F0ED09E1)
 
 **起始API Level**
 

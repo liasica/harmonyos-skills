@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/calendarmanag
 title: 日历服务实践案例
 breadcrumb: 指南 > 应用服务 > Calendar Kit（日历服务） > 日历服务实践案例
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:30+08:00
+scraped_at: 2026-12-09T12:38:37+08:00
 doc_updated_at: 2026-10-14
-content_hash: sha256:b0d8fd61440e921118cef4573bb343f1cbe0a3946f0bf07d2181cc2e8b99f916
+content_hash: sha256:7c5708c776cbc75d68a95eedfe7295ad7fa6c43185efefdc18c3013b9b2e2f6f
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:b0d8fd61440e921118cef4573bb343f1cbe0a3946f0bf07d2181cc2e8b9
 * 日程详情：始终显示。
 * 日程通知：通知弹出时显示，通知中心内点击对应日程卡片后显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/RbaFJ_OxSgKnWBzRrte8Iw/zh-cn_image_0000002798152566.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=756281D54358C9BC856F9CB82C343950406859C5F48D5E9573BB94FC54744B16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/mPPTWBJdTWSDCGMAbfRtbg/zh-cn_image_0000002801307996.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB5765A4369DA65E9D16C462282B56BBA717FCD47D5A9BE36287746102D56638)
 
 ## 开发准备
 
@@ -205,7 +205,7 @@ content_hash: sha256:b0d8fd61440e921118cef4573bb343f1cbe0a3946f0bf07d2181cc2e8b9
 
 示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Q5_J_eelSC-2AZBciMyxnA/zh-cn_image_0000002797992636.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C06F257E5CB0E1BE1FF3AE75ACB58B07406A88DD0E3B3D57BF42FD065AC52DAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Zf-jIIYjSbOoKAIYXr4uUQ/zh-cn_image_0000002801148054.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=721A0A12725E992ED2696F6EE6F04CCAF0B9398581456B566162106C0C10D353)
 
 ### 酒店住宿场景
 
@@ -282,7 +282,7 @@ async createHotelCalendarAndEvent(): Promise<void> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/jvrR9FpRS5SdUi5phCXyXA/zh-cn_image_0000002826632503.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9EDAB96FB91126B58829AB41880D25A0C8C14B95D57DF67F601D1A64FA3359)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/wQFE4-M9Q_Ok5LFoBrxqHw/zh-cn_image_0000002829707909.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9A489B43BF28687720DA3596E10CC5C0B640BFBD7CF747D80B5D20522994BAB)
 
 ### 直播预约场景
 
@@ -351,7 +351,7 @@ async createLiveCalendarAndEvent(): Promise<void> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/EJqBu0a8QvGiJ-GmbSa3Ew/zh-cn_image_0000002826512563.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9BDE521D6F95459FC693C7A2AE13B247934F9B972BC7BCA0F2BAA69D379C49C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/SraED8A9R4e4ib_a-1FAVA/zh-cn_image_0000002829747851.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF80FCA652B7BC39B6072A92E01A077E013FE9B24E3B81AAA177E2ED4CF72287)
 
 ### 抢购预约场景
 
@@ -420,7 +420,7 @@ async createShoppingCalendarAndEvent(): Promise<void> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/W97GEjCPSjCPOexw_JOuvw/zh-cn_image_0000002798152568.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FABE29AD536CE791E183F0EFEF6832266B8A3063AD730CB513208E784236828)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/jOEtUZe0RBGvfVqEPSSmBQ/zh-cn_image_0000002801307998.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC3BDFA9E4B7F3C0F96343CFC5C92D8EAAF30997CCB72EAEFC2F54D9F664139F)
 
 ### 还款提醒场景
 
@@ -491,7 +491,7 @@ async createRepaymentCalendarAndEvent(): Promise<void> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/uu7OJvVmROewQi4p2KVdnQ/zh-cn_image_0000002797992638.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F570DBABACFDD6E22F086B908AEFDAC0F31847D4FF971428847ECA24D0D4543)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/MjdtNwqbSLKQeCFrC77f6A/zh-cn_image_0000002801148056.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5923DE5F48E2BD93B6D82556471A4E79DFF03BF7C2E07D17ACE43F63C3D1B53)
 
 ### 课程提醒场景
 
@@ -560,7 +560,7 @@ async createClassCalendarAndEvent(): Promise<void> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/AdUKHdx9Rk2IWoBRi6Fs0w/zh-cn_image_0000002826632505.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=69FE2B96721D55BDD62BCC2F253F20A6D2C6F0DC6A29487EF6C25280E5ACB3F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/T46fsHBBRq6PCkkM7oeKyg/zh-cn_image_0000002829707911.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=33B0B869ECCCFB2032EB6CB549CFECFFB0A2F04893F22E4A3E74D1D780F5F09E)
 
 ### 影音娱乐场景
 
@@ -629,7 +629,7 @@ async createSportsCalendarAndEvent(): Promise<void> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/-sVLHFelS86upLgvH88Y3Q/zh-cn_image_0000002826512565.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=82EF1E5E3A70607DC3328F5F7C04C99C098872F427AEBEB221E1E69296B0B169)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/4gWF0IRHRceN5t00fdiEuQ/zh-cn_image_0000002829747853.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=73ADB65D82CB7BA8EDBA5BC45521E678E17F830A1969575198212AFD7E3CFF77)
 
 ### 运动训练场景
 
@@ -698,7 +698,7 @@ async createSportsExerciseEvent(): Promise<void> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/wWp9bktFRJuQV7c3VgG-Mw/zh-cn_image_0000002798152570.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C570C1FFBCA8203200F222FA96860CD3B35F4A143703A5418C0D9ED15DAD554A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/I6iTvu3mRAevgIxoFUSXEg/zh-cn_image_0000002801308000.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=64EBFA98126238AF66A934AA89F62856FB947F43BA50842DE66CC08A8FB781A5)
 
 ### 会议场景
 
@@ -789,4 +789,4 @@ async createMeetingEvent(): Promise<void> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/nYyxG2QCRmSd0v_QerXcRA/zh-cn_image_0000002797992640.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF7B1E0D5F43725516D738B6C5315DA8E178E04906C0963E0920E52BF1F0199)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/i_NUUrAcS7m1lfwzHYEjvg/zh-cn_image_0000002801148058.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B510BCEEB29C0271BAF768772C980DD5D100A8BFE93206390B9A7571EEFD18)

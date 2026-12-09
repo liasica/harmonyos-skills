@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-model
 title: 模型推理
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 端侧部署 > 模型推理
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:53+08:00
+scraped_at: 2026-12-09T12:38:57+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8f7ce97fbbdd17df7bed8d4c1bf8a5a34c938da7e604e11f3af1fc53852f54c8
+content_hash: sha256:1eb2480b3069dfe401101ca752c4e8201df71e6f7f97f5907f2f842c7fa9303d
 ---
 
 ## 基本概念
@@ -16,7 +16,7 @@ content_hash: sha256:8f7ce97fbbdd17df7bed8d4c1bf8a5a34c938da7e604e11f3af1fc53852
 
 模型推理的主要开发流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/sr-dwz28SByu_TAjnRGniQ/zh-cn_image_0000002826513025.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7E00D23218BA121434643EE1EBEA227669B2071B6C41892DBFE79385E67FE20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/0rrQcBJAQ_KX7vpDWFj10Q/zh-cn_image_0000002829748313.png?HW-CC-KV=V1&HW-CC-Date=20261209T043857Z&HW-CC-Expire=31536000000&HW-CC-Sign=4595E01BE20AEAF90F4A3A89C532A717CF3838BCC91BC40DF65C0454E6C38E5E)
 
 ## 接口说明
 

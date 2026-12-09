@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/request_user_
 title: 请求用户授权
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 手机侧应用开发 > 应用开发 > 请求用户授权
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:59+08:00
+scraped_at: 2026-12-09T12:38:09+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:f8340f7bb11393b90e493b853b1c69e24c16be8f966139c7dbfdacc1d9b31196
+content_hash: sha256:073c49ffea066780a56c51f076777cc408dad3d97096001933639733dea236d2
 ---
 
 为保护用户隐私，Wear Engine的API需要用户授权才可以正常访问。建议开发者在用户首次调用Wear Engine开放能力的时候执行本章节操作。
@@ -14,7 +14,7 @@ content_hash: sha256:f8340f7bb11393b90e493b853b1c69e24c16be8f966139c7dbfdacc1d9b
 
 应用拉起华为账号登录和授权界面，由用户授权相应的数据访问权限。用户可以自主选择授权的数据类型，可以只授权部分数据权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/jX6qvvtvQtOxeP5i3cGuIQ/zh-cn_image_0000002798152140.png?HW-CC-KV=V1&HW-CC-Date=20261201T091959Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE308208DD87B1047487EA299E7051FFCEB221F053E1185CA50FF250AD1681D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vF6ngBKnSyGZ2IciobbzsA/zh-cn_image_0000002829707477.png?HW-CC-KV=V1&HW-CC-Date=20261209T043809Z&HW-CC-Expire=31536000000&HW-CC-Sign=62E5924128FB2D6F13A1B852C41284CC7F1C33984D832B6A1AF6866E497CE5C9)
 
 1. 应用调用[wearEngine](../harmonyos-references/wearengine_api.md)中的[getAuthClient](../harmonyos-references/wearengine_api.md#wearenginegetauthclient)方法，获取[AuthClient](../harmonyos-references/wearengine_api.md#authclient)对象。
 2. 定义需要用户授权的权限请求类[AuthorizationRequest](../harmonyos-references/wearengine_api.md#authorizationrequest)。

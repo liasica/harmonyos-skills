@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-renderi
 title: if/else：条件渲染
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式渲染控制 > if/else：条件渲染
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:14+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:238e207f1ad9ea67a189c23154b9061be06c62b1cb042986e217559eba985b0d
+scraped_at: 2026-12-09T12:37:29+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:f51f43e5ae8579ab70d1244985f55491decd74b86c373e8236428b0f8b52cf37
 ---
 
 ArkTS提供了渲染控制能力。条件渲染可根据应用状态，使用if、else和else if渲染相应的UI内容。
@@ -30,7 +30,7 @@ ArkTS提供了渲染控制能力。条件渲染可根据应用状态，使用if�
 2. 移除此前构建的所有子组件。
 3. 执行新分支的构建函数，将生成的子组件添加到if父容器中。如果缺少适用的else分支，则不创建任何内容。
 
-条件可以包含Typescript表达式。构建函数中的表达式不得更改应用程序状态。
+条件可以包含TypeScript表达式。构建函数中的表达式不得更改应用程序状态。
 
 ## 使用场景
 
@@ -65,7 +65,7 @@ struct IfExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/hCcYt0ecSDOyqDXU65Q4WQ/zh-cn_image_0000002826630981.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=A415A370B1007201FE3C4820633C6154E050BE3BC70115EBF5F016014B9F5780)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/MOywCIO1SpeSmxIDkgR1Jw/zh-cn_image_0000002829706375.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCAABF2229FF7A85BB2D97A1D3B3D143B65CBD66B830A9122CCA7DC5A9E4B3FA)
 
 if语句的每个分支都包含一个构建函数。此类构建函数必须创建一个或多个子组件。在初始渲染时，if语句会执行构建函数，并将生成的子组件添加到其父组件中。
 
@@ -123,7 +123,7 @@ struct MainView {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/nBmy9iyfSmCkb96YfB9eig/zh-cn_image_0000002826511039.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C3D9F4CA4BB4889F9AF82DB7D066710979435FCFB891980F2D803428D6DBEB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/3PN8KPFnQnmzgG3psNXvWA/zh-cn_image_0000002829746319.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FAF6E49A8EFB6C2DAF2E66AD60BB8CD4045A6845E01DF26D6FB80F61843618E)
 
 **初次渲染**：创建CounterView子组件（label为 'CounterView #positive'），其状态变量counter初始值为0。
 
@@ -185,7 +185,7 @@ struct KeepMainView {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/zf-dcX2cS5SL5g_b9kpOlg/zh-cn_image_0000002798151042.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=8895CDFCB90CD2FF530BFF2B225B9847B25BA8BFFE463279F891FE5CF196AD73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/0r5hkavdTvS6SrDz0-wDvw/zh-cn_image_0000002801306462.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E69F0F413CBB76A42BBAA73D18A7407997261A34BC471F57DBCCD307A51D8B)
 
 此处，@State counter变量归父组件所有。因此，当KeepCounterView组件实例被删除时，该变量不会被销毁。KeepCounterView组件通过[@Link](arkts-link.md)装饰器引用状态。状态必须从子级移动到其父级（或父级的父级），以避免在条件内容或重复内容被销毁时丢失状态。
 
@@ -243,4 +243,4 @@ struct NestedIf {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/lXnphQj1Tue6a8UeEolzwA/zh-cn_image_0000002797991112.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=A63D76DD9AE60CC1E92263DEBE1F2A9E5FE4DF2C94D87D1F1A5E7AB2BBBE4520)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/VQ2uL8M5TmW7ZyHwc4LlEg/zh-cn_image_0000002801146520.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=92426A199F802BDA428347078DE51EDF8EB1B62726A3AFDD62DE9FCA87787258)

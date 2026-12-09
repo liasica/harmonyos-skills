@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: UX样式或效果的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.0(12) > OS平台能力 > 接口行为变更说明 > HarmonyOS NEXT Developer Beta3引入的接口行为变更 > UX样式或效果的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:29+08:00
+scraped_at: 2026-12-09T12:36:51+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:5793726745b45d9b291e2c68d789cd10a6ba574c862672af0f343745b1605c35
+content_hash: sha256:2e788060af3d6cf0ca82218dba44560048f2b069c00ea4e7f2533d7cfe9d9144
 ---
 
 ## bindContentCover动效参数变更
@@ -233,7 +233,7 @@ BindContextMenu上下文菜单选项过多会出现滚动条，此时手指快�
 
 变更后：上下文菜单选项没有滚动条时，手指快速滑动菜单选项会自动关闭菜单；上下文菜单选项过多出现滚动条时，手指快速滑动菜单选项只会上下滚动菜单选项，不再主动关闭菜单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-bzxVwUwSGC6L-4Og6QpGg/zh-cn_image_0000001977570038.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=123794475F0BAAF7E3609B004A3CEA43DD669716FE424C98399E83B95579F605)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/8hKJJeUtTlizeyDU7y5jRg/zh-cn_image_0000001977570038.png?HW-CC-KV=V1&HW-CC-Date=20261209T043651Z&HW-CC-Expire=31536000000&HW-CC-Sign=9441BC2B99F896824578C5B4AD91F4B9E0FD34381F26D788BA397804CF9EB55A)
 
 **起始API Level**
 
@@ -401,7 +401,7 @@ Menu组件。
 
 变更后：竖屏时菜单默认避让挖孔；横屏时，应用配置开启避让手机挖孔，菜单会避让挖孔。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/bur1d09wTKSJq4tDJkfG6A/zh-cn_image_0000002014049909.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADC569C4020BC678F9074B4E755F6FAD6D3E832FDC5588C8FD9FF3BD76927F3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/hl6luiuNQI-vPdBMgIWLNg/zh-cn_image_0000002014049909.png?HW-CC-KV=V1&HW-CC-Date=20261209T043651Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AA2240B3CC28C47AFC97EE6247DC1742C6FF70599A4D227BBCFA8C876337E51)
 
 **起始API Level**
 
@@ -492,7 +492,7 @@ MenuItem设置enable为false时, 组件将处于禁用状态，此时字体颜�
 
 变更后：MenuItem设置enable为false时，若开发者未设置字体颜色，则组件禁用状态下的字体颜色为默认字体颜色 \* 不透明度40%；若开发者设置了字体颜色，则组件禁用状态下的字体颜色为自定义字体颜色 \* 不透明度40%；
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/T-6ZBZt6QqewPHUVi3_THA/zh-cn_image_0000001977570050.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E14038B7F4C752BBDCFE50F7B74500381B6F1D3177FBD5B31833939D819967)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/j-pBietVQ8Oha2Ce6UyR_Q/zh-cn_image_0000001977570050.png?HW-CC-KV=V1&HW-CC-Date=20261209T043651Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D79B5FADD59E456356485CF4FF975493894E0739D3B7C09A7E2EF4A56EB9CC1)
 
 **起始API Level**
 
@@ -717,7 +717,7 @@ Popup（气泡组件）UX样式不符合规范
 
 2、按钮上方与文本下方间距不足8vp
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/lS-Lxm7EQ2eKVI7XVp6DQg/zh-cn_image_0000002013930445.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=34CAA0CF982CC33B8DF967A190EB2FB6B916BC5F09C1ACD9B35391EF7DF14EAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GbTFVRKqSjSk5KtFd0186w/zh-cn_image_0000002013930445.png?HW-CC-KV=V1&HW-CC-Date=20261209T043651Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F821100FD2E83644A3BDBB667B9ABBBFFECD905A4617513ADC53F92DA7723C6)
 
 变更后：
 
@@ -725,7 +725,7 @@ Popup（气泡组件）UX样式不符合规范
 
 2、按钮上方与文本下方间距8vp
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/FQx5q5jpRoK50QI-sWK-og/zh-cn_image_0000002014049929.png?HW-CC-KV=V1&HW-CC-Date=20261201T091829Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D1FA0958A1DBEE731AC4B86CAAA4A84FFD1C2CC707C5B33C028D780A446461)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/1-TxGvVWT5ysR3IcwT0_cw/zh-cn_image_0000002014049929.png?HW-CC-KV=V1&HW-CC-Date=20261209T043651Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B8DBF8E6CC883A2C78826F133A652EB0F87ED4ECBC12682110ED8942FAB434)
 
 **起始API Level**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-tile
 title: 瓦片图层
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 瓦片图层
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:41+08:00
+scraped_at: 2026-12-09T12:38:47+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:eb584cfbf9bde78c588b67789b152fa42a3aed20c5436b43bb201eef6cba2709
+content_hash: sha256:35cb926ce181f5454f6f6dfafcccb62f7c5b66d95febb579b46a66daf66b8244
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:eb584cfbf9bde78c588b67789b152fa42a3aed20c5436b43bb201eef6cb
 
 从6.1.1(24)开始，支持高层级复用低层级瓦片的规则。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/PThquxL2S2OFxH1GKNj5Uw/zh-cn_image_0000002798152802.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092041Z&HW-CC-Expire=31536000000&HW-CC-Sign=429408CAAFCF4DD6C235CCF327980720EBC3D02F49A85C8D0DAEC7B476C3DADD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/OCBmtDI5Tr6TjRI8JYJDDw/zh-cn_image_0000002801308232.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043846Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A4704552D0CE68C67E7E733DDD305E2DB691BD3C1048A78D4B5FAB26097B22 "单击放大")
 
 ## 接口说明
 

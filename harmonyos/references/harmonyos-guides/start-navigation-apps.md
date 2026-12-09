@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/start-navigat
 title: 拉起导航类应用（startAbilityByType）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起导航类应用（startAbilityByType）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:02+08:00
+scraped_at: 2026-12-09T12:37:19+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:fb556085f6cfea138c706863445655a491e196cc858956994fc2670f78290089
+content_hash: sha256:2e31a6b6300ba72b4e5571cd28b733d764da73ff895b5b30b38b3ab39521ab8b
 ---
 
 本章节介绍如何拉起导航类应用扩展面板。
@@ -132,7 +132,7 @@ startAbilityByType接口中type字段为navigation，支持路线规划、导航
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/NZcoUC7XRbOapTNAkDzlMw/zh-cn_image_0000002826510743.png?HW-CC-KV=V1&HW-CC-Date=20261201T091901Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5DDBCFBE7E2BEEF5F9A430079E7CFBB26F210B10CFC77E6292CB47EA1D5E63)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/VsA48_CnQwKiwmuDU6PvMw/zh-cn_image_0000002829746023.png?HW-CC-KV=V1&HW-CC-Date=20261209T043719Z&HW-CC-Expire=31536000000&HW-CC-Sign=514A974A03A9E5994556464660183D00927D856E72725B8CB126CD5B6DC8D4EE)
 
 ## 目标方开发步骤
 

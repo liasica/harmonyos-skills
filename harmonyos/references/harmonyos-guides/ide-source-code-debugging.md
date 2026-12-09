@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-source-co
 title: 三方库源码调试
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > 三方库源码调试
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:17+08:00
+scraped_at: 2026-12-09T12:39:19+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:02211272fd4f163889b1b1d43227745daf8f8b525d711a6441591b58c89ebc2d
+content_hash: sha256:1bf8c4a9dadd5d02cf9e60c14e160cf8330a8d06f9c1b36f1cde093feecbc203
 ---
 
 三方共享包分为静态共享包HAR和动态共享包HSP，两种共享包的源码调试方式有所区别，具体请查看以下指导。
@@ -17,7 +17,7 @@ HAR包分为字节码HAR和源码HAR，同时满足以下两个条件的是字�
 1. 查看HAR包的ets目录下存在.abc文件。
 2. 查看HAR包的oh-package.json5文件，存在byteCodeHar字段并且值为true。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yYMvqCdgR1aAYGaieaysXA/zh-cn_image_0000002821742671.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BFB3C2CF65EE6D05EBBF01EBEBB9BBB1DA55FE239884325DDBC798110EE501E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ljhprYcHRgCbxTrW9YA9Fg/zh-cn_image_0000002821742671.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=77020FCF722439950F07D5D201369B24C885AA7588B9B8B178D6E7DE46198EE2)
 
 ## 字节码HAR调试
 
@@ -31,7 +31,7 @@ HAR包分为字节码HAR和源码HAR，同时满足以下两个条件的是字�
 
    在工程级或模块级build-profile.json5中添加strip字段并设置为false，可以生成带调试信息的so文件，具体请参考[配置CPP](ide-hvigor-cpp.md#section2182144382320)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/bUAqeCkbQKmNxWVzhw_OTA/zh-cn_image_0000002792862764.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=6459F971CC20CCB660033E18B6C58286F5DBCEF69C5E588DA4129D204A200CB4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/CJBMcRLkS_extRGS7ks-Ow/zh-cn_image_0000002792862764.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=390F4901AAACC6AA9B454B1BF625CD6FE96CBF1A8C66B1231BEB5AA403F86599)
 2. DevEco Studio调试应用时会优先加载配置的so文件，本地so文件包含调试信息时，可以正常调试源码。由于so的源码文件信息为编译时的文件路径，若与本地的源码文件路径不一致时，需要关联源码文件，有两种方式：
    * 方式一：可以在**LLDB Startup Commands**页签中添加命令做映射，示例如下。
 
@@ -42,10 +42,10 @@ HAR包分为字节码HAR和源码HAR，同时满足以下两个条件的是字�
      + old-path：编译时的文件路径。
      + new-path：本地的源码文件路径。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QI5KX4t3TrqgeZs9h7HVPQ/zh-cn_image_0000002792862770.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=B165E1DB112947589184AD368101055DAFFEEC2C74FA65E0763708D7DA8E7475)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/QWts_z6PQ2abv1oDcBFySg/zh-cn_image_0000002792862770.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A5EBBA84E4B7C0CB71BA0A183AB9DA76EE657E8C118D337EF9F876958749DDC)
    * 方式二：当Step Into进入汇编代码后，会弹出源码关联的提示，请点击**Select file**，选择本地对应C++源码进行关联。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8IzB9SDFQ6G3ULYEu0hvwQ/zh-cn_image_0000002821822679.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=66CBE9809CF72F2AB4DDC3B643878B42EAE9CF01F3726D30E8E4F0D3D7C95A7F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hndOJtUKQMKX7QhqYdP6Vw/zh-cn_image_0000002821822679.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=8090C63D0C940564DF3262E21616331FC17FEBC32FE0B38182F50FFD94333B18)
 
 ### ArkTS代码调试
 
@@ -58,7 +58,7 @@ release模式编译的字节码HAR不支持调试。
 * **方式一：在主工程中调试。**
   1. 在主工程中导入字节码HAR对应的模块，确保模块的层级目录与HAR包工程的保持一致，例如HAR模块都在工程根目录下。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/d4jT9NLkRbqpl96hYO7bdw/zh-cn_image_0000002793022738.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=487ED77AD6D3BCD1B5FE20B3194DA716263BBA28228694B90B7E819ED63CF68C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/WlmUzzIBQk6iqx30SJ_0aQ/zh-cn_image_0000002793022738.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F2103236EE3F489BAEF366194DB89ED78232214F12E47CC3D8E79C9A0145A2B)
   2. 导入成功后，由于debug模式编译的字节码HAR中包含[sourceMap](ide-exception-stack-parsing-principle.md)，调试时默认会关联当前工程的源码，此时可以在HAR模块上直接添加断点。
 * **方式二：在HAR包工程中调试，****通过修改前缀配置进行attach调试。**
   1. 在HAR包工程新建一个entry类型的demo主模块，如果主模块已存在则跳过本步骤。
@@ -77,18 +77,18 @@ release模式编译的字节码HAR不支持调试。
   3. 在HAR包工程主模块中调用HAR模块的接口，确保编译后主模块的sourceMap文件中包含HAR模块的相关信息。
   4. 构建HAR包工程，打开主模块的sourceMap，根据HAR的oh-package.json5中的name进行查找，将Index文件的前缀路径记录为localUrl，例如以下的demo|test\_stage\_ets\_library|1.0.0。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/3GIbCv99RLiOW7GKuQNFvw/zh-cn_image_0000002821822671.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=68F4BD0928E720110DCE44A897A0E03FDC3BA227E984067365487F54A5CD1267)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/-WHzzyqnQ1udl1YgsoJ0tQ/zh-cn_image_0000002821822671.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4988A13B6D2C992A03352251340F2334F8BAE7271F8D51FA81D556EBBCCC42BF)
   5. 主工程应用在设备上运行起来后，在HAR包工程中通过attach方式对该应用进行调试，在Debug窗口获取程序加载时的前缀，记录为remoteUrl，例如以下的entry|@ohos/test\_stage\_ets\_library|1.0.0。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/v_Punh7YRzudAgkwB3v-rA/zh-cn_image_0000002821742677.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=E52427FE57AD8B6EC21BF5B74E8BE635CF9DD6B14341C7BE5863AE312C935CC0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/oX-Pq_3hQqKoYEu-oNLquw/zh-cn_image_0000002821742677.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3139B66ABF67D6832C844AB58B96BCF660276B97E8E53E9257F921413FF11564)
   6. 点击**Run > Edit Configurations > Debugger** **> ArkTS Source Pairs**，点击**+**，填写前两个步骤获取到的**remoteUrl**和**localUrl**。
      + remoteUrl：应用程序加载HAR包的前缀路径。
      + localUrl：本地生成sourceMap中HAR的前缀路径。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/lEBAsme2Qs2gXgp-ZrS95g/zh-cn_image_0000002821822667.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAC498E36E7F50D51342FAAF9E31F4AE4CF7C3AE03097D3A37D7599086686B03)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/36bRHXcsSeWhR4ZXYWUdXg/zh-cn_image_0000002821822667.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D79CB204C84FB393A0AEA3940426986FF3DA8C39609F9BB7FCAB76651508C67)
   7. 在HAR包工程中重新通过attach方式对主工程应用进行调试，此时可以在HAR模块上添加断点进行调试。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/_1k9jHZFTPO5xHnODhs1Vw/zh-cn_image_0000002821742675.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=1038586F076CD85E98E82D48DEB90B768A69AAAD4BB3D27E7E4A468C694ACB02)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Esvdv0m_Rhebf5XSPJLbkw/zh-cn_image_0000002821742675.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C26EEF5BD4C8AB26832B1DB46C8D5EDFAAFF1EC1DB5A5655FE88C6DA96CE695)
 
   **说明** 
 
@@ -106,12 +106,12 @@ release模式编译的字节码HAR不支持调试。
 
 * 如果HAR包在本地没有对应源码，此时应用构建打包时引用的源码来源是工程级oh\_modules目录下的源码，只能针对oh\_modules下的源码进行调试。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/SMVQHEcfT5aF9gM9Vwq0Dg/zh-cn_image_0000002821822675.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BB83A2642E33795C91C2808DA483EC7501641C17C00DD6D6DECB7C02FB14C90)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Oy8V-NrhQjeDfMb3yrSyKg/zh-cn_image_0000002821822675.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6B39CDDF1F0B4782A4FE64F6180A22B100BE2CABAFBE9B68B8A238477295620)
 * 如果HAR包在本地有对应源码，调试时可关联本地源码以实现对源码的调试，有两种方式。
   + 方式一：参考[字节码HAR调试](ide-source-code-debugging.md#section1035165781918)。
   + 方式二：当Step Into进入oh\_modules中的ets代码后，会弹出源码关联的提示时，请点击**Choose Sources**，选择本地对应ets源码进行关联。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/fZBi3T-4QGq_SDRR9Je7gw/zh-cn_image_0000002793022734.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAF22944CE466A62C99D93928B3E481E4A56A169871ED137E23F2735DBF907E3)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/1Xs7UslJS3aVsRAl1uTB9g/zh-cn_image_0000002793022734.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8D51660B33965F019E990FE417D43088AB48D9E340A59B557DB7F19F0F4C1BE)
 
 ## HSP源码调试
 

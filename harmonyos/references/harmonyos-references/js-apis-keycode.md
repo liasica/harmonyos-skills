@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-k
 title: "@ohos.multimodalInput.keyCode (键值)"
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > ArkTS API > @ohos.multimodalInput.keyCode (键值)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:03+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3491f8f2652d443605d20cbf1920ebdd5a2ba7b38506e92653316acc13b97533
 ---
 

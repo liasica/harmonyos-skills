@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 订阅崩溃事件（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 崩溃事件 > 订阅崩溃事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:46+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:eb6c1a99347e06507f1d1b9c366270cfb4c5d954dcfffab9189cf6c5d3b58de9
+scraped_at: 2026-12-09T12:38:11+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:2c20ef2870288094f2f572b0f457b3c4f0a7db99608bad13256e4ce7c2a946d5
 ---
 
 ## 简介
@@ -44,7 +44,7 @@ content_hash: sha256:eb6c1a99347e06507f1d1b9c366270cfb4c5d954dcfffab9189cf6c5d3b
                jsoncpp:    //  放置jsoncpp关联三方库的文件夹
            - types:
                libentry:
-                 - index.d.ts
+                 - Index.d.ts
            - CMakeLists.txt
            - napi_init.cpp
          ets:
@@ -278,9 +278,9 @@ content_hash: sha256:eb6c1a99347e06507f1d1b9c366270cfb4c5d954dcfffab9189cf6c5d3b
          return {};
      }
      ```
-6. 将RegisterWatcher注册为ArkTS接口。
+6. 将RegisterWatcherCrashEvent和RegisterWatcherClickCrash注册为ArkTS接口。
 
-   在"napi\_init.cpp"文件中，将RegisterWatcher注册为ArkTS接口：
+   在"napi\_init.cpp"文件中，将RegisterWatcherCrashEvent和RegisterWatcherClickCrash注册为ArkTS接口：
 
    ```
    static napi_value Init(napi_env env, napi_value exports)
@@ -298,7 +298,7 @@ content_hash: sha256:eb6c1a99347e06507f1d1b9c366270cfb4c5d954dcfffab9189cf6c5d3b
    }
    ```
 
-   在"index.d.ts"文件中，定义ArkTS接口：
+   在"Index.d.ts"文件中，定义ArkTS接口：
 
    ```typescript
    export const registerWatcherClickCrash: () => void;
@@ -308,9 +308,9 @@ content_hash: sha256:eb6c1a99347e06507f1d1b9c366270cfb4c5d954dcfffab9189cf6c5d3b
 
    ```typescript
    // 在onCreate()函数中添加C API接口调用
-   // 启动时，注册崩溃事件观察者
-   testNapi.registerWatcherClickCrash();
    // 启动时，注册按钮点击事件观察者
+   testNapi.registerWatcherClickCrash();
+   // 启动时，注册崩溃事件观察者
    testNapi.registerWatcherCrashEvent();
    ```
 8. 在"Index.ets"文件中，新增按钮触发崩溃事件。

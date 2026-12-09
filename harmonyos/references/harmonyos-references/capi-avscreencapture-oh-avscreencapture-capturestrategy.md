@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avsc
 title: OH_AVScreenCapture_CaptureStrategy
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 结构体 > OH_AVScreenCapture_CaptureStrategy
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:01+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b213898f4a502edd9b0ab3baa83b9bf5c43785c3ce6b36f0b7d86177d8059afd
 ---
 

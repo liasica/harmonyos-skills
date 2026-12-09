@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-cro
 title: 通过Call调用实现多端协同
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > UIAbility组件 > 通过Call调用实现多端协同
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:59+08:00
+scraped_at: 2026-12-09T12:37:17+08:00
 doc_updated_at: 2026-09-24
-content_hash: sha256:f7628e242bd1a737701c5b2ecbfafe49ecd2e2eeb09d0c4709dfac80ade96aa3
+content_hash: sha256:1fc29507f25c60b0ae4c42103a97d6230384aa3f6e19b747d1f54f7cded0849f
 ---
 
 Call调用是[UIAbility](../harmonyos-references/js-apis-app-ability-uiability.md)能力的扩展，它为UIAbility提供一种能够被外部调用并与外部进行通信的能力。Call调用支持前台与后台两种启动方式，使UIAbility既能被拉起到前台展示UI，也可以在后台被创建并运行。通过建立跨进程通信（IPC）链路，它在调用方与被调用方间构建起数据通道。当在分布式场景下使用时，Call调用可以跨设备发起，使得一个设备上的应用能够将任务迁移至另一个设备上的UIAbility继续执行，从而完成跨端迁移。
@@ -37,7 +37,7 @@ Call调用示意图如下所示。
 
 **图1** Call调用示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/HBUiGvkzRmyR3hV7sux8cg/zh-cn_image_0000002826510721.png?HW-CC-KV=V1&HW-CC-Date=20261201T091859Z&HW-CC-Expire=31536000000&HW-CC-Sign=78593117E6263B2117A267032AC81B51851F261C9540EB0219F3050E70DC04BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/D5HdBaINT9iSZV5aW8QYYw/zh-cn_image_0000002829746001.png?HW-CC-KV=V1&HW-CC-Date=20261209T043717Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4B923CC57CB4F52CD2EDA767B29E9183667BC25DF3D325E5481325679634A4A)
 
 * CallerAbility调用[startAbilityByCall()](../harmonyos-references/js-apis-inner-application-uiabilitycontext.md#startabilitybycall)接口获取[Caller](../harmonyos-references/js-apis-app-ability-uiability.md#caller)，并使用Caller对象的[call()](../harmonyos-references/js-apis-app-ability-uiability.md#call)方法向CalleeAbility发送数据。
 * CalleeAbility持有一个[Callee](../harmonyos-references/js-apis-app-ability-uiability.md#callee)对象，通过Callee的[on()](../harmonyos-references/js-apis-app-ability-uiability.md#on)方法注册回调函数，当接收到Caller发送的数据时将会调用对应的回调函数。

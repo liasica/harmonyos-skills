@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-c
 title: Camera_Manager
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > C API > 结构体 > Camera_Manager
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:53+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b3bdb16f89a41b0c304683293766b542e9635402e4898bfec92027b985772e10
 ---
 

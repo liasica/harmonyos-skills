@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.continuation.continuationManager (流转/协同管理)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.continuation.continuationManager (流转/协同管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:30+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7018c34adfa8b2837e6219c0bac74697efd5e55ea1fa5fdc73a517b84514ff3b
 ---
 

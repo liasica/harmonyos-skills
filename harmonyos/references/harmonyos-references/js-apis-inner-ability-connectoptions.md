@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: ConnectOptions
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > ability > ConnectOptions
 category: harmonyos-references
-scraped_at: 2026-09-10T06:24:32+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:39:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c2d5d8c1a859d0614199a49bb348e743f36076f5ae782fedc057df0458d47c46
 ---
 

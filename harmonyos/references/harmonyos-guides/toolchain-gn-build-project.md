@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/toolchain-gn-
 title: GN构建工程配置HarmonyOS编译工具链
 breadcrumb: 指南 > NDK开发 > 编译工具链 > GN构建工程配置HarmonyOS编译工具链
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:03+08:00
+scraped_at: 2026-12-09T12:39:06+08:00
 doc_updated_at: 2026-05-07
-content_hash: sha256:cf13ba4ddc8f254d82dd5cbcecaceca43dcf26244eb98ba3869363a5393932ff
+content_hash: sha256:e3b56e43b199e51a9b42411d0af305e3403bc52aa99205f8c00ac3065f1d5b11
 ---
 
 ## 概述
@@ -56,7 +56,7 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    在.bashrc文件的最后添加下面一行代码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/YzAWzZnVSMCVgzA1OZHOhw/zh-cn_image_0000002826513175.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF68CB6DF2C906903CA4C79E64FA51BBB36DA7575CC0A130391B85637FB6F27A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Yt5XvzWgSY-ureFbRrW8og/zh-cn_image_0000002829748461.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB89F8CDAFF0C4EB3331DA4007F9A87E2BAB7BC67EC49DFA1424C30306D2CF39)
 
    ```bash
    export PATH="$PATH:/xxx/depot_tools"
@@ -78,17 +78,17 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    直接输入指令sudo apt install python可能会安装失败，需要先输入sudo apt update更新一下可用包的最新列表。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/YPxU_TM9TIm4xASMt41IiA/zh-cn_image_0000002798153174.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=94F54FB53748D42024EEEAC0E270CAE271A58EAAAF99DFE201462F59B2F0BEA3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/dhPMRpzpRHi5iIxlO3s54Q/zh-cn_image_0000002801308606.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5451CBBFA92E9D024485772FA1AE71FABF7F4FB515E01B72E2FCFDC0ECDCF54)
 
    判断python是否安装成功：
 
    输入python显示python版本即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/XU3Etgm1S1ioLR1xNKOMow/zh-cn_image_0000002797993246.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC19D4796CC974EB2BE7C08B8A8F49AB06DF59BE768BBCB0EDA190164DFEBD5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/UrNAEjTpQ-24SAV7hKVKLQ/zh-cn_image_0000002801148664.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC20D123674B3E7442E7184E3A63C503D445E6E477633785ADDD18B8E32623A)
 
 ## GN构建工程适配流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/U6kyEg0GRcWfAs-tubFeeg/zh-cn_image_0000002826633117.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6ADAA71B1A560CB9B08B2FA81EE026A76BCE3ADD23CC6351CC2A4721E786207)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/0OfQXVMzQAuAUJv0tkj4EQ/zh-cn_image_0000002829708519.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB1247DE180F3375372ABD2085AC9F8754CC330DFAF6814578B908802425963D)
 
 1. 新增HarmonyOS平台的宏定义。
 2. 配置HarmonyOS平台的工具链核心信息，涵盖clang工具链路径，sysroot系统根目录以及clang版本等关键参数。
@@ -109,24 +109,24 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    这里主要在build/config/BUILDCONFIG.gn文件中适配HarmonyOS的default\_compiler\_configs和\_default\_toolchain。在GN工程里面，BUILDCONFIG.gn是第一位被解析的，里面定义的变量相当于全局变量，可以被后续所有的.gn文件使用。编译过程中可能会配置一些编译选项以及一些头文件搜索路径。default\_compiler\_configs指向的文件里面会包括一些默认的编译选项以及头文件搜索路径等等。\_default\_toolchain指向了一个工具链相关的函数。具体修改点如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/kykRdcdiQjChDBCg0U72fw/zh-cn_image_0000002826513177.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A6F72FAD5CBCA261610BD0B84C44FB23D596CD9C1AB681D109A5277992AC28F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Uhf619x9T2CsHLRWKUJs2g/zh-cn_image_0000002829748463.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBD56F8F3B090718C4FD9485902FDA3DD9D8D0BA5B967BE2509DA1639742860A)
 2. **设置HarmonyOS平台clang工具链相关路径**
 
    不同平台的工具链会有一些差别，所以需要使用HarmonyOS的工具链。这里主要修改config/clang/clang.gni文件。.gni文件类似于GN的头文件，会被import到各个.gn文件中使用其定义的一些变量。该文件中的核心修改点在于配置指向HarmonyOS SDK的工具链路径。另外还需修改clang\_use\_chrome\_plugins的值为false，HarmonyOS中默认clang\_use\_chrome\_plugins值为false，不设置可能会报错find-bad-constructs文件找不到。
 
    此处ohos\_sdk\_native\_root的值需要对应修改为自己本地HarmonyOS SDK中的native的路径。具体修改点如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ACh2dkObQxGhmw4LPXxYdA/zh-cn_image_0000002798153176.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53E550A5B395E1F7DEB161DA8D92FD383CA9BC79C246A8178189BE8FDBA330E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/nPxqi5VKSQuvZTl4FSnevw/zh-cn_image_0000002801308608.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4159E930660CF9CC5A54AC047C1FAF900A7B68FEABC9F1BCCA020627F6DD7BC0)
 3. **设置HarmonyOS平台sysroot路径**
 
    这里主要修改build/config/sysroot.gni文件，sysroot里面包含了许多头文件搜索路径，配置了sysroot之后，编译过程中会去该目录下搜索需要的头文件。SDK里面会提供大量的头文件，这些头文件都会放在sysroot目录下，所以需要引入HarmonyOS对应的sysroot。具体修改点如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/yK-kxYnPTP6yyNinKhGdow/zh-cn_image_0000002797993250.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=27A40BE7E3D953DC267E3B6C05D203BAF45439920F849A4AFE99FB11707C9CB4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/yREGKty3Tiyu6Cf-6yjKIw/zh-cn_image_0000002801148666.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EBEBD61D768575966A36BE63C4F298D69B26535764DECE4433E25E143DC3B7A)
 4. **修改HarmonyOS平台clang版本**
 
    这里主要修改build/toolchain/toolchain.gni文件，在该文件中配置HarmonyOS对应的clang版本号。具体修改点如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/QJJY8yP2SMeAPAO8zIjw4w/zh-cn_image_0000002826633119.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAE2D3A3FCFC31816945D6F44D32A56E79CE590B088457789D3402D873899538)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ZIu-KJgwTKqAI4F3guB_ZQ/zh-cn_image_0000002829708521.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF861911D6D860F1FA8B5E8CF9C30A42C8439B1D199CC8714511016CFA16AEF2)
 5. **设置各个架构的ohos\_clang\_toolchain**
 
    这里主要是在build/toolchain路径下新建一个ohos/BUILD.gn文件，用于配置ohos\_clang\_toolchain，里面主要配置了HarmonyOS用于启动引导程序的.o文件。同时设置HarmonyOS不同架构(主要包括ohos\_clang\_arm、ohos\_clang\_arm64、ohos\_clang\_x86\_64)的ohos\_clang\_toolchain配置信息。具体添加内容如下：
@@ -239,17 +239,17 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    主要修改/build/toolchain/gcc\_toolchain.gni文件。GN工程里面默认会配置gcc\_toolchain，里面会包括一些tool，例如tool("cc")、tool("cxx")、tool("tolink")等等，编译不同的内容时调用其对应的配置项。这里主要是需要修改tool("solink")、tool("solink\_module")中的rspfile\_content配置以及tool("link")中的link\_comand配置。需要在gcc\_toolchain.gni中template("gcc\_toolchain")下添加几个参数（libs\_section\_prefix、libs\_section\_postfix 、solink\_libs\_section\_prefix、solink\_libs\_section\_postfix ）的识别。这几个参数是指向了上一步骤中配置的用于启动引导程序的.o文件。这些参数会在需要修改的rspfile\_content、link\_comand参数中用到。具体修改如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/B_pNOOCzRWeEj84LtLgTDg/zh-cn_image_0000002826513179.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ABA247E247D242E80937626F3B2D37FF274746B072CAD824E5E8B37952EECB7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/IV0fWmdyT0GISzMQ3BBVAw/zh-cn_image_0000002829748465.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BACF6DB2EA21956741D5785E976688271BE90F351D406DD91821AB1CB16AE51)
 
    修改tool("solink")和tool("solink\_module")中的rspfile\_content为rspfile\_content = "-Wl,--whole-archive {{inputs}} {{solibs}} -Wl,--no-whole-archive $solink\_libs\_section\_prefix {{libs}} $solink\_libs\_section\_postfix"，这里需要用到刚刚定义的参数信息。具体修改如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/kSAasPfHQAemHBa7KQV8FQ/zh-cn_image_0000002798153178.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=47345F86AE95B7261D71D56638B2FCDB59E9DA4B74849A097F064AD64A7C91EF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/y4cE-lsDShaFDP_aOMIxIQ/zh-cn_image_0000002801308610.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B96CC527A2392A373DCBE3B23BDD243B9C31E0B4D42FF3FBBAAB670341BE2BD)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/_3PjBM7XTni6_HI7uLeeuw/zh-cn_image_0000002797993252.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=978837F1172E4DC7F5F9B5E1BFD480E8A985229722C293D53F659C05D08F4986)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/wMv9BNkoSCKX2CfVC0VqhQ/zh-cn_image_0000002801148668.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=E847882A5FE15FC0E88A6A2F0F7184F7DE9C4BC028F7469B788BAA3B23FFF6D2)
 
    修改tool("link")中link\_command为link\_command = "$ld {{ldflags}}${extra\_ldflags} -o \"$unstripped\_outfile\" $libs\_section\_prefix $start\_group\_flag @\"$rspfile\" {{solibs}} {{libs}} $end\_group\_flag $libs\_section\_postfix"，这里需要用到刚刚定义的参数信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/2VW55fT5QcGrOXl_Ap79Bg/zh-cn_image_0000002826633121.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=58C47C43F7302A1EB0C08F4220224F2B1D2657F8DDFC5BF46788B22751E1BD0D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/2fVHuoXWQg6YJN7Gra0kBg/zh-cn_image_0000002829708523.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=8857B7F0AE6388D5EE0A45BF39C34FF91EC7608F8E4ED8477146AA7BF94FF4AD)
 7. **设置HarmonyOS的一些编译参数，将其加入到BUILDCONFIG.gn中**
 
    这里需要在build/config路径下新建一个ohos/BUILD.gn文件，该文件主要是定义了一个config("compiler")，该config会被注册到所有的编译目标，该config里面主要设置了基础的编译选项、宏定义等。
@@ -339,22 +339,22 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    保证可以正确走HarmonyOS支持的编译分支。这里主要是为了防止clang版本号校验失败导致异常。具体修改如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/1ks9sxKlRcCUBrea4DQajQ/zh-cn_image_0000002826513181.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=09B4E6D3585BA10B8B47ED1FD6340B3CDDBA8C5DA980FF8975112EAF693513FA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/pe0G5Sf8SLWlQOjS7DlZtA/zh-cn_image_0000002829748467.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D384FFA794C7D74A5875E21D33A29E5EE48464DCAEB7986121BE7CEFFF60E9C)
 9. **未适配HarmonyOS的三方库走linux编译配置**
 
    当前部分三方库还未适配HarmonyOS，涉及到时可以先走linux的编译配置，例如：需要获取config.h文件时。
 
    修改modules/video\_capture的BUILD.gn。具体修改如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/lk36wcrnThqM7aOEisc-_A/zh-cn_image_0000002798153180.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B28F03F7F9452E2AF004C42A434F20F5A622A20F876B92F13E5B4BECB15AD0C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/wwTKnG12SJylpY2AFxzdpw/zh-cn_image_0000002801308612.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F852C162F008555FC263274EB302D6A79B9EE0157FE0DFC4ECF27CC584ECACC)
 
    修改third\_party/zlib的BUILD.gn。具体修改如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/_sdO-0xsRfG5d-1gosNxew/zh-cn_image_0000002797993254.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DBDF185E0D127FAAB1FD720361CA38C8D4850AD92ACD336B0C88FFFB8504316)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Ib5FtnK7TICPWF1uon_zlQ/zh-cn_image_0000002801148670.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F8BFBD318904477CA14B46F34BC8B6B657EC00C5B866CFC3AC4656D70B21F0)
 
    修改third\_party/libevent中的BUILD.gn。HarmonyOS SDK中没有queue.h头文件，需要使用compat dir目录下的queue.h头文件。具体修改如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/BvJQErc2QTe00nkDj70Krw/zh-cn_image_0000002826633123.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=22A78E7BDF5DFABFA28BD30AF3FD6C5C96643AE48167C9F59B6099393076DD63)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/t9RIDOcSSyG-xC__CieEXA/zh-cn_image_0000002829708525.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D34FDD1EF643B0DD25C8265D9160C6F988732F190FE457A6B79532C3DBC6BB8)
 10. **编译**
 
     先通过GN命令生成对应的ninja文件，然后使用ninja编译命令进行编译。
@@ -382,7 +382,7 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    **问题详情：**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/cmUhtPH6TPy3uiB2kbAAgQ/zh-cn_image_0000002826513183.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C367293D4A7A815133EE172F20723A9920FA1655FED30E74EEEE6A844A79091)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/UoWcsIrORFKys7dfqfxOIA/zh-cn_image_0000002829748469.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C8D5B60447041F455010B2EF9B0462FA9F114380451F6C0C80D05C7E7A9E42A)
 
    **问题原因/解决措施：**
 
@@ -392,12 +392,12 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    修改third\_party/zlib的BUILD.gn文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/eS_qJ-rtSP6LBen4lB683A/zh-cn_image_0000002798153182.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE73265BE27B023B70C7986145979D74693FF5A91C6C6CC839380D13A6C4D06C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/f_XUKuhtTH2Z9-SjAxFCuw/zh-cn_image_0000002801308614.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=83126E4B61B11822B3C1139DB111912771AFB10A412755922F9A9DB42724CD0C)
 2. **python找不到pkg-config文件：No such file or directory: 'pkg-config'**
 
    **问题详情：**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/jrvjJNWbT6yZxCI24fPhlw/zh-cn_image_0000002797993256.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA601C7DEDE5CC6744D09EF5862633BFE1CCFC68CC0B5335B234DB4A0B25204A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/f7qK0D7ZQriLChLW76nQ-A/zh-cn_image_0000002801148672.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEA70EF1D8B79199C35C118229675D6F77108DD4292BEB767B190EF9A2A2B07E)
 
    **问题原因/解决措施：**
 
@@ -412,7 +412,7 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    **问题详情：**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xcvpmfgdQJ6K9-xU3yNDSA/zh-cn_image_0000002826633127.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=19AA78D2E062E8B8588ECEB80411696992849035B46FFE248FE8526FCFCBAEE8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/nBJULtGZSS-U-xff7mguXw/zh-cn_image_0000002829708527.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=513827019D22379B37912DDA6C4E94996326B77DD961A7B497F736CB8F4678F2)
 
    **问题原因/解决措施：**
 
@@ -422,32 +422,32 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    在build/config/compiler/BUILD.gn中删除以下配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/I93caAjTS2yIFP1C1HhJOg/zh-cn_image_0000002826513185.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D766FE96389DBB6D39B77EDFE3B46E9D16869359F02226AA18267C34FD661B7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/6BKLWjb6TuyY-dd_X6x7nw/zh-cn_image_0000002829748471.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBE86CDBB72CF26AB5E2DB7366F0925F8727AD745710E99043901B2E85618B7C)
 4. **WARN类型导致的ERROR**
 
    **问题详情：**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/l_tK7x6uQ86zgg-Qvh8s1A/zh-cn_image_0000002798153184.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E08559353F76A46BC151DAA5B96496C749D7C90D88916C450CECB425097CFC6C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/kNRGGoe9QI6kr8tMzlp_aw/zh-cn_image_0000002801308616.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=93572C2FDF22AFB4AD10DE196E0AA40E2F257FB38FDB51932C4AFEC2540A1618)
 
    **问题原因/解决措施：**
 
    编译器驱动程序有时（很少）会在调用之前发出警告。实际的链接器需要确保这些警告是否也被视为致命错误。为了避免编译中出现因警告而造成出错，可以添加编译参数treat\_warnings\_as\_errors = false，或者去除config(treat\_warnings\_as\_errors)中配置的“-Werror”，详情如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/x8Ztry9sQ96RsXqjGsW7AA/zh-cn_image_0000002797993258.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=373715F0A0A20FA6367D56EB9261C0F0CE713EC8163417B214EFF108FB956700)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/F3-oTi2RTWWJUtGPyxFOSQ/zh-cn_image_0000002801148674.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D809EE3598C9ED3638D8482A95E97F76DE2668925E4F3873AE2F8381BFDD872)
 
    **具体修改：**
 
    * 添加编译指令配置项treat\_warnings\_as\_errors （建议使用）
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/qe9LEOInRNeA2QAIq_IRtg/zh-cn_image_0000002826633129.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=39C97C7CD6FA5AC0CBEE816D8FDF6B95E485EE083368E8F3D7D8E89553311CB4)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/xzZVZrsTQfGOPjr7lZZ_zg/zh-cn_image_0000002829708529.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B7C5A67ABAA5136FDD9001994F2B8C07F70C60A279A71567640E520612EC9E9)
    * 修改源代码，在build/config/compiler/BUILD.gn中删除以下配置。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/tc_4R0tWRzW-I6hUD-82Aw/zh-cn_image_0000002826513187.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=42AEECE09BE30AFB5D7A6B001F1ECC263A13D29F77ACD6C772307FA0ADB03CD2)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/K0MDLuGSTsSmZS7kWcrjFw/zh-cn_image_0000002829748473.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=893C3A9125D400A0F81F8C323313CECC513D6D431CBEE9D372B60F7CE6DF9CEC)
 5. **error: reinterpret\_cast from 'pthread\_t' (aka 'unsigned long') to 'rtc::PlatformThreadId' (aka 'int') is not allowed**
 
    **问题详情：**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/wqR9bUX9S4CTUVK6rc87jg/zh-cn_image_0000002798153186.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=B909BA20DDE3410344DEC2F9330078CAAD8D8BE1BED579063BB8672A1B8CF402)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ThRwdwUORYq1baOmicMC9g/zh-cn_image_0000002801308618.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F26C037D8033A7817A9DE5D42C7A9EE116B223CEFDD8AB60FA672B547BFBE12)
 
    **问题原因/解决措施：**
 
@@ -457,17 +457,17 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    * 首先需要在根目录的BUILD.gn中配置识别HarmonyOS系统的变量is\_ohos：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/x1umy97CRjKRG-k-orzHBg/zh-cn_image_0000002797993260.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE20A37FF56B55D4EF3D752E5BF9EB32DDECF2214F00811FA8BCBFCE6ADED650)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/sVxa3bSlQVeb8im-Ph6b6g/zh-cn_image_0000002801148676.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=98104AC98E3704CC47E4C0390F8DD1FE9F25055F855FB4511C90872B65EE8C43)
    * 修改rtc\_base/platform\_thread\_types.cc业务代码：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/KjaykxlwRaKrKaOCRJcFZQ/zh-cn_image_0000002826633131.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1BF64C5328827044B23F1D8F10477FD737910131C2B268048EF9A8B7F892896)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/qmr5HKAtSjC1VpJe3MGqrw/zh-cn_image_0000002829708531.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=D540D68C09C9F418B3867D8DF592787E97B5669807B00740EF68E00B6798C996)
 6. **fatal error: 'config.h' file not found**
 
    **fatal error: 'sys/queue.h' file not found**
 
    **问题详情：**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/rwLBGPnZTF6qsG1TNs1Rfw/zh-cn_image_0000002826513189.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CC03EBC18706B3A4215C5BDA681D9A19C3FCEC912C8F70F13652236B298AE9F)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/V_lv770JRFmh5er1rzkUWQ/zh-cn_image_0000002798153188.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4F50C609E6A235CBD2060231D43F329E51B0F41B075EFE56C5B202F47523AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Dq-3sl0rSNKC_rXyiM7Jiw/zh-cn_image_0000002829748475.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=298913AF779DBEA7FE7BA341D6A56C4F04905DA0C0B5C360ACABAC6C005C1F4A)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/d3d0jondRMCEkCurUbBTXw/zh-cn_image_0000002801308620.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE5E4784EB15B4CCB111CF2C7B89AB6B6926131B1CB328B020A0FAE3F7E586D)
 
    **问题原因/解决措施：**
 
@@ -479,4 +479,4 @@ HarmonyOS编译子系统是以GN和Ninja构建为基座，对构建和配置粒�
 
    修改third\_party/libevent中的BUILD.gn。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/FuTcn401QFGaVD2HSl5LYg/zh-cn_image_0000002797993262.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2D10719A1EDA1795A3212F06ACBBE6C4B3C5BCB4DB2604120A9BD8A4158E7C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/TCTbPhJhT2GjEBXTrQ8J4w/zh-cn_image_0000002801148678.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=657D87E55325D53B7D01B136071237EEE971C5B623B910AE911FB9FD40E51FD6)

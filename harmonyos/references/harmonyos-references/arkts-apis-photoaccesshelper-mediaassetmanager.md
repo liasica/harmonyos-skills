@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (MediaAssetManager)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Class (MediaAssetManager)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:28:41+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:a890776a92f26aac8d0ad618e684764f752758b70e86789ae434b9e116517e20
+scraped_at: 2026-12-09T12:43:20+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:15d2791e0e88303e33f67a25353244acfa7d4b9e62f2ee8bd3cdc65050b80965
 ---
 
 媒体资产管理类，管理媒体资源读取。
@@ -311,6 +311,7 @@ static requestVideoFile(context: Context, asset: PhotoAsset, requestOptions: Req
 | 201 | Permission denied |
 | 401 | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed. |
 | 801 | Capability not supported.  适用版本：15+ |
+| 23800151 | Scene parameters validate failed, possible causes: A request with the same parameters is currently being processed.  适用版本：22+ |
 | 14000011 | System inner fail.  Possible causes: 1. The database is corrupted; 2. The file system is abnormal; 3. The IPC request timed out. |
 
 **示例：**

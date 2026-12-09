@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OH_EffectBufferInfo
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OH_EffectBufferInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:58+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:86205d75dce90547886196ce1c5a02e5e8c00d434737d1a30e1ec4485ebcbfa3
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-
 title: ArkWeb_Response_
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 结构体 > ArkWeb_Response_
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:56+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:41:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:51d99dd70e9256f7e05650596da15a91774e2da6f4782dd4c1ab73929f0c7a58
 ---
 

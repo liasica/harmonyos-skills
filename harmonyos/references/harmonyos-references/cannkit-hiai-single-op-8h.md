@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit-h
 title: hiai_single_op.h
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 头文件和结构体 > 头文件 > hiai_single_op.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:76b4daab557c91be7a6af2308bdb5cf6319ca84ba8f67ac143b8ece3963c4f26
 ---
 

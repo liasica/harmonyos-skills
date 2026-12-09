@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-safe
 title: 安全访问要求
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > REST API > 安全访问要求
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:30+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a0464144d31cbd33fb0ad5c60e15968d98beb3b3ddf67cf58c7c467bc4bea58d
 ---
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-ticket
 title: 删除活动/景点门票
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 活动/景点门票 > 开发场景 > 删除活动/景点门票
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:51+08:00
+scraped_at: 2026-12-09T12:38:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:46ccc3d6f96716341291a2737a2961d5b97160142ed5b44e37f72a3e065ded3e
+content_hash: sha256:d443a1296bc0242d8b76cedf2ba919578b09d2b8839a20e6ec09f1f8e4a0f788
 ---
 
 用户主动删除，将门票从钱包中移除。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BMOO22AYSNGe1vriZzgZCA/zh-cn_image_0000002826512991.png?HW-CC-KV=V1&HW-CC-Date=20261201T092051Z&HW-CC-Expire=31536000000&HW-CC-Sign=A09F010A0E1DF15C91E7D1F1CD818A9912F3391EC2DFCCD6BB9B31470A21A690)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XFdelIu6RCa6KdEeiX9OUw/zh-cn_image_0000002829748279.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=86782D977CECC728F5AF734AA8816DC327FE2D507D1C3A7E5BC9489B14EA420B)
 
 ## 服务端开发
 

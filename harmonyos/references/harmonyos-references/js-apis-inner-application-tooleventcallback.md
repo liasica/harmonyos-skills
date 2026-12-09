@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: ToolEventCallback (CLI工具事件回调)
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > ToolEventCallback (CLI工具事件回调)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:33+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:274b7ff8738986903106cf269fff348855e2c9eb291b5110848f437abc40acca
 ---
 

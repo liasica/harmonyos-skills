@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-file
 title: "@ohos.file.RecentPhotoComponent (最近图片组件)"
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS组件 > @ohos.file.RecentPhotoComponent (最近图片组件)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:17+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:43:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ab66b16f4ead92ae9b87906929981e07142e60c2e4540b190cadc31e1dfbdc9c
 ---
 

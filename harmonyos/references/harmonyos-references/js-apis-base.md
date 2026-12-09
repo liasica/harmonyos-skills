@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.base (公共回调信息)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 其他 > @ohos.base (公共回调信息)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:04+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f4e3054ab4d7ca23a415e842870639043f36ab9897a4807cb8d4520568355c87
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drm-
 title: OH_MediaKeySession_Callback
 breadcrumb: API参考 > 媒体 > DRM Kit（数字版权保护服务） > C API > 结构体 > OH_MediaKeySession_Callback
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:52b0e97d08f66f841f24c010c1b3c7efdf041acb92770276d75496ff2b43b039
 ---
 

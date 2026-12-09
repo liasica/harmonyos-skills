@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-oh-p
 title: oh-package.json5
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 命令行工具 > 三方依赖管理工具（ohpm） > oh-package.json5
 category: harmonyos-guides
-scraped_at: 2026-11-07T08:02:42+08:00
-doc_updated_at: 2026-11-06
-content_hash: sha256:d3c35c2869c751b92c1ea7e6c769605011c59c69bec8fa77964f0f61d97456a6
+scraped_at: 2026-12-09T12:39:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ebde21c4cc39b06ac6ec1df922939bf431db0a50c86578e24388deb030c5d717
 ---
 
 支持区分工程级与模块级oh-package.json5配置。其中：
@@ -332,7 +332,7 @@ ohpm 存在 dependencies，devDependencies和dynamicDependencies 三种依赖类
 
 ```json5
 {
-  "modelVersion": "26.0.0",
+  "modelVersion": "26.0.1",
   "description": "Please describe the basic information.",
   "exclusions": {
     "@ohos/lib1@1.0.0": ['@ohos/lib1_sub1'],  // 排除远程依赖@ohos/lib1的子依赖：@ohos/lib1_sub1
@@ -382,7 +382,7 @@ OHPM新增了参数化配置功能。开发者可在项目根目录配置一个�
 
 ```json5
 {
-  "modelVersion": "26.0.0",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": './parameterFile/parameterFile.json5', // 开启参数化并指定参数化配置文件路径
   "overrides": {
@@ -581,7 +581,7 @@ AppTest
 
 * 配置格式
 
-  projectPackageJson:<project\_root>=<config\_path>, 其中 projectPackageJson:<project\_root> 部分视做key, config\_path 部分视做value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
+  projectPackageJson:<project\_root>=<config\_path>, 其中 projectPackageJson:<project\_root> 部分视作key, config\_path 部分视作value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
 * 配置示例
 
   projectPackageJson:/storage/Users/currentUser/path/to/Myproject=projectPackageJson.json5

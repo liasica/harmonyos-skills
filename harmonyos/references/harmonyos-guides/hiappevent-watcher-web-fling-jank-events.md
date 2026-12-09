@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: ArkWeb抛滑丢帧事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > ArkWeb抛滑丢帧事件 > ArkWeb抛滑丢帧事件介绍
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:40+08:00
-doc_updated_at: 2026-07-03
-content_hash: sha256:c13104ef2887112cac917b9319165052b3f3476d87dd216d3aa81e706ae2f068
+scraped_at: 2026-12-09T12:38:12+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:652d533ae3145693b668e61b79a499752ca35721e5a00b9409f03c2c73aec0dc
 ---
 
 ## 简介
 
-[ArkWeb](web-component-overview.md)提供了Web组件，用于在应用程序中显示Web页面内容，为开发者提供了丰富的控制Web页面能力。页面滑动一般分为两个阶段：拖滑和抛滑。拖滑指触摸屏幕时的滑动。抛滑指在手指离开屏幕后，页面仍以一定速度滑动。从API version 23开始，支持订阅ArkWeb抛滑丢帧事件，用户在使用应用时滑动Web页面，如果出现抛滑丢帧且卡顿持续时间超过50ms及以上，就会被定义为ArkWeb抛滑丢帧，并生成相关丢帧数据。
+[ArkWeb](web-component-overview.md)提供了Web组件，用于在应用程序中显示Web页面内容，为开发者提供了丰富的控制Web页面能力。页面滑动一般分为两个阶段：拖滑和抛滑。拖滑指触摸屏幕时的滑动。抛滑指在手指离开屏幕后，页面仍以一定速度滑动。从API version 23开始，支持订阅ArkWeb抛滑丢帧事件，用户在使用应用时滑动Web页面，如果出现抛滑丢帧且卡顿持续时间达到50ms及以上，就会被定义为ArkWeb抛滑丢帧，并生成相关丢帧数据。
 
 本文面向开发者介绍ArkWeb抛滑丢帧事件检测原理，以及各字段的含义和规格。如需了解如何使用HiAppEvent接口订阅ArkWeb抛滑丢帧事件，请参考以下文档。
 

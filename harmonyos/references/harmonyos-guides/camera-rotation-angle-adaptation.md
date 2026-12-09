@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotati
 title: 适配相机旋转角度(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 相机旋转 > 适配相机旋转角度(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:13+08:00
+scraped_at: 2026-12-09T12:38:22+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:92f53770bae37bc49ced3d1310497f52ac44b44f09a6bb68d77ad59c99210ea6
+content_hash: sha256:d1706085f0ba739da7199f17cb199eded8f562ab33dcdc51d67de6476f998df3
 ---
 
 屏幕处于不同的屏幕状态时，原始图像需旋转不同的角度，以确保图像在合适的方向显示，效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/t9d-s3JDSfq9CQr6_8vaMA/zh-cn_image_0000002826632205.png?HW-CC-KV=V1&HW-CC-Date=20261201T092013Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA14C9A9628B909468125E122E6C180C8A040C245743449CAA9DC8A04948DF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/aJmhEv-1Q8iTeT1WQM-VxQ/zh-cn_image_0000002829707605.png?HW-CC-KV=V1&HW-CC-Date=20261209T043821Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DAADC7BC34A364775523E79583D4C24D6600EF386DCC3CE1B54A1049E0DC446)
 
 本开发指导将指导开发者在预览、拍照、录像等不同场景下，如何适配相机的旋转角度。
 

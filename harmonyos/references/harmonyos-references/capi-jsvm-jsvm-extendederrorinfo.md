@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: JSVM_ExtendedErrorInfo
 breadcrumb: API参考 > 公共基础能力 > C API > 结构体 > JSVM_ExtendedErrorInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c119fbed0740a2978b5ef0211dfc17e0505db2ed5a9899d677ce652efba5224d
 ---
 

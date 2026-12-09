@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 语言基础类库错误码
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > 错误码 > 语言基础类库错误码
 category: harmonyos-references
-scraped_at: 2026-09-05T06:16:49+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:40:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8599daaece516ebc98580f561e40925ad2fd5a917db96de9e56dafcf9bad9684
 ---
 

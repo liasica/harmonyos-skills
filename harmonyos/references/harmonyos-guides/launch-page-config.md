@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/launch-page-c
 title: 配置应用启动页
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 应用启动页的配置与使用 > 配置应用启动页
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:26+08:00
+scraped_at: 2026-12-09T12:37:40+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:44e5d91c6a8231dd7e54622e71cbe4d0c4cc5f2cfea0e7e7fdf99e8a4ee62728
+content_hash: sha256:88681b772877c6deeb8805a50dc05e908c67eabbdcdc30858b6b8a47a26dada6
 ---
 
 ## 启动页的分类和实现方式
@@ -38,7 +38,7 @@ content_hash: sha256:44e5d91c6a8231dd7e54622e71cbe4d0c4cc5f2cfea0e7e7fdf99e8a4ee
 
 **图1** 默认启动页示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Su3RWz5nTmWoI3aeJ9z2Kg/zh-cn_image_0000002798151762.png?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4730C930CC61F442B0091FC1E0836C8958C2AAA7F51872CB2A4BFDE7291AFAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/2OrI4i4oRRCAYI5wZvg3-w/zh-cn_image_0000002801307178.png?HW-CC-KV=V1&HW-CC-Date=20261209T043740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C63E9E3243A87B9E58CCE2E8765E3AE706027197B1D11B3AA959F19B1741054C)
 
 开发者可以根据应用需要，配置使用自定义设计的图标资源和颜色资源。
 
@@ -77,7 +77,7 @@ startWindow字段提供了增强的启动页配置能力，可用于元素更复
 
 **图2** 增强启动页示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Sp_feElpTzeMkFro8ssVlA/zh-cn_image_0000002797991832.png?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3D7ADBE7E7071A5AA73DCAC50580EF38FB720627F60FF7991D775BC24B920A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/FFtpClzcTP6rVqqQER_sWA/zh-cn_image_0000002801147232.png?HW-CC-KV=V1&HW-CC-Date=20261209T043740Z&HW-CC-Expire=31536000000&HW-CC-Sign=913FAA8C48A78FA1E2436B429B14D9E3121072FD5D492367B0B2EDEE7F4A6A77)
 
 示例如下：
 

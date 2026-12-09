@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: MultiNavigation
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 导航与切换 > MultiNavigation
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:38+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:6db543524c1baa40e35ff8ff7cb374a04d0f2988715d1da1d725ec247329e30e
+scraped_at: 2026-12-09T12:40:32+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:dac532cb443daae77eb2bcd5eb81b1a14df141b690659a22ffcccb1b6ae49450
 ---
 
 MultiNavigation用于在大尺寸设备上分栏显示、进行路由跳转。
@@ -1599,12 +1599,12 @@ export struct PagePlaceholder {
 
 分栏效果演示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/RW9q43FZSciIXpLia1VVew/zh-cn_image_0000002826513547.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=B710396A5CEA8C7CEFD4584439EA69A7F3A6AADD8A8E8F86E05A4379756E6BD0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/VlPs1CdQSL6AhfGIuNrDHA/zh-cn_image_0000002829748833.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A1A55139A2154D7F79C8D7E9AC7A471D35F0D02B48679357CFA111A54D157A0)
 
 主页跳转详情页效果演示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/shnvTUQnQ3CIrlToMz2TrA/zh-cn_image_0000002798153552.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=2988C0A3C1A8EF1F94D88AE24EE0FC2527E7A938C6E3FF0896D2CAD189C2269A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/_NOXIC7QQB2AFM6n2V-VFg/zh-cn_image_0000002801308978.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FD648CB490E9E0BE55F04556B14C6FA4391C6E72412A7F0DDB765B8F3633D99)
 
 全屏类型页面效果演示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/HWYfOaZtQ1mgd_muqo9ATw/zh-cn_image_0000002797993618.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FB0609CB5616B6DCAEDA370BA013DBB77F136F4B795FE41837AC2032A73F483)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/8VbUo58tRtGUaxIkK3FCkQ/zh-cn_image_0000002801149034.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=37912A8466DC8EFA033EDF7B13979E3D39D7FA46A5AF1637FD0B7547170428DA)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: 图形绘制通用属性
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图形绘制 > 图形绘制通用属性
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:06+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e5cb23790e596b098d3ccc7e89c7759272dcc85d03f68fe31c646092354c3a1b
 ---
 

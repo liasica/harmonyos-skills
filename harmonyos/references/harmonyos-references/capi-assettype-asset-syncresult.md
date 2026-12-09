@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asse
 title: Asset_SyncResult
 breadcrumb: API参考 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > C API > 结构体 > Asset_SyncResult
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:40+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:40+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b4657c66bf82a0e1fc45a8ac716e05a10de5e217b08ad2f77132a897af321647
 ---
 

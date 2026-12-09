@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: OH_CryptoPubKey
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 结构体 > OH_CryptoPubKey
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:21+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:70e8cccc4d58e47357bdd05387b86fa04247309205e09192cdddaed59853739a
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: OH_ArkUI_FontWeightConfigs
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > OH_ArkUI_FontWeightConfigs
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:50+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:41:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1b10fe614def2ece525cd0cd84b0eebfa0aa0a469063dd26d51d69f5a9cacd7f
 ---
 

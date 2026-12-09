@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_AccessibilityValue
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_AccessibilityValue
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:51+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6430178ff36a07d4e6e582109b5c8d07b29c9f26437e0394d6a0c891d4c30f72
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-re
 title: 版本说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 版本说明
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:20+08:00
+scraped_at: 2026-12-09T12:39:21+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:71084fcc06f2d752ae33931c0f8530c7857cf8772dabf87123a7f7e86d39bc88
+content_hash: sha256:0b4e02373dfbaa3f8da39de0c68bb40ccf6ae169aecb96e6a36a228ec8d379dc
 ---
 
 ## DevEco Studio 26.0.1 Release
@@ -203,7 +203,7 @@ content_hash: sha256:71084fcc06f2d752ae33931c0f8530c7857cf8772dabf87123a7f7e86d3
 
 如果历史工程的工程级build-profile.json5文件中signingConfigs下的name字段为空字符串，编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/9mVEIwlkQQGjBdQj4fa5Zw/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261201T092119Z&HW-CC-Expire=31536000000&HW-CC-Sign=E871D5E44C2798CBE5A70AAF18A2FDA05ED3EBEF6240BC58A4824BF42DE33632)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/qnnbmro9QyqiiAdAf3V5KQ/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261209T043921Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F40F0EDADCEA733B8D47B9D62BA225C610412B955E13EE1F3304354591FCDC4)
 
 **适配指导**
 
@@ -230,7 +230,7 @@ content_hash: sha256:71084fcc06f2d752ae33931c0f8530c7857cf8772dabf87123a7f7e86d3
 
 如果历史工程使用了Form卡片并且在卡片页面文件（form\_config.json文件src字段对应的值）中直接或间接引用了HSP模块，则编译会报错，并提示相关文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/R82I26MYRi6PKAUoRFlg6Q/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261201T092119Z&HW-CC-Expire=31536000000&HW-CC-Sign=30677FB396A5BA1900B52795CBA29F4FFF008F6EACACB111305A6D8FCF3EE365 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qF3xfFJpTrWu6GJyl3B2DQ/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261209T043921Z&HW-CC-Expire=31536000000&HW-CC-Sign=462EBF1F716013B527BF6DAFE45AF25E334DE2EACE3AC9E359D55608A039D6BA "单击放大")
 
 **适配指导**
 

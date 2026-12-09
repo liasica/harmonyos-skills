@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/realtime-moni
 title: 性能问题定界：实时监控
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 使用Profiler进行性能调优 > 性能问题定界：实时监控
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:24+08:00
+scraped_at: 2026-12-09T12:39:24+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:378b6bfba325c7ca5a8f229ed32a002b0bf2ccf7c1b7086359ef275e6367fdc5
+content_hash: sha256:35f3cb6b809f840d91548c45833e67a9e21ddaad5bf10511ef9666e40b0b6748
 ---
 
 ## 功能介绍
@@ -57,15 +57,15 @@ FPS、GPU、Temperature、\*Device Current泳道显示的是所使用设备的�
 
 * 启停控制
 
-  点击会话区“Realtime Monitor”页签上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/9y46t7fGQCG3Qz1Hw0VFHQ/zh-cn_image_0000002792863820.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=490C3B8710180AA94BFCF765D3134021263A653354B97F87D2312B4A0FB9266D)、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/2cWneZYjT_GZMg3GsPblcA/zh-cn_image_0000002792863818.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=96B8B2E743961B95E9C3A079CD8E32005E7AF05857DFCDFE77F8BBAC2C2ADD27)按钮或工具控制栏上的 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/OWUFVFXGTEKRWEmBgWooBQ/zh-cn_image_0000002821743723.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=20AEB05A988A7866FB79D146764532D57C57AE59D7AABCA26F4FE65E92BDFA8C)、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VVwumLE6Ra-YxJ8eaBWe0A/zh-cn_image_0000002793023778.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D3D9ECF02D29B2256A5CE37A74462735C3059BD57ACB862B193BA5F7432ABD)来即时控制实时监控界面的录制状态。
+  点击会话区“Realtime Monitor”页签上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/zOUTcywnSn2UvZqyX6sJow/zh-cn_image_0000002792863820.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DE78CBD270236E8A5684B4F0C4E3DE36671BC3CD636E970E94F551D32DF262)、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/FUANLRsvQVGY0R3mhVdq7g/zh-cn_image_0000002792863818.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBE593A39FA8BCA05E22EDC32404EDC1B1EB096CFDDFA6A184F6C345984A2B92)按钮或工具控制栏上的 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/s7mYEDmKRkqGqJRapAwc8Q/zh-cn_image_0000002821743723.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0C8DB53CA89F93C9190D8755E279780736E7C3689B131231364F62871B307CA)、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/4abxzSq6TUC-NN1Hb4D-lQ/zh-cn_image_0000002793023778.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB53C50FAF7780E3C82FA196BF3E3B46820C7B06A0588FEFD965B1AA6566CE81)来即时控制实时监控界面的录制状态。
 * 泳道筛选
 
-  点击工具控制栏上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/qnGBz3vUTpGWl20SOe_Wxw/zh-cn_image_0000002792863816.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9041C2AEC683D880AC34B8C98D6DD0E30FCF2270CFBFC0E3CB98BC80E9FB3C9 "点击放大")按钮，可以选择泳道进行筛选。筛选无需录制的泳道，可以降低数据采集本身的开销，但同时会造成数据分析维度的减少。
+  点击工具控制栏上的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QTOA8TgLRTqw23hL516AEQ/zh-cn_image_0000002792863816.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD42D045F9B129897577D187E511A51541D2D5F6F0F9A7F9CB9843876C76C355 "单击放大")按钮，可以选择泳道进行筛选。筛选无需录制的泳道，可以降低数据采集本身的开销，但同时会造成数据分析维度的减少。
 * 详细数据展示
 
   将鼠标悬浮于所关心的泳道数据上时，界面上会出现当前时间点的时间标线以及含有当前时间点上泳道详细数据的Tooltips。更进一步，当您将鼠标悬浮于时间轴上时，实时监控页面内的所有泳道均会以Tooltips展示出该时刻的数据。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Vc_3sA9GRqm0MDK2vbqlnQ/zh-cn_image_0000002821823729.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=D23094320FE59163346C59EA573C6F38C46466331E5F8BA6A7C453E2E9F8E701 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qhFqFfygSjiKEYVdLli0ag/zh-cn_image_0000002821823729.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CFAC5D4F2F31A92E75A0894912D1E4FD725226612ACDAFCF615899BCFF68690 "单击放大")
 
 * 图例选择
 
@@ -80,4 +80,4 @@ FPS、GPU、Temperature、\*Device Current泳道显示的是所使用设备的�
 3. 在设备上启动您想要监测的应用。
 4. 在DevEco Profiler界面左上角选择调优设备、应用、进程。如果您的应用不止有一个主进程（还存在Extension或者Render进程），那么需要手动选择一个想要监控的进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/sNgfYOWPSuivaM1VZbvq8A/zh-cn_image_0000002821743721.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B23584A8FBD2FA4AECECF955F6D0D97376056223AE692AA889C0D77C3324CF1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/a5O7dMeVSf-32YT4ti5z_g/zh-cn_image_0000002821743721.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4F57BCFD0A931E3E173E34E324741FD4E0E8D80ED8D65F8DE34907478A95FCE)

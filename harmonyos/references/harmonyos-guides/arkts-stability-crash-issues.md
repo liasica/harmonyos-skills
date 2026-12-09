@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-stabili
 title: UI相关应用崩溃常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI稳定性故障调试 > UI相关应用崩溃常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:24+08:00
+scraped_at: 2026-12-09T12:37:39+08:00
 doc_updated_at: 2026-10-26
-content_hash: sha256:16c4a9e13c0567bf47b3b590d4f70ec51ddee057de1507ddeaaee3ffed6a8599
+content_hash: sha256:2d01f92cc2ba499673b52875396544eb3e1029d56c42cc15886a4cb494e697df
 ---
 
 本文档整理了一些常见的可能导致应用崩溃的ArkUI API错误用法，旨在帮助开发者了解相关问题，从而避免在实际应用开发过程中犯类似错误。
@@ -31,7 +31,7 @@ Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005c5f09a280
 
 应用通过[OH\_NativeXComponent\_RegisterCallback](../harmonyos-references/capi-native-interface-xcomponent-h.md#oh_nativexcomponent_registercallback)接口注册的[OH\_NativeXComponent\_Callback](../harmonyos-references/capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent-callback.md)回调函数对象以裸指针形式保存在XComponentPattern对象中。这些回调的生命周期由应用控制。如果应用提前销毁了OH\_NativeXComponent\_Callback回调函数对象，将导致裸指针指向非法内存，引发Use-After-Free问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/1JUwqD-WRA2nbnyGBuYeTQ/zh-cn_image_0000002798151696.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A35455B1BA5170D403E4289CA3F92E348B9EECAF33015D614E68C91F0DA7217)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/LeKiJB2wTeaDTbZ7PoW6dw/zh-cn_image_0000002801307116.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E9F033C87BB4D66289FEFFECBB5E5F3003BDD4451C22254CB393A7AD758A3D)
 
 **解决措施**
 
@@ -73,13 +73,13 @@ OH\_NativeXComponent使用裸指针管理。应用侧持有其裸指针。如果
 
 应用闪退并生成如下jscrash崩溃栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/K9AGFbN7RZmS4b_pjqWuFQ/zh-cn_image_0000002797991768.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AEE7713C375CEF651A1EE98CB746A405EBC2221AE99760F928F86E5C5683A47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/RGQ952SdRQKQHnMJDd0MZA/zh-cn_image_0000002801147170.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF9C550722978E4F21205615561388F055CFE44312FACFB4EDDEE50244E693C)
 
 **可能原因**
 
 报错发生在@Consume初始化阶段，原因是@Consume初始化时仅通过key匹配对应的@Provide变量。如果未找到对应的@Provide，就会出现报错（missing @Provide）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/nyJndwMmRYmX_E4W3NL7ig/zh-cn_image_0000002826631637.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC102FEBD58F81BD0D1FB175D4B17D7F476C9187FA30E712902B026FCEA0D3FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/hDrgmsv1QhSNNtvNgLo3cA/zh-cn_image_0000002829707029.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=468CBC5649052E1FD4AEBDE5DA632A23BE67A6C2CC53C176DAA99012E80959DA)
 
 **解决措施**
 
@@ -95,17 +95,17 @@ OH\_NativeXComponent使用裸指针管理。应用侧持有其裸指针。如果
 
 应用闪退并生成如下jscrash崩溃栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/fAwbqwXrRtqah2CcDNe6vg/zh-cn_image_0000002826511699.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=207750D427905D359013F0953491991329AFC034FAD827FD8BEF53B5D4BC02C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/tJldVeVBQDuoHImQNUerVw/zh-cn_image_0000002829746969.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D2CCD23041247EED3D3F131A4A44CDE9CE07C3DFE31AC25C2B8928B7C9336C8)
 
 从API version 23开始，添加对@Link数据源错误的校验，运行时错误变为编译期报错：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/QQ8BvyoaTDWFgfDAsfu01w/zh-cn_image_0000002798151698.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=33D17FFEA4D9A98252F162B2ADD723D1695EB61BC5C9B7A0EE5C46B22E72F843)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/PPo7MvutQ1St_e4rdhKIQw/zh-cn_image_0000002801307118.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=0711708C7AA14461AC360A9E65224E62AB7FB3958E89B87F18A9924A28DE7F6B)
 
 **可能原因**
 
 报错发生在@Link初始化阶段，原因是@Link初始化时会注册到父组件并调用父组件的addSubscriber方法。如果此时数据源的类型与@Link不完全一致，或者使用常量初始化@Link，会导致该方法无法调用，从而引发“is not callable”错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Xhchvk61RvuRo9T0JPzDNw/zh-cn_image_0000002797991770.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A1611435D55BE5C52AA53AD2EF921F81D52491A55FDB11CA991834B2B44E198)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/ZL6Ke_q1REi14G-REkCG4w/zh-cn_image_0000002801147172.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=58C5ED4F69BE14F4E6A9C93718CFB4E45C001DF192887FB1E41BE9CDEC02B4CA)
 
 **解决措施**
 
@@ -121,13 +121,13 @@ OH\_NativeXComponent使用裸指针管理。应用侧持有其裸指针。如果
 
 应用闪退并生成如下jscrash崩溃栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/IMu-nYfuTEyVzCjvyNAjJg/zh-cn_image_0000002826631639.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F26BA2486EE41CF0EED83964D988E89B9EBF7B4B372AC52743130EA68EA59C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/VWKglzQ6S-GpLb8X6KyIgg/zh-cn_image_0000002829707031.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=79EC16EC694D18267798B5E6E11576E37BC298818F14B1181ACB2FCAA937ED9D)
 
 **可能原因**
 
 报错发生在@Provide初始化阶段，原因是@Provide重写需要声明allowOverride。声明后，别名和属性名都可以被覆盖。如果未声明且存在重复的别名或属性名，将导致错误（duplicate @Provide property with name xxxxx）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/JFpvQqmRS-iWwYThGyz8EQ/zh-cn_image_0000002826511701.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F9C215691A7CE1D51AA6866D8535F1A92FF34BB2CEAF6D3A1FB6ADCB6142D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/x6ozzNuyTFSpXM4VmlP0og/zh-cn_image_0000002829746971.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=C057E9F6B2367027EFC3B149C635322A38644980FBC7A3F3A5C35C04D6B2C8DB)
 
 **解决措施**
 

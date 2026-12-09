@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (GestureHandlingResolution)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (GestureHandlingResolution)
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:19+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0bbb98eb1dfb080cf314b8f26af64a2cffe3e839ff7ec62a92e37cbc2ca8128d
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/game-controll
 title: Game Controller Kit简介
 breadcrumb: 指南 > 应用服务 > Game Controller Kit（游戏控制器服务） > Game Controller Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:23+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ca225f399a038fd960bda01fb73ca4df4745607e5d3b95f5a4e2f14620b25b71
+scraped_at: 2026-12-09T12:38:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:04cd20e14d3822b88eecef440940115019a96b695ce34cacf27cedfa3590cbbc
 ---
 
 Game Controller Kit（游戏控制器服务）支持游戏适配控制器外设（当前仅支持手柄），解决玩家操控性问题，保障用户体验。游戏开发者可通过接入该服务轻松实现游戏外设的上下线和按键及轴事件监听等功能。
@@ -21,7 +21,7 @@ Game Controller Kit支持的能力包括：
 
 ### 支持的设备
 
-支持Phone、PC/2in1、Tablet、TV
+Phone、PC/2in1、Tablet、TV
 
 ### 支持的国家/地区
 

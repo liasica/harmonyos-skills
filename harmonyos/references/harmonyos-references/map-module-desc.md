@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-modul
 title: 模块描述
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > 模块描述
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:24+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:55+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4b655207a30f05997cec272370dad15fbd174f2ee87a2d54d6c4770d3c1335af
 ---
 

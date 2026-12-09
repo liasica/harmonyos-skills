@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-cookie-an
 title: 管理Cookie及数据存储
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 设置基本属性和事件 > 管理Cookie及数据存储
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:17+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:f79eb071040bb0909477f277863c091a081badf6d40348953a5fe428777eba1b
+scraped_at: 2026-12-09T12:37:41+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:74be1558d8f8a49e40073d337714b881367b24be05dfc894d8d300e15bee7b5c
 ---
 
 Cookie是服务端生成并发送到客户端的数据。客户端持有Cookie，便于服务端快速识别身份和状态。
@@ -166,6 +166,6 @@ struct WebComponent {
 
 ## 常见问题
 
-### ArkWeb组件对静态资源文件缓存的大小限制是多少？
+### ArkWeb组件对静态资源文件缓存的大小限制是多少
 
 ArkWeb对于单个应用静态资源缓存的大小限制是100M。

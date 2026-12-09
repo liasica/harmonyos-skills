@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 随机生成对称密钥(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 随机生成对称密钥(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:38+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:43f993b28a153757c1965ef25841392eb6c1c69a528156e6febc14f520501020
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:df40d8907de8f3c7340856aebf659d37f2035dcbe43c0c01b59f78f3ba2cd740
 ---
 
 以AES和SM4为例，随机生成对称密钥（SymKey），并获得二进制数据。
@@ -16,9 +16,9 @@ content_hash: sha256:43f993b28a153757c1965ef25841392eb6c1c69a528156e6febc14f5205
 
 对应的算法规格请查看[对称密钥生成和转换规格：AES](crypto-key-generation-conversion.md#aes)。
 
-1. 调用[cryptoFramework.createSymKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)，指定字符串参数'AES256'，创建密钥算法为AES、密钥长度为256位的对称密钥生成器（SymKeyGenerator）。
-2. 调用[SymKeyGenerator.generateSymKey](../harmonyos-references/js-apis-cryptoframework.md#generatesymkey-1)，随机生成对称密钥对象（SymKey）。
-3. 调用[SymKey.getEncoded](../harmonyos-references/js-apis-cryptoframework.md#getencoded)，获取密钥对象的二进制数据。
+1. 调用[cryptoFramework.createSymKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)，指定字符串参数'AES256'，创建密钥算法为AES、密钥长度为256位的对称密钥生成器（SymKeyGenerator）。
+2. 调用[SymKeyGenerator.generateSymKey()](../harmonyos-references/js-apis-cryptoframework.md#generatesymkey-1)，随机生成对称密钥对象（SymKey）。
+3. 调用[SymKey.getEncoded()](../harmonyos-references/js-apis-cryptoframework.md#getencoded)，获取密钥对象的二进制数据。
 
 * 以使用Promise方式随机生成AES密钥为例：
 
@@ -42,7 +42,7 @@ content_hash: sha256:43f993b28a153757c1965ef25841392eb6c1c69a528156e6febc14f5205
     }
   }
   ```
-* 同步方法（调用方法[generateSymKeySync](../harmonyos-references/js-apis-cryptoframework.md#generatesymkeysync12)）：
+* 同步方法（调用方法[generateSymKeySync()](../harmonyos-references/js-apis-cryptoframework.md#generatesymkeysync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -69,11 +69,11 @@ content_hash: sha256:43f993b28a153757c1965ef25841392eb6c1c69a528156e6febc14f5205
 
 对应的算法规格请查看[对称密钥生成和转换规格：SM4](crypto-key-generation-conversion.md#sm4)。
 
-1. 调用[cryptoFramework.createSymKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)，指定字符串参数'SM4\_128'，创建密钥算法为SM4、密钥长度为128位的对称密钥生成器（SymKeyGenerator）。
+1. 调用[cryptoFramework.createSymKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)，指定字符串参数'SM4\_128'，创建密钥算法为SM4、密钥长度为128位的对称密钥生成器（SymKeyGenerator）。
 
    如果开发者需要使用其他算法，请注意修改此处入参的字符串参数。
-2. 调用[SymKeyGenerator.generateSymKey](../harmonyos-references/js-apis-cryptoframework.md#generatesymkey-1)，随机生成对称密钥对象（SymKey）。
-3. 调用[SymKey.getEncoded](../harmonyos-references/js-apis-cryptoframework.md#getencoded)，获取密钥对象的二进制数据。
+2. 调用[SymKeyGenerator.generateSymKey()](../harmonyos-references/js-apis-cryptoframework.md#generatesymkey-1)，随机生成对称密钥对象（SymKey）。
+3. 调用[SymKey.getEncoded()](../harmonyos-references/js-apis-cryptoframework.md#getencoded)，获取密钥对象的二进制数据。
 
 * 以使用Promise方式随机生成SM4密钥为例：
 
@@ -97,7 +97,7 @@ content_hash: sha256:43f993b28a153757c1965ef25841392eb6c1c69a528156e6febc14f5205
     }
   }
   ```
-* 同步方法（调用方法[generateSymKeySync](../harmonyos-references/js-apis-cryptoframework.md#generatesymkeysync12)）：
+* 同步方法（调用方法[generateSymKeySync()](../harmonyos-references/js-apis-cryptoframework.md#generatesymkeysync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';

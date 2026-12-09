@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-api
 title: FAST Kit（算法加速服务）
 breadcrumb: API参考 > 系统 > 基础功能 > FAST Kit（算法加速服务）
 category: harmonyos-references
-scraped_at: 2026-10-11T07:26:34+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:42:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a2df1b247f85de2da01954932d5d61d607c5145d85351f573fb9cc105be77cda
 ---
 

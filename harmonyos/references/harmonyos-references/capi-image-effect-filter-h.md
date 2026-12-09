@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_effect_filter.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_effect_filter.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:32+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b7c7ddeb0748fedad1ef08aee9bbed0001c4178965919f3ae1ee551f9fc0c650
 ---
 

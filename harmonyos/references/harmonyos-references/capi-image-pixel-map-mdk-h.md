@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_pixel_map_mdk.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_pixel_map_mdk.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:34+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4949f2a4f91a06e620300f89255262c5b13cabf9db69c3ae1ad050c04a1560d3
 ---
 

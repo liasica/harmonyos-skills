@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-cust
 title: 实践说明
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置构建流程 > 配置多目标产物 > 实践说明
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:37+08:00
-doc_updated_at: 2026-11-06
-content_hash: sha256:d0a0ca6253d60836ed85429eeb67b563207ba1c62dbc6431d40a99d1725ede1a
+scraped_at: 2026-12-09T12:39:36+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:289a5adfa505c19c7c4f5c64ce3cadbf417ac372404eebbd9e6660bce5bc68dd
 ---
 
 某对外发布应用共有两个版本：
@@ -16,7 +16,7 @@ content_hash: sha256:d0a0ca6253d60836ed85429eeb67b563207ba1c62dbc6431d40a99d1725
 
 可以看出在Community版本与Ultimate版本之间，部分功能存在重合，同时也存在某些特定功能，因此期望通过一次开发实现差异化，根据不同配置完成多种特定运行环境的开发、预览、打包、调试等功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/AY5ng3kgRXWvAlpMfvW7oA/zh-cn_image_0000002820681165.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=E76C6029283BB468FBF419CBC28D19BD2559755D72CB23BF89AA947DAD88A751)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/0uFVJrtRReqX3Oy-89BOkA/zh-cn_image_0000002827030965.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A93B512215162183CE5B25347F13D5FB25553D8337E2A7947676B9F2ABADEB3)
 
 1. 两个不同版本的软件，可能存在差异：如不同的应用标题、应用图标、版本声明。我们可以在工程级build-profile.json5->app{}->products[]中，可以对两种不同的外发版本进行差异化定制，新增两个product：Community和Ultimate。根据已支持的字段进行定制修改。
 
@@ -44,7 +44,7 @@ content_hash: sha256:d0a0ca6253d60836ed85429eeb67b563207ba1c62dbc6431d40a99d1725
        "artifactName": "ultimate_version"
      },
      "bundleType": "app",
-     "compatibleSdkVersion": "26.0.0",
+     "compatibleSdkVersion": "26.0.1",
      "runtimeOS": "HarmonyOS"
    },
    {
@@ -70,7 +70,7 @@ content_hash: sha256:d0a0ca6253d60836ed85429eeb67b563207ba1c62dbc6431d40a99d1725
        "artifactName": "community_version"
      },
      "bundleType": "app",
-     "compatibleSdkVersion": "26.0.0",
+     "compatibleSdkVersion": "26.0.1",
      "runtimeOS": "HarmonyOS",
    }
    ```
@@ -169,4 +169,4 @@ content_hash: sha256:d0a0ca6253d60836ed85429eeb67b563207ba1c62dbc6431d40a99d1725
 
    例：用户需要构建Ultimate版本的且具有vip特性的应用，可以选择product：Ultimate，target：vip，构建后查看产物。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/wqc90nBmSPG8DyXH-iC5Vw/zh-cn_image_0000002820721171.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=510A29528F02121EE7FD2B747050E95B0C6DFB1CE50EFE3161A2B9D3C2844859)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/eBe23DfpRiKgQGuSzAIoiQ/zh-cn_image_0000002798750994.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C576F6CE537096326FFE2C76C9B17675951A5835870148A6209293C8D1D173)

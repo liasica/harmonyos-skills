@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-mode-o
 title: 窗口模式简介
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口模式 > 窗口模式简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:26+08:00
+scraped_at: 2026-12-09T12:37:40+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:3af160bf92c56b8d0534d0ac4edeb772bb5e90f6745f34ec0e08eed9122b45d5
+content_hash: sha256:538cb1e9e9a82902142c87dc8ae0f24f9f7c4ad15b46d6bafe621d1ccf324962
 ---
 
 ## 场景介绍
@@ -165,7 +165,7 @@ content_hash: sha256:3af160bf92c56b8d0534d0ac4edeb772bb5e90f6745f34ec0e08eed9122
 
 分屏模式是指应用窗口占据屏幕的某个部分，与另一个窗口同时显示的状态。当前支持应用内分屏及应用间分屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/S0mXQfg1RbSwg3rAlj0_6w/zh-cn_image_0000002797991800.png?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=99D763BF8168BD401DC9C82E0AC8587098DD62BFC94628507D8ED5693A6AF4F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ZWqYPtO4QrGqWnY5gGNfFw/zh-cn_image_0000002801147202.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD791645B442E6FC4128729C2269DA6188489856651D5E5D8A39D44D89494E8D)
 
 **特点：**
 

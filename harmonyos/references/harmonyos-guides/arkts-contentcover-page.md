@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-content
 title: 绑定全模态页面（bindContentCover）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 绑定模态页面 > 绑定全模态页面（bindContentCover）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:17+08:00
+scraped_at: 2026-12-09T12:37:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:95a39899059351246dc9a439d44a4dd5786900e9f708dbe101b0e97484615b9b
+content_hash: sha256:b11412c2cef7e9d4d6dd3dacc096329d7dcccda3dccb429590a1c02f1da05cee
 ---
 
 [全模态页面（bindContentCover）](../harmonyos-references/ts-universal-attributes-modal-transition.md#bindcontentcover)是全屏模态形式的弹窗交互页面，完全覆盖底层父视图。适用于查看大图，全屏查看文稿等场景。
@@ -244,4 +244,4 @@ struct BindContentCoverDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/lB1E3apaRJSv7vf_CKMIJw/zh-cn_image_0000002826631351.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE07EEA4CA45FE1B33593375465F948DC2A3D8E77329BB1EC3E0B8886C6E3B62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/vZF57rGfT8i-PKYEpuocZg/zh-cn_image_0000002829706743.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB0D0E12F14B7806FE6FA1511DE2664F44F6528C253D59F6F1D987722ACD08A)

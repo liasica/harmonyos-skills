@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/external-log
 title: external_log日志介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > 通用日志 > external_log日志 > external_log日志介绍
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d0dea7e4d7af194206606c9f49d16febf574bed1a9e804c59d8db265375e1610
+scraped_at: 2026-12-09T12:38:10+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fff9fa062ad8660baf1b4fafba50645a1111f10818da86ac11b275c54f0c0319
 ---
 
 ## 简介
 
-从API版本26.0.1开始提供了external\_log日志管理者注册接口，确保故障日志沙箱目录容量达到阈值时通知应用清理删除external\_log文件。
+从API版本26.0.1开始提供了external\_log日志管理者注册接口，确保沙箱故障日志目录容量达到阈值时通知应用清理删除external\_log文件。
 
-external\_log是应用沙箱内的故障日志文件路径，当应用通过HiAppEvent订阅系统事件后，若对应系统事件被触发，系统参数对象params中将包含external\_log字段，开发者可依据该路径读取故障日志文件内容。
+external\_log是应用沙箱内的故障日志文件路径，当应用通过HiAppEvent订阅系统事件后，若对应系统事件被触发，事件参数对象params中将包含external\_log字段，开发者可依据该路径读取故障日志文件内容。
 
 同一系统事件支持多个订阅者，每个订阅者获取的external\_log路径均不同，以确保各订阅者间的操作相互不影响，最多支持前100个订阅者获取独立的日志路径，超出此数量的订阅者将复用相同的日志路径。
 
@@ -25,23 +25,23 @@ external\_log是应用沙箱内的故障日志文件路径，当应用通过HiAp
 
 应用通过订阅系统事件来获取对应系统事件发生时的external\_log故障日志文件内容，其实现原理如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/F-P-izS7RTOYhOPB13C7cg/zh-cn_image_0000002826632097.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC39534FDC48D12CB6603F95C8B657D9B8F236B3EE8DB0EC9C2D04223418F7C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/3dFiTlMtSVyIEElBsdr40A/zh-cn_image_0000002829707495.png?HW-CC-KV=V1&HW-CC-Date=20261209T043810Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADF89222BCA7DB12686813BED67860668C5C9602C3AAD01F1851DF5A7654B68)
 
 详细步骤如下：
 
 1. 应用运行过程中发生对应系统事件，DFX系统故障感知模块触发故障日志采集。
 2. DFX系统将生成的external\_log写入应用沙箱目录。
 3. HiAppEvent监视到应用沙箱目录有新生成故障日志。
-4. HiAppEvent将external\_log字段写入系统事件的事件参数对象params中，随回调一同返回给应用观察者。
+4. HiAppEvent将external\_log字段写入系统事件的事件参数对象params中，随回调一同返回给订阅者。
 5. 应用开发者通过external\_log字段获取故障日志文件内容。
 
 ## 日志规格
 
-external\_log目录包含/data/storage/el2/log/hiappevent、/data/storage/el2/log/watchdog、/data/storage/el2/log/resourcelimit。
+沙箱故障日志目录包含/data/storage/el2/log/hiappevent、/data/storage/el2/log/resourcelimit。
 
 日志规格可参考[系统事件故障日志目录规格](hiappevent-intro.md#系统事件故障日志目录规格)。
 
-沙箱故障日志目录阈值：
+HiAppEvent通知应用清理沙箱故障日志的目录阈值：
 
 1. /data/storage/el2/log/hiappevent/ 目录达到4MB时通知应用清理删除external\_log文件。
 2. /data/storage/el2/log/resourcelimit/ 目录达到1500MB时通知应用清理删除external\_log文件。

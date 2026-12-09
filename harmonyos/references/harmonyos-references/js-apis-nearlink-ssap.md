@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.nearlink.ssap (星闪SSAP连接能力)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.nearlink.ssap (星闪SSAP连接能力)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:35+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:039883b8f0ea5229dfdbfa0891f34222260c8635a7190677cdd8a5758366e927
 ---
 

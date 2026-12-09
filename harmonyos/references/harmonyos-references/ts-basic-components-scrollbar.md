@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: ScrollBar
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > ScrollBar
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:37+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:0ff5ec5ab02972ddc95fe1078dc27bb8858b7974380ee8d9b7cb9c900a8450f1
+scraped_at: 2026-12-09T12:40:29+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fe4352db14441c7dc067b8d3359a8cae3a1dfb866ed1161ecd657f19c188bb48
 ---
 
 滚动条组件ScrollBar，用于配合可滚动组件使用，如[ArcList](ts-container-arclist.md)、[List](ts-container-list.md)、[Grid](ts-container-grid.md)、[Scroll](ts-container-scroll.md)、[WaterFlow](ts-container-waterflow.md)，提供可视化的滚动指示和控制能力，支持自定义滚动条样式。
@@ -165,7 +165,7 @@ struct ScrollBarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/grJUDNXiQRCxW5iJRhzlFQ/zh-cn_image_0000002826513523.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=902C981D6F57EAC2A37A990121E9DD51F5A044608704FFBBA7816269F62F1EBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/8kGhbVzmQCGh6eSWZtGmdw/zh-cn_image_0000002829748809.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=934BA7320ECC6B160F7D46CBC3F7BC8951CE603284A767E83150955729D6ED86)
 
 ## 示例2（不设置子节点）
 
@@ -212,7 +212,7 @@ struct ScrollBarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ymT9rnP1T3evfUJqo7bFjQ/zh-cn_image_0000002798153528.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=30D81D57A1077613979912DF39EF21C6C0E15763FF45EC9021BD9FF6AA90F2FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/SAA9lVm_Sha5pc9GtaprEQ/zh-cn_image_0000002801308954.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3B137DB72E233B08174BD27292C7844105209ECE370311F543A28D7A3734D4)
 
 ## 示例3（支持嵌套滚动）
 
@@ -284,4 +284,4 @@ struct StickyNestedScroll {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Qb0GxzbCSBeYPPHbtGGINg/zh-cn_image_0000002797993594.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BD6E274FBF6681C64230201AD1EFFE51FDDF001CF9CDC3FB8B5641B84478EED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/A3r_ShlSRguKXVfHjJy8aw/zh-cn_image_0000002801149010.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C2112622E5D0BDF9C8E9680025E6C1A432E1F54821FB4D9977C44344D69F43)

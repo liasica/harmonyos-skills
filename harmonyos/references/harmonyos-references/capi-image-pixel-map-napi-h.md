@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_pixel_map_napi.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_pixel_map_napi.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:31+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5cf4ebc732c1554ef259fcccdaa8b49fd7d4a07196a56e4302a3326c77b6c685
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/core-file-kit
 title: Core File Kit简介
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > Core File Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:30+08:00
+scraped_at: 2026-12-09T12:37:43+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:37c0970fd9638edb3e6def2d5c2c0b64bd8700ca866af64ade2cfc41c9e4e921
+content_hash: sha256:85d049a2457084337c5bd1224bdfac86a08818d6483a23814f3e1881629bf1a2
 ---
 
 Core File Kit（文件基础服务）为开发者提供一套访问和管理应用文件和用户文件的能力。帮助用户更高效地管理、查找和备份各类文件，使用户能够轻松应对各种文件管理的需求。
@@ -26,7 +26,7 @@ Core File Kit（文件基础服务）为开发者提供一套访问和管理应�
 
 **图1** 文件分类模型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/OEzg08IZTUeMtwHAGzOwsA/zh-cn_image_0000002826511829.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7B823A607EC108A1179A408AB1F1930256E2790AAAA4654514FA04C30D0789E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/xL7FN6I8ReaLQIVgzLuAYA/zh-cn_image_0000002829747097.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F6DC1B0CDFFF939EBB46EB58D912E005ADFA3CAC8097E6F88230AA619A33D8E)
 
 在Core File Kit套件中提供高性能的[压缩解压缩能力](archive-overview.md)，按照使用场景的不同分为以下类型：
 
@@ -95,7 +95,7 @@ Core File Kit常见的使用场景：
 
 **图2** 用户文件访问框架示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/RYWFEbVjQ0qytSnGb2W1Lw/zh-cn_image_0000002798151832.png?HW-CC-KV=V1&HW-CC-Date=20261201T091930Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D39143C6C5D428B3559C34F1ECF1CF8EB288451093557D70DFFD6314DA4AA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/uJNWyXQES1iKZyC-D176ow/zh-cn_image_0000002801307246.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AAB85A40384F19120F286C1A631248D6F93310869FF3F21CA53823B54A1EA9F)
 
 * 系统应用或三方应用（即图中的文件访问客户端）若需访问用户文件，如选择一张照片或保存多个文档等，可以通过拉起“文件选择器应用”来实现。
 * FilePicker：系统预置应用，提供文件访问客户端选择和保存文件的能力，无需配置权限。FilePicker的使用指导请参见[选择用户文件](select-user-file.md)。

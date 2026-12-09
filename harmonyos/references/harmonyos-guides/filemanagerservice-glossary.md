@@ -3,10 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/filemanagerse
 title: File Manager Service Kit术语
 breadcrumb: 指南 > 应用服务 > File Manager Service Kit（文件管理服务） > File Manager Service Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:55+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:2ddb2724919fe47d1a3c64bab95101304c0f33a119db25329e4c64f8d3cc687e
+scraped_at: 2026-12-09T12:38:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b9d70a10126b38adad9da18f021f6edd0ff1bbf98f9c122bbe1f486160a24a59
 ---
+
+## B
+
+### Badge；文件角标
+
+叠加在文件上的小图标，提供了一种显示扩展信息的方法，可用于突出显示文件信息。例如文件状态标记。
 
 ## F
 

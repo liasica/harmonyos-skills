@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-aipp-
 title: AIPP参数
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型转换 > AIPP转换后数据预处理 > AIPP参数
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:53+08:00
+scraped_at: 2026-12-09T12:38:57+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:6f0143ce399dd74251a0cafd17f5dd1a1c41b7dff562882ff0eed4c3ea089809
+content_hash: sha256:dfefec8c5c2cc6d8e4fdbeaffc9e2e5591daa8feb59bd543d3fb4841ef4d3f2c
 ---
 
 AIPP分为静态AIPP和动态AIPP，两者使用严格区分，静态AIPP模型不能接收模型推理时传入的AIPP参数，不兼容动态AIPP场景，静态与动态AIPP区别详见下表。
@@ -95,22 +95,22 @@ RB/UV通道交换丰富了输入图片的格式，开启RB/UV通道交换后，A
 
 * YUV转BGR
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/8xW_d-zVTZyXqncdNd5G2A/zh-cn_image_0000002797993094.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=00A19D4435B76AA9A64A278F334EA7367149E4223BECBEA89389C5306912F715)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/3IB0Q_FPQoathauALaVx-w/zh-cn_image_0000002801148512.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=E16C2C8FFD8BBD3F63D3C67C4D4DBDF17B126251B1AC72682235D95EF4BC2BE5)
 * BGR转YUV
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/iQXJHJzNSjeVfLxYbQfr9Q/zh-cn_image_0000002826632961.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=C75EE40595D1AFE5131CAEF3A690FFA32DB856258B16B46681FB73A7BC0D7ED7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/NPtB8dFcTdOyAxM_5YMXzg/zh-cn_image_0000002829708367.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=64CB04A5CA15CF976CF672ACC612EFA072849B837217418D10643DBF9839B007)
 
 参考2：BT-601 narrow、JPEG和BT-709 narrow三种类型图片的转换公式。
 
 * BT-601 narrow
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/MFVnoYfoR1uxItYhNVDH3w/zh-cn_image_0000002826513023.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=F757F6AC33F8A14980F9AD4E98FEEED9FB36A5D7EA242E2533B983A0E6CDD6DC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/dxcGCyGVTIWWd-MVwsUpVQ/zh-cn_image_0000002829748311.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C35BE988B62AEF6492C6C89C8D4F4DBF1A96C1CD936EBE4FFCC81616A830A7E)
 * JPEG
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/AAavyOEWSOiT9H82hUOJnQ/zh-cn_image_0000002798153024.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E66FF14133B9A80F7B628E06293F87B9E1A4C6D3396270AA309B023130ADAC9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/OylVlhR2S4mugmfisyGoWA/zh-cn_image_0000002801308454.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF6FBB549539BCA13CC0558DA19BB9BD3849C6E5E59C9A9021C26496B1E6EA6)
 * BT-709 narrow
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/XSTA1YsASaKpBvDBvZdwlg/zh-cn_image_0000002797993096.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D25E7C9481636A0F29E022368B217098A5A537A913CCC9729C91780DD3327E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/F2hxaKIESVGl1ce90WGESg/zh-cn_image_0000002801148514.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=16FC98B75DAB1CFEB181551E4A1FD1149EE8921553CD16F47BAC8B8FFA595B7B)
 
 使用配置文件生成静态AIPP模型时，需要根据以上的公式配置CSC矩阵以及"input\_bias"或者"output\_bias"的值。使用IR定义AIPP CSC功能算子，以及使用CANN Kit接口配置CSC参数时，支持传入目标类型，由系统来填充CSC配置参数。
 

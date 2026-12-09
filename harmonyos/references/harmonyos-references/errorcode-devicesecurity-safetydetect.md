@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: SafetyDetect（安全检测）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > ArkTS API错误码 > SafetyDetect（安全检测）
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:50+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:41:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:23ffc155d125c9168af79c00ec76a8125ac78162e51bc7a17ec12f8112c1716f
 ---
 

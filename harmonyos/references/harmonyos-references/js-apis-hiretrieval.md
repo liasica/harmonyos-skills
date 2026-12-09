@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hiviewdfx.hiRetrieval (应用灰度)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hiviewdfx.hiRetrieval (应用灰度)
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:41+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b5919dd796c1f4e197a5f67069a49313371cdf49c55766ccbbd5e877b99f6b98
 ---
 

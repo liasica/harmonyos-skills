@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: RowSplit
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 栅格与分栏 > RowSplit
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:35+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:c294966f4b8b23107dd1a09412ccb4eec04f79e0a64e328bd0e1852ca38ac1a0
+scraped_at: 2026-12-09T12:40:28+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:098792ba8951ea946eed55453d1c14c628aac829d04e5184e95f960831154cac
 ---
 
 将子组件横向布局，并在每个子组件之间插入纵向分割线。适用于需要横向多区域布局且支持动态调整子组件宽度的场景，如文件管理器的左右分栏、设置页面的双栏布局等。通过可拖拽的分割线，用户可以灵活调整各区域宽度。
@@ -95,4 +95,4 @@ struct RowSplitExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7TyIdrZZQCyk_xmCGauRwA/zh-cn_image_0000002797993538.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=E25CC546DFB6B49F49467240E12C829E93AC96856CE43D32EA6A7049E1CAF835)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/OjRZ7FeQQl2-zDC8wfozsw/zh-cn_image_0000002801148954.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0CD9C6EC460EDD014477B8ADC18BBE0D2F8FD6451FCA37500245F3C6D3C4A87)

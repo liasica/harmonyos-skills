@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-code
 title: OH_AVCodecAsyncCallback
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 结构体 > OH_AVCodecAsyncCallback
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:22+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:48b84eefb73a9a4f7c7194138802b6679cf0326a4b66c678ac172384475f231d
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 卡片状态变量迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > 卡片状态变量迁移
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:13+08:00
+scraped_at: 2026-12-09T12:37:29+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fa9f0c6dcb7477176a741c36cd4dc6f05242ad3cef3504afd4b0f239d9b627ba
+content_hash: sha256:7a7e61243f9dd2fe0fc2c2cdede84370b73d8799525a5eecc45ffcf2cd8fd521
 ---
 
 从API version 23开始，ArkTS卡片支持使用状态管理V2开发，建议开发者使用[V2装饰器](arkts-state-management-overview.md#装饰器总览-1)替代[V1装饰器](arkts-state-management-overview.md#装饰器总览)进行状态管理，以获得更优的组件渲染性能和状态同步能力。
@@ -165,7 +165,7 @@ onFormEvent(formId: string, message: string) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/9ecA7E1fS9Szr3ClqIpqQQ/zh-cn_image_0000002826630965.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14EE30E07C99B3F3BEEFAFED58E5E85DC267927374632E8E2B17BC461CBE117)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/BR-pnNwlQEafDbPmgUxBBA/zh-cn_image_0000002829706359.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B76C6650C755B9F5E0B2878D38800F300B6ADBF32BC79AAD2DB3F48C81B7DD)
 
 ## 卡片跨组件数据共享迁移
 
@@ -296,4 +296,4 @@ struct ChildComp {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/I1jZhgDmTj2dS5A2TYbUOQ/zh-cn_image_0000002826511023.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=735034C9E6A1FFF68914C34D386887DBD27DA280E6976B63A97B4AF2B8988670)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/NsdVKaTvQJOpu9rrkHo8vA/zh-cn_image_0000002829746303.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5D887A48CC1F2EAF68275FECABB5F2460426893FCC73BAAB43E5EC58BC048E)

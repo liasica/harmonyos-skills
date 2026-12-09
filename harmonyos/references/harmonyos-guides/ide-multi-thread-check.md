@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-multi-thr
 title: 方舟运行时检测
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 日志与故障分析 > 故障分析 > 方舟运行时检测
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:18+08:00
+scraped_at: 2026-12-09T12:39:19+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:3a2799721e713eec4547e20b95fa54ca2654f7d558f9453a198f830d3552b82e
+content_hash: sha256:fe22a3fc367f53c90b34e086c2ca859e059d26a8eaab6c774033123e17e0f4fc
 ---
 
 ## 方舟多线程检测
@@ -22,7 +22,7 @@ content_hash: sha256:3a2799721e713eec4547e20b95fa54ca2654f7d558f9453a198f830d355
 
   点击**Run > Edit Configurations >** **Diagnostics**，勾选**Multi Thread Check**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/DQSAoojGSg28GSKgIJ_X6A/zh-cn_image_0000002821743875.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=C576F3D3C4F587055D934926F1292B83F45075FB72F907CC0D9E5AFB424C06ED)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/GPlXCYlgTIeQ6jU0cekIJw/zh-cn_image_0000002821743875.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=173A00C0838397DD32DE429C038456034E17919E80489A7DDE3233D31C8773A7)
 
 * **方式二**
 
@@ -43,7 +43,7 @@ content_hash: sha256:3a2799721e713eec4547e20b95fa54ca2654f7d558f9453a198f830d355
 
    如果是通过方式三调用setMultithreadingDetectionEnabled接口开启，发生多线程安全问题时，该接口支持应用崩溃和不崩溃两种场景。若设置为崩溃，则应用退出并生成cppcrash日志；若设置为不崩溃，应用不会退出，同时生成arktsenvsan日志，此时应用可通过[hiAppEvent订阅地址越界事件](hiappevent-watcher-address-sanitizer-events-arkts.md)来感知多线程安全问题，并生成hilog日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/vQtmX40wQGa6U7pzBfECoQ/zh-cn_image_0000002821823883.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1A1735A024170A26CF7CD5ECD777A62AD8B320A7FC614C2A9F986FF97E1A339)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/H45CSmO_Qv-GEvAmhQLDcA/zh-cn_image_0000002821823883.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=5424041D501BEDD80202DAE0869A80585B56E7A103D24FBEF0CA76CCBA39B118)
 
 ## 方舟native模块加载异常信息增强
 
@@ -57,7 +57,7 @@ content_hash: sha256:3a2799721e713eec4547e20b95fa54ca2654f7d558f9453a198f830d355
 
   点击**Run > Edit Configurations >** **Diagnostics**，勾选**Enhanced Error Info**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/JigCggiYRj--SYnsN8dkJw/zh-cn_image_0000002821743873.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=F164CA5FB963C66DF9E61198C3EF42A024D782685B4A46CA5A454B3C4ED9C9E4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/VGGRFq8BTMaRKOGMxyGXyw/zh-cn_image_0000002821743873.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=5907816BC5F54BFC4A462617A467974E61A0D89782ADDE6D6DB444743C71A9A0)
 
 * 方式二
 
@@ -72,4 +72,4 @@ content_hash: sha256:3a2799721e713eec4547e20b95fa54ca2654f7d558f9453a198f830d355
 1. 运行或调试当前应用。
 2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/oxMI_sxCQ2K8F2tP2GZnoQ/zh-cn_image_0000002792863970.png?HW-CC-KV=V1&HW-CC-Date=20261201T092118Z&HW-CC-Expire=31536000000&HW-CC-Sign=E39DA2701129897A833777903B74B65BF097D844AB0F586BFBBC9737B5416E52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/cD0V4fqtSRaQlA0_a8EJIg/zh-cn_image_0000002792863970.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E4C1ED7907DBB93A3DBA900E84C58FB8F59E970D562BE0D24EDBDC8F8742EC)

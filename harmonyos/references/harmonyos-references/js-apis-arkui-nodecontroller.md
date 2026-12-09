@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: NodeController
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > arkui > NodeController
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:23+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:1dea1aa82a1b95dde298ec5417af29c1d8c3b1f06e9ed0121a3ffde9a1dc73ad
+scraped_at: 2026-12-09T12:40:18+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d80cf2edae033aee96bb4ddd674a56fa68dc60d3e7f2bd8a12a1a970fe0d68a0
 ---
 
 NodeController用于管理自定义节点的创建、显示、更新等操作，并负责将自定义节点挂载到[NodeContainer](ts-basic-components-nodecontainer.md)上，适用于需要在页面中动态创建、更新、复用自定义节点的场景。
@@ -300,7 +300,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/dJcLZE4jQ6WBsz5OObXEag/zh-cn_image_0000002826633239.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092222Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA73E010A92361505835CB9978D1BFAB47A0C289175137F0643B13A33C837BF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/NhqvybBYQq-djX3q2gkdXA/zh-cn_image_0000002829708639.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=005E39DE7E076F4A32C55571CD03B1ACE965B3FC1BBEDE8214FDCEE220D5BF0F)
 
 ### 示例2（添加节点上下树和绑定解绑前后的生命周期回调）
 
@@ -400,4 +400,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/xK5IYBQzQWqY5t8BOMTnjg/zh-cn_image_0000002826513297.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092222Z&HW-CC-Expire=31536000000&HW-CC-Sign=B421403C78E5A5500B4ACE7C37164A59E865A8C6A25E3758154321A7D0BF0125)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Sejry41vQiua3Td9YJKM0A/zh-cn_image_0000002829748583.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=9808D4B6AAC458F22DE090DA61EDE45CDEDCB879097D2F4FDE465948DBF504A6)

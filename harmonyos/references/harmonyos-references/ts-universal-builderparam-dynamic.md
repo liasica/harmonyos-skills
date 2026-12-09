@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: "@BuilderParam装饰器：引用@Builder函数"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 自定义组件 > 组件扩展装饰器 > @BuilderParam装饰器：引用@Builder函数
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:08+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3ceeef61b15a25d3b4ebbaab53c9d7a1a992d1a6d82bb4b1de5257f817051f0a
 ---
 

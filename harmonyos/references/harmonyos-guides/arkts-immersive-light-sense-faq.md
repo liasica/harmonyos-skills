@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersi
 title: 沉浸光感常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 沉浸光感 > 沉浸光感常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:18+08:00
+scraped_at: 2026-12-09T12:37:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7c27ff0cef41e92741e8f7ead87e9a67b63ac86f6c9df61865b8cc3a3dcd2fbb
+content_hash: sha256:7df7fcf50562ebfe6fffb70982a9dc75d099af96180d0410cceb764bc61f6d90
 ---
 
 本文提供沉浸光感开发过程中的常见问题及解决措施。沉浸光感的完整能力介绍及开发指导，请参见[沉浸光感简介](arkts-immersive-light-sense-overview.md)。
@@ -150,7 +150,7 @@ struct MaterialScopeAdaptExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/RQ8lA6MeSg2Z0j6odoiO8Q/zh-cn_image_0000002826511419.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=16C9F7D3496525AD0D693C37BAAE3366325830350BEF08611FC8C5E410967273)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/majXetj0RDKtwwpINCxgfA/zh-cn_image_0000002829746699.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=22537531553A007785D2C3D17573CA986FAB7CE6384BC6CEF59D63AD6F816ECF)
 
 ### 背景色或背景模糊遮挡材质效果
 
@@ -468,13 +468,13 @@ Column() {
 
 * Checkbox可视区域为40\*40的圆形，材质渲染区域为40\*40的矩形。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/V1GHj7AORh24-1slMHmaqw/zh-cn_image_0000002798151424.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=716752E124E9B667BADE7BFB774A03304A5BDEBECF77D18BB85D5308F18384AB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/gDDxkbUPSfusKqtByURk0g/zh-cn_image_0000002801306846.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC185A5229BF525ECFABDC48945B0E97F802D120D123C878FC5EF43A6AF8225A)
 * Text组件可视区域为文本内容，材质渲染区域为100\*40的矩形。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3tU70IMCStGA6ArF42pHMA/zh-cn_image_0000002797991494.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=804C91DBFB706ECFE849CD503A45020EE9DB6C9015391FC57305D5CB3A7D4E67)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/UogUTbz-Q3iQvOndwP2tsg/zh-cn_image_0000002801146902.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=A33492FBF255A9EE046C3821C299AF2312F87C26F415BBAE7A3DD558912949DF)
 * Progress组件可视区域为胶囊形，材质渲染区域为100\*40的矩形。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/LRgT7kF0SEC126f8rxi4Hw/zh-cn_image_0000002826631365.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C021BA60E9DBD5F7762A83447D0520474C15611A7F9F69B62CC4F6053568CD0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Qdse6XBzRG6Tecr_WW7wWA/zh-cn_image_0000002829706757.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2358826FFAD1EC389C62793C62FD2C911C94D23272A44EB9505BC957A8681CC)
 
 **可能原因**
 
@@ -550,7 +550,7 @@ Row() {
 
 同时给组件设置沉浸式系统材质和背景色，材质效果被遮盖。例如TextArea组件设置背景色后，会遮盖材质效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/HzM5l1zzQlCxTH4jJTzkWg/zh-cn_image_0000002826511421.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F7C68FBC8B474863970E2BA8181B97DDEFB0DEA3C07EB3627EFE6DC8140510A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/cicKufjPTOCECyCO-aa6Xg/zh-cn_image_0000002829746701.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A070700206B7BA001024C654B090D4D815AB29938F7EE3EBD8C1EFBE8EF94C2)
 
 **可能原因**
 

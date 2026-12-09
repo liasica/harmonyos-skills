@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drm-
 title: DRM_MediaKeySystemInfo
 breadcrumb: API参考 > 媒体 > DRM Kit（数字版权保护服务） > C API > 结构体 > DRM_MediaKeySystemInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2e067a0bfef6cfbc7feff611bf639c8a00bb7440d5865d04f3f7f18097a998fc
 ---
 

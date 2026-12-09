@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: OS平台API行为的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.2(14) > OS平台能力 > OS平台行为变更说明 > OS平台API行为的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:25+08:00
+scraped_at: 2026-12-09T12:36:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b425fa0606a02ff3f6c39b796768b32724a06704d3b908568ae582021a4093b8
+content_hash: sha256:c4a749726daf32b16505d665df2e42aa8eb92bc18b1d625267be73c2ac1117a5
 ---
 
 ## Ability
@@ -642,7 +642,7 @@ struct zIndexTest {
 
 实现效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/AeeQHKgOT4C70mOAl4cVqQ/zh-cn_image_0000002300492512.png?HW-CC-KV=V1&HW-CC-Date=20261201T091824Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3471CB0083AF62B13669ADC06E0CEC880FBE340CCFD38595060E30E3AE60BBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Z0G-l2uhRoqKDNNerOH-_w/zh-cn_image_0000002300492512.png?HW-CC-KV=V1&HW-CC-Date=20261209T043647Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2F305A8969B431F1CC2A8D0114F879163D4B8C7D3FDA39C7C85604DFDA7B954)
 
 ### 屏幕Display对象rotation和orientation属性变更
 
@@ -1706,7 +1706,7 @@ hdc命令行工具
 hidumper --mem `pidof render_service_`
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/0tBo7-b8RLq4EKoMNgC-9Q/zh-cn_image_0000002334331997.png?HW-CC-KV=V1&HW-CC-Date=20261201T091824Z&HW-CC-Expire=31536000000&HW-CC-Sign=428B414F1ABC4C20CCBC035942C6942A7DB7EFABC8A11728BE5F3582B0DB3694)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/dXTLBm_1QxubA5v0p94ulg/zh-cn_image_0000002334331997.png?HW-CC-KV=V1&HW-CC-Date=20261209T043647Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B705C3634AA407036A6723E4984CC033E3ABE4DD0B0E91640AE1FA1529BA4DD)
 
 变更后：每一列数据后新增一个空格
 
@@ -1714,7 +1714,7 @@ hidumper --mem `pidof render_service_`
 hidumper --mem `pidof render_service_`
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/94cAkTEJTJ2nVNNpcDI7xw/zh-cn_image_0000002334372173.png?HW-CC-KV=V1&HW-CC-Date=20261201T091824Z&HW-CC-Expire=31536000000&HW-CC-Sign=53F27F2EA1C9E5F8EBA138562356618F393CC198B3AE2AAFAF1C0A213964604A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/eAF6XaBxQTiP--Fe_uVB8w/zh-cn_image_0000002334372173.png?HW-CC-KV=V1&HW-CC-Date=20261209T043647Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA74B905408EA9DFD95447ACD2629B7B3CCF88F08BF5BABD3CCD7AB0B8ECB1D8)
 
 其中hidumper、hidumper --mem、hidumper -c [system]变更效果与hidumper --mem [pid]命令效果一致。
 

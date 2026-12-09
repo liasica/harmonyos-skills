@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-erro
 title: ArkTS API错误码
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:57+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:44:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:61976a0cbca5bc4cc39647ab926610e47d723440c51f27267f1c582db53a51aa
 ---
 

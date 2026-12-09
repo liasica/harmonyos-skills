@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 媒体查询
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 组件通用信息 > 媒体查询
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:11+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:51+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:43afa9f5572441b21bd58f57a4aab68a34ca2c6fdc820981e1ba247d1c3eb6c1
 ---
 

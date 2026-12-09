@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.uri (URI字符串解析)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.uri (URI字符串解析)
 category: harmonyos-references
-scraped_at: 2026-09-15T07:04:28+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:40:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0b7cbe0c0ea40fa56088811fbf0af08c12101bf547592fdd608ad0e7564e980f
 ---
 

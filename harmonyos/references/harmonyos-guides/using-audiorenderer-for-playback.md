@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-audiore
 title: 使用AudioRenderer开发音频播放功能(ArkTS)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频播放 > 使用AudioRenderer开发音频播放功能(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:07+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:8306f816514208d00d1c4371abb227d50f47d46f56efd527287e0e229c41eedd
+scraped_at: 2026-12-09T12:38:16+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:bcd1a5d188ca7880a02410397a39868ffe3b33943624ee3d24473fe2bb34171f
 ---
 
 AudioRenderer是音频渲染器，用于播放PCM（Pulse Code Modulation）音频数据，相比[AVPlayer](using-avplayer-for-playback.md)而言，可以在输入前添加数据预处理，更适合有音频开发经验的开发者，以实现更灵活的播放功能。
@@ -30,7 +30,7 @@ AudioRenderer是音频渲染器，用于播放PCM（Pulse Code Modulation）音�
 
 **图1** AudioRenderer状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/mC2nZa8dTiy9fwJmyFUBjg/zh-cn_image_0000002826632131.png?HW-CC-KV=V1&HW-CC-Date=20261201T092007Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9785D3499966D5C3BB3BCF5B8457BB9C1D0BAC783943359D89286EC3332E7A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/uKapPCOATW6m4YPVFHvRAA/zh-cn_image_0000002829707529.png?HW-CC-KV=V1&HW-CC-Date=20261209T043816Z&HW-CC-Expire=31536000000&HW-CC-Sign=17D3E777EE92F0F8F01DD29458541FC306676FD14F646833D63B60891C7E5FD7)
 
 ### 开发步骤及注意事项
 
@@ -223,6 +223,20 @@ AudioRenderer支持枚举类型[AudioSamplingRate](../harmonyos-references/arkts
 若通过AudioRenderer设置的输入音频采样率与设备输出采样率不一致，系统会将输入音频重采样为设备输出采样率。
 
 若为减少重采样功耗，可使用采样率与输出设备采样率一致的输入音频。推荐使用48k采样率。
+
+### 配置音频隐私类型
+
+音频隐私类型[AudioPrivacyType](../harmonyos-references/arkts-apis-audio-e.md#audioprivacytype10)用于控制其他应用直接录制本应用播放的音频（内录），以及音频随屏幕投射输出到远端设备。音频流[StreamUsage](../harmonyos-references/arkts-apis-audio-e.md#streamusage)的用途也会影响上述行为。下文以使用AudioRenderer播放音频为例说明。
+
+使用AudioRenderer时，可以通过[AudioRendererOptions](../harmonyos-references/arkts-apis-audio-i.md#audiorendereroptions8)中的privacyType字段设置隐私类型。该字段为可选字段，默认值为PRIVACY\_TYPE\_PUBLIC，需要在调用[audio.createAudioRenderer](../harmonyos-references/arkts-apis-audio-f.md#audiocreateaudiorenderer8)创建实例时通过options参数进行配置。媒体类音频无需关注privacyType字段，使用默认值即可。在屏幕投射的游戏直播场景中，如需投射VoIP类音频，将该音频流的隐私类型设置为PRIVACY\_TYPE\_SHARED。投射VoIP（Voice over IP，网络语音通话）类音频可能涉及通话内容等个人信息，开发者需要结合业务场景做好用户授权与隐私保护。PRIVACY\_TYPE\_PRIVATE适用于需要禁止音频被其他应用录制或屏幕投射的场景。
+
+各隐私类型的录制与投射行为如下。
+
+| 隐私类型 | 是否可被其他应用录制 | 是否允许屏幕投射 | 说明 |
+| --- | --- | --- | --- |
+| PRIVACY\_TYPE\_PUBLIC | 是 | 是 | 默认隐私类型。媒体类音频可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如STREAM\_USAGE\_VOICE\_COMMUNICATION、STREAM\_USAGE\_VIDEO\_COMMUNICATION），这些VoIP类音频流也不会被屏幕投射。 |
+| PRIVACY\_TYPE\_PRIVATE | 否 | 否 | 音频流不可以被其他应用录制或屏幕投射。 |
+| PRIVACY\_TYPE\_SHARED | 媒体类音频：是  VoIP类音频：否 | 是 | 仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频可以被屏幕投射，但不可以被其他应用录制。  从API版本21开始支持。 |
 
 ### 完整示例
 

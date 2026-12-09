@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossar
 title: ArkUI术语
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > ArkUI术语
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:27+08:00
+scraped_at: 2026-12-09T12:37:41+08:00
 doc_updated_at: 2026-07-09
-content_hash: sha256:e49d1790afe5fc94951710a17147c78e5e83da822460aa663001ca09266ec2e1
+content_hash: sha256:e27fc4292dd6706708b8670cbe5ed8b59afca63612dd6434ddb07379810b0fdc
 ---
 
 ## A
@@ -196,4 +196,4 @@ UI实例的抽象运行环境，UI操作在该上下文中执行并最终反映�
 
 以组件左上角为坐标原点的坐标系，其中向右为x正轴，向下为y正轴。如果为三维坐标系，则由屏幕向外为z正轴。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/1zkqyJJAT0GeAPVENRDqqg/zh-cn_image_0000002798151764.png?HW-CC-KV=V1&HW-CC-Date=20261201T091926Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC0D35A6C9BC96A0637182646BDE9129D36808DBCEBC5241D362CE85E2E17E69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eoc1T_ATRTWFDi1DYyztgA/zh-cn_image_0000002801307180.png?HW-CC-KV=V1&HW-CC-Date=20261209T043740Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3FA81034578E7464BABA83B2C6521437280A5D79B0EB4E52836FBC7A8D362A)

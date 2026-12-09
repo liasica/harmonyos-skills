@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-i18n
 title: TimeZoneRules
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > C API > 结构体 > TimeZoneRules
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:38+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:38+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:389be149449434271a015b53a3409709bd541c75ef1e52d88bf65921e1edaec1
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: SVG标签说明
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图片与视频 > SVG标签说明
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:45+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:8e5682cdeb85c950b929ae094b5ddb41d9c363cd4b60f61bd9048b57def25bd5
+scraped_at: 2026-12-09T12:40:38+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:f9a4b468f759c25571cf01264ebb805cb4096f6631482efaef4f413fd01fda75
 ---
 
 SVG（Scalable Vector Graphics）是可缩放矢量图形，它是一种基于XML（可扩展标记语言）的图形格式，用于描述二维图形和图像。[Image](ts-basic-components-image.md)组件支持的SVG范围，为SVG1.1规范的部分功能。支持的标签以及属性如下：
@@ -123,7 +123,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/HUFw6jCpTVadpIoLm4bDhA/zh-cn_image_0000002798153754.png?HW-CC-KV=V1&HW-CC-Date=20261201T092245Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4AF741AD70E3ADBE105E36A3B357FB56952AD37534C55D7A30C99400F1B6963)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/dUQW8dMMSZyL3sKtB9zAzg/zh-cn_image_0000002801309180.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=48FAA2AA4173F1FB315A54DEFEB7576B29BC0CBD5BB7DFD4B0175FDB96141FCB)
 
 ## 图形效果
 

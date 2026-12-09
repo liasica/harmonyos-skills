@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hiviewdfx.hiAppEvent (应用事件打点)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hiviewdfx.hiAppEvent (应用事件打点)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:15+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:442ecf9cd525c86103ae458d5308ff015848845baff928fa425405fc7092d7e9
 ---
 

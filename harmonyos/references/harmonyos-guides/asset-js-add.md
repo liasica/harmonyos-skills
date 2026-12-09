@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-add
 title: 新增关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 新增关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cea0114471a8431b697d1b1ffe4a7428c23a0610ecc06b38a8b05cc5d58df2e9
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:208c0ef0dc44d2c93fc9e39e7fc4117d30987e28e591c960d9fe9338af327594
 ---
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产新增接口的详细说明：异步接口[add(attributes: AssetMap)](../harmonyos-references/js-apis-asset.md#assetadd)、同步接口[addSync(attributes: AssetMap)](../harmonyos-references/js-apis-asset.md#assetaddsync12)。
+开发者可以查阅API文档，获取关键资产新增接口的详细说明：异步接口[add()](../harmonyos-references/js-apis-asset.md#assetadd)、同步接口[addSync()](../harmonyos-references/js-apis-asset.md#assetaddsync12)。
 
 在新增关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 

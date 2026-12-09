@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-sce
 title: sceneManager （生态查询服务）
 breadcrumb: API参考 > 应用服务 > AppGallery Kit（应用市场服务） > ArkTS API > sceneManager （生态查询服务）
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:51+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9947cc02d72c4d0ee8ed5424af52063b251ce483ad457eefb26cc481494a6122
 ---
 

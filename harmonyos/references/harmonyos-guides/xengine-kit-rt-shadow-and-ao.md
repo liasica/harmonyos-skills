@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xengine-kit-r
 title: 光线追踪阴影和环境光遮蔽
 breadcrumb: 指南 > 图形 > XEngine Kit（GPU加速引擎服务） > 光线追踪阴影和环境光遮蔽
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:25+08:00
+scraped_at: 2026-12-09T12:38:32+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:a47b19290510c8c555e8db556d669fb1469969d4298791d6258dea64cf5a590b
+content_hash: sha256:f9be72c647d5bad9e159ce3c69eccba0fe2052a18cc58a630aa51d34fa6794d8
 ---
 
 从6.0.0(20) 版本开始，新增光线追踪阴影和环境光遮蔽特性。
@@ -34,7 +34,7 @@ XEngine Kit VisibleMask特性提供开箱即用的光线追踪阴影和环境光
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/pIaR_KrTT-mG0do2B7GfXQ/zh-cn_image_0000002797992548.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D84A376CC2830DF64B9C9777E472C3F2C7FBF389C0FCBF9BAEC5F16E10932CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/rqHCljrnQFW9rQ_RtCAkUA/zh-cn_image_0000002801147966.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED8E394035F383335417EB9D5D2EFB46B5308CCD4B684E547FA2DD5692860C89)
 
 1. 当用户进入游戏场景时，调用[HMS\_XEG\_EnumerateDeviceExtensionProperties](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性列表。
 2. 检查返回列表中是否包含[XEG\_RT\_SHADOW\_AO\_EXTENSION\_NAME](../harmonyos-references/xengine-kit-xengine.md#xeg_rt_shadow_ao_extension_name)。若不包含，则当前设备不支持此特性，流程终止。

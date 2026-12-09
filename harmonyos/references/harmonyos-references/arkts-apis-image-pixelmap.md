@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (PixelMap)
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > ArkTS API > @ohos.multimedia.image (图片处理) > Interface (PixelMap)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:40+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e3214dd26de5dce77313c92a950d7a6de1f71f34f147b4153bcfb8c660d300a9
 ---
 

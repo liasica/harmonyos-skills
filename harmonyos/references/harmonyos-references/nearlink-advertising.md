@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/nearlink-
 title: advertising（星闪广播能力）
 breadcrumb: API参考 > 系统 > 网络 > NearLink Kit（星闪服务） > ArkTS API > advertising（星闪广播能力）
 category: harmonyos-references
-scraped_at: 2026-10-17T06:46:40+08:00
-doc_updated_at: 2026-10-16
+scraped_at: 2026-12-09T12:42:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3e2b7b5130149e844585e50e0aecc23695df39120acadc6eb8cf5af170a6e2d0
 ---
 

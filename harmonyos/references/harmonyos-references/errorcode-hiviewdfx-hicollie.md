@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: HiCollie错误码
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 错误码 > HiCollie错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:17+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2b7012fe378d1e8a778aa8d4978be63b9c98529d30100316257739b51216a210
 ---
 

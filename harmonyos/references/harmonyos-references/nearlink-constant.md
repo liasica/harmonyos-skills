@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/nearlink-
 title: constant（星闪公共常量定义）
 breadcrumb: API参考 > 系统 > 网络 > NearLink Kit（星闪服务） > ArkTS API > constant（星闪公共常量定义）
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:19+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6514841c85a3a64982f2b3d79f2470e93e6af7c5e10dfea3d389fd8eb611e89a
 ---
 

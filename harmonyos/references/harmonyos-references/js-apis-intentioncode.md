@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: "@ohos.multimodalInput.intentionCode (意图事件)"
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > ArkTS API > @ohos.multimodalInput.intentionCode (意图事件)
 category: harmonyos-references
-scraped_at: 2026-09-18T06:50:20+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:42:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2dec29bb33e412e8fdc788e32bf45efa86b1ee531a184934a3c4dfef15588e69
 ---
 

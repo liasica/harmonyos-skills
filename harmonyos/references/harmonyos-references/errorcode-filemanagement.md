@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 文件管理错误码
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > 错误码 > 文件管理错误码
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:04+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ad51350559266f4547b9e5a224145bd610730b51da6ed1ff7d3f55b642fa2bcc
 ---
 

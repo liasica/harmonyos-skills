@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: ToolBarItem
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 导航与切换 > ToolBarItem
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:00+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:31+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6c0ecd5095b7559f25d33c3c5d5149e796b6117391aad58cdfb993bc17903722
 ---
 

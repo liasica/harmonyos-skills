@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-
 title: "@StorageLink：AppStorage双向数据同步"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > 状态管理V1装饰器 > @StorageLink：AppStorage双向数据同步
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:931ab8c274353e9a7d7f288f23cb9795b53572eea89f8914569300bd791ac779
 ---
 

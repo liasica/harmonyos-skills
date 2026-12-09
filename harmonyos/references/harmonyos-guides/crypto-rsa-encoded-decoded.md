@@ -3,28 +3,28 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-en
 title: 使用RSA私钥进行编码解码(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用RSA私钥进行编码解码(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:39+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:547b1b8550797ad24efbbc44e8badc4ab697ab092627dfa3baddabd4bd82654b
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:2188481e9117ae1ef0e1efe0750540821f577b9b68439ab3cd1427248f6ed296
 ---
 
 **编码**
 
-1. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair-1)，生成RSA密钥类型为RSA1024、素数个数为2的非对称密钥对（KeyPair）。KeyPair对象中包括公钥PubKey、私钥PriKey。
+1. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair-1)，生成RSA密钥类型为RSA1024、素数个数为2的非对称密钥对（KeyPair）。KeyPair对象中包括公钥PubKey、私钥PriKey。
 
    如何生成RSA非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)和[随机生成非对称密钥对](crypto-generate-asym-key-pair-randomly.md)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
-2. 传入参数[KeyEncodingConfig](../harmonyos-references/js-apis-cryptoframework.md#keyencodingconfig18)，参数PKCS1/PKCS8，调用[prikey.getEncodedPem](../harmonyos-references/js-apis-cryptoframework.md#getencodedpem18)生成编码后的私钥字符串。
+2. 传入参数[KeyEncodingConfig](../harmonyos-references/js-apis-cryptoframework.md#keyencodingconfig18)，参数PKCS1/PKCS8，调用[prikey.getEncodedPem()](../harmonyos-references/js-apis-cryptoframework.md#getencodedpem18)生成编码后的私钥字符串。
 
 **解码**
 
-1. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)生成RSA非对称密钥生成器asyKeyGenerator。
+1. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)生成RSA非对称密钥生成器asyKeyGenerator。
 
    如何生成RSA非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)。
 
    **注意** 
 
    解码应该与编码传入的算法一致。
-2. 调用异步[asyKeyGenerator.convertPemKey](../harmonyos-references/js-apis-cryptoframework.md#convertpemkey18)或者同步方法[asyKeyGenerator.convertPemKeySync](../harmonyos-references/js-apis-cryptoframework.md#convertpemkeysync18)，传入编码后的私钥字符串与编码口令。最后返回密钥对对象（KeyPair），其中包含解码后的私钥。
+2. 调用异步[asyKeyGenerator.convertPemKey()](../harmonyos-references/js-apis-cryptoframework.md#convertpemkey18)或者同步方法[asyKeyGenerator.convertPemKeySync()](../harmonyos-references/js-apis-cryptoframework.md#convertpemkeysync18)，传入编码后的私钥字符串与编码口令。最后返回密钥对对象（KeyPair），其中包含解码后的私钥。
 
 * 编码示例：
 
@@ -32,11 +32,11 @@ content_hash: sha256:547b1b8550797ad24efbbc44e8badc4ab697ab092627dfa3baddabd4bd8
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
   import { BusinessError } from '@kit.BasicServicesKit';
 
-  function prikeyEncoding() {
+  async function prikeyEncoding() {
     try {
       let rsaGenerator = cryptoFramework.createAsyKeyGenerator('RSA1024');
-      let keyPair = rsaGenerator.generateKeyPairSync();
-      let options : cryptoFramework.KeyEncodingConfig = {
+      let keyPair = await rsaGenerator.generateKeyPair();
+      let options: cryptoFramework.KeyEncodingConfig = {
           password: '123456',
           cipherName: 'AES-128-CBC'
       }

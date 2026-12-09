@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: AbilityDelegatorArgs
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > ArkTS API > 接口依赖的元素及定义 > AbilityDelegatorArgs
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:17+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:24364f884693ec1adca8399af506bd7215a4430c15d7b45bb58747367769ff6a
 ---
 

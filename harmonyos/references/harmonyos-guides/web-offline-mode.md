@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-offline-m
 title: 使用离线Web组件
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 使用离线Web组件
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:29+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cfeb0463a9eb2bdcf18172067c0874c0c1e260b5119bc7c99bb9b448ac84682d
+scraped_at: 2026-12-09T12:37:43+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:53a15f8c88b6977d3ca5a3c8f4099ed4c15d431296d180817747149984e8f826
 ---
 
 Web组件能够实现在不同窗口的组件树上进行挂载或移除操作，这一能力使得开发者可以预先创建Web组件，从而实现性能优化。例如，Tab页为Web组件时，页面预先渲染，便于即时显示。
@@ -21,7 +21,7 @@ Web组件能够实现在不同窗口的组件树上进行挂载或移除操作�
 
 如下图所示，在需要离屏创建Web组件时，定义一个自定义组件以封装Web组件，此Web组件在离线状态下被创建，封装于无状态的[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)节点中，并与相应的[NodeController](../harmonyos-references/js-apis-arkui-nodecontroller.md)组件绑定。Web组件在后台预渲染完毕后，当需要展示时，通过[NodeController](../harmonyos-references/js-apis-arkui-nodecontroller.md)将其挂载到ViewTree的[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)中，即与对应的[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)组件绑定，即可挂载上树并显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/rr8IP7hzQIWQ21tNpzd6aA/zh-cn_image_0000002826631755.png?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=374893BCC21596AF5C2C2F7E28EF3868C706F060011CE0FEC5801B16D3F29D95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Oecn_ksGTiqxFbchlRY6ow/zh-cn_image_0000002829707141.png?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=E57826B5E59FE4664B2AB1E9839A744CDC2A9C5A3FB16466881A1722FE751F6F)
 
 ## 创建离线Web组件
 
@@ -42,7 +42,7 @@ import { window } from '@kit.ArkUI';
         console.info('loadContent failed. errorCode: ' + err.code);
         return;
       }
-      let windowClass: window.Window = windowStage.getMainWindowSync(); // Obtain the main window of the application.
+      let windowClass: window.Window = windowStage.getMainWindowSync();
       if (!windowClass) {
         console.info('windowClass is null');
         return;
@@ -187,7 +187,7 @@ import { createNWeb } from '../pages/Common';
         console.info('loadContent failed. errorCode: ' + err.code);
         return;
       }
-      let windowClass: window.Window = windowStage.getMainWindowSync(); // Obtain the main window of the application.
+      let windowClass: window.Window = windowStage.getMainWindowSync();
       if (!windowClass) {
         console.info('windowClass is null');
         return;
@@ -355,7 +355,7 @@ import { window } from '@kit.ArkUI';
         console.info('loadContent failed. errorCode: ' + err.code);
         return;
       }
-      let windowClass: window.Window = windowStage.getMainWindowSync(); // Obtain the main window of the application.
+      let windowClass: window.Window = windowStage.getMainWindowSync();
       if (!windowClass) {
         console.info('windowClass is null');
         return;
@@ -608,13 +608,11 @@ export const restoreNWebs = (uiContext: UIContext | undefined = undefined) => {
 
 ```typescript
 onForeground(): void {
-  // Ability has brought to foreground
   hilog.info(0x0000, 'testTag', '%{public}s', 'Ability onForeground');
   restoreNWebs()
 }
 
 onBackground(): void {
-  // Ability has back to background
   hilog.info(0x0000, 'testTag', '%{public}s', 'Ability onBackground');
   recycleNWebs()
 }
@@ -640,14 +638,14 @@ onBackground(): void {
   + 第一个离线Web组件执行了预渲染，可以直接显示页面内容，比第二个离线Web组件更快。
   + 第二个离线Web组件是复用空闲的离线Web组件，其在UI页面的aboutToAppear的生命周期中动态加载这个url。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BLS-kCyPRkK_xzUkhQtiTg/zh-cn_image_0000002826511813.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DD7A06EB0EFE098EBE2F094ADBEE92D3B9F2EEAC0163A1CE6B4FFA8E646F036)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/x9wfHCX5SS6g-5PkurGUHQ/zh-cn_image_0000002829747081.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=04A2116764657F1BCEBBA7F105BFBAB935242C6378DF740B7E2BD1DA5EB714DE)
 * Page2页面显示单个Web页面，使用复用空闲离线Web组件的方式加载指定url。
 
   + Page2页面可以通过传入参数加载指定url，并允许用户在加载后跳转到其他url。
   + Page2会在NavDestination的onWillHide回调中，让当前Web组件加载空白页并取消与当前UI的关联，为下次复用做准备。
   + Page2页面支持嵌套，即使有多层UI页面嵌套，由于采用复用离线Web组件的方式，Web组件数量不会增加。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UvZaDTMvQEaGXNQ-2s2QBA/zh-cn_image_0000002798151816.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091928Z&HW-CC-Expire=31536000000&HW-CC-Sign=352CD7493BB41F1AB0F11A7C373002B32EBB0B21678A0C588E4D5C8983395675)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Tb8gpL2AT72Ug7FYNLEgZQ/zh-cn_image_0000002801307230.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77FC3B93D6E490D06486CDE47A9C7DDD65F02B053822134CFAA4C7A8CE42260)
 
 **完整示例**
 
@@ -659,15 +657,14 @@ onBackground(): void {
 
    检查是否已在module.json5中添加网络权限，添加方法请参考[在配置文件中声明权限](declare-permissions.md#在配置文件中声明权限)。
 
-```json5
-"requestPermissions":[
-  {
-    "name" : "ohos.permission.INTERNET"
-  }
-],
-```
-
-1. 排查[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)与节点绑定的逻辑。
+   ```json5
+   "requestPermissions":[
+     {
+       "name" : "ohos.permission.INTERNET"
+     }
+   ],
+   ```
+2. 排查[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)与节点绑定的逻辑。
 
    检查节点是否已上组件树，建议在已有的Web组件上方加上Text（请参考以下例子），如果白屏的时候没有出现Text，建议检查[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)与节点绑定的情况。
 
@@ -682,6 +679,6 @@ onBackground(): void {
      }
    }
    ```
-2. 排查Web可见性状态。
+3. 排查Web可见性状态。
 
    如果整个节点已上树，可通过日志[WebPattern::OnVisibleAreaChange](../harmonyos-references/ts-universal-component-visible-area-change-event.md#onvisibleareachange)查看Web组件可见性状态是否正确，不可见的Web组件可能会造成白屏。

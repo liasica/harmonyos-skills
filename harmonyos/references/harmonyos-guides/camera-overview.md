@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-overvi
 title: Camera Kit简介
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > Camera Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:12+08:00
+scraped_at: 2026-12-09T12:38:20+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:ed919d2bc93d5e4b6ecd27b3d98e0cf1c538ce36dc5ece4d956e5918acb322f4
+content_hash: sha256:d8d0094d4404a3ea854cbf7799da8ba669c870cb753423f1e63432a4e3e6e0ac
 ---
 
 开发者通过调用Camera Kit（相机服务）提供的接口可以开发相机应用，应用通过访问和操作相机硬件，实现基础操作，如预览、拍照和录像；还可以通过接口组合完成更多操作，如控制闪光灯和曝光时间、对焦或调焦等。
@@ -28,7 +28,7 @@ content_hash: sha256:ed919d2bc93d5e4b6ecd27b3d98e0cf1c538ce36dc5ece4d956e5918acb
 
 **图1** 相机工作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Z9_QvyioSIOq2pO3-lnoyA/zh-cn_image_0000002826512249.png?HW-CC-KV=V1&HW-CC-Date=20261201T092012Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0FF67C7780AAD0013011362AABA018A2F3D393EEEB1D5DBD8427826347CE71E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/iY1nHzc_Q5S7ommru4W_vg/zh-cn_image_0000002829747529.png?HW-CC-KV=V1&HW-CC-Date=20261209T043820Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFBCB3DCC1C481C5913FE2624BA2B11BA6859B18271490D1CAFE3AAA17E396AE)
 
 为便于开发者更好地开发相机应用，建议先了解相机开发工作流程，再了解相机的开发模型（如图2所示）。
 
@@ -38,7 +38,7 @@ content_hash: sha256:ed919d2bc93d5e4b6ecd27b3d98e0cf1c538ce36dc5ece4d956e5918acb
 
 **图2** 相机开发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/PCTAgefuSWS1kVW7Lc2XKw/zh-cn_image_0000002798152252.png?HW-CC-KV=V1&HW-CC-Date=20261201T092012Z&HW-CC-Expire=31536000000&HW-CC-Sign=56E157C78A37791ACFDD3D2583760B666D65966931FDA466E25C1F7EBD0854D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/dpw69UQWS6GxuBLC75rCJg/zh-cn_image_0000002801307680.png?HW-CC-KV=V1&HW-CC-Date=20261209T043820Z&HW-CC-Expire=31536000000&HW-CC-Sign=634A16EEED0F318D20BB4534DFF3FDD0055202AAC78FB87AB40E55022299EE4E)
 
 ## 模拟器支持情况
 

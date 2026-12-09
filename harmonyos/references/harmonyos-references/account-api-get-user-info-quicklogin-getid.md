@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: 一键登录获取华为账号绑定号码和UnionID/OpenID（不推荐）
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > REST API > 附录 > 一键登录获取华为账号绑定号码和UnionID/OpenID（不推荐）
 category: harmonyos-references
-scraped_at: 2026-10-29T08:02:33+08:00
-doc_updated_at: 2026-10-28
+scraped_at: 2026-12-09T12:43:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1b36f4ab4fe8f5840346c1e4c9edac90b76840db9cfb102506e41db8b344f3a1
 ---
 

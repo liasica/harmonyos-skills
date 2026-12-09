@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AudioRecordingManager)
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > @ohos.multimedia.audio (音频管理) > Interface (AudioRecordingManager)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:18+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:03d6c294d4d310427fbc05c17df1a1d555df57be6cc87bb715da652f214c833a
 ---
 

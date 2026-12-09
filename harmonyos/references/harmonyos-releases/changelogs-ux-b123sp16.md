@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: UX样式或效果的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.2(14) > OS平台能力 > OS平台行为变更说明 > UX样式或效果的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:25+08:00
+scraped_at: 2026-12-09T12:36:47+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:ced0d5f8dee5f9a58b589c15d53d31d349629dea3ecf628e0b31779d9872fd28
+content_hash: sha256:bee264874e7a6dc2f4beedac9be2fa1df87bc7701566bf122492104a19168a40
 ---
 
 ## borderImage的outset属性按照实际的延伸距离来绘制边框向外扩展的效果
@@ -86,11 +86,11 @@ API version 14及以后，设备宽度在600-840vp间时，默认显示居中弹
 
 变更前：设备宽度在600-840vp间时，SheetOptions中的preferType设置为SheetType.POPUP，实际显示居中弹窗样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-gZSqyp1QxWzolmfNT172Q/zh-cn_image_0000002334372189.png?HW-CC-KV=V1&HW-CC-Date=20261201T091824Z&HW-CC-Expire=31536000000&HW-CC-Sign=640F5AB2AABB2CCB60A6A76C151A815B23999EDB6F7D918B18335C47AB8EC512)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/yDxhLu0qQPaz5ZO1KW4gUw/zh-cn_image_0000002334372189.png?HW-CC-KV=V1&HW-CC-Date=20261209T043647Z&HW-CC-Expire=31536000000&HW-CC-Sign=70E0EE3C3188920ED3166DB5FF3CC8D5C83019E070DB46F37EDF55F3C09BF8A3)
 
 变更后：设备宽度在600-840vp间时，SheetOptions中的preferType设置为SheetType.POPUP，实际显示跟手弹窗样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/pc40k5OvQXSRFGogfUrqhg/zh-cn_image_0000002334332009.png?HW-CC-KV=V1&HW-CC-Date=20261201T091824Z&HW-CC-Expire=31536000000&HW-CC-Sign=24EED89DC5365CBA23F2BECFEC93F817284B03C5B708403A41AA1B7E70B82CD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/hcEBNlUCRZWQis8hSFaKpw/zh-cn_image_0000002334332009.png?HW-CC-KV=V1&HW-CC-Date=20261209T043647Z&HW-CC-Expire=31536000000&HW-CC-Sign=81694D9C6F38D04DCB678D75AA857E3DFA034D7BE44F72DC7615127675D8430B)
 
 **起始API Level**
 

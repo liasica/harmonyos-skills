@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 开发hvigor插件
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 扩展构建能力 > 开发hvigor插件
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:39+08:00
+scraped_at: 2026-12-09T12:39:37+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:2708116b4dc233acf1528ec013eb524eb7064f26da8237e781bf287e4b33d6e3
+content_hash: sha256:7ddcd85d64055c25a34000643a04dace9a4f2c37217efa9d5d912d8834750653
 ---
 
 Hvigor允许开发者实现自己的插件，开发者可以定义自己的构建逻辑，并与他人共享。
@@ -22,7 +22,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
 
 若开发者需要创建新的构建脚本，推荐将这些脚本统一放在工程或模块的scripts目录下，以便与应用代码进行隔离，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/dV4GqbNwSESPyo6w0vIb-w/zh-cn_image_0000002792001020.png?HW-CC-KV=V1&HW-CC-Date=20261201T092138Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB13D38926EBA7A4BA1C95D0D7A57217A21972DBBDDFFCAD37005F782F83267A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/c6xzyuIWQoG-xNtOOFUyzg/zh-cn_image_0000002827190917.png?HW-CC-KV=V1&HW-CC-Date=20261209T043937Z&HW-CC-Expire=31536000000&HW-CC-Sign=61F24B22F9D1A96F57B8D572DE87C7CC220108FDDAB891A87EB94A4D3EC348AB "单击放大")
 
 以工程级hvigorfile.ts脚本为例，开发步骤如下。
 
@@ -62,7 +62,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
 
    执行Hvigor命令时，在Hvigor生命周期配置阶段执行插件中的apply方法。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ZS_-g06cQXiZpcvfCY6ECQ/zh-cn_image_0000002820720987.png?HW-CC-KV=V1&HW-CC-Date=20261201T092138Z&HW-CC-Expire=31536000000&HW-CC-Sign=B395D0191E8F82F18003F4179CF00ADF302784DDA2AB7C000E901CA19ECC6A22)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/GM5W8-p5S7CB-fFB1u2hnw/zh-cn_image_0000002798750990.png?HW-CC-KV=V1&HW-CC-Date=20261209T043937Z&HW-CC-Expire=31536000000&HW-CC-Sign=BED5DB15E61C0FE26BDFB9AA6C958914081BAE8217D4A3FCAA1856A5EBBD5008)
 
 ## 基于typescript项目开发
 
@@ -96,7 +96,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
    tsc --init
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/k5ARB4ATQUKI4BmK138izw/zh-cn_image_0000002820720985.png?HW-CC-KV=V1&HW-CC-Date=20261201T092138Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BCF1064875C990D32335016AA241E301B4924834817D88925B47B6995038B6F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/85m62iLKQ4G4PTsfmPAx9A/zh-cn_image_0000002827030963.png?HW-CC-KV=V1&HW-CC-Date=20261209T043937Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF500527CCFAA7FCEA6CA5EACA9691A9229A19D676DDB8B1A7482EF57F93E60F)
 5. 删除verbatimModuleSyntax字段。
 
    检查tsconfig.json文件是否存在verbatimModuleSyntax字段，如果存在且配置为true，会导致无法使用ESM语法，编译时会报错，因此需要删除该字段。
@@ -183,7 +183,7 @@ typescript项目本质上是一种npm项目，插件发布流程遵循npm发布�
 
    如果编译时报以下错误，请检查初始化项目时是否[删除了verbatimModuleSyntax](ide-hmos-hvigor-plugin.md#li88369101451)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/BwbdCFDAThGUauk07psKOg/zh-cn_image_0000002792001018.png?HW-CC-KV=V1&HW-CC-Date=20261201T092138Z&HW-CC-Expire=31536000000&HW-CC-Sign=1965E9798C30D4150ECE50BCD042A84E4BB5D79959F384E7BEC9A0D1193389C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/pZtLnw2FSmCdeS7QV0ZQmQ/zh-cn_image_0000002798591072.png?HW-CC-KV=V1&HW-CC-Date=20261209T043937Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A25F9F84835DAA2593E67FED7298B8CA822C2C62AC6D660331F935FB451B2F0)
 4. 发布npm包。
 
    执行如下命令，将npm项目打包并发布至镜像仓库。

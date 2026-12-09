@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/itc-with-emit
 title: 使用Emitter进行线程间通信
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 进程线程通信 > 使用Emitter进行线程间通信
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:54+08:00
+scraped_at: 2026-12-09T12:38:04+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:24d8a68e6560ac02c5dc0bf8c05170a2799eb68217976c9d1dc057860b4ac444
+content_hash: sha256:1f11d5bc5d96598ecf290c99dc3dae85d6f0fec9f9b01c12cebf5549e5fbfead
 ---
 
 Emitter是一种作用在进程内的事件处理机制，为应用程序提供订阅事件、发布事件、取消事件订阅的能力。
@@ -18,7 +18,7 @@ Emitter用于同一进程内相同线程或不同线程间的事件处理，事�
 
 Emitter通过维护一个内部事件队列，来进行任务分发。应用需要先订阅某个事件并设置好该事件的回调方法，当应用程序发布事件后，就会往队列里面插入一个事件。任务队列会串行执行队列里面的任务，执行任务时会调用该任务订阅者的回调方法进行事件处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/qYVe71nVSwyq43xifj79Kw/zh-cn_image_0000002797992172.png?HW-CC-KV=V1&HW-CC-Date=20261201T091954Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E7437AC226A93808ADE1AFFFD66910A927BED5C9931BFCC1878606230481C42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/YDpJSp76QGOVcuqffxJRVw/zh-cn_image_0000002801147566.png?HW-CC-KV=V1&HW-CC-Date=20261209T043804Z&HW-CC-Expire=31536000000&HW-CC-Sign=332FB594E9496A40E563556714267AF20C8D220B3EC3285289FFB5B58C6C2572)
 
 ## 接口说明
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.userIAM.userAuth (用户认证)"
 breadcrumb: API参考 > 系统 > 安全 > User Authentication Kit（用户认证服务） > ArkTS API > @ohos.userIAM.userAuth (用户认证)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7746d4991c681cf92a130a507d133841e10e87e2e2c060b6852d7fa50631a1ea
+scraped_at: 2026-12-09T12:41:55+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fbfa3627b3c40e6044de4c7c99a9cf99b1a28b25a40bc09e8c5e04b65740cef1
 ---
 
 **userAuth**模块是HarmonyOS系统中用于用户身份认证的核心模块，提供了设备解锁、支付验证、应用登录等场景下的身份认证能力。
@@ -49,7 +49,7 @@ content_hash: sha256:7746d4991c681cf92a130a507d133841e10e87e2e2c060b6852d7fa5063
 * **[UserAuthInstance](js-apis-useriam-userauth.md#userauthinstance10)**：用户认证实例类，提供认证执行、取消、事件订阅等能力。
 * **[UserRecognitionMgr](js-apis-useriam-userauth.md#userrecognitionmgr)**：用户识别管理类，提供查询和订阅识别结果的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/B5E1v-fnRMyTsKeYDwd4vg/zh-cn_image_0000002826514467.png?HW-CC-KV=V1&HW-CC-Date=20261201T092409Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC5C580CCF0A86DC1A5D3C7F49C18FC16DC20F8B2E75BA1ED15027A5AC9DC67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/n326edSyRY2H1iGbIH9P5A/zh-cn_image_0000002829749743.png?HW-CC-KV=V1&HW-CC-Date=20261209T044153Z&HW-CC-Expire=31536000000&HW-CC-Sign=854021DC265080E47A5E0C88314478362F47D5CF6FCBB6EC0C94977E386AAF9A)
 
 ## API组合使用关系说明
 

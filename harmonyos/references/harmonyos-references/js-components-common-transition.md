@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 转场样式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 组件通用信息 > 转场样式
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:59+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:5ffc20a2c130cf4019f4a9007afe15599c3e79162067da9528d7c31c06d2e922
+scraped_at: 2026-12-09T12:40:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8d64013ff9d07042727ab215f9a57deffa060154f44155da9d3eca2460fb7824
 ---
 
 **说明** 
@@ -35,7 +35,7 @@ content_hash: sha256:5ffc20a2c130cf4019f4a9007afe15599c3e79162067da9528d7c31c06d
 
    **图1** 共享元素转场默认效果
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/CBPhQFc8RdmjL4N7KZpYIg/zh-cn_image_0000002826514099.png?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=7396DD241372EAC23BA3C4ECAD3DF654CAB61AF1A886A59BF2A45709E46440BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/n6_7c9bpTYara7kezjCr7Q/zh-cn_image_0000002829749379.png?HW-CC-KV=V1&HW-CC-Date=20261209T044050Z&HW-CC-Expire=31536000000&HW-CC-Sign=336DB32CD41FA463E38D759002D04A2F59AD050E3D1B97E90BC8E0CF56E2DDD3)
 3. 共享元素动画对元素的边框、背景色不生效。
 4. 共享元素转场时，由于页面元素会被隐藏，故页面元素配置的动画样式/动画方法失效。
 5. 动态修改shareid5+：若组件A的shareid被组件B的shareid覆盖，组件A的共享元素效果将失效。即使后续修改组件B的shareid，组件A的共享元素效果也不会恢复。
@@ -213,7 +213,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/vWVBQft_T32cdZ7jv3uG0A/zh-cn_image_0000002798154100.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=98DBE4DABFAE7F448654AE551A136BFBA2A4BA7C934AD4905014ADAB338D7F75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/mqctJsQBQv-LZ9y2xVugww/zh-cn_image_0000002801309528.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044050Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93DE8C5BC52CC857BCD8BC1435C6F37AD2489C905A6F3D1FB6F92C8D6AF4034)
 
 ## 页面转场样式
 
@@ -234,11 +234,11 @@ export default {
 
    a. push场景下：进入页面栈的Page2.js应用transition-enter描述的动画配置；进入页面栈第二位置的Page1.js应用transition-exit描述的动画配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/mSWHrBJwRYCkCRrIRR925w/zh-cn_image_0000002797994168.png?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=7323DDCC1F810F85FEA0B7E7D72B09DEB89DC0DCCE83A2D363ABEC3A92BB8130)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/jiERZovfQEKDsLq-hO6icQ/zh-cn_image_0000002801149582.png?HW-CC-KV=V1&HW-CC-Date=20261209T044050Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABCDAF8A4D478E689A7684B6529954C0DCACD3859E9C8F7EC49D13B3A4DEC2F6)
 
    b. back场景下：退出页面栈的Page2.js应用transition-enter描述的动画配置，并进行倒播；从页面栈第二位置进入栈顶位置的Page1.js应用transition-exit描述的动画配置，并进行倒播。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1yW84uLiRseCF42cOqPaBg/zh-cn_image_0000002826634037.png?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=397E1CB90B6BB6D0D4E83B98AB9B61949C0EDE50B6E09C42C2E5E0B4CD48B53A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/jlqNk4lKSQyJUeGgNxrgiQ/zh-cn_image_0000002829709437.png?HW-CC-KV=V1&HW-CC-Date=20261209T044050Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF78C00B3CD7F8EC2DC074484A749046686A7A5F7BCF75A28D5A2BACC3B16B8)
 
 ### 示例
 
@@ -377,4 +377,4 @@ Page1有一个不透明盒子，点击盒子会跳转到Page2，当点击Page2�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ivfJi87GTyqjv2kRdlEMgw/zh-cn_image_0000002826514101.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092259Z&HW-CC-Expire=31536000000&HW-CC-Sign=318AC6605786CE5C8F0FF4408922E3E86D8273D0F26A0C765E60E09152B8F3C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/VSpbG_2cRcGK5aDIC0b8tA/zh-cn_image_0000002829749381.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044050Z&HW-CC-Expire=31536000000&HW-CC-Sign=73866E72DE77CE67B07DFABFD9D2712F6BC7BFDB34C4BAB8344BB43AA41533AF)

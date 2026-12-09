@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/component-gui
 title: 使用RecentPhoto组件获取最近一张图片
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 使用RecentPhoto组件获取最近一张图片
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:17+08:00
+scraped_at: 2026-12-09T12:38:25+08:00
 doc_updated_at: 2026-04-30
-content_hash: sha256:59a23c8a1d5dc5dbe964113352b00a02bbb80d665b76675dcee556a70595e126
+content_hash: sha256:26381bbbdcbf3666e6ab916283db83383e6a6f92351b2d7c2225ae6a65c53f56
 ---
 
 应用可以在布局中嵌入最近图片组件，通过此组件，应用无需申请权限，即可指定配置访问公共目录中最近的一个图片或视频文件。授予的权限仅包含只读权限。
 
 界面效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/7r2TnFWhSZKD661WRF0Ziw/zh-cn_image_0000002826632259.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=A844E7346A82261A5F70CDFC384F020FE511CBA09BE3954C9DEAB41ACC961295)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/fEl4ijj_TxuZO_eTnSo-ag/zh-cn_image_0000002829707661.png?HW-CC-KV=V1&HW-CC-Date=20261209T043825Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E988969CD659E0EF189FEF6DF020CD7D009597053C8F948BD32A2B1F6FF120F)
 
 ## 开发步骤
 

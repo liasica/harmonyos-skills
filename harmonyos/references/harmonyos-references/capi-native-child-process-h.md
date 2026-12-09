@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_child_process.h
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > C API > 头文件 > native_child_process.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:36+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:52+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6e7b9037c44059818a45f5b9f18e9dd6f6c5d630b7dde63c7ff6e9e0375fb12b
 ---
 

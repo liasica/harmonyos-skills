@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-nat
 title: so信息可视化
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > so信息可视化
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:17+08:00
+scraped_at: 2026-12-09T12:39:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4f9b17777c9e76be67c105b0ba9c6c2c10f75c6e8734575d33f1254b2bc452c7
+content_hash: sha256:01b058dc857e4594f6b1a2097a30d9cad642bfb5d28e0ce854c946d7a3a83820
 ---
 
-在native调试窗口中，点击**Layout Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/4eGLnfL7TVaPmimGr50YHQ/zh-cn_image_0000002792863554.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=63FEFB2165F3A0EF427BA4DDB5BEA208B8A2DEA147483B4F544D2F7592258A5B)，勾选**Modules**，打开模块视图。
+在native调试窗口中，点击**Layout Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/bO6XKRSTTVWw2CXOv3UufA/zh-cn_image_0000002792863554.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D6EC9A4C99F14B66836C9C7CF44B432BB376DDEF9FEBE80A85B57AB8260165B)，勾选**Modules**，打开模块视图。
 
 在native调试期间，**Modules**窗口会列出并显示有关应用使用的so信息。点击各属性可按升序/降序来排序，支持字符串匹配搜索。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/El-LJFLuQ4G7pq7HaPrBUQ/zh-cn_image_0000002821823469.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=56C1708269197F01F7976D3F32A8177D8C8461921FEF789FEA1991C011688A4C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/wE6H4cUjQTCY5NRR0P9lwQ/zh-cn_image_0000002821823469.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7F1CFDFC5E4AC3765F47470870172FC4AE15E76F6E23876FCD8E1EB91541CD)
 
 * 加载符号表文件
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.util.HashSet (非线性容器HashSet)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.HashSet (非线性容器HashSet)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:46+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ddab98f7bc25298a73753838cc20d6519deb0b2b6ff3eff52ba0e35e623c15fc
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-file
 title: fileUri
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > C API > 模块 > fileUri
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7fa63c7249a1d59f217942b6608215e6b56be2d655e895a41eaee03bfdeac822
 ---
 

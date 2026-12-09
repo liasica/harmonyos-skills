@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (RectUtils)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (RectUtils)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:41+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:43d1d000d60d7be30477f8efc3993fe690f78abbf2d617fa72fd8c77bb31a0c8
 ---
 

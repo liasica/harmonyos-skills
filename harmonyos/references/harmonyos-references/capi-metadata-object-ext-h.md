@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-meta
 title: metadata_object_ext.h
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > C API > 头文件 > metadata_object_ext.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:28+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3adb11a6443d854e12386b44d66d8fe499454844d76e01a478b686c8bbb196d2
 ---
 

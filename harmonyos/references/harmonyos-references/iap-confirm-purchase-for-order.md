@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-confi
 title: 订单确认发货（消耗型/非消耗型/非续期订阅商品）
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 订单确认发货（消耗型/非消耗型/非续期订阅商品）
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:20+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:82e860fd79cfd9c91ce08da9c967be14864cabab3639108168e4d06cfa9428a1
 ---
 

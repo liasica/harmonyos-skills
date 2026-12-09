@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/troubleshooti
 title: 状态变量改变不触发组件刷新问题常用定位方法
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理常见问题 > 状态变量改变不触发组件刷新问题常用定位方法
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:13+08:00
+scraped_at: 2026-12-09T12:37:30+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0f9db95c8a6f5ecf56255fd3d0dcb5e5bb9560f19f0e2e463021a15b3b167f77
+content_hash: sha256:ab8ec403e6951c1161cdc78250b14d123f0d6892f53f0f0b9900e92801ebadf5
 ---
 
 在声明式UI编程框架中，状态管理的主要职责是：当状态变量改变时，触发其关联组件的刷新。所以在使用状态变量的过程中，最常见的问题就是组件不刷新。本文主要针对开发者在使用状态变量时遇到的不刷新问题，阐述以下两个方面。
@@ -141,7 +141,7 @@ struct Child {
 * 日志提示inner is not observed object。
 * ArkUI State泳道没有状态变量变化的上报信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qutp-6ulRniKy3cFdxBWyQ/zh-cn_image_0000002826630979.png?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=505B387290F95ED1E2497708B10976DCBEC895E150BD20ED99E0D0DC61798AD9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/CbRBpdEhQJmAeN-e6b394w/zh-cn_image_0000002829706373.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=44F02AFBB3D9A03C4609A70E815A25034AB8707922AC4B50B144BC1384FF278F)
 
 需要注意，并非所有的类对象都需要被@Observed装饰。[@State](arkts-state.md)装饰器会默认对复杂对象包装第一层代理，而对嵌套对象，则需要在内层对象的类声明上增加@Observed装饰。
 
@@ -208,7 +208,7 @@ struct InnerDisplay {
 * 日志提示inner is observed object。
 * ArkUI State泳道有状态变量变化的上报信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xhIrqRgCQf6V3hUMZ6tmTA/zh-cn_image_0000002826511037.png?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=B934A2CC4237FA218279BD713A6062C4295F1F725258CF5281A21D0723A3FA8D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/zZM9E8vlQDWIX7e6eiMgSA/zh-cn_image_0000002829746317.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBA8DC9D70B4FD870CF7CDB9C12CD9A20FABBEF99798900CA1A38CFBDA4BD1C)
 
 **状态管理V2**
 
@@ -276,7 +276,7 @@ struct ObservabilityV2Page {
 
 基于上面的示例，观察ArkUI State泳道，有两次状态变量的变化上报，即this.info.value和this.info.numberArr。count不是@Trace装饰的，所以不会被观察到变化，也不会在Profiler上报状态变量的变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/RoIxwqSOSxyv242Ncm8z_A/zh-cn_image_0000002798151040.png?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8552ABFE13EB049416955BBD36D66ABA5C01ED6758B31775EE82089316B3567)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0xGL2x87QlaRUDM9uYs-pw/zh-cn_image_0000002801306460.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A2DACC510F6768BFB31D66015F0A34F5A6F4FFE6665C58BBC7254738FE41B8)
 
 ### 第四步：数据源和被同步的对象是否有关联关系
 

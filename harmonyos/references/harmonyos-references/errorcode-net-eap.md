@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 扩展认证错误码
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > 错误码 > 扩展认证错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:43+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bbbb5cefd589016f2d85b5e7feef779c3b728bb6740f32e8ca952a001665c0b8
 ---
 

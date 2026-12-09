@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf
 title: udmf.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > udmf.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:07+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fb6df07695f0434a6cd289df01f4cb693241d8f5b25f4b4fb7f70b8e5f4d4c50
 ---
 

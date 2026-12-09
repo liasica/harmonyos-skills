@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ffrt
 title: ffrt_rwlockattr_t
 breadcrumb: API参考 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > C API > 结构体 > ffrt_rwlockattr_t
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:07+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:44f77cee463e5b28a193b3692b2df4c7780a07314c8ce30d26d33766693757dc
 ---
 

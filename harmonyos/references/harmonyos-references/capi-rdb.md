@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb
 title: RDB
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 模块 > RDB
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:03+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:39:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:749d4b84076cfb55cee9a4f5bf66d65e5b54da307075517d00f6e2aae7a2d96c
 ---
 

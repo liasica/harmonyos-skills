@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (BitVector)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Class (BitVector)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:45+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:d1124b6fd139871444fb1b4eb2605a9bd063294871a3aaabf2817792ea20d812
+scraped_at: 2026-12-09T12:40:06+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a05f06e937dfaaee45afb0c94f1ac2e37710b3ee19fafbcd79e006c6b9f3fe32
 ---
 
 BitVector是一种线性数据结构，底层基于数组实现。BitVector中存储元素为bit值，能存储和处理bit级别的操作。
@@ -152,7 +152,7 @@ has(element: number, fromIndex: number, toIndex: number): boolean
 | --- | --- | --- | --- |
 | element | number | 是 | 待判断的bit值，0表示0，其余值表示1。 |
 | fromIndex | number | 是 | 范围起始索引，包含本索引值。fromIndex < 0或者fromIndex >= toIndex时，则会抛出错误。 |
-| toIndex | number | 是 | 范围终止索引，不包含本索引值。toIndex < 0或者toIndex >= length时，则会抛出错误。 |
+| toIndex | number | 是 | 范围终止索引，包含本索引值。toIndex < 0或者toIndex > length时，则会抛出错误。 |
 
 **返回值：**
 

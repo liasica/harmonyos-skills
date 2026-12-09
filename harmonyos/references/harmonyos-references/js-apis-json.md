@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-j
 title: "@ohos.util.json (JSON解析与生成)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.json (JSON解析与生成)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:52+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fa5929b0bada0a326f7204f0235386deb5a3045a6ed5a6b506d097a9cc9f1890
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-mod
 title: moduleInstallManager (产品特性按需分发)
 breadcrumb: API参考 > 应用服务 > AppGallery Kit（应用市场服务） > ArkTS API > moduleInstallManager (产品特性按需分发)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:55:14+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:43:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:94a0efa1934751a5f3901272164d57def391bdf1e79f9dea00f7ec6045169225
 ---
 

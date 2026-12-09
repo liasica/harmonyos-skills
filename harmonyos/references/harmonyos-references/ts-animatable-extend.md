@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-animat
 title: "@AnimatableExtend：定义可动画属性"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 自定义组件 > 组件扩展装饰器 > @AnimatableExtend：定义可动画属性
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:53+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1ab5f1ed2d82c6f047c1d2cad7702135390c330e4a847d2dee8baf562bba2304
+scraped_at: 2026-12-09T12:40:45+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c939495938d070437160c41a97a3cfc5508cea682a08857b83e05d5e32fc66d3
 ---
 
 @AnimatableExtend装饰器用于自定义可动画的属性方法，该装饰器内定义的函数需要配合[animation](ts-animatorproperty.md#animation)属性使用，且必须在animation属性前调用，改变该属性值时才能使animation属性的动画效果生效。在动画过程中该函数会被逐帧调用，直到动画结束。该装饰器的常见用途有：
@@ -163,7 +163,7 @@ struct AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/72Q27PQsSZ2dpUGn3xDJvg/zh-cn_image_0000002826633923.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092253Z&HW-CC-Expire=31536000000&HW-CC-Sign=B83D7A9C4BEDDA045177D1737D3E26EFC491465CCEFF016A679AE06F12C7169B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/rHhRpNHLQiqCibarCqjeqg/zh-cn_image_0000002829709323.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044044Z&HW-CC-Expire=31536000000&HW-CC-Sign=69458C5D1E53F4611EE71ED1525CEEB622DCF3B3FAE25D96BE34396794DBD2EC)
 
 ### 示例2（折线的动画效果）
 
@@ -284,4 +284,4 @@ struct AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/bAiBZwGuQHiXSXLRDRciaQ/zh-cn_image_0000002826513987.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092253Z&HW-CC-Expire=31536000000&HW-CC-Sign=390C6F5525F798E4E953061F9252660F6FFC6B0BB4253F8A1606F555D1203B00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/JFlkI5-9SW6_D2rNpBTesQ/zh-cn_image_0000002829749269.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044044Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4C6FB04543679E54E8AB6A14EFF5DA99F894E4DFD5227429E53081403A3C5F)

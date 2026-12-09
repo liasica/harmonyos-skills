@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 复用标识
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 其他 > 复用标识
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:57+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8429f717a2bc9e0110bf9d213e0eaf8f02b4ac8f82f29b0bb61b25d4c14287be
 ---
 

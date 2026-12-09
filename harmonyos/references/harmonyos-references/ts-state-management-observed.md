@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-
 title: "@Observed：嵌套类对象属性变化"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > 状态管理V1装饰器 > @Observed：嵌套类对象属性变化
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6682eaa9b012411c78f9b9f4dd3d8a32b73db5e4878eb88a5d1548d8afb19e8d
 ---
 

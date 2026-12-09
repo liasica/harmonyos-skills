@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 通用属性
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > 通用属性
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:431d460d6ec4a7bdcd175bf5e52bd7f4b6ae8e90fa858fcd45c1f95c2bd2932b
 ---
 

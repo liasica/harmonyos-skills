@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OhosImageRect
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OhosImageRect
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1509841d816715fba227210f21f2e6269fa9792b0b843612b35c7fdea5e425a9
 ---
 

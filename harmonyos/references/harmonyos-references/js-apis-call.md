@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.telephony.call (拨打电话)"
 breadcrumb: API参考 > 系统 > 网络 > Telephony Kit（蜂窝通信服务） > ArkTS API > @ohos.telephony.call (拨打电话)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:50+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:969dfab464f9246f070acf022b99a3a7585bfc54697aa7d852209945813727ae
+scraped_at: 2026-12-09T12:42:15+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:aa62370c68171233e575ebf226d4f399aa565538b72ef7ba3a121e8b47c2ec3e
 ---
 
 该模块提供呼叫管理功能，包括拨打电话、跳转到拨号界面、获取通话状态、格式化电话号码等。
@@ -385,7 +385,7 @@ call.makeCallWithToken("138xxxxxxxx", makeOptions).then(() => {
 
 makeDirectCall(phoneNumber: string): Promise<void>
 
-允许应用一键拨号。只支持在[UIAbility](js-apis-app-ability-uiability.md#uiability)中调用。使用Promise异步回调。
+允许应用一键拨号（26.0.1仅部分商用设备支持）。只支持在[UIAbility](js-apis-app-ability-uiability.md#uiability)中调用。使用Promise异步回调。
 
 **起始版本：** 26.0.1
 

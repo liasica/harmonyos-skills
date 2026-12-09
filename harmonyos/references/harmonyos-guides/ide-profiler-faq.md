@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-
 title: 优化应用性能常见问题
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 附录 > 优化应用性能常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:25+08:00
+scraped_at: 2026-12-09T12:39:25+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7dcb754a5f9888157c809d6487515f5c4eadfd6ec3efb822a088f6a47de19ef5
+content_hash: sha256:c84b485f6a632f9d541bc23355e29f6805cd98c12535b05cb01c903e594d4455
 ---
 
 ## Native Leaks泳道录制捕获的泄露数据减少或丢失
@@ -22,9 +22,9 @@ content_hash: sha256:7dcb754a5f9888157c809d6487515f5c4eadfd6ec3efb822a088f6a47de
 
 **问题现象**
 
-使用Allocation模板录制时，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8rqQadvATMyb6UDmBMHPcg/zh-cn_image_0000002824684387.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=C98C544E5E3CDAE5E7DF1407EB4B6329AC62D6097C579DEAD22C8721E4623071)开启启动模式后，单击任务窗口左上角的 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1FNnZsRqTCeBabXYcCKQgw/zh-cn_image_0000002796204356.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=F318DD879CCD8BC1D6286727CB144042F185702BDE1B4C0C86C717220D7FB84E)或左侧的任务列表中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/U2L71PEeSZqfC_6C7xjQsA/zh-cn_image_0000002796044412.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=90F784A3448E262F5BE3A4BF615B815A3D80FBF1F4F076EB325561C851E6AD90)，启动录制。当前仅能录制Memory泳道数据，不录制其它泳道数据；以及重启应用后，应用的进程号不变。
+使用Allocation模板录制时，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/B_DcE7H0RV-Xh1bBaLdfyg/zh-cn_image_0000002824684387.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=64B990DE01382F4FEAEA4C4891BD2E4939A32AA936D30BA2CE0B35F39230B33A)开启启动模式后，单击任务窗口左上角的 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/XuEcM4DjTlK8otIwpVQSDg/zh-cn_image_0000002796204356.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=21E10C8168C361DBEFFECBB2A5395FB211B08F6136175774B58149C256FC9B7E)或左侧的任务列表中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/yAvve4EPTkGPIMCSDfec5g/zh-cn_image_0000002796044412.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=A39BD9851A2597F27043702255EC70A514E7EDA5D6D5D83CB0440D2B91FBB605)，启动录制。当前仅能录制Memory泳道数据，不录制其它泳道数据；以及重启应用后，应用的进程号不变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/1kH-POK2RdutkYv1lFAJ2A/zh-cn_image_0000002824564397.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF272746BB53A3C02DBAC42DD3E7A6F8ED3A64583AD9AC6137047C0D28EEBE0C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/42RSBF3cS42RaBWtz9Qx5A/zh-cn_image_0000002824564397.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4B2B903412E0176FCDA44A098D38B5D5962C1E6B5C5B923BC77AAE98171A6F6 "单击放大")
 
 **可能原因**
 

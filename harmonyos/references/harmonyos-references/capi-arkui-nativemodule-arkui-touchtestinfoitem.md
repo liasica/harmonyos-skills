@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_TouchTestInfoItem
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_TouchTestInfoItem
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:52+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7ce096c4d95fba846604320dfa970be50b2a02a107571198242551613a011990
 ---
 

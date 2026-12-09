@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.document (文件交互)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > 已停止维护的接口 > @ohos.document (文件交互)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:31+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:33a56b959faf4570c9f739340db5996cdf836751c5d6b12f3bfa9160f86e1cf6
 ---
 

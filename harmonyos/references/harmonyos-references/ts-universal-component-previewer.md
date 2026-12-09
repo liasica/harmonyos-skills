@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 组件预览
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 组件预览 > 组件预览
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:08+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c3cb0d58db36775620d28ca5722ec80e5b4cea84586850ed1a361607910e5fb7
 ---
 

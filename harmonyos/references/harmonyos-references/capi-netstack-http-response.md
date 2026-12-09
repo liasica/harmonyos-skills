@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nets
 title: Http_Response
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 结构体 > Http_Response
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:56+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b5d416e14df7d8a8982b438e4a7d90435047217a57dcc6df5b584e3291d7af9d
 ---
 

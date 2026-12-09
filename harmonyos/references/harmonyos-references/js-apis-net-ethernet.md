@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.ethernet (以太网连接管理)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.ethernet (以太网连接管理)
 category: harmonyos-references
-scraped_at: 2026-09-18T06:49:52+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:42:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3dc161ecf6746ce8b792fc77b9e3a5211f6d4f03baf618cfd9f48b2933513579
 ---
 

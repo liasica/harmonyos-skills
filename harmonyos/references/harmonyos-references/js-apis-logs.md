@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-l
 title: Class (Console)
 breadcrumb: API参考 > 公共基础能力 > ArkTS API > Class (Console)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c56bb1e480f1ccae6fb01f697e767365021812fc72726f7ca7d0633d407b46e8
 ---
 

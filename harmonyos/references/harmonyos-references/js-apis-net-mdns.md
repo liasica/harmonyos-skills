@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.mdns (MDNS管理)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.mdns (MDNS管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:38+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1232a9cbadafbeec0b953b9af11d0bf11a779f3317520387bb63ad725d34d3b0
 ---
 

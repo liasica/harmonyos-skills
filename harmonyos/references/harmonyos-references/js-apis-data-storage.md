@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.storage (轻量级存储)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > 已停止维护的接口 > @ohos.data.storage (轻量级存储)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:41+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:694191db43aa9777d66ae4e34906e409175fcd4f4e3b060e478679e432aae94d
 ---
 

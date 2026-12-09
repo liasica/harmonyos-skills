@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 构建任务说明
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 概述 > 构建任务说明
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:37+08:00
+scraped_at: 2026-12-09T12:39:36+08:00
 doc_updated_at: 2026-11-23
-content_hash: sha256:91952e4608aa8ed49ecd0727bc12529818f4413a8b562f162b77d17664a213ae
+content_hash: sha256:4d6c64fef606ea0b64d883b39e894ff0f3fad4deb8799e53950f2413b1aa0932
 ---
 
 本章节将对构建的任务进行说明，可以更直观地了解到构建的任务流程。
@@ -14,15 +14,15 @@ content_hash: sha256:91952e4608aa8ed49ecd0727bc12529818f4413a8b562f162b77d17664a
 
 ### HAP基础任务流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/zDaR8QO_RXamQcz-2o2aFg/zh-cn_image_0000002792001002.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=765DC68826D22CA99111F9A9A7CF1DDEED864C873DE88C4F0CC0C4AAE2AEA16E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/IYt3REPbTduwJhZervCJQg/zh-cn_image_0000002827190991.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A14CFBF5627420C10FCAB3901B8D03614695B550623D248B939A8865F27B6B4)
 
 ### HSP基础任务流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/d4hdyhlKR1K7yJWFulLWHA/zh-cn_image_0000002820720971.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=650C90E11C137957AC21DC3991C433E6148A8F0FF9815660C1809FF56A9CE3FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nJo7NG09Q5mjykZIy2xMMA/zh-cn_image_0000002827031037.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=040D953E2110054B420DACFB8BE738CDC99C193E4AF58B50EB7BDEF902076A7C)
 
 ### HAR基础任务流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/pgqsEFrCQiKndZ2C37LlRQ/zh-cn_image_0000002820720973.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=B372C9D6369E375F66F1D127ED1D05E10775BE12E3DD38F4D468F4CC1B2635D5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/W_7hMs8WRlCfPhjFumsTmQ/zh-cn_image_0000002798591148.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E23F72409FF1C78FECF5E25E57FA9CAFE5A32D2A44A907437889AD527EA4B1C "单击放大")
 
 ## 使用命令查看任务
 
@@ -34,7 +34,7 @@ hvigorw taskTree
 
 获取任务树时会根据工程中的模块，将模块中注册的任务以下图形式输出：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/6VA8WC8BQcyX5zA8MuU14w/zh-cn_image_0000002792001006.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E142A5085F85EAB5ABF8496B281DA6BACC16026339102174B5FB264DB1211B4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ns9NjQRjRAihS9i4w_JePQ/zh-cn_image_0000002798591150.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=0858D9941ECAC27D0F02313AF07D13F8D7F2DD1683BAF4D8D7A7E9FF272FDA8C "单击放大")
 
 执行顺序举例说明：如图所示，assembleHap依赖SignHap，SignHap依赖于PackageHap；则任务执行顺序则为PackageHap->SignHap->assembleHap。
 

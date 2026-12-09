@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohau
 title: OH_AudioDeviceDescriptorArray
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 结构体 > OH_AudioDeviceDescriptorArray
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:21+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:52+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ad924f9fd69c47aeb0fb6e9b7b18dff5d7dc1b6989591675f7e6f309d048d327
 ---
 

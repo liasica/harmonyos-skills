@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/passwordvault
 title: 强密码填充
 breadcrumb: 指南 > 系统 > 安全 > 密码自动填充服务 > 应用接入密码保险箱 > 自动填充 > 强密码填充
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:37+08:00
+scraped_at: 2026-12-09T12:37:49+08:00
 doc_updated_at: 2026-03-20
-content_hash: sha256:13f89c48572adf4b3561f726e59ae3016e64fea635b26251a2ca48ff7a73ee7e
+content_hash: sha256:e110bd5ab73e295ad01cc56f6f0a9d629cb222638d0b57b48d965fd152b22d0b
 ---
 
 密码保险箱可以在用户需要输入一个新密码时，自动生成一个高强度的密码。用户选择使用生成的强密码时可以将这个密码填充到新密码输入框。
@@ -22,7 +22,7 @@ content_hash: sha256:13f89c48572adf4b3561f726e59ae3016e64fea635b26251a2ca48ff7a7
 
 ## 注册
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/MPUZ7FTGS2-A7Zj0WjmQZA/zh-cn_image_0000002798151982.png?HW-CC-KV=V1&HW-CC-Date=20261201T091936Z&HW-CC-Expire=31536000000&HW-CC-Sign=364488257EF49FC83487F8EDFE752E7DBDD61D3276DA48EB744D9CD65326AAB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/ZsY6qwByQhWyv2zcEY_pYA/zh-cn_image_0000002801307396.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C01C0C904E006A33C98280727079D1EDDE98BBA1743A28FA799366F181D0DFC)
 
 示例代码如下：
 
@@ -137,7 +137,7 @@ function commonButtonStyles() {
 
 ## 修改密码
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/35Tfdna4QTORbTNkMEuG2A/zh-cn_image_0000002797992054.png?HW-CC-KV=V1&HW-CC-Date=20261201T091936Z&HW-CC-Expire=31536000000&HW-CC-Sign=435BF3A647C82646F6A1B607EF13D12B2425EB2BFC65C102E94238C835488C51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/fF6Faz8CQUWA2GK5FQvWXA/zh-cn_image_0000002801147448.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=61F4689FE3A2B6C155BBC6D90E84CE22045A6863B10599B15DB122DE28841B94)
 
 示例代码如下：
 

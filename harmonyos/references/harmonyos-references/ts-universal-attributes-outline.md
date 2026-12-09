@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 外描边设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 外描边设置
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:30+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:a5c67270d21c654eb688b843ed1f94244848cc6497be4c694cf99a4c43db4ba7
+scraped_at: 2026-12-09T12:40:25+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7bbda1b502911aab71570e1e912d85955b0061225ff16011e80ed65bff26e3f5
 ---
 
 设置组件外描边（outline）样式。外描边绘制在组件的外侧，不影响布局，不会占用组件本身大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/YbS7PbYeTlSwGkk5eX06Pw/zh-cn_image_0000002826513371.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0036F5FD4313F088721DAFAAFC1BD7620519EE91F10994DA58FD018C86326146)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/cZaFEUPeSq-F-IK6nI5ecQ/zh-cn_image_0000002829748655.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=C67468CA9EBBC2D26626076E7D04FE435268764CCE9DDB5F88DDB1923AD09FFF)
 
 **说明** 
 
@@ -320,7 +320,7 @@ struct OutlineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/NCXX6DWQSpKDi7pDM5ybYw/zh-cn_image_0000002798153374.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABB400BF8132C16B80F8970D04D8A4CB91B278E620F5208ACD5610FA7DC157AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ie5mvLckQOyW4dRurqC9Cg/zh-cn_image_0000002801308802.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0209D7B45F23925B14247212488CD8519008B49670D7B4DC5772F1CDD14A5DD)
 
 ### 示例2（使用LocalizedEdgeColors类型）
 
@@ -371,8 +371,8 @@ struct OutlineExample {
 
 从左至右显示语言示例图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/yaq_QY4SSNWcCKgRzci5UA/zh-cn_image_0000002797993442.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=97654D015F274B08B42538992B88254B095BB8B3BDAD1B99C6FCAEDDD2AA0379)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/pnNTXZrmQIm9z90Lgx2z4w/zh-cn_image_0000002801148858.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A5C3F465F9568FF35327903950617F8148F2C9D38DED4DB16F78AB06AA0A669)
 
 从右至左显示语言示例图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/s0QCL-YGRoGwAR5PLwme-Q/zh-cn_image_0000002826633313.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5085C7B94261AB1A5ECFF1D08F48DF904AF18C66782C4308773FDAC2C5E823)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/IfJOP-iLRrm7CdNZ2FGQ9g/zh-cn_image_0000002829708713.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F28B866988986731A245D212F533AF0BF5DBB4A13B4FFE9E28C2EC9567DEB97)

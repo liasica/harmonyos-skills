@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: ViewData
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > ViewData
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:04+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e7a3fbcbfb1b015a80b8d2f2fb936de40a6d7e2c12afdf8f34b011d007f722fa
 ---
 

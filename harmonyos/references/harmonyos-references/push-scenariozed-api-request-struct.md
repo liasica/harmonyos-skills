@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scen
 title: 请求体结构说明
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > REST API > 场景化消息推送 > 请求体结构说明
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:49+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:44:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:94c74e5400c4389bdc144f47111593da7e2f8ab329993c5ba33f46e8d089d6e0
 ---
 

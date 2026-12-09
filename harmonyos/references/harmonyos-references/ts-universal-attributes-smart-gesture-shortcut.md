@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 智慧手势响应
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 交互属性 > 智慧手势响应
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0589f5e23ea3d1e8441e5f8ac09b414bb52ee1aab22692308a44bc57057f6b8c
 ---
 

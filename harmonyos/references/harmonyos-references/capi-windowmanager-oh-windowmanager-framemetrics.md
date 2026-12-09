@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-wind
 title: OH_WindowManager_FrameMetrics
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > OH_WindowManager_FrameMetrics
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:52+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a8308bbad3736af4694b68788dc35952631753a358afbc96e03db2cf2e2b8a2d
 ---
 

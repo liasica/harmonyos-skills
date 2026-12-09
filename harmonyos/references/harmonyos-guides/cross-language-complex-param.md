@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cross-languag
 title: 跨语言调用复杂参数传递
 breadcrumb: 指南 > NDK开发 > 编译工具链 > 跨语言调用复杂参数传递
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:04+08:00
+scraped_at: 2026-12-09T12:39:06+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:959320c00559ef03f31cbcc3e2cf8e4c3aa34b62a6b43f1677ae41f5f64ba451
+content_hash: sha256:cf4289b9d42725fa9dd1b7d157661b84f602057f9e06cd0105caa37737945789
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:959320c00559ef03f31cbcc3e2cf8e4c3aa34b62a6b43f1677ae41f5f64
 
 **图 1** 新建Napi模块
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/i9QIGwhtTgy4Sp-ZgwKfPQ/zh-cn_image_0000002798153194.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BDE11A40CCCCDC88EA5FD74033C414221DBD23F1222F93BA2DCE3958F1A3B0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ur5MrltSRJqef3IF0dvG7g/zh-cn_image_0000002801308624.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FD0D03ABAD5F71778C13A2AF59EAFB6D52D446A9DF182A48C5B06D7F0D21FDC)
 
 ## 场景案例
 
@@ -171,7 +171,7 @@ ArrayBuffer是一种用于表示通用的、固定长度的原始二进制数据
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/KTDnj-NrSsiQuC3nyULu8g/zh-cn_image_0000002797993266.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE499D066A7873D109F8E7AD5A10087C318017297EA10CB1FCBE8D98041A2E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/LJlGjp4PRpOrWh_sKPTYhA/zh-cn_image_0000002801148682.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F11E314BBE5B1D92A57D73EFBC3A4DF62B03084AEEB349D08E6B5FC52004868)
 
 ### object类型数据交互
 
@@ -278,7 +278,7 @@ Object类是所有其他类型的基类。在C++侧接收该类型参数时一�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/CZn_-m9xQ5-luxAXgx8ulA/zh-cn_image_0000002826633137.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=29E4812E877E3C0C57E91ED4D53DF1BD48FC2BC2A04E1F01CCDE5B0AE5A20CD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/EleOGtW_TyiaKuv1vCvMrA/zh-cn_image_0000002829708537.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECC55DC58969CF88C62F9FFD4C6EA2371CE202A6F829B01292F4AA0EE0D51894)
 
 ### hashMap类型数据交互
 
@@ -436,7 +436,7 @@ hashMap是一种基于哈希表的Map接口实现的数据结构。在C++侧接�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ILNQWkpXQxqRWiHK0IIeYA/zh-cn_image_0000002826513195.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F14BC8FD7A62395DFA7A002323C1C8BA925049E6B97BEE0613CCC7420A6B3B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/O2yeBjNqQz6LWUJ6BDbGrw/zh-cn_image_0000002829748481.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC45E0C9487BE578DB4B6694F86D71D81B330C8DC0E651D0239AE04869E8F4F4)
 
 ### pixelMap类型数据交互
 
@@ -552,7 +552,7 @@ PixelMap是一种用于显示图像的数据结构。在C++侧接收该类型参
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/FlsDnLlyTQ6eTvE3KTSVJA/zh-cn_image_0000002798153196.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D6D31CA2AB093EC8BEB90BBA75EDF6B0EDC64C068A59B741C577DCC3B06E0AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/QvcK0zQ4Q4-WHQc1auE7cw/zh-cn_image_0000002801308626.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACA66659C01C74412209F53E369C4322E76575108B7090A7FE7B1A025448C53D)
 
 ### class类型数据，ArkTS传递至C++
 
@@ -652,7 +652,7 @@ ArkTS语言中，class（类）是用于定义对象的模板，并拥有特有�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/X1Z9AWUGR_C2_OYEKc4Umw/zh-cn_image_0000002797993268.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5C07C2D5CA07A13492EDFB9170F5CB96C388F2BB2E3ABEE3469F4E305395646)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/eh90lX6qRBivtCy2Is-enw/zh-cn_image_0000002801148684.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6301447578D0D1F0C4F294F161F69DA819B24C70CC68CEC202847829176A20D)
 
 ### class类型数据，C++传递至ArkTS
 
@@ -862,7 +862,7 @@ ArkTS语言中，class（类）是用于定义对象的模板，并拥有特有�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/EH6o4zMjTd-rs840ndypLA/zh-cn_image_0000002826633139.png?HW-CC-KV=V1&HW-CC-Date=20261201T092103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0813CB69C18D1BE8AB1FF699E8E79460A34FC44976C90DE20B139C0472D4CD40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/TvQyIO6sTASsfEceXx_95g/zh-cn_image_0000002829708539.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A240A8386C4BC334DEA4D70158EEE2A3B172A35DB5C04B380D71401817B9424)
 
 ## 示例代码
 

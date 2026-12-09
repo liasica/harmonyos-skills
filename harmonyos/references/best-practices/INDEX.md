@@ -1,6 +1,6 @@
 # 最佳实践（best-practices）
 
-共 491 篇文档。
+共 490 篇文档。
 
 - [电脑异形窗口](bpta-2in1-window-shape.md)
 - [基于AbcKitTS实现字节码插桩](bpta-abckitts-implements-instrumentation.md)
@@ -478,7 +478,6 @@
 - [窗口与屏幕管理](bpta-window-and-screen-management.md)
 - [XComponent图形渲染常见问题定位指导](bpta-xcomponent-render-problem-guide.md)
 - [帧率问题分析](bpta-zhenlv.md)
-- [最佳实践文档变更说明](changelog.md)
 - [不可见组件低功耗建议](low-power-consumption-suggestions.md)
 - [多设备商务办公界面](multi-business-office.md)
 - [多设备即时通讯界面](multi-communication-app.md)

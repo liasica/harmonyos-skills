@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-f
 title: oh_fileio.h
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > C API > 头文件 > oh_fileio.h
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:05+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:41:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8ba778b721f931af1686e828276708b0d5b8f350f9260598c4be30f9c6cadd4a
 ---
 

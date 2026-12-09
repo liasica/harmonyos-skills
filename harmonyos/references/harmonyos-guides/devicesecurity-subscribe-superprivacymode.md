@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 订阅超级隐私模式状态改变事件
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 超级隐私模式 > 订阅超级隐私模式状态改变事件
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:44+08:00
+scraped_at: 2026-12-09T12:37:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e98ae29f2af4fa905129944d4e864909345fb1a62cd8f8c6615cdcc4c6b5b1e4
+content_hash: sha256:12b154693bc2542816eaa0b9407818b380c2d670848f0a4a26d3d6ccacd3e2a9
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:e98ae29f2af4fa905129944d4e864909345fb1a62cd8f8c6615cdcc4c6b
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/8htgXAUqQaureEVtCGH4MA/zh-cn_image_0000002798152036.png?HW-CC-KV=V1&HW-CC-Date=20261201T091944Z&HW-CC-Expire=31536000000&HW-CC-Sign=213C1AA2B419CF666AE3D969FB1D73A99247A60351E97E4A47FED4D9F2737D6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/GXLrOT1nS9y36CR-7A9PTw/zh-cn_image_0000002801307450.png?HW-CC-KV=V1&HW-CC-Date=20261209T043755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B81B9A3FF635846378EA71BB44E284614BC9D5465BB8A4D7FF102FB67FB168B1)
 
 **流程说明：**
 

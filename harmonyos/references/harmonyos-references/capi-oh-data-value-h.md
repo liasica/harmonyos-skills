@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-d
 title: oh_data_value.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > oh_data_value.h
 category: harmonyos-references
-scraped_at: 2026-09-24T06:51:58+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:40:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:be87560b7d0eebd128d776249deb7b4d0b302857e73157a4161384f0e6edd911
 ---
 

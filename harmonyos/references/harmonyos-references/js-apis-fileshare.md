@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.fileshare (文件分享)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.fileshare (文件分享)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:31+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d632247b81a10ad62cb54f8fbb47be5ae6d7b62555db08a02953f790298bdc54
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-record
 title: 录像实践(ArkTS)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(ArkTS) > 录像实践(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:13+08:00
+scraped_at: 2026-12-09T12:38:21+08:00
 doc_updated_at: 2026-08-07
-content_hash: sha256:e4d79dcc5f83c383e1b2b73099b1cb2900a88af73d0f25f0654597d5d7c0d975
+content_hash: sha256:b2c9ec1bd7c988abcf7d63594f22ebc8bbfe0ac2ddc5b03017f7157630d10d93
 ---
 
 在开发相机应用时，需要先[申请相关权限](camera-preparation.md)。
@@ -20,7 +20,7 @@ content_hash: sha256:e4d79dcc5f83c383e1b2b73099b1cb2900a88af73d0f25f0654597d5d7c
 
 在获取到相机支持的输出流能力后，开始创建录像流，开发流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/UaZ3203nQNaNK5YGTif50w/zh-cn_image_0000002798152262.png?HW-CC-KV=V1&HW-CC-Date=20261201T092012Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2E4A382E681EF84DD2FACDAD64C019E87149C1243E6975C9F2B2229492DBC99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/cqphUyHHS6KHque1iUpAfQ/zh-cn_image_0000002801307690.png?HW-CC-KV=V1&HW-CC-Date=20261209T043821Z&HW-CC-Expire=31536000000&HW-CC-Sign=8092000EC239E95959A9132006251022829C559ABF7B719C7A8186EC4CC3EF99)
 
 ## 完整示例
 

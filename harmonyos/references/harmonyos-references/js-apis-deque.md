@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.util.Deque (线性容器Deque)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.Deque (线性容器Deque)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:47+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a7fd3bb282ae48a4fc72b751b77a23778d33502b09f34bb977a85c2e0c471727
 ---
 

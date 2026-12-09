@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.uiAppearance (用户界面外观)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.uiAppearance (用户界面外观)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:51+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b6a6511f5b48ec5843574468048dd0b5dbb74d7779018e4ed19a7883a6908d36
 ---
 

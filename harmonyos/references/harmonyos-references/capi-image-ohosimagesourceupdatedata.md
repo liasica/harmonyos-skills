@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OhosImageSourceUpdateData
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OhosImageSourceUpdateData
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:afe06e454e5249b916d4967a5b9c89a356db3b7d55028d251e0e8e597d2e638e
 ---
 

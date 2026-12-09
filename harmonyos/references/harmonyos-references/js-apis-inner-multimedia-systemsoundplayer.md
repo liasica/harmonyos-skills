@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: SystemSoundPlayer (音效播放器)
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > multimedia > SystemSoundPlayer (音效播放器)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:19+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:da8f51126c4117bb542d1fd3237d9f419e3bb7d9ffe982025ec53631d73a723b
 ---
 

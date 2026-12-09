@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-serve
 title: 服务端通知记录查询
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 服务端通知记录查询
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:57+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8c39cff14fe12dc609038d43f16ea02f667c7ad52f3b306be84f5eeab161400f
 ---
 

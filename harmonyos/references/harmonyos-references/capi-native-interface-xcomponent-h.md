@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_interface_xcomponent.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_interface_xcomponent.h
 category: harmonyos-references
-scraped_at: 2026-11-19T09:51:28+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:41:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a57eddb0055ade231f7af56954cd8a84c1876304053e9832f52850b1b1469293
 ---
 

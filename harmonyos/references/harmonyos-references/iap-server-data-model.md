@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-serve
 title: 数据类型说明
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 数据类型说明
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:20+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f776a5c7ab4ddf4c6feb49b623bc152cbce869188b9e8f67f4cc8dae0a9382ab
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-co
 title: urpc（高性能rpc通信库）
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > ArkTS API > urpc（高性能rpc通信库）
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:23+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:749e16b0dac7ab7a13a1f9aca4d41ef6b806540c7fb1e7355f647ab75a496d4c
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: Image错误码
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > 错误码 > Image错误码
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:11+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:43:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0421ca810750db4421d9ab6ea545a5e37de24d584d3e738c6aa1ca66267ccc2d
 ---
 

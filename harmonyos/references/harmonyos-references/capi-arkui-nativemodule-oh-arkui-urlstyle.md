@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: OH_ArkUI_UrlStyle
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > OH_ArkUI_UrlStyle
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:52+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d5af80e051f7973899b718cf4a18005a04a5557b0815ca27bcf8c764cab90e9e
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hide
 title: HiDebug_StackFrame
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 结构体 > HiDebug_StackFrame
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:16+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:dfb9e2783a6ba6dfdd04b39766e6bcb425d9c69dcdf7c55039fb07731d9866a5
 ---
 

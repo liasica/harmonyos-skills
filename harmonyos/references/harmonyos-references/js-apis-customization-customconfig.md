@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.customization.customConfig (定制配置)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 其他 > @ohos.customization.customConfig (定制配置)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:04+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:983db21990094d8d466e8b1c8747d76508f1b02fcc8426bf8c5d342cc9fe5250
 ---
 

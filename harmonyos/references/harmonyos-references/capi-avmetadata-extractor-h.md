@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avme
 title: avmetadata_extractor.h
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 头文件 > avmetadata_extractor.h
 category: harmonyos-references
-scraped_at: 2026-10-01T07:39:42+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:43:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e7695e9e95cbe3d729fc70a6b742d905b4bd996f52048cb5eead24fc4fa15046
 ---
 

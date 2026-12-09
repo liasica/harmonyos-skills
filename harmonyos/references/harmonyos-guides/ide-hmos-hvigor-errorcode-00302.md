@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 脚本错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 脚本错误码
 category: harmonyos-guides
-scraped_at: 2026-10-11T07:23:23+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:16eb4e83584bd3fb7c6026469a00209751af884f041674d717806dc36e55de3e
+scraped_at: 2026-12-09T12:39:38+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a25d32d3d6f7ef195bc3badc038b73c5d9ae0f1067609b701d743b4ae521abef
 ---
 
 ## 00302001 FA模型不支持单元测试
@@ -30,7 +30,7 @@ FA模型不支持单元测试。
 
 **错误信息**
 
-The XXX plugin was not found when initializing the YYY module
+The XXX plugin was not found when initializing the YYY module.
 
 **错误描述**
 

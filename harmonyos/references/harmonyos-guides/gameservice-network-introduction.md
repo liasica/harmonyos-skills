@@ -3,18 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-n
 title: 网络游戏登录概述
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 基础游戏服务（必选） > 游戏登录 > 网络游戏登录 > 网络游戏登录概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:33+08:00
+scraped_at: 2026-12-09T12:38:39+08:00
 doc_updated_at: 2026-07-03
-content_hash: sha256:204c30ac40df0d02cee5097da49b00f015db3b5e7239c624c8b09d33d5a96a9b
+content_hash: sha256:efe78f0f9dd13500daa97caefdab17b85be7bada254ca1f17da52bdbf7f1683f
 ---
 
 网络游戏是指需要联网的游戏。
 
 接入基础游戏服务后，网络游戏支持用户在联合登录面板选择华为账号登录或游戏官方账号登录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/faBopMXmTJy6CLWbsWoysQ/zh-cn_image_0000002826632567.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3032009051CAF8FFBFADF706945A3C2034A11D4BE419E8F0FDC2C90909EE357)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/I45sVLtvQS2FI6AHQCfnGg/zh-cn_image_0000002829707973.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=059F21C466FD5D49E716B16D699AEC5F0B3CDBB4992EB294513B32001D6EAC54)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/-bSuD0I6RzOeUJxR78M4nw/zh-cn_image_0000002826512627.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=848D6C6A0FE82B795446B9FCF104C5DB5025ED490BACF1066DFDFDCBC4A44B82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/cnD8L3L1TReX3QMfq3wwFg/zh-cn_image_0000002829747915.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=25CED1A5330E5AF4A3DAB5796BB8A72F37F9040AD21A777B43E5E9E7DD8C9A17)
 
 ## 网络游戏登录场景介绍
 
@@ -38,7 +38,7 @@ content_hash: sha256:204c30ac40df0d02cee5097da49b00f015db3b5e7239c624c8b09d33d5a
 
 ### 账号关系总览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/2wy5n4ogTq-oJkN3JfxNUg/zh-cn_image_0000002798152632.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=42DB3890D97189653FE2F0793BA682CDA15FB2A6D9AB43C11C0869298F68E188)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/LhhtAjg7SsavKnhGcxavqg/zh-cn_image_0000002801308062.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=455718107657A13F86DBCA6CBD937A396AE75005A5BF9883F0C971CB654BA153)
 
 ## 网络游戏用户体验
 
@@ -48,7 +48,7 @@ content_hash: sha256:204c30ac40df0d02cee5097da49b00f015db3b5e7239c624c8b09d33d5a
 
 首次启动游戏时，向用户展示联合登录面板。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/KonU2LX2T3m0rhfXG8e_FQ/zh-cn_image_0000002826512627.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E76FF94E78561A51FAB05F5EF0D1E4426701D6F307B1A0C528B95A98CF52C87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/mOn8796tTzawmSbQLjfzyQ/zh-cn_image_0000002829747915.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA9E24B18BB0210D642DE7B1A21FFC257DDA402DE200D9683117458784FAB65)
 
 * 点击游戏官方账号，弹出游戏官方账号的登录界面，用户正确输入账号后进入游戏。
 * 点击华为账号，用户使用华为账号进入游戏，顶部展示欢迎横幅。

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cm-n
 title: cm_native_api.h
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > C API > 头文件 > cm_native_api.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:26+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4156897ceadcf9446254ecc533e481d11610773bf92e9873c73767aaea1a79c8
 ---
 

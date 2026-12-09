@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: NotificationSlot
 breadcrumb: API参考 > 应用服务 > Notification Kit（用户通知服务） > ArkTS API > notification > NotificationSlot
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:40+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:44:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6f1cb23073458084a2efe73aec0a15affede7b8986e77606ab860331513f1829
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.distributedData (分布式数据管理)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > 已停止维护的接口 > @ohos.data.distributedData (分布式数据管理)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:51:57+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:40:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:945835c299d618a1b144e17836c97af007cd7fa2c98bd38d704b81bddd106e24
 ---
 

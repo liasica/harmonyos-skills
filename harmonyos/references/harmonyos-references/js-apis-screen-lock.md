@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.screenLock (锁屏管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 已停止维护的接口 > @ohos.screenLock (锁屏管理)
 category: harmonyos-references
-scraped_at: 2026-09-25T07:12:14+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:42:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e7d5281bc64e3ff9e0feebb611eeec2b5ad49ed24bc0953a80f00e653c9e7b54
 ---
 

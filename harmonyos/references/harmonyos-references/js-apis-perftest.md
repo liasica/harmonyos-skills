@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.test.PerfTest"
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > ArkTS API > @ohos.test.PerfTest
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:05+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1a89f32833e559dedd39a84fb1f36b9cc648962008f0d6f5c22b2807e0f3236c
 ---
 

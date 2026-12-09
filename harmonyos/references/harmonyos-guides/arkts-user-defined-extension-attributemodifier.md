@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 属性修改器 (AttributeModifier)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > Modifier机制 > 属性修改器 (AttributeModifier)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:20+08:00
+scraped_at: 2026-12-09T12:37:36+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:02aa6caed6364f983086aae07383eed6ff3163e5a3789d0fca111b4dbf731b77
+content_hash: sha256:2f712d4349a4a29befedce68fd2a393354a70b7ab2fa6f485f0dcab54c188b37
 ---
 
 ## 概述
@@ -129,7 +129,7 @@ struct Button1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/HKcFaknpRvWpAwdIYekyIA/zh-cn_image_0000002826511563.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F0279E0845FA3D88A7B02A1B5DCEDA7E3DEDAA4ED08F0C88804AA5F6C8F7243)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/1LAF0IswQJuKOAqJmxb2Mw/zh-cn_image_0000002829746837.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C88F6ECED13AA86ABB6EF7EBB588A479462B6F2A222DFA43B862C1F8B0E115F)
 
 ```typescript
 export class MyButtonModifier implements AttributeModifier<ButtonAttribute> {
@@ -183,7 +183,7 @@ struct Button2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/JFK6TYogQvGyEe0DfLXVZw/zh-cn_image_0000002798151564.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B6A50B1E7A99F8532861899A6B321CD99C4E7A018C87D97D972441AE720DB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/9xv7GxXlS9-hAN4v1wc26g/zh-cn_image_0000002801306984.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA4B7911AD1E330356DAA1EDA337FE3AA51DCD61317605A11E7CAFC574CD755D)
 
 当一个组件上多次使用applyNormalAttribute设置不同的Modifier实例时，每次状态变量刷新均会按顺序执行这些实例的方法属性设置，遵循属性覆盖原则，即后设置的属性生效。
 
@@ -254,7 +254,7 @@ struct Button3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vWvHTWqURt-ha5IkK4osWg/zh-cn_image_0000002797991636.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=644269A704CE819003791D85B150A90C83E791663EBEC481D42C30CA3417BAB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/NLRoMyUpTDWC6GjZYr9rgA/zh-cn_image_0000002801147040.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF12FCBCF01938894BE767BE8D03B1B9894125E0039AF9B288929782ADA17D54)
 
 ## 设置多态样式、事件
 
@@ -300,7 +300,7 @@ struct Button4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/QZPEYHAuRLOHK-H0KIR8fg/zh-cn_image_0000002826631505.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=60BD8BC8D725BB5578D3289617D6A4FDDD57DEC222190F1FAF193BCA7CCA5CF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qOGDqTGfRQig_yflD9yPGw/zh-cn_image_0000002829706895.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F57B28849B370CA0828A39048B8997FF375B3A048EBDF9CE9CB578217FA5724)
 
 ## 属性或事件对attributeModifier的支持情况
 

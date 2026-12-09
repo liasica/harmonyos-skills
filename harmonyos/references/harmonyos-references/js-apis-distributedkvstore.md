@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.distributedKVStore (分布式键值数据库)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.distributedKVStore (分布式键值数据库)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:41+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:31a66db95e773d9804bea381dba4a7ef2bd617dc7a5bac8b2880c3096484c0fc
 ---
 

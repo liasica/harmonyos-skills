@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: CryptoAsymKeyApi
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 模块 > CryptoAsymKeyApi
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:19+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:840af8a6148de6314b85b5d8fbdb8400012b7500a3b1fdba2dac5d0083968541
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: divider
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 基础组件 > divider
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:06+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:a356cfe58dcd9ae734f6f78ff463643ce81df7f93fc1bec6d5f5a54043015359
+scraped_at: 2026-12-09T12:40:56+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:35a31a6ce6278169f60631a7c62785851a69e5855eda8e1578020f161aa24879
 ---
 
 分隔器组件，分隔不同内容块/内容元素。可用于列表或界面布局。
@@ -83,4 +83,4 @@ content_hash: sha256:a356cfe58dcd9ae734f6f78ff463643ce81df7f93fc1bec6d5f5a540430
 
 **4\*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/5CnPs46yRPiOgi4wSeuEHA/zh-cn_image_0000002797994430.png?HW-CC-KV=V1&HW-CC-Date=20261201T092305Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAB172D92F9FE41FEB8A3C47D771F92AADAD160983B5BF1B5217AA226DC08B26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/CNNb9sWlTTK8gl7YIG7dAQ/zh-cn_image_0000002801149836.png?HW-CC-KV=V1&HW-CC-Date=20261209T044056Z&HW-CC-Expire=31536000000&HW-CC-Sign=D988BC1C49FBD8384FBC52A8F005137398D50584F69264BDDC20AB38FF47FAF9)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 数据共享错误码
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > 错误码 > 数据共享错误码
 category: harmonyos-references
-scraped_at: 2026-09-10T06:24:52+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:40:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bfd57dfd19dd713166a63acdcd1d02c8f8c35b0dd14e060662a0c0337108e624
 ---
 

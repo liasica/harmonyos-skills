@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avtr
 title: OH_AVTranscoder_Config
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 结构体 > OH_AVTranscoder_Config
 category: harmonyos-references
-scraped_at: 2026-09-15T07:08:15+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:43:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:aac8252593a96fb03741514680613947d88c230f16ac7df0068b1eef34085427
 ---
 

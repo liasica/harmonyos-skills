@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-time
 title: timer.h
 breadcrumb: API参考 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > C API > 头文件 > timer.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:07+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e123c6eabb8c2c228f3b68da5a9ea54bc7363bca01688b66ff7cebda446a3977
 ---
 

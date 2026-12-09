@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > image.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:15+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:955668a45dc4dcf9b876018658ce5806f3125ec172e94d7999e70bf0106fb585
 ---
 

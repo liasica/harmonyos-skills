@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-wifi
 title: Wifi
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > C API > 模块 > Wifi
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:14+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:068485ae162138aca43814152d0ec7dca2bbefc28af8bdc278446c714347c031
 ---
 

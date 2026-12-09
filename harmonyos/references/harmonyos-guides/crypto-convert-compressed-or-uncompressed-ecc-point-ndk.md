@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 使用ECC压缩/非压缩点格式转换(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用ECC压缩/非压缩点格式转换(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2a7392022aebb8f5e43c8814a5dc884fe1ddb9ad56d3c732e3fa72bdcb7fb2c1
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:11a3acaefd4bb1e1e69215a8a09e865191cb9a7ae8f739a04f37fc5aad1fe5f6
 ---
 
 支持将压缩/非压缩的点数据，转换为Point对象，用于密钥对象生成；也支持将Point对象转换为压缩/非压缩的点数据。
@@ -22,13 +22,13 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 指定非压缩点数据转换为压缩点数据
 
-1. 指定uint8\_t类型的ECC非压缩点数据，调用[OH\_CryptoEcPoint\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoecpoint_create)，构造[OH\_CryptoEcPoint](../harmonyos-references/capi-cryptoasymkeyapi-oh-cryptoecpoint.md)对象，用于生成点数据。
-2. 调用[OH\_CryptoEcPoint\_Encode](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode)，获取压缩点数据。
+1. 指定uint8\_t类型的ECC非压缩点数据，调用[OH\_CryptoEcPoint\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoecpoint_create)，构造[OH\_CryptoEcPoint](../harmonyos-references/capi-cryptoasymkeyapi-oh-cryptoecpoint.md)对象，用于生成点数据。
+2. 调用[OH\_CryptoEcPoint\_Encode()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode)，获取压缩点数据。
 
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
 
-OH_Crypto_ErrCode doTestEccPointUncompressedToCompressed()
+OH_Crypto_ErrCode DoTestEccPointUncompressedToCompressed()
 {
     uint8_t pk[] = {
         4, 143, 39, 57, 249, 145, 50, 63, 222, 35, 70, 178, 121, 202, 154, 21, 146, 129, 75, 76, 63, 8, 195, 157, 111,
@@ -55,13 +55,13 @@ OH_Crypto_ErrCode doTestEccPointUncompressedToCompressed()
 
 ## 指定压缩点数据获取密钥对象
 
-1. 指定uint8\_t类型的ECC压缩点数据，调用[OH\_CryptoEcPoint\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoecpoint_create)，构造[OH\_CryptoEcPoint](../harmonyos-references/capi-cryptoasymkeyapi-oh-cryptoecpoint.md)对象，用于生成点数据。
-2. 调用[OH\_CryptoEcPoint\_Encode](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode)，获取非压缩点数据。
+1. 指定uint8\_t类型的ECC压缩点数据，调用[OH\_CryptoEcPoint\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoecpoint_create)，构造[OH\_CryptoEcPoint](../harmonyos-references/capi-cryptoasymkeyapi-oh-cryptoecpoint.md)对象，用于生成点数据。
+2. 调用[OH\_CryptoEcPoint\_Encode()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoecpoint_encode)，获取非压缩点数据。
 
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
 
-OH_Crypto_ErrCode doTestEccPointCompressedToPoint()
+OH_Crypto_ErrCode DoTestEccPointCompressedToPoint()
 {
     uint8_t pk[] = {
         2, 143, 39, 57, 249, 145, 50, 63, 222, 35, 70, 178, 121, 202, 154, 21, 146, 129, 75, 76, 63, 8, 195, 157, 111,

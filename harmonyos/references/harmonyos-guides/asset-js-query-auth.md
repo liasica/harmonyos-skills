@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-quer
 title: 查询需要用户认证的关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 查询需要用户认证的关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:8d561e38e8133a87ddb8122dcf9c97ce3d2126f653862ff4156d7b0d0217cd44
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:850fc04d4ba64e59bab7172bb6c775a619b1ba233c89c6ef4bc472c6b2fbaf38
 ---
 
 ## 接口介绍
@@ -14,9 +14,9 @@ content_hash: sha256:8d561e38e8133a87ddb8122dcf9c97ce3d2126f653862ff4156d7b0d021
 
 | 异步接口 | 同步接口 | 说明 |
 | --- | --- | --- |
-| [preQuery(query: AssetMap)](../harmonyos-references/js-apis-asset.md#assetprequery) | [preQuerySync(query: AssetMap)](../harmonyos-references/js-apis-asset.md#assetprequerysync12) | 查询预处理。 |
-| [query(query: AssetMap)](../harmonyos-references/js-apis-asset.md#assetquery) | [querySync(query: AssetMap)](../harmonyos-references/js-apis-asset.md#assetquerysync12) | 查询关键资产。 |
-| [postQuery(handle: AssetMap)](../harmonyos-references/js-apis-asset.md#assetpostquery) | [postQuerySync(handle: AssetMap)](../harmonyos-references/js-apis-asset.md#assetpostquerysync12) | 查询后置处理。 |
+| [preQuery()](../harmonyos-references/js-apis-asset.md#assetprequery) | [preQuerySync()](../harmonyos-references/js-apis-asset.md#assetprequerysync12) | 查询预处理。 |
+| [query()](../harmonyos-references/js-apis-asset.md#assetquery) | [querySync()](../harmonyos-references/js-apis-asset.md#assetquerysync12) | 查询关键资产。 |
+| [postQuery()](../harmonyos-references/js-apis-asset.md#assetpostquery) | [postQuerySync()](../harmonyos-references/js-apis-asset.md#assetpostquerysync12) | 查询后置处理。 |
 
 查询需要用户认证的关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 
@@ -24,7 +24,7 @@ content_hash: sha256:8d561e38e8133a87ddb8122dcf9c97ce3d2126f653862ff4156d7b0d021
 
 下表中“ALIAS”和名称包含“DATA\_LABEL”的关键资产属性，用于存储业务自定义信息，其内容不会被加密，请勿存放敏感个人数据。
 
-* **preQuery参数列表**
+* **preQuery()参数列表**
 
   | 属性名称（Tag） | 属性内容（Value） | 是否必选 | 说明 |
   | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ content_hash: sha256:8d561e38e8133a87ddb8122dcf9c97ce3d2126f653862ff4156d7b0d021
   | DATA\_LABEL\_NORMAL\_LOCAL\_412+ | 类型为Uint8Array，长度为1-2048字节。 | 可选 | 关键资产附属的本地信息，内容由业务自定义且无完整性保护，该项信息不会进行同步。 |
   | REQUIRE\_ATTR\_ENCRYPTED14+ | 类型为boolean。 | 可选 | 是否查询业务自定义附属信息被加密的数据。为true时表示查询业务自定义附属信息加密存储的数据，为false时表示查询业务自定义附属信息不加密存储的数据。默认值为false。 |
   | GROUP\_ID18+ | 类型为Uint8Array，长度为7-127字节。 | 可选 | 待查询的关键资产所属群组，默认查询不属于任何群组的关键资产。 |
-* **query参数列表**
+* **query()参数列表**
 
   | 属性名称（Tag） | 属性内容（Value） | 是否必选 | 说明 |
   | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ content_hash: sha256:8d561e38e8133a87ddb8122dcf9c97ce3d2126f653862ff4156d7b0d021
   | DATA\_LABEL\_NORMAL\_LOCAL\_412+ | 类型为Uint8Array，长度为1-2048字节。 | 可选 | 关键资产附属的本地信息，内容由业务自定义且无完整性保护，该项信息不会进行同步。 |
   | REQUIRE\_ATTR\_ENCRYPTED14+ | 类型为boolean。 | 可选 | 是否查询业务自定义附属信息被加密的数据。为true时表示查询业务自定义附属信息加密存储的数据，为false时表示查询业务自定义附属信息不加密存储的数据。默认值为false。 |
   | GROUP\_ID18+ | 类型为Uint8Array，长度为7-127字节。 | 可选 | 待查询的关键资产所属群组，默认查询不属于任何群组的关键资产。 |
-* **postQuery参数列表**
+* **postQuery()参数列表**
 
   | 属性名称（Tag） | 属性内容（Value） | 是否必选 | 说明 |
   | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ content_hash: sha256:8d561e38e8133a87ddb8122dcf9c97ce3d2126f653862ff4156d7b0d021
 
 在查询前，需确保已有需要用户认证的关键资产，可参考[指南文档](asset-js-add.md)新增关键资产，否则将抛出NOT\_FOUND错误（错误码24000002）。
 
-查询别名是demo\_alias且需要用户认证的关键资产。示例中引入的@ohos.userIAM.userAuth用法详见userAuth文档中的[start](../harmonyos-references/js-apis-useriam-userauth.md#start10)接口。
+查询别名是demo\_alias且需要用户认证的关键资产。示例中引入的@ohos.userIAM.userAuth用法详见userAuth文档中的[start()](../harmonyos-references/js-apis-useriam-userauth.md#start10)接口。
 
 1. 引用头文件，定义工具函数。
 

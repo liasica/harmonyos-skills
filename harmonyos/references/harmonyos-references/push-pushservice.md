@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-push
 title: pushService（推送服务基础能力）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > pushService（推送服务基础能力）
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:39+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:50fbb35181ff15aaa5de2753a9058e1dc2d35c63fc432359e526904208acf6f0
+scraped_at: 2026-12-09T12:44:11+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:2eba044320120f33321862a0fadb6cd8ac0be43e0133dd70d2c3b5ed58bbbbe4
 ---
 
 本模块作为HarmonyOS消息推送的基础模块，提供Push Token管理、应用内多账号消息推送及消息接收等核心能力。
@@ -14,7 +14,7 @@ content_hash: sha256:50fbb35181ff15aaa5de2753a9058e1dc2d35c63fc432359e526904208a
 
 Push Token是Push Kit为应用分配的推送令牌，每台设备上每个应用的Push Token具有唯一性。开发者获取Push Token后需上报到应用服务器，用于向终端设备推送消息，Push Cloud将根据消息体中携带的Push Token，将消息下发至目标设备的目标应用。推送消息流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/45f1jslQTnq5mRX80PZCnA/zh-cn_image_0000002797994640.png?HW-CC-KV=V1&HW-CC-Date=20261201T092637Z&HW-CC-Expire=31536000000&HW-CC-Sign=B175BF8B097AD3DE2B4B802F7C5C81551CEA711E19175C51DE07A0E59B56F22F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/tcuaM2eiT7mIgoEyvXDz5w/zh-cn_image_0000002829750183.png?HW-CC-KV=V1&HW-CC-Date=20261209T044410Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8B4F4E3E3C577BFC24648C5D7643CEB36EEB48F1B244A08F03800E8C69CF6F3)
 
 若应用服务器未及时更新Push Token，将影响消息的正常推送。
 
@@ -49,7 +49,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
 
 接收消息流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ATJ3zAA_S7WZ7qGEEESGWw/zh-cn_image_0000002826634509.png?HW-CC-KV=V1&HW-CC-Date=20261201T092637Z&HW-CC-Expire=31536000000&HW-CC-Sign=36131EF4EAC17A26FA63F74A2765F6B40E34B56EB783CCBBA631A6A4982ECD99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/U44SEFH7STqpiT5m_ZdG9w/zh-cn_image_0000002801310332.png?HW-CC-KV=V1&HW-CC-Date=20261209T044410Z&HW-CC-Expire=31536000000&HW-CC-Sign=B664D1D2F4BFE0B38C216B62941768CD0EF9613EF95C1DCD81865A1C853E33BB)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

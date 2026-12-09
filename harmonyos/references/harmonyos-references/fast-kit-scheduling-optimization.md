@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-
 title: "@hms.fast.schedulingOptimization (系统性能优化)"
 breadcrumb: API参考 > 系统 > 基础功能 > FAST Kit（算法加速服务） > ArkTS API > @hms.fast.schedulingOptimization (系统性能优化)
 category: harmonyos-references
-scraped_at: 2026-10-15T07:10:25+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:42:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:caa9c06b7e4c22ef65c261dd6f94f729b965b74fd955654f7e806754bd90d64e
 ---
 

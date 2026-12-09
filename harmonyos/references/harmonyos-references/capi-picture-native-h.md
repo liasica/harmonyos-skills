@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pict
 title: picture_native.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > picture_native.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:07+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:deecfff788b04b01a009fab304860a575884b6ad15cb47cbbb32064bb56c4fa5
+scraped_at: 2026-12-09T12:43:11+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:00c659191fe676c218f82f77f9887d67c9c48c37d3cd6ba9623f7b42450a143d
 ---
 
 ## 概述
@@ -476,7 +476,7 @@ Image_ErrorCode OH_PictureNative_GetAuxiliaryPictureCount(OH_PictureNative *pict
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：执行成功。  * IMAGE\_INVALID\_PARAMETER：picture或count为空指针、获取picture失败。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_INVALID\_PARAMETER：picture或count为空指针、获取picture失败。 |
 
 ### OH\_PictureNative\_GetAuxiliaryPictureTypes()
 
@@ -502,7 +502,7 @@ Image_ErrorCode OH_PictureNative_GetAuxiliaryPictureTypes(OH_PictureNative *pict
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：执行成功。  * IMAGE\_INVALID\_PARAMETER：picture、auxiliaryPictureTypes或count为空指针、无法获取图片、count小于要求。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_INVALID\_PARAMETER：picture、auxiliaryPictureTypes或count为空指针、无法获取图片、count小于要求。 |
 
 ### OH\_PictureNative\_GetMetadataCount()
 
@@ -527,7 +527,7 @@ Image_ErrorCode OH_PictureNative_GetMetadataCount(OH_PictureNative *picture, uin
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：执行成功。  * IMAGE\_INVALID\_PARAMETER：picture或count为空指针、获取picture失败。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_INVALID\_PARAMETER：picture或count为空指针、获取picture失败。 |
 
 ### OH\_PictureNative\_GetMetadataTypes()
 
@@ -553,7 +553,7 @@ Image_ErrorCode OH_PictureNative_GetMetadataTypes(OH_PictureNative *picture, Ima
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：执行成功。  * IMAGE\_INVALID\_PARAMETER：picture、metadataTypes或count为空指针、获取picture失败、count小于所需大小。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_INVALID\_PARAMETER：picture、metadataTypes或count为空指针、获取picture失败、count小于所需大小。 |
 
 ### OH\_PictureNative\_RemoveAuxiliaryPicture()
 
@@ -578,7 +578,7 @@ Image_ErrorCode OH_PictureNative_RemoveAuxiliaryPicture(OH_PictureNative *pictur
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：辅助图被成功移除或不存在。  * IMAGE\_INVALID\_PARAMETER：picture为空指针、获取picture失败、辅助图类型不支持。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：辅助图被成功移除或不存在。  IMAGE\_INVALID\_PARAMETER：picture为空指针、获取picture失败、辅助图类型不支持。 |
 
 ### OH\_PictureNative\_RemoveMetadata()
 
@@ -603,7 +603,7 @@ Image_ErrorCode OH_PictureNative_RemoveMetadata(OH_PictureNative *picture, Image
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：元数据被成功移除或不存在。  * IMAGE\_INVALID\_PARAMETER：picture为空指针、获取picture失败。  * IMAGE\_UNSUPPORTED\_METADATA：不支持的元数据类型。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：元数据被成功移除或不存在。  IMAGE\_INVALID\_PARAMETER：picture为空指针、获取picture失败。  IMAGE\_UNSUPPORTED\_METADATA：不支持的元数据类型。 |
 
 ### OH\_PictureNative\_DeepCopyWithItems()
 
@@ -633,7 +633,7 @@ Image_ErrorCode OH_PictureNative_DeepCopyWithItems(OH_PictureNative *source, con
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：执行成功。  * IMAGE\_INVALID\_PARAMETER：source或picture为空指针、获取picture失败或数量不匹配、数量不为零但对应数组为空指针。  * IMAGE\_ALLOC\_FAILED：内存分配失败。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_INVALID\_PARAMETER：source或picture为空指针、获取picture失败或数量不匹配、数量不为零但对应数组为空指针。  IMAGE\_ALLOC\_FAILED：内存分配失败。 |
 
 ### OH\_PictureNative\_Release()
 
@@ -897,7 +897,7 @@ Image_ErrorCode OH_AuxiliaryPictureNative_AcquirePixelmap(OH_AuxiliaryPictureNat
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：执行成功。  * IMAGE\_INVALID\_PARAMETER：auxiliaryPicture或pixelmap为空指针。  * IMAGE\_GET\_IMAGE\_DATA\_FAILED：无法获取辅助图或像素数据。  * IMAGE\_ALLOC\_FAILED：内存分配失败。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_INVALID\_PARAMETER：auxiliaryPicture或pixelmap为空指针。  IMAGE\_GET\_IMAGE\_DATA\_FAILED：无法获取辅助图或像素数据。  IMAGE\_ALLOC\_FAILED：内存分配失败。 |
 
 ### OH\_AuxiliaryPictureNative\_Release()
 

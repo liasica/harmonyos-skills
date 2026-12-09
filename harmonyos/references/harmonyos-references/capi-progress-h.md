@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-prog
 title: progress.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > progress.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:20+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:49d90f865669edc0667953249f7efe802de512e9d7c2037cbd7862908ec757be
 ---
 

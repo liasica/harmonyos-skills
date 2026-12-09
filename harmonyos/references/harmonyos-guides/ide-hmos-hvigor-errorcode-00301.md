@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 依赖错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 依赖错误码
 category: harmonyos-guides
-scraped_at: 2026-10-09T08:15:36+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:1b7041f3d4b96f5d020d06886aaf0c948f375fd6749553c6efae7fd35ef22c37
+scraped_at: 2026-12-09T12:39:37+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a158ee0ad594856f44b05394bc7aa882bc9ea840302394bd7ef4663ea5bdc59e
 ---
 
 ## 00301001 SDK中找不到签名工具
@@ -168,5 +168,5 @@ The useNormalizedOHMUrl settings of packages XXX and the project useNormalizedOH
 
 **处理步骤**
 
-1. 将报错的依赖包的工程级build-profile.json5中的useNormalizedOHMUrl修改为与当前工程一致，重新生成依赖包并替换(useNormalizedOHMUrl缺省默认值为false)。
+1. 将报错的依赖包的工程级build-profile.json5中的useNormalizedOHMUrl修改为与当前工程一致，重新生成依赖包并替换（useNormalizedOHMUrl缺省值为false）。
 2. 如果与工程不一致的依赖包较多，建议修改工程的工程级build-profile.json5中的useNormalizedOHMUrl值以及替换其他的不一致的依赖包。

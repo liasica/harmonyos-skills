@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-inspector-
 title: UI调优
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI调优
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:25+08:00
+scraped_at: 2026-12-09T12:37:39+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a89e3a80fd516633ceeb680259f7d4943a831c4ab37275ded0f87211ea37d880
+content_hash: sha256:fbf30ed5c9736a0c1c1429aa98c364a453139c51cbf84f31144c375c12706f80
 ---
 
 本章节主要介绍UI的dump和调优能力，用于提高开发效率和优化开发者体验。
@@ -226,13 +226,13 @@ DevEco Studio的Profiler工具可抓取状态变量的变化打点。在Profiler
 
 **图1** 录制ArkUI State泳道流程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/XFx3aIIqSVSyGpEwZY97tA/zh-cn_image_0000002826631645.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0C655A8EF561C03BF7A3958BAB8AA87433238919FCFEE0EBECEBE310B02AC20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/lwC1wMaGSGakQ5t0bHgRuQ/zh-cn_image_0000002829707037.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D4A6F92959DB2A738212F1E2054450FE9236593CD3378FBAAFCFDDBB2D951BA)
 
 步骤3：选中状态变量变化的打点，将显示当前状态变量更新触发了哪些组件的刷新，以及对应组件的创建、测量和布局的耗时。
 
 **图2** ArkUI State泳道图示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/hLXBqjXbSduE2dnYKMZzzg/zh-cn_image_0000002826511707.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7563C5A08F9150956767CDAE4EF7B9363CB553E937DE116F7CD9E9EA665822A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/jj7nek7-SoKQyd3Ul-fATQ/zh-cn_image_0000002829746977.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A524D5129C7E0561E3C43166357BE3D26827D8FCEFC05D0BCCECD4AA3D87C38)
 
 **说明** 
 
@@ -255,7 +255,7 @@ DevEco Studio的ArkUI Inspector可以显示当前页面自定义组件内的状�
 
 **图3** ArkUI Inspector显示状态变量相关信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/80A_lPCpQQStpv-IA1dUjg/zh-cn_image_0000002798151706.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A668E158C9AF26EEBC4E687A578D93B652E95A6A3145DA101AC8132CF07494)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/f2RJRWJxSwedZbKykcoLIA/zh-cn_image_0000002801307126.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=7735F3CD4D87197CE4937EB31C71DB2668FF30271EFF51737EA4DCB64C163FC3)
 
 **说明** 
 

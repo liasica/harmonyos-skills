@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hicollie-guid
 title: 使用HiCollie检测业务线程卡死卡顿问题（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 业务线程超时检测 > 使用HiCollie检测业务线程卡死卡顿问题（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:04+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:38:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ac47b58c48c2515b47b596e6350d2227d1a5364ec6e711419a7b4822a540f347
 ---
 

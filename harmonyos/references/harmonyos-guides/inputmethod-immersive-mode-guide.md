@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/inputmethod-i
 title: 输入法应用沉浸模式
 breadcrumb: 指南 > 应用框架 > IME Kit（输入法开发服务） > 输入法应用沉浸模式
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:33+08:00
+scraped_at: 2026-12-09T12:37:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:d08e43e75978231850625dd190d6ec9689b02b6ad011f2f9ca94942228ac44fa
+content_hash: sha256:ab48fbe089b957775001a13a24d27a42917b3f10b5b24188aecc7b2ce5d4e986
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:d08e43e75978231850625dd190d6ec9689b02b6ad011f2f9ca94942228a
 
 ## 框架原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/fwdTDnhsRxaCFjGT-kpzvw/zh-cn_image_0000002826511933.png?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=85C0FCCD0FEAE7684046F55E595D4E3F8AABF6224E98CDA759E5330956FB0C3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/oFDcjF66QWSeoPTZna0oZQ/zh-cn_image_0000002829747199.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF4EA297171A3541260EAE76B1AF0E02FE711EFC2BB17272E45F15190A4CD38E)
 
 * 前台应用根据应用场景，设置应用期望的沉浸模式。
 * 输入法框架在拉起输入法应用时会将前台应用期望的沉浸模式传递给输入法应用。

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVPlayer)
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > @ohos.multimedia.media (媒体服务) > Interface (AVPlayer)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:54:49+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:43:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bb6f74f973005a8fdb80f53509b22386ebfa2423f49eda77f3375ec4d1694c95
 ---
 

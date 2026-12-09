@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 注册节点渲染状态监听错误码
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > 错误码 > UI界面 > 注册节点渲染状态监听错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7d8e59687a4fda359bf0c5ca64525e0fb741ee1daeddc3022d73d795390379b9
 ---
 

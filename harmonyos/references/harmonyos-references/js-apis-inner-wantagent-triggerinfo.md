@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: TriggerInfo
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > wantAgent > TriggerInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:36+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9ba4dfbb2dd511aa0b85f090abba84a6eac3835a1b071049de7abf84fb0ddaa7
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Enums
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Enums
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:01+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c75acae68f566aaf9e946aefb85f94f8ed919ae85374501e6fa22f8d9ccc5cfb
 ---
 

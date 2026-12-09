@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (TextBlob)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (TextBlob)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:57+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d0951b0c763b758bd4b68b56aefb8c54a8dd9065e8d352a17b4db82a065d0d91
 ---
 

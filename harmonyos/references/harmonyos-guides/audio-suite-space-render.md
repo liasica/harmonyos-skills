@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-suite-s
 title: 空间音频渲染(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频编创 > 空间音频渲染(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:08+08:00
+scraped_at: 2026-12-09T12:38:18+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:71b0861292501761cbf6eb1e58b4a3e7a3389da49f151dc5ac847baccb28a750
+content_hash: sha256:59427b86170b71033c73476a56090bc31278f6546096c29e01ad91b5a94db5f3
 ---
 
 从API version 23开始，[OHAudioSuite](../harmonyos-references/capi-ohaudiosuite.md)给开发者提供空间渲染效果节点[EFFECT\_NODE\_TYPE\_SPACE\_RENDER](../harmonyos-references/capi-native-audio-suite-base-h.md#oh_audionode_type)，用于实现三维空间音频渲染能力。空间渲染效果节点提供固定摆位、旋转及扩展三种[工作模式](audio-suite-space-render.md#工作模式)，将音频源在三维空间中进行定位、旋转和扩展处理，助力开发者高效构建沉浸式空间音频体验。
@@ -30,19 +30,19 @@ content_hash: sha256:71b0861292501761cbf6eb1e58b4a3e7a3389da49f151dc5ac847baccb2
 
 固定摆位模式用于将音频源放置在特定空间的固定位置，适用于需要固定音源位置的场景，用户可通过调用[OH\_AudioSuiteEngine\_SetSpaceRenderPositionParams](../harmonyos-references/capi-native-audio-suite-engine-h.md#oh_audiosuiteengine_setspacerenderpositionparams)对空间渲染节点进行参数配置。固定摆位示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/CKak8rboRCCEZjlthovr5A/zh-cn_image_0000002797992276.png?HW-CC-KV=V1&HW-CC-Date=20261201T092008Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EC7FEE54F523266F5724358897B798D83603878F119190AFE9F993B401DF352)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/wESsT1fFT1q94jwFFBFlag/zh-cn_image_0000002801147682.png?HW-CC-KV=V1&HW-CC-Date=20261209T043817Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93DD34AEA5EF7557824C8C2A704F972FB116A3098D3AD595FFFEA46ECC30DE0)
 
 ### 旋转模式
 
 旋转模式让音频源在指定位置设定单周环绕时间与时针方向进行动态渲染，用户可通过调用[OH\_AudioSuiteEngine\_SetSpaceRenderRotationParams](../harmonyos-references/capi-native-audio-suite-engine-h.md#oh_audiosuiteengine_setspacerenderrotationparams)对空间渲染节点进行参数配置。旋转模式示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/GHFCvHrASF-EIwqBiBbU6Q/zh-cn_image_0000002826632143.png?HW-CC-KV=V1&HW-CC-Date=20261201T092008Z&HW-CC-Expire=31536000000&HW-CC-Sign=5818D12048C9C71B7E9F03B7F9982690B2EB06CA4156D6E10E2B32D48EA88206)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/fyXE6v_HTI-AE9sAfAjbrQ/zh-cn_image_0000002829707543.png?HW-CC-KV=V1&HW-CC-Date=20261209T043817Z&HW-CC-Expire=31536000000&HW-CC-Sign=459508C050F2A187A78691A45C9299B9328248FEE9F95BA1B77879724F50C3AF)
 
 ### 扩展模式
 
 扩展模式将音频源按照半径和角度进行扩展，用户可通过调用[OH\_AudioSuiteEngine\_SetSpaceRenderExtensionParams](../harmonyos-references/capi-native-audio-suite-engine-h.md#oh_audiosuiteengine_setspacerenderextensionparams)对空间渲染节点进行参数配置。扩展模式示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/e4xuEtzyQJOit9VSYx9Tdw/zh-cn_image_0000002826512203.png?HW-CC-KV=V1&HW-CC-Date=20261201T092008Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6043D53F526D3B3797CC5EB85B1C82709BC59180CE3CDDCC9AB473AD776E9A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/ntP15cMHQNWaJmXw3vJNmQ/zh-cn_image_0000002829747483.png?HW-CC-KV=V1&HW-CC-Date=20261209T043817Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECB36F49ADABB295D5E4A488EF5F39F617C40BFE1B1E57A4923110C3AB221B21)
 
 ## 开发基础配置
 

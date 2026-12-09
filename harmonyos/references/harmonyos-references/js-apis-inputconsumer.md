@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: "@ohos.multimodalInput.inputConsumer (全局快捷键)"
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > ArkTS API > @ohos.multimodalInput.inputConsumer (全局快捷键)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:02+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:834731208164722b95fe66596d9af53ba4fc0afa82dd1cb2107325cecb778c92
 ---
 

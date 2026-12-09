@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 通过mercRefundOrderNo查询退款订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 基础支付 > 查询退款订单 > 通过mercRefundOrderNo查询退款订单信息
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9ea2d0a911857100d9515d619ff944642915e9b33d12f5d4baa6757ea5856c0d
 ---
 

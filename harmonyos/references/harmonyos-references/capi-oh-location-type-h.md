@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-l
 title: oh_location_type.h
 breadcrumb: API参考 > 应用服务 > Location Kit（位置服务） > C API > 头文件 > oh_location_type.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:24+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:09177500540e3b80b78b112e59e1f5e55fb697c5062be8788cba286fd01e377f
 ---
 

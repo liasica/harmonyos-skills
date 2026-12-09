@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scan-gene
 title: generateBarcode (码图生成)
 breadcrumb: API参考 > 媒体 > Scan Kit（统一扫码服务） > ArkTS API > generateBarcode (码图生成)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:00+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:43:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bb248bd4916cbd43779b03e2d3e5b5d941813f1968cff350b5fe6d2b4fd7a660
 ---
 

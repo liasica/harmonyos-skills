@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avme
 title: OH_AVMetadataExtractor_FrameInfo
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 结构体 > OH_AVMetadataExtractor_FrameInfo
 category: harmonyos-references
-scraped_at: 2026-10-01T07:39:45+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:43:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:68066c5b3da25edf3545d8d7046d9646d5114b8448f34b8a0c7e65471e51273f
 ---
 

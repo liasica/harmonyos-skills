@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (PhotoViewPicker)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Class (PhotoViewPicker)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:17+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:43:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cae1ff2c802121b9f943266141160df2e946bd05ef799cad7515f9273016acaf
 ---
 

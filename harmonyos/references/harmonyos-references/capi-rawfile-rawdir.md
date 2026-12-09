@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rawf
 title: RawDir
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > C API > 结构体 > RawDir
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:05+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:38+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:70e1998ad8ded116667c63b3c71c9327882e17e437f74be7c00c4c7370a31486
 ---
 

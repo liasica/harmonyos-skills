@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hide
 title: OH_HiDebug_ProfilingResult
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 结构体 > OH_HiDebug_ProfilingResult
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:17+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0a3cd747f24f4f3861fff68d0c3b70cdedfb3e0a055adc0eb7cf13c195e090d4
 ---
 

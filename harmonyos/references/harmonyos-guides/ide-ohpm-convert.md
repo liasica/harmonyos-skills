@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-conv
 title: ohpm convert
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm convert
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:26+08:00
+scraped_at: 2026-12-09T12:39:26+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fbd25ec6cf339cf3a1c898543057303b6da8ed9ec88242719e87b3f578453d47
+content_hash: sha256:705c387fa82fde5abe4d2b6fb0465ccad67ad619f257bfc4f9503335605241a8
 ---
 
 将npm三方库转换为ohpm三方库。因为语法差异，转换时仅对文件进行格式转换，不修改原npm包的代码逻辑。若HAR包在转换后出现代码不兼容的报错，开发者需修改原npm包的代码做适配。
@@ -98,13 +98,13 @@ ohpm INFO: A total of 9 packets are converted successfully.
 ohpm INFO: Converted packages are saved to the "C:\Users\xxxxx\Desktop\convert_1712127991590" directory.
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/5OWGh3WETc6oheA9rwNf-w/zh-cn_image_0000002821823867.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=311D340317E5D13C5D76D5F9F7759A620986F150229133900501017AB67387F3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/fOjvPk32TdC80xfhsMyNaw/zh-cn_image_0000002821823867.png?HW-CC-KV=V1&HW-CC-Date=20261209T043926Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5015B95CDE515C1CB50C2B1CA1EE4FAC494F64CB70CDBA0BECA821B4A6083F3 "单击放大")
 
 **转换本地node\_modules目录中的包**
 
 执行npm install uuid后，转换本地node\_modules目录中的包，执行以下命令：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/QMnWuHWGQCimF1OYvDGolQ/zh-cn_image_0000002793023918.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=F041E706E19E6B68C5AE729569233DBB3671237521D12CB7DD8172D148241DA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/aa7NIG6CR2mTtaepGr4JJg/zh-cn_image_0000002793023918.png?HW-CC-KV=V1&HW-CC-Date=20261209T043926Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C7DDA8764150558B985B15571DB3BF14CEABDA696286543075A5C29B583DC20)
 
 ```screen
 ohpm convert C:\Users\xxxxx\Desktop\uuidInstallDir\node_modules
@@ -120,4 +120,4 @@ ohpm INFO: A total of 1 package(s) are converted successfully.
 ohpm INFO: Converted packages are saved to the "C:\Users\xxxxx\Desktop\convert_1712128912583" directory.
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/mu_AoiXbT2qSwGrvPX6PLA/zh-cn_image_0000002793023916.png?HW-CC-KV=V1&HW-CC-Date=20261201T092126Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F2DCDEAD8C03165754C15B1FB805758A9B7FA09128F07D4EDF0362A8AA9135)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/WRoix8b3SvaTfoa_3tPsuA/zh-cn_image_0000002793023916.png?HW-CC-KV=V1&HW-CC-Date=20261209T043926Z&HW-CC-Expire=31536000000&HW-CC-Sign=592E1662A3851C6B1FAC37BA91D1EED4CA3DE21732C12B8BE5CA269629AF8A10)

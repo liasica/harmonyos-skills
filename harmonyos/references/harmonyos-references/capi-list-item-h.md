@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-list
 title: list_item.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > list_item.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:43+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6eeba0c184cc41ab1158f6d167f725270bd1c997a98d3359d5cd20fba0d01174
 ---
 

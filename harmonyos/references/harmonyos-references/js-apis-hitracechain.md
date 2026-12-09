@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hiTraceChain (分布式跟踪)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hiTraceChain (分布式跟踪)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:15+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a98941c4bab9c87941119070bc2b101677032eb231639c592bbe19bd4fe7a349
 ---
 

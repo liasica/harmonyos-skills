@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rela
 title: relational_store_error_code.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > relational_store_error_code.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:00626eb275bc2c41ded5cebc27dd6933c8f5108f55973424c1b53719222fe79c
 ---
 

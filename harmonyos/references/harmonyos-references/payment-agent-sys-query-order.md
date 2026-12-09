@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 通过sysTransOrderNo查询订单信息
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 基础支付 > 查询支付订单 > 通过sysTransOrderNo查询订单信息
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:34+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cefb4a34b91e474bb6f546e39e956ce43a19bea166ee5516812be74e68147633
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS API错误码
 breadcrumb: API参考 > 系统 > 网络 > NearLink Kit（星闪服务） > ArkTS API > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-09-05T06:18:57+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:42:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:80d7c3fda265c9aa35ec0cf85a1e2078f427ce47e6b1125278e233df9dd71fed
 ---
 

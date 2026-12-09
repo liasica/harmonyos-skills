@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: OH_Drawing_TypefaceFallbackInfo
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 结构体 > OH_Drawing_TypefaceFallbackInfo
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:05+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:36+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bb84e252add34169b185a01a81f2bf9e3d60f567c0cadc42e09a93cb606a86d3
 ---
 

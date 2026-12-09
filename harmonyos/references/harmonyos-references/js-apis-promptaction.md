@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.promptAction (弹窗)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.promptAction (弹窗)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:22+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:9b79d6f455f9f09fa2103680cf18631930f310237dfd7a4d1c255453fd144a4c
+scraped_at: 2026-12-09T12:40:18+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:3abcab32277a5bc9a64d39f3802fe7a430fc2b6bd8383c3c875d31109b9cecaa
 ---
 
 创建并显示即时反馈、对话框和操作菜单，适用于系统通知、交互确认、菜单选择等场景。
@@ -107,7 +107,7 @@ struct toastExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ILZ8WOiVQqudotHtBYGrFA/zh-cn_image_0000002798153264.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=62B40B3835831A7BDA4FD1B9333F8C81F51B7ABC302CED622A1BCCBE4F5BA6BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/F9xTXDSKTM-5MGH45tUFzA/zh-cn_image_0000002801308694.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90CD102520E91B0850A46ED09C25FB6DA7ACADD1B8ABC17C3E8E10AA2A3C376)
 
 ## promptAction.closeToast18+
 
@@ -795,11 +795,11 @@ struct toastExample {
 
 API version 11及之前Toast样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/WN21VBmNQFWzJtIg5gl-Zg/zh-cn_image_0000002826633207.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AFCD64A72425C9519B340383D1B6DE5DE4BFC5E43A11F2CE699E7F7C3862D35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/v7FsONZUSniFI8Kfyer5fQ/zh-cn_image_0000002829708607.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A8826BB7FEDDA72BE59D5AECD3B5163502BC038F22DCC9AC03CB5DD40A0A7C3)
 
 API version 12及之后Toast样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/nef1QUrfT0yPIiIIMOi_DA/zh-cn_image_0000002826513265.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=412C7A2F0C172275DD6285917FAB0F48A4F761914B7658CC1A50E6A32071D0D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/vYHtg6Z5QT-9eZBaffMaWA/zh-cn_image_0000002829748551.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=64202B7F9ED2B7955AD264CF6F153B8C1F3D63DC868DBB5947841953B6CD2D73)
 
 ## promptAction.showDialog(deprecated)
 
@@ -864,7 +864,7 @@ promptAction.showDialog({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/njJot7aZTQaB82j7YnPi0Q/zh-cn_image_0000002798153266.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=95A824AA4D72A5B0A6C7665028DCABB517A8F5142CEA4AE38768D4DBF153B6C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/M6ptbTdQRPqpu26bt53Xog/zh-cn_image_0000002801308696.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C49EA67B18EDE82775188FAA3FD67FF1F2BC280F72BD6CACE7D7892EF58A2B8)
 
 ## promptAction.showDialog(deprecated)
 
@@ -931,7 +931,7 @@ try {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/tUt2MBKTQzS8wklAQhUnwA/zh-cn_image_0000002797993338.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=366E8EA33DC9ECB27042CA55E94A27120D3B46F42DBDF9DC5229F844AB97FC86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/1gupVUYWQTaFD0dwoR9wDw/zh-cn_image_0000002801148754.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E13A2D59DEE3B52CA861A2FCF240782602AEA23E4FD2B3CA86E11CAB67F8282)
 
 当弹窗的showInSubWindow属性为true时，弹窗可显示在窗口外。
 
@@ -969,7 +969,7 @@ try {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/aDaq65N6QISyq3J2Lt-Lkw/zh-cn_image_0000002826633209.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=59D44795BE9AE041B409533440675A49A2D690735FFE3530E6BD8037E78E27AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/GTY962P4Qm6x6V961diBjw/zh-cn_image_0000002829708609.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6CE1591F24200236827520318F887F32D765EED9E048B4EF97E74C8B07A5E72)
 
 从API version 19开始，该示例通过调用[ShowDialogOptions](js-apis-promptaction.md#showdialogoptions)中的onDidAppear、onDidDisappear、onWillAppear和onWillDisappear属性展示了弹窗生命周期的相关接口的使用方法。
 
@@ -1032,7 +1032,7 @@ struct DialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/v8ijhAhdSKmS3RxSm8rQYg/zh-cn_image_0000002826513267.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE676BF9108B5919012487C7E1F93826FF47DFCF67F67401DA5A901AFCAFE501)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/xOTAWUxPRA-ln1lYCBrrEg/zh-cn_image_0000002829748553.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63B05E152F4CD5C6541C5ED552FA68B2CDEB408319230E77623889915FFC3BD)
 
 ## promptAction.showActionMenu(deprecated)
 
@@ -1098,7 +1098,7 @@ try {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/HhoHZqmASn6E4oAaXRk0Lg/zh-cn_image_0000002798153268.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D2C2E9E7296E1D068E31A0B9953791C2044A5A9D2A8CA6B3085E666E583FBE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Sm0tPUUbTK64zBzdBJmzyw/zh-cn_image_0000002801308698.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE0872F26C3CA90074EDAC8773453F0ED71D43C35AB91D6D9B2AF970FD43561F)
 
 **示例：2**
 
@@ -1173,7 +1173,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/JF5tSaRgRICth1RKFzw08A/zh-cn_image_0000002797993340.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72445B9B2C4785177D178A4C2BC88D8DCF2D6418F1C6FF3ED595E4A11E05282)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/WKqv_Rb-SViYzgb1vWy90A/zh-cn_image_0000002801148756.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7ED5A9DE2B8FF68E267CF80293D239BD8E6C253CE9B93A1B4980815C103A0F5)
 
 ## promptAction.showActionMenu(deprecated)
 
@@ -1237,7 +1237,7 @@ promptAction.showActionMenu({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/x6_HacYJQS2nIkwowN12wQ/zh-cn_image_0000002826633211.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=64265F7ACD6C7BA7782D5E9D9E9E3F7C33132B2329ED4E6A6EF22422EC39EAF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/GUuQAR6fRmytRyXd-2thPw/zh-cn_image_0000002829708611.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E6A4E745E8A533080497D80E729EAE77D14C62CF27EBB810610633994916CFC)
 
 ## promptAction.openCustomDialog(deprecated)
 
@@ -1433,7 +1433,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/UugsxBpeQ56AiojeVKKCSw/zh-cn_image_0000002826513269.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=106B5C45C6CD386B62D4F6EF43D0DEE57263761FDCD376B17C563A4421509F91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/w9pA7mrhQDGnynrv5mz8gw/zh-cn_image_0000002829748555.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=4384EDD7C472CD6220435022A39E4D7C960CDA6338222D48656065292A3A20F6)
 
 该示例实现了一个页面内的弹窗。
 
@@ -1523,7 +1523,7 @@ struct Next {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Vm1EsYI-QTSMC71I7-8gxQ/zh-cn_image_0000002798153270.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=306145C896286069AB5C0911928AF702C7DA753E2694D9C2D33839AEE8F5F3A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/64YxXFrWQMScQVaUHw987g/zh-cn_image_0000002801308700.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B6864C95033DC297B531BC1523A21B0B779AF48367FCEFFFB20AE9EE69F499B)
 
 ## promptAction.closeCustomDialog(deprecated)
 

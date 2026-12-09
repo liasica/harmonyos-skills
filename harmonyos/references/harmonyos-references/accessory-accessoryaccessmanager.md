@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/accessory
 title: accessoryAccessManager (配件接入管理)
 breadcrumb: API参考 > 系统 > 网络 > Accessory Kit（配件接入服务） > ArkTS API > accessoryAccessManager (配件接入管理)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:10+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:18ba95ec275b52adc7291f8d360ce614932b587d4eae7d51e7b2e92e7b9e5495
 ---
 

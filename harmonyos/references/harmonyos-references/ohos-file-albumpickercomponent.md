@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-file
 title: "@ohos.file.AlbumPickerComponent (Album Picker组件)"
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS组件 > @ohos.file.AlbumPickerComponent (Album Picker组件)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:16:17+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:43:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8282767d97161e9256d7d2dd2d5f7eb347e8123d8def61c88c59dd06db28f0f8
 ---
 

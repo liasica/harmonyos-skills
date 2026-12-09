@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 位置服务错误码
 breadcrumb: API参考 > 应用服务 > Location Kit（位置服务） > 错误码 > 位置服务错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:24+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:893b7764b546e1d4fb8bd8c15df8635ca4d8f13dcd505eb6cfcf41aa63f7543b
 ---
 

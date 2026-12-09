@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-type
 title: types.h
 breadcrumb: API参考 > AI > MindSpore Lite Kit（昇思推理框架服务） > C API > 头文件 > types.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:47+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9bba880c99c5550b6098555aedf8491aaac58fae7696c3cc22af70c3dd916c7a
 ---
 

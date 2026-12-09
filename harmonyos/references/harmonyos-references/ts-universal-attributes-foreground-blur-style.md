@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 组件内容模糊
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 组件内容模糊
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:31+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:a195b9f0ddfc58ecf5e7490987231f23a52e6448f941192375f9f9ef3e542cde
+scraped_at: 2026-12-09T12:40:25+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a1f4c2955fdc88e8173e52c67ef72fa1f4b6df47ae3ea3ee8ab8ee466b51d217
 ---
 
 为当前组件添加内容模糊效果。
@@ -179,4 +179,4 @@ struct ForegroundBlurStyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rpjpdTFaSk2gOPQraHFovA/zh-cn_image_0000002798153376.png?HW-CC-KV=V1&HW-CC-Date=20261201T092230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D2E6E89E92043FAA24E113F5E974611EE5DA4563BD22A166A6B8CB1F37D3E2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/4QOMw-HGQDywW6J2MzZX-Q/zh-cn_image_0000002801308804.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F669824F66D8EC37FD31FC949FAE96AA78244ABA2CFF2E6FA8AE1268257D27F)

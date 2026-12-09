@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-noti
 title: notification.h
 breadcrumb: API参考 > 应用服务 > Notification Kit（用户通知服务） > C API > 头文件 > notification.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:02+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1008174edb581b874042b3fc37987ac3847364cff801d475702bf1beddac1ad1
 ---
 

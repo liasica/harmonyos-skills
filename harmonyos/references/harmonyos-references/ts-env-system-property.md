@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-env-sy
 title: "@Env：环境变量"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 响应式环境变量 > @Env：环境变量
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:58+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a1d8402788ad169f9a69592188d5619053247964a39ef266e0c418be399b21eb
 ---
 

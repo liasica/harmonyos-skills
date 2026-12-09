@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-custom-
 title: 自定义属性动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 属性动画 > 自定义属性动画
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:18+08:00
+scraped_at: 2026-12-09T12:37:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:75960ae7500b4a810d999a91ef880ce688dc77425822301d678c9ab2676bbd96
+content_hash: sha256:8f95011877d9a70496581a5dc4a2f4891711e3520afab42391f4d5bef6efe42f
 ---
 
 [属性动画](arkts-attribute-animation-overview.md)是指当可动画属性的参数值发生变化时，在UI上产生的连续视觉效果。当参数值连续变化，且设置到可以引起UI发生变化的属性接口上时，即可实现属性动画。除了组件本身支持动画的属性，ArkUI还提供了[@AnimatableExtend装饰器](arkts-animatable-extend.md)用于自定义可动画属性。
@@ -44,7 +44,7 @@ struct AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/KEkNRMU4SkiMW3Of6bdw0g/zh-cn_image_0000002798151486.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A181E1BC74997FAD269C08F0AC7C2593BB164BA9C864A6C445A10AFBC2A2C0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7loblu_YTk6j2wy2KyKIrw/zh-cn_image_0000002801306908.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9DE95F97CB879A01F3BFC463696FC81E44DD7AB6AE1A5E5B42931CF9DC7F93D)
 
 ## 使用自定义数据类型改变图形形状
 
@@ -188,4 +188,4 @@ struct AnimatedShape {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xPF4oWksQXS-Y-6Af4OUGA/zh-cn_image_0000002797991556.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091918Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC9392C39177808A1C4EAFB3916C716A8840B5BBDE9FB8BE6E3BB268D9E7DC5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/7LCkFxjuTBWwsOqgMan2jw/zh-cn_image_0000002801146964.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DB3682C54454443836F477D6F9BAEF0AF04EE491678269805060FF252DFDD0)

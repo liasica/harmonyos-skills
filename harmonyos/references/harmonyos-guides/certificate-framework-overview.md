@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certificate-f
 title: 证书算法库框架概述
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书算法库框架概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
+scraped_at: 2026-12-09T12:37:53+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:4f68b4bb6f2614c433a8df18f57de4c538c95eb32f697d78ca49858f131025bb
+content_hash: sha256:ef5c7a8eaf64cae036911015bb61cafa6b2f0acc9469de88610d17a857300858
 ---
 
 证书算法库框架是一个屏蔽了第三方算法库实现差异的证书算法框架，向应用提供证书、证书扩展域段、证书吊销列表的创建、解析及校验能力，此外还提供了证书链的校验能力。
@@ -38,19 +38,19 @@ content_hash: sha256:4f68b4bb6f2614c433a8df18f57de4c538c95eb32f697d78ca49858f131
 
 ### X.509证书的基本结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Th4YLj17QHKBQSwrWQ_VFA/zh-cn_image_0000002798151998.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=6234D459883F16A68594AA06999188D1EEC476F112DE8AF700F00A27E3CD62BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/7W6bU60FS4KvzmpwVl-4MQ/zh-cn_image_0000002801307412.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E265DC88E347CD5850C11842814902C79BA057242A19723636D902609B5768B5)
 
 样例证书文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/TVfQBfjhThe4iMoa9ONwHA/zh-cn_image_0000002797992070.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B7A895B273E61A8B95F8CD34782D0F6AAB1AF765FAA97E73F901B48C8AFB0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/vfP9jxLOTBCALo8ukU5--g/zh-cn_image_0000002801147464.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9BC30CFCD0F57F8B29B4AEDCC461D77973F4F554A27204C02A0EB6B27864D6)
 
 ### X.509证书吊销列表（CRL）基本结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Gi1MIzL1T_6pUPviHE_Rdg/zh-cn_image_0000002826631939.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=F050E20264013E23D0DD76908C800183DCFD1C1226041B2DAB998A7D23C47421)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Hn5GlkmfR62BqnLagWVhfQ/zh-cn_image_0000002829707323.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDCC3E827C4F3319E5148456146415209D157F0309DF006607C1DA4442FDCA2F)
 
 样例CRL文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/nUmXXl9RSqaiIcAOfvkRyg/zh-cn_image_0000002826511999.png?HW-CC-KV=V1&HW-CC-Date=20261201T091941Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D07733FE37BC7A3D5E6D388BA4B149892C3DAD2062037B0C14156A280B3204)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/bpP6MSVIQTWPcRBRY3KiGQ/zh-cn_image_0000002829747263.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=196BD2D7A1DC14B1E5E4D25C0DD298B6EE500A29CFF0ADAB5DE6A7DFA0B0721F)
 
 ## 约束与限制
 

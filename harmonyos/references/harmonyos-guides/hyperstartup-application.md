@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hyperstartup-
 title: 应用快启
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用生命周期 > 应用启动 > 应用快启
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:01+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:1a2655a8742338c491a1321208e918267c382fded6b1ec09d32e7f6fc7c4c89a
+scraped_at: 2026-12-09T12:37:18+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9a1e34d8e7c22a767b34db75f1db5aaf3a0887264d45b7262a8bc917c296a8a7
 ---
 
 ## 概述
@@ -39,17 +39,13 @@ content_hash: sha256:1a2655a8742338c491a1321208e918267c382fded6b1ec09d32e7f6fc7c
 
 * 当前仅支持手机设备。
 * 在开发者模式下，使用debug签名的应用不受系统侧管控限制，开发者可自主进行快启特性的接入、调试与本地测试。
-* 系统对”快启启动”功能进行了权限管控。线上使能特性需要开发者先提交”快启启动”申请。该权限仅面向企业开发者开放。
-  1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择“开发与服务”。
-  2. 在项目列表选择项目，并在应用列表下选择需要申请“应用快启”功能的应用。
-  3. 进入“项目设置 > 开放能力管理”页面，点击“应用快启”对应的“申请”。
 * 从API版本24开始，应用配置快启并调用[setHyperSnapEnabled()](../harmonyos-references/js-apis-app-ability-hypersnapmanager.md#hypersnapmanagersethypersnapenabled)接口，仅表示应用声明并开启了快启能力。系统最终会结合用户使用习惯、资源可用性及系统策略，自主决定是否触发快启以及具体的快启时机，开发者无法对此进行人工干预。
 
 ## 实现原理
 
 快启技术会提前完成启动流程中可复用部分的初始化工作。应用启动时，可复用相关初始化结果，从而跳过这部分启动流程，达到启动加速的目标。如下图所示，快启相较于普通启动可跳过启动过程中的部分阶段，从而减少启动时延：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/mS-AGe82RBiZxuGit9zPeQ/zh-cn_image_0000002826510737.png?HW-CC-KV=V1&HW-CC-Date=20261201T091900Z&HW-CC-Expire=31536000000&HW-CC-Sign=32058E1BB9566399FA31AAC378ACF06B550CE3E818F45AF2FA85DBA9168AFE21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/o923Q8KZR6-7yEizjRowpg/zh-cn_image_0000002829746017.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF2418F02F8B29C309A026AB460B55F831B7578693683399221860B64AB7F47D)
 
 **包含在快启点内的流程有**：AbilityStage模块加载、[AbilityStage.onCreate](../harmonyos-references/js-apis-app-ability-abilitystage.md#oncreate)和UIAbility模块加载。其中，在[模块加载](arkts-module-side-effects.md)过程中将执行部分代码，包括顶层代码（top level）、so的constructor和类静态变量初始化等。
 

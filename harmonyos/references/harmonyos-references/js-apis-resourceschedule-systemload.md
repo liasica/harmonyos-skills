@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.resourceschedule.systemload (性能功耗热融合档位)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 其他 > @ohos.resourceschedule.systemload (性能功耗热融合档位)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:04+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2a9b41353ddb8785799749415fc14b57dce200b3d8fdfd993c32edb0d3cc07f8
 ---
 

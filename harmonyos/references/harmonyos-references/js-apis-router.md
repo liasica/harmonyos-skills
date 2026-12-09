@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.router (页面路由)(不推荐)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.router (页面路由)(不推荐)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:22+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:4ae5ba02b3b9acd9af7f98d8d0b57b99f8632d494c804b29487bb7505ff2ad30
+scraped_at: 2026-12-09T12:40:17+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:4e8b479bc27544e59e0802f80594d306fe7c6e40c96f93b2266fc4a37992c36d
 ---
 
 本模块提供页面路由能力，支持通过url或命名路由进行页面跳转与替换、返回上一页面或指定页面、管理页面栈、获取页面状态与跳转参数、设置页面返回询问对话框等，适用于需要在应用内进行页面导航和流转的场景。
@@ -2007,4 +2007,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/q9KU7t22So6KMt45p4tVQA/zh-cn_image_0000002797993342.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=67417090298E7462B7824CBCD3C2ACDE0C94ABD62E3A02F07768C97234FC23BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/LZ71CEK9QtyWzOAdXe3uMg/zh-cn_image_0000002801148758.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044016Z&HW-CC-Expire=31536000000&HW-CC-Sign=6314AF8B64CE5003194AAFE8A3836A828A9B2CD3056ACC1725EAFA0BFF5527F1)

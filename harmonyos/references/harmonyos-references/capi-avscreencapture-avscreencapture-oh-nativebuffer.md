@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avsc
 title: OH_NativeBuffer
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 结构体 > OH_NativeBuffer
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:01+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d8279c1f4aa75a4df460f989687605be5c1455d4c7dc2f175dfec2bdc35bc6c8
 ---
 

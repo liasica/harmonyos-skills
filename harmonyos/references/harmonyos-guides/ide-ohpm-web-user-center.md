@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-web-
 title: 个人中心主页
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 页面功能介绍 > 个人中心主页
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:05+08:00
+scraped_at: 2026-12-09T12:39:07+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:451824614dff74a4e00dd4951bf849972a15451e952b0011ab4c68bb84019861
+content_hash: sha256:4f51f4885acc771ca27f059b825e737c463a8e951533a3e20ad591283f613171
 ---
 
 个人中心主页是ohpm-repo私仓的核心管理页面，整个系统在此进行集中管理和操作，页面效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/mGCRBEYNRL2G1RuZ4sCp4A/zh-cn_image_0000002821823649.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB84AA4F4A08800DED57D540F02B49B72F1856432B814129CF27251D4811461D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/bW-w3YRHSX-FTUL0R97M5A/zh-cn_image_0000002821823649.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F0CFCD36AF950A3E025379A4708AA1FDD6B07D551D5255B2FD06DDD3A6D8FE0 "单击放大")
 
 **区域1**：个人信息区域，显示登录用户的信息。其中有编辑、复制发布码和修改密码三个功能。
 
@@ -30,7 +30,7 @@ content_hash: sha256:451824614dff74a4e00dd4951bf849972a15451e952b0011ab4c68bb840
 
 * 管理员菜单：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/dE-SXjJESc2AaGpD_KHTuQ/zh-cn_image_0000002792863736.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=14689751F4AF5143ADE07A5147261EC954712DB5AA3DE99E62D10C495A9453AC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/GKWkSx4ET0OSk-ikkqLZZQ/zh-cn_image_0000002792863736.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA3D9B5ED94579DDEB5738B0CB585B2FA4007FEEEFE0F9FC956F457B9E4900CE "单击放大")
 * 普通用户菜单：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/rwkZbJjAT86dpKJ8cbyIqw/zh-cn_image_0000002821743645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092105Z&HW-CC-Expire=31536000000&HW-CC-Sign=32E7331B3553610A0FB0DC85BDED01CFC91FFB6E7B4309CFFEA05034BA6B5ED9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/dqB_1q7KS5a6xumxI61shA/zh-cn_image_0000002821743645.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=778665AC156835828A910F0C99B4D4D583C36D27E647C2480A351C9860E0A4E9 "单击放大")

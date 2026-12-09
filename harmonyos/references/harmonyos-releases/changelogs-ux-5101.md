@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: UX样式或效果的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.1.0(18) > OS平台能力 > OS平台行为变更说明 > UX样式或效果的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:16+08:00
+scraped_at: 2026-12-09T12:36:40+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7dab8b72407487f31c0ba803fb2842c6811d5d14bfe223114d503fe928ab5927
+content_hash: sha256:35750cc4d6d9cc2ac1a4af19bf7ec9bfe8e250fc15220a872434df1773052af8
 ---
 
 ## 按钮默认值变更为新增圆角矩形类型
@@ -26,7 +26,7 @@ content_hash: sha256:7dab8b72407487f31c0ba803fb2842c6811d5d14bfe223114d503fe928a
 
 变更后：ButtonOptions中type的默认值为ButtonType.ROUNDED\_RECTANGLE。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/UApRsmZYT1qp-0d6HgFXiw/zh-cn_image_0000002295507629.png?HW-CC-KV=V1&HW-CC-Date=20261201T091816Z&HW-CC-Expire=31536000000&HW-CC-Sign=6634B3BB6F89BA459CDB384F2C5997F79BF2C2EFEA9BD82667894AB5B131656F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/RvFNrOa7RruDd_fNHcfluQ/zh-cn_image_0000002295507629.png?HW-CC-KV=V1&HW-CC-Date=20261209T043639Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8A95433C881C5E57EB3B7492C75E0EE79DA9B4FEFE2C13A7E1ACB32B12627EE "点击放大")
 
 **起始API Level**
 

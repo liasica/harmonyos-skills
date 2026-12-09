@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.commonType (数据通用类型)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.commonType (数据通用类型)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:38+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:85c1c85c1e8da049c50b5447cb4aa0dc7f3a84d3f6cff9680b52117329fba89a
 ---
 

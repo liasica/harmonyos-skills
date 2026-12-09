@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (VideoSession)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (VideoSession)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:33+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3f3a4c4095a8194fa836cd8544468e7aed13dee98046e0a65771a96464ae1aa7
 ---
 

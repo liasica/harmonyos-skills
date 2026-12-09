@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-face
 title: 人脸识别与跟踪介绍
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 人脸识别与跟踪 > 人脸识别与跟踪介绍
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:20+08:00
+scraped_at: 2026-12-09T12:38:28+08:00
 doc_updated_at: 2026-04-24
-content_hash: sha256:1e10d4ee78d7ae7e26de86b050b9142686dd4fb1c8c2cf43f7e62c16e5b5e4fd
+content_hash: sha256:ab80988335c17f1f0acd30601e8ccbfae2d4cca5b91a34c7a401a83e5f27171e
 ---
 
 AR Engine提供人脸表情跟踪的能力，跟踪获取人脸图像信息，实时将其理解成人脸表情内容，并转化成各种表情参数。
@@ -14,7 +14,7 @@ AR Engine提供了64种包含眼睛、眉毛、眼球、嘴巴、舌头等主要
 
 **图1** 人脸拓扑点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/SfYjAMu5T9a4w4hl6Z8wzg/zh-cn_image_0000002826512339.png?HW-CC-KV=V1&HW-CC-Date=20261201T092020Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF955156167765A4DCAF80D9B254356518A209CB99BE9DFC5FFC51847A0F092C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/xTXipDVdRaCHdF2FL82G3A/zh-cn_image_0000002829747623.png?HW-CC-KV=V1&HW-CC-Date=20261209T043827Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3BE27A9139BE45648228C7298CC24FF6D261A09A9E401DE962A7594B763D91)
 
 **说明** 
 

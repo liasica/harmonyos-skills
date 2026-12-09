@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 事件独占控制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 交互属性 > 触摸交互控制 > 事件独占控制
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:32+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:b0bc0a477416dd6454e1ae6ab035824fa0229d28dba7649ca3f1fd51717c1f06
+scraped_at: 2026-12-09T12:40:26+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:aeab1f5c209e59e4527b6ce788e343856b47fc25ba9be44a26d22506fe50239a
 ---
 
 设置组件是否独占事件，事件范围包括组件自带的事件和开发者自定义的点击、触摸、手势事件。
@@ -117,4 +117,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/qsX5-SbNRR6hdxso4UFdOA/zh-cn_image_0000002826633337.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF3B74D2B0AD612381E19638521EA34DF2257CFF9B9B415A0BC5D03AB818DCB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/BAsZXmo3T52zv3G-1qpdIQ/zh-cn_image_0000002829708737.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A630F5E47CDBAC9897AAE422B8CFAB1C29A934B812BBDF7B7AB4A17A79AEF50)

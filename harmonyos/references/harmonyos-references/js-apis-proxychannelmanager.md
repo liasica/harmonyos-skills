@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.distributedsched.proxyChannelManager (代理通道管理)"
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > ArkTS API > @ohos.distributedsched.proxyChannelManager (代理通道管理)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:16+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:dfabc024993ce3c2171f5ab7c9617cb6ae462916ccee52c28ce8299dbab6dcc0
 ---
 

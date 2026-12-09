@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/test-kit-over
 title: Test Kit简介
 breadcrumb: 指南 > 系统 > 调测调优 > Test Kit（应用测试服务） > Test Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-03T00:00:41+08:00
-doc_updated_at: 2026-12-02
+scraped_at: 2026-12-09T12:38:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4009c99a0a0ba8472cf282c4efd72ee824f7ebc67688fee3a4bc2dd64a8fe972
 ---
 

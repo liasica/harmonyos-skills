@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-abil
 title: OH_AbilityRuntime_ConnectOptions
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > C API > 结构体 > OH_AbilityRuntime_ConnectOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:07+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:13541e602ece81a1bb03b7ce3b86071a7f77b2da824a679667f37d89a1e6b73f
 ---
 

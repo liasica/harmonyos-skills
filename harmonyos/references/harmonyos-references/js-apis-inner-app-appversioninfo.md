@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: AppVersionInfo
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > FA模型能力的接口 > app > AppVersionInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e52a2d8384e6db5141de9d665b0f2bc20ee959480fe10a477d158a447e116dfc
 ---
 

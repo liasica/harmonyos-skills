@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-persist
 title: PersistentStorage：持久化存储UI状态
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V1） > 管理应用拥有的状态 > PersistentStorage：持久化存储UI状态
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:12+08:00
+scraped_at: 2026-12-09T12:37:28+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f2b73120938a452030266eb7a2c7451b7c6aa45cf9d5ee001ca1ecc7056086d3
+content_hash: sha256:a6b2624526cc95104154fef1299a8317cff0b8c40b560259ad6bc874f15611ab
 ---
 
 PersistentStorage是应用程序中的可选单例对象。此对象的作用是持久化存储选定的AppStorage属性，以确保这些属性在应用程序重新启动时的值与应用程序关闭时的值相同。
@@ -113,7 +113,7 @@ onWindowStageCreate(windowStage: window.WindowStage): void {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/3sUp1puaTrCM_VI3OH9gMA/zh-cn_image_0000002826510939.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E78FFDE16F146A3785FE18AC12BEBD4B914735C6C9D821ECC5EB56E01055E4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/aoRnzkNZQtyLp9s0ZgxY4w/zh-cn_image_0000002829746217.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB991DC54405F2A3A96947D77C15B25C4BA3DF4DC94CA6FA5EFCE5839C57762)
 
 * 新应用安装后首次启动运行：
 
@@ -125,7 +125,7 @@ onWindowStageCreate(windowStage: window.WindowStage): void {
 
   **图1** persistProp初始化流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/EcBsFqmBTnibjH9YHDMkog/zh-cn_image_0000002798150942.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B6C0F1CFD98BD9F83A36355DAA1E91AD0616047757FB7EB4D004885E24C617E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/x8QZxKdrQDyQt1al_iPuuw/zh-cn_image_0000002801306362.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F0EB2D18E7FC08515A7A79A3E3A9B03C4085CC43DA8F481D1E371245E20FA5E)
 * 触发点击事件后：
 
   1. 状态变量@StorageLink('aProp') aProp改变，触发Text组件重新刷新。
@@ -221,7 +221,7 @@ struct TestCase6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/0kp59R7_QQ6nEtFfW5VJ-w/zh-cn_image_0000002797991012.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A2259E1603AC1BC4147015ACCDA68C760ADC584F502FB127B12F8B936DC6454)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/anpsGGiFSZOCyZEQu5_4KQ/zh-cn_image_0000002801146420.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=D871BDBEA3FCB98EAC50A827AEF96B965AB0DC35D90F0F35ECDF0538FBF5AAEB)
 
 ### 持久化Date类型变量
 
@@ -288,7 +288,7 @@ struct PersistedDate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/zX5FNojUTQ2rTjkTX0ikcQ/zh-cn_image_0000002826630883.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=0251142800029515AD723596E52B8936901AA92742D6DEC8959BDE4FF81CB814)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fuAVUwA6RNCEqhL63AV-9A/zh-cn_image_0000002829706275.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=030C960F75F3B3CEC605DACC651724A34402547ACDCBE6D2CF8CBFCDE58C1358)
 
 ### 持久化Map类型变量
 
@@ -344,7 +344,7 @@ struct PersistedMap {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/umoOOCVrT5SwT5T4s_UjoA/zh-cn_image_0000002826510941.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A76CCF1422174BA442221BC988C0CE50979CE892C5B476CB2E3CDD7E3B88B4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/hKdVLlDQS0u-RFzty8psqw/zh-cn_image_0000002829746219.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=9656546F75E3EFB6875BC9E42C619869835B2C0B8AB421DD955684C40C9225BB)
 
 ### 持久化Set类型变量
 
@@ -421,4 +421,4 @@ struct PersistedSet {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/L9aeNygnQsOJX52Pv4DW4w/zh-cn_image_0000002798150944.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C620DC193E061B54EEB32408DBB516B02A1B9914A444F69C97E2CC7E5A206A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/0QFXTUuIRvCKq-EXimN10Q/zh-cn_image_0000002801306364.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81636C6A7AC1792BBC6523225079CE03EC091DF63CC596B1F531F9F24F83CCD)

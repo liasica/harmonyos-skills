@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-order
 title: 应用购买记录相关支付订单查询
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 应用购买记录相关支付订单查询
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:56+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9ac582da0ec0166355c93e02d426ee2beb5aae2f2e6cb52b260796f498a50acb
 ---
 

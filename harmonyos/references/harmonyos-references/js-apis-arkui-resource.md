@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: Resource
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > arkui > Resource
 category: harmonyos-references
-scraped_at: 2026-11-14T08:49:59+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:40:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:903c578912ba80a8a803c5a8d4a215967c6f662f21392466a26f2298497dd464
 ---
 

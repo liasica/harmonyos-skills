@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: DataAbilityHelper
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > ability > DataAbilityHelper
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:32+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:48+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:555ba01819134e6cc0d668c031cdd4802b83588f2fdd8d369e4fa0efc69c6451
 ---
 

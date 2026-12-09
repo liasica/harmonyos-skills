@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scen
 title: 功能介绍
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > REST API > 场景化消息推送 > 功能介绍
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:49+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:44:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:05290988ff97519a5cddb5aad7d0880863ba38e434cb20e7dca0a83025c0b1b2
 ---
 

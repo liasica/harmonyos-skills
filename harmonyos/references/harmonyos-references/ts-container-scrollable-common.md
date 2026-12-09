@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: 滚动组件通用接口
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > 滚动组件通用接口
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:38+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:98be7e44abdebf2983204b894591ba516d6a92fe6ade2e5e3b12f544c92b2de5
+scraped_at: 2026-12-09T12:40:30+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:083d4ea0edcaae3f687fa34e1e0eafa34db77f4d110bcd22616cef1dee1e98c6
 ---
 
 滚动组件通用接口目前只支持[List](ts-container-list.md)、[Grid](ts-container-grid.md)、[Scroll](ts-container-scroll.md)和[WaterFlow](ts-container-waterflow.md)组件，提供滚动条样式、边缘滑动效果、嵌套滚动、摩擦系数控制、内容裁剪等通用属性，以及滚动开始、停止、到达边界等事件回调。开发者可通过这些接口统一管理各类滚动组件的行为，适用于列表展示、网格布局、瀑布流排列和页面滚动等场景。
@@ -976,7 +976,7 @@ List/Grid组件编辑模式选项属性参数对象。
 
 下图是组件配置了边距属性后的示意图，可理解每种枚举对应的裁剪区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/es_cztlZS-qtplv5ZctgNQ/zh-cn_image_0000002797993600.png?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCFF6D9E8F3B7136E510EB4FBA0F88ADEF819DFDFCBB61E838783AE75D8F2817)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/IJtlq02DQHu4VBK-J3X2sQ/zh-cn_image_0000002801149016.png?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=A17B2182D18A2A5308EB3E6E24D60C56B30E81E6F2F22D5A6A6918D0950C6CB3)
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
@@ -1467,7 +1467,7 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/qDy4XyybQo-2QeFaHDYhPA/zh-cn_image_0000002826513469.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6A5F107B899E1F39132B24DA831C1B8350B4E1860CC5614925B46A706DA9ABA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/U-8i1s8dTVaRpcwlMvlnQw/zh-cn_image_0000002829748755.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EF927CF23E2F99DD73BC24899407AF822042E3FFE75DB331BF2645667DAD3D1)
 
 ### 示例2（设置边缘渐隐）
 
@@ -1512,7 +1512,7 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/eLXu_fz-Ts-Cy_QC0kEDqQ/zh-cn_image_0000002797993542.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=4465C3846933D2F29367E7AD6697D414076493702C02EDA400A03174880FFB3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/4fcDRsQfSMW6hSXjBqCMtQ/zh-cn_image_0000002801148958.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=B607CBB998066BB38813758676EFAB30EFD57CDEA0FA3CCFEC5DFEE7AA6CF1B8)
 
 ### 示例3（设置裁剪区域）
 
@@ -1573,7 +1573,7 @@ struct ScrollExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/tPsbyTfAR724KaVnPw13Yg/zh-cn_image_0000002826633471.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=2117E09D5DBAE8C2E156C2ADF1B1B292014A696CB61E22B8738A71E5CC257ADB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/RflvbZW4R3aoM6knKiAe4Q/zh-cn_image_0000002829708871.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=685079241EBDF256A8638A1192F50B48D4CB7FA3CC608D2CE957CA9DD893D65D)
 
 ### 示例4（设置滚动条边距）
 
@@ -1630,4 +1630,4 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/VMOQAoZcQkO7SxQLyyYlhg/zh-cn_image_0000002826513531.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF347CF71E8EA81E9AD7400599FA99A281B70A6572EE08A5E138B7150E6737D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Qs4s15TMQZepN1RdPZLxVA/zh-cn_image_0000002829748817.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=819C715D90FCF1685C119BC4448BC1E32046F89D7090C51D6156F7DFE68F9082)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avcodec_audiocodec.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_avcodec_audiocodec.h
 category: harmonyos-references
-scraped_at: 2026-10-31T07:37:52+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:42:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:03741d3c2e2ea34bc60db301ffafb11bf35284add3adfd3c1840e145e29adf6e
 ---
 

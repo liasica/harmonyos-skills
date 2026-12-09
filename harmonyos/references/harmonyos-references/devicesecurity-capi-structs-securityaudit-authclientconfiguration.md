@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: SecurityAudit_AuthClientConfiguration
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > C API > 结构体 > SecurityAudit_AuthClientConfiguration
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:43+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d328f561b5f827d20b43cee96f5492bce1bdc34263edbb2891140889b24ac632
 ---
 

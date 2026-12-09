@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimegua
 title: 解除应用访问限制
 breadcrumb: 指南 > 应用服务 > Screen Time Guard Kit（屏幕时间守护服务） > 应用访问限制 > 解除应用访问限制
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:49+08:00
+scraped_at: 2026-12-09T12:38:53+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:833d36bd810c0047d7c71e993f382c3466c9c666cce500ca6fee0ba916da3a3d
+content_hash: sha256:e1c8995295a0056f6ef05b56e816fcf9d2aa7c3bb30094e64b2412bd623131d7
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:833d36bd810c0047d7c71e993f382c3466c9c666cce500ca6fee0ba916d
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/WxE30xQ-QZqdv0gI10Q5Hg/zh-cn_image_0000002798152944.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=23F93B6D8BBF6854F8354C9A3C60A7639633C31DA1FB43B11C7F3839E7B84E36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Ub9T_GbpT9W1mwTK2qGO2A/zh-cn_image_0000002801308374.png?HW-CC-KV=V1&HW-CC-Date=20261209T043853Z&HW-CC-Expire=31536000000&HW-CC-Sign=88D317BA3D5D67B53567D090DE7BED529E2CC5FF79482801F87F4C7C43BB76EC)
 
 流程说明：
 

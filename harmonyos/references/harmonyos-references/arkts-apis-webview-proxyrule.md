@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (ProxyRule)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (ProxyRule)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:26+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:9d26f8707d6fac4d4a13edb6cdb8ca83ee1a33edd71b653b66b5fe80adac234d
+scraped_at: 2026-12-09T12:41:17+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ef8a3ced378506a7873f55967884feec9693cc158c8204ea1709b0f0a1c91150
 ---
 
 ProxyRule是ArkWeb框架中代理规则只读信息的类，通过[getProxyRules](arkts-apis-webview-proxyconfig.md#getproxyrules15)方法获取。当开发者通过ProxyConfig配置了代理规则后，可通过getProxyRules获取已配置的规则列表，每条规则对应一个ProxyRule对象，用于查询规则的详细信息。
 
-ProxyRule提供两个方法：getSchemeFilter用于获取该代理规则对应的协议过滤器（如MATCH\_ALL\_SCHEMES、MATCH\_HTTP、MATCH\_HTTPS等），getUrl用于获取该代理规则中指定的代理服务器URL信息。ProxyRule对象为只读，由系统在配置代理规则时创建，应用只能查询其内容而不能修改。
+ProxyRule提供两个方法：getSchemeFilter用于获取该代理规则对应的ProxySchemeFilter信息（如MATCH\_ALL\_SCHEMES、MATCH\_HTTP、MATCH\_HTTPS等），getUrl用于获取该代理规则中指定的代理服务器URL信息。ProxyRule对象为只读，由系统在配置代理规则时创建，应用只能查询其内容而不能修改。
 
 **说明** 
 

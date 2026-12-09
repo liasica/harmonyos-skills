@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-swip
 title: swiper.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > swiper.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:20+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d3ea22563c5180d38a8b913b1a9605e29a4dc39fdbd83135b568845a1cf42ca6
 ---
 

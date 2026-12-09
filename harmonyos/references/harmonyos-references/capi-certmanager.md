@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cert
 title: CertManager
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > C API > 模块 > CertManager
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:12+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6a1385a93d9de42b58431475eeaf76dae2f1bea515a0229270048557313e0af2
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit
 title: CANN
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 模块 > CANN
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:45+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ebce26691c0b04e1134ad9269bbe907dd1ea6fe5c1cb0f060ce5b0fe5cd608f4
 ---
 

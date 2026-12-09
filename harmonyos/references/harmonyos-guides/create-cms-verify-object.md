@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-cms-ve
 title: 证书CMS验签
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书CMS验签
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:6b85aa60b9fc9e8c6e76eff5e6d555394238c0b68ae7c93e5c177f8eef96f342
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:66e17316a7d335787c4cb5b506d4a98b3a4a1bd1be2da7ac72844444957d01f2
 ---
 
 从API版本22开始，支持证书CMS验签。
@@ -22,9 +22,9 @@ PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 2. 签名的开发步骤查看[CMS签名](create-cms-sign-object.md)。
-3. 调用[cert.createCmsParser](../harmonyos-references/js-apis-cert.md#certcreatecmsparser22)创建CmsParser对象。
-4. 调用[cmsParser.setRawData](../harmonyos-references/js-apis-cert.md#setrawdata22)设置CMS数据。
-5. 调用[cmsParser.verifySignedData](../harmonyos-references/js-apis-cert.md#verifysigneddata22)进行验签。
+3. 调用[cert.createCmsParser()](../harmonyos-references/js-apis-cert.md#certcreatecmsparser22)创建CmsParser对象。
+4. 调用[cmsParser.setRawData()](../harmonyos-references/js-apis-cert.md#setrawdata22)设置CMS数据。
+5. 调用[cmsParser.verifySignedData()](../harmonyos-references/js-apis-cert.md#verifysigneddata22)进行验签。
 
 验签示例：
 

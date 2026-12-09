@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: image-animator开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > image-animator开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:24+08:00
+scraped_at: 2026-12-09T12:37:38+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:acfa4ec7ea2f08c3c9730e9e1012ea26d75a7b3da0114133c22f1d23bd0962f4
+content_hash: sha256:a37bf70bf0b20da3470db31c4bbefb33ae6b67b71f74909e211c81ba16f27ea8
 ---
 
 image-animator组件为图片帧动画播放器。具体用法请参考[image-animator](../harmonyos-references/js-components-basic-image-animator.md)。
@@ -53,7 +53,7 @@ export default {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/_Vr23faWTcOMH5rC1Q_1WA/zh-cn_image_0000002798151654.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=593074737A818B9F91430A07C0BC78BDDD777A9534D2A0A35F55909191B5DE48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/vvKrFXGxSga8iqi9YoMy4A/zh-cn_image_0000002801307074.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D084A0B78EF70C0B6DF73EA868D751FC6904B1164F3A8477868A1F702329A38)
 
 ## 设置image-animator组件属性
 
@@ -132,7 +132,7 @@ export default {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eqewZvE7SkWeS57D9YB1Xg/zh-cn_image_0000002797991724.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=A547B1E5FA7AD5C3A944305AF50AE002A765A858691B8FB80B0949EECE2D244A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/WDyEoSvPSbSqjrdcHTvBZQ/zh-cn_image_0000002801147128.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=D260BD706E0C571140734CE59E7605DEAD305326BC5C6F19B077A0E53AD2CEA1)
 
 **说明** 
 
@@ -217,7 +217,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-4IePSGKSpOXzKmfdCuTAg/zh-cn_image_0000002826631595.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=E742171DC24B2EA25BAA27B853FC1DA91A18CE4329E9753C1CE471B568F1CA7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/m66WK4d3Sg-H_EAAkRkuEw/zh-cn_image_0000002829706985.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=00D280B46F1B1CB6BEC3B5044F62FF1E8F51FBE38B0338575CAEEF380929FCE0)
 
 ## 场景示例
 
@@ -322,4 +322,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/khjNoPeuRGWRotxH6aXLKQ/zh-cn_image_0000002826511655.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=81AC07A45283153707F3B5A5E7035DFBD6A8125927C5F5A0CE6DD68117E74ED4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/YuCBwzl0R5Gh5d9e1axwLQ/zh-cn_image_0000002829746927.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6F04E4AD143DE8B5C40ECB5D3B76D23DE9AA213EBB9C1EAF4C194ADB8BA34B6)

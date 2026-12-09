@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (MediaAlbumChangeRequest)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Class (MediaAlbumChangeRequest)
 category: harmonyos-references
-scraped_at: 2026-10-27T07:43:25+08:00
-doc_updated_at: 2026-10-26
+scraped_at: 2026-12-09T12:43:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:586fdac750121cff1526826601f07e4ea3c33c0f2ec64eabcb51f5d3001ac72a
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-grid
 title: 使用网格
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 使用列表与网格 > 使用网格
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:22+08:00
+scraped_at: 2026-12-09T12:37:36+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:53df78b90a3225f30a05e8e51bd4fcf142deebe905d242d3b7b069e0f8876bb7
+content_hash: sha256:5735ab6c1f06fd46255e6929b9b9b2f9447ffd088a37a6da7d8a6cd0eb4ad85a
 ---
 
 ## 概述
@@ -139,7 +139,7 @@ grid->SetColumnsTemplate("repeat(auto-fill, 100vp)");  // 自动填充100vp宽�
 
 如下图在前面创建的6行\*4列的网格布局中放置了一些子组件，其中“0”占据2行4列，“1”占据2行2列，“2”占据1行2列，0和1之间有一行空行，模拟页面放置不同大小卡片和图标的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/_fiE15hASHyRaJCfJIynKw/zh-cn_image_0000002826511607.png?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=F08934F4488BDBC689F4CEBF9F05E8C5E1FBEF5B53E87C174176EA17CB91C878)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7g-fQqC7TGCxoYUD01v83w/zh-cn_image_0000002829746879.png?HW-CC-KV=V1&HW-CC-Date=20261209T043736Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E0A7D9630C947AE06C46347F5B32C81F3F314FBDE369691E4935450724917E3)
 
 通过[OH\_ArkUI\_GridLayoutOptions\_RegisterGetRectByIndexCallback](../harmonyos-references/capi-grid-h.md#oh_arkui_gridlayoutoptions_registergetrectbyindexcallback)给网格组件设置用于获取每一个子组件位置的回调函数，开发者可以在该回调中指定每一个子组件所在的起始行号、起始列号、占用行数和占用列数，即[ArkUI\_GridItemRect](../harmonyos-references/capi-arkui-nativemodule-arkui-griditemrect.md)。上图布局可以通过如下代码实现。
 
@@ -178,7 +178,7 @@ grid->SetLayoutOptions(layoutOptions);
 
 如下图模拟了分组展示图片或文件的场景，其中作为分组名称的子组件占据一整行，其他子组件占据1行1列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/mhc3EmCESMyQx6iJlFhT6Q/zh-cn_image_0000002798151606.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=3708E4F43BD8FC82BA84CD9E785109EC929C3627F6E03B69A94099EFA5AA0034)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/3sa062fMTWmNNbCbThSv0Q/zh-cn_image_0000002801307028.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043736Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4AADE84AE740A6E20B43F077F43B15F98C64BE3F796952D9B157A2E9E347D2D)
 
 纵向滚动的网格布局，只需要设置列数，无需设置行数。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-multi-pro
 title: 性能/内存优化：多目标编译优化实践
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 提升构建效率 > 实践说明 > 性能/内存优化：多目标编译优化实践
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:22+08:00
+scraped_at: 2026-12-09T12:39:22+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:fdf379c2b447422e4f6cfa31a7153e306a2b6fc8d4803f7eae58792e3184fa90
+content_hash: sha256:3340111dd335179574cddeca8bb6b03f6cabb1749581af1de1465ef23b072189
 ---
 
 ## 概述
@@ -42,7 +42,7 @@ hvigorw assembleHap -p product=default
 
 由于default target会被默认应用到default product，并且工程级build-profile.json5中没有显式指定test target的applyToProducts，test也被默认应用到default product，导致两个target都被编译。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/77YT7wfDTF-Z4upTQp5X8g/zh-cn_image_0000002821823701.png?HW-CC-KV=V1&HW-CC-Date=20261201T092121Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DBD93C8D88F3AEED56D41C9D5C39B536EF9B5BF9B88982EDF4EDD48AAE0287)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/pfDTLwXBTZa1d7yqAWjRQg/zh-cn_image_0000002821823701.png?HW-CC-KV=V1&HW-CC-Date=20261209T043922Z&HW-CC-Expire=31536000000&HW-CC-Sign=91F4D6691301C8DC0764C89298A03A80DE1CB1590B8CD7013609273BF45F7FCE)
 
 ### 优化方案
 
@@ -113,7 +113,7 @@ entry(default2) → har2(default2)
 
 可以看到，har2有2个target(default、default2)参与构建，但是由于entry(default2)直接依赖的是har2(default2)，因此最终是har2(default2)参与打包，har2(default)并不会被打包。但是在打包前，har2(default)相关的任务（如:har2:default@PreBuild）也会被执行，这些任务属于冗余任务，会导致不必要的耗时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/R92C5OGkQfSLmyAXZuAXpQ/zh-cn_image_0000002793023752.png?HW-CC-KV=V1&HW-CC-Date=20261201T092121Z&HW-CC-Expire=31536000000&HW-CC-Sign=27FE18D7C50B7A9EE55F6C338A6EA26030777BC34BDB8762E443C045B0443159)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/xaKh0IktQeSPbACWJ5Gb_w/zh-cn_image_0000002793023752.png?HW-CC-KV=V1&HW-CC-Date=20261209T043922Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A9C2A5042185105C7611BAAF68B8581925682F07E8C0996C41AAD6BA0F967E3)
 
 ### 优化方案
 

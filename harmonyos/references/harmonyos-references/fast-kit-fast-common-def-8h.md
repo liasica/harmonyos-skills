@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-
 title: fast_common_def.h
 breadcrumb: API参考 > 系统 > 基础功能 > FAST Kit（算法加速服务） > C API > 头文件和结构体 > 头文件 > fast_common_def.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:07+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:99cd6e3d67115b9c7b041dd44b4aacd5922c6080f51ebe0ca66672009a9017a9
 ---
 

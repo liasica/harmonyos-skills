@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OH_Pixelmap_HdrDynamicMetadata
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OH_Pixelmap_HdrDynamicMetadata
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6074a0a0539cb8f9f8da1e20ed94d47134ff9f324fb293b7459d4f61c7d4de8a
 ---
 

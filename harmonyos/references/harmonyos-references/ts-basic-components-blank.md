@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Blank
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 空白与分隔 > Blank
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:48+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:e4b0fc72ed6b67d319f2c4fb32d5fac96cb332da3b69c0edc733f9bbee97fd47
+scraped_at: 2026-12-09T12:40:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:3cf12a878212f7eeeca1077508d92b865a57f953eb438d52333f3253b59730a3
 ---
 
 空白填充组件，在容器主轴方向上，空白填充组件具有自动填充容器空余部分的能力。仅当父组件为[Row](ts-container-row.md)/[Column](ts-container-column.md)/[Flex](ts-container-flex.md)时生效。
@@ -93,11 +93,11 @@ struct BlankExample {
 
 竖屏状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/hswkNVQ_QJKk77mtmk7wvg/zh-cn_image_0000002826513829.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4BBC7769BB3792330717032B00AA5497C171E7D8CD6A9038BA46FE1B63BAAA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/c7ujuygpQxOewd33_0b56Q/zh-cn_image_0000002829749113.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=206B52C4A7F7C2DEF4E4B9BD25F4FFE8EF5510687DDF2872CD18556FD6DFC7D9)
 
 横屏状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2-3AINsZRAa7Pxv6XNr1Hg/zh-cn_image_0000002798153832.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3988E6C86A02F76BEB8292A63907D78C58F7C1496B4F02AAF0DE9B3DBA51AA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/psMkl-6iT4GBu3iYSPTZyQ/zh-cn_image_0000002801309260.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE890C72FA32A460E4A892510071019F07C80495FC5567FC4451F51D408ACC97)
 
 ### 示例2（填充固定宽度）
 
@@ -131,4 +131,4 @@ struct BlankExample {
 
 Blank父组件未设置宽度时，子组件间无空白填充，使用min参数设置填充尺寸
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/A1-as8cyRLuhf0FdIWuWYA/zh-cn_image_0000002797993898.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=71E64F55FB1206F9DA787B85C990119BA9386AF521A145CF097DC7B81ADD4571)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/_MsJo37IRUaGv6BWtAqJAA/zh-cn_image_0000002801149316.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=92EBA670882CEB194878A5632C0DEE194B75B50FAE21FC3F79A660660A960336)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (UserAgentBrandVersion)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (UserAgentBrandVersion)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:27+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:64c5a4bfe49e640ccb8bc20099eab68b54432c04ba0a8292e407801a14375c9e
 ---
 

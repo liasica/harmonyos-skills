@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Class (ScreenCaptureHandler)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Class (ScreenCaptureHandler)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:59+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:603529b5799128e94bb2ea7c8edc6146de95ba3a04c4ec516f4de25a5daea9f1
 ---
 

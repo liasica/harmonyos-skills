@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avim
 title: avimage_generator_base.h
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 头文件 > avimage_generator_base.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:35+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9da31a978feb38fd2ae158b54ead3d0c88fda7252e8983c171b7cb24d1ed2fcf
 ---
 

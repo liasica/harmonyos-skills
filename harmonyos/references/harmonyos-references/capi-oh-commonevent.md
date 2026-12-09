@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-c
 title: OH_CommonEvent
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 模块 > OH_CommonEvent
 category: harmonyos-references
-scraped_at: 2026-10-01T07:38:47+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:42:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:79c21964a66fa29bbc088ab4d8ae5343c75f27cfdce4e3dfa30cecb784678e1e
 ---
 

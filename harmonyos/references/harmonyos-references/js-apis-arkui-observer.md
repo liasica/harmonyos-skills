@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.arkui.observer (无感监听)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.observer (无感监听)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:50:40+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:40:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3b77f322398be038eb20dd75dc2d980adade18da7d41608460bc57dcbe3b1e17
 ---
 

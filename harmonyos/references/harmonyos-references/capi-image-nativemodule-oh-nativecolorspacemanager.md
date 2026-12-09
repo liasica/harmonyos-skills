@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OH_NativeColorSpaceManager
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OH_NativeColorSpaceManager
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:57+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4bc35ddcf77a9aa68da3fbc96ff7a9a5616441fb45f51b9de94c87e256a7072e
 ---
 

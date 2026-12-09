@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2
 title: FIDO2_AttestationFormatsArray
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > C API > 结构体 > FIDO2_AttestationFormatsArray
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:45+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:bab157406d26df5102742257768ce423b2953bb024beb1c7b0cd80ce9a5862a5
+scraped_at: 2026-12-09T12:41:47+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:149147c701f4849b2e1acf6a3bef1e42b8aa119e587009af282758226abbbc17
 ---
 
 ## 概述
@@ -24,8 +24,8 @@ content_hash: sha256:bab157406d26df5102742257768ce423b2953bb024beb1c7b0cd80ce9a5
 
 | 名称 | 描述 |
 | --- | --- |
-| uint32\_t [attestationFormatsNum](_f_i_d_o2___attestation_formats_array.md#attestationformatsnum) | 认证凭据的附加参数列表长度。取值范围：[0, 10]。 |
-| char \*\* [attestationFormats](_f_i_d_o2___attestation_formats_array.md#attestationformats) | 认证凭据的附加参数列表。 |
+| uint32\_t [attestationFormatsNum](_f_i_d_o2___attestation_formats_array.md#attestationformatsnum) | 认证器证明语句格式列表长度。取值范围：[0, 10]。 |
+| char \*\* [attestationFormats](_f_i_d_o2___attestation_formats_array.md#attestationformats) | 认证器证明语句格式列表。 |
 
 ## 结构体成员变量说明
 
@@ -37,7 +37,7 @@ char** FIDO2_AttestationFormatsArray::attestationFormats
 
 **描述**
 
-认证凭据的附加参数列表。
+认证器证明语句格式列表。
 
 ### attestationFormatsNum
 
@@ -47,4 +47,4 @@ uint32_t FIDO2_AttestationFormatsArray::attestationFormatsNum
 
 **描述**
 
-认证凭据的附加参数列表长度。
+认证器证明语句格式列表长度。

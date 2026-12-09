@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_path.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_path.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:44+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:32+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ea0f9406b82f1330452c5f7b536e9fb6b1ade904aee4aa978cc0fd028cc120f8
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_DragPreviewOption
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_DragPreviewOption
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:50+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1796f68051cf9f339e52c3c56c5fb394cecb716e2da79b884dc2d49517f742dd
 ---
 

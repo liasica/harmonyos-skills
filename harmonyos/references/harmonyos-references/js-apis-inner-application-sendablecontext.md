@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: SendableContext
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > SendableContext
 category: harmonyos-references
-scraped_at: 2026-09-05T06:16:21+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a6c4e87b11c1b1af96b01d1b85449cf55cba3dccf25ac10f313e3e54e9d05df0
 ---
 

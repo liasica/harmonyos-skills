@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/selection-ser
 title: 划词服务概述
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 划词服务 > 划词服务概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:55+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:bb826b0e133deae0c8b09134ba390f6469c2b84d6dab203f90bd0fe658e569ca
+scraped_at: 2026-12-09T12:38:05+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d0669113d8fe6880739d2bf9ea64b38f7d74599a315298f6f7c3a6a247e7f78c
 ---
 
 从API version 24开始，新增划词服务，该服务具有全局获取用户选中文本的能力。开发者可调用该服务提供的接口，实现划词弹窗功能。
@@ -14,7 +14,7 @@ content_hash: sha256:bb826b0e133deae0c8b09134ba390f6469c2b84d6dab203f90bd0fe658e
 
 划词服务的业务流程依赖于划词应用、被划词应用、系统设置应用、系统服务管理、多模输入以及剪贴板服务等模块的协同工作，这些模块的介绍及相关业务内容如下所述：
 
-**划词应用**：本文档将实现了划词扩展能力的应用统称为划词应用。当划词应用被划词服务成功拉起后，可通过监听[selectionCompleted](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#selectionmanageronselectioncompleted)事件以识别用户选词操作，可调用[getSelectionContent](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#getselectioncontent)获取选中的文本内容，同时也可调用[createPanel](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#createpanel)和[show](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#show)创建和显示面板。对应下图序号6。具体的接口描述和使用方法可参见[实现一个划词扩展能力](selection-services-application-guide.md)。
+**划词应用**：本文档将实现了划词扩展能力的应用统称为划词应用。当划词应用被划词服务成功拉起后，可通过监听[selectionCompleted()](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#selectionmanageronselectioncompleted)事件以识别用户选词操作，可调用[getSelectionContent()](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#getselectioncontent)获取选中的文本内容，同时也可调用[createPanel()](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#createpanel)和[show()](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#show)创建和显示面板。对应下图序号6。具体的接口描述和使用方法可参见[实现一个划词扩展能力](selection-services-application-guide.md)。
 
 **被划词应用**：本文档将用户选中文本内容所在的应用统称为被划词应用。当前划词服务的方案采用标准的系统复制机制，因此无需被划词应用进行任何适配和修改，划词服务即可实现跨应用的划词功能。对应下图序号11。然而，对于部分不支持系统级复制操作的应用（如某些受控的WebView、沙箱环境应用，或仅限于内部粘贴的应用），划词服务将无法通过标准的系统复制机制获取到用户选中的文本内容。在此类场景下，划词功能会失效。因此，建议开发者在开发划词应用时，配套使用白名单或黑名单机制，将希望支持划词功能的被划词应用放入白名单内。
 
@@ -28,7 +28,7 @@ content_hash: sha256:bb826b0e133deae0c8b09134ba390f6469c2b84d6dab203f90bd0fe658e
 
 **划词服务**：划词服务被拉起时，会根据系统参数中的值，拉起用户在智慧划词界面选择的划词应用。同时，划词服务还会监听划词触发方式等参数变化，确保配置可实时生效。此外，划词服务会注册对多模输入模块的事件监听，实时捕获用户的键盘、鼠标、触控板输入事件，并基于预设规则驱动状态机，精确识别划词行为。一旦状态机判定用户执行了划词操作，划词服务将通过多模输入模块向被划词应用注入CTRL+C事件，模拟系统复制操作，触发文本内容的复制流程。与此同时，划词服务会向剪贴板服务写入一个专用的划词标记及回调函数，用于后续内容拦截与传递。被划词应用在接收到CTRL+C事件后，会执行标准的复制逻辑，将用户选中的内容写入系统剪贴板。剪贴板服务在收到该内容后，首先校验是否存在划词标记。若标记有效，则不会将内容写入公共剪贴板，而是将其中的文本内容直接传递给划词服务，并立即清除标记。最终，划词服务将获取到的文本内容转发至当前的划词应用，由划词应用完成后续处理（如翻译、摘要、扩写等），并创建与显示自定义面板。对应下图序号4到13。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/psHuGJfKTg251T_gO6FWJQ/zh-cn_image_0000002797992174.png?HW-CC-KV=V1&HW-CC-Date=20261201T091955Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAACE0CAEE3D68338585833EF6B068D5985347294217EC2BFCF8667DA974E483)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/ci-9kJQeQ-qQebudKnSLcA/zh-cn_image_0000002801147568.png?HW-CC-KV=V1&HW-CC-Date=20261209T043805Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A8712126A788403E722D21DB196A1EBF649231F0000A0404C16699193368745)
 
 ## 能力范围
 

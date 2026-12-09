@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.graphics.hdrCapability (HDR能力)"
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.hdrCapability (HDR能力)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9b22125ed0d4c928353236ef41707a50dfc988c93e0f009329341d38d0954b33
 ---
 

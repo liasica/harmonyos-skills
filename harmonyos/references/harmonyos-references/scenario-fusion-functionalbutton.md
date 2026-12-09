@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scenario-
 title: FunctionalButton（Button组件）
 breadcrumb: API参考 > 应用服务 > Scenario Fusion Kit（融合场景服务） > ArkTS组件 > FunctionalButton（Button组件）
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:08+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cddd500fcc5805cc9a092c1d4b3d46f4bcd2c391ee82815dab68f7e0ddc3465c
 ---
 

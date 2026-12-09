@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: CryptoKdfApi
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 模块 > CryptoKdfApi
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:19+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ba9ef9537294182e3bf5c5366a831f50217dc8cabde0fcbe7948b6e7cc3fa9d6
 ---
 

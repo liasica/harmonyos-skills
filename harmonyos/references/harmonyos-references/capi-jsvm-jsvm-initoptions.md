@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: JSVM_InitOptions
 breadcrumb: API参考 > 公共基础能力 > C API > 结构体 > JSVM_InitOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:782ea76b84b907edfe0880b5e43e75745f12f312e2f3a017f0269a48e34b45ca
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 能力说明
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 定制构建 > 获取自定义编译参数 > 能力说明
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:38+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:f8a2e4517af26950b5afb64f270f0cf03fa5db134819d99191c05c2efdeaae3e
+scraped_at: 2026-12-09T12:39:37+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8eacb6c542045eae5333d2f25ab0107f470fb09120f2348a75d8878f0fa66ce0
 ---
 
 在编译构建时，Hvigor会生成BuildProfile类，开发者可以通过该类在运行时获取编译构建参数，也可以在build-profile.json5中通过buildProfileFields增加自定义字段，从而在运行时获取自定义的参数。
@@ -32,7 +32,7 @@ buildProfileFields的优先级：模块级target > 模块级buildOptionSet > 模
 
 执行完上述操作后，将在“${moduleName} / build / ${productName} / generated / profile / ${targetName} ”目录下生成BuildProfile.ets文件。示例如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/NxncftW3TR2YLlUFbrdFNw/zh-cn_image_0000002791841166.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD15F7F93D60702F57E462C674E5C9B6FDF515D2266856A0A3348E8941D5771B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/OtytHsxBT7iOO7PXAqOrNQ/zh-cn_image_0000002798591376.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=42DCADC0B85F77AA0635B5C1BF5980BC090BFC49222170B3477D0C134A0363F6)
 
 ### 在代码中获取构建参数
 
@@ -157,7 +157,7 @@ import BuildProfile from '${packageName}/BuildProfile';
 
 执行完上述操作后，将在模块根目录下生成BuildProfile.ets文件（该文件可放置在.gitignore文件中进行忽略）。示例如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NxbSnVONQxikK_GETvU1qQ/zh-cn_image_0000002820721103.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=811015109EC75C28E0B65EDE84B3E65C2CFA6DAFA92EBDA95B391BEA80776842)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Fzw2KAJpS1CfnuggVMvA2g/zh-cn_image_0000002827191217.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=F155853A3FE17A164325C4E582C0D13B3D7160E61EC1B43F894BBF09430A8195)
 
 ### 在代码中获取构建参数
 
@@ -173,7 +173,7 @@ import BuildProfile from './BuildProfile';
 const HAR_VERSION: string = BuildProfile.HAR_VERSION;
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/BqPVSXUzTpyVnVW2cpNAOA/zh-cn_image_0000002792001138.png?HW-CC-KV=V1&HW-CC-Date=20261201T092137Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C99E029B4ADEB90F94D3E10A02FA2107C7CF418EFF1FDF6174641B030BC3CB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/KwtQ5ouDTU6TBZb0K8aGZQ/zh-cn_image_0000002827031269.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB9B1F59DAC7853175A001883046628821AC53D3891B496B64B17F653B97787F)
 
 ### 默认参数
 
@@ -250,7 +250,7 @@ const HAR_VERSION: string = BuildProfile.HAR_VERSION;
       {
         "name": "default",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "arkOptions": {

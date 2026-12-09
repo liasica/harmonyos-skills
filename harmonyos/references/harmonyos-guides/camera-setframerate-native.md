@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-setfra
 title: 动态调整预览帧率(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 动态调整预览帧率(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:14+08:00
+scraped_at: 2026-12-09T12:38:22+08:00
 doc_updated_at: 2026-05-26
-content_hash: sha256:538e9a63c05a4aaa42fc8f24a6b60a19030a4e7ad03f828e523158941aa22910
+content_hash: sha256:7b917880c3ecfdd8136c2d32d334f979a612d68e26804dfc77f504700f4d4d9c
 ---
 
 动态调整帧率是直播、视频等场景下控制预览效果的重要能力之一。应用可通过此能力，显式地控制流输出帧率，以适应不同帧率下的业务目标。
@@ -22,7 +22,7 @@ content_hash: sha256:538e9a63c05a4aaa42fc8f24a6b60a19030a4e7ad03f828e523158941aa
 
 流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/xuzfeoa_SXKr7uclPLcgJA/zh-cn_image_0000002826632219.png?HW-CC-KV=V1&HW-CC-Date=20261201T092013Z&HW-CC-Expire=31536000000&HW-CC-Sign=97D3456BB855159D33882CBDCF1AE37796317D6B156DB800FAD35308340A18A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/5Fn_C5sNTHypPTd-lW1JwQ/zh-cn_image_0000002829707619.png?HW-CC-KV=V1&HW-CC-Date=20261209T043822Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA0EB146C14769926718C95E0ADBEBB64DC674B9EAE358FCF3AA1B296A378818)
 
 与普通的[预览](native-camera-preview.md)流程相比，动态调整预览帧率的注意点如图上标识：
 

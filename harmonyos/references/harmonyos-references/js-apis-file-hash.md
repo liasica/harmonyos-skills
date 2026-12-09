@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.file.hash (文件哈希处理)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.file.hash (文件哈希处理)
 category: harmonyos-references
-scraped_at: 2026-09-15T07:05:59+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3ba07828787f337a3a1d76f21bb7e611cd1ea0c0de92bb209674fa3cb235f953
 ---
 

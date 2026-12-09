@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 指定PEM格式字符串数据转换非对称密钥对(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定PEM格式字符串数据转换非对称密钥对(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:39+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:a7f7bada3fd48f3b8c21f2a90220cd547e5cea820bf9f01f6f902e9cded5ba57
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6ba4ad4bdda14c9a3f71ff081686db948d2de598677acf6dcec5813bee23f2f2
 ---
 
 以RSA为例，根据指定的非对称密钥字符串数据，生成非对称密钥对（KeyPair）。
@@ -21,11 +21,11 @@ content_hash: sha256:a7f7bada3fd48f3b8c21f2a90220cd547e5cea820bf9f01f6f902e9cded
 
 对应的算法规格请查看[非对称密钥生成和转换规格](crypto-key-generation-conversion.md)。
 
-1. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
+1. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
 
    生成RSA非对称密钥时，默认素数为2，此处省略了参数PRIMES\_2。
-2. 调用[AsyKeyGenerator.convertPemKey](../harmonyos-references/js-apis-cryptoframework.md#convertpemkey12)，传入二进制密钥数据，生成非对称密钥对象（KeyPair）。
-3. 调用[AsyKeyGenerator.getEncodedPem](../harmonyos-references/js-apis-cryptoframework.md#getencodedpem12)，将非对称密钥对象中的公钥转换成PKCS #1或X.509格式，私钥转换成PKCS #1或PKCS #8格式。
+2. 调用[AsyKeyGenerator.convertPemKey()](../harmonyos-references/js-apis-cryptoframework.md#convertpemkey12)，传入二进制密钥数据，生成非对称密钥对象（KeyPair）。
+3. 调用[AsyKeyGenerator.getEncodedPem()](../harmonyos-references/js-apis-cryptoframework.md#getencodedpem12)，将非对称密钥对象中的公钥转换成PKCS #1或X.509格式，私钥转换成PKCS #1或PKCS #8格式。
 
 * 以Promise方式生成RSA密钥对为例：
 
@@ -73,7 +73,7 @@ content_hash: sha256:a7f7bada3fd48f3b8c21f2a90220cd547e5cea820bf9f01f6f902e9cded
     }
   }
   ```
-* 同步返回结果（调用方法[convertPemKeySync](../harmonyos-references/js-apis-cryptoframework.md#convertpemkeysync12)）：
+* 同步返回结果（调用方法[convertPemKeySync()](../harmonyos-references/js-apis-cryptoframework.md#convertpemkeysync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.bundle.skillManager (skillManager模块)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 通用能力的接口(推荐) > @ohos.bundle.skillManager (skillManager模块)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:32:03+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:39:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cb1fc8719171004476df3ad57cde3405a69468dcd6bbcdfc195b1579240874cd
 ---
 

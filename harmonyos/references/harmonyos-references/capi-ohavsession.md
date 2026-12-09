@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohav
 title: OHAVSession
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 模块 > OHAVSession
 category: harmonyos-references
-scraped_at: 2026-10-22T07:09:55+08:00
-doc_updated_at: 2026-10-21
+scraped_at: 2026-12-09T12:42:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:187ba1ef88f95caad7036b9f355a5b08d4e2c1b18664f4dd739576edd40fe545
 ---
 

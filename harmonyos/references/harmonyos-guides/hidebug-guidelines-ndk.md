@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hidebug-guide
 title: HiDebug接口使用示例（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 系统调试信息获取 > HiDebug接口使用示例（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:04+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:68cd286c854f77874f82f84bd0f95d8c9a650e39a215c22eb6684644e46c1038
+scraped_at: 2026-12-09T12:38:13+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:e0e5d1b5fa77a97658bfff8c2acfcc4a0789cfe07701ac8fda7b9db43d65f23e
 ---
 
 HiDebug C/C++接口功能独立，需要获取调试信息时直接调用。具体调用示例请参考下文。
@@ -266,7 +266,7 @@ HiDebug C/C++接口功能独立，需要获取调试信息时直接调用。具�
      return testNapi.testBackTrace();
    }
 
-   function testBackTrace() : void {
+   function testHiDebugBackTrace() : void {
      testBackTraceJsFrame(3);
    }
 
@@ -302,7 +302,7 @@ HiDebug C/C++接口功能独立，需要获取调试信息时直接调用。具�
      .width('60%')
      .height('5%')
      // 添加点击事件
-     .onClick(testBackTrace);
+     .onClick(testHiDebugBackTrace);
 
    Button('testAsyncContext')
      .type(ButtonType.Capsule)
@@ -517,7 +517,7 @@ HiDebug C/C++接口功能独立，需要获取调试信息时直接调用。具�
      return testNapi.testBackTrace();
    }
 
-   function testBackTrace() : void {
+   function testHiDebugBackTrace() : void {
      testBackTraceJsFrame(3);
    }
 
@@ -552,7 +552,7 @@ HiDebug C/C++接口功能独立，需要获取调试信息时直接调用。具�
      .width('60%')
      .height('5%')
      // 添加点击事件
-     .onClick(testBackTrace);
+     .onClick(testHiDebugBackTrace);
 
    Button('testAsyncContext')
      .type(ButtonType.Capsule)

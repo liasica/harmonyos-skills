@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkgraphics3d
 title: 场景搭建与管理
 breadcrumb: 指南 > 图形 > ArkGraphics 3D（方舟3D图形） > 场景搭建与管理
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:23+08:00
+scraped_at: 2026-12-09T12:38:30+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2a03ef1171e039b7ec8247115764f0eecbdd7b645c63da40c30fa04acd6a7b33
+content_hash: sha256:9174443350564abb972f007ca84c8d0ec761b1086a3875e499212e9626b8f31d
 ---
 
 一个3D场景通常由光源、相机、模型三个关键部分组成。
@@ -16,7 +16,7 @@ content_hash: sha256:2a03ef1171e039b7ec8247115764f0eecbdd7b645c63da40c30fa04acd6
 
 模型加载后，可以通过ArkUI的[Component3D](../harmonyos-references/ts-basic-components-component3d.md)渲染组件呈现给用户，Component3D负责将ArkGraphics 3D场景渲染到界面中。在自定义场景模式下，开发者可以使用ArkTS API创建并管理相机和光源节点，从而设置合适的观察角度和光照效果；在自动场景模式下，框架会根据模型自动创建基础相机和光照。ArkTS API可通过napi调用AGP中由C++实现的相应能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Sbi1pz8uRDqUmKxVAaH_Yw/zh-cn_image_0000002826632375.png?HW-CC-KV=V1&HW-CC-Date=20261201T092022Z&HW-CC-Expire=31536000000&HW-CC-Sign=39F4B2BEB0CABA6DE47D2F852B10049B072823C5C0B8962924EBFD41B2AE2897)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/4jCB6yDLT-iX8jLjQEpQgQ/zh-cn_image_0000002829707781.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1BDB16E38E6C413CDD6A5E6D77B7994049BFBC06522D4DF128F1958DAEE7AC1)
 
 ## 模型的加载及呈现
 

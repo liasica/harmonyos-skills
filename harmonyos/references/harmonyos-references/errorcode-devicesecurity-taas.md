@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: TrustedAppService（可信应用服务）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > ArkTS API错误码 > TrustedAppService（可信应用服务）
 category: harmonyos-references
-scraped_at: 2026-09-24T06:53:29+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:41:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1ade020894a2054a809c1a640e0cd5646160d759b606f165639f5e97c339f720
 ---
 

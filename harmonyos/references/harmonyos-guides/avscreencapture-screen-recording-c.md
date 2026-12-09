@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avscreencaptu
 title: 基于AVScreenCapture实现屏幕录制（C/C++）
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 录制 > 基于AVScreenCapture实现屏幕录制（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:17+08:00
+scraped_at: 2026-12-09T12:38:25+08:00
 doc_updated_at: 2026-10-26
-content_hash: sha256:f4aafb52649ae3e02b530d93f1190d24ea42a68c736101f78dbb376b00dd16c7
+content_hash: sha256:3f6e01518d278f26192ffa858792f28f03e4e315cd2d2654b057ba75b2991cdb
 ---
 
 ## 概述
@@ -47,13 +47,13 @@ content_hash: sha256:f4aafb52649ae3e02b530d93f1190d24ea42a68c736101f78dbb376b00d
 
 **案例展示图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/clFvt2TMSduSxIV7K8LzJw/zh-cn_image_0000002826632253.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=8121716BE5F7DF47D54443D01AAA9E86248488AB1D87F95FBD091C3CA314E6CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/hNHIcBXuShWwAEfPbKpyxg/zh-cn_image_0000002829707655.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043825Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD545517F1A72847A74B26DF44E402C668FAE994B5B7B36D27A76FEAB6A03BA)
 
 ### 实现原理
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/GA-bVaBpQwSbSS5xi9TcAw/zh-cn_image_0000002826512313.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5F786591952CE52C7E35194A7F1ED23177DB1A1FD6797B3B8299115BF23297D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/eQpp9KauQx-KmKMmyy6B7g/zh-cn_image_0000002829747595.png?HW-CC-KV=V1&HW-CC-Date=20261209T043825Z&HW-CC-Expire=31536000000&HW-CC-Sign=799A98E86965CBB65B634C2EA750ECD0DF336720E7AFE13F6BD08D49F67432C6)
 
 当点击录制按钮时，会调用异步方法进行屏幕录制。关键过程如下：
 
@@ -394,13 +394,13 @@ content_hash: sha256:f4aafb52649ae3e02b530d93f1190d24ea42a68c736101f78dbb376b00d
 
 **案例展示图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/9P7uLcaRQTaP_OD_mCVyFg/zh-cn_image_0000002798152316.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=2435E976EBCED1ACD052BEC18E1D31CC22349E2FD96A3E968BBCF8E1ACA2D5EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/CcdF9RVDQgq9bwvYwhvEjA/zh-cn_image_0000002801307744.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043825Z&HW-CC-Expire=31536000000&HW-CC-Sign=329E26DA8A7A8778048C52BD1CE8623C3C35EC1636B12453F78F03125892B1B5)
 
 ### 实现原理
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/-Hb26UXLSvSTEqsw_9FRyw/zh-cn_image_0000002797992388.png?HW-CC-KV=V1&HW-CC-Date=20261201T092017Z&HW-CC-Expire=31536000000&HW-CC-Sign=05FF9E107829757B4077B82EC24A609B5EA3C3764764C4A4F9A696E5D78ED08E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/h_T6-sJ9RhSdS9QZNOLGvw/zh-cn_image_0000002801147800.png?HW-CC-KV=V1&HW-CC-Date=20261209T043825Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0DABE73E1E92947B460E616EE394FB58BA463C474E73AC98079D6CAF5C43293)
 
 当点击录制按钮时，系统会调用异步方法来执行屏幕录制。关键过程如下：
 

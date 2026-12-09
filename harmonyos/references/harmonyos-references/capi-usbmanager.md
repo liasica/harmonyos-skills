@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-usbm
 title: UsbManager
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 模块 > UsbManager
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:57+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8a5a320fbe8af11ce5ca42aca1dfc141a24e2b4e037c9a568f9f5fb2f6ec01e3
 ---
 

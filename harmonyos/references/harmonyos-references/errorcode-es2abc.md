@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: es2abc编译器错误码
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > 错误码 > es2abc编译器错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:48+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c9367b0fdc94629b1afcb5c73d9944689e57d72850d9bc49403342103fa8b4ae
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: ArkUI_NodeAttributeType（滚动容器类组件相关属性）
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_node.h > ArkUI_NodeAttributeType（滚动容器类组件相关属性）
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:29+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f5ee1789effcb9e113e6e8a5b11d14253baa296d66a485ed42c6dab356651345
 ---
 

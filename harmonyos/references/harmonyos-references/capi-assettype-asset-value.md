@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asse
 title: Asset_Value
 breadcrumb: API参考 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > C API > 结构体 > Asset_Value
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:40+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:40+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:396f2a809720c391539b39529cd078b8f9cdee7899ee51899615cab5f3989253
 ---
 

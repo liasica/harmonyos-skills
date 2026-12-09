@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-c
 title: Camera_MetadataOutput
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > C API > 结构体 > Camera_MetadataOutput
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:53+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a8a4f31261a5be3c46a7412123ef52b42da577820aaaa145ad1407669fff6dff
 ---
 

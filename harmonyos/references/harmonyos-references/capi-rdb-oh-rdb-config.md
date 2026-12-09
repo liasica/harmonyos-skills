@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb-
 title: OH_Rdb_Config
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 结构体 > OH_Rdb_Config
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:07+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:57ccb450d19303c5b01dbff880716d83d2280b6ef6cec510d3d58ddf3b639dd5
 ---
 

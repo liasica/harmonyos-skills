@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (BackForwardCacheOptions)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (BackForwardCacheOptions)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5b9f382992d1300c1686baf25c4abcfeab573e17e2647f3716c4413aaccf870e
 ---
 

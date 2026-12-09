@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.application.formProvider (formProvider)"
 breadcrumb: API参考 > 应用框架 > Form Kit（卡片开发服务） > 已停止维护的接口 > @ohos.application.formProvider (formProvider)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:45c926e5e2b85399a4385b7f142e9e47b066ef24ffdf54e1a5fb9ca4e9608c6f
 ---
 

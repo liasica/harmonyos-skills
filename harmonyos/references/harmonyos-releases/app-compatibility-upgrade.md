@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/app-compati
 title: 应用升级targetSDKVersion兼容低版本指导
 breadcrumb: 版本说明 > 应用升级适配与兼容性 > 应用兼容性说明 > 应用开发中的兼容性场景开发指导 > 应用升级targetSDKVersion兼容低版本指导
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:55+08:00
+scraped_at: 2026-12-09T12:37:14+08:00
 doc_updated_at: 2026-07-06
-content_hash: sha256:c97e4ec1d119db143bcf27615f24883a05e32c662f029cacbd8e5cc09be6d7cd
+content_hash: sha256:8404a31478a5788bf71ab790946317c135c5c74ae172ad8525db5994fd2fed59
 ---
 
 **说明** 
@@ -24,7 +24,7 @@ API版本号格式从26.0.0开始进行调整（详见[版本号格式调整说�
 
 例如：接口A在SDK版本5.0.2(14)产生行为变更并进行了版本隔离，应用升级targetSDKVersion≥5.0.2(14)并适配了新版本行为， compatibleSdkVersion还保持设置为5.0.1(13)， 则若应用分发到低版本设备5.0.1(13)上，需保证该应用在低版本设备能够兼容运行正常（如下图所示）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/hilsKvwiSYuv86y6WShVMA/zh-cn_image_0000002448697365.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=60E8A9D8F084646C8F3543267D6D73F5D8B7BED79771C26E0E348793FAC84F90 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/SOTsZF-QRbuYIpbiCuCtNg/zh-cn_image_0000002448697365.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=241AF9EF9BBDE948A51482E4E213E30A646B91CC61B9974AC1E5F3891D1840C9 "点击放大")
 
 这种场景开发者可以使用如下方式进行兼容处理：
 

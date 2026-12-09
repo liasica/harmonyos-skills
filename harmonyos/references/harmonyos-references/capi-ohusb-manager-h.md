@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohus
 title: ohusb_manager.h
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 头文件 > ohusb_manager.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:58+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8b552d6c49f05ebe85dcac53f50f986e4496767a286605ba81f3a96a0c4d5f80
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-partn
 title: 引导用户绑卡场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 引导用户绑卡场景
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:43+08:00
+scraped_at: 2026-12-09T12:38:48+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:6eaf8b5e7f7669475915468253411d9542bfbfaecb95abc749a872bc7ec3993d
+content_hash: sha256:f2019e30ef806962b002a4ee7c9b57b82da066071d5c4bac59cfdb4dc698b999
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:6eaf8b5e7f7669475915468253411d9542bfbfaecb95abc749a872bc7ec
 
 引导用户绑卡页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/CJoFhb3KSNKD6H1CiLN8Rw/zh-cn_image_0000002826512851.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB1A5DB69992F869FB240044432B0C2BFE2D00F21CF1294628D0D4B65D3F6ECA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/_p_mi_vXRl-k59DEffcgyg/zh-cn_image_0000002829748141.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=A22B5D5B5BBE0355BDC3D2C0339E7525A447700C3B60372FD4A5A812F54F03CF)
 
 ## 提供绑卡跳转应用信息
 
@@ -32,7 +32,7 @@ content_hash: sha256:6eaf8b5e7f7669475915468253411d9542bfbfaecb95abc749a872bc7ec
 
 开发者接入引导用户绑卡，具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/p9uOpbt5QvaLyuT46mqHgA/zh-cn_image_0000002798152856.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEDABF57E02921AF0EE81F7DBD357FFD09D24D4CF84F13B53A20C71B8A67B0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/3eVwjnyNTBy2-rH0sC_4ig/zh-cn_image_0000002801308286.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0BA2BFE4A90C99FA9A8BA80B2B40AC7932EFD87B6B3F732B759E8EDC8CC9B5)
 
 **场景1：用户取消绑卡**
 

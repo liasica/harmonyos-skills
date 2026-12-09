@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_effect.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_effect.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:28:30+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:eb50e55de98c4d049683394e2941721864e37a11322477f6ad57956803aec80b
+scraped_at: 2026-12-09T12:43:10+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:098c5131c03ffa283f31a928b6a8867c4ddebfd0b0e14080c1f0d9a0c36c9967
 ---
 
 ## 概述
@@ -279,6 +279,7 @@ OH_EffectFilter *OH_ImageEffect_ReplaceFilter(OH_ImageEffect *imageEffect, uint3
 | 参数项 | 描述 |
 | --- | --- |
 | [OH\_ImageEffect](capi-imageeffect-oh-imageeffect.md) \*imageEffect | 效果器指针。 |
+| uint32\_t index | OH\_EffectFilter创建和替换的位置。 |
 | const char \*filterName | 滤镜名。 |
 
 **返回：**

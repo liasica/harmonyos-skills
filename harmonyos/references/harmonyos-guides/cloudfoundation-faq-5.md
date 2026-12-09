@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 如何通过应用侧日志定位预加载问题
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > Cloud Foundation Kit常见问题 > 预加载 > 如何通过应用侧日志定位预加载问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:32+08:00
+scraped_at: 2026-12-09T12:38:38+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:4e86e2bbf8e3190148391d55b3b0edae874d6a42835bff543ed4c08aca9ce95a
+content_hash: sha256:6ef619b7db5fbc6e1bbce657e6db70d7b6601f43d1ebc1450b6c5fa970e0e629
 ---
 
 预加载的日志进程为“clouddevelopproxy”，日志过滤选择“No filters”。
@@ -14,17 +14,17 @@ content_hash: sha256:4e86e2bbf8e3190148391d55b3b0edae874d6a42835bff543ed4c08aca9
 
 * 场景一：系统服务在应用安装期间预加载数据成功
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zWSA820-Rl6375tcLSYVSw/zh-cn_image_0000002826632561.png?HW-CC-KV=V1&HW-CC-Date=20261201T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF57F9A11E10C8687E84C26647F68697387B7A8C6BCD991EC42B87258F0946B6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/eXMxpxe_RMWWGf2G1tBF4w/zh-cn_image_0000002829707967.png?HW-CC-KV=V1&HW-CC-Date=20261209T043838Z&HW-CC-Expire=31536000000&HW-CC-Sign=24FC4F9A35E293B1894C78F0EB53D0E12461B536808C71CE733BC2BD4C80E301)
 
   预加载数据成功时日志会提示：http onSuccess code: 200，并且提示预加载的数据大小：get rsp data, len 47（单位为字节）。
 * 场景二：应用调用getPrefetchResult接口获取预加载数据成功
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/1IfAZIdRReOzuTSNf22hMg/zh-cn_image_0000002826512621.png?HW-CC-KV=V1&HW-CC-Date=20261201T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7227AAF28B4274732E2796799529F2F0CD4A420050C495611B29A4F50AAAFB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/SIP2k8svQh6rFs3l1LE0lg/zh-cn_image_0000002829747909.png?HW-CC-KV=V1&HW-CC-Date=20261209T043838Z&HW-CC-Expire=31536000000&HW-CC-Sign=66D3DFCC4180D1412FDA747DC63F22B9EDC80AFBE766A1AF68D0C154ECCC3E7D)
 
   数据获取成功时，无Error级别日志，会提示OnGetPreloadCache: end status:0。
 * 场景三：应用调用getPrefetchResult接口获取预加载数据失败
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SiAesVEASZ6iPeXwEyII-A/zh-cn_image_0000002798152626.png?HW-CC-KV=V1&HW-CC-Date=20261201T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2781E42EDF4FAA09A2AB717C6E375348990694BE31CEF98F9C86DFA28EFB727)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/MLD5MSWvQj689DHmqEl3Pw/zh-cn_image_0000002801308056.png?HW-CC-KV=V1&HW-CC-Date=20261209T043838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8C008577A3F0496D6C489211207FCCFB981E54AE9AAB31F3D64B296222F3EC8)
 
   **问题现象**
 

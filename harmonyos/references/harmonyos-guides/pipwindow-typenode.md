@@ -3,23 +3,23 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pipwindow-typ
 title: 使用typeNode实现画中画功能开发 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口类型 > 画中画开发指导 > 使用typeNode实现画中画功能开发 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9f1fdcdf6d61cad0b540815e384346ab1a283dd86cbf0e439d4df2687ac90dfa
+scraped_at: 2026-12-09T12:37:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d37982968a3001714677ce9a752c0b8dd873eb6d92a9fafd800dc00ed9e8f2aa
 ---
 
 **说明** 
 
 * 从API version 12开始，支持使用typeNode实现画中画功能开发。
 
-该方式适用于任意需要接入画中画功能的场景。下文将结合实际开发场景，通过示例说明各场景下的实现步骤，以及相关场景中typeNode与页面的管理方法。
+该方式适用于需要接入画中画功能的场景。下文将结合实际开发场景，通过示例说明各场景下的实现步骤，以及相关场景中typeNode与页面的管理方法。
 
 ## 约束与限制
 
 * 构造PiPConfiguration参数时，建议传入contentWidth和contentHeight参数用以计算画中画初始宽高比例，否则系统将以16:9的宽高比例呈现画中画窗口。
 * contentNode支持XComponentType.SURFACE类型，且创建typeNode时必须指定为"XComponent"类型。
 * 在关闭画中画时，需要检查自定义组件节点是否释放，避免出现内存泄漏。
-* 设备限制：支持在Phone、Tablet、PC/2in1、TV、Car设备使用typeNode实现画中画。
+* 设备限制：支持在Phone、Tablet、TV设备上使用typenode实现画中画；API version 20开始，新增支持在PC/2in1设备上使用typenode实现画中画；从API version 21开始，新增支持在Car设备上使用typenode实现画中画。
 
 ## 开发步骤
 
@@ -686,8 +686,8 @@ export class PipManager {
 
 应用使用typeNode自由节点（不添加到布局）实现画中画功能示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/CwYWzRvLSzC1gfTCUsxqwA/zh-cn_image_0000002798151730.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8EDCD3FEF8512C2E3C1E5A399D2CF2DC728CBC1E5E1910AC229A4DF30FD86BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/duyPqRVVSPCZbb1hE_y1Jw/zh-cn_image_0000002801307148.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D291DAF405BECC17FB9BC0A1D4DCFCEC25F677E849B829CD1945AB08ED843786)
 
 应用将typeNode 添加到布局中（使用Router导航、Navigation导航、单界面Ability）实现画中画功能示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ZqE60GnrRjm_TluDMkndKg/zh-cn_image_0000002826631667.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0E692B5AA40FC6BCE340F947B40759E2CE5EFE41D3A634C4B87C727003C19D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ufUeuI8vTU2E0sB9z1KOQA/zh-cn_image_0000002829707059.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=270999F7D745510C01C6BC46C1B35E404B0EA552A2AAD61A0CFB76C103D70DAE)

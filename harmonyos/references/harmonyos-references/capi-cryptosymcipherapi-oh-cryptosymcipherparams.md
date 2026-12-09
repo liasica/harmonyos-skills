@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: OH_CryptoSymCipherParams
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 结构体 > OH_CryptoSymCipherParams
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:22+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c248291e326f528fc64c973e56d19c951834747f6c9850deb90fed520712ec8a
 ---
 

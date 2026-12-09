@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-d
 title: oh_device_manager.h
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > C API > 头文件 > oh_device_manager.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:52+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:fc942d4f55d5560f5b2f6030f096509240b2dc502f19962915c28f03fd713807
+scraped_at: 2026-12-09T12:42:00+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:3f43caa4484605f6179494cde019f4a4e902adf8211100d8f649aa13dd059741
 ---
 
 ## 概述
@@ -45,6 +45,8 @@ int32_t OH_DeviceManager_GetLocalDeviceName(char **localDeviceName, unsigned int
 
 设备显示名称涉及用户的隐私数据，需要应用提供相关隐私声明，声明设备显示名的用途。
 
+该接口仅支持C++调用，C工程请使用[OH\_DeviceManager\_GetLocalDeviceNameC](capi-oh-device-manager-h.md#oh_devicemanager_getlocaldevicenamec)；迁移时len参数由引用改为传地址（&len -> \*len）。
+
 **需要权限：** ohos.permission.READ\_LOCAL\_DEVICE\_NAME
 
 **起始版本：** 20
@@ -57,7 +59,7 @@ int32_t OH_DeviceManager_GetLocalDeviceName(char **localDeviceName, unsigned int
 
 | 参数项 | 描述 |
 | --- | --- |
-| char \*\*localDeviceName | 表示本地设备显示名字符串的地址指针。使用后需要手动释放空间资源。应用具备ohos.permission.READ\_LOCAL\_DEVICE\_NAME权限，返回设备显示名称；否则返回设备默认名称。 |
+| char \*\*localDeviceName | 表示本地设备显示名字符串的地址指针。使用后需要使用 delete[] 释放内存（delete[] \*localDeviceName;）。应用具备ohos.permission.READ\_LOCAL\_DEVICE\_NAME权限，返回设备显示名称；否则返回设备默认名称。 |
 | unsigned int &len | 表示本地设备显示名字符串的长度。单位：字节 |
 
 **返回：**
@@ -86,8 +88,8 @@ int32_t OH_DeviceManager_GetLocalDeviceNameC(char **localDeviceName, unsigned in
 
 | 参数项 | 描述 |
 | --- | --- |
-| char \*\*localDeviceName | 表示本地设备显示名字符串的地址指针。使用后需要手动释放空间资源。应用具备ohos.permission.READ\_LOCAL\_DEVICE\_NAME权限，返回设备显示名称；否则返回设备默认名称。 |
-| unsigned int \*len | 表示本地设备显示名字符串长度的地址指针。使用后需要手动释放空间资源。单位：字节 |
+| char \*\*localDeviceName | 表示本地设备显示名字符串的地址指针。使用后需要使用 delete[] 释放内存（delete[] \*localDeviceName;）。应用具备ohos.permission.READ\_LOCAL\_DEVICE\_NAME权限，返回设备显示名称；否则返回设备默认名称。 |
+| unsigned int \*len | 表示本地设备显示名字符串长度的地址指针。单位：字节 |
 
 **返回：**
 

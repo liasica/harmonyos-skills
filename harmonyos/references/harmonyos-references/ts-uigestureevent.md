@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-uigest
 title: 设置组件绑定的手势
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 绑定手势 > 设置组件绑定的手势
 category: harmonyos-references
-scraped_at: 2026-10-31T07:35:11+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:40:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fa429650af85171dfea4068f07ee0b5c4f24c40d79b6264aabac43a2b327d581
 ---
 

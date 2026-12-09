@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-t
 title: Interface (TraceOverlay)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (TraceOverlay)
 category: harmonyos-references
-scraped_at: 2026-09-05T06:21:10+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:43:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:976101011172464d4a2967512d96a7388f7194e2a082a0482579e67f57203a53
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-blue
 title: Bluetooth
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > C API > 模块 > Bluetooth
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:17+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2b1a882ab6685f98799e810fc3f5457867dfc57ac12cb1ad0f54c8c4d6efa851
 ---
 

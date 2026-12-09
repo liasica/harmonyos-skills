@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS错误码
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > ArkTS错误码
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:07+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:ac2efe71bf8d51fec5c49b4e5c8cc93b423c93396fc5cacf393fb57be8968336
+scraped_at: 2026-12-09T12:43:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fadaa40be7b3e5bb59375533a389ec0910726aead6fa4badcbbf95c9ccdf6e3c
 ---
 
 **说明** 
@@ -180,7 +180,7 @@ Invalid input parameter value.
 
 1. 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在“基础信息 > 基本信息”下，找到Client ID和APP ID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bpORzlPaSeKgnCVEF4Qq7A/zh-cn_image_0000002826512481.png?HW-CC-KV=V1&HW-CC-Date=20261201T092606Z&HW-CC-Expire=31536000000&HW-CC-Sign=64933FED747B28517CE7AC62CC7A3D458F965642DDD6DDDB2A7F770401C83E98)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/-eQlVihGQB6kT7BOwFcHzA/zh-cn_image_0000002829747769.png?HW-CC-KV=V1&HW-CC-Date=20261209T044054Z&HW-CC-Expire=31536000000&HW-CC-Sign=88E5740C786C0284732CB181BCD54FC60ECA115CE5D22F8FD0B89B5D51555D0F)
 
    * 若Client ID和APP ID不同：请检查module type为entry的模块下module.json5中的client\_id是否配置或配置的值是否正确，参考[配置Client ID](../harmonyos-guides/account-client-id.md)。
    * 若Client ID和APP ID相同：可无需配置Client ID。

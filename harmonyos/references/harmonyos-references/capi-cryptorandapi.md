@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: CryptoRandApi
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 模块 > CryptoRandApi
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:19+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1611d51341aaa2cde75b910eb4d0f0fc5461175d4a704caa86c88b7aab876cc4
 ---
 

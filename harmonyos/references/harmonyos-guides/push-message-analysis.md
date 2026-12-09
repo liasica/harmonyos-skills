@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-message-
 title: （可选）测试消息分析
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 端云调试 > （可选）测试消息分析
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:46+08:00
+scraped_at: 2026-12-09T12:38:51+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:379102341e4fba890d5c294567ccfa4d3a4d87919a4acb59548f102bc50e640a
+content_hash: sha256:498f7345b8208222885ce1499a71f1f239a0547185d9841d6a40bc6e9258f822
 ---
 
 ## 场景介绍
@@ -54,7 +54,7 @@ content_hash: sha256:379102341e4fba890d5c294567ccfa4d3a4d87919a4acb59548f102bc50
    * 发送category：开发者调用REST API发送通知消息或语音播报消息时，在请求体中传入的category参数值，用于标识消息的业务分类。
    * 实际下发category：消息下发时真正生效的category值。该值可能与发送时指定的category不同，参考[典型场景](push-message-analysis.md#典型场景)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/DScFxwFDSOKR4HfuEfPgxg/zh-cn_image_0000002826632843.png?HW-CC-KV=V1&HW-CC-Date=20261201T092046Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB48C769CCF17C6DDBD6FE5DD7A678E3D173127A8EC05AE67A6EF538EB29A75C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/vk5zC9VCRsCb5kcyBt84IQ/zh-cn_image_0000002829708249.png?HW-CC-KV=V1&HW-CC-Date=20261209T043851Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E243100DEA6B08BA7C5A07784871049B642777267FD96D81172F7DAC21C5F7)
 
 ## 典型场景
 
@@ -62,4 +62,4 @@ content_hash: sha256:379102341e4fba890d5c294567ccfa4d3a4d87919a4acb59548f102bc50
 
 因此，当您的请求体中需要使用某个category值时，请提前确认该category对应的权益已开通。如未开通，请前往申请对应[推送场景化消息权益](push-apply-right.md#申请通知消息自分类权益)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BE4zBA_WRm6eduN-FrfJ3g/zh-cn_image_0000002826512901.png?HW-CC-KV=V1&HW-CC-Date=20261201T092046Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CF06AA50EC4EB099BBAE41C773757D20883754865324F0BE5B6DF211E6A5350)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/81bod3tdQCiiK9JUgsQk8w/zh-cn_image_0000002829748191.png?HW-CC-KV=V1&HW-CC-Date=20261209T043851Z&HW-CC-Expire=31536000000&HW-CC-Sign=42E4BD02B5629C1E11B3C76DFC2D9FECF1C679B47A8C005DE70039263A452542)

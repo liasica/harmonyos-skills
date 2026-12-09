@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/enterprisespa
 title: 文件外发管控
 breadcrumb: 指南 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > 空间互传 > 文件外发管控
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:32+08:00
+scraped_at: 2026-12-09T12:38:39+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:14e6f7a1c3eb1cd04b030f5ecfe5af61aaa66094ee053d2aececa10ffd27a6de
+content_hash: sha256:01825260c932040faeefc5e342b19b134d76cac92fba256a830c2f157392264c
 ---
 
 从API版本6.0.0(20)开始，支持设置和获取审批信息、配置空间互传单双通策略的能力。
 
 ## 场景介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/tLUsIjyjQ2WyHgxYrLHNog/zh-cn_image_0000002797992700.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42A96480D6706721C67D54519F1C0ADB3F3051A02ABDACCEFB1904982B0AEA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/x60plMKvTkypIO4dZhjDjg/zh-cn_image_0000002801148116.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043838Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BF5768FF840ABDECA654BA733FF538F632F9F3A46217E8B8816D77723D4309A)
 
 支持在文件传输场景中，通过设置空间的单通或双通策略，灵活配置应用文件在空间间的外发权限，实现安全可控的跨空间文件共享。当文件外发需纳入审批流程管控时，系统支持配置相关审批信息。同时，通过调用审批状态同步接口，实时获取审批结果，确保外发流程的安全与合规。
 

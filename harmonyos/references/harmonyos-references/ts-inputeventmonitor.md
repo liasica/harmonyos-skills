@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-inpute
 title: 全局基础输入事件监听
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 交互事件分发控制 > 全局基础输入事件监听
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:55+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:be526f7a27a13fecded926786316095cd6e5675dfc61602b64af2676f6ce9971
 ---
 

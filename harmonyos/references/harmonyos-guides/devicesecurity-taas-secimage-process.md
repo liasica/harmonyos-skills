@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 安全图像压缩、裁剪场景
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 可信应用服务 > 安全图像压缩、裁剪场景
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:43+08:00
+scraped_at: 2026-12-09T12:37:54+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:3c584f1121573f28492434d35dc538ee02f03daad78e01a39060b1c90dbd092a
+content_hash: sha256:78526086df400fe019371a70df468af88b205a422b483eb67b1018ea39d6e32c
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:3c584f1121573f28492434d35dc538ee02f03daad78e01a39060b1c90db
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/GQacBpykS8CnWqtYhogEAA/zh-cn_image_0000002798152014.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091942Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7480377FB2170D4707120E354C16B749EB3BAA74E6AC0686A567D206DCC391A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/rkCkOx9LTSeqaIHvVy8zuA/zh-cn_image_0000002801307428.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D13F289C6F8A736A260330FC4222694A4763E88F12B4C63854C8F1A1CBBF04B)
 
 ## 接口说明
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interfaces (其他)
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avMusicTemplate (音频模板) > Interfaces (其他)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:30+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ade857f13b9ce372aff4a661b76d5ab62304c50222bcadc2d563c1bc8f9ab830
 ---
 

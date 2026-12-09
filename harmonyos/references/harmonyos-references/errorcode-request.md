@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 上传下载错误码
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 错误码 > 上传下载错误码
 category: harmonyos-references
-scraped_at: 2026-09-25T07:12:16+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:42:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c686a3c926ad285d08957c77a59c0078d7ac949ed1224845967a9300409db4e1
 ---
 

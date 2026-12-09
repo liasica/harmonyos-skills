@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/onlineaut
 title: FIDO
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > FIDO
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b1cd464176a239db65914c37f2cb8c56721c7f3fc0ddf2817ae4f3733d78b0fc
 ---
 

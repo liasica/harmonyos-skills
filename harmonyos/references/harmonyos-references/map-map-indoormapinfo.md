@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-i
 title: Interface (IndoorMapInfo)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (IndoorMapInfo)
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:23+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ae0bcb01108fe180afe588de0626ceb67043ccf8c31ceb1d1d4dabc6be8b0e75
 ---
 

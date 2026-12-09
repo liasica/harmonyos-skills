@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.application.BackupExtensionAbility (备份恢复扩展能力)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.application.BackupExtensionAbility (备份恢复扩展能力)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:04+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:19e47d08b2b4e9cc8df229df49dba74a83fd2f8babe29a89a857bd43910e6b24
 ---
 

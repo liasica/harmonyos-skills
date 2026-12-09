@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_mask_filter.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_mask_filter.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:43+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:43:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3ac15aee43e3e3451f266da42dc0019f095dd361ed565f83258fbd0e095e1d02
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-dynamic
 title: 动态加载
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS模块化 > 动态加载
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:08+08:00
+scraped_at: 2026-12-09T12:37:25+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:2d2234c774b01ac8e38bd5fb498ef70a61dbe550da750f1db84790464b5818f0
+content_hash: sha256:03496956a997916e5931df570bd84c583d01f5ccbc2133a32719ebb97e47e37b
 ---
 
 动态import支持条件延迟加载，支持部分反射功能，可以提升页面的加载速度；动态import支持加载HSP模块/HAR模块/ohpm包/Native库等，并且HAR模块之间可通过变量动态import来访问彼此导出的内容，可避免编译期强依赖，实现模块解耦。
@@ -694,11 +694,11 @@ import(packageName).then((ns: ESObject) => {
 
 当应用包含多个HAR包，HAR包之间的依赖关系比较复杂。在DevEco Studio中配置依赖关系时，可能会形成循环依赖。这时，如果HAR之间的依赖关系中仅有变量动态import，可以将HAR包之间直接依赖关系转移到HAP/HSP中配置，HAR包之间无需配置依赖关系，从而达到HAR包间依赖解耦的目的。如下示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/LeZWklvPT--FSkp0vvsbRQ/zh-cn_image_0000002797990866.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F3042353C06A40B17B298E7B01F7BB0EB1BA2066EE4F17D6EA418CD3AA0363)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/lVEe1zXES96L5tCSGYWkfw/zh-cn_image_0000002801146274.png?HW-CC-KV=V1&HW-CC-Date=20261209T043724Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE464342D121213C317DDD2003C4A7E226C4047E20878A062718BCF1D3AA1CCC)
 
 HAR之间的依赖关系转移至HAP/HSP后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/3E3tZSMvSNmOs9NY-jE0NA/zh-cn_image_0000002826630739.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C9D75CA4E676AE7991D6B60B19E62B7BC8488A0916DCEAA6287C987845CA7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/mp0aNjXLRWq0pepyYGcApg/zh-cn_image_0000002829706131.png?HW-CC-KV=V1&HW-CC-Date=20261209T043724Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A05746803A83926105AD9550381BFD4C83178849285FDA8482E86A7986D2A4)
 
 **使用限制**
 
@@ -713,7 +713,7 @@ HAR之间的依赖关系转移至HAP/HSP后：
 
 下面的实例通过在单向依赖HAP->HAR1->HAR2->HAR3之上增加依赖HAR2->HAR1、HAR3->HAR1，形成了循环依赖。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/1EvYnYiHT0KQXMG2sx9GaQ/zh-cn_image_0000002797990866.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=313651C6E00E31B766362B2D0EC91AE91536523F508FBE948A2FE13E99D4DE60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/K56unHfFQIyCHHU8-yYPtg/zh-cn_image_0000002801146274.png?HW-CC-KV=V1&HW-CC-Date=20261209T043724Z&HW-CC-Expire=31536000000&HW-CC-Sign=922C6EDB1AAC8E0E84ED40C9C3B75066F06ED4A35546A60AB4AC5A403455BA29)
 
 ```typescript
 // HAP's src/main/ets/pages/Index.ets

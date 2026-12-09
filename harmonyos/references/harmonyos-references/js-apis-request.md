@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.request (上传下载)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 数据文件处理 > @ohos.request (上传下载)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:51:59+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:42:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9d8d2d189b091a7db7c47f9b0218685a5980b67ce6b4b8560779286bc60677e2
 ---
 

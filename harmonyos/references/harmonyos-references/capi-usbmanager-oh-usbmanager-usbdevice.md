@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-usbm
 title: OH_UsbManager_UsbDevice
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 结构体 > OH_UsbManager_UsbDevice
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:59+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5929a6ab33392cf6d03cf38b7ac7c5ba77a3f9cd6db8e25c6cde15af2afdb395
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-netwo
 title: 网络结构搜索训练
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > CNN结构量化 > 网络结构搜索训练
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:53+08:00
+scraped_at: 2026-12-09T12:38:57+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:32356f8f20841c7985afa7ccfa6dda2904759e03358a00d568a65ecb09f5ab72
+content_hash: sha256:8ab428b13bd4a811d5def8813669242cdef9714517a6b4c8dc9f5fe955571ebf
 ---
 
 网络结构搜索训练请按照如下步骤进行：
@@ -296,13 +296,13 @@ TensorFlow开发者执行python3 tools\_dopt/dopt\_tf\_py3/dopt\_so.py -c scen.y
 
 * loss-模型精度损失loss曲线
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/gT-QRAddSAO8BHuAT-4T-A/zh-cn_image_0000002826632953.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=58B491DCAD2EEFEB609EB9B47E53FF473469C2226114571AC898BCBB6D3DA6D7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/FpkIyx7WRyyyCfk58y3PTQ/zh-cn_image_0000002829708359.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=57B210C7DD620E24B20A9E5C4F81978F7264D7122C064A3C9E79153DE9347318)
 * lr-学习率变化曲线
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/xh00IHzbQB265AZrErBHjQ/zh-cn_image_0000002826513015.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=A94A7B995C53E0CE6E21CAB06145C0AB8C7E9801BA541513A36E7739AAA14B91)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/qFdH8jGKQ2uBaI_jwQ0Alg/zh-cn_image_0000002829748303.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D0D9018BFBF530FF2A72E2C1440978F4182DD2A7A93963641AD1E101F3B4D8)
 * pareto-帕累托前沿图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/cLN3YtlnRWa2hSSVAeHbTQ/zh-cn_image_0000002798153016.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=5112409A94917550310D152A415D1E5636633BDEAFC3878197126ACA36A81396)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/FmEhm13xSTatDcTlDSRqsA/zh-cn_image_0000002801308446.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=44A2309D392C4C5A5F43677E2DB5DB8D1AC6FF7E0E9B600BA41CEAFDBF895F25)
 
 帕累托图横坐标为模型大小或计算量即约束项，纵坐标为结构搜索后的精度。图中的精度为搜索过程的评估结果，如果要获得更好的精度，建议对搜索结构进行充分训练。
 
@@ -312,7 +312,7 @@ TensorFlow开发者执行python3 tools\_dopt/dopt\_tf\_py3/dopt\_so.py -c scen.y
 
 搜索结束后，工具会自动将pareto图中模型结构保存在results目录，生成多个model\_arch\_result\_$NUM.py文件。其中$NUM文件编号与pareto图上的编号一致，头部有model\_param\_size和accuracy，开发者可根据TensorBoard中的pareto图或者这两个参数选择合适的网络结构，例如TensorFlow版本的搜索结果（PyTorch版本的搜索结果只是实现框架不同，不再赘述）如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ScuAVCNrSTqGUpPhcy6E8g/zh-cn_image_0000002797993088.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=02DD22DA9A5A1A3A2E497D35CB643BC89D1576845A82D7F77A1DD09EEE8A1893)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Rh6RiNV-Sd6ANNGCCsPSkw/zh-cn_image_0000002801148506.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=80CF53082559128E55A98268E80E3ADDBF2C8900732EA9391A06240E2B20BBAE)
 
 开发者选定合适的模型结构文件，可以拷贝到results的上一级目录，并执行模型结构文件。
 
@@ -322,4 +322,4 @@ python3 model_arch_result_$NUM.py
 
 执行结束后，当前目录下会生成模型的pb文件和TensorBoard日志文件，开发者可通过TensorBoard查看模型的图结构。如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Nzff6oAASFaTojgATy9tog/zh-cn_image_0000002826632955.png?HW-CC-KV=V1&HW-CC-Date=20261201T092052Z&HW-CC-Expire=31536000000&HW-CC-Sign=400EF7BA7CE410A3F6EDB729AD9BAB3CE837B7EBBCD23BED79677E6BAF682BB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/TJcNAopjRd2IqLqtuPmsMg/zh-cn_image_0000002829708361.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=98074825D39AA48EC510B729104866717D191954777B37AE3225BFC5717A66D0)

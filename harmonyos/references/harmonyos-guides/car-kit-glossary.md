@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-kit-gloss
 title: Car Kit术语
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > Car Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:37+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:38:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c2819c25eeffd47902832c2577f027c88c86cd61c1ef1514d6959ebdedfd58cd
 ---
 

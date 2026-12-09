@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: IFAA
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > ArkTS API错误码 > IFAA
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:03+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:79a9469b440ccdf9080b67b13b9a3d76462f3b8bf059c62ef6338354c9c371f8
 ---
 

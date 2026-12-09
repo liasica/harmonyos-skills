@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.CompletionHandlerForAbilityStartCallback (拉起应用结果回调的操作类)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.CompletionHandlerForAbilityStartCallback (拉起应用结果回调的操作类)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:51:42+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:39:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a5c5eeacf719109aa499246f406777fed94e27c91d240fb0ed21347476cc9060
 ---
 

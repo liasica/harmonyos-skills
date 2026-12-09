@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: ImageAnimator
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图片与视频 > ImageAnimator
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:45+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cba20180228d81684d5daae62de82ca906da18e9123a22afbcc2a4c61e29b4c7
+scraped_at: 2026-12-09T12:40:37+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:14e22c435bf416c702862746fd27a9b7f3b04231f4119978920fd98b0bb04b35
 ---
 
 提供帧动画组件来实现逐帧播放图片的能力，可以配置需要播放的图片列表，每张图片可以配置时长。
@@ -411,7 +411,7 @@ struct ImageAnimatorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LtTOohR-QamwB2t2-qrwJg/zh-cn_image_0000002797993816.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092244Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7A7052C001E17A283D72222CF7184DF05D1722688F07EE7B9BB214B4C66E5B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/gD18oYaTTo2CrGy8RZ8YFA/zh-cn_image_0000002801149232.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CAF89F67FC04AD277D737D2F40FB150C6381B8DD4D840F79C20DD2B87FD0E72)
 
 ### 示例2（播放PixelMap动画）
 
@@ -511,7 +511,7 @@ struct ImageAnimatorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/H61dNfbST2uLNe6xXXF1OQ/zh-cn_image_0000002826633687.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092244Z&HW-CC-Expire=31536000000&HW-CC-Sign=041486516EF15482028F984AEF7A4AC2276ABFC25E7553D546647284A845CB7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/kA6FGaN2QneA2U-QgEPVAQ/zh-cn_image_0000002829709087.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=120FCE0507F792DA394F63DEE2F31AB62AB52A58357FF22A55584D726C005BD0)
 
 ### 示例3（设置不可见自动停播）
 
@@ -614,4 +614,4 @@ struct ImageAnimatorAutoPauseTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Zl7qiduITJOTHVzVT5DiWA/zh-cn_image_0000002826513749.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092244Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE0CD6C824927FA52AD5303FF6A9AE6C8E50FDD0E8670DD9EF87A2E245814898)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/UQPIDOSeRwSQDmvytdg2fQ/zh-cn_image_0000002829749033.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D53E10D9EE6B9B04D6609E69C0332693320166E54006290DD20A386057B82E3)

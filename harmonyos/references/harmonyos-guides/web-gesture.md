@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-gesture
 title: 使用Web组件的手势与应用交互
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > 使用Web组件的手势与应用交互
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:28+08:00
+scraped_at: 2026-12-09T12:37:41+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2850b59a645a7dd207045c7c0c3101c752122264b4fca7139cdae430b02a162d
+content_hash: sha256:a06efb9032b954cc8004a6bb10213303d795398a659fe964b3962fd26d571822
 ---
 
 在移动端或支持触控的Web应用中，用户通过触摸屏与页面交互，Web组件支持了常见的手势识别，例如长按、滑动、点击等，以支持丰富的用户交互体验。
@@ -84,7 +84,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/PvJ89PPpS7KwwfWP9vtqWw/zh-cn_image_0000002797991848.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C1D9D1CA80E6A13EC3861B15439A5D49B1D852F7F245F994A9C64BC99C36755)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/6rmU1vA_RF234qRh9TGeSQ/zh-cn_image_0000002801147248.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043741Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9DC15FDE4B76737A443B2A0F587BDC1975E641F8211401DEC46257BB27BDC37)
 
 ## Web组件的手势拦截
 

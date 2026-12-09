@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-vide
 title: VideoDecoder
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 模块 > VideoDecoder
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:46+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:52+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:01a966ddfe33aebdb6d84e7e93cb8ef9360f2ee00991d3df41d7ca1f7ff77293
 ---
 

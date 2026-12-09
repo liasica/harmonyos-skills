@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_interface_arkweb.h
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 头文件 > native_interface_arkweb.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:00+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:600079465701c672a7fc47d23cea8a5c222a4854c5396ad7380dd0d73f24c7cf
 ---
 

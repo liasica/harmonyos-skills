@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.application.ConfigurationConstant (ConfigurationConstant)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 已停止维护的接口 > @ohos.application.ConfigurationConstant (ConfigurationConstant)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:36+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:75970e02b62626923dfa2392c99a538246a6814acec8fe529fdf6075b6d398a7
 ---
 

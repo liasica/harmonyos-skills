@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OH_ImageNative
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OH_ImageNative
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:57+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7b66a895db69631935ccbaf6c42ed191d6ecdad0a932c63a1fc34d6b28b4d5da
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersi
 title: 沉浸光感典型场景
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 沉浸光感 > 沉浸光感典型场景
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:18+08:00
+scraped_at: 2026-12-09T12:37:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9021522f22ce79bfb2fdde26913a5bc044277d95b3a9eb1e19f5fb2a5471bd81
+content_hash: sha256:a91ac9a415f1d4e2011ccae0a7f9a89042fbd621e8db5fecda46019bddf18226
 ---
 
 本文档提供沉浸光感两个典型场景的开发指导，包括搜索框标题栏效果和内容区标题栏开启沉浸光感。
@@ -172,7 +172,7 @@ content_hash: sha256:9021522f22ce79bfb2fdde26913a5bc044277d95b3a9eb1e19f5fb2a547
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/1pyfT6PGQpix-7VYLk1GFA/zh-cn_image_0000002798151426.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=300527C2F21A2A604535CCB52FA7D61DFD154B87D13641697DA0933F53799569)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ZoKhj6XlS6uueGGLYOY_pQ/zh-cn_image_0000002801306848.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD6D9C8B6B5B4933800C7B9073D8697929AECD8F683872586A5459B30292EDE9)
 
 ## 内容区标题栏开启沉浸光感
 
@@ -341,4 +341,4 @@ content_hash: sha256:9021522f22ce79bfb2fdde26913a5bc044277d95b3a9eb1e19f5fb2a547
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/03-gQBtNR3qbFqR8R4cw6g/zh-cn_image_0000002797991496.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C46FDB357782F7FA6B8656C066F99A04CD1E7F2D235DD3D6E697573D8B7EC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/htwDOK5DRQCW3Kd2x_1QPw/zh-cn_image_0000002801146904.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=D56EA7CBCEDE3A012930950656C453B387189ECBC500A4CA34FA3100679FDBF2)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.nearlink.scan (星闪扫描能力)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.nearlink.scan (星闪扫描能力)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1bbffd4bb00ddbd4e9c55a2872d825bfc7fe4a27d7222a9aa1126e3b1ee2d637
 ---
 

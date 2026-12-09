@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-encryp
 title: 加解密
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:39+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:5c92c2ec3391723449343614982fcf5d8b0b1bfe0c9cd4c55dc856946e45384f
+scraped_at: 2026-12-09T12:37:51+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:dcfca0a06924d15527a245faabac8d60275850b275b2dda2ab8fa6743817b203
 ---
 
 在数据存储或传输场景中，可以使用加解密操作保证数据的机密性，防止敏感数据泄露。
@@ -454,7 +454,7 @@ SM2密文参数，包括：
 
 ### 对称加解密
 
-对称密钥的分段加解密，通过调用[Cipher.update](../harmonyos-references/js-apis-cryptoframework.md#update-1)实现。
+对称密钥的分段加解密，通过调用[Cipher.update()](../harmonyos-references/js-apis-cryptoframework.md#update-1)实现。
 
 开发者可自定义单次传入的数据量（示例中的updateLength），多次调用update传入数据。
 
@@ -468,9 +468,9 @@ SM2密文参数，包括：
 
 ### 非对称加解密
 
-非对称加解密，不支持update操作，仅需要调用[Cipher.init](../harmonyos-references/js-apis-cryptoframework.md#init-1)和[Cipher.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)完成加解密。
+非对称加解密，不支持update操作，仅需要调用[Cipher.init()](../harmonyos-references/js-apis-cryptoframework.md#init-1)和[Cipher.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)完成加解密。
 
-非对称密钥的分段加密是指当明文大于单次加密支持的数据长度时（具体长度请查[非对称密钥加解密算法规格](crypto-encryption-decryption.md)），需要将待加密数据分为合适长度的数据段，并对每个数据段执行加密操作，即创建Cipher，然后调用[Cipher.init](../harmonyos-references/js-apis-cryptoframework.md#init-1)和[Cipher.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)接口。
+非对称密钥的分段加密是指当明文大于单次加密支持的数据长度时（具体长度请查[非对称密钥加解密算法规格](crypto-encryption-decryption.md)），需要将待加密数据分为合适长度的数据段，并对每个数据段执行加密操作，即创建Cipher，然后调用[Cipher.init()](../harmonyos-references/js-apis-cryptoframework.md#init-1)和[Cipher.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)接口。
 
 严格意义上说，是数据的拆分加解密，此时单次传入的数据量长度与密钥规格的长度相关。
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohau
 title: OHAudio
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 模块 > OHAudio
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:44+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4e50ff4824439b32cfd17e36cac24f19cfbec45361ea41d88f81caed999a715a
 ---
 

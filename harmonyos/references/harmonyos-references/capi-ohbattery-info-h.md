@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohba
 title: ohbattery_info.h
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 头文件 > ohbattery_info.h
 category: harmonyos-references
-scraped_at: 2026-11-04T08:35:12+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:42:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:786f610ff3f69c4fe34a8dcd282442ade428d95d697ee866eec1678fb7010ed2
 ---
 

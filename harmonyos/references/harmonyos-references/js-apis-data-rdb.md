@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.rdb (关系型数据库)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > 已停止维护的接口 > @ohos.data.rdb (关系型数据库)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:32:18+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:40:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b036859b218e521aae91460c77242b0b2c14df26e40166d8636bf77ed5aa3424
 ---
 

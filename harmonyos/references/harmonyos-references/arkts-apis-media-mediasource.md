@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (MediaSource)
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > @ohos.multimedia.media (媒体服务) > Interface (MediaSource)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:44+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f7ff506a358358de00e64d0166a73c4942e3c5eabf72d3b1b44b72c156312719
 ---
 

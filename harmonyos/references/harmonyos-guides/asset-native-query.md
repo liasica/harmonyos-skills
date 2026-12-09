@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-native-
 title: 查询关键资产(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(C/C++) > 查询关键资产(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2b5e3af01a8aa8f34d9e9c81f308c2cdb94cf4fe680ba4b904338c68674297b3
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6cb00cc36a5050f298f98412f091ecbe098b3076cebfdc13cf019602277ef318
 ---
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产查询接口的详细说明：[OH\_Asset\_Query](../harmonyos-references/capi-asset-api-h.md#oh_asset_query)。
+开发者可以查阅API文档，获取关键资产查询接口的详细说明：[OH\_Asset\_Query()](../harmonyos-references/capi-asset-api-h.md#oh_asset_query)。
 
 在查询关键资产时，关键资产属性的内容参数如下表所示：
 

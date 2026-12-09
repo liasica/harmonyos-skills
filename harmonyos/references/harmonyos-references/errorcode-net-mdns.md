@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: MDNS错误码
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > 错误码 > MDNS错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:43+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2d2efa2ac60c206b43f31736b2fa2fc36f71c97805f3a54ec354f03a5fee6cc8
 ---
 

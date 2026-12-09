@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-increment
 title: 增量调试
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > 增量调试
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:17+08:00
+scraped_at: 2026-12-09T12:39:19+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:413931adbe0681a75265c66d2708f380b747a0b841df0ca0a154d59f8ca28725
+content_hash: sha256:e72c601e10768a1fb8f037f824fcb653ac7cf57fc83c68788e7cb0a05d593a4c
 ---
 
 对于大型应用来说，每次修改代码后需要重新构建、推包、安装，整个流程耗时较长。针对该场景，在DevEco Studio和命令行场景中分别提供增量运行调试功能，支持开发者在真机上调试应用时，修改代码后，会识别出代码差异，构建增量包，增量运行调试时只推送增量包，减少大型应用调试推包时间。
@@ -18,12 +18,12 @@ C++代码增量调试支持API 11及以上版本Stage模型的工程；ArkTS代�
 
 ### 调试C++代码
 
-1. 在工具栏中，选择调试的设备，并单击**Run**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/2liYmj8MQ9yFw5eUDsxK-w/zh-cn_image_0000002793023274.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB86F51094314EB857D08B99824904E486F7B56682BCC3F945C01FC82A7C6A24)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/3X8NHUJZR_my8ovJtSIAjw/zh-cn_image_0000002792863310.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EF3B4E91C6DCF3CD4221413393A7EB5F16C1DFF5C8D2AF39F25C6E3D7196B5B)启动工程。
-2. 在修改完代码后，点击**Apply Changes**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/gSP0U4HrQ_-xGuVfWGRDNw/zh-cn_image_0000002792863312.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D1740AF00727AE9450E95A25317E0CAE5A0B327B05084C71FF1DCBF74D6F48)推送增量包安装至设备。
+1. 在工具栏中，选择调试的设备，并单击**Run**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/RVTs_CUISia4POS8l_-VGQ/zh-cn_image_0000002793023274.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=19C71C1270CD762EA236A62C81C5442030A129D3837E799E5650C05C7AFAEAA0)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Xusf2hCLSGiMF_-TpzdIyA/zh-cn_image_0000002792863310.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC7162C150A3847743405F8E5379807B8F5E7E3E2BFEB4E6B745651A6CE5859)启动工程。
+2. 在修改完代码后，点击**Apply Changes**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ibDyo-eaRr6X6Z7w1IYbLA/zh-cn_image_0000002792863312.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=94E409767A60D1786F61999C360E293F9092D63673BC661758B13FDB1C90CA02)推送增量包安装至设备。
 
    点击Apply Changes按钮后，DevEco Studio启动构建的增量构建任务，构建出增量包hqf。增量包构建完成后，将推送安装至设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Fmaq1UrhTnOyx5D8YiKVqg/zh-cn_image_0000002793023278.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=3788A08F3C1619851B9E38EB5F9E10C632F30CF22A7A4743A8EEEDE0E2DF4624)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/x750j_LLSFOrPG4etd3Qig/zh-cn_image_0000002793023278.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9314E4505DB517194D9B861A63E9D2B8FADF91364A89AC48FC155881212432E3)
 
    **说明** 
 
@@ -33,15 +33,15 @@ C++代码增量调试支持API 11及以上版本Stage模型的工程；ArkTS代�
 
 从DevEco Studio 5.1.0 Release版本开始支持增量调试rawfile资源。
 
-1. 在工具栏中，选择调试的设备，并单击**Run**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ZmbOlv4DTTa2-ujDxKtSoQ/zh-cn_image_0000002821743225.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=A677341A42072E819E6A6AF8803482B438903B6069738B831F87A8E92EA2DE0C)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/uUL5sFB3RUmV___3t-Y0GA/zh-cn_image_0000002821743219.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3C581D500A1FF802FA29CA4718B39E15ACD979A0A64F24ACE4419BE6B7EFB86)启动工程。
+1. 在工具栏中，选择调试的设备，并单击**Run**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/RZHNt8b2TEua0-rxMbQeRQ/zh-cn_image_0000002821743225.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B9D7773601ECB56E32C09839E771DE5DC7C8BE0D951E96291709429492630F)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/J0C5T1DATrWa_I_hb1GPxg/zh-cn_image_0000002821743219.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=35FF8DB3F2830FE8ABFDDA9FD0499E69A8C5E05CA16886F233EB1A4BBC348E07)启动工程。
 2. 在工程的资源resources文件目录下的resfile或rawfile目录下，新增或者修改资源文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/TJKgfwL-Qc-CJXJzvcMk2w/zh-cn_image_0000002821743227.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=4352F114A70A399F26560ADBF2B3695BB6CCC9BD6816ED8958CDFAFE74006F58)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/UYgQp2gIRQ2JLZOW9dTTIQ/zh-cn_image_0000002821743227.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CA0ECC1C51A7CF0C075CF3D05926A95C50449DE5E6E045B29B7ACC0F87ED41B)
 
    **说明** 
 
    当前对rawfile/resfile资源的增量调试，仅支持代码中直接调用的资源文件。
-3. 点击**Apply Changes**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/GQguahoBRTO-dWkjDaG0GA/zh-cn_image_0000002821823227.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD3E7817900D508BEF047A570610FB3D9161D248A64705447107CE75D059806F)推送增量包安装至设备。
+3. 点击**Apply Changes**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/MtoiT8DQS123yeUFdGu89g/zh-cn_image_0000002821823227.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD6348F76974E55631D926FFB4C5E26FBF8B7A0C188092255761BABFA04BC38)推送增量包安装至设备。
 
    点击Apply Changes按钮后，DevEco Studio启动构建的增量构建任务，构建出增量包hqf。增量包构建完成后，将推送安装至设备。
 
@@ -110,7 +110,7 @@ C++代码增量调试支持API 11及以上版本Stage模型的工程；ArkTS代�
 
 ### 通过SDK工具构建hqf包
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/nBYXIEacQ0--EzcZCdWovQ/zh-cn_image_0000002821743221.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B84184DD4F722E94D703C090D7946BF9AF028BD63FD0C796D6DD669439AB8C8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/675mOFA0TwGSpl_Xdc-SZQ/zh-cn_image_0000002821743221.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7027B08C790E818441AA75C302160FCFFA0DA37BD92317E9C01049C112B0A7D "单击放大")
 
 1. 全量编译应用并安装到设备。
 
@@ -120,7 +120,7 @@ C++代码增量调试支持API 11及以上版本Stage模型的工程；ArkTS代�
    ```
 2. 开发者通过独立的构建流程，识别出希望构建增量hqf包的so，根据ABI编译环境（可查看build-profile.json5的[abiFilters](ide-hvigor-cpp.md#section0721057575)字段），汇总到某一目录下，例如汇总在change\_test目录下，编译环境是arm64-v8a，示例如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/mXtJQcZhRZWL1bZM5_8Lgg/zh-cn_image_0000002821823225.png?HW-CC-KV=V1&HW-CC-Date=20261201T092117Z&HW-CC-Expire=31536000000&HW-CC-Sign=1116AA6842B97CA60AEB7E8BF0FB5330DBE966C3A2665F74570C3AACCFCEA395)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/dwOlYqApQByTDL-ZnFx-hA/zh-cn_image_0000002821823225.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CD3FD61696B381F4A2BEDA2BFF2598BBEAB0BFC579206E09AA5771F58064936)
 3. （可选）进行资源文件修改。如果修改了HAP/HSP模块的rawfile或resfile目录下的资源文件，则需要在对应模块的build/default/intermediates/patch/default目录下新建changedFileList.json并写入修改的文件；如果修改了HAR模块的资源文件，则需要在依赖该HAR的模块下写入修改的文件，示例如下。
 
    ```json

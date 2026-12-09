@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 使用ECC压缩/非压缩公钥格式转换(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用ECC压缩/非压缩公钥格式转换(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:38+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:557d8d0f3724bb09302c4e18ec592b8555a2b4595b35f848c2d1ccc1aedd0514
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b1550c2cd9656d6646979de8f84f601e5e2b3a5314fe06db5ece782bd5ca96f8
 ---
 
 可通过指定ECC公钥数据生成公钥对象（PubKey），也可以从公钥对象（PubKey）中获取ECC公钥数据。
@@ -19,9 +19,9 @@ ECC的算法规格请查看[非对称密钥生成和转换规格：ECC](crypto-k
 ## 指定非压缩公钥数据转换为压缩公钥数据
 
 1. 将Uint8Array类型的ECC非压缩公钥数据封装成[DataBlob](../harmonyos-references/js-apis-cryptoframework.md#datablob)对象。此处示例传入非压缩公钥。
-2. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'ECC\_BrainPoolP256r1'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
-3. 调用[AsyKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，传入封装后的DataBlob对象，生成非对称密钥对象（KeyPair）。
-4. 调用[PubKey.getEncodedDer](../harmonyos-references/js-apis-cryptoframework.md#getencodedder12)，设置参数为'X509|COMPRESSED'，获取压缩公钥数据的字节流。
+2. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'ECC\_BrainPoolP256r1'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
+3. 调用[AsyKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，传入封装后的DataBlob对象，生成非对称密钥对象（KeyPair）。
+4. 调用[PubKey.getEncodedDer()](../harmonyos-references/js-apis-cryptoframework.md#getencodedder12)，设置参数为'X509|COMPRESSED'，获取压缩公钥数据的字节流。
 
 ```typescript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';

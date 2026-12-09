@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: "@ohos.intl (国际化-Intl)"
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > ArkTS API > @ohos.intl (国际化-Intl)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:13+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:41:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f42499b37f144e524d9bb4d655cfa4b0cd894e3c3df0d7461f6e42532fb3e4a3
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-parse-
 title: 证书扩展信息对象的创建、解析和校验
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书扩展信息对象的创建、解析和校验
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:3624c891e5aa430a18567f34386d7cd6f0ba52319ce921d075fb4bee0c84c66e
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:edd67495ae231b150987e06b4e45445f05c48127e61b3cf191518151822e405d
 ---
 
 以获取证书指定对象标识符（OID）域段，并判断是否为CA（证书颁发机构）证书为例，完成证书扩展信息对象的创建、解析和校验。
@@ -17,9 +17,9 @@ content_hash: sha256:3624c891e5aa430a18567f34386d7cd6f0ba52319ce921d075fb4bee0c8
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 解析证书扩展域段数据，调用[cert.createCertExtension](../harmonyos-references/js-apis-cert.md#certcreatecertextension10)创建证书扩展域段对象。
-3. 调用[CertExtension.getEntry](../harmonyos-references/js-apis-cert.md#getentry10)获取指定OID证书扩展域段信息。比如，证书扩展域段对象标识符列表，根据对象标识符获取具体数据等。
-4. 调用[CertExtension.checkCA](../harmonyos-references/js-apis-cert.md#checkca10)判断证书是否为CA证书。
+2. 解析证书扩展域段数据，调用[cert.createCertExtension()](../harmonyos-references/js-apis-cert.md#certcreatecertextension10)创建证书扩展域段对象。
+3. 调用[CertExtension.getEntry()](../harmonyos-references/js-apis-cert.md#getentry10)获取指定OID证书扩展域段信息。比如，证书扩展域段对象标识符列表，根据对象标识符获取具体数据等。
+4. 调用[CertExtension.checkCA()](../harmonyos-references/js-apis-cert.md#checkca10)判断证书是否为CA证书。
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';

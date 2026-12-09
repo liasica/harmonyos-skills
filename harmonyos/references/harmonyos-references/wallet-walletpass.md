@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wallet-wa
 title: walletPass（Pass卡片能力）
 breadcrumb: API参考 > 应用服务 > Wallet Kit（钱包服务） > ArkTS API > walletPass（Pass卡片能力）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:41+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c6d9563694a041d891fc14405fa17a3bedd8fd43edb81ac3fcddfabd0ae2f75a
+scraped_at: 2026-12-09T12:44:14+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c10721ec5f7ffaedbed1a410b7d7b95248a9f5267b8f24c6ed1d702a2f61da0e
 ---
 
 本模块提供接入钱包服务的能力。
@@ -342,7 +342,7 @@ addPass(passStr: string): Promise<string>
 
 | 类型 | **说明** |
 | --- | --- |
-| Promise<string> | Promise对象，返回卡片数据。JSON String格式，传出的字段以key-value的形式设置在JSON String中，并通过该参数传出。  key包括passType、serialNumber、deviceType、passDeviceId。  - passType： 开通的卡片服务号 。  - serialNumber： 开通的 Pass 卡片唯一标识 。  - deviceType：开卡设备的类型。取值如下  - phone: 手机  - wear：穿戴  - all：手机+穿戴  - passDeviceId： 开卡设备的帐号/设备联合标识符。 |
+| Promise<string> | Promise对象，返回卡片数据。JSON String格式，传出的字段以key-value的形式设置在JSON String中，并通过该参数传出。  key包括passType、serialNumber、deviceType、passDeviceId。  - passType： 开通的卡片服务号 。  - serialNumber： 开通的 Pass 卡片唯一标识 。  - deviceType：开卡设备的类型。取值如下  - phone: 手机  - wear：穿戴  - all：手机+穿戴  - passDeviceId： 开卡设备的账号/设备联合标识符。 |
 
 **错误码：**
 
@@ -1099,7 +1099,7 @@ sendICCERKEMessage(rkeStr: string): Promise<string>
 
 | **参数名** | **类型** | **必填** | **说明** |
 | --- | --- | --- | --- |
-| rkeStr | string | 是 | 要求JSON String格式，传入的字段以key-value的形式设置在JSON String中，并通过该参数传入。  key包括passType、serialNumber、rkeCommand、encryptFlag、directionFlag。  - passType：创建Wallet Kit服务时注册的服务号，需要开发者到华为AGC网站申请。  - serialNumber：开发者服务器申请卡券时定义的唯一标识。  - rkeCommand：请求指令。  - encryptFlag：加密指示位。取值如下  0：不加密  1：需要基于通道会话秘钥加密  - directionFlag：方向指示位。取值如下  0：上报结果  1：发送指令  - targetDeviceType：目标设备类型。取值如下  phone：手机  wear：穿戴  - responseFlag：回复指示位。取值如下  0：不限制对端是否回复  1：限制对端不回复  - asyncFlag：同步/异步响应指示位。取值如下  0：同步响应  1：异步响应 |
+| rkeStr | string | 是 | 要求JSON String格式，传入的字段以key-value的形式设置在JSON String中，并通过该参数传入。  key包括passType、serialNumber、rkeCommand、encryptFlag、directionFlag。  - passType：创建Wallet Kit服务时注册的服务号，需要开发者到华为AGC网站申请。  - serialNumber：开发者服务器申请卡券时定义的唯一标识。  - rkeCommand：请求指令。  - encryptFlag：加密指示位。取值如下  0：不加密  1：需要基于通道会话密钥加密  - directionFlag：方向指示位。取值如下  0：上报结果  1：发送指令  - targetDeviceType：目标设备类型。取值如下  phone：手机  wear：穿戴  - responseFlag：回复指示位。取值如下  0：不限制对端是否回复  1：限制对端不回复  - asyncFlag：同步/异步响应指示位。取值如下  0：同步响应  1：异步响应 |
 
 **返回值：**
 

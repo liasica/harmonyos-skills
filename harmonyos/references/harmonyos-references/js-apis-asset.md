@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.security.asset (关键资产存储服务)"
 breadcrumb: API参考 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > ArkTS API > @ohos.security.asset (关键资产存储服务)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:43+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:5ba3ba851dbf43e8a0c5fa389ccde91e62748e33c1783094ad3b0341bc93e0ad
+scraped_at: 2026-12-09T12:41:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fca296652695322e79b32d87d3ab98a40c9a53896420dd927e3d1d41cee48d4d
 ---
 
 关键资产存储服务提供了用户短敏感数据的安全存储及管理能力。其中，短敏感数据可以是密码类（账号/密码）、Token类（应用凭据）、其他关键明文（如银行卡号）等长度较短的用户敏感数据。
@@ -597,7 +597,7 @@ asset.batchUpdate(srcAttrs, destAttrs).then((res: asset.BatchResult) => {
 
 preQuery(query: AssetMap): Promise<Uint8Array>
 
-查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.query](js-apis-asset.md#assetquery)和[asset.postQuery](js-apis-asset.md#assetpostquery)接口。使用Promise异步回调。
+查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.query()](js-apis-asset.md#assetquery)和[asset.postQuery()](js-apis-asset.md#assetpostquery)接口。使用Promise异步回调。
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -658,7 +658,7 @@ asset.preQuery(query).then((challenge: Uint8Array) => {
 
 preQuerySync(query: AssetMap): Uint8Array
 
-查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.querySync](js-apis-asset.md#assetquerysync12)、[asset.postQuerySync](js-apis-asset.md#assetpostquerysync12)。使用同步方式返回结果。
+查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.querySync()](js-apis-asset.md#assetquerysync12)、[asset.postQuerySync()](js-apis-asset.md#assetpostquerysync12)。使用同步方式返回结果。
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -718,7 +718,7 @@ console.info(`Succeeded in pre-querying with sync, the challenge is: `, challeng
 
 query(query: AssetMap): Promise<Array<AssetMap>>
 
-查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuery](js-apis-asset.md#assetprequery)接口，在本函数后调用[asset.postQuery](js-apis-asset.md#assetpostquery)接口，开发步骤请参考[开发指导](../harmonyos-guides/asset-js-query-auth.md)。使用Promise异步回调。
+查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuery()](js-apis-asset.md#assetprequery)接口，在本函数后调用[asset.postQuery()](js-apis-asset.md#assetpostquery)接口，开发步骤请参考[开发指导](../harmonyos-guides/asset-js-query-auth.md)。使用Promise异步回调。
 
 如果未查询到符合条件的关键资产，将抛出“未找到关键资产”的异常，而非返回空的查询结果列表。
 
@@ -788,7 +788,7 @@ asset.query(query).then((res: Array<asset.AssetMap>) => {
 
 querySync(query: AssetMap): Array<AssetMap>
 
-查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuerySync](js-apis-asset.md#assetprequerysync12)，在本函数后调用[asset.postQuerySync](js-apis-asset.md#assetpostquerysync12)，开发步骤请参考[开发指导](../harmonyos-guides/asset-js-query-auth.md)。使用同步方式返回结果。
+查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuerySync()](js-apis-asset.md#assetprequerysync12)，在本函数后调用[asset.postQuerySync()](js-apis-asset.md#assetpostquerysync12)，开发步骤请参考[开发指导](../harmonyos-guides/asset-js-query-auth.md)。使用同步方式返回结果。
 
 如果未查询到符合条件的关键资产，将抛出“未找到关键资产”的异常，而非返回空的查询结果列表。
 
@@ -857,7 +857,7 @@ console.info(`Succeeded in querying Asset.`);
 
 postQuery(handle: AssetMap): Promise<void>
 
-查询的后置处理，用于需要用户认证的关键资产（与[asset.preQuery](js-apis-asset.md#assetprequery)函数成对出现）。使用Promise异步回调。
+查询的后置处理，用于需要用户认证的关键资产（与[asset.preQuery()](js-apis-asset.md#assetprequery)函数成对出现）。使用Promise异步回调。
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -867,7 +867,7 @@ postQuery(handle: AssetMap): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| handle | [AssetMap](js-apis-asset.md#assetmap) | 是 | 待处理的查询句柄，包含[asset.preQuery](js-apis-asset.md#assetprequery)执行成功返回的挑战值。 |
+| handle | [AssetMap](js-apis-asset.md#assetmap) | 是 | 待处理的查询句柄，包含[asset.preQuery()](js-apis-asset.md#assetprequery)执行成功返回的挑战值。 |
 
 **返回值：**
 
@@ -906,7 +906,7 @@ asset.postQuery(handle).then(() => {
 
 postQuerySync(handle: AssetMap): void
 
-查询的后置处理，用于需要用户认证的关键资产。需与[asset.preQuerySync](js-apis-asset.md#assetprequerysync12)函数成对出现。使用同步方式返回结果。
+查询的后置处理，用于需要用户认证的关键资产。需与[asset.preQuerySync()](js-apis-asset.md#assetprequerysync12)函数成对出现。使用同步方式返回结果。
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -916,7 +916,7 @@ postQuerySync(handle: AssetMap): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| handle | [AssetMap](js-apis-asset.md#assetmap) | 是 | 待处理的查询句柄，包含[asset.preQuerySync](js-apis-asset.md#assetprequerysync12)执行成功返回的挑战值。 |
+| handle | [AssetMap](js-apis-asset.md#assetmap) | 是 | 待处理的查询句柄，包含[asset.preQuerySync()](js-apis-asset.md#assetprequerysync12)执行成功返回的挑战值。 |
 
 **错误码：**
 
@@ -1196,7 +1196,7 @@ type AssetMap = Map<Tag, Value>
 
 ## BatchResult
 
-[batchAdd](js-apis-asset.md#assetbatchadd)、[batchUpdate](js-apis-asset.md#assetbatchupdate)和[batchRemove](js-apis-asset.md#assetbatchremove)批量操作的结果。
+[batchAdd()](js-apis-asset.md#assetbatchadd)、[batchUpdate()](js-apis-asset.md#assetbatchupdate)和[batchRemove()](js-apis-asset.md#assetbatchremove)批量操作的结果。
 
 **起始版本：** 26.0.0
 

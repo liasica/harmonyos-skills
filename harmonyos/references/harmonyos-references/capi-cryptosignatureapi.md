@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: CryptoSignatureApi
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 模块 > CryptoSignatureApi
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:19+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6786dda669052611244a1b65a963ae68b2d35b735181e71b57ea17c31f035fe5
 ---
 

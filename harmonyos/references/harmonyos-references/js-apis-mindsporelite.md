@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-m
 title: "@ohos.ai.mindSporeLite (端侧AI框架)"
 breadcrumb: API参考 > AI > MindSpore Lite Kit（昇思推理框架服务） > ArkTS API > @ohos.ai.mindSporeLite (端侧AI框架)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:48+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d1f273255bc5c58b39db1b6387c5fe4a4f61e029bef44b425863fd9a0bf61967
 ---
 

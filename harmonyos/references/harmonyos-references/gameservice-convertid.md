@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservi
 title: 通过gamePlayerId获取playerId/openId/unionId
 breadcrumb: API参考 > 应用服务 > Game Service Kit（游戏服务） > REST API > 通过gamePlayerId获取playerId/openId/unionId
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:17+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a5b73269ec21f13244c0cea037c383d874128568def51129f7dad6eef02bb246
 ---
 

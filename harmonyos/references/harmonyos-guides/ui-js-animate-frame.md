@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-animate
 title: 动画帧
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 动效开发指导 > JS动画 > 插值器动画 > 动画帧
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:24+08:00
+scraped_at: 2026-12-09T12:37:38+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:684409daaf4631e62fdb71fd78a1b6d15f6f148b74f2bc94230aca96c5746eb4
+content_hash: sha256:77ab7c20af936cede63dd6b6d3bf275b8e099cdd736c572b62bdb316ec1e8d59
 ---
 
 ## 请求动画帧
@@ -101,7 +101,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/HqQPXq0OR6yLj10Vn8L6gg/zh-cn_image_0000002798151694.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=3142AC94178EA8A65F4229EB1A7AB6233A7312B958432304DA09D7CE05A948F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Jb8wAWIGQB2ppfZKW3FDZA/zh-cn_image_0000002801307114.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=47D48DBC5A3865104066A3AEA105CB3FE422E9B4C2A89747E9B00C12670A05DE)
 
 **说明** 
 
@@ -190,7 +190,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/x1h4zlP3RzWAgzzA2R89rw/zh-cn_image_0000002797991766.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=D82D790D489984C4732D0B5BBE13584E7EA7B0F2562AA5633670E986F97C8D98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/y-0FTfCPRzufhcx0MpzqnQ/zh-cn_image_0000002801147168.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=15784795A1BD8202FFF860EBACAEEB3390C5E14DEA2CBAFFA555393CB3F17539)
 
 **说明** 
 

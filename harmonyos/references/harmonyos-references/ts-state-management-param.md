@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-
 title: "@Param：组件外部输入"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > 状态管理V2装饰器 > @Param：组件外部输入
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1df2be4a5f7f00cc43079d7e1373b0fb5d2032b5b0a39adbace2d625c9c606e2
 ---
 

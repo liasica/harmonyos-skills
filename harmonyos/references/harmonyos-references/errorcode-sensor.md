@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 传感器错误码
 breadcrumb: API参考 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > 错误码 > 传感器错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:39+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a0eee44203f403f2c7fdb48122818d9c400ee2ace9cca9247d5f17af6e131912
 ---
 

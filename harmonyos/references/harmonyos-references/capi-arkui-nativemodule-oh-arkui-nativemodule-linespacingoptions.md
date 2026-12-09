@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: OH_ArkUI_NativeModule_LineSpacingOptions
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > OH_ArkUI_NativeModule_LineSpacingOptions
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:55+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bb5fe69c284b6eee00f733d8a4ee8ef0c54dddb8cd1fd2799491d3da0db93891
 ---
 

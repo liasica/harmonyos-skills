@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-kerne
 title: 核函数
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 基本概念 > 编程模型 > 核函数
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:54+08:00
+scraped_at: 2026-12-09T12:38:58+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:50950a9e1759b0eb9b1e88eb70629863bc6cabc4c133c00c3b251aaba9183578
+content_hash: sha256:12aef8cde27c6ef740c24807fa7263bf5117d1aa8f1f1cf5835cd72510b93630
 ---
 
 核函数（Kernel）是在设备侧并行执行的C/C++函数。它由主机端代码调用，调用时被实例化为多份并行副本，分别调度到多个AI Core上运行（每个AI Core被抽象为一个Block）。这些Block利用AI Core的计算能力，协同完成某一算子的计算。
@@ -36,7 +36,7 @@ extern "C" __global__ __aicore__ void add_custom(__gm__ uint8_t* x, __gm__ uint8
 
   **图1** 核函数（device侧执行）、host侧执行函数、device侧执行函数（除核函数之外的）调用关系
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Gqk_-wdCTSiKoSIvFYQnaQ/zh-cn_image_0000002797993106.png?HW-CC-KV=V1&HW-CC-Date=20261201T092054Z&HW-CC-Expire=31536000000&HW-CC-Sign=54DF97543A70A7985FD657CC3CEAA4DAB7F1A48047B40CA995FD9E3221838050)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/U4myG60PSoOwVnEJ4lqg2g/zh-cn_image_0000002801148524.png?HW-CC-KV=V1&HW-CC-Date=20261209T043857Z&HW-CC-Expire=31536000000&HW-CC-Sign=D44C10246B4DDC07648F8709E8B0D0F00F269E366C6EB59692957B444CB19392)
 * **使用变量类型限定符**
 
   指针入参变量需要增加变量类型限定符\_\_gm\_\_，表明该指针变量指向Global Memory上某处内存地址。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: marquee
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 基础组件 > marquee
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:04+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:454a8eee9bf3d9cb6958740149c48451c4d3d62d75c428b7ebd810daf7986c40
+scraped_at: 2026-12-09T12:40:55+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:68f552fa516d7f1807105ee8b31945fc597626bebc6be5876c47e6a7580a9724
 ---
 
 跑马灯组件，用于展示一段单行滚动的文字。
@@ -119,4 +119,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/SoLIRSQvSgCIa9FIDF_S5w/zh-cn_image_0000002797994410.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092304Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF652B07164298EB7958C592D315515E3C5280B3CFDB79660FFA6FDEB026E31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/K6I0mLbtQuieY9SPK3QG6Q/zh-cn_image_0000002801149816.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044055Z&HW-CC-Expire=31536000000&HW-CC-Sign=420F326304792BFD887A56CD22F001450262ADAAF2175E1F6829F56D79AABCB3)

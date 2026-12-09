@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-clone
 title: 创建应用分身
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 典型场景的开发指导 > 创建应用分身
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:56+08:00
+scraped_at: 2026-12-09T12:37:15+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4af8afebd28a6a5d9b5e7b618da4d75b28ba499616bddcfb8afe73c91d4dbea9
+content_hash: sha256:90985a109f25b8249bbafc943e6feab3382637ce7cf1bf118bd4fa51cb5d9dc7
 ---
 
 应用分身能在一个设备上安装多个相同的应用，实现多个账号同时登录并独立运行。主要应用场景有社交账号双开、游戏大小号双开等，无需账号切换，从而省去频繁登录的繁琐。
@@ -20,7 +20,7 @@ content_hash: sha256:4af8afebd28a6a5d9b5e7b618da4d75b28ba499616bddcfb8afe73c91d4
 
 以下图片展示了应用分身的效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ktZtrxkzSTaIXmQCGta9Hw/zh-cn_image_0000002797990772.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=B68C738BDF4A8374A2B79A26C223C5F08ACFF2715027FE646AD284509A674A66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/b6EpiU0YSbiXriIKVF9vJA/zh-cn_image_0000002829706035.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3B22FBA30DD79CEF8A99F3ABB6832632685FB5F13334128295FE3F5A703D24)
 
 ## 约束与限制
 
@@ -47,14 +47,14 @@ content_hash: sha256:4af8afebd28a6a5d9b5e7b618da4d75b28ba499616bddcfb8afe73c91d4
 
    * 首先将已配置好的工程编译打包安装到设备上。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vu0EznUAQ8ekFenyb8zeXA/zh-cn_image_0000002826630645.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=63BF945CCE95BAFD3F271F7E13EBC6A0900DEC98FFD3D300C20B6E947174A2E1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/dpMblMJDSqSXMhZJMOP0CQ/zh-cn_image_0000002829745979.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1735B60CCC04283BA004231DD2F09A7D7CA024BBD2429640318E4A87B90E4EFB)
    * 然后打开设置>系统>应用分身，点击“创建分身”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/FqWjmwPYSO-QKa7in4dsRg/zh-cn_image_0000002826510703.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=D730BA7261206B861F9F62388E38040676DB593179CEC074DA0CB548AE0B6217)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/tEgOK__2TgOkSl0u5ZJ1hg/zh-cn_image_0000002801306124.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3351473F92647F7CC9D33273AB7F5EA6135E0B8E6D1AC29869F23D7EBFB1526F)
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/fiZ4Hw03Ra6NXuwwd6QBzg/zh-cn_image_0000002798150704.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=412718DEE9518C911A7A5DD0189F9641BC83676387602A1BA5C0CB6B56597F59)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/TgRcAUSmSdy8DOZf_PA_tQ/zh-cn_image_0000002801146178.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=34BB441F9A382708F7A248AA82B5CEAD7538A5E942111B153269B3AC2D8861A9)
    * 返回桌面，检查创建是否成功。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ccljcOHbSEyfShpwZaNLyw/zh-cn_image_0000002797990772.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F3CB00165A312CB8C3F21C1627C321C67A9196AC31BC8BCDDBCA1689472F66)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/UcyuUUoET9SbLrEtzszujQ/zh-cn_image_0000002829706035.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8DA6FDABA5A4BD9E6A6FE0E2B03A41D785CC71258761E61A73211F78C2B15BE)
 
      图中的三个应用的进程、运行、数据、通知等，都是彼此独立的。

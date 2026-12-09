@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AutoDeviceSwitchQuery)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (AutoDeviceSwitchQuery)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:28:16+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:43:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7fdf63a7c680b8e46bc3ea3f92420c97a15875225223674dbbe2cb0cac240eeb
 ---
 

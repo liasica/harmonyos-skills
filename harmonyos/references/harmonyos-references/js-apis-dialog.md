@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.arkui.dialog (弹出框)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.dialog (弹出框)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:bb9b60e14c8e761e71441188a1bda269a2f7649b538440e4289d846ff16a12b9
+scraped_at: 2026-12-09T12:40:13+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6a574961dff5efb227a655b3f703cee7da97e0f06cc3a9e9f2087294a9582ecb
 ---
 
 为满足应用中灵活配置与管理弹出框的需求，本模块提供统一的Dialog类型声明能力，包括弹出框选项、按钮配置、工作表项以及弹出框控制器、对齐方式、状态等枚举。具体接口调用请使用UIContext中的[DialogPresenter](arkts-apis-uicontext-dialogpresenter.md)对象。
@@ -300,7 +300,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/oyPZhiJLST6imZAEC7Q0Eg/zh-cn_image_0000002798153220.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092216Z&HW-CC-Expire=31536000000&HW-CC-Sign=31B5857572FC426F32C4774D55E761ECE51FF2C00FCA258361C68602589195EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/wjsH3XtqT5KISj9F4r-Qzg/zh-cn_image_0000002801308650.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044012Z&HW-CC-Expire=31536000000&HW-CC-Sign=0040FDB9A89ABE4807F0B2DBB03C0375C9E6134414B7EC40D91E138AF334A8F4)
 
 ## DialogResult
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (WebMessagePort)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Interface (WebMessagePort)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:44+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:01d3e2cf4121e01491e5b0b90185f7b9dadecd602d843ad04d80a275f87effaf
 ---
 

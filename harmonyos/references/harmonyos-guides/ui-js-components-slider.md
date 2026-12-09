@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: slider开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > slider开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:23+08:00
+scraped_at: 2026-12-09T12:37:38+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:549f08e8e3b4581583d85d26180dadc359187e91ea26076773ffb31b4f155b42
+content_hash: sha256:0bcee335dd3fc797b53802aaa89f8f7ca69bd73025ee0a07a2bc6d34d52f9ded
 ---
 
 slider为滑动条组件，用来快速调节音量、亮度等。具体用法请参考[slider](../harmonyos-references/js-components-basic-slider.md)。
@@ -33,7 +33,7 @@ slider为滑动条组件，用来快速调节音量、亮度等。具体用法�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/aY-HzIsnT72DvjxCNUYYRg/zh-cn_image_0000002797991730.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD1F4CBC41B9049EEF973FF7B501A7FE86F696C6AC6B6D7A55D6D8B3A6A15D89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/PkFJlopGSrCa7VuUmr6bjA/zh-cn_image_0000002801147132.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A7BAA05575072614F2D119E018D85C9728FD14DEC939E58E547C2F2564C5B8)
 
 ## 设置样式和属性
 
@@ -63,7 +63,7 @@ slider组件通过color、scrollbar-color、background-color样式分别为滑�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/rD-Kv5cUT9uIIRmdNiKNSw/zh-cn_image_0000002826631599.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=D48802EBC3FF5372E48E98217015DC519A1C84FFB529492921A9400EF02DB3A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/DsuA_LQ5SUSr8K_Qjpx8iw/zh-cn_image_0000002829706989.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ED6FF3B261355C0A405F302A197A42CC4A344EF05F8E6C23BF453F12421582E)
 
 通过添加min、max、value、step、mode属性分别为滑动条设置最小值、最大值、初始值、滑动步长和滑动条样式。
 
@@ -86,7 +86,7 @@ slider组件通过color、scrollbar-color、background-color样式分别为滑�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/yg7a16R7RKuDirnu2CNMhg/zh-cn_image_0000002826511659.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=35ACDCDB752CA8303B6EBF931AB7947C624B9403BC722D058B1F00FCCF810DAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/--AWX-XLQTSLRDqfOKUB3g/zh-cn_image_0000002829746931.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F596BEACCFDDB039AB836A426A044FD316BDF1A68CBFF5991775F6267A106BC)
 
 **说明** 
 
@@ -145,7 +145,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/FnzX8JelS5-e3ELbfX6rtA/zh-cn_image_0000002798151660.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E3BDC67361F33729280A8933829BADE070237BC7B4728E2B7219E8B715396D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/idFsK5SnTmyY92KRBxaMwA/zh-cn_image_0000002801307080.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FD6F5FE4975D7815A83F4B96C73AD427132A36936BAF0518E9DBA1AE8ADC9AB)
 
 ## 场景示例
 
@@ -200,4 +200,4 @@ export default{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Vbb93JUoQbSz5gEUK6_bgg/zh-cn_image_0000002797991732.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F60E228F9C018C5B90ED1966A33F2E2E89A1CEDBE11E2CA25436E7CBA741E97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/qA99kuYIR7C99fsYc5CClw/zh-cn_image_0000002801147134.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBDC7DECFC41DAF96EDFF8F87786B6BE1B7F436FC6861A81C82F4317A8463E38)

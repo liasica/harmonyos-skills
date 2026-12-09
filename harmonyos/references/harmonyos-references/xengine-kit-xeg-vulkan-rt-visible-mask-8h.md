@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-k
 title: xeg_vulkan_rt_visible_mask.h
 breadcrumb: API参考 > 图形 > XEngine Kit（GPU加速引擎服务） > C API > 头文件和结构体 > 头文件 > xeg_vulkan_rt_visible_mask.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:48+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:40+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:576dec4ef7985b4c77fad779828b69d8e7620d379d7a320e182bee2f0777fd90
 ---
 

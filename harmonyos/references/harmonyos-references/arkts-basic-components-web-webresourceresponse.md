@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Class (WebResourceResponse)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Class (WebResourceResponse)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:00+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7b9aae628f7bf3cbb09b833a3a35b0028e0fd12258de5fc6bed82ca0c3d04e80
 ---
 

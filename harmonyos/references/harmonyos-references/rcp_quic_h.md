@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/rcp_quic_
 title: rcp_quic.h
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > C API > 头文件 > rcp_quic.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:57+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9d3fc736515f1a1c0dff39ac12fae27af2db37a2ed329a8067d488b655ddc021
 ---
 

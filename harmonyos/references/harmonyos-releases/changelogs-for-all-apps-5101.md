@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: OS平台API行为的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.1.0(18) > OS平台能力 > OS平台行为变更说明 > OS平台API行为的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:17+08:00
+scraped_at: 2026-12-09T12:36:40+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:27c0fb8cc5e51efa8ce637bf39c780dc0c639552c465ee8ba93223fcdc3cd4af
+content_hash: sha256:d74ee9b93d2525bb6651b08cd6e5932b8e1a09674c2bcd1b616cf50702e6a134
 ---
 
 ## ArkTS
@@ -206,7 +206,7 @@ struct KeyboardAvoidExample1 {
 * 变更前：在XComponent组件上使用renderFit接口，使用部分fit模式的显示效果不符合预期。
 * 变更后：XComponent组件上使用renderFit接口后，可以正确显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/KBkntSbBRPSqDpFK2jyG5g/zh-cn_image_0000002295394565.png?HW-CC-KV=V1&HW-CC-Date=20261201T091816Z&HW-CC-Expire=31536000000&HW-CC-Sign=3695B9F1711E39ED31B5702FDFDCCE8B01CDC3D51635A767C339F91316AB2322)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/4pr3V6yMQNSs4aIPDHQ4zg/zh-cn_image_0000002295394565.png?HW-CC-KV=V1&HW-CC-Date=20261209T043639Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E661D307C8752B89442E95262F00431BCED8FECB767782E0D1A07CD2B1DFB33)
 
 **起始API Level**
 
@@ -253,7 +253,7 @@ struct enableAnalyzer {
 
 在白名单的内置组件属性与自定义组件重名时，编译拦截报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7AJOA7tlRCq4cyxYC6qVRw/zh-cn_image_0000002260714460.png?HW-CC-KV=V1&HW-CC-Date=20261201T091816Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C15157756A03C147F7410D4D9EF72F1FA35A2203929B4CB55D7EA2C627730C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/geUk1P2mQfetxWVMyCPeow/zh-cn_image_0000002260714460.png?HW-CC-KV=V1&HW-CC-Date=20261209T043639Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E951A46A8459C03E3A1869DC1B72284BF4516F6ACE8C0191035FE2E547EDB38)
 
 **起始API Level**
 

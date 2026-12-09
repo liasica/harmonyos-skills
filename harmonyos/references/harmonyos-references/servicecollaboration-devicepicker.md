@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/serviceco
 title: devicePicker (设备选择控制器)
 breadcrumb: API参考 > 系统 > 网络 > Service Collaboration Kit（协同服务） > ArkTS组件 > devicePicker (设备选择控制器)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d3e34aee18779faabf515521bf43fd604de624929ccfcb0a81ae66b4f550e8ed
 ---
 

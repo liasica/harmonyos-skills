@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-
 title: "@State：组件内状态"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > 状态管理V1装饰器 > @State：组件内状态
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1d84d2287cd0ecd5435153dff1d4fd015ff471e4e97631461c5a970d1ed05924
 ---
 

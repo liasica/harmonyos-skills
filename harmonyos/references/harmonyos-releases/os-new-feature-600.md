@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/os-new-feat
 title: OS新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 6.0.0(20) > OS平台能力 > OS新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-09-02T14:58:39+08:00
-doc_updated_at: 2026-08-04
-content_hash: sha256:2eff9e39c85771cc95852ba77a9e1a797f607a322ccc311a373d96f3eaf023c7
+scraped_at: 2026-12-09T12:36:30+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:25e134edf67947eb61ed703b868d2c9928fc99f55b8d7f3cf9e583b346232f47
 ---
 
 ## 6.0.0(20) Release
@@ -184,7 +184,7 @@ voip接口新增支持wearable设备。([指南](../harmonyos-guides/call-introd
 ### Media Kit
 
 * 新增支持设置录屏时屏幕自动跟随旋转。（[指南](../harmonyos-guides/avscreencapture-c-custom-scenarios.md#设置旋转适配)）
-* 使用AVTranscoder实现视频转码的能力新增支持C++语言。（[指南](../harmonyos-guides/using-ndk-avtranscoder-for-transcodering.md)）.
+* 使用AVTranscoder实现视频转码的能力新增支持C++语言。（[指南](../doccenter-capabilities/using-ndk-avtranscoder-for-transcoding.md)）.
 * 新增支持获取媒体资源的轨道（tracks）信息。（[API参考](../harmonyos-references/arkts-apis-media-i.md#avmetadata11)）
 
 ### Media Library Kit

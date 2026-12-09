@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-aes-wr
 title: 使用AES-WRAP算法对对称密钥加解密(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用AES-WRAP算法对对称密钥加解密(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:39+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:a30e18292c7c5b7c79ae868393a8e4908f22b7aa56d9685dce950230848d4ea3
+scraped_at: 2026-12-09T12:37:51+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d3ee3df96067ead095f808c3e5b7f9a327fd155faa98fc3ce533c36b57bc0504
 ---
 
 从API版本22开始，算法库支持使用该算法进行加密和解密操作。
@@ -14,18 +14,18 @@ content_hash: sha256:a30e18292c7c5b7c79ae868393a8e4908f22b7aa56d9685dce950230848
 
 **加密**
 
-1. 调用[cryptoFramework.createSymKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为AES、密钥长度为128位的对称密钥（SymKey）。
+1. 调用[cryptoFramework.createSymKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为AES、密钥长度为128位的对称密钥（SymKey）。
 
    如何生成AES对称密钥，开发者可参考下文示例，并结合[对称密钥生成和转换规格：AES](crypto-key-generation-conversion.md#aes)和[随机生成对称密钥](crypto-generate-sym-key-randomly.md)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
-2. 调用[cryptoFramework.createCipher](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatecipher)，指定字符串参数'AES128-WRAP'，创建类型为AES128-WRAP的Cipher实例，用于完成加密操作。
-3. 调用[Cipher.init](../harmonyos-references/js-apis-cryptoframework.md#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT\_MODE），指定加密密钥（SymKey）和对应的加密参数（IvParamsSpec），初始化加密Cipher实例。
-4. 当加密内容长度较短时，可以直接调用 [Cipher.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1) 而无需调用update，以获取加密后的数据。
+2. 调用[cryptoFramework.createCipher()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatecipher)，指定字符串参数'AES128-WRAP'，创建类型为AES128-WRAP的Cipher实例，用于完成加密操作。
+3. 调用[Cipher.init()](../harmonyos-references/js-apis-cryptoframework.md#init-1)，设置模式为加密（cryptoFramework.CryptoMode.ENCRYPT\_MODE），指定加密密钥（SymKey）和对应的加密参数（IvParamsSpec），初始化加密Cipher实例。
+4. 当加密内容长度较短时，可以直接调用 [Cipher.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1) 而无需调用update，以获取加密后的数据。
 
 **解密**
 
-1. 调用[cryptoFramework.createCipher](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatecipher)，指定字符串参数'AES128-WRAP'，创建类型为AES128-WRAP的Cipher实例，用于完成解密操作。
-2. 调用[Cipher.init](../harmonyos-references/js-apis-cryptoframework.md#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT\_MODE），指定解密密钥（SymKey）和对应的解密参数（IvParamsSpec），初始化解密Cipher实例。
-3. 当解密内容长度较短时，可以省略调用update，直接调用[Cipher.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)，获取解密后的数据。
+1. 调用[cryptoFramework.createCipher()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatecipher)，指定字符串参数'AES128-WRAP'，创建类型为AES128-WRAP的Cipher实例，用于完成解密操作。
+2. 调用[Cipher.init()](../harmonyos-references/js-apis-cryptoframework.md#init-1)，设置模式为解密（cryptoFramework.CryptoMode.DECRYPT\_MODE），指定解密密钥（SymKey）和对应的解密参数（IvParamsSpec），初始化解密Cipher实例。
+3. 当解密内容长度较短时，可以省略调用update，直接调用[Cipher.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-1)，获取解密后的数据。
 
 * 异步方法示例：
 

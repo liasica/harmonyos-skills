@@ -3,20 +3,24 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pipwindow-xco
 title: 使用XComponent实现画中画功能开发 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口类型 > 画中画开发指导 > 使用XComponent实现画中画功能开发 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3b9ca29e419d4a9d2812c856197d01f28a6c8af1b4efe10f7cca19106470ca21
+scraped_at: 2026-12-09T12:37:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d87fc8d8a5f5b48b26c95f7a30b2f4259c168eb1593780721003959d0d1d7c17
 ---
+
+**说明** 
+
+* 从API version 12开始，支持使用XComponent实现画中画功能开发。
 
 本文以视频播放为例，介绍通过XComponent实现画中画功能的基本开发步骤。
 
 ## 约束与限制
 
-* HarmonyOS 6.0.0之前，支持在Phone、Tablet设备使用XComponent实现画中画功能开发；从HarmonyOS 6.0.0开始，支持在Phone、PC/2in1、Tablet设备使用XComponent实现画中画功能开发。
 * 仅支持以[XComponent](../harmonyos-references/ts-basic-components-xcomponent.md)作为媒体流播放组件的界面进入画中画模式，XComponent的type必须为XComponentType.SURFACE。
 * UIAbility使用[Navigation](../harmonyos-references/ts-basic-components-navigation.md)管理页面时，需要设置Navigation控件的id属性，并将该id传递给画中画控制器，确保还原时可以正常恢复原页面。
 * 如果应用主窗口不在前台，不建议在画中画回调方法中执行UI操作，例如页面push/pop等，这些操作不会立即执行，可能产生预期之外的结果。
 * 在关闭画中画时，需要检查自定义组件节点是否释放，避免出现内存泄漏。
+* 设备限制：支持在Phone、Tablet、TV设备上使用XComponent实现画中画；从API version 20开始，新增支持在PC/2in1设备使用XComponent实现画中画；从API version 21开始，新增支持在Car设备使用XComponent实现画中画。
 
 ## 开发步骤
 
@@ -310,4 +314,4 @@ content_hash: sha256:3b9ca29e419d4a9d2812c856197d01f28a6c8af1b4efe10f7cca1910647
 
 以上示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/1Fmsx9V2T4ChJFNME6r6DQ/zh-cn_image_0000002826631667.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=9353135BCB89F542C4025E7F012763B04B1AFB7E19E821A660BE6B23355D11D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/yTfoG-WlR6yKCtK_LHGutw/zh-cn_image_0000002829707059.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C02C652E4C8956C3F5327F30C51CBC54A58462BAB1F812E390AC6223D5A35BB)

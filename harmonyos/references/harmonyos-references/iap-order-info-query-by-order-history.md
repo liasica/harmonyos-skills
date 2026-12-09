@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-order
 title: 查询用户的历史购买记录
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 查询用户的历史购买记录
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:56+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e25aa01e06009042b55a2861011563fdb9dc64201b9db191785f89db7d1de601
 ---
 

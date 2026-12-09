@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-capt
 title: capture_session.h
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > C API > 头文件 > capture_session.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c99a348beb71a2df375864c7bbe1d6c0ec341fbefca412578011c0df0c773600
 ---
 

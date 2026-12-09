@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wallet-re
 title: 公共接口
 breadcrumb: API参考 > 应用服务 > Wallet Kit（钱包服务） > REST API > 公共接口
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3d5b025ce27ae15ccfd2dd431b7e81be136a19cf1177a54c5b4bb1da2600cfa6
+scraped_at: 2026-12-09T12:44:15+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:0cde67e29a8ab2c6bb317032a2bcab41155ff642f9e1c3b48313cf6c4a27c54d
 ---
 
 ## 获取AccessToken
@@ -394,7 +394,7 @@ public RequestTokenResponse dealWithTokenRequest(RequestTokenRequest request) {
 
 | 父节点参数 | 子节点参数 | 参数类型 | 是否必选 | 描述 |
 | --- | --- | --- | --- | --- |
-| requestBody | cardSEId | String | 是 | Applet唯一标识，可以用于车端秘钥分散 |
+| requestBody | cardSEId | String | 是 | Applet唯一标识，可以用于车端密钥分散 |
 | requestBody | passTypeIdentifier | String | 是 | 创建Wallet Kit服务时注册的服务号，需要开发者到华为AGC网站申请。 |
 | requestBody | serialNumber | String | 是 | 车钥匙卡片在华为钱包云服务器中的卡号，回调时以便发卡方根据此值识别具体的卡券记录。 |
 | requestBody | passVersion | String | 否 | 版本号，固定“10.0”。 |
@@ -402,8 +402,8 @@ public RequestTokenResponse dealWithTokenRequest(RequestTokenRequest request) {
 | requestBody | personalizePublicKey | String | 是 | Applet的个人化公钥，用于加密个人化字段值。 |
 | requestBody | personalizeCert | String | 是 | Applet身份私钥对个人化公钥personalizePublicKey的签名。 |
 | requestBody | personalizeCertType | String | 是 | 固定值，默认为私钥签名。 |
-| requestBody | transPublicKey | String | 是 | 用于加密返回的对称秘钥，用于对返回的数据做数字信封。 |
-| requestBody | transId | String | 是 | 事务流水，用于拼接返回的对称秘钥。 |
+| requestBody | transPublicKey | String | 是 | 对称密钥，用于对返回的数据做数字信封。 |
+| requestBody | transId | String | 是 | 事务流水，用于拼接返回的对称密钥。 |
 | signature | - | String | 是 | Applet的身份私钥对requestBody的SHA256 Hash值的签名。[获取个人化数据Token](wallet-rest-api-public.md#获取个人化数据token)作为其中requestbody一个key参与Hash值计算。签名算法：SHA256withECDSA（园区卡）或SHA256WithRSAandMGF1（其他卡类型）。 |
 | certificate | signature | String | 是 | 在[设备认证](wallet-rest-api-public.md#设备认证)接口返回的certificate的签名。  开发者业务管理服务使用创建Wallet Kit服务时生成的私钥对Applet的身份公钥签名信息。 |
 | certificate | publicKey | String | 是 | 在[设备认证](wallet-rest-api-public.md#设备认证)接口返回的certificate里的Applet的身份公钥。 |
@@ -458,7 +458,7 @@ Authorization: Bearer bKyECwrVGw********************e
 | temp\_key | String | 是 | - | aesKey（AES128的key），长度16个字节，用于加密CardId，cardPrivateInfo信息。temp\_key：aesKey明文之前拼接一个固定的十六进制字符前缀"34810233"后，使用Applet个人化公钥appletPublicKey对其进行加密。加密算法RSA/NONE/OAEPWithSHA1AndMGF1Padding。 |
 | temp\_iv | String | 是 | - | aesIv（AES128的iv），长度16个字节，用于applet解密写卡数据。temp\_iv：aesIv使用Applet个人化公钥appletPublicKey加密。加密算法RSA/NONE/OAEPWithSHA1AndMGF1Padding。 |
 | card\_id | String | 是 | 9F3B + Lc + CardId | 发卡方发放的卡片唯一标识，长度16个字节。TLV格式存储：T=9F3B，Lc=10，V=CardId；加密方式：明文数据补800...00到16个字节整数倍，使用aesKey，aesIv对整个TLV加密，并转换成十六进制字符串。CBC模式加密，加密算法：AES/CBC/NoPadding。 |
-| card\_key | String | 是 | - | 发卡方发放的卡片密钥，16个字节，一张卡支持1个秘钥，计算SessionKey时使用。使用"34010133"作为前缀拼接后加密；使用Applet个人化公钥appletPublicKey对拼接后的十六进制字符进行加密。加密算法RSA/NONE/OAEPWithSHA1AndMGF1Padding。 |
+| card\_key | String | 是 | - | 发卡方发放的卡片密钥，16个字节，一张卡支持1个密钥，计算SessionKey时使用。使用"34010133"作为前缀拼接后加密；使用Applet个人化公钥appletPublicKey对拼接后的十六进制字符进行加密。加密算法RSA/NONE/OAEPWithSHA1AndMGF1Padding。 |
 | card\_info | String | 是 | 9F05 + Lc + CardInfo1 + 9F31 + Lc + CardAuthParameter | 发卡方发放的卡片私有信息，允许在AUTH认证之前读取（GetProcessData步骤），TLV格式存储（多个TLV数据拼接）。加密方式：TLV明文数据补800...00到16个字节整数倍，使用aesKey，aesIv加密后的结果，并转换成十六进制字符串。CBC模式加密，加密算法：AES/CBC/NoPadding。Card Info1最长150个字节，如果长度超出127，则Lc需要使用两个字节标识，第一字节固定为81，例如正好150个字节则Lc为8196。CardAuthParameter最长30个字节。 |
 | card\_privateInfo | String | 是 | - | 发卡方发放的卡片私有信息，如卡片有效期、权限等信息，在AUTH认证之后读取，开发者自行解析。加密方式：数据明文后补800...00到16个字节整数倍，使用aesKey，aesIv加密后的结果，并转换成十六进制字符串。CBC模式加密，加密算法：AES/CBC/NoPadding。 |
 | card\_key\_iv | String | 是 | Lc + CardKeyIV | 交易流程协商的SessionKey使用（需要同步下发到车端），16个字节，如您无需使用此值，请传入全0。 |

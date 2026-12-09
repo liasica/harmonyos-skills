@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: DownloadFileButton
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > DownloadFileButton
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:54+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:5644d81a79d886333754f163eb77297f80dc4ca621f26871bea6de896bb2a740
+scraped_at: 2026-12-09T12:40:45+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d274afb85a6933802204f8590d6d1a6c4affeb74996c91ce894367b43104c8aa
 ---
 
 下载文件按钮，在下载文件场景中提供统一样式的下载按钮。
@@ -196,4 +196,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Tr8haEwTShGIViSX6R57eg/zh-cn_image_0000002826514007.png?HW-CC-KV=V1&HW-CC-Date=20261201T092253Z&HW-CC-Expire=31536000000&HW-CC-Sign=B65696B51CC57C8FA5C6D679F30B15D690E6060F3590457819C84CBDC98E3012)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/3hvpIoMRSgm3ZCe9A7i53w/zh-cn_image_0000002829749289.png?HW-CC-KV=V1&HW-CC-Date=20261209T044045Z&HW-CC-Expire=31536000000&HW-CC-Sign=F376897C92392F35DB2BFFBC70133AA18F458756F4FCBB0D89ACA8CA81DF37B2)

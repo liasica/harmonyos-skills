@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drag
 title: drag_and_drop.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > drag_and_drop.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:39+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ed5351ccd198ba0cdccb73462f2767232b6298fbd185bd165c8b92008fab116c
 ---
 

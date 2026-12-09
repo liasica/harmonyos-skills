@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/nearlink-
 title: ssap（星闪SSAP连接能力）
 breadcrumb: API参考 > 系统 > 网络 > NearLink Kit（星闪服务） > ArkTS API > ssap（星闪SSAP连接能力）
 category: harmonyos-references
-scraped_at: 2026-10-17T06:46:43+08:00
-doc_updated_at: 2026-10-16
+scraped_at: 2026-12-09T12:42:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:282bffe86ae5a434e08915a2c51c82b0013d0e8c079a1e78ef95c7413dd14108
 ---
 

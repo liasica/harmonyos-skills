@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-mult
 title: Multimedia_Drm
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 模块 > Multimedia_Drm
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:46+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7ec45330ee89c6cbd538f1d5f7c31f78267b03f7a672ab8100474920480ed3c3
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device-attest
 title: 应用真实性证明简介
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 本地密钥管理 > 应用真实性证明 > 应用真实性证明简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:47+08:00
+scraped_at: 2026-12-09T12:37:58+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:3952503d8b167d47a45bdb96e4cd3a8af6312ebfcbd0b5e25756549842bbaca3
+content_hash: sha256:07e0276caa21066ab35f90da44d0d86e99b3188f9a2a9a12b3096ad13a975ed4
 ---
 
 您可以利用应用真实性证明能力在服务器验证来自应用的请求，具体包括验证请求是否源自真实应用、真实设备，以及请求内容是否未经篡改。
@@ -25,7 +25,7 @@ content_hash: sha256:3952503d8b167d47a45bdb96e4cd3a8af6312ebfcbd0b5e25756549842b
 
 您的应用可以通过调用Universal Keystore Kit相关接口，并在您的服务器上完成对应的校验，以验证应用请求的真实性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/nMSvniW2SnGvZBgiG8Us1g/zh-cn_image_0000002797992116.png?HW-CC-KV=V1&HW-CC-Date=20261201T091947Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DE5FB5842019855E9D370877374DE878EB4B66636723285E4E734A604366B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/FlC3jaFHSgeKYClLf96GCA/zh-cn_image_0000002801147510.png?HW-CC-KV=V1&HW-CC-Date=20261209T043758Z&HW-CC-Expire=31536000000&HW-CC-Sign=E64E800D94A44D850B56DC42655ACAC96D3728EF5E56E0C69F530BDF6992B459)
 
 本文介绍如何在您的应用和应用服务器上验证应用请求真实性，使用过程为：
 

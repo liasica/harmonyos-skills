@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-navi-
 title: navi（路径规划）
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > navi（路径规划）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:28+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d342b235601c42be8b82edf241390724dfc452f1cab3b4fb2cba8492e1ce95bd
 ---
 

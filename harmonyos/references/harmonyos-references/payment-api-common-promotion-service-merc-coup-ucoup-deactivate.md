@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 使券失效
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 用户券 > 使券失效
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b919368a47c3fc167dcd3fd4636035ff91d2d3c6b41c3bdceefa763055e73e76
 ---
 

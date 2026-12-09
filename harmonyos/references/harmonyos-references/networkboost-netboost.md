@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/networkbo
 title: netBoost（网络加速）
 breadcrumb: API参考 > 系统 > 网络 > Network Boost Kit（网络加速服务） > ArkTS API > netBoost（网络加速）
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:22+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6918c4a095bd23f688c186cfa4fd0921d5aad95b27e45629ffe814651b6828fb
 ---
 

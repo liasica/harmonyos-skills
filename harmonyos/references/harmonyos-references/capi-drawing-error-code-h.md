@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_error_code.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_error_code.h
 category: harmonyos-references
-scraped_at: 2026-09-18T06:51:26+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:43:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8831ec74829639a52fbff6297f71994d2e22780fde21d5bd336601ca3c0cd984
 ---
 

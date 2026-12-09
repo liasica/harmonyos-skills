@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avcodec_base.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_avcodec_base.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:15+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:e48e778a3b03d34a57f8d6f7661d3b0ab52303669eb09b5ac8560eed43416c2d
+scraped_at: 2026-12-09T12:42:54+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:aed6afa4054e4472348d02dddadef1742c897d87cb888ec34570b934edc7864c
 ---
 
 ## 概述
@@ -271,6 +271,7 @@ content_hash: sha256:e48e778a3b03d34a57f8d6f7661d3b0ab52303669eb09b5ac8560eed434
 | const char \* OH\_MD\_KEY\_VIDEO\_DECODER\_FRAME\_RETENTION\_MODE | 设置视频解码帧保留模式的键。取值类型为int32\_t。该值表示在[OH\_FrameRetentionMode](capi-native-avcodec-base-h.md#oh_frameretentionmode)中定义的帧保留模式。每种模式的详细说明及其行为请参考枚举定义OH\_FrameRetentionMode。  可以通过[OH\_VideoDecoder\_Configure](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_configure)和[OH\_VideoDecoder\_SetParameter](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_setparameter)接口进行配置。  **起始版本：** 26.0.0 |
 | const char \* OH\_MD\_KEY\_VIDEO\_DECODER\_FRAME\_RETENTION\_RATIO | 设置视频解码帧保留比例的键。取值类型为double。当OH\_MD\_KEY\_VIDEO\_DECODER\_FRAME\_RETENTION\_MODE设置为OH\_FRAME\_RETENTION\_MODE\_UNIFORM时，或者未配置保留模式（隐式默认采用均匀逻辑）时，该参数生效。  仅当保留模式显式设置为OH\_FRAME\_RETENTION\_MODE\_ADAPTIVE或OH\_FRAME\_RETENTION\_MODE\_FULL时，此配置才会被忽略。  有效范围是[0.01, 1.0]（其中1.0表示保留所有帧，0.01为最小限制），任何超出此范围的值都将被视为无效并被忽略。  可以通过[OH\_VideoDecoder\_Configure](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_configure)和[OH\_VideoDecoder\_SetParameter](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_setparameter)接口进行配置。每种模式的详细说明及其行为请参考枚举定义[OH\_FrameRetentionMode](capi-native-avcodec-base-h.md#oh_frameretentionmode)。  **起始版本：** 26.0.0 |
 | const char \* OH\_MD\_KEY\_VIDEO\_DECODER\_SPEED | 配置视频解码器播放倍速的键。取值类型为double。该键用于指定视频的目标播放倍速。主要推荐与OH\_FRAME\_RETENTION\_MODE\_ADAPTIVE模式结合使用，以辅助感知自适应算法准确评估丢帧对视觉感知的影响。  取值必须严格大于0.0，推荐的标准值包括0.5、0.75、1.0（正常速度）、1.25、1.5、2.0 和 3.0，任何小于或等于0.0的值都会被视为无效。  可以通过[OH\_VideoDecoder\_Configure](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_configure)和[OH\_VideoDecoder\_SetParameter](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_setparameter)接口进行配置。每种模式的详细说明及其行为请参考枚举定义[OH\_FrameRetentionMode](capi-native-avcodec-base-h.md#oh_frameretentionmode)。  **起始版本：** 26.0.0 |
+| const char \*OH\_MD\_KEY\_VIDEO\_SET\_DMABUF\_NAME\_SUFFIX | 设置视频编解码器DMABUF名称后缀的键，值类型为字符串。  后缀使用英文冒号:作为分隔符，拼接在编解码器内部DMABUF名称之后。最终的DMABUF名称格式为：{系统自定义字符串}:{后缀}。  后缀值的约束条件如下：  1. 仅允许ASCII可打印字符，若后缀包含任何非ASCII字符、空格、换行、制表符或其他不可见（控制）字符，将返回AV\_ERR\_INVALID\_VAL。  2. 后缀必须至少包含一个非数字字符，否则将返回AV\_ERR\_INVALID\_VAL。  该键是可选项，未设置时DMABUF名称保持不变。可通过[OH\_VideoDecoder\_Configure()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_configure)或[OH\_VideoEncoder\_Configure()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_configure)进行配置。  **起始版本：** 26.0.1 |
 
 ## 枚举类型说明
 

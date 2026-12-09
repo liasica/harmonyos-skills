@@ -3,10 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/doc-updates
 title: 文档变更说明
 breadcrumb: 版本说明 > 文档变更与支持 > 文档变更说明
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:56+08:00
-doc_updated_at: 2026-10-13
-content_hash: sha256:02c1129e50dc6d347e1eb189c082397f57a7bc3142189d9300ca0821af05154b
+scraped_at: 2026-12-09T12:37:15+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:2e257200020f3e45640120c0e9925d7404dbcfbf6ba2ada78a0cd33ae929b0c0
 ---
+
+## 2026年12月1日
+
+### DevEco Studio删除文档
+
+由于DevEco Studio内置的AI Coding插件升级为[DevEco Code插件](../doccenter-deveco-studio/ide-deveco-code-overview.md)，CodeGenie插件同步下架，因此指南中删除了CodeGenie相关的内容。详情参见[AI辅助编程工具CodeGenie下架公告](https://developer.huawei.com/consumer/cn/notice/detail/?id=9002212769773009004)。
 
 ## 2026年8月28日
 
@@ -16,7 +22,7 @@ content_hash: sha256:02c1129e50dc6d347e1eb189c082397f57a7bc3142189d9300ca0821af0
 
 标记示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/PrE4iN9YRvOGL_Qa3HAniw/zh-cn_image_0000002701820520.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=EACFA5E43636CDCA3982EF6A5E87076FE03FD98201654284CA978DC9E647D2BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zKUhBYZYT4yyxK7QL4ujpQ/zh-cn_image_0000002701820520.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B89BC53B94FC1644AA63983BA16BD3008F3B312F6D3A2F42B0AC330CC7A46F80 "点击放大")
 
 ### DevEco Studio新增文档
 
@@ -245,12 +251,12 @@ content_hash: sha256:02c1129e50dc6d347e1eb189c082397f57a7bc3142189d9300ca0821af0
 在文档中，选中“ExtensionAbility组件”，单击“AI提问”。
 
 **图1** AI提问   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/VIsRPCJzRl-s4wlcLTfnqQ/zh-cn_image_0000002505654451.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=341098D119CBB0C246E2ED7EB6CFE8F99A4B9C7DB75CEB4C0C3C4DE45EAA8AC0 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/13i8gPevRwGvRIYMs1QyhA/zh-cn_image_0000002505654451.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEFB9CE0BA8D32B2195EC8A81800A2D9B7860C98A5E4D9BE79A7C1F05592797 "点击放大")
 
 在“智能客服”窗口中，可看到相关内容的生成总结。
 
 **图2** 智能客服   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/rbuDkvhoQaasxIDuRFwtmg/zh-cn_image_0000002473335124.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E84F0DEE94098663BD1EFC99BE7C21533719BE2B50B8A50794E4CCCD64422068)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JjlRhnssT3yS12o5jJUnfQ/zh-cn_image_0000002473335124.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B8057D09DC0F35AA4F6BB3E0EA23E47CF2CA3C742488339177EEE9225210FF8)
 
 ## 2025年10月20日
 
@@ -286,7 +292,7 @@ content_hash: sha256:02c1129e50dc6d347e1eb189c082397f57a7bc3142189d9300ca0821af0
 将[UI开发 (基于NDK构建UI）](../harmonyos-guides/arkts-use-ndk.md)调整至“开发”-“应用框架”-“ArkUI（方舟UI框架）”目录下，调整后的目录结构更符合基于NDK接口开发UI界面的学习历程。目录结构调整不影响原页面URL链接地址，原地址可正常访问。
 
 **图3** UI开发 (基于NDK构建UI）目录调整后结构   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/qc0X3itjTNyMFc4pZLLiHQ/zh-cn_image_0000002505033787.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=920815D34A937C977847F755F32C716F0FD824182B95137D452720048F605D88)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/pexTx0OHTvWlsnB4KuTUsA/zh-cn_image_0000002505033787.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=37C15F211277DF7FD8AEA62BD0EAE5A5936EB7A3C91A9DDB061015CE48DBA3C1)
 
 ### 自动化测试框架指南优化结构
 
@@ -365,7 +371,7 @@ Longque JS Engine 提供了一批[Longque JS API指导指南](../harmonyos-guide
 * [变更前路径](../harmonyos-guides/multi-device-overview-path-change.md)：“指南”-“开发”-“一次开发，多端部署”
 * [变更后路径](../best-practices/bpta-multi-device-overview.md)：“最佳实践”-“多设备开发”-“一次开发，多端部署”
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/PtWkjHONQTqIIoxPVzP5Cg/zh-cn_image_0000002327075390.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC82BD71AABF937AA3B5B254E5AB19B5A887856294F1341FB9E1B605D3609D7A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/TqXBmISeTlmRBVMBjH51Dw/zh-cn_image_0000002327075390.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFE17D6FF481500889381367486F8F5EAAE496EA49AAFACFF69161CA0A96AA52 "点击放大")
 
 ## 2025年6月20日
 
@@ -397,7 +403,7 @@ API参考文档架构试点优化的范围如下：
   HarmonyOS SDK API变更查询功能为Beta体验特性，不同版本路径的变更信息持续上线中。
 
   **图4** API变更查询   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/ihkMPoxiTm2ZbZr-N6ndGg/zh-cn_image_0000002324639544.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=494956D89049C533D21DFFFEFC9DDE55B92C77B87A6D9DE40DC00F4DB55EC8E6 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/YAxAIpRZRQOc6CYhNjnwxA/zh-cn_image_0000002324639544.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF9FA775AC4DC4CDDE36E11647D870D55FD3F2A3ADB7FBFA3D6D556DD48B992 "点击放大")
 
 ### 新增文档代码解读功能
 
@@ -410,14 +416,14 @@ API参考文档架构试点优化的范围如下：
 “代码解读”功能为Beta体验特性。
 
 **图5** 代码解读   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/UmrthNetRqCYAeQDuF7aWw/zh-cn_image_0000002358677413.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=680B09270FAA1C0E1EFFE6B21578BE38C4AA7F4D8EB2068994B044C62CCB213A "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/UI0jRZ7gTcCNeVXheyi3nQ/zh-cn_image_0000002358677413.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AF29A50159BD03072850D10EC0A9403E4309D3E07624E65FF62B702623A96B5 "点击放大")
 
 ### 新增示例代码自动换行功能
 
 官网上线文档示例代码“自动换行”功能，提升的示例代码阅读体验，避免由于示例代码或注释过长显示不全的问题。
 
 **图6** 示例代码自动换行   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/uAuiGss_RPOOAeDg8TWdew/zh-cn_image_0000002324894130.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=74450E1A77DCFD058CD9894DBB3E921F78E293DB8E2356096D8FDFFDDD81828B "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/XOWvir8DS1KYhBDqNMDnsQ/zh-cn_image_0000002324894130.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A0A45009F12450E4C9AF5086E3EAFAA7198BF17B12214354E89E7150783FA3 "点击放大")
 
 ## 2025年6月11日
 
@@ -425,11 +431,11 @@ API参考文档架构试点优化的范围如下：
 
 为便于快速查看不同设备品类适用的API范围，API参考新增支持按设备品类筛选能力：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/7YJZ7C7GSc-RTrG09mUPEw/zh-cn_image_0000002316486920.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=58B35EAC96C57ED75BCFBA0FC3BC7CA3F7A883E13C4359A178D383BC8D4B5426)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/E9ThPrtTQ86w-avO345LvA/zh-cn_image_0000002316486920.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3587C7A495F3FE6F470923304AEB80A7F7C4761EF5EABDDE16E0B81DB2E33C92)
 
 同时，每个接口下也会显示其支持的设备（默认开启，可一键隐藏）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/kIklwKbORRmMyRueq6DFvw/zh-cn_image_0000002350405365.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4E9190D02A4F7BC5514DC271B7D504430880017D6D808A6242CD34E7A6D6E54 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/rKfCUUbER8uP8B1eEGGQ5Q/zh-cn_image_0000002350405365.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4CE8FAF68B052BD03378264B59FD3B3CCC4CED0E5200A885B4F3438EF9E251D "点击放大")
 
 ### 版本说明新增信息
 
@@ -457,7 +463,7 @@ API参考文档架构试点优化的范围如下：
 
 **图7** 学习ArkTS语言章节目录结构变更对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/B57e7iL8Sd-ks7zgYuMK-w/zh-cn_image_0000002247957730.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C37CB7D336E672651822C5F0290ED559294CEAA3192E2E9C5ADCFD5343A335 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/ub_C_rXuSn6HwaQUI1Jygw/zh-cn_image_0000002247957730.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE7CE61981EEF0F62DC4A358356815F849944E988002EAA28EA975495CFEED7E "点击放大")
 
 ## 2025年3月31日
 
@@ -480,7 +486,7 @@ API参考文档架构试点优化的范围如下：
 **变更前**：全站搜索提供多个版本搜索筛选项。
 
 **图8** 官网搜索版本筛选   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/wmHMguZ7TOy50KqEnmhhIA/zh-cn_image_0000002251337993.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=27CF32365AB4D570CA78A2A2A4921078D9F3E2BB154E9BDDA7D3DC7A0735FB79)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Ni9LUYhBSjarHlatQFZUMw/zh-cn_image_0000002251337993.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DFA8F96170F610771C9BC602AE5613A86DF47E89C34B6B949D1F8D3E14123B3)
 
 **变更后：**
 
@@ -498,15 +504,15 @@ API参考文档架构试点优化的范围如下：
 1. 打开API参考文档，在左侧导航栏“高级筛选”下拉选项中设置“API version”版本号。
 
    **图9** “API version”筛选   
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/fenMEtgPSLyLhOJFghlI2w/zh-cn_image_0000002238136637.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=75E519AE4AA3FA34FC32E87E538C03AFDC7F9BB1672497AF6C505B80F511C6DB)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/mJ5u4PNDQGiUu6EyFDa5qg/zh-cn_image_0000002238136637.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=A410241723B70B6B2BE6BDEE83011154ED547C8DF328BBD8EC40D734BC7A341B)
 2. 设置目标API version后，默认显示支持的API范围，不支持的接口在导航栏中置灰。
 
    **图10** 导航栏筛选后效果   
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/gmWDtMlEQ5O3zt-Xbs5_bw/zh-cn_image_0000002238138549.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=734F2F08690E88CE7EF7C2A737120AF03A8A74F2434BAFEDD7A6BABF55678381 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/BC8qURdSQTOSC6jkbk_YTw/zh-cn_image_0000002238138549.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=283233224E9A4AC9CE1BABAC0A7525AE1DBDFFEA14306755C0E9F18F9FF113CE "点击放大")
 3. 选择“只看筛选内容”，导航中不支持接口将被隐藏。
 
    **图11** 只看筛选内容效果   
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/bfEd2PMTS2CezcC3Vega4Q/zh-cn_image_0000002203059966.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CEAF5F01D32805DA98ED0CA2D75FCD4F77435BD224C48159C191F9073354955)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/LpNc8vZ-TM2QmGKjLY_e0w/zh-cn_image_0000002203059966.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=80F6D8C0210D582357AFEC4E4823CECB637F32002BA571A4090BE9554E168143)
 
 **官网文档默认版本变更****为“HarmonyOS 5.0.3(15)”**
 
@@ -517,11 +523,11 @@ API参考文档架构试点优化的范围如下：
 * 入口1：官网 ->开发->开发文档
 
   **图12** 开发文档入口   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qomRZ_PsQcSt43BGbBuGFQ/zh-cn_image_0000002238234973.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=D13523F0B1B09921D8D504B6CDA005ED218C6386ADACBE27663305B089C413FD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/lmRL-ODUR9uFfA9n0ColKQ/zh-cn_image_0000002238234973.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9353FA81EB1E13AF474FD8849142E8FFB19F7826173B20D90E1C188C21BF4399 "点击放大")
 * 入口2：官网->文档->文档中心
 
   **图13** 文档中心入口   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/6B5H5jv8RPuzOthrK8pkxw/zh-cn_image_0000002238159785.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=387B10432CC07C8E539FE3177909A791362D5690C025A1088B91D252E4C0A893 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/dLgwa1E7R7as3skK6PUUUg/zh-cn_image_0000002238159785.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D16079BE9BADAB9FF0790D2F9F71E5C1C4FC4F748F08009F3A1A235A10FC37 "点击放大")
 
 **变更后**：以上任意入口进入文档页面，默认打开“HarmonyOS 5.0.3(15)”版本配套文档
 
@@ -854,7 +860,7 @@ HarmonyOS NEXT Release更名为HarmonyOS 5.0.0 Release。HarmonyOS 5.0.0 Release
 * 版本筛选入口优化，通过左侧版本筛选区域下拉方式进行版本切换。
 
   **图14** 文档中心版本筛选入口优化   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/7EpGzB5FQlmfGxLOMRgGVw/zh-cn_image_0000002097856469.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD393A277BB0F54AF2060B4D230DC3FC0C0266B4693F0AB3DFF7633C27575B3C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/vyqcD9LRROCn7uNJdD0z8g/zh-cn_image_0000002097856469.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C80CC256860046CC0BD15C39C446B105675DBF8B1D359C380EEF468CCE9E370 "点击放大")
 
 ## 2024年8月28日
 
@@ -870,7 +876,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **图15** ArkUI组件参考目录变更对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Sam3l9LWTwmPZMUvrPUljw/zh-cn_image_0000002070732800.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=95051DAB22E3E01D585C9D3F53EAA4998D48EF7CE2F7056C1168CC5C7579973F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/TYArjK8lST-ZWro4OQ9K_g/zh-cn_image_0000002070732800.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3558A21189FB125F2D7B10BBBEBE1FD9D0DEEC6A5BF76DD1F51ED0A4517488A6 "点击放大")
 
 ## 2024年8月20日
 
@@ -895,7 +901,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 文档包内搜索：支持在当前阅读的文档类型内全量搜索，如支持在版本说明书、指南、API参考等不同文档类型内全量搜索。
 
 **图16** 文档包内搜索框入口优化效果   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/PhDZQ3rwTcqfGp524xMviQ/zh-cn_image_0000002062016246.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B3B8E58C2B1A89DBB6D0415EEAA52182EE3D3B5BA21D2C6DCBFF81BC681D60)
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/llZSXxT_SZ-1I2Oa1RorrA/zh-cn_image_0000002062016246.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE121C5ABDEF1C63C953FFC3B55DD702D709239ED17B0BABAB4BC18FA3701D2B)
 
 ## 2024年8月8日
 
@@ -1063,7 +1069,7 @@ API参考ArkUI组件目录结构优化，将分散的组件按照使用场景进
 
 **图17** FAQ目录结构变更
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/3yhXx8mTS4SLc8CAkokEEg/zh-cn_image_0000002062016250.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E83B343DF414745D68B78610FF3E73DFB57A93C2EC0FAC10833D6B475FBFB68 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/2E2xUHlOTFuIld1-R0Qmmw/zh-cn_image_0000002062016250.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3753500F8681D71F526E9E2B6BDA1B423F36BF8B1781252CDF299416D6CE8CD "点击放大")
 
 ## 2024年6月21日
 
@@ -1114,7 +1120,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 
 **图18** ArkWeb开发指南目录变更对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/ekkmO_JjRLyQCoebd4lmCg/zh-cn_image_0000002061857922.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFF9D8EB4116FF2592BE7ABB95871887EED22CA474888D878D93B456F2783783 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-USaCBMHQ_-XlDsvHlL5gQ/zh-cn_image_0000002061857922.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F7B090CE9FC112B35E413F9D3C9B8945A15EDFE9D846C6C1C14DFA17B96941E "点击放大")
 
 ## 2024年6月16日
 
@@ -1137,7 +1143,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 仅导航结构变更，页面URL地址无变化。
 
 **图19** 开发指南导航变更对比   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/P51xuuD0TD6KySCDtMrkFQ/zh-cn_image_0000002061857918.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44607ADAD469ACA2FBAAF693ABD39FB5CC65E1808A251AD7E2BC5673D43D9D5 "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/MLDQ9u6FTyqkC6mRVatZrw/zh-cn_image_0000002061857918.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC123024C47492925A577ABBF67D5D758A610A2AC747698FF27BD5A67EB68836 "点击放大")
 
 ### 获取体验增强
 
@@ -1152,7 +1158,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 本次优化仅涉及Section标题URL地址中携带以ZH-CN\_TOPIC\_XXX开头的文档页面。
 
 **图20** 页面内Section标题URL地址变更对比   
- ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/li7TgWfnSLC-79MimIVqNQ/zh-cn_image_0000002097974957.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=66D89E3F45AD189398AC2549DC7C7B8EA25DFFD1E2EFCF2327348301E54B6A3F "点击放大")
+ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/U1SzhQQNR-2-qumlgEGyHQ/zh-cn_image_0000002097974957.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B422ABA015F0560CD16AC4BC633121C8EBF36C00DC4D6D037AD9298A52C16FC5 "点击放大")
 
 **说明** 
 
@@ -1370,7 +1376,7 @@ ArkWeb开发指南目录结构优化。根据实际开发旅程，从管理网�
 
 优化后：页面URL地址去掉随机数字，且支持优化前页面URL重定向至优化后页面URL地址。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/DvVg3uucQJ2-nS-HrVN1pg/zh-cn_image_0000002097856473.png?HW-CC-KV=V1&HW-CC-Date=20261201T091855Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F948AE93481866DF44B11A21A043498EF2238E1D9933BB3C6428E65D9881E79 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NX7hQZkxQLalRdUzPLc32Q/zh-cn_image_0000002097856473.png?HW-CC-KV=V1&HW-CC-Date=20261209T043714Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE2C36CEEB83DCC489B79CE97B4073C58B4DA398B40B3826AFB4DC6C67861C4F "点击放大")
 
 **说明** 
 

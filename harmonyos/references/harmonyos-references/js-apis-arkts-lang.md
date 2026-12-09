@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@arkts.lang (ArkTS语言基础能力)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.lang (ArkTS语言基础能力)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:09+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:55f085af5adf2c47201df31d30228f5153c875db000bc3c0a889edefa61309c1
 ---
 

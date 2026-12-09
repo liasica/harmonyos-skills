@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: animateMotion
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > animateMotion
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3dcd77f81727f65cecd9bab63d437f1fba79c45759eeb16042bf06cd96a47233
 ---
 

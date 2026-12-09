@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 媒体会话管理错误码
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > 错误码 > 媒体会话管理错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:31+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:280708f60fde8694f0924ea41edf158f969d209fdcb1d5084a517ed0f8d69355
 ---
 

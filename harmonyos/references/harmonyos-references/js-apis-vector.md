@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-v
 title: "@ohos.util.Vector (线性容器Vector)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > 已停止维护的接口 > @ohos.util.Vector (线性容器Vector)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:48+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:907953addf9308639351aa4c8623204f70779a71cf8fcb6675456c4545056d9f
 ---
 

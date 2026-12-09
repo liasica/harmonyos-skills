@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-medi
 title: OH_MediaAssetManager
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > C API > 结构体 > OH_MediaAssetManager
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:03+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3c1cbc2cb95a053d8676130557fc54594b11b1b400972dc1fe0b1145a1db3831
 ---
 

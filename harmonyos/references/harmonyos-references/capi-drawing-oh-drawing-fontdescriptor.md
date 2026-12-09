@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: OH_Drawing_FontDescriptor
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 结构体 > OH_Drawing_FontDescriptor
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:45+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:33+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f3f6860e0f3227c922e52285510898e3c1b9cd1f59ea8fda6ec8c0ecaf5443b7
 ---
 

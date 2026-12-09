@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-file
 title: "@ohos.file.PhotoPickerComponent (PhotoPicker组件)"
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS组件 > @ohos.file.PhotoPickerComponent (PhotoPicker组件)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:45+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:719b2ac5e71d039c23873e8667bbdc8cb39b0ddb14ee9f966b0f2f2fbfdb1fca
 ---
 

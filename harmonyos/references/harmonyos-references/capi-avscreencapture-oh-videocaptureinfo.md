@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avsc
 title: OH_VideoCaptureInfo
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 结构体 > OH_VideoCaptureInfo
 category: harmonyos-references
-scraped_at: 2026-09-25T07:13:24+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:43:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c7dd1868973829f46cc11c3a885c20081f0da3ee7e1b6411d7266a1b16a5bfd7
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/change-desc
 title: 变更说明
 breadcrumb: 版本说明 > 更多版本 > 6.0.0(20) > DevEco Studio > 变更说明
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:13+08:00
+scraped_at: 2026-12-09T12:36:37+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a47904f34ff2f3222c0f518182edd863411022c20e99f424c758be6786f612e3
+content_hash: sha256:a950d3d326e4c0571a03f8eda0653d4c39583569af54db27c5ed2a88a0fac1b8
 ---
 
 ## DevEco Studio 6.0.0 Beta3引入的变更
@@ -117,7 +117,7 @@ DevEco Studio 6.0.0 Beta1版本适配IntelliJ 2024.3.3底座升级后，语言�
 
 如果ArkUI-X工程是使用DevEco Studio 6.0.0 Beta1以下版本创建的，升级到Beta1及以上版本，编译会失败，并提示Could not open settings generic class cache for settings file。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/M2dkfJt8Tu2hCjqqUifHww/zh-cn_image_0000002391137566.png?HW-CC-KV=V1&HW-CC-Date=20261201T091813Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9A7A4D106ACE0237E6117FC6E42CCE5534CFCC141A0F9B2ABDDA7408FC190A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wAX_iGphRxSWjEWZvvRUCA/zh-cn_image_0000002391137566.png?HW-CC-KV=V1&HW-CC-Date=20261209T043637Z&HW-CC-Expire=31536000000&HW-CC-Sign=99405E9EBAA9DF1C2102F310A7AEC936F0BE98810D81B3D25DB93CB997506C96)
 
 **适配指导**
 
@@ -133,4 +133,4 @@ DevEco Studio 6.0.0 Beta1版本适配IntelliJ 2024.3.3底座升级后，语言�
 
   如果本地有jdk17，可以在gradle.properties中通过org.gradle.java.home变量指定使用jdk17。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/RW2FEggES9aD0rpF50k8wg/zh-cn_image_0000002457140953.png?HW-CC-KV=V1&HW-CC-Date=20261201T091813Z&HW-CC-Expire=31536000000&HW-CC-Sign=6995073D182E118E89A5198766757B204112866BED7AC80D8A84CB40B3DA9459)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/EFKM3RbaR6qg8Atgq8HCmQ/zh-cn_image_0000002457140953.png?HW-CC-KV=V1&HW-CC-Date=20261209T043637Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E41FF6063D17217F11C04A6A477A7C135E5278140B873BC5E01E839182BE8F)

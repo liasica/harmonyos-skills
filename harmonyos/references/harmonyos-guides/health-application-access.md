@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-applic
 title: 接入流程
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 接入流程
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:34+08:00
+scraped_at: 2026-12-09T12:38:40+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:8a1ca76be2e8ccb525c82909e13c03d8003098566e1c4faaad327b762f15266b
+content_hash: sha256:0eadce33781aae64a613f453d1183cf9c99868310a9cafd91d5592789ac2430a
 ---
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ZTU4E_r7Tzu9lRXwNhx2bw/zh-cn_image_0000002826512653.png?HW-CC-KV=V1&HW-CC-Date=20261201T092034Z&HW-CC-Expire=31536000000&HW-CC-Sign=C40FE84F78A1836AB6302A38812E6D27731BC87116A739020670B30C13EC109E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/8PEIjp_tTa2nFcODMih_Yg/zh-cn_image_0000002829747941.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D7EDE1D1F5C62A8972F4757FC1A01188CF5ABED4BFD6AE8CCAF30188695F126)
 
 | 步骤 | 说明 |
 | --- | --- |

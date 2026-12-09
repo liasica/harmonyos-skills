@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-upda
 title: 通过Push Kit更新实况窗
 breadcrumb: 指南 > 应用服务 > Live View Kit（实况窗服务） > 开发实况窗场景 > 通过Push Kit更新实况窗
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:39+08:00
+scraped_at: 2026-12-09T12:38:45+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:c97511272ba06ca546db8d5f84e980a935dbdd85c43ba8801220fdd8da498519
+content_hash: sha256:e4d2c95b21a45f691fe43ec0f47b6a887b69ceb05a14806c230f49d7e5a940bf
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:c97511272ba06ca546db8d5f84e980a935dbdd85c43ba8801220fdd8da4
 
 通过Push Kit更新实况窗的流程如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/l2LxdzfTSwq7wt9-hER5OA/zh-cn_image_0000002798152738.png?HW-CC-KV=V1&HW-CC-Date=20261201T092039Z&HW-CC-Expire=31536000000&HW-CC-Sign=4408838280503DD43804F405192A0BC75104B3813484A0535391000D5F413EFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/PJROWl3wQuKyUm4BFp3zEA/zh-cn_image_0000002801308168.png?HW-CC-KV=V1&HW-CC-Date=20261209T043844Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9364131011BA250FE7D0F4D68D695961816AFC43735BD23117D1D77BA30C85)
 
 1. 使用Push Kit，获取Push Token。
 2. 使用Live View Kit创建实况窗成功后，开发者需要将实况窗id、pushToken、实况窗场景event以及业务服务的相关的状态属性保存到业务服务端。

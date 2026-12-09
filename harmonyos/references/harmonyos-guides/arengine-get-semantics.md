@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-get-
 title: 识别平面语义（ArkTS）
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 平面语义 > 识别平面语义（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6ff5ce603de60e09e99e30e6ef8587549a50002f2219890eefda2c72390f2a2e
+scraped_at: 2026-12-09T12:38:27+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:f454452433eb89b73617e16f1e7307030efecefd24e3dd33b487fe2be0c3b28e
 ---
 
 本章节给出了关键开发步骤，完整代码可以参考[示例代码](https://gitcode.com/HarmonyOS_Samples/arengine_samplecode_clientdemo_arkts)。
@@ -136,6 +136,7 @@ struct ARTarget {
 
   private initARView(): void {
     Scene.load().then(async (scene) => {
+      const setSemanticMode: number = 3; // 平面识别语义掩码
       let context = new arViewController.ARViewContext();
       context.scene = scene;
       context.callback = new ARViewCallbackImpl();
@@ -143,7 +144,7 @@ struct ARTarget {
         type: arEngine.ARType.WORLD,
         planeFindingMode: arEngine.ARPlaneFindingMode.HORIZONTAL_AND_VERTICAL,
         powerMode: this.params?.powerMode,
-        semanticMode: arEngine.ARSemanticMode.PLANE,
+        semanticMode: setSemanticMode,
         poseMode: this.params?.poseMode,
         depthMode: this.params?.depthMode,
         meshMode: this.params?.meshMode,

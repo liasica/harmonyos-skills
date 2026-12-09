@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (ImageCreator)
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > ArkTS API > @ohos.multimedia.image (图片处理) > Interface (ImageCreator)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ceec182f62c79b3c6176d698c56a91bd7285999531768fb10c5b1d9b12c45bfa
 ---
 

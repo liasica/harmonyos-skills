@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (MakerNoteHuaweiMetadata)
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > ArkTS API > @ohos.multimedia.image (图片处理) > Class (MakerNoteHuaweiMetadata)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c07d5e4f996a4ae41c541febe021a583937c1d7d3c88ba7eca456b280fd5e47c
 ---
 

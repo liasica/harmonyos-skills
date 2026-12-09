@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohip
 title: OH_IPC_MessageOption
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 结构体 > OH_IPC_MessageOption
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:55+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f9a1d9cb8f8113955f2d468432899f0325ebf5e824068eee898af1ce881d1bf6
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_asym_cipher.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_asym_cipher.h
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:21+08:00
-doc_updated_at: 2026-09-14
-content_hash: sha256:c481f592ed15f5989e2b7fecafadb4d20f170f2c2b5500e296de5bd150fa5cb9
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:4781eda09427cfc14ee13a3ecdf8246052fe7a143cee91b6d37b3d65997611bf
 ---
 
 ## 概述
@@ -41,14 +41,14 @@ content_hash: sha256:c481f592ed15f5989e2b7fecafadb4d20f170f2c2b5500e296de5bd150f
 
 | 名称 | 描述 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymCipher\_Create(const char \*algoName, OH\_CryptoAsymCipher \*\*ctx)](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_create) | 根据给定的算法名称创建非对称加解密上下文。  注意：创建的资源必须通过[OH\_CryptoAsymCipher\_Destroy](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymCipher\_Create(const char \*algoName, OH\_CryptoAsymCipher \*\*ctx)](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_create) | 根据给定的算法名称创建非对称加解密上下文。  注意：创建的资源必须通过[OH\_CryptoAsymCipher\_Destroy()](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_destroy)销毁。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoAsymCipher\_Init(OH\_CryptoAsymCipher \*ctx, Crypto\_CipherMode mode, OH\_CryptoKeyPair \*key)](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_init) | 使用给定的加解密模式和密钥初始化非对称加解密上下文。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoAsymCipher\_Final(OH\_CryptoAsymCipher \*ctx, const Crypto\_DataBlob \*in, Crypto\_DataBlob \*out)](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final) | 结束加解密操作。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoAsymCipher\_Final(OH\_CryptoAsymCipher \*ctx, const Crypto\_DataBlob \*in, Crypto\_DataBlob \*out)](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final) | 结束加解密操作。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [void OH\_CryptoAsymCipher\_Destroy(OH\_CryptoAsymCipher \*ctx)](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_destroy) | 销毁非对称加解密上下文。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSm2CiphertextSpec\_Create(Crypto\_DataBlob \*sm2Ciphertext, OH\_CryptoSm2CiphertextSpec \*\*spec)](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_create) | 创建SM2密文规格。  注意：创建的资源必须通过[OH\_CryptoSm2CiphertextSpec\_Destroy](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_destroy)销毁。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSm2CiphertextSpec\_GetItem(OH\_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec\_item item, Crypto\_DataBlob \*out)](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem) | 获取SM2密文的指定项。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSm2CiphertextSpec\_Create(Crypto\_DataBlob \*sm2Ciphertext, OH\_CryptoSm2CiphertextSpec \*\*spec)](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_create) | 创建SM2密文规格。  注意：创建的资源必须通过[OH\_CryptoSm2CiphertextSpec\_Destroy()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSm2CiphertextSpec\_GetItem(OH\_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec\_item item, Crypto\_DataBlob \*out)](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem) | 获取SM2密文的指定项。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoSm2CiphertextSpec\_SetItem(OH\_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec\_item item, Crypto\_DataBlob \*in)](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_setitem) | 设置SM2密文规格的指定项。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSm2CiphertextSpec\_Encode(OH\_CryptoSm2CiphertextSpec \*spec, Crypto\_DataBlob \*out)](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode) | 将SM2密文规格编码为DER格式密文。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSm2CiphertextSpec\_Encode(OH\_CryptoSm2CiphertextSpec \*spec, Crypto\_DataBlob \*out)](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode) | 将SM2密文规格编码为DER格式密文。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [void OH\_CryptoSm2CiphertextSpec\_Destroy(OH\_CryptoSm2CiphertextSpec \*spec)](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_destroy) | 销毁SM2密文规格。 |
 
 ## 枚举类型说明
@@ -84,7 +84,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Create(const char *algoName, OH_CryptoAsym
 
 根据给定的算法名称创建非对称加解密上下文。
 
-注意：创建的资源必须通过[OH\_CryptoAsymCipher\_Destroy](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoAsymCipher\_Destroy()](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_destroy)销毁。
 
 **起始版本：** 20
 
@@ -103,7 +103,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Create(const char *algoName, OH_CryptoAsym
 
 **参考：**
 
-[OH\_CryptoAsymCipher\_Init](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_init) 初始化非对称加解密上下文。
+[OH\_CryptoAsymCipher\_Init()](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_init) 初始化非对称加解密上下文。
 
 ### OH\_CryptoAsymCipher\_Init()
 
@@ -133,7 +133,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_Ciph
 
 **参考：**
 
-[OH\_CryptoAsymCipher\_Final](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final) 结束加解密操作。
+[OH\_CryptoAsymCipher\_Final()](capi-crypto-asym-cipher-h.md#oh_cryptoasymcipher_final) 结束加解密操作。
 
 ### OH\_CryptoAsymCipher\_Final()
 
@@ -145,7 +145,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Cryp
 
 结束加解密操作。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 20
 
@@ -191,7 +191,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob *sm2Cipherte
 
 创建SM2密文规格。
 
-注意：创建的资源必须通过[OH\_CryptoSm2CiphertextSpec\_Destroy](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoSm2CiphertextSpec\_Destroy()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_destroy)销毁。
 
 **起始版本：** 20
 
@@ -210,9 +210,9 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob *sm2Cipherte
 
 **参考：**
 
-[OH\_CryptoSm2CiphertextSpec\_GetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem) 获取SM2密文的指定项。
+[OH\_CryptoSm2CiphertextSpec\_GetItem()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_getitem) 获取SM2密文的指定项。
 
-[OH\_CryptoSm2CiphertextSpec\_SetItem](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_setitem) 设置SM2密文规格的指定项。
+[OH\_CryptoSm2CiphertextSpec\_SetItem()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_setitem) 设置SM2密文规格的指定项。
 
 ### OH\_CryptoSm2CiphertextSpec\_GetItem()
 
@@ -224,7 +224,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec 
 
 获取SM2密文的指定项。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 20
 
@@ -270,7 +270,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec 
 
 **参考：**
 
-[OH\_CryptoSm2CiphertextSpec\_Encode](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode) 将SM2密文规格编码为DER格式密文。
+[OH\_CryptoSm2CiphertextSpec\_Encode()](capi-crypto-asym-cipher-h.md#oh_cryptosm2ciphertextspec_encode) 将SM2密文规格编码为DER格式密文。
 
 ### OH\_CryptoSm2CiphertextSpec\_Encode()
 
@@ -282,7 +282,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *
 
 将SM2密文规格编码为DER格式密文。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 20
 

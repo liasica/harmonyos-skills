@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drm-
 title: DRM_Statistics
 breadcrumb: API参考 > 媒体 > DRM Kit（数字版权保护服务） > C API > 结构体 > DRM_Statistics
 category: harmonyos-references
-scraped_at: 2026-09-18T06:51:00+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:43:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4d115e88fa9f5ffa5055df3bd1c7a6b5aa82faa8908ad6aa37684a8cca208353
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohau
 title: OH_AudioCapturer_Callbacks_Struct
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 结构体 > OH_AudioCapturer_Callbacks_Struct
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:21+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:52+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ffd4e4a632bc8c82af902183c63a890b09874b4bbdce9c46305a79097d237dbd
 ---
 

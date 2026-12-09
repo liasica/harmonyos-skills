@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 上传券预存Code
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 券批次 > 上传券预存Code
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:36+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a15df1ca3aea4a21f9a82fe7cef17f8c602ac52b65e79b8fd539d781b052e7c2
 ---
 

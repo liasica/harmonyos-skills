@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-project-a
 title: 工程问答
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 智能问答 > 工程问答
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:27+08:00
+scraped_at: 2026-12-09T12:39:27+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:044017414471675ddeef643dc8c04a51d05f9ff69e76ffe9e3bc1eca98dd24a3
+content_hash: sha256:5698903a930231cb966eb37d1caffa2cf42604a00f01ca62d94bdf9290a5555e
 ---
 
 从DevEco Studio 6.1.0 Beta2 版本开始，CodeGenie 新增工程问答能力。工程问答能够基于当前本地工程进行代码理解与分析，帮助开发者快速完成代码检索、定位和解读等工作。系统可自动分析工程结构，精准定位文件、类、函数、变量、常量、UI 元素等代码实体，并针对开发者提出的问题给出准确回答。
@@ -14,28 +14,28 @@ content_hash: sha256:044017414471675ddeef643dc8c04a51d05f9ff69e76ffe9e3bc1eca98d
 
 ## 调用MCP工具
 
-1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/9pXM33ruRQSwgYDRIg5mcA/zh-cn_image_0000002821823493.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=219F1CB3D7A643F9BF176AC8C5A8E9BE716585F8D814F59EF0187D29D8AEA60D "点击放大")按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/eWll5Q_ORKOBHz_lnhGy4A/zh-cn_image_0000002792863580.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2265DCF51B1E1DBCA29F5C508028B17B2D31B7A2B604F32AA9DBF003061E71)按钮，选择**MCP > MCP Market**。
+1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/FhXqTnxYSO69G3LEbiCNOQ/zh-cn_image_0000002821823493.png?HW-CC-KV=V1&HW-CC-Date=20261209T043927Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A40CAA135FA1DE32CD9FC0EF182A11FC9AF056B138CBFE62CB3E6AE516C838 "单击放大")按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1SRokuVbTMCcCNVFhm7xsA/zh-cn_image_0000002792863580.png?HW-CC-KV=V1&HW-CC-Date=20261209T043927Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4B169FE36CE39395580FEE57BFB5E32376016672FF54D9022C7A29BBA19F84)按钮，选择**MCP > MCP Market**。
 2. 添加和开启所需的MCP工具。
-3. 返回到CodeGenie首页，在对话区域输入“**/**”，在弹出的菜单中选择“**Project** ”，输入所需的描述，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/iZAUqsULQSK8Sgb7dQmOJg/zh-cn_image_0000002793023552.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C04B78BD1D3CDB9EB56B73EF39808D4AEC1EB7E7FE47F97D8766620FB89C041)发送后等待回复。
+3. 返回到CodeGenie首页，在对话区域输入“**/**”，在弹出的菜单中选择“**Project** ”，输入所需的描述，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/acAyiL9NRba-mXZIhuY4HA/zh-cn_image_0000002793023552.png?HW-CC-KV=V1&HW-CC-Date=20261209T043927Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3380D5385FF288EA1D0876A42A228221A1AAB50B0E25E8D668686B7E4EDE7D4)发送后等待回复。
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/yeUWzJqMSIOG_CHVbAY_vw/zh-cn_image_0000002821823501.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72A3A40AC5C6D073C933C9BEEE70BD705D1AFADF0B082F3829A089C0BF1BAA9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/l_IAXDjJT1-NdEaihEicKQ/zh-cn_image_0000002821823501.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043927Z&HW-CC-Expire=31536000000&HW-CC-Sign=00380F50F851F44337C6F7EBD6D34D6A7ABA011A0DBF3E64F9DC8E1E2B85E931 "单击放大")
 
 ## 调用LSP工具
 
-在对话区域输入“**/**”，在弹出的菜单中选择“**Project** ”，输入所需的描述，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Mqc_VtUqTGqPyQkeJghwTA/zh-cn_image_0000002792863588.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B3E46FBA5DCE1FC89372650B4DDF614ED819277A300AFBFB1A1CA3917A954F3)发送后等待回复。
+在对话区域输入“**/**”，在弹出的菜单中选择“**Project** ”，输入所需的描述，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/l5Oa5xq4SGC3NVFj3rMKig/zh-cn_image_0000002792863588.png?HW-CC-KV=V1&HW-CC-Date=20261209T043927Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA562CDE9E636F910D5962651F58C9E51B82B4E206F4D4DE869835AC3DD4848)发送后等待回复。
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/u-lupYDPQvqZ2GRBulUjOw/zh-cn_image_0000002821743489.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C448BC24B155264D2692BD29531425536A82869F2643651780A8730001028B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Nv7h8eueRUCHG_q2iVLVHQ/zh-cn_image_0000002821743489.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043927Z&HW-CC-Expire=31536000000&HW-CC-Sign=18AC925C035941D04B0479C70F014345899E2A70A707B8F60742420C3E9169F2 "单击放大")
 
 ## 语义检索
 
 1. 在菜单栏点击**File > Settings...（macOS为DevEco Studio > Preferences/Settings） > CodeGenie > General**，勾选Project Semantic Index下的**Enable**选项。
 2. 点击**Apply**或点击**OK**，开启语义检索功能。
-3. 在对话区域输入“**/**”，在弹出的菜单中选择“**Project** ”，输入所需的描述，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/hsFoHAaOQSK1kA6DFytHUw/zh-cn_image_0000002793023558.png?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=93ACBA0E0450F5744928DD4A05DAF306D4E82A1F58F576EABEE6692F8C2061C0)发送后等待回复。
+3. 在对话区域输入“**/**”，在弹出的菜单中选择“**Project** ”，输入所需的描述，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/X8W4K2OTSyOprXRiDXcjPQ/zh-cn_image_0000002793023558.png?HW-CC-KV=V1&HW-CC-Date=20261209T043927Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FE88786606239D7E881D2C09B3D2659AECEA5D47E26F8B2F706E5E4A85ED741)发送后等待回复。
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/eZvdYBa0QBq51gw9Ov7j9A/zh-cn_image_0000002821743497.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092127Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0FE5613EA3400ABFFBD5B6283F4CA4127233B8FF885BEB90F99EB04F3E81E9F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/9VDMoeraR4-5T5dBVY9heg/zh-cn_image_0000002821743497.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043927Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EB435AC9046AFDD460BA0218C83823CC92350A85DE6DE68915C161F4D37EE90 "单击放大")

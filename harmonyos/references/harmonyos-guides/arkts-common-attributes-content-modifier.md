@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 内容修改器 (ContentModifier)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > Modifier机制 > 内容修改器 (ContentModifier)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:20+08:00
+scraped_at: 2026-12-09T12:37:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8d094c03395e7bf41f7888574103a5ab8bc802c65904eaaab9f4d9b152c4e28d
+content_hash: sha256:406e01c0e81977082e73dc2d901795a0c2668e072c8f06bb48212938fc4694c4
 ---
 
 当开发者期望自定义组件的内容区时，比如Checkbox的内部显示一个五角星等场景时，可以使用此功能。
@@ -104,4 +104,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/MV7vAad4Q2yJEHJJvkxLMA/zh-cn_image_0000002826631503.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A16FA01D963754B44AA771816A534CCDBEE54E199AF1E3AC0D75D31A44CF4C45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/UONUmzs_TmattzRoLtcNjw/zh-cn_image_0000002829706893.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3232D4A2211F4E096927B7D9EFB0F121EE9917001E8EB529187BE8EF94ADDE)

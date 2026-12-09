@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certmanager-c
 title: CA证书开发指导
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书管理服务 > CA证书开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
+scraped_at: 2026-12-09T12:37:54+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:896f2c20c820ccc49e80556c81ed1a598f975649bb971b6490aeb4b80c63733b
+content_hash: sha256:09e07d5200c39a68ddcb3446215e7b49c48e175caeb30b86ff281fac6964bad5
 ---
 
 在对其他实体（设备、服务器）的证书凭据进行校验时，您的应用需要使用CA证书。例如您的应用使用预置的CA证书对应用服务器的HTTPS证书链进行可信校验。根据通信实现方式的不同，证书信任的配置方案也存在差异，下面分两种典型场景说明：
@@ -14,13 +14,13 @@ content_hash: sha256:896f2c20c820ccc49e80556c81ed1a598f975649bb971b6490aeb4b80c6
 
 您的应用可以参考[Network Kit配置证书校验](http-request.md#配置证书校验)内容，利用Device Certificate Kit的系统CA证书、用户CA证书，对HTTPS证书链进行校验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/uUPSNancRkuBrC0KmgEFsw/zh-cn_image_0000002826512001.png?HW-CC-KV=V1&HW-CC-Date=20261201T091942Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEA4AE7CC18D7EEF0CF9FB909944FF73E92EE8BE59A3458CB1DEF601DC67C16A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/lRg9N4zcR-SkqdKLVr451w/zh-cn_image_0000002829747265.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=17EACA1C0B9B996A22218C0E014DE71FACFDBCC00DF3CA410A19810FEC1189A2)
 
 场景2：采用底层或自定义的安全协议进行通信。
 
 如果您的应用需要采用底层或自定义的安全协议与应用服务器进行通信，则您的应用可能需要从Device Certificate Kit读取系统CA证书和用户CA证书对服务器的证书链进行校验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/XDISriKXQ86YXIEkEeGTGQ/zh-cn_image_0000002798152002.png?HW-CC-KV=V1&HW-CC-Date=20261201T091942Z&HW-CC-Expire=31536000000&HW-CC-Sign=269CE12BA737DE98D6D622D71F2BE45083666AF112012F0EA56F85EC37495482)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/cB6ql3aQRUW3W9rXnK8HQg/zh-cn_image_0000002801307416.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6224F16112BD7BE92C20DA9DEBBB28A9556269E55E72FF84E942CE74654E8BD)
 
 Device Certificate Kit的CA证书管理功能包含如下能力：
 

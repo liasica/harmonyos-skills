@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-voice
 title: 可视可说接入方案
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 可视可说接入方案
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:57+08:00
+scraped_at: 2026-12-09T12:39:01+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:38de32a6990ac1b95038010ba274788c4defd0c09048616844cff75e97ea67db
+content_hash: sha256:e1e015715d9256dd383c67ae76eb668104e921395a277f5a2feed175cbd84c88
 ---
 
 ## 概述
@@ -39,7 +39,7 @@ HarmonyOS可视可说能力分为系统级和接入式两种方案，开发者�
 
 可视可说适配的整体交互流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/2N_xhZjoRICEl1EHfVOuHA/zh-cn_image_0000002826513113.png?HW-CC-KV=V1&HW-CC-Date=20261201T092057Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE1BE1053E6B143EDAD9F817F3173BB7E0950AED44562E6460157821532CBA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/lOPaVrWmSlShoVnFjlfHMw/zh-cn_image_0000002829748399.png?HW-CC-KV=V1&HW-CC-Date=20261209T043900Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B0ED5437F3D4DA3D6C7FA641070A697D2EE59B8112178165DCF7C53E9F1BAFB)
 
 1. **初始化**：用户唤醒语音助手后，语音助手通过Intents Kit向应用建立连接。
 2. **查询支持状态**：语音助手通过Intents Kit向应用查询当前页面是否支持可视可说。

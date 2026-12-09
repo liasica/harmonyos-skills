@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: namespace (locks)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.utils (ArkTS工具库) > namespace (locks)
 category: harmonyos-references
-scraped_at: 2026-09-15T07:04:27+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:40:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fcac0e3c7c5a86ba9d39443ec7b877018bdf0bd7149157fd93cf6a7544cdb78c
 ---
 

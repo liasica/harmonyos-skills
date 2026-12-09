@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 自定义事件拦截
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 交互事件分发控制 > 自定义事件拦截
 category: harmonyos-references
-scraped_at: 2026-11-19T09:50:50+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:40:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3ffc10476996c85308b927a73ce3be99825823bb33d9f663d8ef4d1b23fb6090
 ---
 

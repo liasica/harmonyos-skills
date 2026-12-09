@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 组件标识
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 基础属性 > 组件标识
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:55+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:586a22f26f58deffec01709a8b787ae20f570ee22788f650f0637e54fcb981c9
 ---
 

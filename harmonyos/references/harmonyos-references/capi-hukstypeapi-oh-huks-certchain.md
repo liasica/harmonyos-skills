@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-huks
 title: OH_Huks_CertChain
 breadcrumb: API参考 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > C API > 结构体 > OH_Huks_CertChain
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:28+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:63fab03e1c7e8586d16b869e9f8851ee6c83fae4a34903a3d44dfd69af1c06ad
 ---
 

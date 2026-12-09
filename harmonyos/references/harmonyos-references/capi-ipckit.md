@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ipck
 title: IPCKit
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 模块 > IPCKit
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:46+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:061aa3f92d6dc30a3fb14b758d65e44a34e32285cbdfdac056dca9c8a99c9b97
 ---
 

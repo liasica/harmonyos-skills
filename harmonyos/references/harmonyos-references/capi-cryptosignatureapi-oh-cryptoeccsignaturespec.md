@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: OH_CryptoEccSignatureSpec
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 结构体 > OH_CryptoEccSignatureSpec
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:22+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6ed47845a4ece1f2e2a583ac75c1b0828cec7bc897ad8b7857f15449bf756483
 ---
 

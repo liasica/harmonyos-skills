@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hilo
 title: HiLog
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 模块 > HiLog
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:41+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a7e7f838b40578b5cdd3438890904e322593528f65f885ca278ba35e058387aa
 ---
 

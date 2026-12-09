@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetooth.common (蓝牙common模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.bluetooth.common (蓝牙common模块)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:09+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:777a88d931a5e8b2276a21dd683cb5cea56529ce0e4dfc778d2d46571bcf7659
 ---
 

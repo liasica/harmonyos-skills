@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-upd
 title: updateManager（更新功能）
 breadcrumb: API参考 > 应用服务 > AppGallery Kit（应用市场服务） > ArkTS API > updateManager（更新功能）
 category: harmonyos-references
-scraped_at: 2026-09-24T06:55:14+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:43:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:125b9ed264429cdda5491152122f3ce90c7dddc89e2b903e248ed9490c829ac9
 ---
 

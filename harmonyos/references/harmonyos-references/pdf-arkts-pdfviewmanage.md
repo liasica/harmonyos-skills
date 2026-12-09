@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pdf-arkts
 title: pdfViewManager（PDF预览）
 breadcrumb: API参考 > 应用服务 > PDF Kit（PDF服务） > ArkTS API > pdfViewManager（PDF预览）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:38+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e2bd4111be7a9a759fa40017f71390c38271f0cca1ed080f7c11558eaf9aae59
 ---
 

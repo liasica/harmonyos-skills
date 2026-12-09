@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ime-kit-intro
 title: IME Kit简介
 breadcrumb: 指南 > 应用框架 > IME Kit（输入法开发服务） > IME Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:33+08:00
+scraped_at: 2026-12-09T12:37:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:4ae781bca3ea11ffd5c7a015333161f75548fc45b25a1906488ded87d35468d0
+content_hash: sha256:9bb8483d11cb2c325670ce23834bf5efa0e3d12afc954e926caedbc0cd72d812
 ---
 
 IME Kit负责建立编辑框所在应用与输入法应用之间的通信通道，确保两者可以共同协作提供文本输入功能，也为系统应用提供管理输入法应用的能力。
@@ -16,7 +16,7 @@ IME Kit提供输入法框架和输入法服务两类API。用于实现输入法�
 
 ## 框架原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/_1NDhKboQrmd9HOAPHUzzw/zh-cn_image_0000002826511927.png?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA58E5339CD331FDEB8B7452F59AC289990D2693C8684454D1A70CA4958F676)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/CcxHn0ATTpqemYlrp1CkzQ/zh-cn_image_0000002829747193.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2DD005B4B6A2484C70CCDF88A3EF267ECF9D8B921241DEE763E1B7DBFA0B642)
 
 ## 功能特点
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 属性更新器 (AttributeUpdater)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > Modifier机制 > 属性更新器 (AttributeUpdater)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:20+08:00
+scraped_at: 2026-12-09T12:37:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:669852978441afcd9616976d5845061827bdade8d17d1e214a1362f463be0501
+content_hash: sha256:b9d7772c0d240e38c4b161125cd9379a160b27901165c2d2e8cd7e92c84f79c5
 ---
 
 ## 概述
@@ -80,7 +80,7 @@ struct updaterDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/Oi8elPcDR_m-INa_exA84w/zh-cn_image_0000002826511565.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=913B1570E9E4FA2B72B1C4F5E189F392AB5F87BDD864A652B786D437DBEB9CEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/GJkImArUSG-_5VmPmFImWg/zh-cn_image_0000002829746839.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF994728B0F9D35432D28275A6E8E96334E52F9DFFB189A0B734D29034F5E89B)
 
 ## 通过modifier更新组件的构造参数
 
@@ -124,4 +124,4 @@ struct updaterDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/gLfGzjR9SuabDJUScCM4rg/zh-cn_image_0000002798151566.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=D70A49D71B9D3E4E40F5E98E7357AFEA1851920CE987D2DD38417360E0B36A5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/nlhqDnsUQXiCxDsc-Us7MQ/zh-cn_image_0000002801306986.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=065C2EA44D127C63F922124E9B2EAD9CDB4B4394D0961D48047971327E5428E0)

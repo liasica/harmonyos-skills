@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-k
 title: XEG_DDGIVolumeEntryParameters
 breadcrumb: API参考 > 图形 > XEngine Kit（GPU加速引擎服务） > C API > 头文件和结构体 > 结构体 > XEG_DDGIVolumeEntryParameters
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:49+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:40+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:15a002c370ec166dee0b57ff1babef6c2f81457e21994566663a7adbaaf23135
 ---
 

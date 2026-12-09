@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-native-
 title: 删除关键资产(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(C/C++) > 删除关键资产(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7274de328634af877e7ad5b6cadc6bc087866ba33b2eb51ebf41d3c3b8672bc3
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1639958b30cb15d598bd72e5ec766d1a327dd9b589747cfb3a7bf2df9d4d779c
 ---
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产删除接口的详细说明：[OH\_Asset\_Remove](../harmonyos-references/capi-asset-api-h.md#oh_asset_remove)。
+开发者可以查阅API文档，获取关键资产删除接口的详细说明：[OH\_Asset\_Remove()](../harmonyos-references/capi-asset-api-h.md#oh_asset_remove)。
 
 在删除关键资产时，关键资产属性的内容参数如下表所示：
 

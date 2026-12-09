@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 安全随机数生成(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 随机数 > 安全随机数生成(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:683d3ac4d4d9f4a6d65213e967a6cbbc0bb1cf0057b6e9f43ea3ff45399c8237
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:0b56af871e1e8233abbb1b0a7ba8c51542ff3fc35af4eb42bac5a6a60f3dd485
 ---
 
 **说明** 
@@ -40,9 +40,9 @@ content_hash: sha256:683d3ac4d4d9f4a6d65213e967a6cbbc0bb1cf0057b6e9f43ea3ff45399
 
 ## 开发步骤
 
-1. 调用[cryptoFramework.createRandom](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreaterandom)，生成随机数实例。
-2. （可选）设置DataBlob数据，调用[Random.setSeed](../harmonyos-references/js-apis-cryptoframework.md#setseed)，为随机数生成池设置种子。
-3. 设置指定字节长度，调用[Random.generateRandom](../harmonyos-references/js-apis-cryptoframework.md#generaterandom)或[Random.generateRandomSync](../harmonyos-references/js-apis-cryptoframework.md#generaterandomsync10)，生成安全随机数。
+1. 调用[cryptoFramework.createRandom()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreaterandom)，生成随机数实例。
+2. （可选）设置DataBlob数据，调用[Random.setSeed()](../harmonyos-references/js-apis-cryptoframework.md#setseed)，为随机数生成池设置种子。
+3. 设置指定字节长度，调用[Random.generateRandom()](../harmonyos-references/js-apis-cryptoframework.md#generaterandom)或[Random.generateRandomSync()](../harmonyos-references/js-apis-cryptoframework.md#generaterandomsync10)，生成安全随机数。
 
    指定字节长度范围为1~INT\_MAX。
 

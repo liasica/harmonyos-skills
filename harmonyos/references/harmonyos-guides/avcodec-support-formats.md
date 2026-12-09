@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avcodec-suppo
 title: AVCodec支持的格式
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > AVCodec支持的格式
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:54+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:c8ed2ed2c55ca10c600482e6f6bfb1351f5622f5d44af1412dd36918ec0ee550
+scraped_at: 2026-12-09T12:38:19+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a6cb25cf685831ced3a1d2c368588ba72c1073644b363b00ce879a52641e51b3
 ---
 
 音视频的编解码能力以及文件格式封装和解封装能力的支持情况，在不同平台存在能力和规格的差异。开发者可以通过[获取支持的编解码能力](obtain-supported-codecs.md)来获取实际的支持情况和规格情况。
@@ -159,8 +159,8 @@ DRM解密能力支持的解封装格式：mp4(H.264，H.265，AAC)、mpeg-ts(H.2
 | --- | --- | --- | --- |
 | mp4 | AVC（H.264）、HEVC（H.265） | AAC、MPEG（MP3） | jpg、png、bmp |
 | m4a | - | AAC | jpg、png、bmp |
-| mp3 | - | MPEG（MP3） | jpg |
 | amr | - | AMR(amrnb、amrwb) | - |
+| mp3 | - | MPEG（MP3） | jpg |
 | wav | - | G711mu(pcm-mulaw) 、raw(pcm) | - |
 | aac | - | AAC | - |
 | flac | - | Flac | jpg、png、bmp |

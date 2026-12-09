@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 概述
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网并发） > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:52+08:00
+scraped_at: 2026-12-09T12:38:02+08:00
 doc_updated_at: 2026-07-03
-content_hash: sha256:b7754b7a738a994f6cee73f1b41fb6a6cbc07a9217dc4ce8339198de35342e68
+content_hash: sha256:b7202cd53bc42d01882e2e3da1c43b8eb9822ba586d784f011cd7265833181e1
 ---
 
 从6.0.0(20)版本开始，支持连接迁移（多网并发）功能。
 
 多网并发是系统提供接口可以建立多个网络通路，应用发起多网请求后，系统依据业务场景决定并发组合和实施相应的并发管控，并对并发做收益度量。使用多网并发功能的原则是应用申请（受限权限）、系统管控、最小化使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/fh_GSsZGTlujcn0JIYsuhQ/zh-cn_image_0000002797992152.png?HW-CC-KV=V1&HW-CC-Date=20261201T091951Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85DC57C54167EE301497807DEB5DC29A5E621EE0CD4A56685D8D60FEF074321)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/3z1srDesSVKu4PZGvPqJ0Q/zh-cn_image_0000002801147546.png?HW-CC-KV=V1&HW-CC-Date=20261209T043802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D5424CD4D79D24FFE5A431930C0CC8BD82DF63D1E5B48305A78D484F266163D)
 
 其中各步骤功能如下：
 

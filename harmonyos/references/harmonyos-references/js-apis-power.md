@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.power (系统电源管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.power (系统电源管理)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:35:03+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:42:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3430f4b080b2b1a35921cacdd90dc2f91922e2c4614d85f553ff70189a8fb345
 ---
 

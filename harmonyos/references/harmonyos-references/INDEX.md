@@ -1,6 +1,6 @@
 # API 参考（harmonyos-references）
 
-共 4851 篇文档。
+共 4861 篇文档。
 
 - [AuthenticationExtensionsClientOutputs](_authentication_extensions_client_outputs.md)
 - [FIDO2_AttestationFormatsArray](_f_i_d_o2___attestation_formats_array.md)
@@ -2379,6 +2379,13 @@
 - [workout_dict_data.h](capi-workout-dict-data-h.md)
 - [Workout](capi-workout.md)
 - [xcomponent.h](capi-xcomponent-h.md)
+- [ArkTS API](car-api-references.md)
+- [Car Kit（车服务）](car-api.md)
+- [naviTurnMode](car-appendix-naviturnmode.md)
+- [trafficLane](car-appendix-trafficlane.md)
+- [附录](car-appendix.md)
+- [navigationInfoMgr（导航信息管理）](car-navigationinfomgr.md)
+- [smartMobilityCommon (智慧出行场景)](car-smartmobilitycommon.md)
 - [基础组件](card-comp-basic-comp.md)
 - [容器组件](card-comp-container-comp.md)
 - [框架说明](card-comp-framework-overview.md)
@@ -2592,6 +2599,7 @@
 - [日历服务错误码](errorcode-calendarmanager.md)
 - [Camera错误码](errorcode-camera.md)
 - [Canvas组件错误码](errorcode-canvas.md)
+- [ArkTS API错误码](errorcode-car.md)
 - [证书错误码](errorcode-cert.md)
 - [证书管理错误码](errorcode-certmanager.md)
 - [证书管理对话框错误码](errorcode-certmanagerdialog.md)
@@ -3189,6 +3197,8 @@
 - [@ohos.telephony.call (拨打电话)](js-apis-call.md)
 - [@ohos.multimedia.camera (相机管理)](js-apis-camera.md)
 - [@ohos.multimedia.cameraPicker (相机选择器)](js-apis-camerapicker.md)
+- [@hms.carService.audio (车载音频控制)](js-apis-car-service-audio-control.md)
+- [@hms.carService.carControl (车辆控制)](js-apis-car-service-car-control.md)
 - [@ohos.nfc.cardEmulation (标准NFC-cardEmulation)](js-apis-cardemulation.md)
 - [@ohos.security.cert (证书模块)](js-apis-cert.md)
 - [@ohos.security.certManager (证书管理模块)](js-apis-certmanager.md)
@@ -4222,7 +4232,7 @@
 - [模块](pen-module.md)
 - [PointPredictor（报点预测功能）](pen-pointpredictor.md)
 - [结构体](pen-struct.md)
-- [StylusFrameBoost（手写笔跟手性加速功能）](pen-stylusframeboost.md)
+- [StylusFrameBoost (跟手性加速功能)](pen-stylusframeboost.md)
 - [stylusInteraction (手写笔交互功能)](pen-stylusinteraction.md)
 - [Performance Analysis Kit（性能分析服务）](performance-analysis-api.md)
 - [已停止维护的接口](performance-analysis-arkts-dep.md)

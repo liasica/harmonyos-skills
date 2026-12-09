@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-styl
 title: styled_string.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > styled_string.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:48+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:36dee68676197a95a109d790b66b4fbe565341bf3a9898b2923de58797844a24
 ---
 

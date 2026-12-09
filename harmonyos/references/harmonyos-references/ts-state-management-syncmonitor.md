@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-
 title: "@SyncMonitor：状态变量修改同步监听"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > 状态管理V2装饰器 > @SyncMonitor：状态变量修改同步监听
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:30+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:77c122e2980dd4fc4672d855de4851f5049a8230d678e1d53de039b6af3372f1
 ---
 

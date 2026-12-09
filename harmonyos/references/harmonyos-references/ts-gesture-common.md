@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gestur
 title: 手势公共接口
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 手势公共接口
 category: harmonyos-references
-scraped_at: 2026-10-31T07:35:12+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:40:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ef7a54268bf2409b5caa840e06892b57a30383c4c8bf47232da776acfb293bf8
 ---
 

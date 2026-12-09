@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-mult
 title: 多维信息整体朗读
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 多维信息整体朗读
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:03+08:00
+scraped_at: 2026-12-09T12:37:20+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:9d6c71634e19636df64e38da883b67c2ab89efe6d8edde18e2c3cc392ae83559
+content_hash: sha256:1de4926ddcee5e7abb5721c422658e3915b15cdc9bb7595c659eeac3e721426d
 ---
 
 ## 设计场景
 
 如果应用展示的是多维信息，还可能出现“嵌套组”的情况。在嵌套组中，应避免两个可获焦对象的功能或朗读内容产生重复。比如下图的天气卡片，父控件已朗读了时间和地点信息，子控件获取到焦点时又分别朗读了相同的信息，导致内容重复朗读；不同焦点的重复朗读会额外增加用户的操作步骤，焦点控制杂乱，这些对同一个信息结构的完整描述应该统一标注在这几个子控件的父控件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/o380-H-3So-MPOr3QuPAag/zh-cn_image_0000002826630707.png?HW-CC-KV=V1&HW-CC-Date=20261201T091903Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB35B5FC6727E36EB3280B75F8CDB6DA34CA14D28AAB44A776739AFFDB376F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/9LMJxVp9QZOm0t7nxF5ZCQ/zh-cn_image_0000002829706101.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DDEA6C4D37834063BCC69B5ABC48BEC49C31000CA0B61F804C4CEFE718186EA)
 
 ## 开发流程
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-t
 title: "@ohos.multimodalInput.touchEvent (触屏输入事件)"
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > ArkTS API > @ohos.multimodalInput.touchEvent (触屏输入事件)
 category: harmonyos-references
-scraped_at: 2026-09-18T06:50:20+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:42:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c1802d1042089cf85c57fbfe4d79f5871882733ab12b35e91a6bc3ea7e776f94
 ---
 

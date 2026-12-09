@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: 刷新用户级凭证
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > REST API > 开放接口调用凭证 > 刷新用户级凭证
 category: harmonyos-references
-scraped_at: 2026-10-29T08:02:31+08:00
-doc_updated_at: 2026-10-28
+scraped_at: 2026-12-09T12:43:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:24092f0ecb0f52511c0fc33e1a34312d6a8969d28fabd0bd9bfb7a38b16ebb80
 ---
 

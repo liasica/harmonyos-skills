@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: Context (Stage模型的上下文基类)
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > Context (Stage模型的上下文基类)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:51+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:b09f6d739b8294ddeaa942981f2c1f239ef9e25df2c2d38f1701e23a8289be19
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7c24418051cf894eef1bea5a725d1ed1bbcba04a0a058f914ea750d0a97956d0
 ---
 
 Context是Stage模型的上下文基类，主要用于访问特定应用程序的资源，以及执行应用级操作的回调。
@@ -19,10 +19,10 @@ Context是Stage模型的上下文基类，主要用于访问特定应用程序�
 
 * 不同类型Context的继承关系如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/qqGPxicDRCiFE0vn9emriQ/zh-cn_image_0000002797993286.png?HW-CC-KV=V1&HW-CC-Date=20261201T092150Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D677C850C1ED8544A5FD023F840FA4D98894D1EAE21DFDECF10680E15F272BE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/m8Jj-XK-Spiq_fFx7wMbnA/zh-cn_image_0000002801148702.png?HW-CC-KV=V1&HW-CC-Date=20261209T043948Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A2BA4AA589347DE6C864A3BDB1C0944F180AF06DB8D35DE23E856A64BC7FA12)
 * 不同类型Context的持有关系如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/iWPCIRbYTauZrX7C-qd3LQ/zh-cn_image_0000002826633157.png?HW-CC-KV=V1&HW-CC-Date=20261201T092150Z&HW-CC-Expire=31536000000&HW-CC-Sign=0962B9D88513A06C461C651DC0F73DC18675CA8708767ACC6B29BA8C8527DE45)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/hY_HgxbnQam_N6kTiREO0w/zh-cn_image_0000002829708557.png?HW-CC-KV=V1&HW-CC-Date=20261209T043948Z&HW-CC-Expire=31536000000&HW-CC-Sign=268C86C6460D0A6DD7538CDACDAD0A6CBF8CA1F7600BCE17A443EBD7B8ECB987)
 
 **说明** 
 

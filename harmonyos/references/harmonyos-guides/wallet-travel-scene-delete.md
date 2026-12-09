@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-travel
 title: 删除出行凭证
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 出行凭证 > 开发场景 > 删除出行凭证
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:51+08:00
+scraped_at: 2026-12-09T12:38:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fea088575b2b612f13ab9600d97f39dca42444f78c5f6927e9e79211155af281
+content_hash: sha256:8eba7ece8777f6c6301bf08fe56dfe1bbc69d9f205faaf8c65f91054eed5a9d6
 ---
 
 用户主动删除，将出行凭证从钱包中移除。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/42rRSleKSuaEwE3iNoF0qg/zh-cn_image_0000002826512991.png?HW-CC-KV=V1&HW-CC-Date=20261201T092051Z&HW-CC-Expire=31536000000&HW-CC-Sign=78985959D85DF200B805B9016F9E0694AFA9516B05E00831DEDB071880B09798)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/qwXbArFVQHyKXhv8MrnM5w/zh-cn_image_0000002829748279.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=15EA3BDB62CF6361DFEBAB60C6B47BC8C6C9FAB51F58E837A2581CC428D65D06)
 
 ## 服务端开发
 

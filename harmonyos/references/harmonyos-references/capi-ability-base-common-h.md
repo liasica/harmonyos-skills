@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-abil
 title: ability_base_common.h
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > C API > 头文件 > ability_base_common.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:36+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:51+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b4caeb9326b1fa607af07d9922b02eb8b27a2e020418f8e23400bb5c775d4d44
 ---
 

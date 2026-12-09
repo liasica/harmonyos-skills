@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/ide-changel
 title: 变更说明
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.0(12) > DevEco Studio > 变更说明
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:55+08:00
+scraped_at: 2026-12-09T12:37:14+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8107059a2be2f428c84cb482a53a0823131d142e23debb4996f8b0bf279454fc
+content_hash: sha256:4ee5378bbcf1c2c9809975fa3fdc26e23135d295b4c67a642a747e205eab53d2
 ---
 
 ## 5.0.3.814至5.0.3.900
@@ -83,7 +83,7 @@ async function attachAbility(bundleName: string) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/CbT4p0kXQQCtY4q0nJCyzA/zh-cn_image_0000002336528273.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=182337D0394A10C0B64D225436200574A4D0B9C73650803EEBD1141F0BD571A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/GDlBOttRQQa93mDEjg6QQQ/zh-cn_image_0000002336528273.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E51F0C73A6A89FFE198440C2B550F75E95BF6F71EA59F3C729E53963E7D1E60)
 
 ## 5.0.3.706至5.0.3.800
 
@@ -142,7 +142,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
     ```
   + 如果工程级build-profile.json5文件的useNormalizedOHMUrl字段为true，则oh-package.json5中依赖的包使用的别名需要和依赖包的oh-package.json5的name保持一致，否则编译会报错。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fMkLmd4YSlyy8L6Flzw0NA/zh-cn_image_0000002336448501.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B07278352502CDA81CDA9C35D77D5E5499179352828E76608726AA2F3A436CD "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/vjcZEX0QQIOB6KTc309zfw/zh-cn_image_0000002336448501.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2CEFE2D326EC9F6850D14BAA4973FDAB47BF8CB5A66E7FEDC7F28C2BA32864B "点击放大")
 * 新建工程时，默认构建[字节码格式的HAR](../harmonyos-guides-V5/ide-hvigor-build-har-V5.md#section179161312181613)。
 
 **适配指导**
@@ -194,7 +194,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 
 打开历史工程，请根据DevEco Studio提示进行操作，点击Enable按钮，配置完成后会在obfuscation-rules.txt文件中增加四项推荐的混淆规则。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/SEoITtg3QHmnxMDCzGL06g/zh-cn_image_0000002302688922.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FC63FB80624230FE2BFD724D837C6E0EE5C28A17F663236C32603FFC5DB1C53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0VyCTzVqSnyiz2IpbzM6sg/zh-cn_image_0000002302688922.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF022EA1194EF314FB35FB3CEF769FDB1E794E25E192333206924C6C754EA4F)
 
 ## 5.0.3.500至5.0.3.502
 

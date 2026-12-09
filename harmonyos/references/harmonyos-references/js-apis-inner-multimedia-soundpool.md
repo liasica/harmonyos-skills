@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: SoundPool (音频池)
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > multimedia > SoundPool (音频池)
 category: harmonyos-references
-scraped_at: 2026-09-25T07:13:20+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:43:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6abacfcf7d77489e2389591811ff7c51694aa188b27caec465559b6231a7322b
 ---
 

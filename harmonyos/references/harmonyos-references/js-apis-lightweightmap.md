@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-l
 title: "@ohos.util.LightWeightMap (非线性容器LightWeightMap)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.LightWeightMap (非线性容器LightWeightMap)
 category: harmonyos-references
-scraped_at: 2026-09-21T06:20:20+08:00
-doc_updated_at: 2026-09-20
+scraped_at: 2026-12-09T12:40:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bb7aed89b96c59af1170412a2737a246958d8c8bc6905ba6d5407ce2e2aa54e2
 ---
 

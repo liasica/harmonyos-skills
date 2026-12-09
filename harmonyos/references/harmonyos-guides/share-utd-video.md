@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-utd-vid
 title: 分享视频
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 系统分享 > 常见分享场景 > 分享视频
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:49+08:00
+scraped_at: 2026-12-09T12:38:54+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:6a038c18db9ebd3ef8263b412b9c43633617d9ba6736b39ea8bce87806b6f1c5
+content_hash: sha256:001cf1391a3fcf21f5372611950965c66b2bb84fc44cb250ae16c4f66378ff38
 ---
 
 视频类型分享支持将一个或多个视频分享到目标设备/目标应用。
@@ -13,7 +13,7 @@ content_hash: sha256:6a038c18db9ebd3ef8263b412b9c43633617d9ba6736b39ea8bce87806b
 * 目标设备接收时，视频会保存到图库中。
 * 目标应用接收时，可便捷地处理视频内容。例如：将一个视频分享给畅连，发送给畅连好友。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-qHIL6W1SSWg7XqHaNGADg/zh-cn_image_0000002797993022.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=7671F6A5D77E2744B21EC10DD142EA366F4BE8C425487BFF6A3F71CB7BB8C26C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/zFTglQ1STHeFXQ9fQuNlEA/zh-cn_image_0000002801148440.png?HW-CC-KV=V1&HW-CC-Date=20261209T043854Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C9C6B67279D2A3189B0AFCFACDFB96C0658A83A3089FA6D237393C0C69DD5E8)
 
 ## 开发步骤
 

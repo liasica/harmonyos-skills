@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: NodeAdapter错误码
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > 错误码 > UI界面 > NodeAdapter错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:66ea01e68746e0e31c1fa11e76ce87032626f627098ca48618c234ecbbe7d3b0
 ---
 

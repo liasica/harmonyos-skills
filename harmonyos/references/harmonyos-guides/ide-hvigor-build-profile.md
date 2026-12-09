@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-bu
 title: 模块级build-profile.json5文件
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 配置文件 > 模块级build-profile.json5文件
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:21+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:34a97918a922a4c240a7068c3aaee0e831e18830eb64c2927a4c7902c64271bf
+scraped_at: 2026-12-09T12:39:21+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6aa30caaa00e27dafea4ea6cf32382322f12bea617e8737996fd3e078cb6ab5f
 ---
 
 ## 配置文件结构
@@ -774,7 +774,7 @@ removePermissions字段示例：
 "buildOption": {
   "removePermissions": [
     {
-      "name": "ohos.permission.ABILITY_BACKGROUND_COMMUNICATION"
+      "name": "ohos.permission.USE_BLUETOOTH"
     },
     {
       "name": "ohos.permission.ACCELEROMETER"

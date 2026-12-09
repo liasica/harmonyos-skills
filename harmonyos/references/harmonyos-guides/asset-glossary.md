@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-glossar
 title: Asset Store Kit术语
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:28+08:00
-doc_updated_at: 2026-06-12
-content_hash: sha256:03fd27b268fe3fcefac208bdc284d5764876cb448b600f6ee30400a7628792d9
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d569acc5d7a2ab6b431a7e4aba7e0932f35c1159ff955cf6abe754e66a3af37f
 ---
 
 ## A
@@ -22,7 +22,7 @@ content_hash: sha256:03fd27b268fe3fcefac208bdc284d5764876cb448b600f6ee30400a7628
 
 ### Challenge；挑战值
 
-[preQuery](../harmonyos-references/js-apis-asset.md#assetprequery)接口返回的用于用户认证的随机值。
+[preQuery()](../harmonyos-references/js-apis-asset.md#assetprequery)接口返回的用于用户认证的随机值。
 
 ## I
 

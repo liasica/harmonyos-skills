@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ipc-
 title: ipc_error_code.h
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 头文件 > ipc_error_code.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:55+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5208c0aedae784ed8c8debc94ded01f5a85be93ff3b295af21256551574bf7d9
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/onlineauthent
 title: SOTER免密认证
 breadcrumb: 指南 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > 免密认证 > SOTER免密认证
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:45+08:00
+scraped_at: 2026-12-09T12:37:56+08:00
 doc_updated_at: 2026-09-24
-content_hash: sha256:051a051afe4dcf243b7dbcafa77344c41021d0149eee8fc20a83544e9ae0229d
+content_hash: sha256:171484d514397b128ed26e633d3b6b990d0ee66d3268d293ab4548885dd7c048
 ---
 
 SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设备上的传感器（如人脸传感器/指纹传感器）进行安全、高效的免密登录、免密支付等操作，当前已广泛应用于微信小程序/公众号、指纹支付等业务场景。
@@ -44,7 +44,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/jqYqtYJoQiqR1__mqiUgww/zh-cn_image_0000002798152038.png?HW-CC-KV=V1&HW-CC-Date=20261201T091945Z&HW-CC-Expire=31536000000&HW-CC-Sign=6106A767BF7AB3C1A198F94282C4208DE6A27E33E21488CDF6A7EF24C907D0F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/rZeA1FjwSIaREsgJZJn0lg/zh-cn_image_0000002801307452.png?HW-CC-KV=V1&HW-CC-Date=20261209T043756Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B3DCD00B7A0441F095FD6888F66C8EB93415C7BA611F9B250D5B04B5C3DC2FB)
 
 **生成应用密钥流程说明：**
 

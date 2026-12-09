@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-render
 title: Repeat
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > Repeat
 category: harmonyos-references
-scraped_at: 2026-11-04T08:33:19+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:40:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f9c23525b40ace1fded873bc44134297db3951e6071a29696ee4c35d62d4b2df
 ---
 

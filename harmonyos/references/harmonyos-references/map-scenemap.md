@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-scene
 title: sceneMap（场景化控件）
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > sceneMap（场景化控件）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:27+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9ea93e68de4bbbc45a3778d252e7dd2d8e5dc6005263626661d6ff47933ac77a
 ---
 

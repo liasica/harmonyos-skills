@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: PatternLock
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > PatternLock
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:47+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:ec0983fca97fb61064270875371214f41fd1d37e0faf4eaef89923a521e41346
+scraped_at: 2026-12-09T12:40:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9565c6196e92311f101eb4065e552690883a0670ec529ce69224a3a9218253bc
 ---
 
 图案密码锁组件，以九宫格图案的方式输入密码，用于密码验证场景。组件支持自定义九宫格尺寸、圆点及连线样式、选中/激活状态颜色等外观属性，支持密码输入过程中的实时反馈以及密码验证结果（正确/错误）的状态设置。手指在PatternLock组件区域按下时开始进入输入状态，手指离开屏幕时结束输入状态完成密码输入。
@@ -387,7 +387,7 @@ struct PatternLockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/URYZcab1SIGuf15eIPE55A/zh-cn_image_0000002826513817.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A6BD32FCEAFD7ADA58648EDC6AA582F8945F2948A892950B97124CB92D2E248)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/fP9HD9-ITUKjz3jU9bw2Ug/zh-cn_image_0000002829749101.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=88BD60E14254D813CE7E17021C4648B7AB7E7FC255A15D369AEC6D7D5A9D9F1C)
 
 ### 示例2（判断密码是否正确）
 
@@ -462,4 +462,4 @@ struct PatternLockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ZXVmUSmmRQmT1ACaQ5CFvg/zh-cn_image_0000002798153820.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092246Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A74267438D07DB1F5DAFD85FCA60E711CA1019F23C678197B6C6BC87988FD86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/9f83bSbwS0mWCzALf1vHsA/zh-cn_image_0000002801309248.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA562E60CFE8BC1974B58600B05084300723366B721F06A6043D318824ADD388)

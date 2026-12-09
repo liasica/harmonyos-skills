@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-w
 title: 申请免密代扣
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 签约代扣 > 申请免密代扣
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:33+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b9246f41f971281a5f30cfde22107c883f5cc62fae36b75f22d83861c8cabebf
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.fileio (文件管理)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > 已停止维护的接口 > @ohos.fileio (文件管理)
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:02+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c96105ee1afc57bd188e4cc6abd40cc789ce5ca746d350885777477e87a490fe
 ---
 

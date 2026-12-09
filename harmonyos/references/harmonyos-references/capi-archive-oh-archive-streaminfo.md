@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arch
 title: OH_Archive_StreamInfo
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > C API > 结构体 > OH_Archive_StreamInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4a8d262111f360f03bf614d2384f8cf70f98e456e1f116c2ff2f62fa0856f75c
 ---
 

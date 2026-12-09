@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Enums
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.window (窗口) > Enums
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:01+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:af625db91f5e24faad1644eef2c1371932d43663ca1fb75e1484ee9553e2dcd0
 ---
 

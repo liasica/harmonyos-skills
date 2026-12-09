@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-swiper
 title: 使用滑块视图容器 (Swiper)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 媒体展示 > 使用滑块视图容器 (Swiper)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:21+08:00
+scraped_at: 2026-12-09T12:37:36+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9c21b2e297014d838771866a2e5b426677038da90dbc438b74ff97d919f039bb
+content_hash: sha256:b96956d5c258db98dcf67f7ab610bf420fed95a45159dd0b84e7b1666b8a3bf6
 ---
 
 ## 概述
@@ -82,7 +82,7 @@ OH_ArkUI_SwiperIndicator_Dispose(swiperIndicatorStyle);
 
 显示效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/IiY756l0SiWmCIekEqk3hQ/zh-cn_image_0000002798151608.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091921Z&HW-CC-Expire=31536000000&HW-CC-Sign=4333ECE02261AC785743E1E235C17865E514A749BD7BCAE6AEE54FC47F4B15CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/qgqwpeMVSJOARG38r9C9yg/zh-cn_image_0000002801307030.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043736Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86647D774CA5300F98FB16E55FE7EC5A788047C96A95076A84EEA5C5BC1436C)
 
 ## 监听事件
 

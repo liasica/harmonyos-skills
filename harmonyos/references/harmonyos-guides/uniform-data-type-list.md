@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-
 title: UTD预置列表
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 标准化数据定义 > UTD预置列表
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:10:56+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:0a88e2ff27baa32e28ded0f94294706a379df7e4ba1a9e17716f7f07dff7b851
+scraped_at: 2026-12-09T12:37:22+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6240905e944fa3de946c54bd644650ba1fac086b3bd086250fd4bf75480a9493
 ---
 
 标准化数据类型（Uniform Type Descriptor，简称UTD）用于解决系统中的类型模糊问题，即针对同一种数据类型，存在不同的类型描述方式：MIME Type、文件扩展名等。例如描述jpg/jpeg类型图片时，可以使用image/jpeg、.jpg、.jpeg或image/picture等方式进行描述，详情可见[UTD基础类型](uniform-data-type-list.md#基础类型)表格。
@@ -504,7 +504,7 @@ content_hash: sha256:0a88e2ff27baa32e28ded0f94294706a379df7e4ba1a9e17716f7f07dff
 | com.fujifilm.raf-raw-image | general.raw-image | .raf | image/x-fuji-raf | Fujifilm原始图像格式。 |
 | com.panasonic.rw2-raw-image | general.raw-image | .rw2, .raw | image/x-panasonic-raw | Panasonic原始图像格式。 |
 | com.pentax.pef-raw-image | general.raw-image | .pef | image/x-pentax-pef | Pentax电子原始图像格式。 |
-| com.sumsung.srw-raw-image | general.raw-image | .srw | image/x-samsung-srw | Samsung原始图像格式。 |
+| com.samsung.srw-raw-image | general.raw-image | .srw | image/x-samsung-srw | Samsung原始图像格式。从HarmonyOS 7.0.0.130开始支持此类型。 |
 | com.epson.erf-raw-image | general.raw-image | .erf | image/x-epson-erf | Epson原始图像格式。 |
 | com.olympus.orf-raw-image | general.raw-image | .orf | image/x-olympus-orf | Olympus原始图像格式。 |
 | org.w3.woff | general.font | .woff | font/woff | Web开放字体格式类型。 |

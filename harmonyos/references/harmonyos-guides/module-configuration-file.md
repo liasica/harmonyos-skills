@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-config
 title: module.json5配置文件
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用配置文件 > module.json5配置文件
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:50:56+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e8a4f42ccd1d0a5400e87da194abf7d78a812b2896f742bcb9c4a3597ccb085c
+scraped_at: 2026-12-09T12:37:16+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1c9ad9dcccc117b830a175972019a4afe74c32566bbe5da8cc27d7e4c27a14ec
 ---
 
 模块级配置文件，包含模块的基本配置信息、UIAbility组件和ExtensionAbility组件信息，以及应用运行过程中需要的权限信息，用于向编译工具、操作系统和应用市场提供应用的基本信息。每个模块下必须包括一个module.json5配置文件，文件所在目录为工程名称/模块名称（例如entry）/src/main/module.json5。
@@ -161,7 +161,7 @@ module.json5配置文件包含以下标签。
 | crossAppSharedConfig | 标识应用间共享配置的配置文件名。取值为不超过255字节的字符串。用于发布配置给其他应用读取，在应用安装时生效，应用卸载时失效。详细使用方式见[共享配置使用](share-config.md#配置发布方)。  **说明：**  从API version 20开始，支持该标签。 | 字符串 | 该标签可缺省，缺省值为空。 |
 | formWidgetModule | 在[独立卡片包](arkts-ui-widget-creation.md#方式二独立包方式创建卡片)中，应用包需要配置该标签，用来关联卡片包。取值为卡片包的模块名称，对应卡片包module.json5中的name标签。具体使用方式请参考[FormExtensionAbility配置](arkts-ui-widget-configuration.md#formextensionability配置)。  **说明：**  1. 从API version 20开始，支持该标签。  2. 仅在独立卡片包的应用包中，该标签配置生效，且要求对应的卡片包模块必须配置formExtensionModule标签。 | 字符串 | 该标签可缺省，缺省值为空。 |
 | formExtensionModule | 在[独立卡片包](arkts-ui-widget-creation.md#方式二独立包方式创建卡片)中，卡片包需要配置该标签，用来关联应用包。取值为应用包的模块名称，对应应用包module.json5中的name标签。具体使用方式请参考[独立卡片包配置](arkts-ui-widget-configuration.md#独立卡片包配置)。  **说明：**  1. 从API version 20开始，支持该标签。  2. 仅在独立卡片包的卡片包中，该标签配置生效，且要求对应的应用包模块必须配置formWidgetModule标签。 | 字符串 | 该标签可缺省，缺省值为空。 |
-| shareFiles | 标识应用沙箱中分享目录的配置文件路径，用于为应用文件提供有安全保障的开放范围，保护应用资产。只允许entry类型模块配置，取值为长度不超过255字节的字符串。具体使用方式请参考[应用共享目录配置](share-app-file-configuration.md)。  **说明：**  从API version 23开始，支持该标签。 | 字符串 | 该标签可缺省，缺省值为空。 |
+| shareFiles | 标识应用沙箱中分享目录的配置文件路径，用于为应用文件提供有安全保障的开放范围，保护应用资产。只允许entry类型模块配置，取值为长度不超过255字节的字符串。具体使用方式请参考[应用可授权沙箱目录范围配置](share-app-file-configuration.md)。  **说明：**  从API version 23开始，支持该标签。 | 字符串 | 该标签可缺省，缺省值为空。 |
 | [skillProfiles](module-configuration-file.md#skillprofiles标签) | 标识当前模块的技能配置信息，用于定义AI代理的技能能力。仅允许type字段取值为entry、feature、shared、skill的模块配置，对于skill类型的模块必须配置该标签。  **说明：**  从API版本26.0.0开始，支持该标签。 | 对象数组 | 对于skill类型的模块，该标签不可缺省。对于其他类型的模块，该标签可缺省，缺省值为空。 |
 | [executableBinaryPaths](module-configuration-file.md#executablebinarypaths标签) | 标识应用内可执行二进制文件的路径信息。  **说明：**  1. 从API version 24开始，支持该标签。  2. 仅在PC/2in1设备上生效。 | 对象数组 | 该标签可缺省，缺省值为空。 |
 | uiSyntax(deprecated) | 标识当前Module syntax定义该JS Component的语法类型。  - hml：标识该JS Component使用hml/css/js进行开发。  - ets：标识该JS Component使用ArkTS声明式语法进行开发。  **说明：**  该标签从API version 9开始废弃。 | 字符串 | 该标签可缺省，缺省值为hml。 |

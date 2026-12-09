@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: UiTest错误码
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > 错误码 > UiTest错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:17+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:95424cdc4f57c7d8e51a581a76c077ef8ef9152bcd0d6a01e1abee7a80f34a3a
 ---
 

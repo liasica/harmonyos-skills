@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆开启指南
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆开启指南
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:09+08:00
+scraped_at: 2026-12-09T12:37:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c7f27a63bbdc4b530f6c078d486e54fa5cfff2b2b75b97c572667eb9ea0e9030
+content_hash: sha256:05ee444ae638f49fedbd4110a4b76d82df7129a11586bf07be828997030800bf
 ---
 
 **注意** 
@@ -181,7 +181,7 @@ content_hash: sha256:c7f27a63bbdc4b530f6c078d486e54fa5cfff2b2b75b97c572667eb9ea0
 * origin目录：混淆前的modules.abc文件。
 * 配置信息文件：config.json，该文件记录了混淆的配置项和白名单列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/CvX33t_eReODSlsZUsNiaA/zh-cn_image_0000002826510811.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D6E490270B404D0E6C825495354C853B66CEF5D3C43E932BE67C1004084C4F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/k8P9v-GSRgqBOiRRUeRgIg/zh-cn_image_0000002829746089.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EDC673EBC46EFBF0CA9FA24D2767A449D0B687B28B195560EEBD2D33196A5D2)
 
 ## 报错栈还原
 
@@ -189,4 +189,4 @@ content_hash: sha256:c7f27a63bbdc4b530f6c078d486e54fa5cfff2b2b75b97c572667eb9ea0
 
 反混淆工具需要使用应用编译过程中生成的sourceMaps.json文件以及混淆名称映射文件nameCache.json文件，因此请本地备份它们；为方便问题定位，建议备份release目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/ImYoF5w1R0mbN6WCweyZbg/zh-cn_image_0000002798150814.png?HW-CC-KV=V1&HW-CC-Date=20261201T091909Z&HW-CC-Expire=31536000000&HW-CC-Sign=17969AD9AEF866F6F67DDD054469270132514508D37D80469F44274D3644217C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/H8rJQLZNQHaS6rUQeMPDCQ/zh-cn_image_0000002801306234.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E982CDEA9BAD72A1FCCFB833782E14535C74647114F11DDC5F20BB25FE78F9)

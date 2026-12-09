@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.multimedia.sendableImage (基于Sendable对象的图片处理)"
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > ArkTS API > @ohos.multimedia.sendableImage (基于Sendable对象的图片处理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:39+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:92a013e24799606cae1cdc04c754f33aabc0deedba28a8a75a41ac10a5a29584
 ---
 

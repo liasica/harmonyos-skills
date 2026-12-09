@@ -41,17 +41,17 @@ HarmonyOS NEXT 离线参考库 + 采集脚本，供 AI 编程助手（Claude Cod
 
 ## 文档统计
 
-> 最后一次完整同步：**2026-12-08**
+> 最后一次完整同步：**2026-12-09**
 
 | 分类 | 数量 | 入口 |
 |---|---:|---|
-| 版本说明 (`harmonyos-releases`) | 1317 | [INDEX.md](harmonyos/references/harmonyos-releases/INDEX.md) |
-| 指南 (`harmonyos-guides`) | 5597 | [INDEX.md](harmonyos/references/harmonyos-guides/INDEX.md) |
-| API 参考 (`harmonyos-references`) | 4851 | [INDEX.md](harmonyos/references/harmonyos-references/INDEX.md) |
-| 最佳实践 (`best-practices`) | 491 | [INDEX.md](harmonyos/references/best-practices/INDEX.md) |
+| 版本说明 (`harmonyos-releases`) | 1319 | [INDEX.md](harmonyos/references/harmonyos-releases/INDEX.md) |
+| 指南 (`harmonyos-guides`) | 5619 | [INDEX.md](harmonyos/references/harmonyos-guides/INDEX.md) |
+| API 参考 (`harmonyos-references`) | 4861 | [INDEX.md](harmonyos/references/harmonyos-references/INDEX.md) |
+| 最佳实践 (`best-practices`) | 490 | [INDEX.md](harmonyos/references/best-practices/INDEX.md) |
 | FAQ (`harmonyos-faqs`) | 4426 | [INDEX.md](harmonyos/references/harmonyos-faqs/INDEX.md) |
 | 变更预告 (`harmonyos-roadmap`) | 13 | [INDEX.md](harmonyos/references/harmonyos-roadmap/INDEX.md) |
-| **合计** | **16695** | [INDEX.md](harmonyos/references/INDEX.md) |
+| **合计** | **16728** | [INDEX.md](harmonyos/references/INDEX.md) |
 
 ## SKILL 安装
 

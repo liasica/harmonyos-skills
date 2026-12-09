@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 配置错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 配置错误码
 category: harmonyos-guides
-scraped_at: 2026-10-29T07:58:50+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:ef30c3ee4c8493eb6f42862b7e36b57b05c383d38fe4f37cd158357848e86122
+scraped_at: 2026-12-09T12:39:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8294234d50f1022c13e928d7f1bfc166e74b12deca90f11dfa7fb302659c9a49
 ---
 
 ## 00303002 找不到某个任务对应的模块
@@ -61,6 +61,67 @@ Cannot find hvigor task XXX in module YYY required by ZZZ.
 **处理步骤**
 
 确保hvigorfile.ts中的依赖任务名称配置正确。
+
+## 00303007 installerMode仅支持bundleType为app
+
+**错误信息**
+
+When installerMode is set to true, bundleType must be set to app, but the current bundleType is 'XXX'. At file: YYY.
+
+**错误描述**
+
+installerMode配置为true时，用于构建本地安装应用包，仅支持bundleType为app。
+
+**可能原因**
+
+app.json5中的bundleType字段配置为app以外的值，同时在工程级build-profile.json5中开启了packOptions.installerMode。
+
+**处理步骤**
+
+1. 若需要构建本地安装应用包，将app.json5中的bundleType改为app。
+2. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
+## 00303008 installerMode所需的签名产物不存在
+
+**错误信息**
+
+When installerMode is set to true, the signed HAPs or HSPs are required, but the following signed artifacts do not exist: XXX.
+
+**错误描述**
+
+installerMode配置为true时，构建APP时找不到已签名的HAP/HSP。
+
+**可能原因**
+
+1. 自定义插件在签名HAP/HSP后直接修改了产物名，导致hvigor按签名任务的命名规则推导出的路径与实际产物路径不一致。
+2. hvigor-config.json5中properties.enableSignTask配置为false。
+
+**处理步骤**
+
+1. 如需修改产物名，通过[artifactName](ide-hmos-hvigor-build-profile.md#section517483765814)配置修改。
+2. 修改hvigor-config.json5中properties.enableSignTask为true。
+3. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
+## 00303009 installerMode不支持ohos.align.deviceTypes
+
+**错误信息**
+
+When installerMode is set to true, ohos.align.deviceTypes cannot be configured. At file: XXX.
+
+**错误描述**
+
+installerMode不支持ohos.align.deviceTypes配置。
+
+**可能原因**
+
+1. 开启了installerMode，在hvigor-config.json5的properties中配置了ohos.align.deviceTypes。
+2. 开启了installerMode，在命令行参数加上-p properties.ohos.align.deviceTypes。
+
+**处理步骤**
+
+1. 删除hvigor-config.json5的properties中的ohos.align.deviceTypes配置。
+2. 删除构建命令中的-c properties.ohos.align.deviceTypes参数。
+3. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
 
 ## 00303010 工程级build-profile.json5的modules字段应该是数组类型
 
@@ -136,6 +197,25 @@ Hvigor仅支持API 8及以上的版本。
 
 请选择API 8及以上的SDK版本进行新建工程。
 
+## 00303014 installerMode需要配置签名
+
+**错误信息**
+
+Signing must be configured when installerMode is enabled. At file: XXX.
+
+**错误描述**
+
+开启installerMode时必须配置签名。
+
+**可能原因**
+
+工程中未配置签名。
+
+**处理步骤**
+
+1. 参考[配置调试签名](ide-hmos-signing.md)。
+2. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
 ## 00303015 SDK版本关系不符合规则
 
 **错误信息**
@@ -172,7 +252,7 @@ ZZZ文件的configEntry字段或startupTasks下的srcEntry字段的值是绝对�
 
 确保值是相对路径。
 
-## 00303018 srcEntry或configEntry配置的文件后缀必须是ets,ts或js
+## 00303018 srcEntry或configEntry配置的文件后缀必须是ets，ts或js
 
 **错误信息**
 
@@ -680,7 +760,7 @@ Invalid key: XXX in parameterFile.at YYY.
 
 **错误信息**
 
-The key: XXX in parameterFile is invalid, only support at(@), slashe(/), letters, digits, dots(.), hyphens(-), and underscores(\_). For details, see the package name verification rules.
+The key: XXX in parameterFile is invalid, only support at(@), slash(/), letters, digits, dots(.), hyphens(-), and underscores(\_). For details, see the package name verification rules.
 
 **错误描述**
 
@@ -711,6 +791,24 @@ parameterFile中的版本不符合semver规范。
 **处理步骤**
 
 确保parameterFile中的版本符合semver规范。
+
+## 00303049 FA工程不支持installerMode
+
+**错误信息**
+
+FA mode does not support installerMode. At file: XXX.
+
+**错误描述**
+
+FA模型工程不支持installerMode。
+
+**可能原因**
+
+工程为FA模型，同时在工程级build-profile.json5中开启了packOptions.installerMode。
+
+**处理步骤**
+
+删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
 
 ## 00303050 main字段的值必须是.ets、.ts、.js文件
 
@@ -1147,6 +1245,25 @@ build-profile.json5的ZZZ字段的XXX和API 版本YYY不匹配。
 **处理步骤**
 
 创建新工程时，在工程配置页面查看**Compatible SDK**，点击下拉框可查看所有支持的SDK版本号。
+
+## 00303086 installerMode不支持同时开启fastBuildApp、buildAppSkipSignHap、appWithSignedPkg
+
+**错误信息**
+
+installerMode cannot be enabled with fastBuildApp, buildAppSkipSignHap or appWithSignedPkg at the same time. At file: XXX.
+
+**错误描述**
+
+installerMode配置为true时，用于构建本地安装应用包；该模式下不支持同时开启fastBuildApp、buildAppSkipSignHap或appWithSignedPkg。
+
+**可能原因**
+
+XXX文件中，product下的buildOption.packOptions里同时开启了installerMode，以及fastBuildApp、buildAppSkipSignHap、appWithSignedPkg中的任意一个。
+
+**处理步骤**
+
+1. 若需要构建本地安装应用包，删除build-profile.json5中buildOption.packOptions下的fastBuildApp、buildAppSkipSignHap、appWithSignedPkg字段，或将它们设置为false。
+2. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
 
 ## 00303087 不允许动态导入工程外模块
 
@@ -1810,15 +1927,15 @@ node Hook must be beforeNodeEvaluate or afterNodeEvaluate.
 
 **错误描述**
 
-hook必须是beforeNodeEvaluate或afterNodeEvaluate。
+hook必须是beforeNodeEvaluate()或afterNodeEvaluate()。
 
 **可能原因**
 
-hook不是beforeNodeEvaluate或afterNodeEvaluate。
+hook不是beforeNodeEvaluate()或afterNodeEvaluate()。
 
 **处理步骤**
 
-确保hook类型是beforeNodeEvaluate或afterNodeEvaluate。
+确保hook类型是beforeNodeEvaluate()或afterNodeEvaluate()。
 
 ## 00303140 找不到节点
 
@@ -2133,7 +2250,7 @@ buildOptionSet下的XXX配置，copyFrom路径存在循环依赖。
 
 **错误信息**
 
-SDK component missing. Please verify the integrity of your SDK.
+Missing SDK components. SDK path: XXX, missing components: YYY.
 
 **错误描述**
 
@@ -2141,12 +2258,12 @@ SDK组件缺失。
 
 **可能原因**
 
-配置了错误的SDK。
+SDK组件缺失。
 
 **处理步骤**
 
-* 确保SDK路径正确：$DevEco Studio安装目录/sdk/default。
-* 请重新[下载](ide-hmos-software-install.md)DevEco Studio。
+* 确保SDK路径正确且组件完整，默认路径：$DevEco Studio安装目录/sdk/default。
+* 重新[下载DevEco Studio](ide-hmos-software-install.md)。
 
 ## 00303169 har模块中找不到对应的target
 
@@ -2272,7 +2389,7 @@ hvigorfile.ts中的版本号不是string类型。
 
 **处理步骤**
 
-检查hvigorfile.ts文件的setVersion接口，确保接口的参数为string类型。
+检查hvigorfile.ts文件的setVersion()接口，确保接口的参数为string类型。
 
 ## 00303184 依赖值不是string类型
 
@@ -2304,7 +2421,7 @@ Cannot add or delete products, at file:XXX.
 
 **可能原因**
 
-通过hvigorfile.ts插件的setBuildProfileOpt接口新增或删除了工程级build-profile.json5文件中的products。
+通过hvigorfile.ts插件的setBuildProfileOpt()接口新增或删除了工程级build-profile.json5文件中的products。
 
 **处理步骤**
 
@@ -2322,7 +2439,7 @@ Cannot rename products or runtimeOS. Keep the name or runtimeOS XXX unchanged.
 
 **可能原因**
 
-通过hvigorfile.ts插件的setBuildProfileOpt接口修改了工程级build-profile.json5文件中products下的name和runtimeOS。
+通过hvigorfile.ts插件的setBuildProfileOpt()接口修改了工程级build-profile.json5文件中products下的name和runtimeOS。
 
 **处理步骤**
 
@@ -3681,7 +3798,7 @@ deduplicateHar字段仅支持一个product中包含一个HAP的场景。
 
 确保每个product中只有一个HAP。
 
-## 00303274 当deduplicateHar为true时, libIsolation不能配置为true
+## 00303274 当deduplicateHar为true时，libIsolation不能配置为true
 
 **错误信息**
 
@@ -3689,7 +3806,7 @@ When 'deduplicateHar' is enabled, the 'libIsolation' field cannot be set to true
 
 **错误描述**
 
-当deduplicateHar为true时, libIsolation不能配置为true。
+当deduplicateHar为true时，libIsolation不能配置为true。
 
 **可能原因**
 

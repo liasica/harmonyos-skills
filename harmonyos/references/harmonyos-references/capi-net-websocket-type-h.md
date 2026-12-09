@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-
 title: net_websocket_type.h
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 头文件 > net_websocket_type.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:15:18+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:42:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2c8e9652278d4a19ca8a1c898064180c662a58abdc077b651ad76b588991bedc
 ---
 

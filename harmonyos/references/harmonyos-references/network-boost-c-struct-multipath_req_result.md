@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-b
 title: NetworkBoost_MultiPathRequestResult
 breadcrumb: API参考 > 系统 > 网络 > Network Boost Kit（网络加速服务） > C API > 结构体 > NetworkBoost_MultiPathRequestResult
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:57+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:775f3d2f9144f0e015c6dad631fd619b6f1d712985ac60a5d01f16d0a69ddb6f
 ---
 

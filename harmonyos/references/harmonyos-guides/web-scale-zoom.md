@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-scale-zoo
 title: 使用Web组件管理网页缩放
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > 使用Web组件管理网页缩放
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:28+08:00
+scraped_at: 2026-12-09T12:37:41+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:1d4587f02337264430ba9d5960a967fdb9cce9da8cfed51cbea8dc66d70fd609
+content_hash: sha256:9c20d675a00ba5823bdfab8137ca426bd38c3a9bae74926f91318dee173016af
 ---
 
 Web组件支持手势缩放、鼠标滚轮、键盘缩放，以方便用户调整到舒适的显示大小。并对应用提供监听、控制页面缩放比例的功能，以便应用实现个性化的视觉效果。
@@ -209,7 +209,7 @@ struct WebComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ta7y1mJ6SbqdrCDXVeoQUQ/zh-cn_image_0000002826631719.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=5695093BA6F17739CF65534BBBCC2FEC31E4961FFBC8C7BC1F943D08960D4ABC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/y4XWYCiqQRir8ia1ogBNyw/zh-cn_image_0000002829707107.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043741Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DFC41991DB46EBBD170C0492DDF4B97E4FAEF799FE06CC0DCDA5C393F279675)
 
 ### 缩放页面到目标比例:
 
@@ -260,4 +260,4 @@ struct WebComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/JEYLFZKXReCk0q05ivmoMg/zh-cn_image_0000002826511779.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091927Z&HW-CC-Expire=31536000000&HW-CC-Sign=003FB5734BBC57771B66E75D28F275E40DFC7E1A85EAC293788D2AB25F983295)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/5GdEVkipRjGQgXoZ9aeUTw/zh-cn_image_0000002829747047.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043741Z&HW-CC-Expire=31536000000&HW-CC-Sign=169946006EF8741B619759B50F2A805D4163FA433C90CCC555AEF150F8FCE870)

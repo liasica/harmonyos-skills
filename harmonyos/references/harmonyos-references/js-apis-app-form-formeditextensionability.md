@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.form.FormEditExtensionAbility (FormEditExtensionAbility)"
 breadcrumb: API参考 > 应用框架 > Form Kit（卡片开发服务） > ArkTS API > @ohos.app.form.FormEditExtensionAbility (FormEditExtensionAbility)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:31e872488ab96a7bdde0a859067c3c14ea49bb03a5d1ab4318b82be8076b4389
 ---
 

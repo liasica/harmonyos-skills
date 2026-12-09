@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avre
 title: OH_AVRecorder_Profile
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 结构体 > OH_AVRecorder_Profile
 category: harmonyos-references
-scraped_at: 2026-09-15T07:08:15+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:43:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0ff46645d9e65804548145c09d6cf1df56108563eb14fbfca152059487004bc6
 ---
 

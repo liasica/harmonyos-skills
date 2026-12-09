@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-c
 title: Interface (CameraUpdate)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (CameraUpdate)
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:22+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c5170e61e43651fd7610bd532fd3b5189a47ea2a5dafc23e4fdd5f3f8a9dcacd
 ---
 

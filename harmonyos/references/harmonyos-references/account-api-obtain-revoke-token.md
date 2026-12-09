@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: 取消用户级凭证授权
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > REST API > 开放接口调用凭证 > 取消用户级凭证授权
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:50+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b7875d27572df3ee8fb0c20a9757e5ab017de6069605f6af96ab32f07887739a
 ---
 

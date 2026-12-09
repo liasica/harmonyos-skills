@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-jwt-d
 title: 生成服务端请求的token
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 生成服务端请求的token
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:20+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5f91c07d017e73913657a44501b9d0115b71f58dd5be4d9d103708cd4cbc337c
 ---
 

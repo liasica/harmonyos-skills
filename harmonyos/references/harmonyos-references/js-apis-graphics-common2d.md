@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-g
 title: "@ohos.graphics.common2D (2D图形通用数据类型)"
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.common2D (2D图形通用数据类型)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:40+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4939eac274e8089eeac0cc7582e2059698cf371e7395bec66254c040a07ed4ea
 ---
 

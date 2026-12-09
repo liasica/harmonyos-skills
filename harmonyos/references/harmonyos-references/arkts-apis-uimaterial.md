@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: "@ohos.arkui.uiMaterial (系统材质)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.uiMaterial (系统材质)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:21+08:00
-doc_updated_at: 2026-10-26
-content_hash: sha256:6bbcc8830968bd036444d39d4d67b206d9255f185818e466b448113e5492afc7
+scraped_at: 2026-12-09T12:40:16+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:58f52db6c22a46e9e25028dc8964fd5663fad5f50d8da4dbb4605386af7953ed
 ---
 
 本模块提供系统材质的接口定义。不同的系统材质对应不同的UI效果，包括背景色[backgroundColor](ts-universal-attributes-background.md#backgroundcolor)、边框颜色[borderColor](ts-universal-attributes-border.md#bordercolor)、边框宽度[borderWidth](ts-universal-attributes-border.md#borderwidth)、阴影[shadow](ts-universal-attributes-image-effect.md#shadow)、材质层滤镜[materialFilter](ts-universal-attributes-filter-effect.md#materialfilter23)效果。当前提供的系统材质为沉浸式材质类型[ImmersiveMaterial](arkts-apis-uimaterial.md#immersivematerial)，其设备兼容性和算力分档表现，请参考[ImmersiveMaterial](arkts-apis-uimaterial.md#immersivematerial)的描述。
@@ -413,67 +413,67 @@ struct SystemMaterialPage {
 
 ULTRA\_THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/_idGI2UDRwu5nxRtFjd6sA/zh-cn_image_0000002797993316.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B26A7C220C6C89FBB7EBC1F37D325062C8244C597B707970365A74591E552D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/D6KNHQe6TVqFQfTicw2_eQ/zh-cn_image_0000002801148732.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E8949888B25679D12E1E6746D78F1BF2FDAD0D45D734BB6D79C549E7668640F)
 
 THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/iVryF6F7RxK9jQq0pE3m7w/zh-cn_image_0000002826633187.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=E87CA793B6B9AE5D8277A81CC837E2B2F49D59E8A8DD2A656673B2F355C0274A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/BtvM32fDSFmgteCOQ-WlNg/zh-cn_image_0000002829708587.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E899E0C5ACD7BA408009C184DCC0A676CF9F04BC8C6D6FDBE6668C1CD3DF146)
 
 REGULAR样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hhtXZIpoTS-uGZ1hZltOEQ/zh-cn_image_0000002826513245.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9B697867CB1EA6860D5C3F4F1A60453967C4F87B3441312585B09A95338F1AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/hfY1NaPUTAG7Y_VqzQufCA/zh-cn_image_0000002829748531.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0333FE469248A3FBE4A9DC4EB262ABC7FB3DA028C0EEB14245441501C107DA8)
 
 THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/u086TRutTMKm1PrmdNHOsA/zh-cn_image_0000002798153246.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=36C89BB2ECDFEF0B4A16FC7692546C1387FE15A7C5E8C11765887E898EAC5F46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/jywFZgbsS5eyrWxZ6thGXw/zh-cn_image_0000002801308676.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=818C4BC28ACF418661DDBF3293F761BCBCBF4B6E713C09F75E43777E0CE5A492)
 
 ULTRA\_THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/7MeSrgR8RT-ldi2LDzMasQ/zh-cn_image_0000002797993318.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F39C6E7931DFEF8505D2C074B172C01659003A811ADE48218C069EE0B899C70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ACYQVUvPRRC57RRklqR6gQ/zh-cn_image_0000002801148734.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3203458D680D19B85CD54C355B2F7D0C0737316622010EF3A7B299BB43510DE)
 
 在支持沉浸式材质的中算力设备上表现：
 
 ULTRA\_THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Kr505r7HSV2vaKzR4TuIUQ/zh-cn_image_0000002826633189.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=89CEC4CFC27CE31573A6A0CA7832DED12156A94990D1FD3CCA49E4DAC6C1E667)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zQiyXCuAT92euc5Wv_630g/zh-cn_image_0000002829708589.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=19CBE629C6CF0D49553DDCB77CD419C78C92F647C2500FA4A0D1EC08644FCA79)
 
 THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/of6F4YfMR3a7LEeHueW27Q/zh-cn_image_0000002826513247.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2459DA664AEF816DF6A6599536F1DFCEB8AF03284B9675821FBB3BB636F0215)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/1jYzmk6EQQm_wT1xeDirqw/zh-cn_image_0000002829748533.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=F46E1AEE5CF97ED8D63AC93F38C3B7A4844BA429442D723F1A5485DE44D16E21)
 
 REGULAR样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/GrW3oNdaTHu6xx2dQtnBRQ/zh-cn_image_0000002798153248.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C888188BF0AAF81388B48B49869DEFE7ACD675C67690EAE6D334D9BD15F94D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/uFp_rjSKSGS3ami1VticsQ/zh-cn_image_0000002801308678.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=34C17301480C5C7BC74E1F461AFC4CC8303300292F9423121F1CA5B6096609A1)
 
 THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/rCpQW6vQSaqO9ufgdeDN2w/zh-cn_image_0000002797993320.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=1665021994BA077B4D7B3FA9A2D6D5E68539707D0F7F7D97611CB349F5D5440B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/t7_kCBh9QmCdHOqBiqWTPQ/zh-cn_image_0000002801148736.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=A52250E45F4F9700AA72CAA77D8BEB2AEE7EDB928F06376E2444797E356BFCA7)
 
 ULTRA\_THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Y0BwQvMZQ3GoHFNe9WsjRg/zh-cn_image_0000002826633191.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=1912F58751CA707AC0D1943C1902A6714603BD8EB979836E183BB52A8C89D9FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/99_t7ApATDWWYyHXHqdlsg/zh-cn_image_0000002829708591.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B89CDCED388EFB918A24D5075FD6CA522265719690171E8C86E310FC25B9CC8)
 
 在支持沉浸式材质的高算力设备上表现：
 
 ULTRA\_THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/CY0PzM6YQJaJ3aujmBiH_Q/zh-cn_image_0000002826513249.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA932107317B44663C4D5E7FA0E849DA11617576980B2FCF7013E950C19A969C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Fn9zyaM-RumhsyusFIpRtA/zh-cn_image_0000002829748535.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=04496A24FC97C265E9AECBDA09FC5E377E68E9FAA223A50674B87F010F1B4734)
 
 THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/KVJ9Rb-GTreVeTdNwLRHiA/zh-cn_image_0000002798153250.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=B080B941CE3D228206B9974FF41B7CA7454593C4039300D43B4716679342ECE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/a0bq3v4WQjy10HDFpgIscA/zh-cn_image_0000002801308680.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3648E8E23ED587D7FEA72DB304F072F5067D8226B0D80BE8E72E47CEFCD5416)
 
 REGULAR样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/L2wpZ0OGQbuY90kkyo4VeA/zh-cn_image_0000002797993322.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA3776B7D15A4B430334360E88931D6D26A39956B1B891BF5107B6A43CB2B9DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jh3r6qv4S523mxgdMExFMQ/zh-cn_image_0000002801148738.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=D58ADBA0015B6AE4980F1F7ECD7F9D717EE37C0313EB46A90C3517F695992919)
 
 THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/gQGMCpKkTgOmlvoc8WFX5Q/zh-cn_image_0000002826633193.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=C628DCA8DA9568807D35FFA3AF2430177914A3DAF84FDD4D48BFB942F4F58315)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/t_Wpz1pHQBmL-Zg7yj13Uw/zh-cn_image_0000002829708593.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9F325E5217B2C5B41D321B97CB62E612AF2AFE2C402AC9A4E678BAD71AA1FF)
 
 ULTRA\_THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/y2jWoFJiSwmniviSDKHQwQ/zh-cn_image_0000002826513251.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=471198C0DE1A4E58CEC424E287CE5C1C393F7F53B9E02665D4964B264348681C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/MJR3-RcXTM2SvilancRnUQ/zh-cn_image_0000002829748537.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=8135712B2EAF0AFDF15047603DDBC4FABF46A051E5B508951DE43235F422B3AE)
 
 ### 示例2（获取材质配置信息并使用空材质关闭沉浸式系统材质）
 
@@ -547,15 +547,15 @@ struct MaterialInfoPage {
 
 在支持沉浸式材质的高算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/YQ33qUWzS6-rFEXT7dEqcg/zh-cn_image_0000002798153252.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=5654A661027808E2F47621005114FAEFD8BE4248ECE2CA52A6D2FD61FDB67777)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/UdeV591MQqyusDE_uAX17w/zh-cn_image_0000002801308682.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF3165A73DB5991C5E8696F0652B86525295ABBFE0B2EA4EFFC0565844352ED)
 
 在支持沉浸式材质的中算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/j7SBz4T3Qlu4seqR1khLLQ/zh-cn_image_0000002797993324.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B1873E00C7E2FC817CE480AC16140AEF2ED26C91673E3C5221CD3CF1C1140B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/l7F7lCWHSEixhe8q5g5O_Q/zh-cn_image_0000002801148740.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8B369DEAE6EEA1A4ED497F0272B13BADA0FAB121CC4FFDD64A2F1908E435DF0)
 
 在支持沉浸式材质的低算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/aPBVedeEQaGZeRy_chTyQQ/zh-cn_image_0000002826633195.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1AF582A0952F01A8809E03E4816CE240682BA7551EAB1B11B19BD7685318432)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/lSveRMuzTjiFF_o39rdidw/zh-cn_image_0000002829708595.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=647415662508B3C3F920F1A71A27252B88EA5432FEA2B5C8A4F6F26675B2C68A)
 
 ### 示例3（设置组件材质的交互形变效果）
 
@@ -601,15 +601,15 @@ struct Index {
 
 在支持沉浸式材质的高算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/nwkV2SYLQuem1j_C-f2jSg/zh-cn_image_0000002826513253.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE0F6752516100100A3DA0DDD108FA419B328907C0C523B9998744653358C831)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/W83W1AdBTpaP_tLmJW-y7Q/zh-cn_image_0000002829748539.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC71495A8AB7036E58CF6AE977AE93DD00DE91C983EF8B72B7976A652D0DD910)
 
 在支持沉浸式材质的中算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/zP0IIKZjSK-5ac_RjB3pCA/zh-cn_image_0000002798153254.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=40B09A4563FBC524803CFC36F6DBFA5CD104F278DF8B729A58F0A658ED9266D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/eHTZWsrZS52BNc7kXp_59w/zh-cn_image_0000002801308684.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE8173C00AC24AD31E8152146E83DD6FECBECD8D9CEBE308A142C43EE2692DDD)
 
 在支持沉浸式材质的低算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QWth58wXRbCR_urL6-cbRA/zh-cn_image_0000002797993326.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC531907FA577DFF8B2A019DBFB6A7D66EF2B5F13BCB191D63877CD0056EA7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/EfkxiZ5uQLGl97Bgmqvp_g/zh-cn_image_0000002801148742.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE9924D29DFE4CE9800AE31ED7AD67AB74E87975F22CC41331A091DCDE26C5F4)
 
 ### 示例4（设置组件材质的光感交互反馈效果）
 
@@ -686,15 +686,15 @@ struct NavigationTitleMaterialDemo {
 
 在支持沉浸式材质的高算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/1YoD_RBSTiq3GtFCQ9dFDg/zh-cn_image_0000002826633197.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA330E3374815E06796B2BA11F82CED9A5EF52D5A7DB5AC49B9384DB06300517)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/67e0PNSGQhCqulfAmDUM0w/zh-cn_image_0000002829708597.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC4409C4D32646C089F17FF8B38A1C49A884CC46E90A030A7502D544E0A4E173)
 
 在支持沉浸式材质的中算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/PFrv4DHdSOqtGCI30G7A3Q/zh-cn_image_0000002826513255.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=551F3905597E41A409E21325AAA6F97E95AB290FCEAE9497A4115C1D43DD1F83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/uowoNlumS1ycJ59TUZzE8g/zh-cn_image_0000002829748541.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=819C7DC6CD560C6F74D44B77DE0E953704F55F7DE5D13D85F5A7781D82829601)
 
 在支持沉浸式材质的低算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/DQZ3c7G8RNmOCofnk4rzxg/zh-cn_image_0000002798153256.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=27FA916F1B8D5880680259256580E9239442A756B47388CBE191E48B3EC81DAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Z_TN-Bl0THuPp0MpYrSCaA/zh-cn_image_0000002801308686.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86DBC49FAFD555550B657F4FCE100143D544C2DC53B6F35C8D6FA3599A29D40)
 
 ### 示例5（查询材质等级与是否支持沉浸式材质）
 
@@ -796,16 +796,16 @@ struct NavigationTitleMaterialDemo {
 
 在支持沉浸式材质的高算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Zq1B4l9FRCqpmnppiFmV9Q/zh-cn_image_0000002797993328.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFE15FE07D5AF3BE0856F0577E390FCFD1E10957C69B47CC08059365AA505681)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/c6-xbZE4TfqvoNTV1FqQlg/zh-cn_image_0000002801148744.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=F78DA5818A0504F95C55E76ED90C9F5488043B5E75E871A0818060A4151843CF)
 
 在支持沉浸式材质的中算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/iyjszzwwSdat8Km_TMK3yw/zh-cn_image_0000002826633199.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=11B2C1068F5DCEB50EC087C7C1D43EF8890D2F2D14B53B930BAE9A201E62BFAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/3dmASzbEQd6ADZNJCAzUVQ/zh-cn_image_0000002829708599.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=53D041F3CC2AAD776FC4988E593F45F6DD40214E2F309C69350D2A7750A7A5BE)
 
 在支持沉浸式材质的低算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/zGSze27iQOyrjZQLryO7pw/zh-cn_image_0000002826513257.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA92594F8D60B35C385A59D514F8EA6C483AF5BF09076B1C63D3E5201092CB04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/22yTDAa4RlCrYN2RRcArRw/zh-cn_image_0000002829748543.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=6116FF951D38BCC258CE70C230F24B6AF59CF725865E0C7BBB03DAE6C183911E)
 
 在不支持沉浸式材质的设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IqQ87kDEQXuTHlsXE5hbig/zh-cn_image_0000002798153258.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092220Z&HW-CC-Expire=31536000000&HW-CC-Sign=462899306469A70097FA1341AC56B9D26C3E57F757C8658F537D60E7B250BAF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/8sj3oEM-RF64TDUiYTQfTw/zh-cn_image_0000002801308688.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7EE8D899123615427D9F1079CE55019158B1501F3459A456BE7739F8F8B8386)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-syste
 title: 关闭系统的未成年人模式
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 未成年人模式 > 应用与系统实现未成年人模式联动 > 应用内关闭未成年人模式 > 关闭系统的未成年人模式
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:26+08:00
+scraped_at: 2026-12-09T12:38:33+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:5b1edd2ddbcb512417516f9e79a4e475c77645b2c29818298a9509c1ab0189be
+content_hash: sha256:3f424aab5c253b5dfe81a1ba6fb47bbd7d15e9bae7de0383de378fb4868d0b53
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:5b1edd2ddbcb512417516f9e79a4e475c77645b2c29818298a9509c1ab0
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/vfO_KcXVSBevUg3GuF9g6A/zh-cn_image_0000002826632439.png?HW-CC-KV=V1&HW-CC-Date=20261201T092026Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B035097A39AA7E12204387A06B634E8CE34DC4E251F3C47D72AE3E65A038FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/5Al-vVR2Ru6n7Tu2sRjmJA/zh-cn_image_0000002829707845.png?HW-CC-KV=V1&HW-CC-Date=20261209T043833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8274714840DFED022D391378FBB27CA7B18644BBB0B54AC6683771D474ABE655)
 
 流程说明：
 

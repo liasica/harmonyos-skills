@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetooth.a2dp (蓝牙a2dp模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.bluetooth.a2dp (蓝牙a2dp模块)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:10+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1d515fc54a29b5c47fbda6cdb97c553315b067fe47f4561026e7f1ed77ef40e5
 ---
 

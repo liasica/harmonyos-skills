@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVMetadataExtractor)
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > ArkTS API > @ohos.multimedia.media (媒体服务) > Interface (AVMetadataExtractor)
 category: harmonyos-references
-scraped_at: 2026-10-15T07:11:29+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:43:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a2570ff96a08d9b7fc2fd270c1f6273d7511ec3ee3c66ee377d4f8d6d40a8a69
 ---
 

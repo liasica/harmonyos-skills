@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.cli.cliManager (CLI工具管理)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.cli.cliManager (CLI工具管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:30+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7d4e4376fb5cbde8531a5b9dfc0c8be5c3f2b67d7829f16b49bd9cbdce2d6590
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-r
 title: oh_rdb_transaction.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > oh_rdb_transaction.h
 category: harmonyos-references
-scraped_at: 2026-10-15T07:07:21+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:40:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3fe9e1c1985b6108b811428e11711274b95df04ffb61c1d69ce745674d1eae5b
 ---
 

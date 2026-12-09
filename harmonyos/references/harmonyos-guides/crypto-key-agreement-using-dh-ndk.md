@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-ag
 title: 使用DH进行密钥协商(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥协商 > 使用DH进行密钥协商(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:50b835638cbdd7d2f2a7ffeccb4ed16b72b17e2f8c796f68bc22ba2dd5217ed1
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8a1a741691033d96d247d9a0e3c92ab1bf22e5503c7581f398a45cc58ef6df59
 ---
 
 对应的算法规格请查看[密钥协商算法规格：DH](crypto-key-agreement-overview.md#dh)。
@@ -18,11 +18,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 开发步骤
 
-1. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)、[OH\_CryptoAsymKeyGenerator\_Generate](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)生成密钥算法为DH\_modp1536的非对称密钥（keyPair）。
+1. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)、[OH\_CryptoAsymKeyGenerator\_Generate()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)生成密钥算法为DH\_modp1536的非对称密钥（keyPair）。
 
    如何生成DH非对称密钥，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：DH](crypto-key-generation-conversion.md#dh)和[随机生成非对称密钥对](crypto-generate-asym-key-pair-randomly-ndk.md)理解。参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
-2. 调用[OH\_CryptoKeyAgreement\_Create](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_create)，指定字符串参数'DH\_modp1536'，创建密钥算法为DH\_modp1536的密钥协商生成器。
-3. 调用[OH\_CryptoKeyAgreement\_GenerateSecret](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)，基于传入的私钥（keyPair.priKey）与公钥（keyPair.pubKey）进行密钥协商，返回共享密钥。
+2. 调用[OH\_CryptoKeyAgreement\_Create()](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_create)，指定字符串参数'DH\_modp1536'，创建密钥算法为DH\_modp1536的密钥协商生成器。
+3. 调用[OH\_CryptoKeyAgreement\_GenerateSecret()](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)，基于传入的私钥（keyPair.priKey）与公钥（keyPair.pubKey）进行密钥协商，返回共享密钥。
 
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
@@ -39,7 +39,7 @@ static OH_Crypto_ErrCode GenerateSecret(OH_CryptoKeyAgreement *dhKeyAgreement, O
     return OH_CryptoKeyAgreement_GenerateSecret(dhKeyAgreement, privKey, pubKey, secret);
 }
 
-static OH_Crypto_ErrCode compareSecrets(const Crypto_DataBlob *secret1, const Crypto_DataBlob *secret2)
+static OH_Crypto_ErrCode CompareSecrets(const Crypto_DataBlob *secret1, const Crypto_DataBlob *secret2)
 {
     if ((secret1->len == secret2->len) &&
         (memcmp(secret1->data, secret2->data, secret1->len) == 0)) {
@@ -48,7 +48,7 @@ static OH_Crypto_ErrCode compareSecrets(const Crypto_DataBlob *secret1, const Cr
     return CRYPTO_OPERTION_ERROR;
 }
 
-OH_Crypto_ErrCode doTestDHKeyAgreement()
+OH_Crypto_ErrCode DoTestDHKeyAgreement()
 {
     OH_CryptoAsymKeyGenerator *dhGen = nullptr;
     OH_CryptoKeyPair *keyPairA = nullptr;
@@ -90,7 +90,7 @@ OH_Crypto_ErrCode doTestDHKeyAgreement()
     }
 
     // 比较两次协商的结果。
-    ret = compareSecrets(&secret1, &secret2);
+    ret = CompareSecrets(&secret1, &secret2);
     if (ret != CRYPTO_SUCCESS) {
         printf("dh result is not equal\n");
         goto goto_cleanup;

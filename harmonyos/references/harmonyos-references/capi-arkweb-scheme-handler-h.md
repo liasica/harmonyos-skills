@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkw
 title: arkweb_scheme_handler.h
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 头文件 > arkweb_scheme_handler.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:02+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:95053f01f92ce2edd8add965b442ed47ae5d357311389698966ea2d64ffa231f
+scraped_at: 2026-12-09T12:41:22+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:947689598b6c83cc73517acb86f600281752c4366093dd3a28cf218ae1c6b4db
 ---
 
 ## 概述
@@ -81,7 +81,7 @@ arkweb\_scheme\_handler.h是ArkWeb中用于拦截和自定义网络请求的完�
 | [void OH\_ArkWebResourceRequest\_GetReferrer(const ArkWeb\_ResourceRequest\* resourceRequest, char\*\* referrer)](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcerequest_getreferrer) | - | 获取请求的Referrer。 |
 | [void OH\_ArkWebResourceRequest\_GetRequestHeaders(const ArkWeb\_ResourceRequest\* resourceRequest,ArkWeb\_RequestHeaderList\*\* requestHeaderList)](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcerequest_getrequestheaders) | - | 获取请求的请求头列表ArkWeb\_RequestHeaderList。 |
 | [bool OH\_ArkWebResourceRequest\_IsRedirect(const ArkWeb\_ResourceRequest\* resourceRequest)](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcerequest_isredirect) | - | 判断这是否是一个重定向请求。 |
-| [bool OH\_ArkWebResourceRequest\_IsMainFrame(const ArkWeb\_ResourceRequest\* resourceRequest)](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcerequest_ismainframe) | - | 判断这是否是主框架文档资源的请求。 |
+| [bool OH\_ArkWebResourceRequest\_IsMainFrame(const ArkWeb\_ResourceRequest\* resourceRequest)](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcerequest_ismainframe) | - | 判断这是否是主frame文档资源的请求。 |
 | [bool OH\_ArkWebResourceRequest\_HasGesture(const ArkWeb\_ResourceRequest\* resourceRequest)](capi-arkweb-scheme-handler-h.md#oh_arkwebresourcerequest_hasgesture) | - | 判断这是否是一个由用户手势触发的请求。 |
 | [int32\_t OH\_ArkWeb\_RegisterCustomSchemes(const char\* scheme, int32\_t option)](capi-arkweb-scheme-handler-h.md#oh_arkweb_registercustomschemes) | - | 将custom scheme注册到ArkWeb。对于内置的HTTP、HTTPS、FILE、FTP、ABOUT和DATA协议，不应调用此函数。  此函数应在主线程上调用并且需要在内核初始化之前调用。 |
 | [bool OH\_ArkWebServiceWorker\_SetSchemeHandler(const char\* scheme, ArkWeb\_SchemeHandler\* schemeHandler)](capi-arkweb-scheme-handler-h.md#oh_arkwebserviceworker_setschemehandler) | - | 为指定scheme设置一个ArkWeb\_SchemeHandler以拦截ServiceWorker触发的该scheme类型的请求。应该在创建BrowserContext之后设置SchemeHandler。  可以使用WebviewController.initializeWebEngine来初始化BrowserContext而无需创建ArkWeb。 |
@@ -978,7 +978,7 @@ bool OH_ArkWebResourceRequest_IsMainFrame(const ArkWeb_ResourceRequest* resource
 
 **描述：**
 
-判断这是否是主框架文档资源的请求。
+判断这是否是主frame文档资源的请求。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -994,7 +994,7 @@ bool OH_ArkWebResourceRequest_IsMainFrame(const ArkWeb_ResourceRequest* resource
 
 | 类型 | 说明 |
 | --- | --- |
-| bool | 如果这是来自主框架，则返回true；如果不是来自主框架，则返回false。 |
+| bool | 如果这是来自主frame，则返回true；如果不是来自主frame，则返回false。 |
 
 ### OH\_ArkWebResourceRequest\_HasGesture()
 

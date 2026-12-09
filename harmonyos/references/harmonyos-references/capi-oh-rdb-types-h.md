@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-r
 title: oh_rdb_types.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > oh_rdb_types.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7564592e6776a2e2920abd1224987346e867d3afbe286432b9505461247eb6ec
 ---
 

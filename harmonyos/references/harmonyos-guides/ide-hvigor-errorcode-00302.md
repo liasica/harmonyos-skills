@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-er
 title: 脚本错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 脚本错误码
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:23+08:00
+scraped_at: 2026-12-09T12:39:23+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:8632e9f7b1c3d4559cbada76880d5102a3c6305d7cafeb184ef62b476c3dcfda
+content_hash: sha256:65d0c3b0d418f33877d03747f5c7ddc076329a85b0f7094e939d993d68782c44
 ---
 
 ## 00302001 FA模型不支持单元测试
@@ -72,16 +72,16 @@ The root node is not yet available for build.
    console.log(hvigor.getParameter().getWorkspaceDir())
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/AB-rEzNnS-aOHf2PLPVPBw/zh-cn_image_0000002793023112.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E277F44C6B6B191F21FDFECE23475AFB736BB2119EF442C4628503C43A6F171)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/DQ1G4TOETt6Ur7yeMOmDEw/zh-cn_image_0000002793023112.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=039F33477E24ED5830F0039D6FA087D79A30473D347731F8A367151FCC352778)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/12Q7nVK7S8WF5nEBYoe5zw/zh-cn_image_0000002793023130.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=231000A1A806AD637736094FFEA396A52E6CF0D9201C39CD757993F10D8CDD15)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/LI3yDduKRtuWLiIN4yIHXg/zh-cn_image_0000002793023130.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=7935A93B36E6D1EDFDB440824F7C4D4ECE1680B708E77E599AA0FAE62F483ABB)
 4. 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node\_modules下，请删除这个node\_modules。
 
    ```screen
    console.log(require.resolve('@ohos/hvigor'));
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/bgsPkRLMRLuwUHbMVTqUpQ/zh-cn_image_0000002793023122.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=C66589BA9CF6FAC4B2DA5C8782C8273DC7905E739E7E3B814C5D7121438C65E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/92qlcpyjTMKXYqb_OjOt4A/zh-cn_image_0000002793023122.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBA153B89E0D83AEB3283DA629C47A6D3E822DCB56303F19A31564ACDA55BB6C)
 
 ## 00302014 hvigorConfig未准备好用于构建
 
@@ -109,16 +109,16 @@ DevEco Studio或Command Line Tools默认内置了hvigor插件，无需开发者�
    console.log(hvigor.getParameter().getWorkspaceDir())
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/40pTF-gKScidiIjA7SRn3Q/zh-cn_image_0000002821823071.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=820F4E613F532CF1DA77A3F80A4CE843A0ED3B5307BF70D5BDDCF44A9FEA38D1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/H8ZQqp7cRU2yvfBCzuGXRg/zh-cn_image_0000002821823071.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C86025A737AA4941AD16262BCFC9E0CAA3B8BE103E2C587DB534D8AF60CF65)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/DTKBhBaiQ3GqSnQDTwyJww/zh-cn_image_0000002792863152.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB9D883EBE87BC1AEFBADCC46DAFB30AFD70A8D88A80E8007C20595E682DA20A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/FeB9jmLsRiWm7DY--5e7kA/zh-cn_image_0000002792863152.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=9991FC1D3C12ED57E6070621EA43A45FCED3FFCD8C67DBC105CDC67B1BCED8A2)
 3. 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node\_modules下，请删除这个node\_modules。
 
    ```screen
    console.log(require.resolve('@ohos/hvigor'));
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/L9a-EybFSiaNqq5fIWjxEg/zh-cn_image_0000002821823067.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F4EB39519723E1A36C28B15B8D43DA62B8CDFB98F09AEC996741570865181BC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3apZXglMRBiY-vpTNcvZ7Q/zh-cn_image_0000002821823067.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C42C6BB8CD167A68F5FEA7744A57D2F1F1B13236CE643A10A3C7F2A0CD71A7A)
 
 ## 00302015 调用内部hook函数时出现异常
 
@@ -529,16 +529,16 @@ Failed to execute function 'XXX' of the custom plugin whose pluginId is 'YYY': Z
       console.log(hvigor.getParameter().getWorkspaceDir())
       ```
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5IMMuIZTTCujynArLoRQ_A/zh-cn_image_0000002821823077.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D2809A75120777FB9264744DBE2E3D7C1BC46E4AFFD6406F03EEE6377A72CF)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/0ryFQhQETWimMAvHaL9Ckg/zh-cn_image_0000002821823077.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=68F7BDAB8661E61FBC323289E7F4914E8EF11DBAA78DC0722A47A35095880E92)
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/3ohZErWNTtyhZc5Qj69UIA/zh-cn_image_0000002821823075.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=108E3243C3B5DF21C4EE5A9E6DB5D2F65861DBE07C45993AAE47716E1756A787)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/dhQxeGv7RKOLvmj9IjQ7TA/zh-cn_image_0000002821823075.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A52DBF2951DDEA16B95B394E66538D93B943B049357CA91F7AD5D6EF73244C5)
    3. 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node\_modules下，请删除这个node\_modules。
 
       ```screen
       console.log(require.resolve('@ohos/hvigor'));
       ```
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/HNLCqenVRxi0hwe6-J1JFA/zh-cn_image_0000002821743063.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDDCC7F0D4CDC8FDBB90269CCEDC7CE7DE4BEA9C8BB7268B468EF5E5EA4D4A3F)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/wsyko0_WSKuiJiEdzbd7sw/zh-cn_image_0000002821743063.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD2375C422131B70FFCA2743DECDBB6A97E34D1DC5552141506CB492A56053A)
 2. 将hvigor-config.json5中的stacktrace字段设置为true，根据堆栈信息排查。
 
 ## 00302036 生命周期XXX执行失败
@@ -587,16 +587,16 @@ hvigorfile.ts文件YYY及其依赖的文件代码执行报错。
       console.log(hvigor.getParameter().getWorkspaceDir())
       ```
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/l-2aC7OTSYiSHD3ka2U9lw/zh-cn_image_0000002793023120.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=379048D28C15C52D7D608A4520A612A9054A7D65AB593D60D0517063A1140FEC)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/U9DQO0t_QWuGYyGDN3qVWg/zh-cn_image_0000002793023120.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=655DFDBF3977747ACA0CFF019F972B777E0FB3CDE2030955407A89BBED093AD3)
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/5rYDQjGYQhScMR2Bbu4Dug/zh-cn_image_0000002821823061.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=B288DE66F0BC970E61191A5FC6E9A2B2EC18DD66EF44131D4A871B1CF052ADFE)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/gbp_MW5GTPODiEEYPY4hpQ/zh-cn_image_0000002821823061.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BBA1AC6593B75EBADAF4C5001A3FBB0E05070C42AB4BD2C2646BC92C2A320BB)
    3. 在hvigorconfig.ts或hvigorfile.ts打印以下内容找到运行的hvigor的位置，如果在node\_modules下，请删除这个node\_modules。
 
       ```screen
       console.log(require.resolve('@ohos/hvigor'));
       ```
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/W-1n_52_SFCoiwSGL_KhJg/zh-cn_image_0000002793023126.png?HW-CC-KV=V1&HW-CC-Date=20261201T092122Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6244CDA742734F5BFFCCB92615D7489B58D573FFE322BC0C52BC12CC336EFD4)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/R5OWB-0jRI6O79fltYzDHQ/zh-cn_image_0000002793023126.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=290155A24C62708C0C0AD0415CD84FC8578E6B07AFFB2FEF6FBB4FF2C4136691)
 2. 将hvigor-config.json5中的stacktrace字段设置为true，根据堆栈信息排查。
 
 ## 00302038 getAllDependencyInfo()接口必须在依赖收集完成后调用

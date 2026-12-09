@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-
 title: scheduling_optimization.h
 breadcrumb: API参考 > 系统 > 基础功能 > FAST Kit（算法加速服务） > C API > 头文件和结构体 > 头文件 > scheduling_optimization.h
 category: harmonyos-references
-scraped_at: 2026-10-15T07:10:27+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:42:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ea82de501f6d7701aa91a7bba554b2423a8c38bb23d29f0b83f4d9b600b9186a
 ---
 

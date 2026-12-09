@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏触控区域（ArkTS）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（ArkTS） > 设置游戏触控区域（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4034ad62be7e688d8ba495e94e4408b7120d5958779982ad376550b4b6ffb540
+scraped_at: 2026-12-09T12:38:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a354162588bb75fd3ea6bdfec1cfe923b52f3db454be9abc7796bdeaf2c111b3
 ---
 
 从API版本26.0.1开始，游戏场景感知服务支持触控区域优化设置触控区域能力。通过传入游戏触控区域信息，优化游戏跟手性，提升游戏触控响应速度。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/rtEpSbY7T9i5ck7EchoeSA/zh-cn_image_0000002826512643.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=D44412951081487348DE12E5F0B24D9DD4FE6E17C08D360EA52F998352BC7BEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/dwEy1KK-RCSBXPcf9kq0_g/zh-cn_image_0000002829747931.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=942FD09D62A4E14B2176F91EE63CD510915C3E65C31F1FE891C5CCDC3A7A6826)
 
 1. 游戏启动后调用[gamePerformance.init()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceinit)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[gamePerformance.updateGameInfo()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceupdategameinfo)接口向游戏场景感知上报游戏触控信息。
@@ -84,13 +84,13 @@ let gameTouchInfo: gamePerformance.GameTouchInfo = {
 };
 try {
   gamePerformance.updateGameInfo(gameTouchInfo).then(() => {
-    console.info(`Update game touch info succeeded.`);
-    this.logText = 'Update game touch info succeeded.'
+    // 更新游戏触控信息成功
+    hilog.info(0x0001, 'demo', `Update game touch info succeeded.`);
   });
-} catch (err) {
-  let error = err as BusinessError;
-  console.error(`Update game touch info failed. errCode is ${error.code}, errMessage is ${error.message}`);
-  this.logText = `Update game touch info failed. errCode is ${error.code}, errMessage is ${error.message}`;
+} catch (error) {
+  // 更新游戏触控信息失败
+  let err = error as BusinessError;
+  hilog.error(0x0001, 'demo', `Update game touch info failed. errCode is ${err.code}, errMessage is ${err.message}`);
 }
 ```
 
@@ -105,22 +105,22 @@ try {
 1. 安装HiSmartPerf工具并完成准备工作，详情请参见[准备工作](../AppGallery-connect-Guides/smartperf-tool-preparation-0000001530990002.md)。
 2. 点击“游戏性能分析 > CPU Trace”，进入CPU Trace页面设置trace采集配置。设置完成后点击“开始采集”，分别采集设置触控区域前后，在游戏内点击相同区域时的trace信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/_BgF63UJTne1TCW-4H-CYA/zh-cn_image_0000002798152648.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82299E110350CFD0673A5D216AD321FCFE99B89B4A00E7C2557913FC02C70B1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/ir4dB7ebTOeJqb29-1g0YQ/zh-cn_image_0000002801308078.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AE080956402358D9961DEB1EB0D4F883CC723BB2BF5EE8474294C999C19B032)
 3. 采集结束后，点击“查看Trace”查看采集的trace文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/hQL2JvEBTUu67faPpBFZbw/zh-cn_image_0000002797992720.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=978E4006BB05557A038FCAF18C87FB9DF4EA945CE25564462A6569E51961D352)
-4. 在trace文件内搜索“thp”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/AzErm0MaRxa9vUdvUECXpg/zh-cn_image_0000002826632587.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=840BA584C1FDFCFBD951011830154491E2CCDBA6ED45F9AA06733CFE5E43B519)打开对应的进程，并点击thp旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/tBFxMzgQQeiu5FiWIDQ2kw/zh-cn_image_0000002826512645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0BA02179BDABC82038F1E3F62B21F84E478096EDEEBEB1C736570159B30522E)进行标记。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/22aNeGY6SsKbzeNf89fClw/zh-cn_image_0000002801148136.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=C474C47318D40A76D4448973B4B8E9F44DFD2B0B63AF7DE66FD75C33A71F34D6)
+4. 在trace文件内搜索“thp”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/1KFrhfU7Rue56mL4B3WGKw/zh-cn_image_0000002829707991.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C969DFCD5069C2B99FE541A880491296BC80C05849C614041EB79B6FA6ACCF)打开对应的进程，并点击thp旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/vMlmFjlyQGq40OsIUo5YJA/zh-cn_image_0000002829747933.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECD4DD92F39D3DE418087A789AE5D4181BABFBDACFA6A5B4546661A5A7CDC00E)进行标记。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/eb9Mx2HeS_m4NBg2id6EWQ/zh-cn_image_0000002798152650.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=3491BEBCE6FA8E4F14D375696DEF8EE76AD51A43C007F390EA4BCF164BB0B4B3)
-5. 在trace文件内搜索“aptouch\_daemon”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/b36k31Y7RpS6E-K0iYogrw/zh-cn_image_0000002826632587.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A0BD4F0580DA2E59C7A2385E99488687FED40E22B3EF76D937F552F9C03014)打开对应的进程，并点击aptouch\_daemon旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/r_YcOLdRRlGuNqQvnVDEtg/zh-cn_image_0000002826512645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1F3D22F35892E54E3AB4F84A6C2F3DF5F9220101DD53E4E80B290A4075F5AB8)进行标记。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EdtWqWD8ToWxbdRHcAbp-g/zh-cn_image_0000002801308080.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ACE937A15136BA85E14184F585A3E053B98384E14BE69788EC009CD48949EEF)
+5. 在trace文件内搜索“aptouch\_daemon”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/lgvMs7CFRaawixZdnnsQPQ/zh-cn_image_0000002829707991.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=38D498B09FBDB0627EB94E5A87580FE1603422D8C8EE960C1D1181A81F2C2461)打开对应的进程，并点击aptouch\_daemon旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/1wcxXUHLQK6FcudT9F6e-g/zh-cn_image_0000002829747933.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B8D7484701BD22710A4B0EF7871DFC52B1DC3F7401C5612C856119DF29227E9)进行标记。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/kGbVaMKUR6KGzS6EuKl_2Q/zh-cn_image_0000002797992722.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=343C84DB01C1D89BAF294D813EBF17B2FD3E905ACA648DE087D595B367A067F8)
-6. 在trace文件内搜索“mmi\_service”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/TDTPkInWTFy4VyLTQ2jTfA/zh-cn_image_0000002826632587.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E82F49C43EEED590846BF9A77654C42C765A26C9772BE25D7B05B6303CA27F18)打开对应的进程，并点击mmi\_service旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/w7jYloZlRAmRpH7MkyK83g/zh-cn_image_0000002826512645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF1A741CF0781A4E0448930FE9F2DAE9DD3204CCD52D822E7CBBD0366622EDC)进行标记。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/IN1NNyNFSdmL93ouBlWXPA/zh-cn_image_0000002801148138.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB4A053332F1F3EC30F927DF0A99953FBF2E004802CA0755F929F242858C8D87)
+6. 在trace文件内搜索“mmi\_service”，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/gawRKRNdQSGUs11N6fUtDg/zh-cn_image_0000002829707991.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA019AECC0A3E9C07725598A5E703478090CB11BFE83B23D223096AC3A1E12C1)打开对应的进程，并点击mmi\_service旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/pB60KIg6T4-7UdG38YaQqA/zh-cn_image_0000002829747933.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=186D447483AD2939D5581EE7CA2A81CF3EADC42697A103F251B4CBEE30D7AE08)进行标记。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/_8aJmo_vRTqmHTLTE7UF2w/zh-cn_image_0000002826632589.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD033E5F6AE31C0D11ACBA2D98EF6643E987A3C09C326F9614765EA62B91E9E)
-7. 展开测试游戏的包名，并点击游戏包名和touchEventDispatch旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/1pJEsXJFRhWDohQQ7oMpaw/zh-cn_image_0000002826512645.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF32E9BB8846CCA55821104E965308F0379BA1481C5CA4420DB5268CCA7D7737)进行标记。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/2HpvFzyeQhCYmZ_iT5W4Pw/zh-cn_image_0000002829707993.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=41D473FBBF4F55C0ED1468F5F61D92140429351C6F89C76AA7AD313B9B47A1AC)
+7. 展开测试游戏的包名，并点击游戏包名和touchEventDispatch旁的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1S6Q9e8KS8unUe_42NtBNg/zh-cn_image_0000002829747933.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=B388059E6B2429C8B766E8771CFA71FC3856DC4730A5300579C6424EDC1AB5A9)进行标记。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/tZPeTVnhSzarWOee6Ir23g/zh-cn_image_0000002826512647.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=116F32507302BAB26DB207F65F15008757E97A6C83FEADC7131F785955AE3C3B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/XzrtS6erTBW4EAytxMn0rQ/zh-cn_image_0000002829747935.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=36C07A789782399748235538F7798CF2877A8F8482223D35B001CD739A5311BC)
 8. 通过对比设置触控区域前后从出现thp信号到mmi响应的时间，即可验证设置触控区域的效果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/zR1lJfOIT4KwD7UMuCUTnQ/zh-cn_image_0000002798152652.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=5757DB397A1B2192DF76EE31C7AF7E252ADB8F3C2EFC4CEBC1B7EDFBBCD2C644)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/n4j4x8U4QBGhJHT6nyj4qQ/zh-cn_image_0000002801308082.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=62A8631C8882C358066F9A7120980FDB2F75CED33CB4CAA0B2653691EBF21896)

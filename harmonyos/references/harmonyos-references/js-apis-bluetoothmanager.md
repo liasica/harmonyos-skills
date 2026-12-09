@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetoothManager (蓝牙)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 已停止维护的接口 > @ohos.bluetoothManager (蓝牙)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:18+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:932fb9b5500ffc06262b53fa9a2793474b3d3d6812d80b91cc7db67c367a2357
 ---
 

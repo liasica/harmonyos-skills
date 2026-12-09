@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hiviewdfx.FaultLogExtensionAbility (故障延迟通知)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hiviewdfx.FaultLogExtensionAbility (故障延迟通知)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:15+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2e96305e949dd0a17e9983e284d0f4565ef3e47273d628fbb6e58a31fb15e5d4
 ---
 

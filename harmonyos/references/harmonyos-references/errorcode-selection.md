@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 划词服务错误码
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 错误码 > 划词服务错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:06+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0f3b1c4854e4caec231b7ef85ba1d41d2e3695cf632f1baecdee7bc461a40d33
 ---
 

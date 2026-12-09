@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 打印服务错误码
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 错误码 > 打印服务错误码
 category: harmonyos-references
-scraped_at: 2026-10-22T07:09:24+08:00
-doc_updated_at: 2026-10-21
+scraped_at: 2026-12-09T12:42:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:12c5e82f8406e2ae4c2e0639f807fd1b120e8bd3f6baba89f8993e3eb5e464dd
 ---
 

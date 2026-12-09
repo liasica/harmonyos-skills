@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-animate
 title: 组件动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 动效开发指导 > JS动画 > 组件动画
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:24+08:00
+scraped_at: 2026-12-09T12:37:39+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:010e38914411a05b23a105f5072a4a9ef41913eb444c53528e0e48dd803f88b7
+content_hash: sha256:55929c30b95f0a93f78097f1243e062e0fbe0ac3a8810bdd881c611217171a07
 ---
 
 在组件上创建和运行动画的快捷方式。具体用法请参考[通用方法](../harmonyos-references/js-components-common-methods.md)。
@@ -65,7 +65,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/3V7aCI40T1ysorRQoaTRww/zh-cn_image_0000002826511693.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4F7A30A9F8678D380758FBEC7AA15588A60075904B6451095E980B85B0AF295)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/zhwMy4rkQCqs2fLYorhw0A/zh-cn_image_0000002829746963.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=25E1315A145D7BCD96AF85DD820424B77856BBCF4EB16468E40E6A41AE993423)
 
 **说明** 
 
@@ -144,7 +144,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/QODr8rbuQZ-7Vc-S7cIbqQ/zh-cn_image_0000002798151692.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C331A8F986CF4BD1E0EC2E819CBEDA337286BCABBC53BDBD6340AA9DBB4EEAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/HxCBm8oARkasXeB_LKEMMA/zh-cn_image_0000002801307112.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B52B3E960511F770D03A623FF4CC482DB6D32D1668B68C2F517143C7B35093)
 
 **说明** 
 
@@ -212,7 +212,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/x0u_szuATIuRAmeCryBAQg/zh-cn_image_0000002797991764.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6FCED483AF69FA987847F6E5304296E45601B14A43CB1B656B46D42C1F3DAC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/8IZYaBaKSCy4oNbpGPmEUg/zh-cn_image_0000002801147166.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABAF70BB85AB1209EAF013544F51518DB9C98943D5F21AF33EEA80FC312153C6)
 
 **说明** 
 

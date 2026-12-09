@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-prikey
 title: 使用私钥对象获取公钥对象(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用私钥对象获取公钥对象(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4c6d202178c1c57cfab747f1d0fca2bcd5ee1320f9db1a5d3386eaebad86c07d
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b55ce330e31583741f7a6db64866ce21641a5e4020a1b184de0f40cecd639942
 ---
 
 从API版本23开始，算法库支持从私钥对象中获取公钥对象的操作。
@@ -22,10 +22,10 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 开发步骤
 
-1. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024|PRIMES\_2'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
-2. 调用[OH\_CryptoAsymKeyGenerator\_Convert](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入私钥数据，生成非对称密钥对象（OH\_CryptoKeyPair）。
-3. 调用[OH\_CryptoKeyPair\_GetPubKey](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptokeypair_getpubkey)获取公钥对象 (OH\_CryptoPubKey)。
-4. 调用[OH\_CryptoPubKey\_Encode](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptopubkey_encode)获取公钥对象的二进制数据。
+1. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)，指定字符串参数'RSA1024|PRIMES\_2'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（OH\_CryptoAsymKeyGenerator）。
+2. 调用[OH\_CryptoAsymKeyGenerator\_Convert()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入私钥数据，生成非对称密钥对象（OH\_CryptoKeyPair）。
+3. 调用[OH\_CryptoKeyPair\_GetPubKey()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptokeypair_getpubkey)获取公钥对象 (OH\_CryptoPubKey)。
+4. 调用[OH\_CryptoPubKey\_Encode()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptopubkey_encode)获取公钥对象的二进制数据。
 5. 比较公钥数据与期望值是否相等。
 
 ```
@@ -66,7 +66,7 @@ static OH_Crypto_ErrCode ConvertPrikeyToKeyPair(OH_CryptoAsymKeyGenerator *ctx, 
     return ret;
 }
 
-OH_Crypto_ErrCode doTestGetPubkeyFromPrikey()
+OH_Crypto_ErrCode DoTestGetPubkeyFromPrikey()
 {
     OH_CryptoAsymKeyGenerator *ctx = nullptr;
     OH_CryptoKeyPair *keyPair = nullptr;

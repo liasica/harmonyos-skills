@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 元能力子系统错误码
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > 错误码 > 元能力子系统错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:38+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:430a2d178d2d812642c1885314009c4afefd7c404afb13cedd477d68559b485e
 ---
 

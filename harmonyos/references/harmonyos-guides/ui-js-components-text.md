@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: text开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > text开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:23+08:00
+scraped_at: 2026-12-09T12:37:38+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:6f57f9877a46a5ac2d02c7673c912c1755811e4ebde6b873091db13825110cbf
+content_hash: sha256:7d2ca12741efc9fc790736ba9c30f75e5a71d32d07e1c3ef5ec3fe952745028e
 ---
 
 text是文本组件，用于呈现一段文本信息。具体用法请参考[text](../harmonyos-references/js-components-basic-text.md)的API文档。
@@ -33,7 +33,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/p3DgIjmnRiKkCFr-B2ih_Q/zh-cn_image_0000002797991712.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD69C3F83DFCC8C7274228EC28E3D55DDF4E07F9F5043071D3DCE1FF3448659)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/UnBx6zy5QSyc3cgVVPMr3A/zh-cn_image_0000002801147116.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B82B3A4B4AD80A84EB81BA7C6E29933EDC168DD7A53A8D1799710E06C75E321)
 
 ## 设置text组件样式和属性
 
@@ -66,7 +66,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/oHDoIUlSQzKF5fQfuLWnYw/zh-cn_image_0000002826631583.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5B92AEB61401009AAACFDE0393BD06688989BCCE3E21499381EB8E18E9CAD71)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/DdFvOYCNS0eoI5yftEZSGQ/zh-cn_image_0000002829706973.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=33A6A612492DEBCD5B85F380FF0797E11B9C8B9302E8034BA06A25CE4A4969D7)
 * 添加划线
 
   设置text-decoration和text-decoration-color属性为文本添加划线和划线颜色，text-decoration枚举值请参考text自有样式。
@@ -97,7 +97,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/2fUbSm78SRCKnV2YJ6_G7A/zh-cn_image_0000002826511643.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0C86A7316CB8C9941F56A698C4EA33F01F8721E14A1D91A927865B7C628702)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/HhDxn9NoRKaHmjB_uYjjpw/zh-cn_image_0000002829746915.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=501AD8F265447F3122F25AD9732A68D53EB73ADA08DDEA3C9079F285814FFB0F)
 * 隐藏文本内容
 
   当文本内容过多而显示不全时，添加text-overflow属性将隐藏内容以省略号的形式展现。
@@ -133,7 +133,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
   + text-overflow样式需配合max-lines样式使用，在设置了最大行数的情况下才会生效。
   + max-lines属性设置文本最多可以展示的行数。
 
-  ​ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/_OfRi6_FTvOWHtAfTmG2yA/zh-cn_image_0000002798151644.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=615E3EEECDDAED7B6CFD7E89A6FCC01CE833B29D4CBBCDC62AF7131A3E3798EB)
+  ​ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/GfwjXxxeSY6FPDAIaPy1hw/zh-cn_image_0000002801307064.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=56EA8982A3D4C9748A4859B9EABB2410A036727C6C75DDA5E0BB51E7E0D9EF20)
 * text组件支持[span](../harmonyos-references/js-components-basic-span.md)子组件
 
   ```html
@@ -151,7 +151,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
   </div>
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/TtSb3xB5SJOJ8qN0HSZb7w/zh-cn_image_0000002797991714.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDBFEEBA35C7556695AF7714E62113365FCFA9575877F2EC36A19FABFF9721DB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/mDxiPhwHRb-CEbC5HUolHA/zh-cn_image_0000002801147118.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=72C7526D20DB8B004152B91A4FEFA8BEDF37C03C96837CFFE5E23B23A6D9311F)
 
   **说明** 
 
@@ -213,4 +213,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/yVpYqLk-Q7eMb_qIBUdaBQ/zh-cn_image_0000002826631585.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=345C693AF744953ECB89C0D60CAAFB3789FFCAFE4B3121EA2532EEC759411272)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/mKaPqHi7S-adQLz26rpMvQ/zh-cn_image_0000002829706975.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3B519CD0D783729225448276DA89B4D82A0BAA20C140630BFEA3A67603BE05)

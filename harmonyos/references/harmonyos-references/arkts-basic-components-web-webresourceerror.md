@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Class (WebResourceError)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Class (WebResourceError)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:00+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:23602c9e2584156295a03450e0f42c7e69cae4cbd819b08016d4b80765f3497c
 ---
 

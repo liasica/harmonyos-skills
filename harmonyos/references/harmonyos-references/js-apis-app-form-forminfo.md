@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.form.formInfo (formInfo)"
 breadcrumb: API参考 > 应用框架 > Form Kit（卡片开发服务） > ArkTS API > @ohos.app.form.formInfo (formInfo)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:08+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b174629bd9564f5b4818743c2faebc8791c5b1ce635c9a072a1f2b3d8dd71072
 ---
 

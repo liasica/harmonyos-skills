@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-jwt-toke
 title: 基于服务账号生成鉴权令牌
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 端云调试 > 基于服务账号生成鉴权令牌
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:46+08:00
+scraped_at: 2026-12-09T12:38:51+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:1e406cbb27d292afccdbfd2086325620a4ef0144dd0570f4805f08353c4a5778
+content_hash: sha256:2b8ec97c49edea703858ad63d9a2f1c5ae5d2c2f6e3f346cc278e58fc670dce5
 ---
 
 ## 概述
@@ -36,7 +36,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
    在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上选择所在项目，创建“服务账号密钥”凭证，并下载推送服务API的服务账号密钥文件。相关创建步骤请参见[API服务操作指南-服务账号密钥](../start/api-0000001062522591.md#section3554194116341)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/1zRGuAqGRRGSHXaaKDpkQA/zh-cn_image_0000002826512889.png?HW-CC-KV=V1&HW-CC-Date=20261201T092046Z&HW-CC-Expire=31536000000&HW-CC-Sign=801C32FB3002C6363961FF4B8D9BAB03E3BD65521DB7961F3839441A8F6610AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/7rmQfP5WT_yDqJRYnr8A6g/zh-cn_image_0000002829748179.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A02307B2A05B435E8239B57A8DE3ED438D4F05AD9B9F267F232AD2315AB520)
 
    您申请后的服务账号密钥样例文件形式可参考（文件内容已经经过脱敏处理）：
 
@@ -56,7 +56,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
    您的应用所属项目ID查看方法：登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择“开发与服务”，在项目列表中选择对应的项目，左侧导航栏选择“项目设置”，在该页面获取。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/CaOsXb34TVKsuCZzr8-K0Q/zh-cn_image_0000002798152894.png?HW-CC-KV=V1&HW-CC-Date=20261201T092046Z&HW-CC-Expire=31536000000&HW-CC-Sign=61EEBE5A16DC5C68725F3CB1E0EDEB336EE0CE300E53E2C27258B4B5494C7D82)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/1x1yqh5HRX2rrtOvOPTNTg/zh-cn_image_0000002801308324.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A09297FDE775CE6F3E92B8EF16A7616C5CF1B71A16D3A0769AEA5B62BA0A9C0)
 3. 生成JWT Header数据。
 
    根据服务账号密钥文件中的key\_id（对应示例中的kid）字段拼接以下JSON体，对JSON体进行BASE64编码。
@@ -133,7 +133,7 @@ Authorization格式：Bearer后面拼接空格，再拼接获取的鉴权信息�
 
 1. 完成上述[开发步骤](push-jwt-token.md#开发步骤)中的步骤1创建服务账号密钥文件后，从华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上创建并下载推送服务API的服务账号密钥文件（.json文件），格式如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/DP8HmCB4SxWXG3GR9T4aDg/zh-cn_image_0000002797992966.png?HW-CC-KV=V1&HW-CC-Date=20261201T092046Z&HW-CC-Expire=31536000000&HW-CC-Sign=645D220FABB78FF1D7988F027B445E3CE360E5B7ABEA97535D0478ECDAB241DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/I3vetAavQb-mj6OH6um2nQ/zh-cn_image_0000002801148384.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAF6F17B5A9EB9A441A51D623669610BFB093FDCE0E2235DB2B7F690701F2754)
 2. 以上json文件复制至工程中，参考如下代码进行解析（以private.json为例，本示例基于io.jsonwebtoken:jjwt 0.11.5版本开发，该库各版本API差异较大，请根据实际依赖版本自行适配）。
 
 Java：

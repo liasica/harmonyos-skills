@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-m
 title: 状态管理术语
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:16+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:55285fda7050b1930c9eb8a2f814cb284df4a9da36d9c741aba001bcebe56968
+scraped_at: 2026-12-09T12:37:29+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:73de7b59acadf3419f468fe71f7acb0a4d32165183571d2fe8594a98aac34d96
 ---
 
 ## A
@@ -90,13 +90,13 @@ UI框架的优化策略，确保只更新实际发生变化的部分，即仅刷
 
 ## T
 
-### Trigger Update；触发更新
-
-状态管理的基本流程，状态变量变化时框架通知所有依赖该变量的UI组件重新计算并刷新。包括计算新值、修改状态变量值并标脏组件、刷新脏节点三个步骤。
-
 ### Trailing Lambda；尾随闭包
 
 ArkTS的语法特性，当闭包作为函数最后一个参数时，可将闭包表达式写在函数调用括号后，提高代码可读性和编写便利性。
+
+### Trigger Update；触发更新
+
+状态管理的基本流程，状态变量变化时框架通知所有依赖该变量的UI组件重新计算并刷新。包括计算新值、修改状态变量值并标脏组件、刷新脏节点三个步骤。
 
 ### Two-Way Sync；双向同步
 

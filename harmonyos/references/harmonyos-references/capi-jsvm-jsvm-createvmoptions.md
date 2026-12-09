@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: JSVM_CreateVMOptions
 breadcrumb: API参考 > 公共基础能力 > C API > 结构体 > JSVM_CreateVMOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:02c5a5b44cf4462f2a13d85188b92f8a2cd020157e311de69cfacf9743e59280
 ---
 

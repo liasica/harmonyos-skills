@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-m
 title: Interface (MassPointOverlay)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (MassPointOverlay)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:93538ea403e42a88a345e57737eaebde03d3d27010092e9d862a2dc2d5cb6380
 ---
 

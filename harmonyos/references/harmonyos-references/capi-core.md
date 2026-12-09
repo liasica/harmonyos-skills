@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-core
 title: Core
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 模块 > Core
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:46+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:52+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2b937214c4719477c1a9dfadaa85102ce776ea055622727b1c6f48ac2af9e39c
 ---
 

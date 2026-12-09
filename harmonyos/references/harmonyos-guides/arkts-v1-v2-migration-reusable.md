@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 组件复用迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > 组件复用迁移
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:13+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:a58cf7ac8803643c1eb64f7c54477b29aab0ce58c8a81d986d148a8247356e9c
+scraped_at: 2026-12-09T12:37:29+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:874687020f3274b5b6758f5ea9c430d243557570c28229c6e14995b806f9db40
 ---
 
 本文档主要介绍组件复用从V1向V2的迁移，涉及如下装饰器。
@@ -177,7 +177,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/1kJ8rleJQ-ua1KgbZ2RyVg/zh-cn_image_0000002798151016.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D00124FB0E242756CBC93A821F54581C4F3BA96CB5F9C845CC8E045DE137A54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/v8PoeV02RKmDFx8RhBH2Gg/zh-cn_image_0000002801306436.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=44D29F7C79F48C9FAB52A96FC352582F70CFA61D1465BB0A31D53863CD5AE646)
 
 ### 列表滚动-Repeat使用场景
 
@@ -258,7 +258,7 @@ export struct CardViewV2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/iZ8brtrRSv2iP65_-V9nzA/zh-cn_image_0000002797991086.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C98C0711CA7B9BADB38B0DC14A4D6B087AFEAD2358199C54F745890C2C65AD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ElcrxyEeQECSUDlUtsew5g/zh-cn_image_0000002801146494.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=03092BE8A7D558EDFF1B214E88381FD9C62FE0EAEE5E3CC12EC8C99C3D4CAAC9)
 
 ### 列表滚动-if使用场景
 
@@ -365,7 +365,7 @@ export struct OneMoment {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Oje7vpKCTDy25zL_Ln_Neg/zh-cn_image_0000002826630957.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=274474DF820FE2B9FA35CADE62740EB30132A0B67E70E66FFB8C7983B1432CBB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/g83CM9T9T16-fTF4TFqIww/zh-cn_image_0000002829706351.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6D9A514C70D9E1D67636F32F7ED3E5586395DAB7B0A855F2EC3ABAF87558536)
 
 ### 列表滚动-Repeat全量加载使用场景
 
@@ -436,7 +436,7 @@ struct ListItemView {
 
   // 首次创建时回调
   aboutToAppear(): void {
-    // 点击update，首次进入，上下滑动，由于Repeat全量加载属性，无法复用
+    // 点击update，首次进入，上下滑动，由于Repeat全量加载模式，无法复用
     console.info('=====aboutToAppear=====ListItemView==创建了==');
   }
 
@@ -486,7 +486,7 @@ class ListItemObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/WFpl5RwURMe9frhQo-Q_vw/zh-cn_image_0000002826511015.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=4203D2FDEC9D69EFE37EE4C3DD8AE2B6DE6C386C09F79FB595CDBA60C5742376)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/0nOpHWr4RlONZ2RgaizYzg/zh-cn_image_0000002829746295.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C31CE2D0AA0637BD54ED694C34B2F23C380173A5104AC5E33490C38D0629125)
 
 ### Grid使用场景
 
@@ -556,7 +556,7 @@ struct ReusableV2ChildComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ZnBl6t4ERL-t80yubSKCRQ/zh-cn_image_0000002798151018.png?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=37ED07F92991D07718337D39D2FC4C483C3B8B77E7D77A8891CC11EF3BD005DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/jo5pg3kwTJiV5bsapoTdhQ/zh-cn_image_0000002801306438.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1838EFD02681FD814515E2E9182773E5117DB88FDB013482068DF6F2E0BFA93)
 
 ### WaterFlow使用场景
 
@@ -661,7 +661,7 @@ struct ReusableWaterFlowScene {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/bvxuT_O_Sui0C1zWZrvLBQ/zh-cn_image_0000002797991088.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6D77848D538E9E8A80414FEA603D9E8AF4C984E0100EFC05C5C56F56AABC4F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Mu2OYqTzS2GKfZseG2TPTQ/zh-cn_image_0000002801146496.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=54033BDC52D1060AFF617EEEDEF21F986828852E4D86331CD54C0EC3FCF60015)
 
 ### Swiper使用场景
 
@@ -767,7 +767,7 @@ struct QuestionSwiperItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/7f-aJYqNSMOWfSHoA55bmw/zh-cn_image_0000002826630959.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=A02E3BC7EE5B8045A21F2FCC30449B853D112B67BCA0638394A9CC7AA9C6B319)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/1n1CImtSQJ29yGt3E4pRww/zh-cn_image_0000002829706353.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DA8B63F44FBD1E822EDB3205E0050455821E14B211EEF5EBFA72C5B410CCBE0)
 
 ### 列表滚动-ListItemGroup使用场景
 
@@ -797,7 +797,7 @@ struct ListItemGroupAndReusable {
     for (let i = 0; i < 10000; i++) { // 循环10000次
       let data = new DataSrc();
       for (let j = 0; j < 12; j++) { // 每组12条数据
-        data.dataScr1.push(`测试条目数据: ${i} - ${j}`);
+        data.dataSrc1.push(`测试条目数据: ${i} - ${j}`);
       }
       this.dataSource.push(data);
     }
@@ -812,7 +812,7 @@ struct ListItemGroupAndReusable {
           .each((ri) => {
             ListItemGroup({ header: this.itemHead(ri.index.toString()) }) {
               // 内层Repeat遍历每组中的子项数据
-              Repeat(ri.item.dataScr1)
+              Repeat(ri.item.dataSrc1)
                 .virtualScroll()
                 .each((ri) => {
                   ListItem() {
@@ -844,11 +844,11 @@ struct Inner {
 // 分组数据模型
 @ObservedV2
 class DataSrc {
-  @Trace public dataScr1: string[] = [];
+  @Trace public dataSrc1: string[] = [];
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/TEiuIeHMRr236A0kUCkTxw/zh-cn_image_0000002826511017.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=D300E3F85A43B21B5F192BE50BC93D7B38AB81C89DBB73A81C3300C14C5065BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_f5Z0KhMQDi4EkCHfZKkZA/zh-cn_image_0000002829746297.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=4975806C478FEBC8952602D7846DE7EE7AD39709C48F62172FE64FEB10642307)
 
 ### 多种条目类型使用场景
 
@@ -934,7 +934,7 @@ struct ReusableV2Component {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ICFXQ_XeR76ITyuUGQbuWw/zh-cn_image_0000002798151020.png?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=11953C7924599E5A947064C6EF58480877D0A2026683408A22A1B49DDD8103CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/F2tHe6B8R2i8eWxpYvQ7ug/zh-cn_image_0000002801306440.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D6F7F577C86389E976E6155F5522B66409C124FFCC244B2C16D4EE91CC4747)
 
 **组合型**
 
@@ -1110,4 +1110,4 @@ struct ChildComponentD {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/IdzFSdaoSjupVCOA9HpENg/zh-cn_image_0000002797991090.png?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=5541F17B9DE8A10858F6BCB9C9041C328D930715F3E0232D3160DF0479CE6F7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/ZIzle9uZS7uHTinZ8txqAg/zh-cn_image_0000002801146498.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=2474850FAD1EA52B5A97511E5F23D083F8654E11BB3AF36B51D1272C13502228)

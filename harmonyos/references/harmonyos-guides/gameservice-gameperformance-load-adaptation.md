@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏负载自适应（ArkTS）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（ArkTS） > 设置游戏负载自适应（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:df054d469b09f7215ca86c8c2e9df0dc5ba9de8988cd77680c03c14e61a9f57e
+scraped_at: 2026-12-09T12:38:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:84ae34278dc157382c2ea37c4ee7e1385091894300e76691b59df7ccd08c080d
 ---
 
 从5.0.0(12)版本开始，游戏场景感知服务支持负载自适应能力。
@@ -15,7 +15,7 @@ content_hash: sha256:df054d469b09f7215ca86c8c2e9df0dc5ba9de8988cd77680c03c14e61a
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/KiT3lwtfTaS2KKLwc7Ab-w/zh-cn_image_0000002826632585.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B252FCF33C58AB3D0622903EA01B17917C4E4E8098561D62416EF91ACC2008)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/nG8nTJaQQuelPQr29ugehg/zh-cn_image_0000002829707989.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=43A3864F05EFDB4517ACE6827E7147945C2D0A8CA489474FAD145EE68D64D298)
 
 1. 游戏启动后调用[gamePerformance.init()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceinit)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[gamePerformance.on()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceondevicestatechanged)接口注册设备状态变化事件监听，订阅设备状态变化通知。
@@ -67,7 +67,7 @@ init接口是调用其他接口的前提，如果未初始化或初始化失败�
 ```typescript
 let gamePackageInfo: gamePerformance.GamePackageInfo = {
   messageType: 0,
-  bundleName: 'com.example.demo', // 请替换为实际的游戏包名
+  bundleName: 'com.example.demo', // 仅示例，请替换为实际的游戏包名
   appVersion: '1.0'
 };
 try {
@@ -112,7 +112,7 @@ function onDeviceStateChange(data:gamePerformance.DeviceInfo) {
 
 // 订阅deviceStateChanged事件
 try {
-  let types:Array<gamePerformance.DeviceInfoType> = [gamePerformance.DeviceInfoType.GPU];
+  let types: gamePerformance.DeviceInfoType[]= [gamePerformance.DeviceInfoType.GPU];
   gamePerformance.on('deviceStateChanged', onDeviceStateChange, types);
 } catch (error) {
   // 订阅失败
@@ -122,6 +122,8 @@ try {
 ```
 
 ### 上报游戏信息
+
+从API版本5.1.0(18)开始，游戏场景感知服务支持上报自定义数据。
 
 初始化成功后，可以通过调用[updateGameInfo()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceupdategameinfo)接口上报游戏信息（包信息、配置信息、场景信息和网络信息等）。若需上报自定义数据，可调用[addGameCustomData()](../harmonyos-references/gameservice-gameperformance.md#gameperformanceaddgamecustomdata)接口。
 
@@ -186,9 +188,11 @@ try {
   let thermalParam: gamePerformance.DeviceInfoParameter = {
     deviceInfoType: gamePerformance.DeviceInfoType.THERMAL
   };
-  let gameInfos: Array<gamePerformance.DeviceInfoParameter> = [gpuParam, thermalParam];
+  let gameInfos: gamePerformance.DeviceInfoParameter[] = [gpuParam, thermalParam];
   gamePerformance.getDeviceInfoByScope(gameInfos).then((deviceInfo:gamePerformance.DeviceInfo) => {
     hilog.info(0x0001, 'demo', `Succeeded in querying device info. tempLevel is ${deviceInfo.tempLevel}`);
+  }).catch((error: BusinessError) => {
+    hilog.error(0x0001, 'demo', `Failed to query. Code: ${error.code}, message: ${error.message}`);
   });
 } catch (error) {
   // 查询失败
@@ -205,10 +209,12 @@ try {
   let thermalParam: gamePerformance.DeviceInfoParameter = {
     deviceInfoType: gamePerformance.DeviceInfoType.THERMAL
   };
-  let gameInfos: Array<gamePerformance.DeviceInfoParameter> = [thermalParam];
+  let gameInfos: gamePerformance.DeviceInfoParameter[] = [thermalParam];
   gamePerformance.getDeviceInfoByScope(gameInfos).then((deviceInfo:gamePerformance.DeviceInfo) => {
     // 此处的查询结果中将不含有gpuInfo
     hilog.info(0x0001, 'demo', `Succeeded in querying device info. tempLevel is ${deviceInfo.tempLevel}`);
+  }).catch((error: BusinessError) => {
+    hilog.error(0x0001, 'demo', `Failed to query. Code: ${error.code}, message: ${error.message}`);
   });
 } catch (error) {
   // 查询失败

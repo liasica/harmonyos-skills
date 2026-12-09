@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/os-new-feat
 title: OS新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 26.0.0 > OS平台能力 > OS新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:17:43+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:a545a4e8a816ca2dc8b1d8c0ae497453a9da95d03e86bc0322f299c12877823c
+scraped_at: 2026-12-09T12:36:10+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ee7a35fdea8303543d6c6e60c469701b86d1dab1e03af0a66118780b98d882fe
 ---
 
 ## 26.0.0 Release新增和增强特性
@@ -174,10 +174,10 @@ C API新增元数据对象扩展概念的声明。（[C API参考](../harmonyos-
 ### FAST Kit
 
 * 新增高性能排序能力，支持通用数据类型的排序操作。（[API参考](../harmonyos-references/fast-kit-fast-utils-algorithm-8h.md)）
-* 新增多项式零点求解器能力，支持一元多项式的实数根计算。（[指南](../harmonyos-guides/fast-polynomial-root.md)、[API参考](../harmonyos-references/fast-kit-fast-solver-polynomial-8h.md)）
+* 新增多项式零点求解器能力，支持一元多项式的实数根计算。（[指南](../doccenter-capabilities/fast-solver-polynomial.md)、[API参考](../harmonyos-references/fast-kit-fast-solver-polynomial-8h.md)）
 * 新增复数向量基础运算、信号处理与线性代数、向量归约与统计能力。（[指南](../harmonyos-guides/fast-dsp-vector-calculation.md)、[API参考](../harmonyos-references/fast-kit-fast-dsp-transform-8h.md#函数)）
-* 新增高性能哈希表数据结构能力，支持哈希表的创建与销毁等功能。（[指南](../harmonyos-guides/fast-hashmap.md)、[API参考](../harmonyos-references/fast-kit-fast-collections-hashmap-8h.md)）
-* 新增系统优化能力，支持应用程序向系统提供性能场景信息，系统在生效范围内优化应用性能，提升用户体验。（[指南-ArkTS](../harmonyos-guides/fast-scheduling-optimization_arkts.md)、[ArkTS API参考](../harmonyos-references/fast-kit-scheduling-optimization.md)、[指南-C](../harmonyos-guides/fast-scheduling-optimization_c.md)、[C API参考](../harmonyos-references/fast-kit-scheduling-optimization-8h.md)）
+* 新增高性能哈希表数据结构能力，支持哈希表的创建与销毁等功能。（[指南](../doccenter-capabilities/fast-collections-hashmap.md)、[API参考](../harmonyos-references/fast-kit-fast-collections-hashmap-8h.md)）
+* 新增系统优化能力，支持应用程序向系统提供性能场景信息，系统在生效范围内优化应用性能，提升用户体验。（[指南-ArkTS](../doccenter-capabilities/fast-scheduling-optimization-arkts.md)、[ArkTS API参考](../harmonyos-references/fast-kit-scheduling-optimization.md)、[指南-C](../doccenter-capabilities/fast-scheduling-optimization-c.md)、[C API参考](../harmonyos-references/fast-kit-scheduling-optimization-8h.md)）
 
 ### Graphics Accelerate Kit
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.graphics.scene (ArkGraphics 3D模块)"
 breadcrumb: API参考 > 图形 > ArkGraphics 3D（方舟3D图形） > ArkTS API > @ohos.graphics.scene (ArkGraphics 3D模块)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:46+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:36+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1da47a8e084ce7652d7221aebbc0d62181dacc181ed753900a881f4c11394956
 ---
 

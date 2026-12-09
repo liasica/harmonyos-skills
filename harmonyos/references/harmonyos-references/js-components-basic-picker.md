@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: picker
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > picker
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:01+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:d261ab9b443769848f15df981c0f6052c9dcae45dc9cc23dcb6f86f5933131ce
+scraped_at: 2026-12-09T12:40:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fcbbdbb5f46eddcd380e189e62ce7053bebf4126b5df7f80e883145910ca0f7a
 ---
 
 **说明** 
@@ -309,4 +309,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/f5ALjPLeQUeRXLnHURQR_Q/zh-cn_image_0000002797994188.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092301Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0C82FE924B6EAF9243A5B7EE087D03A8EA77F9756FB838DE2934EA04E1B7DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/jShSzqIXQEKgh4X6j4WjOw/zh-cn_image_0000002801149600.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044052Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BAB9127A0ACF29C5878A5CB6F1EDD43FFEC20A7313DD1B536EC1207563C92F5)

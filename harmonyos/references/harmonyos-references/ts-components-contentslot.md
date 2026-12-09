@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-compon
 title: ContentSlot
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 自定义占位组件 > ContentSlot
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:07+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:eda444bd4656a455f2dc3e87620665df5b2b06e365a6899a02ce15229af00562
 ---
 

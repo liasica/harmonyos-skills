@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/modular-objec
 title: 使用ModularObjectDispatcher实现动态接口调用 (C/C++)
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 基于ModularObjectExtensionAbility的模块化对象开发指导 (C/C++) > 使用ModularObjectDispatcher实现动态接口调用 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:04+08:00
+scraped_at: 2026-12-09T12:37:20+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d6d4b61c9a25e433b7924e53e41bc625116eb23a7b548649a831842725d79682
+content_hash: sha256:32f49a0bfcfb8b7e8ce3894ff8929ecf45e15479fd44cf9031a17acf75e6b8d3
 ---
 
 在跨进程调用场景中，客户端通常需要在编译期依赖服务端生成的Proxy头文件才能发起接口调用。当接口数量多或服务端频繁变更时，客户端每次都要重新同步头文件并编译，维护成本较高；同时静态绑定要求调用目标在编译期完全确定，难以适应运行时才能决定调用目标的场景。
@@ -24,7 +24,7 @@ content_hash: sha256:d6d4b61c9a25e433b7924e53e41bc625116eb23a7b548649a831842725d
 
 ## 运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/WcPcLFqjQC-qr_ysqgi5-Q/zh-cn_image_0000002797990834.png?HW-CC-KV=V1&HW-CC-Date=20261201T091902Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BEC4CAC7F38AA91BD89EB911CCB62C7A320A7C9F357D73D5110F06546B89C20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bcw3fXOUQrmDH1raOiF0lg/zh-cn_image_0000002801146242.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=842B6B99C3A0AF5081EFCCF03B9E25644325F2FDAF9F42E93FCA6A48399AE9BC)
 
 ModularObjectDispatcher的调用流程分为以下几个阶段：
 

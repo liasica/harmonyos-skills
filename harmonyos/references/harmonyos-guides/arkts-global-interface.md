@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-
 title: 使用UI上下文接口操作界面（UIContext）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI系统场景化能力 > 使用UI上下文接口操作界面（UIContext）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:21+08:00
+scraped_at: 2026-12-09T12:37:36+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8f5520677900eedac293734ce28e85d7129d2bdb1d1cb4ed0fca4e9c93f5ac0a
+content_hash: sha256:7b5696483665b523a6f425c72766c2674be1fd228513d5bdf70afe0a38a2f4f1
 ---
 
 本文主要介绍了多UI实例涉及的概念，以及使用[UIContext](../harmonyos-references/arkts-apis-uicontext-uicontext.md)的方法替换全局接口的原因，并提供了相应的替换方案。
@@ -29,7 +29,7 @@ content_hash: sha256:8f5520677900eedac293734ce28e85d7129d2bdb1d1cb4ed0fca4e9c93f
 
 **图1** 调用作用域原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/OaviFYBPSJaf6Fezkei1UA/zh-cn_image_0000002798151592.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=9009AD8780F8A3B48040E3D84BE78CADAC67D39B180DFB5964BA03A2DDEC10F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/5BPUJwPPQferSqJPXW9AnQ/zh-cn_image_0000002801307012.png?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=F284DF3F1AEBB0AD81A415DEF10023F2E11CA2AB892881FE7B94096A7A31E8CF)
 
 ## UI上下文不明确
 
@@ -45,7 +45,7 @@ UI上下文不明确是指调用ArkUI全局接口时，调用点无法明确识�
 
 **图2** 多实例关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ZUQgaOl3Sxa9SfCuOrJXdw/zh-cn_image_0000002797991664.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=359DA174A2BBD53E1514BB118A37F40D45273156FC437D695735E994C42A8828)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/D2TaA6xfRFuMUC5XKOjt1w/zh-cn_image_0000002801147068.png?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D035F250FB548D791380D002E1F396F9B549E0C6B869423D391232A2C1BE7F3)
 
 ## UIContext接口替换全局接口的关系
 

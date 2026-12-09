@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 修改券批次预算
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 商家券 > 券批次 > 修改券批次预算
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:36+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4c9ab4dfc08d6470fd188f7e4f2a3998aacb16c5606e0b9fa0a2d6b1ec6b8c09
 ---
 

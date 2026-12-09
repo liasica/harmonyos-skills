@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.notification (Notification模块)"
 breadcrumb: API参考 > 应用服务 > Notification Kit（用户通知服务） > ArkTS API > 已停止维护的接口 > @ohos.notification (Notification模块)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:41+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:44:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0e8f0e4292175a9d221be0427a9cb0005f997224f2d670a50e55092a9f34ad38
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-raw-
 title: raw_file.h
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > C API > 头文件 > raw_file.h
 category: harmonyos-references
-scraped_at: 2026-09-18T06:49:26+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:41:38+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:194866fd143e03c2c19b6854b153dba5853d6c6503d39dc028ae885ab9f62319
 ---
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 可视化配置
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置文件 > 可视化配置
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:37+08:00
+scraped_at: 2026-12-09T12:39:36+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:70f15e8fac47932cd8c223362a90bea2a74940c1efa99e00eedda1f598f36d6f
+content_hash: sha256:7ad689543f1eda40004b61026932e92f5ed7e9c517d569b701edce36a239ea78
 ---
 
 鸿蒙电脑DevEco Studio为开发者提供配置文件的可视化操作，在可视化配置界面中配置相关字段后，会自动同步到对应配置文件中。可视化界面支持对工程级[app.json5](app-configuration-file.md)、[build-profile.json5](ide-hmos-hvigor-build-profile-app.md)、[oh-package.json5](ide-hmos-oh-package-json5.md)文件和模块级[module.json5](module-configuration-file.md)、[build-profile.json5](ide-hmos-hvigor-build-profile.md)、[oh-package.json5](ide-hmos-oh-package-json5.md)文件部分字段的可视化配置。
 
 点击菜单栏**文件** **> 项目结构**进入配置文件可视化界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/V0oPRhKxS7icF3ETlxt3Rw/zh-cn_image_0000002791841110.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA89C1124ADD58AD7E6C28C1C9B354A1EB7958F47076E997811FE534D4EE8415)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/vYx_xuKKQ-O85GPOy1vbdA/zh-cn_image_0000002827191205.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=C00C1FBBCB89DCD48EC4927C0677092BD8314ACE8A02756FF0EB565DEAD28FE9 "单击放大")
 
 ① Project可视化配置：配置应用信息，包含基础信息、构建信息等。
 
@@ -24,7 +24,7 @@ content_hash: sha256:70f15e8fac47932cd8c223362a90bea2a74940c1efa99e00eedda1f598f
 
 在可视化配置界面，点击文件名称跳转至对应映射文件查看配置字段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/juhvrdYxSG-MrcAAgkW_iQ/zh-cn_image_0000002820721049.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=E706C79D5D91FABD9E9B57C95E6EBE669BAE06354F27C50FFF7F05198D7091BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gW5JNgIJTtKiD54mA76EIg/zh-cn_image_0000002827031255.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6624E54A10ED7365F6B141864781177537FC59A362EC6192EA6B71BAD3BE08 "单击放大")
 
 可视化配置内容及映射文件如下表所示：
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-medi
 title: media_types.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > media_types.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:21+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:72116a98f544b7ee404e3ce01b9523c65141adb73e96225fb6b7218a75ee47ae
 ---
 

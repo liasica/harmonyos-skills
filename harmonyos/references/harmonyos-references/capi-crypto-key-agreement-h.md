@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_key_agreement.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_key_agreement.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:56+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:86cb2bce5854dabee501e975cafdeb97b5a634f79b7faf930a451b5560122520
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:2bc6f04d996a63602e2d090db9ae97d1a5a547618b4fd23688d83f5a8517f15e
 ---
 
 ## 概述
@@ -34,8 +34,8 @@ content_hash: sha256:86cb2bce5854dabee501e975cafdeb97b5a634f79b7faf930a451b55601
 
 | 名称 | 描述 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode OH\_CryptoKeyAgreement\_Create(const char \*algoName, OH\_CryptoKeyAgreement \*\*ctx)](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_create) | 根据给定的算法名称创建密钥协商上下文。  注意：创建的资源必须通过[OH\_CryptoKeyAgreement\_Destroy](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_destroy)销毁。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoKeyAgreement\_GenerateSecret(OH\_CryptoKeyAgreement \*ctx, OH\_CryptoPrivKey \*privkey, OH\_CryptoPubKey \*pubkey, Crypto\_DataBlob \*secret)](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret) | 生成共享秘密值。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放secret内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoKeyAgreement\_Create(const char \*algoName, OH\_CryptoKeyAgreement \*\*ctx)](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_create) | 根据给定的算法名称创建密钥协商上下文。  注意：创建的资源必须通过[OH\_CryptoKeyAgreement\_Destroy()](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoKeyAgreement\_GenerateSecret(OH\_CryptoKeyAgreement \*ctx, OH\_CryptoPrivKey \*privkey, OH\_CryptoPubKey \*pubkey, Crypto\_DataBlob \*secret)](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret) | 生成共享秘密值。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放secret内存。 |
 | [void OH\_CryptoKeyAgreement\_Destroy(OH\_CryptoKeyAgreement \*ctx)](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_destroy) | 销毁密钥协商上下文。 |
 
 ## 函数说明
@@ -50,7 +50,7 @@ OH_Crypto_ErrCode OH_CryptoKeyAgreement_Create(const char *algoName, OH_CryptoKe
 
 根据给定的算法名称创建密钥协商上下文。
 
-注意：创建的资源必须通过[OH\_CryptoKeyAgreement\_Destroy](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoKeyAgreement\_Destroy()](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_destroy)销毁。
 
 **起始版本：** 20
 
@@ -69,7 +69,7 @@ OH_Crypto_ErrCode OH_CryptoKeyAgreement_Create(const char *algoName, OH_CryptoKe
 
 **参考：**
 
-[OH\_CryptoKeyAgreement\_GenerateSecret](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret) 生成共享秘密值。
+[OH\_CryptoKeyAgreement\_GenerateSecret()](capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret) 生成共享秘密值。
 
 ### OH\_CryptoKeyAgreement\_GenerateSecret()
 
@@ -81,7 +81,7 @@ OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement *ct
 
 生成共享秘密值。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放secret内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放secret内存。
 
 **起始版本：** 20
 

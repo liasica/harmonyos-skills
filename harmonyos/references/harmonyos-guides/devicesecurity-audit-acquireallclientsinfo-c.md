@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 通知类客户端信息查询场景（C/C++）
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 通知类客户端信息查询场景（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:43+08:00
+scraped_at: 2026-12-09T12:37:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4eb48b60d8345672be887a7b3de8b058a4a47ef92aa5f34fd69bfdf09ad5c2b4
+content_hash: sha256:20721560ab3a2c0f8d9451298a24b3747f107f9f2d0358f8556b8ec741a5f585
 ---
 
 从26.0.0开始，支持三方安全应用获取设备上全量的安全审计通知类客户端信息。
@@ -21,7 +21,7 @@ content_hash: sha256:4eb48b60d8345672be887a7b3de8b058a4a47ef92aa5f34fd69bfdf09ad
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/pgmz8vbfSr-xbpiz8H8r8g/zh-cn_image_0000002826512027.png?HW-CC-KV=V1&HW-CC-Date=20261201T091943Z&HW-CC-Expire=31536000000&HW-CC-Sign=72EC87DE81A45892603F4C152FFE764E610AE43801B5D99C15B4755773B38FA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/sJeF3vd3TqO-VxlalycBQA/zh-cn_image_0000002829747291.png?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA47479BE809A1C32C06FF3A26A135030011183432B94C9B2B2216810893F0C)
 
 **流程说明：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 消息摘要计算SHA3(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息摘要计算 > 消息摘要计算SHA3(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:e9e3f037acc3c7028e49c642cec1623dcb84a4413d8f74bb86c4e90da4dee4f4
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:5b3a6ec8d3f2a19877da884213bb3d7752362a8a8cd92229aa8cf103f8cdec52
 ---
 
 从API版本22开始，算法库支持使用该算法进行摘要计算操作。
@@ -20,10 +20,10 @@ content_hash: sha256:e9e3f037acc3c7028e49c642cec1623dcb84a4413d8f74bb86c4e90da4d
 
 ### 摘要算法（一次性传入）
 
-1. 调用[cryptoFramework.createMd](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemd)，指定摘要算法SHA3-256，生成摘要实例（Md）。
-2. 调用[Md.update](../harmonyos-references/js-apis-cryptoframework.md#update-6)，传入自定义消息，进行摘要更新计算。单次update长度没有限制。
-3. 调用[Md.digest](../harmonyos-references/js-apis-cryptoframework.md#digest)，获取摘要计算结果。
-4. 调用[Md.getMdLength](../harmonyos-references/js-apis-cryptoframework.md#getmdlength)，获取摘要计算长度，单位为字节。
+1. 调用[cryptoFramework.createMd()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemd)，指定摘要算法SHA3-256，生成摘要实例（Md）。
+2. 调用[Md.update()](../harmonyos-references/js-apis-cryptoframework.md#update-6)，传入自定义消息，进行摘要更新计算。单次update长度没有限制。
+3. 调用[Md.digest()](../harmonyos-references/js-apis-cryptoframework.md#digest)，获取摘要计算结果。
+4. 调用[Md.getMdLength()](../harmonyos-references/js-apis-cryptoframework.md#getmdlength)，获取摘要计算长度，单位为字节。
 
 * 以使用await方式单次传入数据，获取摘要计算结果为例：
 
@@ -78,10 +78,10 @@ content_hash: sha256:e9e3f037acc3c7028e49c642cec1623dcb84a4413d8f74bb86c4e90da4d
 
 ### 分段摘要算法
 
-1. 调用[cryptoFramework.createMd](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemd)，指定摘要算法SHA3-256，生成摘要实例（Md）。
-2. 传入自定义消息，将一次传入数据量设置为20字节，多次调用[Md.update](../harmonyos-references/js-apis-cryptoframework.md#update-7)，进行摘要更新计算。
-3. 调用[Md.digest](../harmonyos-references/js-apis-cryptoframework.md#digest-1)，获取摘要计算结果。
-4. 调用[Md.getMdLength](../harmonyos-references/js-apis-cryptoframework.md#getmdlength)，获取摘要计算长度，单位为字节。
+1. 调用[cryptoFramework.createMd()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemd)，指定摘要算法SHA3-256，生成摘要实例（Md）。
+2. 传入自定义消息，将一次传入数据量设置为20字节，多次调用[Md.update()](../harmonyos-references/js-apis-cryptoframework.md#update-7)，进行摘要更新计算。
+3. 调用[Md.digest()](../harmonyos-references/js-apis-cryptoframework.md#digest-1)，获取摘要计算结果。
+4. 调用[Md.getMdLength()](../harmonyos-references/js-apis-cryptoframework.md#getmdlength)，获取摘要计算长度，单位为字节。
 
 * 以使用await方式分段传入数据，获取摘要计算结果为例：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Canvas)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Canvas)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:49+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f296372bbe22cfd61d27a4b195fe5e11a54e492068818ef99b6c2ad4ea8b6ac1
+scraped_at: 2026-12-09T12:43:27+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8c30aed6e653f1bf5ebc13f096e0dd44f490a8d6d2ca0619c0e20acd95cb7e83
 ---
 
 承载绘制内容与绘制状态的载体。Canvas提供矩形、圆形、椭圆、弧线、路径、文字、图片等多种图形的绘制能力，支持通过画笔和画刷设置绘制样式，支持画布裁剪、矩阵变换、画布状态保存与恢复等功能。
@@ -1335,7 +1335,7 @@ drawTextBlob(blob: TextBlob, x: number, y: number): void
 | x | number | 是 | 所绘制出的文字基线（下图蓝线）的左端点（下图红点）的横坐标，该参数为浮点数。单位为物理像素px。 |
 | y | number | 是 | 所绘制出的文字基线（下图蓝线）的左端点（下图红点）的纵坐标，该参数为浮点数。单位为物理像素px。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/FXYJrSRTREOJiM8FDNWgVg/zh-cn_image_0000002798154522.png?HW-CC-KV=V1&HW-CC-Date=20261201T092547Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D8A531D250C7E7E6D24BE2FD478E8E91CCB58BEB512EB09589CCD5A30A4DCA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/D8bcl5QvTmegnVewiE8l1Q/zh-cn_image_0000002829710191.png?HW-CC-KV=V1&HW-CC-Date=20261209T044323Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAC00D09D8884A9DC6537A94F9EE2C07F40AABCA47F7E34633EC0EBDDE77BCD2)
 
 **错误码：**
 
@@ -1442,7 +1442,7 @@ drawSingleCharacter(text: string, font: Font, x: number, y: number): void
 | x | number | 是 | 所绘制出的字符基线（下图蓝线）的左端点（下图红点）的x轴坐标，该参数为浮点数。单位为物理像素px。 |
 | y | number | 是 | 所绘制出的字符基线（下图蓝线）的左端点（下图红点）的y轴坐标，该参数为浮点数。单位为物理像素px。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/I9K1xx3bSgGtVdPDtb7btA/zh-cn_image_0000002798154522.png?HW-CC-KV=V1&HW-CC-Date=20261201T092547Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B18008DCA118F39865EE8D31FC2B8BDC897BBE88E1AA788DDDD778D9E656196)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ew2YVqftRFK3qdW9SXzKlA/zh-cn_image_0000002829710191.png?HW-CC-KV=V1&HW-CC-Date=20261209T044323Z&HW-CC-Expire=31536000000&HW-CC-Sign=169713D908371131F142C9355814F95439ABBE7B0A3566C66CCDE71C09CD1152)
 
 **错误码：**
 

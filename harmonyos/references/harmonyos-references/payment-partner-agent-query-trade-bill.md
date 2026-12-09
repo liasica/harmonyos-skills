@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 查询对账单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 账单 > 查询对账单
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:35+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a48f8fbc567eba14be3324d1887195ea50e6abc28445b2f4d0d18b0f807f1b09
 ---
 

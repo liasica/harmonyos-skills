@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (ControlCenterQuery)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (ControlCenterQuery)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:31+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1353e83214dc51f970011ad95a13a9bcda2b30537569d1c9924f1a0ae2a964cb
 ---
 

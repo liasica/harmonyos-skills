@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-b
 title: 邀请组队
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 碰一碰分享 > 手机与手机碰一碰分享 > 邀请组队
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:50+08:00
+scraped_at: 2026-12-09T12:38:54+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:4905906ad4e7c9381c1d3f332908b5da7ac767265072710ff122a1122a9f90c2
+content_hash: sha256:cd11320ecf27181a63cc477885a5653e86d89268914d623d4d0e5df73a82cca2
 ---
 
 ## 注册碰一碰事件
@@ -14,11 +14,11 @@ content_hash: sha256:4905906ad4e7c9381c1d3f332908b5da7ac767265072710ff122a1122a9
 
 **图1** 横屏应用示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/p_JHt5F-R2WiU_-3_yYB_Q/zh-cn_image_0000002826512953.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=20D4B6B21249994D69C666D867115FE540F3FAD0269A841AF4E0D594B6FD7275)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/yg_xGzVlRvCZf7TENIl9hA/zh-cn_image_0000002829748243.png?HW-CC-KV=V1&HW-CC-Date=20261209T043854Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9CD4DB00ABDF715B41FF95B1F12B44442D0DD6AA84D6CEC44EBEAF16811AB76)
 
 **图2** 竖屏应用示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/xrliyiPgQV2ZT922arWzpg/zh-cn_image_0000002798152958.png?HW-CC-KV=V1&HW-CC-Date=20261201T092049Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDA5071D80B170E1ADA5710AF9D641BC26BB44FF84E31F5C2D6BFCF41150C28A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Ax0z6ttZQsuAQ7EJRcfJfQ/zh-cn_image_0000002801308388.png?HW-CC-KV=V1&HW-CC-Date=20261209T043854Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F8BB56817587528AE958CCB3DF81CF6A3641F050819A16CF1040FBC77C10C8B)
 
 ## 注册单向分享能力
 

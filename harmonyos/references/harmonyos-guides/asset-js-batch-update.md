@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-batc
 title: 批量更新关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 批量更新关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:080c9816667e331668b42e50de1ab6762a91150e32b5a6a620ddabc1e0dcf291
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9287531dde40b53f2acc1b6ad0f05e1477a33b00469488adc204270c46fb6ce9
 ---
 
 ## 接口介绍
 
-从版本26.0.0开始，系统提供异步接口[batchUpdate](../harmonyos-references/js-apis-asset.md#assetbatchupdate)以便开发者批量更新关键资产。
+从版本26.0.0开始，系统提供异步接口[batchUpdate()](../harmonyos-references/js-apis-asset.md#assetbatchupdate)以便开发者批量更新关键资产。
 
 在批量更新关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 

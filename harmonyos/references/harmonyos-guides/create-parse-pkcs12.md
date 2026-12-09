@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-parse-
 title: "证书PKCS #12的创建和解析"
 breadcrumb: "指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书PKCS #12的创建和解析"
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:2c1c5877fcb8a03c2863f415bc7a4b8ffe8c6e3147e44a5739865e5c0d8697ac
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:35e61203fee1783baad245548ea80d608486bc24d3dcf759498b78dfa3ba437c
 ---
 
 从API版本18开始，支持解析PKCS #12证书。
@@ -21,8 +21,8 @@ PKCS #12是一种用于存储和传输用户私钥、证书及其相关证书链
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 调用[cert.createPkcs12](../harmonyos-references/js-apis-cert.md#certcreatepkcs1221)创建PKCS12文件。
-3. 调用[cert.parsePkcs12](../harmonyos-references/js-apis-cert.md#certparsepkcs1218)解析PKCS12文件。
+2. 调用[cert.createPkcs12()](../harmonyos-references/js-apis-cert.md#certcreatepkcs1221)创建PKCS12文件。
+3. 调用[cert.parsePkcs12()](../harmonyos-references/js-apis-cert.md#certparsepkcs1218)解析PKCS12文件。
 
 * 异步方法示例：
 

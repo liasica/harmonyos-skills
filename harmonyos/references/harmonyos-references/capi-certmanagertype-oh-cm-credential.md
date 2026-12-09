@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cert
 title: OH_CM_Credential
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > C API > 结构体 > OH_CM_Credential
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:26+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:880a02dbc96892f4344b6f0757d5131333124786e4dbf504101bb97a8fdacd1c
 ---
 

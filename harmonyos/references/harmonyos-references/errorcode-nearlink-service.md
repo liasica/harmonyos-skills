@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 星闪错误码
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 错误码 > 星闪错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:35+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fd11837bb9e27bde69d04f89bfee83248f51fac251f2a094c155978bed27d1b8
 ---
 

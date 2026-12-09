@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/insight-inten
 title: 附录：标准意图接入规范
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 方舟智能开发框架开发指导 > 意图框架开发指导 > 开发意图 > 附录：标准意图接入规范
 category: harmonyos-guides
-scraped_at: 2026-09-24T06:49:26+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:ee9dc177417b7788a65be9e30ba36e75a98f197b5b9f5e4198c00e8d857dfe5a
+scraped_at: 2026-12-09T12:37:21+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:be22702a70ee8d0d8499727e5968922b80f0ca151bd3b1dd2e75c56f0d209a2f
 ---
 
 ## 影音垂域（MediaDomain）
@@ -531,7 +531,7 @@ content_hash: sha256:ee9dc177417b7788a65be9e30ba36e75a98f197b5b9f5e4198c00e8d857
 
 在餐厅预订或排队系统中获取可用的用餐桌号，支持按用餐人数和餐桌类型进行筛选，帮助用户快速找到合适的就餐位置。
 
-**意图名称**：GetDinningNumber
+**意图名称**：GetDiningNumber
 
 **起始版本**：1.0.1
 
@@ -553,7 +553,7 @@ content_hash: sha256:ee9dc177417b7788a65be9e30ba36e75a98f197b5b9f5e4198c00e8d857
 
 在餐厅系统中预订指定日期和时间的用餐桌位，支持按人数、桌型、日期时间段等多维度筛选，满足个性化用餐需求。
 
-**意图名称**：ReserveDinningTable
+**意图名称**：ReserveDiningTable
 
 **起始版本**：1.0.1
 
@@ -782,7 +782,7 @@ content_hash: sha256:ee9dc177417b7788a65be9e30ba36e75a98f197b5b9f5e4198c00e8d857
 | company | string | 否 | 缴费服务提供方。 | "国家电网" |
 | city | string | 否 | 缴费所在城市。 | "南京市" |
 | address | string | 否 | 详细居住地址。 | "深圳龙岗区\*\*\*\*栋501室" |
-| belongingAccount | string | 是 | 用户华为账号唯一标识。 | - |
+| belongingAccount | string | 是 | 用户账号唯一标识。 | - |
 
 **返回值**：
 

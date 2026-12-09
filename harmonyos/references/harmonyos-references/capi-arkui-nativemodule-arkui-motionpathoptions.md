@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_MotionPathOptions
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_MotionPathOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:52+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3b107ff47e34a62dcaf9588a93a526d4361f3792f222c7eb55a9b6e5f7fdb05d
 ---
 

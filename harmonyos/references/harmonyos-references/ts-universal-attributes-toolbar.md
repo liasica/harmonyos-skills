@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 工具栏设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 其他 > 工具栏设置
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:33+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:8fd39ff5af15852734d54484b3391fe4e37eba9c6ab14c971a0f61f47aa9570f
+scraped_at: 2026-12-09T12:40:26+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:5e7dae66b25fa1bd7e208d9529680186520345a600c5a2f51a1ed7a65c6126f6
 ---
 
 为组件设置对应的工具栏。toolbar是组件通用属性，可在窗口顶部标题栏相应分栏位置创建由ToolBarItem构成的自定义工具栏，适用于需要在标题栏区域添加自定义操作项（如按钮、滑动条、搜索栏等）的场景。
@@ -164,4 +164,4 @@ struct ToolbarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/tdHJwihfQLa8saLs9L7sbA/zh-cn_image_0000002798153444.png?HW-CC-KV=V1&HW-CC-Date=20261201T092233Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F1F86242468F1DBDBEF1BC0ABE25E89F238F461C082902F44C41E974A4D5769)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/zoFhXRs0Rw-4QBRIDQa9Iw/zh-cn_image_0000002801308870.png?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C5E4E8C54613F7FFB13AF5BAD86BE1A7AD4EF10BD4D959962ABD2882B79D9F)

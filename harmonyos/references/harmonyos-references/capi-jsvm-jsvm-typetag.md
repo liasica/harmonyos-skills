@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: JSVM_TypeTag
 breadcrumb: API参考 > 公共基础能力 > C API > 结构体 > JSVM_TypeTag
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:323d68c698514ef2d9d6c66297d522909e67786dd716b8f50e19684cd974d5da
 ---
 

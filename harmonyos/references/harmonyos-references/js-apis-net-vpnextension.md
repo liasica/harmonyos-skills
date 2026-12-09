@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.vpnExtension (VPN增强管理)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.vpnExtension (VPN增强管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:38+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:35314ec0830f0be06f855ab1a63c53fca599e0f6655057d8f9acaa9d6b104355
 ---
 

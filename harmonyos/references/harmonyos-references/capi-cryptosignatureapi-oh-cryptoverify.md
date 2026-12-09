@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: OH_CryptoVerify
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 结构体 > OH_CryptoVerify
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:22+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d6248481d79c35f4e99dae1f044de1cac9721a7a4e76e1f657358e7be195b3cc
 ---
 

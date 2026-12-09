@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-a
 title: oh_archive.h
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > C API > 头文件 > oh_archive.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:07+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:11ef4febe0781807cb0256fb04857815bb3b1e7824d8e395b5a6bcf1a7548bf4
 ---
 

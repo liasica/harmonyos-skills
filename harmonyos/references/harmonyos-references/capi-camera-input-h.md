@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-came
 title: camera_input.h
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > C API > 头文件 > camera_input.h
 category: harmonyos-references
-scraped_at: 2026-10-15T07:11:13+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:43:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1f629570e2198b7d80226a65a6218480d1ece3aeee96ffc79e7d5cdd2d25fe74
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_types.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_types.h
 category: harmonyos-references
-scraped_at: 2026-11-04T08:36:37+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:43:33+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4dcd849765de6a8d043814af0c59e56e77a3f57aaeaaca548b66ebb503a5d8a3
 ---
 

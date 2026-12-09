@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wallet-re
 title: 酒店房卡接口
 breadcrumb: API参考 > 应用服务 > Wallet Kit（钱包服务） > REST API > 酒店房卡接口
 category: harmonyos-references
-scraped_at: 2026-09-25T07:14:34+08:00
-doc_updated_at: 2026-09-24
-content_hash: sha256:1f3894978bd246fe02f1c444a6b3aa3385d1434f67b6ca66fbea863cc9334445
+scraped_at: 2026-12-09T12:44:14+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6c23c710c00337e49d839611fb3b0758a78d3af5762b6d43c632dfa70f4d489f
 ---
 
 ## 预置模板
@@ -440,7 +440,7 @@ public HwWalletObject invokeHwCreateKeyHotelObject() {
 | requestBody | serialNumber | String | 是 | Pass对象在发卡方的唯一键值，回调时以便发卡方根据此值识别具体的卡片记录。 |
 | requestBody | passVersion | String | 否 | 版本号，固定“10.0”。 |
 | requestBody | userDeviceId | String | 是 | 用户在当前设备上的唯一标识。 |
-| requestBody | transPublicKey | String | 是 | 用于加密返回的对称秘钥，用于对返回的数据做数字信封。 |
+| requestBody | transPublicKey | String | 是 | 对称密钥，用于对返回的数据做数字信封。 |
 | requestBody | timestamp | String | 是 | 时间戳，参与签名，用于防重放攻击。格式yyyymmddHH24MissSSS。 |
 | requestBody | updateFlag | String | 否 | 用于标识本次接口调用的意图，预留，默认为获取指定订单的酒店房卡数据。 |
 | requestBody | orderNo | String | 否 | 订单号，Pass数据中存在时携带，取值不为空时参与签名；酒店系统返回匹配订单号的空发数据。 |

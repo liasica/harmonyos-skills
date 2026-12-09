@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 获取诈骗应用
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 反诈选择器 > 获取诈骗应用
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:44+08:00
+scraped_at: 2026-12-09T12:37:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:16ad497ef57d72ebad4566bf75b30b9226439dc881cd7510bc8ccf3e6bc03bb2
+content_hash: sha256:d28995d7e8ef1909d40c685db1851e7306c3aa225f06c54559572475e2b01241
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:16ad497ef57d72ebad4566bf75b30b9226439dc881cd7510bc8ccf3e6bc
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/tw5R-ZVkRf-vvhDdVUSapw/zh-cn_image_0000002826512031.png?HW-CC-KV=V1&HW-CC-Date=20261201T091943Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A1A65FAC14F17AEC7B17D8C32881573B5398C1A7C463947E41B885E6D0C26DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ZUw4CjImQcy07F4fNDRGzg/zh-cn_image_0000002829747295.png?HW-CC-KV=V1&HW-CC-Date=20261209T043755Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC51BFC95E0AB9BD40EDF26E0BACBF8A5CC6BD44470A9E953BAAB01D37983727)
 
 **流程说明：**
 

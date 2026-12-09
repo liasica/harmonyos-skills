@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: error_code.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > error_code.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:48+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:34c042e37ec4b8380c3e979544789120a53566c3ec5f282b835b82068033941d
 ---
 

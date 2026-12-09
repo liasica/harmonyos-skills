@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-sign-
 title: 配置签名和指纹
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 开发准备 > 配置签名和指纹
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:25+08:00
+scraped_at: 2026-12-09T12:38:32+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:b9c289b66be761ddb1ab7e07fe49a1305a6af14e1ac5e82e4b44f2a4e1c840ec
+content_hash: sha256:4aa4abf0279bc39a373cb8b9ecaa1e12ca567b1acbc560a9ec604fb10e1796a1
 ---
 
 请参考“[应用开发准备](application-dev-overview.md)”章节，完成以下操作步骤：
@@ -19,7 +19,7 @@ content_hash: sha256:b9c289b66be761ddb1ab7e07fe49a1305a6af14e1ac5e82e4b44f2a4e1c
 
      应用运行的HarmonyOS系统版本为HarmonyOS 6.0.0(20)及以上时，所有接口均支持使用自动签名方式进行配置。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Y2_t2mcfQAm0YPWEnVnIFA/zh-cn_image_0000002798152484.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=519DCE678D60ACFC877D04A89F84C61465A4F4A5710FBAA2F06230BC594ACAC2)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/nA6jsObaQ9OGMnZzgr7NCw/zh-cn_image_0000002801307914.png?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EAB793A62E75DE294537B91ABA942FA670D26CEED6A558D5D5F2219A99B08C5)
    * [手动签名](ide-signing-manual.md)：
 
      所有接口均支持使用手动签名方式配置签名。
@@ -31,18 +31,18 @@ content_hash: sha256:b9c289b66be761ddb1ab7e07fe49a1305a6af14e1ac5e82e4b44f2a4e1c
 
    * 检查是否需要配置公钥指纹：应用仅接入未成年人模式或compatibleSdkVersion>=20不需要配置公钥指纹，其他场景均需配置。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/IsNWTvePSauPEH-3yOCWlg/zh-cn_image_0000002797992554.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=42587BB94A4052ACE814391EFEF1DDDFC2A251DAFDA227AF6BEF77DDBA857370)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ImHP7_CeQSym0AdL04d7hA/zh-cn_image_0000002801147972.png?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4A3AB557327B389B388DCC1F0A3BD762D20A4B081278D38A5994DDA966EB652)
    * 检查公钥指纹是否配置成功：请在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，检查是否已成功配置该应用的公钥指纹。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/KQg9h2H7RpiccPCir-_PPw/zh-cn_image_0000002826632421.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=03FFAB303361F7D0988E06BC78A4CD10A6BE3AF3327FC84398EF7EA3B3AFB78A)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/_Ch3T1tsQcyVs2wMuZeb-w/zh-cn_image_0000002829707827.png?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=78A4D153185BD417F6A2CC5D177A3C17046CE1D694EE750A5896B0D0F39E2239)
    * 公钥指纹最迟会在25小时后生效。
 
      **（可选）** 配置公钥指纹10分钟后，您可通过修改应用工程中app.json5配置文件的versionCode触发公钥指纹生效。
 
      **图1** 修改前
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Uc1KzwPlTjSAGbOnfzAPpg/zh-cn_image_0000002797992552.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=C58A73544737E5FA19296FC6F744AFD156E43149760D7D0A73ED19620BFC64F3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/C0_1LaoJTUyUau4ynFfJUA/zh-cn_image_0000002801147970.png?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=202C6746C08130CE4ABA1EE1FBC09EBF7D5830FFFF958157ABDA1EDB1991D2F2)
 
      **图2** 修改后
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/1ESZwQhTTfGiqno-MYZjRQ/zh-cn_image_0000002826632419.png?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA80D968D3677F383C546D55A5B507FCCE1E5927CFBAE2121FED075A13F3A12C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_tLWca_TSl672LPCfxUEaA/zh-cn_image_0000002829707825.png?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA2A549C982C8039133E852BCBC222139297DBE92D3680F1400B5F811B8833C7)

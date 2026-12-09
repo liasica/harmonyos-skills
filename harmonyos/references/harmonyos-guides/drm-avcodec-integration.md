@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-avcodec-i
 title: 基于AVCodec播放DRM节目(C/C++)
 breadcrumb: 指南 > 媒体 > DRM Kit（数字版权保护服务） > 基于AVCodec播放DRM节目(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:38+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:440bf32552f021973d91ba2ff64d699d1ae9f873ede98ec861c1fa6e42a46bfe
+scraped_at: 2026-12-09T12:38:23+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1d62243feeb2bc890376228986af97f6a97351035811b54ed6743a1329343672
 ---
 
 ## 功能介绍
@@ -44,7 +44,7 @@ target_link_libraries(sample PUBLIC libnative_drm.so)
 
 **说明** 
 
-上述'sample'字样仅为示例，此处由调用者根据实际工程目录自定义。
+上述“sample”字样仅为示例，此处由调用者根据实际工程目录自定义。
 
 ## 开发步骤
 

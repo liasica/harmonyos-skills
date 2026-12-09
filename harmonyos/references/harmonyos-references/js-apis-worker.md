@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-w
 title: "@ohos.worker (启动一个Worker)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.worker (启动一个Worker)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:54+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:40:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f6bbb77982b175c2a8f4a45cf28ae6682fcb4d6f7526b0a02f51b495a6358a88
 ---
 

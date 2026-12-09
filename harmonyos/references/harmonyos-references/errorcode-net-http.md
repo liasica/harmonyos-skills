@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: HTTP错误码
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > 错误码 > HTTP错误码
 category: harmonyos-references
-scraped_at: 2026-10-27T07:42:31+08:00
-doc_updated_at: 2026-10-26
+scraped_at: 2026-12-09T12:42:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a8fdcf5cecd34dffbd85fbd842c74acdbdea72b76a58fb8e2e6bdbd827b60eb1
 ---
 

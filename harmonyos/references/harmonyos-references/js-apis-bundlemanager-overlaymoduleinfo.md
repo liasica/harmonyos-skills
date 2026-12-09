@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: OverlayModuleInfo
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > bundleManager > OverlayModuleInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:35+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c87ee81e44caeaae57b30b9c963c67a60ebcbf02ebbb1d936b1fd160df2708a1
 ---
 

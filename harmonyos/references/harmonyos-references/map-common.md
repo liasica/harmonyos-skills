@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-commo
 title: mapCommon（地图属性模型）
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > mapCommon（地图属性模型）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:29+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0fa8c1d75983aa4f4ba0f0bb8969e3c8c7cfbe0ef3c1b2745d4f2790617a0d29
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-de
 title: 使用X963KDF进行密钥派生(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥派生 > 使用X963KDF进行密钥派生(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:35+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3c4c298f23525b2d89ca4958968e2947259bcc9620c8ac351ab4e380f7433578
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:57aefd59afa7fa227be2a5fc52619a1194660e490220bb84c62f6086b77639ca
 ---
 
 从API版本22开始，算法库支持使用该算法进行密钥派生操作。
@@ -20,13 +20,13 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 开发步骤
 
-1. 调用[OH\_CryptoKdfParams\_Create](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdfparams_create)，指定字符串参数'X963KDF'，创建密钥派生参数对象。
-2. 调用[OH\_CryptoKdfParams\_SetParam](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam)，设置X963KDF所需的参数。示例如下：
+1. 调用[OH\_CryptoKdfParams\_Create()](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdfparams_create)，指定字符串参数'X963KDF'，创建密钥派生参数对象。
+2. 调用[OH\_CryptoKdfParams\_SetParam()](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam)，设置X963KDF所需的参数。示例如下：
 
    * CRYPTO\_KDF\_KEY\_DATABLOB：用于生成派生密钥的原始密钥材料。
    * CRYPTO\_KDF\_INFO\_DATABLOB：应用程序特定的信息（可选）。
-3. 调用[OH\_CryptoKdf\_Create](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_create)，指定字符串参数'X963KDF|SHA256'，创建密钥派生函数对象。
-4. 调用[OH\_CryptoKdf\_Derive](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_derive)，指定目标密钥的字节长度，进行密钥派生。
+3. 调用[OH\_CryptoKdf\_Create()](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_create)，指定字符串参数'X963KDF|SHA256'，创建密钥派生函数对象。
+4. 调用[OH\_CryptoKdf\_Derive()](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_derive)，指定目标密钥的字节长度，进行密钥派生。
 
 ```
 #include "CryptoArchitectureKit/crypto_architecture_kit.h"
@@ -34,7 +34,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #include <cstring>
 #include "file.h"
 
-OH_Crypto_ErrCode doTestX963Kdf()
+OH_Crypto_ErrCode DoTestX963Kdf()
 {
     // 创建X963KDF参数对象。
     OH_CryptoKdfParams *params = nullptr;

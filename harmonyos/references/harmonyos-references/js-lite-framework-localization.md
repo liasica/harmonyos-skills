@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-f
 title: 多语言支持
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 框架说明 > 多语言支持
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:41+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0260aef3d18fa62ca143255f17adf28c311f6072dcd4a6db5651af27211013bf
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/param-tool
 title: param工具
 breadcrumb: 指南 > 系统 > 调测调优 > 调试命令 > param工具
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:04+08:00
+scraped_at: 2026-12-09T12:38:13+08:00
 doc_updated_at: 2026-06-12
-content_hash: sha256:4c39436cfcdb18a835dcdeaa5bc38e9eaf9e1ae56711b34f971e55d749e6416a
+content_hash: sha256:cc5206e2b5fda309b6f9ce290eaf8c1ebfc5c28b0be44c2a82e3af867db6774b
 ---
 
 param是为开发人员提供用于操作系统参数的工具，该工具只支持标准系统。
@@ -44,11 +44,11 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/0J5T0wkKRviBOyyVe0BzPg/zh-cn_image_0000002826512175.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3E54D8696E20C48BAF5792BAD1B12E8D6B37484F787CD85FFCB7D49F8190892)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/dJBGbTf5Q_a4_DHd7Gc2WQ/zh-cn_image_0000002829747453.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=7781FEA58AF05A4E51A69E0BFFAEDD62115C408C4B530FB15C5427956B1003A7)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/2BMAXXGLSWuHw1SC6xY3wQ/zh-cn_image_0000002798152176.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DD89791936FB57CCE8E2CF5DFC4D6E3B366A5596D3D775A4EF0DC3BB00CE235)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/vG3DuRPbSQSvX9bzUqaQuw/zh-cn_image_0000002801307604.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EB1B3F53BE43A5C1BBE180D0A1FD978CF8EC5EADFBE238EE57FD5929BA0724A)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/1IL3Q84qQSOqbqtsNKJ3Tg/zh-cn_image_0000002797992250.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5C62F0A26E1BCA727E12E270EA54E4F4A5D470CE07C192965B2B0674A0A07F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Q-SJc1yqSu6zmxJq0-3rOA/zh-cn_image_0000002801147656.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=18B0D34447FDC665A2DF42B68BDAD9082109618C56DE40A3788B2B158E32EA66)
 
 ## 获取系统参数的值
 
@@ -60,7 +60,7 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/LtpXRMe4ROKo-ranGHCkJQ/zh-cn_image_0000002826632117.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=559175FA3F83B41062384CC1276C03EDD1D4CF9D0A7F985D29047254F18D8431)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Q8kK13wYTiuKB_K0OUqMNw/zh-cn_image_0000002829707515.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8796A728DAACB6625739153C86199515AF57793295DE77166508A6DD89E7D6A)
 
 ## 设置系统参数的值
 
@@ -72,7 +72,7 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ePA31OIZRMeltExDvaaXDQ/zh-cn_image_0000002826512177.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B2E0ECA235E9C80E5435F0C37D0ECD36D5C28D1AD062AC56E5A1C12B56C18C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/os9MY9FdTTihQEww2Ef4vw/zh-cn_image_0000002829747455.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=E145FD861700A0D646E476D217509C3D3DED4C298EB869A5E123631800CD88F0)
 
 ## 等待系统参数值匹配
 
@@ -84,7 +84,7 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/dycU3W9qRpW4vjyoVaQWfQ/zh-cn_image_0000002798152178.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=55877D0DE9D350A25456618E03412E86D7D3972322C3DBF0FD95D2B111B04B78)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/c12Kzx80QqiHiOT896Oi2Q/zh-cn_image_0000002801307606.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC8B94BF43B1083033F5BF50AB76B95B218B5782E1FC0923972697E3D7284093)
 
 ## 保存persist(可持久化)参数
 
@@ -96,7 +96,7 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/sNRrapgYRkypqz52OwJiTw/zh-cn_image_0000002797992252.png?HW-CC-KV=V1&HW-CC-Date=20261201T092004Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B24F83D0E5631A16249E2431719A0A7BE826B2C1FD7C521A9ACA057D69F640)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/nf9Sc31VTBKiB-mt5cvlqQ/zh-cn_image_0000002801147658.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89B909CE171E6F65C3A1FC7536A2A7083375060169E3F623A83996E1B48593C)
 
 ## 系统参数错误码说明
 

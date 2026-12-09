@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: 通用事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 组件通用信息 > 通用事件
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:41+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c05f7ee3f8e1bef1eb48a737897c63fa6d03611b168cb278bb3c740e0ea3a0aa
 ---
 

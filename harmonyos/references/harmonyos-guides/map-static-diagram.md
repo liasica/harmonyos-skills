@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-static-di
 title: 静态图
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 静态图
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:41+08:00
+scraped_at: 2026-12-09T12:38:47+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:53ca86fc6f39d549da1d79ba3a7df5c996ee14dc3b81e8b8010a8ead87fc80f7
+content_hash: sha256:4f389ac9bf8bea5e22215a54d98df7d9934502a76193ece86bca8a84f03b0593
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:53ca86fc6f39d549da1d79ba3a7df5c996ee14dc3b81e8b8010a8ead87f
 
 **图1** 静态图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/S0bLhDglRVaHrcdjiL_6cg/zh-cn_image_0000002797992876.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092041Z&HW-CC-Expire=31536000000&HW-CC-Sign=96E748295D714F5DF0B851B00F2CFCCAF43F3F5443CA0F1E2BE7A827393D72CD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hBxzTrnsRYmNOFRG_jx5Sg/zh-cn_image_0000002801148294.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043847Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD1519BE169DCAA5D9BFC4FB2966721F37D4A4AEF00C0ED90CCA58AB28D3D31D "单击放大")
 
 ## 接口说明
 
@@ -137,4 +137,4 @@ content_hash: sha256:53ca86fc6f39d549da1d79ba3a7df5c996ee14dc3b81e8b8010a8ead87f
 
    **图2** 调用getMapImage方法获取静态图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/rHADW-maTcyl_MCsRD5ceQ/zh-cn_image_0000002826632743.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092041Z&HW-CC-Expire=31536000000&HW-CC-Sign=4074EE384130CF32A4EA30E7749D8D7346169E1D857F04724F8FB3C4C684EEA4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ALM6Yji6Q8uLAWE0K8SycA/zh-cn_image_0000002829708149.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043847Z&HW-CC-Expire=31536000000&HW-CC-Sign=43187EFFD30892CB273BDBAB5580D9E122C07D0F3A32D3D46ABBAB65448DBDD9 "单击放大")

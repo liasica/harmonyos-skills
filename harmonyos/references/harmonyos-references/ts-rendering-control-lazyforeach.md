@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-render
 title: LazyForEach
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > LazyForEach
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:29+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:48+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e28a2ba0e60801e227be5021c1c20547d9b278db3c146eb8ce8b1a74f952621e
 ---
 

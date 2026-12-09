@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-pri
 title: privacyManager（隐私管理服务）
 breadcrumb: API参考 > 应用服务 > AppGallery Kit（应用市场服务） > ArkTS API > privacyManager（隐私管理服务）
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:51+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:52348e4a842c6b9a06b37516edac4c12ec5caaad8bfbb24ee6f08a2ea1630787
 ---
 

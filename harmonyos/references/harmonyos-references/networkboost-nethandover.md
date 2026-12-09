@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/networkbo
 title: netHandover（连接迁移）
 breadcrumb: API参考 > 系统 > 网络 > Network Boost Kit（网络加速服务） > ArkTS API > netHandover（连接迁移）
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:22+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e805af5bffb67ea34b456578ae9e9deabc247dde5d5bc7ef2eec9120faf7a749
 ---
 

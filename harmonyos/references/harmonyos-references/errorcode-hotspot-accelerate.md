@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 热点加速错误码
 breadcrumb: API参考 > 系统 > 基础功能 > Linx Kit（灵犀加速库） > C API > 错误码 > 热点加速错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:11+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:42:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ecb7928bea09b0910c84a8c77acf6e4ad63ca61165198e0bc35ee39a03f1a7e3
 ---
 

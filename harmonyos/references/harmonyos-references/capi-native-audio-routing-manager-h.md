@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audio_routing_manager.h
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 头文件 > native_audio_routing_manager.h
 category: harmonyos-references
-scraped_at: 2026-09-05T06:19:50+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:42:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0b37e375de24fc0654343e86a9125f2f54f9c95738b00200ec1e00dbc7519425
 ---
 

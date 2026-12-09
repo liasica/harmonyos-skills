@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: stepper-item
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > stepper-item
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:11+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:51+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:025090d9ce878de3a732d803da2315a0781536083b326e87cb3ba1b20e76ba86
 ---
 

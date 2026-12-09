@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 动态手势设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 动态属性与自定义 > 动态手势设置
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:33+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:55244554a9b861205e6303efd93df8867152d7b347e8c459a9ec241ed35c92dc
+scraped_at: 2026-12-09T12:40:26+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a3f5b57244c839e49806cf6aea901b63ed096baac4ea48fc19f5d63036b4d833
 ---
 
 动态设置组件绑定的手势，支持在属性设置时使用if/else语法，适用于需要根据组件状态或用户操作切换手势绑定的场景，可提升手势配置的灵活性。
@@ -129,7 +129,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Mekm7MspSDGhqHM0MjG_gA/zh-cn_image_0000002798153440.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=43834006A0BF80F7D09A927AFD6168B9A77DC951AFDCA984405BC1851C02EC48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/nIXFKztdTRyORkVDSUpmWw/zh-cn_image_0000002801308866.png?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B24542C3B65EA7DEB3D4542ACBA3E16B80D9DECDAAF3DCB6852635CA855EA02)
 
 ### 示例2（动态绑定手势组）
 
@@ -207,4 +207,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Ak7pVCOwTAuUzbHJssxPCQ/zh-cn_image_0000002797993506.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0AE171697C243F2D2F74A977436F271C42FD194392B1932FB25ACD5ECF6B6EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/bQc1ya6mRBu0bowNet3PSw/zh-cn_image_0000002801148922.png?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=A19D33742DB0194EEF067AFC437D2F1C42091356C4D024A2BFB624FE83967F02)

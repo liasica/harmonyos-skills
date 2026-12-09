@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-w
 title: 申请解约
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 签约代扣 > 申请解约
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:33+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:dee6d4c05f74eb52d6db2d152fc8db52a056a854b0382b2b25332b37ac8636a5
 ---
 

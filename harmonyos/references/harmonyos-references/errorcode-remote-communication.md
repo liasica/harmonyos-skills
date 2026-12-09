@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: API错误码
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > API错误码
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:32+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9e3030c8e2a71f2536671ce20120ccb444bd35644f488f7d385e085fe9eae129
 ---
 

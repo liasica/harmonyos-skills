@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: FormEditExtensionContext
 breadcrumb: API参考 > 应用框架 > Form Kit（卡片开发服务） > ArkTS API > application > FormEditExtensionContext
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8f28dc81481c570f2c6b7c8116c39149fe3ba94d42c11fc2de2bfd849e878992
 ---
 

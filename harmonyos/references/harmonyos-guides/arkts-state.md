@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state
 title: "@State装饰器：组件内状态"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V1） > 管理组件拥有的状态 > @State装饰器：组件内状态
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:12+08:00
+scraped_at: 2026-12-09T12:37:27+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ccfcfe382a6cea96b8203936c785744377113e2767509f043c183261dff92312
+content_hash: sha256:4a680d7cdbab2b3271e4a67adf84f9726570442426890beb4d95a892168ca1c5
 ---
 
 被状态变量装饰器装饰的变量称为状态变量，使普通变量具备状态属性。当状态变量改变时，会触发其直接绑定的UI组件渲染更新。
@@ -48,7 +48,7 @@ content_hash: sha256:ccfcfe382a6cea96b8203936c785744377113e2767509f043c183261dff
 
 **图1** 初始化规则图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/fcmbxiFDTS-FWxuICiVigQ/zh-cn_image_0000002797990964.png?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD32AE27208D5F9D62A6B5977F03C889B35E85B3B82EC92452C5F6D1290A5A93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/u9N7KDoSQyuRDEhipUWkYw/zh-cn_image_0000002801146372.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E5D64FB8AEA68380C2C6D5202A5E99A8CFE77053C861A36480CA0BB89A8130)
 
 ## 观察变化和行为表现
 
@@ -205,7 +205,7 @@ content_hash: sha256:ccfcfe382a6cea96b8203936c785744377113e2767509f043c183261dff
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/4YFtqh-URNO4b5NDYI9kKQ/zh-cn_image_0000002826630835.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=036DEC27FC34536895174C861427F7AFF7F4221F979A428D7FEC2E1360B914D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/CoxXUkloTe--bidnX4Zw7A/zh-cn_image_0000002829706227.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDB0053F1C4E9DC415B0F4F792486220275B7F55FCBCE881873B1A922DC06B90)
 
 ### 装饰class对象类型的变量
 
@@ -265,7 +265,7 @@ content_hash: sha256:ccfcfe382a6cea96b8203936c785744377113e2767509f043c183261dff
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/UeVkugT5QM2mtTmt_bD6fA/zh-cn_image_0000002826510893.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=966783D5F77AA3B7DE2EE7EB168691EB1EBCF91592CF76719C48EEA76AE0C108)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/SAj-2Yg1SqywRjdE1iMdAg/zh-cn_image_0000002829746171.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAF130C25AC5040A673FAAE6CA661891D3C7BFC6CE517CECAA06EE286B7FB2E8)
 
 ### 装饰Array类型变量
 
@@ -336,7 +336,7 @@ struct ArraySample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/-eFV3XzERMCCXz0gs_b2-g/zh-cn_image_0000002798150896.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D0CC19D3610654B56069D3C7EA54ABD7A4FB11B76D3286B998C41E32B1BA7F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/943TCZbcRdqCrleZkHQmvw/zh-cn_image_0000002801306316.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=144DA6B535C93A76B98024B4193F400B320599FCDF67081865FA39C46A23EE6E)
 
 ### 装饰Map类型变量
 
@@ -403,7 +403,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/o-vBenCpSeOrg8P_hwV_xQ/zh-cn_image_0000002797990966.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF36EEF2D3E6772FD652CAD5564753C3F546E1109B3D741DD4FFFEBE1C646796)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/iIsTgfV1SjyJRH6Oid5Ehw/zh-cn_image_0000002801146374.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6D7A37E090A5343182BDB1BC58BFC2BB945D9B2067B488BB9B3CD7C5BAE9166)
 
 ### 装饰Set类型变量
 
@@ -463,7 +463,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/NaVlZYJkTuueoRiVaOamLQ/zh-cn_image_0000002826630837.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=B30C9665F0C870FB2388451468CBDD2E49D5F2E6DDCCD36FED4B02A26A0F08D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CO0suYv-SzWjbB4fsoYulw/zh-cn_image_0000002829706229.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C503235005992CFBCA559C541BA640AEF41F1C032B26A4B5FAD08840BD33FB)
 
 ### 装饰Date类型变量
 
@@ -519,7 +519,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/JYUbissLRNK6RSk9x0SDbQ/zh-cn_image_0000002826510895.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=C089ED6ED4FA043254017CB8A55A570705F2264B8EABB6B2C0D5C093E8958B1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/uiIFEBFAQoWQgI9la1dwCQ/zh-cn_image_0000002829746173.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=A83E99381D58F5B701FA9CB65545E71C6B6CF66EAA49A77117C596FA68FF7042)
 
 ### @State支持联合类型实例
 
@@ -557,4 +557,4 @@ struct UnionTypeSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/IYvNWxJUTlKIVGbCWqXFXA/zh-cn_image_0000002798150898.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A70157B6FFCE818F816B2DE20890FD9F91D565CA76D95423C56E5B0F4C4ECE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/xZs4S0N4ScaL0ddMuBbKaQ/zh-cn_image_0000002801306318.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=949917213DAC33CF0CE7B162BED715AD42D7325BE0DACF40CBBBA1CCD2E26240)

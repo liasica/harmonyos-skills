@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/intents-v
 title: "@hms.ai.visibleVoiceControl (可视可说语音控制)"
 breadcrumb: API参考 > AI > Intents Kit（意图框架服务） > ArkTS API > @hms.ai.visibleVoiceControl (可视可说语音控制)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:45+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a1f15799848c52a2b9e9538bc80bcf5f9487c3147a6c8047240844c703c3644f
 ---
 

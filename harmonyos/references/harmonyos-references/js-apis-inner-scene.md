@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: Scene
 breadcrumb: API参考 > 图形 > ArkGraphics 3D（方舟3D图形） > ArkTS API > graphics3d > Scene
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:03+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:37+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d37799dc2aa051715fe7a96528cb02eda3e7e3682e5b4cbbb12b9bfd69a58d63
 ---
 

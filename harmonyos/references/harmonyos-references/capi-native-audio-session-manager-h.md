@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audio_session_manager.h
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 头文件 > native_audio_session_manager.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:15:53+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:42:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f2b7b81c6b0106d1c06bad8c26fd3d6f475ee870ff8fc99cff106a0baa8654cf
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-parse-
 title: 证书吊销列表对象的创建、解析和校验
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书吊销列表对象的创建、解析和校验
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:86f5825b484143b29f44bce71f888c70dc5a4f7de2a119dc87745d18038b9717
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:f24b4990ad6e76c80952a054a72f0513279311e825b07f8f4bd07a408dcdb2cf
 ---
 
 以校验证书是否已吊销为例，完成证书吊销列表对象的创建、解析和校验。若证书已被吊销，将打印被吊销日期。
@@ -18,18 +18,18 @@ content_hash: sha256:86f5825b484143b29f44bce71f888c70dc5a4f7de2a119dc87745d18038
    import { cert } from '@kit.DeviceCertificateKit';
    import { cryptoFramework } from '@kit.CryptoArchitectureKit';
    ```
-2. 基于已有的CRL数据，调用[cert.createX509CRL](../harmonyos-references/js-apis-cert.md#certcreatex509crl11)创建X.509证书吊销列表的对象。
+2. 基于已有的CRL数据，调用[cert.createX509CRL()](../harmonyos-references/js-apis-cert.md#certcreatex509crl11)创建X.509证书吊销列表的对象。
 3. 解析证书吊销列表信息。
 
    此处以获取证书吊销列表版本、证书吊销列表类型、证书吊销列表颁发者名称、证书吊销列表对象的字符串类型数据为例，更多字段信息获取接口请查看API参考文档[X509CRL](../harmonyos-references/js-apis-cert.md#x509crl11)。
 4. 基于已有公钥信息，创建PublicKey公钥对象。
 
-   具体可参考加解密算法库框架-指定二进制数据生成非对称密钥对[convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)。
-5. 调用[X509CRL.verify](../harmonyos-references/js-apis-cert.md#verify11)校验签名合法性。
-6. 基于已有的X.509证书数据，调用[cert.createX509Cert](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建证书对象。
-7. 调用[X509CRL.isRevoked](../harmonyos-references/js-apis-cert.md#isrevoked11)判断X.509证书是否已被吊销。
-8. 调用[X509CRL.getRevokedCert](../harmonyos-references/js-apis-cert.md#getrevokedcert11)获取被吊销证书对象。
-9. 调用[X509CRLEntry.getRevocationDate](../harmonyos-references/js-apis-cert.md#getrevocationdate11)获取被吊销日期。
+   具体可参考加解密算法库框架-指定二进制数据生成非对称密钥对[convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)。
+5. 调用[X509CRL.verify()](../harmonyos-references/js-apis-cert.md#verify11)校验签名合法性。
+6. 基于已有的X.509证书数据，调用[cert.createX509Cert()](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建证书对象。
+7. 调用[X509CRL.isRevoked()](../harmonyos-references/js-apis-cert.md#isrevoked11)判断X.509证书是否已被吊销。
+8. 调用[X509CRL.getRevokedCert()](../harmonyos-references/js-apis-cert.md#getrevokedcert11)获取被吊销证书对象。
+9. 调用[X509CRLEntry.getRevocationDate()](../harmonyos-references/js-apis-cert.md#getrevocationdate11)获取被吊销日期。
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';

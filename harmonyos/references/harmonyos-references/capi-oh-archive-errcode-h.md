@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-a
 title: oh_archive_errcode.h
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > C API > 头文件 > oh_archive_errcode.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5cfb9654cc42e704af505f0288073d2b9b58f0ba4824b059205a993301d93743
 ---
 

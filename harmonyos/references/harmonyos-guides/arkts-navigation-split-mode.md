@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigat
 title: Navigation分栏开发
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 设置组件导航和页面路由 > 组件导航(Navigation) (推荐) > Navigation分栏开发
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:14+08:00
+scraped_at: 2026-12-09T12:37:30+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fb32053ec8a60ea7ee5f4d7edd3f0958d0cd0943b52ed9f8a6ba85ef7133cd10
+content_hash: sha256:00ea8bd8f098992902b5de6b85ac02b57d126b235f9b34f90f3990548034d8eb
 ---
 
 [Navigation](../harmonyos-references/ts-basic-components-navigation.md)作为一个容器组件，提供了两种布局样式：单栏布局、分栏布局。分栏布局一般适用于宽屏设备，在分栏布局下，导航栏（navBar）会固定显示， 子页面（NavDestination）通过导航控制器（NavPathStack）切换显示， 在导航栏和子页面之间有一条分割线， 可以通过分割线拖拽控制左右显示的比例。架构图详见[Navigation基础架构介绍](arkts-navigation-architecture.md)。
@@ -18,19 +18,19 @@ content_hash: sha256:fb32053ec8a60ea7ee5f4d7edd3f0958d0cd0943b52ed9f8a6ba85ef713
 
 **图1** 单栏（NavigationMode.Stack）效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/wmg8nN6oTpaM97P_l5sAjg/zh-cn_image_0000002826511091.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF697877697723764DCFC4ED94F93BD3C94B05262720452EDF9C538480D2424)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/R7qPTbn-SwapjsLxOo2R2w/zh-cn_image_0000002829746371.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA4EB8D5CAD2CF830F1129F0F437633ECD16B8A59D70E804E2F182A462BD77C8)
 
 **图2** 分栏（NavigationMode.Split）效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/iUxsQjxbSf6o-WZcW7uBiA/zh-cn_image_0000002798151094.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=D164DBB784BB159FB3E521DF90AFE9E0E8AD95C18D5243F7D1D13A2ED98B144A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yr7KSytkQOOHK30aCh1bBg/zh-cn_image_0000002801306514.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C21C1C58D651C1E8DF02811F342B86AF8B9B80700D00681085CCE70AE88F6BA1)
 
 **图3** 自适应（NavigationMode.Auto）效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/dn8Y5-ndRrigM695IvZpnQ/zh-cn_image_0000002797991164.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=71244DFC9BC4BA01FA9D78F67A73BCBC8A25E578DE95BB09465B17DC1E31FF02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/4UzfoxZNRsKITLAbkg3-9w/zh-cn_image_0000002801146572.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=24121DDC29D9F2FFA9CFAA9DA0A804A68BA93E7505A18CA2E59F47C3916EC4FF)
 
 **图4** 根据高宽比自适应（NavigationMode.AUTO\_WITH\_ASPECT\_RATIO）效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/STzUXPLjQRaZLLTYqEIqgg/zh-cn_image_0000002826631035.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=974885F33342F2622C3B3E1E0B306903C9D607A56BF2BC257D21C5D493CA43C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/liIf9fhaQAKQJUBMBVuiZw/zh-cn_image_0000002829706429.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A9920E98BA387E1CD1F088B776665A2B2CE9E3AFBCBEADF0E87CEC8DC6A3AA)
 
 ### navBarPosition
 
@@ -40,21 +40,21 @@ content_hash: sha256:fb32053ec8a60ea7ee5f4d7edd3f0958d0cd0943b52ed9f8a6ba85ef713
 
 **图5** 系统语言为LTR时NavBarPosition.Start效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/5Yglf5jkT4220jwA3KlPyA/zh-cn_image_0000002826511093.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=36EE8FF84E66595B1210B92730E267278CE898CD2364F1E9F8B1F38314BC9A60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1EmBqwWFQnuvhWtJS1NOPw/zh-cn_image_0000002829746373.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=64874E59E7C7E297AF22B56BBB05BCC0F3A7A08D6FCEB778D123FEB6F116211D)
 
 **图6** 系统语言为RTL时NavBarPosition.Start效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/f3cillP1Qzq8ffiqviHnOw/zh-cn_image_0000002798151096.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=D63A8B87F702F581BE361F1B076D5234C5F641CDD9208A5991E7D45C25C80C5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/uepNA7WhTRq_QX8al_hScw/zh-cn_image_0000002801306516.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEBC309FA0ED2B5DB6232AE9082DDA14BB744F88BA72C51760ABF4F6CF46950A)
 
 **NavBarPosition.End**
 
 **图7** 系统语言为LTR时NavBarPosition.End效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/vEFSqEGLQbO1fBDgydmjiA/zh-cn_image_0000002797991166.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE13012645BC75541E5BBE4C0224FF5EA47283D85FDAC68809CE8DB96F25EA90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HM7bxrJzSu-GeaUBhWbzgw/zh-cn_image_0000002801146574.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=83CF7CFDA39A9B85A8D3B6C47CA4FDBDF516A2011E5F09096E8CFDC75C9EC3ED)
 
 **图8** 系统语言为RTL时NavBarPosition.End效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/eOE54g0pTBGinHAJkkI9aQ/zh-cn_image_0000002826631037.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=25C0DADD31112B65A27D6C74A441C540D124061A92DBE81FDBD16923F3977F36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/cGnL9iiCRpKiBsC-nS5wEw/zh-cn_image_0000002829706431.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B589213A354013397966332040E4B90E30C5AB4EF8383C1D4C7CCD2BAD8E80A6)
 
 ### enableDragBar
 
@@ -62,11 +62,11 @@ content_hash: sha256:fb32053ec8a60ea7ee5f4d7edd3f0958d0cd0943b52ed9f8a6ba85ef713
 
 **图9** enableDragBar为false效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/PaM5VH6QQ_e935n761ZM_A/zh-cn_image_0000002826511095.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9AA70547F334BD69C88B7AFA8C13C823FABA3AA6CA24B17C02495F724D7E113)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/GZ0LIszVRuas_7p-K3pqGA/zh-cn_image_0000002829746375.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B78D092B8D33C3891AEEE3CC411FE38702EB4E7938C6AB9ECA4F6B65A1C29122)
 
 **图10** enableDragBar为true
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/r9IFN2FLTOKT-7MRWvJLaw/zh-cn_image_0000002798151098.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D927B8552B2962D5D116B09762DEDD4E5A39710B3DF495F6CFC8AFDF84C27F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ExYVxQBYS5qyyHAP1Cm75g/zh-cn_image_0000002801306518.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE437B531158B440009F2AEBC071BC07F817CEE817CB657AEBE472AB0905493A)
 
 ### navBarWidth
 
@@ -232,4 +232,4 @@ struct Index {
 
 **图11** 运行效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/NEtxkZyvQXeuqlGN4_0khw/zh-cn_image_0000002797991168.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=1019BB60F15465ABEFC0066A1A6E45C56B1F88FCD376009CEBE7E03B54E1FC1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/SYL9cSFPTwK1qH75HBUkMg/zh-cn_image_0000002801146576.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F501A0F56A3921D1591CA0DD7346CFD9E8DA737824904971AF57E5EEDAAB5D58)

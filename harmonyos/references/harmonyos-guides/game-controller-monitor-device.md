@@ -3,18 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/game-controll
 title: 监听设备上下线（C/C++）
 breadcrumb: 指南 > 应用服务 > Game Controller Kit（游戏控制器服务） > 监听设备上下线（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f77303a8d111543a1316024ffdbae81df4b0e2978260c202479591af499e9981
+scraped_at: 2026-12-09T12:38:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9cb71717f169aea242ffbbd12348ae8e38142eea5b8d499cbf0227c908906d5e
 ---
 
 ## 功能介绍
 
-Game Controller Kit提供设备上下线事件监听和查询在线设备信息的功能。注册监听事件后，设备拔插时可获取实时回调通知，同时支持查询当前所有在线设备的具体信息。
+从API版本6.0.1(21)开始，Game Controller Kit提供设备上下线事件监听和查询在线设备信息的功能。注册监听事件后，设备拔插时可获取实时回调通知，同时支持查询当前所有在线设备的具体信息。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Zku5IDZFQ52XKzpAa2yM4w/zh-cn_image_0000002798152630.png?HW-CC-KV=V1&HW-CC-Date=20261201T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B817967A40A6681E69DD117F4AE3799D5ECB525892BC46191E56FE45CB3B929)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/d12CP0OGQmWJ_j7t-hRf3Q/zh-cn_image_0000002801308060.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=18B61204D9377214D0626BCD9D5922C52937C52EC05393A08916A6616EA9126B)
 
 1. 玩家启动游戏。
 2. 游戏调用[OH\_GameDevice\_RegisterDeviceMonitor](../harmonyos-references/capi-game-device-h.md#oh_gamedevice_registerdevicemonitor)接口注册设备状态变化事件监听。

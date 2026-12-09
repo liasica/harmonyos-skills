@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: OH_Drawing_PositionAndAffinity
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 结构体 > OH_Drawing_PositionAndAffinity
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ccc6e96c3ca004bfc3e3e65fa6cc029ff6182e540f9bffd0096a0f6d87c40d44
 ---
 

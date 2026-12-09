@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.InsightIntentDecorator (意图装饰器定义)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.InsightIntentDecorator (意图装饰器定义)
 category: harmonyos-references
-scraped_at: 2026-10-27T07:40:48+08:00
-doc_updated_at: 2026-10-26
+scraped_at: 2026-12-09T12:39:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:364df888fc1a7da8f2cd82bd4e4129fd2e5419c02cfd7201f41177f9d7c71698
 ---
 

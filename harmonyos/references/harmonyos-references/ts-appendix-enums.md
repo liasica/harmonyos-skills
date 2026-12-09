@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-append
 title: 枚举说明
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 公共定义 > 枚举说明
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:00+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b56b5659811b46402d87ceefd6161129904258525b6fa64c59502e2a5a0a2807
 ---
 

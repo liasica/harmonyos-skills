@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-linking-s
 title: 通过App Linking应用链接拉起指定应用
 breadcrumb: 指南 > 应用服务 > App Linking Kit（应用链接服务） > 通过App Linking应用链接拉起指定应用
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:30+08:00
+scraped_at: 2026-12-09T12:38:37+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:59992fcf7fae6c7558548d4a72cc3e39cb3bd4ac638096c0576b8d54ffb033f5
+content_hash: sha256:ec1d59c70972fb367b17b27d9a975ee56f3e065b50639c123a660f0c858c93d8
 ---
 
 ## 场景介绍
@@ -87,14 +87,14 @@ content_hash: sha256:59992fcf7fae6c7558548d4a72cc3e39cb3bd4ac638096c0576b8d54ffb
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“应用管理”页面。
 2. 选择目标应用后，左侧导航栏选择“推广运营 > 增长运营 > App Linking > 应用链接”，点击“创建”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/xa9CPP-kQGqBzlEQCl7xFQ/zh-cn_image_0000002797992614.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2B9D381183A57969AE0C0FA3DD28F67AF625CD72618C645807FB9655DA7B548)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/iBFBiqdOQiSpYkdV_iR-NA/zh-cn_image_0000002801148032.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE68B054A8B2FFC764CC6E0DC783F277334C8CC726B56C56843A02749525B37)
 3. 填写[建立域名与应用关联关系](app-linking-startupapp.md#建立域名与应用关联关系)的网址域名，例如：https://www.example.com。必须输入精确的域名，不可输入包含特殊字符的模糊网址。
 
    **说明** 
 
    不可以在域名末尾添加/，即不支持https://www.example.com/形式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/-k0swMG_Qm2bdrSqqCA5ag/zh-cn_image_0000002826632481.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF9F6D001F2BF7227A981F772D40CD9651B9CB544C7206720ED40BD131DC238)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/0966MjopQ9-uZ6i5aJgULA/zh-cn_image_0000002829707887.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63247E77D2D4145958010FE9BD710E51D7C2BAB5F5ABA116C21F68769EE021A)
 4. 设置完成后点击“发布”，HarmonyOS 开发者中心会对该网站域名的配置文件所包含的应用与本项目内的应用列表进行交集校验。
 
    **说明** 
@@ -103,15 +103,15 @@ content_hash: sha256:59992fcf7fae6c7558548d4a72cc3e39cb3bd4ac638096c0576b8d54ffb
 
    例如：开发者在4月7日17:21创建了应用链接，系统会在4月8日17:30去域名服务器上重新获取配置文件，然后进行交集校验，更新发布状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/hc-dDBHAQRas35Xt71SHsA/zh-cn_image_0000002826512541.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=41838D2229534F56DB801D8A7D73651B6978D0D5E863921475FA0385DDF2FC58)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/KZyVZ_BvQi2mrt1xgNYj1Q/zh-cn_image_0000002829747829.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA86A5ADEF69B233E4669F2730F036E6D59E08CBADFCE51DFD513DFD24FE5246)
 
    * 如果域名的配置文件中存在本项目中的应用，则发布成功，点击“查看”可显示该域名关联的应用信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mvxiZKY8RZG54t5xzZ_09Q/zh-cn_image_0000002798152546.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=024657440A6347B159CCABA359D871CBA255C531DF8ECEC1038C35BC0CD97C5B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/XDgze5z6RhOkHdFQ6X_FpA/zh-cn_image_0000002801307976.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=17A40075DCDA5D9FCF1F05CC34B9FDEA8FBA73A953459F5E3CB2065458584083)
    * 如果还在校验中，则状态为“发布中”。
    * 如果配置文件中没有包含任何本项目中的应用，则发布失败，点击“查看”可显示发布失败原因。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/UYsykgzGQ5-5Zzqswp-zow/zh-cn_image_0000002797992616.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0AF4873D295571D05060FF7A3C98F7A0E61DEA1653C5C8BBAC9B647DFF5EE69)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Jx94KCH9RFWeUmDJDSrd5w/zh-cn_image_0000002801148034.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=54DA94B88AC7A30FC75AE5EB59853A7A5CF27DAC81F3759F37100A02D8A7E3FA)
 
 ### 在module.json5中配置关联的网址域名
 
@@ -326,7 +326,7 @@ ArkWeb深度集成了App Linking的能力，当用户在系统浏览器或者集
 
 通过系统级扫码入口扫描App Linking应用链接对应的二维码，然后查看跳转效果。以“扫码直达”服务的美团单车场景为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/1Be3PsKtRDiTDfd8ZHiCAg/zh-cn_image_0000002826632483.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=828CB13DD72108626990C3C9E94AD912D1642C5588B4C6BECF5AAC4D1386CD16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8ynowrqXTjK7SVcbyXEGMg/zh-cn_image_0000002829707889.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C06C447A87D9880F366BC61C5AF3D0A7D1641AF848B3FA6AACE596599E503382)
 
 ## FAQ
 

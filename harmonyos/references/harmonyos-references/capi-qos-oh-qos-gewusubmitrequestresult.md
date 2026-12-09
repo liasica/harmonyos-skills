@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-qos-
 title: OH_QoS_GewuSubmitRequestResult
 breadcrumb: API参考 > 系统 > 基础功能 > Kernel Enhance Kit（内核增强能力） > C API > 结构体 > OH_QoS_GewuSubmitRequestResult
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:33+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bac63d1d133a0ebc40c1a3deb43ff47870f68153404ec711be833f3833275ebb
 ---
 

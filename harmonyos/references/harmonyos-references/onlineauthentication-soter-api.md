@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/onlineaut
 title: SOTER
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > SOTER
 category: harmonyos-references
-scraped_at: 2026-09-25T07:11:30+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:41:48+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0cb30569c4021477044f40a9b604ab73a319d99eb6e1adaeb9a8f3ac0b67ad11
 ---
 

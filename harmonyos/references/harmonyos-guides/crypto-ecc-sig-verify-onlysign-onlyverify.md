@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-ecc-si
 title: 使用ECC密钥对签名验签(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签 > 使用ECC密钥对签名验签(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:40+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:aa946a42c6b06c6fc53f8d0ab04088ce1a8b04813d2909f0b2c160d460f7df5e
+scraped_at: 2026-12-09T12:37:51+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7c201411334f359cb2a2acca04978199dcd97c334a41327171ae3fba4d7a8109
 ---
 
 ## 使用ECC密钥对签名验签（OnlySign和OnlyVerify模式）
@@ -14,21 +14,21 @@ content_hash: sha256:aa946a42c6b06c6fc53f8d0ab04088ce1a8b04813d2909f0b2c160d460f
 
 **签名**
 
-1. 调用[cryptoFramework.createMd](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemd)，指定摘要算法SHA1，生成摘要实例（Md）。
-2. 调用[Md.update](../harmonyos-references/js-apis-cryptoframework.md#update-6)，传入自定义消息，进行摘要更新计算。单次update长度没有限制。
-3. 调用[Md.digest](../harmonyos-references/js-apis-cryptoframework.md#digest)，获取摘要计算结果。
-4. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair-1)，生成密钥算法为ECC、曲线类型为ECC224的非对称密钥对象（KeyPair），包括公钥（PubKey）和私钥（PriKey）。
+1. 调用[cryptoFramework.createMd()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemd)，指定摘要算法SHA1，生成摘要实例（Md）。
+2. 调用[Md.update()](../harmonyos-references/js-apis-cryptoframework.md#update-6)，传入自定义消息，进行摘要更新计算。单次update长度没有限制。
+3. 调用[Md.digest()](../harmonyos-references/js-apis-cryptoframework.md#digest)，获取摘要计算结果。
+4. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair-1)，生成密钥算法为ECC、曲线类型为ECC224的非对称密钥对象（KeyPair），包括公钥（PubKey）和私钥（PriKey）。
 
    如何生成ECC非对称密钥，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：ECC](crypto-key-generation-conversion.md#ecc)和[随机生成非对称密钥对](crypto-generate-asym-key-pair-randomly.md)理解，参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
-5. 调用[cryptoFramework.createSign](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesign)，指定字符串参数'ECC|SHA1|OnlySign'，创建非对称密钥类型为ECC、摘要算法为SHA1、签名模式为OnlySign的Sign实例，用于完成签名操作。
-6. 调用[Sign.init](../harmonyos-references/js-apis-cryptoframework.md#init-3)，使用私钥（PriKey）初始化Sign实例。
-7. 调用[Sign.sign](../harmonyos-references/js-apis-cryptoframework.md#sign-1)，生成摘要数据签名。
+5. 调用[cryptoFramework.createSign()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesign)，指定字符串参数'ECC|SHA1|OnlySign'，创建非对称密钥类型为ECC、摘要算法为SHA1、签名模式为OnlySign的Sign实例，用于完成签名操作。
+6. 调用[Sign.init()](../harmonyos-references/js-apis-cryptoframework.md#init-3)，使用私钥（PriKey）初始化Sign实例。
+7. 调用[Sign.sign()](../harmonyos-references/js-apis-cryptoframework.md#sign-1)，生成摘要数据签名。
 
 **验签**
 
-1. 调用[cryptoFramework.createVerify](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateverify)，指定字符串参数'ECC|SHA1|OnlyVerify'，创建非对称密钥类型为ECC、摘要算法为SHA1、验签模式为OnlyVerify的Verify实例，用于完成验签操作。
-2. 调用[Verify.init](../harmonyos-references/js-apis-cryptoframework.md#init-5)，使用公钥（PubKey）初始化Verify实例。
-3. 调用[Verify.verify](../harmonyos-references/js-apis-cryptoframework.md#verify-1)，对摘要数据进行验签。
+1. 调用[cryptoFramework.createVerify()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateverify)，指定字符串参数'ECC|SHA1|OnlyVerify'，创建非对称密钥类型为ECC、摘要算法为SHA1、验签模式为OnlyVerify的Verify实例，用于完成验签操作。
+2. 调用[Verify.init()](../harmonyos-references/js-apis-cryptoframework.md#init-5)，使用公钥（PubKey）初始化Verify实例。
+3. 调用[Verify.verify()](../harmonyos-references/js-apis-cryptoframework.md#verify-1)，对摘要数据进行验签。
 
 * 异步方法示例：
 

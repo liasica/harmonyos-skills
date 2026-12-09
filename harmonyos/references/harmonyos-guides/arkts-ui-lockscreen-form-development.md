@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-lock
 title: ArkTS锁屏卡片
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS锁屏卡片
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:32+08:00
+scraped_at: 2026-12-09T12:37:45+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:3b5fa2059e0394de4c0a82c354063637dfef7de704d8e5b19f620321f25fefa4
+content_hash: sha256:837987099161e2e436cc52e7948075ea823d1ced02c92ccd1da267a99177a666
 ---
 
 从API version 18开始，Form Kit提供在设备锁屏界面上显示卡片的能力，用以展示重要信息或快捷操作，旨在让用户无需解锁即可获取关键资讯或执行常用功能。锁屏卡片常用于展示天气、时钟等内容，并支持用户个性化定制。
@@ -26,7 +26,7 @@ content_hash: sha256:3b5fa2059e0394de4c0a82c354063637dfef7de704d8e5b19f620321f25
 3. 添加卡片：在锁屏卡片管理页面选择任一卡片，例如运动健康和时钟，卡片就会添加到锁屏上。
 4. 删除卡片：在锁屏编辑态，点击卡片右上角的减号即可删除卡片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/G4fv7CRBQWqEQ69ofrKHbQ/zh-cn_image_0000002826511879.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=985783D8F0C0D8DAFE6DBE9C886D98DDE54D7828A542B078FC35BDEF1449F359)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/M-othp_rRLuSWYZATpkZ6w/zh-cn_image_0000002829747145.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=00F3CA8CADD54A79BAD55C336484C2FA0F2D18CBFA2858942D5B751741DF6D04)
 
 ## 约束和限制
 
@@ -111,16 +111,16 @@ content_hash: sha256:3b5fa2059e0394de4c0a82c354063637dfef7de704d8e5b19f620321f25
 
 1. 在“开放能力接入”页面，点击锁屏卡片对应的申请按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Q8pqNephTHKTEWlkbFF_zg/zh-cn_image_0000002798151880.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B3ADDCBFC3A8F8947030941D18CB478CDE493839772F16B25AFDFBDF6F1D5A8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vlCgMRNjQXuzMsrzBd4qNA/zh-cn_image_0000002801307294.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=545E6F8FB02FF17745CB625E6EBC6E8A1FE029902617E6B5DE4D4504D5BB5979)
 2. 在“新建业务申请”窗口填写申请信息，然后点击“提交”。申请原因：必填，不超过256个字符。上传附件：选填，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/STuIPM2ZSrqDAZplGmO8tg/zh-cn_image_0000002797991952.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CD353F6DFFDF085B5872C5D78E9B832C74E2950B9441BBA3752EFFE0BC32A08)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/IPdZYEhLRCWgox0RsFpFlg/zh-cn_image_0000002801147348.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C6EE82529F4D25C7AC3C0FCA923C5774018D63131BED5158E9402E01AD958EF)
 3. 返回“开放能力接入”页面，原“申请”按钮变为“申请中”，1-3个工作日反馈申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/akSR9e33RMi93Tca2XTj8A/zh-cn_image_0000002826631821.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EDFBD06A25698E177AEA0A159595D3128BB19E4E3AB91E5CF967C40007449AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6RqY-rr9Tt-N5Jg7PDOvYw/zh-cn_image_0000002829707207.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=04DF5FE63B276248E72CFE64AE588B3C241BDE0BC3E69D16BD2775C1EC0C254E)
 4. 申请审批通过后，互动中心会发送通知给您，同时“申请中”按钮会变为置灰显示的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/hMFP3hxWTlmgASTMc7JUag/zh-cn_image_0000002826511881.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=F176C2BD5A07DF6BA6326D904C3CA72F08FF4F23C80737C3E50CF25CF80E0CDA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/1FrBy1gaR26Mq3ujXcsuxw/zh-cn_image_0000002829747147.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=29FF4FBE90B1CE86752545F3478550AECB003BAD4042C81C2D3B27ABD39A5FAD)
 5. 能力申请通过后，勾选锁屏卡片的能力开关，点击右上角“保存”。至此，您的应用已成功接入开放能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Sl2CHPVGT6OpQu6GyttDqw/zh-cn_image_0000002798151882.png?HW-CC-KV=V1&HW-CC-Date=20261201T091932Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BBC220419DA865347192C85E27CD2AEA09900794B66E5557299E3ECE72EF413)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Rzm96AoMTkerNIbxUTeUyQ/zh-cn_image_0000002801307296.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A70AF7B8F9B71BE9B5846A119A335A1462C8D6DF7C194893A165CD1170417E)

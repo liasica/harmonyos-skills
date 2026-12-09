@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avpl
 title: avplayer.h
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 头文件 > avplayer.h
 category: harmonyos-references
-scraped_at: 2026-10-17T06:48:14+08:00
-doc_updated_at: 2026-10-16
+scraped_at: 2026-12-09T12:43:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:102c7e6c2a17f3e6308e305beb46db2097e362937230de860b8f65e19ef5da99
 ---
 

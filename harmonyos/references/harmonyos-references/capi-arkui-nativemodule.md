@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_NativeModule
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 模块 > ArkUI_NativeModule
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:37+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d056baec498e0fe05b0335028a9394f5ff069bb8af81a6d8819b0088013b6ab2
 ---
 

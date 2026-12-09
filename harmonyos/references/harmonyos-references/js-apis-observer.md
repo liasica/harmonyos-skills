@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-o
 title: "@ohos.telephony.observer (电话服务状态监听)"
 breadcrumb: API参考 > 系统 > 网络 > Telephony Kit（蜂窝通信服务） > ArkTS API > @ohos.telephony.observer (电话服务状态监听)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:50+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3733d66d9cfbc729cf4aeb077149c4e1f0d89cec65ff138a7de599bd6587602f
 ---
 

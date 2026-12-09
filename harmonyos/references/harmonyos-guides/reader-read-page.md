@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/reader-read-p
 title: 构建阅读器
 breadcrumb: 指南 > 应用服务 > Reader Kit（阅读服务） > 书籍内容排版 > 构建阅读器
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:47+08:00
+scraped_at: 2026-12-09T12:38:51+08:00
 doc_updated_at: 2026-10-14
-content_hash: sha256:16080082da2397725b3cab45d606466e944332468dfd64c34617a884f38108b4
+content_hash: sha256:3b5173d133e1f8b1c2f1d294bdeda345b990d4befd8e098e0330ea008c0de9d7
 ---
 
 Reader Kit提供的阅读页组件ReadPageComponent，支持对标准的txt和富文本内容（html+css）按仿真和横滑方式进行分页排版的能力、支持翻页阅读过程中所需要的进度和行为感知能力。利用ReadPageComponent，开发者可快速实现书籍阅读的能力。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/s-2j7XZtRN6mF9Ydr6j7BA/zh-cn_image_0000002826512907.png?HW-CC-KV=V1&HW-CC-Date=20261201T092047Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E173F16A3C00C618A15A0F3BC9E12D6D6BDC98FCAEAFD3BF719C660EB611977)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/VU93piYRToiHha_yGL8hDw/zh-cn_image_0000002829748197.png?HW-CC-KV=V1&HW-CC-Date=20261209T043851Z&HW-CC-Expire=31536000000&HW-CC-Sign=34CE6775EC4492B12EF54C9B84D8278A4D5328113A5BA97AA5FAFA072574E314)
 
 ## 接口说明
 

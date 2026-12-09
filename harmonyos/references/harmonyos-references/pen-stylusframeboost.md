@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-stylusframeboost
-title: StylusFrameBoost（手写笔跟手性加速功能）
-breadcrumb: API参考 > 系统 > 硬件 > Pen Kit（手写笔服务） > ArkTS API > StylusFrameBoost（手写笔跟手性加速功能）
+title: StylusFrameBoost (跟手性加速功能)
+breadcrumb: API参考 > 系统 > 硬件 > Pen Kit（手写笔服务） > ArkTS API > StylusFrameBoost (跟手性加速功能)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:35:29+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:4089b8faa0ea5e0a7bb7e41ce0f80079195ee5e233947b546471dbc8baa9ce24
+scraped_at: 2026-12-09T12:42:38+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:164f15a42d4c2b966427d611407b4ccb3accc042b4e2207c3993589793c33ba1
 ---
 
 本模块提供手写笔跟手性加速能力，通过调用手写笔跟手性加速接口，可以优化手写应用在高帧率状态下的手写笔书写时延。
@@ -22,7 +22,9 @@ import { StylusFrameBoost } from '@kit.Penkit';
 
 forceRefreshOneFrame(action: number): number
 
-提高手写应用程序在高帧率状态下的手写笔书写时延。
+降低手写应用程序在高帧率状态下的手写笔书写时延。
+
+**需要权限：** ohos.permission.STYLUS\_FRAME\_BOOST
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -41,6 +43,14 @@ forceRefreshOneFrame(action: number): number
 | 类型 | 说明 |
 | --- | --- |
 | number | 返回查询结果。  0：手写笔跟手性加速成功。  1：手写笔跟手性加速失败。 |
+
+**错误码**：
+
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)。
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| 201 | Permission verification failed. The application does not have the permission required to call the API. |
 
 **示例：**
 

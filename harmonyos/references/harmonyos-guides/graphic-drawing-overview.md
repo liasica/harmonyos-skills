@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphic-drawi
 title: 图形绘制与显示开发概述
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 图形绘制与显示开发概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:21+08:00
+scraped_at: 2026-12-09T12:38:28+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:093895ad695a3b8c8c7976f7a9bbb50cc7f4ba129f9ed1242bc9af56bc1d9707
+content_hash: sha256:ce015c1441df47950411a6a2845606ccaccd95b7e3f276348995c15a0cfec308
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:093895ad695a3b8c8c7976f7a9bbb50cc7f4ba129f9ed1242bc9af56bc1
 
 **图1** 图形绘制主要能力
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/kImVRqPpQ-SXXZUa4dXQ-Q/zh-cn_image_0000002798152348.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=70187916D4993BA34C1996A8ADD61E01BD9D18F0BAF2265894A4BF14E4310253)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/T6kJoFlET4WGKEUwfS42uQ/zh-cn_image_0000002801307778.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F3ED82C395C2AED7BFBD64ABD8B686AC976667511F9B91052E322199D1B7E28)
 
 ArkGraphics 2D基于2D图像渲染引擎为开发者提供了一系列灵活多样的图形绘制接口。主要分为画布操作、绘制效果、图元绘制几方面，各部分支持能力关键列举如上图所示，后续可能支持更多相关能力，此处不再一一呈现，具体可关注对应API参考文档。
 
@@ -24,7 +24,7 @@ ArkGraphics 2D基于2D图像渲染引擎为开发者提供了一系列灵活多�
 
 **图2** 图形绘制的实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/nOCRrp4ZRza41243OCQjvA/zh-cn_image_0000002797992420.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B386E9A6AA0B5181E6BC189068F613818946A129A9B7D8624FAB119318ECAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/vUI6S3vjT7aiEICdnV6_nA/zh-cn_image_0000002801147832.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=42B57744BB7DC28C8C91292D8AA3F27D0003AFB36C16482D152214C046FD71AB)
 
 2D图形绘制过程和实际作画的过程是相似的，上图即以绘制经过旋转的红色填充矩形为例，提供了图形绘制的流程。主要实现流程和步骤如下：
 

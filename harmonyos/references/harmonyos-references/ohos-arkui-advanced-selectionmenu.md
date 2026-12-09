@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: SelectionMenu
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > SelectionMenu
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:56+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e18aba3ac3653ada64b956983dc8dba7353438a0078312e88b0c58c8538f16ee
+scraped_at: 2026-12-09T12:40:47+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:10150d8bc1c60a82e74002b4570e9965948eeda3cc5a45b5c61a3ddc781edafe
 ---
 
 文本选择菜单，适用于[RichEditor](ts-basic-components-richeditor.md)组件通过[bindSelectionMenu](ts-basic-components-richeditor.md#bindselectionmenu)或[Text](ts-basic-components-text.md)组件通过[bindSelectionMenu](ts-basic-components-text.md#bindselectionmenu11)绑定自定义文本选择菜单，支持编辑菜单和扩展下拉菜单两种类型，可通过配置实现复制、粘贴、剪切、全选等内置功能，也可通过自定义菜单项和事件回调实现扩展功能。建议绑定鼠标右键或鼠标选中方式弹出，不支持作为普通组件单独使用。适用于富文本编辑场景，可为用户提供便捷的文本操作入口，提升文本编辑效率。
@@ -456,7 +456,7 @@ struct Index {
 
 示例图为鼠标操作触发的自定义菜单弹出效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/sMlmka_TTn6P_WcbbFHPqg/zh-cn_image_0000002798154044.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB5BFD6F44734B944F5F3C17B5C639625C7FEDDE5CCFDC1D69DB07B866487C53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/_XmcHVdPTR2g-v-XZyPpIA/zh-cn_image_0000002801309474.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BD4E135C2167D921A1776769348812B498C6B2A3465884A15DC597053BD0B76)
 
 ### 示例2（设置Symbol类型图标）
 
@@ -793,7 +793,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/rYClErKRSJiXKd3sJvoMCA/zh-cn_image_0000002797994114.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E75A9B296EBF1FD2757873BF03F4C88FB78F075B5D4BD6F52CE1196F820C21E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/3DLUf8B7RISlKMpii9fQHg/zh-cn_image_0000002801149528.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E98419AE95F1D8C814E57248911D4017B3E1B4D5DC17C030F56961B20D1865E)
 
 ### 示例3（设置背景板材质）
 
@@ -909,8 +909,8 @@ struct Index {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/FSA4Ne4IRa-L4t-8qSNPTA/zh-cn_image_0000002826633983.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2BFEFB676774E57C3726A98F7BA9A10C6E9F727029CFA4B14B34E9FA02D5EBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7DtdcBSET3ufmRmIO6FX3Q/zh-cn_image_0000002829709383.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=93F063B4EE3638A916A458E70E571FFCF6AB5F7BC7CF715F522DEE24C6EBC784)
 
 设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/U8MyXB9yQOqMVA3Oc_5U3g/zh-cn_image_0000002826514045.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3CE10C0A565FD89989620BF362AEF308CB3BF9224C5D6684D4815B7C403D5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/m4dJZb5DQmOeoO4TDw2ugA/zh-cn_image_0000002829749327.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9D3253232E8A052CFD504F6593191DF3F09F97F2E977D80B0712389055AD050)

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 卡片错误码
 breadcrumb: API参考 > 应用框架 > Form Kit（卡片开发服务） > 错误码 > 卡片错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:09+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:31+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c3481911aceb00f37fcb9554c8fc4fe335e38d831d0ac07b7f82a98ebf740654
 ---
 

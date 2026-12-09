@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.application.abilityDelegatorRegistry (AbilityDelegatorRegistry)"
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > ArkTS API > 已停止维护的接口 > @ohos.application.abilityDelegatorRegistry (AbilityDelegatorRegistry)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:17+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ae37d1b9fa0b8a7bbae3133e4b4128ecf739ab257f929a4fb28c02648668860b
 ---
 

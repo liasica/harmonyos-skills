@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nete
 title: Ethernet_NetAddrList
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 结构体 > Ethernet_NetAddrList
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:56+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b4ab21f466c928a0dc27b17f10ca80416707bffe7ab2c56c80992f920dd3fd4f
 ---
 

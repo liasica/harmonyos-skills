@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-co
 title: 故障日志关键字段说明
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > 故障日志关键字段说明
 category: harmonyos-references
-scraped_at: 2026-10-15T07:10:10+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:42:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2a86e7a905b9f1a54ad3a9df134a8beaaf9fffd341d1313cd275e67dc82efb31
 ---
 

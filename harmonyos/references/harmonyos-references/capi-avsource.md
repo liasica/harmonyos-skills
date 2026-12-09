@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avso
 title: AVSource
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 模块 > AVSource
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:46+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6f95c51c43c8fe46b1e44866e6c1f9e2d8578aa00fd44f27ae8f2cac81bc6252
 ---
 

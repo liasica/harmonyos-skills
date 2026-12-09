@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.fastbuffer (FastBuffer)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.fastbuffer (FastBuffer)
 category: harmonyos-references
-scraped_at: 2026-09-21T06:20:21+08:00
-doc_updated_at: 2026-09-20
+scraped_at: 2026-12-09T12:40:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:572ccf338e55e6b714f242ec72f7baf0773c80fd4bdce5d6d46900c71feda849
 ---
 

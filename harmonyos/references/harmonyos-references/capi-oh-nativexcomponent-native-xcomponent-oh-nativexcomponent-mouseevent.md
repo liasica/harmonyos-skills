@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-n
 title: OH_NativeXComponent_MouseEvent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > OH_NativeXComponent_MouseEvent
 category: harmonyos-references
-scraped_at: 2026-10-11T07:25:11+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:41:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a57fe3d141f09ad709562bcfc3b71eb5718e0bee3a7a7f9d9b37bebc87cff6c7
 ---
 

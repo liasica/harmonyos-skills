@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ArcSlider
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 按钮与选择 > ArcSlider
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:41+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:8f2477ef3705eb8810de4f418ab0ec417c5865d27659de052fecf67036293676
+scraped_at: 2026-12-09T12:40:33+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:e3c732dcba74352af6f52f260ba362e4356fe025b958bbbbfd817cddd3abca78
 ---
 
 弧形滑动条组件，通常用于在圆形屏幕的穿戴设备中快速调节设置值，如音量调节、亮度调节等应用场景。
@@ -395,4 +395,4 @@ struct ArcSliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cgKzGu2aTkCrH-5-l-zVBQ/zh-cn_image_0000002798153618.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092240Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6457B3480B47E66E07BC1FC80D5A7B94E467666B6A79AAF5E444487D114480A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/L-QDHDl5QEC9oQQz_9CBDw/zh-cn_image_0000002801309044.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044032Z&HW-CC-Expire=31536000000&HW-CC-Sign=399AEF9DC678C63DEDDE3CA06F07E7DCCA3B90B6897C5871569E4E74D8BA0300)

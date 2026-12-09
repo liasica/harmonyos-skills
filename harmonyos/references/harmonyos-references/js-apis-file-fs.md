@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.file.fs (文件管理)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.file.fs (文件管理)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:04+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:41:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ce53d6aa4708cc8580f8afbb695e9cdb42f87d354454d880b362deb4af3e866c
 ---
 

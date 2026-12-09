@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 弹窗错误码
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > 错误码 > UI界面 > 弹窗错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:56+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:de708dc7ab36cb1e3084a3b53e4d7c270a6bc6206d171b67b6d8775cd090ff65
 ---
 

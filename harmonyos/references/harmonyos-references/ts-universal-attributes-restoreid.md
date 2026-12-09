@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 分布式迁移标识
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 基础属性 > 分布式迁移标识
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:55+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3981bc269661170aa9ee71b59a266a2901686b402de36213360aeea0e5a73f08
 ---
 

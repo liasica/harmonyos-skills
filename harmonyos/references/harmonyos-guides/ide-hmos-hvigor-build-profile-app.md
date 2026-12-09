@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 工程级build-profile.json5文件
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置文件 > 工程级build-profile.json5文件
 category: harmonyos-guides
-scraped_at: 2026-10-09T08:15:35+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:b6bc8873699224a274a35771cd91dce4b86517518cc0bdc0da579cd1cc31d29a
+scraped_at: 2026-12-09T12:39:37+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:92f1f4870825aa150f34ac1f6af7dc109da061a4e68f8b32d6a2d4dcd8b90e20
 ---
 
 ## 配置文件结构
@@ -38,6 +38,7 @@ app
             └── appWithSignedPkg
             └── enableIncrementalSoCompress
             └── deduplicateSo
+            └── installerMode
         └── debuggable
         └── generateSharedTgz
         └── resOptions
@@ -165,7 +166,7 @@ app是工程级的编译配置，包含签名、product等信息。
 | [signingConfigs](ide-hmos-hvigor-build-profile-app.md#section153288223224) | 对象数组 | 可选 | 签名方案信息，可配置多个。 |
 | [products](ide-hmos-hvigor-build-profile-app.md#section45865492619) | 对象数组 | 可选 | 产品品类，可配置多个。如需配置多个，相关说明请参见[配置多目标产物](ide-hmos-customized-multi-targets-and-products.md)章节。 |
 | [buildModeSet](ide-hmos-hvigor-build-profile-app.md#section137297344398) | 对象数组 | 可选 | 构建模式集合，可配置多个。 |
-| multiProjects | 布尔值 | 可选 | 当前工程是否支持多工程构建：   * true：支持。 * false（缺省默认值）：不支持。 |
+| multiProjects | 布尔值 | 可选 | 当前工程是否支持多工程构建：   * true：支持。 * false（默认值）：不支持。 |
 
 ## modules
 
@@ -325,8 +326,8 @@ products字段示例：
       "name": "default",
       "signingConfig": "default",
       "bundleName": "com.example.myapplication",
-      "compatibleSdkVersion": "26.0.0",
-      "targetSdkVersion": "26.0.0",
+      "compatibleSdkVersion": "26.0.1",
+      "targetSdkVersion": "26.0.1",
       "runtimeOS": "HarmonyOS",
       "arkTSVersion": "1.1",
       "bundleType": "app",
@@ -378,9 +379,9 @@ buildOption是构建使用的具体配置信息，buildModeSet和products下均�
 | [napiLibFilterOption](ide-hmos-hvigor-build-profile-app.md#section1488712919295) | 对象 | 可选 | NAPI库（.so）文件的筛选选项。标记为废弃，不建议使用，推荐使用[nativeLib/filter](ide-hmos-hvigor-cpp.md#section15889929155720)。 |
 | [arkOptions](ide-hmos-hvigor-build-profile-app.md#section111543473013) | 对象 | 可选 | ArkTS 编译配置。 |
 | [strictMode](ide-hmos-hvigor-build-profile-app.md#section13181758123312) | 对象 | 可选 | 严格模式。 |
-| nativeCompiler | 字符串 | 可选 | 指定Native编译时使用的编译器，包括：   * Original：原有的OpenHarmony Native编译器。 * BiSheng（缺省默认值）：使用[毕昇编译器](bisheng-compiler.md)进行Native编译。 |
+| nativeCompiler | 字符串 | 可选 | 指定Native编译时使用的编译器，包括：   * Original：原有的OpenHarmony Native编译器。 * BiSheng（默认值）：使用[毕昇编译器](bisheng-compiler.md)进行Native编译。 |
 | [removePermissions](ide-hmos-hvigor-build-profile-app.md#section99591415322) | 对象数组 | 可选 | 编译HAP/HSP模块时，指定需要删除的依赖包中的冗余权限，模块本身的权限不会被删除。 |
-| preloadSystemSo | 布尔值 | 可选 | 是否收集应用入口所使用的系统so，收集的系统so会在应用冷启动时进行预加载，优化应用的冷启动性能。   * true：收集。 * false（缺省默认值）：不收集。   说明：  * 应用入口：在module.json5的module下配置的srcEntry标签，或者在module.json5的abilities中配置了具有入口能力的skills标签（即配置了entity.system.home和ohos.want.action.home）。 * 仅支持HAP和字节码HAR，编译HAP时，被应用入口import的文件或者源码HAR，如果存在系统so，也会被收集；字节码HAR在被集成时，系统so会被合并到HAP中。 * 变量动态import不支持收集。 * preloadSystemSo和hvigor-config.json5文件的ohos.arkCompile.singleFileEmit字段互斥，不支持同时设置为true。 |
+| preloadSystemSo | 布尔值 | 可选 | 是否收集应用入口所使用的系统so，收集的系统so会在应用冷启动时进行预加载，优化应用的冷启动性能。   * true：收集。 * false（默认值）：不收集。   说明：  * 应用入口：在module.json5的module下配置的srcEntry标签，或者在module.json5的abilities中配置了具有入口能力的skills标签（即配置了entity.system.home和ohos.want.action.home）。 * 仅支持HAP和字节码HAR，编译HAP时，被应用入口import的文件或者源码HAR，如果存在系统so，也会被收集；字节码HAR在被集成时，系统so会被合并到HAP中。 * 变量动态import不支持收集。 * preloadSystemSo和hvigor-config.json5文件的ohos.arkCompile.singleFileEmit字段互斥，不支持同时设置为true。 |
 
 ### packOptions
 
@@ -390,13 +391,14 @@ packOptions是打包相关配置项。
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| buildAppSkipSignHap | 布尔值 | 可选 | 构建APP时，是否跳过生成签名HAP：   * true：跳过，即不生成签名HAP。 * false（缺省默认值）：不跳过，即生成签名HAP。   编译构建APP时，无需生成签名HAP，可将此参数修改为true，从而提升编译构建性能。 |
-| fastBuildApp | 布尔值 | 可选 | 构建APP时，是否在模块下生成HAP/HSP产物。   * true：不生成HAP/HSP产物，直接生成APP产物，可加快构建速度。 * false（缺省默认值）：生成HAP/HSP产物，同时生成APP产物。   说明：  * 当fastBuildApp配置为true时，无论buildAppSkipSignHap配置为true还是false，都不会生成HAP产物。 * 当fastBuildApp配置为false时，是否生成HAP产物，以buildAppSkipSignHap配置为准。 |
-| enableSourceCodeCheck | 布尔值 | 可选 | 是否检查HAP/HSP/HAR包（不包括未开启混淆的源码HAR）产物中的源码文件，如果检查，当产物中存在源码文件时，编译时会进行Warning提示。   * true（缺省默认值）：检查。 * false：不检查。   说明：  * 源码文件是指包含以下后缀的文件：['.c', '.h', '.cpp', '.cs', '.java', '.rs', '.py', '.go', '.ets', '.js', '.ts']。 * [release模式编译的混淆源码har包](ide-hmos-hvigor-build-har.md#section19788284410)中的'.js', '.ts'和'.d.ets'文件不会被检查。 * resources目录下的'.js'文件不会被检查。 |
-| deduplicateHar | 布尔值 | 可选 | 构建APP/HAP/HSP时，当HAP/HSP依赖相同的HAR时（包括HAP和HSP依赖相同的HAR，多个HSP依赖相同的HAR），是否去除HSP中重复的HAR，减少包体积。   * true：去除，HAR仅会打包到HAP中，同时需要配置以下字段。   + 工程级build-profile.json5中配置[idDefinedFilePath](ide-hmos-hvigor-build-profile-app.md#section5494153192911)。   + 工程级build-profile.json5的useNormalizedOHMUrl配置为true。   + [module.json5](module-configuration-file.md)的libIsolation配置为false。 * false（缺省默认值）：不去除，HAR会打包到每个HAP/HSP中。   说明：  * 工程级build-profile.json5的compatibleSdkVersion需要配置为6.0.1(21)或以上。 * 多个HSP依赖相同的HAR时，依赖HSP的HAP需要显式配置依赖该HAR。 * 仅支持本地HSP模块，不支持已打包的HSP包。 * 不支持去除重复HAR的场景：   + 一个应用包含多个HAP时   + 单独运行或调试HSP   + 仪器测试和本地单元测试   + 预览场景 |
-| appWithSignedPkg | 布尔值 | 可选 | 构建APP时，除了默认的app包之外，是否额外生成产物名称带all的app包（xxx-all-unsigned.app和xxx-all-signed.app），app包里的hap和hsp都是签名的包。   * true：除了默认的app包之外，额外生成产物名称带all的app包，包里的hap和hsp都是签名的包。 * false（缺省默认值）：只生成默认的app包，包里的hap和hsp都是未签名的包。   说明：  要生成xxx-all-unsigned.app和xxx-all-signed.app，除了appWithSignedPkg配置为true之外，需要确保已配置签名材料，并且hvigor-config.json5中的enableSignTask未配置为false。 |
-| enableIncrementalSoCompress | 布尔值 | 可选 | 构建HAP/HSP时，如果工程中包含大量so并开启了压缩so体积的配置开关（module.json5的compressNativeLibs或hvigor-config.json5的ohos.pack.compressLevel），可以开启此开关复用上一次构建已经压缩好的so，加快打包速度。   * true（缺省默认值）：开启增量压缩，如果so包内容未改变，HAP/HSP将会复用已经压缩好的so包。 * false：不开启增量压缩，每次构建对所有so重新进行压缩。 |
-| deduplicateSo | 布尔值 | 可选 | 构建APP时，是否去除HAP和HSP中重复的so文件，以减小APP包体积。   * true：去除，so文件只保留一份，并且随机打包在HAP或HSP中。 * false（缺省默认值）：不去除。 |
+| buildAppSkipSignHap | 布尔值 | 可选 | 构建APP时，是否跳过生成签名HAP：   * true：跳过，即不生成签名HAP。 * false（默认值）：不跳过，即生成签名HAP。   编译构建APP时，无需生成签名HAP，可将此参数修改为true，从而提升编译构建性能。 |
+| fastBuildApp | 布尔值 | 可选 | 构建APP时，是否在模块下生成HAP/HSP产物。   * true：不生成HAP/HSP产物，直接生成APP产物，可加快构建速度。 * false（默认值）：生成HAP/HSP产物，同时生成APP产物。   说明：  * 当fastBuildApp配置为true时，无论buildAppSkipSignHap配置为true还是false，都不会生成HAP产物。 * 当fastBuildApp配置为false时，是否生成HAP产物，以buildAppSkipSignHap配置为准。 |
+| enableSourceCodeCheck | 布尔值 | 可选 | 是否检查HAP/HSP/HAR包（不包括未开启混淆的源码HAR）产物中的源码文件，如果检查，当产物中存在源码文件时，编译时会进行Warning提示。   * true（默认值）：检查。 * false：不检查。   说明：  * 源码文件是指包含以下后缀的文件：['.c', '.h', '.cpp', '.cs', '.java', '.rs', '.py', '.go', '.ets', '.js', '.ts']。 * [release模式编译的混淆源码har包](ide-hmos-hvigor-build-har.md#section19788284410)中的'.js', '.ts'和'.d.ets'文件不会被检查。 * resources目录下的'.js'文件不会被检查。 |
+| deduplicateHar | 布尔值 | 可选 | 构建APP/HAP/HSP时，当HAP/HSP依赖相同的HAR时（包括HAP和HSP依赖相同的HAR，多个HSP依赖相同的HAR），是否去除HSP中重复的HAR，减少包体积。   * true：去除，HAR仅会打包到HAP中，同时需要配置以下字段。   + 工程级build-profile.json5中配置[idDefinedFilePath](ide-hmos-hvigor-build-profile-app.md#section5494153192911)。   + 工程级build-profile.json5的useNormalizedOHMUrl配置为true。   + [module.json5](module-configuration-file.md)的libIsolation配置为false。 * false（默认值）：不去除，HAR会打包到每个HAP/HSP中。   说明：  * 工程级build-profile.json5的compatibleSdkVersion需要配置为6.0.1(21)或以上。 * 多个HSP依赖相同的HAR时，依赖HSP的HAP需要显式配置依赖该HAR。 * 仅支持本地HSP模块，不支持已打包的HSP包。 * 不支持去除重复HAR的场景：   + 一个应用包含多个HAP时   + 单独运行或调试HSP   + 仪器测试和本地单元测试   + 预览场景 |
+| appWithSignedPkg | 布尔值 | 可选 | 构建APP时，除了默认的app包之外，是否额外生成产物名称带all的app包（xxx-all-unsigned.app和xxx-all-signed.app），app包里的hap和hsp都是签名的包。   * true：除了默认的app包之外，额外生成产物名称带all的app包，包里的hap和hsp都是签名的包。 * false（默认值）：只生成默认的app包，包里的hap和hsp都是未签名的包。   说明：  要生成xxx-all-unsigned.app和xxx-all-signed.app，除了appWithSignedPkg配置为true之外，需要确保已配置签名材料，并且hvigor-config.json5中的enableSignTask未配置为false。 |
+| enableIncrementalSoCompress | 布尔值 | 可选 | 构建HAP/HSP时，如果工程中包含大量so并开启了压缩so体积的配置开关（module.json5的compressNativeLibs或hvigor-config.json5的ohos.pack.compressLevel），可以开启此开关复用上一次构建已经压缩好的so，加快打包速度。   * true（默认值）：开启增量压缩，如果so包内容未改变，HAP/HSP将会复用已经压缩好的so包。 * false：不开启增量压缩，每次构建对所有so重新进行压缩。 |
+| deduplicateSo | 布尔值 | 可选 | 构建APP时，是否去除HAP和HSP中重复的so文件，以减小APP包体积。   * true：去除，so文件只保留一份，并且随机打包在HAP或HSP中。 * false（默认值）：不去除。 |
+| installerMode | 布尔值 | 可选 | 构建APP时，是否产出[本地安装应用包](../doccenter-getting-started/local-app-install.md)。   * true：产出本地安装应用包，包内为Contents目录结构，不支持上架应用市场。 * false（默认值）：产出上架APP包。   说明：  * 仅PC/2in1设备支持本地安装应用。  * 一次构建中，本地安装应用包与上架APP包只能产出一个。 * 本地安装应用不支持配置fastBuildApp、buildAppSkipSignHap、appWithSignedPkg、ohos.align.deviceTypes。 * 本地安装应用仅支持app.json5的bundleType配置为app。 |
 
 ```json5
 "buildOption": {
@@ -419,7 +421,7 @@ resOptions是资源编译配置项。
 | [copyCodeResource](ide-hmos-hvigor-build-profile-app.md#table263894423012) | 对象 | 可选 | 对模块的src/main/ets目录下的资源文件（非源码文件）拷贝的编译配置参数。  说明：  该字段对[不开启混淆的源码HAR](ide-hmos-hvigor-build-har.md#section197792874110)不生效。 |
 | ignoreResourcePattern | 字符串数组 | 可选 | 根据glob语法，对资源目录resources或开发者自定义的资源目录下的文件/文件夹名称进行过滤，匹配到的文件不会被打包到产物中。  说明：  * 如果规则中带有路径（例如./src/main/a.png），该规则不生效。 * 如果未配置该字段，打包HAP/HSP时存在默认的过滤规则：默认不打包.git、.svn、.scc、.ds\_store、desktop.ini、picasa.ini、cvs、thumbs.db以及以.开头的隐藏文件/目录和以~结尾的文件。 * 配置该字段后，会覆盖默认的过滤规则；如果字段配置为空数组，则不应用任何过滤规则，即全部资源都打包。 |
 | excludeHarRes | 字符串数组 | 可选 | 编译HAP/HSP模块时，指定不参与资源编译的三方HAR包的包名，配置后，依赖HAR包中的资源不会被打包到产物中，支持直接依赖和间接依赖。  说明：  该字段仅对编译HAP/HSP生效。 |
-| includeAppScopeRes | 布尔值 | 可选 | 编译HSP时，是否将AppScope目录下的资源打包到产物中。   * true（缺省默认值）：打包。 * false：不打包。   说明：  * 该字段仅对HSP模块生效。 * 配置为false后，app.json5的icon和label字段不再对HSP模块生效。 |
+| includeAppScopeRes | 布尔值 | 可选 | 编译HSP时，是否将AppScope目录下的资源打包到产物中。   * true（默认值）：打包。 * false：不打包。   说明：  * 该字段仅对HSP模块生效。 * 配置为false后，app.json5的icon和label字段不再对HSP模块生效。 |
 | idDefinedFilePath | 字符串 | 可选 | 使用HAR包去重能力时（即工程级build-profile.json5的deduplicateHar配置为true），指定用户自定义的json5文件路径，用于固定资源id，支持绝对/相对路径，文件示例如下。  去除重复的HAR包后，HAR仅会打包到HAP中，因此HSP需要通过这些固定的id，跨包访问HAP中的资源。 |
 
 idDefinedFilePath指定的固定资源id的json5文件示例：
@@ -451,7 +453,7 @@ idDefinedFilePath指定的固定资源id的json5文件示例：
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| enable | 布尔值 | 可选 | 是否将src/main/ets目录下的资源文件（.ets/.ts/.js以外的其他文件）打包到产物中。   * true（缺省默认值）：打包。 * false：不打包。 |
+| enable | 布尔值 | 可选 | 是否将src/main/ets目录下的资源文件（.ets/.ts/.js以外的其他文件）打包到产物中。   * true（默认值）：打包。 * false：不打包。 |
 | includes | 字符串数组 | 可选 | * 当enable为true时，用于指定打包的资源文件，其他资源文件均不会打包到产物中，支持glob语法，以"\*\*/"开头。 * 当enable为false时，includes不生效。   说明：  includes和excludes互斥，只能配置一个。 |
 | excludes | 字符串数组 | 可选 | * 当enable为true时，用于指定不打包的资源文件，其他资源文件均会打包到产物中，支持glob语法，以"\*\*/"开头。 * 当enable为false时，excludes不生效。 |
 
@@ -510,7 +512,7 @@ napiLibFilterOption是NAPI库（.so）文件的筛选选项，字段已废弃，
 | excludes | 字符串数组 | 可选 | 排除的.so文件。罗列的NAPI库将不会被打包。 |
 | pickFirsts | 字符串数组 | 可选 | 按照.so文件的优先级顺序，打包最高优先级的.so文件。 |
 | pickLasts | 字符串数组 | 可选 | 按照.so文件的优先级顺序，打包最低优先级的.so文件。 |
-| enableOverride | 布尔值 | 可选 | 是否允许当.so文件重名冲突时，使用高优先级的.so文件覆盖低优先级的.so文件：   * true：允许。 * false（缺省默认值）：不允许。 |
+| enableOverride | 布尔值 | 可选 | 是否允许当.so文件重名冲突时，使用高优先级的.so文件覆盖低优先级的.so文件：   * true：允许。 * false（默认值）：不允许。 |
 
 ### arkOptions
 
@@ -523,11 +525,11 @@ arkOptions是ArkTS编译配置。
 | [buildProfileFields](ide-hmos-hvigor-get-build-profile-para.md) | 对象 | 可选 | 用于ArkTS的构建配置。自定义类型，key可由数字、英文、下划线、中划线组成，value类型仅支持string、number、boolean。 |
 | [types](arkoptions-guide.md#types) | 字符串数组 | 可选 | 自定义类型，可配置包名或d.ts/d.ets文件路径。 |
 | [tscConfig](ide-hmos-hvigor-build-profile-app.md#table1714014154115) | 对象 | 可选 | 与编译TS语法相关的配置选项。 |
-| autoLazyImport | 布尔值 | 可选 | 编译时是否自动将符合lazy-import语法规范的import语句添加"lazy"关键字。仅支持在源码中添加"lazy"关键字，不包含依赖的字节码HAR包或HSP。关于lazy-import的介绍及相关影响请参考[延迟加载（lazy import）](arkts-lazy-import.md)。   * true：添加。 * false（缺省默认值）：不添加。   说明：  * 如果配置为true，编译时不会做场景识别，即源码中任何符合语法规范的import语句都会被添加"lazy"。 |
+| autoLazyImport | 布尔值 | 可选 | 编译时是否自动将符合lazy-import语法规范的import语句添加"lazy"关键字。仅支持在源码中添加"lazy"关键字，不包含依赖的字节码HAR包或HSP。关于lazy-import的介绍及相关影响请参考[延迟加载（lazy import）](arkts-lazy-import.md)。   * true：添加。 * false（默认值）：不添加。   说明：  * 如果配置为true，编译时不会做场景识别，即源码中任何符合语法规范的import语句都会被添加"lazy"。 |
 | [autoLazyFilter](ide-hmos-hvigor-build-profile-app.md#table1551310818378) | 对象 | 可选 | 自定义添加"lazy"关键字的模块，仅当build-profile.json5中的autoLazyImport或hvigor-config.json5中的ohos.defaults.autoLazyImport配置为true时生效。 |
-| reExportCheckMode | 字符串 | 可选 | 针对以下场景，编译时是否进行拦截报错：使用lazy import导入的变量，在同文件中被再次导出。   * noCheck（缺省默认值）：不检查，不报错。 * compatible：兼容模式，报Warning。 * strict：严格模式，报Error。 |
-| branchElimination | 布尔值 | 可选 | 是否启用代码分支裁剪，减少编译产物大小，开启后，在release编译模式下，不会被执行到的代码分支会被裁剪掉，示例请参考[branchElimination示例](ide-hmos-hvigor-build-profile-app.md#li12224142193612)。   * true：启用（将导致使用"ApplyChanges"功能时，对const声明的常量的值进行的修改可能不生效）。 * false（缺省默认值）：不启用。   说明：  * 仅支持API 11及以上的Stage模型。 * HAR模块仅字节码HAR配置生效，非字节码HAR配置不生效。 * 仅支持const声明的bool类型常量和const声明的string/number类型常量的判断表达式。 * 不支持间接导入，例如A文件中定义const变量A1，B文件导入A1，导出B1，ets导入B1进行判断，无法进行裁剪。 |
-| skipOhModulesLint | 布尔值 | 可选 | 是否跳过工程中oh\_modules目录的[ArkTS规则检查](typescript-to-arkts-migration-guide.md)。   * true：跳过。 * false（缺省默认值）：不跳过。 |
+| reExportCheckMode | 字符串 | 可选 | 针对以下场景，编译时是否进行拦截报错：使用lazy import导入的变量，在同文件中被再次导出。   * noCheck（默认值）：不检查，不报错。 * compatible：兼容模式，报Warning。 * strict：严格模式，报Error。 |
+| branchElimination | 布尔值 | 可选 | 是否启用代码分支裁剪，减少编译产物大小，开启后，在release编译模式下，不会被执行到的代码分支会被裁剪掉，示例请参考[branchElimination示例](ide-hmos-hvigor-build-profile-app.md#li12224142193612)。   * true：启用（将导致使用"ApplyChanges"功能时，对const声明的常量的值进行的修改可能不生效）。 * false（默认值）：不启用。   说明：  * 仅支持API 11及以上的Stage模型。 * HAR模块仅字节码HAR配置生效，非字节码HAR配置不生效。 * 仅支持const声明的bool类型常量和const声明的string/number类型常量的判断表达式。 * 不支持间接导入，例如A文件中定义const变量A1，B文件导入A1，导出B1，ets导入B1进行判断，无法进行裁剪。 |
+| skipOhModulesLint | 布尔值 | 可选 | 是否跳过工程中oh\_modules目录的[ArkTS规则检查](typescript-to-arkts-migration-guide.md)。   * true：跳过。 * false（默认值）：不跳过。 |
 | [expandImportPath](ide-hmos-hvigor-build-profile-app.md#table81640115915) | 对象 | 可选 | import路径展开相关配置选项。 |
 
 * branchElimination字段配置为true时，代码分支的裁剪情况示例如下：
@@ -551,9 +553,9 @@ arkOptions是ArkTS编译配置。
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| targetESVersion | 字符串 | 可选 | 指定TS语法编译产物的目标运行时EcmaScript版本，包括：   * ES2017 * ES2021（缺省默认值）。 |
+| targetESVersion | 字符串 | 可选 | 指定TS语法编译产物的目标运行时EcmaScript版本，包括：   * ES2017 * ES2021（默认值）。 |
 | maxFlowDepth | 整型数值 | 可选 | 设置最大控制流递归深度，范围为[2000,65535]，默认为2000。  说明：  maxFlowDepth不支持动态修改，即在hvigorfile.ts/hvigorconfig.ts文件中，不支持通过[setBuildProfileOpt](ide-hmos-build-expanding-context.md#section16692151412211)方法设置maxFlowDepth。 |
-| tsImportSoCheck | 布尔值 | 可选 | 在.ts文件导入.so文件中的符号，编译时是否对导入的符号进行类型解析。   * false（缺省默认值）：不解析，导入的符号在使用时默认是any类型，可能会导致编译失败。 * true：解析，.ts文件可以获取到符号的准确类型并且编译成功。 |
+| tsImportSoCheck | 布尔值 | 可选 | 在.ts文件导入.so文件中的符号，编译时是否对导入的符号进行类型解析。   * false（默认值）：不解析，导入的符号在使用时默认是any类型，可能会导致编译失败。 * true：解析，.ts文件可以获取到符号的准确类型并且编译成功。 |
 
 **表19** autoLazyFilter
 
@@ -566,7 +568,7 @@ arkOptions是ArkTS编译配置。
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| enable | 布尔值 | 可选 | 是否启用import路径展开，启用后可以提升应用的运行时性能。关于import路径展开的原理及开启后的副作用请参考[通过import路径展开优化性能](arkts-module-side-effects.md#通过import路径展开优化性能)。   * true：启用。 * false（缺省默认值）：不启用。   说明：  * import XXX from 'A'，A必须为本地HAR模块，并且仅当A为包名时支持进行展开，A为相对路径或包名+路径都不支持展开。 * HAR模块单独编译时不生效。 |
+| enable | 布尔值 | 可选 | 是否启用import路径展开，启用后可以提升应用的运行时性能。关于import路径展开的原理及开启后的副作用请参考[通过import路径展开优化性能](arkts-module-side-effects.md#通过import路径展开优化性能)。   * true：启用。 * false（默认值）：不启用。   说明：  * import XXX from 'A'，A必须为本地HAR模块，并且仅当A为包名时支持进行展开，A为相对路径或包名+路径都不支持展开。 * HAR模块单独编译时不生效。 |
 | exclude | 字符串数组 | 可选 | 配置oh-package.json5中的依赖别名，用于指定不展开import语句的依赖，仅支持本地HAR模块。 |
 
 arkOptions字段示例：
@@ -604,16 +606,16 @@ strictMode用于定义严格模式。
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| noExternalImportByPath | 布尔值 | 可选 | 是否严格检查绝对路径导入方式和相对路径跨模块导入方式。   * true：严格检查。 * false：不严格检查。   说明：  当工程级build-profile.json5中useNormalizedOHMUrl配置为true时，noExternalImportByPath缺省默认值为true；当useNormalizedOHMUrl配置为false时，noExternalImportByPath缺省默认值为false。 |
-| useNormalizedOHMUrl | 布尔值 | 可选 | 是否使用标准化的OHMUrl（OHMUrl的定义参考以下说明）格式，标准化的OHMUrl统一了原有OHMUrl的格式。使用集成态HSP和[字节码HAR](ide-hmos-hvigor-build-har.md#section16598338112415)需使用标准化的OHMUrl格式。   * true：使用标准化的OHMUrl格式。 * false（缺省默认值）：不使用标准化的OHMUrl格式。   说明：  * 从API 12开始支持。 * 一个ets文件在编译后会成为安装包的一部分，这个ets文件对应的字节码称为一个字节码段，OHMUrl是用来定位一个字节码段的标识。 * 若工程引用了HAR/HSP，需确保工程的useNormalizedOHMUrl配置和HAR/HSP的useNormalizedOHMUrl配置保持一致，同时配置为true或false。 * 当useNormalizedOHMUrl设置为true时，可能对本地源码HAR的混淆产生影响，具体请参考[本地源码HAR包](source-obfuscation-practice.md#本地源码har包)。 * 当useNormalizedOHMUrl设置为true时，文件路径中不能包含"&"字符。 * 当useNormalizedOHMUrl设置为true时，不允许通过相对路径跨模块或绝对路径导入文件，oh-package.json5中依赖的包使用的别名需要和依赖包的oh-package.json5的name保持一致，具体的适配指导请参考[变更说明](../harmonyos-releases/ide-changelog-500-release.md#section1130320228353)。 |
-| caseSensitiveCheck | 布尔值 | 可选 | 导入文件是否严格校验大小写，支持相对路径和软链接。   * true：严格校验。 * false（缺省默认值）：不严格校验。 |
-| duplicateDependencyCheck | 布尔值 | 可选 | 是否校验本地HSP模块有无依赖相同的HAR。仅在Build App(s)起效。   * true：如果本地HSP模块依赖了相同的HAR（包括本地/远程、直接/间接），则编译报错。（注意：当依赖链中存在远程HSP，则该远程HSP及其依赖链不参与校验）。 * false（缺省默认值）：不启用校验。 |
-| harLocalDependencyCheck | 布尔值 | 可选 | 是否对HAR产物启用本地依赖校验。   * true：如果oh-package.json5中的dependencies、dynamicDependencies存在本地依赖，则编译报错。 * false（缺省默认值）：不启用校验。   说明：  除HAR模块外，HSP模块编译时也会生成HAR产物，该配置同样生效。 |
-| enableStrictCheckOHModule | 布尔值 | 可选 | 调用远程HAR/HSP包中的方法时，是否严格校验传入参数的类型。   * true：严格校验，如果参数类型是undefined/null，报Error错误。 * false（缺省默认值）：不严格校验，如果参数类型是undefined/null，报Warning告警。 |
+| noExternalImportByPath | 布尔值 | 可选 | 是否严格检查绝对路径导入方式和相对路径跨模块导入方式。   * true：严格检查。 * false：不严格检查。   说明：  当工程级build-profile.json5中useNormalizedOHMUrl配置为true时，noExternalImportByPath默认值为true；当useNormalizedOHMUrl配置为false时，noExternalImportByPath默认值为false。 |
+| useNormalizedOHMUrl | 布尔值 | 可选 | 是否使用标准化的OHMUrl（OHMUrl的定义参考以下说明）格式，标准化的OHMUrl统一了原有OHMUrl的格式。使用集成态HSP和[字节码HAR](ide-hmos-hvigor-build-har.md#section16598338112415)需使用标准化的OHMUrl格式。   * true：使用标准化的OHMUrl格式。 * false（默认值）：不使用标准化的OHMUrl格式。   说明：  * 从API 12开始支持。 * 一个ets文件在编译后会成为安装包的一部分，这个ets文件对应的字节码称为一个字节码段，OHMUrl是用来定位一个字节码段的标识。 * 若工程引用了HAR/HSP，需确保工程的useNormalizedOHMUrl配置和HAR/HSP的useNormalizedOHMUrl配置保持一致，同时配置为true或false。 * 当useNormalizedOHMUrl设置为true时，可能对本地源码HAR的混淆产生影响，具体请参考[本地源码HAR包](source-obfuscation-practice.md#本地源码har包)。 * 当useNormalizedOHMUrl设置为true时，文件路径中不能包含"&"字符。 * 当useNormalizedOHMUrl设置为true时，不允许通过相对路径跨模块或绝对路径导入文件，oh-package.json5中依赖的包使用的别名需要和依赖包的oh-package.json5的name保持一致，具体的适配指导请参考[变更说明](../harmonyos-releases/ide-changelog-500-release.md#section1130320228353)。 |
+| caseSensitiveCheck | 布尔值 | 可选 | 导入文件是否严格校验大小写，支持相对路径和软链接。   * true：严格校验。 * false（默认值）：不严格校验。 |
+| duplicateDependencyCheck | 布尔值 | 可选 | 是否校验本地HSP模块有无依赖相同的HAR。仅在Build App(s)起效。   * true：如果本地HSP模块依赖了相同的HAR（包括本地/远程、直接/间接），则编译报错。（注意：当依赖链中存在远程HSP，则该远程HSP及其依赖链不参与校验）。 * false（默认值）：不启用校验。 |
+| harLocalDependencyCheck | 布尔值 | 可选 | 是否对HAR产物启用本地依赖校验。   * true：如果oh-package.json5中的dependencies、dynamicDependencies存在本地依赖，则编译报错。 * false（默认值）：不启用校验。   说明：  除HAR模块外，HSP模块编译时也会生成HAR产物，该配置同样生效。 |
+| enableStrictCheckOHModule | 布尔值 | 可选 | 调用远程HAR/HSP包中的方法时，是否严格校验传入参数的类型。   * true：严格校验，如果参数类型是undefined/null，报Error错误。 * false（默认值）：不严格校验，如果参数类型是undefined/null，报Warning告警。 |
 | disableStrictCheckPaths | 字符串数组 | 可选 | 指定不需要严格检查的三方库目录名称，未配置时，默认是['node\_modules', 'build', '.preview', 'oh\_modules']。  如果同时开启strictMode下的enableStrictCheckOHModule，disableStrictCheckPaths数组中的oh\_modules会被移除，即oh\_modules目录要严格检查。 |
 | disableSendableCheckRules | 字符串数组 | 可选 | 指定需要关闭校验的Sendable规则，当前仅支持配置"arkts-sendable-class-decorator"，表示支持在Sendable class上使用自定义装饰器。具体检查规则请参考[Sendable类和Sendable函数禁止使用除@Sendable外的装饰器](sendable-constraints.md#sendable类和sendable函数禁止使用除sendable外的装饰器)。 |
-| strictCheckerOnly | 布尔值 | 可选 | 是否对.ets文件仅执行严格语法检查。   * false：对.ets文件执行两次语法检查，一次非严格语法检查和一次严格语法检查，两次语法检查结果合并输出。 * true（缺省默认值）：对.ets文件仅执行一次严格语法检查，跳过非严格语法检查，可以减少端到端编译时间，提升编译性能。   说明：  开启strictCheckerOnly选项之后，由于工具链类型校验能力增强，因此对存量代码进行更严格的检查，可能需要开发者进行少量适配，参考[strictCheckerOnly适配示例](ide-hmos-hvigor-build-profile-app.md#li25608201227)。 |
-| apiCompatibilityCheck | 字符串 | 可选 | 设置ArkTS API兼容性检测级别。   * warn（缺省默认值）：如果调用的ArkTS API 的起始版本高于工程的compatibleSdkVersion，构建时会报Warning告警。 * error：如果调用的ArkTS API 的起始版本高于工程的compatibleSdkVersion，构建时会报Error错误。 |
+| strictCheckerOnly | 布尔值 | 可选 | 是否对.ets文件仅执行严格语法检查。   * false：对.ets文件执行两次语法检查，一次非严格语法检查和一次严格语法检查，两次语法检查结果合并输出。 * true（默认值）：对.ets文件仅执行一次严格语法检查，跳过非严格语法检查，可以减少端到端编译时间，提升编译性能。   说明：  开启strictCheckerOnly选项之后，由于工具链类型校验能力增强，因此对存量代码进行更严格的检查，可能需要开发者进行少量适配，参考[strictCheckerOnly适配示例](ide-hmos-hvigor-build-profile-app.md#li25608201227)。 |
+| apiCompatibilityCheck | 字符串 | 可选 | 设置ArkTS API兼容性检测级别。   * warn（默认值）：如果调用的ArkTS API 的起始版本高于工程的compatibleSdkVersion，构建时会报Warning告警。 * error：如果调用的ArkTS API 的起始版本高于工程的compatibleSdkVersion，构建时会报Error错误。 |
 
 * 在严格模式下（即strictCheckerOnly开关开启），存量代码中调用settings.getValueSync类似接口时会出现"This API is used only in FA Mode, but the current Mode is Stage."报错。严格模式下工具链类型校验能力增强，undefined类型变量无法直接匹配非undefined类型的函数参数，导致无法命中预期的重载声明，预期匹配[settings.getValueSync](../harmonyos-references/js-apis-settings.md#settingsgetvaluesync11)，实际匹配[settings.getValueSync](../harmonyos-references/js-apis-settings.md#settingsgetvaluesyncdeprecated)(deprecated)。
 
@@ -654,7 +656,7 @@ removePermissions字段示例：
 "buildOption": {
   "removePermissions": [
     {
-      "name": "ohos.permission.ABILITY_BACKGROUND_COMMUNICATION"
+      "name": "ohos.permission.USE_BLUETOOTH"
     },
     {
       "name": "ohos.permission.ACCELEROMETER"

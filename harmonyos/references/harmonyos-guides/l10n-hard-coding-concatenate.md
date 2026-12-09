@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/l10n-hard-cod
 title: 避免硬编码与拼接
 breadcrumb: 指南 > 应用框架 > Localization Kit（本地化开发服务） > 应用本地化 > 提升可翻译性 > 避免硬编码与拼接
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:34+08:00
+scraped_at: 2026-12-09T12:37:47+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:4d7d8f3be0a7f65935a47061e8493ca3d86fe27db22b5274d332d2b84d62a6c3
+content_hash: sha256:6facd237fc7896a4ff6a93567769876d4973e3074ffb91cf8b09633fef60579d
 ---
 
 ## 使用场景
@@ -14,7 +14,7 @@ content_hash: sha256:4d7d8f3be0a7f65935a47061e8493ca3d86fe27db22b5274d332d2b84d6
 
 例如，下图中将“Rain tomorrow”和“Bring an umbrella”两句直接拼接在一起，造成语句大小写问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/XNKb9i0hSmeFKm48HvJWHQ/zh-cn_image_0000002826511937.png?HW-CC-KV=V1&HW-CC-Date=20261201T091934Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FEEC344F7BD349BAE896E0CFA0D61DFF9F2935666DF10F6B62E314DAC98F737)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9cPH2nunTGijsjZF4bRhgQ/zh-cn_image_0000002829747203.png?HW-CC-KV=V1&HW-CC-Date=20261209T043747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F69A0CBA8D2D57D94D5077EC019C7B8F2515850313FEFC36A12C0B9E2847B57)
 
 ## 约束与限制
 

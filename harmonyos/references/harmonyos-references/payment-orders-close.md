@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-o
 title: 关闭订单
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 基础支付 > 关闭订单
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:31+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:47d4e4b55925213f53653590621aa47e14ddb08e5a149aabc7ef1df336828e02
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.file.securityLabel (数据标签)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.file.securityLabel (数据标签)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:38+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:366dcba4c91d4c60268ff6a75ac43b3aa131cda45dab16f28a32b4709f5fd3d6
 ---
 

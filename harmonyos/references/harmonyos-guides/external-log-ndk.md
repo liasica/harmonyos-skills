@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/external-log-
 title: external_log日志清理（C/C++）
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > 通用日志 > external_log日志 > external_log日志清理（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:01+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:3ff6481f0f5cae220f9e8c35c5e62942654cc07da08540aa07298cae1ca19688
+scraped_at: 2026-12-09T12:38:10+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9d685332741deb85bfa4db437474f52e92214878f0ad77b5e7a2fc50150191e4
 ---
 
 从API版本26.0.1开始提供了external\_log日志管理者注册接口，确保故障日志沙箱目录容量达到阈值时通知应用清理删除文件。
@@ -16,7 +16,7 @@ API接口的使用说明，包括参数使用限制和取值范围，请参考[h
 
 | 接口名 | 描述 |
 | --- | --- |
-| int OH\_HiAppEvent\_RegExternalLogCapacityReachedCallback(OH\_HiAppEvent\_ExternalLogCapacityReachedCallback callback) | 注册external\_log日志文件管理者。 |
+| int OH\_HiAppEvent\_RegExternalLogCapacityReachedCallback(OH\_HiAppEvent\_ExternalLogCapacityReachedCallback callback) | 注册external\_log日志管理者。 |
 
 ## 注册external\_log日志管理者开发指导
 
@@ -64,7 +64,6 @@ API接口的使用说明，包括参数使用限制和取值范围，请参考[h
        WORKING_DIRECTORY ${DEST_DIR})
 
    add_library(entry SHARED napi_init.cpp)
-   // ...
    # 新增动态库依赖libhiappevent_ndk.z.so和libhilog_ndk.z.so(日志输出)
    target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhiappevent_ndk.z.so)
    # 新增三方库依赖libjsoncpp.so(解析订阅事件中的json字符串)
@@ -96,8 +95,8 @@ API接口的使用说明，包括参数使用限制和取值范围，请参考[h
        OH_LOG_INFO(LogType::LOG_APP, "[ExternalLogMgr_c] onCapacityReached triggered, log count: %{public}u", arrLen);
        for (uint32_t i = 0; i < arrLen; i++) {
            OH_HiAppEvent_ExternalLog* log = &externalLogArr[i];
-           OH_LOG_INFO(LogType::LOG_APP, "[ExternalLogMgr_c] filePath: %{public}s, %{public}lld, %{public}ld,"
-               "kb event: %{public}d", log->filePath, log->generationTs, log->fileSize, log->event);
+           OH_LOG_INFO(LogType::LOG_APP, "[ExternalLogMgr_c] filePath: %{public}s, %{public}lld, %{public}ld"
+               "kb, event: %{public}d", log->filePath, log->generationTs, log->fileSize, log->event);
            // 应用自行决定删除故障文件 删除返回的前5个文件
            if (i < 5) {
                remove(log->filePath);
@@ -166,11 +165,11 @@ API接口的使用说明，包括参数使用限制和取值范围，请参考[h
 
    ```text
    [ExternalLogMgr_c] onCapacityReached triggered, log count: 13
-   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788402790404_27596_0.log, 1788402790404, 183 kb event: 2
+   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788402790404_27596_0.log, 1788402790404, 183kb, event: 1
    [ExternalLogMgr_c] remove file /data/storage/el2/log/hiappevent/APP_CRASH_1788402790404_27596_0.log
    ...
-   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788399327280_26303_0.log, 1788399327280, 515 kb event: 1
+   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788399327280_26303_0.log, 1788399327280, 515kb, event: 1
    [ExternalLogMgr_c] remove file /data/storage/el2/log/hiappevent/APP_CRASH_1788399327280_26303_0.log
    ...
-   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788402913687_48668_0.log, 1788402913687, 518 kb event: 1
+   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788402913687_48668_0.log, 1788402913687, 518kb, event: 1
    ```

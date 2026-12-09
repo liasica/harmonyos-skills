@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: JSVM_HandleScope__*
 breadcrumb: API参考 > 公共基础能力 > C API > 结构体 > JSVM_HandleScope__*
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:37+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8c648319f3a76c6627aca18fa0938eb6440d9a2bf5d3264fe6e8b8352e4e121f
 ---
 

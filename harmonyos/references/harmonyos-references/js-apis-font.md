@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.font (注册自定义字体)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.font (注册自定义字体)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:58+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:773857ad32bde4bb2a262733d5cc1526aa1bfc65376569934b6a06132a29bc6e
 ---
 

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2
 title: FIDO2_PublicKeyCredentialParameters
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > C API > 结构体 > FIDO2_PublicKeyCredentialParameters
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:45+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:f2af1a4d9df35d7f3466ff460c6d18fcf59057fa3c228cbb11b5c96d434ae07e
+scraped_at: 2026-12-09T12:41:49+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:43b739c6c144d7c4a4900dd4b62fdb102cf784583b66040e84565929d8df2d5b
 ---
 
 ## 概述
 
-认证凭据的附加参数。
+PublicKey凭证参数。
 
 **起始版本：** 6.0.0(20)
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-compon
 title: CanvasPattern
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > CanvasPattern
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:48+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:39b263ec95e3ca646c958364288b59601b275c8c20cf7f51b769d0778c7fa50a
+scraped_at: 2026-12-09T12:40:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a6fcefd98c20073856db053c5c6688a2414b7a2acedff21859017e3777a0d1d6
 ---
 
 CanvasPattern对象，使用[createPattern](ts-components-canvas-common-method.md#createpattern)方法创建，通过指定图像和重复方式生成图片填充的模板，适用于需要在Canvas中实现图案填充或背景纹理的场景，可简化图案填充的实现并提高绘制效率。
@@ -92,4 +92,4 @@ struct CanvasPatternPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/m0_hBbuSRu2fZ6_l6igB0A/zh-cn_image_0000002826633773.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=67B4C8A1E101F1E059BC1C9B450C7EA27775235EED0A8E2DEA05C7064C87B854)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/wxcEI2lBRz-rAdCMNYPscA/zh-cn_image_0000002829709173.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=245FE2A4AD7D948FF1B873A32AA0A6AF47BAFFB6B9D2212E77FDE5EBF654AA16)

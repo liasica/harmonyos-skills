@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/complex-drawi
 title: 复杂绘制效果（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 绘制效果 > 复杂绘制效果（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:21+08:00
+scraped_at: 2026-12-09T12:38:29+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:26ea3f1e5cee34a9f8e8992e12ca5660d967127ecf771ab72e3622df4f8e8cf3
+content_hash: sha256:53639c193a4971547480627c13fe4d8f0fde380ddd5b724288e6142369a3803a
 ---
 
 除了基础填充颜色、描边颜色和一些样式设置的绘制效果外，还支持通过画刷和画笔实现更多复杂的绘制效果。比如：
@@ -53,7 +53,7 @@ function drawRenderNode(canvas: drawing.Canvas) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/HQYBjw6kRIiqerasISLnPQ/zh-cn_image_0000002826632297.png?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD7D2B73EE49056DB3358E1A6A05FD55F70D4D7621A1CC59188BA31B0C5744EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/lmPfCpU-QRq_NRSrKliZhw/zh-cn_image_0000002829707701.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE78BF4E22B43F07D43BD7CAFAE0E8FAFEAAC85859C1014B80770ADD6092F74)
 
 ## 路径效果
 
@@ -144,7 +144,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KgPEBm9SQAqaWSoCC-8-vg/zh-cn_image_0000002797992432.png?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4D602C7A04840EEF41B41C3F3B511E03C3AB53A364B1A8BDE0B87963DF1044C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/FR6gXfUlSzCpuVSyHb62XA/zh-cn_image_0000002801147844.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3C485DB453FD93ADA71DDC8A015232D99710CBC36C698D857D76E71EE982F9)
 
 ### 径向渐变着色器效果
 
@@ -177,7 +177,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ZiUNmaFLTZuszQAC3gn5FQ/zh-cn_image_0000002826632299.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=02E8B44AF74586EEB9C4C5F0B8C7C33BD6F08A6CBF8F71E7DFB254B7C6C9C74F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/GjaWDsBhQ5-R-_IJS5YiUg/zh-cn_image_0000002829707703.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=F65F08266B2394423F923F9AA6B8A17DA27006E14712D536615A2279BFC01259)
 
 ### 扇形渐变着色器效果
 
@@ -210,7 +210,7 @@ canvas.drawRect(rect);
 canvas.detachBrush();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Qye_pcMmSJudotCNT4iJDA/zh-cn_image_0000002826512359.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092021Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CB94D72CB952C703F137B40BB756AD7E8C00F1F97C71E7420EBE20570D6655D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/RaL8KUaVSmym11pWClAkGg/zh-cn_image_0000002829747643.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=319FF15AB812C474F6A56A6CDB10C188CC8EA7C83EE88495C794BAAC12786CBF)
 
 ## 滤波器效果
 

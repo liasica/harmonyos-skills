@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-a
 title: 查询用户可用平台券
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 通用接口 > 运营工具 > 查询用户可用平台券
 category: harmonyos-references
-scraped_at: 2026-10-15T07:12:40+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:44:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5c10e838740e2dd75a49be3e9c09aa6a28aae7b5f0200d0886e9e56500f3e082
 ---
 

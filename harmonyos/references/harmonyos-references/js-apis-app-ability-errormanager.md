@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.errorManager (错误管理模块)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 通用能力的接口(推荐) > @ohos.app.ability.errorManager (错误管理模块)
 category: harmonyos-references
-scraped_at: 2026-10-31T07:34:26+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:39:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fbf7d989e2c0c9b50d4605396b7a0b0c06aa8a2ccfdc18c9d39e8571ec28d23e
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit-l
 title: llm_engine.h
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 头文件和结构体 > 头文件 > llm_engine.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:44+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9dc28058bd725a89b102c06b4a602f14fde1d48ab3764491a30b587f071c4e4b
 ---
 

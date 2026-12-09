@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wallet-re
 title: 园区卡接口
 breadcrumb: API参考 > 应用服务 > Wallet Kit（钱包服务） > REST API > 园区卡接口
 category: harmonyos-references
-scraped_at: 2026-09-25T07:14:34+08:00
-doc_updated_at: 2026-09-24
-content_hash: sha256:b92d5c8ab2c4dbb223eee9298fa55165ed7328600bbf004ba127f2d0371ada23
+scraped_at: 2026-12-09T12:44:15+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:f4907a381e14162ae77b018f039cd75c0c569e45aac2aa513a91284b1b7ac97b
 ---
 
 ## 预置模板
@@ -449,7 +449,7 @@ public HwWalletObject invokeHwCreateKeyParkObject() {
 | --- | --- | --- | --- |
 | signType | 是 | String | 签名方式。固定值：'SHA256WithRSA/PSS'。 |
 | sign | 是 | String | 对整个消息体的签名值。 |
-| signVersion | 否 | String | 本次签名使用的秘钥版本号，默认值为0。 |
+| signVersion | 否 | String | 本次签名使用的密钥版本号，默认值为0。 |
 | version | 是 | String | 接口版本号，固定值：'V1'。 |
 
 **Request Body**
@@ -555,7 +555,7 @@ public HwWalletObject applyAuthCode(@RequestBody ApplyAuthCodeRequest request, @
 | Accept | 是 | String | 响应的数据格式，取值为：application/json;charset=UTF-8。 |
 | signType | 是 | String | 签名方式。固定值：'SHA256WithRSA/PSS'。 |
 | sign | 是 | String | 对整个消息体的签名值。 |
-| signVersion | 否 | String | 本次签名使用的秘钥版本号，默认值为0。 |
+| signVersion | 否 | String | 本次签名使用的密钥版本号，默认值为0。 |
 | version | 是 | String | 接口版本号，固定值：'V1'。 |
 
 **Request Body**

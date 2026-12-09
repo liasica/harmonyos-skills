@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.form.formBindingData (卡片数据绑定类)"
 breadcrumb: API参考 > 应用框架 > Form Kit（卡片开发服务） > ArkTS API > @ohos.app.form.formBindingData (卡片数据绑定类)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:08+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fa0109a7153a5bf4d715121b32a2a12701f3c318b1074d4893ae8181ee2d1951
 ---
 

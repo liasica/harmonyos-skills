@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-ohpm
 title: ohpm run
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm run
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:41+08:00
+scraped_at: 2026-12-09T12:39:40+08:00
 doc_updated_at: 2026-11-27
-content_hash: sha256:c5d4a3842eb34c264be0b38acea6fdb26e75a4da2f76fd32793ae2c2dba799cb
+content_hash: sha256:babfdafdf6421fb3b7695c168d3a07fbbdb47c98a96fca4beb6b09ff374ed1cc
 ---
 
 执行用户自定义脚本。
@@ -124,7 +124,7 @@ ohpm run testSuc
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/b7KR5fLZTMyUH3jSBc-5EA/zh-cn_image_0000002820721099.png?HW-CC-KV=V1&HW-CC-Date=20261201T092140Z&HW-CC-Expire=31536000000&HW-CC-Sign=288D57892EAE0527F88EAC327C1441409CD631245584F57AF54885602804A4F0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_DhbJSmOToSh_ur8DtSVug/zh-cn_image_0000002827191161.png?HW-CC-KV=V1&HW-CC-Date=20261209T043939Z&HW-CC-Expire=31536000000&HW-CC-Sign=06F54DDFC095A43F4DD5225A42B4C7882D55C2DB14E351386F0BC9B510BA21C3 "单击放大")
 
 ### 失败示例
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (BackForwardList)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Interface (BackForwardList)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:43+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:237abb58eef854bfe5c23bd0fd80cc9a410f41353e0f5e58a8a62cb92f2d5e27
 ---
 

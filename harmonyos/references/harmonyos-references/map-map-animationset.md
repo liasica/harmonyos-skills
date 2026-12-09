@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-a
 title: Class (AnimationSet)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Class (AnimationSet)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:25+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4beee8af9610d0027c417e738e4d7f73a899c2d65c73c9eef2e97e35b35d94e8
 ---
 

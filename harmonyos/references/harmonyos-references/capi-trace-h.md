@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-trac
 title: trace.h
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 头文件 > trace.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:27:56+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:42:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:59d36927727704a22d7720d03398f149624bc97775301ae8a621e358b9248eda
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: LoginPanel (华为账号Panel登录组件)
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > ArkTS组件 > LoginPanel (华为账号Panel登录组件)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:49+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3e29413c823ae5f8dd0faed57654268cbdd13ee8b5c99a65d4ddec44717e8858
 ---
 

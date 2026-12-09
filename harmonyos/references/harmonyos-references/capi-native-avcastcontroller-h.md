@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avcastcontroller.h
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 头文件 > native_avcastcontroller.h
 category: harmonyos-references
-scraped_at: 2026-10-22T07:09:55+08:00
-doc_updated_at: 2026-10-21
+scraped_at: 2026-12-09T12:42:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8b65c27495755ba050641bf7973d2a67a5aebf9abed4ac1b71a59b5e606b1df4
 ---
 

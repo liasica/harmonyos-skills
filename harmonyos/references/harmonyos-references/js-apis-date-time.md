@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.systemDateTime (系统时间、时区)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 其他 > @ohos.systemDateTime (系统时间、时区)
 category: harmonyos-references
-scraped_at: 2026-10-01T07:38:46+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:42:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c6aaa0cb3e1c5f10bccb0948fa45bc2474b03554131507fcf2d6a3d2c36c827f
 ---
 

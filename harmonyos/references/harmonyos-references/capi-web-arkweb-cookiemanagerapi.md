@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-
 title: ArkWeb_CookieManagerAPI
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 结构体 > ArkWeb_CookieManagerAPI
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:02+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:585cadf0d927b24094d6922db797f811c95d3e88272c1697bdebd701ea0cff74
 ---
 

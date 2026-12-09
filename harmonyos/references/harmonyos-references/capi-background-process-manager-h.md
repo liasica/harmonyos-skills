@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-back
 title: background_process_manager.h
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > C API > 头文件 > background_process_manager.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:30+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:370e88cc36db8a9ae7d7e25af60688d7bc88265eff9665ae5aff728665cb9ef4
 ---
 

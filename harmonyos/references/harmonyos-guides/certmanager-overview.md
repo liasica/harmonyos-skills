@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certmanager-o
 title: 证书管理服务概述
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书管理服务 > 证书管理服务概述
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
+scraped_at: 2026-12-09T12:37:53+08:00
 doc_updated_at: 2026-08-03
-content_hash: sha256:56f37f713f5ff127cdc5c24f8b7721574c8c2dc55f0ff76ea61d8c2f5b6944a7
+content_hash: sha256:86ae1507e08441d13aae0d304c0c13de3d75bf8d05c2efa3f3cbe362463c47d7
 ---
 
 设备用户有一些需要安全存储的证书凭据，用于其他实体（设备、服务器、个人）对用户的身份进行认证和校验，例如企业内部网站为企业员工颁发证书凭据，用于企业员工登录内部网站时的身份认证。
@@ -14,11 +14,11 @@ content_hash: sha256:56f37f713f5ff127cdc5c24f8b7721574c8c2dc55f0ff76ea61d8c2f5b6
 
 证书管理服务不仅限于存储证书凭据，还可以存储CA证书，用于对其他实体（设备、服务器、个人）的证书凭据进行校验。例如您的应用使用预置的CA证书对应用服务器的HTTPS证书链进行可信校验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/sLNWB5qJTPmrBMNTRArjnw/zh-cn_image_0000002797992072.png?HW-CC-KV=V1&HW-CC-Date=20261201T091942Z&HW-CC-Expire=31536000000&HW-CC-Sign=91E41C3ACFD841590775D1E60F9E6A5365DD70F34734E34831C01365655ECF9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Kqye62XrRYi6sXjkB0HwoQ/zh-cn_image_0000002801147466.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=63840D552A1D3F53E8C98F61B4DD9A40412AC7CBBC059B05314CB310229BEDB9)
 
 ## 功能架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/CpP40sQPTrOcq3CBB8KEpw/zh-cn_image_0000002826631941.png?HW-CC-KV=V1&HW-CC-Date=20261201T091942Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A1037D8A9D38A2C0D429C20E79F2EE97AD98550C65CB4A174C089564AA4828B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/CThdczPbSl2GYSIoSqMoVw/zh-cn_image_0000002829707325.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB2F07341EF4EA2895A982A4D60F5314F94C78B3E97B4C3420666C8B357C241)
 
 证书管理服务提供了如下类型证书的管理功能：
 

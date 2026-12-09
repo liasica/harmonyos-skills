@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-g
 title: getContext
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > getContext
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:51+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:76a5e85cbe651f5865152d1bd2bf0842d5f81c71faaf607db62e4f86e6bde930
 ---
 

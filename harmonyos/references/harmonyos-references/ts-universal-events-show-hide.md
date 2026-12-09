@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 挂载卸载事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 组件变化事件 > 挂载卸载事件
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:29+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:639c55a19dc35e0ff5830012ffc01c91946cf8711690f2dc614eb87708d54d7a
+scraped_at: 2026-12-09T12:40:24+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fec02660e68e3cd22d97b4aa0c0c18fe6d7a8ddfbe107b7132c900200f4dca0d
 ---
 
 挂载卸载事件指组件从组件树上挂载、卸载时触发的事件，可用于监听组件挂载与卸载过程中的生命周期变化，并在相应时机执行相关业务处理。
@@ -160,4 +160,4 @@ struct AppearExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/MsMyKmjnSuCC6RedBIW8EA/zh-cn_image_0000002798153322.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA8377AB0E2CDDDEF83AEAAA8E803321D56E4B94E6397C719D4B6A7603F53E76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/s_566u6_QqyKecOvVDtCAw/zh-cn_image_0000002801308750.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A2E970A8F3AB04CDD75CC2798535ECDD297E71B23272E23A54B707D5874289)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-commo
 title: 纯外部支付场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 通用收银台接入 > 纯外部支付场景
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:43+08:00
+scraped_at: 2026-12-09T12:38:48+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:90f38c1d89a5646af39754e06310d753ed4d3fee9010439b249ae6e4fd366646
+content_hash: sha256:dd6e78770fbd48a17351744f179ee7eb4d4f013f3c97c71b44126cd989670f25
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:90f38c1d89a5646af39754e06310d753ed4d3fee9010439b249ae6e4fd3
 
 通用收银台纯外部支付页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/r6FUwfCfQde9z5vm9SNFHw/zh-cn_image_0000002797992926.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A338FE3979E994BF9D86117BF228C2AEF3AA69E9D16377D29113668693C010)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/yvZtyCV1Q4Sn1QDTgzEC9A/zh-cn_image_0000002801148344.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=877F24C5B1B364A47889424BCF8CDEF17880378B6337F0BA1B8163FDA34C9078)
 
 ## 接入流程
 
@@ -34,7 +34,7 @@ content_hash: sha256:90f38c1d89a5646af39754e06310d753ed4d3fee9010439b249ae6e4fd3
 
 纯外部支付模式下，收银台仅支持第三方平台支付，用户无法使用华为支付。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/1vogVv56SeiErydhdGqWVw/zh-cn_image_0000002826632793.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=07D682EFC21AAA65926C73C160003D1E4A0A990E9638108EBE0A9F87D115A986)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/jiVkfqg3QfquzNzWYipevA/zh-cn_image_0000002829708199.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B3B1BD1D334D501AB1E3FA27F2F27597F6905241E160225BDE686978193C298)
 
 1. 商户客户端根据商户已开通的支付模式构建[PaymentInfo](../harmonyos-references/payment-paymentservice.md#paymentinfo)参数调用[cashierPicker](../harmonyos-references/payment-paymentservice.md#cashierpicker)接口拉起Payment Kit通用收银台。
 2. Payment Kit通用收银台展示可用的三方支付方式，用户选择三方支付方式并确认支付。

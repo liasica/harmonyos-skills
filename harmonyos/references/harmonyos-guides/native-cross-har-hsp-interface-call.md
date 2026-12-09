@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-cross-
 title: Native侧跨HAR/HSP模块接口调用
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 典型场景的开发指导 > Native侧跨HAR/HSP模块接口调用
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:58+08:00
+scraped_at: 2026-12-09T12:37:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:83fa90efe653631fd977cf17601158f72c65bd011dfaacfc1a05f7041a7bb067
+content_hash: sha256:78ed9450b2a22fb714f98f26e201a0a94e66986133cd6927702601ab90767e50
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:83fa90efe653631fd977cf17601158f72c65bd011dfaacfc1a05f7041a7
 
 **图 1** Native侧跨HAR/HSP模块调用原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/NIj1u7RGTTa1qRbMKWEhYA/zh-cn_image_0000002797990776.png?HW-CC-KV=V1&HW-CC-Date=20261201T091857Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F93CC06997288CCD1C047856908BFC1D7559CD5C2031096685078A3D8F2171)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Y-qP8dcWTTCX7nnoC-LtWg/zh-cn_image_0000002829706039.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CB6849E184284B3CE4AD07CE99BABE080621031DEE9C92FEE67AB568D48DE47)
 
 ## Native侧跨HAR/HSP模块调用Native方法
 
@@ -36,7 +36,7 @@ content_hash: sha256:83fa90efe653631fd977cf17601158f72c65bd011dfaacfc1a05f7041a7
 
 **图 2** Native侧跨HAR/HSP模块调用Native方法
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/tJQ9LWJZQEu-Atts5oseBw/zh-cn_image_0000002826630649.png?HW-CC-KV=V1&HW-CC-Date=20261201T091857Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D52ADC8C1B464F3D80F42921EF8D7647F61B65D947CD23690BCE0AAFFB4DB95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/xSkJGOwXTYOMypjd6JsGTg/zh-cn_image_0000002829745983.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7D92D168235F8A849D3E6FD8F5347CB7A81F53BACF55ACE334E956C420CCB9)
 
 ### 开发流程
 
@@ -166,7 +166,7 @@ Native侧跨HAR/HSP模块调用Native方法时，需要实现Module1（HAP）的
 
 **图 3** Native侧调用HAR模块的Native方法
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/kL9acyZfTuKoLgLzez_zpQ/zh-cn_image_0000002826510707.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091857Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC89462F7C843D8B7606300D9EE1D70523875826BE5BC35A685A265085FF6BDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/cG9TzSyqQ_-op6_xvjbScg/zh-cn_image_0000002801306128.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=69882BB2FA322BF085FAECE0BAEAFE18189D5A33A454E97CDA3FF14A9EB7930F)
 
 ## Native侧跨HAR/HSP模块调用ArkTS方法
 
@@ -174,7 +174,7 @@ Native侧跨HAR/HSP模块调用Native方法时，需要实现Module1（HAP）的
 
 **图 4** Native侧跨HAR/HSP模块调用ArkTS方法
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Lf1pmDWITw6YAt1H1HKnug/zh-cn_image_0000002798150708.png?HW-CC-KV=V1&HW-CC-Date=20261201T091857Z&HW-CC-Expire=31536000000&HW-CC-Sign=D52D3FF81AECD0817015ECCC04E4E6D08469080E99B45942AA74406F02BF104B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/KbeA5JbHSnKze7yy69nYKw/zh-cn_image_0000002801146182.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B845CF05A86995A8AFCED4009A34C693D6646E6FEAAAF8872287D49CC935A238)
 
 ### 开发流程
 
@@ -319,7 +319,7 @@ Native侧跨HAR/HSP模块调用ArkTS方法具体实现方法如下所示。
 
 **图 5** Native侧调用HAR模块的ArkTS方法
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/p_-qAfp4QAO3FZKsijCSxA/zh-cn_image_0000002797990778.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091857Z&HW-CC-Expire=31536000000&HW-CC-Sign=9161E8A4F9E39575040A4A9EE105BDCBB6D4D1CD478567386C33A03EFB31BBAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/4oKybpZwRI23E5zmVPXSJQ/zh-cn_image_0000002829706041.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61FDA2B5F71CC0484CD151358DF7687D5A4B0F36D152C63240915601F4A9E84)
 
 ## 示例代码
 

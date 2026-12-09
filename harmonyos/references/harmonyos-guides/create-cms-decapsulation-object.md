@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-cms-de
 title: 证书CMS解封装
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书CMS解封装
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:c6af8200dc84ce8ed562da1177837eb7ff3357d0b3f999da83dc9547374cbfb8
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9b3e1cebb0639ce3bb0cca14585d5e22ab019a38c53ac8ef6707cc9a2c386cb9
 ---
 
 从API版本22开始，支持证书CMS解封装。
@@ -22,9 +22,9 @@ PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 2. 调用[证书CMS封装](create-cms-enveloped-object.md)进行CMS数据封装。
-3. 调用[cert.createCmsParser](../harmonyos-references/js-apis-cert.md#certcreatecmsparser22)创建CmsParser对象。
-4. 调用[cmsParser.setRawData](../harmonyos-references/js-apis-cert.md#setrawdata22)设置CMS数据。
-5. 调用[cmsParser.decryptEnvelopedData](../harmonyos-references/js-apis-cert.md#decryptenvelopeddata22)解密封装数据。
+3. 调用[cert.createCmsParser()](../harmonyos-references/js-apis-cert.md#certcreatecmsparser22)创建CmsParser对象。
+4. 调用[cmsParser.setRawData()](../harmonyos-references/js-apis-cert.md#setrawdata22)设置CMS数据。
+5. 调用[cmsParser.decryptEnvelopedData()](../harmonyos-references/js-apis-cert.md#decryptenvelopeddata22)解密封装数据。
 
 解封装示例：
 

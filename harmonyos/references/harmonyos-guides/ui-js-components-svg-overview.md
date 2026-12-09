@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: 基础知识
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > svg开发指导 > 基础知识
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:24+08:00
+scraped_at: 2026-12-09T12:37:38+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:4260bf8dcb9391778c3044fa2bbad164087aec3fb1d9cee699941b41a8371ccf
+content_hash: sha256:93b59e899aa254d52d288859e56878cd9a95edc63ab9c77f448aaef2b988a872
 ---
 
 svg组件主要作为svg画布的根节点使用，也可以在svg中嵌套使用。具体用法请参考[svg](../harmonyos-references/js-components-svg.md)。
@@ -40,7 +40,7 @@ svg{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/xE1YxXnLSzOojbkqDsy5xQ/zh-cn_image_0000002826631623.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AAFD00AEC39E064D1B329E3D9A14A41D568D6F403FDCF3B097BC53733914D47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/1IKU_kCvTbyhIxqlY74IdQ/zh-cn_image_0000002829707015.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=0683E42D9384A801B9C6D388D6183A867F0522CB671BBC48976C82B28AECE9F8)
 
 ## 设置属性
 
@@ -74,7 +74,7 @@ svg{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/1vK0zmvsTNOaV2NhNVSWgQ/zh-cn_image_0000002826511685.png?HW-CC-KV=V1&HW-CC-Date=20261201T091924Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FB07C1DDDCBBDE4C225B544B6FC39BB57AA034E1DD17A3DF05F5284839B7C81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/PFW9TPcrTaWOqXMbdo3pRA/zh-cn_image_0000002829746955.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=6212789E44A142D822E528D968FE53F79960F95456154825A04383FC053E820E)
 
 **说明** 
 

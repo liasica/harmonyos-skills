@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 动作感知错误码
 breadcrumb: API参考 > 系统 > 硬件 > Multimodal Awareness Kit（多模态融合感知服务） > 错误码 > 动作感知错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:37+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8ae6e9cf2d820e91a154a5cfb6d780407d430032ad633d92f085fd09983bb653
 ---
 

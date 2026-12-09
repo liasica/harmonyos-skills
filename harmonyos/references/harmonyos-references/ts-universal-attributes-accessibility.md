@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 无障碍属性
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 无障碍属性
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:33+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:dbf8b30b8ba34472700d338ae0563571b21963d7895d23c2adc846a95b72c434
+scraped_at: 2026-12-09T12:40:26+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b1c3bd0ce2c4aafc98d7219471d3faae84d8446e5ea1e2596ea04416086a5145
 ---
 
 设置组件的无障碍属性和事件，以充分利用无障碍功能。支持设置无障碍分组、无障碍文本、无障碍说明、无障碍重要性、无障碍虚拟子节点、无障碍组件类型、屏幕朗读焦点控制、状态播报、自定义无障碍操作等能力，适用于需要为视障用户提供屏幕朗读辅助、提升应用无障碍可达性的场景。
@@ -994,7 +994,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/qs0fpSY3Qxi1jMJw9lSUXg/zh-cn_image_0000002826633361.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=292C8B59F0A9CD2247A68460D175E8BC60D6142423ACB0CC76790800E93DD203)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Wg_Sv2hGQqSku_MLvkwq-w/zh-cn_image_0000002829708761.png?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7AD88D0AF168B7A93E8E33A441F13A132E5B41CB713C1B8C45356F312571AB8)
 
 ### 示例6（设置无障碍聚合功能下的子组件状态和操作接管功能）
 

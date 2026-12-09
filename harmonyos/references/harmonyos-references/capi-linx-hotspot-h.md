@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-linx
 title: linx_hotspot.h
 breadcrumb: API参考 > 系统 > 基础功能 > Linx Kit（灵犀加速库） > C API > 头文件 > linx_hotspot.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:11+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:204e91a01518fdce921113c41c681391ca96588bff1772a6f3a135f789f97152
 ---
 

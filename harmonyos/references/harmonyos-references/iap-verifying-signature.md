@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-verif
 title: 对返回结果验签
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 对返回结果验签
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:20+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:247271e555f86ad6eb576d2ae663d26b57108718be2b9e8515c2f7a9127d5f2a
 ---
 

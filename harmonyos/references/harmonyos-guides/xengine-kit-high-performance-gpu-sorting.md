@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xengine-kit-h
 title: 高性能GPU排序
 breadcrumb: 指南 > 图形 > XEngine Kit（GPU加速引擎服务） > Maleoon API > 高性能GPU排序
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:25+08:00
+scraped_at: 2026-12-09T12:38:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5f9ac9df4eb114c249af228ae2b404bff2837e3a4dac96d2184b205e2d3d8dc8
+content_hash: sha256:845179e9dd369f011036e0e4e8152906d8800fe597d2e8e96dabf1b28372ca44
 ---
 
 从6.0.0(20) 版本开始，新增高性能GPU排序特性。
@@ -32,7 +32,7 @@ XEngine Kit高性能着色器(High Performance Shaders，HPS)特性提供GPU排�
 
 * 下面是以Vulkan应用程序渲染为例，说明使用高性能GPU排序的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/PGmTd_gaSh2wMVqEl0Ba6w/zh-cn_image_0000002797992550.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092025Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B4E85CB0300C6F5C82D1CC69B74C8E2D2577A7A5490D99E2DECEED39C679037)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/LULA0FwMT-O14Unr83ZeWQ/zh-cn_image_0000002801147968.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACC679D68B8D8ACAB9E9B66A19C14E102E9A63B4A4C566E19F204C298A749D6D)
 
 1. 应用调用[HMS\_XEG\_EnumerateDeviceExtensionProperties](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_enumeratedeviceextensionproperties)接口获取XEngine Kit支持的扩展属性列表。检查返回列表中是否包含[XEG\_HPS\_RADIX\_SORT\_EXTENSION\_NAME](../harmonyos-references/xengine-kit-xengine.md#xeg_hps_radix_sort_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 应用准备HPS相关资源（keyBuffer、valueBuffer等）。

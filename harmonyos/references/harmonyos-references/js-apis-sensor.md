@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.sensor (传感器)"
 breadcrumb: API参考 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > ArkTS API > @ohos.sensor (传感器)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:01+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9e2fc06b7aca6c88c6b49ba67e38b01542e264302627e2e8cc1a905cc9b91a97
 ---
 

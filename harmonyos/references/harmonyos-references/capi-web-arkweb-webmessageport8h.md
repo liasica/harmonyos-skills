@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-
 title: ArkWeb_WebMessagePort*
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 结构体 > ArkWeb_WebMessagePort*
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:56+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6e68e4fdaea6b4fb69ef79c84280785d6164e1aa784b7ad0961432679b2a832e
 ---
 

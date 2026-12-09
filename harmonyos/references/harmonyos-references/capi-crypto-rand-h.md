@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_rand.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_rand.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:41+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:b67c2607dd894327d5609a1a93295f562364888a19dbf54c3a1767a3391abc70
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ed86111740b8757fb317e68e626118d63ea2667bb8001e2147e280bc444b6826
 ---
 
 ## 概述
@@ -34,8 +34,8 @@ content_hash: sha256:b67c2607dd894327d5609a1a93295f562364888a19dbf54c3a1767a3391
 
 | 名称 | 描述 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode OH\_CryptoRand\_Create(OH\_CryptoRand \*\*ctx)](capi-crypto-rand-h.md#oh_cryptorand_create) | 创建随机数生成器上下文。  注意：创建的资源必须通过[OH\_CryptoRand\_Destroy](capi-crypto-rand-h.md#oh_cryptorand_destroy)销毁。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoRand\_GenerateRandom(OH\_CryptoRand \*ctx, int len, Crypto\_DataBlob \*out)](capi-crypto-rand-h.md#oh_cryptorand_generaterandom) | 生成随机数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoRand\_Create(OH\_CryptoRand \*\*ctx)](capi-crypto-rand-h.md#oh_cryptorand_create) | 创建随机数生成器上下文。  注意：创建的资源必须通过[OH\_CryptoRand\_Destroy()](capi-crypto-rand-h.md#oh_cryptorand_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoRand\_GenerateRandom(OH\_CryptoRand \*ctx, int len, Crypto\_DataBlob \*out)](capi-crypto-rand-h.md#oh_cryptorand_generaterandom) | 生成随机数。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [const char \*OH\_CryptoRand\_GetAlgoName(OH\_CryptoRand \*ctx)](capi-crypto-rand-h.md#oh_cryptorand_getalgoname) | 获取随机数生成器的算法名称。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoRand\_SetSeed(OH\_CryptoRand \*ctx, Crypto\_DataBlob \*seed)](capi-crypto-rand-h.md#oh_cryptorand_setseed) | 设置随机数生成器的种子。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoRand\_EnableHardwareEntropy(OH\_CryptoRand \*ctx)](capi-crypto-rand-h.md#oh_cryptorand_enablehardwareentropy) | 启用硬件熵源。 |
@@ -53,7 +53,7 @@ OH_Crypto_ErrCode OH_CryptoRand_Create(OH_CryptoRand **ctx)
 
 创建随机数生成器上下文。
 
-注意：创建的资源必须通过[OH\_CryptoRand\_Destroy](capi-crypto-rand-h.md#oh_cryptorand_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoRand\_Destroy()](capi-crypto-rand-h.md#oh_cryptorand_destroy)销毁。
 
 **起始版本：** 20
 
@@ -79,7 +79,7 @@ OH_Crypto_ErrCode OH_CryptoRand_GenerateRandom(OH_CryptoRand *ctx, int len, Cryp
 
 生成随机数。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 20
 

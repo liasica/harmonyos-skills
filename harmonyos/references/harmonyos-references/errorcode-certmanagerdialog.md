@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 证书管理对话框错误码
 breadcrumb: API参考 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 错误码 > 证书管理对话框错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:26+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:06788b52a68a45b54824599e829886128a476ffaf49227abf0638530f3013341
 ---
 

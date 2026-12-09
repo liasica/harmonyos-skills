@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-long-sc
 title: 长截图
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI系统场景化能力 > 长截图
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:21+08:00
+scraped_at: 2026-12-09T12:37:35+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:09e6a325908092fe4f230b26383aa10311a1dc4e8d2da7d4bb09a642a8c90433
+content_hash: sha256:2ec367acadce43bc7be1d7b0ed049b3cf29caea7583dfc6576a474f1ccd8da8b
 ---
 
 ## 概述
@@ -22,13 +22,13 @@ List组件可以通过模拟用户滚动行为，然后使用getComponentSnapsho
 
 **图 1** 长截图拼接原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/bRPjr0vnSRm2iJTWijpcXg/zh-cn_image_0000002826631533.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=196A468D2E055577ED9B7D6187D93BC3F178CECE4503F14B05379D87DEB8F60A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/25dkKmziSZCJxTL2ZNTubw/zh-cn_image_0000002829706925.png?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D244ADB8E175C82A43BEC4AE1DF9135EF40827407F73A26C493340B93AB18430)
 
 长截图主要流程如下：
 
 **图 2** 滚动长截图流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/9cUBY9qQTwqsI1-_nUEQcw/zh-cn_image_0000002826511595.png?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=722D653C7EF85FE8DE02AC8499436713AB4D92E6DE5D457E9EFC0FC851D260ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/LRgvfPSQTIa4k_GNFJSBuQ/zh-cn_image_0000002829746867.png?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D95B2D859324CF0F3D2E44CD9F9CC0C82BF00BDA0AB0E60BE5700B3EFBCD2766)
 
 **说明** 
 
@@ -48,7 +48,7 @@ List、Scroll、Grid、WaterFlow等滚动组件均是通过Scroller来控制组�
 
 点击“一键截图”，会生成整个列表的长截图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/GrIDRiTdS4S6LvpXgsT9CA/zh-cn_image_0000002798151594.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1F631D0EC009A5B523092C6BF4C63740E03055D137FF2EB57ACF0C416536145)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/aYUWLjCzSqq0-vtmn_n38w/zh-cn_image_0000002801307014.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EF6D17BB83F19E7FB2C14AC4EC905497FB94A062BF61E7B0E3B0A6145DF5ADC)
 
 **开发流程**
 
@@ -516,7 +516,7 @@ List、Scroll、Grid、WaterFlow等滚动组件均是通过Scroller来控制组�
 
 点击“滚动截图”按钮后，列表将自动滚动。点击列表中的任意条目时，滚动会立即停止，并开始截取从滚动开始到停止这段时间内的数据截图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/WW3E-iiNSiCSGGm7xq_TKA/zh-cn_image_0000002797991666.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091920Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B9FE85A65D6AC67D19D22DD5939778193ECFE9FD9D20171DF9746869B46B86A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/YtZ6PGEoT7CIVXfSBhAjkw/zh-cn_image_0000002801147070.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=519173BAC3EC757D4CF78D5C7110CF76DD2FEA8B3981246758B147E4C65757EC)
 
 **功能实现**
 

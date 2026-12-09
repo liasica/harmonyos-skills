@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: NotificationContent
 breadcrumb: API参考 > 应用服务 > Notification Kit（用户通知服务） > ArkTS API > notification > NotificationContent
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:41+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:44:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a3d1f10b8d57d6a5efb57bd1c599846e2136404a8c0ac29d2b01a488d0e58e48
 ---
 

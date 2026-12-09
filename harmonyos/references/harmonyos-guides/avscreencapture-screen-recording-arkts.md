@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avscreencaptu
 title: 基于AVScreenCapture实现屏幕录制（ArkTS）
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 媒体开发实践 > 基于AVScreenCapture实现屏幕录制（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:16+08:00
+scraped_at: 2026-12-09T12:38:25+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:14c8668ac5e2ceac16953c0f8078f58a56d5d5e876d3a42fa516709a05108435
+content_hash: sha256:cbe0497ac7fa5291337c78ba16f296ce1fa81938efec9d6b3a26350ed1b2bb49
 ---
 
 ## 概述
@@ -30,13 +30,13 @@ HarmonyOS提供了用于实现录屏功能的ArkTS接口，能够支持屏幕录
 
 **案例展示图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/N6I0cZxjTpmskpQmQ98Igg/zh-cn_image_0000002826632249.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092016Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBDBB3FB600AFDA62312B9122C823402185EE3A5D6F9FDE3E4FCBD00699FA32B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/XCI6UtkcRkCrmDbQsYZBxQ/zh-cn_image_0000002829707651.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043824Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A652D5B532EE2E399F9D8B27D2431C3528AC69450981383858C13A38805E4BD)
 
 ## 实现原理
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/NBN6lhz4SH2rKj8x79F2kg/zh-cn_image_0000002826512309.png?HW-CC-KV=V1&HW-CC-Date=20261201T092016Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E090EBCB10821F48A83D8465955FC1D4DEDF74A5E4334FAF2636C400DE53AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ZDnilfsMQsajoJxUa0JJhw/zh-cn_image_0000002829747591.png?HW-CC-KV=V1&HW-CC-Date=20261209T043824Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B91BD37F3CCE95E56F9097BB48B4FF4D80201B275654E09D0AB528DA076553)
 
 当点击录制按钮时，会调用异步方法进行屏幕录制。关键过程如下：
 

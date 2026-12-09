@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-modulei
 title: 产品特性按需分发(ArkTS)
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 产品特性按需分发 > 产品特性按需分发(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:28+08:00
+scraped_at: 2026-12-09T12:38:35+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:cb633ec9749b61dd28ac60e557cad697e1f05d02dd69aa8467426b909b62ec1b
+content_hash: sha256:dad11a553c0bd6f2f16397ce3bd31e6f046a956999d166f61dd3c12fd7b17c14
 ---
 
 **说明** 
@@ -22,7 +22,7 @@ content_hash: sha256:cb633ec9749b61dd28ac60e557cad697e1f05d02dd69aa8467426b909b6
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/WTSMdKiuQFaCmzPfgXQBZg/zh-cn_image_0000002798152522.png?HW-CC-KV=V1&HW-CC-Date=20261201T092028Z&HW-CC-Expire=31536000000&HW-CC-Sign=105983C4791B40B82633BEB28871AD24F6328CCF5EDF6896D19A8ECCEA512738)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/XYlUr47KSdGW-vtKi0VKbg/zh-cn_image_0000002801307952.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D5E41AEFF613A0926EE07B7464D39A88A2DBF0D25A779922375E1DE3595DE0B)
 
 1. 用户下载A应用的基础包。
 2. 用户使用增强功能。
@@ -480,7 +480,7 @@ entry中主要实现如下：
 
 运行结果效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0QMxC5rBSjmYuyLZvznD-g/zh-cn_image_0000002797992592.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092028Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E87F589585272FB97F8EF043C89FC780260221A068F1BA30BD8C7F4DD26EF60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/OiUgR6_ORTqZoBdmwhRJZw/zh-cn_image_0000002801148010.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97B3F0ABBDAB08968C2E23A17BB176C626C5C5FD4DB0C9E420B5098033BB0AB)
 
 ### 接入调试功能
 
@@ -494,5 +494,5 @@ entry中主要实现如下：
 2. 打开[开发者调试模式](ide-developer-mode.md#section530763213432)：进入设置 -> 机型 -> 关于手机，连续点击软件版本7次，弹出“开启“开发者模式””，点击“确认开启”。
 3. [访问设备沙箱路径](ide-device-file-explorer.md#section48216711204)，在[应用el2级别加密数据目录](app-sandbox-directory.md#应用沙箱路径和真实物理路径的对应关系)下，创建cache/moduleinstall/<ModuleName>目录（这里<ModuleName>是AModulelib），将模块调试包AModulelib.hsp上传至对应模块目录下（请确保模块调试包文件应有读写权限）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/l0O0YtqGTBSkuUHuntMUJw/zh-cn_image_0000002826632459.png?HW-CC-KV=V1&HW-CC-Date=20261201T092028Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA9D71C42DCCFB1D006C39FB264C801E5BDBEB5FC1D47FFDBF74F364F1278F4A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/xcmOHSEvRIi4TCXokqwH8Q/zh-cn_image_0000002829707865.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB83F4552C12729AD38201540890B2A6D7351B425937A14BDA89C4ADD3B136A3)
 4. 按照[创建按需加载的请求实例](store-moduleinstall_arkts.md#创建按需加载的请求实例)、[请求按需加载的接口](store-moduleinstall_arkts.md#请求按需加载模块)、[取消下载任务](store-moduleinstall_arkts.md#取消下载任务)、[恢复下载任务](store-moduleinstall_arkts.md#恢复下载任务)和[使用动态模块](store-moduleinstall_arkts.md#使用动态模块)，无需改动参数即可安装好模块调试包，实现取消及恢复下载任务。监听到安装成功后，对应模块目录下的文件会被自动删除。

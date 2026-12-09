@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-data
 title: data_type.h
 breadcrumb: API参考 > AI > MindSpore Lite Kit（昇思推理框架服务） > C API > 头文件 > data_type.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:11+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:12f2854842e847e28f7a2f62a48dba6d1a4f7ef85b4cd007235a102560e2abf0
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@system.configuration (应用配置)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 已停止维护的接口 > @system.configuration (应用配置)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:53+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d409c16d2adc339f8502cab7df8398a90dd4777b78a157c090137581decaed63
 ---
 

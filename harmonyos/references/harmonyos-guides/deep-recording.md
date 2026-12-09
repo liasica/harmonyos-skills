@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/deep-recordin
 title: 性能问题定位：深度录制
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 使用Profiler进行性能调优 > 性能问题定位：深度录制
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:24+08:00
+scraped_at: 2026-12-09T12:39:24+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:db74ac81e50e48c377b27bfc63c5dc0499740753fcd1072da0ecf1e770d1dda4
+content_hash: sha256:1404975f64ef1889d7ab339ccfa3154f443d5966dad9abf5cda18def8bbc3ca5
 ---
 
 ## 功能介绍
@@ -31,27 +31,27 @@ content_hash: sha256:db74ac81e50e48c377b27bfc63c5dc0499740753fcd1072da0ecf1e770d
 
 1. [打开DevEco Profiler](ide-profiler-layout.md)，选择场景模板，创建会话。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/9E7bNmkTS4e9eXx-BO6Cgw/zh-cn_image_0000002821742731.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE75E45AB830A069DF76C461EE99191D8EDBEA1AD5D27BF344B17A196570192A)：在设备列表中选择设备。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/MMW_4mOsRieFsxJchrlvnw/zh-cn_image_0000002821742731.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8D89256C0D619049B73162B42FF872E209360189FC8118EE52D42AF1724018A)：在设备列表中选择设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/GNtHFANmShei2eeXAxBD1A/zh-cn_image_0000002792862824.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=77FB67CFF93A734BE5721709C9FD43B43B3525B37A6B55DE9BDC9370DEF7CC24)：在进程列表中选择要调测的应用（可以是正在运行的应用，也可以是已安装但未启动的应用）。从26.0.0版本开始，支持将前台应用展示在进程列表中Running Applications的最上方。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YJKNDkwVT3uI2HOxoUFsAA/zh-cn_image_0000002792862824.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF12756FABAA3FEDDD22A1DC507FC10CB474184D7D909223DFDE995C111A53E4)：在进程列表中选择要调测的应用（可以是正在运行的应用，也可以是已安装但未启动的应用）。从26.0.0版本开始，支持将前台应用展示在进程列表中Running Applications的最上方。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/S20DO3wtQm2auoNCZ8jdNg/zh-cn_image_0000002821742737.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=6403625DF2C53B669276DE89505132CABEA5BC16519131BB5613BAA676C92FDC)：在主界面的新建任务区域，单击要创建的场景调优分析任务类型，并单击“Create Session”。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ujwSdh0WS_-L91TEdHx40A/zh-cn_image_0000002821742737.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=53A7B6EDA884B89929514F88C3399AD159ED4BA8A477810B5D20DAA21AD57E23)：在主界面的新建任务区域，单击要创建的场景调优分析任务类型，并单击“Create Session”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/swM3dppvS7WtQm5WDKrcfw/zh-cn_image_0000002821742739.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=2734B9F4774346F84C93CBA8F20D16AD6C01020C9281B204325C203E3DDB78A0 "点击放大")
-2. 配置并确认会话环境。在录制详情区域![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/bphb1LNxSsOOBKlSDDIEBA/zh-cn_image_0000002793022794.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6FAAF696852C215CD7C41FD52DCAA7439B2CF4F9E9A59332EF51D75A00A16D4)，工具控制栏上有很多小图标，鼠标放上去会有一些功能提示，可以添加一些录制选项，各泳道区域也有下拉框选项，下拉选择不同的设置可以调整录制功能。具体请参考[数据区](ide-profiler-data.md)。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/qn3RzQ0JSrWPepj5XfkpnQ/zh-cn_image_0000002821742739.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=81AB9CDEC2A57793B3BD3BFBCF294286F1BD4F62F0509B016381709DA2453130 "单击放大")
+2. 配置并确认会话环境。在录制详情区域![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/4AeAcePlS6OllnnLYba0PA/zh-cn_image_0000002793022794.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF7E5450E0E08B66B108974E171B330C8A496ED39E468CB78D7A506D35566F28)，工具控制栏上有很多小图标，鼠标放上去会有一些功能提示，可以添加一些录制选项，各泳道区域也有下拉框选项，下拉选择不同的设置可以调整录制功能。具体请参考[数据区](ide-profiler-data.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/yRzl9uKoSmaQDKe8xIRK9A/zh-cn_image_0000002792862840.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F689E43B51DC296AEE938F15DA277BC39B2B815E1B1A7C0688BE89D71B51B7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/GZXtklfoTMSCwrAoilEENQ/zh-cn_image_0000002792862840.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA74E1C961B020BD8384D88D969E13BBE8939B2D374F53D27D473DA226F8EE5)
 3. 启动录制，复现性能劣化场景。
 
-   单击任务窗口左上角的 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/L74YaT_dTeOc0bycKaIvZA/zh-cn_image_0000002792862826.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC095D6749CA0D5D369D21802FD0313A674170169AC8F58799A5C96A09FD144F)或左侧的任务列表中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/1Fm38rKXQ4O4m9mAeJ4YEA/zh-cn_image_0000002821822737.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2DAA8C35ECCFEFC513C8552AC1F7D2641B45656E4F422314AD4E34FD38DBF2F)，启动录制。在调优设备操作APP，执行要验证的操作，等待任务状态由“initializing”变为“recording”。录制过程中整个DevEco Profiler不能再点击其他的模板进行操作，如果想录制其他模板可以结束本次录制重新选择其他模板开始录制。
+   单击任务窗口左上角的 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ShmLnEybTKC9TyLzDO0e3Q/zh-cn_image_0000002792862826.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3C3A0D2A9E2D77CDF04ABE3886522C891B840BDAA011283C0E391A8684FA2C)或左侧的任务列表中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Y2vUFWS8TK6-o8QSDCzq6g/zh-cn_image_0000002821822737.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=04AB4F7AC8DFD7F9A28B78194E7BB33F6A59F44C5F89B810588C561030FDA9C3)，启动录制。在调优设备操作APP，执行要验证的操作，等待任务状态由“initializing”变为“recording”。录制过程中整个DevEco Profiler不能再点击其他的模板进行操作，如果想录制其他模板可以结束本次录制重新选择其他模板开始录制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9uWk-XDKR_-hDDuypfsLcw/zh-cn_image_0000002821822745.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E6981140B934532F9AE50500F8F52B764167D0862068F79F2DC4453513D4A2 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/wFWqP6yqSIy3tAhk56bFTA/zh-cn_image_0000002821822745.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=454F6A8A41FCA308F7480FD17106B4C94525002679AAE79DA7C8B338C3A85151 "单击放大")
 4. 性能劣化场景完成，停止录制。
 
-   单击停止按钮 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/80M0G9M1R7Stbhj90Ff4eA/zh-cn_image_0000002793022804.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=811D69958D91C057C69838371930305B86275042D115D4590F43B7EE25C0E39C)，进入数据解析阶段，泳道任务状态由“analyzing”变为“rendering”时解析结束，右侧调优详情区域显示具体调优内容。解析过程可能包含大量的数据，请耐心等待解析完成。
+   单击停止按钮 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/6GBN3ZD4TlCrRld9-ZKIDA/zh-cn_image_0000002793022804.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A85C828D32331E1804E5F2AFBDB4785CDF2C3A4C0AE046DB9B4951139EC7824)，进入数据解析阶段，泳道任务状态由“analyzing”变为“rendering”时解析结束，右侧调优详情区域显示具体调优内容。解析过程可能包含大量的数据，请耐心等待解析完成。
 
    **说明** 
 
    若录制结束后，ArkTS Callstack、Callstack、All Heap & Anonymous VM、All Heap、All Anonymous VM、ArkTS Allocation等泳道显示No Data，在泳道名称处可将光标悬浮于三角告警图标处，查看泳道报错的原因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Lz4ATcw-RvSE70r_jSKTUA/zh-cn_image_0000002821822747.png?HW-CC-KV=V1&HW-CC-Date=20261201T092123Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2802EAA2410B0B58364E9630458172D24B6BCA69E945CF8F8675F7CA5B4871 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-slWsGvDR8WkoNfNZjV6mA/zh-cn_image_0000002821822747.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=312AF8E25B831A01A3EB424C5D92F0AE97404CC67C21C9EFA93805795D83948B "单击放大")

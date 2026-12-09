@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/core-vision-i
 title: 图像超分
 breadcrumb: 指南 > AI > Core Vision Kit（基础视觉服务） > 图像超分
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:56+08:00
+scraped_at: 2026-12-09T12:39:00+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:3e1d8ea6a0c03e491572105af2303677b1eba4bfd2a35a6881e117122f09f886
+content_hash: sha256:36e664634ae8553f4323e7401a309e553adad5bf5f2df1f4a88017bb770b5eda
 ---
 
 ## 适用场景
@@ -14,7 +14,7 @@ content_hash: sha256:3e1d8ea6a0c03e491572105af2303677b1eba4bfd2a35a6881e117122f0
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/eNQz93TXTZWAW42QP49nrw/zh-cn_image_0000002826633017.png?HW-CC-KV=V1&HW-CC-Date=20261201T092056Z&HW-CC-Expire=31536000000&HW-CC-Sign=2970BC53F55BA5989530E2E699575ED9991AD7062BA152C77C7EBEE798AADDD1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/doC_LNdxSMm_rBPCQ-tGgg/zh-cn_image_0000002829708421.png?HW-CC-KV=V1&HW-CC-Date=20261209T043859Z&HW-CC-Expire=31536000000&HW-CC-Sign=5287EE6F141707082D973B7E616A85AF8C351881003878F4B18C8255BB41E308 "单击放大")
 
 ## 开发步骤
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 无障碍控制操作
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 无障碍相关 > 无障碍控制操作
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:55+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0a0c9edb118276bb8a2781b2117517d11383ca829953c22c0944cae7e9dcdcb8
 ---
 

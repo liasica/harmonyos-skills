@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/start-email-a
 title: 拉起邮件类应用（mailto方式）
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用间跳转 > 拉起指定类型的应用 > 拉起邮件类应用（mailto方式）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:01+08:00
+scraped_at: 2026-12-09T12:37:19+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:d9b9285c2953c5309a3fe21bfad04e7e6421b9d82464ab464a5c6be159104cff
+content_hash: sha256:8b1e8ef7e4521f42997066f5ecfed18d7966b06510e8c18de1c2913d6a944018
 ---
 
 ## 使用场景
@@ -70,7 +70,7 @@ mailto:someone@example.com?key1=value1&key2=value2
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/qWCLwgOuQZ2hrImxuX8Sdw/zh-cn_image_0000002797990816.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091901Z&HW-CC-Expire=31536000000&HW-CC-Sign=94EAF01BA6869EFE806EDC900D82FE225BB8DBE01D81C9B2D5B816D4DE579D43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/E2kavK8_SJq2Om48pDp0gQ/zh-cn_image_0000002801146224.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043719Z&HW-CC-Expire=31536000000&HW-CC-Sign=A092B64A490A92BE5F72C875E059F1DC7411CAC60656D46619832F3C196D8FFA)
 
 ### 从应用拉起
 
@@ -99,7 +99,7 @@ struct Index {
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/R_QUdqc2S86v1KuMrcGOsQ/zh-cn_image_0000002826630687.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091901Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF02C20A5A84493B6A1F7B0A85C6B60250296CB4D2FE02B990DF891CA95C93E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/EJjRUZ0aSKi9NMt0jNi65A/zh-cn_image_0000002829706081.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043719Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF5162BC8CCE793BDA27BCD2214139C09AF0837D8B3CDDE60A8FC4DE805C8E6A)
 
 ## 目标方开发步骤
 

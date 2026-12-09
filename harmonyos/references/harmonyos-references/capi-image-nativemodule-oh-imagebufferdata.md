@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OH_ImageBufferData
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OH_ImageBufferData
 category: harmonyos-references
-scraped_at: 2026-09-25T07:13:15+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:43:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7559c1d0c24a8383d76684efb1fd27ac34a649816808123c24c52a334b380d56
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-atom
 title: AtomicServiceNavigation
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > AtomicService > AtomicServiceNavigation
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:52+08:00
-doc_updated_at: 2026-09-17
-content_hash: sha256:e9c270d551f19aba61c5b6d039d44037d28e95d992c37f7a4e9e624769d58ca0
+scraped_at: 2026-12-09T12:40:43+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:dc31ccce2f4af6b6fb2cd7e8e2886439d2f358f62a314745c778d16f72704856
 ---
 
 作为Page页面的根容器使用，其内部默认包含了标题栏、内容区。其中，内容区在首页默认显示导航内容，在非首页显示[NavDestination](ts-basic-components-navdestination.md)的子组件，首页和非首页通过路由进行切换。
@@ -329,7 +329,7 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/fi963XqCTQ-oze-7CXThyg/zh-cn_image_0000002797994040.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092251Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD24F0BBB8C0A5AA150A25EE97A3FB4333951CBECA6D5EDA316DA8274EE6BD51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Vtfoojr7S3yaDvHNP6nLPw/zh-cn_image_0000002801149456.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F76C5D076D404F4EBFBB78983C7B61C5349F447A8221C29C07FCF727BEDCC70)
 
 ### 示例2（抽屉样式，宽屏场景下插入自定义布局）
 
@@ -468,7 +468,7 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Pk6zV5ElRTWvCcQdwW4gaA/zh-cn_image_0000002826633909.png?HW-CC-KV=V1&HW-CC-Date=20261201T092251Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AB6788FD712AB88F163A09F403669A3EAA1C33915FFB82058777ED7E90EB0E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/M1U0B6y8T6acP2e_Wc_AVQ/zh-cn_image_0000002829709309.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2C888CB82891B24F90399125D3C67DD4047F73C4A9B379A374BD5B73907E346)
 
 ### 示例3（侧边栏使用场景）
 
@@ -608,4 +608,4 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/izaReA_CQ_e_ZGiyq8h7sw/zh-cn_image_0000002826513973.png?HW-CC-KV=V1&HW-CC-Date=20261201T092251Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8E4085E18618516695BAE1D482FDCFE0B91DC5C1481E813C32085615CF4CDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/b7rL3UEKTYq9hXuG3Djqww/zh-cn_image_0000002829749255.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=A382A3F7D00EE2B6D0C44A49FFCEE5705EAE0D8159434CBBD3E6FB69C3E383E2)

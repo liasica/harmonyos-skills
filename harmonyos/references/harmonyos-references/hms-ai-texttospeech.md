@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/hms-ai-te
 title: textToSpeech（文本转语音）
 breadcrumb: API参考 > AI > Core Speech Kit（基础语音服务） > ArkTS API > textToSpeech（文本转语音）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:44+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:20b0d4258fd0072990b6799258e24de21524ee5639ae3b4b108de3b0274e835c
+scraped_at: 2026-12-09T12:44:17+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:49eca19de8d16264f0d246fc93233dc3645b43a2a40df5f874c991af2b59eaa5
 ---
 
 文本转语音服务提供将文本信息转换为语音并进行播报的能力，便于用户与设备进行互动，实现实时语音交互，文本播报。
@@ -808,7 +808,7 @@ struct Page {
 
 pause(): void
 
-关闭引擎，释放引擎资源。
+暂停语音播报，仅在语音播报时使用，在合成模式下调用此接口无作用。
 
 **系统能力：** SystemCapability.AI.TextToSpeech
 
@@ -865,7 +865,7 @@ struct Page {
 
 resume(): void
 
-关闭引擎，释放引擎资源。
+恢复语音播报，仅在语音播报被暂停之后调用，在合成模式下调用无作用。
 
 **系统能力：** SystemCapability.AI.TextToSpeech
 

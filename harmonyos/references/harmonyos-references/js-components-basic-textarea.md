@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: textarea
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > textarea
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:02+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:fef0d05d4d6841fbc8ac9c95a9afc19b879036029fb958eab5c67c9ff88b5931
+scraped_at: 2026-12-09T12:40:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b258af536ffcbd8f9ece0627055fd52e8b421f819dce70080b07dfd2e064a579
 ---
 
 **说明** 
@@ -108,4 +108,4 @@ change(e){
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Fo8lC6qMQfWdCsPHAluV4A/zh-cn_image_0000002797994196.png?HW-CC-KV=V1&HW-CC-Date=20261201T092301Z&HW-CC-Expire=31536000000&HW-CC-Sign=22D5D920DB5FB2A6005675BE20EF5607E8FD4C9AD556D974E75DC712F18EE4FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/1i3azxPeRXa3b_RfE86b3g/zh-cn_image_0000002801149608.png?HW-CC-KV=V1&HW-CC-Date=20261209T044052Z&HW-CC-Expire=31536000000&HW-CC-Sign=B782306595F14DD9157240BE779580971F6C4913B08FB586F1FA6FB2B83072A5)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-sid
 title: 设置embed模式的侧边栏
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 侧边栏样式 > 设置embed模式的侧边栏
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:35+08:00
+scraped_at: 2026-12-09T12:37:47+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:7f8c7c9c0c9fc10391d82ba63eff5388d76ab61ba47a0fd713b4342101ad7a93
+content_hash: sha256:7d74ff9d71e29b0dcc43c83a529cb03ee50eb5aa27ebc556156876ed858a4338
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:7f8c7c9c0c9fc10391d82ba63eff5388d76ab61ba47a0fd713b4342101a
 
 [HdsSideBar (侧边栏)](../harmonyos-references/ui-design-hdssidebar.md)提供可以显示和隐藏的侧边栏容器，通过子组件定义侧边栏和内容区，第一个子组件表示侧边栏，第二个子组件表示内容区，通过设置[sideBarContainerType](../harmonyos-references/ts-container-sidebarcontainer.md#sidebarcontainertype枚举说明)的值为SideBarContainerType.Embed，使得当前HdsSideBar为嵌入样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/o5WcyVCiQ3O8hHW_m132vw/zh-cn_image_0000002826631897.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB365BCDF88C4B5044E95EEC2891A0B1DE5A9D3FFDCA8041BE0C28643BC2EF56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/K1_cuwpyS8ypMgY_3SnWUw/zh-cn_image_0000002829707281.png?HW-CC-KV=V1&HW-CC-Date=20261209T043747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E799720E34D2B9495C889DC4CADDA4657E5D1C7A9FB44509942982201142B16)
 
 ## 开发步骤
 
@@ -27,7 +27,7 @@ content_hash: sha256:7f8c7c9c0c9fc10391d82ba63eff5388d76ab61ba47a0fd713b4342101a
 
    将图片资源，放到entry/src/main/resources/base/media下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/XD0PlRMyTh2FWNaC0rnJ1w/zh-cn_image_0000002826511957.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=B057D5AA65FACABDE5A6297FF66CC5ADF3627E3A06EC41735FED88B1E676951D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/tiDTH6IaSba9qNYz_C0c0g/zh-cn_image_0000002829747221.png?HW-CC-KV=V1&HW-CC-Date=20261209T043747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79DFD8D79C3DAEFAD97A562ECFFFEE8AC35C4682F73253339195A1F455AC5AC)
 3. 创建HdsSideBar侧边栏组件，设置展开模式为embed。
 
    ```typescript

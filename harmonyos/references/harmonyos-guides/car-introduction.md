@@ -3,22 +3,26 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-introduct
 title: Car Kit简介
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > Car Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-04T08:29:54+08:00
-doc_updated_at: 2026-08-03
-content_hash: sha256:68e42ad1f0de69637119224172a41c9ce0537c494184faca55baa88c221979b5
+scraped_at: 2026-12-09T12:38:07+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:928652354b8740fecab5fee1800f81dab6f1d364e94cc6bb47865b9e2bf8af75
 ---
 
-Car Kit（车服务）为开发者提供一套便捷接入出行服务的能力，开发者通过集成Car Kit，可以轻松实现在手机与鸿蒙智行车机之间无缝传递导航信息、通过超级桌面在鸿蒙智行车机上使用手机上的应用、通过HiCar在认证车机上使用手机上的应用等功能，为用户提供更加良好的出行体验。
+Car Kit（车服务）为开发者提供一套便捷接入出行服务的能力，开发者通过集成Car Kit，可以轻松实现在手机与鸿蒙智行车机之间无缝传递导航信息、通过超级桌面在鸿蒙智行车机上使用手机上的应用、同一应用在中控屏和副驾屏同时显示，以及通过HiCar在认证车机上使用手机上的应用等功能，为用户提供更加良好的出行体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/LdHmfc1hQ9OaDYQQX74ldA/zh-cn_image_0000002779850828.png)
+从API版本26.0.1开始，新增车载音频控制能力，开发者通过集成Car Kit，可以轻松实现对不同K歌场景的控制、设置座舱空间音频等功能，为车辆用户提供更加良好的座舱体验。
+
+从API版本26.0.1开始，新增车辆控制能力，该能力支持在车载环境中控制氛围灯，以及获取方向盘转角、车辆底盘状态和燃油系统状态。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/L3_AlYM1TGyAM-FbhkgwMg/zh-cn_image_0000002801307538.png?HW-CC-KV=V1&HW-CC-Date=20261209T043807Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C0DB463BB7ABCEA02ED4EE1E995154A968B8E4D0431F37D16C8161D779A7686)
 
 ## 场景介绍
 
-Car Kit为华为手机用户提供驾驶鸿蒙智行车辆的出行场景和驾驶HiCar认证车辆的出行场景两类解决方案。
+Car Kit为华为手机用户提供驾驶鸿蒙智行车辆的出行场景和驾驶HiCar认证车辆的出行场景两类解决方案，同时也为车机应用提供了车载音频控制和车辆控制解决方案。
 
 ### 驾驶鸿蒙智行车辆的出行场景
 
-如果用户驾驶鸿蒙智行车辆（包括仪表/HUD显示）出行，华为提供了导航流转和超级桌面解决方案：
+如果用户驾驶鸿蒙智行车辆（包括仪表或HUD显示）出行，华为提供了导航流转、超级桌面和贯穿显示解决方案：
 
 导航流转：
 
@@ -30,6 +34,11 @@ Car Kit为华为手机用户提供驾驶鸿蒙智行车辆的出行场景和驾�
 * 是华为为用户提供手机应用在鸿蒙智行车机操作系统上使用，丰富鸿蒙智行生态的解决方案。
 * 应用接入Car Kit出行互联类接口，可根据超级桌面连接状态，获取车机的屏幕信息用于UI呈现，或使用车机摄像头优化业务交互等。
 
+贯穿显示：
+
+* 是华为为用户提供同一应用中控屏和副驾屏同时显示内容的解决方案。当贯穿显示应用窗口被推至后台时（例如用户在中控或副驾端打开新应用，或屏幕进入熄屏状态），会通知应用，应用可根据业务需要自行处理。
+* 应用通过接入Car Kit的贯穿显示接口，可以发起和结束贯穿显示，并检查当前车机设备及当前系统是否支持贯穿显示。
+
 ### 驾驶HiCar认证车辆的出行场景
 
 如果用户驾驶HUAWEI HiCar（以下简称HiCar ）认证车辆出行，华为提供了HiCar互联解决方案：
@@ -37,9 +46,23 @@ Car Kit为华为手机用户提供驾驶鸿蒙智行车辆的出行场景和驾�
 * HiCar将移动设备和HiCar认证车辆连接起来，利用车辆和移动设备各自的软硬件以及多设备互联能力，给用户创造智慧出行体验。
 * 应用接入Car Kit出行互联类接口，可根据HiCar连接状态，获取HiCar认证车辆的屏幕信息用于用户UI呈现，或使用HiCar认证车辆摄像头优化业务交互等。
 
+### 车载音频控制服务介绍
+
+如果用户需要个性化的车载音频体验，华为提供了车载音频控制解决方案：
+
+* 为开发者提供车载音频领域能力集合，涵盖音频能力查询、有麦K歌管理、无麦K歌管理、空间音频效果设置等功能，助力实现个性化的车载音频体验。
+* 应用接入Car Kit的车载音频控制接口，可查询当前支持的硬件音频能力，或调用K歌、空间音频等能力进行业务交互。
+
+### 车辆控制服务介绍
+
+如果用户需要控制车辆氛围灯或查询车辆状态，华为提供了车辆控制解决方案：
+
+* 为开发者提供车辆控制领域能力集合，涵盖氛围灯控制、方向盘角度查询、油门或制动踏板位置查询、剩余油量查询以及对应变化事件订阅等功能。
+* 应用接入Car Kit的车辆控制接口，可通过CoreManager设置氛围灯分区颜色与亮度，或查询并订阅方向盘角度、油门或制动踏板位置、剩余油量等车辆状态信息。
+
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/n8Ha2EknQgWaCIoDbjVM0w/zh-cn_image_0000002779690860.png)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/mEZHU4mDTJCJGyULhloPAA/zh-cn_image_0000002801147590.png?HW-CC-KV=V1&HW-CC-Date=20261209T043807Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB236CF4B313678E55CD64C4DA1CA9EA0E94835FC484D2A53423633B54FAF50)
 
 Car Kit处于HarmonyOS的框架层，作为生态应用和系统应用之间的桥梁。
 
@@ -55,7 +78,7 @@ Car Kit处于HarmonyOS的框架层，作为生态应用和系统应用之间的�
 
 ### 支持的设备
 
-本Kit支持Phone设备，并且从6.1.0(23)版本开始，新增支持Tablet设备。
+本Kit支持Phone设备；从6.1.0(23)版本开始，新增支持Tablet设备；并且从26.0.1版本开始，新增支持Car设备。
 
 ## 模拟器支持情况
 

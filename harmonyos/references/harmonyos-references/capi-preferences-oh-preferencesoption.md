@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pref
 title: OH_PreferencesOption
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 结构体 > OH_PreferencesOption
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:195e698c054d8ca6924b77b1bf90e7ae9ae8591b7d3c9f9169b67891b1ce2663
 ---
 

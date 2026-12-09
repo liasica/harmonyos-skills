@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.UiTest"
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > ArkTS API > @ohos.UiTest
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:08+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:832bbf6e1d4dbdf653f7593384046340e20427eeef052ac0f42cad931cc5e08a
 ---
 

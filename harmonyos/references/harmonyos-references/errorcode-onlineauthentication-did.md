@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: DID分布式数字身份服务
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > ArkTS API错误码 > DID分布式数字身份服务
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:03+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e74899e8d206509bb859c1868905cf9988b638a97b9de18c4543387ffcde8494
 ---
 

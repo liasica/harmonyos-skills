@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (AdsBlockManager)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (AdsBlockManager)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:17+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:41:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cf2c4e04cb23e698083cabafdf042476d92f3a9694daec98f1e83533145f0cb8
 ---
 

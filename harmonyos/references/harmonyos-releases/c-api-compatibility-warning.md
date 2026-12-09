@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/c-api-compa
 title: CAPI兼容性保护高阶用法
 breadcrumb: 版本说明 > 应用升级适配与兼容性 > 应用兼容性说明 > 应用开发中的兼容性场景开发指导 > CAPI兼容性保护高阶用法
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:55+08:00
+scraped_at: 2026-12-09T12:37:14+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:13ab95ed9c614e3c77e60d47f9ddc047dc61309f5063cdc1eb6c370c424acabd
+content_hash: sha256:fadc0d33f722dc7686c3feafc2e8b22d49f8edd5107fb48ea3efc2e9b71a9ab0
 ---
 
 ## 背景知识
@@ -55,11 +55,11 @@ API版本号格式从26.0.0开始进行调整（详见[版本号格式调整说�
   + 针对OpenHarmony工程，"compatibleSdkVersion"：N，"-DOHOS\_COMPATIBLE\_SDK\_VERSION=N.0.0"。
   + 示例：工程级build-profile.json5文件中的compatibleSdkVersion配置的版本号为6.0.2(22)，
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wSdJbRhlQ36IcuBkghsfDA/zh-cn_image_0000002618778533.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=88275094E7E0F4526396DCD741B4851FE78F4DF85B65BB26C8B34B9C70E7D53E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/TKWbDe0BTFGvOw6pa5vUvA/zh-cn_image_0000002618778533.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=487D69B75E6BFDC8A2F0826DD2072DFF3F2396EA02D86CF02B07C964EAF5CA20)
 
 模块级build-profile.json5配置文件中增加编译参数 "arguments": "-DOHOS\_COMPATIBLE\_SDK\_VERSION=22.0.0"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/PstxVBiHSqCPWW83n1Blig/zh-cn_image_0000002588498776.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE5309CC64B76D49CD2CB52325C941664A2526A5C5719907E7951BF3AB69FED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/vGmZkohURxKhG62lf_aW1A/zh-cn_image_0000002588498776.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BCEA37D9516A42DB9DA7AFE251BE52E0F32F3E408FD399DD6AFA7D53D8ABD24)
 
 * **当DevEco Studio版本是 6.1.0.830(API 23 Release) 时，默认自动开启弱引用（必须按照步骤完成步骤1-步骤5，特别是增加使用的API的依赖库步骤，否则存在风险）：**
 
@@ -79,7 +79,7 @@ API版本号格式从26.0.0开始进行调整（详见[版本号格式调整说�
 
 在代码中使用了OH\_PictureInPicture\_SetPipInitialSurfaceRect()函数，需要把此函数依赖的库文件 libnative\_window\_manager.so 加到链接库中，需要在模块级CMakelists.txt配置文件中增加 **libnative\_window\_manager.so** 链接库依赖，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/W3NW5Yc0QHSjKEPxXyBklg/zh-cn_image_0000002618898433.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=C40253BAB9C2DBC81CC51309ABEECA5F41295E75B035502C189735F6B9BBEE67 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/dJJV6BGIQhyL2YGvdIp-dg/zh-cn_image_0000002618898433.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=771DDAD396041250A3F5D84B4668F2C80CD45323841BD3B85D8BB0F5B1A1787E "点击放大")
 
 **步骤3** 配置弱库依赖库（**依赖库在低版本设备上不存在，且设备版本低于API 22不支持此功能**）
 
@@ -93,7 +93,7 @@ API版本号格式从26.0.0开始进行调整（详见[版本号格式调整说�
 
 在代码中使用了OH\_i18n\_GetFirstStartFromTimeArrayTimeZoneRule()函数，此函数是在全新新增的动态库 libohi18n.so 中，需要在模块级CMakelists.txt配置文件中增加链接选项 "-Wl,--ohos-weak-library=libohi18n.so", 同时在target\_link\_libraries中也需要增加libohi18n.so依赖，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/_Law1g-DRLeu2mmLPbILuQ/zh-cn_image_0000002588338896.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=F009C9F2E3B5B313DE926C0ABE1C3DD39BB7A4357B79C4AF9B39CD1A4A337FF5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/B6F4TwzRRXm5-e-0hLHqdQ/zh-cn_image_0000002588338896.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=21C30DAB66507E17F66A39C4EFA833620096F50170956043BBC35D4631067947 "点击放大")
 
 **步骤4** 兼容性保护
 
@@ -188,7 +188,7 @@ APIAVAILABLE宏是对编译器内置函数 \_\_builtin\_available 的简单封�
 
   编译报错场景1：代码中使用了高版本API，没有使用 APIAVAILABLE进行保护，报错如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Br1xXSPuRtWqp9USXPl0sQ/zh-cn_image_0000002618778573.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=063C4F68555795560E1B76F2EFCD8FBC0D6BC2AC8D4BEF7F4C64E2A4EAE68133 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/x4os0lZ3Qe21g2yPnizvHw/zh-cn_image_0000002618778573.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9999C60C824F5ED83F3351247FB34422BD92E76065DED063D84617DE0485C57 "点击放大")
 
   需要调整代码如下：
 
@@ -204,7 +204,7 @@ APIAVAILABLE宏是对编译器内置函数 \_\_builtin\_available 的简单封�
 
   编译报错场景2：代码中使用了高版本API，没有正确使用 APIAVAILABLE进行保护，报错如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/TgpAcKQ1Rumfmna0yOZiuA/zh-cn_image_0000002588498818.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D8CCAFC73999B650662A091AA456FBDFE8C7076B6FF0DF67A72C1CF09FF0DA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zBpG0qH_TfyXGbdqoklsNw/zh-cn_image_0000002588498818.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9B01A1362B11702818022110CF4E60B005F503D282B8E84A4E08F9C3936465 "点击放大")
 
   需要调整代码如下（OH\_PictureInPicture\_SetPipInitialSurfaceRect 是 API 20新增的函数）：
 
@@ -251,7 +251,7 @@ APIAVAILABLE宏是对编译器内置函数 \_\_builtin\_available 的简单封�
 
 具体传递过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Wr_yDQ7WTiOl_5BL-mWHhA/zh-cn_image_0000002618898475.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=432C58E4BC7532D2EDD5F2AE6EB2B351DB77601B9A00D4C65BF6378E3D062FDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/B8h-5oy-RSCrmeSrSG82Mw/zh-cn_image_0000002618898475.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DDC99B6BD6838BA2FF54000C92562D95654580D5AEC533EA76939BCDCE61D1D)
 
 **步骤2** 配置弱引用依赖库（依赖库在低版本设备上存在）
 

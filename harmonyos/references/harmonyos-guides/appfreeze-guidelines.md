@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-gui
 title: AppFreeze（应用冻屏）检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > AppFreeze（应用冻屏）检测
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:01+08:00
+scraped_at: 2026-12-09T12:38:10+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:af707388e119713d92a1984e3b533911c57e83c12cca3d62a19cb643432bde2d
+content_hash: sha256:39fc8ae68e0a6d7a513f3d20bfb36af98626ebccf166be279de3b908259d38ef
 ---
 
 ## 简介
@@ -46,7 +46,7 @@ content_hash: sha256:af707388e119713d92a1984e3b533911c57e83c12cca3d62a19cb643432
 
 **图1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0cgznb0HT0uXuH9dDxg2Jw/zh-cn_image_0000002798152150.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C4A5C55F080BFD64B25F7AB4427025E9DC9B93994A864A87FA9A9CA08C236D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/IDs8Lm0jTEut8pxf1m5s6A/zh-cn_image_0000002801307576.png?HW-CC-KV=V1&HW-CC-Date=20261209T043810Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B98CBDA7237ADC9FBB58A45624F82ABFCC3B9361BE248FFD76026A11E95C32B)
 
 ### APP\_INPUT\_BLOCK用户输入响应超时
 
@@ -62,7 +62,7 @@ content_hash: sha256:af707388e119713d92a1984e3b533911c57e83c12cca3d62a19cb643432
 
 **图2**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/w7ezqkdJQNGnqNsEq26DGw/zh-cn_image_0000002797992224.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE22E47744466131165E65D0F200C17EC8AD0310294879B9B580F480570E7722)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/FtLIR_37Tx6jW690Kw0tAA/zh-cn_image_0000002801147630.png?HW-CC-KV=V1&HW-CC-Date=20261209T043810Z&HW-CC-Expire=31536000000&HW-CC-Sign=460C616D81B7C25A6C7B993CDD5A7BDEC46386FCE7E50F9A04823AA850DC661E)
 
 ### LIFECYCLE\_TIMEOUT生命周期切换超时
 
@@ -98,7 +98,7 @@ content_hash: sha256:af707388e119713d92a1984e3b533911c57e83c12cca3d62a19cb643432
 
 **图3**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Mfk_BEixRU-4OZ7EzJKNtg/zh-cn_image_0000002826632091.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=46F1E4A84C271E6D1407C86F226B59FC6D3CA26333BCCBAF0BEC63812A8EC1D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/oL3eUKAKSiuTo2v5A_Tjiw/zh-cn_image_0000002829707489.png?HW-CC-KV=V1&HW-CC-Date=20261209T043810Z&HW-CC-Expire=31536000000&HW-CC-Sign=36013A1AB4193C67D2F5FD282976711B155903FBF39BA6F02A7FBD59D2612FBF)
 
 ## 日志获取
 

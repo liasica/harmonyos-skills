@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 组件快捷键事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 交互响应事件 > 组件快捷键事件
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:29+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:efe22b9b4b004e51c7e8acc3b90c8508a9ea5803f5d8d6a539e31d2ddb07e37a
+scraped_at: 2026-12-09T12:40:23+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:af53d9cedb6f1a7af9bf4eda710b99ac6b2c4287c21f59b63b7de59937e9be2d
 ---
 
 开发者可以设置组件的自定义组合键，每个组件可以设置多个组合键，适用于需要通过键盘快速触发组件操作的场景，可提升键盘操作效率。
@@ -130,7 +130,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/8Wf2i5ZFSjCtWi43YJOwcA/zh-cn_image_0000002826633259.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092228Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D08122B7D3FC5E6CDA67FCCB2F71790C4FE9C4A36C65A099846F7F0867B4688)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Ow2S1ojIR0mt3glYqB8h_Q/zh-cn_image_0000002829708659.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=988F394BD60C58E5EF1D8E0D9B1295EBA40B26DEA81B67B326FC1EB7697E4F0F)
 
 ### 示例2（快捷键的绑定和解除绑定）
 
@@ -170,4 +170,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/VnwRWQUnRzmj56LQxzdeCQ/zh-cn_image_0000002826513319.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092228Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0186FF54566646CACC2F15B1A627906CA58A65921F0306E73C9144375DCAC46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/_SYg3s71QRqFg4oZFLHZzA/zh-cn_image_0000002829748603.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80DA4E9B3FF5F14146BD5D4D0CDB56583C9FBFFC108EAD841623046C608F1A4)

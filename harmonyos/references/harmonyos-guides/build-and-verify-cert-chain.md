@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/build-and-ver
 title: 构建并校验证书链
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 构建并校验证书链
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:09c778e79289dd1e1495c5933aea6743b4f3eb28515788151f726c9685eb954b
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:407bde43f1d99db614c5649e47bc317ee9faf8b05e40befcfe59a69ef6d79f93
 ---
 
 从API版本26.0.0开始，证书链校验器提供证书链构建和校验能力，支持通过[CertValidationParams](../harmonyos-references/js-apis-cert.md#certvalidationparams)参数配置构建和校验行为，包括信任锚设置、证书吊销检查、日期校验等。
@@ -18,7 +18,7 @@ content_hash: sha256:09c778e79289dd1e1495c5933aea6743b4f3eb28515788151f726c9685e
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 2. 基于已有的证书数据，创建待校验[X509Cert](../harmonyos-references/js-apis-cert.md#x509cert)证书对象。
-3. 调用[cert.createCertChainValidator](../harmonyos-references/js-apis-cert.md#certcreatecertchainvalidator)接口创建证书链校验器对象。
+3. 调用[cert.createCertChainValidator()](../harmonyos-references/js-apis-cert.md#certcreatecertchainvalidator)接口创建证书链校验器对象。
 4. 创建[CertValidationParams](../harmonyos-references/js-apis-cert.md#certvalidationparams)校验参数对象。
 5. 调用[validateCert(cert: X509Cert, params: CertValidationParams): Promise<CertValidationResult>](../harmonyos-references/js-apis-cert.md#validatecert)接口构建并校验证书链，返回校验成功的证书链[CertValidationResult](../harmonyos-references/js-apis-cert.md#certvalidationresult)。
 

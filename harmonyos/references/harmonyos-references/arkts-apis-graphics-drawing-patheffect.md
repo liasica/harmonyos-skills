@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (PathEffect)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (PathEffect)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:56+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8d0ba1e18da8aab8c04679bba6dda16eb5ecbabf30b35c32264ad74632691c62
 ---
 

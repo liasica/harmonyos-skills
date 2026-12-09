@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hitracechain-
 title: HiTraceChain介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 分布式调用链跟踪 > HiTraceChain介绍
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:03+08:00
+scraped_at: 2026-12-09T12:38:13+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:d66ea18c94749fcf1aded5603630ea5228f755317ae0dad783023bd717d4126f
+content_hash: sha256:463b56d0e8222d3c835aad46b1b6cdd1d6dcac603d125eea1c8429d5fc4425de
 ---
 
 ## 简介
@@ -29,7 +29,7 @@ HiTraceChain是基于分布式跟踪调用链思想，在端侧业务流程（�
 3. **传递HiTraceId**：随着业务流程的推进，开发者可取出当前线程TLS中的HiTraceId，在不同的线程（如thread1, thread2）、进程（如APP1, APP2）以及设备（如Device1, Device2）之间传递，并将HiTraceId设置到其他线程的TLS中，确保在同一个业务流程中，所有相关线程都能访问到这个唯一的跟踪标识。
 4. **信息记录**：对于启用HiTraceChain的业务流程，其输出的各类信息中（包括HiTraceMeter打点、应用事件、hilog日志等）都会记录该跟踪标识，开发者可以通过HiTraceId将这些信息关联起来，从而实现端到端的调用链跟踪。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/hbvPdiEvRny045ZXOqmBhw/zh-cn_image_0000002797992234.png?HW-CC-KV=V1&HW-CC-Date=20261201T092003Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6778EA77B35CE8570E76E6E6477A9FBFB61A92E22255A5AE7F4D6E68141CB9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/p5zjs2TqRyepiiztcellrg/zh-cn_image_0000002801147640.png?HW-CC-KV=V1&HW-CC-Date=20261209T043812Z&HW-CC-Expire=31536000000&HW-CC-Sign=13228673B92913830FBC59D4CC91269BDA2285DF9E96D7119B9327B8F2D61797)
 
 ## 约束与限制
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: SysCap (系统能力)
 breadcrumb: API参考 > 公共基础能力 > ArkTS API > SysCap (系统能力)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8de8d4f55542cb2e3b08717d285be0aca757166171f9e5be565da002dda4e00d
 ---
 

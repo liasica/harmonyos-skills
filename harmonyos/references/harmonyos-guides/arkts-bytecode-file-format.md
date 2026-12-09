@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-bytecod
 title: 方舟字节码文件格式
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > 方舟字节码 > 方舟字节码文件格式
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:09+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:347e8e252ed18650719f20aad391561ff4029c08e15e07ff7126f1f16b78b85e
+scraped_at: 2026-12-09T12:37:25+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ef66c07b1ba0c35016479009664d71acd337b7db527ad8e156fc82bfe08ff777
 ---
 
 本文详细介绍了方舟字节码文件的格式，旨在帮助开发者深入理解字节码文件的组成结构，以指导字节码的分析和修改。
@@ -79,7 +79,7 @@ TypeDescriptor是类（[Class](arkts-bytecode-file-format.md#class)）名称的�
 | class\_idx\_off | uint32\_t | 偏移量，指向[ClassIndex](arkts-bytecode-file-format.md#classindex)。 |
 | num\_lnps | uint32\_t | [LineNumberProgramIndex](arkts-bytecode-file-format.md#linenumberprogramindex)结构中元素的数量，即文件中定义的Line number program的数量。 |
 | lnp\_idx\_off | uint32\_t | 偏移量，指向[LineNumberProgramIndex](arkts-bytecode-file-format.md#linenumberprogramindex)。 |
-| reserved | uint32\_t | 方舟字节码文件内部使用的保留字段。 |
+| reserved | uint32\_t[2] | 方舟字节码文件内部使用的保留字段。 |
 | num\_index\_regions | uint32\_t | [IndexSection](arkts-bytecode-file-format.md#indexsection)结构中元素的数量，即文件中[IndexHeader](arkts-bytecode-file-format.md#indexheader)的数量。 |
 | index\_section\_off | uint32\_t | 偏移量，指向[IndexSection](arkts-bytecode-file-format.md#indexsection)。 |
 
@@ -465,7 +465,7 @@ num\_catches固定为1的原因是：ArkTS/TS/JS语言的异常处理机制中�
 | class\_region\_idx\_off | uint32\_t | 一个偏移量，指向[ClassRegionIndex](arkts-bytecode-file-format.md#classregionindex)。 |
 | method\_string\_literal\_region\_idx\_size | uint32\_t | 该区域的[MethodStringLiteralRegionIndex](arkts-bytecode-file-format.md#methodstringliteralregionindex)中元素的数量，最大值为65536。 |
 | method\_string\_literal\_region\_idx\_off | uint32\_t | 一个偏移量，指向[MethodStringLiteralRegionIndex](arkts-bytecode-file-format.md#methodstringliteralregionindex)。 |
-| reserved | uint32\_t | 方舟字节码文件内部使用的保留字段。 |
+| reserved | uint32\_t[4] | 方舟字节码文件内部使用的保留字段。 |
 
 ### ClassRegionIndex
 

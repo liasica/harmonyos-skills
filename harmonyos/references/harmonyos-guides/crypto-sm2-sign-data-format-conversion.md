@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sm2-si
 title: SM2签名数据格式转换(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签 > SM2签名数据格式转换(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:40+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:320e0739e5f9d3f3f35cadaf06fe65955bc59b9194edf77d62adbe06db524e9a
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:4eade4841863aaf36e3910f9bc2afc8701fc9118c77661d0efa95c7816cc2218
 ---
 
 当前支持DER格式与（r、s）格式互转的能力。
@@ -15,7 +15,7 @@ content_hash: sha256:320e0739e5f9d3f3f35cadaf06fe65955bc59b9194edf77d62adbe06db5
 **指定签名参数，转换为DER格式**
 
 1. 构造[EccSignatureSpec](../harmonyos-references/js-apis-cryptoframework.md#eccsignaturespec20)对象，用于指定SM2签名参数。
-2. 调用[genEccSignature](../harmonyos-references/js-apis-cryptoframework.md#geneccsignature20)，将EccSignatureSpec对象传入，转换为DER格式的SM2签名数据。
+2. 调用[genEccSignature()](../harmonyos-references/js-apis-cryptoframework.md#geneccsignature20)，将EccSignatureSpec对象传入，转换为DER格式的SM2签名数据。
 
 ```typescript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -42,7 +42,7 @@ function testSm2SignDataRsToDer() {
 **指定DER格式，转换为（r、s）格式**
 
 1. 指定DER格式的SM2签名参数。
-2. 调用[genEccSignatureSpec](../harmonyos-references/js-apis-cryptoframework.md#geneccsignaturespec20)，将DER格式数据传入，转换为（r、s）格式的SM2签名数据。
+2. 调用[genEccSignatureSpec()](../harmonyos-references/js-apis-cryptoframework.md#geneccsignaturespec20)，将DER格式数据传入，转换为（r、s）格式的SM2签名数据。
 
 ```typescript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';

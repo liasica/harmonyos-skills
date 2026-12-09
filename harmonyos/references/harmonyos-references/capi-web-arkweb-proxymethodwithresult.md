@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-
 title: ArkWeb_ProxyMethodWithResult
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 结构体 > ArkWeb_ProxyMethodWithResult
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0d20573d0b40c7d5eed15933a561d52ff7f3e3641fd5b1640194ac26566a166f
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 申请退款
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 平台类商户/服务商 > 支付并签约 > 申请退款
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4935fb5687d9ac7ccc3f77bd922678ec780fee12d1fbee29d954eb2a65834918
 ---
 

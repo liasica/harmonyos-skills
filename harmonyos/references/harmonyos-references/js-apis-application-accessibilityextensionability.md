@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.application.AccessibilityExtensionAbility (辅助功能扩展能力)"
 breadcrumb: API参考 > 应用框架 > Accessibility Kit（无障碍服务） > ArkTS API > @ohos.application.AccessibilityExtensionAbility (辅助功能扩展能力)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:56+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:39:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:961d7a1f985337d073fd053c63901ed7af125a1389a921f4677e31a5fe7da6d9
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_GestureEventTargetInfo
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_GestureEventTargetInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:50+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bd45eb5ea66a50ffc1a1ebed7d75f8ed0689dcbdf8c8159525ebb383907a40ac
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/qos-guideline
 title: QoS 开发指导
 breadcrumb: 指南 > 系统 > 基础功能 > Kernel Enhance Kit（内核增强能力） > QoS 开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:57+08:00
+scraped_at: 2026-12-09T12:38:07+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:3e1c875545ac540f4d0a6858e4ed33b851464d2f5132c4033ea648852d048df1
+content_hash: sha256:dc597e23c6af78f1b8e8945db1c3ab865322929e5e7035cdcc3e09857a3b5847
 ---
 
 ## 场景介绍
@@ -76,7 +76,7 @@ QoS等级更高的任务相对等级更低的可能被分配更多的CPU时间�
 
 **优化前**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Fi_znq4cSY2CEoFF_rlN2Q/zh-cn_image_0000002826632059.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=A15D855208A8C5C5726B73CC841F4608E439E83AD0870035873213EAD7913F4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/tUBuNu1lTu-SynON9xOP_w/zh-cn_image_0000002829707445.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA2CC88C994DB61A522024D1E8B618A61547A069F9D113822E6E732431DC3F94)
 
 线程1和线程2是某程序的两个关键线程，线程1在运行时会触发新任务线程2，等线程2执行完后会唤醒线程1继续执行。在未标记这两个线程的QoS等级之前，其优先执行顺序低于线程3和线程4；此时线程1和线程2的执行效果如上图所示：
 
@@ -86,7 +86,7 @@ QoS等级更高的任务相对等级更低的可能被分配更多的CPU时间�
 
 **优化后**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/k5yz9KyrSry9RORsKym3iA/zh-cn_image_0000002826512119.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=A978F146F88E6BA028BC738E299A8E9230D79629D2C3181592C699E970C001B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/j0uVLDcKRy6trPW0QYEbhA/zh-cn_image_0000002829747385.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D6B651E351D8F043A6EDAF3C071B561A9D6C4DD2FFEE513D2957F8C0CE4BD4)
 
 合理标记线程1和线程2的QoS等级后，两个线程的执行优化效果如上图所示：
 

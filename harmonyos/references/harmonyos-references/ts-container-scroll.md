@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: Scroll
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > Scroll
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:37+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:1695c16d0ef3546a978054afc5c51806a784fc0674fd7fb3cbd588b19a02b2c8
+scraped_at: 2026-12-09T12:40:30+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:75d2d0292bbe664d96291bd8cbaa264c404b477aa5c5c1aa11509d7808b5ec4f
 ---
 
 可滚动的容器组件，当子组件的布局尺寸超过父组件的尺寸时，内容可以滚动。支持设置滚动方向、滚动条、边缘效果、嵌套滚动以及自由滚动缩放等能力，适用于内容超出显示区域或需要复杂滚动交互的场景。
@@ -1480,7 +1480,7 @@ struct ScrollExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/lgZ_dsg3T7uX0s2uH7S-yA/zh-cn_image_0000002798153504.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=04CEB24F201743FCE25C6EE75333BE856F8E346A4F671BFC05DAF57822BFFABE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/2nkkYFkUQe6bT6kPhT_3AQ/zh-cn_image_0000002801308930.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E7578E8F14EE5ACCC5BD2E3247038200C798240BB87FC549F1A7F31CDA908F)
 
 ### 示例2（嵌套滚动实现方式一）
 
@@ -1557,7 +1557,7 @@ struct NestedScroll {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Urb_NMYhRa-ZXXzOJZ6S6A/zh-cn_image_0000002797993570.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=02F52DAD8A2467374EF2C650440DCBC1F1AD5B1B86EAEB0AA8DCBAB71749D403)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/0MAzKjTqRB6o1y9kF1nn5A/zh-cn_image_0000002801148986.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1B05C5E2997E555559DA01280889E4DD7C513C81083231350D9ABA052815026)
 
 ### 示例3（嵌套滚动实现方式二）
 
@@ -1625,7 +1625,7 @@ struct StickyNestedScroll {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/KPl3lbNBSUGsQ_jXopWDmw/zh-cn_image_0000002826633441.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E585337197D87B6D5B5732C4101ECC200B9716169A95CEC6DD7B549386ED09E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/kxr1EYvkRNOM23MJTFFt9g/zh-cn_image_0000002829708841.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=42FB706E805D72C2E8F11DF55EE26D607286E17AC65E04C5C677CB2D8AB5992C)
 
 ### 示例4（嵌套滚动父组件向子组件传递滚动）
 
@@ -1720,7 +1720,7 @@ struct NestedScroll {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/8URlh7nVSrSCUAApLqhqZA/zh-cn_image_0000002826513501.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B9CC39E2137A25AFB211F8DE0861D2781DDA48232CE722459F556D5EE07AD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/C3_-Ke2vQ86GEHkx6mrUhw/zh-cn_image_0000002829748787.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B6A0885BBAB83EEB60E2DEE92C7CC3AECC527C9F1D6416DDA88FB93A9C8732B)
 
 ### 示例5（设置限位滚动）
 
@@ -1756,7 +1756,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/u59GAtUkSaG5Rgnm8GJOPA/zh-cn_image_0000002798153506.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=E892AE9AE849797C7A9B91785B325227F29C746CA1ED807DD9E35284DE8B48D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/xqykD_X7RSqlkdpUT7Klhg/zh-cn_image_0000002801308932.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBED43CCBBB443C7AC19239B3983FCF1C0B6003476388E59A4AD8DCDAAC03C2D)
 
 ### 示例6（获取子组件索引）
 
@@ -1841,7 +1841,7 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Py6wcyWZSSyvG89UPwiNnA/zh-cn_image_0000002797993572.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=E275EFD3200D3D3560F8879866B19CE03C4513C9273906939AB0C14C2E4C1F32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/gzBhrKVYSeWoUG8P_Y4kjA/zh-cn_image_0000002801148988.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0B7C8377FC7D62CE23CC16B67B5001EBFE7F59778BF0F42D424ED1E52509DAE)
 
 ### 示例7（设置边缘渐隐）
 
@@ -1879,7 +1879,7 @@ struct ScrollExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Lj6NSvW-T1iC6FgrgHaSWQ/zh-cn_image_0000002826633443.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2DCEE7F7EC65E30A2B9EB7C5800AC279279286CB09A3056893FE72FAD43DA17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/gK4ZgYqfQU-2RU6YNahwwA/zh-cn_image_0000002829708843.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=D76151988696F889667F8F947721174083C2958A2C34163221CB0F30279ABA77)
 
 ### 示例8（单边边缘效果）
 
@@ -1915,7 +1915,7 @@ struct ScrollExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/9LQb-dnwRUCN3OyHreKQzA/zh-cn_image_0000002826513503.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=951DCD2DE5DE96A49A82E865722718B6953135BB9355DB7FE058F37B438E78EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/eYYhRCJvR3afdtEjX7N1Sg/zh-cn_image_0000002829748789.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A86192B53D81C17EEFCCD0F17BA6FCD38B3F39C3827F13A75139FF8D70AB87A)
 
 ### 示例9（滑动翻页效果）
 
@@ -1949,7 +1949,7 @@ struct EnablePagingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/DBcLj0QdQxapbA14nXVwcQ/zh-cn_image_0000002798153508.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4BD803ECACA691C7D27292D41858071A9B4B33F0463FFE43C07E23CF87FE0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ja07R0Y8Rh6L_jVHROeWkw/zh-cn_image_0000002801308934.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=9648D5146C47D8DEE8FCB3438A0C3B207905F9ABB38AEA06015C3C8C8EED1742)
 
 ### 示例10（设置过界停留）
 
@@ -2012,7 +2012,7 @@ struct StickyNestedScroll {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/B70uJ0rOT12q3yeS5ijUsg/zh-cn_image_0000002797993574.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C33BEC3DD89EFED8C9D6BF85AA5AFE95406421E8283E73495A3B77DEA1EC2DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ZXxVkapFTFOEvHv9BTF6CA/zh-cn_image_0000002801148990.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=321E409AE115C07497A3DA50D66BAD800393C81646EC4D34938E240E47657279)
 
 ### 示例11（自由滚动和缩放）
 
@@ -2048,7 +2048,7 @@ struct ScrollZoomExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/aGtuWDAaT6ub6HuqW2Gjlw/zh-cn_image_0000002826633445.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=99172A42924EAB245E2FA88503DA133F54CB569F0388DC0F568C5CA52E0E5065)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/tcPJnd14Qsue1MV-juUq4g/zh-cn_image_0000002829708845.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=3468F13ECA92A64A89D0D1D73C695047906B20879ECC40B46B9E8655ACFEA1AE)
 
 ### 示例12（获取内容总大小）
 
@@ -2123,7 +2123,7 @@ struct ScrollExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/hjFTfRsnROyaX5MSHdMO7w/zh-cn_image_0000002826513505.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092236Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF731ABE67D5A02D1B45E2DC8CE9482424813B96A28D95CA0D1FD87E95EB9AC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/j4q4c3x9Sn6WWcQ7Jde7-Q/zh-cn_image_0000002829748791.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=971EE8EE69BA2A02058BEF8F20278FA360D4A32ED883B4F40A85F337591472A4)
 
 ### 示例13（设置滚动事件）
 

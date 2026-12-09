@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-native-
 title: 同步（备份恢复）关键资产(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(C/C++) > 同步（备份恢复）关键资产(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7c45525a964b1402b24ebf605fe64932e3d334ef68d40ee7accb1b29855b4918
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a590c4781b8a9b3ba530cc3c26f570a26a78db14523063993e8b91d75832d724
 ---
 
 ## 添加依赖
@@ -60,7 +60,7 @@ static napi_value AddSyncAsset(napi_env env, napi_callback_info info)
 
 ### 接口介绍
 
-通过API文档查看查询关键资产同步结果接口OH\_Asset\_QuerySyncResult。
+从API版本20开始，系统提供接口[OH\_Asset\_QuerySyncResult()](../harmonyos-references/capi-asset-api-h.md#oh_asset_querysyncresult)以便开发者查询关键资产同步结果。
 
 在查询关键资产时，关键资产属性的内容参数如下表所示。
 

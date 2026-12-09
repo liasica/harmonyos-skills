@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-page-cu
 title: 自定义组件的自定义布局
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 自定义组件 > 自定义组件的自定义布局
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:10+08:00
+scraped_at: 2026-12-09T12:37:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c8407edd474a6b2356e89c51ab180be984ab743111d7b747318351f6ab36c038
+content_hash: sha256:e19b052fcd08764f93fd2d42cef8fc63c205e9bd226f5d1c4ee6d510e38740c7
 ---
 
 如果系统提供的布局组件（如[Flex](../harmonyos-references/ts-container-flex.md)，[Column](../harmonyos-references/ts-container-column.md)，[Row](../harmonyos-references/ts-container-row.md)等）无法满足复杂布局需求，或开发者希望自定义计算组件内子组件的大小和位置，建议在自定义组件中使用以下接口：
@@ -83,4 +83,4 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/hwl7xMavRKiJTJV-UZSgsg/zh-cn_image_0000002826630769.png?HW-CC-KV=V1&HW-CC-Date=20261201T091910Z&HW-CC-Expire=31536000000&HW-CC-Sign=18AA996706C1A2CAEB5776600BFFC091538539DAC574A335AB9F6E441B37E950)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/TTgYUIkxQTipmidf-QFLdA/zh-cn_image_0000002829706161.png?HW-CC-KV=V1&HW-CC-Date=20261209T043726Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD0F0AD7B30187ACEED5A20C71D22540AB656E0A9736152D00D97108DBE6F42E)

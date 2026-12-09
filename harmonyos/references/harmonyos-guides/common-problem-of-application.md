@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-proble
 title: 应用程序包常见问题
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用程序包常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:57+08:00
+scraped_at: 2026-12-09T12:37:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4d55730f67d29d53a4778e0cb6d9f9a3233c559e5ecbb03c9ece228acec82199
+content_hash: sha256:fbb3f4a293d82863007d4bedfa9e280176a770544c1b5073700550b9c9193200
 ---
 
 ## 如何获取签名信息中的指纹信息
@@ -40,7 +40,7 @@ hdc shell
 bm dump -n com.example.myapplication | grep fingerprint
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/CCR_yvfuRM6Ueig_NKnhJQ/zh-cn_image_0000002826630653.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC2F37FE6D3D49FB9BB282A6B79D0C3DAF88F693E0FFC6DB7E0F80CCDAEBAD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/oPsKWcIqTPWS-431xs8_6Q/zh-cn_image_0000002829706047.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3DF89106A1C3578EF4D11D071717B446DC809EB9B7C748877F7FE1C9A65FAE8)
 
 * 通过.cer证书文件获取，可以参考[APP备案FAQ](../app/50130.md)中HarmonyOS应用/元服务如何获取公钥和签名信息，指纹信息使用哈希算法SHA-1生成。
 * 通过keytool工具获取，详情参考[生成签名证书指纹](../AppGallery-connect-Guides/appgallerykit-preparation-game-0000001055356911.md#section147011294331)，使用哈希算法SHA-256生成。
@@ -84,7 +84,7 @@ hdc shell
 bm dump -n com.example.myapplication | grep appIdentifier
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/7MlazJSgSWyPA1N6yDCiKg/zh-cn_image_0000002826510711.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A89360ABE53D8D61335937A3D2696F02997CBE56052C553D19045D5EBA6684A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/cKjH_XfSTtioQrYkS0ETmA/zh-cn_image_0000002829745991.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=393F23D57F81A21344DE8632001FABC118DC63AC61DAA0B47438708E4EADF5E7)
 
 **说明** 
 
@@ -124,7 +124,7 @@ hdc shell
 bm dump -n ohos.app.hap.myapplication |grep '"appId":'
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/sLUoxGpzS3uGZJf1Z0Egbw/zh-cn_image_0000002798150712.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE53B5C90CCB28988AE00DFDEB5A2C652442108CC0C8DFB0F2C255B03ECDBDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/qYqflQXhTHqVyQ9b1_aDoQ/zh-cn_image_0000002801306136.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B812EB27FA3D424B29CB77A93AC3EEC4D5EF9F77AAD9FC20DB845127AD57658)
 
 ## 应用的uid
 
@@ -142,7 +142,7 @@ hdc shell
 bm dump -n ohos.app.hap.myapplication |grep uid
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/xpNMQbYZQi2KHkvOlnES0Q/zh-cn_image_0000002797990784.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB0CE86F2A4A426C2563DA7FB224F6ABB905A36B025232AA410E81A7342331E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/6b3imcMxQ2ixHB8tsMdGzg/zh-cn_image_0000002801146190.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F3D5E3BBE7232815093773C4E6BC6FAE4499413A5EF192A74273B43795738CD)
 
 * 可以调用[bundleManager.getBundleInfoForSelf](../harmonyos-references/js-apis-bundlemanager.md#bundlemanagergetbundleinfoforself)获取自身的BundleInfo应用包信息，示例代码可以参考[如何获取应用信息中的appId](common-problem-of-application.md#如何获取应用信息中的appid)，取值方式为bundleInfo.appInfo.uid。
 
@@ -154,7 +154,7 @@ HSP模块和HAR模块被调用时，主要的区别在Module2（HSP/HAR）模块
 
    如图所示，编译构建后，HAR模块被打包到各个模块之中，所以其入口模块仍然是HAP模块，napi\_load\_module\_with\_info中第2个参数的模块名称要填HAP模块中oh-package.json5中定义的依赖HAR的名称，而不是HAR模块的实际名称。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/A59QoaoSQIyaCVKMsuhO6w/zh-cn_image_0000002826630655.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB51A2BD6174FB565BE2247273148D1B4E9D12F7685E22B85BFC6092B3857758)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/9xyePQLPQKegp0MNr9QXqw/zh-cn_image_0000002829706049.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCA809FB1D63FEB0C2BB0EAE6600224A0872627FFFB036DB7705E3614E6E94C2)
 2. 被调用模块Module2是HSP
 
    当被调用模块Module2是HSP，HSP是独立的模块，其入口模块就是HSP本模块，所以napi\_load\_module\_with\_info第2个参数的模块名就是它自己的模块名。

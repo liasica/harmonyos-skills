@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: RPC错误码
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > 错误码 > RPC错误码
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:56+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:25d71fa2e200a462d6498be6f6c257dfb6137a645a5720113e64a6de1ae4a5d6
 ---
 

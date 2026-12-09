@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: OpenGTX功能开发
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏渲染加速服务 > OpenGTX功能开发
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:23+08:00
+scraped_at: 2026-12-09T12:38:31+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:e3273019414fd70d0c971cee6f31e33fa68959ffb08cbea58f1d800a5a1ded1a
+content_hash: sha256:3031326c475fbbf72791fd2f695522c90cfd0dee2c8337b7b054faf44ad02ea8
 ---
 
 ## 概述
 
 OpenGTX是GPU Turbo X的开放式入口，根据游戏开发者主动提供的游戏过程中的关键信息，使能LTPO（动态帧率/刷新率）等游戏加速方案，助力游戏开发者打造高画质、高流畅、低功耗极致体验。LTPO通过动态感知游戏渲染状态、游戏场景、设备状态等关键信息，动态调整游戏的帧率/刷新率以及设备的SOC/DDR频率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Ewy4NWaiQdm32ivXKbIxrA/zh-cn_image_0000002826512445.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E18B252DE275E8016802C0E46A2453E3F60D6CA5DB2D722C40722666E6E86FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/G3vlZcaUS5iLDghrRMcm_Q/zh-cn_image_0000002829747733.png?HW-CC-KV=V1&HW-CC-Date=20261209T043830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7F953B3F582BB6BA3A8B07E5913DF70FC091F57AF82E523122D3D86C5B94C75)
 
 ## 业务流程
 
 LTPO的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/FBQ2vLrQRDuNjC-P47K_bg/zh-cn_image_0000002798152448.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F6CCAE6BE70DDD2089ADE973403B31CBC02B671BED0D87136B1CF831DA634A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/bijptcsiTdCuvZ8fWCWbIw/zh-cn_image_0000002801307880.png?HW-CC-KV=V1&HW-CC-Date=20261209T043830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA0308F0BCE480670B0313EBAD38D868D9E3B487673CD4529F50AE3CF335F825)
 
 1. 用户进入游戏。
 2. 游戏应用调用[HMS\_OpenGTX\_CreateContext](../harmonyos-references/_graphics_accelerate.md#hms_opengtx_createcontext)接口创建OpenGTX上下文实例。

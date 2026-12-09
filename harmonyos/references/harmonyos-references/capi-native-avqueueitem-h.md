@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avqueueitem.h
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 头文件 > native_avqueueitem.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:31+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a46a3a3a629f233f4701334866cfceace86c7f8eb98938ebd0557856e9bb062e
 ---
 

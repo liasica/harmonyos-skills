@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ipc-
 title: ipc_cskeleton.h
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 头文件 > ipc_cskeleton.h
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:55+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cbcbebaa7730632d1dc446971c02b7bab020c7089059b96c7ad7d61b665437bf
 ---
 

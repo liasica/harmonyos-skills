@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-p
 title: Class (PlayImageAnimation)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Class (PlayImageAnimation)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1e7a0c03d32f83e9a064088d719db34b4035f87d629a72b00c1ef77d5143f3df
 ---
 

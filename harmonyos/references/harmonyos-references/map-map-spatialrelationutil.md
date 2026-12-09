@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-s
 title: class (SpatialRelationUtil)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > class (SpatialRelationUtil)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ff99bff89b580a4b72aed895b2c805d473303bd40d654889385dd38bc68bf315
 ---
 

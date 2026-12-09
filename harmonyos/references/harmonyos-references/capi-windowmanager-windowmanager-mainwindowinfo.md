@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-wind
 title: WindowManager_MainWindowInfo
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > WindowManager_MainWindowInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:24+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6ae019a2dcb9f02b2d2062a45c77322a7b9911037d155baf67a9eb6ac238dfbb
 ---
 

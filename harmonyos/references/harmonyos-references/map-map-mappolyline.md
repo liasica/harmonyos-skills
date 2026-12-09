@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-m
 title: Interface (MapPolyline)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (MapPolyline)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:25+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:43a6d6670de387c6f8f85a051595f3d75ff1477ab8dd92ec3de8f12c3e37a97c
 ---
 

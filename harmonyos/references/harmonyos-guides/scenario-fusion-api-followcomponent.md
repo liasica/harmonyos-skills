@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: 通过API展示关注组件
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 场景化API > 通过API展示关注组件
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:48+08:00
+scraped_at: 2026-12-09T12:38:52+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:804c134cf662b558186a617e9facdc83b57ff86674b5b2d5fbd931941c552d2e
+content_hash: sha256:1584edb7a51b21810912c2511433405d933f6dfb0fec705c5ea8aad42c8f787d
 ---
 
 ## 场景介绍
@@ -17,7 +17,7 @@ Scenario Fusion Kit提供服务号关注组件功能，调用该接口可以在�
 * 用户关注服务号成功，按钮会变为已关注并置灰，在1.5秒后关注组件会自动消失。
 * 用户关注服务号失败，则会出现错误提示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/tXj-HJ_VRE-DNLF-PZOPcQ/zh-cn_image_0000002798152914.png?HW-CC-KV=V1&HW-CC-Date=20261201T092047Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD9213BF576361A32A739AE3938AB481CDAF941FCCDE7CF70EC867E2ACEDC4E2) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/LqRYdMR4RYuU7I8KyvUCKA/zh-cn_image_0000002797992986.png?HW-CC-KV=V1&HW-CC-Date=20261201T092047Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DDC46E58A72283C3E945F7C5E39DDD9CF35BED081731A07EC52B61E4006CA3A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/78-bQ9K2TKObskYIii_9QA/zh-cn_image_0000002801308344.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D4FF3F3980F76FA52023DF36CD8F18BBF99E9E00F6818EC5CFAC5276E7646EE) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/eIPocjhvQ-qDXToDSmSENg/zh-cn_image_0000002801148404.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF0683AC4A8C64D6B27A0B36C6610193DF9E42C2753C752681D1120242A71B17)
 
 ## 前提条件
 

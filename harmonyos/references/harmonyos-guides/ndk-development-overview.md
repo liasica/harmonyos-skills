@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-developme
 title: NDK开发导读
 breadcrumb: 指南 > NDK开发 > NDK开发导读
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:59+08:00
+scraped_at: 2026-12-09T12:39:02+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:130b0e7fe1273c9b0051545525986cfa39dfe49685b8c18deae2b940b39c6145
+content_hash: sha256:baa552224814a82a85f02f4330fabcdeb1f33396ee6bd6e086137de638b04928
 ---
 
 NDK（Native Development Kit）是HarmonyOS SDK提供的Native API、相应编译脚本和编译工具链的集合，方便开发者使用C或C++语言实现应用的关键功能。NDK只覆盖了HarmonyOS一些基础的底层能力，如C运行时基础库libc、图形库、窗口系统、多媒体、压缩库、面向ArkTS/JS与C跨语言的Node-API等，没有提供ArkTS/JS API的完整能力。
@@ -53,7 +53,7 @@ NDK（Native Development Kit）是HarmonyOS SDK提供的Native API、相应编�
 
 * build目录：放置预定义的toolchain脚本文件[hmos.toolchain.cmake](build-with-ndk-overview.md#hmostoolchaincmake简介)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Nb6ysE6lRqK58hsLRomeTA/zh-cn_image_0000002826633077.png?HW-CC-KV=V1&HW-CC-Date=20261201T092058Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD952CE11001B204B53C97F9BA3A549CFC2BBF0CAC619A4BA26F1BE4B469444F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ItcuBvd5QuSxAChgko3FMg/zh-cn_image_0000002829708479.png?HW-CC-KV=V1&HW-CC-Date=20261209T043901Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E660C9A1580508CB9D4A884C5303A5396F9DBFEE7A063294BCB77DC5EBFF1B)
 
   CMake编译时需要读取该文件中的默认值，比如编译器架构、C++库链接方式等，因此在编译时会通过CMAKE\_TOOLCHAIN\_FILE指出该文件的路径，便于CMake在编译时定位到该文件。
 * build-tools文件夹：放置NDK提供的编译工具
@@ -67,7 +67,7 @@ NDK（Native Development Kit）是HarmonyOS SDK提供的Native API、相应编�
   ```
 * llvm文件夹：放置NDK提供的编译器
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/S-hLmc_vRHe9RzyunnSF4Q/zh-cn_image_0000002826513137.png?HW-CC-KV=V1&HW-CC-Date=20261201T092058Z&HW-CC-Expire=31536000000&HW-CC-Sign=1809B7169394CCA037EFB13A53FC4FCACBFAFC9104798995622319CE51269AC9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ibgiQCq3R6G2596pP51sOA/zh-cn_image_0000002829748423.png?HW-CC-KV=V1&HW-CC-Date=20261209T043901Z&HW-CC-Expire=31536000000&HW-CC-Sign=856E532509F98510F965E721D24FEC45EC22F3A363F7C8C27F31B2E5A386CDC1)
 
 ## NDK常用模块
 

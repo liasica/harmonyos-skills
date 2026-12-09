@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: 通用样式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 组件通用信息 > 通用样式
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:55+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5b83fc83522523d588d8e1daef31c37dea45d20a4e684d8b7341e5189c843bd3
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/app-compati
 title: 影响应用兼容性的关键信息
 breadcrumb: 版本说明 > 应用升级适配与兼容性 > 应用兼容性说明 > 影响应用兼容性的关键信息
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:55+08:00
+scraped_at: 2026-12-09T12:37:14+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:f8705f0e46cf2f605ab46c9dae5441a911194afa068d05a83ad9e6561ba807e3
+content_hash: sha256:66d70b4ec6b48803cb922ead3244229542348c203c98e562db37b0acf12fafbb
 ---
 
 **说明** 
@@ -58,7 +58,7 @@ API版本号格式从26.0.0开始进行调整（详见[版本号格式调整说�
 
   关于本机的进入方式如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/LEMmunkiTTiH-RZ172KOEQ/zh-cn_image_0000002379286636.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=674C67C7E328880714F5F64FF76BBAE4D302824198544AF4F11BBB7508B670BA "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/efvAySuUQvCkMwAvyv9Xtg/zh-cn_image_0000002412806157.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF17579CFAA1F37BE6F5A5407557F4638DCD145A24D98E1F6DE08EAC3570B94F "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/kGpsYy79SK6OKt1FiNba2Q/zh-cn_image_0000002379126760.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=45CA8B1A118DEC32B994449A3D48E1D51A4CE56033A6D1D1867D471EB7687DB6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/yREtpBpqT_2o1KndqlUWFA/zh-cn_image_0000002379286636.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C30E7EE28B0E56F95E1FD342F03A4B63ABB8DBA308F1EF88885396C6290C991 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/mtHfoH4ySkmBVx40AJxEqA/zh-cn_image_0000002412806157.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA858214E15A6EBD494110B464476BF43D8CB34577D0091856A4351D05B1B4EA "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/d9t2b-bRTmqp67rYXvyL1g/zh-cn_image_0000002379126760.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A43E2AFF7B70F1DDAB5F587644D202840901728423FC4865F5331D9A8E0CA6F "点击放大")
 
   注意：上述界面的API版本的取值是从deviceInfo的distributionOSApiName和sdkApiVersion属性组合而成。
 * **【方式二】**可通过以下hdc命令来查询设备ROM的API版本号。
@@ -103,7 +103,7 @@ API版本号格式从26.0.0开始进行调整（详见[版本号格式调整说�
 
 当用户设备的API版本低于应用包中的minAPIVersion时，该应用仍可在该设备的应用市场推荐页被展示，或通过搜索被查看到。但当用户点击安装此应用时，会提示此应用“无法安装”并给出所需要的系统版本要求（如下图所示）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YOZRwYr0Svq_7rOt-VuC0w/zh-cn_image_0000002515801291.png?HW-CC-KV=V1&HW-CC-Date=20261201T091854Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EF2E355E0A540B6B5431A53D73DEADD89CF4AE39BE8EE22A51D9B058D9C5D80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/eTLX7TpFSr69FSIM4CyuzA/zh-cn_image_0000002515801291.png?HW-CC-KV=V1&HW-CC-Date=20261209T043713Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BAAEFECD953003148A8122DB0CAE762824193417DE0217E235AE4640865FEED)
 
 ### 对API的行为变更进行API版本隔离
 

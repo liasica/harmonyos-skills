@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-push
 title: pushCommon（推送服务公共信息）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > pushCommon（推送服务公共信息）
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:47+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:44:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e492927cc30ba29d10ec3ad76e281b2cc5cf045f2906f869f7f46f248bf7a86e
 ---
 

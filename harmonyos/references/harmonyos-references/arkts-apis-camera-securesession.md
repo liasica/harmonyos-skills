@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (SecureSession)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (SecureSession)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:32+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:46fa9290cfbf00f535be34c74ad30b271b5cd98ac3e10f74a515245309ca9568
 ---
 

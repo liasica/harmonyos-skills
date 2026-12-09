@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/car-appen
 title: trafficLane
 breadcrumb: API参考 > 系统 > 硬件 > Car Kit（车服务） > 附录 > trafficLane
 category: harmonyos-references
-scraped_at: 2026-09-02T15:19:56+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:624466085bc33492e09c3361a1bbca224e355ebaac7b5023f1a6cade118dd3fe
 ---
 

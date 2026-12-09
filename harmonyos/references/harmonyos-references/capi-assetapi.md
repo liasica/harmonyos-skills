@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asse
 title: AssetApi
 breadcrumb: API参考 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > C API > 模块 > AssetApi
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:06+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:40+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:51096b5f8349d5a4d51659691e5c2e20d3ab5f6a024bde6431f599b01def7d07
 ---
 

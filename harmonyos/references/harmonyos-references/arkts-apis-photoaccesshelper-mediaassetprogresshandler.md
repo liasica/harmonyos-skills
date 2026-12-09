@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (MediaAssetProgressHandler)
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS API > @ohos.file.photoAccessHelper (相册管理模块) > Interface (MediaAssetProgressHandler)
 category: harmonyos-references
-scraped_at: 2026-10-31T07:38:23+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:43:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6967190c10ed34fc7fcf74bea4b619bf371e0ed1df6315a1da84cea95634c7f9
 ---
 

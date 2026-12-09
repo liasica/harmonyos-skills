@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hico
 title: HiCollie_SetTimerParam
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 结构体 > HiCollie_SetTimerParam
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:16+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:57a7f1c9ee4054c6e8509b7af5e113f402a9500a86472bfc4dca0a87be2f0a47
 ---
 

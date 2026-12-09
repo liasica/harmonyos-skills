@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-huks
 title: HuksParamSetApi
 breadcrumb: API参考 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > C API > 模块 > HuksParamSetApi
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:252550ef41c66aac1eccc72180ee27a9bed864d3b89f346cf1c2b7cc19daedf1
 ---
 

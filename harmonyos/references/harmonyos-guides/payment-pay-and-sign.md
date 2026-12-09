@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-pay-a
 title: 支付并签约场景
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 免密支付接入 > 支付并签约场景
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:43+08:00
+scraped_at: 2026-12-09T12:38:48+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:b530f27354b3a8f121c76c7f4cda9a2d1c0e5fae14cd17b6b2750d1fe4b50453
+content_hash: sha256:4ad2123e80bef0e108ed5a08dbe812222149910d3c9c3ede86c62412468a4298
 ---
 
 ## 场景介绍
@@ -18,13 +18,13 @@ content_hash: sha256:b530f27354b3a8f121c76c7f4cda9a2d1c0e5fae14cd17b6b2750d1fe4b
 
 华为支付支付并签约页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KV1YX0raSSmBqk43DA2Dpg/zh-cn_image_0000002798152850.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=F051FF6B47A04F68DF4EA88E97BC112D3A82E6A747C3765CF3CB70D152247A31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/9gNRaTH0SJK0TsCjdPY8Bg/zh-cn_image_0000002801308280.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1E7F97B2EAE69ED31D2FCFF3CCBA3E30D7CC07049E7C8E9AC3A3E7F776F2FC9)
 
 ## 业务流程
 
 开发者通过接入Payment Kit 提供的支付并签约能力，可以让用户在支付完成后快速与商户建立签约代扣的关系。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/VYD6oBgkSP6zp7d0QZWlCA/zh-cn_image_0000002797992922.png?HW-CC-KV=V1&HW-CC-Date=20261201T092043Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE21CFCEE8B2349E0F008CD8FDC968736B0E07794370B4AF0F76B52D06BA0E3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ENP_S8IaSDOZeZZoCxNFgg/zh-cn_image_0000002801148340.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9BEE893F66B594FE87EA4DB785EB0E2B674185541F81148F04AB02C4108CD7B)
 
 1. 商户客户端请求商户服务端创建商品订单。
 2. 商户服务端调用Payment Kit服务端[直连商户预下单](../harmonyos-references/payment-pas-prepay.md)或[服务商预下单](../harmonyos-references/payment-partner-pas-prepay.md)接口。

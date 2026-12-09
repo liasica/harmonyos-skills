@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ContainerReader
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 行列与堆叠 > ContainerReader
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:35+08:00
-doc_updated_at: 2026-09-14
-content_hash: sha256:dfc56750d7e25e034273bde1ba5c72fe217504b3476b4711dc3a41298953382e
+scraped_at: 2026-12-09T12:40:28+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6e3b54234774c6905e4ae9c5cf60343ba1b7a392b46efb14f941896e773550c8
 ---
 
 ContainerReader是容器断点组件，用于在动态场景下根据容器尺寸获取断点信息并进行响应式布局。该组件通过[双向绑定](../harmonyos-guides/arkts-new-binding.md#系统组件参数双向绑定)实时返回容器的尺寸和断点，使开发者能够基于容器大小进行差异化的组件创建和布局。
@@ -191,7 +191,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/RdakeYozS1-fVJQ8zLNLLg/zh-cn_image_0000002797993534.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=73C565A7FF3185E94281D85868E8F334424378E9A9DB269B690D15A717648F20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/7WvXyhfcQwa-TRe9sgvwLg/zh-cn_image_0000002801148950.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A27C62699B266C0D604F97039AA6097C8DD78996499CD8108119CD6458A3B81)
 
 ### 示例2 （自定义断点配置）
 
@@ -266,7 +266,7 @@ struct Index {
 
 通过单击按钮改变父容器的宽度，返回不同的宽度断点值，从而调整布局方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/r0nwg3_CSTqYH86wDyoLRQ/zh-cn_image_0000002826633405.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBDC8882527B9328DFA4D9DD40AA19AD5E61E778122309A0B7C3FB7317B15F50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/MG0qJA-tSdGJFn1e2lsUZw/zh-cn_image_0000002829708805.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=392FC9ADF3B4EA7493FD89A60EF3C13ABE52F875A1CD191D8A3A2686923ECDEA)
 
 ### 示例3 （利用宽度断点动态调整列数）
 
@@ -351,4 +351,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/gKjE5H06RYCjOwg4KYTV6w/zh-cn_image_0000002826513465.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092234Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ADA77B06006E89DD69573E7EBC131F0B0DE7C10F67241A9DF11CB7FE5E06075)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/mgCS_mqCQNaQh022yR4_9A/zh-cn_image_0000002829748751.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=522CC0B884687D26DFC455CA0A3DDD28CA499AC3EE6473487D7CC2EB92C3C0BD)

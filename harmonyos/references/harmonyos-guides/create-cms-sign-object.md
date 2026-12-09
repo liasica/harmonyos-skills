@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-cms-si
 title: 证书CMS签名
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书CMS签名
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:c68bc611dd75bdef62c2b7cecb8e2b89b1579b679c4434ca21bced31b051fced
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:3921c92fdcae276ce919588d939af093ecb3965481996f91d55554d509d6ee78
 ---
 
 从API版本18开始，支持证书CMS签名。
@@ -23,10 +23,10 @@ PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 调用[cert.createCmsGenerator](../harmonyos-references/js-apis-cert.md#certcreatecmsgenerator18)创建cmsGenerator对象。
-3. 调用[cmsGenerator.addSigner](../harmonyos-references/js-apis-cert.md#addsigner18)添加签名者信息。
-4. 调用[cmsGenerator.addCert](../harmonyos-references/js-apis-cert.md#addcert18)添加证书。
-5. 调用[cmsGenerator.doFinal](../harmonyos-references/js-apis-cert.md#dofinal18)获取CMS最终签名数据。
+2. 调用[cert.createCmsGenerator()](../harmonyos-references/js-apis-cert.md#certcreatecmsgenerator18)创建cmsGenerator对象。
+3. 调用[cmsGenerator.addSigner()](../harmonyos-references/js-apis-cert.md#addsigner18)添加签名者信息。
+4. 调用[cmsGenerator.addCert()](../harmonyos-references/js-apis-cert.md#addcert18)添加证书。
+5. 调用[cmsGenerator.doFinal()](../harmonyos-references/js-apis-cert.md#dofinal18)获取CMS最终签名数据。
 
 * 异步方法示例：
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: AbilityStartCallback
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > AbilityStartCallback
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:48+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0bb0ee05c7ff9582d77147479a547ae0044299f6d1283713bf1a5e18cd59aac4
 ---
 

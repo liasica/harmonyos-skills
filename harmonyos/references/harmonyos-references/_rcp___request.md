@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___re
 title: Rcp_Request
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > C API > 结构体 > Rcp_Request
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7b5788f29b43c291fe102573ece4b0d923ccf4e4bb7f76cfb14c6cfc14c2b22b
 ---
 

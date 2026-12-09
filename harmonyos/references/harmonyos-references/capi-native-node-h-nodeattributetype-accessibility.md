@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: ArkUI_NodeAttributeType（无障碍相关属性）
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_node.h > ArkUI_NodeAttributeType（无障碍相关属性）
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:45+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:79a1ffe4111f9e39e83766af4470e789c1e3d7cb3a538c2de5cb1ec09dd49cb7
 ---
 

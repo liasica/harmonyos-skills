@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 焦点控制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 交互属性 > 焦点控制
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:32+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:8808053d3dd2105e38b264fb1e8e885c65124009279544e0cab349d025be57a4
+scraped_at: 2026-12-09T12:40:25+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b595c0ecc9a9389dc5656d73366dfc7bcb0d83d702440af9c000b369bd595633
 ---
 
 焦点控制用于管理组件的获焦能力和焦点移动行为，支持设置组件是否可获焦、默认焦点、点击获焦、焦点框样式、焦点组与获焦优先级、Tab键和方向键走焦顺序、走焦停留规则，以及通过接口主动请求焦点和自定义走焦逻辑，适用于键盘、遥控器等非触控交互场景，帮助提升复杂页面的焦点导航效率。
@@ -348,7 +348,7 @@ tabStop(isTabStop: boolean): T
 
 **描述走焦时的按键以及获焦组件**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/f6IBk9B8RjmhjtjKxY-Jfw/zh-cn_image_0000002797993446.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA26B4EC312F3C96DBC2D32DA1D38380E2D97B24190A32DC5E16AF1D0C247845)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4F-ApzSKQumghd_MQmuDlQ/zh-cn_image_0000002801148862.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C3077969EE4E31AA58328FB3D15D5A485384013B44070211A16DBE295E5C2E)
 
 如果当前焦点停留在button2上，按下Tab键将会走焦到Column3，再按下Tab键会循环走焦到button1。
 
@@ -536,23 +536,23 @@ struct FocusableExample {
 
 首次进入时，焦点默认在defaultFocus绑定的TextInput组件上：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/UK7A9TlwT0WlxVi3SP3nIA/zh-cn_image_0000002826633317.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BFDFE27EE5E4BD12108C7B27F5108A25D74A24CA16ADE61C626563FE674F9FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/V8xTnnzvRTGp2Ogl97ildQ/zh-cn_image_0000002829708717.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=958FDE82A4D1C218879DF575290B4DAC73E3AEB97B6B9D3E838065E5AF5ACAE5)
 
 首次按Tab键，焦点切换到tabIndex(1)的容器上，且自动走焦到内部第一个可获焦组件上：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/rBXl1Gk9R66XvRy5JGbwCQ/zh-cn_image_0000002826513377.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=47BD4DA785CE92CE4C415166DF237F67812D563E21ACE07F131C56763C2267F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/YqXhFEe7Q_SUe0049AxrLA/zh-cn_image_0000002829748663.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=E21D6AF3876F97AC788BF70AE63A6D9BD296A50D07755ECFAB9CB22DE059454E)
 
 第二次按Tab键，焦点切换到tabIndex(2)的容器上，且自动走焦到其内部的groupDefaultFocus绑定的组件上：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/oLu_gj0JQsKm01p8IAQabQ/zh-cn_image_0000002798153380.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F152CA804DF21F0495F14EC8D984ACDF4B28AE7A180F4EC1A3EB6D1AC2F11A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ppm5EpgmTrCgGiO5b-xlmQ/zh-cn_image_0000002801308808.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=705E9BC8C9FB7DB6E22B0A1FA1AB20850ED22C71271CB003429B3894C4B5ABAD)
 
 第三次按Tab键，焦点切换到tabIndex(3)的容器上，且自动走焦到内部配置了defaultFocus的组件上：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/DR_i7jkHTxGhw_EO24GPbw/zh-cn_image_0000002797993448.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E4A6C0247710FD3F9AA2B2F9F2A510AA92B14D88056D28EF70E14D7F68ADAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/GdMyjJjxTcqD3Va2_8qKMg/zh-cn_image_0000002801148864.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=C04B2CBA8694614C5C8942596C76D9073DE9397E0F25DE4DD29D785E96052281)
 
 点击绑定了focusOnTouch的组件，组件自身获焦，焦点框被清除，再按下Tab键后，显示焦点框：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/on2Yf5KyTCSNMhk-NeFs7A/zh-cn_image_0000002826633319.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E15D2B68348A1D5B7A7AD761889F9E4EA25508AFC95438D098CBF8E06A8DE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/EkRNzqMsS7yZJeXId2xYBQ/zh-cn_image_0000002829708719.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=39163F267A9BE2500F894C1B23B5B81327DEAABBA2332A4755B13A7DCBF2A6AD)
 
 ### 示例2（设置指定组件获焦）
 
@@ -633,15 +633,15 @@ struct RequestFocusExample {
 
 申请不存在的组件获焦：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/lXyVQz-WQYWL175M0cmylg/zh-cn_image_0000002826513379.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=057AD4A2E85E11A030490760C611C6C892EB7749D24C1B614C4E60CB09284BE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/6-dgmXNHTBSbIBkpNKYmMQ/zh-cn_image_0000002829748665.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=673D51048C994B729565879392B8B28C7CD9BD94445BCB33F6981AED0364DF1E)
 
 申请不可获焦的组件获焦：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s_O-vndSQieYCJfJ3RZhJA/zh-cn_image_0000002798153382.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEAEF8AF835F245D995627ADE64FA6CE32C8D209A25E7BE4032760373133417F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/C07wby58Sjq_-w4HnMW-Tw/zh-cn_image_0000002801308810.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=8606BE8D0F843B66C1D12FFFA1A9004A756DF2510A3BC9DA254FC6754C40D5BA)
 
 申请存在且可获焦的组件获焦：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/5CKxpdyrSD2dKDUj2INMeg/zh-cn_image_0000002797993450.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A1889AC78FFA840F8E3D413CD6EB42BB1BFB6715167E8EC1B40398F5F6D079C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/sJYOvy4rTqqKkrqiJZRl2w/zh-cn_image_0000002801148866.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F40044B20B3E84C3801604744532CDE5672E8B0D7809E510CE220C7842BDE92)
 
 ### 示例3（设置焦点框样式）
 
@@ -673,7 +673,7 @@ struct FocusBoxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/BxSEEnFcQs6-fxhaSUMMZQ/zh-cn_image_0000002826633321.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE37DD3A06239065E5B45C92B0D1EA8C9ADA416B0F450323EF880BC843278C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/_S8QqhzSRNGAN0Ck7jFjWQ/zh-cn_image_0000002829708721.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE855C5EED4858A43A41271662984C3EAE97F5F2062D0BEF4A605C0F9629B8E1)
 
 ### 示例4（设置焦点组走焦）
 
@@ -812,23 +812,23 @@ struct FocusableExample {
 
 首次按下Tab键时，焦点转移到容器1中绑定focusScopePriority的组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/EKXB1JJeRCWsos-XxUhqpg/zh-cn_image_0000002826513381.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCCE7F085D329142D5257484BAB82E7060670096C7D1BC0B1A62738C3BB22EAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/UJsXmcJeSLigm1VjPKkREA/zh-cn_image_0000002829748667.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=B498594EF85FF452874DD635A6291355C7DBCD558DBFCAD92807A3F4A1B7A1EF)
 
 继续按下Tab键，焦点转移到容器1下一个组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/PHmJmHNXR_uerHD39M3y8Q/zh-cn_image_0000002798153384.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCD57474CE394A6FD52648DD8ED4F7BBBAF2708E4B010A8671BBC356BE631FE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/TPl5UYg1TvuM6YxPWgy16Q/zh-cn_image_0000002801308812.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF01E7971CFFD51EFA4A901039ED0D88388A1C7263DCA53303CCA8B74FE8DBA)
 
 再次按下Tab键，焦点转移到容器1下一个组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/8OUlF4gvSdWBzxDagHY08Q/zh-cn_image_0000002797993452.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1AE98AF40023A7651303353852E6D0581139FD7443689D19742BCD0FDB146C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/3-iA9Y9SQOiSMh1Ix03yRg/zh-cn_image_0000002801148868.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CE5AB93448F965376F7193CE52E073C9C3EC5E3D36A00DEE5996E907E1F86DB)
 
 继续按下Tab键，焦点转移到容器2中配置了focusScopePriority的组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/gg_CQTcsSCuUbulq6bfPbw/zh-cn_image_0000002826633323.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE8510B849DA85A225BA7165D748C7EB4B0CD9E69699246FDC130B2880357F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/cPVISnZ8QCO-5Hl6yngB-Q/zh-cn_image_0000002829708723.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=52A462253013D694FDEFB6180A03C14F3CA327D55746695E1F570D4DBB1D7CCB)
 
 继续按下Tab键，焦点转移到容器1中名为Group1的组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/liIb1EEHRBiRE8Mnm1axEg/zh-cn_image_0000002826513383.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BB04106A4189D81E155F5DE9CC17BF3D3643848C473555CFA36335F61C2744C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/j8foPuN4Qcul0TSCVlwV7A/zh-cn_image_0000002829748669.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF3795FECA87BC04C005DB15F47049B7CDE69019036921559E3B11B34B8860B6)
 
 ### 示例5（设置Tab走焦停留）
 
@@ -902,23 +902,23 @@ struct TabStop {
 
 连续按下两次Tab键，焦点转移到button2上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Gl0zhuC7Riih49IhVbCajQ/zh-cn_image_0000002798153386.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F6DD197D047ECCB3FD87B541F1FC06CC2E8017155658758277F682FE353E32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/v-1CMTI6Tgms_95oy3INaA/zh-cn_image_0000002801308814.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6371F1E30FB8BD24E70D3C5124310830D7275E75EC336ECA4CA3B8F5C02D891)
 
 接着按下Tab键，焦点转移到配置了tabStop的组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/SksVoDSWSVKBl7p7dsvjyg/zh-cn_image_0000002797993454.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C05008D7F52697228FD4C1715E3C7F4DC9528EA61B06765230F29CF1324D2E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/_1KocPcZRluM-sIvbUSzpA/zh-cn_image_0000002801148870.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=C32F462FD733C546E3B644E81A56645C5DA9618D1B307A7895A0044C53466A6F)
 
 再按下Enter键，焦点转移至内部button3上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/oyqq-aMiTC-PB4pm-QS3bw/zh-cn_image_0000002826633325.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=54134EF221ED7731DB344AFF7A33F4FA72BFBB3C19A33AD104C92DB71DA16402)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/BEFBudS4TzmEe8tY0VG2mA/zh-cn_image_0000002829708725.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3773720DFE34E667E769105EAFEE1A2EA5A5B41A2406A1064BB732E58E9EF5D)
 
 再按下ESC键，焦点转移到配置了tabStop的组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/PfAmO2L0RFCULjcDM-xpog/zh-cn_image_0000002797993454.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=161430192601B294138F9E866DD32970CE9D371A0B97DEAE78258D1E560B624F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/MfrzhJqGT9i9oOio-tfioQ/zh-cn_image_0000002801148870.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD0D3528BF563A49D46D938BCFD9F5CCA34929739158D5CE862BB9F53208E02E)
 
 再按下Tab键，焦点循环走焦到button1上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/QM6DQbJPSXig79F7ch-N3g/zh-cn_image_0000002826513385.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=191B7CC581C95E97195CAD1B106F79497B14E030A1A6ECD79D8FFD62BF0E0E09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/OUOsX3FLQYywMWggSPtAiA/zh-cn_image_0000002829748671.png?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD04CC4A7789D7F4BFF259C6641908A15A8273C4BBAD3FAEEBEC7E4D04608E9F)
 
 ### 示例6（设置自定义走焦）
 
@@ -979,4 +979,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/9khqEj5UTOeoprFu-gDgXQ/zh-cn_image_0000002798153388.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C5B28501A1023DBF156447DBA822A7DC30FCBB8A9AA5C285064DB0B9A61500)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/LailhUC1TbWaN6L7LmxHhg/zh-cn_image_0000002801308816.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D6AE0C52FFB1CDA95A97492EC01F0FB8134F03FBF5CDAEE9A7CF0E0C5FD20E1)

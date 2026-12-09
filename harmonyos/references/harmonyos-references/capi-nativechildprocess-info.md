@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: OH_AbilityRuntime_ChildProcessInfo*
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > C API > 结构体 > OH_AbilityRuntime_ChildProcessInfo*
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:37+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:52+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a376f4742fee9c501b6c988919ada512162fb3e2e53f0cc5d40b37334f58798b
 ---
 

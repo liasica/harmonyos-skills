@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.reminderAgent (后台代理提醒)"
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > ArkTS API > 已停止维护的接口 > @ohos.reminderAgent (后台代理提醒)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:53:11+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:41:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b89497ded7497ec21c5be306d9218d58f23cdc84a137966da93337c04ae378a2
 ---
 

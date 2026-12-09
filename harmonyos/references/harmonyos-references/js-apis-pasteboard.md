@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.pasteboard (剪贴板)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 数据文件处理 > @ohos.pasteboard (剪贴板)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:36+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0bff2f9c022e62cba60c4c8a77c411015d2f1517a5fdff4e73704cfdb97b0c2a
 ---
 

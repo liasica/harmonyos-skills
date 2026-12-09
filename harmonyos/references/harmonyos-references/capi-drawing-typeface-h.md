@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_typeface.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_typeface.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:44+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:43:33+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:77279ddcd5520c4dcd2d831e4c587cbc7d9d9be19e7957604312d6a174d76f87
 ---
 

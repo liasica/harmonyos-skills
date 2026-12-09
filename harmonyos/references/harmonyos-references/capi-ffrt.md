@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ffrt
 title: FFRT
 breadcrumb: API参考 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > C API > 模块 > FFRT
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:32+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1fba9caa1075ebe04d87211b58bcc72f7a4f8a923ca4368220709aee3dac4172
 ---
 

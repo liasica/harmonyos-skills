@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-native-
 title: 新增关键资产(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(C/C++) > 新增关键资产(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2bee50e7e232ae9fbf9d8afad08f5caa62648068a7eb49450d8445dcc992c953
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6ef45fb721521fb6d8fcaad01e3a31b2237089b521cdab9242b22ac60b1d6408
 ---
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产新增接口的详细说明：[OH\_Asset\_Add](../harmonyos-references/capi-asset-api-h.md#oh_asset_add)。
+开发者可以查阅API文档，获取关键资产新增接口的详细说明：[OH\_Asset\_Add()](../harmonyos-references/capi-asset-api-h.md#oh_asset_add)。
 
 在新增关键资产时，关键资产属性的内容参数如下表所示：
 

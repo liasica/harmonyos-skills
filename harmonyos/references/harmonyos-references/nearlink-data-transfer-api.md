@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/nearlink-
 title: dataTransfer（星闪数传能力）
 breadcrumb: API参考 > 系统 > 网络 > NearLink Kit（星闪服务） > ArkTS API > dataTransfer（星闪数传能力）
 category: harmonyos-references
-scraped_at: 2026-10-17T06:46:43+08:00
-doc_updated_at: 2026-10-16
+scraped_at: 2026-12-09T12:42:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d6545b58514cbb892cd8db0be86f50c90e93301b4b667834054e7ea0feb5b506
 ---
 

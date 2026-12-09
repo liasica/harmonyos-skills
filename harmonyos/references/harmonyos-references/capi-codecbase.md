@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-code
 title: CodecBase
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 模块 > CodecBase
 category: harmonyos-references
-scraped_at: 2026-09-10T06:28:06+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:82cc4499452e7e46e9558e27802114e8bd436ade7afee343e0bf822bc7fa330b
+scraped_at: 2026-12-09T12:42:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:eb342ccf8495b6222ea140d7e3e47e04a6d9ed78dcd82074eaed789a1cd9fa69
 ---
 
 ## 概述
@@ -183,6 +183,7 @@ CodecBase模块提供用于音视频封装、解封装、编解码基础功能�
 | OH\_MD\_KEY\_VIDEO\_DECODER\_OUTPUT\_IN\_DECODING\_ORDER | 解码器输出模式的键值。值类型为int32\_t，取值为0或1。1表示解码器按解码顺序输出帧；0表示解码器按显示顺序输出帧，默认值为0。该键是可选的，仅用于视频解码，且仅可在Configure阶段使用。设置该键前，可通过[OH\_AVCapability\_IsFeatureSupported](capi-native-avcapability-h.md#oh_avcapability_isfeaturesupported)接口和枚举值[OH\_AVCapabilityFeature](capi-native-avcapability-h.md#oh_avcapabilityfeature).VIDEO\_DECODER\_OUTPUT\_IN\_DECODING\_ORDER查询是否支持该特性。如果视频解码不支持该特性，通过[OH\_VideoDecoder\_Configure](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_configure)接口设置该键将返回AV\_ERR\_INVALID\_VAL。  **起始版本：** 26.0.0 |
 | OH\_MD\_KEY\_VIDEO\_ENCODER\_MAX\_FRAME\_DELAY\_COUNT | 视频编码器在输出压缩帧前允许缓存的最大帧数的键值。值类型为int32\_t，取值范围为[1，5]。该键是可选的，仅用于视频编码，且仅可在Configure阶段使用。取值在[1，5]区间内时可正常生效；若超出该范围（小于1或大于5），调用[OH\_VideoEncoder\_Configure](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_configure)接口会返回AV\_ERR\_INVALID\_VAL。  **起始版本：** 26.0.0 |
 | OH\_MD\_KEY\_VIDEO\_ENCODER\_REPEAT\_HEADER\_BEFORE\_SYNC\_FRAMES | 码流同步帧前置参数集的键值。值类型为int32\_t，取值为0或1，1表示使能，0表示不使能，默认值为0。该键是可选的，仅用于视频编码，且仅可在Configure阶段使用。开启后，编码器会在每个同步帧前插入前置参数集数据（例如H.264/H.265格式对应的SPS、PPS）。  **起始版本：** 26.0.0 |
+| OH\_MD\_KEY\_VIDEO\_SET\_DMABUF\_NAME\_SUFFIX | 设置视频编解码器DMABUF名称后缀的键，值类型为字符串。  后缀使用英文冒号:作为分隔符，拼接在编解码器内部DMABUF名称之后。最终的DMABUF名称格式为：{系统自定义字符串}:{后缀}。  后缀值的约束条件如下：  1. 仅允许ASCII可打印字符，若后缀包含任何非ASCII字符、空格、换行、制表符或其他不可见（控制）字符，将返回AV\_ERR\_INVALID\_VAL。  2. 后缀必须至少包含一个非数字字符，否则将返回AV\_ERR\_INVALID\_VAL。  该键是可选项，未设置时DMABUF名称保持不变。可通过[OH\_VideoDecoder\_Configure()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_configure)或[OH\_VideoEncoder\_Configure()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_configure)进行配置。  **起始版本：** 26.0.1 |
 
 ### 音频专有的键值对
 

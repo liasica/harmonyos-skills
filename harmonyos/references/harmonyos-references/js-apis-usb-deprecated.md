@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.usb (USB管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 已停止维护的接口 > @ohos.usb (USB管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:55+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4b0dc6bb212ca453a978a7ec76e63755aae9fc8593f48dc6bf40d9bdf123feee
 ---
 

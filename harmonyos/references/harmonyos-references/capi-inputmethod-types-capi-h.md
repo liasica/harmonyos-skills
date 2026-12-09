@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-inpu
 title: inputmethod_types_capi.h
 breadcrumb: API参考 > 应用框架 > IME Kit（输入法开发服务） > C API > 头文件 > inputmethod_types_capi.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:36+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:32+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cc09011c9ecd9b599514074d06e538e0f1c71283547b87a69a491ed4e020d13c
 ---
 

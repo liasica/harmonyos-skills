@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-
 title: net_trafficfilter.h
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 头文件 > net_trafficfilter.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:42+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:182592c8664ed81f821b93d12ead46a05a4f65f43f2438e969cb8a48e5973060
 ---
 

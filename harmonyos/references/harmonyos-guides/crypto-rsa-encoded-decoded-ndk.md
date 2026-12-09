@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-en
 title: 使用RSA私钥进行编码解码(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用RSA私钥进行编码解码(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:39+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:8ae283f45b138ddc6437d3acadbae6e7d118121f5a2c727aab75581bae9ea56e
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:e05a41e109849b8f31979d3a968dd62ab98d8b7f73aafc1e253e7a4adf5d8c6c
 ---
 
 ## 在CMake脚本中链接相关动态库
@@ -16,93 +16,92 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 **编码**
 
-1. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)、[OH\_CryptoAsymKeyGenerator\_Generate](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)，生成RSA密钥类型为RSA2048、素数个数为2的非对称密钥对（keyPair）。keyPair对象中包括公钥PubKey、私钥PriKey。
+1. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)、[OH\_CryptoAsymKeyGenerator\_Generate()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)，生成RSA密钥类型为RSA2048、素数个数为2的非对称密钥对（keyPair）。keyPair对象中包括公钥PubKey、私钥PriKey。
 
    如何生成RSA非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)和[随机生成非对称密钥对(C/C++)](crypto-generate-asym-key-pair-randomly-ndk.md)理解。参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
-2. 调用[OH\_CryptoPrivKeyEncodingParams\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_create)创建参数对象（params），并通过[OH\_CryptoPrivKeyEncodingParams\_SetParam](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)设置加密算法和密码。
-3. 调用[OH\_CryptoPrivKey\_Encode](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoprivkey_encode)，传入参数CRYPTO\_PEM/CRYPTO\_DER、PKCS1/PKCS8和参数对象（params）生成编码后的私钥字符串。
+2. 调用[OH\_CryptoPrivKeyEncodingParams\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_create)创建参数对象（params），并通过[OH\_CryptoPrivKeyEncodingParams\_SetParam()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoprivkeyencodingparams_setparam)设置加密算法和密码。
+3. 调用[OH\_CryptoPrivKey\_Encode()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoprivkey_encode)，传入参数CRYPTO\_PEM/CRYPTO\_DER、PKCS1/PKCS8和参数对象（params）生成编码后的私钥字符串。
 
 **解码**
 
-1. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)生成RSA非对称密钥生成器keyGen。
+1. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)生成RSA非对称密钥生成器keyGen。
 
    如何生成RSA非对称密钥对，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：RSA](crypto-key-generation-conversion.md#rsa)。
-2. 调用[OH\_CryptoAsymKeyGenerator\_SetPassword](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_setpassword)，传入编码口令。
-3. 调用[OH\_CryptoAsymKeyGenerator\_Convert](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入参数CRYPTO\_PEM和编码后的私钥字符串，返回RSA密钥对。
+2. 调用[OH\_CryptoAsymKeyGenerator\_SetPassword()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_setpassword)，传入编码口令。
+3. 调用[OH\_CryptoAsymKeyGenerator\_Convert()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)，传入参数CRYPTO\_PEM和编码后的私钥字符串，返回RSA密钥对。
 
 * 编码示例：
 
-```
-#include "CryptoArchitectureKit/crypto_architecture_kit.h"
-#include "file.h"
+  ```
+  #include "CryptoArchitectureKit/crypto_architecture_kit.h"
+  #include "file.h"
 
-static OH_Crypto_ErrCode SetParams(OH_CryptoPrivKeyEncodingParams *params)
-{
-    Crypto_DataBlob password = {(uint8_t *)"1234567890", 10};
-    Crypto_DataBlob cipher = {(uint8_t *)"AES-128-CBC", 11};
-    OH_Crypto_ErrCode ret = OH_CryptoPrivKeyEncodingParams_SetParam(params,
-        CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR, &password);
-    if (ret != CRYPTO_SUCCESS) {
-        return ret;
-    }
-    ret = OH_CryptoPrivKeyEncodingParams_SetParam(params, CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR, &cipher);
-    if (ret != CRYPTO_SUCCESS) {
-        return ret;
-    }
-    return CRYPTO_SUCCESS;
-}
+  static OH_Crypto_ErrCode SetParams(OH_CryptoPrivKeyEncodingParams *params)
+  {
+      Crypto_DataBlob password = {(uint8_t *)"1234567890", 10};
+      Crypto_DataBlob cipher = {(uint8_t *)"AES-128-CBC", 11};
+      OH_Crypto_ErrCode ret = OH_CryptoPrivKeyEncodingParams_SetParam(params,
+          CRYPTO_PRIVATE_KEY_ENCODING_PASSWORD_STR, &password);
+      if (ret != CRYPTO_SUCCESS) {
+          return ret;
+      }
+      ret = OH_CryptoPrivKeyEncodingParams_SetParam(params, CRYPTO_PRIVATE_KEY_ENCODING_SYMMETRIC_CIPHER_STR, &cipher);
+      if (ret != CRYPTO_SUCCESS) {
+          return ret;
+      }
+      return CRYPTO_SUCCESS;
+  }
 
-OH_Crypto_ErrCode doTestPriKeyPkcs1Encoded()
-{
-    OH_CryptoAsymKeyGenerator *keyGen = nullptr;
-    OH_Crypto_ErrCode ret = OH_CryptoAsymKeyGenerator_Create("RSA2048", &keyGen);
-    if (ret != CRYPTO_SUCCESS) {
-        return ret;
-    }
-    OH_CryptoKeyPair *keyPair = nullptr;
-    ret = OH_CryptoAsymKeyGenerator_Generate(keyGen, &keyPair);
-    if (ret != CRYPTO_SUCCESS) {
-        OH_CryptoAsymKeyGenerator_Destroy(keyGen);
-        return ret;
-    }
+  OH_Crypto_ErrCode DoTestPriKeyPkcs1Encoded()
+  {
+      OH_CryptoAsymKeyGenerator *keyGen = nullptr;
+      OH_Crypto_ErrCode ret = OH_CryptoAsymKeyGenerator_Create("RSA1024", &keyGen);
+      if (ret != CRYPTO_SUCCESS) {
+          return ret;
+      }
+      OH_CryptoKeyPair *keyPair = nullptr;
+      ret = OH_CryptoAsymKeyGenerator_Generate(keyGen, &keyPair);
+      if (ret != CRYPTO_SUCCESS) {
+          OH_CryptoAsymKeyGenerator_Destroy(keyGen);
+          return ret;
+      }
 
-    OH_CryptoPrivKey *privKey = OH_CryptoKeyPair_GetPrivKey(keyPair);
-    if (privKey == nullptr) {
-        OH_CryptoKeyPair_Destroy(keyPair);
-        OH_CryptoAsymKeyGenerator_Destroy(keyGen);
-        return CRYPTO_OPERTION_ERROR;
-    }
-    OH_CryptoPrivKeyEncodingParams *params = nullptr;
-    ret = OH_CryptoPrivKeyEncodingParams_Create(&params);
-    if (ret != CRYPTO_SUCCESS) {
-        OH_CryptoKeyPair_Destroy(keyPair);
-        OH_CryptoAsymKeyGenerator_Destroy(keyGen);
-        return ret;
-    }
-    ret = SetParams(params);
-    if (ret != CRYPTO_SUCCESS) {
-        OH_CryptoPrivKeyEncodingParams_Destroy(params);
-        OH_CryptoKeyPair_Destroy(keyPair);
-        OH_CryptoAsymKeyGenerator_Destroy(keyGen);
-        return ret;
-    }
+      OH_CryptoPrivKey *privKey = OH_CryptoKeyPair_GetPrivKey(keyPair);
+      if (privKey == nullptr) {
+          OH_CryptoKeyPair_Destroy(keyPair);
+          OH_CryptoAsymKeyGenerator_Destroy(keyGen);
+          return CRYPTO_OPERTION_ERROR;
+      }
+      OH_CryptoPrivKeyEncodingParams *params = nullptr;
+      ret = OH_CryptoPrivKeyEncodingParams_Create(&params);
+      if (ret != CRYPTO_SUCCESS) {
+          OH_CryptoKeyPair_Destroy(keyPair);
+          OH_CryptoAsymKeyGenerator_Destroy(keyGen);
+          return ret;
+      }
+      ret = SetParams(params);
+      if (ret != CRYPTO_SUCCESS) {
+          OH_CryptoPrivKeyEncodingParams_Destroy(params);
+          OH_CryptoKeyPair_Destroy(keyPair);
+          OH_CryptoAsymKeyGenerator_Destroy(keyGen);
+          return ret;
+      }
 
-    Crypto_DataBlob pemData = {0};
-    ret = OH_CryptoPrivKey_Encode(privKey, CRYPTO_PEM, "PKCS1", params, &pemData);
-    if (ret != CRYPTO_SUCCESS) {
-        OH_CryptoPrivKeyEncodingParams_Destroy(params);
-        OH_CryptoKeyPair_Destroy(keyPair);
-        OH_CryptoAsymKeyGenerator_Destroy(keyGen);
-        return ret;
-    }
-    OH_Crypto_FreeDataBlob(&pemData);
-    OH_CryptoPrivKeyEncodingParams_Destroy(params);
-    OH_CryptoKeyPair_Destroy(keyPair);
-    OH_CryptoAsymKeyGenerator_Destroy(keyGen);
-    return ret;
-}
-```
-
+      Crypto_DataBlob pemData = {0};
+      ret = OH_CryptoPrivKey_Encode(privKey, CRYPTO_PEM, "PKCS1", params, &pemData);
+      if (ret != CRYPTO_SUCCESS) {
+          OH_CryptoPrivKeyEncodingParams_Destroy(params);
+          OH_CryptoKeyPair_Destroy(keyPair);
+          OH_CryptoAsymKeyGenerator_Destroy(keyGen);
+          return ret;
+      }
+      OH_Crypto_FreeDataBlob(&pemData);
+      OH_CryptoPrivKeyEncodingParams_Destroy(params);
+      OH_CryptoKeyPair_Destroy(keyPair);
+      OH_CryptoAsymKeyGenerator_Destroy(keyGen);
+      return ret;
+  }
+  ```
 * 解码示例：
 
   ```
@@ -110,7 +109,7 @@ OH_Crypto_ErrCode doTestPriKeyPkcs1Encoded()
   #include <string>
   #include "file.h"
 
-  OH_Crypto_ErrCode doTestPriKeyPkcs1Decoded()
+  OH_Crypto_ErrCode DoTestPriKeyPkcs1Decoded()
   {
       std::string priKeyPkcs1EncodingStr =
           "-----BEGIN RSA PRIVATE KEY-----\n"
@@ -132,7 +131,7 @@ OH_Crypto_ErrCode doTestPriKeyPkcs1Encoded()
           "-----END RSA PRIVATE KEY-----\n";
 
       OH_CryptoAsymKeyGenerator *keyGen = nullptr;
-      OH_Crypto_ErrCode ret = OH_CryptoAsymKeyGenerator_Create("RSA2048", &keyGen);
+      OH_Crypto_ErrCode ret = OH_CryptoAsymKeyGenerator_Create("RSA1024", &keyGen);
       if (ret != CRYPTO_SUCCESS) {
           return ret;
       }

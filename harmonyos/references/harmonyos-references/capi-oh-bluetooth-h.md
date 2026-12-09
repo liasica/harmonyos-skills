@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-b
 title: oh_bluetooth.h
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > C API > 头文件 > oh_bluetooth.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:51+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2314dd9015b98d283cf628ab7321f4245b36dfd9a73c1d2414f317a245f07606
 ---
 

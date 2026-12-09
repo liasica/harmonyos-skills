@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.accessibility.GesturePath (手势路径)"
 breadcrumb: API参考 > 应用框架 > Accessibility Kit（无障碍服务） > ArkTS API > @ohos.accessibility.GesturePath (手势路径)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:38+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5f7e3afe069d90aef635ef30fe1fd15920a5772bba557a54c39bfbfe900ba610
 ---
 

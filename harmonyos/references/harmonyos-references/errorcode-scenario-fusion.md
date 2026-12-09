@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS组件错误码
 breadcrumb: API参考 > 应用服务 > Scenario Fusion Kit（融合场景服务） > ArkTS组件 > ArkTS组件错误码
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:41+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:37385453a50210eff6ae7d8cc24595fe5a3d6f84dafa354119f6fbea7f2853be
 ---
 

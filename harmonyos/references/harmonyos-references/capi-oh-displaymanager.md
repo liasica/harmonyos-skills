@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-d
 title: OH_DisplayManager
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 模块 > OH_DisplayManager
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7360d746aedc94c711a32cc1c6dda26aed6a033f54bfd6e22d4b5f38553a411d
 ---
 

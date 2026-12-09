@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-concurre
 title: Function Flow Runtime任务伙伴(C++)
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime开发样例(C++) > Function Flow Runtime任务伙伴(C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:56+08:00
+scraped_at: 2026-12-09T12:38:06+08:00
 doc_updated_at: 2026-08-07
-content_hash: sha256:de45785f269329ecd4905feab1a8435db1cebadabc51340b29a49bf616c8d77b
+content_hash: sha256:a54f44f7d0ae626103fd0775e938502a5acd8e5b4207c047c65dcdda16355175
 ---
 
 ## 概述
@@ -17,7 +17,7 @@ content_hash: sha256:de45785f269329ecd4905feab1a8435db1cebadabc51340b29a49bf616c
 
 为解决以上问题，Job Partner并发范式应运而生。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/a5RhddHIQwSDrpTxpSV99w/zh-cn_image_0000002798152110.png?HW-CC-KV=V1&HW-CC-Date=20261201T091956Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD4C111CE570B7F978206E276C5C1781D61C1835AA6998D56144EAC684C28E54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/NSx79gA5R6ebADvQjbKHcQ/zh-cn_image_0000002801307526.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=E051F99095C682D8B0617BFF33975C54B98F6423A86725BB41F4D09044293592)
 
 Job Partner并发范式中定义原先的线程为master线程，并支持动态管理partner线程（伙伴线程）。它有两个特性：
 

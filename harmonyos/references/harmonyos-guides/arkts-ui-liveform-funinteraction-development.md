@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-live
 title: 趣味交互类型互动卡片开发指导
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > 互动卡片开发 > 趣味交互类型互动卡片开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:33+08:00
+scraped_at: 2026-12-09T12:37:45+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:aad446e7b3782d108d1b0de558319e14013f76bb7e8c657ce23610008c259a8d
+content_hash: sha256:d53be27df10be9226701131c3e3bb89470973479ed6c06be8dcb957b0edb6c22
 ---
 
 从API version 20开始，支持趣味交互类型互动卡片。当前仅支持基于[快游戏](../doccenter-games/games-quickgame-interact-card-0000002317894952.md)开发的卡片小游戏，互动卡片默认处于非激活态，当用户点击卡片时，卡片切换为激活态，并开始游戏。在游戏过程中，用户可以点击“暂停”按钮进入暂停态。在暂停态，用户可以通过“继续游戏”和“停止游戏”按钮选择返回激活态继续游戏，或者结束游戏。
@@ -20,7 +20,7 @@ content_hash: sha256:aad446e7b3782d108d1b0de558319e14013f76bb7e8c657ce23610008c2
 
 **图1** 趣味交互类型互动卡片激活态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/-Avyah4BRc-fMkbzBBRjYA/zh-cn_image_0000002798151892.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4443E278A5E98E4E0D0857F07BA57F6771078DDF23CC709185FDFFEC817B68E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/sMN9ojfnSKGm8GmZQSBGhw/zh-cn_image_0000002801307306.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2D2D75C6F440CF2549890B2BFB8EDFE5973FBF5B721171C2098CE4453272B8B)
 
 ### 暂停态
 
@@ -28,7 +28,7 @@ content_hash: sha256:aad446e7b3782d108d1b0de558319e14013f76bb7e8c657ce23610008c2
 
 **图2** 趣味交互类型互动卡片暂停态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/dnB-FQoRR_qWxnxeUZs-Bw/zh-cn_image_0000002797991964.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=69DA04DF714649384F986ACBCF2C8B03B7B60E45E0C6B91B21131518EB6A3D11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/jycZQbUqTqWpw8z72hhteQ/zh-cn_image_0000002801147360.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=95A1C7FDAF93B6D0170E6C0A70A17A631440513A8242BD496CB6D7FA6A226993)
 
 ### 非激活态
 
@@ -36,7 +36,7 @@ content_hash: sha256:aad446e7b3782d108d1b0de558319e14013f76bb7e8c657ce23610008c2
 
 **图3** 趣味交互类型互动卡片非激活态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/DYIam7CXTYaVmQdWoneSbw/zh-cn_image_0000002826631833.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=5895C12EBD62596A7B8AE61F6FC954D70E8E1CD9C732CC0F292A5210D618915F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/vMksbSOMTk2w4TwS6cwDtg/zh-cn_image_0000002829707219.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=683F55F9C64888DA3F1F2568F7BFB230887FF198269C399BBF418F7C5E58AE12)
 
 ## 约束与限制
 

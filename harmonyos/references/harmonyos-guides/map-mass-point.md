@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-mass-poin
 title: 海量点图层
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 海量点图层
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:41+08:00
+scraped_at: 2026-12-09T12:38:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:763b436dc5280ff948f491ebfc721cd7650c0b49280479e6797638a1d6ef988f
+content_hash: sha256:0c91ecf2a439ac350321b0cacc1ce28dbc51bb8e8c9536f723bf4ec59dc43542
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:763b436dc5280ff948f491ebfc721cd7650c0b49280479e6797638a1d6e
 
 6.0.0(20)开始，支持海量点图层功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LNh30S_FRYG_NMOy2IoY9Q/zh-cn_image_0000002798152804.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092041Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B846D0E1145E102B96F58FFC87444A7F5C14EB5B36C1567C0FDD19A6D314E52 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/k5EbigkxQzSxOyBLHU8jdQ/zh-cn_image_0000002801308234.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043846Z&HW-CC-Expire=31536000000&HW-CC-Sign=11DD0F119B441ECDBEEE5EB07262653CCC783C03941C1076C8EA31E1935FD80B "单击放大")
 
 ## 接口说明
 

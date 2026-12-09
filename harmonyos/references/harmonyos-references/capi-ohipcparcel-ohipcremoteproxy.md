@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohip
 title: OHIPCRemoteProxy
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 结构体 > OHIPCRemoteProxy
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:55+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f1d4433e8a23705426c25599d156e4f84d19907bfda247270f185e3c2f4cf96d
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.ChildProcess (子进程基类)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.ChildProcess (子进程基类)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:51:41+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:39:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1b0f65963eb6277dd35661eeb19810a72272629513f274888a3c75b01458e604
 ---
 

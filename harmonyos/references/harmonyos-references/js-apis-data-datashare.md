@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.dataShare (数据共享)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.dataShare (数据共享)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:58+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:39:55+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fb0d8d125d4e382119912a276507b7477d99349b8553cf92f1b7e67716557a8e
 ---
 

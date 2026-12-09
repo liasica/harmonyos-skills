@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-oh-packag
 title: oh-package.json5
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > oh-package.json5
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:26+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:0a93d7ff83c3ea4d22fb937eff04053173ff83b19c59c2cd9eeb20e1d057a3dd
+scraped_at: 2026-12-09T12:39:27+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6431f2a12e8a660abeecb565f48a15999a7fd07ba66c9dd302640de8295023c6
 ---
 
 从OHPM 5.0.0版本开始，支持区分工程级与模块级oh-package.json5配置。其中：
@@ -666,7 +666,7 @@ OHPM客户端在1.7.0版本开始支持使用overrideDependencyMap机制重写�
 
 * 配置格式
 
-  projectPackageJson:<project\_root>=<config\_path>, 其中 projectPackageJson:<project\_root> 部分视做key, config\_path 部分视做value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
+  projectPackageJson:<project\_root>=<config\_path>, 其中 projectPackageJson:<project\_root> 部分视作key, config\_path 部分视作value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
 * 配置示例
 
   projectPackageJson:D:\test\TestProject=projectPackageJson.json5

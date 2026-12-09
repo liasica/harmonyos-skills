@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/core-vision-t
 title: 通过文本搜索图片
 breadcrumb: 指南 > AI > Core Vision Kit（基础视觉服务） > 通过文本搜索图片
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:56+08:00
+scraped_at: 2026-12-09T12:39:00+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:0919f9cff790b48aa52eac57b33b32a496a48ffe6914425f27210022b6900bc0
+content_hash: sha256:36997ce3eca8c2082ed58720e5572bccf45fceee7721255f580a4d48f90afd0c
 ---
 
 ## 适用场景
@@ -14,7 +14,7 @@ content_hash: sha256:0919f9cff790b48aa52eac57b33b32a496a48ffe6914425f27210022b69
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/c8glrUUPTb28HoUcr20BDQ/zh-cn_image_0000002826513077.png?HW-CC-KV=V1&HW-CC-Date=20261201T092056Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1486030DBF6CBA5A3062597382642B6F078A3756A7245096CCDFF9F47C6DA83 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/kEOfaHmDTEmtp7YJ4w8hqw/zh-cn_image_0000002829748365.png?HW-CC-KV=V1&HW-CC-Date=20261209T043900Z&HW-CC-Expire=31536000000&HW-CC-Sign=F820FC9FFF97182B27B354C183939DF544DE738C7323B203D0BB123891D29500 "单击放大")
 
 ## 开发步骤
 

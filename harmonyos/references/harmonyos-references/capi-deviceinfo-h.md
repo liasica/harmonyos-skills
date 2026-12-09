@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-devi
 title: deviceinfo.h
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 头文件 > deviceinfo.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:57+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:772b52058fcb4b3cde4cc70173d38221c90dd6d5ed4ce64e5b031373628a6e94
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-encryp
 title: 使用ECIES混合加解密(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用ECIES混合加解密(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e3dbe5ea748949df2438bc22930c2316f880aa866d238b6c0032e83147fa8852
+scraped_at: 2026-12-09T12:37:51+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:dfc000e7c264af30f854c9b5664f040d92e7345b748c3dff4c6809f783377ad3
 ---
 
 从API版本26.0.0开始，支持ECIES算法，ECIES是一种基于椭圆曲线密码学的加密算法。
@@ -27,13 +27,13 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ### 加密
 
-1. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)和[OH\_CryptoAsymKeyGenerator\_Generate](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)，使用ECC算法生成密钥对。
-2. 调用[OH\_CryptoKeyAgreement\_Create](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_create)和[OH\_CryptoKeyAgreement\_GenerateSecret](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
-3. X963KDF密钥派生，调用[OH\_CryptoKdf\_Create](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_create)和[OH\_CryptoKdf\_Derive](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_derive)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
-4. 调用[OH\_CryptoSymCipher\_Create](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成加密操作。
-5. 调用[OH\_CryptoSymCipher\_Init](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO\_ENCRYPT\_MODE），指定加密密钥（OH\_CryptoSymKey），初始化加密Cipher实例。
-6. 调用[OH\_CryptoSymCipher\_Update](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（明文），获取加密后的数据。
-7. 调用[OH\_CryptoSymCipher\_Final](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取authTag。
+1. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)和[OH\_CryptoAsymKeyGenerator\_Generate()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)，使用ECC算法生成密钥对。
+2. 调用[OH\_CryptoKeyAgreement\_Create()](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_create)和[OH\_CryptoKeyAgreement\_GenerateSecret()](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
+3. X963KDF密钥派生，调用[OH\_CryptoKdf\_Create()](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_create)和[OH\_CryptoKdf\_Derive()](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_derive)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
+4. 调用[OH\_CryptoSymCipher\_Create()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成加密操作。
+5. 调用[OH\_CryptoSymCipher\_Init()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为加密（CRYPTO\_ENCRYPT\_MODE），指定加密密钥（OH\_CryptoSymKey），初始化加密Cipher实例。
+6. 调用[OH\_CryptoSymCipher\_Update()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（明文），获取加密后的数据。
+7. 调用[OH\_CryptoSymCipher\_Final()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取authTag。
 
    **说明** 
 
@@ -41,13 +41,13 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ### 解密
 
-1. 调用[OH\_CryptoAsymKeyGenerator\_Create](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)和[OH\_CryptoAsymKeyGenerator\_Generate](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)，使用ECC算法生成密钥对。
-2. 调用[OH\_CryptoKeyAgreement\_Create](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_create)和[OH\_CryptoKeyAgreement\_GenerateSecret](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
-3. X963KDF密钥派生，调用[OH\_CryptoKdf\_Create](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_create)和[OH\_CryptoKdf\_Derive](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_derive)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
-4. 调用[OH\_CryptoSymCipher\_Create](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成解密操作。
-5. 调用[OH\_CryptoSymCipher\_Init](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO\_DECRYPT\_MODE），指定解密密钥（OH\_CryptoSymKey），初始化解密Cipher实例。
-6. 调用[OH\_CryptoSymCipher\_Update](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（密文）。
-7. 调用[OH\_CryptoSymCipher\_Final](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取解密数据。
+1. 调用[OH\_CryptoAsymKeyGenerator\_Create()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_create)和[OH\_CryptoAsymKeyGenerator\_Generate()](../harmonyos-references/capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_generate)，使用ECC算法生成密钥对。
+2. 调用[OH\_CryptoKeyAgreement\_Create()](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_create)和[OH\_CryptoKeyAgreement\_GenerateSecret()](../harmonyos-references/capi-crypto-key-agreement-h.md#oh_cryptokeyagreement_generatesecret)，基于本端的私钥（KeyPair.priKey）与对端的公钥（KeyPair.pubKey）进行密钥协商，返回共享密钥。
+3. X963KDF密钥派生，调用[OH\_CryptoKdf\_Create()](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_create)和[OH\_CryptoKdf\_Derive()](../harmonyos-references/capi-crypto-kdf-h.md#oh_cryptokdf_derive)，基于协商的共享密钥（Secret）进行密钥派生，返回派生后的密钥。
+4. 调用[OH\_CryptoSymCipher\_Create()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_create)，指定字符串参数'AES128|GCM'，创建对称密钥类型为AES128、分组模式为GCM的Cipher实例，用于完成解密操作。
+5. 调用[OH\_CryptoSymCipher\_Init()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_init)，设置模式为解密（CRYPTO\_DECRYPT\_MODE），指定解密密钥（OH\_CryptoSymKey），初始化解密Cipher实例。
+6. 调用[OH\_CryptoSymCipher\_Update()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_update)，更新数据（密文）。
+7. 调用[OH\_CryptoSymCipher\_Final()](../harmonyos-references/capi-crypto-sym-cipher-h.md#oh_cryptosymcipher_final)，获取解密数据。
 
 ### 示例代码
 
@@ -231,7 +231,16 @@ OH_Crypto_ErrCode Decrypt(CryptoContext *ctx, Crypto_DataBlob *cipherText, Crypt
         OH_CryptoSymCipherParams_Destroy(params);
         return ret;
     }
-    ret = OH_CryptoSymCipher_Final(decCtx, cipherText, plainText);
+    ret = OH_CryptoSymCipher_Update(decCtx, cipherText, plainText);
+    if (ret != CRYPTO_SUCCESS) {
+        OH_CryptoSymCipher_Destroy(decCtx);
+        OH_CryptoSymCipherParams_Destroy(params);
+        return ret;
+    }
+    // 解密数据已通过update传入，此处data传入null。
+    Crypto_DataBlob finalOut = { .data = nullptr, .len = 0 };
+    ret = OH_CryptoSymCipher_Final(decCtx, nullptr, &finalOut);
+    OH_Crypto_FreeDataBlob(&finalOut);
     OH_CryptoSymCipher_Destroy(decCtx);
     OH_CryptoSymCipherParams_Destroy(params);
     return ret;
@@ -252,7 +261,7 @@ void CleanupContext(CryptoContext *ctx)
 }
 } // namespace ECIES
 
-OH_Crypto_ErrCode doNativeTest()
+OH_Crypto_ErrCode DoNativeTest()
 {
     ECIES::CryptoContext ctxA = {};
     ECIES::CryptoContext ctxB = {};

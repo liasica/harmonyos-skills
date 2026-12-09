@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/neural-networ
 title: Neural Network Runtime Kit简介
 breadcrumb: 指南 > AI > Neural Network Runtime Kit（Neural Network运行时服务） > Neural Network Runtime Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:58+08:00
+scraped_at: 2026-12-09T12:39:01+08:00
 doc_updated_at: 2026-03-12
-content_hash: sha256:94d89caf11de45c43eb65d3952c3ef394400a3611dbc8021b1410e4b58851287
+content_hash: sha256:9bd46917f8cdf4edc5407df9dd24b6e724d075b00efb092a06c42327df70b136
 ---
 
 ## 使用场景
@@ -32,7 +32,7 @@ AI推理框架和应用开发者也可以无需调用NNRt构图接口，直接�
 
 **图1** Neural Network Runtime架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/_viF--tfR4G0vsSxn52KGw/zh-cn_image_0000002826633073.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092058Z&HW-CC-Expire=31536000000&HW-CC-Sign=FACC5411F0281E7A45049AB401D6564F049B9C2B1BD14190826DD015CD53C4D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6mi_oefYSXmoksFjCRAFVw/zh-cn_image_0000002829708475.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043901Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DFC8A240D6780819A9786F192B44A05ACAEA5919E2793CB176BEC16DAFFC5D1)
 
 ## 亮点特征
 

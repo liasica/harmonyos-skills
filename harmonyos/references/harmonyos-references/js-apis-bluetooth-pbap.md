@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetooth.pbap (蓝牙pbap模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.bluetooth.pbap (蓝牙pbap模块)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:51:33+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:41:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f1ad2d440099f26e59d5f7f2abf744a04b3a436f763d6b9f4da8952a3bb35bf8
 ---
 

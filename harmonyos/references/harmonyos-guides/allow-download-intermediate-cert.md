@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/allow-downloa
 title: 证书链校验时下载缺失的中间CA证书
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书链校验时下载缺失的中间CA证书
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:57710d522e745b686b0a39b8f1e602ef983afbe235b28d2f3852e3bf8b543913
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6c4c823395f5365db8421e694b82603452fc8f890f62e3d169ceb9bc94f76a86
 ---
 
 从API版本23开始，支持证书链校验时下载缺失的中间CA证书。
@@ -19,8 +19,8 @@ content_hash: sha256:57710d522e745b686b0a39b8f1e602ef983afbe235b28d2f3852e3bf8b5
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 基于已有的证书数据，调用[cert.createX509Cert](../harmonyos-references/js-apis-cert.md#certcreatex509cert-1)创建X.509证书对象，并返回结果。
-3. 调用[cert.buildX509CertChain](../harmonyos-references/js-apis-cert.md#certbuildx509certchain12)创建X.509证书链对象，将validationParameters的allowDownloadIntermediateCa参数设置为true，开启允许校验过程中从网络下载缺失的中间CA。
+2. 基于已有的证书数据，调用[cert.createX509Cert()](../harmonyos-references/js-apis-cert.md#certcreatex509cert-1)创建X.509证书对象，并返回结果。
+3. 调用[cert.buildX509CertChain()](../harmonyos-references/js-apis-cert.md#certbuildx509certchain12)创建X.509证书链对象，将validationParameters的allowDownloadIntermediateCa参数设置为true，开启允许校验过程中从网络下载缺失的中间CA。
 
 **说明** 
 

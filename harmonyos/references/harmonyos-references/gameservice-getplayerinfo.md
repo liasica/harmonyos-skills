@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservi
 title: 获取玩家标识
 breadcrumb: API参考 > 应用服务 > Game Service Kit（游戏服务） > REST API > 获取玩家标识
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:54+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3b0e5ffae274d94bc2e7cb9d53308ef501dee728995eff56117e08df58cfa4f3
 ---
 

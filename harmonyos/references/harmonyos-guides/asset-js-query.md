@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-quer
 title: 查询关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 查询关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c280676ea4a3a57368f236131cecac8afbc8aa7612532c00775a0a8efb3a33dd
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1857dd0c4ddc240f2a7c6f3b20daa3b903d5406e75732e9b0ed45d6f46a8ca3b
 ---
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产查询接口的详细说明：异步接口[query(query: AssetMap)](../harmonyos-references/js-apis-asset.md#assetquery)、同步接口[querySync(query: AssetMap)](../harmonyos-references/js-apis-asset.md#assetquerysync12)。
+开发者可以查阅API文档，获取关键资产查询接口的详细说明：异步接口[query()](../harmonyos-references/js-apis-asset.md#assetquery)、同步接口[querySync()](../harmonyos-references/js-apis-asset.md#assetquerysync12)。
 
 在查询关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 

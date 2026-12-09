@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ohos-abi
 title: HarmonyOS ABI
 breadcrumb: 指南 > NDK开发 > 硬件兼容性 > HarmonyOS ABI
 category: harmonyos-guides
-scraped_at: 2026-10-31T07:33:45+08:00
-doc_updated_at: 2026-10-30
-content_hash: sha256:9b696798a65b7af5c20d0c5d61f99e605c2fe579ec1e915164cd1ee68abe85c7
+scraped_at: 2026-12-09T12:39:06+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1ff830fed22d92c4f37cd5e76f7708fec4403f1b4965cdce737b895e4916e786
 ---
 
 HarmonyOS系统支持丰富的设备形态，支持多种架构指令集，支持多种操作系统内核；HarmonyOS遵循“OHOS”ABI定义，保持与社区ABI的一致性。
@@ -46,7 +46,7 @@ HarmonyOS系统采用ELF文件格式作为全系统的二进制文件格式，�
 
 此ABI是以[《ARM架构应用二进制接口》](https://developer.arm.com/Architectures/ABI)为基础制定，适用于32位armv7a架构的cpu，支持的核心包括Cortex-A5，Cortex-A7，Cortex-A8，Cortex-A9，Cortex-A12，Cortex-A15，以及Cortex-A17，支持arm32，thumb-2，VFPv3-D16指令。
 
-此ABI使用-mfloat-cpu=softfp作为强制浮点数调用规则，本身不影响实际指令是否使用硬件浮点指令。Neon指令等其他扩展在此ABI中是可选的，为了更好的兼容性，建议应用开发者采用-mfpu=softvfp来编译native库 。
+此ABI使用-mfloat-abi=softfp作为强制浮点数调用规则，本身不影响实际指令是否使用硬件浮点指令。Neon指令等其他扩展在此ABI中是可选的，为了更好的兼容性，建议应用开发者采用-mfpu=vfpv3-d16来编译native库 。
 
 此ABI使用64位long double(IEEE binary64)。
 
@@ -56,7 +56,7 @@ HarmonyOS系统采用ELF文件格式作为全系统的二进制文件格式，�
 
 此ABI是以《ARM架构应用二进制接口》为基础制定，支持AArch64指令集，默认支持neon特性。
 
-此ABI使用-mfloat-cpu=softfp作为强制浮点数调用规则。
+此ABI使用-mfloat-abi=softfp作为强制浮点数调用规则。
 
 此ABI使用128位long double(IEEE binary128)。
 

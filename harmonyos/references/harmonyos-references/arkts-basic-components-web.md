@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: 组件描述
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > 组件描述
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:20+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:41:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:af0c8054169e118dc5a5b01c7dfb8034339e9d21870b94204ddd2335eb6c27be
 ---
 

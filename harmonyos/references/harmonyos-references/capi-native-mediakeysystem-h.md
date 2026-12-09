@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_mediakeysystem.h
 breadcrumb: API参考 > 媒体 > DRM Kit（数字版权保护服务） > C API > 头文件 > native_mediakeysystem.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:29+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7e0f083049aa0ae19b61e53968f499525fbe40a7cba1a9e07e971999ace7946c
 ---
 

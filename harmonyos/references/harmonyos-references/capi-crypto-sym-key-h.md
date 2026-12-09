@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_sym_key.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_sym_key.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:56+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:bd9b35a7a7af3a2181237d8055e6905dfecef35f0df804e93ffdcecd15200b31
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7b5f39ed5464b0dc8efbd70316f468a27eac5705e318644e4fb5d25140a9b6ed
 ---
 
 ## 概述
@@ -35,13 +35,13 @@ content_hash: sha256:bd9b35a7a7af3a2181237d8055e6905dfecef35f0df804e93ffdcecd152
 
 | 名称 | 描述 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode OH\_CryptoSymKeyGenerator\_Create(const char \*algoName, OH\_CryptoSymKeyGenerator \*\*ctx)](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_create) | 根据给定的算法名称创建对称密钥生成器。例如AES256。  注意：创建的资源必须通过[OH\_CryptoSymKeyGenerator\_Destroy](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)销毁。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSymKeyGenerator\_Generate(OH\_CryptoSymKeyGenerator \*ctx, OH\_CryptoSymKey \*\*keyCtx)](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate) | 随机生成对称密钥。  注意：使用完成后必须通过[OH\_CryptoSymKey\_Destroy](capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)销毁keyCtx内存。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSymKeyGenerator\_Convert(OH\_CryptoSymKeyGenerator \*ctx, const Crypto\_DataBlob \*keyData, OH\_CryptoSymKey \*\*keyCtx)](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_convert) | 将对称密钥数据转换为对称密钥。  注意：使用完成后必须通过[OH\_CryptoSymKey\_Destroy](capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)销毁keyCtx内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSymKeyGenerator\_Create(const char \*algoName, OH\_CryptoSymKeyGenerator \*\*ctx)](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_create) | 根据给定的算法名称创建对称密钥生成器。例如AES256。  注意：创建的资源必须通过[OH\_CryptoSymKeyGenerator\_Destroy()](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSymKeyGenerator\_Generate(OH\_CryptoSymKeyGenerator \*ctx, OH\_CryptoSymKey \*\*keyCtx)](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate) | 随机生成对称密钥。  注意：使用完成后必须通过[OH\_CryptoSymKey\_Destroy()](capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)销毁keyCtx内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSymKeyGenerator\_Convert(OH\_CryptoSymKeyGenerator \*ctx, const Crypto\_DataBlob \*keyData, OH\_CryptoSymKey \*\*keyCtx)](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_convert) | 将对称密钥数据转换为对称密钥。  注意：使用完成后必须通过[OH\_CryptoSymKey\_Destroy()](capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)销毁keyCtx内存。 |
 | [const char \*OH\_CryptoSymKeyGenerator\_GetAlgoName(OH\_CryptoSymKeyGenerator \*ctx)](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_getalgoname) | 获取对称密钥生成器的算法名称。 |
 | [void OH\_CryptoSymKeyGenerator\_Destroy(OH\_CryptoSymKeyGenerator \*ctx)](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy) | 销毁对称密钥生成器。 |
 | [const char \*OH\_CryptoSymKey\_GetAlgoName(OH\_CryptoSymKey \*keyCtx)](capi-crypto-sym-key-h.md#oh_cryptosymkey_getalgoname) | 从对称密钥中获取对称密钥算法名称。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoSymKey\_GetKeyData(OH\_CryptoSymKey \*keyCtx, Crypto\_DataBlob \*out)](capi-crypto-sym-key-h.md#oh_cryptosymkey_getkeydata) | 从对称密钥中获取对称密钥数据。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoSymKey\_GetKeyData(OH\_CryptoSymKey \*keyCtx, Crypto\_DataBlob \*out)](capi-crypto-sym-key-h.md#oh_cryptosymkey_getkeydata) | 从对称密钥中获取对称密钥数据。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [void OH\_CryptoSymKey\_Destroy(OH\_CryptoSymKey \*keyCtx)](capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy) | 销毁对称密钥。 |
 
 ## 函数说明
@@ -56,7 +56,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char *algoName, OH_Crypt
 
 根据给定的算法名称创建对称密钥生成器。例如AES256。
 
-注意：创建的资源必须通过[OH\_CryptoSymKeyGenerator\_Destroy](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoSymKeyGenerator\_Destroy()](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_destroy)销毁。
 
 **起始版本：** 12
 
@@ -75,9 +75,9 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char *algoName, OH_Crypt
 
 **参考：**
 
-[OH\_CryptoSymKeyGenerator\_Generate](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate) 随机生成对称密钥。
+[OH\_CryptoSymKeyGenerator\_Generate()](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_generate) 随机生成对称密钥。
 
-[OH\_CryptoSymKeyGenerator\_Convert](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_convert) 将对称密钥数据转换为对称密钥。
+[OH\_CryptoSymKeyGenerator\_Convert()](capi-crypto-sym-key-h.md#oh_cryptosymkeygenerator_convert) 将对称密钥数据转换为对称密钥。
 
 ### OH\_CryptoSymKeyGenerator\_Generate()
 
@@ -89,7 +89,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator *ct
 
 随机生成对称密钥。
 
-注意：使用完成后必须通过[OH\_CryptoSymKey\_Destroy](capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)销毁keyCtx内存。
+注意：使用完成后必须通过[OH\_CryptoSymKey\_Destroy()](capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)销毁keyCtx内存。
 
 **起始版本：** 12
 
@@ -116,7 +116,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx
 
 将对称密钥数据转换为对称密钥。
 
-注意：使用完成后必须通过[OH\_CryptoSymKey\_Destroy](capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)销毁keyCtx内存。
+注意：使用完成后必须通过[OH\_CryptoSymKey\_Destroy()](capi-crypto-sym-key-h.md#oh_cryptosymkey_destroy)销毁keyCtx内存。
 
 **起始版本：** 12
 
@@ -210,7 +210,7 @@ OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_Dat
 
 从对称密钥中获取对称密钥数据。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 12
 

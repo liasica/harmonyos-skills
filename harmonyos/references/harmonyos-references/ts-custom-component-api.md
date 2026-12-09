@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom
 title: 自定义组件内置方法
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 自定义组件 > 自定义组件内置方法
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:08+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2fd3a13b7c5c053db3aaa70c7a1e09af26f70bc49ea6b72543c9b702db2b6fa4
 ---
 

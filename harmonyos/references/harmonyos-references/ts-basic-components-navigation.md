@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Navigation
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 导航与切换 > Navigation
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:95192c42da1b4ce83d90ab09666d80bc5309fae7d34d320faf18988871c3b876
+scraped_at: 2026-12-09T12:40:33+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ba618495dd2104a1fa33ab4248c15b84c233d37a7d72cc13686ed36c9c51e246
 ---
 
 Navigation组件是路由导航的根视图容器，一般作为Page页面的根容器使用，其内部默认包含了标题栏、内容区和工具栏，其中内容区默认首页显示导航内容（Navigation的子组件）或非首页显示（[NavDestination](ts-basic-components-navdestination.md)的子组件），首页和非首页通过路由进行切换。
@@ -2482,7 +2482,7 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ZvP3dMdjTz2Jzuk8U3HI1w/zh-cn_image_0000002826633473.png?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=F011E821C262B0451CD227CC7B9B36F7DB69FDB81F4EDFDD69952C3657E87503)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HaPWvQuVQyiRCwBi9jnpFA/zh-cn_image_0000002829708873.png?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=82DAEC44E9D8A2BB9F4EE6E5518370B72DDE294D03903D97797758045D78EAFB)
 
 ### 示例2（使用导航控制器方法）
 
@@ -2747,7 +2747,7 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/GNWzwBApQNeP0YBOAGJ0vA/zh-cn_image_0000002826513533.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=F550DDBA0322EB466F7BB44F03FC775B1E16463D6DD7E3AC34637F1528E769A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ljJjAgCwQZq7qAR-8MfIQg/zh-cn_image_0000002829748819.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FBA32EDA2FAB23751F5228DC87E05E60A3F8CAC0B2F93E5D4D3443985968CA4)
 
 ### 示例3（设置可交互转场动画）
 
@@ -3231,7 +3231,7 @@ export class CustomTransition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/B08OgXHJTwehUlq0ViHe6w/zh-cn_image_0000002798153538.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=601E790895B667B7BFCEDB9D6693DC70A585CA74E528E42F3B4B3AA74B5082A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/4B1ukNelSPGKiI6LXW62vQ/zh-cn_image_0000002801308964.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D6827C60BF6F07044A5C737E48C7B29E99F5C700A8F38DF110826276B99CCF)
 
 ### 示例4（Navigation带参返回）
 
@@ -3522,7 +3522,7 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/qAaDE03-QCOTu3nk665fEA/zh-cn_image_0000002797993604.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BEF1C8B09A36B4B6D4058F0DAEA850C5833E5E6644EBF3843AB95D213BCA566)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/QjQqrNShRPaqni-iBn4IIQ/zh-cn_image_0000002801149020.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C1F8EF698FBA0D2BE9D2731C05103729C557E284750F9D36B3BB6C4D734E0C)
 
 ### 示例5（设置背景颜色和模糊效果）
 
@@ -3818,7 +3818,7 @@ export const EFFECT_OPTION_2: BackgroundEffectOptions = {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/HY2On8kxTE2f1tDgIOS-dA/zh-cn_image_0000002826633475.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=609E7FB19B5526DF027EF28516CA4BFDF2DF2F7552408EDABE8A510320EC9793)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/G4vY7tVwRAqRLxjIRZ9Ntw/zh-cn_image_0000002829708875.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8083253F826E2F702D4221458A5FDE6983F06F3218C525B49E30761D73F4162)
 
 ### 示例6（嵌套场景下获取外层栈）
 
@@ -3889,7 +3889,7 @@ export function PageOneBuilder(name: string) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/WLUrtRMLSv6ElyiE4Pt06A/zh-cn_image_0000002826513535.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EFF64C2E3F22D619B258E7203E2B6569F49CBB504CD38F9F4F41CC7CC387F20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/YwDGF_LeTEyG5s0Ty8ECWA/zh-cn_image_0000002829748821.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E711959AC1E9DCD1D47634A60E8B2744051ACD8689393C9F8246B637ADAF81)
 
 ### 示例7（通过onReady获取栈）
 
@@ -4001,7 +4001,7 @@ struct NavigationExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Cgnbt-q7TQe6jJnzy4W3nQ/zh-cn_image_0000002798153540.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4F8CBC1C2A9FB158C46701A0B1E8097EF2D8472632CF145EF6AE84BC82C7508)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/6HMZW_hBRjSWfLYHs-JOcA/zh-cn_image_0000002801308966.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C26C72F0C6D76B1BD73B930E5EA575184DBC00AFE9049FAF69BB92678A3B2D)
 
 ### 示例8（NavDestination生命周期时序）
 
@@ -4122,7 +4122,7 @@ struct NavigationExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/HtQm9XuYReSihGQJzQDmZA/zh-cn_image_0000002797993606.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B05E6A08500A98E918E2662CD7C7EC1CC96E007538EE2F12D107508ECE4F1C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Z6fW9ac7SsGSWIcWpIbxGg/zh-cn_image_0000002801149022.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F117AB81394650FE4A88A12B37247CF206F28CF2AB14488EEFB403D33745EFE)
 
 ### 示例9（标题栏布局效果）
 
@@ -4194,7 +4194,7 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/zudkVLWaSQ-4Qp5WUQvi9w/zh-cn_image_0000002826633477.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BC04FBEA422F3963FEC9C71E5C2CDEDC33A1AF5048A9147E11299BF2960F1BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/JfNZf3j5Q6me6onCEn8vhQ/zh-cn_image_0000002829708877.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1960C0F0A67B3B18E6CE76CC26CEB3D0395D7312254A1279353184DF7EFCACBA)
 
 ### 示例10（定义导航控制器派生类）
 
@@ -4344,7 +4344,7 @@ export class NewParam {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/KhpHHUHvRVO1N__gccfY4g/zh-cn_image_0000002826513537.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CFAF6E4614C9FB1ADAFA14D5B95A998CDA9E79A9A1FC49E95E858B61C600569)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/goZES6SNRguMEDb10YkoSQ/zh-cn_image_0000002829748823.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=935B9ADDA40090406DA8CB3E3BC6D60C8BC5137669E35DBC912D8113ACC1026B)
 
 ### 示例11（使用Symbol组件）
 
@@ -4495,7 +4495,7 @@ export struct NavigationMenu {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/YJKFY3Q_S1a_GPXC303QmA/zh-cn_image_0000002798153542.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=558C034EC4BB426D6C04A37CA07DDABE30651F0BFC2B900FEB83026CA5F0A3CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/wPLKl9eFQV-bfpN0fG-H7Q/zh-cn_image_0000002801308968.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=556E1BC4AC5F815F8BA640B1EC3056C8F615EA34713EAD18BB05DEC9D813A18E)
 
 ### 示例12（设置自定义标题栏边距）
 
@@ -4744,7 +4744,7 @@ export class SubTitleTextModifier extends TextModifier {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iXcvagRTTgK1RT76lKQmEw/zh-cn_image_0000002797993608.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=A630A04DCFE7C432C8CB7B9C7E1E5BE6FE9DB2B046D09063E7DCD65DFD7C5AAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/NX9hUOvCTR25_stAvF33NA/zh-cn_image_0000002801149024.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2DFCB11712F153374C5CDF813F341765AB625200BC78BDB52D077F345F137B5)
 
 ### 示例13（自定义转场动画）
 
@@ -4991,7 +4991,7 @@ export class CustomTransition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dzLYljnbRK2ArdQl0uwtrA/zh-cn_image_0000002826633479.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA1FF111AC6A2ED9DB5522BBB6CF0682138926AE379DD2A0CA7B1B619D527F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Go-YVp82S7CFb-Hfi_RdPg/zh-cn_image_0000002829708879.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=379A03E1FBE4E49519C406812435571ED2430237C32B039482121C00F515FD15)
 
 ### 示例14（设置Navigation双栏模式）
 
@@ -5127,7 +5127,7 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/WGEOuT5aTV6rClDgBruYIg/zh-cn_image_0000002826513539.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=923DFECA778E1304636A24326D04A030B9EFAA755F0A5BAB8EBC8FE72C2BE97E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/tmKKv3JcTvKJnud6bNUTQw/zh-cn_image_0000002829748825.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6029B675E01406CEE2FAB902484A3BB6BACA490A4CA97146DBAB686D38613B65)
 
 ### 示例15（Navigation工具栏自适应）
 
@@ -5198,7 +5198,7 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/yEtZXY5bSnubs7RpTVE7rw/zh-cn_image_0000002798153544.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF07D739883C20D140284A4A117D03CAE102BF12B7A21FBDF4D8EA28AA2FCD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/9dcN5sziQf--zkT4ezSsHw/zh-cn_image_0000002801308970.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C348BC77CB33F609AC69CFE91179447D8B094BED209A635A34ABB0FC7FE4EFB1)
 
 ### 示例16（Navigation使用NavDestination作为导航页）
 
@@ -5285,7 +5285,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/OZFAb62ST6ug4i8FFzQ87g/zh-cn_image_0000002797993610.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=B45B729A2D83D8903FE4F4651A9233A5AB339103F1515C6325EFF72D080E9D96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/x-MzhpzGRJ2P8jjCVcD7aw/zh-cn_image_0000002801149026.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=50AE8B1C84AA031E94CA1E731EB35258C34D8B4EE9BDE549458071F5F82010B6)
 
 ### 示例17（使用新增导航控制器方法）
 
@@ -5555,7 +5555,7 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Lnzl3W9KSDKJiqHF1XuE8g/zh-cn_image_0000002826633481.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9F112DFA30F80D132873CEB3781A58C0A170E3CAAF8FFAC2BDFD345304F59C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/r1Vt5Hh5S2-ZVhFku2-AOA/zh-cn_image_0000002829708881.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D05E38BB560A95623707C168C01B5418B10DA81B68159CBDDC051D92BA192E21)
 
 ### 示例18（设置Navigation可恢复）
 
@@ -5724,7 +5724,7 @@ export struct NavigationMenu {
 4. 输入"aa force-stop 工程包名 -p pid值 -r RESOURCE\_CONTROL"进行回车，模拟资源使用不当导致的应用退出。
 5. 点击应用重新进入，可发现页面依然是点击跳转按钮后的页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/PvWkPs-6SbijJXOMQFJpnA/zh-cn_image_0000002826513541.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1E34763A2CEDBCF42A0FAFA021D5DE3E889B03FF80DC1D7F701330BC480D679)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/_TbBaO3rR-a0J9F450fL2A/zh-cn_image_0000002829748827.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E855A13E8701644D1DB4FE06D280895EF803CD105AFC77550AE276D2B5808FE)
 
 ### 示例19（设置ScrollEffectOptions开启标题栏滚动模糊）
 
@@ -5794,7 +5794,7 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/LKGZ2NXoSmyQt_-MYq5DXw/zh-cn_image_0000002798153546.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=011928F2E238564BB4DC4E2927A3D5F5807807A93A9C262E058662F6730FA764)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/5GxbfcZdQ1KdMPtljo2Y4w/zh-cn_image_0000002801308972.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3B806839DC71EC15FBA51D37C02C2B73718B595AA560A73A5B2EDA0768E4963)
 
 ### 示例20（设置systemMaterial开启标题栏材质效果）
 
@@ -5934,7 +5934,7 @@ struct NavigationTitleMaterialDemo {
 
 该示例配图为高算力设备强档效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/TVnl_CINQZmnrYijo5Jkmw/zh-cn_image_0000002797993612.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=311FADF90EF47B488C12D75157CEF4E08A157816A422CE72E91C1A9CDC70E13E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/PnNK_D_fRm-HvXlsVdhFQw/zh-cn_image_0000002801149028.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=5612FF9BB212DC6AC44E77422D36FE80DFC7BC6A00EAF496D0E0AD5C4D8F9062)
 
 ### 示例21（开启左起右清栈效果）
 
@@ -6040,4 +6040,4 @@ struct NavigationConfig {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/PryuGHOUQum2CIgpYhHreQ/zh-cn_image_0000002826633483.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092237Z&HW-CC-Expire=31536000000&HW-CC-Sign=E29304A9BBEA9D5C84931B32632C7246CF9E8186B357003F948497C72A867D8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/r8IJ3-1fTfuxaotjRExYjw/zh-cn_image_0000002829708883.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D219A37F6C1BE2AE41B5EA51AF9C3CCBE94185B959804E638736C8A1AAF8E8C3)

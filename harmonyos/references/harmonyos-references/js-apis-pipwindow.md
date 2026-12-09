@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.PiPWindow (画中画窗口)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.PiPWindow (画中画窗口)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:50:01+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:40:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:930585cc86ab30067612624c01dd7a7d2d88e56b59b3265582aab77af9e61b59
 ---
 

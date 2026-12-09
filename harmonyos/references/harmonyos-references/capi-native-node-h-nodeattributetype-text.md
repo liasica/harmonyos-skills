@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: ArkUI_NodeAttributeType（文本显示类组件相关属性）
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_node.h > ArkUI_NodeAttributeType（文本显示类组件相关属性）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:43+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:28746479d7abd4a673749ecec196d14c1a006a213618169a1bdbcf377958c1e5
 ---
 

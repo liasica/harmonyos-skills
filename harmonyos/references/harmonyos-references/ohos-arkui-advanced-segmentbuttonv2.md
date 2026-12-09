@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: SegmentButtonV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > SegmentButtonV2
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:57+08:00
-doc_updated_at: 2026-09-14
-content_hash: sha256:21a73a48cf0a6dad69de08ee699009dc2a24ceeb6fd0f85b140c2939753cd529
+scraped_at: 2026-12-09T12:40:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:0bdf2bb0869326a259870a915cecbdd99950c19dff2fa4359ed6893ae45cd3dd
 ---
 
 分段按钮组件用于创建页签型、单选或多选的胶囊型分段按钮，支持文本、图标、Symbol等多种选项类型及图文混合配置，可自定义字体、颜色、圆角等样式。页签型分段按钮适用于页签切换场景，单选胶囊型分段按钮适用于单选切换场景，多选胶囊型分段按钮适用于多选筛选场景。
@@ -595,7 +595,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8hkBNtQrTdCfrEJ0HsuvtA/zh-cn_image_0000002826633977.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE837114626F4F4ADE1097C7BE0E416CFFE022C9CC9EEFA406C01EA5691CDC9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/jHH4kk05TBG100QqNW_Vow/zh-cn_image_0000002829709377.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=69C0ED56C59630343735EA072263120868B6A2F10C1D3BA70809430523416FAA)
 
 ### 示例2（单选的胶囊型分段按钮）
 
@@ -725,7 +725,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7TidEuIkT0OuKk96lqXJzQ/zh-cn_image_0000002826514039.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ED56F749E5D41586ACDAA72A30EF54756D9CC67EB585D465A96A1A4189810E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/eQMhp1cJQkGY-IaLA80yqw/zh-cn_image_0000002829749321.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDE35DE245EB6BD84A1B7AA57B36909168EA6B069ECF69E06F6C0EF9395FB32)
 
 ### 示例3（多选的胶囊型分段按钮）
 
@@ -855,7 +855,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/R7FO4ZXAQwmzpDXlsxuxxw/zh-cn_image_0000002798154040.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A5D20C6202FC5CB91F9982818213FAD4F5AB411AC5FF0F8441FB6D08919E74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/f8pDkvglRpW41yom31rcYw/zh-cn_image_0000002801309470.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A7A547B39E9F4368A993591ED57B451524AF283A671B017E334F4656FF61EC2)
 
 ### 示例4（分段按钮Modifier的基本用法）
 
@@ -950,7 +950,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/tnrDSpawTQmQIrpAvsjIFw/zh-cn_image_0000002797994110.png?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9A6C2644BD9DFD7FD414E913BE3EE7A75A35F474A3BF123EB3FB46197DD27E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jA6Qlt5qQnq3sK93Qj-EOQ/zh-cn_image_0000002801149524.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F3F53B3E45317FA13BAD2FA79E49158FFD7C9443E35B72FAE9EC1F3DCBE557C)
 
 ### 示例5（开启SegmentButtonV2的属性动画）
 
@@ -1045,7 +1045,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/rdo1hefDRqS1l3droATczg/zh-cn_image_0000002826633979.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE888DB4D21BB73E97FB88656F08DE85E9D68BDFA667AF5681C84B9E52EB9DEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/bbNovJ5HSQu7aVu_-Gq_YA/zh-cn_image_0000002829709379.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CFEF9D2DE72755D3BD47D710EB98FA5F137E1298D82035C007654097FEE1F90)
 
 ### 示例6（设置背景板材质）
 
@@ -1165,7 +1165,7 @@ export struct VCard {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Q2lvIKbwT0KZUGdMmXi47w/zh-cn_image_0000002826514041.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE042478826CD4A305650CF75170904B557C07A7228B89B19BFBCDB61FF8DBFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/35VSY7bpTCSfb54CHZkzmw/zh-cn_image_0000002829749323.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=8625FAA7D7EB23571EDC7381AB269331AB83C368F55EB459F4F0A2CFF71F39D2)
 
 ### 示例7（监听对象类型属性内部属性的变化）
 
@@ -1212,4 +1212,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/v2v92a2PToqFLOAEdORpuA/zh-cn_image_0000002798154042.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092255Z&HW-CC-Expire=31536000000&HW-CC-Sign=D93BBBBF49C7C60763E489521CBCCC6584B8E7495006006D6F9CF11AC4101DF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/owlG5scpSMmCkaxQo2SWDA/zh-cn_image_0000002801309472.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E434E9FB86627D9784AC27EEE8A2E1AB18A437862E47D2D6653CB0740B0321)

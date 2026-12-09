@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.net.statistics (流量管理)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.statistics (流量管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:39+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c18fa171380c3ba5901232cd73eb7859493834b7431bb869732a09e2a4578b60
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 动视效错误码
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > 错误码 > UI界面 > 动视效错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:56+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:66ddcfbbdadffd5cce7e6e804ad49011dc4de9384627a513db0868893f18c569
 ---
 

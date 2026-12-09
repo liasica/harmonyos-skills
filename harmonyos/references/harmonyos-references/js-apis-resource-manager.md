@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.resourceManager (资源管理)"
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > ArkTS API > @ohos.resourceManager (资源管理)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:52+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:36+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f5673125f15853795df83c2f7be7d7fcdd9b413d067e8a09c46fdea2ee170cf9
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-n
 title: OH_NativeXComponent_HistoricalPoint
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > OH_NativeXComponent_HistoricalPoint
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:23+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:039c54470ce1611c9bc46d26a5a9b1f8bf313155c82543a02a5d33d00c91ddd3
 ---
 

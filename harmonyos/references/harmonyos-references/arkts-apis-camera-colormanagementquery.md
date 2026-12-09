@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (ColorManagementQuery)
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > ArkTS API > @ohos.multimedia.camera (相机管理) > Interface (ColorManagementQuery)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:28:16+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:43:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:17648a7eb1ef6584eee27957c09af147a9b5eac03b9738f57146587a6743e9ee
 ---
 

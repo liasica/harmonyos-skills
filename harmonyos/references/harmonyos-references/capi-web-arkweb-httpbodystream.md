@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-
 title: ArkWeb_HttpBodyStream_
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 结构体 > ArkWeb_HttpBodyStream_
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:56+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:41:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f56770ed9a248ac012ec388423d827a1c2e9af5bd096f2f4f62cdc9a39bcc5cb
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.resourceschedule.workScheduler (延迟任务调度)"
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > ArkTS API > @ohos.resourceschedule.workScheduler (延迟任务调度)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:53:10+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:41:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8b953addd8ccfa7f8331b22fab9f4775699846b9b68b420920ef90f2ce9e3ae5
 ---
 

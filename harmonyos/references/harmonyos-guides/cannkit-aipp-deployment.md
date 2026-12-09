@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-aipp-
 title: AIPP部署
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 端侧部署 > AIPP部署
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:54+08:00
+scraped_at: 2026-12-09T12:38:57+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:0223f41980e70f5f7778053a3eac41b417acc838e4d085b70337535cb424da32
+content_hash: sha256:cba79b03e672ea30d881759c13059338be805a5ab5bfcf11466dad9a1a915c87
 ---
 
 ## 基本概念
@@ -14,7 +14,7 @@ AIPP部署是指动态AIPP推理时开发者按需配置动态AIPP参数，从�
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/LnOcqCC_TvCN1rGEiLruCw/zh-cn_image_0000002798153026.png?HW-CC-KV=V1&HW-CC-Date=20261201T092053Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD5E637C15CE0DC4342D139C9A26A2842EF37A4D8F6709E510FBE0FBE74A08C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ApHu9C19QHCLXJBSCFdVpg/zh-cn_image_0000002801308456.png?HW-CC-KV=V1&HW-CC-Date=20261209T043857Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF8D646AFD7166EDC1932D18BEA01565A0A6905B56A4498940E091161F722014)
 
 ## 接口说明
 

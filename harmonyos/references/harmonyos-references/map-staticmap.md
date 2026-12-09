@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-stati
 title: staticMap（静态图）
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > staticMap（静态图）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:27+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:edb203fdd0905cdd81b0409d8f0f36024b64e7b77f4ed129925d88857f5fc8a1
 ---
 

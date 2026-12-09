@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-predictor
 title: 加速Web页面的访问
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页加载与浏览记录 > 加速Web页面的访问
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:18+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:973c682b85153787e1664d1db1826026129dc9aef6810fa39add72bd9d162390
+scraped_at: 2026-12-09T12:37:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a583ae8b8004ae262896b5300722a7c7b635af8df1be2207512a5f4629e00c36
 ---
 
 当Web页面加载缓慢时，可以使用预连接、预加载和预获取POST请求的能力加速Web页面的访问。
@@ -65,7 +65,7 @@ export default class EntryAbility extends UIAbility {
 
 ## 预加载
 
-此方法可针对资源级进行优化。如果能够预测到Web组件将要加载的页面或者即将要跳转的页面。可以通过[prefetchPage()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#prefetchpage10)来预加载即将要加载的页面。
+此方法可针对资源级进行优化。如果能够预测到Web组件将要加载的页面或者即将要跳转的页面，可以通过[prefetchPage()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#prefetchpage10)来预加载即将要加载的页面。
 
 预加载会提前下载页面所需的资源，包括主资源子资源，避免阻塞页面渲染。但不会执行网页JavaScript代码。预加载是WebviewController的实例方法，需要一个已经关联好Web组件的WebviewController实例。
 

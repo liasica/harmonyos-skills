@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-handw
 title: native_handwrite_api.h
 breadcrumb: API参考 > 系统 > 硬件 > Pen Kit（手写笔服务） > C API > 头文件和结构体 > 头文件 > native_handwrite_api.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:13+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:8a8be1aeb8a970458f15b901ab2c19ca1c98f87e4945ffedf6eac2e8a0eb0d30
+scraped_at: 2026-12-09T12:42:38+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8c07f09213fd09930a43a5f26f5df268ef1c90f14c9fbbfa76ee3f5ff714258e
 ---
 
 ## 概述
@@ -46,4 +46,4 @@ content_hash: sha256:8a8be1aeb8a970458f15b901ab2c19ca1c98f87e4945ffedf6eac2e8a0e
 
 | 名称 | 函数 |
 | --- | --- |
-| int32\_t [HMS\_HandWrite\_SetRefreshDelayOff](pen-handwrite-c.md#hms_handwrite_setrefreshdelayoff)(const char\* xcomponentId, const bool enable) | 此接口用于笔记类应用提升手写笔书写时延。 |
+| int32\_t [HMS\_HandWrite\_SetRefreshDelayOff](pen-handwrite-c.md#hms_handwrite_setrefreshdelayoff)(const char\* xcomponentId, const bool enable) | 此接口用于笔记类应用降低手写笔书写时延。 |

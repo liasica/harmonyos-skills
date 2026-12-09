@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 崩溃事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 崩溃事件 > 崩溃事件介绍
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:46+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:6db5d578cd9b65dfc1284bb02770a79f09ef1e965b64dbd63f279ebedf616be0
+scraped_at: 2026-12-09T12:38:11+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ebf7b5b365c96d0f23afdacd33dc590616e9b6aee480f7e44f414f8fc7db25ff
 ---
 
 ## 简介
@@ -45,7 +45,7 @@ content_hash: sha256:6db5d578cd9b65dfc1284bb02770a79f09ef1e965b64dbd63f279ebedf6
 
 ### setEventConfig接口说明
 
-从**API version 20**开始支持设置崩溃日志规格自定义设置。
+从**API version 20**开始支持崩溃日志规格自定义设置。
 
 系统提供通用的NativeCrash崩溃日志生成功能，同时给应用提供设置崩溃日志配置参数功能，以满足其对日志内容的个性化需求。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sheet-p
 title: 绑定半模态页面（bindSheet）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 绑定模态页面 > 绑定半模态页面（bindSheet）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:17+08:00
+scraped_at: 2026-12-09T12:37:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:983dc19e71ce78234426b325f24a5206e9804a3d44a4d74d085c19adb3924389
+content_hash: sha256:4efa4b5109e6c9c256efdc041031d054595d7af8f3cbc0768778f419c66720cc
 ---
 
 [半模态页面（bindSheet）](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)默认是模态形式的非全屏弹窗式交互页面，允许部分底层父视图可见，帮助用户在与半模态交互时保留其父视图环境。
@@ -119,7 +119,7 @@ struct SheetDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/yh7Rp2oKTnKIk4Me5R7ATA/zh-cn_image_0000002826511405.png?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=524205D46B02276B59DFC94644305D3A073018EF36E33D8E9C1A5FA5B0B3291D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/eXpE4Od6REyg42zI6liQtw/zh-cn_image_0000002829746685.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=919473491B242F6A06BD8776A596861DF7DB161505A7F0CE6E4A21B69046D729)
 
 ## 二次确认能力
 
@@ -201,7 +201,7 @@ struct OnWillDismiss_Dismiss {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/jHkO4cQ_QDWDhXaUoCdrVA/zh-cn_image_0000002798151410.png?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=57294EB9C7FEFCBB22C99E4215B13B8DAC0736F8E4960A1411981962AC7F40BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/8LrEBiiQR9eQOz_L4e5LVQ/zh-cn_image_0000002801306832.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=459FDA6D0094C8F073568A0F1E33F1D6595A560C6B91C2BC30F2242384701E00)
 
 ## 屏蔽部分关闭行为
 
@@ -307,4 +307,4 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/nklFCtQzQbiePfmMjIDEYQ/zh-cn_image_0000002797991480.png?HW-CC-KV=V1&HW-CC-Date=20261201T091917Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD283258EB51DE1A95DDA98CD6B1022135A97EAEDD31B96128E4B6063C423D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/3J15j5_vS2KkARUVVT_BpQ/zh-cn_image_0000002801146888.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCC61C3629F6C635A763FF6856EB0A312E613747F2A7408E6FF1272AA1F79B5B)

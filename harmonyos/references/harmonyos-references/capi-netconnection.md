@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-netc
 title: NetConnection
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 模块 > NetConnection
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:49+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:42:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:176921244b1b0a2970068956d6c8472fba29cfdb2c7c519f26506a846e690ad1
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-
 title: "@Monitor：状态变量修改监听"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 状态管理与渲染控制 > 状态管理V2装饰器 > @Monitor：状态变量修改监听
 category: harmonyos-references
-scraped_at: 2026-11-14T08:50:28+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:40:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f80898b0659f2517eafa53d1582c5101109ffff19911b96593f2e76f178b2c8f
 ---
 

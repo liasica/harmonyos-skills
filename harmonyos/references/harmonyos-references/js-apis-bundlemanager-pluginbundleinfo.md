@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: PluginBundleInfo
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > bundleManager > PluginBundleInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:05+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9c6b82f18d685a7a563c9f567cdccbbb804fd4740c9ada125bfc165cbd7decc1
 ---
 

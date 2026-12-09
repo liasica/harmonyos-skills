@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_kdf.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_kdf.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:56+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:66f1cab3920f920bd4fa299d939f58fe1e9e25befa195c511f4fd89af7602442
+scraped_at: 2026-12-09T12:41:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:24eed0d3a8b59cb0043a45e2a4f537fac5e49efb669f6ddc676033ad41204197
 ---
 
 ## 概述
@@ -41,11 +41,11 @@ content_hash: sha256:66f1cab3920f920bd4fa299d939f58fe1e9e25befa195c511f4fd89af76
 
 | 名称 | 描述 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode OH\_CryptoKdfParams\_Create(const char \*algoName, OH\_CryptoKdfParams \*\*params)](capi-crypto-kdf-h.md#oh_cryptokdfparams_create) | 创建KDF参数。  注意：创建的资源必须通过[OH\_CryptoKdfParams\_Destroy](capi-crypto-kdf-h.md#oh_cryptokdfparams_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoKdfParams\_Create(const char \*algoName, OH\_CryptoKdfParams \*\*params)](capi-crypto-kdf-h.md#oh_cryptokdfparams_create) | 创建KDF参数。  注意：创建的资源必须通过[OH\_CryptoKdfParams\_Destroy()](capi-crypto-kdf-h.md#oh_cryptokdfparams_destroy)销毁。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoKdfParams\_SetParam(OH\_CryptoKdfParams \*params, CryptoKdf\_ParamType type, Crypto\_DataBlob \*value)](capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam) | 设置KDF参数。 |
 | [void OH\_CryptoKdfParams\_Destroy(OH\_CryptoKdfParams \*params)](capi-crypto-kdf-h.md#oh_cryptokdfparams_destroy) | 销毁KDF参数。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoKdf\_Create(const char \*algoName, OH\_CryptoKdf \*\*ctx)](capi-crypto-kdf-h.md#oh_cryptokdf_create) | 根据给定的算法名称创建KDF上下文。  注意：创建的资源必须通过[OH\_CryptoKdf\_Destroy](capi-crypto-kdf-h.md#oh_cryptokdf_destroy)销毁。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoKdf\_Derive(OH\_CryptoKdf \*ctx, const OH\_CryptoKdfParams \*params, int keyLen, Crypto\_DataBlob \*key)](capi-crypto-kdf-h.md#oh_cryptokdf_derive) | 派生密钥。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放key内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoKdf\_Create(const char \*algoName, OH\_CryptoKdf \*\*ctx)](capi-crypto-kdf-h.md#oh_cryptokdf_create) | 根据给定的算法名称创建KDF上下文。  注意：创建的资源必须通过[OH\_CryptoKdf\_Destroy()](capi-crypto-kdf-h.md#oh_cryptokdf_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoKdf\_Derive(OH\_CryptoKdf \*ctx, const OH\_CryptoKdfParams \*params, int keyLen, Crypto\_DataBlob \*key)](capi-crypto-kdf-h.md#oh_cryptokdf_derive) | 派生密钥。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放key内存。 |
 | [void OH\_CryptoKdf\_Destroy(OH\_CryptoKdf \*ctx)](capi-crypto-kdf-h.md#oh_cryptokdf_destroy) | 销毁KDF上下文。 |
 
 ## 枚举类型说明
@@ -85,7 +85,7 @@ OH_Crypto_ErrCode OH_CryptoKdfParams_Create(const char *algoName, OH_CryptoKdfPa
 
 创建KDF参数。
 
-注意：创建的资源必须通过[OH\_CryptoKdfParams\_Destroy](capi-crypto-kdf-h.md#oh_cryptokdfparams_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoKdfParams\_Destroy()](capi-crypto-kdf-h.md#oh_cryptokdfparams_destroy)销毁。
 
 **起始版本：** 20
 
@@ -104,7 +104,7 @@ OH_Crypto_ErrCode OH_CryptoKdfParams_Create(const char *algoName, OH_CryptoKdfPa
 
 **参考：**
 
-[OH\_CryptoKdfParams\_SetParam](capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam) 设置KDF参数。
+[OH\_CryptoKdfParams\_SetParam()](capi-crypto-kdf-h.md#oh_cryptokdfparams_setparam) 设置KDF参数。
 
 ### OH\_CryptoKdfParams\_SetParam()
 
@@ -160,7 +160,7 @@ OH_Crypto_ErrCode OH_CryptoKdf_Create(const char *algoName, OH_CryptoKdf **ctx)
 
 根据给定的算法名称创建KDF上下文。
 
-注意：创建的资源必须通过[OH\_CryptoKdf\_Destroy](capi-crypto-kdf-h.md#oh_cryptokdf_destroy)销毁。
+注意：创建的资源必须通过[OH\_CryptoKdf\_Destroy()](capi-crypto-kdf-h.md#oh_cryptokdf_destroy)销毁。
 
 **起始版本：** 20
 
@@ -179,7 +179,7 @@ OH_Crypto_ErrCode OH_CryptoKdf_Create(const char *algoName, OH_CryptoKdf **ctx)
 
 **参考：**
 
-[OH\_CryptoKdf\_Derive](capi-crypto-kdf-h.md#oh_cryptokdf_derive) 派生密钥。
+[OH\_CryptoKdf\_Derive()](capi-crypto-kdf-h.md#oh_cryptokdf_derive) 派生密钥。
 
 ### OH\_CryptoKdf\_Derive()
 
@@ -191,7 +191,7 @@ OH_Crypto_ErrCode OH_CryptoKdf_Derive(OH_CryptoKdf *ctx, const OH_CryptoKdfParam
 
 派生密钥。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放key内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放key内存。
 
 **起始版本：** 20
 

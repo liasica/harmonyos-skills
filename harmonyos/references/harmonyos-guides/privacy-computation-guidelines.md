@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/privacy-compu
 title: 隐私计算简介
 breadcrumb: 指南 > 系统 > 安全 > Data Protection Kit（数据保护服务） > 隐私计算 > 隐私计算简介
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:35+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c2f8ff06fc935216d79bfd404b4c647b9c8f07cd44ef207a0d79e0ad149b1a55
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:8601da7af75e70f2c100586b91a12169ea1a7c0bfe742d2de0dd417a8ddadc86
 ---
 
 ## 介绍
@@ -19,9 +19,9 @@ content_hash: sha256:c2f8ff06fc935216d79bfd404b4c647b9c8f07cd44ef207a0d79e0ad149
 
 一次完整的隐私计算包含三个步骤：
 
-1. 发起端调用[genPrivacyTarget](../harmonyos-references/js-apis-privacycomputation.md#privacycomputationgenprivacytarget)生成隐私目标（目标元素的加密表示）。
-2. 响应端调用[privacySearch](../harmonyos-references/js-apis-privacycomputation.md#privacycomputationprivacysearch)，根据隐私目标在数据集上执行隐私搜索，返回结果密文。
-3. 发起端调用[getSearchResult](../harmonyos-references/js-apis-privacycomputation.md#privacycomputationgetsearchresult)解密结果密文，得到是否命中及匹配项的附加值。
+1. 发起端调用[genPrivacyTarget()](../harmonyos-references/js-apis-privacycomputation.md#privacycomputationgenprivacytarget)生成隐私目标（目标元素的加密表示）。
+2. 响应端调用[privacySearch()](../harmonyos-references/js-apis-privacycomputation.md#privacycomputationprivacysearch)，根据隐私目标在数据集上执行隐私搜索，返回结果密文。
+3. 发起端调用[getSearchResult()](../harmonyos-references/js-apis-privacycomputation.md#privacycomputationgetsearchresult)解密结果密文，得到是否命中及匹配项的附加值。
 
 具体的协议开发步骤，参见[使用PSI协议进行隐私集合求交](privacy-computation-psi.md)和[使用PIR协议进行隐私信息检索](privacy-computation-pir.md)。
 
@@ -47,4 +47,4 @@ content_hash: sha256:c2f8ff06fc935216d79bfd404b4c647b9c8f07cd44ef207a0d79e0ad149
 在使用隐私计算能力前，请确保满足以下环境要求：
 
 * 设备：HarmonyOS API版本26.0.1及其以上的设备。
-* 系统能力：设备需支持SystemCapability.Security.Asset，可使用[canIUse](../harmonyos-references/js-apis-syscap.md#caniuse)判断该SysCap是否可调用。
+* 系统能力：设备需支持SystemCapability.Security.Asset，可使用[canIUse()](../harmonyos-references/js-apis-syscap.md#caniuse)判断该SysCap是否可调用。

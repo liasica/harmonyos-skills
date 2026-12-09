@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: ApplicationContext (应用上下文)
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > ApplicationContext (应用上下文)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:33+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d0e7f39a1d3b443b71e5ede0edb430c5ae658db1ed630275804db65b87da9840
 ---
 

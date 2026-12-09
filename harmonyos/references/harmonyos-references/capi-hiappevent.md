@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hiap
 title: HiAppEvent
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 模块 > HiAppEvent
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:40+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:9e7dbe17037033469ceb206dca90709b2a857afbc889c1e4324b3154dc5fe291
+scraped_at: 2026-12-09T12:42:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ab8cfd5c4606f07829b6d8a31c7cbe9ce37b958c69830ef75dbfad1a3e31d3ed
 ---
 
 ## 概述
 
-HiAppEvent模块提供应用事件打点功能。记录应用运行过程中上报的故障事件、统计事件、安全事件和用户行为事件。基于事件信息，开发者可以分析应用的运行状态。
+HiAppEvent模块提供应用事件打点功能。为应用提供事件打点功能，记录故障、统计、安全、用户行为等运行过程中上报的事件。通过事件信息，可以分析应用程序的运行状态。
 
 **系统能力：** SystemCapability.HiviewDFX.HiAppEvent
 

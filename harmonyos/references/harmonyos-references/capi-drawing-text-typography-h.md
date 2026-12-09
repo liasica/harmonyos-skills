@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_text_typography.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_text_typography.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:58+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d1e72111a012ca90e5c538a00fb5d4f4b33746741248df24c06c839880e43c80
 ---
 

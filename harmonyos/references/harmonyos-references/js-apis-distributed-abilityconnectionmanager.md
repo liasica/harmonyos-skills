@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.distributedsched.abilityConnectionManager (应用多端协同管理)"
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > ArkTS API > @ohos.distributedsched.abilityConnectionManager (应用多端协同管理)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1ef2f3dfc5a7d801c1419089ae513e465c1f6230a5c5b8924752f0fefcf04237
+scraped_at: 2026-12-09T12:42:01+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:e98cecf2daa227cf5954e7119cc852a5651e3209d470df11c41f270215c5b9f6
 ---
 
 abilityConnectionManager模块提供了应用协同接口管理能力。设备组网成功后，系统应用和三方应用可以跨设备拉起同应用的一个[UIAbility](js-apis-app-ability-uiability.md)，拉起并连接成功后可实现跨设备数据传输（文本信息）。
 
 多端协同的逻辑分层架构视图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/dnGUNxAGQOufu_9VQyKcZg/zh-cn_image_0000002826514469.png?HW-CC-KV=V1&HW-CC-Date=20261201T092416Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ED85ACD7BA7C4B36E00B52FD2B54995D6C70EE2969BFD2495CCF5C4588B2CD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/xlShkZRsSPun86NutFf9qg/zh-cn_image_0000002829749745.png?HW-CC-KV=V1&HW-CC-Date=20261209T044159Z&HW-CC-Expire=31536000000&HW-CC-Sign=314679A40672891BCF1D3609360BF5B1BBF081854B64E5053A31B608E6CB5486)
 
 逻辑分层架构视图的关键原理说明如下：
 

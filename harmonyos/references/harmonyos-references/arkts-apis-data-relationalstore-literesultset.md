@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (LiteResultSet)
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.relationalStore (关系型数据库) > Class (LiteResultSet)
 category: harmonyos-references
-scraped_at: 2026-09-24T06:51:52+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:39:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:be18f23b07b6979aea0a347db36867788bd14c4c0b88de73dcb536dcade19889
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 设备管理错误码
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > 错误码 > 设备管理错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:36+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3ac705175f8ba5972671246dedb1d7346f288767b5815c759b326aff9569e45e
 ---
 

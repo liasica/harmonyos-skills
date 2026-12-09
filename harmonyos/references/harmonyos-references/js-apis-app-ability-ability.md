@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.Ability (Ability基类)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.Ability (Ability基类)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:45+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:d5c899fb6e2388244f7dac50db5595a2b7fab6db4fc21ca2833ae9ab22a039c7
+scraped_at: 2026-12-09T12:39:43+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:83166b3f9956241e0f9a40c766070796b86e6ee2e927a220b1d407a9f6687716
 ---
 
 Ability类是应用生命周期调度的基本单元，是[UIAbility](js-apis-app-ability-uiability.md)和[ExtensionAbility](js-apis-app-ability-extensionability.md)的基类，提供系统配置更新回调和系统内存级别变化回调能力。该基类不支持开发者直接继承，开发者应根据具体的业务场景选择使用[UIAbility](js-apis-app-ability-uiability.md)或[ExtensionAbility](js-apis-app-ability-extensionability.md)，相关指南参见[Ability Kit简介](../harmonyos-guides/abilitykit-overview.md)。
@@ -30,7 +30,7 @@ Ability基类及其子类的继承关系如下图所示。
 
 部分ExtensionAbility组件（例如[FormExtensionAbility](js-apis-app-form-formextensionability.md)、[InputMethodExtensionAbility](js-apis-inputmethod-extension-ability.md)等）与下图中的ExtensionAbility基类不存在继承关系，均未在图中列出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/EFNR4KUwTKeqyM9yWWJlYA/zh-cn_image_0000002826513209.png?HW-CC-KV=V1&HW-CC-Date=20261201T092144Z&HW-CC-Expire=31536000000&HW-CC-Sign=B01DDAFDE6654179F5249B7AB99FCF5BDBF2E66CCFCEFE6F40AA1395B4B2B7EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/eHtXXJu1SlGepglbf6nfig/zh-cn_image_0000002829748495.png?HW-CC-KV=V1&HW-CC-Date=20261209T043943Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8CE28E537F8738C03A05883901B2726B7DE164341C08447E0CDEC6B22ECEE30)
 
 ## Ability.onConfigurationUpdate
 

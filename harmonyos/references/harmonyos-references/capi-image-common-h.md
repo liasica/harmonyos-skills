@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: image_common.h
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 头文件 > image_common.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:30+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:599ce68636c2cf7bfe813bd91e3937fcedc144c66e0d0cb88a688744fb8e5459
+scraped_at: 2026-12-09T12:43:09+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:883ca74022b0273baca228189253c51513529d797f2e29237cbb7b913567b9e7
 ---
 
 ## 概述
@@ -512,7 +512,7 @@ Image_ErrorCode OH_PictureMetadata_SetBlobData(OH_PictureMetadata *metadata, uin
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：执行成功。  * IMAGE\_INVALID\_PARAMETER：metadata或blob为空指针、blobSize为0。  * IMAGE\_UNSUPPORTED\_METADATA：不支持的元数据类型。  * IMAGE\_UNSUPPORTED\_OPERATION：未能设置二进制数据。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_INVALID\_PARAMETER：metadata或blob为空指针、blobSize为0。  IMAGE\_UNSUPPORTED\_METADATA：不支持的元数据类型。  IMAGE\_UNSUPPORTED\_OPERATION：未能设置二进制数据。 |
 
 ### OH\_PictureMetadata\_GetBlobDataSize()
 
@@ -537,7 +537,7 @@ Image_ErrorCode OH_PictureMetadata_GetBlobDataSize(OH_PictureMetadata *metadata,
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：执行成功。  * IMAGE\_INVALID\_PARAMETER：metadata或blobSize为空指针。  * IMAGE\_UNSUPPORTED\_METADATA：不支持的元数据类型。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_INVALID\_PARAMETER：metadata或blobSize为空指针。  IMAGE\_UNSUPPORTED\_METADATA：不支持的元数据类型。 |
 
 ### OH\_PictureMetadata\_GetBlobData()
 
@@ -563,7 +563,7 @@ Image_ErrorCode OH_PictureMetadata_GetBlobData(OH_PictureMetadata *metadata, uin
 
 | 类型 | 说明 |
 | --- | --- |
-| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | * IMAGE\_SUCCESS：执行成功。  * IMAGE\_INVALID\_PARAMETER：metadata或blob为空指针、blobSize为0或小于要求。  * IMAGE\_UNSUPPORTED\_METADATA：不支持的元数据类型。  * IMAGE\_UNSUPPORTED\_OPERATION：无法获取二进制数据。 |
+| [Image\_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE\_SUCCESS：执行成功。  IMAGE\_INVALID\_PARAMETER：metadata或blob为空指针、blobSize为0或小于要求。  IMAGE\_UNSUPPORTED\_METADATA：不支持的元数据类型。  IMAGE\_UNSUPPORTED\_OPERATION：无法获取二进制数据。 |
 
 ### OH\_PictureMetadata\_GetPropertyWithNull()
 

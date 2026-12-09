@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: SecurityAudit（安全审计）
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > ArkTS API > ArkTS API错误码 > SecurityAudit（安全审计）
 category: harmonyos-references
-scraped_at: 2026-09-15T07:06:24+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:41:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:45e15318c7837a6de52f6bbef99da2d80c1c188ae3043f94784e9eae369a9161
 ---
 

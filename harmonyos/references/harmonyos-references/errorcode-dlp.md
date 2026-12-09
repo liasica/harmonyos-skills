@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: DLP服务错误码
 breadcrumb: API参考 > 系统 > 安全 > Data Protection Kit（数据保护服务） > 错误码 > DLP服务错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:22+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6f35db1eef8aa6bb53360925b61ddc06d4aa7f4cfdee87ecee7e3daa5be47927
 ---
 

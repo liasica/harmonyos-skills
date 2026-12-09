@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 创建弧形轮播 (ArcSwiper)（圆形屏幕推荐使用）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 媒体展示 > 创建弧形轮播 (ArcSwiper)（圆形屏幕推荐使用）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:16+08:00
+scraped_at: 2026-12-09T12:37:31+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7f537921de31379cb374f9e798f31f470c038df721637f8be000519758d6046f
+content_hash: sha256:d4238d28b5b5d819cc975fbcf763a13097847c129da18160b23f0b468e7d8489
 ---
 
 ArcSwiper是弧形轮播组件，在圆形屏幕场景下使用，提供弧形轮播显示能力。具体用法请参考[ArcSwiper](../harmonyos-references/ts-container-arcswiper.md)。
@@ -55,7 +55,7 @@ ArcSwiper提供了默认的弧形导航点样式，导航点默认显示在ArcSw
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/W9JrfTDNScmsaW50ZR38YQ/zh-cn_image_0000002826631281.png?HW-CC-KV=V1&HW-CC-Date=20261201T091916Z&HW-CC-Expire=31536000000&HW-CC-Sign=A494361E637E0FDA322197CDE2ACF2FB9FC6D08837C3F6CD4F5B42147BCC7029)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/fEPVCxZfSe66dFdTmAPR4g/zh-cn_image_0000002829706673.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=644E68427C27026391DBC918BDC875A59BE021D214388B49E4BFADDABED91BE7)
 * 自定义导航点样式
 
   导航点位于ArcSwiper组件6点钟方向，导航点颜色设为红色，被选中导航点颜色为蓝色。
@@ -72,7 +72,7 @@ ArcSwiper提供了默认的弧形导航点样式，导航点默认显示在ArcSw
   )
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/KhAVaaGzSY63_LIzC2Qh0w/zh-cn_image_0000002826511337.png?HW-CC-KV=V1&HW-CC-Date=20261201T091916Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FFF0172EA1F6921DD94DFE713C8ECD4074F0D05F0B6498A97F69A61B81823E4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/X5pWgiQYQySmQmBxrKDBWQ/zh-cn_image_0000002829746617.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=56952D849D1F7D09E4C83B4A452652F42D3E22A81C16E9403FB8DAACADD493FB)
 
 ## 控制页面切换方式
 
@@ -149,7 +149,7 @@ ArcSwiper支持滑动手指、点击导航点、旋转表冠和控制控制器�
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/lJwOhw_dSq6mmBC-7MYrHA/zh-cn_image_0000002798151342.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091916Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C85E71E50F286F084EB89306D1C0244E3AC2CC71F1CF7B43D25F779ABB7521B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ayjjzYHvRHa4GB_L_SRgyA/zh-cn_image_0000002801306764.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F92E16E1B390022229F970AE47A1E0FC2A03A8722246CCBB976182F7F3BEF57)
 * 旋转表冠翻页。
 
   ArcSwiper在获得焦点时能够响应旋转表冠的操作，用户可以通过旋转表冠来滑动ArcSwiper，从而浏览数据。
@@ -196,7 +196,7 @@ ArcSwiper支持水平和垂直方向上进行轮播，主要通过[vertical](../
   .vertical(false)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_s3LkaVdT1-ux83uE5tOEw/zh-cn_image_0000002826631281.png?HW-CC-KV=V1&HW-CC-Date=20261201T091916Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CED8CE7F6C49A93C58010F9B9FA950D14057EBCB3242782ED71E0ACC366943D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/88S1BTXCTnGt16HFwcdnGA/zh-cn_image_0000002829706673.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6CFC5968742AD8BF8CE27F18565D504E7D175F0EF39F0324DDFBE6C10FBA47B)
 * 设置垂直方向轮播，导航点设为3点钟方向。
 
   ```typescript
@@ -208,7 +208,7 @@ ArcSwiper支持水平和垂直方向上进行轮播，主要通过[vertical](../
   .vertical(true)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/p6RErrD4T9SMSjIvwf7yTw/zh-cn_image_0000002797991412.png?HW-CC-KV=V1&HW-CC-Date=20261201T091916Z&HW-CC-Expire=31536000000&HW-CC-Sign=429ACDD73680A6961B18890AD22DE67C3393DA4A4C2EE352BAA870E70D8EF847)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/WgZw97rwTq-6Nnh6cjtLlw/zh-cn_image_0000002801146820.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=74DF4BA1EC4337D31AC57752E35B22E05EB53E04BFDAA0A3280E50DF3809DBC3)
 
 ## 自定义切换动画
 
@@ -277,7 +277,7 @@ export struct ArcSwiperAction {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/wzwGDiarQoOUkC1b6nvKpw/zh-cn_image_0000002826631283.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091916Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F237399AF4B03649D33594C09D84AE69194626AC94B4AE2A76D8C7009E7EB9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/E9HTt3HtT1eC79PD_n4pcA/zh-cn_image_0000002829706675.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=102E2D848125B3F08749F1FA86CA22F9CE002F9ADE11F8C3944FBD8141574752)
 
 ## 实现侧滑返回
 
@@ -339,4 +339,4 @@ export struct ArcSwiperSideSlip {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gnYyr_rbQ2SjTyyc8L_4Rg/zh-cn_image_0000002826511339.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091916Z&HW-CC-Expire=31536000000&HW-CC-Sign=03E4EA9516EABB430F90BE5EB4D3C0BC8146CC22289426BBE77D66699088ABDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/R_ppmo6jSAOUDSU-0b946Q/zh-cn_image_0000002829746619.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7922B3499F1808DBF8DF1B533F696FDFC8D321566D368814B63C40DD27C39A94)

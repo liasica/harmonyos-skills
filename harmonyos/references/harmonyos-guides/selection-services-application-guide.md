@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/selection-ser
 title: 实现一个划词扩展能力
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 划词服务 > 实现一个划词扩展能力
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:55+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c51f220e9010cf3b433189909a120b4a8264a602c9f0a9f43aa916c370022f4d
+scraped_at: 2026-12-09T12:38:05+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9683e7debe0b145794759066089e3e3217d1833865a2eb86d953c36b843971d4
 ---
 
 ## 接口说明
@@ -48,7 +48,7 @@ content_hash: sha256:c51f220e9010cf3b433189909a120b4a8264a602c9f0a9f43aa916c3700
    ├── module.json5                             # 配置文件
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Agk9DeChSSWyZuPCXQq-wA/zh-cn_image_0000002826632041.png?HW-CC-KV=V1&HW-CC-Date=20261201T091955Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A885E3004C8B380D5FCB5B4C2B115111A24EA44D09F3DA8FE85ACB04ABC0A62)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/ISsl0EwySW-rSvXuU2Jfgg/zh-cn_image_0000002829707427.png?HW-CC-KV=V1&HW-CC-Date=20261209T043805Z&HW-CC-Expire=31536000000&HW-CC-Sign=F118EF5A900DC6C8FE9ADE63452B61B89566B862903E3022F394122C4FA59415)
 2. 在[SelectionModel.ets](https://gitcode.com/openharmony/applications_app_samples/blob/master/code/DocsSample/SelectionService/SelectionAppSample/entry/src/main/ets/models/SelectionModel.ets)文件中，开发者可自定义划词模块管理类，用于统一管理划词内容、窗口等信息。并且实现一些get、set接口，便于信息的类间传递。
 
    ```typescript
@@ -155,8 +155,8 @@ content_hash: sha256:c51f220e9010cf3b433189909a120b4a8264a602c9f0a9f43aa916c3700
    export default SelectionExtAbility;
    ```
 
-   上述代码中，划词扩展被拉起时会触发[onConnect](../harmonyos-references/js-apis-selectioninput-selectionextensionability.md#onconnect)回调，可以在该回调中监听划词事件，完成划词窗口的创建、窗口内容的设定、窗口的移动、窗口的显示和隐藏等操作；当划词扩展退出时会触发[onDisconnect](../harmonyos-references/js-apis-selectioninput-selectionextensionability.md#ondisconnect)回调，可以在该回调中完成窗口销毁的操作。详细内容可参见下面第4步。
-4. 在划词扩展被拉起时，可以提前创建划词窗口（但不调用[show](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#show)接口），以缩短用户在第一次划词时的响应延迟。同时，可以在[onConnect](../harmonyos-references/js-apis-selectioninput-selectionextensionability.md#onconnect)中监听划词事件，执行后续的弹窗操作。通过监听[selectionCompleted](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#selectionmanageronselectioncompleted)获取[SelectionInfo](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#selectioninfo)其中包含了划词操作的起始和结束坐标等信息。通过调用[getSelectionContent](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#getselectioncontent)接口获取划词内容。
+   上述代码中，划词扩展被拉起时会触发[onConnect()](../harmonyos-references/js-apis-selectioninput-selectionextensionability.md#onconnect)回调，可以在该回调中监听划词事件，完成划词窗口的创建、窗口内容的设定、窗口的移动、窗口的显示和隐藏等操作；当划词扩展退出时会触发[onDisconnect()](../harmonyos-references/js-apis-selectioninput-selectionextensionability.md#ondisconnect)回调，可以在该回调中完成窗口销毁的操作。详细内容可参见下面第4步。
+4. 在划词扩展被拉起时，可以提前创建划词窗口（但不调用[show()](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#show)接口），以缩短用户在第一次划词时的响应延迟。同时，可以在[onConnect()](../harmonyos-references/js-apis-selectioninput-selectionextensionability.md#onconnect)中监听划词事件，执行后续的弹窗操作。通过监听[selectionCompleted()](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#selectionmanageronselectioncompleted)获取[SelectionInfo](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#selectioninfo)其中包含了划词操作的起始和结束坐标等信息。通过调用[getSelectionContent()](../harmonyos-references/js-apis-selectioninput-selectionmanager.md#getselectioncontent)接口获取划词内容。
 
    ```typescript
    import { selectionManager, PanelInfo, PanelType, SelectionExtensionAbility } from '@kit.BasicServicesKit';

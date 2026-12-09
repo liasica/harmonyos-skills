@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pipwindow-nat
 title: 使用NDK接口实现画中画功能开发 (C/C++)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口类型 > 画中画开发指导 > 使用NDK接口实现画中画功能开发 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:21+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cdb77d3cd0c6cf18a26fd68aa80ac28d105a03fbee2d2d4a3730abe14c798cb4
+scraped_at: 2026-12-09T12:37:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b75c9075370e92a61d02a9142693cf03dbe9c14b42c52c062fd1ab9ed1c69e50
 ---
 
 本文以视频播放场景为例，介绍通过NDK接口实现画中画功能的基本开发步骤。
@@ -13,12 +13,12 @@ content_hash: sha256:cdb77d3cd0c6cf18a26fd68aa80ac28d105a03fbee2d2d4a3730abe14c7
 **说明** 
 
 * 从API version 20开始，支持使用NDK接口实现画中画功能开发。
-* 支持在Phone、PC/2in1、Tablet设备使用NDK接口实现画中画功能开发。
 
 ## 约束与限制
 
 * 画中画窗口中画面的呈现不通过传入XComponent Controller实现，而是通过渲染surfaceId（在开启画中画回调中获取）对应的组件实现。
 * 与typeNode实现方式相同，系统不缓存页面。如需进行页面操作，应用需要开启画中画生命周期监听，在对应生命周期内进行相应操作。
+* 设备限制：支持在Phone、PC/2in1、Tablet设备使用NDK接口实现画中画功能开发。
 
 ## 开发步骤
 
@@ -205,7 +205,7 @@ Node-API模块注册方法，具体使用请参考[Native API在应用工程中�
        napi_value resultValue = nullptr;
 
        ConvertFromJsValue(env, argv[0], controlId);
-       uint32_t result = OH_PictureInPicture_StopPip(controlId);
+       int32_t result = OH_PictureInPicture_StopPip(controlId);
        napi_create_uint32(env, result, &resultValue);
        return resultValue;
    }

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hilog (HiLog日志打印)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hilog (HiLog日志打印)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:35:35+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:42:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:eda86af0c2e5578bdd69aa19f3d311f03b89ae4435e739e050240a4a37dc2507
 ---
 

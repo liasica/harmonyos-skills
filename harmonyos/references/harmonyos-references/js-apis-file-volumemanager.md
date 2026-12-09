@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.file.volumeManager (卷管理)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.file.volumeManager (卷管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:04+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:48587490e149831c70af5645031bd9cb22264730c4c7f708a508adf4927eacea
 ---
 

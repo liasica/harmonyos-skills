@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-m
 title: 数据模型说明
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > 数据模型说明
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:38+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:7be5ff81232d4fbd46bd945467250a17e1a351633fcaa431bd8762296e9cff12
+scraped_at: 2026-12-09T12:44:10+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b266b37f7e086a28f5cef77f53eb9c544a2db42b16e72f41454c766754d585ef
 ---
 
 ## orderStr
@@ -47,7 +47,7 @@ SDK华为支付接口保留字段说明。
 
 | 参数 | 是否必选 | 参数类型 | 描述 |
 | --- | --- | --- | --- |
-| selectPayType | 否 | String | 指定收银台展示的支付方式列表。多个支付方式通过竖线 “|” 分隔，支付方式为在申请[产品开通与配置](../harmonyos-guides/payment-common-pay-introduction.md#产品开通与配置)中提供的支付方式。  **说明：** 例如商户配置3个支付方式（微信支付wechat\_pay、支付宝ali\_pay、支付宝沙盒ali\_pay\_sandbox），开发者可传入：  1. wechat\_pay|ali\_pay（收银台展示微信支付、支付宝）  2. wechat\_pay|ali\_pay\_sandbox（收银台展示微信支付、支付宝沙盒） |
+| selectPayType | 否 | String | 指定收银台展示的支付方式列表。多个支付方式通过竖线 “|” 分隔，支付方式为在申请[产品开通与配置](../harmonyos-guides/payment-common-pay-introduction.md#产品开通与配置)中提供的支付方式。  **说明：** 例如商户配置3个支付方式（微信支付wechat\_pay、支付宝ali\_pay、其他三方支付xxx\_pay），开发者可传入：  - wechat\_pay|ali\_pay（收银台展示微信支付、支付宝）  - wechat\_pay|xxx\_pay（收银台展示微信支付、其他三方支付） |
 
 ## payload
 

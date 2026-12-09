@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drm-
 title: MediaKeySession
 breadcrumb: API参考 > 媒体 > DRM Kit（数字版权保护服务） > C API > 结构体 > MediaKeySession
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:53+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:93bbff3f98a1a8c1037468bb02a1ba7ea1b96144ed4d841d05dce11a2e180dfd
 ---
 

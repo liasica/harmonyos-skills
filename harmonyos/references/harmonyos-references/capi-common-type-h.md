@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-comm
 title: common_type.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > common_type.h
 category: harmonyos-references
-scraped_at: 2026-09-25T07:10:29+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:40:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:35c1a32d5ddd55beefea69dc8f7f5686b06bce210a5534e4d5b2929b15de0b5d
 ---
 

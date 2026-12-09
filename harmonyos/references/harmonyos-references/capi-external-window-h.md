@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-exte
 title: external_window.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > external_window.h
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:10+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:43:33+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e14cb615da6d89ad50d9a09ebf2dd57a1649dc9fe1af1fe4b5a6305495567130
 ---
 

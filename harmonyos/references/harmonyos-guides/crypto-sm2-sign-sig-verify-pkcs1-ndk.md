@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sm2-si
 title: 使用SM2密钥对签名验签(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签 > 使用SM2密钥对签名验签(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:04+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:178824002be49ca9df9e9bc38d95bf038be8a3a715a3803f9621cf5c98045640
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:2be345df05ee6921f089f65abafa4ceff596f37588f53d5ccdb83bb9e3352e5c
 ---
 
 对应的算法规格请查看[签名验签算法规格：SM2](crypto-sign-sig-verify-overview.md#sm2)。
@@ -18,11 +18,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 签名开发步骤
 
-1. 调用[OH\_CryptoSign\_Create](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_create)，指定字符串参数'SM2\_256|SM3'，创建非对称密钥类型为SM2\_256、摘要算法为SM3的Sign实例，用于完成签名操作。
-2. 调用[OH\_CryptoSign\_Init](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_init)，使用私钥[OH\_CryptoPrivKey](../harmonyos-references/capi-cryptoasymkeyapi-oh-cryptoprivkey.md)初始化Sign实例。
-3. 调用[OH\_CryptoSign\_Update](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH\_CryptoSign\_Final接口一次性传入。
-4. 调用[OH\_CryptoSign\_Final](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_final)，获取签名后的数据。
-5. 调用[OH\_CryptoSign\_Destroy](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_destroy)释放内存。
+1. 调用[OH\_CryptoSign\_Create()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_create)，指定字符串参数'SM2\_256|SM3'，创建非对称密钥类型为SM2\_256、摘要算法为SM3的Sign实例，用于完成签名操作。
+2. 调用[OH\_CryptoSign\_Init()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_init)，使用私钥[OH\_CryptoPrivKey](../harmonyos-references/capi-cryptoasymkeyapi-oh-cryptoprivkey.md)初始化Sign实例。
+3. 调用[OH\_CryptoSign\_Update()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_update)，传入待签名的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update。如果数据量较小，可以直接调用OH\_CryptoSign\_Final接口一次性传入。
+4. 调用[OH\_CryptoSign\_Final()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_final)，获取签名后的数据。
+5. 调用[OH\_CryptoSign\_Destroy()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptosign_destroy)释放内存。
 
 ```
 #include "signing_signature_verification.h"
@@ -95,10 +95,10 @@ OH_Crypto_ErrCode DoTestSm2Sign()
 
 ## 验签开发步骤
 
-1. 调用[OH\_CryptoVerify\_Create](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'SM2\_256|SM3'，创建非对称密钥类型为SM2\_256、摘要算法为SM3的Verify实例，用于完成验签操作。
-2. 调用[OH\_CryptoVerify\_Init](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
-3. 调用[OH\_CryptoVerify\_Update](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH\_CryptoVerify\_Final接口一次性传入。
-4. 调用[OH\_CryptoVerify\_Final](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)，对数据进行验签。
+1. 调用[OH\_CryptoVerify\_Create()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_create)，指定字符串参数'SM2\_256|SM3'，创建非对称密钥类型为SM2\_256、摘要算法为SM3的Verify实例，用于完成验签操作。
+2. 调用[OH\_CryptoVerify\_Init()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_init)，使用公钥（OH\_CryptoPubKey）初始化Verify实例。
+3. 调用[OH\_CryptoVerify\_Update()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_update)，传入待验证的数据。当前单次update长度没有限制，开发者可以根据数据量判断如何调用update，如果数据量较小，可以直接调用OH\_CryptoVerify\_Final接口一次性传入。
+4. 调用[OH\_CryptoVerify\_Final()](../harmonyos-references/capi-crypto-signature-h.md#oh_cryptoverify_final)，对数据进行验签。
 
 ```
 #include "signing_signature_verification.h"

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-c
 title: oh_cursor.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > oh_cursor.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0faef93c3a8536b24e8fff6072429a27bb41638191a1a066e015090d80992284
 ---
 

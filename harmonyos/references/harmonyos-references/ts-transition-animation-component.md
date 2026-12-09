@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-transi
 title: 组件内转场 (transition)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 动画 > 组件内转场 (transition)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:51+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:6f6814058eb724ebebaecc352d88461a6eeda57a6e2f491e3ffa1928461d61b2
+scraped_at: 2026-12-09T12:40:42+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ed9b000913ca4b249398b4e2cb33161412a23db7ddf839e7a5839317fbe74765
 ---
 
 组件内转场主要通过transition属性配置转场参数，在容器组件的子组件插入和删除时显示过渡动效，以提升用户体验。组件内转场详细的使用方法请参考[转场动画开发指导](../harmonyos-guides/arkts-enter-exit-transition.md)。
@@ -445,7 +445,7 @@ struct TransitionEffectExample1 {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/sjOUfKLPS02_ijxDZtzA4g/zh-cn_image_0000002798153914.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=097AE6C14F436A4F92AF7EE39007B4B9669F794FC0687CFC6B46D21C30F5761A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/x5eaxdqTThSKIn4EbGJIrQ/zh-cn_image_0000002801309342.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAC6A4108F5739750C880EE7BD9E32ACDD9FA12747AFE02018496DB57960665)
 
 ### 示例2（使用不同接口实现图片出现消失）
 
@@ -508,7 +508,7 @@ struct TransitionEffectExample2 {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/qT9Fw69jQ0qw5LQDFQUZqA/zh-cn_image_0000002797993980.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF769694F0D64D24526B9980BB9B81E9F427AC97B68DB6BF4548A8BF03BDF099)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/UPLZOT5JSbOWLmHrFNVhsg/zh-cn_image_0000002801149398.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E630F089D17F63DE8DD1C7E4EDCAC2AAD899932B229D39830F10F39D1902D40)
 
 ### 示例3（设置父子组件为transition）
 
@@ -569,7 +569,7 @@ struct TransitionEffectExample3 {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Qzr67o58RBWqFgsARdKsAQ/zh-cn_image_0000002826633851.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=0688B3816CF1E90C07ABCA0FAD970F9BDD0A46CE670A49FC0B22E84B7D11210B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/EztLspGRSkC2fdInDbuwPg/zh-cn_image_0000002829709251.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=730EC2807265BA080119732574417CC3CBB56403ABD3BE1948B9D27FEC9F0B5A)
 
 ### 示例4（visibility切换时的双动画复合效果）
 
@@ -608,4 +608,4 @@ struct TransitionVisibilityExample {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/spnvBY3pTLK_7stTx_ypFQ/zh-cn_image_0000002826513915.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=1424F2570C4832815874F2BB74B26084E2F11CCD274A3D0ED748758E037FF748)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Lbl6ldXmRr61dBrCuiCpVw/zh-cn_image_0000002829749197.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A56E01298C3B2F0F8BD4C9C4C55146B4588EFCFAE32C9D90E416366AC856002)

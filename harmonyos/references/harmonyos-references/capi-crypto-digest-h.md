@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryp
 title: crypto_digest.h
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > C API > 头文件 > crypto_digest.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:56+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:a92fc0bc6999d2f7c6f377c1e8fafa63c9c0057eae379aba9f01f20451b3e9f8
+scraped_at: 2026-12-09T12:41:41+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fa2f2221b8679d698b6f3c497e06a3031fde6c431c8c7850666ae9aac863843b
 ---
 
 ## 概述
@@ -34,9 +34,9 @@ content_hash: sha256:a92fc0bc6999d2f7c6f377c1e8fafa63c9c0057eae379aba9f01f20451b
 
 | 名称 | 描述 |
 | --- | --- |
-| [OH\_Crypto\_ErrCode OH\_CryptoDigest\_Create(const char \*algoName, OH\_CryptoDigest \*\*ctx)](capi-crypto-digest-h.md#oh_cryptodigest_create) | 根据给定的算法名称创建摘要上下文。  注意：创建的资源必须通过[OH\_DigestCrypto\_Destroy](capi-crypto-digest-h.md#oh_digestcrypto_destroy)销毁。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoDigest\_Create(const char \*algoName, OH\_CryptoDigest \*\*ctx)](capi-crypto-digest-h.md#oh_cryptodigest_create) | 根据给定的算法名称创建摘要上下文。  注意：创建的资源必须通过[OH\_DigestCrypto\_Destroy()](capi-crypto-digest-h.md#oh_digestcrypto_destroy)销毁。 |
 | [OH\_Crypto\_ErrCode OH\_CryptoDigest\_Update(OH\_CryptoDigest \*ctx, Crypto\_DataBlob \*in)](capi-crypto-digest-h.md#oh_cryptodigest_update) | 更新摘要数据。 |
-| [OH\_Crypto\_ErrCode OH\_CryptoDigest\_Final(OH\_CryptoDigest \*ctx, Crypto\_DataBlob \*out)](capi-crypto-digest-h.md#oh_cryptodigest_final) | 完成摘要操作，输出摘要结果。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
+| [OH\_Crypto\_ErrCode OH\_CryptoDigest\_Final(OH\_CryptoDigest \*ctx, Crypto\_DataBlob \*out)](capi-crypto-digest-h.md#oh_cryptodigest_final) | 完成摘要操作，输出摘要结果。  注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。 |
 | [uint32\_t OH\_CryptoDigest\_GetLength(OH\_CryptoDigest \*ctx)](capi-crypto-digest-h.md#oh_cryptodigest_getlength) | 获取摘要结果的长度。 |
 | [const char \*OH\_CryptoDigest\_GetAlgoName(OH\_CryptoDigest \*ctx)](capi-crypto-digest-h.md#oh_cryptodigest_getalgoname) | 获取摘要上下文的算法名称。 |
 | [void OH\_DigestCrypto\_Destroy(OH\_CryptoDigest \*ctx)](capi-crypto-digest-h.md#oh_digestcrypto_destroy) | 销毁摘要上下文。 |
@@ -53,7 +53,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest *
 
 根据给定的算法名称创建摘要上下文。
 
-注意：创建的资源必须通过[OH\_DigestCrypto\_Destroy](capi-crypto-digest-h.md#oh_digestcrypto_destroy)销毁。
+注意：创建的资源必须通过[OH\_DigestCrypto\_Destroy()](capi-crypto-digest-h.md#oh_digestcrypto_destroy)销毁。
 
 **起始版本：** 12
 
@@ -72,7 +72,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Create(const char *algoName, OH_CryptoDigest *
 
 **参考：**
 
-[OH\_CryptoDigest\_Update](capi-crypto-digest-h.md#oh_cryptodigest_update) 更新摘要数据。
+[OH\_CryptoDigest\_Update()](capi-crypto-digest-h.md#oh_cryptodigest_update) 更新摘要数据。
 
 ### OH\_CryptoDigest\_Update()
 
@@ -101,7 +101,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *
 
 **参考：**
 
-[OH\_CryptoDigest\_Final](capi-crypto-digest-h.md#oh_cryptodigest_final) 完成摘要操作，输出摘要结果。
+[OH\_CryptoDigest\_Final()](capi-crypto-digest-h.md#oh_cryptodigest_final) 完成摘要操作，输出摘要结果。
 
 ### OH\_CryptoDigest\_Final()
 
@@ -113,7 +113,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *o
 
 完成摘要操作，输出摘要结果。
 
-注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
+注意：使用完成后必须通过[OH\_Crypto\_FreeDataBlob()](capi-crypto-common-h.md#oh_crypto_freedatablob)释放out内存。
 
 **起始版本：** 12
 

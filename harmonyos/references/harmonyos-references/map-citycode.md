@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-cityc
 title: 城市码及区划代码表
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > 附录 > 城市码及区划代码表
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:02+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8961662e6d2e916801ca2b393980a6112c3637d423893a407cc58e9d5cb055c2
 ---
 

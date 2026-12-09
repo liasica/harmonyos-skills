@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Functions
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.window (窗口) > Functions
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:01+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a501ba0351892256c1cd9fae2ccbb6f4483a2052cb2f5fa995b309f5283b0165
 ---
 

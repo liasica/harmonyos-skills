@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Font)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Font)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:49+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:86da9e767159fe1321dbb7532f19ca243ab54eef50d2dbb763a6202612f2384a
 ---
 

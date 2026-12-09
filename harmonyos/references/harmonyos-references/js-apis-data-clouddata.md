@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.data.cloudData (端云服务)"
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.cloudData (端云服务)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:41+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3e5b67fb1b23cb1d54213b0c517df39df416f885bc5a0b4de24eeeafd60d7cd8
 ---
 

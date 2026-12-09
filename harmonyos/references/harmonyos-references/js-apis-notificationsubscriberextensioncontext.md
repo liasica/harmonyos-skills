@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: "@ohos.application.NotificationSubscriberExtensionContext (通知订阅扩展上下文)"
 breadcrumb: API参考 > 应用服务 > Notification Kit（用户通知服务） > ArkTS API > @ohos.application.NotificationSubscriberExtensionContext (通知订阅扩展上下文)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:39+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:44:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b9e9d79b725f8fb8fea479e21d6d237c07dc48c283fb49af36d33e60012c8ddf
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 字体管理错误码
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > 错误码 > 字体管理错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:15+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:41:38+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:636c719586b50068496e4d268392fbf628c3b610f255e9e22313876571341fd6
 ---
 

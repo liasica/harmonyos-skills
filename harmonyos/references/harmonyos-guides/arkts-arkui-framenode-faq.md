@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-arkui-f
 title: 命令式节点常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI开发常见问题 > 命令式节点常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:25+08:00
+scraped_at: 2026-12-09T12:37:39+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:46fcfcc995459af2edcbf90f18394159698d94be86c284ac247631985ee136aa
+content_hash: sha256:e7716b771d306f1d2d1240e10ea4149d738dd8bcfc3918f4f1b07ba87cf6d191
 ---
 
 本文档介绍命令式节点的常见问题并提供参考。
@@ -16,7 +16,7 @@ content_hash: sha256:46fcfcc995459af2edcbf90f18394159698d94be86c284ac247631985ee
 
 不规范地使用[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)后出现[JS Crash](jscrash-guidelines.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/6IjC1L6NR3q-ruJRgVJryQ/zh-cn_image_0000002826631655.png?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4A7C5992E7EFD20A6D6921C97DD697B2DCA4A5C9482978D3575EBBFE6F603D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/mzi7S--rRu2C621hI-tXmw/zh-cn_image_0000002829707047.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=4635448085F6480973D6276CE9B906A28E23AFFAD577EAC1CFD7F820A9C586BB)
 
 **解决措施**
 
@@ -53,7 +53,7 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/2sK4QM-YTbK7o-m0c-xUlg/zh-cn_image_0000002798151718.png?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B013324412252BB12954F08A8629AD76E9F609C5353AE19B60F004174A182E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/VwREw8ptROqMMDH3vZfVzQ/zh-cn_image_0000002801307136.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=19123CAD6155E7BC888AC8A45DF60AE655DA5C78F375B3D3C1BA0E75CC7F4F82)
 
 ## Native侧创建的ArkUI\_NodeHandle执行disposeNode后出现cppcrash
 
@@ -61,11 +61,11 @@ struct FrameNodeTypeTest {
 
 开发者对[ArkUI\_NodeHandle](../harmonyos-references/capi-arkui-nativemodule-arkui-node8h.md)执行[disposeNode](../harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1.md#disposenode)前，未清理节点相关的资源对象（如回调、捕获引用等），导致节点下树后高概率发生程序崩溃，崩溃原因为释放后使用（Use After Free）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/PC4EaJB6Rrij9KdJFby9AQ/zh-cn_image_0000002797991788.png?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=3995894F719995C6921971B48A5685FC74DEC777B4FC7FEB2D91BC62B19B9099)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/YbJeY9YnTY2qmJGUZI3G3w/zh-cn_image_0000002801147190.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F6DBC33788F217F1B0984769D5BAB5871121562CC6C072C73832823D0494693)
 
 下图为此类问题的典型故障日志，日志中的Reason:Signal字段为SIGSEGV(SEGV\_MAPERR)，表示崩溃地址不固定，可能提示野指针或空指针解引用。此时崩溃栈内各个栈帧基本均为系统栈，如DetachFromMainTree、~FrameNode等系统函数，此类系统函数多与disposeNode接口和节点下树析构相关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/9lYJnFy4TraAies6noibBw/zh-cn_image_0000002826631657.png?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=440AB980A137414B2E72BB5796326F08613E67AAFF469E005F030454EF10DEB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/TLGaMUqMQnOOyUFjibKzfQ/zh-cn_image_0000002829707049.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D49C21838B4A70136F5CC7F9A4CEAE4B4FD438F1E2FA28F04CCE0948849A68F)
 
 **解决措施**
 

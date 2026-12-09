@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 关键资产存储服务错误码
 breadcrumb: API参考 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > 错误码 > 关键资产存储服务错误码
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:45+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:998bb5c9ab0cc82df2cba4191b1a710b017c6d5ef75606c297db1ee3e29c74f0
+scraped_at: 2026-12-09T12:41:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:bb84d6c765dc6a9fb3747d5640fb0a6df837470216e04002b8a20701e8666b7e
 ---
 
 **说明** 
@@ -68,8 +68,8 @@ The asset already exists.
 
 请先确认写入同别名的关键资产是否符合预期，如果不符合需排查别名是否错误，如果符合则可通过以下任意一种方式处理：
 
-1. 先调用[asset.remove](js-apis-asset.md#assetremove)删除同别名的关键资产，再调用[asset.add](js-apis-asset.md#assetadd)重新写入。
-2. 调用[asset.add](js-apis-asset.md#assetadd)时，指定参数asset.Tag.CONFLICT\_RESOLUTION的值为asset.ConflictResolution.OVERWRITE。
+1. 先调用[asset.remove()](js-apis-asset.md#assetremove)删除同别名的关键资产，再调用[asset.add()](js-apis-asset.md#assetadd)重新写入。
+2. 调用[asset.add()](js-apis-asset.md#assetadd)时，指定参数asset.Tag.CONFLICT\_RESOLUTION的值为asset.ConflictResolution.OVERWRITE。
 
 ## 24000004 访问被拒绝
 
@@ -159,12 +159,12 @@ The database operation failed.
 
 **可能原因**
 
-1. 用户尚未调用过add接口，进行asset数据库的创建，此时数据库还没创建出来，直接查询，会有该报错。
+1. 用户尚未调用过add()接口，进行asset数据库的创建，此时数据库还没创建出来，直接查询，会有该报错。
 2. 数据库访问异常。
 
 **处理步骤**
 
-1. 用户先调用add接口，将asset数据库创建出来之后再进行查询。
+1. 用户先调用add()接口，将asset数据库创建出来之后再进行查询。
 2. 查看错误信息，排查数据库异常原因。
 
 ## 24000009 算法库操作失败
@@ -306,11 +306,11 @@ The cache exceeds the limit.
 
 **可能原因**
 
-业务调用[asset.preQuery](js-apis-asset.md#assetprequery)预查询后，没有通过[asset.postQuery](js-apis-asset.md#assetpostquery)释放资源。
+业务调用[asset.preQuery()](js-apis-asset.md#assetprequery)预查询后，没有通过[asset.postQuery()](js-apis-asset.md#assetpostquery)释放资源。
 
 **处理步骤**
 
-业务调用[asset.preQuery](js-apis-asset.md#assetprequery)预查询后，通过[asset.postQuery](js-apis-asset.md#assetpostquery)释放资源。
+业务调用[asset.preQuery()](js-apis-asset.md#assetprequery)预查询后，通过[asset.postQuery()](js-apis-asset.md#assetpostquery)释放资源。
 
 ## 24000017 该子功能不支持
 

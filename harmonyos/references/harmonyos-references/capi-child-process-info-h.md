@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-chil
 title: child_process_info.h
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > C API > 头文件 > child_process_info.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:36+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:51+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8549be31c91eddbeb8c6ab954ca41625eb6e209c0c9c8e6516fbb9977902758d
 ---
 

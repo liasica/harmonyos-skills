@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 状态管理V1和V2混用指导（API version 19前）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1和V2混用场景 > 状态管理V1和V2混用指导（API version 19前）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:13+08:00
+scraped_at: 2026-12-09T12:37:29+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:b928f07a1fed69baa68d2ca6da7c234c86ab6e13a2447aa08e49d05a69aba035
+content_hash: sha256:e38b6f1d0ef419e069fa806fa620055e0ea567cffb98a0b2b30c233f78595d31
 ---
 
 ## 概述
@@ -300,7 +300,7 @@ struct IndexFour {
 
 V2装饰器不能和@Observed一起使用，V1传递@Observed装饰的class类给V2自定义组件时，不直接用@Param接收数据，如下图所示先定义V1BridgeComponent组件作为桥接层。在桥接层监听V1组件的数据，同步到V2定义的单例数据。V1组件直接使用V1BridgeComponent，在V1BridgeComponent中引入V2自定义组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/3jXo15yAR-K4u-pZGZ9WXg/zh-cn_image_0000002798151026.png?HW-CC-KV=V1&HW-CC-Date=20261201T091913Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1895DBB35EE5526D117DCD688523649ABE8A55266894A488BC7498D06D107BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/zxsb40INRgOblEUVRJPSvg/zh-cn_image_0000002801306446.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C3297251214FA83E9E5D7C7447CEA5EA3C49A06FC3A2019632A7BEF82DD3F51)
 
 具体实现可参考以下示例代码：
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.settings (设置数据项名称)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 其他 > @ohos.settings (设置数据项名称)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:40+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5cca75530b12a84b09ede2b05618899d6b50a56d68f34511f917e7f3664a3348
 ---
 

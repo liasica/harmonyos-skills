@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 模块级build-profile.json5文件
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置文件 > 模块级build-profile.json5文件
 category: harmonyos-guides
-scraped_at: 2026-10-11T07:23:22+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:7e094253076e9319294b30822965b4ed05e494c496e1b68ad00a2844d0c2e5f5
+scraped_at: 2026-12-09T12:39:37+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b04ad998739a11d2d67befdee78177b2ff5c90415c3a9ddeded025573430377a
 ---
 
 ## 配置文件结构
@@ -173,7 +173,7 @@ entryModules
 | --- | --- | --- | --- |
 | apiType | 字符串 | 可选 | API模型类型：   * stageMode：Stage模型，后续长期演进的模型，推荐使用该模型。 * faMode：FA模型。 |
 | [targets](ide-hmos-hvigor-build-profile.md#section517483765814) | 对象数组 | 可选 | 定义的target，可配置多个；若配置，数组长度至少为1。 |
-| showInServiceCenter | 布尔值 | 可选 | 是否显示在服务中心：   * true：显示。 * false（缺省默认值）：不显示。 |
+| showInServiceCenter | 布尔值 | 可选 | 是否显示在服务中心：   * true：显示。 * false（默认值）：不显示。 |
 | [buildOption](ide-hmos-hvigor-build-profile.md#section1010733210421) | 对象 | 可选 | 模块在构建过程中的相关配置。  其中不支持配置name、debuggable和copyFrom字段。  在FA模型中，arkOptions配置中仅支持配置types字段。 |
 | buildOptionSet | 对象数组 | 可选 | [表16](ide-hmos-hvigor-build-profile.md#table370712453588)buildOption的集合，其中name字段必填，每个配置都是当前支持的编译过程中所有可用工具的通用配置选项集。 |
 | [buildModeBinder](ide-hmos-hvigor-build-profile.md#section642017215409) | 对象数组 | 可选 | 构建模式（debug、release 等）与构建配置（buildOption）的关联配置。通过该配置可以将不同的构建配置和target进行组合，并绑定到对应的构建模式上，其中构建模式需要在工程级别的构建模式列表中已定义。 |
@@ -424,7 +424,7 @@ abilities用于自定义target的能力范围。
 | res | 字符串数组 | 可选 | 指定资源目录。 |
 | icon | 字符串 | 可选 | 指定ability图标文件的索引，格式为"$media:ability\_icon"。 |
 | label | 字符串 | 可选 | 指定对用户可见的名称，要求采用该名称的资源索引，以支持多语言。 |
-| launchType | 字符串 | 可选 | 指定ability的启动模式：   * multiton：多实例模式，每次启动创建一个新实例。  * standard：同multiton，建议使用multiton替代。 * singleton（缺省默认值）：单实例模式，仅第一次启动创建新实例。 * specified：指定实例模式，运行时由开发者决定是否创建新实例。 |
+| launchType | 字符串 | 可选 | 指定ability的启动模式：   * multiton：多实例模式，每次启动创建一个新实例。  * standard：同multiton，建议使用multiton替代。 * singleton（默认值）：单实例模式，仅第一次启动创建新实例。 * specified：指定实例模式，运行时由开发者决定是否创建新实例。 |
 
 abilities字段示例：
 
@@ -479,14 +479,14 @@ resOptions是资源编译配置项。
 | [copyCodeResource](ide-hmos-hvigor-build-profile.md#table1476161719356) | 对象 | 可选 | 对模块的src/main/ets目录下的资源文件（非源码文件）拷贝的编译配置参数。  说明：  该字段对[不开启混淆的源码HAR](ide-hmos-hvigor-build-har.md#section197792874110)不生效。 |
 | ignoreResourcePattern | 字符串数组 | 可选 | 根据glob语法，对资源目录resources或开发者自定义的资源目录下的文件/文件夹名称进行过滤，匹配到的文件不会被打包到产物中。  说明：  * 如果规则中带有路径（例如./src/main/a.png），该规则不生效。 * 如果未配置该字段，打包HAP/HSP时存在默认的过滤规则：默认不打包.git、.svn、.scc、.ds\_store、desktop.ini、picasa.ini、cvs、thumbs.db以及以.开头的隐藏文件/目录和以~结尾的文件。 * 配置该字段后，会覆盖默认的过滤规则；如果字段配置为空数组，则不应用任何过滤规则，即全部资源都打包。 |
 | excludeHarRes | 字符串数组 | 可选 | 编译HAP/HSP模块时，指定不参与资源编译的三方HAR包的包名，配置后，依赖HAR包中的资源不会被打包到产物中，支持直接依赖和间接依赖。  说明：  仅支持在HAP/HSP中配置。 |
-| includeAppScopeRes | 布尔值 | 可选 | 编译HSP时，是否将AppScope目录下的资源打包到产物中。   * true（缺省默认值）：打包。 * false：不打包。   说明：  * 该字段仅对HSP模块生效。 * 配置为false后，app.json5的icon和label字段不再对HSP模块生效。 |
+| includeAppScopeRes | 布尔值 | 可选 | 编译HSP时，是否将AppScope目录下的资源打包到产物中。   * true（默认值）：打包。 * false：不打包。   说明：  * 该字段仅对HSP模块生效。 * 配置为false后，app.json5的icon和label字段不再对HSP模块生效。 |
 | qualifiersConfig | 对象 | 可选 | 配置HAP/HSP模块的限定词目录，编译时会进行过滤，匹配到的限定词目录会被打包到产物中。支持六类限定词，具体请查看[表19](ide-hmos-hvigor-build-profile.md#table913204942018)，配置的目录要符合[限定词目录取值要求](resource-categories-and-access.md#限定词目录)。  如果某类限定词未配置过滤，则包含该类限定词的目录默认会打包。  说明：  * qualifiersConfig不能为{}，至少配置一类限定词。 * 如果配置了限定词，取值不能为空数组[]，数组中的值不能为空字符串""。 * 仅支持Stage模型。 |
 
 **表18** copyCodeResource
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| enable | 布尔值 | 可选 | 是否将src/main/ets目录下的资源文件（.ets/.ts/.js以外的其他文件）打包到产物中。  新建工程或模块时，默认配置enable字段并且值为false，即默认不打包ets目录下的资源文件。   * true（缺省默认值）：打包。 * false：不打包。 |
+| enable | 布尔值 | 可选 | 是否将src/main/ets目录下的资源文件（.ets/.ts/.js以外的其他文件）打包到产物中。  新建工程或模块时，默认配置enable字段并且值为false，即默认不打包ets目录下的资源文件。   * true（默认值）：打包。 * false：不打包。 |
 | includes | 字符串数组 | 可选 | * 当enable为true时，用于指定打包的资源文件，其他资源文件均不会打包到产物中，支持glob语法，以"\*\*/"开头。 * 当enable为false时，includes不生效。   说明：  excludes和includes互斥，只能配置一个。 |
 | excludes | 字符串数组 | 可选 | * 当enable为true时，用于指定不打包的资源文件，其他资源文件均会打包到产物中，支持glob语法，以"\*\*/"开头。 * 当enable为false时，excludes不生效。 |
 
@@ -588,7 +588,7 @@ napiLibFilterOption是NAPI库（.so）文件的筛选选项，字段已废弃，
 | excludes | 字符串数组 | 可选 | 排除的.so文件。罗列的NAPI库将不会被打包。 |
 | pickFirsts | 字符串数组 | 可选 | 按照.so文件的优先级顺序，打包最高优先级的.so文件。 |
 | pickLasts | 字符串数组 | 可选 | 按照.so文件的优先级顺序，打包最低优先级的.so文件。 |
-| enableOverride | 布尔值 | 可选 | 是否允许当.so文件重名冲突时，使用高优先级的.so文件覆盖低优先级的.so文件：   * true：允许。 * false（缺省默认值）：不允许。 |
+| enableOverride | 布尔值 | 可选 | 是否允许当.so文件重名冲突时，使用高优先级的.so文件覆盖低优先级的.so文件：   * true：允许。 * false（默认值）：不允许。 |
 
 ### arkOptions
 
@@ -602,17 +602,17 @@ arkOptions是ArkTS编译配置。
 | [types](arkoptions-guide.md#types) | 字符串数组 | 可选 | 自定义类型，可配置包名或d.ts/d.ets文件路径。 |
 | [obfuscation](ide-hmos-build-obfuscation.md) | 对象 | 可选 | 代码混淆配置。 |
 | [buildProfileFields](ide-hmos-hvigor-get-build-profile-para.md) | 对象 | 可选 | 运行时可获取的自定义构建参数，支持键值对配置，key可由数字、英文、下划线、中划线组成，value类型仅支持string、number、boolean。 |
-| integratedHsp | 布尔值 | 可选 | 是否为[集成态HSP](integrated-hsp.md)。   * true：是。 * false（缺省默认值）：否。   说明：  * 从API 12开始支持。 * 需在工程级build-profile.json5中配置useNormalizedOHMUrl为true后使用。 * 该字段仅在HSP模块中配置后生效。 |
+| integratedHsp | 布尔值 | 可选 | 是否为[集成态HSP](integrated-hsp.md)。   * true：是。 * false（默认值）：否。   说明：  * 从API 12开始支持。 * 需在工程级build-profile.json5中配置useNormalizedOHMUrl为true后使用。 * 该字段仅在HSP模块中配置后生效。 |
 | transformLib | 字符串 | 可选 | 字节码插桩插件配置，允许开发者在编译时对字节码进行插桩修改，仅支持Stage模型，格式为相对路径，具体使用方式请参考[编译期自定义修改方舟字节码](customize-bytecode-during-compilation.md)。  说明：  HAR模块仅字节码HAR配置生效，非字节码HAR配置不生效。 |
-| branchElimination | 布尔值 | 可选 | 是否启用代码分支裁剪，减少编译产物大小，开启后，在release编译模式下，不会被执行到的代码分支会被裁剪掉，示例请参考[branchElimination示例](ide-hmos-hvigor-build-profile.md#li71611425123512)。   * true：启用（将导致使用"ApplyChanges"功能时，对const声明的常量的值进行的修改可能不生效）。 * false（缺省默认值）：不启用。   说明：  * 仅支持API 11及以上的Stage模型。 * HAR模块仅字节码HAR配置生效，非字节码HAR配置不生效。 * 仅支持const声明的bool类型常量和const声明的string/number类型常量的判断表达式。 * 不支持间接导入，例如A文件中定义const变量A1，B文件导入A1，导出B1，ets导入B1进行判断，无法进行裁剪。 |
-| byteCodeHar | 布尔值 | 可选 | 是否构建字节码HAR，仅在HAR模块中配置后生效。详情请参考[构建字节码HAR](ide-hmos-hvigor-build-har.md#section16598338112415)。   * true：支持。 * false：不支持。   说明：  * 从API 12开始支持。 * 当工程级build-profile.json5中useNormalizedOHMUrl配置为true时，byteCodeHar缺省默认值为true；当useNormalizedOHMUrl配置为false时，byteCodeHar缺省默认值为false。 |
-| bundledDependencies | 布尔值 | 可选 | 是否支持将多个源码HAR（本地+远程）打包成一个字节码HAR。字节码HAR、HSP、npm不会被打包进去，仅会合并源码HAR。   * true：支持。 * false（缺省默认值）：不支持。   说明：  * 仅支持[字节码HAR](ide-hmos-hvigor-build-har.md#section16598338112415)配置该字段。 * 从API 12开始支持。 * 仅支持Stage模型。 |
+| branchElimination | 布尔值 | 可选 | 是否启用代码分支裁剪，减少编译产物大小，开启后，在release编译模式下，不会被执行到的代码分支会被裁剪掉，示例请参考[branchElimination示例](ide-hmos-hvigor-build-profile.md#li71611425123512)。   * true：启用（将导致使用"ApplyChanges"功能时，对const声明的常量的值进行的修改可能不生效）。 * false（默认值）：不启用。   说明：  * 仅支持API 11及以上的Stage模型。 * HAR模块仅字节码HAR配置生效，非字节码HAR配置不生效。 * 仅支持const声明的bool类型常量和const声明的string/number类型常量的判断表达式。 * 不支持间接导入，例如A文件中定义const变量A1，B文件导入A1，导出B1，ets导入B1进行判断，无法进行裁剪。 |
+| byteCodeHar | 布尔值 | 可选 | 是否构建字节码HAR，仅在HAR模块中配置后生效。详情请参考[构建字节码HAR](ide-hmos-hvigor-build-har.md#section16598338112415)。   * true：支持。 * false：不支持。   说明：  * 从API 12开始支持。 * 当工程级build-profile.json5中useNormalizedOHMUrl配置为true时，byteCodeHar默认值为true；当useNormalizedOHMUrl配置为false时，byteCodeHar默认值为false。 |
+| bundledDependencies | 布尔值 | 可选 | 是否支持将多个源码HAR（本地+远程）打包成一个字节码HAR。字节码HAR、HSP、npm不会被打包进去，仅会合并源码HAR。   * true：支持。 * false（默认值）：不支持。   说明：  * 仅支持[字节码HAR](ide-hmos-hvigor-build-har.md#section16598338112415)配置该字段。 * 从API 12开始支持。 * 仅支持Stage模型。 |
 | [bundle](ide-hmos-hvigor-build-profile.md#table94991638520) | 对象 | 可选 | bundle化相关的配置，包含bundledDeclare和bundledAllDependencies。该配置是bundledDependencies配置的增强版。使用时，不能同时配置bundle和bundledDependencies。 |
 | packSourceMap | 布尔值 | 可选 | 编译[字节码HAR](ide-hmos-hvigor-build-har.md#section16598338112415)时，是否将sourceMap文件打包到产物中。仅HAR模块支持配置，并且只对字节码HAR生效。   * true：打包。 * false：不打包。   说明：  * 如果不配置，debug模式默认值为true，release模式默认值为false。 * 将sourceMap打包到release的HAR包中，可能会导致HAR中的代码资产泄露。 |
-| autoLazyImport | 布尔值 | 可选 | 编译时是否自动将符合lazy-import语法规范的import语句添加"lazy"关键字。仅支持在源码中添加"lazy"关键字，不包含依赖的字节码HAR包或HSP。关于lazy-import的介绍及相关影响请参考[延迟加载（lazy import）](arkts-lazy-import.md)。   * true：添加。 * false（缺省默认值）：不添加。   说明：  * 如果配置为true，编译时不会做场景识别，即源码中任何符合语法规范的import语句都会被添加"lazy"。 * 仅支持Stage模型。 |
+| autoLazyImport | 布尔值 | 可选 | 编译时是否自动将符合lazy-import语法规范的import语句添加"lazy"关键字。仅支持在源码中添加"lazy"关键字，不包含依赖的字节码HAR包或HSP。关于lazy-import的介绍及相关影响请参考[延迟加载（lazy import）](arkts-lazy-import.md)。   * true：添加。 * false（默认值）：不添加。   说明：  * 如果配置为true，编译时不会做场景识别，即源码中任何符合语法规范的import语句都会被添加"lazy"。 * 仅支持Stage模型。 |
 | [autoLazyFilter](ide-hmos-hvigor-build-profile.md#table1551310818378) | 对象 | 可选 | 自定义添加"lazy"关键字的模块，仅当autoLazyImport为true时生效。 |
-| reExportCheckMode | 字符串 | 可选 | 针对以下场景，编译时是否进行拦截报错：使用lazy import导入的变量，在同文件中被再次导出。   * noCheck（缺省默认值）：不检查，不报错。 * compatible：兼容模式，报Warning。 * strict：严格模式，报Error。 |
-| skipOhModulesLint | 布尔值 | 可选 | 是否跳过工程中oh\_modules目录的[ArkTS规则检查](typescript-to-arkts-migration-guide.md)。   * true：跳过。 * false（缺省默认值）：不跳过。 |
+| reExportCheckMode | 字符串 | 可选 | 针对以下场景，编译时是否进行拦截报错：使用lazy import导入的变量，在同文件中被再次导出。   * noCheck（默认值）：不检查，不报错。 * compatible：兼容模式，报Warning。 * strict：严格模式，报Error。 |
+| skipOhModulesLint | 布尔值 | 可选 | 是否跳过工程中oh\_modules目录的[ArkTS规则检查](typescript-to-arkts-migration-guide.md)。   * true：跳过。 * false（默认值）：不跳过。 |
 | [expandImportPath](ide-hmos-hvigor-build-profile.md#table106074515578) | 对象 | 可选 | import路径展开相关配置选项。  说明：  HAR模块不支持配置。 |
 | [widget](ide-hmos-hvigor-build-profile.md#table5454171012531) | 对象 | 可选 | 卡片编译相关配置。 |
 
@@ -645,8 +645,8 @@ arkOptions是ArkTS编译配置。
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| bundledDeclare | 布尔值 | 可选 | 构建字节码HAR或HSP时，是否生成bundle化的声明文件。   * true：生成。 * false（缺省默认值）：不生成。   说明：  bundledDeclare开启后，产物HAR中，默认只会生成oh-package.json5中main字段和oh-exports字段所指向源码文件的声明文件。如未配置oh-exports字段，则只生成main字段源码的声明文件。 |
-| bundledAllDependencies | 布尔值 | 可选 | 构建字节码HAR时，是否将所有依赖打包到产物中。具体示例请参考[多HAR合并打包](ide-hmos-hvigor-build-har.md#section121297571296)。   * true：打包。 * false（缺省默认值）：不打包。 |
+| bundledDeclare | 布尔值 | 可选 | 构建字节码HAR或HSP时，是否生成bundle化的声明文件。   * true：生成。 * false（默认值）：不生成。   说明：  bundledDeclare开启后，产物HAR中，默认只会生成oh-package.json5中main字段和oh-exports字段所指向源码文件的声明文件。如未配置oh-exports字段，则只生成main字段源码的声明文件。 |
+| bundledAllDependencies | 布尔值 | 可选 | 构建字节码HAR时，是否将所有依赖打包到产物中。具体示例请参考[多HAR合并打包](ide-hmos-hvigor-build-har.md#section121297571296)。   * true：打包。 * false（默认值）：不打包。 |
 
 **表25** autoLazyFilter
 
@@ -659,14 +659,14 @@ arkOptions是ArkTS编译配置。
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| enable | 布尔值 | 可选 | 是否启用import路径展开，启用后可以提升应用的运行时性能。关于import路径展开的原理及开启后的副作用请参考[通过import路径展开优化性能](arkts-module-side-effects.md#通过import路径展开优化性能)。   * true：启用。 * false（缺省默认值）：不启用。   说明：  import XXX from 'A'，A必须为本地HAR模块，并且仅当A为包名时支持进行展开，A为相对路径或包名+路径都不支持展开。 |
+| enable | 布尔值 | 可选 | 是否启用import路径展开，启用后可以提升应用的运行时性能。关于import路径展开的原理及开启后的副作用请参考[通过import路径展开优化性能](arkts-module-side-effects.md#通过import路径展开优化性能)。   * true：启用。 * false（默认值）：不启用。   说明：  import XXX from 'A'，A必须为本地HAR模块，并且仅当A为包名时支持进行展开，A为相对路径或包名+路径都不支持展开。 |
 | exclude | 字符串数组 | 可选 | 配置oh-package.json5中的依赖别名，用于指定不展开import语句的依赖，仅支持本地HAR模块。 |
 
 **表27** widget
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| transitiveDeps | 布尔值 | 可选 | 卡片依赖字节码HAR，编译卡片时是否收集字节码HAR的直接和间接依赖。   * true：收集。 * false（缺省默认值）：不收集。 |
+| transitiveDeps | 布尔值 | 可选 | 卡片依赖字节码HAR，编译卡片时是否收集字节码HAR的直接和间接依赖。   * true：收集。 * false（默认值）：不收集。 |
 
 arkOptions字段示例：
 
@@ -752,7 +752,7 @@ removePermissions字段示例：
 "buildOption": {
   "removePermissions": [
     {
-      "name": "ohos.permission.ABILITY_BACKGROUND_COMMUNICATION"
+      "name": "ohos.permission.USE_BLUETOOTH"
     },
     {
       "name": "ohos.permission.ACCELEROMETER"

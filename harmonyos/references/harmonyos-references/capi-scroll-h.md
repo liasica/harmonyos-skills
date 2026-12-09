@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-scro
 title: scroll.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > scroll.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:20+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1c4997ba1b9fca124cc0229798395d2e90c49651757a13862ee8d224582a535f
 ---
 

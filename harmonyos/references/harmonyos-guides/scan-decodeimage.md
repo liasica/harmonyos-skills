@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-decodeim
 title: 识别图像数据
 breadcrumb: 指南 > 媒体 > Scan Kit（统一扫码服务） > 图像识码 > 识别图像数据
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:18+08:00
+scraped_at: 2026-12-09T12:38:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:eb0002f3dbc0fa5845076ce2114013954aecb1f4af023febe01a26f03c9c9bb9
+content_hash: sha256:106b09ed7700efa1f97ce9a603a03fc405888439818d9c3b9119c0d9a7bcb661
 ---
 
 图像数据识码能力支持对NV21像素格式图像中的码图进行扫描识别，并获取信息。
@@ -16,7 +16,7 @@ content_hash: sha256:eb0002f3dbc0fa5845076ce2114013954aecb1f4af023febe01a26f03c9
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/h1hUtN18RfeZ94nEL6idWw/zh-cn_image_0000002826512327.png?HW-CC-KV=V1&HW-CC-Date=20261201T092018Z&HW-CC-Expire=31536000000&HW-CC-Sign=98B5F246D67EB9CD0F24F1CD65B63F55CF6D95544D17B837CE11427E834E0539)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/wOSbfptOTdSqcppb1NV6xg/zh-cn_image_0000002829747609.png?HW-CC-KV=V1&HW-CC-Date=20261209T043826Z&HW-CC-Expire=31536000000&HW-CC-Sign=22CD1375BF7BBF410B10A143591A81029945042D31EAE572DAB0320692003447)
 
 1. 用户向应用发起识码请求。
 2. 应用通过调用[Camera Kit](camera-overview.md)启动相机，获取预览流数据。

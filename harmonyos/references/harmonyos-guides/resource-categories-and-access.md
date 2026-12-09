@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-cate
 title: 资源分类与访问
 breadcrumb: 指南 > 基础入门 > 资源分类与访问
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:58+08:00
+scraped_at: 2026-12-09T12:37:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b96778c0e06cfa89335b21ed577fd4192b7772c412889ab4f422ffd948f41670
+content_hash: sha256:386a6bddef126c8422e6fdf9486fe6ab8908195579410bae28ce138ba971f4ed
 ---
 
 ## 功能介绍
@@ -206,19 +206,19 @@ plural.json文件的内容如下：
 
 创建的目录名自动生成，格式固定为“限定词/资源组”，例如：创建一个限定词为dark的element目录，自动生成的目录名称为“dark/element”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/2CmBEcS-Q3-m4fKy2rA2bA/zh-cn_image_0000002826510713.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2FDDC82B43A40F32C61FAF168D7A5186B9A02E614E7A41DFB83CE167F1D9BDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ib1drbG6SACvHiGmWRExYQ/zh-cn_image_0000002829745993.png?HW-CC-KV=V1&HW-CC-Date=20261209T043716Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6DEB6206EB7922A903070870D300F07989592BDC4CEA2DE06BEECCA9E6FE98C)
 
 ### 创建资源目录
 
 在resources目录右键菜单选择“New > Resource Directory”，可创建资源目录，默认创建的是base目录。如果选择了限定词，则会按照命名规范自动生成限定词和资源组目录。确定限定词后，选择资源组类型，当前资源组类型支持Element、Media、Profile三种，创建后生成资源目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/rn_XI3haSY69HWcSRWhCDw/zh-cn_image_0000002798150714.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB674A5BBA8DCA7D2CFB4796FBE33CD59A07D41EC528851E6E5B9CCEA26CAD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/3aWPBdcnShuMAHQxTxa2HA/zh-cn_image_0000002801306138.png?HW-CC-KV=V1&HW-CC-Date=20261209T043716Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEBA446C13C56DA1FB807384EF3760549EE6334596E4B637F16C069DF6B03A14)
 
 ### 创建资源文件
 
 在资源组目录（element、media、profile）的右键菜单选择“New > XXX Resource File”，可创建对应资源组目录的资源文件。例如，在element目录下可新建Element Resource File。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/wdVgt1FDSmaVzEH4nPz2Og/zh-cn_image_0000002797990786.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDBCD0792997CEA3C6357CEBCAFBADF98BA701F4D85332C8B40C2D77224C4436)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/GQUMdwRPSguYOSRYq3DvTQ/zh-cn_image_0000002801146192.png?HW-CC-KV=V1&HW-CC-Date=20261209T043716Z&HW-CC-Expire=31536000000&HW-CC-Sign=C39E8D668F359BEE8637B361A6E38A6FB2F6E43A3F98884AE07FDC5897792022)
 
 ### 示例
 
@@ -226,12 +226,12 @@ plural.json文件的内容如下：
 
 1. 在resources目录右键菜单选择“New > Resource File”，File name填写为string\_sample，Resource type选择Element，Root Element选择string，Available qualifiers选中Locale，在右侧的语言列表中选择zh，地区列表中选择CN，将会在resources目录下创建zh\_CN/element/string\_sample.json文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/M59nGeaNSZi0vReJvPNxNA/zh-cn_image_0000002826630657.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEEEEC128D1283D0BF01F499872B8DD7008B4D98A792655E4E41C175FC786453)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GV_gnxgxRwK1biL-rQ7w7w/zh-cn_image_0000002829706051.png?HW-CC-KV=V1&HW-CC-Date=20261209T043716Z&HW-CC-Expire=31536000000&HW-CC-Sign=755307D5E9ACEADB19DE8C424E521FA1FDD76EB6C836637BD9975DC6F42937E6)
 2. 同理，语言选择en，地区选择US，创建en\_US/element/string\_sample.json文件。
 
    最终创建的资源文件如下。资源文件创建完成后，如何访问资源文件请参见[资源访问](resource-categories-and-access.md#资源访问)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/AZxLmp9sQlCRfJT25CU9KA/zh-cn_image_0000002826510715.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=060274FFA4E5358433FCE91FB9FF8225B95773C39A93A6B7B38B631DFE8DE9A6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/KaPRadt3TsWnuEn-qGGHCQ/zh-cn_image_0000002829745995.png?HW-CC-KV=V1&HW-CC-Date=20261209T043716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B945E7E1D816D146D7516DCDFB998782A82C4F4701624994F4A5508DA1F44B24)
 
 ## 资源可翻译特性
 
@@ -364,7 +364,7 @@ string资源配置attr属性示例如下，其中string1字符串被标记为不
 
 1. 在entry的oh-package.json5文件中添加依赖。如"dependencies": {"library": "file:../library"}。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/7yywJDTJTv-KMEOhlShnDQ/zh-cn_image_0000002798150716.png?HW-CC-KV=V1&HW-CC-Date=20261201T091856Z&HW-CC-Expire=31536000000&HW-CC-Sign=546522106D8207F58AD65047E9EF89FD4D1B1F45AF2494BAC4DDB436C0A25369)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/wqBfkSCGTL2h_qfnNxAEAQ/zh-cn_image_0000002801306140.png?HW-CC-KV=V1&HW-CC-Date=20261209T043716Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA3483A0C3DBD05A0C14120D3A9A6F7138AABFB4EEC218872E4BE5C24273ACE)
 2. 获取资源。
 
    ```typescript

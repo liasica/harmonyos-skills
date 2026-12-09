@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Class (ControllerHandler)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Class (ControllerHandler)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:28+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:99bab8fc78f8f2e83b0582556566c9af62ee3f740c5df4daa2deaf02642b6ba3
 ---
 

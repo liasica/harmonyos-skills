@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-t
 title: "@ohos.thermal (热管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.thermal (热管理)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:52:52+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:42:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fcd9c44a16b2300141eac3b62e22660b488138918b0273584b961ca53da6f16a
 ---
 

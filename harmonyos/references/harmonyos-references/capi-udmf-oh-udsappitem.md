@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf
 title: OH_UdsAppItem
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 结构体 > OH_UdsAppItem
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2e2b2c10b8c506caf265cca3f186dc34e4c4dd0b78e22d2362d9fb19c34b9653
 ---
 

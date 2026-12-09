@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: CliToolEvent (CLI工具会话事件)
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > CliToolEvent (CLI工具会话事件)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:33+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:aa3fff348764427aa46e851677e7788238b3a5f9238552cdd2a673e2c41b6f39
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.rpc (RPC通信)"
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > ArkTS API > @ohos.rpc (RPC通信)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:52:07+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:41:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:54d84eae3df53b07a0d27e28882b151a921a749d62c3d0c203d3514c2e79e597
 ---
 

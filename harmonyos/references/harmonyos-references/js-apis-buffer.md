@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.buffer (Buffer)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.buffer (Buffer)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:51+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:40:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e37bc1367ff477608038b318b85ec9df14773a8bdd22af0897262ac851e52a64
 ---
 

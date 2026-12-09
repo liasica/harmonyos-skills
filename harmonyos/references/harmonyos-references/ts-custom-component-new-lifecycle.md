@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom
 title: 自定义组件的生命周期（推荐）
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 自定义组件 > 自定义组件的生命周期（推荐）
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:53+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:86ea5f84a7f4eca79d107e60fd6296568565a35a1dfdda3ac5863c3b73bdba71
 ---
 

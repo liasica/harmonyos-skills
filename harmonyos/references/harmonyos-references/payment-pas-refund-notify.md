@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-p
 title: 退款结果回调通知
 breadcrumb: API参考 > 应用服务 > Payment Kit（鸿蒙支付服务） > REST API > 直连商户 > 支付并签约 > 退款结果回调通知
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:33+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e7d53f09683cde0e94d1bae7c91090b60f49ab5bfca7925ff403a5423754c2b9
 ---
 

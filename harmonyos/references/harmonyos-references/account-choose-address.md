@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-c
 title: "@hms.core.account.shippingAddress (华为账号收货地址管理服务)"
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > ArkTS API > @hms.core.account.shippingAddress (华为账号收货地址管理服务)
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4af0f8f6f422df7fd471586cbe8a2d4f2028336757dcc5529e00f363f1690b7e
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Constants
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > ArkTS API > @ohos.multimedia.image (图片处理) > Constants
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:38+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:06ec60373bd30ced05281071219677eb3b6fa9bdd5dc1f986f97447a9ddfb151
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: 解析凭证
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > REST API > 开放接口调用凭证 > 解析凭证
 category: harmonyos-references
-scraped_at: 2026-10-29T08:02:32+08:00
-doc_updated_at: 2026-10-28
+scraped_at: 2026-12-09T12:43:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7925d9f0a3279319e29a15c73d4432f468e8e60a2e923bf0e42b1298a1478f4b
 ---
 

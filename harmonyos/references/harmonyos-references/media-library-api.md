@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/media-lib
 title: Media Library Kit（媒体文件管理服务）
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务）
 category: harmonyos-references
-scraped_at: 2026-10-11T07:27:36+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:43:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:41b40fb112f283e2f57e58314a3922568673676b89cac82c5b338bc29f572379
 ---
 

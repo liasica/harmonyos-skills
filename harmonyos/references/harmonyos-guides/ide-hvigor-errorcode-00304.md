@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-er
 title: 资源缺失错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 资源缺失错误码
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:23+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:f0c8736a8bbb32e9c21285776e8eb701ad7bbf31a7dbe9eae285517fc94d15be
+scraped_at: 2026-12-09T12:39:24+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7ee36b97f4b0f03b1f839aa76546c0cd2ad99b1a4d531f999736e9bffd652faa
 ---
 
 ## 00304001 启动框架配置文件不存在
@@ -317,7 +317,7 @@ pkgName没有在项目中定义，或者定义的位置不正确。
 
 **处理步骤**
 
-确保module.json5文件中routerMap下的PageSourceFile字段以src/开头，并指向正确的相对路径。
+确保module.json5文件中routerMap下的pageSourceFile字段以src/开头，并指向正确的相对路径。
 
 ## 00304020 找不到源路径
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rela
 title: relational_store.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > relational_store.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:45+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:02+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:da50344fd5471fa75fc857fa4491f992eebb53c3ee01e84509d43bae107c0ebd
 ---
 

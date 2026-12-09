@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_HostWindowInfo
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_HostWindowInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:51+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9b130a275024c8f303ce90edcd3177d353a67d3a26210f8bcc3756e992316fba
 ---
 

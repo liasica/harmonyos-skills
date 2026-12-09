@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interfaces (其他)
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > @ohos.data.relationalStore (关系型数据库) > Interfaces (其他)
 category: harmonyos-references
-scraped_at: 2026-09-18T06:47:38+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:39:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:79fcbaaaeee987f20723fb0498d78b7cd55dca0953dbfc43c8f15926f7d975a8
 ---
 

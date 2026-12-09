@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-inpu
 title: Input_InterceptorOptions
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > C API > 结构体 > Input_InterceptorOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c370d72448c67f60d4d966814ff9a7a41a1f832da45ccbdd360beacded93fb57
 ---
 

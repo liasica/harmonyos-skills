@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-exte
 title: PushExtensionContext（推送扩展Context）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > PushExtensionContext（推送扩展Context）
 category: harmonyos-references
-scraped_at: 2026-10-15T07:12:42+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:44:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:af20cc0400afd8cb594224af94e3693759640cf49854021f1d3bc3b11e6a6065
 ---
 

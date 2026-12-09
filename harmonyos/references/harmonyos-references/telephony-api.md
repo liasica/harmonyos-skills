@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/telephony
 title: Telephony Kit（蜂窝通信服务）
 breadcrumb: API参考 > 系统 > 网络 > Telephony Kit（蜂窝通信服务）
 category: harmonyos-references
-scraped_at: 2026-10-11T07:26:21+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:42:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e745cbd2b85299db4dca8ebd800957f5502f2fde0d637b5be1a29bcfe01db61d
 ---
 

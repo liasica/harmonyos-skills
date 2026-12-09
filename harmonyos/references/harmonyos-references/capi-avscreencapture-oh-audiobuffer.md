@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avsc
 title: OH_AudioBuffer
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 结构体 > OH_AudioBuffer
 category: harmonyos-references
-scraped_at: 2026-09-05T06:20:25+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:43:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e5caae72ac2501bd207cb3c18f1cee0aee210e34b532a14c85520c7d20492fab
 ---
 

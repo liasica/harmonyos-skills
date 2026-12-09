@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: ArkTS卡片适配常见问题
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片适配常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:33+08:00
+scraped_at: 2026-12-09T12:37:46+08:00
 doc_updated_at: 2026-09-04
-content_hash: sha256:bc84459e994c0c2bfe31ecea7c32d4aae0246e542cebb19a6507a3174527511b
+content_hash: sha256:2077a4d59d7bf5a0828a37dadf1d3d502a88bad447ea22d745d93292eb0668a2
 ---
 
 ## ArkTS卡片使用V2装饰器进行状态管理
@@ -28,11 +28,11 @@ ArkTS卡片白屏问题定位请参考[服务卡片显示问题定位指导](htt
 
 导入particleAbility、audio、camera、media、backgroundTaskManager后应用崩溃，FaultLog指向相关调用行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6QB03HNTSj-AlZc_Qa0Wrw/zh-cn_image_0000002826631867.png?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=8914BD59EE83F109DEA51A23316D009ED7092A857B7AC13FC845C67069321E14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/XcbSHbZwQ2SEodbu3bKhgA/zh-cn_image_0000002829707251.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCB5D49B20BD1229170286562959A264EE21A7AEC6BD8333AC5832495BD3A702)
 
 报错对应的代码行如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/IPFzOeAXTb-O72NyVuEmdQ/zh-cn_image_0000002826511925.png?HW-CC-KV=V1&HW-CC-Date=20261201T091933Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E89B8B611CC0E18876436F0C8211626C444507953B65DBF58BB73A5787455A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/cb2Tewq8QVqdvOn_9nm59A/zh-cn_image_0000002829747191.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F87B85EBB79C35E439140CD662BD219300EF58A3DE718700C077891D6AEBEBD)
 
 ### 原因
 

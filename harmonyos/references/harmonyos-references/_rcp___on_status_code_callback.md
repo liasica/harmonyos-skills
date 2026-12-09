@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_rcp___on
 title: Rcp_OnStatusCodeReceiveCallback
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > C API > 结构体 > Rcp_OnStatusCodeReceiveCallback
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e3ced3ccbd231e1c055e2263654829c15a19bc0a62f5205d3f136407ed5682c0
 ---
 

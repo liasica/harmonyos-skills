@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/js-framework-
 title: 文件组织
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 框架说明 > 文件组织
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:23+08:00
+scraped_at: 2026-12-09T12:37:37+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:46abde5c8c8927e7507371ba90ce66f7b86f4956c00e4ac1151ecd5e6be02da3
+content_hash: sha256:9666b66735fd9d8b7c8f33ba994e36c48df85d02618be81127f92c207b346904
 ---
 
 ## 目录结构
@@ -14,11 +14,11 @@ JS FA应用的JS模块（entry/src/main/js/module）的典型开发目录结构�
 
 **图1** 目录结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/tMvqE7rYSMG8LtErwF5U3Q/zh-cn_image_0000002826631557.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA7879EC2A78AB4748296A5BD9C9568EF78A78690B917D29E30D8F1B30C47B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/mQyRw_PqQmyF0okKveO0jQ/zh-cn_image_0000002829706949.png?HW-CC-KV=V1&HW-CC-Date=20261209T043737Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B971FE09ACD1DE1ACBC9D9F7D2FA428BC1EC9829E440AA185470126616F639C)
 
 **图2** [多实例](../lite-wearable-guides/pageability-launch-type.md)资源共享目录结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/pITRua6GTwaqw2NTthfnng/zh-cn_image_0000002826511619.png?HW-CC-KV=V1&HW-CC-Date=20261201T091923Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C51000E365FEDAE1E66B9F3BA5456202BB0D0330C29031710342E1E508047E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/cnetChoPSQeSW2QmsrFPGg/zh-cn_image_0000002829746891.png?HW-CC-KV=V1&HW-CC-Date=20261209T043737Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D5902135EA8E236D24A22440348110CDC0344420296CAF4B588E163421E6AEB)
 
 目录结构中文件分类如下：
 

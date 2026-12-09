@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: JSVM_CompileOptions
 breadcrumb: API参考 > 公共基础能力 > C API > 结构体 > JSVM_CompileOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:14+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6f78e4ce599ba7a9e9035736ceab30751914476709fb5179c92491ce323b35d1
 ---
 

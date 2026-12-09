@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm
 title: jsvm_types.h
 breadcrumb: API参考 > 公共基础能力 > C API > 头文件 > jsvm_types.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:51+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:44:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4bf3530e681d419b21de563c12ca6678f7129403b5db6e59dc040a7b20a394aa
 ---
 

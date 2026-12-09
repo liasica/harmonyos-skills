@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-comput
 title: 消息认证码计算CMAC(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息认证码计算 > 消息认证码计算CMAC(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:7cd717ae80498be0dcdec6b19cfb98ca3188afd435d8ce4a146ac2ed3e38af7a
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:5b2f1cbbd4f6862807f46546b558123d44b1e57f6c383e884b68c7937f7502f7
 ---
 
 CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保消息在传输过程中未被篡改。
@@ -18,14 +18,14 @@ CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保�
 
 ### CMAC（一次性传入数据）
 
-1. 调用[cryptoFramework.createMac](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac18)，指定消息认证码算法为CMAC，指定对称算法为AES128，生成消息认证码实例（Mac）。
-2. 调用[cryptoFramework.createSymKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为AES128的对称密钥（SymKey）。
+1. 调用[cryptoFramework.createMac()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac18)，指定消息认证码算法为CMAC，指定对称算法为AES128，生成消息认证码实例（Mac）。
+2. 调用[cryptoFramework.createSymKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)和[SymKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为AES128的对称密钥（SymKey）。
 
    生成对称密钥的详细开发指导，请参考[指定二进制数据生成对称密钥](crypto-convert-binary-data-to-sym-key.md)。
-3. 调用[Mac.init](../harmonyos-references/js-apis-cryptoframework.md#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
-4. 调用[Mac.update](../harmonyos-references/js-apis-cryptoframework.md#update-8)，传入自定义消息，进行消息认证码计算。单次update的长度没有限制。
-5. 调用[Mac.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-2)，获取Mac计算结果。
-6. 调用[Mac.getMacLength](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac长度，单位为字节。
+3. 调用[Mac.init()](../harmonyos-references/js-apis-cryptoframework.md#init-6)，指定共享对称密钥（SymKey），初始化Mac对象。
+4. 调用[Mac.update()](../harmonyos-references/js-apis-cryptoframework.md#update-8)，传入自定义消息，进行消息认证码计算。单次update的长度没有限制。
+5. 调用[Mac.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-2)，获取Mac计算结果。
+6. 调用[Mac.getMacLength()](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac长度，单位为字节。
 
 * 以使用await方式一次性传入数据，获取消息认证码计算结果为例：
 
@@ -108,14 +108,14 @@ CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保�
 
 ### 分段CMAC
 
-1. 调用[cryptoFramework.createMac](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac18)，指定消息认证码算法CMAC，对称算法AES128，生成消息认证码实例（Mac）。
-2. 调用[cryptoFramework.createSymKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为AES128的对称密钥（SymKey）。
+1. 调用[cryptoFramework.createMac()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatemac18)，指定消息认证码算法CMAC，对称算法AES128，生成消息认证码实例（Mac）。
+2. 调用[cryptoFramework.createSymKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreatesymkeygenerator)、[SymKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-1)，生成密钥算法为AES128的对称密钥（SymKey）。
 
    生成对称密钥的详细开发指导，请参考[指定二进制数据生成对称密钥](crypto-convert-binary-data-to-sym-key.md)。
-3. 调用[Mac.init](../harmonyos-references/js-apis-cryptoframework.md#init-7)，指定共享对称密钥（SymKey），初始化Mac对象。
-4. 传入自定义消息，设置每次传入数据量为20字节，多次调用[Mac.update](../harmonyos-references/js-apis-cryptoframework.md#update-9)，计算消息认证码。
-5. 调用[Mac.doFinal](../harmonyos-references/js-apis-cryptoframework.md#dofinal-3)，获取Mac计算结果。
-6. 调用[Mac.getMacLength](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac消息认证码的长度，单位为字节。
+3. 调用[Mac.init()](../harmonyos-references/js-apis-cryptoframework.md#init-7)，指定共享对称密钥（SymKey），初始化Mac对象。
+4. 传入自定义消息，设置每次传入数据量为20字节，多次调用[Mac.update()](../harmonyos-references/js-apis-cryptoframework.md#update-9)，计算消息认证码。
+5. 调用[Mac.doFinal()](../harmonyos-references/js-apis-cryptoframework.md#dofinal-3)，获取Mac计算结果。
+6. 调用[Mac.getMacLength()](../harmonyos-references/js-apis-cryptoframework.md#getmaclength)，获取Mac消息认证码的长度，单位为字节。
 
 * 以使用await方式分段传入数据，获取消息认证码计算结果为例。
 
@@ -141,7 +141,7 @@ CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保�
         cipherName: 'AES128',
       };
       let mac = cryptoFramework.createMac(spec);
-      // 假设消息共43字节，根据UTF-8解码后，仍是43字节。
+      // 假设消息共43字节，根据UTF-8编码后，仍是43字节。
       let messageText = 'aaaaa.....bbbbb.....ccccc.....ddddd.....eee';
       let messageData = new Uint8Array(buffer.from(messageText, 'utf-8').buffer);
       let updateLength = 20; // 假设以20字节为单位进行分段update，实际并无具体要求。

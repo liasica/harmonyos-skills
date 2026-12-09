@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-per
 title: "PersistenceV2: 持久化存储UI状态"
 breadcrumb: "指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理应用拥有的状态 > PersistenceV2: 持久化存储UI状态"
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:12+08:00
+scraped_at: 2026-12-09T12:37:29+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e97047de8b98d839c377c69d6668167531f62060f714ef7b136ba712b371baed
+content_hash: sha256:5bee6ceb4ca4a0835b54cb049bbbd3a363790055b3b1140c36689a54b260bb4e
 ---
 
 为了增强状态管理框架对持久化存储UI的能力，开发者可以使用PersistenceV2存储持久化的数据。
@@ -156,7 +156,7 @@ PersistenceV2继承自[AppStorageV2](../harmonyos-references/js-apis-statemanage
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/R4C6CPv0TaCf7zzxFRBU0w/zh-cn_image_0000002797991060.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4CFCB6547E9186B1B137789A5168346AEB5B00186A48E4CDEF35A6075AC7C63)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/7vWiuEDBQYmPfc9KWOSt4Q/zh-cn_image_0000002801146468.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=30CDD90702C6E42F5F0592C2EAE0A7705DCEA0D3570676A4D366AF2E17FB40FB)
 
    * globalConnect在持久化多个相同[集合类型](arkts-new-persistencev2.md#globalconnect支持的集合类型)时，需要提供不同的key来区分持久化数据。
 
@@ -247,7 +247,7 @@ PersistenceV2继承自[AppStorageV2](../harmonyos-references/js-apis-statemanage
      }
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/OH3s9YooQxiV8C4fWUjUyA/zh-cn_image_0000002826630931.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=58D74EAA3E8B3A4DCF7952993A3E7AD16383A59AB2AAE16DED6FA51E72F5E9FE)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/yat_k9BoQka1oJdt9kz54A/zh-cn_image_0000002829706325.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2739EBA68FF7CB2157D8C8BFDC8336CD52261836B6DA1D02C5A9D54F44A4A838)
 
      如下为globalConnect支持Date类型的持久化示例：
 
@@ -281,7 +281,7 @@ PersistenceV2继承自[AppStorageV2](../harmonyos-references/js-apis-statemanage
      }
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/t_nogdM6R4OpoNB1uAGeqg/zh-cn_image_0000002826510989.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=A09DBAAC8E50139A1E6C65B9C9FE1B98E5FD7CFD31224A4DE7ADF8A4F051C7B6)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/vRkUih9wTZqsvUrZf5AUVg/zh-cn_image_0000002829746267.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=777D4A7745E62FBD806D52A39CF1DE8BD38EFFEA944BE94E41D5C6EE48B229C7)
 
      如下为globalConnect支持Number类型作为class子属性的持久化示例：
 
@@ -322,7 +322,7 @@ PersistenceV2继承自[AppStorageV2](../harmonyos-references/js-apis-statemanage
      }
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KWAmvvGRTjyMTZ5rWR2zSw/zh-cn_image_0000002798150992.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0CE1416055EB4FB52AD8B247949FB662530CAA4D8D18A65E56390185286794E)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/CT3Im7HAS5SSyDc6Mrb3AA/zh-cn_image_0000002801306412.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA0674BBCA9D0AA55D0B58389A9910E870E73A85FC09184CF427CE1EA6E4741)
 6. 在API version 23以前，不支持循环引用对象的持久化。
 
    * 在API version 23开始，提供globalConnect接口支持循环引用的对象持久化。
@@ -391,7 +391,7 @@ PersistenceV2继承自[AppStorageV2](../harmonyos-references/js-apis-statemanage
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/rwooX8M-TL-ZfvlwMOsHSQ/zh-cn_image_0000002797991062.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E1C7AAB685B768CFD8B87A9568F738C3A8B7658958ADAFD8CF9540BA569F84C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/s1aosTkxSOWii80702_iAg/zh-cn_image_0000002801146470.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B66CFD96BD4AC1A07E1DBA616547432103082371F1F60B4DD5A3D58227740FF)
 7. 只有[@Trace](arkts-new-observedv2-and-trace.md)的数据改变会触发自动持久化，如V1状态变量、[@Observed](arkts-observed-and-objectlink.md)对象、普通数据的改变不会触发持久化。
 8. connect和globalConnect不建议混用，如果混用，key不能一样，否则应用crash，从API version 23开始，将返回错误码[140105](../harmonyos-references/errorcode-statemanagement.md#section140105-persistencev2混用connect和globalconnect并使用相同的key)。
 9. PersistenceV2必须与UI实例关联，持久化操作需在UI实例初始化完成后调用（即[loadContent](../harmonyos-references/arkts-apis-window-windowstage.md#loadcontent9)回调触发后）。
@@ -642,7 +642,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/GTkrrOgIR6ahjild6cX9Ag/zh-cn_image_0000002826630933.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=4011292304130E77A470E36785486EF91693B9920BF2B8E7F5E19A09A1B051DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/7bCYUBZOT9S5F5KfuQNSFw/zh-cn_image_0000002829706327.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4502E583A7F376EB4208CA22AC9DD9A929C7DBBF0C3DEA8AB1C15B172C1ACF3D)
 
 ## 使用场景
 
@@ -830,7 +830,7 @@ struct Page2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/_h1whYEPQLqlsX9uokJRGA/zh-cn_image_0000002826510991.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0BF335135B76F9CD3E4F4EC266300E44336BC6F3C982E7AFD6DD8D37AC4491A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Pml9sa8MQjy4afY4fjodHA/zh-cn_image_0000002829746269.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=329C2622B00A794D46854B1996F012E5BA96B8B5775459BDE4BB602B2D026E3B)
 
 ### 使用globalConnect存储数据
 
@@ -993,7 +993,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/pBkX0Y_9TLiWcVJkjR20zA/zh-cn_image_0000002798150994.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0DDAD12CC7754F0A72C1D300EDB47AF9E17599ABFC5AA03086D2A714ABD8A93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/abK780tgQPSEIR43ZLnbiA/zh-cn_image_0000002801306414.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5B14AC891A45C410C699B280A97735DEBD5080E269EF7671C6CB338394E1671)
 
 ### 在不同的module中使用connect和globalConnect
 
@@ -1098,7 +1098,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/7MZE0gQVQhGNy0VSN3ZplA/zh-cn_image_0000002797991064.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=A20F55ACF300983D4C57C6F43C4225833703B9C2052D08CFB7B2AF4413AA02B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/wGTWrTvuRBCsLQ6K4ijYig/zh-cn_image_0000002801146472.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5C71A28DC6D1B59F4D5835D429CA1652A3A6257255DDDE4C4A1317B7D2A08A1)
 
 ```typescript
 // 模块2
@@ -1158,7 +1158,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/tQ5uftGFSwOB2clE6xMhBg/zh-cn_image_0000002826630935.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB4EE18E4D1ECD7C73BBD0680234BCC97D701BF9DAB4DF134BBCBA238198B51C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/JYetR7GzSlmi5Bm7N4ZQTA/zh-cn_image_0000002829706329.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E75F54A7063C0A377F13D51FD7B0595CF5BCC2D82B6CB13AEF195BFD7569763)
 
 当开发者对newModule使用不同启动方式会有以下现象：
 
@@ -1242,7 +1242,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/MsKJDKHtQKmPz1vfTpEeBA/zh-cn_image_0000002826510993.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFED8A23D57F9B8F891056FE13A5F37EC6E67E5E7FC02C50959586E37AE8F816)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/MEZNVz2GTFWSRA_7zhvL8A/zh-cn_image_0000002829746271.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB88724BCC0E642B184951A63A6FAC121BA21DB3E762030CD19EF6D08726AED)
 
 起始时，SampleChild中的childInfo变量类型为SampleInfo，正常存储后，将childInfo变量的类型切换为number，并赋值为1，之后再次启动程序，此时会由于存储数据的结构与当前数据的结构不一致，导致数据反序列化失败。此时会通过notifyOnError中写入的回调，将磁盘中存储的旧的序列化数据打印出来。即在Error日志中显示：
 
@@ -1316,7 +1316,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/dNPxPKXnT1mhFkaE7uPCIA/zh-cn_image_0000002798150996.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C20E11F78DBD163C0F6F4EA87722FFAE55885FB60B2C8D0C6B433AEDB177CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/4wUsImLPTuuYwHBUbhis2g/zh-cn_image_0000002801306416.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA081292496E2084737874EADD5FA00A5774BBED547AA0CEDA2C1592BA206CF6)
 
 ```typescript
 // 迁移到globalConnect
@@ -1400,7 +1400,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ug56vKNkRUCFeOH55CbbcQ/zh-cn_image_0000002797991066.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CF402A6B86554B0F32D5FFC7D8F1333178B32D604B66849D2C4D375F5B61C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/safNiKMFQQiF3m9-aPfKXQ/zh-cn_image_0000002801146474.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C693BB391CAB68A9FB3D0BAD4460DAB973C582430FBFF77CA845BF0387A0185)
 
 connect向globalConnect迁移，需要将key绑定的value赋值给globalConnect进行存储，之后当自定义组件使用globalConnect连接时，globalConnect绑定的数据即为之前使用connect保存的数据，开发者可以自定义move函数，并将其放在合适位置迁移即可。
 
@@ -1458,7 +1458,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/H4yAKlflRjyrE3HymIAfew/zh-cn_image_0000002826630937.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=04FA722144C28ADBCFAA65192787D802216B84BF327101E63CDD91DB5E36C899)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/nSnoHmXORieBQVvkX8n0ww/zh-cn_image_0000002829706331.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D17F7F2676C6A0097F6096408B7387800DC99EA09A0CB0540E1115EF9DBC4A)
 
 下表将结合样例，说明在变更数据结构时会触发notifyOnError的情形。
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-h
 title: Interface (Heatmap)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (Heatmap)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:26+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7c6aa4bbecb6c97241900a2faf8f4dba3955da2ff42be9031e1473693a1a2c1e
 ---
 

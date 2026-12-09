@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-abil
 title: OH_AbilityRuntime_ModularObjectDispatcher_Struct*
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > C API > 结构体 > OH_AbilityRuntime_ModularObjectDispatcher_Struct*
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:07+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b82ac21cc45bb3a55bae60d6d5d1eb6e70ce6408e36deea8d3df9f48de335358
 ---
 

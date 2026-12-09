@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/neural-networ
 title: Neural Network Runtime对接AI推理框架开发指导
 breadcrumb: 指南 > AI > Neural Network Runtime Kit（Neural Network运行时服务） > Neural Network Runtime对接AI推理框架开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:58+08:00
+scraped_at: 2026-12-09T12:39:02+08:00
 doc_updated_at: 2026-09-07
-content_hash: sha256:2a2175c105e92ef652f2a7c5c504e3522c43ebe4334e9667334c3594e3f5e558
+content_hash: sha256:8722526c72cd5bb477a30e071b10e0f088d1e76295dcba50768454bf6073df33
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ Neural Network Runtime作为AI推理引擎和加速芯片的桥梁，为AI推理
 
 **图1** Add单算子网络示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/b9pEQl70TOaH_QOBDOnKPA/zh-cn_image_0000002826513133.png?HW-CC-KV=V1&HW-CC-Date=20261201T092058Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6D419B4A8C5905AF6B096A90717AEEEE418DADB608091BE5BEFA9BF61A2C6C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/LfFQnk_ISuu9AbcSjzOL8g/zh-cn_image_0000002829748419.png?HW-CC-KV=V1&HW-CC-Date=20261209T043901Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B540BF643889D60DB27BFB5FB866E5F905BA8297830991372AD0A813C2E808A)
 
 ## 环境准备
 

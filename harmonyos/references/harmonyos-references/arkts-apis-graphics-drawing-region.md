@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Region)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Region)
 category: harmonyos-references
-scraped_at: 2026-10-11T07:27:45+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:43:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ecc2c68016e0d8c07ceef4f21aa5886266d8c01a26a7779cacbef0635b8fc015
 ---
 

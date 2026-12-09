@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (PromptAction)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (PromptAction)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:20+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:1af426489ca2b847c4a201b3938a621f9d9c44c3b10f8502644b297161bb9f42
+scraped_at: 2026-12-09T12:40:15+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:33522a2ac1692e5cb5acf9ebf30a196219b0ecbf610b5ae5fe360c7b26b2b6d4
 ---
 
 创建并显示即时反馈、对话框、操作菜单以及自定义弹窗。
@@ -365,11 +365,11 @@ struct Index {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Q-vfUAOpRQyuRqbX4FS-sQ/zh-cn_image_0000002797993306.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=971011316FB03401670A3DDC167043359BBAACAF970D5CCC94D0F3BBCA03B064)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/wieX9XovRhGcZlzH0NmT5w/zh-cn_image_0000002801148722.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=61A68F692F23404134453D867E7E55ABBA7DBE5082007FADC2D1F344F9A09D68)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/kQgS--BSTnWxQk8Gw-mQGQ/zh-cn_image_0000002826633177.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092219Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE018323FABC6CFF093052D502F1405449015FC5673E4C6E143B8D990588D6C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/w83OoskGQYC_6WMueVi3Gg/zh-cn_image_0000002829708577.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC243136CD5E13D6D5812F85ACC9B55D2511E48E42138447E2E8FF35DD6B449)
 
 ## showDialog
 

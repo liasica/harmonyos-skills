@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: tspan
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > tspan
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:03+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:c5ae06982c0df2e24971b928249ae4617798cba050f519b4c2e936585c7104b8
+scraped_at: 2026-12-09T12:40:54+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ff2154e1af2c78d108a0a50b57a0afbefc2b38bae87936ad8d728d444c793923
 ---
 
 添加文本样式。
@@ -77,7 +77,7 @@ content_hash: sha256:c5ae06982c0df2e24971b928249ae4617798cba050f519b4c2e936585c7
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/PI2RhQbtSJWw2waKSw9D-g/zh-cn_image_0000002797994242.png?HW-CC-KV=V1&HW-CC-Date=20261201T092302Z&HW-CC-Expire=31536000000&HW-CC-Sign=726E2464220596E6B0311B43E654193368DE633423109F2B0C074A292B43DAC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/HVVMjk99RT6nnzIy9QrUeQ/zh-cn_image_0000002801149652.png?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=D06E391014BD0C1BE1D17C7BB54A20F4CD728A519D6664A6F5757B0FB04A81BB)
 
 属性动画示例
 
@@ -115,7 +115,7 @@ content_hash: sha256:c5ae06982c0df2e24971b928249ae4617798cba050f519b4c2e936585c7
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/az-GnkLDQeKDNKOCPjHnYQ/zh-cn_image_0000002826634109.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092302Z&HW-CC-Expire=31536000000&HW-CC-Sign=108EE7D039EF64D6B94EDAA8333D04FA42ADB691A7F6318C15EABA99125E0427)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Qhh5jH9mR2ebgHQBXFjJQQ/zh-cn_image_0000002829709507.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF71900E5F0C85F369C852BE62D07ED80BC330D2618498AAE2B554E78E511479)
 
 ```html
 <!-- xxx.hml -->
@@ -132,7 +132,7 @@ content_hash: sha256:c5ae06982c0df2e24971b928249ae4617798cba050f519b4c2e936585c7
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/GpwLIGgYQZGpj7zJg4lFZg/zh-cn_image_0000002826514175.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092302Z&HW-CC-Expire=31536000000&HW-CC-Sign=6938B9F26F851BCACA86F190AF7B3CFD3E68508985FBA81DA00E86861FA71E33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/2kp-HS-WSEehIQGeEGEjzg/zh-cn_image_0000002829749453.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=3950CD51215295007DF7F5B91B75B33CE599C21CE9868025CB2973A8AB187D71)
 
 ```html
 <!-- xxx.hml -->
@@ -148,7 +148,7 @@ content_hash: sha256:c5ae06982c0df2e24971b928249ae4617798cba050f519b4c2e936585c7
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/wAzjbYHVTQK5g9CW44XcGQ/zh-cn_image_0000002798154172.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092302Z&HW-CC-Expire=31536000000&HW-CC-Sign=758C1E8535C2EE04B1C3F6E402492B66638AD15D7331D785B51015908F9C7F50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/m7R9iNLxTdCXwkFtIjKlOg/zh-cn_image_0000002801309600.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E5593C7933750EB2F85AFCCD366E295AFFBF2774F269E4B90D485661CCAE62)
 
 ```html
 <!-- xxx.hml -->
@@ -171,4 +171,4 @@ content_hash: sha256:c5ae06982c0df2e24971b928249ae4617798cba050f519b4c2e936585c7
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XjoOo-PXQAm-uWRQtVOiqg/zh-cn_image_0000002797994244.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092302Z&HW-CC-Expire=31536000000&HW-CC-Sign=1981B9DBF7358758521E0A37A52C3AEB02BAB362C031047D93A519B26050C970)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/BGRnKaY5TheMOsYdTC4pCQ/zh-cn_image_0000002801149654.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBDFEAA9EC4DA6F8A07007DDBD83E1989A485D50F584621166EEAA821E8DB8F6)

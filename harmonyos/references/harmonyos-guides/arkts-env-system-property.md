@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-env-sys
 title: "@Env：环境变量"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习响应式环境变量 > @Env：环境变量
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:14+08:00
+scraped_at: 2026-12-09T12:37:30+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:8a57a9571a2366712eac5f2094b59ee64100c16148014f77e4b0b0fb659b29e8
+content_hash: sha256:622d7ae18d989de5cc840faaf372a7d19743d15e694bc741e0d3877c927fd652
 ---
 
 在多设备开发的场景中，开发者可以使用[@Env](../harmonyos-references/ts-env-system-property.md)装饰器监听系统环境变量的改变，并根据系统环境变量来进行相应的场景判断，以减少不同设备间的适配逻辑和重复开发。
@@ -220,11 +220,11 @@ content_hash: sha256:8a57a9571a2366712eac5f2094b59ee64100c16148014f77e4b0b0fb659
 
 流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/bJYF_GtaTG6PJmHWuWuFgg/zh-cn_image_0000002798151074.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=8044A036CD32863EDD13D3B4F1826377EFD54C32D3AD5E93DBA81F7E19DBFD12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qQv9sK8eQY6Xe1rJ4MRtZA/zh-cn_image_0000002801306494.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C5D97CD218B341F467E120372D1562AB434281E3CA1087059858A7B5A9C0375)
 
 基于上面流程，下面的示例中以@Env使用SystemProperties.BREAK\_POINT为例，各个组件中的初始化如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/2T4bcVqHQX2NvAqzG0zE1A/zh-cn_image_0000002797991144.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CDDDAFC320010EDF282AA212D0F6D352D9E9A15EDF6D4E3139AE28437160CB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ivhYfJO3Ti6FmGHOjfLeUA/zh-cn_image_0000002801146552.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=86D6F755EEEE5322660E5ABAB5E03BFB3650E398E1468C62E786493AA3B0F3FB)
 
 1. Child1初始化@Env(SystemProperties.BREAK\_POINT)：
    * 递归查找直到父组件为空：向上查找父组件Index，没有@Env对应的SystemProperties.BREAK\_POINT实例。
@@ -733,7 +733,7 @@ struct SubWindow {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ioRYDvDnRkmO5owMvJrvKw/zh-cn_image_0000002826631015.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A9903F57B31DD19DB6755D9DA7D57A4D972761EFBAADA6E8C8EB2677C16C973)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/thniYyVnRkygLETutKkdHA/zh-cn_image_0000002829706409.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0069A4AF58851E39A8904DBC9FBA9E245ED26AC555920015BD6D54AD00860D)
 
 可以使用lambda闭包函数将ComponentUnderBuilderNode中的@Env向下传递。通过这种方式ComponentUnderBuilderNode中的@Env可以收集到子组件Comp内组件的依赖，在切换窗口实例的时候触发Comp内组件的刷新。
 
@@ -773,7 +773,7 @@ struct Comp {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/EYyVnxUNTCazud3EH0tEIg/zh-cn_image_0000002826511073.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=B40933A255DBFC82B5EA27F8B28108FB6AA332419F72A4536916C4E944C6BFB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/qbsEQpujSEi8LtXWhLYgWQ/zh-cn_image_0000002829746353.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=061125B784D95052E89B693EE57FE87AF0799C0DC766D9885412F38E311995D0)
 
 ### @Watch与@Monitor监听@Env装饰的变量
 
@@ -824,7 +824,7 @@ struct ChildV1 {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/-MmAN4RURtmXxeYGqKn28A/zh-cn_image_0000002798151076.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BFEBCA2C9297FB6FF3BE9E9BEBFC670B9B2B1B1882705A45375132F25B10A9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/I1lYxrBmRByd_mttbmMHqQ/zh-cn_image_0000002801306496.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=285FF0AEB26C94AEC853F16B55C73CAF0009A1C5B44B4E1CF42018BB866F760A)
 
 在@ComponentV2中，可通过@Monitor监听@Env装饰变量的变化。需要注意的是，仅当@Env装饰的变量被整体赋值时才会触发@Monitor监听回调，其内部属性的变化不会触发回调。
 
@@ -877,4 +877,4 @@ struct Child {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/vBAZ01s7TruHBRsH1gIfZw/zh-cn_image_0000002797991146.png?HW-CC-KV=V1&HW-CC-Date=20261201T091914Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2274FEFFC5A5F84877F3298CD1AA1CBF7E4942A6BE9C1409B2B715380A52AE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-VqNI6SkTvuVxjClfoWcCA/zh-cn_image_0000002801146554.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4CE29EF29C95C667DB71E52A09BCE3688E3914B5218E930CCDF69C32B74E906)

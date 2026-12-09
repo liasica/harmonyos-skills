@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-memo
 title: memory
 breadcrumb: API参考 > 公共基础能力 > C API > 模块 > memory
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:36+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0801bd1eb6ba7a2a0df3899eb3adcfe49524f4cc8010ff96e838d8704a353b08
 ---
 

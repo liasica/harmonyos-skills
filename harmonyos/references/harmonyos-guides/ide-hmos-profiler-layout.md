@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-prof
 title: 界面布局
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 优化应用性能 > DevEco Profiler调优工具简介 > 界面布局
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:39+08:00
+scraped_at: 2026-12-09T12:39:38+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:4acb06fd27f47c6efc64954363da505f81bb565c0becd9cc486e0fe4b74f5ce6
+content_hash: sha256:50cfe16edf8039927b2ba0f3a28d205e6d3caac7690e9e68e738bd7cf7780c00
 ---
 
 DevEco Profiler工具的首页分为两大区域：
@@ -16,4 +16,4 @@ DevEco Profiler工具的首页分为两大区域：
 
 ②[数据区](ide-hmos-profiler-data.md)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/b3LcFAN6TTOMRv-Dxvsr8w/zh-cn_image_0000002820681171.png?HW-CC-KV=V1&HW-CC-Date=20261201T092138Z&HW-CC-Expire=31536000000&HW-CC-Sign=F24325DFA8509AEDFD01C3D725EEA9740E7F717412C114FCE75EA7AE948EB835 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/oZ2q64nATmm91CZJ1CnItA/zh-cn_image_0000002827031081.png?HW-CC-KV=V1&HW-CC-Date=20261209T043938Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6882E3D5E8020CC681DB65648E8EB7CED47F47743B0DFAE54EC450E1D7FFDB4 "单击放大")

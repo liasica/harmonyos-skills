@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_huks_param.h
 breadcrumb: API参考 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > C API > 头文件 > native_huks_param.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:47+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:51+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1d44f5234630bda21e3f02c7062b4660866d023ec1e5b7626338aa48a8477bcb
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-window-
 title: 应用声明支持智慧多窗
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口模式 > 智慧多窗应用开发指导 > 应用声明支持智慧多窗
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:26+08:00
+scraped_at: 2026-12-09T12:37:40+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:d1a1148a53ef91e663e33764bc537ce9596344829dfefa7752052229cc9dd9a7
+content_hash: sha256:fc5d3e703a61239f001c4683ed2ecbdd7e489b6ae479cd7f8d4cdaf6f975094e
 ---
 
 当应用需要智慧多窗的能力时，可以通过在[module.json5配置文件](module-configuration-file.md)中对应标签添加相关字段声明支持。
@@ -269,23 +269,23 @@ struct Index {
 
 图1 启动左侧分屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/iCbvpNjeRUamOJmvNI5_wQ/zh-cn_image_0000002826631681.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF21D68E003FA96F448B940DEDB943B4E98714546849968D4C478E17A08CC381)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/UBizK3PhTu2GlrkIbkIl4g/zh-cn_image_0000002829707071.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F435C26387B84D752B80E649374E555D47FB7770ED8580012CB20BB1145DA1E)
 
 图2 启动右侧分屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/MDIiC38eTKeu9vu8--5M_Q/zh-cn_image_0000002826511741.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF1F6B387F016EAC22C50A8D565A5C7C7D4156DFEF792B205E7B7D210E5023A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/jDgg9fKDSH2Z5TngeetyfQ/zh-cn_image_0000002829747011.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=92237D2AC4142EF61A657BF32ED94C5CFC74C9938A110246D248F9BF8AA00526)
 
 图3 以左分屏占较大比例启动
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/f90DWV9wRPex_P8pmjWxVQ/zh-cn_image_0000002798151742.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=49ECE411FB789307294DB4917F9FE07B5C287D84645D98FBCF2AE70FAE877067)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/pyYUL-RzRyaUC1BsLIP1Sg/zh-cn_image_0000002801307160.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADD23612E82C818936CCAB0150399B052E368DA412653BD66B289E5AA4CD4830)
 
 图4 以右分屏占较大比例启动
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fQFQhHQES9eAyGntCBWUfw/zh-cn_image_0000002797991812.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C7C913626992D70C567928F16F6DF735AB76EF6B3E1D7263A1176406F8487B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/iMOYd1lISzWUq7Evm_5B6g/zh-cn_image_0000002801147214.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D48A7FCED77CF51DD92FA1D860F7264D2415035AA0ACD8022026921FA58A2365)
 
 图5 从二分屏拉起应用内分屏，形成三分屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/2EAkkskeSu-suoRZ5x3XLg/zh-cn_image_0000002826631683.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091925Z&HW-CC-Expire=31536000000&HW-CC-Sign=753C0B57607BB1D08D25C5286868CEF6D70D6FDD5BD59364DD8AAF80C20EC631)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/t3EiSsrtRuO6fqo6kHHYJw/zh-cn_image_0000002829707073.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D965A96DC9319E085E9477E425812D692C2EC5404C3427694166F48D4E5D0F)
 
 ## 应用内多窗
 

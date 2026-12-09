@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-k
 title: xeg_extension_defs.h
 breadcrumb: API参考 > 图形 > XEngine Kit（GPU加速引擎服务） > C API > 头文件和结构体 > 头文件 > xeg_extension_defs.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:48+08:00
-doc_updated_at: 2026-07-28
+scraped_at: 2026-12-09T12:43:39+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8f2fe8a58c9b89ba38e99b92a8714c3a135110d69a9610d3c6cb124b9614639f
 ---
 

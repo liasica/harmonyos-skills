@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-page-tr
 title: 页面转场动画 (不推荐)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 转场动画 > 页面转场动画 (不推荐)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:19+08:00
+scraped_at: 2026-12-09T12:37:34+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:96ef6264b06c5db615365d5f94dd02a861a9b0aafb8a9ac7d6c606aaa462b7a3
+content_hash: sha256:1ae9dfd27264feca83237d22a136a42987575be4dbc371d0489b6e4f5e7b45f0
 ---
 
 为了实现更好的转场效果，推荐使用[Navigation转场动画](arkts-navigation-animation.md)和[模态转场](arkts-modal-transition.md)。
@@ -243,7 +243,7 @@ struct PageTransitionDst1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ebY4KSsWS_Gh2XtmCQCV8g/zh-cn_image_0000002798151502.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9338143A1D4CD1A78FC26ABFFDE055F809B7AE2DD6006296660228492DD7A4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/lixJWjKcTOmOGuoAW85jtQ/zh-cn_image_0000002801306922.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B769A47D66AAA46A04143CEACBD19C886CEB306E76466C8B099B83E963FDDE8)
 
 下面介绍使用了type为None的页面转场动画示例。
 
@@ -335,4 +335,4 @@ struct PageTransitionDst2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ce6v92u1SzKfk_DTpNZy6A/zh-cn_image_0000002797991570.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=A87EA0A3DC0E539B87D0E0C410478AD9EC0EE0B0203A4FE504BEC3815B087ECE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/d43R9zvaTBqoMUjSrFaP3g/zh-cn_image_0000002801146978.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=26CBC498EF899434DEE3D5DA0EA6765682AE32AF3434117766FEA0178FABE049)

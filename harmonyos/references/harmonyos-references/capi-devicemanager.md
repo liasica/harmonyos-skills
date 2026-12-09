@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-devi
 title: DeviceManager
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > C API > 模块 > DeviceManager
 category: harmonyos-references
-scraped_at: 2026-10-27T07:42:26+08:00
-doc_updated_at: 2026-10-26
+scraped_at: 2026-12-09T12:42:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:72e84d5eb0c16bda6018f0b90defd03039d1467b43b5e3ac2c362a6d539feb8f
 ---
 

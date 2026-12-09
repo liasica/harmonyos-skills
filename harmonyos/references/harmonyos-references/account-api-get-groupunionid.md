@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: 通过OpenID或UnionID获取GroupUnionID
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > REST API > 扩展能力 > 通过OpenID或UnionID获取GroupUnionID
 category: harmonyos-references
-scraped_at: 2026-10-29T08:02:32+08:00
-doc_updated_at: 2026-10-28
+scraped_at: 2026-12-09T12:43:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6a25c9df369f07450cb00b347801f851f16bd9a595411f4d00e120d8865b38cb
 ---
 

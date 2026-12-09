@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (AVCastController)
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avsession (媒体会话管理) > Interface (AVCastController)
 category: harmonyos-references
-scraped_at: 2026-09-25T07:12:57+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:42:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:451205e7e2c38c82b1a14587f2ed0bb8f733f792dd34ecdf1a72f488fffae22b
 ---
 

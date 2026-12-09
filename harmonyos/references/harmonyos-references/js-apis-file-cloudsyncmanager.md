@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.file.cloudSyncManager (端云同步管理能力)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.file.cloudSyncManager (端云同步管理能力)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:31+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:989361ff1a37a0b5c20c6aec84406c767e90043a82bec886c87f5dd6eaabb1fe
 ---
 

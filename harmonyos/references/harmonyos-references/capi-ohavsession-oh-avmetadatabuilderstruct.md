@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohav
 title: OH_AVMetadataBuilderStruct
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 结构体 > OH_AVMetadataBuilderStruct
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:50+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ae97bb851786435c70bbedf1253fb259ff80f367512ee59b8498e9e4bb25b0a8
 ---
 

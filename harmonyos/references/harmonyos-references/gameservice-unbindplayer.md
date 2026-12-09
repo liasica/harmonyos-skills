@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservi
 title: 解绑账号
 breadcrumb: API参考 > 应用服务 > Game Service Kit（游戏服务） > REST API > 解绑账号
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:17+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f5008d86d4814888147104e39f5fff3461844abb731287be9268c8605fa08d8d
 ---
 

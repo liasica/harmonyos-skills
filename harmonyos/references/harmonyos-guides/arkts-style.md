@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-style
 title: "@Styles装饰器：定义组件重用样式"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > @Styles装饰器：定义组件重用样式
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:11+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5aa410112e6b6d55bf15085ae7c3bcd7603e333dbafacc84ce02a057d440abbb
+scraped_at: 2026-12-09T12:37:27+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:a607360d94bc5c8c10ef1147474f8be92e5d1c393f82359f742d551c970a0032
 ---
 
 如果每个组件的样式都需要单独设置，在开发过程中会出现大量代码在进行重复样式设置，虽然可以复制粘贴，但为了代码简洁性和后续方便维护，我们推出了可以提炼公共样式进行复用的装饰器[@Styles](../harmonyos-references/ts-custom-component-decorator-styles.md#styles)。
@@ -14,7 +14,7 @@ content_hash: sha256:5aa410112e6b6d55bf15085ae7c3bcd7603e333dbafacc84ce02a057d44
 
 **说明** 
 
-从API version 9开始支持。
+从API version 8开始支持。
 
 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
 
@@ -61,7 +61,7 @@ struct FancyUse {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/cZWNL03TR7OEQrOxK5wycA/zh-cn_image_0000002798150882.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C4A0066C40A1021EFB5764A12C539B0E6E2848362400199B748F9F9C12F2A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/q9IQdhL0QJiNb7c_4_HEpA/zh-cn_image_0000002801306302.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E3F770140A3F7C0CA47AB219B2448389A8C29C151277C7FDC9316A43147FFF)
 
 ## 限制条件
 
@@ -148,4 +148,4 @@ struct GlobalFancy {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ns4jinqcSIGkZUOe8GTsZA/zh-cn_image_0000002797990952.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091911Z&HW-CC-Expire=31536000000&HW-CC-Sign=450CEDC6E728434B503DA094E6FD3283BE0F36307670ACD5A6B9BA6DD4D7BF50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/A646qFLjSymv00mmTEkZCg/zh-cn_image_0000002801146358.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=6230451D8FB930237E44963648A770C009F010E40065665729ABF9D3BD41FDE9)

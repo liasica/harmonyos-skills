@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 蓝牙服务子系统错误码
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 错误码 > 蓝牙服务子系统错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:51+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:997ae025d40215df6d06243fbab23839172f65a7cdb553bf36374d1e7f6ed301
 ---
 

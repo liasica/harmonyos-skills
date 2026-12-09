@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-comp
 title: 控件位置调整
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 控件位置调整
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:04+08:00
+scraped_at: 2026-12-09T12:37:20+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:98c0965506718258b369f789231039f6a55346e604d14fff1a38725600559560
+content_hash: sha256:dd62c6a804d25b5afe9b811978e7388e3113fae8ec47dd5e5a65205b6f39f79c
 ---
 
 ## 设计场景
@@ -16,7 +16,7 @@ content_hash: sha256:98c0965506718258b369f789231039f6a55346e604d14fff1a387256005
 
 例如，当前展示的网页书签被托起时，会播报”华为专区已托起”，移动的过程中，根据即将放置的位置播报“移动到华为手机服务|华为官网上面”。应用可调用主动播报的接口来进行主动播报。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/yaNm55dEQG2Ij-Ccn7Glsg/zh-cn_image_0000002797990838.png?HW-CC-KV=V1&HW-CC-Date=20261201T091903Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD1811F8ECDB7B67652B1428B28924453EFA9B7B73EADE8E891734A8266131F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Szefc0WUR5aXZP1a9NdG7A/zh-cn_image_0000002801146246.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=449884EFF27FCAFA60CB6924086B4B8DC4EC9584964ACC81FF4A865F38377007)
 
 ```typescript
 import { accessibility } from '@kit.AccessibilityKit'

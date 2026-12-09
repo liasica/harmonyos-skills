@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-doubl
 title: 如何使用double buffer优化性能
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 附录 > 如何使用double buffer优化性能
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:55+08:00
+scraped_at: 2026-12-09T12:38:58+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:1a3000a010fdefbb7094a0022fa3d79e88145054dab7ce7e5f867a5c1f1573d9
+content_hash: sha256:03392ff7a1bb45b33800ac2ba0099284c4ca407f980991217048e8cbfc02efb7
 ---
 
 执行于AI Core上的指令队列主要包括如下几类，即：Vector指令队列（V）、Matrix指令队列（M）和存储移动指令队列（MTE2、MTE3）。不同指令队列间的相互独立性和可并行执行性，是double buffer优化机制的基石。
@@ -16,7 +16,7 @@ content_hash: sha256:1a3000a010fdefbb7094a0022fa3d79e88145054dab7ce7e5f867a5c1f1
 
 **图1** 数据搬运与Vector计算过程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/8kvpwYmHSCKwKbdrzW-d6Q/zh-cn_image_0000002798153058.png?HW-CC-KV=V1&HW-CC-Date=20261201T092055Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F889B1F0317DE74D0186220CB1AF64FC0EA5BF4C7ED9AD120A14DA15F12CAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QYJasQ1UTmiGN5LphPhAYw/zh-cn_image_0000002801308488.png?HW-CC-KV=V1&HW-CC-Date=20261209T043858Z&HW-CC-Expire=31536000000&HW-CC-Sign=D95678FD6BEA42AFF1CD2C6E0F6ED23FABB9BB22C6D56C3584EB9580C907AFB1)
 
 在此过程中，数据搬运与Vector计算串行执行，Vector计算单元无可避免存在资源闲置问题。举例而言，若CopyIn、Compute、CopyOut三阶段分别耗时\_t\_，则Vector的时间利用率仅为1/3，等待时间过长，资源利用率严重不足。
 
@@ -30,7 +30,7 @@ pipe.InitBuffer(inQueueX, 2, 256);
 
 **图2** double buffer机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/-BANWpZYSdOz6MFu4en04A/zh-cn_image_0000002797993130.png?HW-CC-KV=V1&HW-CC-Date=20261201T092055Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F21D50768AF547D0FE647C09239C1ECDE134678AB4272B9F9955A0B5C013377)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Vqdh-yZ-TgCLDoQBBeggAg/zh-cn_image_0000002801148548.png?HW-CC-KV=V1&HW-CC-Date=20261209T043858Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A90B523C8C5764FA8AD78F0516E3F3819A3E872F310520387CC7F961049D670)
 
 多数情况下，采用double buffer能有效提升Vector的时间利用率，缩减算子执行时间。然而，double buffer机制缓解Vector闲置问题并不代表它总能带来整体的性能提升。例如：
 

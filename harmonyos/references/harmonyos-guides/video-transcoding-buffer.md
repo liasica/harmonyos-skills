@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-transco
 title: 基于Buffer模式进行视频转码
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码开发实践 > 基于Buffer模式进行视频转码
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:11+08:00
+scraped_at: 2026-12-09T12:38:20+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:6773ee3a81753f06f88eb50638571db27d64ce21bb5d5986c78e807fac39f824
+content_hash: sha256:8ebee9148f0cefbeff24e13a8ed0fc3e28a3307fa309d0e0ff5706d67dc0c2fd
 ---
 
 ## 概述
@@ -20,11 +20,11 @@ content_hash: sha256:6773ee3a81753f06f88eb50638571db27d64ce21bb5d5986c78e807fac3
 
 视频文件格式是视频保存的格式，常见的格式有MP4、AVI等。在视频文件（以MP4文件解码为例）解码时，首先需要将视频进行解封装，解封装会将一个封装好的音视频文件（如MP4、FLV等）中的音频和视频数据流分离出来。然后，从数据流中取出视频的媒体样本sample，通过视频解码器将媒体数据解码成YUV数据，流程如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/KSR-fyNdRpmODHi2kRadgQ/zh-cn_image_0000002798152232.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FCCF0C67E2683D21110DA136FF3B9A99BBA0DA512C1733DBEB42F49E0179CF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Gqg2DDWmQyWIEDl9OgqCBw/zh-cn_image_0000002801307660.png?HW-CC-KV=V1&HW-CC-Date=20261209T043819Z&HW-CC-Expire=31536000000&HW-CC-Sign=12F946B873007974E6401D907A67133C5781F6D0B8502A55556D6B960A5AE431)
 
 在视频文件编码（以MP4文件编码为例）时，首先会通过视频编码器对YUV数据进行编码，将未压缩的视频数据YUV压缩成视频码流H.264，然后，将编码后的媒体数据按一定的格式封装存储到MP4文件里，流程如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/AWcZxXObRdisFOXnhrjXdg/zh-cn_image_0000002797992306.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DD99BF8545ACD13A9BA0A0D89499CBD0361E8240568E0ECF8985DD749846DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/bVOQqC9fQ-KGzbgbW5Zy_w/zh-cn_image_0000002801147716.png?HW-CC-KV=V1&HW-CC-Date=20261209T043819Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4465B8E6FE01BC5F7993A57A0C2D2F90A60BE80890A4B35F3FBA4410BE411D3)
 
 关于视频文件编解码支持的格式，详情请参考[AVCodec支持的格式](avcodec-support-formats.md)。
 
@@ -36,7 +36,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
 
 以I420格式为例，其跨距对齐后的格式如下所示。其中，w\_stride是数据填充后的宽跨距，h\_stride是数据填充后的高跨距，height是实际的高度，width是实际的宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Dk6_1zrUTleTXOGRSWPPLw/zh-cn_image_0000002826632173.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B61059679C2ABC8A832191CC104DA86BC9F3D1D685304E9FFFBE0FEC81F530)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/wUFHxQ-0Qlev4bBALpIjUw/zh-cn_image_0000002829707573.png?HW-CC-KV=V1&HW-CC-Date=20261209T043819Z&HW-CC-Expire=31536000000&HW-CC-Sign=7829BCACAAA7736996939C6C0A1AE24D7C1A05F68C479D2D7442DEF37D9D045F)
 
 ### 视频编解码原理
 
@@ -44,7 +44,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
 
 在视频解码的过程中，主要包含两个部分，分别为输入数据流转和输出数据流转。开发者需要通过输入数据流转将需要解码的数据填充给解码器，解码器再进行解码处理。在输出数据流转中，解码器会将解码完成的数据返回给开发者使用，在开发者使用完毕后，需要通知解码器释放视频数据，从而实现整体的Buffer循环，详细原理流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/y0YZxbrWRgGzuGxgPBswGg/zh-cn_image_0000002826512233.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E1B3D5E1564D3392056638EC06999DC419BFDB9825B888A911F00409A70D1AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/HIzZaxHKSGiKn3131N-HlA/zh-cn_image_0000002829747513.png?HW-CC-KV=V1&HW-CC-Date=20261209T043819Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB28533E945B5A2924CA51E5F552BE3A9398EEFA618C8025D30A5C290C0C1AED)
 
 输入数据流转的步骤如下所示。
 
@@ -72,7 +72,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
 
 在视频转码的场景中，视频文件会经历解封装、视频解码、视频编码和视频封装的步骤，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/cnezmarRTIaTgsdvcubO-g/zh-cn_image_0000002798152234.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAE6C5AC8636E6A7D3E05BECEC464348BD7BCC0B70400567A8180EA5BB943F2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/vt4WQqjcQVCAds9r0BWutg/zh-cn_image_0000002801307662.png?HW-CC-KV=V1&HW-CC-Date=20261209T043819Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE110306D98C317512AE55B5E7DCF5EB9AACEA518F06B7AB7139C68236E41750)
 
 其主要包含三个大步骤。
 
@@ -91,7 +91,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
 
 在视频文件解码中，主要包含两个步骤，输入缓存处理、输出缓存处理。在OnNeedInputBuffer()回调函数中，维护了一个空Buffer的缓存队列，在实现输入缓存处理时，需要解封装、填充视频数据。在OnNewOutputBuffer()回调函数中，维护了一个已解码视频数据的缓存队列，在实现输出缓存处理时，需要处理视频数据，其调用顺序如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ESndncQpSTWrdp1rFxUioQ/zh-cn_image_0000002797992308.png?HW-CC-KV=V1&HW-CC-Date=20261201T092010Z&HW-CC-Expire=31536000000&HW-CC-Sign=43EDD92132BD3A598BDA6057E6694F7D1786CC60CE647E6E7D0351E8EF944C53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/b702VdlEThOsMY1PF7VBEQ/zh-cn_image_0000002801147718.png?HW-CC-KV=V1&HW-CC-Date=20261209T043819Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D584FB478CFA11C9462ED74D649354B396ECAE2275B972A3F1BD28835049FF3)
 
 **视频文件解码**开发步骤如下所示。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: UX样式或效果的变更
 breadcrumb: 版本说明 > 更多版本 > 历史版本 > 5.0.0(12) > OS平台能力 > 接口行为变更说明 > HarmonyOS NEXT Developer Beta5引入的接口行为变更 > UX样式或效果的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:29+08:00
+scraped_at: 2026-12-09T12:36:50+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:c6b528b6eff890849c05151776d5e8268a1d47dc857c77a8ba3dd5740649a957
+content_hash: sha256:131c0e1dff4d6b335664278461c6f17acac9d46b160cf207dc391c44fc2fb8c6
 ---
 
 ## 移动窗口布局模式瀑布流行为变更
@@ -117,11 +117,11 @@ UX规格变更
 
 变更前：RichEditor非用户手动点击收起键盘按钮收起键盘时，触发组件失焦，关闭菜单，复位选中区。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/49HqYXltSGaeNAGbgV89Xw/zh-cn_image_0000002027415465.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091828Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF058C39AA55A42D818E257725B89CE3D10E3BE21EDD61B879B39A88138FD8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/TJ7zFlbOT3ucFipVhol_KA/zh-cn_image_0000002027415465.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043650Z&HW-CC-Expire=31536000000&HW-CC-Sign=633D495AAE72C10722B7E28ECCD2B2A813B7CD0DFA6B4E7AB86C5CB8E1CE3F44)
 
 变更后：RichEditor非用户手动点击收起键盘按钮收起键盘时，仅小窗模式下触发组件失焦，其他场景不触发组件失焦，不关闭菜单，不复位选中区。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/EAMhAYzcScOKDfHrEtBkPw/zh-cn_image_0000002027334989.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091828Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD351746D719F28BFC24082383F0CD472F8BD264DC9AC2C16C7690B007541582)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/8i-75Hw8Tb6XHK8XoIY52g/zh-cn_image_0000002027334989.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043650Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2E113B1FD2B22E933BB77C8F590EE5B8ABDFB43832A41F3928D5A241EAC3434)
 
 **起始API Level**
 
@@ -203,7 +203,7 @@ UX默认行为变更，无需适配。可以通过[promptAction中ShowToastOptio
 
 在适老化场景，Menu集成保存控件“保存图片”，由于字体的尺寸增大，保存控件的实际布局宽度会大于所设定宽度，可能会出现截断情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7L7bgr2nT2-N4P5m3Vn22w/zh-cn_image_0000002027415469.png?HW-CC-KV=V1&HW-CC-Date=20261201T091828Z&HW-CC-Expire=31536000000&HW-CC-Sign=710400D4A9D808EDACEF4B2760261D397A2103408E882C73E7BB6E338F771C67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SZbCIL1iQsuVDRqJw6cDeg/zh-cn_image_0000002027415469.png?HW-CC-KV=V1&HW-CC-Date=20261209T043650Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9D9773E69362460F75D9C3E0F075541B1CEDAB8CB0E49646517756DDC0289A)
 
 变更后：
 
@@ -213,7 +213,7 @@ UX默认行为变更，无需适配。可以通过[promptAction中ShowToastOptio
 
 变更后，在相同的参数条件下，安全控件完整显示的最小宽度超过所设定的宽度，按钮文本信息会自动换行，控件高度会自适应增大，以保证安全控件显示的完整性。换行后，组件的高度增大，如果布局不满足实际要求，需要根据实际需要对安全控件的宽度和高度做调整。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/4XGkq3m2RVSjVES3XaWUJg/zh-cn_image_0000002027334993.png?HW-CC-KV=V1&HW-CC-Date=20261201T091828Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5106745FDED517F2C4883187EBA308391DE8E377CE927AA21E8DBE94392D1F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Z92f7wRIQQibG1TGw7trsg/zh-cn_image_0000002027334993.png?HW-CC-KV=V1&HW-CC-Date=20261209T043650Z&HW-CC-Expire=31536000000&HW-CC-Sign=744B9576512DC555C0A08E19D28AE3F704BEB40B12BC4E123CF8E4A88396E76E)
 
 **起始API Level**
 

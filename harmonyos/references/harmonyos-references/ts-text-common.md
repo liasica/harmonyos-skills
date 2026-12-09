@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-c
 title: 文本组件公共接口
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > 文本组件公共接口
 category: harmonyos-references
-scraped_at: 2026-11-12T09:54:19+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:40:37+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2d8f47730ee3f75f433dd1d8b4add36d3227cff64d2abe47312701ad6aa3b113
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: Contacts错误码
 breadcrumb: API参考 > 应用服务 > Contacts Kit（联系人服务） > 错误码 > Contacts错误码
 category: harmonyos-references
-scraped_at: 2026-09-18T06:51:44+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:43:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d73473c2197ebc5e9a05c269c72cb4e68447750c1c0e089de30891f80fa8d554
 ---
 

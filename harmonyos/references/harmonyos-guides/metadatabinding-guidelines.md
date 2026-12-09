@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/metadatabindi
 title: 元数据绑定开发指导
 breadcrumb: 指南 > 系统 > 硬件 > Multimodal Awareness Kit（多模态融合感知服务） > 元数据绑定开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:58+08:00
+scraped_at: 2026-12-09T12:38:08+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0d3e2409bbde87fcd69b995a1dca4af6cdca46c47c543a88b27e3b202afff4cd
+content_hash: sha256:f64ce6c1dd495fd850218d5ee68f93f2ee6c595c7b86750843a255ab934f1ae2
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ MetadataBinding（元数据绑定）指由第三方应用提供[鸿蒙App Linkin
 
 ## 演示示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/HCXgEg09T9mOynCUb47icg/zh-cn_image_0000002797992200.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091958Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E585CA487F608C6591C5A90A3424FF914F78E156D476B728436C4D1B0895373)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/crZzLsRSQ36SI7o6uUGQ4g/zh-cn_image_0000002829747403.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA868E130F95431524F6EECCEB108CC4A19F3C9785543260538D13C5368D27E1)
 
 ## 接口说明
 

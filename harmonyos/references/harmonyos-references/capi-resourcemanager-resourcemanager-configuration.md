@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-reso
 title: ResourceManager_Configuration
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > C API > 结构体 > ResourceManager_Configuration
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:38+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:38+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b42ec824580c8cff652a5b3a0af2bd626245c7372c1548707f66062884df1dfd
 ---
 

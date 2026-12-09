@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-w
 title: oh_wifi.h
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > C API > 头文件 > oh_wifi.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:14+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:db3767417060cfdc1d89117137130f3c575b2f9a4b1a0debe204b98221e514ef
 ---
 

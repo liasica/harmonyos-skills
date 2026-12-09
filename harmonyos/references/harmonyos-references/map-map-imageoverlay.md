@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-i
 title: Interface (ImageOverlay)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (ImageOverlay)
 category: harmonyos-references
-scraped_at: 2026-09-05T06:21:10+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:43:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:78f0d147c7675c23302030ad12392813f3cf82f58924fc3c2ee3b8348cd0ff67
 ---
 

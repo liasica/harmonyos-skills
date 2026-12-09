@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (TiffMetadata)
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > ArkTS API > @ohos.multimedia.image (图片处理) > Class (TiffMetadata)
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:54+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3f2ce8508fd1aa21e455e6b701cdef3a561b789c22afc9b00fd6086569b7e2c9
 ---
 

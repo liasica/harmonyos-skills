@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/network-b
 title: network_boost.h
 breadcrumb: API参考 > 系统 > 网络 > Network Boost Kit（网络加速服务） > C API > 头文件 > network_boost.h
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:23+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cf9a86075cc9a3916ebdce5f3f9783bd6c3235cd9de0547a8015105f417202ef
 ---
 

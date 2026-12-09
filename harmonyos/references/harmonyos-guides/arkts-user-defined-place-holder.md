@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 自定义占位节点
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义节点 > 自定义占位节点
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c68b7bb12775a181f8f83845d2e31fdb2967626d3c1f401093b6f6b7f214888f
+scraped_at: 2026-12-09T12:37:35+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:b5f94f899e542f3fb8322b89238258460380df84b24ce23d6be6842cf4124307
 ---
 
 ArkUI提供了系统组件[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)和[ContentSlot](../harmonyos-references/ts-components-contentslot.md)作为自定义节点的占位节点。主要用于自定义节点以及自定义节点树的显示。
@@ -14,7 +14,7 @@ ArkUI提供了系统组件[NodeContainer](../harmonyos-references/ts-basic-compo
 
 [NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)是用来占位的系统组件，主要用于自定义节点以及自定义节点树的显示，支持组件的通用属性，对通用属性的处理请参考默认左上角对齐的[Stack](../harmonyos-references/ts-container-stack.md)组件。
 
-[NodeController](../harmonyos-references/js-apis-arkui-nodecontroller.md)提供了一系列生命周期回调，通过[makeNode](../harmonyos-references/js-apis-arkui-nodecontroller.md#makenode)回调返回一个[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)节点树的根节点。将[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)节点树挂载到对应的[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)下。同时提供了[aboutToAppear](../harmonyos-references/ts-custom-component-lifecycle.md#abouttoappear)、[aboutToDisappear](../harmonyos-references/ts-custom-component-lifecycle.md#abouttodisappear)、[aboutToResize](../harmonyos-references/js-apis-arkui-nodecontroller.md#abouttoresize)、[onTouchEvent](../harmonyos-references/js-apis-arkui-nodecontroller.md#ontouchevent)四个回调方法用于监听对应的[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)的状态，以及[rebuild](../harmonyos-references/js-apis-arkui-nodecontroller.md#rebuild)方法用于主动触发[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)重新回调[makeNode](../harmonyos-references/js-apis-arkui-nodecontroller.md#makenode)以更新子节点。
+[NodeController](../harmonyos-references/js-apis-arkui-nodecontroller.md)提供了一系列生命周期回调，通过[makeNode](../harmonyos-references/js-apis-arkui-nodecontroller.md#makenode)回调返回一个[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)节点树的根节点。将[FrameNode](../harmonyos-references/js-apis-arkui-framenode.md)节点树挂载到对应的[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)下。同时提供了[aboutToAppear](../harmonyos-references/js-apis-arkui-nodecontroller.md#abouttoappear)、[aboutToDisappear](../harmonyos-references/js-apis-arkui-nodecontroller.md#abouttodisappear)、[aboutToResize](../harmonyos-references/js-apis-arkui-nodecontroller.md#abouttoresize)、[onTouchEvent](../harmonyos-references/js-apis-arkui-nodecontroller.md#ontouchevent)四个回调方法用于监听对应的[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)的状态，以及[rebuild](../harmonyos-references/js-apis-arkui-nodecontroller.md#rebuild)方法用于主动触发[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)重新回调[makeNode](../harmonyos-references/js-apis-arkui-nodecontroller.md#makenode)以更新子节点。
 
 每个生命周期的回调的具体含义参考[NodeController](../harmonyos-references/js-apis-arkui-nodecontroller.md)的接口文档说明。
 
@@ -73,12 +73,11 @@ export function getOrCreateNode(uiContext: UIContext): BuilderNode<[Params]> | n
 ```
 
 ```typescript
-// Index.ets
 import { FrameNode, NodeController, Size, UIContext } from '@kit.ArkUI';
 import { getOrCreateNode } from './Common';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
-const DOMAIN = 0xF811
+const DOMAIN = 0xF811;
 const TAG = '[Sample_ArkTSUserPlaceHolder]';
 
 class MyNodeController extends NodeController {
@@ -164,10 +163,10 @@ struct Index {
 import { FrameNode, NodeContent, NodeController, typeNode, UIContext } from '@kit.ArkUI';
 
 class NodeContentCtrl {
-  public content: NodeContent
+  public content: NodeContent;
   public textNode: Array<typeNode.Text> = [];
-  public uiContext: UIContext
-  public width: number
+  public uiContext: UIContext;
+  public width: number;
 
   constructor(uiContext: UIContext) {
     this.content = new NodeContent();
@@ -277,4 +276,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/RJORvDQDTe6HH9OMt3pVCg/zh-cn_image_0000002826631475.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB59DCA4DF896007CCBE48909929C8EE2E77AE78A7D6BAB61EFB1B119C8A3864)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Fba4BBc7RKS62LpQ7BIPxQ/zh-cn_image_0000002829706865.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBAC1B29CE8660B3E3221FD0D7C95733FB4C26605CA13786AA02CD578D50514)

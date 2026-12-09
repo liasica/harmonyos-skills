@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_node.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_node.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:12+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:67518eb39785c080dfd0410f52fb9b363621de912fd2dd56ecf57a715c4da434
+scraped_at: 2026-12-09T12:41:02+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:37767b772883116129d7de1b636777a3b911ec0e9dd1c6a4063780b7692f71ed
 ---
 
 ## 概述
@@ -3200,7 +3200,7 @@ int32_t OH_ArkUI_NativeModule_ConvertPositionToWindow(ArkUI_NodeHandle currentNo
 
 将点的坐标从指定节点的坐标系转换至当前窗口的坐标系。节点的坐标系考虑节点本身的变换，例如，节点A的变换效果为向左平移100，会使得其坐标系中的点的坐标也向左平移100。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/_9Dk8-SaRm61jXfHXyr6GQ/zh-cn_image_0000002798154440.png?HW-CC-KV=V1&HW-CC-Date=20261201T092307Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B96300DAAA80F53ABD3A1C1D2BE2392508E862D47C47A154ADC843E6EC10837)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/4SYTxQr0SUOUJJPPJNAPiQ/zh-cn_image_0000002801309858.png?HW-CC-KV=V1&HW-CC-Date=20261209T044058Z&HW-CC-Expire=31536000000&HW-CC-Sign=E80E5A412D4811FE968B12AA9C1818F06453C8CB92B8F2C659E828DE4BAA90ED)
 
 如上图所示，将指定节点坐标系中的坐标(x0, y0)转换成窗口坐标系的坐标，结果为(x1, y1)。
 
@@ -3230,7 +3230,7 @@ int32_t OH_ArkUI_NativeModule_ConvertPositionFromWindow(ArkUI_NodeHandle targetN
 
 将点的坐标从当前窗口的坐标系转换至目标节点的坐标系。节点的坐标系考虑节点本身的变换，例如，节点A的变换效果为向左平移100，会使得其坐标系中的点的坐标也向左平移100。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/IUrz9juCQbaCyxd6Mvn39Q/zh-cn_image_0000002797994508.png?HW-CC-KV=V1&HW-CC-Date=20261201T092307Z&HW-CC-Expire=31536000000&HW-CC-Sign=C59C18D787E64A4944654D75699D53C20A10BDF648DE8A3652B6C168A8C87357)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/3l1KutrwRFmvg-JDg6Ev6w/zh-cn_image_0000002801149914.png?HW-CC-KV=V1&HW-CC-Date=20261209T044058Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD29DBCE4243BF7A215A6288F66FB2DA4221ED18AAA262369E17FB725434E629)
 
 如上图所示，将窗口坐标系中的坐标(x1, y1)转换成目标节点坐标系的坐标，结果为(x0, y0)。
 

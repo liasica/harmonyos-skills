@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 消息摘要计算SHA3(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息摘要计算 > 消息摘要计算SHA3(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:34+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:18507881a02b793dc23613dfbfdfae47a46f482bc313b60605286faea01671fa
+scraped_at: 2026-12-09T12:37:52+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ce7c1726a269adb2147998b06813b70734c96865b6589369a3a283adf881a3f2
 ---
 
 从API版本22开始，算法库支持使用该算法进行摘要计算操作。
@@ -26,11 +26,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ### 摘要算法（一次性传入）
 
-1. 调用[OH\_CryptoDigest\_Create](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_create)，指定摘要算法SHA3-256，生成摘要实例（OH\_CryptoDigest）。
-2. 调用[OH\_CryptoDigest\_Update](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_update)，传入自定义消息，进行摘要更新计算。单次update长度没有限制。
-3. 调用[OH\_CryptoDigest\_Final](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_final)，获取摘要计算结果。
-4. 调用[OH\_CryptoDigest\_GetLength](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_getlength)，获取摘要计算长度，单位为字节。
-5. 调用[OH\_DigestCrypto\_Destroy](../harmonyos-references/capi-crypto-digest-h.md#oh_digestcrypto_destroy)，销毁摘要实例（OH\_CryptoDigest）。
+1. 调用[OH\_CryptoDigest\_Create()](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_create)，指定摘要算法SHA3-256，生成摘要实例（OH\_CryptoDigest）。
+2. 调用[OH\_CryptoDigest\_Update()](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_update)，传入自定义消息，进行摘要更新计算。单次update长度没有限制。
+3. 调用[OH\_CryptoDigest\_Final()](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_final)，获取摘要计算结果。
+4. 调用[OH\_CryptoDigest\_GetLength()](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_getlength)，获取摘要计算长度，单位为字节。
+5. 调用[OH\_DigestCrypto\_Destroy()](../harmonyos-references/capi-crypto-digest-h.md#oh_digestcrypto_destroy)，销毁摘要实例（OH\_CryptoDigest）。
 
 以单次传入数据获取摘要计算结果为例：
 
@@ -39,7 +39,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 #include "CryptoArchitectureKit/crypto_digest.h"
 #include <cstring>
 
-OH_Crypto_ErrCode doTestSha3Md()
+OH_Crypto_ErrCode DoTestSha3Md()
 {
     OH_Crypto_ErrCode ret;
     OH_CryptoDigest *ctx = nullptr;
@@ -70,11 +70,11 @@ OH_Crypto_ErrCode doTestSha3Md()
 
 ### 分段摘要算法
 
-1. 调用[OH\_CryptoDigest\_Create](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_create)，指定摘要算法SHA3-256，生成摘要实例（OH\_CryptoDigest）。
-2. 传入自定义消息，将一次传入数据量设置为20字节，多次调用[OH\_CryptoDigest\_Update](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_update)，进行摘要更新计算。
-3. 调用[OH\_CryptoDigest\_Final](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_final)，获取摘要计算结果。
-4. 调用[OH\_CryptoDigest\_GetLength](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_getlength)，获取摘要计算长度，单位为字节。
-5. 调用[OH\_DigestCrypto\_Destroy](../harmonyos-references/capi-crypto-digest-h.md#oh_digestcrypto_destroy)，销毁摘要实例（OH\_CryptoDigest）。
+1. 调用[OH\_CryptoDigest\_Create()](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_create)，指定摘要算法SHA3-256，生成摘要实例（OH\_CryptoDigest）。
+2. 传入自定义消息，将一次传入数据量设置为20字节，多次调用[OH\_CryptoDigest\_Update()](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_update)，进行摘要更新计算。
+3. 调用[OH\_CryptoDigest\_Final()](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_final)，获取摘要计算结果。
+4. 调用[OH\_CryptoDigest\_GetLength()](../harmonyos-references/capi-crypto-digest-h.md#oh_cryptodigest_getlength)，获取摘要计算长度，单位为字节。
+5. 调用[OH\_DigestCrypto\_Destroy()](../harmonyos-references/capi-crypto-digest-h.md#oh_digestcrypto_destroy)，销毁摘要实例（OH\_CryptoDigest）。
 
 以下使用分段传入数据，获取摘要计算结果为例：
 
@@ -86,7 +86,7 @@ OH_Crypto_ErrCode doTestSha3Md()
 
 static constexpr int INT_640 = 640;
 
-OH_Crypto_ErrCode doLoopSha3Md()
+OH_Crypto_ErrCode DoLoopSha3Md()
 {
     OH_Crypto_ErrCode ret;
     OH_CryptoDigest *ctx = nullptr;

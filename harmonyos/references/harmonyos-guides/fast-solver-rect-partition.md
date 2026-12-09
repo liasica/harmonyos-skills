@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-solver-r
 title: 使用RectPartition求解矩形划分
 breadcrumb: 指南 > 系统 > 基础功能 > FAST Kit（算法加速服务） > 规划求解 > 使用RectPartition求解矩形划分
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:56+08:00
+scraped_at: 2026-12-09T12:38:06+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:251beb0cbbf87e9abb539b1fca1e4e86f0544cbe11be8844b99c3f1eaca93d4f
+content_hash: sha256:2fdbabf5656289b79c73cb47ee14a1f60832469a5b114cf717e05a5c56c2d43c
 ---
 
 矩形划分求解器（Rectangular Partition Solver）用于解决矩形划分问题。其接收若干个彼此不相交的矩形作为输入（主要关注这些矩形共同定义的区域的并集），计算出覆盖相同区域的矩形划分方案，并使输出的矩形数量尽可能少（但不保证最优）。形如下方示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Jd-Dm8bGSyOxP35DLkaKag/zh-cn_image_0000002826512103.png?HW-CC-KV=V1&HW-CC-Date=20261201T091956Z&HW-CC-Expire=31536000000&HW-CC-Sign=08F8CA3C84C27DE8E2E7A21A4A3CE559B5B2BA47DD81C5F568617E613ACDECA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/d7nUvEbsSaewyDwbjs3gGw/zh-cn_image_0000002829747369.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=87493AAB101B52EEBAC2835977DC0BB3002FDDC5844E21BA4E3BC84AA7D64A3A)
 
-其相关定义如下：一个矩形![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-BbSJ4SNSK-kRxEQZk3WDQ/zh-cn_image_0000002798152104.png?HW-CC-KV=V1&HW-CC-Date=20261201T091956Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2C48A3756FB708EAB36168BC7FD6829BEAB149931154F0B31C2A8AF5D8034E)为二维网格内横纵坐标满足![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/t32382N8QsaaOnLBUHp7Hw/zh-cn_image_0000002797992178.png?HW-CC-KV=V1&HW-CC-Date=20261201T091956Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC9A7E0EE24E67DAC9EC0E4F2F3EEF7F7233AFCF5845C865E54721FFA40F6141)的所有单元矩形构成的集合（坐标系说明：X轴从左到右递增，Y轴从上到下递增）。两个矩形相交，当且仅当它们共享至少一个公共的单元矩形。
+其相关定义如下：一个矩形![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/c0W3N2vTTei3eiHzyCPz3Q/zh-cn_image_0000002801307518.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCEABDD5B1B7C6FAB0751BB7D8BB17B143EED17EC7E1959EC7C7A5867AC470D1)为二维网格内横纵坐标满足![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Y049IvRZTwaAyQDAAV0D3Q/zh-cn_image_0000002801147572.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F27128FD8CA1F9628514DFB7168C964164ED67A3C5BBE591BE5079349FBA212)的所有单元矩形构成的集合（坐标系说明：X轴从左到右递增，Y轴从上到下递增）。两个矩形相交，当且仅当它们共享至少一个公共的单元矩形。
 
 在矩形划分问题（Rectangular Partition Problem）中，给定N个彼此不相交的矩形，要求输出M个矩形，使其满足如下几点：
 
@@ -20,7 +20,7 @@ content_hash: sha256:251beb0cbbf87e9abb539b1fca1e4e86f0544cbe11be8844b99c3f1eaca
 * 输出的M个矩形的并集与输入的N个矩形的并集完全相同。
 * 输出的矩形数量M尽可能少。
 
-矩形划分求解器运行的时间复杂度为 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/immw5z4FT8WZCFOkktL9cQ/zh-cn_image_0000002826632045.png?HW-CC-KV=V1&HW-CC-Date=20261201T091956Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACA2349E82B683B244874FDF21E00D6592DBF477653E7D3C93027D195A85B5D0)，可以高效处理大规模输入数据。在网格数据处理和空间几何计算等优化场景中，可以使用矩形划分求解器提升区域处理效率，减少冗余空间。
+矩形划分求解器运行的时间复杂度为 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/CVeA-l33T2aQr94BKPUNDw/zh-cn_image_0000002829707431.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=C54C2140DD9E0DD9B1455DC0A0CDB6F240B43E6D6A0857A2B0AA695FA948FDC0)，可以高效处理大规模输入数据。在网格数据处理和空间几何计算等优化场景中，可以使用矩形划分求解器提升区域处理效率，减少冗余空间。
 
 ## 接口说明
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/car-navig
 title: navigationInfoMgr（导航信息管理）
 breadcrumb: API参考 > 系统 > 硬件 > Car Kit（车服务） > ArkTS API > navigationInfoMgr（导航信息管理）
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:11+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:d0290b3f4d7c78d0332babad8940b3a44539da9cd0dd2a0a4467c4131a4e976f
+scraped_at: 2026-12-09T12:42:34+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:cdbaab2b6475765983005f4736e31958c6a0cb3e8e28622ce77b1cfadd68ec03
 ---
 
 本模块提供地图导航功能集，包括向地图发送导航指令（如发起/结束导航等）、地图更新导航信息（如POI信息等）和导航元数据（Turn By Turn信息，简称TBT信息）等，用于导航流转、仪表/ARHUD显示等。
@@ -288,6 +288,7 @@ onReceiveNavigationCmd(command: CommandType, args: Record<string, Object>): Prom
 | START\_UPDATE\_NAVIGATION\_STATUS | 'startUpdateNavigationStatus' | 开始更新导航状态。  **起始版本：** 5.0.0(12) |
 | STOP\_UPDATE\_NAVIGATION\_STATUS | 'stopUpdateNavigationStatus' | 停止更新导航状态。  **起始版本：** 5.0.0(12) |
 | SEARCH\_POI | 'searchPOI' | POI搜索。  **起始版本：** 5.1.0(18) |
+| CUSTOM\_COMMAND | 'customCommand' | 自定义命令。  **起始版本：** 26.0.1 |
 
 ## ResultData
 

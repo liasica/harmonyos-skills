@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb-
 title: Rdb_KeyInfo
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 结构体 > Rdb_KeyInfo
 category: harmonyos-references
-scraped_at: 2026-09-18T06:47:46+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:40:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:055a9f5f4670c7b286574da1d39e9e2bdbdaee98a172a53702859d298176b72b
 ---
 

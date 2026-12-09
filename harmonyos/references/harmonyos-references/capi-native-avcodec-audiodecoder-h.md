@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avcodec_audiodecoder.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 已停止维护的接口 > 头文件 > native_avcodec_audiodecoder.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:23+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9c91b1506998bc99921a3045d4be6f9daf3f95906c6d7f12e54daa66d9eb0e23
 ---
 

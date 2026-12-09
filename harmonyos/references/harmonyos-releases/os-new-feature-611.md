@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/os-new-feat
 title: OS新增和增强特性
 breadcrumb: 版本说明 > 更多版本 > 6.1.1(24) > OS平台能力 > OS新增和增强特性
 category: harmonyos-releases
-scraped_at: 2026-09-24T06:48:30+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:733ce436c0bd0aedc7e80f3cdfea7acc688aa181796fc86ae6c0419120d22125
+scraped_at: 2026-12-09T12:36:18+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c813ac76289f86ce5b3af4391b3ab62d634e3de65a6ef4dce37701432cf41606
 ---
 
 ## 6.1.1(24) Release新增和增强特性
@@ -166,7 +166,7 @@ AbilityStage组件管理器新增AbilityStage即将创建第一个Ability的回�
 
 ### FAST Kit
 
-* 新增并发哈希表。（[指南](../harmonyos-guides/fast-concurrent-hashmap.md)、[API参考](../harmonyos-references/fast-kit-fast-ads-concurrent-hashmap-8h.md)）
+* 新增并发哈希表。（[指南](../doccenter-capabilities/fast-ads-concurrent-hashmap.md)、[API参考](../harmonyos-references/fast-kit-fast-ads-concurrent-hashmap-8h.md)）
 * 新增部分向量运算和复数处理功能。（[指南](../harmonyos-guides/fast-dsp-vector-calculation.md)、[API参考](../harmonyos-references/fast-kit-fast-dsp-common-8h.md)）
 * 新增二阶IIR滤波器功能。（[指南](../harmonyos-guides/fast-dsp-iir-filter.md)、[API参考](../harmonyos-references/fast-kit-fast-dsp-common-8h.md)）
 

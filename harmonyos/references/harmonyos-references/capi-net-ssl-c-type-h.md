@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-
 title: net_ssl_c_type.h
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 头文件 > net_ssl_c_type.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:55+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b222b0b46af7ef42e3973152d13e2965e408260d7c91df339f1c91321f62aa87
 ---
 

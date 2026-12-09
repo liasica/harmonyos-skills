@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-z
 title: "@ohos.zlib (Zip模块)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 数据文件处理 > @ohos.zlib (Zip模块)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:39+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8fe610b33dd9ca1349e9a14347dea39d5de4665365f2167b97d5d368001bfb78
 ---
 

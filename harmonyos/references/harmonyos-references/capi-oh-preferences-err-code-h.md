@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-p
 title: oh_preferences_err_code.h
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > C API > 头文件 > oh_preferences_err_code.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:c3f4b2a9e207375d6744da3b40c576c6e55cfc708fbef0b68fe75bec21daf35b
 ---
 

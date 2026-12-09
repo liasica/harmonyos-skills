@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-k
 title: XEG_TemporalUpscaleDescription
 breadcrumb: API参考 > 图形 > XEngine Kit（GPU加速引擎服务） > C API > 头文件和结构体 > 结构体 > XEG_TemporalUpscaleDescription
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:49+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6c6e1fc5beb509a2215675ddbb072fa93a4b25786dce49be8956a07379e4b427
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.multimedia.systemSoundManager (系统声音管理)"
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > @ohos.multimedia.systemSoundManager (系统声音管理)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:20+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b82016fb4981dab838ec825501e0e4fb7b8cecd03b9c2e560d422e54d08cc1b9
 ---
 

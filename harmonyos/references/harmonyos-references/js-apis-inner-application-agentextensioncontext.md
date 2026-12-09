@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: AgentExtensionContext (智能体扩展组件上下文)
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > AgentExtensionContext (智能体扩展组件上下文)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:48+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9e8803cb440e2f15cecfdda4cbcb0a02914eb93f444e80ef8454c0db1b4dd68d
 ---
 

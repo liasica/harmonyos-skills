@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ListItemGroup
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > ListItemGroup
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:36+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:b18f9437cf99a0412b9044bdfea2167825d5d5c65ff8a83797d50eb44ea140a8
+scraped_at: 2026-12-09T12:40:29+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:57da41a7afaa99baa6f782f12dc500b1d694f0c4d28cc2dd87d26872081a73d7
 ---
 
 ListItemGroup用来展示列表项分组，支持自定义分组头部和尾部区域、卡片样式、分割线、懒加载与预加载等能力，适用于需要对列表项进行逻辑分组展示的场景。宽度默认充满[List](ts-container-list.md)组件，必须配合List组件来使用。
@@ -301,7 +301,7 @@ struct ListItemGroupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/DtPNHU-aRdSLSarE3KGpPQ/zh-cn_image_0000002798153486.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092235Z&HW-CC-Expire=31536000000&HW-CC-Sign=63DD9AB91D5BE4A7114BC92BB39ECC92532FDC80F0295E093F7A264973E2F6DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/E1dzuieKTLiQqyGBQW7oMQ/zh-cn_image_0000002801308912.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=847E8785C4B5920CB6A27FBC1EBC855CCA9754321846A749B306ADCC0FE357C1)
 
 ### 示例2（设置卡片样式）
 
@@ -363,7 +363,7 @@ interface ArrObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/SOHXg0fgT0qeFkGdk3cHfg/zh-cn_image_0000002797993552.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092235Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE2CA0BD3B3D6CC1192EEB3E2DEDCBED64DB07386DBB2123A37859E04732A95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/aL25KEEMTkq6BGSD_ECt9A/zh-cn_image_0000002801148968.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=2808B7AAAF30622F99D2D4D8D40BDA02A6AC27CE5E9552DE640C7E2C7EE710A8)
 
 ### 示例3（设置Header/Footer）
 
@@ -501,7 +501,7 @@ struct ListItemGroupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/uxx-SWJwQ1Wu_2kkASS0pg/zh-cn_image_0000002826633423.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092235Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1F278F4F752A5E9C582ED171CE3FE90D1E9EF73D6DE845B52FD350612102733)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ewplooGpQk6BaH8FslS40A/zh-cn_image_0000002829708823.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=D19E2AC2303AAAB9B43841A21426934F87D468968028F08C6BCF8CB435D3DB0C)
 
 ### 示例4（设置多列布局）
 
@@ -665,7 +665,7 @@ struct ListItemGroupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/AdKpDcNwQjSgAqL1UwK6mg/zh-cn_image_0000002826513483.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092235Z&HW-CC-Expire=31536000000&HW-CC-Sign=00D3A76D18EEBB434CEA48901777D3043DAE781EAA0BCD6A8C89FFE65B8F565D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/li6teQTNSz6VCWn2uQBWMw/zh-cn_image_0000002829748769.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=7467E0AD7F4C478500CA888A351E70508EFF563C266549B54C446C6DDE393656)
 
 ### 示例5（设置悬浮态）
 
@@ -740,4 +740,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/3dbsY2XSRV-OFoLAOK9JwQ/zh-cn_image_0000002798153488.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092235Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAAE4615CFC5DD45504A5A6E744F357A1DCDC0ABEEB4B65E928EFE987B87F48E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/5goLNlbcSZCqKNtSf6-gFw/zh-cn_image_0000002801308914.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E40A00D938C42C619BC8ABC3351E665954C5E98A76D747DE1065FC1062004AF)

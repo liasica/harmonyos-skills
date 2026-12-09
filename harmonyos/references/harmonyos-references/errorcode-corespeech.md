@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: ArkTS API错误码
 breadcrumb: API参考 > AI > Core Speech Kit（基础语音服务） > ArkTS API错误码
 category: harmonyos-references
-scraped_at: 2026-09-24T06:55:42+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:3b4ef51f08cc09d565f34a1ec0cb0950e98a3c25021a7d1457af72656d2b84f8
+scraped_at: 2026-12-09T12:44:16+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9a7cc6a14f7610d9f4badd6e2d7ea3a2c6c1161272d339e23ae3aef6b1448495
 ---
 
 **说明** 
@@ -304,13 +304,12 @@ Create engine failed.
 
 **可能原因**
 
-1.引擎服务异常。
-
-2.引擎资源加载异常。
+1. 引擎不存在、引擎资源不存在或者资源异常。
+2. 文本转语音功能设置为在线模式，目前文本转语音功能只支持离线模式。
 
 **处理步骤**
 
-建议稍后尝试。
+检查文本转语音模式中[CreateEngineParams](hms-ai-texttospeech.md#texttospeechcreateengine).createEngineParams的参数设置，如果在线参数设置正常建议稍后尝试。
 
 ## 1002300008 下载音色错误
 

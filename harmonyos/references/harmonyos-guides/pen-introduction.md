@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pen-introduct
 title: Pen Kit简介
 breadcrumb: 指南 > 系统 > 硬件 > Pen Kit（手写笔服务） > Pen Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:58+08:00
+scraped_at: 2026-12-09T12:38:08+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:449c4ed3e32621f39629076cbf15a3054d209b5aaef5762013bbc3b211340a4a
+content_hash: sha256:1280e173ecd735be6b34072aba7b5379d71b9bc7a1071fd49ab1349ff998cb9c
 ---
 
 Pen Kit（手写笔服务）是华为提供的一套手写套件，提供笔刷效果、笔迹编辑、报点预测、一笔成形、全局取色和手写交互的功能。Pen Kit可以为产品带来优质手写体验，为您创造更多的手写应用场景。
@@ -28,13 +28,13 @@ Pen Kit（手写笔服务）是华为提供的一套手写套件，提供笔刷�
   + 手写波轮：从API版本26.0.0开始，新增环形工具栏，支持笔刷、笔宽、颜色、不透明度等属性的快速调节。通过轻捏手写笔笔身，隐藏原本工具栏，展开环形工具栏，再次轻捏笔身，隐藏环形工具栏。
   + 其他功能：撤销、重做、禁止手指书写。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/FsF05WDUTUG5kCdDDRn3jg/zh-cn_image_0000002826632067.png?HW-CC-KV=V1&HW-CC-Date=20261201T091958Z&HW-CC-Expire=31536000000&HW-CC-Sign=4406B94715CAECCDAFB3EEEF7191794A0259D159EA5EF918319550341A1829EA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/ZoHsuZjJT1iC-2rLk6RI_A/zh-cn_image_0000002801307552.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5B17C127E63CECF007EF8733C07FDD403D2815029DFDCBD9452203B6EE8D82A)
 
 ## 报点预测
 
 根据书写轨迹预测报点提前进行绘制，提高手写跟手性，手写套件已默认开启报点预测，您也可以在应用中单独集成报点预测功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/3h2vQ1sgQb-nEnWXPMibnw/zh-cn_image_0000002826512127.png?HW-CC-KV=V1&HW-CC-Date=20261201T091958Z&HW-CC-Expire=31536000000&HW-CC-Sign=366FBC28CB360A55EB0CEE4E83A834349293FDE1BAAE17194736F53C546E5D8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/pw36BqzLS1OTpE3IvaSgvg/zh-cn_image_0000002801147604.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DE15491D4CCAB13A2B189C18415AF4B61E8B95056BAA507FB98ACFA542B3195)
 
 ## 一笔成形
 
@@ -47,13 +47,13 @@ Pen Kit（手写笔服务）是华为提供的一套手写套件，提供笔刷�
 | 多边形 | 三角形、矩形、平行四边形、菱形、正五边形、五角星形 |
 | 曲线 | 抛物线、带箭头抛物线（单向、双向） |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/0PLYRCOYSl-qmruDyomdEA/zh-cn_image_0000002798152128.png?HW-CC-KV=V1&HW-CC-Date=20261201T091958Z&HW-CC-Expire=31536000000&HW-CC-Sign=A823490D4DE8C7354D0BF8B368C978C9F13B8F93F1323830D9424C4E14C8FC30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/wfhMuZoNT0OtvvLsSHbJoQ/zh-cn_image_0000002829707463.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07DC17A120809C023925F64D1B0A770BD4053ED1E280822B2C9FCF827751AF8)
 
 ## 全局取色
 
 提供全屏取色基础能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/QbRI-ZZ4Q56LpM6kPELELw/zh-cn_image_0000002797992202.png?HW-CC-KV=V1&HW-CC-Date=20261201T091958Z&HW-CC-Expire=31536000000&HW-CC-Sign=C19EE5AB6177A972261632FEB62654E677A522828608A094FBDDA07F69D4A895)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/WsRmnSzST2eclb0TwgRwWA/zh-cn_image_0000002829747405.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9A2A5E15D1A5C674B36F2D6CC2F79A94454E0B3B830652731853148A945317)
 
 ## 手写交互
 

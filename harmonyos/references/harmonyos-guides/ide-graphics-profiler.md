@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-graphics-
 title: GPU帧捕获工具：Graphics Profiler抓帧入口
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 附录 > GPU帧捕获工具：Graphics Profiler抓帧入口
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:25+08:00
+scraped_at: 2026-12-09T12:39:25+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4b38a3cf7311cf418b60860a1a8c80fb4eb6c5073861e7999a3f09e8c5d594f9
+content_hash: sha256:7d9d9551c51758daf4377163412e733c71d03a25269457593b2f1df85ef3a6d1
 ---
 
 Graphics Profiler（图形性能调优）是专为GPU分析和优化提供的一种调试分析解决方案，可帮助OpenGL ES游戏或Vulkan游戏提升性能，分析绘制和计算问题。从DevEco Studio 6.0.0 Beta1版本开始，提供Graphics Profiler工具的抓帧入口，该工具用于对HarmonyOS手机设备进行调试，需使用调试证书。
@@ -24,15 +24,15 @@ Graphics Profiler（图形性能调优）是专为GPU分析和优化提供的一
 
    此处为可选配置，配置与否均可直接点击Launch APP拉起应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/6mxbM4RAQQig7D4vdk36qQ/zh-cn_image_0000002821823837.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C8EF5AB9792390C23F208E20B770793B1CB7F4923DA1F696983BD104C4E58C1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/9PNc5LGCQxi7GQNXDWQx4A/zh-cn_image_0000002821823837.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D83CE1E726B672DDB22F12C501B9A68186EB3B78C1002366E07D0E912FA0FC9)
 4. 在帧捕获界面拉起应用，成功建立连接后，Capture按钮点亮。设置抓帧数量，点击Capture按钮，等待帧捕获完成。
    * Scope：不可修改，默认为Frame。
    * Count：抓帧数量设置，范围为1-10帧。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/-whjdK9TToWYVrnvYgR3IA/zh-cn_image_0000002792863928.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=19D782B700D6989B6100620536831B67387EB27FE4488949AFB127025F76B5FB)
-5. 抓帧完成后，在下方显示界面中选择一条捕获帧，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qWj1fUGjSHaWHE_LBMbAyA/zh-cn_image_0000002792863926.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=3365E33BA1ABEE53E1035CDCD15CC0A34DB8AF41C2D6D7BEBC91496AD19482D9)按钮，可自动打开Graphics Profiler工具解析捕获帧信息。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/YTdUbv48TSSdeNe4q4QMAQ/zh-cn_image_0000002792863928.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D567EABA74C54531390E6D5FACE9EB5D6BB9E42A2A3576188F4870962660AD6)
+5. 抓帧完成后，在下方显示界面中选择一条捕获帧，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/0q5MAOT7QlC8v4wRWSf-NQ/zh-cn_image_0000002792863926.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=437642A0B68E380370168B7427808A3EC6814D13FE1125E2C3169ED776E5FBE8)按钮，可自动打开Graphics Profiler工具解析捕获帧信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-lt73wRxTAunwG06kA7hzw/zh-cn_image_0000002821743831.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD606FE88090E7D2A617AE73855A279BD15B33D4194B59402198AC37FD72EE35 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ORLAEgYiR26b3k7BaAgiLw/zh-cn_image_0000002821743831.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=2029BB4B341F709B90E224019BB24075C6FB9F63B8F7B19B6EB0B4E6253B463C "单击放大")
 
    **说明** 
 
@@ -40,4 +40,4 @@ Graphics Profiler（图形性能调优）是专为GPU分析和优化提供的一
    * Graphics Profiler工具一次只能解析一个rdc文件。
 6. 若首次使用，需根据界面提示下载Graphics Profiler执行工具，并在菜单栏**File > Settings**（macOS为**DevEco Studio > Preferences/Settings**） **> Tools > Graphics Profiler**中配置工具路径。默认路径为：工具安装路径/frame\_profiler/FrameProfiler.exe（macOS中为工具安装路径/Contents/MacOS/FrameProfiler）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/njpokUibROu7okeHtIwwHg/zh-cn_image_0000002821743829.png?HW-CC-KV=V1&HW-CC-Date=20261201T092125Z&HW-CC-Expire=31536000000&HW-CC-Sign=C868BDC01DD17F98F55AC67FA42703F3D0CBEDEF889C805734F28D73F5238834)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/2cFQpg6HRLOvEi0onARbOg/zh-cn_image_0000002821743829.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=8593B185336D581CF33022B8B15CD55F52C3EEE0FDFECCADA87D14720DFECBC8)

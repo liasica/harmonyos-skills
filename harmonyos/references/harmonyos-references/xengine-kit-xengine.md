@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-k
 title: XEngine
 breadcrumb: API参考 > 图形 > XEngine Kit（GPU加速引擎服务） > C API > 模块 > XEngine
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:48+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:40+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:46c0d735115efe8ef7b4693473c22044da43de7a645a682344697888beea3103
 ---
 

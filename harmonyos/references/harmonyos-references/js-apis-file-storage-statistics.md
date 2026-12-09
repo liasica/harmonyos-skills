@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.file.storageStatistics (应用空间统计)"
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > ArkTS API > @ohos.file.storageStatistics (应用空间统计)
 category: harmonyos-references
-scraped_at: 2026-10-31T07:36:15+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:41:26+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a0ebaf7aa620bc0cc2fe13f629d762e8eb57c4d28344d8ac3d750bfc5d3b64d0
 ---
 

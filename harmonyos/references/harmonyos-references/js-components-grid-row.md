@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: grid-row
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 栅格组件 > grid-row
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:553c47481fadb565030f8b79b1f5365d6b6f726b3b1be2157398d977c5375d7d
 ---
 

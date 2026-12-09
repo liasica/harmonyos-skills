@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: 模块描述
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > 模块描述
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:40+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6917fa33d5c2a949b1260fc6cc746d86aef91af2ea9892a30c7fc13354a18ffd
 ---
 

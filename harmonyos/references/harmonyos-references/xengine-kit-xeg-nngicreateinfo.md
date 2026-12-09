@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-k
 title: XEG_NNGICreateInfo
 breadcrumb: API参考 > 图形 > XEngine Kit（GPU加速引擎服务） > C API > 头文件和结构体 > 结构体 > XEG_NNGICreateInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:49+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:40+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4914486e19d32fc8ab94141c4939cc0348b9adcef993c70e1c40c68a9b055588
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: 获取华为账号用户信息-获取头像昵称
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > REST API > 获取用户信息 > 获取华为账号用户信息-获取头像昵称
 category: harmonyos-references
-scraped_at: 2026-10-29T08:02:32+08:00
-doc_updated_at: 2026-10-28
+scraped_at: 2026-12-09T12:43:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b2e8ec6d69a3d5ee0a60236c2e7c3f860a2e6c06dda8e71dce0ff1e548d792d7
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 病毒防护服务管理(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 病毒防护服务管理(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:44+08:00
+scraped_at: 2026-12-09T12:37:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:cd679e08ebcbf6bed1cb8dc4352572cc0ce4aba066a4f64c84566487d40db5de
+content_hash: sha256:46f8bd0f0f1197ae05f4348889f02ef3ccc93e04f0c42934cc03cc56ffef759c
 ---
 
 ## 场景介绍
@@ -19,11 +19,11 @@ content_hash: sha256:cd679e08ebcbf6bed1cb8dc4352572cc0ce4aba066a4f64c84566487d40
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/69mMMn72SVimT-HXjV7ENg/zh-cn_image_0000002826512033.png?HW-CC-KV=V1&HW-CC-Date=20261201T091944Z&HW-CC-Expire=31536000000&HW-CC-Sign=22243A3F490490437948DAF76F3F17B01AB444C87CB779BEE69AE01B2A65C680)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/2nhRzkGBSa6-iT2jnJOz0A/zh-cn_image_0000002829747297.png?HW-CC-KV=V1&HW-CC-Date=20261209T043755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3AC3D4995D7CBF6D1F4D64B5DAA95CB99C8DE3909886CB286AA2F318D989604)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gOOA06F4QY2MQAkqmiDb_w/zh-cn_image_0000002798152034.png?HW-CC-KV=V1&HW-CC-Date=20261201T091944Z&HW-CC-Expire=31536000000&HW-CC-Sign=53185635E38494BFC81598D298235F6D529C4B847DFA0166F586BF3A528C6489)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/f0AK94E9Rse9IrZZqjFB0w/zh-cn_image_0000002801307448.png?HW-CC-KV=V1&HW-CC-Date=20261209T043755Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACB25EF68E3D357BC6AB02F517181152E3D4CCEB6BC11A6DC8CDB04D86E86347)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/zR5mB3j5TfqaZyaLK78XDA/zh-cn_image_0000002797992106.png?HW-CC-KV=V1&HW-CC-Date=20261201T091944Z&HW-CC-Expire=31536000000&HW-CC-Sign=163E711E01FEC63A9D06A1B361B6D876B1A059659F1E41DA380C0A7DFA203E7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/5erSLc6GQpq6qZoh2I-KhQ/zh-cn_image_0000002801147500.png?HW-CC-KV=V1&HW-CC-Date=20261209T043755Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2C920DD17D0D3EAE3D73FC95728D25322317144E18B597CF158FDAAEE922F16)
 
 **流程说明**：
 

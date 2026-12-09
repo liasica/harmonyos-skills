@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/spatial-r
 title: spatialRender
 breadcrumb: API参考 > 图形 > Spatial Recon Kit（空间建模服务） > ArkTS API > spatialRender
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:08+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:39+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:77dbdaf459048f932873e1a4708dab7080af3923262101d61c73d94ebda34b20
 ---
 

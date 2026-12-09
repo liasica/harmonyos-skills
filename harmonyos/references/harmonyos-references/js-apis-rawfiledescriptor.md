@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: RawFileDescriptor
 breadcrumb: API参考 > 应用框架 > Localization Kit（本地化开发服务） > ArkTS API > global > RawFileDescriptor
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:37+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:37+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:bade894f8bb3a9bafb7251afd4aa70dc21e2b81e24056b1ad4eb34ea876c97ee
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-c
 title: Camera_FrameShutterEndInfo
 breadcrumb: API参考 > 媒体 > Camera Kit（相机服务） > C API > 结构体 > Camera_FrameShutterEndInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:28+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:eb852c2829731b1b8dc74180855b345c644a69feda99ecb48869ede9c7c2dcbd
 ---
 

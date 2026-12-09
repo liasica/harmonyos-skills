@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: postCardAction
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > postCardAction
 category: harmonyos-references
-scraped_at: 2026-09-18T06:48:00+08:00
-doc_updated_at: 2026-09-17
+scraped_at: 2026-12-09T12:40:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9640e5e38b2a0662308ceb5d85ee1ce356bb8fa89fa2012c3e81d808d0187b58
 ---
 

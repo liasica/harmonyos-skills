@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_render.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_render.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:23:16+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a1cd189485baaacff84a7a7dcbab2e9b774a1a42fbea60dfb1590aad355cd716
 ---
 

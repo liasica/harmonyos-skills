@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_Matrix4ScaleOptions
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_Matrix4ScaleOptions
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:51+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ea99d52ed42524221c6e8e35b68c0d04187627c6da8ac68b73c4adbfd56de030
 ---
 

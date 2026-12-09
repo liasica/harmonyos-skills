@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-integrate
 title: 接入购买
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 商品购买 > 消耗型/非消耗型商品购买 > 接入购买
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:38+08:00
+scraped_at: 2026-12-09T12:38:44+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:9dc79533652844f822bd20e45c1ddf977efa9e2988c1f3570c117eb814e3d247
+content_hash: sha256:3411977855956d05f3364df5d9f9fb09f3b248331f298accdb5c7eb08e46a532
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:9dc79533652844f822bd20e45c1ddf977efa9e2988c1f3570c117eb814e
 
 在接入消耗型/非消耗型商品购买能力前，需要提前[配置商品信息](iap-config-product.md)。用户在应用内购买时，应用拉起IAP Kit的收银台，收银台处会展示商品名称、商品价格等信息，用户根据需求完成商品购买。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4YJ7BBJ8STCPMjNPY0k7wQ/zh-cn_image_0000002798152674.png?HW-CC-KV=V1&HW-CC-Date=20261201T092038Z&HW-CC-Expire=31536000000&HW-CC-Sign=298603227EC27463571F9C63DBA5CF6BA384D5E8859418A43AD91DE6CC55EF31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/LW5TJHGWRL6nz5hLdjuOAw/zh-cn_image_0000002801308104.png?HW-CC-KV=V1&HW-CC-Date=20261209T043843Z&HW-CC-Expire=31536000000&HW-CC-Sign=2714D121411F9407C437ED4044261B82A44ABF011267CECEBB243F44228140EC)
 
 ## 提供优惠
 
@@ -37,7 +37,7 @@ content_hash: sha256:9dc79533652844f822bd20e45c1ddf977efa9e2988c1f3570c117eb814e
 
 如下业务流程对于单机应用同样适用。在单机应用中，应用服务器和应用客户端的交互放在应用客户端完成，应用服务器和IAP服务器交互的部分可不处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/XZQ8G1MfRxWfBtxPs2zgmA/zh-cn_image_0000002797992746.png?HW-CC-KV=V1&HW-CC-Date=20261201T092038Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B85D1A33C7F074F579AE0463A8CD7304B62FE421C75F5C422498ED4FB778EFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/do0VAn5MSZejK39DLyUKrQ/zh-cn_image_0000002801148162.png?HW-CC-KV=V1&HW-CC-Date=20261209T043843Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFBCA3D7219E77651284B0087F4439365EE78A7325A91FB8EC9EF68EEE5F15E5)
 
 **展示商品**
 

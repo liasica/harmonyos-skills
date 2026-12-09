@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-c
 title: Interface (ClusterOverlay)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (ClusterOverlay)
 category: harmonyos-references
-scraped_at: 2026-09-05T06:21:10+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:43:58+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7f07255c43bf4edbeafb63f915dcf874d38803755e7762762a54b55d828f644a
 ---
 

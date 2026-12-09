@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkw
 title: arkweb_net_error_list.h
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 头文件 > arkweb_net_error_list.h
 category: harmonyos-references
-scraped_at: 2026-10-31T07:36:11+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:41:21+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2dd6a195c62640bc1634862d3725a11c9d70cc47a0645e29ca011228efd51bbf
 ---
 

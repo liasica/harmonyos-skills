@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-intro
 title: Payment Kit简介
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > Payment Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:43+08:00
+scraped_at: 2026-12-09T12:38:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:48f53b1030f69b3d5f793803678dd092e09a04194a7e15daf0a880a7b51a8dd6
+content_hash: sha256:859d5de4c2af5481752af3ab8da977c9c3e49c02ca9272ffa5dbf0441fa2494b
 ---
 
 Payment Kit（鸿蒙支付服务）提供了方便、安全和快捷的支付方式，助力开发者在商户应用/元服务中快速实现支付功能。
@@ -83,23 +83,23 @@ Payment Kit支持的支付能力如下：
 
 华为支付接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/szlcopFNT2uZ9HRn_hYMsg/zh-cn_image_0000002798152832.png?HW-CC-KV=V1&HW-CC-Date=20261201T092042Z&HW-CC-Expire=31536000000&HW-CC-Sign=486E2CC4C5BA79A605A4804C0525E4838F43303B6FFEF56280FC125403B8ECD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/UTJnsdmIR_qX0areSD2X4w/zh-cn_image_0000002801308262.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A4FEF8CA39CF7657030411469D6E93EA36D3E72BC72E38B3FE6EC36AB62AAE5)
 
 [数字人民币支付](payment-digital-cny-pay.md)接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/IWMA_fR-SnCytbZckpIHFw/zh-cn_image_0000002797992904.png?HW-CC-KV=V1&HW-CC-Date=20261201T092042Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F122604396A7720358396ABC40F878CA64667D086F19D33908CDF0B4B5D345E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/m3OqUhRhRxa9JjqWIYiXtw/zh-cn_image_0000002801148322.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4C414920D6B2F86DBE9BB8D3C54C2C9503EB0A33F81C2FF279D098738A315B)
 
 通用收银台[混合支付场景](payment-common-pay-mix.md)接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Zul97isTRkGyPmahKO_AjA/zh-cn_image_0000002826632771.png?HW-CC-KV=V1&HW-CC-Date=20261201T092042Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A701808ED908134B61E90A92E22751AC4FEE962B38C0C68F260E2C6BD79A970)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/bRkBPTf1SjKAv2EhDIAMkw/zh-cn_image_0000002829708177.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=49F350E5C1385F91EC289228D73A23EBCF9C45D6CF4899B7263B905384C3D3FA)
 
 通用收银台[纯外部支付场景](payment-common-pay-external.md)接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/rFfgXkMjSp6qvn0iAVnCrA/zh-cn_image_0000002826512829.png?HW-CC-KV=V1&HW-CC-Date=20261201T092042Z&HW-CC-Expire=31536000000&HW-CC-Sign=56204CEEB01FABFD1C6FF495D044A623EEC461B275B98A507942548F596F70AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/RMrJ8q8kTliiAryeUs-Z3w/zh-cn_image_0000002829748119.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=05D740C225350905AE30B68ED9C39CF60A46540EAD0487978338A247287E3704)
 
 用户身份验证服务、人脸核身实人验证接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OVXNdeZuTL6JzLgJ2917vg/zh-cn_image_0000002798152834.png?HW-CC-KV=V1&HW-CC-Date=20261201T092042Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE432B28E037EC893B357BBEF7D0578CA801D1507745657F2074F3ECF62CB6CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/M4WpKYGtTQGfC3i4dYThfQ/zh-cn_image_0000002801308264.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A7BE6968494EBDB0074A11BA29058331D73667FE8B1DBBAF67F3639D279AE2)
 
 ## 约束与限制
 

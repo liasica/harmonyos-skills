@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-m
 title: Class (MapComponentController)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Class (MapComponentController)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:25+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6423c12324b96b11b94b76fbca24fc54c99c4cd0d096e3058ee1ff6c29e4146c
 ---
 

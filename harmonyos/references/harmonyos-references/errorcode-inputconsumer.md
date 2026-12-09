@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 全局快捷键管理错误码
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > 错误码 > 全局快捷键管理错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:09+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:fc7f39aa6820828d6a5aad0d365135f6fa3afb46884730e7470f5db2325f1cf9
 ---
 

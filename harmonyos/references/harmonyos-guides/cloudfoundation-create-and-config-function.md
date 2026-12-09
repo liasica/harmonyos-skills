@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: 创建函数
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云函数 > 开发云函数 > 创建函数
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:31+08:00
+scraped_at: 2026-12-09T12:38:37+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:1d23df7dd97a745746769e23fdbcda94f50f7146408f4d3d53859186ba3deaa5
+content_hash: sha256:93438b4dc0fa24d3b4d79f07f2b083da98c0364a33724267091cb7b8f28744ee
 ---
 
 ## 创建函数
@@ -17,16 +17,16 @@ content_hash: sha256:1d23df7dd97a745746769e23fdbcda94f50f7146408f4d3d53859186ba3
 3. 在左侧导航栏选择“开放能力配置 > 云函数”，进入云函数主界面。
 4. 选择“函数”页签，点击“创建函数”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/9T9RQMWdRoeOfaHQ2BT1EA/zh-cn_image_0000002826512585.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F88F1EFE507D67AE54EF2AE191364A6311EAFE8E626B0628177DB55374EF6B5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/d6XaNdS0T8CZOmFA8fVfKQ/zh-cn_image_0000002829747873.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2188EEEF5D46930DAE13862C5EF2ABB790C63945F81DEBA6353648837EB190A)
 5. 页面右侧抽屉式滑出“创建函数”窗口，按照“函数配置 -> 触发器 -> 函数代码 -> 层配置”引导顺序配置函数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/c0psOWokQ3esOUrX8519yQ/zh-cn_image_0000002798152590.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2571135BE4D974CB50038BB9D22734B867BE2EFAB9181B295C225BE86DD7C0DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/va8sPaDETtWIk27lDV73jw/zh-cn_image_0000002801308020.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB72260E4374A06F2C75A9AAC9BEEE754DF45B41866CA4DAC5E82CEBF7ACA5AB)
 
 ## 函数配置
 
 1. 在“函数配置”页面，配置“函数名称”、“触发方式”、“超时时长”等函数信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/y40K9l8FTU-1YdN-ss0gVw/zh-cn_image_0000002797992660.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=D56C94331B782AC273E71C1FF0690012EA0344BD194772CD73ECBA1BB1AAF00B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/lRuQAmIjQ5q0X7T27UYMvw/zh-cn_image_0000002801148078.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=20A29411EA1045AF6AC569CCA494F6A429B465A66541B61AF0BDA7148BB1E827)
 
    | 配置项 | **说明** |
    | --- | --- |
@@ -45,21 +45,21 @@ content_hash: sha256:1d23df7dd97a745746769e23fdbcda94f50f7146408f4d3d53859186ba3
 
    * 表单格式编辑
 
-     点击“新增变量”，输入key和value值，如下图中所示，env1为环境变量的key值，test为value值。点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/IVFhbc-4QCqLdvVlsoreBw/zh-cn_image_0000002826632527.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C44E44634BCF12D42C2217ADE78380EA830F0F3547DAB633842EF91842678C5)可将变量删除。
+     点击“新增变量”，输入key和value值，如下图中所示，env1为环境变量的key值，test为value值。点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/8u5oJOQfRPClfbpQ83MbMw/zh-cn_image_0000002829707933.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=079E657AD824020F80838F416692116F39CB83926EEAACCD1A75E77DCC8AE4D6)可将变量删除。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/XF0jCvRtQUKQTH84v5Kw8w/zh-cn_image_0000002826512587.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7823A10123FB44F7C4E5AF8971F3F46F118E848932184200F58528CED41D30F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/GgEyqOMYQa-NzOGbvuxdFA/zh-cn_image_0000002829747875.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF4E92367D8B1A2945D9277E27AEB8BF1FFE1C687BF4C2E9B7F1C5F05006BA9)
    * JSON格式编辑
 
      选中“JSON格式编辑”，在文本框中以key-value键值对JSON格式添加环境变量。当添加的环境变量比较多时，为了方便核对，可点击“format”对变量进行格式化排列。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/6ParKUYTQ-6w1Kxj-VbYnA/zh-cn_image_0000002798152592.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=95AC6E05FD9D299F474794C63A00DB05DE490F0D07B4D02077309AEB5A03C8AB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/XOaK2X94Qzi2KFfQI_vSlw/zh-cn_image_0000002801308022.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=542E7D0B04694F4F6EC0BA7A1434C9195346D090CE1E8B435935EC83B5A84569)
 3. “函数配置”页面配置完成后点击“下一步”。
 
 ## 触发器
 
 进入“触发器”页面，可基于函数触发场景配置需要的触发器，本场景下添加HTTP触发器。“触发器类型”和“请求方式”保持默认选择，并配置“认证类型”，配置完成后点击“下一步”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/YWmI-zJjSlmcdNSejbXUQA/zh-cn_image_0000002797992662.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A945B545DB110D4F99178069D27284619DC0B8082915D7FAD4BB92E4022F49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cDigklWeRROuIch926c-4g/zh-cn_image_0000002801148080.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7584A837650FD6FB9FFA187C1DD3506E2359C78E529328FFD0A4ED248218A3E4)
 
 | 参数 | 说明 |
 | --- | --- |
@@ -72,7 +72,7 @@ content_hash: sha256:1d23df7dd97a745746769e23fdbcda94f50f7146408f4d3d53859186ba3
 
 进入“函数代码”页面，配置“运行环境”、“内存配置”、“代码输入类型”等信息，配置完成后点击“下一步”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/pH9RaUrkT9yyJ6b46_D0JQ/zh-cn_image_0000002826632529.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=8110709CC1A34B37B536679A92FC01719E0072A040CE9BB55A3335B6E6D6BD01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/TKSR2LatQm-Ze750zICbHQ/zh-cn_image_0000002829707935.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=136961EC06C675F75B819DE78DC72380094C2E8A858898220349D1618F97FBC6)
 
 | 配置项 | **说明** |
 | --- | --- |
@@ -92,7 +92,7 @@ content_hash: sha256:1d23df7dd97a745746769e23fdbcda94f50f7146408f4d3d53859186ba3
 
 WebIDE从左至右分两个部分：目录树、代码编辑器和最大化，如下图所示。编辑完成后平台会生成部署包并上传。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/5AsDYUIaRcKCs5byNsLpTA/zh-cn_image_0000002798152594.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC8DC3A142B106126EE4DCE1A3AAED84C8D750917282B43B34EAB094582DD93A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/tEr2KhQvQKuO16F5859c7Q/zh-cn_image_0000002801308024.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD02206FA51A35B11A53575795E76A9BCEB99E68D9D27507EC6CF0B8442A6DC1)
 
 | 组成 | 说明 |
 | --- | --- |
@@ -108,14 +108,14 @@ WebIDE从左至右分两个部分：目录树、代码编辑器和最大化，�
 
 1. 进入“层配置”页面，点击“绑定层”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ChxXVS6OQwGBU1XAI5FvLg/zh-cn_image_0000002826632533.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=79C4B82C76A52621643B864B7D8B111C65D78B980441A7C47090B41A5AF67E91)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/dBMyeWZvTPa0kevskzHb-g/zh-cn_image_0000002829707939.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=048A06467227B0C5B9629E95CF1F2D78D261C46FC76F99865C3F9418FE80CCC8)
 2. 在右侧弹出的“绑定层”界面中，下拉框选择“层名称”和“版本”，“层范围”等信息根据层的配置将被自动填充，完成层绑定后点击“确定”。一个函数最多可以绑定5个层。
 
    **说明** 
 
    选择层时，层的兼容运行时需与函数运行环境相符，系统会自动完成过滤。如果无匹配的层，请参考[创建层](../AppGallery-connect-Guides/agc-cloud-function-layer-0000001517762624.md#section11358162018572)创建相同运行环境的层后再进行绑定。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/8v1PWybbQoSRMoacTlPMAA/zh-cn_image_0000002826512593.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC5E8402210C7AD510C186AD4AB50F7D726F49926C7E680EDA3495606A0E0A81)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/80f0ovR-TpmXIafksSnYVQ/zh-cn_image_0000002829747881.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D284AB350AE1CF25F13C33FAE1792466D73CB7B6279D319FE6543AF3EFE2CD9)
 
    | 参数 | 说明 |
    | --- | --- |
@@ -126,7 +126,7 @@ WebIDE从左至右分两个部分：目录树、代码编辑器和最大化，�
    | 层描述 | 层的附加说明，长度不超过1024位。 |
 3. 返回到“层配置”界面，绑定成功的层将展示在层列表中。如果需要解除层与函数的绑定关系，点击“解绑”即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-w3_pxLAQXephW56vRHQnw/zh-cn_image_0000002798152598.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5F0752AFA1C0713E7F0AE1A9105B26F760ABD0FBDF6A8B280C90CF31F7560E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/fiE7aEgnQceF1_cWrE8inA/zh-cn_image_0000002801308028.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A319CC9D05CC3CE5BA1D0F070F7577AD16E2F41C23B62B92676B622A9EC0BA7)
 4. 按照“函数配置 -> 触发器 -> 函数代码 -> 层配置”顺序配置过程中，如果需要修改前面步骤中的配置，可点击“上一步”进行回退，配置完成后点击“创建”提交函数定义。
 
 ## 更多信息

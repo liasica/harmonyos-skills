@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-polygon
 title: 多边形
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 多边形
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:41+08:00
+scraped_at: 2026-12-09T12:38:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:0f99a03fc7b22f89b9e3013a6bbe927b6df759edca91cc93c5ebcb4f95407931
+content_hash: sha256:257924d038382cc6f07daff14873e857e0e60801d21a03a1b8593c29c0023e0e
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:0f99a03fc7b22f89b9e3013a6bbe927b6df759edca91cc93c5ebcb4f954
 
 多边形主要用于标识小区、学校、商圈等封闭区域范围，同时可呈现省、市、区县等行政区域边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/RzuRVj-zSHyisG_B1muX1g/zh-cn_image_0000002797992866.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092040Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FD1675E9ED14C6302FC1D04B6654CEA69767428EA5A26BF0005A5F1043025CD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/dBMDfnOnRkWe5RG7_9it2w/zh-cn_image_0000002801148284.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043846Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC771D920D40617B1C8BE7AB8D6C1BAD9FD23B4FC4B4B420071C5C67FD2B1676 "单击放大")
 
 ## 接口说明
 
@@ -102,4 +102,4 @@ content_hash: sha256:0f99a03fc7b22f89b9e3013a6bbe927b6df759edca91cc93c5ebcb4f954
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/7p8xF60LRgC3eLftDrj5fA/zh-cn_image_0000002826632733.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092040Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6325113B4A1EA836D7736FB7AF5501B8AFEA2C7BBB0C8C28ACDC62CD8FE94CD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/b3f0XIJUSPiVVPbYqs6Z1w/zh-cn_image_0000002829708139.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043846Z&HW-CC-Expire=31536000000&HW-CC-Sign=4777F3D303A36EE19D8BF9BFF3E0425A72EB211074C90AB789C1BE5F7E85C11A "单击放大")

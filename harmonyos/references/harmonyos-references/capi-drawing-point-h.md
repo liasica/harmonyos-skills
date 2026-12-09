@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_point.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_point.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:43+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:31+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e46d94f3d22800b9e75170179910334c4c348226fd8fca752b44d04fe0ff840c
 ---
 

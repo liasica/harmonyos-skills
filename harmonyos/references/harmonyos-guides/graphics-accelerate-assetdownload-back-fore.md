@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 系统后台切应用前台接续下载资源包
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏资源加速服务 > 资源包后台下载 > 系统后台切应用前台接续下载资源包
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:23+08:00
+scraped_at: 2026-12-09T12:38:31+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7a1f033bb622b25197102827c786bd53342b3694cc4b9bc6af37bc12f07d95df
+content_hash: sha256:1b287935e8d82d43acc12f06c2d06631a3d3dc710340674577c560fb73819f65
 ---
 
 系统后台静默下载过程中启动游戏，应用前台将接管系统后台下载任务，资源包下载任务将在应用前台接续执行。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/0Wym-0OOTSGdMeZb22_ISw/zh-cn_image_0000002797992524.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=431BFA546B24FE093263678B31B3644355F8816C77CE69801F0990A9BD126EF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/WV7_ygvqSkOvF_BUjYJwNg/zh-cn_image_0000002801147940.png?HW-CC-KV=V1&HW-CC-Date=20261209T043830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC2AE5B94ED17F88B6E61EE7560D9A4B8F87C873C123523152471179EB36BA26)
 
 1. 用户在应用市场安装游戏后、用户在应用市场更新游戏后、系统检测到用户设备符合闲时条件时，游戏资源加速服务开启资源包后台下载。
 2. 游戏资源加速服务携带manifestUrl资源清单，向资源加速ExtensionAbility获取资源包下载任务列表。

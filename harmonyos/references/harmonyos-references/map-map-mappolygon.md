@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-m
 title: Interface (MapPolygon)
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > map（地图显示功能） > Interface (MapPolygon)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:26+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1df1e9534604d6c5aac6cfd891d66a4e39307270ad3e2a0a9a1b092f61d9ad32
 ---
 

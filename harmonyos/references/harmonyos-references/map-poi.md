@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-poi
 title: POI类型值
 breadcrumb: API参考 > 应用服务 > Map Kit（地图服务） > ArkTS API > 附录 > POI类型值
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:01+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:01+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ab01f17bced6e40befbd7a67dd86aac8d4e0b8d1d2d20e056a9bc5d82c7ddbec
 ---
 

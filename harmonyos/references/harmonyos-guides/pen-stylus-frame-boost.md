@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pen-stylus-fr
 title: 接入手写笔跟手性加速
 breadcrumb: 指南 > 系统 > 硬件 > Pen Kit（手写笔服务） > 手写功能开发 > 接入手写笔跟手性加速
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:51+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f918387335c6a264f6a4434cb0c4178519189eace2bd33bf7e2259f538971d80
+scraped_at: 2026-12-09T12:38:08+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:706e15bbfe408e9894a1265bd9cb9249fa81040372ac378dd077c0dcd9365107
 ---
 
-从API版本26.0.0开始，新增手写笔跟手性加速接口，支持笔记类应用提升手写笔书写时延。
+从API版本26.0.0开始，新增手写笔跟手性加速接口，支持笔记类应用降低手写笔书写时延。
 
 ## 场景介绍
 
-在应用使用书写绘制功能时，获取到界面的触摸事件的类型，通过调用手写笔跟手性加速的接口，可以提升手写笔书写时延。
+在应用使用书写绘制功能时，获取到界面的触摸事件的类型，通过调用手写笔跟手性加速的接口，可以降低手写笔书写时延。
 
 ## 限制与约束
 
@@ -26,7 +26,7 @@ content_hash: sha256:f918387335c6a264f6a4434cb0c4178519189eace2bd33bf7e2259f5389
 
 | 接口名 | 描述 |
 | --- | --- |
-| [forceRefreshOneFrame](../harmonyos-references/pen-stylusframeboost.md#forcerefreshoneframe)(action: number): number | 提高手写应用在高帧率状态下的手写笔书写时延。 |
+| [forceRefreshOneFrame](../harmonyos-references/pen-stylusframeboost.md#forcerefreshoneframe)(action: number): number | 降低手写应用在高帧率状态下的手写笔书写时延。 |
 
 ## 开发步骤
 
@@ -39,7 +39,7 @@ content_hash: sha256:f918387335c6a264f6a4434cb0c4178519189eace2bd33bf7e2259f5389
      }
    ]
    ```
-2. 导入相关模块，并调用手写笔跟手性加速的接口，提升手写笔书写时延。
+2. 导入相关模块，并调用手写笔跟手性加速的接口，降低手写笔书写时延。
 
    ```typescript
    import { inputDevice } from '@kit.InputKit';

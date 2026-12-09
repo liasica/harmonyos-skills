@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Brush)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Brush)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:55+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2a8eae6a74ecaeed1d50e04a9f59004c63db254fb3155e444d7b93044c0956b8
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 包管理子系统通用错误码
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > 错误码 > 包管理子系统通用错误码
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:56+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:a4243fa382e3562b9837d60c1cc9a8b9a2d54ca43b3c243acdc1b18ee46866f9
+scraped_at: 2026-12-09T12:39:54+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:4b659218f969007132890c2c0c47f2a8ecb141b3aa982c9ae8f5e7332bd2703f
 ---
 
 **说明** 
@@ -247,7 +247,7 @@ Failed to install the HAP since the version of the HAP to install is too early.
    ```
 2. 新安装的应用查看版本，HAP或者HSP用DevEco Studio打开，查看里面module.json文件中的versionCode字段配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/J5dOxSIpTcmVRDMvhAKQhQ/zh-cn_image_0000002826513215.png?HW-CC-KV=V1&HW-CC-Date=20261201T092156Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC4AC5FB49E214A580A5716204C9F32914CD54396E4B9AC5C50B5B12AC48ED63)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Hz0oMMIyQim68GiUdr7GYw/zh-cn_image_0000002829748501.png?HW-CC-KV=V1&HW-CC-Date=20261209T043953Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9CD405A753DB137FA86A04EFB72EE2390F4D3635D5240BD380CE39CCF824CE0)
 
 ## 17700021 指定的uid无效
 

@@ -1,6 +1,6 @@
 # 版本说明（harmonyos-releases）
 
-共 1317 篇文档。
+共 1319 篇文档。
 
 - [26.0.0](2600.md)
 - [26.0.1](2601.md)
@@ -147,6 +147,7 @@
 - [OS平台行为变更说明](changelogs.md)
 - [兼容性告警屏蔽](compatibility-warning-suppress.md)
 - [新增和增强特性](deveco-studio-hmos-new-features-2600.md)
+- [新增和增强特性](deveco-studio-hmos-new-features-2601.md)
 - [新增和增强特性](deveco-studio-new-features-2600.md)
 - [新增和增强特性](deveco-studio-new-features-2601.md)
 - [新增和增强特性](deveco-studio-new-features-500-release.md)
@@ -189,6 +190,7 @@
 - [变更说明](ide-changelogs-504-release.md)
 - [变更说明](ide-changelogs-610.md)
 - [DevEco Studio（鸿蒙电脑版）](ide-hmos-overview-releasenote-2600.md)
+- [DevEco Studio（鸿蒙电脑版）](ide-hmos-overview-releasenote-2601.md)
 - [DevEco Studio（Windows/macOS版）](ide-overview-releasenote-2600.md)
 - [DevEco Studio](ide-overview-releasenote-510.md)
 - [DevEco Studio](ide-overview-releasenote-511-beta1.md)

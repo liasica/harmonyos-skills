@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: AccessibilityExtensionContext (辅助功能扩展上下文)
 breadcrumb: API参考 > 应用框架 > Accessibility Kit（无障碍服务） > ArkTS API > AccessibilityExtensionContext (辅助功能扩展上下文)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:58+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:39:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3ee20181cff6a9904dae1c1be0b69001557620853e2cbd2ea9e82b294ba52f6b
 ---
 

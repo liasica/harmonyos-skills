@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-rest-
 title: 公共说明
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 公共说明
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:56+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5552bee3faf02ce29d8db7f06c29560975d58ada98ea0b7fd7274b24a3d5c2dd
 ---
 

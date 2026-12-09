@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-specifi
 title: 使用ImageSource获取专有元数据
 breadcrumb: 指南 > 媒体 > Image Kit（图片处理服务） > 图片开发指导(ArkTS) > 图片元数据处理 > 使用ImageSource获取专有元数据
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:d3f193486809fa5b3f70c735932c6612f65771bf01ebe4bcde669025b65eed63
+scraped_at: 2026-12-09T12:38:23+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6acbe3b94039322ee015942cc1e54db4b15129cb964619ccca228690edd794ad
 ---
 
 从API version 23开始，ImageSource陆续支持获取GIF、HEIFS、DNG、WebP、PNG、JFIF、TIFF、AVIS多种图像格式的专有元数据。
@@ -105,15 +105,7 @@ HeifsMetadata自API version 23起可用，其中heifsCanvasWidth、heifsCanvasHe
    确认imageSource的异步方法已经执行完成，不再使用该变量后，可按需手动调用下面方法释放。
 
    ```typescript
-   async release() {
-     try {
-       await this.pixelMap?.release();
-     } catch (error) {
-       console.error(`Failed to release PixelMap: ${error}.`);
-     } finally {
-       this.pixelMap = undefined;
-     }
-
+   async release_imageSource() {
      try {
        await this.imageSource?.release();
      } catch (error) {

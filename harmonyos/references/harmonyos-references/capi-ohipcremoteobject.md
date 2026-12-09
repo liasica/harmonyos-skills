@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohip
 title: OHIPCRemoteObject
 breadcrumb: API参考 > 应用框架 > IPC Kit（进程间通信服务） > C API > 模块 > OHIPCRemoteObject
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:03+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:34+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d833d2009caa9942db4c0f40fed7a9070c8b46a2348e7b3d4d1d32a9420b1ba7
 ---
 

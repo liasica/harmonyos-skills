@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-quick-res
 title: 点击操作响应快
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 附录 > 体检规则 > 点击操作响应快
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:19+08:00
+scraped_at: 2026-12-09T12:39:20+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:7e0ed466c05adf668469c9164ee59318bdb8996ec59d3da51fcedaf5d7a8c9eb
+content_hash: sha256:2f4497151598a095e6e0cf2131a588cba02b4bc9d7e4624680cce9d36048c053
 ---
 
 ## 规则详情
@@ -30,7 +30,7 @@ content_hash: sha256:7e0ed466c05adf668469c9164ee59318bdb8996ec59d3da51fcedaf5d7a
   H:APP\_TABS\_FLING
 * 备注：由于trace的响应时延小于用户实际感知的时延，所以目前点击类算法会补偿20ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/EO_Lhs87RzmKZA0u7wUaBg/zh-cn_image_0000002821823177.png?HW-CC-KV=V1&HW-CC-Date=20261201T092119Z&HW-CC-Expire=31536000000&HW-CC-Sign=3846C14927A4080F8B2B93E3317619A70770D2C0A5DA41B8A844131059C75A9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/fdFuRWcSRwKeU9ffA3G7kA/zh-cn_image_0000002821823177.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=95DAF5273A2D124011969BFB2C3122526E0026C26EB72019814F74280F6BDC0C)
 
 ## 计算逻辑
 

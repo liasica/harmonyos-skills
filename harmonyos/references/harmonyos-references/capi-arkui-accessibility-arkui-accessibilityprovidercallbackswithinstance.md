@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_AccessibilityProviderCallbacksWithInstance
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_AccessibilityProviderCallbacksWithInstance
 category: harmonyos-references
-scraped_at: 2026-09-05T06:17:58+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:41:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d6d2544d71d386a13e3527a48fb68b2dcb26411455c9327a7e06071af9460025
 ---
 

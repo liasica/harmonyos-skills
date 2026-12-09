@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sm2-ci
 title: 使用SM2密文格式转换(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用SM2密文格式转换(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:39+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:cbbb924f8160c30535d523c82aaabf4d0f26a0bd0a23b4e531e1f0f5fe1d17c3
+scraped_at: 2026-12-09T12:37:51+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:058a52ca370667210a1d64e267e2c8dc18f7ea6369358fe3f3375c45ab276e1f
 ---
 
 当前支持的SM2密文格式为国密标准的ASN.1格式，其中各参数组合顺序为C1C3C2，具体参数含义请参考非对称密钥加解密算法规格中的[SM2](crypto-encryption-decryption.md#sm2)。
@@ -15,7 +15,7 @@ content_hash: sha256:cbbb924f8160c30535d523c82aaabf4d0f26a0bd0a23b4e531e1f0f5fe1
 **指定密文参数，生成标准ASN.1密文**
 
 1. 构造[SM2CipherTextSpec](../harmonyos-references/js-apis-cryptoframework.md#sm2ciphertextspec12)对象，用于指定SM2密文参数。如果开发者使用的不是国密标准的ASN.1格式密文，需自行提取所需要的参数。
-2. 调用[genCipherTextBySpec](../harmonyos-references/js-apis-cryptoframework.md#genciphertextbyspec12)，将SM2CipherTextSpec对象传入，生成符合国密标准的ASN.1格式的SM2密文。
+2. 调用[genCipherTextBySpec()](../harmonyos-references/js-apis-cryptoframework.md#genciphertextbyspec12)，将SM2CipherTextSpec对象传入，生成符合国密标准的ASN.1格式的SM2密文。
 3. 生成的密文可直接使用cryptoFramework进行SM2解密。
 
 ```typescript
@@ -45,7 +45,7 @@ function testGenCipherTextBySpec() {
 **从标准ASN.1密文中，获取密文参数**
 
 1. 准备符合国密标准的ASN.1格式的SM2密文。
-2. 调用[getCipherTextSpec](../harmonyos-references/js-apis-cryptoframework.md#getciphertextspec12)，从标准密文中，获取具体的SM2密文参数。
+2. 调用[getCipherTextSpec()](../harmonyos-references/js-apis-cryptoframework.md#getciphertextspec12)，从标准密文中，获取具体的SM2密文参数。
 3. 根据业务需要，自行拼接SM2密文参数，形成其他格式的SM2密文。
 
 ```typescript

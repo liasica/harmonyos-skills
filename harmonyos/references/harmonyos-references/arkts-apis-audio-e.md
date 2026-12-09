@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Enums
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > @ohos.multimedia.audio (音频管理) > Enums
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:08+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:499564121c48fc57dd582ff59b3658c2e3c68e996d2fec77374a4ef87ee4ac91
+scraped_at: 2026-12-09T12:42:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:113b7844e658c92427db66fdc298934f5f5c9edd66374bf69a456bb874bfe49f
 ---
 
 **说明** 
@@ -458,15 +458,15 @@ content_hash: sha256:499564121c48fc57dd582ff59b3658c2e3c68e996d2fec77374a4ef87ee
 
 ## AudioPrivacyType10+
 
-表示对应播放音频流是否支持被其他应用录制的枚举。
+播放音频流的隐私类型枚举，用于表示音频流是否允许被其他应用录制、是否允许通过屏幕投射。
 
 **系统能力：** SystemCapability.Multimedia.Audio.PlaybackCapture
 
 | 名称 | 值 | 说明 |
 | --- | --- | --- |
-| PRIVACY\_TYPE\_PUBLIC | 0 | 表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流。 |
+| PRIVACY\_TYPE\_PUBLIC | 0 | 表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流，为默认值。媒体类音频（如[STREAM\_USAGE\_MUSIC](arkts-apis-audio-e.md#streamusage)、[STREAM\_USAGE\_MOVIE](arkts-apis-audio-e.md#streamusage)、[STREAM\_USAGE\_GAME](arkts-apis-audio-e.md#streamusage)、[STREAM\_USAGE\_AUDIOBOOK](arkts-apis-audio-e.md#streamusage)）可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如[STREAM\_USAGE\_VOICE\_COMMUNICATION](arkts-apis-audio-e.md#streamusage)、[STREAM\_USAGE\_VIDEO\_COMMUNICATION](arkts-apis-audio-e.md#streamusage)），这些VoIP类音频流也不会被屏幕投射。 |
 | PRIVACY\_TYPE\_PRIVATE | 1 | 表示音频流不可以被其他应用录制或屏幕投射。 |
-| PRIVACY\_TYPE\_SHARED21+ | 2 | 表示音频流可以被屏幕投射，包含隐私类型的流。  例如，在PRIVACY\_TYPE\_PUBLIC策略下，[STREAM\_USAGE\_VOICE\_COMMUNICATION](arkts-apis-audio-e.md#streamusage)类型音频流不会被屏幕投射。  然而，在PRIVACY\_TYPE\_SHARED策略下，这些音频流将会允许被屏幕投射。 |
+| PRIVACY\_TYPE\_SHARED21+ | 2 | 表示音频流可以被屏幕投射，包含隐私类型的流。仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频（如[STREAM\_USAGE\_VOICE\_COMMUNICATION](arkts-apis-audio-e.md#streamusage)、[STREAM\_USAGE\_VIDEO\_COMMUNICATION](arkts-apis-audio-e.md#streamusage)）可以被屏幕投射，但不可以被其他应用录制。 |
 
 ## ChannelBlendMode11+
 

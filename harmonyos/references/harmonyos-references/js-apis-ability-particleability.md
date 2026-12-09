@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.ability.particleAbility (ParticleAbility模块)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > FA模型能力的接口 > @ohos.ability.particleAbility (ParticleAbility模块)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:59313ff8a34cc4806f87d5f9e4a116743b05f3fa9218e91b58272a69f333fead
 ---
 

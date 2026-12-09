@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-upda
 title: 更新关键资产(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(ArkTS) > 更新关键资产(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:31+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a9e25383300a5de4021f3e604aed7ff3acc69b9a4d5ab0bd5e475fe41a544505
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:5917e23103c8bfc10f3de517d7721a97d04f0235506992a7708d7d5352359a19
 ---
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产更新接口的详细说明：异步接口[update(query: AssetMap, attributesToUpdate: AssetMap)](../harmonyos-references/js-apis-asset.md#assetupdate)、同步接口[updateSync(query: AssetMap, attributesToUpdate: AssetMap)](../harmonyos-references/js-apis-asset.md#assetupdatesync12)。
+开发者可以查阅API文档，获取关键资产更新接口的详细说明：异步接口[update()](../harmonyos-references/js-apis-asset.md#assetupdate)、同步接口[updateSync()](../harmonyos-references/js-apis-asset.md#assetupdatesync12)。
 
 在更新关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 网络共享错误码
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > 错误码 > 网络共享错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:44+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:09+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:005895eba394369c89390a299ed99bd03cea6f48c72e6541e680f0d34e387deb
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_font_collection.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_font_collection.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:59+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f50fc352fa090d0160a9de05e48ca1c2cb69220618863f1f1f873a5733e9c0ad
 ---
 

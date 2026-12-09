@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 无障碍子系统错误码
 breadcrumb: API参考 > 应用框架 > Accessibility Kit（无障碍服务） > 错误码 > 无障碍子系统错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:38+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5939571270f77ee8de45b856c117bb87e3fe12384ae4d62099d494b963b40716
 ---
 

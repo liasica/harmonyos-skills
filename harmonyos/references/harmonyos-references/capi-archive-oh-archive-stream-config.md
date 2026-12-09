@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arch
 title: OH_Archive_Stream_Config
 breadcrumb: API参考 > 应用框架 > Core File Kit（文件基础服务） > C API > 结构体 > OH_Archive_Stream_Config
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:33+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b5aaba945e02325394bcd67da474bc7b1fa7d1c2cc88bb8015c326bf5b6291ef
 ---
 

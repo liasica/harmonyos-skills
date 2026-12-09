@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: Vulkan平台
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏渲染加速服务 > 超帧功能开发 > AI超帧模式 > Vulkan平台
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:23+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:40cda12e94a00506c67fab4dd148c7fd33fe6bc46618e0f34a560a6142cb1580
+scraped_at: 2026-12-09T12:38:30+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:6fa8c26d08a94287fa3b357af0bcf795326c49ddbd9a78ff8afe5fdb473fa467
 ---
 
 ## 业务流程
@@ -14,7 +14,7 @@ AI超帧调用流程上依赖系统送显模式功能，但与基本的系统送
 
 下面是基于Vulkan图形API平台，集成AI超帧的主要业务流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/9RYASizjSWqmNvkFYTfH4A/zh-cn_image_0000002797992518.png?HW-CC-KV=V1&HW-CC-Date=20261201T092023Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E247769A629293EF7DD94AC8806BC94728E7A0DC6D30878D250151C6BD09556)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/mUgoUbRBQ1uWs_5Hr0v-5w/zh-cn_image_0000002801147934.png?HW-CC-KV=V1&HW-CC-Date=20261209T043830Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C854CF1F8645ABF3073608629E204E47B0673587F73936695660E343B0D578)
 
 1. 用户进入超帧适用的游戏场景。
 2. 游戏应用调用[HMS\_FG\_IsFrameGenerationSupported](../harmonyos-references/_graphics_accelerate.md#hms_fg_isframegenerationsupported)查询是否支持AI超帧特性。如果当前设备支持此特性，则继续步骤3创建超帧上下文实例，否则返回false，结束流程。

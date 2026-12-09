@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-x
 title: "@ohos.xml (XML解析与生成)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.xml (XML解析与生成)
 category: harmonyos-references
-scraped_at: 2026-09-10T06:25:02+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:16562a7b5c211de0eb28376b40ed33603d4f7c14e93e8b238f4254eea97a7ef5
+scraped_at: 2026-12-09T12:40:12+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:1882547681ebc3cafda9c007e5de1c20e5ea43c17213b65b11ebc93bba0b4ded
 ---
 
 本模块提供XML生成和解析的接口，支持多种方式的XML文本生成与解析，可帮助开发者高效处理结构化XML数据。
@@ -763,7 +763,7 @@ setCdata(text: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| text | string | 是 | CDATA标签中的数据内容。所组成的XML长度不能超过100000。 |
+| text | string | 是 | CDATA标签中的数据内容。所组成的XML长度不能超过100000。不能为空字符串。 |
 
 **错误码：**
 
@@ -846,7 +846,7 @@ setDocType(text: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| text | string | 是 | 文档类型声明的内容。所组成的XML长度不能超过100000。 |
+| text | string | 是 | 文档类型声明的内容。所组成的XML长度不能超过100000。不能为空字符串。 |
 
 **错误码：**
 
@@ -1000,6 +1000,8 @@ that.parse(options);
 ## AttributeWithTagCb20+
 
 type AttributeWithTagCb = (tagName: string, key: string, value: string) => boolean
+
+ParseOptions中attributeWithTagCallbackFunction的回调方法，三个字符串参数都是由XML解析器在解析过程中自动提取的，开发者无法直接自定义这些值。开发者只能在回调函数中通过返回值来决定如何处理这些已存在的属性。
 
 **元服务API**：从API version 20开始，该接口支持在元服务中使用。
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebSchemeHandlerResponse)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebSchemeHandlerResponse)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:14:44+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:41:18+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:b66d567ed9dcc4fe3217f72f2e9327d5075b462fd2288b385056be9343527f94
 ---
 

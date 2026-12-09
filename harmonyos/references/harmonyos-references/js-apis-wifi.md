@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-w
 title: "@ohos.wifi (WLAN)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > 已停止维护的接口 > @ohos.wifi (WLAN)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:52:34+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:42:00+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:63a1579c5a84f3b72ddc56dd39abdf2aa3d968b3a2903750cc753f857f7abe11
 ---
 

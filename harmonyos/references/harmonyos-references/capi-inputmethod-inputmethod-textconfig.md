@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-inpu
 title: InputMethod_TextConfig
 breadcrumb: API参考 > 应用框架 > IME Kit（输入法开发服务） > C API > 结构体 > InputMethod_TextConfig
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:02+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:32+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:93e321aa84a9d1c13f46f00bf9de3a96b25fa14c03d11653028193282ec2a86f
 ---
 

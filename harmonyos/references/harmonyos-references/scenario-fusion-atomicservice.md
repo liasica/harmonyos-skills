@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scenario-
 title: atomicService（融合场景化API）
 breadcrumb: API参考 > 应用服务 > Scenario Fusion Kit（融合场景服务） > ArkTS API > atomicService（融合场景化API）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:40+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:44:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:83a7e3db0c1b20116bf06c8c7836227ed0829e6a452a27d3baa174be9dbea4a3
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-g
 title: "@ohos.geoLocationManager (位置服务)"
 breadcrumb: API参考 > 应用服务 > Location Kit（位置服务） > ArkTS API > @ohos.geoLocationManager (位置服务)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:23+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4a84370d0f762d54ba9fffeb37aeba2a769a9a8cf26d64e86e15b2bd4b24157c
 ---
 

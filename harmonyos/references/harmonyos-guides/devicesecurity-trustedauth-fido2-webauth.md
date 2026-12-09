@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 网页场景接入数字盾（FIDO2）
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 数字盾服务 > 网页场景接入数字盾（FIDO2）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:43+08:00
+scraped_at: 2026-12-09T12:37:54+08:00
 doc_updated_at: 2026-09-24
-content_hash: sha256:df372936910014987637dcc94a77bc6876dca5d4197ba2e25cba03bbb9713485
+content_hash: sha256:129f35334aa12e7e2c4bac0af0be29d772b11a3f8258db438a8f7de1a065026d
 ---
 
 从API版本26.0.0开始，新增支持网页场景下的数字盾认证。
@@ -22,7 +22,7 @@ content_hash: sha256:df372936910014987637dcc94a77bc6876dca5d4197ba2e25cba03bbb97
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/PS-zxIByTVWX1CrsisdZ5A/zh-cn_image_0000002797992096.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T091943Z&HW-CC-Expire=31536000000&HW-CC-Sign=E926D4B9D74018DE1013562B4B894BD20DF86AA3FF3718BF4D9093D7C0A5D176)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/FmL1oBelR02u8ULr1YPP5w/zh-cn_image_0000002801147490.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CD35EB43778C2D81FEA7F45D01E5E4EA8A3C4E6746415A5840D69FA8CAD8E97)
 
 网页通过FIDO2实现数字盾认证时，需由调用方网页、浏览器、Online Authentication Kit（FIDO2）、配套的认证应用以及Device Security Kit共同协作完成。流程如下：
 

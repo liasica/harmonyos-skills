@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_text_blob.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_text_blob.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:57+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:31+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0221d8938b19b0ce3234df7afff3469b7e17bca04f3ec1ce5c794a8bde42fe4e
 ---
 

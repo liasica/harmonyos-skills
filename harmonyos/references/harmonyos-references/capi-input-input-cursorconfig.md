@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-inpu
 title: Input_CursorConfig
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > C API > 结构体 > Input_CursorConfig
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:34+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:404b8e793af9827e478cf5c0b8c3d5163dd3960ef606018d38def98d7090a475
 ---
 

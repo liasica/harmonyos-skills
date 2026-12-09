@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 命令行构建工具（hvigorw）
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 命令行工具 > 命令行构建工具（hvigorw）
 category: harmonyos-guides
-scraped_at: 2026-10-11T07:23:25+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:fceb5ce61bfb964e6857c2519999fdcea3f71052b08347ccd5bc406608687ff6
+scraped_at: 2026-12-09T12:39:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:27e9235ec152206afd22f25c7b1e9066ed2be940ed9a24360c703a44fd085033
 ---
 
 hvigorw作为Hvigor的wrapper包装工具，支持自动安装Hvigor构建工具和相关插件依赖，以及执行Hvigor构建命令。
@@ -61,7 +61,7 @@ hvigorw [taskNames...] <options>
 | -p debuggable=true/false | 该配置会覆盖构建模式中对应的buildOption中的debuggable配置。  关于debuggable的合并优先级，请参考[合并编译选项规则](ide-hmos-hvigor-compilation-options-customizing-guide.md#section1727865610255)。 |
 | -p product={ProductName} | 指定product进行编译，编译product下配置的module target。  缺省时：默认为default。 |
 | -p module={ModuleName}@{TargetName} | 指定模块及target进行编译，可指定多个相同类型的模块进行编译，以逗号隔开；TargetName不指定时默认为default。  限制：此参数需要与--mode module参数搭配使用。  缺省时：执行AssembleHap任务会编译工程下所有模块，默认指定target为default。 |
-| -p parameterFile=param.json/json5 | 设置oh-package.json5文件的参数配置文件，其中"param"可自行修改为对应配置文件名称。详细使用请参考[parameterFile](ide-hmos-oh-package-json5.md#section122411462820)。 |
+| -p parameterFile=param.json5 | 设置oh-package.json5文件的参数配置文件，其中param可自行修改为对应配置文件名称。详细使用请参考[parameterFile](ide-hmos-oh-package-json5.md#section122411462820)。 |
 | -p buildVersion=1 | 设置构建版本号为1，详细使用请参考[app.json5的buildVersion](app-configuration-file.md#配置文件标签)。 |
 
 ### 日志

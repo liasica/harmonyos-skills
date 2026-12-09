@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-i
 title: oh_input_manager.h
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务） > C API > 头文件 > oh_input_manager.h
 category: harmonyos-references
-scraped_at: 2026-09-25T07:12:23+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:42:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:da0ffbb65f27326313a72b5772a205f58533bc10b77ed7739d23aa267a790d7f
 ---
 

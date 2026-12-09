@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arku
 title: ArkUI_KeyframeAnimateOption
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 结构体 > ArkUI_KeyframeAnimateOption
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:50+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:36f3dec2c489816467933362310684cc23162509a8e14daae9c40545e7c391b9
 ---
 

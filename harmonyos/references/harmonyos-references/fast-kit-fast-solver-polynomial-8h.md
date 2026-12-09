@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-
 title: fast_solver_polynomial.h
 breadcrumb: API参考 > 系统 > 基础功能 > FAST Kit（算法加速服务） > C API > 头文件和结构体 > 头文件 > fast_solver_polynomial.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:07+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:42:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2f5ec5284ed6fc3057ffb1b259716a712bf9bff85f31b713d2e6623d369da999
 ---
 

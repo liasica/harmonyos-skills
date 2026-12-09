@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asse
 title: asset_type.h
 breadcrumb: API参考 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > C API > 头文件 > asset_type.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:26:45+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:e14602f47c878b596f69ef7039b54964d5c16c7fc62de5b200fc48fa22ea0666
+scraped_at: 2026-12-09T12:41:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:4769b8fa751ff0d7d8f0de382892468049c6f4aa1a62e1ed5eec3d10881316eb
 ---
 
 ## 概述
@@ -99,7 +99,7 @@ enum Asset_Tag
 | ASSET\_TAG\_AUTH\_CHALLENGE = ASSET\_TYPE\_BYTES | 0x07 | 表示认证时防重放用的挑战值，其值为bytes类型。 |
 | ASSET\_TAG\_AUTH\_TOKEN = ASSET\_TYPE\_BYTES | 0x08 | 表示用户认证后获取到的认证令牌，其值为bytes类型。 |
 | ASSET\_TAG\_SYNC\_TYPE = ASSET\_TYPE\_NUMBER | 0x10 | 表示关键资产的同步类型，其值为uint32\_t类型。 |
-| ASSET\_TAG\_IS\_PERSISTENT = ASSET\_TYPE\_BOOL | 0x11 | 表示关键资产是否需持久化存储，其值为bool类型。true表示应用卸载时保留关键资产，false表示不保留关键资产。在调用OH\_Asset\_Add函数时传入该属性需要校验权限ohos.permission.STORE\_PERSISTENT\_DATA，申请方式请参考[声明权限](../harmonyos-guides/declare-permissions.md)。 |
+| ASSET\_TAG\_IS\_PERSISTENT = ASSET\_TYPE\_BOOL | 0x11 | 表示关键资产是否需持久化存储，其值为bool类型。true表示应用卸载时保留关键资产，false表示不保留关键资产。在调用[OH\_Asset\_Add()](capi-asset-api-h.md#oh_asset_add)函数时传入该属性需要校验权限ohos.permission.STORE\_PERSISTENT\_DATA，申请方式请参考[声明权限](../harmonyos-guides/declare-permissions.md)。 |
 | ASSET\_TAG\_DATA\_LABEL\_CRITICAL\_1 = ASSET\_TYPE\_BYTES | 0x20 | 表示一个用户可自定义传入的字段，该字段不可被更新，其值为bytes类型。 |
 | ASSET\_TAG\_DATA\_LABEL\_CRITICAL\_2 = ASSET\_TYPE\_BYTES | 0x21 | 表示一个用户可自定义传入的字段，该字段不可被更新，其值为bytes类型。 |
 | ASSET\_TAG\_DATA\_LABEL\_CRITICAL\_3 = ASSET\_TYPE\_BYTES | 0x22 | 表示一个用户可自定义传入的字段，该字段不可被更新，其值为bytes类型。 |

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Component3D
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 渲染绘制 > Component3D
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:50+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:40:41+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9ef2935d471efa1e875ca3ee2983d37087a56f8fffba4a9cb705d28c421f2002
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (ColorFilter)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (ColorFilter)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:55+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:24+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a8cb15c728ce1e132c1a864393b44056e2d2c597d7ec9d701d31d17f1dff8b01
 ---
 

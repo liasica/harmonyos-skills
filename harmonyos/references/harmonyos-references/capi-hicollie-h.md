@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hico
 title: hicollie.h
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 头文件 > hicollie.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:27:55+08:00
-doc_updated_at: 2026-09-09
+scraped_at: 2026-12-09T12:42:43+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8e5591082a3c0035026a6d18c82b93cd8f4766b47b5d482362c85846cfd855f8
 ---
 

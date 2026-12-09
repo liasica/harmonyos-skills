@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ui-i
 title: ui_input_event.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > ui_input_event.h
 category: harmonyos-references
-scraped_at: 2026-09-25T07:10:45+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:41:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:76eb5aeb63cca9de22c075519535160005457a1a1e6df2f32387d2a44791e300
 ---
 

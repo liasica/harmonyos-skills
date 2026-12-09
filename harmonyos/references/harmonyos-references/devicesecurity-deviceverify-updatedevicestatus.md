@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesec
 title: 更新设备标记状态
 breadcrumb: API参考 > 系统 > 安全 > Device Security Kit（设备安全服务） > REST API > 更新设备标记状态
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:02+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:46+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6d743c38dba827a3a957f7c5a5c555a12aa149393e2d22ea54edae1676315bd2
 ---
 

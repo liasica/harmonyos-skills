@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.faultLogger (故障日志获取)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > 已停止维护的接口 > @ohos.faultLogger (故障日志获取)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:52:20+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:42:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ae002102688d1c7d6b92468ed3ef993e99a9aed59bb511728876f82a8168d873
 ---
 

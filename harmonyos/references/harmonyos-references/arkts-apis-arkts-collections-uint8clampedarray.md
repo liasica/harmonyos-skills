@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Uint8ClampedArray)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Class (Uint8ClampedArray)
 category: harmonyos-references
-scraped_at: 2026-09-21T06:20:16+08:00
-doc_updated_at: 2026-09-20
+scraped_at: 2026-12-09T12:40:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6ab73cecfb07062a726a49691ddba1375c227d3b6ed5becf56f37e32e30c76ea
 ---
 

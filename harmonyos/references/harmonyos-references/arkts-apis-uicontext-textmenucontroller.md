@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (TextMenuController)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (TextMenuController)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:50+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:40:15+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d9746b87576b14ad3dcf7cbb83d03bc2e4c11a79e311e02d4d2fbc637671bb2f
 ---
 

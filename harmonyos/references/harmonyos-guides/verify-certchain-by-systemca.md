@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/verify-certch
 title: 使用系统预置CA证书校验证书链
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 使用系统预置CA证书校验证书链
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:3f8c19dcecd975dc863e212660ea533c7381f1cd188c772ed18fa97f44e99be3
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c473d009b6d85692fb7838838ad38fc4095722a4f347d75611fed1edb0289a94
 ---
 
 从API版本20开始，支持使用系统预置CA证书校验证书链。
@@ -19,8 +19,8 @@ content_hash: sha256:3f8c19dcecd975dc863e212660ea533c7381f1cd188c772ed18fa97f44e
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 基于已有的证书数据，调用[cert.createX509CertChain](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11)创建X.509证书链对象，并返回结果。
-3. 调用[x509CertChain.validate](../harmonyos-references/js-apis-cert.md#validate11)设置校验参数trustSystemCa为true，使用系统预置CA证书校验证书链并返回结果。
+2. 基于已有的证书数据，调用[cert.createX509CertChain()](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11)创建X.509证书链对象，并返回结果。
+3. 调用[x509CertChain.validate()](../harmonyos-references/js-apis-cert.md#validate11)设置校验参数trustSystemCa为true，使用系统预置CA证书校验证书链并返回结果。
 
 ```typescript
 import { cert } from '@kit.DeviceCertificateKit';

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.usbManager (USB管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.usbManager (USB管理)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:36+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fc99afc6df4c05048ccf56fab5a8adb348ad20a2abd3ddab5aeb677cf5972454
+scraped_at: 2026-12-09T12:42:18+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:af4f5de35df67adf8bf49c388cfb353e3b8ea888df9d039870cca5f86a901b94
 ---
 
 本模块主要提供管理USB设备的相关功能，包括主机端的查询USB设备列表、批量数据传输、控制命令传输、权限控制等；设备端的端口管理、功能切换及查询等。适用于需要与USB设备进行数据交互、管理USB设备权限、动态切换USB设备模式等场景。
@@ -36,7 +36,7 @@ import { usbManager } from '@kit.BasicServicesKit';
 
 **图1** usbManager接口使用流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MTgDLE4UTlyMMwCyIYk7fg/zh-cn_image_0000002826514477.png?HW-CC-KV=V1&HW-CC-Date=20261201T092434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9471111A563739F86C0789C6DDE420C4AD956E0A322CA9ABDF076843E76BF33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/bKxnjnJDRjSr_r98FbfF8w/zh-cn_image_0000002829749753.png?HW-CC-KV=V1&HW-CC-Date=20261209T044217Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2CD72C9BF47846CBD52FE5D30432F0616798B9A7A86B6E363095ED93444CBDF)
 
 ## usbManager.getDevices
 
@@ -1724,7 +1724,7 @@ type字段决定协议层打包数据时所采用的传输特性，包括数据�
 
 **图2** USB端点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/LOa7CSCOTU6kk3BJxx6Z0g/zh-cn_image_0000002798154478.png?HW-CC-KV=V1&HW-CC-Date=20261201T092434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8A3D0153292F346CDEB658F4FD8930E6F37E330880D2D259CD7D64A0561F07B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/yiGAEvdtSwqymqJJGEkmQA/zh-cn_image_0000002801309902.png?HW-CC-KV=V1&HW-CC-Date=20261209T044217Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D22FFC340E713777FA21A3439238C782DFA6CA769A7A98C18132621ACB60856)
 
 **系统能力：** SystemCapability.USB.USBManager
 

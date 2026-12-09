@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-u
 title: "@ohos.util (util工具函数)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util (util工具函数)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:13:52+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:40:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2e8e6ae33dc78bd80aadf458b3047fd2662fbae005c949adfae50bed13f468ca
 ---
 

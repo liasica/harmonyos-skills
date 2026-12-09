@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-w
 title: "@ohos.wifiManager (WLAN)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.wifiManager (WLAN)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:52:30+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:41:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1bcb00afa93e8380b59d3d75c61c90bddee9ced5cbd9027a4b6ce81fd75aead2
 ---
 

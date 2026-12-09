@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.StartOptions (startAbility的可选参数)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.StartOptions (startAbility的可选参数)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:29+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:6742c52d3286ee868fc73c946fdb9ffe74613124bed8318cf3f04c4ecd59c3d1
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/input-api
 title: Input Kit（多模输入服务）
 breadcrumb: API参考 > 系统 > 基础功能 > Input Kit（多模输入服务）
 category: harmonyos-references
-scraped_at: 2026-10-11T07:26:37+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:42:28+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:04e52dc3be5034b30917d6b2e5fbe58152070f2af379fc735e7d279a5b51c55e
 ---
 

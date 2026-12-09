@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-sysc
 title: SyscapNdk
 breadcrumb: API参考 > 公共基础能力 > C API > 模块 > SyscapNdk
 category: harmonyos-references
-scraped_at: 2026-10-31T07:39:32+08:00
-doc_updated_at: 2026-10-30
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:64008530e9ac2fb87784d8e5d30fe042aadd6be446cceea8df50647b69fc12f7
 ---
 

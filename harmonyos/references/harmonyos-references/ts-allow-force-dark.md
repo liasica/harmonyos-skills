@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-allow-
 title: 禁用反色能力
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 基础属性 > 禁用反色能力
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:30+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:7207aadac115685b8692af055fa76f64950ee3c0976d20f1cea5300c5d9d2f7c
+scraped_at: 2026-12-09T12:40:24+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ce0d56bd7205b94e47106faf6b0bc21c631cbc8372501b3d695c0fa8bdabfc4b
 ---
 
 设置组件是否使用反色能力，反色能力是在深浅色切换时自动对颜色值进行反色或变换，开发者可以通过主动设置不启用反色算法，以保持在深浅色切换时的原有逻辑。
@@ -78,4 +78,4 @@ struct ComponentPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/c4K1ZyQYSjyPP2-a_P5xkw/zh-cn_image_0000002798153336.png?HW-CC-KV=V1&HW-CC-Date=20261201T092229Z&HW-CC-Expire=31536000000&HW-CC-Sign=596C24F0E373C282B502ACD211E685F16A9FA00AD400B69EBA1B44AA91BA82FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/84EKE4l-Qx62AOMeiZE4pw/zh-cn_image_0000002801308766.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=6787D6E03B2632F31F2C3948A05A29445B8CD95839EAC9D09D2C1CD6E236647F)

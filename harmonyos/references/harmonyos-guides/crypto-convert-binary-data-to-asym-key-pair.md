@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-conver
 title: 指定二进制数据转换非对称密钥对(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定二进制数据转换非对称密钥对(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:38+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:a9135da7c7b100e00a7e653bbaa50ebb8cedce23e0ac89e7d1f54cb1ab01b2e0
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:89829cc18428bf795fbe377b9aa865e91afe0479d25a5b3ba00ef70e95660026
 ---
 
 以RSA、ECC、SM2为例，根据指定的非对称密钥二进制数据，生成非对称密钥对（KeyPair），即将外部或存储的二进制数据转换为算法库的密钥对象，该对象可用于后续的加解密等操作。
@@ -24,10 +24,10 @@ content_hash: sha256:a9135da7c7b100e00a7e653bbaa50ebb8cedce23e0ac89e7d1f54cb1ab0
 1. 获取RSA公钥或私钥二进制数据，封装成[DataBlob](../harmonyos-references/js-apis-cryptoframework.md#datablob)对象。
 
    公钥和私钥可单独传入，此处示例传入公钥。
-2. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
+2. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'RSA1024'，创建RSA密钥类型为RSA1024、素数个数为2的非对称密钥生成器（AsyKeyGenerator）。
 
    生成RSA非对称密钥时，默认素数为2，此处省略了参数PRIMES\_2。
-3. 调用[AsyKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，传入二进制密钥数据，生成非对称密钥对象（KeyPair）。即将外部或存储的二进制数据转换为算法库的密钥对象，该对象可用于后续的加解密等操作。
+3. 调用[AsyKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，传入二进制密钥数据，生成非对称密钥对象（KeyPair）。即将外部或存储的二进制数据转换为算法库的密钥对象，该对象可用于后续的加解密等操作。
 
 * 以使用callback方式生成RSA密钥对为例：
 
@@ -60,7 +60,7 @@ content_hash: sha256:a9135da7c7b100e00a7e653bbaa50ebb8cedce23e0ac89e7d1f54cb1ab0
     });
   }
   ```
-* 同步返回结果（调用方法[convertKeySync](../harmonyos-references/js-apis-cryptoframework.md#convertkeysync12)）：
+* 同步返回结果（调用方法[convertKeySync()](../harmonyos-references/js-apis-cryptoframework.md#convertkeysync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -84,7 +84,7 @@ content_hash: sha256:a9135da7c7b100e00a7e653bbaa50ebb8cedce23e0ac89e7d1f54cb1ab0
       }
     } catch (err) {
       let e: BusinessError = err as BusinessError;
-      console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
+      console.error(`convertKeySync failed: errCode: ${e.code}, message: ${e.message}`);
       // ...
     }
   }
@@ -97,8 +97,8 @@ content_hash: sha256:a9135da7c7b100e00a7e653bbaa50ebb8cedce23e0ac89e7d1f54cb1ab0
 1. 获取ECC公钥或私钥二进制数据，封装成[DataBlob](../harmonyos-references/js-apis-cryptoframework.md#datablob)对象。
 
    公钥和私钥可以只传入其中一个，此处示例以传入公钥和私钥为例。
-2. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'ECC256'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
-3. 调用[AsyKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，传入公钥二进制和私钥二进制，生成非对称密钥对象（KeyPair）。
+2. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'ECC256'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
+3. 调用[AsyKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，传入公钥二进制和私钥二进制，生成非对称密钥对象（KeyPair）。
 
 * 使用callback方式生成ECC密钥对：
 
@@ -133,7 +133,7 @@ content_hash: sha256:a9135da7c7b100e00a7e653bbaa50ebb8cedce23e0ac89e7d1f54cb1ab0
     });
   }
   ```
-* 同步返回结果（调用[convertKeySync](../harmonyos-references/js-apis-cryptoframework.md#convertkeysync12)）：
+* 同步返回结果（调用[convertKeySync()](../harmonyos-references/js-apis-cryptoframework.md#convertkeysync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -170,10 +170,10 @@ content_hash: sha256:a9135da7c7b100e00a7e653bbaa50ebb8cedce23e0ac89e7d1f54cb1ab0
 
 获取ECC公钥或私钥二进制数据，封装成[DataBlob](../harmonyos-references/js-apis-cryptoframework.md#datablob)对象再转为ECC密钥格式。示例如下：
 
-1. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'ECC256'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
-2. 调用[AsyKeyGenerator.generateKeyPair](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair)，使用ECC算法生成密钥对。
-3. 调用[PubKey.getEncoded](../harmonyos-references/js-apis-cryptoframework.md#getencoded)获取公钥数据字节流，调用[PriKey.getEncodedDer](../harmonyos-references/js-apis-cryptoframework.md#getencodedder12-1) 并设置参数为'PKCS8'，获取私钥数据的字节流。由此分别获取密钥对象的二进制数据。
-4. 调用[AsyKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，将生成的二进制密钥数据转为非对称密钥对象（KeyPair）。
+1. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'ECC256'，创建密钥算法为ECC、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
+2. 调用[AsyKeyGenerator.generateKeyPair()](../harmonyos-references/js-apis-cryptoframework.md#generatekeypair)，使用ECC算法生成密钥对。
+3. 调用[PubKey.getEncoded()](../harmonyos-references/js-apis-cryptoframework.md#getencoded)获取公钥数据字节流，调用[PriKey.getEncodedDer()](../harmonyos-references/js-apis-cryptoframework.md#getencodedder12-1) 并设置参数为'PKCS8'，获取私钥数据的字节流。由此分别获取密钥对象的二进制数据。
+4. 调用[AsyKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，将生成的二进制密钥数据转为非对称密钥对象（KeyPair）。
 
 ```typescript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -219,8 +219,8 @@ async function main() {
 1. 获取SM2公钥或私钥的二进制数据，封装成[DataBlob](../harmonyos-references/js-apis-cryptoframework.md#datablob)对象。
 
    公钥和私钥可以只传入其中一个，示例以传入公钥和私钥为例。
-2. 调用[cryptoFramework.createAsyKeyGenerator](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'SM2\_256'，创建密钥算法为SM2、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
-3. 调用[AsyKeyGenerator.convertKey](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，传入公钥和私钥的二进制数据，生成非对称密钥对象（KeyPair）。
+2. 调用[cryptoFramework.createAsyKeyGenerator()](../harmonyos-references/js-apis-cryptoframework.md#cryptoframeworkcreateasykeygenerator)，指定字符串参数'SM2\_256'，创建密钥算法为SM2、密钥长度为256位的非对称密钥生成器（AsyKeyGenerator）。
+3. 调用[AsyKeyGenerator.convertKey()](../harmonyos-references/js-apis-cryptoframework.md#convertkey-3)，传入公钥和私钥的二进制数据，生成非对称密钥对象（KeyPair）。
 
 * 以使用callback方式生成SM2密钥对为例：
 
@@ -255,10 +255,11 @@ async function main() {
     });
   }
   ```
-* 同步返回结果（调用方法[convertKeySync](../harmonyos-references/js-apis-cryptoframework.md#convertkeysync12)）：
+* 同步返回结果（调用方法[convertKeySync()](../harmonyos-references/js-apis-cryptoframework.md#convertkeysync12)）：
 
   ```typescript
   import { cryptoFramework } from '@kit.CryptoArchitectureKit';
+  import { BusinessError } from '@kit.BasicServicesKit';
 
   function convertSM2AsyKeySync() {
     let pubKeyArray =
@@ -278,7 +279,8 @@ async function main() {
       if (keyPair != null) {
         console.info('convertKeySync result: success.');
       }
-    } catch (e) {
+    } catch (err) {
+      let e: BusinessError = err as BusinessError;
       console.error(`get key pair failed: errCode: ${e.code}, message: ${e.message}`);
       // ...
     }

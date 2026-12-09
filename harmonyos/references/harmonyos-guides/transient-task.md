@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/transient-tas
 title: 短时任务(ArkTS)
 breadcrumb: 指南 > 应用框架 > Background Tasks Kit（后台任务开发服务） > 短时任务(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:29+08:00
+scraped_at: 2026-12-09T12:37:42+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:da239bf464807f980a4f5303a961d00bc6ec0caaf45af1d28ca2a0d53cd827ef
+content_hash: sha256:cba47bd13736e7a590ef861504f1434dda2804728148c1bf0c5771308419f5c0
 ---
 
 ## 概述
@@ -21,7 +21,7 @@ content_hash: sha256:da239bf464807f980a4f5303a961d00bc6ec0caaf45af1d28ca2a0d53cd
 
   **图1** 短时任务配额计算原理图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/KGutx6heQQCYaXfqwp-APw/zh-cn_image_0000002798151826.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D2FCC930ED792D439ED41A5E3275A0C050E4C10695E330D06A149B02F572E7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/r0707GU5Sk2-deoO4IqCnw/zh-cn_image_0000002801307240.png?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=250367CE4F0ACE36E5520A0C4E2A5866D1B2359AC0EE7100C12102CEC9392F2D)
 
   **说明** 
 

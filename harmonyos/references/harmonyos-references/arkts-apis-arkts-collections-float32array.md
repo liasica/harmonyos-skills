@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Float32Array)
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @arkts.collections (ArkTS容器集) > Class (Float32Array)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:46+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8682d495b6f6c51da0c8b8bf4ad85334ae50e046fac5645c530a20e0e9885266
 ---
 

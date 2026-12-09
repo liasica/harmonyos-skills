@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-past
 title: OH_PasteboardObserver
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 结构体 > OH_PasteboardObserver
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:31+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:23+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3faa4ddc8595ec2a19ba2ad2e815cb0a09a6c0c6f3d6f73d05656b95deaf1fae
 ---
 

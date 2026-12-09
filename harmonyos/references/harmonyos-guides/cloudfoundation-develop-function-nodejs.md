@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundati
 title: Node.js
 breadcrumb: 指南 > 应用服务 > Cloud Foundation Kit（云开发服务） > 云函数 > 开发云函数 > 开发函数 > Node.js
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:31+08:00
+scraped_at: 2026-12-09T12:38:37+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:d3d2e30f0e761ce977cd5e2ef21730d09bef563c9ddb2f5d179ee03fd1cd3f24
+content_hash: sha256:08b430847d47d775e57d5dbe786699adabc2b55b1035c59a754a59f921b7f2df
 ---
 
 ## 约束与限制
@@ -49,7 +49,7 @@ let env1 = context.env.env1;
 
 若环境变量未配置，则会返回环境变量为undefined。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/gNG6Yx8BRx-wGTfHXBTfOw/zh-cn_image_0000002797992658.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B649EA48122A09C51CD24A325B0EA28391E03A1542F81EEE8269D42A52AD6D61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ChNudEQRTcWV7nr8EF4X8g/zh-cn_image_0000002801148076.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBFEA8F9845409ABCD6B0942B56D1A68C8A93850B06E2B018C032B68FE830C28)
 
 ## 异常处理
 
@@ -142,4 +142,4 @@ my-function.zip
 
 可通过npm工具的相关命令，安装与管理依赖。例如npm install xxx命令（执行路径无限制）可将依赖xxx自动安装到根目录的node\_modules文件夹下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/AJSzTfKYTsKtyBNY-gEF2g/zh-cn_image_0000002826632525.png?HW-CC-KV=V1&HW-CC-Date=20261201T092030Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1FA314361D09B743A02F62006B45C8CC874C3301437795AA440982C7920621D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/g-GVGpX-TSy82rxrt_p2QA/zh-cn_image_0000002829707931.png?HW-CC-KV=V1&HW-CC-Date=20261209T043837Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB8F1CA27185201230C621D91C943BA95EDAE6C8C6F93092CA3A7A7A3D31D1D4)

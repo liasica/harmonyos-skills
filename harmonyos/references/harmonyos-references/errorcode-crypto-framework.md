@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: cryptoFramework错误码
 breadcrumb: API参考 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 错误码 > cryptoFramework错误码
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:24+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:41:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:26ccdd9c4936535aed497f675b6fe6858faa456c132440e4a9259e05f11eb63d
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avme
 title: AVMediaBase
 breadcrumb: API参考 > 媒体 > Media Kit（媒体服务） > C API > 模块 > AVMediaBase
 category: harmonyos-references
-scraped_at: 2026-09-02T14:53:00+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e38d9795f7270069b80cf8b280344974aee3f3051bb70b6d36efe09cd14a70a7
 ---
 

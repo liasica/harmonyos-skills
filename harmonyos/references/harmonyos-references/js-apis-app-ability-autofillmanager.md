@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.autoFillManager (自动填充框架)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.autoFillManager (自动填充框架)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:29+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1d04dc110922bc758e4c1678ed20d9b43a325214db73cfc8c045bca290f88ca5
 ---
 

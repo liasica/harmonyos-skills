@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Pen)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Pen)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:56+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:27+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:716c6c11c1f6cd40d6a52ba8f6c0dc18dc0186342820d73db11edb0e01f4996c
 ---
 

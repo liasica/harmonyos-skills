@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawing_gpu_context.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > drawing_gpu_context.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:59+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:29+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:662a9d31c1f0299f5ee6a4df3d7073ca693c8697888586d0a37430f703f98647
 ---
 

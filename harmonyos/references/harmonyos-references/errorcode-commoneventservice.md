@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 公共事件错误码
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 错误码 > 公共事件错误码
 category: harmonyos-references
-scraped_at: 2026-10-01T07:38:49+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:42:25+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:34206d5924d28a0d99d639cbadd1badb7be7d2536d839fbb25856a2705c05a30
 ---
 

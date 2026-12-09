@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak
 title: Resource Leak（资源泄漏）检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > Resource Leak（资源泄漏）检测
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:01+08:00
+scraped_at: 2026-12-09T12:38:10+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:50096f122cc533bc8bf3dee2011d56581afe58f27adc3b83d80d6c06269d8cff
+content_hash: sha256:a4f40984fd26e62f4d875149660ad2e60862c1a1bb8e9ac35d5b53b1134c684a
 ---
 
 ## 简介
@@ -92,7 +92,7 @@ content_hash: sha256:50096f122cc533bc8bf3dee2011d56581afe58f27adc3b83d80d6c06269
 
   DevEco Studio的profiler模块提供[Allocation](ide-insight-session-allocations-memory.md)（获取native调用栈profiler）和 **[Snapshot](ide-arkts-memory-leak-analysis.md)** （获取JS层heapdump）两种采集方式：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/aNXcKcNGTb6ygCcc8cthaw/zh-cn_image_0000002826512151.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2B5ABC9C88FA3ECDE1E3AED6F6A4EDD8FF295EDFECE57157A0DE12362DD2F5C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/O7LoY1XsTm6DpHTaBI0F1g/zh-cn_image_0000002829747429.png?HW-CC-KV=V1&HW-CC-Date=20261209T043810Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E167DFE3DBFE64BE2F047608CD94E52C112E1857D4AB782BE7098363D50B449)
 * 方式三：通过HiAppEvent接口订阅。
 
   HiAppEvent对外提供故障订阅接口，可以订阅各类故障打点，详见[HiAppEvent介绍](hiappevent-intro.md)，其中资源泄漏的订阅方式详见[资源泄漏事件介绍](hiappevent-watcher-resourceleak-events.md)。资源泄漏故障日志存于/data/storage/el2/log/resourcelimit/路径，日志名统一为RESOURCE\_OVERLIMIT\_[TIMESTAMP]\_[PID].log，可根据日志内容区分文件类型。
@@ -626,7 +626,7 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
 * 检测到泄漏后抓取**15min内的进程内存trace**，可将日志如下图通过Open File加载到DevEco Studio进行解析。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/eDbeMLocRkmx1JyPbHp4hQ/zh-cn_image_0000002798152152.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=14A995790A32AFD6D7F0F85E86FC7BD73D4141FE8C4129F1CC2D6EC616C5C207)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/4FeFYKlfRNSy_jzYPnVxpw/zh-cn_image_0000002801307578.png?HW-CC-KV=V1&HW-CC-Date=20261209T043810Z&HW-CC-Expire=31536000000&HW-CC-Sign=164E19177B8EFA3A6538E6139AE96C0CB79B8814DDFFD96EBF01DB597A23CE2A)
 
   **注意** 
 
@@ -635,7 +635,7 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
   点击Call Trees可以查看抓取进程的调用栈，筛选“Created & Existing”，根据没有释放的内存占比排序，展开可查看详细进程调用信息，优先排查内存占用较高的堆栈。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/DgINwwfqQEOIWK0UaH3H_g/zh-cn_image_0000002797992226.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB8958ABF9566D802B9BA63FEEF8456953861801DEBE5594767F6CEA9150A1F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/xFxm3XZvThOFV60QwFYwvQ/zh-cn_image_0000002801147632.png?HW-CC-KV=V1&HW-CC-Date=20261209T043810Z&HW-CC-Expire=31536000000&HW-CC-Sign=306E1F52650D1741CBC44F076B4E02BDE001703DE4C52B189FF813A55B3428C3)
 
   **说明** 
 
@@ -644,7 +644,7 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
   同样选择“Created & Existing”，表示在hook抓取内存申请未释放的。长度越长代表在剩余内存中占用越多，优先排查。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/VqStUnvYQ1OkNePqLTEVUg/zh-cn_image_0000002826632093.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=C701E44E4799FEFBC300F62C31093244E53B9AD030950851A748901B2CE8A9D0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/r0JYWt--SR22fm6WQPLhnQ/zh-cn_image_0000002829707491.png?HW-CC-KV=V1&HW-CC-Date=20261209T043810Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F784632C4ACC74512B30E22FCD7AD893984A652D119D042E8B5BFF786E6B83)
 
 ### native泄漏聚类规则
 

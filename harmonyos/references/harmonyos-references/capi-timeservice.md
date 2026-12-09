@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-time
 title: TimeService
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > C API > 模块 > TimeService
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:30+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1ea0658d1edd0226457f44a2c405f5d4e835394fbd04fffe4bcc57ff5e869f71
 ---
 

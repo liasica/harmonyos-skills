@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: UIAbilityContext
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > application > UIAbilityContext
 category: harmonyos-references
-scraped_at: 2026-11-12T09:53:34+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:39:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:577ed6ef2c8910bde96d666c43993fb64497f4daac100ea59f9976ef8a25dd74
 ---
 

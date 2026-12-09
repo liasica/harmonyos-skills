@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 应用事件打点错误码
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 错误码 > 应用事件打点错误码
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:17+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:11dc116a2e542520c4700e509cf3c18168ca328fab29e6196a57fc8c235a0a5f
 ---
 

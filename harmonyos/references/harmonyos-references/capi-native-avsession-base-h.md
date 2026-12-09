@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_avsession_base.h
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 头文件 > native_avsession_base.h
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:25+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:012e43d5ca2f5a12309313a038dc92bd15bd93def356e2bb365962c64d2ea526
 ---
 

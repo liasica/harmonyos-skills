@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-dyna
 title: 内容动态变化
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 内容动态变化
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:04+08:00
+scraped_at: 2026-12-09T12:37:20+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:b306a8f43b2e20c781507f5874ba316087070841a921178c9a38a92591661e61
+content_hash: sha256:a7bdeac9584da54a5ee7f1473b390c95ee41bbd440ca8808f6734c757f465408
 ---
 
 ## 设计场景
 
 界面上重要内容在动态变化后，需要实时发送变化后的朗读内容。具体地，当界面上内容发生动态变化且其内容对用户具有必要的提示/告知/指导作用，则其发生变化后需对其变化内容进行播报，可调用无障碍提供的主动播报接口进行播报。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/M4n2IXCVQYuYjUJU1raEWg/zh-cn_image_0000002826630709.png?HW-CC-KV=V1&HW-CC-Date=20261201T091903Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F915386714A7ABEFFB915BC6FDD5E5DAC09195E3E0590A262A3EDC732DFEE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Lm2Ee1riS122P86ZjMMz5A/zh-cn_image_0000002829706103.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=B58FB795A8E39D801445398A27E286A7751954CD5F67D849515C0D736AE1D044)
 
 主动播报接口相关参数说明：
 

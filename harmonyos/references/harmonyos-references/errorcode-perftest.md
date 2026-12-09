@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: PerfTest错误码
 breadcrumb: API参考 > 系统 > 调测调优 > Test Kit（应用测试服务） > 错误码 > PerfTest错误码
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:18+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e0d401f58bfce512b7963341992a6fad49609994d258675e0d7cbb4c62898538
 ---
 

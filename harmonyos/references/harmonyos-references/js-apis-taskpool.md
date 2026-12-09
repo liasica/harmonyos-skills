@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-t
 title: "@ohos.taskpool (启动任务池)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.taskpool (启动任务池)
 category: harmonyos-references
-scraped_at: 2026-09-21T06:20:20+08:00
-doc_updated_at: 2026-09-20
+scraped_at: 2026-12-09T12:40:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d4d5b39b4d81db33ec845737f166bc3969ccae0b3714a5ab7a001ee434aff215
 ---
 

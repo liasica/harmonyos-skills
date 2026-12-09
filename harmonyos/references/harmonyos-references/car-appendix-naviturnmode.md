@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/car-appen
 title: naviTurnMode
 breadcrumb: API参考 > 系统 > 硬件 > Car Kit（车服务） > 附录 > naviTurnMode
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:37+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:2139dc9db81d8a5e962e9308d18f1a47be3ec87f6cc9797c6d04808b65fc5f37
 ---
 

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-native-
 title: 更新关键资产(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit开发指导(C/C++) > 更新关键资产(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7016f4a39ee0ef1d912b4c8911ac2d291fb5bb9afd3ea498129bcf88d5b276ad
+scraped_at: 2026-12-09T12:37:50+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:bd0818a10fd52380858b853b14327934328a836473970874ba1d37c033a9fd39
 ---
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产更新接口的详细说明：[OH\_Asset\_Update](../harmonyos-references/capi-asset-api-h.md#oh_asset_update)。
+开发者可以查阅API文档，获取关键资产更新接口的详细说明：[OH\_Asset\_Update()](../harmonyos-references/capi-asset-api-h.md#oh_asset_update)。
 
 在更新关键资产时，关键资产属性的内容参数如下表所示：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: Rect
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图形绘制 > Rect
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:50+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:5897b57e50fa56063f6a7f166a539c7e9ec765151d2e3662e85e53daea6595ca
+scraped_at: 2026-12-09T12:40:41+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:aa98fec2f1b6fd282e01b635a495b19a4c07440c8fb62946ea6989e603684c30
 ---
 
 矩形绘制组件，用于在界面中绘制矩形图形，支持设置填充颜色、边框样式、圆角等属性。
@@ -211,7 +211,7 @@ struct RectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/hNh8vFrQSn2WA81h3ETeSA/zh-cn_image_0000002797993922.png?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=4275763A0FC1CCFEB5659EF00BB6BE2C52AEE56D098EF9DC4C95FA4233FC48EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/kHARPKmIRUmrcGsAS6qXvA/zh-cn_image_0000002801149340.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=18CEF3CABCE690B0B0ACE6AA4C9109D37D48ED08396BB7944F2C96F4794AFEB8)
 
 ### 示例2（绘制渐变色矩形）
 
@@ -252,7 +252,7 @@ struct RectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/wDdExD6AQHGF00tctIwWJA/zh-cn_image_0000002826513875.jpeg?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF75FC58313397C947312F8D5CAFAF3B3F1109583DC56EBE2FD39DEA02CDDFB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/mgijwJkhRrypVTOFNgYd8w/zh-cn_image_0000002829749159.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=E48C34B9E2662BC6A5AD7AFE1EADB8FC81D6F43B6131D77CE188AFB43F7F4CAF)
 
 ### 示例3（使用不同参数类型绘制矩形）
 
@@ -287,7 +287,7 @@ struct RectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/m2bcyXdJSFuyaTkqNXD-iA/zh-cn_image_0000002826513901.png?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CE3B47934BAEE3BE7F393193A189ED03F42B1784AE44B2CB6C2A05DF6BAC5EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xF2LBrSHQGmAAtIm7wibsw/zh-cn_image_0000002829749183.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=511B9087BBEA2154565DC346DDCA505D212FA016C7DE0E32728E76D78CA77E2F)
 
 ### 示例4（使用attributeModifier动态设置Rect组件的属性）
 
@@ -329,4 +329,4 @@ struct RectModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/33-9yYBNQVGfPYeR1Jy2sg/zh-cn_image_0000002798153902.png?HW-CC-KV=V1&HW-CC-Date=20261201T092249Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F6AF244597A9854A98C48CA85CAE272169E702C0B185070ECE9EB7217E9A7AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SH_D9gvYQWSv6m9cmYZxLA/zh-cn_image_0000002801309330.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=E76504664E2A628B0ABB8B181ABAAAA790EC2218D4F6C34CFEE5BB0BD38EDB9F)

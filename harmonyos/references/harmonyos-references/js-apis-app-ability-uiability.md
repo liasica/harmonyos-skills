@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.UIAbility (带界面的应用组件)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > Stage模型能力的接口 > @ohos.app.ability.UIAbility (带界面的应用组件)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:21:47+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:4404dd8d818d6a8b8b5a122dfca749a5fe814753be8b4692fe7c2477aaa6507a
+scraped_at: 2026-12-09T12:39:45+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:da594a5365bf59d9a7ee2eec904a4e4df5b234a4f60a300f708205387b6ac524
 ---
 
 UIAbility是包含UI界面的应用组件，继承自[Ability](js-apis-app-ability-ability.md)，提供UIAbility组件创建、销毁、前后台切换等[生命周期](js-apis-app-ability-uiability.md#uiability生命周期状态)回调，同时也具备[后台通信能力](js-apis-app-ability-uiability.md#后台通信能力)。
@@ -22,7 +22,7 @@ UIAbility是包含UI界面的应用组件，继承自[Ability](js-apis-app-abili
 
 **图1** UIAbility生命周期状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/BBsfd912Rg2xoskn6_9K4Q/zh-cn_image_0000002826633153.png?HW-CC-KV=V1&HW-CC-Date=20261201T092146Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3D74A95EC104DF1AFC72232703772BF37B57A65D693090E37BA0CF6FFCDE5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/OxCk6avRRVKEKjpFkrUWmg/zh-cn_image_0000002829708553.png?HW-CC-KV=V1&HW-CC-Date=20261209T043944Z&HW-CC-Expire=31536000000&HW-CC-Sign=C864DB697E7E2522AAEED779EE50B04338CF243E3908DEC6ADD9A0940677F744)
 
 * Create：表示UIAbility实例已创建。系统会在该状态下触发其[onCreate](js-apis-app-ability-uiability.md#oncreate)回调函数，开发者可以在[onCreate](js-apis-app-ability-uiability.md#oncreate)中执行初始化操作。
 * Foreground：表示UIAbility被拉到前台。系统会在该状态下触发其[onForeground](js-apis-app-ability-uiability.md#onforeground)回调函数，开发者可以在[onForeground](js-apis-app-ability-uiability.md#onforeground)中申请应用所需的资源。
@@ -35,7 +35,7 @@ UIAbility是包含UI界面的应用组件，继承自[Ability](js-apis-app-abili
 
 **图2** Call调用示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/V3byA2SDR9CqtGan5Y19Fg/zh-cn_image_0000002826510721.png?HW-CC-KV=V1&HW-CC-Date=20261201T092146Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA5C95838AC77D33F3B2BF8F23982331896B482CFC6DD0D260C58FD1BE027C50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/oiqmOuWeRu-dMtuR7P2e1w/zh-cn_image_0000002829746001.png?HW-CC-KV=V1&HW-CC-Date=20261209T043944Z&HW-CC-Expire=31536000000&HW-CC-Sign=22B7586BB2B78E047504254F2C87A774D9E754DE4809B34C6A3DE60D3CDF309A)
 
 * Caller UIAbility调用[startAbilityByCall()](js-apis-inner-application-uiabilitycontext.md#startabilitybycall)接口获取[Caller](js-apis-app-ability-uiability.md#caller)对象，并使用Caller对象的[call](js-apis-app-ability-uiability.md#call)方法向Callee UIAbility发送数据。
 * Callee UIAbility持有一个[Callee](js-apis-app-ability-uiability.md#callee)对象，通过Callee的[on](js-apis-app-ability-uiability.md#on)方法注册回调函数，用于接收Caller对象发送的数据。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 自定义渲染节点 (RenderNode)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义节点 > 自定义渲染节点 (RenderNode)
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:20+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:58c26239dd3150b657851050603bb2911737f7a2c67755728249c5a3e6b46889
+scraped_at: 2026-12-09T12:37:35+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:7bc0f3c8e1097d71b1fd5b29ed5f4513158792160175ae9f1eba51a6f8b6b753
 ---
 
 ## 概述
@@ -111,7 +111,7 @@ export struct OperationNodeTree {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ffR61phpRe6dQZXL1fT1Cw/zh-cn_image_0000002826631479.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=74B07C035C973BEB5E6D5E66CFFE6913E8672712ACFEB8F7BACE15ECF408E261)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/q_N-C8BUS-KVLu8VHzDZkA/zh-cn_image_0000002829706869.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=B37072E7AF51ACB5635448C3DBC14F23B8DF799CC2BD7D666A802775ABA1F936)
 
 ## 设置和获取渲染相关属性
 
@@ -328,7 +328,7 @@ export struct RenderingProperties {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/AXBPipl_TwOYyXKK51u3FQ/zh-cn_image_0000002826511537.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4B7A4A54690124CA0DB518D9AAED8D66A3DECC9C6F354F2BAB833DBD8D408F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ABiNMdieQruHPLHpGiGmig/zh-cn_image_0000002829746813.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CC0DA02BD9A8E6C2AC8FCEC5E569B18DB23D15901C96D69890DD54B0CC5207)
 
 ## 自定义绘制
 
@@ -336,7 +336,7 @@ export struct RenderingProperties {
 
 **说明** 
 
-* 同时同步触发多个invalidate仅会触发一次重新绘制。
+* 同时触发多个invalidate仅会触发一次重新绘制。
 * 自定义绘制有两种绘制方式：通过ArkTS接口进行调用和通过Node-API进行调用。
 
 **ArkTS接口调用示例：**
@@ -431,7 +431,7 @@ export struct CustomDraw {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/-f1-PIR2SFOAfEzYwAF3OQ/zh-cn_image_0000002798151540.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=04FD21F2787CEDEA2CB45EE53CF28189D0E5700B01C770C4DEB33D9F51E600BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/5oBeCnbrR4K7w8BSXl38LQ/zh-cn_image_0000002801306960.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ED3E38434DA0C349FB714EF1C93A72C0D31FF2D6361C6A235C6335EC7488577)
 
 ## 调整自定义绘制Canvas的变换矩阵
 
@@ -586,7 +586,7 @@ export struct CustomDrawCanvas {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/peOkgAXUQaicUJ8fVu3Lkg/zh-cn_image_0000002797991608.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=446DD90392DF4BB895BF69F005029C98012A2253032EBD213FEAB96A2200203F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ZrydpeJFSIOImGTtxFK0cA/zh-cn_image_0000002801147016.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2154996DDAA1897D4B89275EF6AA37AC734009752D692299EBB14E67F27876)
 
 **Node-API调用示例：**
 
@@ -760,7 +760,7 @@ export struct CustomDrawCanvasNative {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/H4jxKRyqTjKfkKKOKhArkQ/zh-cn_image_0000002826631481.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=5667A0FF1AFE142D44353C84079EF933B2B453AB50B7C04F615576918B267414)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/JCi4vhj7QXKvDPy0zCZ10g/zh-cn_image_0000002829706871.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE2103DABB8D25D88AC730B7FB2C29EF374811DC3AD335761A1366229658077)
 
 ## 设置标签
 
@@ -815,7 +815,7 @@ export struct SetLabel {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/M8OtYAG4RjKEqu9IcuvSJw/zh-cn_image_0000002826511539.png?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=2641E4F46545A13E64FB1D82E93523A1DB7614B76FA9EDD224BC3B1DCE9E498B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/uSL_wmPtSnemzh0j0uoKJQ/zh-cn_image_0000002829746815.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=60AFC5D51CB2734C7883C72EF7D0C3D44A63BAB3E2968C3FE9A9A9D7288ADB20)
 
 ## 查询当前RenderNode是否解除引用
 
@@ -893,4 +893,4 @@ export struct CheckRenderNodeDisposed {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/J77IkuR7RQS8C2ckCsm39w/zh-cn_image_0000002798151542.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091919Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBEAFD5E808E1F35C6D9149863A9B54AC257313A0573F696319AB8431679A799)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/drekFH7EQmG8iqioswsdBQ/zh-cn_image_0000002801306962.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=5487496B3CD5F25A8E9550823B60B98944D9C1B5E11D927317DA1D982360A8BC)

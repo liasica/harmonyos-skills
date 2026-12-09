@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/serviceco
 title: CollaborationDevicePicker (流转控件)
 breadcrumb: API参考 > 系统 > 网络 > Service Collaboration Kit（协同服务） > ArkTS组件 > CollaborationDevicePicker (流转控件)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:59+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:13+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1ac917fef99ecc4e049fe18bc92b08c4a183495bb94c8260de7cd01ba92a5c18
 ---
 

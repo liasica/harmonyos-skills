@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: Region
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 结构体 > Region
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:47+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:43:35+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9cfc1e90233a47a1b2fca7fc823d97e3ae0f18db70c3d01afbdaf88c18c8e2f9
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-core
 title: OH_AudioObjectPosition
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 结构体 > OH_AudioObjectPosition
 category: harmonyos-references
-scraped_at: 2026-09-02T15:02:23+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:55+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9b695581315b473680332615409a2c959110dcf017cde59d649af3069f349182
 ---
 

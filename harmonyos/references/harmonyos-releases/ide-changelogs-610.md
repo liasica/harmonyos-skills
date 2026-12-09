@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/ide-changel
 title: 变更说明
 breadcrumb: 版本说明 > 更多版本 > 6.1.0(23) > DevEco Studio > 变更说明
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:17:59+08:00
+scraped_at: 2026-12-09T12:36:24+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:8c398db5b1c1fa7839a7acefb15bb830b870c0370cc9441f1181b3f22be85e8b
+content_hash: sha256:6a2d932b7cfeef3d847daf68a41c72dbbe391bee6707efbf5b94fd80b7b13406
 ---
 
 ## DevEco Studio 6.1.0 Release引入的变更
@@ -33,11 +33,11 @@ void test()
 
 此时，老版本存在C API兼容性告警和使用APIAVAILABLE的Quick Fix能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/WGsCx3jxT1WJ6slIMyveyg/zh-cn_image_0000002603735633.png?HW-CC-KV=V1&HW-CC-Date=20261201T091759Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD560415C91C47939417CFED631B1672CE52BCEA6103C817D4F377BD801A794)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ft8Xy2wNQVClChFVTUThgQ/zh-cn_image_0000002603735633.png?HW-CC-KV=V1&HW-CC-Date=20261209T043624Z&HW-CC-Expire=31536000000&HW-CC-Sign=87DEB5C157560028767593E1AF8D1E8E061B1F6B2FEB609865598F4764BD5AB1)
 
 新版本保留C API告警，去掉自动修改代码的Quick Fix功能，并新增指导文档跳转链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Kb0u3nq5SVyaU8ljbQI1OQ/zh-cn_image_0000002603737439.png?HW-CC-KV=V1&HW-CC-Date=20261201T091759Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5FAD126A3F1F3DFB41C1DB98905BD932907C2F3827474329CCCDC67D00C2297)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/f1MY9c7oQXiWTZW9AR6mGw/zh-cn_image_0000002603737439.png?HW-CC-KV=V1&HW-CC-Date=20261209T043624Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE643176146A51B9CA2D89A99CD3E1E925D927979DA578F7ACF21BC162E3D4C2)
 
 **适配指导**
 

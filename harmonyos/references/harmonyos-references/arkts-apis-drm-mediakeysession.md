@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (MediaKeySession)
 breadcrumb: API参考 > 媒体 > DRM Kit（数字版权保护服务） > ArkTS API > @ohos.multimedia.drm (数字版权保护) > Interface (MediaKeySession)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:53:44+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:43:06+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d28c9d6927014f44e5baa1567cfa25e9ef2bd07a5be1d06229d37891707d20e6
 ---
 

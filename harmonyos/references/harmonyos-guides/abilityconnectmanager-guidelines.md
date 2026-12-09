@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/abilityconnec
 title: 跨设备连接UIAbility开发指南
 breadcrumb: 指南 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > 应用跨设备连接管理 > 跨设备连接UIAbility开发指南
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:50+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:84df6edfeff9dcf2d00d3d042641c5ad068421f7f83cefb2f77f169e66e056b7
+scraped_at: 2026-12-09T12:38:01+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:fa0367a2c8ac8aa64c310f6c5876aea33f4240da48b5cf0337afdeb677708600
 ---
 
 ## 简介
@@ -37,7 +37,7 @@ content_hash: sha256:84df6edfeff9dcf2d00d3d042641c5ad068421f7f83cefb2f77f169e66e
 
 **图1** 应用跨设备连接运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/sKBtUQj1QWWTwE43khlnsw/zh-cn_image_0000002798152060.png?HW-CC-KV=V1&HW-CC-Date=20261201T091950Z&HW-CC-Expire=31536000000&HW-CC-Sign=D363FDEE1F54F2A302675076E621CC6F5BAB12DAB2EF1AFB704EDA3A3CF6793A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ZOPuDri9RP-Q08zYmjqIfg/zh-cn_image_0000002801307474.png?HW-CC-KV=V1&HW-CC-Date=20261209T043800Z&HW-CC-Expire=31536000000&HW-CC-Sign=921C425C20086602E35289F488D1B34CF7C32FDC5192B4E43E9D85E41CA7EBA7)
 
 ### 约束与限制
 
@@ -154,42 +154,42 @@ function getRemoteDeviceId(): string | undefined {
 ```
 
 ```typescript
-  createSession(): void {
-    // 定义peer信息
-    const peerInfo: abilityConnectionManager.PeerInfo = {
-      deviceId: getRemoteDeviceId()!,
-      bundleName: 'com.example.myapplication',
-      moduleName: 'entry',
-      abilityName: 'EntryAbility',
-    };
-    const myRecord: Record<string, string> = {
-      'newKey1': 'value1',
-    };
+createSession(): void {
+  // 定义peer信息
+  const peerInfo: abilityConnectionManager.PeerInfo = {
+    deviceId: getRemoteDeviceId()!,
+    bundleName: 'com.example.myapplication',
+    moduleName: 'entry',
+    abilityName: 'EntryAbility',
+  };
+  const myRecord: Record<string, string> = {
+    'newKey1': 'value1',
+  };
 
-    // 定义连接选项
-    const connectOption: abilityConnectionManager.ConnectOptions = {
-      needSendData: true,
-      startOptions: abilityConnectionManager.StartOptionParams.START_IN_FOREGROUND,
-      parameters: myRecord
-    };
-    console.info(TAG + JSON.stringify(peerInfo))
-    console.info(TAG + JSON.stringify(connectOption))
-    let context = this.getUIContext().getHostContext();
-    try {
-      this.sessionId = abilityConnectionManager.createAbilityConnectionSession('collabTest', context, peerInfo, connectOption);
-      hilog.info(0x0000, 'testTag', 'createSession sessionId is', this.sessionId);
-      abilityConnectionManager.connect(this.sessionId).then((connectResult) => {
-        if (!connectResult.isConnected) {
-          hilog.info(0x0000, 'testTag', 'connect failed');
-          return;
-        }
-      }).catch(() => {
+  // 定义连接选项
+  const connectOption: abilityConnectionManager.ConnectOptions = {
+    needSendData: true,
+    startOptions: abilityConnectionManager.StartOptionParams.START_IN_FOREGROUND,
+    parameters: myRecord
+  };
+  console.info(TAG + JSON.stringify(peerInfo))
+  console.info(TAG + JSON.stringify(connectOption))
+  let context = this.getUIContext().getHostContext();
+  try {
+    this.sessionId = abilityConnectionManager.createAbilityConnectionSession('collabTest', context, peerInfo, connectOption);
+    hilog.info(0x0000, 'testTag', 'createSession sessionId is', this.sessionId);
+    abilityConnectionManager.connect(this.sessionId).then((connectResult) => {
+      if (!connectResult.isConnected) {
         hilog.error(0x0000, 'testTag', 'connect failed');
-      })
-    } catch (error) {
-      hilog.error(0x0000, 'testTag', error);
-    }
+        return;
+      }
+    }).catch(() => {
+      hilog.error(0x0000, 'testTag', 'connect failed');
+    })
+  } catch (error) {
+    hilog.error(0x0000, 'testTag', error);
   }
+}
 ```
 
 **2.设备B**
@@ -284,11 +284,7 @@ registerSessionEvent(sessionId: number) {
 
 应用连接成功后，开发者可在设备A或者设备B上调用sendMessage()方法给对端应用发送文本信息。
 
-```ts
-import { abilityConnectionManager } from '@kit.DistributedServiceKit';
-import { hilog } from '@kit.PerformanceAnalysisKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
+```typescript
 abilityConnectionManager.sendMessage(this.sessionId, 'message send success').then(() => {
   hilog.info(0x0000, 'testTag', 'sendMessage success');
 }).catch((error: BusinessError) => {
@@ -300,14 +296,7 @@ abilityConnectionManager.sendMessage(this.sessionId, 'message send success').the
 
 应用连接成功后，开发者可在设备A或者设备B上调用sendData()方法给对端应用发送字节数据。
 
-```ts
-import { abilityConnectionManager } from '@kit.DistributedServiceKit';
-import { hilog } from '@kit.PerformanceAnalysisKit';
-import { util } from '@kit.ArkTS';
-
-let textEncoder = util.TextEncoder.create("utf-8");
-const arrayBuffer  = textEncoder.encodeInto("data send success");
-
+```typescript
 abilityConnectionManager.sendData(this.sessionId, arrayBuffer.buffer).then(() => {
   hilog.info(0x0000, 'testTag', 'sendData success');
 }).catch(() => {
@@ -319,19 +308,18 @@ abilityConnectionManager.sendData(this.sessionId, arrayBuffer.buffer).then(() =>
 
 业务协同完毕后需及时结束协同状态。若是后续短期内还有协同需要，可调用disconnect()方法断开应用间的连接，保留sessionId，以便下次继续使用该sessionId进行连接。若是短期无需使用协同业务，可直接调用destroyAbilityConnectionSession()接口销毁会话，此时会自动断开连接。
 
-```ts
-import { abilityConnectionManager } from '@kit.DistributedServiceKit';
-import { hilog } from '@kit.PerformanceAnalysisKit';
+```typescript
+disconnectRemoteAbility(): void {
+  hilog.info(0x0000, 'testTag', 'disconnectRemoteAbility begin');
+  if (this.sessionId == -1) {
+    hilog.error(0x0000, 'testTag', 'Invalid session ID.');
+    return;
+  }
+  abilityConnectionManager.disconnect(this.sessionId);
 
-hilog.info(0x0000, 'testTag', 'disconnectRemoteAbility begin');
-if (this.sessionId == -1) {
-  hilog.info(0x0000, 'testTag', 'Invalid session ID.');
-return;
+  hilog.info(0x0000, 'testTag', 'destroyAbilityConnectionSession called');
+  abilityConnectionManager.destroyAbilityConnectionSession(this.sessionId);
 }
-abilityConnectionManager.disconnect(this.sessionId);
-
-hilog.info(0x0000, 'testTag', 'destroyAbilityConnectionSession called');
-abilityConnectionManager.destroyAbilityConnectionSession(this.sessionId);
 ```
 
 ### 调测验证
@@ -341,7 +329,7 @@ abilityConnectionManager.destroyAbilityConnectionSession(this.sessionId);
 1. 点击设备A应用的“连接”按钮，此时设备B上的应用被拉起。
 2. 点击设备A应用的“sendMessage”按钮，此时设备B上的应用会触发on()方法的回调，接收该字符串。
 3. 点击设备A应用的“sendData”按钮，此时设备B上的应用会触发on()方法的回调，接收该字节流。
-4. 点击设备A或设备B应用的“disconnect”按钮，此时双端会断开连接，触发connect()接口的回调，将断连信息上报给双端应用。
+4. 点击设备A或设备B应用的“disconnect”按钮，此时双端会断开连接，触发disconnect()接口的回调，将断连信息上报给双端应用。
 
 ## 常见问题
 

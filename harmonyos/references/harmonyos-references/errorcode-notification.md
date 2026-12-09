@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 通知错误码
 breadcrumb: API参考 > 应用服务 > Notification Kit（用户通知服务） > 错误码 > 通知错误码
 category: harmonyos-references
-scraped_at: 2026-10-01T07:40:28+08:00
-doc_updated_at: 2026-09-30
+scraped_at: 2026-12-09T12:44:03+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f93a50552903b248cbc4bcdb3f18f2bef7271709b9ce637006499b350af4e493
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-faqs-
 title: 如何处理ATC离线模型输出算子类型错误？
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > CANN Kit常见问题 > 如何处理ATC离线模型输出算子类型错误？
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:56+08:00
+scraped_at: 2026-12-09T12:38:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f26517c6be154eb8536bcfa372f9bb7279cec09a0932be95d79a79f74e898721
+content_hash: sha256:2b2474f2a0fe84b548f6054987e2a4196b3254016a5d6cca1c43a9614a3f3fc4
 ---
 
 Caffe网络中具有相同类型名但计算功能不同的层。比如DetectionOutput层，需要使用算子映射指明为FSRDetectionOutput、SSDDetectionOutput等检测算子类型，否则ATC生成离线模型会执行失败。为了避免出现错误，以下两种方案二选一即可。
@@ -15,4 +15,4 @@ Caffe网络中具有相同类型名但计算功能不同的层。比如Detection
 
   **图1** 输出算子类型修改前（左）和修改后（右）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/csIgZf0USfq3WQ21cFz_uA/zh-cn_image_0000002826633001.png?HW-CC-KV=V1&HW-CC-Date=20261201T092055Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78286BC0758D435128E12CFD842C8C1778F268076EF68E0CF4CE35B9FF3604B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/uiJ5UzcBT5-C3DjQRArDmA/zh-cn_image_0000002829708405.png?HW-CC-KV=V1&HW-CC-Date=20261209T043859Z&HW-CC-Expire=31536000000&HW-CC-Sign=A36DDBFD8DED860CF32E3148C5207DB3449FA527A167B4C8D21947EE67306EAB)

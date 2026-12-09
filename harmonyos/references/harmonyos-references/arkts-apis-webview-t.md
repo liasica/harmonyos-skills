@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Types
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Types
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:27+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:21d27e26693e0b82e673a5f732705e640df6acff4d035cc5552f99ea9006d5b8
 ---
 

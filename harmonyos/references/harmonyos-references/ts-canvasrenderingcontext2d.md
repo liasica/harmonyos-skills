@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-canvas
 title: CanvasRenderingContext2D
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > CanvasRenderingContext2D
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:71b51d09fec7457fa44e3678e1ed9ef864bd0dabf9804087cf90c368fdac09df
+scraped_at: 2026-12-09T12:40:40+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:854a2cce5c8ff8a45ccbeb0c3805898f7f6aeaa0d5cf2805bfccb14fbfcc10b6
 ---
 
 CanvasRenderingContext2D是Canvas组件的2D绘图上下文对象，用于在Canvas组件上进行自定义绘图。支持绘制形状（矩形、圆形、椭圆、路径等）、文本、图片、渐变、阴影等多种绘制类型，适用于数据可视化、游戏开发、图像编辑、自定义UI绘制等场景。通过该对象，开发者可以灵活控制绘制过程，实现复杂的2D图形效果。
@@ -109,7 +109,7 @@ struct LengthMetricsUnitDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/909y4zbFQS-wCLfZN80CJg/zh-cn_image_0000002826513835.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C716E7D597FB48D011BB58B6420498E564F9F3ABBC9799129FF47E98E85E890)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/RWopFaTaTeqVRRTzvNWqUg/zh-cn_image_0000002829749119.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=017F844AA580E584937886AF4E0B065E505BF8F02E81735AECF7F781B9FB6ED8)
 
 ## 属性
 
@@ -177,7 +177,7 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ccdGmCCwTUSU9-H0u44w3Q/zh-cn_image_0000002798153838.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2415368E92A5306A5F5180A16888DBB5EFDFAAB0FD2D5C26615BE9F973CA9DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/Y0AyPzu3S9ixKs9SVaTReQ/zh-cn_image_0000002801309266.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3EF4D0B74819D001E546F671E677855299BF6FC1C5CC0FA5CE6E0BCE880D73F)
 
 ## on('onAttach')13+
 
@@ -402,7 +402,7 @@ struct AttachDetachExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/_ObMULZnRZeeFB8pk9wnLw/zh-cn_image_0000002797993904.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B02E924C46B75EE0E63A1CA5778DF5579560BFF6EF00E1D3D1EAC87F4396102)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/FlnWmJqbRUW-7XUw129Uow/zh-cn_image_0000002801149322.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=B311726E587E92EBCDAF7D4B5856EAD4BE5C7D1B675B11AF8A07F8F4D2CC2069)
 
 ## startImageAnalyzer12+
 
@@ -534,7 +534,7 @@ struct ImageAnalyzerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_CUFOm30SnOs_3VqFVhLGw/zh-cn_image_0000002826633775.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC31557C633FACB265FDEB51CA6E01DA813125CDB1BC856FE92754E9BFBDF77C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/QSb-sukqQriFVpecmia4_Q/zh-cn_image_0000002829709175.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF6F1B0CDEF94812DF564BFE13A8B9B4C4E72E1F209B8ADD3941C4B0159331E)
 
 ## getContext2DFromDrawingContext23+
 
@@ -602,7 +602,7 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/OodVkMjiQ4e-JcGCQK1VSQ/zh-cn_image_0000002826513837.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=11708122AE10CCB920551697CB6D02AEF4E33C37004CA6A98354E235963D5FA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/a9POAQjrT_iyDBQDlaiXyw/zh-cn_image_0000002829749121.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=610878CD57B7777654D2A833F9D302261388753CBBEC0D525036AFB6C9A7C182)
 
 ## RenderingContextOptions23+
 
@@ -697,7 +697,7 @@ struct WidthExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/-L1fmosqSw2tIfUAIZ1bEA/zh-cn_image_0000002798153840.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4EA6C52F250CF85E32AB1FF712A3333AC1D11BE73570DC4E312831A7C3ECF7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/AfXOvlv5SFep8Q8ROen4dw/zh-cn_image_0000002801309268.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C72BB860A238330A3EF923FF4638CA786DACA98ED4451E78F24A68BCF12BA32)
 
 ### 示例2（height属性用法）
 
@@ -726,7 +726,7 @@ struct HeightExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/HivkUgyNS9qfHiBN5pjaPg/zh-cn_image_0000002797993906.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=01845143C776A5E346F9934ABF5C5BF0EB0EAD0B175E83D3BD2768AFA1663945)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Fa42mP8_THCwQ_1GQCE8Xw/zh-cn_image_0000002801149324.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BD5F5FF3A109EF17C810725142BB54B34DCBF22603C1A7C92BE32409A6F19B8)
 
 ### 示例3（canvas属性用法）
 
@@ -770,4 +770,4 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Mky-LdJGRXqVA73O0eKKzw/zh-cn_image_0000002826633777.png?HW-CC-KV=V1&HW-CC-Date=20261201T092247Z&HW-CC-Expire=31536000000&HW-CC-Sign=122D7332BEB4244C20EB1078A6DE5A56AF32A31E4B9F7CD65FBFEB6735CDD261)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/rEVOHORHSk-bYFqUiR8-1Q/zh-cn_image_0000002829709177.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA1D62ABE1FB03B5731BBC52D2B92CB8EC9085490B674D814223E6E3B6EA8A07)

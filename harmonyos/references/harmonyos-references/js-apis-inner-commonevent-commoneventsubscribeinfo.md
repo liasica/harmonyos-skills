@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: CommonEventSubscribeInfo
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 进程线程通信 > commonEvent > CommonEventSubscribeInfo
 category: harmonyos-references
-scraped_at: 2026-11-14T08:51:59+08:00
-doc_updated_at: 2026-11-13
+scraped_at: 2026-12-09T12:42:20+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1ed20a6ebb5ff6602ffebdd921dc525f40e03f1454a7bb1b4271c1964b03a0b1
 ---
 

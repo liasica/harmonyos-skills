@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 关系型数据库错误码
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > 错误码 > 关系型数据库错误码
 category: harmonyos-references
-scraped_at: 2026-09-24T06:52:00+08:00
-doc_updated_at: 2026-09-23
+scraped_at: 2026-12-09T12:40:05+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:4d0b98da4b5ef8afca1c974b23c24b2d54c3fb65e95e2046f5b7e8edaea66414
 ---
 

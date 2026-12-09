@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-aaid
 title: AAID（应用匿名标识符）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > AAID（应用匿名标识符）
 category: harmonyos-references
-scraped_at: 2026-10-15T07:12:42+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:44:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:7d3eb90a98cf965fa73d8f8f3bd9f6775519dbc6a9c85d61e8a00eb83a48bf6e
 ---
 

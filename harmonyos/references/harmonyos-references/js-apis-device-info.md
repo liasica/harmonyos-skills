@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.deviceInfo (设备信息)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.deviceInfo (设备信息)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:53+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:17+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3f7ed8d7babc2154c38575d584005ac8310e522f51772b032329112c57a54cef
 ---
 

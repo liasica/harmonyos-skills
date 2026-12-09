@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 语法错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 语法错误码
 category: harmonyos-guides
-scraped_at: 2026-11-04T08:31:51+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:82476311687d63226903cb679985ddbd9fb3e415fdd0c03a3a4799840cc234ac
+scraped_at: 2026-12-09T12:39:37+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:68fa7a4483bd6a423da821e73fded9d01efd089167d423ac24404a1b2b6ecd7c
 ---
 
 ## 00305001 ArkTS语法检查报错
@@ -170,7 +170,7 @@ YYY文件中tag标签存在不符合要求的字符。
 
 **处理步骤**
 
-确保tag标签以字母或数字开头，长度不超过60个字符，只能由字母、数字、句点（.）、中划线（-）、下划线（\_）组成，且不能配置为'latest'。
+确保tag标签以字母或数字开头，长度不超过60个字符，只能由字母、数字、句点（.）、中划线（-）、下划线（\_）组成，且不能配置为latest。
 
 ## 00305014 出现了“未知类型”错误
 

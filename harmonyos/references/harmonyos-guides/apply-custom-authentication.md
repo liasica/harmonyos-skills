@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/apply-custom-
 title: 切换自定义认证
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 切换自定义认证
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:49+08:00
+scraped_at: 2026-12-09T12:37:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e7a12c24ce9e615401d313255f33960b8e0b5c46fc2c47a692685808db271736
+content_hash: sha256:6e0146477b88260077a3130fa6181b267362ff47667972debc383d7cb23b30e3
 ---
 
 若开发者定义了自定义认证方式，则用户进行生物认证失败点击导航按钮时，统一用户认证框架会结束系统认证流程并通知调用者拉起自定义认证界面。
@@ -16,7 +16,7 @@ content_hash: sha256:e7a12c24ce9e615401d313255f33960b8e0b5c46fc2c47a692685808db2
 
 当用户点击该按钮，发起认证的业务应用便会收到统一用户认证框架返回的一个特殊认证结果，提示业务系统认证结束，需要拉起业务自定义的认证界面。这样，用户在点击“使用支付密码”按钮后，便会看到系统认证控件消失，显示出业务自定义的支付密码认证界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/WH94KFxASiGYgeQI3hXRgQ/zh-cn_image_0000002797992122.png?HW-CC-KV=V1&HW-CC-Date=20261201T091948Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D430E9F53AA53D9038D7B43BE3CD867C0B09756232CC80B4010214E68E82240)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/HD6qABWVQxOj0qHFWsXluA/zh-cn_image_0000002801147516.png?HW-CC-KV=V1&HW-CC-Date=20261209T043759Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC72EA52FABDCB447BFBAC09DC871BEEB51F879E8E581016930A6C9E1DE6389F)
 
 如图所示，框选区域为WidgetParam.navigationButtonText字段。开发者可配置此字段，引导用户从生物认证切换到应用自定义的业务密码认证。
 

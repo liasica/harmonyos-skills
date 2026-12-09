@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit-s
 title: HiAI_SingleOpExecutorFusedConvolutionActivationParam
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 头文件和结构体 > 结构体 > HiAI_SingleOpExecutorFusedConvolutionActivationParam
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:10+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:16+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e0d9a7aa497adeed07c18bb08eea1a362ec3688e48d568fa0cefe63bfa0f40dd
 ---
 

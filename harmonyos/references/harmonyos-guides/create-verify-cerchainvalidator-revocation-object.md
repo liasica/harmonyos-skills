@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-verify
 title: 证书链在线校验证书吊销状态
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书算法库框架 > 证书链在线校验证书吊销状态
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:42+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:4fb17fb5a2280bec1be70b13900554ac41aade44b568650d351254a407deba10
+scraped_at: 2026-12-09T12:37:53+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:53ef6f695a1052434d20ee474c0564b0259c6c6c3065646ad1c7097cafa5a89c
 ---
 
 ## 本地证书链吊销状态校验时仅校验终端实体证书
@@ -19,11 +19,11 @@ content_hash: sha256:4fb17fb5a2280bec1be70b13900554ac41aade44b568650d351254a407d
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 调用[cert.createX509CertChain](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11)创建证书链对象。
-3. 调用[cert.createX509Cert](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建X.509证书对象。
-4. 调用[cert.createX509CRL](../harmonyos-references/js-apis-cert.md#certcreatex509crl11)创建X.509证书吊销列表对象。
+2. 调用[cert.createX509CertChain()](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11)创建证书链对象。
+3. 调用[cert.createX509Cert()](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建X.509证书对象。
+4. 调用[cert.createX509CRL()](../harmonyos-references/js-apis-cert.md#certcreatex509crl11)创建X.509证书吊销列表对象。
 5. 构造[cert.CertChainValidationParameters](../harmonyos-references/js-apis-cert.md#certchainvalidationparameters11)证书链校验参数对象。
-6. 调用[x509CertChain.validate](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
+6. 调用[x509CertChain.validate()](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
 
 本地仅校验终端实体证书的吊销状态示例：
 
@@ -130,10 +130,10 @@ async function doTestLeafCertCrlCheck() {
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 调用[cert.createX509CertChain](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11)创建证书链对象。
-3. 调用[cert.createX509Cert](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建X.509证书对象。
+2. 调用[cert.createX509CertChain()](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11)创建证书链对象。
+3. 调用[cert.createX509Cert()](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建X.509证书对象。
 4. 构造[cert.CertChainValidationParameters](../harmonyos-references/js-apis-cert.md#certchainvalidationparameters11)证书链校验参数。
-5. 调用[x509CertChain.validate](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
+5. 调用[x509CertChain.validate()](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
 
 **说明** 
 
@@ -226,10 +226,10 @@ async function doTestCaCheck() {
    ```ts
    import { cert } from '@kit.DeviceCertificateKit';
    ```
-2. 调用[cert.createX509CertChain](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11-2)创建证书链对象。
-3. 调用[cert.createX509Cert](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建X.509证书对象。
+2. 调用[cert.createX509CertChain()](../harmonyos-references/js-apis-cert.md#certcreatex509certchain11-2)创建证书链对象。
+3. 调用[cert.createX509Cert()](../harmonyos-references/js-apis-cert.md#certcreatex509cert)创建X.509证书对象。
 4. 构造cert.CertChainValidationParameters证书链校验参数，配置revocationCheckParam为RevocationCheckOptions.REVOCATION\_CHECK\_OPTION\_IGNORE\_NETWORK\_ERROR，以忽略网络不可达的情况。
-5. 调用[certChain.validate](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
+5. 调用[certChain.validate()](../harmonyos-references/js-apis-cert.md#validate11)，传入证书链校验参数，进行证书链校验。
 
 在线CRL检查忽略网络不可达异常示例：
 

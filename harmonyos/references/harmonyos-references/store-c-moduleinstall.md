@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-c-m
 title: ModuleInstall
 breadcrumb: API参考 > 应用服务 > AppGallery Kit（应用市场服务） > C API > 模块 > ModuleInstall
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:13+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:45+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0d1edfa5bb983641e59d0605c409fc237e92410642ef2d22810d6613775df9c7
 ---
 

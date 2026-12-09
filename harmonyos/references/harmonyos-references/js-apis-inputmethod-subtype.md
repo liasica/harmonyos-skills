@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: "@ohos.InputMethodSubtype (输入法子类型)"
 breadcrumb: API参考 > 应用框架 > IME Kit（输入法开发服务） > ArkTS API > @ohos.InputMethodSubtype (输入法子类型)
 category: harmonyos-references
-scraped_at: 2026-10-22T07:08:35+08:00
-doc_updated_at: 2026-10-21
+scraped_at: 2026-12-09T12:41:31+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:532abdf9c26405a661380a3f06ad5632b76a3dae70be0fb464e1aba1606ef77d
 ---
 

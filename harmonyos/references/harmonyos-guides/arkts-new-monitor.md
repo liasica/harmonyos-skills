@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-mon
 title: "@Monitor装饰器：状态变量修改异步监听"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理数据对象的状态 > @Monitor装饰器：状态变量修改异步监听
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:12+08:00
+scraped_at: 2026-12-09T12:37:28+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:0100a78de1a5993501f3c674d0c59cb97f9b6b71d83c1d8bcb58534eda8e21c8
+content_hash: sha256:c8b4857fc2d834ed68dd94f47f35f4960596c87fa4de0432dddea5d0a7267eda
 ---
 
 为了增强状态管理框架对状态变量变化的监听能力，开发者可以使用[@Monitor](../harmonyos-references/ts-state-management-monitor.md#monitor)装饰器对状态变量进行监听。
@@ -103,7 +103,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Fk-T1bw9T_6xvkBBWi3oZg/zh-cn_image_0000002826510969.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1E8CA589F8D7B4C45E1EBA81AF4C2B36ED3FC664678372C0DFDFC28B4DCC33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/oc4tN6SmRj2iJACihO7O_w/zh-cn_image_0000002829746247.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8AE68E855F201C766306A3646FDD727D31D29EA568EB9546FC9BDB95B3706F8)
 
 上述代码中，点击"change info name"更改info中的name属性或点击"change info age"更改age时，均会触发info注册的@Watch回调。点击"change numArr[2]"更改numArr中的第3个元素或点击"change numArr[3]"更改第4个元素时，均会触发numArr注册的@Watch回调。在这两个回调中，由于无法获取数据更改前的值，在业务逻辑更加复杂的场景下，无法准确知道是哪一个属性或元素发生了改变从而触发了@Watch事件，这不便于开发者对变量的更改进行准确监听。因此推出@Monitor装饰器实现对对象、数组中某一单个属性或数组项变化的监听，并且能够获取到变化之前的值。
 
@@ -198,7 +198,7 @@ IMonitor类型、IMonitorValue<T>类型以及MonitorDecoratorOptions的接口说
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/LdwdMQd0TiCmuVbwjgiXCA/zh-cn_image_0000002798150972.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1D86D45A8E7D008DD799E4111D99B7C13E427586A27AD655252D30388949F95)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/v3vRiUNMRq-2snN8QBcqeQ/zh-cn_image_0000002801306392.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1363FAE4AAD1478A2443F35FCD75A88581163B8E2271D12AB7EA7C3E062C870)
 * @Monitor监听的状态变量为类对象时，仅能监听对象整体的变化。监听类属性的变化需要类属性被@Trace装饰。
 
   ```typescript
@@ -252,7 +252,7 @@ IMonitor类型、IMonitorValue<T>类型以及MonitorDecoratorOptions的接口说
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/LaLCQKltR6eEomlps3I5Jw/zh-cn_image_0000002797991042.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7DA08E45EFCD986EBA4D7A1E5AC74AD590590E1F67AD4AEAEB68F1743C6FAC0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QCbk8COpSS-3dS2t2lfQFQ/zh-cn_image_0000002801146450.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1878E5DB5A83BB89A2769C504C1B4D3C9EE948A1EC86153E6F12D8367365D7D)
 
 ### 在@ObservedV2装饰的类中使用@Monitor
 
@@ -331,7 +331,7 @@ IMonitor类型、IMonitorValue<T>类型以及MonitorDecoratorOptions的接口说
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-osR-VnqT762cmrY3cHTVA/zh-cn_image_0000002826630913.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=48B36D1CD53D0CA74FD339457AE8B71E5D019CC86965611F71C69AA2911D66CD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/XJKrYysOR9CxEMZT2H6Q0g/zh-cn_image_0000002829706305.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C175FA04B852B2F5598A3C623D844669C3C829006B54A36E9B5F14BCA30AB88)
 * @Monitor可以监听深层属性的变化，该深层属性需要被@Trace装饰。
 
   ```typescript
@@ -372,7 +372,7 @@ IMonitor类型、IMonitorValue<T>类型以及MonitorDecoratorOptions的接口说
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/UpQo6UnFTT-sZPrw8Fziag/zh-cn_image_0000002826510971.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=444D2B72D68713C593D20E657C78D476A5D348AA3899511DDA864A58B4269D72)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/NOF-TN32QrivuC39x_fR1Q/zh-cn_image_0000002829746249.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEC019F81A0B2EBFD1AEC6CD5287792D5453359109E6D4217AE0437B6080C404)
 * 在继承类场景下，可以在继承链中对同一个属性进行多次监听。
 
   ```typescript
@@ -425,7 +425,7 @@ IMonitor类型、IMonitorValue<T>类型以及MonitorDecoratorOptions的接口说
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/7Jd38yUmTcqh6IK4EePytw/zh-cn_image_0000002798150974.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=F67BE840AC40D7B83214C27189AD263E83ED2BB5C763AF869C6ED543E420E384)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/xrkbxSjLQP2q7ZAUsr1JYQ/zh-cn_image_0000002801306394.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=501449E5FA3645235B118D7A24E244561335B3E1BEB07DE8B6C84CA670500261)
 
 ### 通用监听能力
 
@@ -544,7 +544,7 @@ IMonitor类型、IMonitorValue<T>类型以及MonitorDecoratorOptions的接口说
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/Lop4J8zTReaVWEjwswTEoQ/zh-cn_image_0000002797991044.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=C52D135E32AA7F738896C16F0545B54099429F0A1CF4E9F10D1D1DD8F3B6761E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/AZbEJiycR4iSgTaRtZEm9w/zh-cn_image_0000002801146452.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=3145E851A1EAB1D6D9B6F4783C99CCF69220865EC5D262022E17AF9D5BEC4601)
 * 对象整体改变，但监听的属性不变时，不触发@Monitor回调。
 
   下面的示例按照Step1-Step2-Step3的顺序点击，表现为代码注释中的行为。
@@ -617,7 +617,7 @@ IMonitor类型、IMonitorValue<T>类型以及MonitorDecoratorOptions的接口说
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/IoJWIP_9QRW0EdbA34Fl6g/zh-cn_image_0000002826630915.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=295A358C76E03CF7D1D6117DDCA0705CCD37F77A6109E50062B826A95DE5F748)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/jUksVKt4THGGhkuaQWNAUg/zh-cn_image_0000002829706307.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E805FB17F75F94F3017BF88413227170A5D48477A8D8CE8E6762D1EA7E9C078)
 * 在一次事件中多次改变被@Monitor监听的属性，以最后一次修改为准。
 
   ```typescript
@@ -664,7 +664,7 @@ IMonitor类型、IMonitorValue<T>类型以及MonitorDecoratorOptions的接口说
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/pPqB3j0OQjC5sRgampPvzA/zh-cn_image_0000002826510973.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2BCC994E848677990CE31FB6CFB40A88479E9B1E9C81BDF9651A339F059329C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/CtzLTbNMTJmtXlYqJ4_xrg/zh-cn_image_0000002829746251.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=E217609A7AE60859179A6CE45788A446045FB14C39F2FA101B94E7CEB5A250E5)
 
 在点击按钮"change count to 1000"后，会触发一次onCountChange方法，并输出日志"count change from 0 to 1000"。在点击按钮"change count to 0 then to 1000"后，由于事件前后属性count的值并没有改变，都为1000，所以不触发onCountChange方法。
 
@@ -746,7 +746,7 @@ struct MonitorWildcardObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/h3lhURU9SDyR52P_BKt4kQ/zh-cn_image_0000002798150976.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=E649D556FBD14B07D3A48028271BDEDC21A16A33BEF59450A9EFB3C807FAE44D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/_c2seX8OSUe-_-evRQS13g/zh-cn_image_0000002801306396.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BFE6D85B2309049D57A4CE049092977C6C19D56B6FB5B0B2116755B364DB6E0)
 
 ### 使用通配符监听嵌套对象属性变化
 
@@ -847,7 +847,7 @@ struct MonitorWildcardNestedObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ao9iOWmRTu6idiYzvGebqw/zh-cn_image_0000002797991046.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=3301BDADA67D2DB11F61258ACEB53F4AF24119A4BD500A85753418F9BE31190F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/blosUF_uQJiIr_DZmLMO2A/zh-cn_image_0000002801146454.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2190904AA1423B5A3A133AC9397C0C9EA7FF0C4F4E2B6F2AB5DF3C1A137B260A)
 
 当使用配置项的@Monitor监听的变量在可访问和不可访问之间切换时，都会触发@Monitor回调。
 
@@ -999,7 +999,7 @@ struct MonitorWildcardArray {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/GynU4aHZSOuZDCgvsu8oGQ/zh-cn_image_0000002826630917.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=D383E36B5711B1C04268ACAE7153EAD1E66AC9DEEAE1688A578B05DC6C02EA39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/kSA0fO8RQDG0BJRl8_aqYQ/zh-cn_image_0000002829706309.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=67F8CC59AE4F0AB89A808EC7F239AE859A8E2AA1A95B87AF09B00D7C750CB789)
 
 ### 使用通配符监听Date对象的变化
 
@@ -1068,7 +1068,7 @@ struct MonitorWildcardDate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/ZuSxdPodQ3KO1Pzc5ujWyw/zh-cn_image_0000002826510975.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=19BFAB442B643CB448392957D62529BD40D1844961CC4A4392F0671158F117F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/UIki-lvGSN2fG6_MwBxNIA/zh-cn_image_0000002829746253.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B1A6F242AB7EA85E611A0E9CD47CD4CC25D271382ADE6EFD61B6B67ABEB870E)
 
 ### 使用通配符监听Map对象的变化
 
@@ -1188,7 +1188,7 @@ struct MonitorWildcardMap {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ElHLZbGiQ5elkmIJY3SSfQ/zh-cn_image_0000002798150978.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B185E58AA2CE1E6AA22F2DFAE4C5868B52C868D150C2F699BDFAAB3906E05DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/w2tLV6iCRg6lLWpGji2EAw/zh-cn_image_0000002801306398.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B61B7796D365A4ECF3F4F56B6464515806AEB7881F56FCAF49D4584177F9974)
 
 ### 使用通配符监听Set对象的变化
 
@@ -1281,7 +1281,7 @@ struct MonitorWildcardSet {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/SQMcAVhdQTmgc5-T2GN_JQ/zh-cn_image_0000002797991048.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=37297B8D514DEC104A8EC047A86874671730CF52D8DE76679C48DE938C058BBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/KLBj8ydlSSCAkrhHzzW4Fw/zh-cn_image_0000002801146456.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=81940AC31FAD3803F08CD5BEE3E1C5AFB6765F758DE384E00B3A3D7E78A8FFCD)
 
 ## 限制条件
 
@@ -1326,7 +1326,7 @@ struct MonitorWildcardSet {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/YyZJDKyVQTmYPGUDRkryOQ/zh-cn_image_0000002826630919.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E51DD1B9B16494B5566B46D96EFD4E4ED3459C20C7E34D363EAA527F77AD075)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kTjvkWVPTw6qQHd6SjqvKg/zh-cn_image_0000002829706311.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=250B4B99F2746F2A145A319C25E9C3C49434EE330BE39D6764A998C975247F41)
 * 当@Monitor传入多个路径参数时，以参数的全拼接结果判断是否重复监听。全拼接时会在参数间加空格，以区分不同参数。例如，'ab', 'c'的全拼接结果为'ab c'，'a', 'bc'的全拼接结果为'a bc'，二者全拼接不相等。以下示例中，Monitor 1、Monitor 2与Monitor 3都监听了name属性的变化。由于Monitor 2与Monitor 3的入参全拼接相等（都为'name position'），因此Monitor 2不生效，仅Monitor 3生效。当name属性变化时，将同时触发onNameAgeChange与onNamePositionChangeDuplicate方法。但请注意，Monitor 2与Monitor 3的写法仍然被视作在一个类中对同一个属性进行多次@Monitor的监听，这是不建议的。
 
   ```typescript
@@ -1383,7 +1383,7 @@ struct MonitorWildcardSet {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/oWWJhQAORRO52n7t2vrK9w/zh-cn_image_0000002826510977.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9166CE6E92A15CCCB6CFC20DB33249042FF9930C82BE7ADDE7EC5C62B1CFE6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/sCwyB0jJRsKEWFh5vhCIxQ/zh-cn_image_0000002829746255.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A302BBD425807A39762B0C303DF3769268740DDD93C86199E203556EDF089D)
 * @Monitor的参数需要为监听属性名的字符串，仅可以使用字符串字面量、const常量、enum枚举值作为参数。如果使用变量作为参数，仅会监听@Monitor初始化时，变量值所对应的属性。当更改变量时，@Monitor无法实时改变监听的属性，即@Monitor监听的目标属性从初始化时便已经确定，无法动态更改。不建议开发者使用变量作为@Monitor的参数进行初始化。
 
   ```typescript
@@ -1481,7 +1481,7 @@ struct MonitorWildcardSet {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vMpGrnJOQYClSVAEZGlWJg/zh-cn_image_0000002798150980.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=33E59CC2D7CE7BB5FC15BC681BD9D683903F1366BD028F58D43F2E8AA66E42F5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9PF6lMDJR9CcHrEJGYGKjg/zh-cn_image_0000002801306400.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DB5E04F27DCE9B9533CB517BF5D6A176F105908DB9D3EB1635263D8325A2653)
 * 建议开发者避免在@Monitor中再次更改被监听的属性，这会导致无限循环。
 
   ```ts
@@ -1681,7 +1681,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/EV3dh0EnTnyZ3zaUkwmauA/zh-cn_image_0000002797991050.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8D5E59BC2B120946332105C21833750E5B7CF86F1F92C184C5E65E6DFF4E99F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/AjXp-PShRjCmSaXdTH6MNQ/zh-cn_image_0000002801146458.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=112313C25E88AB97D37E628AD34685C82538343A4A92E15A1976875816884025)
 
 ## 常见问题
 
@@ -1775,7 +1775,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/2_yMSiD7Skq6pcfrGGnstQ/zh-cn_image_0000002826630921.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE5392B0C3EC073C682CE555B81DA7D9576E4F2A207E0EEBBB58E957A54DBC81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/OtxsTDdzRm-ZTe0wrMWMww/zh-cn_image_0000002829706313.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=6809DEC22B875DD5C7E21BE826CA2D34A223B4880624F910A2DC1D09BAA6448E)
 
 在上面的例子中，可以通过创建和销毁Child组件来观察定义在自定义组件中的@Monitor的生效和失效时机。推荐按如下顺序进行操作：
 
@@ -1833,7 +1833,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/WbPvejQxTmOv0ATd3bYKUA/zh-cn_image_0000002826510979.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D5DCA940ECAB00A1F3E629128C5AF63B7CC329CC9572F0189CDB8F0E0D25B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/I9fwyYzKQrONPpJ9kSUH_g/zh-cn_image_0000002829746257.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2A4FB59C59D500353A7AE902C56B8CC884EFB0B45E86E42F5EE21C3326C5A8)
 
 上面的例子中，@Monitor会在info创建完成后生效，这个时机晚于类的constructor，早于自定义组件的aboutToAppear。当界面加载完成后，点击“change message”，修改message变量。此时日志输出信息如下：
 
@@ -1935,7 +1935,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/j2LFB8qKR_aRbJXhdhFRZw/zh-cn_image_0000002798150982.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=A862787730DF43E5DB0E79FD0B7583D6110F2E78C6E6BA4F49BC982B2D82CE13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/lNh6ie5iQ1eyF2NKTzVb-Q/zh-cn_image_0000002801306402.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EA6FCB154D9EB837F1B92655CE6C0B4544FCED93FB5720A7032883FB60E33DF)
 
 在上面的例子中，当点击“change showFlag”切换if组件的条件时，Child组件会被销毁。此时，点击“change number”修改age的值时，可以通过日志观察到InfoWrapper中定义的@Monitor回调仍然被触发了。这是因为此时自定义组件Child虽然执行了aboutToDisappear，但是其成员变量infoWrapper还没有被立刻回收，当变量发生变化时，依然能够调用到infoWrapper中定义的onInfoAgeChange方法，所以从现象上看@Monitor回调仍会被触发。
 
@@ -2033,7 +2033,7 @@ struct Index {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/wysfCQtbRjO5uQDfJ3E5dA/zh-cn_image_0000002797991052.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=56894CFE5DF19DEFBC18699D5C3212785E55C649842B86F100B019B181B3A94D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/4esShQRPSMS4Zkcmg79-Ag/zh-cn_image_0000002801146460.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADF798C23AAE392A52DB51C18FB629EE8BB772AFA32BFE4BF6B2AE3DEF4248E9)
 2. 主动置空监听的对象。当自定义组件即将销毁时，主动置空@Monitor的监听目标，这样@Monitor无法再监听原监听目标的变化，达到取消@Monitor监听的效果。
 
    ```typescript
@@ -2126,7 +2126,7 @@ struct Index {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/JKayeByoRPu3923hpEUOKQ/zh-cn_image_0000002826630923.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=061BC596EADA0B6975F89ACF624A81577E62377569205B3F0DF98655075F3FB5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/6s-sK7ewTuaj7Yt5qgzfjA/zh-cn_image_0000002829706315.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E683414D3D4E24C991488214ADEE5D21A4F020881FA71976200AFB4265718F0)
 
 ### 正确设置@Monitor入参
 
@@ -2171,7 +2171,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/kBwUNJ5tQN2uKZlu9Te9hw/zh-cn_image_0000002826510981.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=89BFC54FB0643A2B7EEE7E8202B728301F297B219E7CFD9FFBD97B0FC36897EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ljYX2SoRSRS0D5Ufm9xf9Q/zh-cn_image_0000002829746259.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=F814B8DFA406D918546554E5112C9B73053E1602D61A6BCA6553C57520F15A52)
 
 上面的代码中，当点击按钮同时更改状态变量age和非状态变量name时，会输出以下日志：
 
@@ -2228,7 +2228,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/GmZnE5BCTiWurV_8tMdC1A/zh-cn_image_0000002798150984.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BF86B34AB8CCCE2320943CF40395C796255A3E92B930F4E866F0CD93780B72A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/JicoBUKSSzOq6zPJoB4geg/zh-cn_image_0000002801306404.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B527FD3B414E0D82115EBA8815292DE6AF7F69619811356C6D9C406C9578A21)
 
 【反例2】
 
@@ -2313,7 +2313,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/42euBDvBQQ2jWeJvkiTN_g/zh-cn_image_0000002797991054.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D7448691B1728A9A5D5B4C2CDB3C0DF956FBA421C179C96FDF4C57E75045401)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/8rfK3nB8Q6W1-TtGBqkt-A/zh-cn_image_0000002801146462.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=7567AD7657A121273A0C536CF8194DEC09EF246FD3D23B012C1546C0765EF27C)
 
 或直接监听状态变量本身：
 
@@ -2349,7 +2349,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/U-5HJugsSm2jx386uh4u7A/zh-cn_image_0000002826630925.png?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=39A41E28C6C91370E69672E630EDF66A80B098D46A35CAC6F77914C1B731B2AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/PAys7wVdSD2xbZMUEh4hgg/zh-cn_image_0000002829706317.png?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=F161A30036B52E8F8AE007B0A600E226B85C4F3B71F6A4A267DA28D1F1592A34)
 
 ### 无法监听变量从可访问变为不可访问和从不可访问变为可访问
 
@@ -2411,4 +2411,4 @@ struct Page {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/mXm0N9WrSvC163fqeXP7yg/zh-cn_image_0000002826510983.gif?HW-CC-KV=V1&HW-CC-Date=20261201T091912Z&HW-CC-Expire=31536000000&HW-CC-Sign=07919F7954C6EB281A21F5A669B990C78650695BAFB4A286F3D71F4C6C2A7747)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/9DL2EnBVRJ6lbFr9BeZwDg/zh-cn_image_0000002829746261.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF02194A02544A81BDDF86327AD9B2A0C04E9BF0C88643287578578009081005)

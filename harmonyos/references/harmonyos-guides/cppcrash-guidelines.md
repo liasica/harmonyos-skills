@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cppcrash-guid
 title: Cpp Crash（进程崩溃）检测
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 故障检测 > 崩溃检测 > Cpp Crash（进程崩溃）检测
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:01+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:b9dbd62acce00e48ad84504918bf659991672b91d12a5eed975956a274eb6ebb
+scraped_at: 2026-12-09T12:38:11+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:e93ef16689001878ace857da0a26d51b8126a8a30a876e6e3cd787675ea4b7ae
 ---
 
 ## 简介
 
-进程发生崩溃后，系统首先感知到崩溃，然后抓取崩溃相关的信息，最后生成崩溃日志并上报崩溃事件，为开发者提供详细的维测日志以辅助故障定位。本文分为基本概念、实现原理、约束与限制、日志获取、日志规格五个小节介绍系统提供的CppCrash检测方法。开发者如果想进一步了解如何分析CppCrash问题，请参见[CppCrash类问题分析方法](../best-practices/bpta-stability-app-crash-cpp-way.md)。
+进程发生崩溃后，系统首先感知到崩溃，然后抓取崩溃相关的信息，最后生成崩溃日志并上报崩溃事件，为开发者提供详细的维测日志以辅助故障定位。本文分为基本概念、实现原理、约束与限制、日志获取、日志规格、CppCrash聚类、不同采集方式下日志规格差异、常见问题八个小节介绍系统提供的CppCrash检测方法。开发者如果想进一步了解如何分析CppCrash问题，请参见[CppCrash类问题分析方法](../best-practices/bpta-stability-app-crash-cpp-way.md)。
 
 ## 基本概念
 
@@ -147,7 +147,7 @@ SIGSEGV是一种信号，它表示进程试图访问一个不属于它的内存�
 
 * 不建议进程自己注册信号处理函数，进程崩溃后可能会延迟退出，当处理时间超过5s可能会导致进程无响应问题上报。
 * “/data/log/faultlog/faultlogger”目录下同一进程/应用最多保存10份cppcrash日志，日志数量超限时会从最早生成该进程/应用的cppcrash日志开始删除直至数量不超限。建议开发者在开发调试阶段及时查看cppcrash日志，避免因cppcrash日志被删除而无法获取崩溃信息。
-* 上述崩溃信号和35、38、42信号已经被系统注册信号处理函数，建议应用不要对这些信号注册信号处理函数，如果应用注册了可能会造成系统检测能力失效。
+* 上述崩溃信号以及35、38、42信号已被系统注册使用，应用注册这些信号可能会造成系统检测能力失效，不建议应用注册使用这些信号。
 * 异步线程栈跟踪维测功能默认仅在ARM 64位系统中开启。对于**API version 22**之前版本，**三方和系统应用**通过[libuv](../harmonyos-references/libuv.md)和[ffrt](../harmonyos-references/capi-ffrt.md)提交异步任务仅debug版本默认开启。对于**API version 22**及之后版本，**三方应用**通过libuv提交异步任务debug和release版本均默认开启，**三方和系统应用**通过ffrt提交异步任务仅debug版本默认开启。崩溃日志规格请参见[异步线程栈跟踪故障场景日志规格](cppcrash-guidelines.md#异步线程栈跟踪故障场景日志规格)。
 
 ## 日志获取
@@ -569,7 +569,7 @@ pstate:0000000060001000 esr:0000000000000000
 
 原理示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/wPXqdV-mRhSnA3oqkohrBw/zh-cn_image_0000002826512149.png?HW-CC-KV=V1&HW-CC-Date=20261201T092000Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CDED99329FAF5BB3C5060B4FE79ABEE5D17A3140F6924CB9D08812D7A38801)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/dPwe-SJRRkuiLF1qy90fdQ/zh-cn_image_0000002829747427.png?HW-CC-KV=V1&HW-CC-Date=20261209T043809Z&HW-CC-Expire=31536000000&HW-CC-Sign=1849B0620F9886E9721A19A3470EA32521ACF583FD81FCD78F7E0C33009CA779)
 
 1. 提交线程搜集自身的调用栈信息，保存至进程特定区域内存的异步栈表中。
 2. 记录保存后，异步栈表返回唯一标识stackId。

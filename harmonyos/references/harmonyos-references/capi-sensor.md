@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-sens
 title: Sensor
 breadcrumb: API参考 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > C API > 模块 > Sensor
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:38+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:39+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:aafd2099efbed1cf22f664b11714b7b210817b2e7d63f8c679a30ba34f8f6eae
 ---
 

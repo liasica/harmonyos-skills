@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/changelogs-
 title: OS平台API行为的变更
 breadcrumb: 版本说明 > 更多版本 > 6.0.0(20) > OS平台能力 > OS平台行为变更说明 > 6.0.0(20) Beta2引入的行为变更 > OS平台API行为的变更
 category: harmonyos-releases
-scraped_at: 2026-12-01T17:18:05+08:00
+scraped_at: 2026-12-09T12:36:30+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:5ac68bcd3893af55c99a36125011fdceeba975b4b2c4a4c8829e06aa19bb0c00
+content_hash: sha256:ffc0a9ad73757b63a47665c5dcff2b2f68530908d7f83b490c4663093f6d75f1
 ---
 
 ## Ability Kit
@@ -372,7 +372,7 @@ CanvasRenderingContext2D和OffscreenCanvasRenderingContext2D的font接口。
 
 保存控件系统提示弹框：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/aM2uhauQQ56NR2RW8LYJIw/zh-cn_image_0000002394557509.png?HW-CC-KV=V1&HW-CC-Date=20261201T091805Z&HW-CC-Expire=31536000000&HW-CC-Sign=8268A3BFD3F4228DF5997B4D012C00E7A0F7B7234FF4F3E11C9FCEA650FA545C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/8F9lWjm_Q42yyr50KZE6kg/zh-cn_image_0000002394557509.png?HW-CC-KV=V1&HW-CC-Date=20261209T043629Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CF119380D8D68F11BE2FC767D10BD66A120AC3A57689D6942EB46B6859B07D)
 
 经评估，强制弹出系统弹框会与应用内已有弹框冲突，体验不够友好，系统将取消该系统强制弹框的行为。
 

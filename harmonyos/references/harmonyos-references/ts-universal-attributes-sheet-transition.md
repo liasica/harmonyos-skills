@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 半模态转场
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 模态转场设置 > 半模态转场
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:37f1d850a6d659e05e20fd7c72b5d06902e630b4efbf01b0073d627d95af00d6
+scraped_at: 2026-12-09T12:40:27+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:c955430dbf3ca74923dc90b4e8a96ed00a759d075bd046a68cfea4bb90ca6be2
 ---
 
 通过bindSheet属性为组件绑定半模态页面，支持底部、居中、跟手、侧边、全屏等多种弹窗样式，在组件插入时可通过设置自定义或默认的内置高度确定半模态大小（侧边弹窗和全屏弹窗不支持自定义高度）。
@@ -431,7 +431,7 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Xl4Qb8GGSXermoVsoR5ZXA/zh-cn_image_0000002797993494.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=B17CC4A7E0118A6560D6FB282F3F80C121DDD29782195DD23FFF3E1FFEDD0AC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/2pLg5rw3SyO6h1CpCnJXZQ/zh-cn_image_0000002801148910.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=8218E723C52608A7B62C1F77FB7EB178CB971DDABB2FAB074B8D3152C59C8AFF)
 
 ### 示例2（设置三个不同高度的挡位）
 
@@ -484,7 +484,7 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Bli7rlRNTSemRQyO16sqhA/zh-cn_image_0000002826633365.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=6549022DFB3DCEA0D8C860C893AD9F517B7E1950AB029DDA248EC007305A3361)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/d0BDv5G6SyG0XS1oudQIXQ/zh-cn_image_0000002829708765.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=61789938D06BC6171A8B73D90726CA6D62D64542FC3B7B45DB850724B5AED9EE)
 
 ### 示例3（使用边框宽度和颜色）
 
@@ -540,11 +540,11 @@ struct SheetTransitionExample {
 
 从左至右显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qZ-UpboaRxay2lKrKTCkWg/zh-cn_image_0000002826513425.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC10B02037101385DAF72FE36DF9BD5B9B4C0A5FAEA79797FC1A121499B4AD97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/68nlN1I1Sy2JziErrYF4Kg/zh-cn_image_0000002829748711.png?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2BC80735E8604025DCF8CF2B4EC18BB99E850E3351C7243DD3C3AAE70A5713E)
 
 从右至左显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/u0En9PU3Tgy_rvGozLooBA/zh-cn_image_0000002798153430.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C2617A987D05B0DD050EA81DB422213DA2DB2A0F3C797FF2B90D073AA0D1FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/gmivuvc9STOziNB7pY7oTg/zh-cn_image_0000002801308856.png?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2E834DB664B9D348DB9030DE69927B312FD2D593D1B191B990DCC9FCAA07CD6)
 
 ### 示例4（使用关闭回调函数）
 
@@ -598,7 +598,7 @@ struct BindSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/BoIFJOMHQ9qOp5z06IfutA/zh-cn_image_0000002797993496.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=11B4232DEB020FAD918F76A54730F2F12C169E6007F459C57D6F12228D3474DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/T8d1TJE6SaONbCCg-lsxJg/zh-cn_image_0000002801148912.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=018331685EAC34F027D7C5671AF8A0261348E2DB91F1115CAB5CE675DF3EBCB1)
 
 ### 示例5（设置内容区刷新时机）
 
@@ -651,11 +651,11 @@ struct Index {
 
 跟手触发挡位切换时，松手才触发面板内容高度刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Wl6yg6n_R7aK9UuKg24P_g/zh-cn_image_0000002826633367.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=300438432F0E816D1AFE082F839E742FD6735EE3E2B7CC0290C746B413EB530F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/zVFJs7rmToqB3HwGbpoiDA/zh-cn_image_0000002829708767.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=467B2D7C42EDA108BBB582E80C747CB7F8294A6B76EB6DB1CF111A9E40CE0AE7)
 
 跟手触发挡位切换时，跟手时期就会触发面板内容高度刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/T0_PxKYSQA6-UU06zp84Ow/zh-cn_image_0000002826513427.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CD4CD45A9F33EDB30C75231C273F2A127D06F2A703D1DEFE615D4C599470C56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/P5CFlOahQB6VISXNAaVfvg/zh-cn_image_0000002829748713.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82A1C365C9A8D0763DDC5028FD7F2B32337F81469BC29887C2CAA01382C1BD0)
 
 ### 示例6（设置压缩模态内容）
 
@@ -771,7 +771,7 @@ struct ListenKeyboardHeightChange {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/rjsFkukyTGOB0e8lMzAVEw/zh-cn_image_0000002798153432.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAF73DC43BD145018C69C20F96EB3B7C676822A7207DDDE6782FCF05521B2C27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/qv_TdiKCQRWSTwxnWcjYrA/zh-cn_image_0000002801308858.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=507C00D1B423CD3CCC60B587D1CAE210006C5A661EA5A379BEE86CE2011AF8D8)
 
 ### 示例7（镜像场景下如何设置圆角属性）
 
@@ -824,11 +824,11 @@ struct SheetTransitionExample {
 
 从左至右显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/rkXgNeg8R4SlOyXwqTF72Q/zh-cn_image_0000002797993498.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=669FB2E8556759DA7050B1CE35667D354CCD55E0E8B1ACB67D9AEE6D116E1564)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/6GN0VrpZRiCej4t3CJ4ZXg/zh-cn_image_0000002801148914.png?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=381D499128D9126DCA12B12AA9D54B6335DF5B68FCB9155EEF369F7940E1A29C)
 
 从右至左显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/MogsckU1QDuC0Kv3LR0Pqg/zh-cn_image_0000002826633369.png?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=419A12FD4ACBA76EB216A354F581D442E9F19DA4F9D20632789F141B6A8FAE6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/4G2NRY3GR2O-JvIil8JGWQ/zh-cn_image_0000002829708769.png?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=8327D5C523EBA9E07A270A10A2390C6B2F936A7ED43BE5A46AA58C01CC8CCB46)
 
 ### 示例8（半模态Side侧边样式）
 
@@ -930,7 +930,7 @@ struct SheetSideExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/7dLFst6PRReEtrfksS9oSA/zh-cn_image_0000002826513429.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=76F85E3C96C434A4CBF4008578CA52746DD2623ECA282611E9FB12498D323443)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/XpHTfJEQScWtam7CT-t52Q/zh-cn_image_0000002829748715.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=E80F8410496B7261974D675466E77020B6B49CB805483F310B4900E0AD022FBF)
 
 ### 示例9（半模态ContentCover全屏样式）
 
@@ -992,7 +992,7 @@ struct ContentCoverExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/1yipygnjRHigA2qVTLA7kg/zh-cn_image_0000002798153434.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=9548E3718258F9FAA17DABB86C8D81FE1016CD947A60C14DFDEA240BD86F9667)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wiIRxQlSRsClMtQklUKgrw/zh-cn_image_0000002801308860.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=41BD54BE708549896C39D0B21009BF5285EC4BEAB1CBC9C91BA471814E6184E9)
 
 ### 示例10（半模态设置系统材质）
 
@@ -1055,7 +1055,7 @@ struct SheetMaterialExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/QSYCuJdXRKujEJl0eraaAA/zh-cn_image_0000002797993500.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=B780C1E98CA919817708DEAE6C259A833391E5345C650EE3D15B3682A42ABFE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/WYWOO7x_RQqveJ2wAh4UQA/zh-cn_image_0000002801148916.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=930BF968D633CEF50D6CAC5E01FDF0D1407327DF38614EC2D1054ADAA83A21CC)
 
 ### 示例11（半模态设置标题栏悬浮模式）
 
@@ -1124,7 +1124,7 @@ struct SheetMaterialExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/VAn3xe-yQHa8f2CC_KtYaw/zh-cn_image_0000002826633371.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=87FBB7E0E1D35D4D4D2EF93A07098C71A7787DD1E1C5A4951BC1958277DB0EAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/hS_QKGOcTJaetrJfuQ3f5g/zh-cn_image_0000002829708771.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8121C4164BA0E1A209FC1EBED8C7C0BC047677FDF71CC11F7AEB10735796C9)
 
 ### 示例12（半模态自定义滚动条状态）
 
@@ -1210,4 +1210,4 @@ struct SheetMaterialExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-x0TxZ4IRvSmn81K4Drrzw/zh-cn_image_0000002826513431.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092232Z&HW-CC-Expire=31536000000&HW-CC-Sign=83521D2DB165F5AE8011D61076F944CFF0D2FFBD7EBF61C5DADDFAEE1C65EB3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/VWT4cFhBREypzqZdbQclWw/zh-cn_image_0000002829748717.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044026Z&HW-CC-Expire=31536000000&HW-CC-Sign=37AB014A239D445DD83D141682C8E7420FD1A2F312ED049C62722351717D055B)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-key-e
 title: 服务端关键事件通知
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 服务端关键事件通知
 category: harmonyos-references
-scraped_at: 2026-12-01T17:26:21+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:5790dd9e9169d3078a70964b51ff0b16a13ab510d1f2cdeed00fe3c1efa6add5
+scraped_at: 2026-12-09T12:43:54+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:0507a124fd535ec21d565454a97d4929a76629dd0b471624148b016c9a1a1392
 ---
 
 如果接入了IAP Kit订单/订阅功能，建议在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站[配置通知接收地址](../harmonyos-guides/iap-set-necessary-parameters.md#配置订单订阅通知接收地址)，用于接收IAP服务器发送的关键事件通知。IAP关键事件通知版本只支持v3。
@@ -57,7 +57,7 @@ content_hash: sha256:5790dd9e9169d3078a70964b51ff0b16a13ab510d1f2cdeed00fe3c1efa
 
 关键事件通知处理流程建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/TqTvhu-zRS6PXrTAcvVhAg/zh-cn_image_0000002797994626.png?HW-CC-KV=V1&HW-CC-Date=20261201T092620Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C1E7B9D632DD1E6835A4A2DC58D4CD31376B507A8CA675BE0CF9586E99E178)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/wPofb34rSPS1fH7ex1Uv-Q/zh-cn_image_0000002829750167.png?HW-CC-KV=V1&HW-CC-Date=20261209T044353Z&HW-CC-Expire=31536000000&HW-CC-Sign=496E725868A1B63F29363CB3B4757C01E0C9C5AE3B48D5817E303C147057DF6A)
 
 1. IAP服务器发送订单/订阅关键事件通知。
 2. 应用服务器收到通知请求后，从通知中获取购买Token。
@@ -138,7 +138,7 @@ content_hash: sha256:5790dd9e9169d3078a70964b51ff0b16a13ab510d1f2cdeed00fe3c1efa
 | PRODUCT\_NOT\_FOR\_SALE | 商品不存在。  使用主类型：EXPIRE |
 | APPLICATION\_DELETE\_SUBSCRIPTION\_HOSTING | 撤销订阅成功，订阅权益会立即取消。  使用主类型：REVOKE |
 | RENEWAL\_EXTENDED | 延迟订阅续订日期成功，订阅的下一个续订日期将推迟。  使用主类型：RENEWAL\_TIME\_MODIFIED |
-| RBILLING\_RETRY\_STOPPED | 订阅扣费重试期结束。  使用主类型：EXPIRE |
+| BILLING\_RETRY\_STOPPED | 订阅扣费重试期结束。  使用主类型：EXPIRE |
 
 ### NotificationMetaData
 

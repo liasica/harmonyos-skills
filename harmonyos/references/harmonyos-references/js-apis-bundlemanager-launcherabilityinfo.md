@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: LauncherAbilityInfo
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 接口依赖的元素及定义 > bundleManager > LauncherAbilityInfo
 category: harmonyos-references
-scraped_at: 2026-10-11T07:23:35+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:39:49+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:04fb613d8cbcf9f4cb5d237b8389c3dbeb7dd6a3d40d5ba5ae7a8ed64c0cdc2d
 ---
 

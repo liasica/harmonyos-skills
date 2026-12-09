@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-module-
 title: 模块化常见问题
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS模块化 > 模块化常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:08+08:00
+scraped_at: 2026-12-09T12:37:25+08:00
 doc_updated_at: 2026-10-16
-content_hash: sha256:8b4fd96babbad12b45c1596a28c09e7439e04762bc92e32d88389eb413c68764
+content_hash: sha256:035a312575e00c2162861bab768ee1cbcaff22310175fd356e6a3ca278a5e263
 ---
 
 ## Object is not initialized
@@ -105,14 +105,14 @@ ModuleImportStack:
 
    若不一致，则为应用版本号降级导致更新失败，应用需要更新版本号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/FOB3VdQPS0yUTDBXVd_aSg/zh-cn_image_0000002797990872.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=2688F1C0D787399C02D8E351B947AEB2F264101252A9DC40AB0821A084FD39A3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kCsYYesFRtK_oHgpJF5kdA/zh-cn_image_0000002801146280.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=000C4CBF8710B5AD36482366127E3ACF4DF47720E836C82F17768C0E616FCF27)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/5VK9y4AaTdeRyyTMuMjn6A/zh-cn_image_0000002826630745.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=B694F7C31FF89A859AFF2B93374383C5C7FE86437653B193C1FA038967749DE7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/_U6fFXZnREqACJI5pVrS9Q/zh-cn_image_0000002829706137.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=097ECE054733A9AF0463DA12662651DE836669053B63492AAF577D49BAD4FE50)
 3. 检查是否使用了normalized特性但未重启应用。
 
    查看反编译后的abc文件为normalized ohmurl格式。可以在文件内搜索@normalized：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/vSPGGMa7TFSCVNZsmpmYHQ/zh-cn_image_0000002826510803.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=72638F6D460223F57303E5D27262EDAD1BD8FBB93B73E3D8CBE7ACE21A258493)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RnOj4HLFQUWBfwKv5s52fQ/zh-cn_image_0000002829746081.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=83785EC594B3FC0AC73E34F32D13178A72E6EA55635784DA8181580A4600D182)
 4. 重新启动应用，确保normalized特性生效。
 
 **参考链接**
@@ -141,13 +141,13 @@ ModuleImportStack:
 
    情况一：搜索不到完整的文件名，但可以搜索到相似的名字。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/pD3MwyTDQYuTtyDTRMX7fg/zh-cn_image_0000002798150806.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=2445ED07EF8444C90F6AC911A2CB0B7FABE2949C340D3834A9CE2600ABAF9364)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/8q8DR1WpToGP6eUMzRRKkQ/zh-cn_image_0000002801306226.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D7B9B63C720421F17DC670F57CB64510B561E3FD5A401CB355EB70E8CAABED7)
 
    解决办法：每行的第一个和第二个分号之间会有完整的名字，报错中的文件名和编译产物中的文件名需要修改为一致。
 
    情况二：filesInfo.txt搜索不到这个文件，在编译产物区域也找不到对应产物的文件生成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/jDagrqsISWuPmuCocTmSQQ/zh-cn_image_0000002797990874.png?HW-CC-KV=V1&HW-CC-Date=20261201T091908Z&HW-CC-Expire=31536000000&HW-CC-Sign=409B4938DC861433D9EBFA8D2C586F145E6C1E8593A94CF0A3E66F8562DC436B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/VRdGyApwTcGttPga2hUjSQ/zh-cn_image_0000002801146282.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=090776C89AD90A3148F160F7EBDC8E3628ABBFEE5B425EB150B45E044F781C3F)
 
    解决方法：每个被打入abc的文件都会在编译产物中生成，如entry包、har包。开发者如果在对应路径没有查到该文件，则排查是否为动态加载文件。
 

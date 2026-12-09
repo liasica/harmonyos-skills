@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 小游戏登录（必选）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 基础游戏服务（必选） > 小游戏 > 小游戏登录（必选）
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:33+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e5d6abeb7604c57817df4416dc37af9a6e6466876531de222a285861937a6834
+scraped_at: 2026-12-09T12:38:39+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:ddc500fdcf8c179958af566773749f50dd09cfb434158f1343c9e97e39a6bb91
 ---
 
 小游戏接入基础游戏服务的小游戏登录API后，支持玩家使用华为账号快速进入游戏，且小游戏的华为账号实名认证、未成年人防沉迷功能由基础游戏服务实现。
@@ -16,7 +16,7 @@ content_hash: sha256:e5d6abeb7604c57817df4416dc37af9a6e6466876531de222a285861937
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/yHxWsEFOR0ejkOkuQVCcSA/zh-cn_image_0000002826512641.png?HW-CC-KV=V1&HW-CC-Date=20261201T092033Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DAA0B1EC2E37A0FA217E3DDFA87E0F5F01B1E9DF85D4621E25735D4C5796BBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/j-mEVyMxTOWgZDwffvpZZg/zh-cn_image_0000002829747929.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=F165B47A325EE5268F889D6BD243B97A0CF044F1B9A3FB6721C1D6D264D9E56C)
 
 1. 玩家启动小游戏。
 2. 小游戏调用[init()](../harmonyos-references/gameservice-gameplayer.md#gameplayerinit-1)接口初始化Game Service Kit。初始化后，弹出华为隐私协议窗口，玩家确认同意后，可继续往下执行。
@@ -48,7 +48,6 @@ import { gamePlayer } from '@kit.GameServiceKit';
 import { common } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
-import { window } from '@kit.ArkUI';
 ```
 
 ### 初始化
@@ -57,14 +56,14 @@ import { window } from '@kit.ArkUI';
 
 ```typescript
 onWindowStageCreate(windowStage: window.WindowStage) {
-  windowStage.loadContent('pages/index', (err, data) => {
+  windowStage.loadContent('pages/Index', (err, data) => {
     try {
-      gamePlayer.init(this.context,()=>{
-        hilog.info(0x0000, 'testTag', `Succeeded in initializing.`);
+      gamePlayer.init(this.context, () => {
+        hilog.info(DOMAIN, TAG, `Succeeded in initializing.`);
       });
     } catch (error) {
       let err = error as BusinessError;
-      hilog.error(0x0000, 'testTag', `Failed to init. Code: ${err.code}, message: ${err.message}`);
+      hilog.error(DOMAIN, TAG, `Failed to init. Code: ${err.code}, message: ${err.message}`);
     }
   });
 }
@@ -78,39 +77,76 @@ onWindowStageCreate(windowStage: window.WindowStage) {
 private miniGameAddictionPreventedCallback(result: string) {
   // 退出小游戏
 }
+
 // ...
-// 调用on()接口注册小游戏防沉迷事件监听
-try {
-  gamePlayer.on('miniGameAddictionPrevented', this.miniGameAddictionPreventedCallback);
-} catch (error) {
-  let err = error as BusinessError;
-  hilog.error(0x0000, 'testTag', `Failed to register. Code: ${err.code}, message: ${err.message}`);
-}
+  // ...
+  // 调用on接口注册小游戏防沉迷事件监听
+  try {
+    gamePlayer.on('miniGameAddictionPrevented', this.miniGameAddictionPreventedCallback);
+  } catch (error) {
+    let err = error as BusinessError;
+    this.logtext = `Failed to register. Code: ${err.code}, message: ${err.message}`;
+    hilog.error(DOMAIN, TAG, `Failed to register. Code: ${err.code}, message: ${err.message}`);
+  }
 ```
 
 ### 小游戏登录
 
 调用[miniGameLogin()](../harmonyos-references/gameservice-gameplayer.md#gameplayerminigamelogin)接口登录小游戏。
 
+**说明** 
+
+在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需要在界面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](uiability-usage.md#获取uiability的上下文信息)。
+
 ```typescript
 let context = this.getUIContext()?.getHostContext() as common.UIAbilityContext;
 let request: gamePlayer.MiniGameLoginParam = {
-  'gameAppId': '123xxx', // 小游戏appId
-  'extraData': 'xxx' // 附加信息，要求JSON String格式
+  'gameAppId': 'XXXXXXX', // 请替换为AppGallery Connect中获取的实际小游戏APP ID
+  'extraData': '{"key":"value"}' // 附加信息，要求JSON String格式
 };
 try {
   gamePlayer.miniGameLogin(context, request).then((result: gamePlayer.MiniGamePlayer) => {
     if (result?.playerId) {
-      hilog.info(0x0000, 'testTag', `Succeeded in logging in`);
+      this.logtext = 'Succeeded in logging in';
+      hilog.info(DOMAIN, TAG, `Succeeded in logging in`);
     } else {
-      hilog.error(0x0000, 'testTag', `Failed to login.`);
+      this.logtext = 'Failed to login.';
+      hilog.error(DOMAIN, TAG, `Failed to login.`);
     }
   }).catch((error: BusinessError) => {
-    hilog.error(0x0000, 'testTag', `Failed to login. Code: ${error.code}, message: ${error.message}`);
+    this.logtext = `Failed to login. Code: ${error.code}, message: ${error.message}`;
+    hilog.error(DOMAIN, TAG, `Failed to login. Code: ${error.code}, message: ${error.message}`);
   });
 } catch (error) {
   let err = error as BusinessError;
-  hilog.error(0x0000, 'testTag', `Failed to login. Code: ${err.code}, message: ${err.message}`);
+  this.logtext = `Failed to login. Code: ${err.code}, message: ${err.message}`;
+  hilog.error(DOMAIN, TAG, `Failed to login. Code: ${err.code}, message: ${err.message}`);
+}
+```
+
+```typescript
+let context = this.getUIContext()?.getHostContext() as common.UIAbilityContext;
+let request: gamePlayer.MiniGameLoginParam = {
+  'gameAppId': 'XXXXXXX', // 请替换为AppGallery Connect中获取的实际小游戏APP ID
+  'extraData': '{"key":"value"}' // 附加信息，要求JSON String格式
+};
+try {
+  gamePlayer.miniGameLogin(context, request).then((result: gamePlayer.MiniGamePlayer) => {
+    if (result?.playerId) {
+      this.logtext = 'Succeeded in logging in';
+      hilog.info(DOMAIN, TAG, `Succeeded in logging in`);
+    } else {
+      this.logtext = 'Failed to login.';
+      hilog.error(DOMAIN, TAG, `Failed to login.`);
+    }
+  }).catch((error: BusinessError) => {
+    this.logtext = `Failed to login. Code: ${error.code}, message: ${error.message}`;
+    hilog.error(DOMAIN, TAG, `Failed to login. Code: ${error.code}, message: ${error.message}`);
+  });
+} catch (error) {
+  let err = error as BusinessError;
+  this.logtext = `Failed to login. Code: ${err.code}, message: ${err.message}`;
+  hilog.error(DOMAIN, TAG, `Failed to login. Code: ${err.code}, message: ${err.message}`);
 }
 ```
 
@@ -124,6 +160,7 @@ try {
   gamePlayer.off('miniGameAddictionPrevented');
 } catch (error) {
   let err = error as BusinessError;
-  hilog.error(0x0000, 'testTag', `Failed to unregister. Code: ${err.code}, message: ${err.message}`);
+  this.logtext = `Failed to unregister. Code: ${err.code}, message: ${err.message}`;
+  hilog.error(DOMAIN, TAG, `Failed to unregister. Code: ${err.code}, message: ${err.message}`);
 }
 ```

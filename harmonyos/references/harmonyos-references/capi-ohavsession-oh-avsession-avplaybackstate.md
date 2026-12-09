@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohav
 title: OH_AVSession_AVPlaybackState
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > C API > 结构体 > OH_AVSession_AVPlaybackState
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:50+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:cd0e03e2259a862c921145266310b8d173a9bac72ca1eadc19da0b7d86c7fa62
 ---
 

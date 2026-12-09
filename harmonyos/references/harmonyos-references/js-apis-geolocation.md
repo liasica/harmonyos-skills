@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-g
 title: "@ohos.geolocation (位置服务)"
 breadcrumb: API参考 > 应用服务 > Location Kit（位置服务） > ArkTS API > 已停止维护的接口 > @ohos.geolocation (位置服务)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:24+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:18e48dc050c20c08cfa8c323815e49e8882ce2375eb32537610457aaddf481d6
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-a
 title: "@hms.core.authentication (华为账号应用统一认证服务)"
 breadcrumb: API参考 > 应用服务 > Account Kit（华为账号服务） > ArkTS API > @hms.core.authentication (华为账号应用统一认证服务)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:10+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:42+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:de3f13d6b31c94dc30f3802f37f0c9ef39857bbc9d969eb255d9183a0acf75b4
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (DynamicSyncScene)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (DynamicSyncScene)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:49+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:14+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:611c507821902f102602684e5a95435532425f40da92d5a6fa756f84eb7d26f8
 ---
 

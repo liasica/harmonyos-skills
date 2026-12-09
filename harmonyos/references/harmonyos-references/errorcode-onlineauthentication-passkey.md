@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: 通行密钥
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > ArkTS API > ArkTS API错误码 > 通行密钥
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:03+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:47+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:342e3de84c51b0b1be8cd9b4fad7754fb4d7420a17bda88904bfe7278f4e44bd
 ---
 

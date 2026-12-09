@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: StepperItem
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 已停止维护的组件与接口 > StepperItem
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:11+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:50+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:d2b159654d90bd058d27d45da0758915efb2529da8eddaa1bbe50af977b05be1
 ---
 

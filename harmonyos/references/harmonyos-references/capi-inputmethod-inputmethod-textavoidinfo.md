@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-inpu
 title: InputMethod_TextAvoidInfo
 breadcrumb: API参考 > 应用框架 > IME Kit（输入法开发服务） > C API > 结构体 > InputMethod_TextAvoidInfo
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:02+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:41:32+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8e35014647c8bcf7ef6920172591d1ec2f5e4f69aedf6ab6ef4d34e6a57c347c
 ---
 

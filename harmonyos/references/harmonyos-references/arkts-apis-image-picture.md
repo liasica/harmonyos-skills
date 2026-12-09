@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Interface (Picture)
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > ArkTS API > @ohos.multimedia.image (图片处理) > Interface (Picture)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:53:45+08:00
-doc_updated_at: 2026-11-18
+scraped_at: 2026-12-09T12:43:07+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:75ac23dc4173ff0112a4226b23b1349cf83af7e94462a30bfafc972827632882
 ---
 

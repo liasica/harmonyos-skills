@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-draw
 title: drawable_descriptor.h
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > drawable_descriptor.h
 category: harmonyos-references
-scraped_at: 2026-09-25T07:10:29+08:00
-doc_updated_at: 2026-09-24
+scraped_at: 2026-12-09T12:40:57+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:712cdab5ca5edd8c2e7669d1038639f146c4f278eea72ad8436cd82d946395da
 ---
 

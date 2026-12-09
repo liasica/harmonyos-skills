@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hide
 title: HiDebug_Backtrace_Object__*
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > C API > 结构体 > HiDebug_Backtrace_Object__*
 category: harmonyos-references
-scraped_at: 2026-09-02T14:52:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:42:44+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3cc5cb6f5faf52ddeaa42883e7cf2660af647d69f51b1ec7c43324d0f5b1e387
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-explic
 title: 显式动画 (animateTo)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 动画 > 显式动画 (animateTo)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:22:50+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:1e8283404b43a9ff617d5eaefabe6fcb18c310d9e3871c4aed1af1dfac13a71c
+scraped_at: 2026-12-09T12:40:41+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d906a25d7274d03fd28c9d63b1cc7538ebddd0ba1684f1ee2cbbbbe9340fbdc3
 ---
 
 提供全局animateTo显式动画接口，为闭包内的状态变化添加过渡动效。与属性动画相同，对于改变布局类属性（如宽高）的动画，内容通常会直接跳转到最终状态，例如文字或[Canvas](ts-components-canvas-canvas.md)中的内容。如果希望内容跟随宽高变化，可以使用[renderFit](ts-universal-attributes-renderfit.md#renderfit)属性进行配置。
@@ -214,7 +214,7 @@ struct AnimateToExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/YzrMx2GvSPqwyJavo56KRQ/zh-cn_image_0000002797993976.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=683B0A9863073361D63E9A99C48414C45AAF2115A2FCEE4E7F9101196624FC90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/P2veBSWGT7CfkgcZ9NYvMQ/zh-cn_image_0000002801149394.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CB2C1E2AA7C5C0E620EE78AD2DAB768F8D0FA04F13D234D9C0E40D4396B621C)
 
 ### 示例2（动画执行结束后组件消失）
 
@@ -269,4 +269,4 @@ struct AttrAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/hTDT6bWOQ7a5qFIuTZSXMA/zh-cn_image_0000002826633847.gif?HW-CC-KV=V1&HW-CC-Date=20261201T092250Z&HW-CC-Expire=31536000000&HW-CC-Sign=191ABAACB7E23DFBCF7EEF40C870AA9FCF173A64C3565CBF663F5C777DE14D01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/CWDiU49YSVW4tLuRDFFOdg/zh-cn_image_0000002829709247.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=13372B3D5BAB16000C6E06609FC3133CF03117D7A37764D0E21B789F23518A9A)

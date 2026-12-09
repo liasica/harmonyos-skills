@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey
 title: FIDO2（通行密钥服务）
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > C API > 模块 > FIDO2（通行密钥服务）
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:44+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:d7edcf8add21ae5901420867930d83751b61d914052bc142f75b5bfaacafe4d8
+scraped_at: 2026-12-09T12:41:48+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:9f68de561606ff85f124610cf9f7f2a60b032c062a275f3bda43f90d1ae7dccd
 ---
 
 ## 概述
@@ -37,13 +37,13 @@ content_hash: sha256:d7edcf8add21ae5901420867930d83751b61d914052bc142f75b5bfaaca
 | struct [FIDO2\_PublicKeyAttestationCredential](_f_i_d_o2___public_key_attestation_credential.md) | 定义获取注册结果结构体。 |
 | struct [FIDO2\_AuthenticatorSelectionCriteria](_f_i_d_o2___authenticator_selection_criteria.md) | 由WebAuthn依赖方（即接入协议的应用或网页）指定，与认证器有关。 |
 | struct [FIDO2\_PublicKeyCredentialDescriptor](_f_i_d_o2___public_key_credential_descriptor.md) | 用于注册或认证凭据的参数。 |
-| struct [FIDO2\_PublicKeyCredentialParameters](_f_i_d_o2___public_key_credential_parameters.md) | 认证凭据的附加参数。 |
+| struct [FIDO2\_PublicKeyCredentialParameters](_f_i_d_o2___public_key_credential_parameters.md) | PublicKey凭证参数。 |
 | struct [FIDO2\_PublicKeyCredentialUserEntity](_f_i_d_o2___public_key_credential_user_entity.md) | 创建新凭据时用户的属性。 |
 | struct [FIDO2\_PublicKeyCredentialRpEntity](_f_i_d_o2___public_key_credential_rp_entity.md) | 创建新凭据时依赖方的属性。 |
 | struct [FIDO2\_PublicKeyCredentialDescriptorArray](_f_i_d_o2___public_key_credential_descriptor_array.md) | PublicKey凭证描述符数组。 |
 | struct [FIDO2\_PublicKeyCredentialHintArray](_f_i_d_o2___public_key_credential_hint_array.md) | 认证方式指示数组。 |
 | struct [FIDO2\_PublicKeyCredentialRequestOptions](_f_i_d_o2___public_key_credential_request_options.md) | 定义通行密钥认证请求参数。 |
-| struct [FIDO2\_CredentialCreationOptionArray](_f_i_d_o2___credential_creation_option_array.md) | 认证凭据的附加参数数组。 |
+| struct [FIDO2\_CredentialCreationOptionArray](_f_i_d_o2___credential_creation_option_array.md) | PublicKey凭证参数列表。 |
 | struct [FIDO2\_AttestationFormatsArray](_f_i_d_o2___attestation_formats_array.md) | 依赖方的数组可以使用此成员指定一个关于认证方使用的证明语句格式的首选项。 |
 | struct [FIDO2\_PublicKeyCredentialCreationOptions](_f_i_d_o2___public_key_credential_creation_options.md) | 创建新的认证凭据的选项。 |
 | struct [FIDO2\_CredentialCreationOptions](_f_i_d_o2___credential_creation_options.md) | 凭据请求的选项。 |
@@ -79,13 +79,13 @@ content_hash: sha256:d7edcf8add21ae5901420867930d83751b61d914052bc142f75b5bfaaca
 | typedef struct [FIDO2\_PublicKeyAttestationCredential](_f_i_d_o2___public_key_attestation_credential.md) [FIDO2\_PublicKeyAttestationCredential](passkey.md#fido2_publickeyattestationcredential) | 定义获取注册结果结构体。 |
 | typedef struct [FIDO2\_AuthenticatorSelectionCriteria](_f_i_d_o2___authenticator_selection_criteria.md) [FIDO2\_AuthenticatorSelectionCriteria](passkey.md#fido2_authenticatorselectioncriteria) | 由WebAuthn依赖方指定，与认证器有关。 |
 | typedef struct [FIDO2\_PublicKeyCredentialDescriptor](_f_i_d_o2___public_key_credential_descriptor.md) [FIDO2\_PublicKeyCredentialDescriptor](passkey.md#fido2_publickeycredentialdescriptor) | 用于注册或认证凭据的参数。 |
-| typedef struct [FIDO2\_PublicKeyCredentialParameters](_f_i_d_o2___public_key_credential_parameters.md) [FIDO2\_PublicKeyCredentialParameters](passkey.md#fido2_publickeycredentialparameters) | 认证凭据的附加参数。 |
+| typedef struct [FIDO2\_PublicKeyCredentialParameters](_f_i_d_o2___public_key_credential_parameters.md) [FIDO2\_PublicKeyCredentialParameters](passkey.md#fido2_publickeycredentialparameters) | PublicKey凭证参数。 |
 | typedef struct [FIDO2\_PublicKeyCredentialUserEntity](_f_i_d_o2___public_key_credential_user_entity.md) [FIDO2\_PublicKeyCredentialUserEntity](passkey.md#fido2_publickeycredentialuserentity) | 创建新凭据时用户的属性。 |
 | typedef struct [FIDO2\_PublicKeyCredentialRpEntity](_f_i_d_o2___public_key_credential_rp_entity.md) [FIDO2\_PublicKeyCredentialRpEntity](passkey.md#fido2_publickeycredentialrpentity) | 创建新凭据时依赖方的属性。 |
 | typedef struct [FIDO2\_PublicKeyCredentialDescriptorArray](_f_i_d_o2___public_key_credential_descriptor_array.md) [FIDO2\_PublicKeyCredentialDescriptorArray](passkey.md#fido2_publickeycredentialdescriptorarray) | PublicKey凭证描述符数组。 |
 | typedef struct [FIDO2\_PublicKeyCredentialHintArray](_f_i_d_o2___public_key_credential_hint_array.md) [FIDO2\_PublicKeyCredentialHintArray](passkey.md#fido2_publickeycredentialhintarray) | 认证方式指示数组。 |
 | typedef struct [FIDO2\_PublicKeyCredentialRequestOptions](_f_i_d_o2___public_key_credential_request_options.md) [FIDO2\_PublicKeyCredentialRequestOptions](passkey.md#fido2_publickeycredentialrequestoptions) | 定义通行密钥认证请求参数。 |
-| typedef struct [FIDO2\_CredentialCreationOptionArray](_f_i_d_o2___credential_creation_option_array.md) [FIDO2\_CredentialCreationOptionArray](passkey.md#fido2_credentialcreationoptionarray) | 认证凭据的附加参数数组。 |
+| typedef struct [FIDO2\_CredentialCreationOptionArray](_f_i_d_o2___credential_creation_option_array.md) [FIDO2\_CredentialCreationOptionArray](passkey.md#fido2_credentialcreationoptionarray) | PublicKey凭证参数列表。 |
 | typedef struct [FIDO2\_AttestationFormatsArray](_f_i_d_o2___attestation_formats_array.md) [FIDO2\_AttestationFormatsArray](passkey.md#fido2_attestationformatsarray) | 依赖方的数组可以使用此成员指定一个关于认证方使用的证明语句格式的首选项。 |
 | typedef struct [FIDO2\_PublicKeyCredentialCreationOptions](_f_i_d_o2___public_key_credential_creation_options.md) [FIDO2\_PublicKeyCredentialCreationOptions](passkey.md#fido2_publickeycredentialcreationoptions) | 创建新的认证凭据的选项。 |
 | typedef struct [FIDO2\_CredentialCreationOptions](_f_i_d_o2___credential_creation_options.md) [FIDO2\_CredentialCreationOptions](passkey.md#fido2_credentialcreationoptions) | 凭据请求的选项。 |
@@ -319,7 +319,7 @@ typedef struct FIDO2_CredentialCreationOptionArray FIDO2_CredentialCreationOptio
 
 **描述**
 
-认证凭据的附加参数数组。
+PublicKey凭证参数列表。
 
 **起始版本：** 6.0.0(20)
 
@@ -463,7 +463,7 @@ typedef struct FIDO2_PublicKeyCredentialParameters FIDO2_PublicKeyCredentialPara
 
 **描述**
 
-认证凭据的附加参数。
+PublicKey凭证参数。
 
 **起始版本：** 6.0.0(20)
 
@@ -720,7 +720,7 @@ enum FIDO2_ErrorCode
 | --- | --- |
 | FIDO2\_SUCCESS | 成功。 |
 | FIDO2\_PERMISSION\_DENIED | 权限被拒绝。 |
-| FIDO2\_DEVICE\_NOT\_SUPPORT | 设备类型错误。  **起始版本**：6.0.1(21) |
+| FIDO2\_DEVICE\_NOT\_SUPPORT | 设备不支持。  **起始版本**：6.0.1(21) |
 | FIDO2\_NOT\_SUPPORT | 系统不支持。 |
 | FIDO2\_INVALID\_STATE | 无效的状态。 |
 | FIDO2\_INTEGRITY\_CHECK\_FAILED | 系统完整性校验失败。 |
@@ -876,7 +876,7 @@ void HMS_FIDO2_AuthenticatorMetadataArray_Destroy (FIDO2_AuthenticatorMetadataAr
 
 | 名称 | 描述 |
 | --- | --- |
-| authenticators | 要释放的鉴权字元数据数组。 |
+| authenticators | 待释放的认证器元数据数组。 |
 
 ### HMS\_FIDO2\_CapabilityArray\_Destroy()
 

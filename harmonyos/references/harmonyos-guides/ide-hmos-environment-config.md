@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-envi
 title: 配置OHPM代理
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 附录 > 配置OHPM代理
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:36+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:2ce486210168ba802b3f10abbd0703b6b92b673fab7611b863d65319b2ec4097
+scraped_at: 2026-12-09T12:39:36+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:54aa2d2a7734d916446c91a226c8f0199e4d7e8ba37174fc34dd6f9671360390
 ---
 
 鸿蒙电脑DevEco Studio开发环境依赖于网络环境，需要连接上网络才能确保工具的正常使用。一般来说，如果使用的是个人或家庭网络，是不需要配置代理信息的，部分企业网络受限的情况下，才需要配置代理信息。可通过如下步骤进入代理配置。
@@ -19,7 +19,7 @@ content_hash: sha256:2ce486210168ba802b3f10abbd0703b6b92b673fab7611b863d65319b2e
      ```screen
      https://ohpm.openharmony.cn/ohpm/
      ```
-   * **HTTP代理**：代理服务器信息。其中，**主机名**为代理服务器主机名或IP地址如下，**端口号**为代理服务器对应的端口号。如果需要配置账号密码，请使用如下格式进行配置：
+   * **HTTP代理**：代理服务器信息。其中，**主机名**为代理服务器主机名或IP地址，**端口号**为代理服务器对应的端口号。如果需要配置账号密码，请使用如下格式进行配置：
 
      ```screen
      http://user:password@proxy.proxyserver.com
@@ -28,14 +28,14 @@ content_hash: sha256:2ce486210168ba802b3f10abbd0703b6b92b673fab7611b863d65319b2e
 
    填写并勾选以上信息后，点击确认。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/-3RVVGhvRLaQbFs4aeEelA/zh-cn_image_0000002792001076.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3E87B7FD5FF697CB7DE8FAF31378EE0A820FAD28D0295EC179C6DC723BB240A "点击放大")
-3. 代理配置完成后，点击底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/lJpQqotZTf-WZ-TNbpEh8w/zh-cn_image_0000002791841102.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=69BF7F3742E52C9ADBA7A15DEA59B0B13407703CFA5A4D9E8C90A5EC30BCE797)终端图标，可执行如下命令验证代理是否配置成功。执行结果如下图所示，则说明代理设置成功。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/woBmNy6SSB-BVKl4oj-t6g/zh-cn_image_0000002827190903.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=764902ABD4E6046496821B335EBFB48C9113FAFD6F6A6527585614125FDDD590 "单击放大")
+3. 代理配置完成后，点击底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/amF0Rk6KQrGkOwWdZUcQ2A/zh-cn_image_0000002798750978.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=71A4D17AFA763D9144CE071BC4AAF9D581843DB56C7D8BD3C3C16ABAEFAF17B5)终端图标，可执行如下命令验证代理是否配置成功。执行结果如下图所示，则说明代理设置成功。
 
    ```screen
    ohpm info @ohos/lottie
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/oSzb4jpYQ3mnioJbx2-yXQ/zh-cn_image_0000002820721045.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC7A63998C830960F471DB951ED03415FFF7C80A9C3F6BCBF3F001ACE644CE39 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/dWcfzcmbRbuNQle5ZhQ8-g/zh-cn_image_0000002798591060.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A72F071EACC8910FF8A8E64210B4C8FFC123AACBE9087DA87D5CD733755EB0 "单击放大")
 
 **说明** 
 
@@ -80,4 +80,4 @@ ohpm默认校验registry仓库地址证书。如果环境检查中ohpm registry 
 
    执行结果如下图所示，则说明代理设置成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/T6EH0A9cQFWuhGe3PUXDHg/zh-cn_image_0000002820721043.png?HW-CC-KV=V1&HW-CC-Date=20261201T092136Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0CC40583EA7988045DA4291C83C02C8A9341E801D327219173F707B687A4773)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/bu8PlQOSSpSeS9ReanTHVQ/zh-cn_image_0000002827030949.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D5ECACF4C735244AC478E21FFD6408DF7AC139E2D1CAABAA1614900B9E25C0D)

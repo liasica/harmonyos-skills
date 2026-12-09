@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-c
 title: "@ohos.connectedTag (有源标签)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.connectedTag (有源标签)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:40+08:00
-doc_updated_at: 2026-11-03
+scraped_at: 2026-12-09T12:41:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:e9879dad25d166dc91b35cb7b034db0dadff04f2ba31c2cb64bce824567268fe
 ---
 

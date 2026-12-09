@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-f
 title: "@ohos.window.floatingBall (闪控球窗口)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 窗口管理 > @ohos.window.floatingBall (闪控球窗口)
 category: harmonyos-references
-scraped_at: 2026-09-15T07:04:40+08:00
-doc_updated_at: 2026-09-14
+scraped_at: 2026-12-09T12:40:19+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:1fcbba972242ba3b828c11e3248a02d9d45969bd99c6de7f9ac55194ab078389
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2
 title: FIDO2_AuthenticatorAttestationResponse
 breadcrumb: API参考 > 系统 > 安全 > Online Authentication Kit（在线认证服务） > C API > 结构体 > FIDO2_AuthenticatorAttestationResponse
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:45+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:9baed856ab76f5900453e462c6f4d94babfd2e909f60b86e5a987aeaa4787241
+scraped_at: 2026-12-09T12:41:47+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:42c219b7c628e709c2c7c7e131e5cb20945f764c4ec3723c05709ac889ef1c3e
 ---
 
 ## 概述
@@ -25,7 +25,7 @@ content_hash: sha256:9baed856ab76f5900453e462c6f4d94babfd2e909f60b86e5a987aeaa47
 | 名称 | 描述 |
 | --- | --- |
 | [Uint8Buff](_uint8_buff.md) [attestationObject](_f_i_d_o2___authenticator_attestation_response.md#attestationobject) | 注册凭证的响应报文中，用于向服务器证明新生成密钥对合法性的数据结构。 |
-| [Uint8Buff](_uint8_buff.md) [clientDataJson](_f_i_d_o2___authenticator_attestation_response.md#clientdatajson) | 获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。 |
+| [Uint8Buff](_uint8_buff.md) [clientDataJson](_f_i_d_o2___authenticator_attestation_response.md#clientdatajson) | 获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。其中，origin为ohos:app-id:应用签名公钥的base64编码。 |
 | [Uint8Buff](_uint8_buff.md) [publicKey](_f_i_d_o2___authenticator_attestation_response.md#publickey) | 注册时生成的公钥数据，包含公钥算法类型和密钥参数，用于服务器保存并后续验证认证签名。 |
 | [Uint8Buff](_uint8_buff.md) [authenticatorData](_f_i_d_o2___authenticator_attestation_response.md#authenticatordata) | 认证器数据，包含依赖方ID哈希、用户存在/已验证标志位、签名计数器、凭证数据等信息，用于验证认证响应的合法性。 |
 | [FIDO2\_Algorithm](passkey.md#fido2_algorithm-1) [publicKeyAlgorithm](_f_i_d_o2___authenticator_attestation_response.md#publickeyalgorithm) | 密码算法。 |
@@ -61,7 +61,7 @@ Uint8Buff FIDO2_AuthenticatorAttestationResponse::clientDataJson
 
 **描述**
 
-获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。
+获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。其中，origin为ohos:app-id:应用签名公钥的base64编码。
 
 ### publicKey
 

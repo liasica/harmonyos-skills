@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_buffer.h
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > C API > 头文件 > native_buffer.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:59+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:43:30+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3930698dbe81542c048ae7a62f9a1ed7bce38fc52f68e38127a183f9e251b943
 ---
 

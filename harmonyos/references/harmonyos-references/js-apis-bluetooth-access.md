@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-b
 title: "@ohos.bluetooth.access (蓝牙access模块)"
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > @ohos.bluetooth.access (蓝牙access模块)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:10+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:41:55+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:9bc3d3182074bbddaa86d265582e55e45424a24b396982e359e5e9764af8c614
 ---
 

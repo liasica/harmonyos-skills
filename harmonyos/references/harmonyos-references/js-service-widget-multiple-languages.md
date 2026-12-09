@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: 多语言支持
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 框架说明 > 多语言支持
 category: harmonyos-references
-scraped_at: 2026-09-02T14:51:42+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:74282d76861b21e82bbfd45237c4d00d5bf1b333a958cae2cc303da1a5c8e0a4
 ---
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: 继承样式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 自定义组件 > 继承样式
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:40:54+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:84fb69e8294ea406ff7ea98608bc5742c74f5f2ff7fa4e4b3a530ac0d8ebeb10
 ---
 

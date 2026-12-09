@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: SceneResources
 breadcrumb: API参考 > 图形 > ArkGraphics 3D（方舟3D图形） > ArkTS API > graphics3d > SceneResources
 category: harmonyos-references
-scraped_at: 2026-10-29T08:02:27+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:afbc4bb7a363b62115454951201d53e4662f8970d50fcb9f31c3cf019ec652c6
+scraped_at: 2026-12-09T12:43:37+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:d38416addcc64b6630c6c3921e9a58e48c6a2f108137b84a5aa37c3dbcf74277
 ---
 
 本模块提供ArkGraphics 3D中常用的基本资源类型，包括着色器、材质、网格、动画、环境或图片等用于构建3D场景的各类资源。
@@ -198,7 +198,7 @@ function setinputs(): void {
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | renderSortLayer | number | 否 | 是 | 渲染图层id，数值越小，渲染顺序越靠前。取值范围[0, 63]，默认图层id为32。 |
-| renderSortLayerOrder | number | 否 | 是 | 同一渲染图层内，不同物体的渲染顺序，数值越小，越先渲染。取值范围[0, 255]，默认值为0。 |
+| renderSortLayerOrder | number | 否 | 是 | 同一渲染图层内，不同物体的渲染顺序，数值越小，越先渲染。取值范围[0, 255]，默认值为0。超出取值范围的值在存储时会按256取模。 |
 
 ## PolygonMode23+
 

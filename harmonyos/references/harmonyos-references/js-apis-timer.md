@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-t
 title: Timer (定时器)
 breadcrumb: API参考 > 公共基础能力 > ArkTS API > Timer (定时器)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:03:13+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:44:22+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:66e85aa38c520bb3b256cf0f561d3297f60f62f656feeaf9287ba777ff63c9ad
 ---
 

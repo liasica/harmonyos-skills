@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-w
 title: "@ohos.net.webSocket (WebSocket连接)"
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > ArkTS API > @ohos.net.webSocket (WebSocket连接)
 category: harmonyos-references
-scraped_at: 2026-11-21T09:15:17+08:00
-doc_updated_at: 2026-11-20
+scraped_at: 2026-12-09T12:42:04+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:a2f7826dd7d2906686dbc25b27b0dac590f719a8f57ba03bd43a52d956e009d4
 ---
 

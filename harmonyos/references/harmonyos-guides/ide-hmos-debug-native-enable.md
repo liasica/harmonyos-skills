@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-debu
 title: 启动调试
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 启动调试
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:36+08:00
+scraped_at: 2026-12-09T12:39:35+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:3f4bc2dc192e3067ad1533fe4e600c0637a5c5543d9816b42f460b4427f2ef0a
+content_hash: sha256:b838d3e0f4f9a633b21a53a9e60543916b09ddc774bf616af857c5828e8d8124
 ---
 
 支持debug模式启动调试，启动调试前选择对应的设备进行调试，可参考[debug启动调试](ide-hmos-debug-arkts-debug.md)。
 
-在启动调试前，点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/YUaTUEcIRE6JGuV5PAd5ig/zh-cn_image_0000002792001088.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=D236F2545A9D70FD2B8E97BC6DDCAEA98C1D2C4191D706B62B84EBB905C328F3 "点击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/8BwbGZt6Szq6GfcuUdknMw/zh-cn_image_0000002820721051.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D6538722CF8EC5A7CA14BCF06EA6B7E42F2E2658D3AB425D0ACB10A0EE0993C)按钮打开配置界面。在**调试器**中选择**调试类型**为Dual (ArkTS/JS + Native) 、Native 或Detect Automatically，设置调试代码类型为C/C++。
+在启动调试前，点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/qub_OAtTSlCBEaubmBd5Wg/zh-cn_image_0000002798591378.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA9D129E6A1655AF1917271F4A838A62D9DC4276F402825B9D33C5E26341CABF "单击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/fa8uamsNRpeEu3JJ2N3V8g/zh-cn_image_0000002827191221.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDDC5EEA36F4E00D56B8962EEA56F16B037684BA83EEF772AFE63615C694EB3E)按钮打开配置界面。在**调试器**中选择**调试类型**为Dual (ArkTS/JS + Native) 、Native 或Detect Automatically，设置调试代码类型为C/C++。
 
 **说明** 
 
 Detect Automatically类型会根据当前工程是否为Native工程判断是否启动Native调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/NkDXSoYGRLaazUYa1RWPYw/zh-cn_image_0000002792001086.png?HW-CC-KV=V1&HW-CC-Date=20261201T092135Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9230BF44369F958F9E7B707D4DB2CF478CC48B0A4E66E820AAD46919D19531)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Mthdbe34QpCauCQbtYnATQ/zh-cn_image_0000002798751294.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=B191635AA4B83ECC274D06F8C4834F38BCC0F9250B3D7FA56F8B78E7A0452C13)
 
 **调试器**中还支持自定义以下配置：
 

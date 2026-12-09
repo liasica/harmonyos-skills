@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-third
 title: 三方自定义身份认证
 breadcrumb: 指南 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > 三方自定义身份认证
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:57+08:00
+scraped_at: 2026-12-09T12:38:07+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:1b975fa5021d7dc88182173bda71341254a383f7c087219cb7fde6284ea1f4ef
+content_hash: sha256:9a301520fc9cfaee1fbb0121a00d36e3ef5c7651a06e3cbd4c21805dc54093e1
 ---
 
 从API版本26.0.1开始，系统支持扩展三方自定义认证能力，用于设备解锁登录。锁屏提供USB Key解锁登录界面，支持三方自定义的USB Key身份认证。
@@ -92,7 +92,7 @@ MDM（Mobile Device Management，移动设备管理）应用支持为账号添�
 4. MDM应用调用closeSession关闭会话，凭据添加完成。
 5. （可选）调用setUnlockPolicy配置设备解锁策略。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/UjUogp9ZS7KeTuao82fEfw/zh-cn_image_0000002798152118.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E3CAE396FAF8B83613F4F9ABA0F999FE11E579CA215E56F309EF77B2DC23319)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/OG0Xm7X5T3GBCvv3Q_8RkQ/zh-cn_image_0000002801307534.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=C922F42CFE21A6AD0777116175C2075FE7900A8BE83A5FBA10429563DC5CD517)
 
 **说明** 
 
@@ -195,7 +195,7 @@ export async function bindUsbKey(uiContext: UIContext): Promise<string> {
 5. MDM应用调用closeSession关闭会话，凭据删除完成。
 6. （可选）调用setUnlockPolicy将设备解锁策略重置为系统内置认证方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/gXgzmjHCQJCKVMe4vqXsQg/zh-cn_image_0000002797992192.png?HW-CC-KV=V1&HW-CC-Date=20261201T091957Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C26AE457C9EA160518C7F1A1173F989E5671E9B6B786DDEAFEBDA6D7BD02E36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/o0sTL4qzR9qZBeFgWP1eZg/zh-cn_image_0000002801147586.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B877D29387CB987DDCC13C7F7A0C1907C012846E0D21C5394C6E8BCF5BB2424)
 
 **说明** 
 

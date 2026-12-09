@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-traf
 title: OH_TrafficFilter_Config
 breadcrumb: API参考 > 系统 > 网络 > Network Kit（网络服务） > C API > 结构体 > OH_TrafficFilter_Config
 category: harmonyos-references
-scraped_at: 2026-11-12T09:55:43+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:08+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:8c42abe660fbaad8bd4a8ee493dad1423cc8efc0eb0ae4f75df7d36d69aa90b2
 ---
 

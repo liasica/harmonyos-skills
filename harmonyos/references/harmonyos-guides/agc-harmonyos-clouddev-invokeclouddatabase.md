@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 在端侧访问云数据库
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发端侧工程 > 在端侧调用云侧代码 > 在端侧访问云数据库
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:07+08:00
+scraped_at: 2026-12-09T12:39:09+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:2a10c1a27f34bba35fae57e96f8012fd95986e9b9b1cf1f3a81f90a9e681d254
+content_hash: sha256:a8a31406acfaca5ac5a9f1392699c98fe9670ad96bbadb88108986d74528b491
 ---
 
 ## 前提条件
@@ -27,7 +27,7 @@ content_hash: sha256:2a10c1a27f34bba35fae57e96f8012fd95986e9b9b1cf1f3a81f90a9e68
 
 参考[生成Client Model](agc-harmonyos-clouddev-modelclass.md#section1037851593420)生成云数据库对象类型的端侧模型，如下图初始化代码中的Client Model示例“ets/pages/CloudDb/Post.ts”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/LLr5344uT3-gdeu-Tpwaqw/zh-cn_image_0000002295988348.png?HW-CC-KV=V1&HW-CC-Date=20261201T092107Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA4B9354DF2C1F013EB7B357A3FD074752BF244893215BA732E7DF019C6BE1BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/vx2O_6tpTFSjVJQCl3NVwA/zh-cn_image_0000002295988348.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=045631A7089F69A08E62B9D95A3B5270794A121A71F7B77B991157610BECF04E)
 
 ## 访问数据库
 

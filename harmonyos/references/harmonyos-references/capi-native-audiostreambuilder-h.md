@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audiostreambuilder.h
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 头文件 > native_audiostreambuilder.h
 category: harmonyos-references
-scraped_at: 2026-10-11T07:27:02+08:00
-doc_updated_at: 2026-10-10
+scraped_at: 2026-12-09T12:42:51+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:20490fbf936a49422f9ae2211940e992a1466ba4edfd8202579c8eb06aa62d04
 ---
 

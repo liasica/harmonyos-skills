@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: resultSet (结果集)
 breadcrumb: API参考 > 应用框架 > ArkData（方舟数据管理） > ArkTS API > 已停止维护的接口 > data/rdb > resultSet (结果集)
 category: harmonyos-references
-scraped_at: 2026-09-02T15:00:41+08:00
-doc_updated_at: 2026-08-29
+scraped_at: 2026-12-09T12:39:59+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:0cdfb90e6075a1a1a131bd035dd761c33d0cfa6da63c90e134b2c9e2e9ce301e
 ---
 

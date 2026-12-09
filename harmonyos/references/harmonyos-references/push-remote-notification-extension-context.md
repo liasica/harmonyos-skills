@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-remo
 title: RemoteNotificationExtensionContext（通知扩展Context）
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > ArkTS API > RemoteNotificationExtensionContext（通知扩展Context）
 category: harmonyos-references
-scraped_at: 2026-10-15T07:12:41+08:00
-doc_updated_at: 2026-10-14
+scraped_at: 2026-12-09T12:44:11+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:f9fb0902ffed13b79afefeda66690e91ea1a865cf79c6b9d92ad8e677f1ee61f
 ---
 

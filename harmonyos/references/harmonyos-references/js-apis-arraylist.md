@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.util.ArrayList (线性容器ArrayList)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.util.ArrayList (线性容器ArrayList)
 category: harmonyos-references
-scraped_at: 2026-09-05T06:16:45+08:00
-doc_updated_at: 2026-09-04
+scraped_at: 2026-12-09T12:40:10+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:16ee90745f4660f7217ee1a3900fa3d091a54c7e2e116dc466065cecb9e8cc4c
 ---
 

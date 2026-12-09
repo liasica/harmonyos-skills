@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-vis
 title: 点光源效果
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 视效 > 点光源效果
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:35+08:00
+scraped_at: 2026-12-09T12:37:48+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:85ccb89c421e80940edce9e65fbb3c94d6bd7f28b8853cbead51b1413f3a6cac
+content_hash: sha256:8795e6312c5020dc6aa2f2b350b9ea02a8577d0d44001b3f5be2f068e4304c4f
 ---
 
 ## 场景介绍
@@ -160,4 +160,4 @@ content_hash: sha256:85ccb89c421e80940edce9e65fbb3c94d6bd7f28b8853cbead51b1413f3
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/jBxl9WjmQtuYXvfOToQdGA/zh-cn_image_0000002826631909.png?HW-CC-KV=V1&HW-CC-Date=20261201T091935Z&HW-CC-Expire=31536000000&HW-CC-Sign=56707446A007105FBCC82D5406C55E554F9A6362FE1808B630334264F8531D64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/y7Aei-8jRZCCtTTKqqKMSQ/zh-cn_image_0000002829707293.png?HW-CC-KV=V1&HW-CC-Date=20261209T043748Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BF10814821BD80FAC759B79ED1A84F581C38C4D1A3CBF762F4B987BBB14D084)

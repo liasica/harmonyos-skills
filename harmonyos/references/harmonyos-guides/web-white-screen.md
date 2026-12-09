@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-white-scr
 title: 定位与解决Web白屏问题
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web调试维测 > 定位与解决Web白屏问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:29+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:022f9bfd8ebd78d8854b4a357f3d57887d97d9f013a63fb7196e8c10e73b17ef
+scraped_at: 2026-12-09T12:37:43+08:00
+doc_updated_at: 2026-12-08
+content_hash: sha256:3ae8503462ad8a884abf7cefbf6202ef90b04484ee921aab6f8767cebfac2db2
 ---
 
 Web页面出现白屏的原因众多，本文列举了若干常见白屏问题的排查步骤，供开发者快速定位。
@@ -103,7 +103,7 @@ Web页面出现白屏的原因众多，本文列举了若干常见白屏问题�
 
    （3）网络里面是否有资源加载时间特别长等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/YNRqQTYFRbuSNCa8M1FRWg/zh-cn_image_0000002798151824.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=00DCA1A09FF4FFB20343726C1EF049DD3B729516089324C63E118ABBCFA39CFF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/WLjh1cJqSTiqwbspMjKP1Q/zh-cn_image_0000002801307238.png?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=A041CDD2C47949491EA59A79006BF1A80926D2727A4E6B5C48A2F7E17F7BF1EA)
 2. 检查控制台，确认是否存在因MixedContent策略或CORS策略导致的异常，或JS错误等。可参考[解决Web组件本地资源跨域问题](web-cross-origin.md)。为了提高安全性，ArkWeb内核禁止file协议和resource协议访问跨域请求。因此，在使用Web组件加载本地离线资源的时候，Web组件会拦截file协议和resource协议的跨域访问。Web组件无法访问本地跨域资源时，DevTools控制台会显示报错信息：
 
    ```txt
@@ -327,9 +327,7 @@ Web页面出现白屏的原因众多，本文列举了若干常见白屏问题�
 
 若页面使用了复杂布局或渲染模式，需注意其应用场景和约束条件，不当使用可能导致布局混乱或白屏。
 
-Web组件提供了两种渲染模式，能够根据不同的容器大小进行适配，从而满足使用场景中对容器尺寸的需求，详情见[Web组件渲染模式](web-render-mode.md)。在使用过程中需要注意以下几点：
-
-* 异步渲染模式下（renderMode: [RenderMode](../harmonyos-references/arkts-basic-components-web-e.md#rendermode12).ASYNC\_RENDER），Web组件的宽高不能超过7,680px（物理像素），超过会导致白屏。
+Web组件提供了两种渲染模式，能够根据不同的容器大小进行适配，从而满足使用场景中对容器尺寸的需求，详情见[Web组件渲染模式](web-render-mode.md)。在使用过程中需要注意：异步渲染模式下（renderMode: [RenderMode](../harmonyos-references/arkts-basic-components-web-e.md#rendermode12).ASYNC\_RENDER），Web组件的宽高不能超过7,680px（物理像素），超过会导致白屏。
 
 Web组件提供了自适应页面布局的能力，详情见 [Web组件大小自适应页面内容布局](web-fit-content.md)，使用时也需要注意以下约束条件：
 
@@ -414,7 +412,7 @@ Web组件提供了自适应页面布局的能力，详情见 [Web组件大小自
 
 下面说明一下Web组件网络加载过程中的关键日志，正常情况下一个Web组件的加载过程应该包含这些关键节点：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/yvjHJ8WfSVa7FWw0uSeHrg/zh-cn_image_0000002797991892.png?HW-CC-KV=V1&HW-CC-Date=20261201T091929Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5AA3A5FAA0726009426B1736EC854B4530FD806711517EABED424CDF2388E09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/A6aSFY2BQZ-ynofGzBHjqw/zh-cn_image_0000002801147292.png?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=285871DC9DCECF67DDD15D2E88BE00A41F0D53CC694FB41E52746F94DEA60C08)
 
 | 日志关键字 | 说明 |
 | --- | --- |

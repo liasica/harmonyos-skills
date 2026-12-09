@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Enums
 breadcrumb: API参考 > 媒体 > AVSession Kit（音视频播控服务） > ArkTS API > @ohos.multimedia.avsession (媒体会话管理) > Enums
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:28+08:00
-doc_updated_at: 2026-11-11
+scraped_at: 2026-12-09T12:42:56+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5b48d173f4c27568b16df36b7ebbb4c9ad4d1dd5a8e68e5ab40a5053cd1d0aa2
 ---
 

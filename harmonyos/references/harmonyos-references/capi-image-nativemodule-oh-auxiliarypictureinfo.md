@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-imag
 title: OH_AuxiliaryPictureInfo
 breadcrumb: API参考 > 媒体 > Image Kit（图片处理服务） > C API > 结构体 > OH_AuxiliaryPictureInfo
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:35+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:43:12+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:5e3528c4a0bb71b093c4d6210e8f886482dfd17f5e0c0e38c6bdc4c1ce06ee8c
 ---
 

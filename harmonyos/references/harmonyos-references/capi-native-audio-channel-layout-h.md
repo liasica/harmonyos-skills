@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audio_channel_layout.h
 breadcrumb: API参考 > 媒体 > AVCodec Kit（音视频编解码服务） > C API > 头文件 > native_audio_channel_layout.h
 category: harmonyos-references
-scraped_at: 2026-12-01T17:25:14+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-09T12:42:53+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:ade8a86f4e15c511d96fd5771c486408c80ea62a64cdb46be5d798a3d51cb26a
 ---
 

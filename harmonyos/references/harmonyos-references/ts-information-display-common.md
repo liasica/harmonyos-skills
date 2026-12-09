@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-inform
 title: 信息展示公共接口
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > 信息展示公共接口
 category: harmonyos-references
-scraped_at: 2026-09-02T15:01:05+08:00
-doc_updated_at: 2026-09-01
+scraped_at: 2026-12-09T12:40:39+08:00
+doc_updated_at: 2026-12-08
 content_hash: sha256:3a29613c0d5150d950c7ccc4c42b060cb90d36d7870212be4de5a09a0c2088da
 ---
 
