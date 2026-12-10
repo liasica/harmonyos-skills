@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 创建并配置函数
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云函数 > 创建并配置函数
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:08+08:00
+scraped_at: 2026-12-10T16:47:37+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:98cc1fe14c7ed9935a8e51f8f7cbac3a34a0060b8dc1f4e1d3fcae020b31c510
+content_hash: sha256:dc38ef633cd2f04db2a68b2a5465609bb7e884c2a4231843bac45fbbd95b3bc6
 ---
 
 您可直接在DevEco Studio创建函数、为函数配置调用的触发器等。
@@ -14,12 +14,12 @@ content_hash: sha256:98cc1fe14c7ed9935a8e51f8f7cbac3a34a0060b8dc1f4e1d3fcae020b3
 
 1. 右击“cloudfunctions”目录，选择“New > Cloud Function”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/uP_KOh7mQ8ekIq8y1Cdrzw/zh-cn_image_0000002383015060.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D01A5ADAC1C130232A9F849B065BBE9F3715641189A6B3087D8FD5370D71E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/E3mBE9wwQ7ekhTP_MNjtQQ/zh-cn_image_0000002383015060.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1FB3D07CB460B23B9D187F882348B00403E7DD1E1DC58B3D529C388A573BC0B)
 2. 在“Select the Cloud Function Type”栏选择“Cloud Function”，输入云函数名称（如“my-cloud-function”），点击“OK”。
 
    函数名称长度2-63个字符，仅支持小写英文字母、数字、中划线（-），首字符必须为小写字母，结尾不能为中划线（-）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/SSqPM7cxTlayfUJYVaYD2Q/zh-cn_image_0000002214858969.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB101727AD6685627A4A2AC840881C999A98CD901BDFCA4DCBE90E6057FE5B7E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/47x2YiTMSxiec-0bgoNU8w/zh-cn_image_0000002214858969.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=80E02CC9A4103C17B2F1224D9E6396A1258CBFA75EB3D7D7EA464DC3032D8DFE)
 
    “cloudfunctions”目录下生成新建的“my-cloud-function”函数目录，目录下主要包含如下文件：
 
@@ -27,13 +27,13 @@ content_hash: sha256:98cc1fe14c7ed9935a8e51f8f7cbac3a34a0060b8dc1f4e1d3fcae020b3
    * 函数入口文件“myCloudFunction.ts”
    * 依赖配置文件“package.json”
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/fVpgRgIkSbKDNdhfk5grOA/zh-cn_image_0000002179338652.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0CEA1FAD4D9B472BF5E5EEA1BFFB1394159392029FE3FE495FD183FEB8D7EA5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/kqBXXjVjTTGaxondzbg1Jg/zh-cn_image_0000002179338652.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=83EE38E9F553BB334DB8244EBA8B4A374A450BD20EAAA842AA97A86D28FEBA21)
 
 ## 配置函数
 
 函数创建完毕后，您可在配置文件“function-config.json”的“triggers”下配置触发器，通过触发器暴露的触发条件来实现函数调用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/B4RDfpfkRVyV5xVh-weRZw/zh-cn_image_0000002296067548.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A602F42803584E50E113F2C54618FBDBF1505D95613C89762BD704F9FF478CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/0y27wAMnSd2wg77BXAnTHA/zh-cn_image_0000002296067548.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82C48C98B8179906E34725C665AC918A36F0F55114A9D3AEB8C45817E2749E7)
 
 **说明** 
 

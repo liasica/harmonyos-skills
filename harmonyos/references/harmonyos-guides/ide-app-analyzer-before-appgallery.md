@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analy
 title: 上架前体检
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 上架前体检
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:20+08:00
+scraped_at: 2026-12-10T16:47:49+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:76db83f5f10f62bb6c8b81fe605e49f38f1b5526a42060efbed5d7ba430c587d
+content_hash: sha256:745fda8cf824770903ea3ce40976488921e46032964593ff8b9b711a75906d09
 ---
 
 从DevEco Studio 6.0.0 Beta1版本开始，AppAnalyzer新增上架前体检，针对上架阻塞问题进行快速检测，提前发现可能影响上架的问题，检测完成之后可以选择上传检测结果，用于应用市场上架参考，提升上架效率。
@@ -14,7 +14,7 @@ content_hash: sha256:76db83f5f10f62bb6c8b81fe605e49f38f1b5526a42060efbed5d7ba430
 
 1. 通过以下任意一种方式，打开AppAnalyzer。
    * 点击菜单栏**Tools >** **AppAnalyzer**，打开AppAnalyzer页面。
-   * 在编辑窗口右侧的工具栏，点击**AppAnalyzer**或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/kEudMMEZQj6uKp-WnLBkOQ/zh-cn_image_0000002821822907.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=66C4E9CB79EE6BB59C60573337AA52EBE65ABF44141A4A9811DD163199E1E507)，打开AppAnalyzer页面。
+   * 在编辑窗口右侧的工具栏，点击**AppAnalyzer**或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/v2ZiJYCeR5-6gxwhfy5-3g/zh-cn_image_0000002821822907.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC1298BC8010004D1E1063D74713205083B298EB0BE2082090ABC3A3A178BA8)，打开AppAnalyzer页面。
 2. 确保[DevEco Studio与真机设备已连接](ide-run-device.md)，并对应用进行[签名](ide-signing.md)。
 3. 如果使用DevEco Studio 6.0.1版本，未配置Python环境时，请根据界面提示，下载Python及三方库。或者点击AppAnalyzer底部**Python 配置**按钮进行配置。
 
@@ -24,7 +24,7 @@ content_hash: sha256:76db83f5f10f62bb6c8b81fe605e49f38f1b5526a42060efbed5d7ba430
 
 1. 在**AppAnalyzer**页面，选择**上架前体检**，点击预置的体检卡片，在弹框中选择待上架的产物和调试签名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/XgOhe576RM6oMhqOoLaRSw/zh-cn_image_0000002821742901.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=754743D80A90117F4FB80190ED4B573965E109B7CB00E27E256CBE2920AF5312)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/iU0QSr_zSzyixScfVmcAhg/zh-cn_image_0000002821742901.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FDFACF45F636494ADB0866A5FF11A5826EAD9842254B159C7DC31965E40329B)
 2. 该体检模式无法自定义测试方式和体检规则，默认勾选所有规则，这些规则是[规则体检](ide-app-analyzer-all-rules.md)的子集。单击底部的**开始体检**按钮，等待AppAnalyzer完成构建、签名、安装等操作。
 3. 安装完成后，根据提示登录账号，开始进行测试。在测试过程中，请保持连接的设备为解锁亮屏状态。
 4. 测试完成后，查看测试报告如下。
@@ -34,7 +34,7 @@ content_hash: sha256:76db83f5f10f62bb6c8b81fe605e49f38f1b5526a42060efbed5d7ba430
 
      如需上传报告，请在体检结束后上传，[历史报告](ide-app-analyzer-history-reports.md)中无法上传报告。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/tt4HvG2iRRWmYIwtpVFYbw/zh-cn_image_0000002793022962.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=57FAD28FD078F85EC0BC6AB2A5993F5264797F80CAB85A31337A142D646A611F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/AY2REV7tQcym9phFmKk6lg/zh-cn_image_0000002793022962.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=25BA1B971FD83D6FE83FDDAAB31E72E1B2FB9BEFFB6473AD96FFF31790E680CE)
    * 如果测试分数不是100分，无法上传报告，可根据详情报告中的信息，对问题进行分析优化，详情报告的具体内容可参考[规则体检](ide-app-analyzer-rules.md#li22241112508)。
 
    从DevEco Studio 6.0.2 Beta1版本开始，如果在体检中遇到问题，可点击报告右上角的**User Feedback**向我们反馈。
@@ -45,7 +45,7 @@ content_hash: sha256:76db83f5f10f62bb6c8b81fe605e49f38f1b5526a42060efbed5d7ba430
 
 1. 在**AppAnalyzer**页面，选择**上架前体检**，弹出上架前检测配置的弹框，选择待上架的产物和调试签名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/HNp2DxyhS26N6_6ZEcfsUg/zh-cn_image_0000002792863000.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=152062415E275A212EF8F069A6C6BD1DB53812BFC8B1FA608A8FF4D3AD61B597)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/r5-DLHlDR2W5nrqCn-XPmw/zh-cn_image_0000002792863000.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E576ABC9DACDEDDBCE94703A3AC9B3BF769E441E7A7EACECB514178A3F87B8)
 2. 该体检模式无法自定义测试方式、模块和体检规则，默认勾选所有规则，这些规则是[规则体检](ide-app-analyzer-all-rules.md)的子集。单击底部的**开始**按钮，等待AppAnalyzer完成构建、签名、安装等操作。
 3. 安装完成后，根据提示登录账号，开始进行测试。在测试过程中，请保持连接的设备为解锁亮屏状态。
 4. 测试完成后点击**结束**按钮停止测试任务，等待数据解析完成后，查看测试结果如下。
@@ -55,5 +55,5 @@ content_hash: sha256:76db83f5f10f62bb6c8b81fe605e49f38f1b5526a42060efbed5d7ba430
 
      如需上传报告，请在体检结束后上传，[历史报告](ide-app-analyzer-history-reports.md)中无法上传报告。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/eBQ-3S68QMi3ItugWzkSsA/zh-cn_image_0000002792862996.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A4BB08EC48477C58498210FF349FE566AB3086BFA3A046FCDD7967B6312923)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/S2IaC2I-RbGVQR9P5CLN-w/zh-cn_image_0000002792862996.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=122B44A55365D45C5D6E89A305395CFE6BF26705E2D6EF621D75D4B9471E3F08)
    * 如果测试分数不是100分，无法上传报告，可根据详情报告中的信息，对问题进行分析优化，详情报告的具体内容可参考[规则体检](ide-app-analyzer-rules.md#li131614342254)。

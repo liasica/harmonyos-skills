@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-apply-gen
 title: 生成单层图标
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 生成单层图标
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:08+08:00
+scraped_at: 2026-12-10T16:47:37+08:00
 doc_updated_at: 2026-04-30
-content_hash: sha256:b85f702f5298257fe9b2f0f4140fd3b76feacf754ea3f78d2e80f1a2a961c4d5
+content_hash: sha256:95db130173c63f4010d56c9e7f152c45b1d449ca9e334a3a594fd200e2d65092
 ---
 
 DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备、不同屏幕密度的图标，并展示图标在目录中的具体位置。Image Asset支持生成以下两种类型图标：
@@ -20,7 +20,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
 
 1. 在工程中选中模块或文件，右键单击**New > Image Asset**，进入图标配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/YzOXGCwnRV-Zb8pI5IWltA/zh-cn_image_0000002793022664.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=D99A5D5F7535FE51AE56241D99787163077FDDE0CC8DF4A8A5D76D658AF3BAF8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/SYIeaW_6RNO9n64ONo4DDw/zh-cn_image_0000002793022664.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D963F3C79596EA268BE8B3BA109BED18498D0F23B32DC4520917816DD90197B "单击放大")
 2. 需要根据向导配置图标样式、大小等基本信息。
    * **Device**：选择当前配置的图标生效的设备类型。
    * **Icon Type**：展示当前图标的类型。
@@ -30,7 +30,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
      + **Trim**：选择Yes，将调整图标图形与边框之间的距离，同时会去除图片周围多余的透明空间。
      + **Resize**：拖动滑块，设置图形的缩放比例。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/aRxjSNlYSHmq9EwG00Fu4Q/zh-cn_image_0000002792862696.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=A37604F776DEFE7CCE37DDA21FDF0EF17BBAE592D9D892A3F7E6E023EEF2C288)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/L2AD6v6BTdqKHgq0h79fYw/zh-cn_image_0000002792862696.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB60052ADA3E70B102ABDECC81807D688D35CBCFEFF523DF15E86117A4F152A4)
 
    * **Background Layer**：分层图标资源背景层。请配置下列字段信息：
      + **Asset Type**：设置图标背景类型。可以选择颜色（**Color**）或图像（**Image**）。
@@ -39,7 +39,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
      + **Trim**：选择Yes，将调整图标图形与边框之间的距离，同时会去除图片周围多余的透明空间。
      + **Resize**：拖动滑块，设置图形的缩放比例。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/qpSUXkxiRLiO0IXmLN99ow/zh-cn_image_0000002821822603.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EF91465579372E865F09CDE63FC8BED603237D83049054EE68AAAA0309289F2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Hl3IP1CcSf-10VSMc8I02w/zh-cn_image_0000002821822603.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=59910A37E17956A27D0D2E1BD3EBE2730885E94B5BA6D6097F836A52DB19FF30)
 3. 点击**Next**，确认图标的存储路径和相应的尺寸信息，图标将默认存放在**resources** 目录下。点击**Finish**完成图标生成。
 
    icon.png为桌面图标，icon\_start window.png为启动页图标，Size为图标的尺寸信息，不同尺寸对照关系如下：
@@ -50,7 +50,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
    * xxldpi：表示超大规模的屏幕密度（Extra Extra Large-scale Dots Per Inch），适用于dpi取值为(320, 480]的设备。
    * xxxldpi：表示超特大规模的屏幕密度（Extra Extra Extra Large-scale Dots Per Inch），适用于dpi取值为(480, 640]的设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/gg1b0YkzT4uxT4pabbpPwg/zh-cn_image_0000002821742609.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF88FBD4FC9E8FD9F8CBC1D01B729E1C540F3A68097460D480193013F16F1884)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/-8ahZvHeT_-oDXQ791Mkaw/zh-cn_image_0000002821742609.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=728E8FC569B143C1E65D148A2FA3260F107B0C302805F765441F5A498FC2C40A)
 4. 如需配置桌面或设置页面出现的应用图标，可将module.json5文件中icon字段修改为新生成的图标名称；如需修改启动页的icon图标，可将module.json5文件中startWindowIcon字段修改为新生成的图标名称。
 
    **说明** 

@@ -3,19 +3,19 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-kit-assis
 title: 快速插入场景化代码片段
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 快速插入场景化代码片段
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:16+08:00
+scraped_at: 2026-12-10T16:47:46+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:e750e2cda5e3c5543c9b0fafe5697f439fdeee0f8165915edc5b5940c2d8cb5c
+content_hash: sha256:dc199d02e782c0c11062e6c2aa661a66bcedf50258556da4928c5d29c6b74c72
 ---
 
 DevEco Studio提供Kit Assistant能力，支持通过拖拽方式将基础的场景化控件/代码片段插入ArkTS工程中，减少高频场景代码的编写时间。
 
 1. 在菜单栏点击**View > Tool Windows > Kit Assistant**，或使用快捷键**Alt + K**（macOS为**O****ption + K**），进入Kit Assistant页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PTohkmgISdeHce_u7OGtmg/zh-cn_image_0000002821823355.png?HW-CC-KV=V1&HW-CC-Date=20261209T043916Z&HW-CC-Expire=31536000000&HW-CC-Sign=57D9A1523556CC0E948B1952A905E6280D5D0A6B9C693C41EC946E1D7B5AC35D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/U15L5UCcQOua0CFxRgvv0w/zh-cn_image_0000002821823355.png?HW-CC-KV=V1&HW-CC-Date=20261210T084745Z&HW-CC-Expire=31536000000&HW-CC-Sign=10AC577B94C61D124437819BDB4654A6D312375E3B84A18B150AD626F5A767B9)
 2. 在左侧目录中支持搜索、查看不同Kit提供的场景化控件或代码片段。Kit Assistant面板右侧展示该控件的使用约束、适用场景等详细信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/u092q3VOSRyarZIp7aNolg/zh-cn_image_0000002792863442.png?HW-CC-KV=V1&HW-CC-Date=20261209T043916Z&HW-CC-Expire=31536000000&HW-CC-Sign=A233EA7CD35D6E1C19EE9806B0A84163D9C62B47811BC7B0556B331D360DAB27)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/wErZdHiEQjCkfbRepGr17Q/zh-cn_image_0000002792863442.png?HW-CC-KV=V1&HW-CC-Date=20261210T084745Z&HW-CC-Expire=31536000000&HW-CC-Sign=211E3DDE39AF1709FF30CA4F7EF7C7E9069BF3E3664DE84300F558EBB55404A2)
 3. 在目录中点击选中需要的控件或功能代码，并拖拽至.ets文件中适当位置，即可在当前位置插入相应的代码片段。
 
    **说明** 

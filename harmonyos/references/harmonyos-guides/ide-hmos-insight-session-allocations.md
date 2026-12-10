@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-insi
 title: 基础内存分析：Allocation分析
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 优化应用性能 > 基础内存分析：Allocation分析
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:39+08:00
+scraped_at: 2026-12-10T16:48:07+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:c6106e65ce1d328d5c234f847eb93606303acade7ebda8a2eec21fb6db2238e8
+content_hash: sha256:4424df73d6870157e44d66bada718c5a496ca071ab40eba4a22e7ecb48eed1c3
 ---
 
 应用在开发过程中，可能因API使用错误、变量未及时释放、异常频繁创建/释放内存等情况引发各种内存问题。
@@ -16,7 +16,7 @@ Allocation模板支持的泳道包括：Memory、Native Allocation。
 
 **说明** 
 
-任务分析前，需创建Allocation分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](ide-hmos-deep-recording.md)，或在[会话区](ide-hmos-profiler-session.md)点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/CmknLlysRbGv0G_99V5AxQ/zh-cn_image_0000002827031075.png?HW-CC-KV=V1&HW-CC-Date=20261209T043938Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE85F8B86A85F7B49866F822E2E9244976B6566B0BC7C12CC230B0428DB236E)图标，导入历史数据。
+任务分析前，需创建Allocation分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](ide-hmos-deep-recording.md)，或在[会话区](ide-hmos-profiler-session.md)点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/xmKGYbgoRU2_q4o9ehC9KQ/zh-cn_image_0000002827031075.png?HW-CC-KV=V1&HW-CC-Date=20261210T084807Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B249402C90535DFA41B307C6CFF8B099697B660E05E1B9CAADDC8036D0EDB40)图标，导入历史数据。
 
 * **[内存分析介绍](ide-hmos-insight-session-allocations-memory.md)**
 * **[内存分析数据筛选](ide-hmos-insight-session-allocations-data-filtering.md)**

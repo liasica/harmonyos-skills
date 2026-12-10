@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-fault-log
 title: FaultLog
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 日志与故障分析 > 故障分析 > FaultLog
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:19+08:00
+scraped_at: 2026-12-10T16:47:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:73b6743f370ebafecb8787244489429e2d184755f817cb1b1aa046b1c7678795
+content_hash: sha256:642ca57c566722e86c5d791f51a1c95ff1adbcfc04574cdb20444fba30f0bbc9
 ---
 
 当应用运行发生错误导致应用进程终止时，应用将会抛出错误日志以通知应用崩溃的原因，开发者可通过查看错误日志分析应用崩溃的原因及引起崩溃的代码位置。
@@ -42,19 +42,19 @@ FaultLog由系统自动从设备进行收集，包括如下几类故障信息：
 
 FaultLog故障信息左侧按照**应用/元服务包名 > 故障类型 > 故障时间**结构组成，选中具体的故障日期，则会在右侧展示详细的故障信息，并对部分关键信息进行高亮展示，便于开发者进行故障定位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/5q8k3FEVTJ6WsicpXiR6zg/zh-cn_image_0000002792863822.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=55695D42BD424AE5D8D44DD43864A3ACF5BE235FE795D859E90D9330B27268FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/xb_zyX0cQi6Zge66CacZxg/zh-cn_image_0000002792863822.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9FA92D2044948871865AE3DF9714933B71C13B06746C24B6998FF9D0EA9A30E)
 
 ### 查看设备实时抛出的FaultLog日志
 
 当设备抛出FaultLog日志时，DevEco Studio将弹出消息提示框，点击**Jump to Log**即可跳转至FaultLog窗口查看日志信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/nDZkMgOhTmWhAwAKFEpcqg/zh-cn_image_0000002821743729.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3D3333CB6D1174A6979167CB95735AB992CF9CEDF47CD301BB3BF20C1DB2091)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/UTODYaRCSByxsmkylSl4gQ/zh-cn_image_0000002821743729.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=015840154D4BDC56CAB55092DBDF3844B9DA55F3B94AFCA0FD8D78A1E63287EC)
 
 ### 跳转至引起错误的代码行
 
 若抛出的FaultLog中的堆栈信息中的链接或偏移地址指向的是当前工程中的某行代码，该段信息将会被转换为超链接形式，点击后可跳转至对应代码行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/6UEiyo-8RVWyT6cIm31ktw/zh-cn_image_0000002792863824.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D7883CB93C58BA81E5A1D797E92A6688359CCC9C5475987488C44270A2339AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/dNu71iMhQm24x0wTdWXQFw/zh-cn_image_0000002792863824.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A006CE7BF310C430990F53BBA3977B90E5F8432341241D39D3DF8E774F28A675)
 
 ## 导出日志
 
@@ -63,8 +63,8 @@ FaultLog故障信息左侧按照**应用/元服务包名 > 故障类型 > 故障
 * 保存当前选中节点的日志：
   + 在当前选中节点右键点击**Export FaultLog**。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/1UcTSpC4SJ-zUfHCnnS2Cg/zh-cn_image_0000002821743733.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=81064D322C7ED61BEA643E04AB113F9152D628390E00B2252624F632DD8A90CB)
-  + 点击Export FaultLog按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/gqrfFhaiQ7KoY8va4srAdQ/zh-cn_image_0000002793023786.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B2F7AA84699D8385CD3C54B92EA778F343A1F11B36CF67FED68AAB6B991103)，弹出子选项后进一步点击**Export Selected FaultLog**。
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VjA3Eb-1Tfie8Yh_YCcsZg/zh-cn_image_0000002821743733.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=87DC22229B05FC474D710BA5DDE6DD248F349019235B2EF96A57371BE8C3850D)
+  + 点击Export FaultLog按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/CYSOsH1RRVi5pOgNEQtYXw/zh-cn_image_0000002793023786.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4CF8CD62ECD53410C00D1521E6B6F68EB452A57A4C89BB2E93911087D8E139)，弹出子选项后进一步点击**Export Selected FaultLog**。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/_OUuGFAMQIGH3pDbbigP4Q/zh-cn_image_0000002821823735.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=540C5F55C0D4AAF348505B8A6E5B8FCA389E963AB4C517FE2046E6C8356FD2D4)
-* 保存所有日志：点击Export FaultLog按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/yFE_IluWQ2WAN1N2429rrg/zh-cn_image_0000002821743727.png?HW-CC-KV=V1&HW-CC-Date=20261209T043919Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE14D44F7075454567E2C527275CAAC9F7A1968E1B80B18E9F20D8512A90033)，弹出子选项后进一步点击**Export All FaultLog**。
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/JK6XXhPiTmqprBDQCoT-vg/zh-cn_image_0000002821823735.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=46F8EB9DD72C5F509D708FFE00A55A740F7509C7FA763EFD3307ECBBE25BC89E)
+* 保存所有日志：点击Export FaultLog按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/A1MHUNs2TOGCmtGoh5-lZQ/zh-cn_image_0000002821743727.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E56ADE62CBB543CE34F25FB2D946BBAAB1702972E88980B333F52290A909C122)，弹出子选项后进一步点击**Export All FaultLog**。

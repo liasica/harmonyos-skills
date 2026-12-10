@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-parallel-
 title: 并行并发：Concurrency分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 并行并发：Concurrency分析
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:25+08:00
+scraped_at: 2026-12-10T16:47:54+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:6312ef3d67735e32d9ce3fade50b61e189da8b1508cf20a7986c930666a1029e
+content_hash: sha256:25e823bacbf6faf4bb85c7c795e3d0f8a34770a91af2ec50d1e8904c14090a37
 ---
 
 ## 功能介绍
@@ -27,30 +27,30 @@ Concurrency模板支持的泳道包括：FFRT、TaskPool、Async NAPI、Async Ar
 
 1. 选择展开某个泳道，可以用options下拉框筛选不同进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/zPHCKCMIRT-QjSIWNMYdeQ/zh-cn_image_0000002821823699.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEDB21DC12421F1673F6706031C216F3B7CAB6D4A65F4A2E5F53D4845A10425F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/_eQ2_zxNTEWq3_zFxwS5Iw/zh-cn_image_0000002821823699.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43CBAE40001770890A99D855E2BC3E7D4996F340AFD12A2BFB327F67F70E9A7 "单击放大")
 2. 框选子泳道中某段时间范围，详情区会出现该时段内，泳道对应执行状态下，并行并发任务的统计信息。
 3. 点击Task Name的跳转按钮可跳转到对应的Task泳道。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/rnPdYoRKS_6PqyMdQem3jQ/zh-cn_image_0000002793023746.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA420CFD6F58B757F7B793B530DB86FF7859C71834C3BB186C28936FD002A083 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/cIqAHVaxQqSKmqZkBmMhlQ/zh-cn_image_0000002793023746.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4EA282DF9B3557C66311A2AC63713C56257E84191CB9CA64269A0C7C49B3146 "单击放大")
 
 ## 查看某一个Task的所有状态
 
 1. 选择展开某个泳道，可以用options下拉框筛选不同进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/gBBIx02TS_WPR7KmkSpjdg/zh-cn_image_0000002793023742.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=C93FDC5CB3C1376A740AF3E7C01ADEFB6FCEDFD71285092B18D7B57956C3B582)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/AFMYB3CESKmt7sBuVy7vVg/zh-cn_image_0000002793023742.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BFD2E3C9F6B663CEA749B9E65F36240A5B5B79C622B810A61BD9F24969EFA72)
 2. 框选子泳道中某段时间范围，可以看到该Task在框选时间范围内的任务状态。
 3. 点击Task Name的跳转按钮可跳转到对应线程的泳道，可查看在该Task执行时间范围内，trace文件的打点信息，反映的是线程该时段内的函数执行情况。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/4-qATVaiSoK5nIO1ZgJr-g/zh-cn_image_0000002821743687.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=988D2F9B138E462347A0A8C610E77D3E5252E0F736556D38F16AACA21FC5F89E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/me8ZOp-mTWSipx4W5V4_bQ/zh-cn_image_0000002821743687.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=81217DCBCE1A31B73476E1C14B25333E2583F100A29399C8DDD36BAB769E8671 "单击放大")
 4. 展开**Async ArkTS**泳道，可单独查看ArkTS异步调用任务详情。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/nbNO_tlNQkWdL2pPvfWZOg/zh-cn_image_0000002793023748.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F25717265D78C1E86BE7538211E3278D9E67B1A0ACCC398811021071F19440 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/KzYa0v5dTYer1woQ1nVVag/zh-cn_image_0000002793023748.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=033821290FC94E78844EB15F3D398566F51FD83E67E4EA0F04B38C225F78C8F5 "单击放大")
 5. 展开**Async NAPI**泳道，单独查看NAPI异步调用任务详情。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/G5abBHi1Q1uY-48bm2q_ZA/zh-cn_image_0000002821823697.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=C407447C92D5203BB4F76D86A14FB60FCC172AC664DD02E1F2B334DAA8EDB4D7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/x2rYkrbhSP6NduCbt2Lbqw/zh-cn_image_0000002821823697.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A4A37B0642CE59EC23051AC08CF11094A025B90584AEB08CE255D82963F68CC "单击放大")
 
 ## 查看Task的某个状态
 
 点击Task子泳道的某个执行节点，**Details**详情区里会出现task在该状态下的详细信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/6qaBRDTlT4CLO-u6U72y8Q/zh-cn_image_0000002821823695.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=272269C3CBEC28E04F7F470D25E2A17964742E2173818A649028AB7D12BEF4C9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/l9mC9L8dTOmWhvD3ApEGyA/zh-cn_image_0000002821823695.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F728A6AF98D4BAF19EDB735CDF229426B230D3A342BC0402C94308A5B847D78 "单击放大")

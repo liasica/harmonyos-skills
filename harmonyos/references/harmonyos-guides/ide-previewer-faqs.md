@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-previewer
 title: 界面预览常见问题
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 界面预览 > 界面预览常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:17+08:00
+scraped_at: 2026-12-10T16:47:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:f31048648a2683550f3a4702df063dcaf7512cace317d8c464eb77d42238551f
+content_hash: sha256:9464f168963c7d324941ad67ba9529a5366875e74dea3ff163ed967492ba45b1
 ---
 
 ## 预览告警“@Consume/@Link decorated property <propertyName> not initialized”
@@ -14,11 +14,11 @@ content_hash: sha256:f31048648a2683550f3a4702df063dcaf7512cace317d8c464eb77d4223
 
 启动预览后，预览窗口出现如下白屏，并在上方出现“Preview failed. View details in the PreviewerLog window.”的错误信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/T8XdlpF8RVOzoFT4_wEsww/zh-cn_image_0000002792863762.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=47C99094B51C1B9E6A4238F81AD80F71B3755D09967B34D42EA87EBAB03B2FB2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/v2Frok07QHi5mi2HGqB4lA/zh-cn_image_0000002792863762.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5B5A70CC6348D9EFF36982BCA43694DB1E91E3A5BB50FC8053E62F1DA62DE9B "单击放大")
 
 此时下方PreviewerLog窗口出现如下告警信息“@Consume/@Link decorated property *<propertyName>* not initialized.”
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/dEnuVrZYR1unvBFuyiLffA/zh-cn_image_0000002793023722.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDF4313DDDE50CF9DF51E7ACF3B92FBDCC4C37C73AEB366C6AE9C231624C2611)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/MDvdFYVaSgCZOqENZAMJ_A/zh-cn_image_0000002793023722.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1895CED7289AAFFC81A31A475AE9579580CC51E8DF2C466F2697993B92F8843)
 
 **可能原因**
 
@@ -69,11 +69,11 @@ struct ChildComp {
 
 启动预览后，预览窗口出现如下白屏，并在上方出现“Preview failed. View details in the PreviewerLog window.”的错误信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/y6PZqAjyQWmWh10cq70APg/zh-cn_image_0000002821823671.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D223C970870DE5279971C64BC83FE9EA96148C3BF5EBF99666D88386A3E1BBC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bEKfA4VuSsWkgX9TbchFkg/zh-cn_image_0000002821823671.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B34B0CA091AB3FBE14838D24F10800DDA657BE09E041573B1039ECBAE860019 "单击放大")
 
 此时下方PreviewerLog窗口出现如下告警信息“There are properties not initialized.”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/V-bY-wpJQ8WnA1fYRD10tg/zh-cn_image_0000002821743665.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAAD0CB51A8635D3F4F67F232A50A4F25634A88F4678E2BA5EDFA458676B13E9)**可能原因**
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/OaKzfvZ3QamNT5UhiOYd1A/zh-cn_image_0000002821743665.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CF8A255C621858C4A5A533C7DAB2BFE48DC04BAF84757CF93818D47AF6562D)**可能原因**
 
 预览页面/组件含有未初始化成功的成员变量，调用这些成员变量的属性/方法时会报错，预览白屏。可能导致该问题的典型原因有：
 

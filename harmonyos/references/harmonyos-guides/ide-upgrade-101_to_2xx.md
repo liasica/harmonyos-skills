@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-upgrade-1
 title: 1.0.1升级至2.X.X/5.X.X版本
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 附录 > 版本升级 > 1.0.1升级至2.X.X/5.X.X版本
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:07+08:00
+scraped_at: 2026-12-10T16:47:36+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:44340603cd35e40b2bb5cc6957074754c396a802ee645fe948d9e82bfe752aba
+content_hash: sha256:13bba0bed580a4449233343b142ce543332b34c1046704f75fb98ab77640491f
 ---
 
 升级至2.X.X版本与升级至5.X.X版本步骤一致，本文以升级至2.X.X版本为例。
@@ -26,7 +26,7 @@ content_hash: sha256:44340603cd35e40b2bb5cc6957074754c396a802ee645fe948d9e82bfe7
 
 2. 下载并解压工具包：下载版本2.X.X的ohpm-repo私仓工具包，并解压（请解压到一个空文件夹中）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/xhgXrvAJRbKEdticxLme_w/zh-cn_image_0000002792863548.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=B04C7469EA87543C29FF595E6CB9D6A2384D5F2CE4AEAF95956D0C17F29D9EC4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/pQITfSCRT8-DClAuKu9fYA/zh-cn_image_0000002792863548.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D951B3961465C5DEF58F8755E9F59541DADAA19B2F077628456B8322ED33B5)
 
 3. 安装完成之后，进入ohpm-repo 私仓工具包解压目录下的bin目录，执行如下命令：
 
@@ -155,7 +155,7 @@ content_hash: sha256:44340603cd35e40b2bb5cc6957074754c396a802ee645fe948d9e82bfe7
 
      结果示例：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/pORZBCtMQSios5AGbw_30Q/zh-cn_image_0000002821743453.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4F3751E21474E9F555558F5550C56FAB58A5FE1F3D476AF5B8EEC1BABB74ED "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/La_E9kZ6QvyHc_Tmdq4Wig/zh-cn_image_0000002821743453.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=46A92DF714287D5FFAF4F2470810DDC735D736228D3551FE47E26704D705D5B6 "单击放大")
    * 刷新环境变量：安装成功后，必须根据给出的提示信息刷新环境变量，针对Windows系统和Linux/Mac系统，有不同处理方式：
 
      **说明** 
@@ -170,7 +170,7 @@ content_hash: sha256:44340603cd35e40b2bb5cc6957074754c396a802ee645fe948d9e82bfe7
 
      结果示例：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/vA4oFoZNTIKC5DtSSPB5YQ/zh-cn_image_0000002821823459.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=A98D533B3DE6A419E84394B9973A67C02DC7000C856D8A6E081E7A64F2019662 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/yGXb3qWTQLyY1o95r085BQ/zh-cn_image_0000002821823459.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FFFF49C2CBB66EF78D6FF9EAC55C55E0472E15C4886BB384BD70FF7FA3029FA "单击放大")
 
      **说明** 
 

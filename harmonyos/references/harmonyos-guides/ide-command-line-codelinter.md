@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-command-l
 title: ArkTS/TS代码检查工具（codelinter）
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > ArkTS/TS代码检查工具（codelinter）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:26+08:00
+scraped_at: 2026-12-10T16:47:54+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:daec09fd0b76eb2fd629babc2b77a622f0f31a259617c72ca650f05f37b770f4
+content_hash: sha256:3a7268696629d4825490dd2461b2aaa10c503506c5308fbf5ff0d3da6e1984b6
 ---
 
 codelinter同时支持使用命令行执行代码检查与修复，可将codelinter工具集成到门禁或持续集成环境中。
@@ -37,7 +37,7 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
 
 1. 进行codelinter代码检查与修复。若您的工程存在多个product，请使用--product/-p指令，指定生效的product和执行检查的工程根目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/b5zT_QlwQRq_5b441fRA8w/zh-cn_image_0000002821823877.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=9804781CF537262F9664B9396AE869729F16E15F5FFCDC2B2F35F70A6931453D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/FWtGHaftSTW_M5ki_497YQ/zh-cn_image_0000002821823877.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=16F60655554B6538EC5052DB4EA2563A715CB8AB09B916DA5C10481019B43E22)
    * 在工程根目录下使用命令行工具：
      1. 直接执行 **codelinter** 指令。此时根据默认codelinter检查规则，对该工程中的TS/ArkTS文件进行代码检查。默认的规则清单可在检查完成后，根据命令行提示，查看相应位置的code-linter.json5文件。
 
@@ -45,21 +45,21 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter // 进行codelinter检查
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/P5rJmc2zTfexBdT7g2HMJw/zh-cn_image_0000002793023930.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=419FA4A94BEC91ADCC286E621DFEB5028ED470CFAE3D5339708A1CC4582EE855 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/KcIc6EvOTY-bO0TqspkqYw/zh-cn_image_0000002793023930.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F7120B4AEBB8AE01A14DF28FEE073A75246618712E5411DBD1F5F3BD469ADAB "单击放大")
      2. 执行如下命令，指定codelinter检查所使用的code-linter.json5规则配置文件，并进行代码检查。
 
         ```bash
         codelinter -c filepath // 指定执行检查的规则配置文件位置
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kXjOsp6oQ7iyvTsLB4vDRw/zh-cn_image_0000002793023928.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=327C9BB3B102A87EF912B8108CE80C31999EE50B2077C652CA7912C5795D594E "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/hVOZiDg2TuSLpMol1TXMHw/zh-cn_image_0000002793023928.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=594B817665BA7BDCB37706D6419A82A96CA57FCB679F163FBCFA95B306AE796D "单击放大")
      3. 执行如下命令，对指定工程将根据指定的规则配置文件执行codelinter检查，并对部分支持修复的告警信息进行自动修复。
 
         ```bash
         codelinter -c filepath --fix // 对工程中的告警进行修复
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/iaGxn_DMQi6FYTx1KWmFog/zh-cn_image_0000002793023926.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F51A39A43E843AAD0228A6795C3A4D56F4D4E00087025C345336FA7659BA9A)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/va-lXDwQRJyYEGNT4fOQUQ/zh-cn_image_0000002793023926.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0B7D8432C1511FA86537C91012799301E30D140E8048D3404BBA97CA3EFD2D)
    * 在非工程根目录下使用命令行工具：
      1. 执行如下命令，指定需要进行检查的工程目录或文件路径。此时根据默认codelinter检查规则，对该工程中的TS/ArkTS文件进行代码检查。默认的规则清单可在检查完成后，根据命令行提示，查看相应位置的code-linter.json5文件。
 
@@ -67,7 +67,7 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter dir [filepath] [dir1] // 指定执行检查的工程目录或文件路径。支持同时配置多个文件/文件夹路径。 filepath为待检查的文件所在位置，dir、dir1指定待检查的工程目录
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/t7-_zfbDRBKXLoGrw7njFA/zh-cn_image_0000002821823881.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=12828FE8640BF790F71CBC1155663E6713E3BEFEA70E8F7ADE5A25F4B7396685 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/hTzi9VzAQP-krBfm7oPIrg/zh-cn_image_0000002821823881.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A9C80A9881DAAE8052ADBD0C66AC8C0B13772AB8571EF59C60287A112C730E9 "单击放大")
      2. 在指定的工程目录下，根据指定的codelinter规则配置文件进行代码检查。
 
         ```bash
@@ -79,18 +79,18 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter -c filepath dir --fix // 对指定工程中的告警进行修复。支持配置同时多个工程路径
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/IZ4lNUG0SH254LCa97rSaw/zh-cn_image_0000002821823879.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DD51732371A2285C9205CA86AAA27076A700E4F0C49D7A984193469CA2E87A0 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/1Q97TUZITDmGwt9b2pI3gw/zh-cn_image_0000002821823879.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=217C9E1730D01B0FA60864ACB783CBCB47296CE91C5763F07BEE64B8D1AB4B73 "单击放大")
 2. 如需指定检查结果输出格式（以json格式为例），执行如下指令。检查结果将在命令行窗口展示。
 
    ```bash
    codelinter [dir] -f json  //[dir]为待检查的工程根目录
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/YRjrRQ5YQyu0v0HYKplyAA/zh-cn_image_0000002793023932.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=B68FF4244F2022CE208BE04DE38AECCA55085C4E61EB1D2642EDFD707C416AD5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/tow1rTNRTgKIszU9FPSBwA/zh-cn_image_0000002793023932.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FA9A93184E42C981AC95746EFBE5A7AF6A8761EDA4EB57E66BE01518A2D9BAA)
 3. 执行如下指令，指定代码检查输出格式及结果保存位置。此时将不在命令行窗口中打印检查结果，可在指定的文件存放路径下查看。
 
    ```bash
    codelinter [dir] -f json -o filepath2     // [dir]为待检查的工程根目录，filepath2为指定存放代码检查结果的文件路径
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/4DD404CfRbu7xrRBk9yKKA/zh-cn_image_0000002792863976.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=20F0F6397289FF22EBB2BBC0B9DCEA4CE222B4EECC0CEF76E99217182AED744D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/jtshgkTeQxWmn9DKFNPUlg/zh-cn_image_0000002792863976.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5C68D34D92AA548951B476CB1905FF8D82A6DA212243CD86127B24F0D01AEBA)

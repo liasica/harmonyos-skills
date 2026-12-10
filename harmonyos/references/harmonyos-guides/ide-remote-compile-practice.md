@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-remote-co
 title: 内存优化：远程编译实践
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 提升构建效率 > 实践说明 > 内存优化：远程编译实践
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:23+08:00
+scraped_at: 2026-12-10T16:47:51+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:280628bf211bf88542677fa2d6d9474c4584d6840154bd5735ae93b4ab995bab
+content_hash: sha256:2fc2c2dffba98bc77f6e41205c830c39b7fd0e9ebf958b7b576a860cfb8cbd65
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:280628bf211bf88542677fa2d6d9474c4584d6840154bd5735ae93b4ab9
 
 整个过程中，实际编译工作由服务端承担，本地仅负责发起构建和接收结果，无需保留完整的编译中间产物，从而有效释放本地内存资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/6qAvhqc8QuSvkDhZcTpzyA/zh-cn_image_0000002821742799.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=868B540E0D4C9A558A29AF116196C7A20F813E169827655B034C82AD76425B41 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ntAs-j-8RDWuX8GkjJo1cg/zh-cn_image_0000002821742799.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D727E3DB7B7A1A75D36ADC0BE9D850C7FA04C84287C2194ADF7962C5898847 "单击放大")
 
 ## 使用示例
 
@@ -218,7 +218,7 @@ content_hash: sha256:280628bf211bf88542677fa2d6d9474c4584d6840154bd5735ae93b4ab9
 
 启动rsync服务和Python脚本后，在本地启动构建，即可自动转移到远端服务器进行构建。查看日志信息如下说明远程编译启动成功。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/rZxkfXrgQNug4zSf2WaUWg/zh-cn_image_0000002792862896.png?HW-CC-KV=V1&HW-CC-Date=20261209T043923Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34C236F8F37C8EC2C762C488637268D9C12C049DEAB2C8985D538456E59775D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Uu0b9o7RTCOexf3lkAMHWw/zh-cn_image_0000002792862896.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=617575DFB54D9DC85F56B38488D9913C4F84A1376259B3315B532CC33514A3CC)
 
 ### 示例代码
 

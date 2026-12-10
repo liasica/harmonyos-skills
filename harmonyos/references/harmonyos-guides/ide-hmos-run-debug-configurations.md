@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-run-
 title: 自定义运行/调试配置
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 应用调试 > 自定义运行/调试配置
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:35+08:00
+scraped_at: 2026-12-10T16:48:04+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:2edd421e8d79fc7dfd8aa927030f1266286b96dc7c9ebcc7f46fc6105d225552
+content_hash: sha256:0843ab931c0bb17f25087c3cf93189ffb1a0bf8f3e7c2fac614ef80f842a77be
 ---
 
 ## 配置应用可调试
@@ -21,13 +21,13 @@ content_hash: sha256:2edd421e8d79fc7dfd8aa927030f1266286b96dc7c9ebcc7f46fc6105d2
 
 ## 设置调试代码类型
 
-点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/KthyoMC8TAaMZ_ArRb8uNw/zh-cn_image_0000002798591116.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=F485A243DE6E09C6563F31DB8569542E4DCB4443ED981B0415410E6B17A8FA56 "单击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/igkzJps1QGmOJ_pk2TvQQw/zh-cn_image_0000002798591118.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB48B70F7A28BE6D0453204D353E1A97A6822FFF12783F61BECDF0997A3E4B8D "单击放大")按钮打开配置界面。
+点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/VBBHFHlPRmORHUyLwId-wQ/zh-cn_image_0000002798591116.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D19192DF4D92FE6D2462BE1F105F053B69C23ADEB92E82F83EC4ABF317D9FB "单击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/QaEyvP8xRMChTW7kROcNTA/zh-cn_image_0000002798591118.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6144B8512C4A6DD57B5A6385DF20DAC2AF76DE498F957AE2ED52716641119C5 "单击放大")按钮打开配置界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/K50bVMBgSK2GyTE_PwTTHQ/zh-cn_image_0000002798751040.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1F39C6BFC3355F10DC01A84BA1E06B2F6D3B480579D1BBAC4DE0EA84FE153A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LHusOCpMRRyg_vC7gOXffQ/zh-cn_image_0000002798751040.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E49B190B80062E771773A8BF60318D37869EF90B90B5FF0C8AC2499828535BC)
 
 在配置界面中点击**调试器**选项并设置**调试类型**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Ms3IHhNeSvGTu5_NNp2yzA/zh-cn_image_0000002827190963.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCA3EBB55EDEAE7D414E91E05D172499B74C34227E2233F94C68BC149CC3785E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/RVCgeGhDTAaCPrgDHXJB9A/zh-cn_image_0000002827190963.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3DB31F5B37B75907638BA2F4A9DA0B3A074ACD7E020C81954D8D202C06CBEF)
 
 工程调试类型默认为Detect Automatically，关于各调试类型的说明如下表所示：
 
@@ -51,15 +51,15 @@ content_hash: sha256:2edd421e8d79fc7dfd8aa927030f1266286b96dc7c9ebcc7f46fc6105d2
 
 设置方法如下：
 
-点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/vuuxV_elScW_wpMIerXVag/zh-cn_image_0000002827030997.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4142F3429FD91386CB07E42421D693F28E88E2D2AA6F64E0C5C540B6CAA32F7 "单击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/TWkvLckdR16OACwD2waSUQ/zh-cn_image_0000002798591124.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FEFA168F472B1515EC47FDF62C7B1D766568701E632A4F17DBA0FC6D5256F5A "单击放大")按钮打开配置界面。在配置界面**通用**中设置指定模块的HAP安装方式，勾选**保留应用数据**，则表示采用覆盖安装方式，保留应用/元服务缓存数据。
+点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/pyTv62SrS3iRQrlCSFOlLg/zh-cn_image_0000002827030997.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C088307D587096463CEC0B4DFAB4F87CD0BA8DDB70A1A96FEBC0DECC078629 "单击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/m-abwUpgQ_-o4ddjDyxKLQ/zh-cn_image_0000002798591124.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9489CEED0F1534B4A4E56907B717B9E27E8B09AFCE9147C0E90B30D628DF8BA7 "单击放大")按钮打开配置界面。在配置界面**通用**中设置指定模块的HAP安装方式，勾选**保留应用数据**，则表示采用覆盖安装方式，保留应用/元服务缓存数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/EtPZ79nsRwSqNKvW5L3uVg/zh-cn_image_0000002798591108.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9A447BD215FDDDF10593A5E1096101F713F290020EB41CDA841A291659E472)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/EixbQgjxTUmTbeKhtF9Mdg/zh-cn_image_0000002798591108.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C4C0485EBF1B5CE4E1E961E108C9BAA5DBA4C75544F3410A7A585FD90A7722B)
 
 ### 配置自定义调试参数
 
 如果未进行自定义，将按默认配置安装和运行应用。如果开发者需要对应用安装、运行等流程增加参数配置，可在**安装参数**和**启动参数**下进行配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/vCpTjYFuTeivPvBTAXDhwA/zh-cn_image_0000002798751038.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77AD7312D0562AE54CB458465DE3779029B0289E2F4D1BBE69321E00434E064)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/37mBKcPtSRK_7wyPPvpr4g/zh-cn_image_0000002798751038.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=344BC31D7E68E17A7A32428315B3958921B882D28A19E5FC3D17313B2F74BCC2)
 
 * **安装参数**
   + **启用源码行跳转**：勾选**启用源码行跳转**表示在构建产物中系统组件增加debugline属性，用于开启[ArkUI 界面检查器源码跳转功能](ide-hmos-arkui-inspector.md#section44774145517)。
@@ -67,26 +67,26 @@ content_hash: sha256:2edd421e8d79fc7dfd8aa927030f1266286b96dc7c9ebcc7f46fc6105d2
 * **启动参数**
   + **启动**：指定在安装应用后启动的Ability。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Pb4qLC0aT-OQ8G_7kQzC4A/zh-cn_image_0000002798591110.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=65CC9F11209BCA01CC40B371B5E32ACBA1A7BD111D131CF210BEB16FF2B916C0)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/C_h7bcpKTh-V-IQnFyc-tQ/zh-cn_image_0000002798591110.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=31FC071BA6DC0F62FA1B88C2B94B66216B25F8EB911769239B43EAB0AB8024CA)
 
     - **空**：只安装不启动任何Ability。
     - **默认 Ability**：默认的EntryAbility，即module.json5文件中配置了“skills”属性的第一个ability；若无配置“skills”属性的ability，则取“mainElement”指定的ability（该ability需存在于“abilities”数组内）；若“mainElement”未指定，则取“abilities”数组内的第一个ability。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/WBAJLWjHTwmLkc5iIoQtKA/zh-cn_image_0000002827031003.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1540D0624B9BEB33440D75D2E1B9E20A5E434992474292208C2918C29E4BF69 "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/HkjyAMBvRO2VEb-H04c7gw/zh-cn_image_0000002827031003.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E6F12E739750F006BBFF0A9A32EFAE6642DE1406E44967995B9710F26FC77B9 "单击放大")
     - **指定 Ability**：工程中的UIAbility或ExtensionAbility。
 
       可以在工程中添加UIAbility或ExtensionAbility，详细请参阅[UIAbility开发指导](uiability.md)或[ExtensionAbility开发指导](extensionability-overview.md)。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fEdIBebkTXmzjCFR-cVkRQ/zh-cn_image_0000002798751028.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=F70491A4F4E6995AFE737B4C638655FB235081198A92EEE178136B86DAEFEF0D)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Oowoe0cOTXSKJcBy622taQ/zh-cn_image_0000002798751028.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE173C18A61983182EC2728A66254F5A094300453F1517A600696301A1E4FB4)
   + **启动标志**：输入aa start命令相关的选项，请参见[aa start 参数](aa-tool.md)。
 
 ### 配置环境变量
 
 如果开发者需要配置和管理应用开发环境，以及控制应用程序的行为，可配置环境变量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/GE0tDXauQaO9fl8poZgGbw/zh-cn_image_0000002827031007.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=75BA95EA0FCE699E4C05AF7562D12A4067F5C991C257729AFF2E08415FE6E859)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/L_OwZHlKQRGEOZJ-zZs45Q/zh-cn_image_0000002827031007.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B9965297A2E4AEA266EB7AD9399B7EE33F7AE3EF14A733E556B0D729F94F9BC)
 
-点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/etmc7U4OTmGf8D-VrLU9eQ/zh-cn_image_0000002827031009.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1D594204B3CE096DD57056BE2AF0D33EE1AE67FA3A8FC116B1CE0B83261148D)按钮，新增一行配置项。当前支持以下配置项：
+点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/4V-tza4QQ8KiL4h3HVKpcg/zh-cn_image_0000002827031009.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA7549FC6657F35EBE3E46145A268B3AA4ECAE0BDA8CBF1B10D81C008698C2BE)按钮，新增一行配置项。当前支持以下配置项：
 
 * ASAN\_OPTIONS：在运行时配置ASan的行为，包括设置检测级别、输出格式、内存错误报告的详细程度等，具体可配置的value请参见[配置参数](../best-practices/bpta-stability-asan-detection.md#section1496994494018)。若开发者未配置log\_exe\_name、abort\_on\_error，DevEco Studio将自动填充。ASAN\_OPTIONS是应用级别的，只在entry和feature模块中配置生效，HAR/HSP模块配置不生效。
 
@@ -104,9 +104,9 @@ content_hash: sha256:2edd421e8d79fc7dfd8aa927030f1266286b96dc7c9ebcc7f46fc6105d2
 
 设置方法如下：
 
-点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/0_NpaEZbQ920KF_ztz9uMQ/zh-cn_image_0000002798591120.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7067EA0185901AD9228D0D2DA775C0D6D9A5C5001070ED1A349E0A1AF3362C "单击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Hfdf6GTpR9-QUVoWUXA7IA/zh-cn_image_0000002798751030.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA9232EB89229E8B484B5F0F570CB99447E65CFAA121CAE78A1A14CCC5DE6EE8 "单击放大")按钮打开配置界面。在配置界面**通用**中，勾选**多包推送**，选择多个模块。
+点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/3vMHa7WlQ76u9JiRwHvexA/zh-cn_image_0000002798591120.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D79745C79C307D8A5D03BB168EE068CF38AADCB1AE57CD31F252004B64B4FB9 "单击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/nwWTn5rzTQ6oVEVD8E-GFA/zh-cn_image_0000002798751030.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=23F2905C8B4A2956B1823289315ED19FA6CDBF28799E613D50ECACFFDE5AA368 "单击放大")按钮打开配置界面。在配置界面**通用**中，勾选**多包推送**，选择多个模块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/thGOg-hxRtSohmDyV-d2vA/zh-cn_image_0000002827190953.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A60A2319441D8D6A58B6F17E12C6FDDE30EFD1EC1B69000D06E88B069007010)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/sAT5PVVgTPah31QxTt4E3A/zh-cn_image_0000002827190953.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=59EEF6F6DE6E789589F0CC7B6CF0484703A986FA7E8959A87AE2158A1188EB5D)
 
 ### 自动安装依赖
 
@@ -114,12 +114,12 @@ content_hash: sha256:2edd421e8d79fc7dfd8aa927030f1266286b96dc7c9ebcc7f46fc6105d2
 
 设置方法如下：
 
-点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/rbPmn69aRx6IoWG0xucMvQ/zh-cn_image_0000002827190965.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD7344B2149C69E7CDD0C92DD1DF7A95192BAA4CA707F26E883DDD5810F1A7D4 "单击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/HExmwv5YR72dynhAMvsBbQ/zh-cn_image_0000002827030999.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=50CA0A1A942A76D2BD319152F5B0900C3AFDD084A5A07CF1ACDF79D278C86625 "单击放大")按钮打开配置界面。在配置界面**通用**中，勾选**自动依赖。**
+点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/XEIbju1KQfGYBEpTHyaidQ/zh-cn_image_0000002827190965.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2FC985A43A011D241F68641F514678A9501BBF43992DF64DD13B0ECF39B938A "单击放大")按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/Qg-PZOlmTCud1RY2kpUZRg/zh-cn_image_0000002827030999.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=66473FA3F6740F3D8927220E1EE8E3D91093C20BC5CE1E53E0F0F4D4F3A9C063 "单击放大")按钮打开配置界面。在配置界面**通用**中，勾选**自动依赖。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Qnc8neYpSNK5CJWEogir1A/zh-cn_image_0000002798751026.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9585784167709D0DF2CB8ABE7ED5115A1587CB49EE617A55198023578B86C35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/W6CSlBjdSFe3W_gSy2UODg/zh-cn_image_0000002798751026.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFF426878FCB1C2BF5A959BD82E0E10294808419CFE1FAFD7859B6A8B363FDB)
 
-在**前置任务**中，可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/HrcYbL1_Qe2PhXqWIf1DEA/zh-cn_image_0000002827190959.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD2CDF216E21B637C7ED431EF0AC8E165B27DA5B485318173639D1EAB44C6F81 "单击放大")添加应用启动前的任务，也可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/bsaIAPa0Qb6ei8tS7_OPXw/zh-cn_image_0000002827031011.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CBD24E75731162E1848888904EEE99338D56B846DC350BDDE1FAD0F2E25D5B3 "单击放大")移除任务。
+在**前置任务**中，可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/wia6e7OATEKcTon88rwYOg/zh-cn_image_0000002827190959.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D1902E27CFDF727B0CD4EA5CAC6EBD2F8A1703D37E534FC6A6C2C9DFDCE0D5 "单击放大")添加应用启动前的任务，也可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/wi93cWYdQCu2p3CfWz4x2Q/zh-cn_image_0000002827031011.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=300BF164957D00E822586B655D593603377D0EB82AACF08E5B19E69D914D746A "单击放大")移除任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/WYiF2jL2R_S3G03HlMtWaw/zh-cn_image_0000002798751034.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=16037B05791AD4EAFA8B2DDA14D934F604BD471C7495E3A5E7FA7AAAB4C34E96 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/dadA5WgmTRSJFuw6nZrHVg/zh-cn_image_0000002798751034.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B078C435F25063D253FA7A826EC249945DF154A6DF132FA447D59DF76E69C6A8 "单击放大")
 
 在勾选**自动依赖**后，可以同时勾选**多包推送**，从而达到推送所有包的效果。

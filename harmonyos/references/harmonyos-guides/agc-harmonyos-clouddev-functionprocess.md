@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 开发流程
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云函数 > 开发流程
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:09+08:00
+scraped_at: 2026-12-10T16:47:37+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:6958a58fc58cacc533a8a9e502f42afcd04140d81c4883366902e6d18603eb5d
+content_hash: sha256:53b4cd933cbc928e608c63ab490b6ac8d573354c8c1d00da6b4a7de77ec7f1fa
 ---
 
 云函数是一项Serverless计算服务，可以根据函数的实际流量对函数进行弹性收缩。您只需聚焦业务逻辑，开发与上传业务模块相关的函数，云函数即可为您自动完成资源分配、代码部署、负载均衡等工作，既提高了开发和上线函数的速度，也保证了函数的高可用性。
@@ -14,7 +14,7 @@ content_hash: sha256:6958a58fc58cacc533a8a9e502f42afcd04140d81c4883366902e6d1860
 
 使用DevEco Studio在端云一体化云侧工程下开发云函数，总体流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MXdmcZVIRFSeOZAvU-bX4A/zh-cn_image_0000002279816360.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A4F28316BBEDBD247B64EC0657E4589B7CE05D4D20A0304E057FB6CC136733B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/xtmeVD65Qc2HOcVmajwooQ/zh-cn_image_0000002279816360.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F5DBAC2A1B4A15426CB17A55DE527E257CABF669B7F05FF1D2543B992F1BE5 "单击放大")
 
 1. [创建并配置函数](agc-harmonyos-clouddev-createfunc.md)：您可直接在DevEco Studio创建函数、为函数配置入口以及调用的触发器等。
 2. [开发函数](agc-harmonyos-clouddev-funccoding.md)：函数创建并配置完成后，您便可以开始编写函数业务代码了。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-
 title: GPU活动分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > GPU活动分析
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:25+08:00
+scraped_at: 2026-12-10T16:47:54+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:2f830551bbf5ce2262fdbe1355293ad2a1c356faeeae8d3fa930c48cd1257d1c
+content_hash: sha256:588f08946a9c2a8afd6b9cf405166f5772560c55bc8e8ff3872cbf4c7d79ec8a
 ---
 
 ## 功能介绍
@@ -26,16 +26,16 @@ GPU模板支持的泳道包括：Counters、ArkTS Callstack、Callstack、CPU Co
 
 1. 创建GPU分析任务并录制相关数据，操作方法可参考[性能问题定位：深度录制](deep-recording.md)。
 
-   GPU分析任务支持在录制前单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/0J_MBnSnRkaS3GgBy_Clvw/zh-cn_image_0000002792862856.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=0964603229640A5594461774564F07AF9DE8426EE7DDB1F907529B2907B5DB99 "单击放大")指定要录制的泳道。单击工具控制栏中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/EAQiCBPaTYaVCtXbb_l18w/zh-cn_image_0000002821742765.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=7177FD9648CDE10F85E7062280C00919B3E12EB5C4843DCEC7A0B0BF098CD42E "单击放大")按钮，可以设置采样时间间隔（Sampling Interval），可设置范围为1ms~1000ms，默认为10ms。
+   GPU分析任务支持在录制前单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/GuIZHu3wQySjJv-QWfVWcQ/zh-cn_image_0000002792862856.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=11FB964311FB9CE4FEA84B7D3EA29354CFBBB5D078155AE1C55C81BB90D7C91A "单击放大")指定要录制的泳道。单击工具控制栏中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/4TthO1c7SCqPd-ybQF-_sQ/zh-cn_image_0000002821742765.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DAD44EA6CB6EA044A7C840D4B397CC41940CD1990F98F922A2F6CF126A34743 "单击放大")按钮，可以设置采样时间间隔（Sampling Interval），可设置范围为1ms~1000ms，默认为10ms。
 2. **Counters**泳道显示当前设备GPU的使用率。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MEi1dYetRaGDAhRdnDZRmA/zh-cn_image_0000002821822767.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E5F243BB4DF9DFF5BF4A9C9794E84A3044D36EFBA202B7FF783270ABA0BA2B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/KBjeN1CiQtS2L0Z4rsOhqw/zh-cn_image_0000002821822767.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=447D6D81B18B5BF3011D7CD5D16ED830108617CDC2C74BBA39D655B955C095D1 "单击放大")
 3. 将**Counters**泳道展开，**子泳道**显示GPU各项活动信息，包括counters\_gather、GPU执行命令的频率、GPU执行命令的持续时间等。除counters\_gather外，其他子泳道信息可参考[GPU Counters](../Tools-Guides/gpu-counters-0000001886127538.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/GN-ZpQKMRC2ieDB4BEi6tA/zh-cn_image_0000002821742767.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=138607E3E31F0FFD44578DF45F9E71E61A16BC25BDE5458E038474A261459333 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/S0IphvniRASn_8f5KvR5zw/zh-cn_image_0000002821742767.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3690E63DA53AFAC44A299932E5FE85E1C4B6D63BE7CE0355FE104D017A9D1193 "单击放大")
 4. **counters\_gather**子泳道显示线程对各CPU核心的占用情况。单击运行状态的时间片段，显示线程在该时间片段的起始时间、持续时长、运行状态、频率、线程优先级、所属进程、所属线程、上一运行状态、下一运行状态，并且支持跳转到上个或者下个线程运行状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/z9H2D6ArSPeviFwPBCc-1w/zh-cn_image_0000002792862860.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E3D2C371EC4640FCDEB574649EB5100B060561FB76FC1404956CA4EAA5EE2B0 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Z-5x0K0BRMSgDn3R6KMtDA/zh-cn_image_0000002792862860.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE00DF9CF12AF3725696C049D69CC9B006EC3D5E481CA38324DACEB9CB7D215 "单击放大")
 5. 框选**counters\_gather**子泳道，可查看此时间段内的统计信息，包括线程状态统计信息、CPU单线程使用情况、线程中的中载重载数据统计。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VYpAEwR_QBubeEx_t9_Wow/zh-cn_image_0000002792862862.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=235208AB06B89A351B0A1E304D76EBF038F0DB7D8A9390377A9786F81274A4E3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/GNlO-CAKS0qtWW4KGuCbYw/zh-cn_image_0000002792862862.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6550E73D383CADDA01A91F41E80CB645954A45E99A5D93DB7DA1D10CDF34A5A2 "单击放大")

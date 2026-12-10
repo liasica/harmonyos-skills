@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-mix-langu
 title: 性能优化：混合语言工程Sync优化实践
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 提升构建效率 > 实践说明 > 性能优化：混合语言工程Sync优化实践
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:22+08:00
+scraped_at: 2026-12-10T16:47:51+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:95572f347225b22ee2683e3f32693b379a8bf1b38a8b45c3327465050248e6b1
+content_hash: sha256:8c356d6f23ccdc5b2761dc2924bf7bee8c541bfa48d1273e432e04c0553fdaa7
 ---
 
 ## 概述
@@ -23,7 +23,7 @@ content_hash: sha256:95572f347225b22ee2683e3f32693b379a8bf1b38a8b45c332746505024
 
    **开启方式：**点击**File >** **Settings**（macOS为**DevEco Studio > Preferences/Settings**） **> Build, Execution, Deployment > Build Tools > Hvigor**，勾选**Enable ohpm execution by hvigor**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/frpWybZxTLOfqXhsKHma3w/zh-cn_image_0000002821743845.png?HW-CC-KV=V1&HW-CC-Date=20261209T043922Z&HW-CC-Expire=31536000000&HW-CC-Sign=F346024956F33597CC4BB37FDEE033A697220A858B776AFAB756A64CBF3E1B50)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/X8B3YS4uTj-1nocEWLgg5A/zh-cn_image_0000002821743845.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92119A36680CC01D0F0CFD8BB245D61E323A8AB7ACB1065E8D7643B742400D3)
 
 ## 优化措施二：启用C++并行同步编译
 
@@ -37,10 +37,10 @@ content_hash: sha256:95572f347225b22ee2683e3f32693b379a8bf1b38a8b45c332746505024
 
 * 场景一：多个C++模块之间无依赖关系，则是并行编译，构建窗口中只有一个syncNative的Tab页，对应了多个模块的编译日志，如下所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/rAEp8_pWQI-F4in5LatOZQ/zh-cn_image_0000002793023902.png?HW-CC-KV=V1&HW-CC-Date=20261209T043922Z&HW-CC-Expire=31536000000&HW-CC-Sign=C954632F4EA5C0581E2A0BE94221FF3440914210C0F681F2DADC651652A02728)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/QtO_OfZiRuuV8QGgtjFBkg/zh-cn_image_0000002793023902.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=339D1CDCADB4F66A921E4D6302FF549DE09B81AA1099C93D1912CA390387C5EE)
 * 场景二：多个C++模块之间有依赖关系，比如entry依赖hsp1，hsp1依赖hsp，hsp依赖har和har1模块，则会先执行被依赖的模块，如下所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NDtrurwKT761p1fUBpKIUw/zh-cn_image_0000002793023900.png?HW-CC-KV=V1&HW-CC-Date=20261209T043922Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FFBF7DBBC205004E5FFF8A9D1CED31103A8B250BD09A6ABB5EDDA44648074DA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/yRTedjiMRqan2_Cv8s6i9Q/zh-cn_image_0000002793023900.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B5D16208A3D247599FC5D14E720E09884B95A7D0DA670C5879D80AE9A957054)
 
 **可能影响**：如果在hvigorfile.ts脚本的compileNative任务阶段有自定义插件或任务，开启开关后，由于compileNative任务不会被执行，会导致自定义插件或任务未执行。
 
@@ -65,7 +65,7 @@ add_library(MyProject SHARED ${PROJECT_SOURCE})
 
 从26.0.0版本开始，新增Refresh C++ Project功能，允许开发者主动触发CMake重新配置项目，确保动态生成的源码列表与当前文件系统状态同步。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/D5GPE_EnQ0yndVA65xW6ow/zh-cn_image_0000002821823849.png?HW-CC-KV=V1&HW-CC-Date=20261209T043922Z&HW-CC-Expire=31536000000&HW-CC-Sign=4313357D72D5696F333ABF72F09E57D8E899E33005C1B6C16C467F1483050E13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/4ENCrpN_QXaw0h8YzGLQTw/zh-cn_image_0000002821823849.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ACDEB13DB8A6CCE121D40F765469F4E13927D79CEB6515754D9023333A8639B)
 
 ## 优化措施四：修改代码索引模式
 

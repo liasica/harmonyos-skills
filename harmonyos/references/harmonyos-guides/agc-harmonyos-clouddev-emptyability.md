@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 通用云开发模板
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 附录：云开发工程模板 > 通用云开发模板
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:09+08:00
+scraped_at: 2026-12-10T16:47:38+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:1a45320e7f02304cf28369e99dfb39782d9c45eebbc8f786ab50e3d7d429e104
+content_hash: sha256:f7af0f7d10fe9072a6983f2f15142af49e47d8645581fc5d8c33da9e45295dcf
 ---
 
 ## 适用范围
@@ -39,7 +39,7 @@ content_hash: sha256:1a45320e7f02304cf28369e99dfb39782d9c45eebbc8f786ab50e3d7d42
    1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入“应用管理”页面。
    2. 在左上角的应用列表中点击“切换至项目”，选择您的项目。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/g37mEttxTPOhXE3gFys37w/zh-cn_image_0000002765419093.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=806D26893C401CC98C273D0BA59494A00F7C9DA166CAEA24D8E5186722814308)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/LpbDdWZHRgGaI-FAnt6BPg/zh-cn_image_0000002765419093.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=56CA12C800873C8159764EAEEA0511F5E6A006A591D3ACB5DA8732DF62F855E6)
    3. 选择“开放能力配置 > 云存储”，进入云存储页面。
    4. 选择“安全”页签，在“配置策略”页面修改默认安全策略为始终可读写后，点击“发布”。
 
@@ -51,7 +51,7 @@ content_hash: sha256:1a45320e7f02304cf28369e99dfb39782d9c45eebbc8f786ab50e3d7d42
       ]
       ```
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/45Wk10LPQ4mCt8iFKtJPMA/zh-cn_image_0000002492564672.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=35C4F89F1135E8442ED9EAC041552A026F437F6A8D2A8381A718F4436517B762)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Qab9s67zQJy54TPjXuDLDw/zh-cn_image_0000002492564672.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B47FD4884BF616A49D8C6703EBAF08834F38C840C5CFB8B1394EF35D97CFDB19)
 4. 将模板工程推包到手机上，在手机上开通应用访问数据权限，即可开始体验模板。
 
    **注意** 

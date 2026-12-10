@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commands
 title: 自定义指令（Commands）配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 自定义智能体配置 > 自定义指令（Commands）配置
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:28+08:00
+scraped_at: 2026-12-10T16:47:56+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:5739a26b4f2c0dd87de77c41b96ee73e98a5ce5e366658cf510fdbba57f747b1
+content_hash: sha256:12bdfcadfffc2eab674d0483e78803e660c1c43edf2c230723f334e73c675b2e
 ---
 
 ## 功能介绍
@@ -29,16 +29,16 @@ content_hash: sha256:5739a26b4f2c0dd87de77c41b96ee73e98a5ce5e366658cf510fdbba57f
 
 1. 点击界面右上方**Settings**按钮，选择**Commands**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/KXps3fUrSh6vfHxmhkTRRg/zh-cn_image_0000002792863760.png?HW-CC-KV=V1&HW-CC-Date=20261209T043928Z&HW-CC-Expire=31536000000&HW-CC-Sign=2458B4343A22235E4345E18A291BD03B4624813A82D8F55836358DA44E53F351)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/V1FrPWl9QFGfkJDFtwP5qA/zh-cn_image_0000002792863760.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8599DE9C32555381BBD0F0869AA9492DE896819A6FDF215E97165CD823CBAE7)
 2. 在**Global Commands**或**Project Commands**下，点击**Create Command**或手动在存储目录下创建指令文件（.md），文件名仅可包含小写字母、数字、中划线，且不以中划线结尾；点击**Import Command**上传指令文件。文档以创建指令文件为例说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/wNCtdJDDSA-GaZZee_ByzQ/zh-cn_image_0000002821743661.png?HW-CC-KV=V1&HW-CC-Date=20261209T043928Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EA59CCC83B0ACC67574B0609E83B76AD49EB11811FF891080DF22EE288815A3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/dpL1714vS7GbZok91izSQA/zh-cn_image_0000002821743661.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=297C8652DE25AAB9236A2D994BD069988365E64A3E846113C962619AFBCE04F6)
 3. 在代码编辑区填写完整的指令内容后，点击**√**保存。
 
-   点击指令文件的开启和关闭按钮，控制是否使用；将鼠标悬浮在指令文件上会显示编辑、删除操作按钮，方便开发者管理。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/s7MoRffCQKiYQ7mryYRIIg/zh-cn_image_0000002821823669.png?HW-CC-KV=V1&HW-CC-Date=20261209T043928Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B0FD4633D257819423ED93FFDEC4BF0581974E45DA014D862D07D48F31A2419)
+   点击指令文件的开启和关闭按钮，控制是否使用；将鼠标悬浮在指令文件上会显示编辑、删除操作按钮，方便开发者管理。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/SQltYxWUQKyWtt3z0OH1zA/zh-cn_image_0000002821823669.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F537CE6EDFECBD9274032A1540A37A4771AE8A33CFA76253CD9671C30378C0DE)
 4. 返回会话，选择**HarmonyOS Ack**智能体或自定义智能体，在对话框内输入`/`指令（如test-test）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qS4CgblVTHGuRDK72TZOow/zh-cn_image_0000002793023720.png?HW-CC-KV=V1&HW-CC-Date=20261209T043928Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7998E0C385F4089AB1272FE1493613B18AB04CC2067307C42CA753AF11B6371)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KCR3LpeEQEqRdXKx5j2zwA/zh-cn_image_0000002793023720.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E257C171C5D4A2CDFA63060822E72A40F2A71DD5553168568873B98758F9613)
 
 ## 指令文件示例
 

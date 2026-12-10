@@ -3,17 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-nat
 title: 使用断点
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 使用断点
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:18+08:00
+scraped_at: 2026-12-10T16:47:47+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2066db2eb9421452f6c6890cbdda41026dab35b890319167908b1a60f260be2d
+content_hash: sha256:67023ab3b4d555012090dfae58bcaea8b13e0b0b20c12ba9d8d7038dd326256c
 ---
 
-点击**View Breakpoints** 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/SHbR1M0XR46IafEU8Kq8xQ/zh-cn_image_0000002821742715.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=790CE6105FFBC4C53BF8A8297F5BD95D93EBA59255C2959DFD722656D97E3EAE)可以打开断点管理界面，您可以在断点管理界面查看或更改您的断点。
+点击**View Breakpoints** 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/CG6hJzAlQj-afajOC-gu-A/zh-cn_image_0000002821742715.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABCEB136DDB629BFF7F5B41F4B8310DDA5A8D46EACF0503A665AB5A719158A2)可以打开断点管理界面，您可以在断点管理界面查看或更改您的断点。
 
 * 勾选 Enable ，使能该断点。
 * 勾选 Suspend execution ，使程序运行到断点时中断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/wq7E28VBSdC9wdTrYW9iNQ/zh-cn_image_0000002792862800.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=05425AC4D16C3EE1F9DB801BB78901B680B7FFE9EBECADA93119131978F6103A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/oQwnDKkyR9GKcqYahWcwJA/zh-cn_image_0000002792862800.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=0930DFA67C567798528CCE7BDA0FB5CEEE9C09020DBAFA2F4983DBBAEF4118C3)
 
 ## 条件断点
 
@@ -31,7 +31,7 @@ content_hash: sha256:2066db2eb9421452f6c6890cbdda41026dab35b890319167908b1a60f26
 
 未勾选 Enable 的断点不会打印日志，未勾选 Suspend execution 的断点会打印日志，不满足所设置的 Condition 的断点不会打印日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Mkc_AFtcTCShgO1kxq7ZCg/zh-cn_image_0000002792862810.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=297307E3350FAA0000A92A27E26309192AAD68D42C35F9F0F80F173E8EB73790)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Jfd4-pKgT22D85_AatLXIg/zh-cn_image_0000002792862810.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B6F2735E12EE1E6F8A59937465C560D6F9E94B9228B7B0D0B33A14EF2ECE30)
 
 ## 临时断点
 
@@ -43,7 +43,7 @@ content_hash: sha256:2066db2eb9421452f6c6890cbdda41026dab35b890319167908b1a60f26
 
 在断点管理界面中点击“+”->“Cpp Symbolic Breakpoints”，在弹出窗口中填写函数名和模块名（模块名可缺省），添加函数断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/JFPmCbtSQ-24mBWRzk-2BQ/zh-cn_image_0000002821822715.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A8E4DD580BBC94C8D7D519628B90128243A42F786CCA51DC125445F5174C95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Me_4_hplSvejKhyMS1LrAg/zh-cn_image_0000002821822715.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E90879CDD05FF751E91E26CB1FADD8E9B1CF719E7EE56869CD2F5E7A1303E5EA)
 
 ## 异常断点
 
@@ -55,7 +55,7 @@ content_hash: sha256:2066db2eb9421452f6c6890cbdda41026dab35b890319167908b1a60f26
 
 在断点管理界面中点选 “Cpp Exception Breakpoints” 下的 “Any exception”，勾选 Enable 使能异常断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/88FQ87rHTwKORj6MytAaAA/zh-cn_image_0000002792862802.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFB0962F032CB4DF869FE99CB73970B6AD1ED1964D8320354D07F786569CD99A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/S3YwEjrSTBadQ01VXZoerg/zh-cn_image_0000002792862802.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7EA969E93C838C3ACE724855F45C047E6735FF3A2281B079B1F409D84F2CEE7)
 
 ## 数据断点
 
@@ -63,11 +63,11 @@ content_hash: sha256:2066db2eb9421452f6c6890cbdda41026dab35b890319167908b1a60f26
 
 在变量列表中对某一个变量右键，在菜单中选择添加数据断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/oEXVCkRURDmxFuQge5hYjw/zh-cn_image_0000002792862806.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9DC14704B76AAFC2AF2F83585EFEB788B3A903A45224EA10D4153073A19740)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/hj0WLJhYTVO0FusupGZKMA/zh-cn_image_0000002792862806.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C2C23F51D0B100542AD168CF8736D59BC0AA8A9646482305B05660E345FE64)
 
 在断点管理界面进行查看和修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/es6O_yIsQ16eSIlWfLQYXw/zh-cn_image_0000002821742707.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EBCEED7BD0A48BA06C842639445F4D0175C8D79FC9E369AA21F7A8D25385612)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/zduqBmabRx-Fx3IxbPUhmw/zh-cn_image_0000002821742707.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7870AAA40D682DB4C28FC148BE1C10C601B1140C8C5B4106AB3126DFAF6407)
 
 **说明** 
 

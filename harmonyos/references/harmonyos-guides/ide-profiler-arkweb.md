@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-
 title: 加载丢帧：ArkWeb分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 加载丢帧：ArkWeb分析
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:25+08:00
+scraped_at: 2026-12-10T16:47:53+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:c15d1150f7fa854cf0650e6ae26475eea3e8bb317696401b2d19a1b7be88cf47
+content_hash: sha256:d5dc61b575df14f800fbd3ff015a22b1c4da864a774b53fc878919833270cbec
 ---
 
 ## 功能介绍
@@ -31,7 +31,7 @@ ArkWeb模板支持的泳道包括：ArkWeb、User Events、ArkTS Callstack、Cal
 
 **Details**区域可以跳转关键trace所在泳道，进一步分析加载问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/AGa-uPz7ThusZ1BULgLK2w/zh-cn_image_0000002821823827.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=F296FADA768DF9C9012636A901D1694A54554309C77C46C99213DE7A0AF38D3E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/EFDIfmG7RgiRrppVQgBFQg/zh-cn_image_0000002821823827.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C74EAF72F3C9677BC65ECE6D19004E4FC777A0ED15D4233211B046A785CE12B3 "单击放大")
 
 ## ArkWeb丢帧问题分析
 
@@ -45,18 +45,18 @@ ArkWeb模板支持的泳道包括：ArkWeb、User Events、ArkTS Callstack、Cal
    * VizCompositorTh：绘制信号监听线程，向图形请求Web本身的vsync信号，触发系统Web相关绘制或执行。
    * Web应用Render线程：以 :render 结尾的线程，主要用于图形渲染任务，包括html、css解析，进行分层布局绘制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Xkg5Rv8zTRyBqwhu_ydqjg/zh-cn_image_0000002793023876.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=70A649A57905987001EF291D01D593D5D3C95190CDCC37CD6235D14899688358 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/1ns88AC-TwimwGkEQidm3g/zh-cn_image_0000002793023876.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C15F595E0D3135014A25E86CB8FE3C43DC0B6ED1A547D484576E986B333C387A "单击放大")
 2. 一般结合**H:RosenWeb**泳道和**PresentFence**泳道来分析是否存在丢帧。
 
    H:RosenWeb上标识有待提交给渲染服务的数据量。正常情况下，每个数据量都会提交给硬件进行上屏，即PresentFence泳道上的H:Waiting for PresentFence trace点。如果某个数据量在PresentFence泳道上没有该trace点，那么很可能是存在丢帧问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/zF1B7yT6SzKa2Ws7Vlnkhg/zh-cn_image_0000002821823823.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=5787429B995318BDD7ECCD844E5C58197AAF475BB949C7C479E8CE6B8D4265D3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/waPXEE-eTDaZMJCTDG-tFg/zh-cn_image_0000002821823823.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=63042050F6C907A77BB7C8644EBA4D9977DE72E1CEA4AE9F9B0C3A56216C09C9 "单击放大")
 
 3. 在ArkWeb的子泳道中，Web应用Render线程提供了分析子资源加载各阶段具体耗时的能力。切换到 **Sub Resource**区域，可查看详细信息。
 
    包括统一资源定位符、缓存类型、是否为本地资源替换、请求资源时间（ns）、队列时间（ns）、停滞时间（ms）、dns解析时间（ms）、连接耗时（ms）、ssl连接时间（ms）、服务器响应耗时（ms）、下载耗时（ms）、传输时间（ms）、请求方法、状态码、编码前资源大小、编码后资源大小以及HTTP版本。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/V3iunsoJS6CURQfrNJO8Vw/zh-cn_image_0000002792863916.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E3BBDBA85254000A58505E391868E75E8F588CDC7F0FF20782CFFABEDE0BA83 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/1eEq4F7FRqSSb5VyX59vRQ/zh-cn_image_0000002792863916.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=9474EF157234FD9BB7CAA1A9BEA229D90FF8E08B95BC190127E820FB1AF2A136 "单击放大")
 4. 点选某一行，可以查看该URL对应的缓存信息。包括缓存存在时长、最后修改时刻、过期时刻、缓存指令、资源的唯一标识符以及资源是否过期。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/bJWq8M3iRFiDmFmQw6RQ3Q/zh-cn_image_0000002821743823.png?HW-CC-KV=V1&HW-CC-Date=20261209T043925Z&HW-CC-Expire=31536000000&HW-CC-Sign=31DC5169D61F47FC0C009CD26EAE3A956498C13AD71AAEF82123A9E1C212C9CD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/cacWE6FiS06_qtVZaA9stA/zh-cn_image_0000002821743823.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED51A066BBEA9A4CC5F28AAE8C8A1FA254AEDA224D61C1D1F721660FA1F8D4BC "单击放大")

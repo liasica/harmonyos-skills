@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/audio-kit-faq-0
 title: 音频播放与通话场景投播及路由常见问题
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 音频（Audio） > 常见问题 > 音频播放与通话场景投播及路由常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:09:22+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:82b681aaebcdea8c934835fcd0be83dc2bdb91d7dab34f0f589ae76756819c32
+scraped_at: 2026-12-10T16:54:03+08:00
+doc_updated_at: 2026-12-10
+content_hash: sha256:a1764b8166ffe0689d787f402a63d035d0f1e4cd731b097008926638b7dac8a0
 ---
 
 **Q：音频播放场景，有没有API可以切换扬声器或听筒播放声音？**
@@ -882,7 +882,7 @@ export struct PickerComponent {
 
 若使用Class (AVCastPickerHelper)的[select](../harmonyos-references/arkts-apis-avsession-avcastpickerhelper.md#select14)接口拉起AVCastPicker设备选择界面进行手动选择，也需创建对应类型的AVSession，且在[options](../harmonyos-references/arkts-apis-avsession-i.md#avcastpickeroptions14)参数内的sessionType与创建AVSession对应的AVSessionType相同。
 
-若**不接入AVSession**，直接使用AVCastPicker进行设备切换，也可切换音频输出设备，但仅能切换本机音频（不区分扬声器和听筒）和非投播外设，参考[不接入AVSession使用AVCastPicker组件切换音频输出设备](../architecture-guides/avplayer_audio-0000002293630521.md)。注意，此时AVCastPicker组件需使用customPicker，否则不显示默认组件。
+若**不接入AVSession**，直接使用AVCastPicker进行设备切换，也可切换音频输出设备，但仅能切换本机音频（不区分扬声器和听筒）和非投播外设，参考[不接入AVSession使用AVCastPicker组件切换音频输出设备](../harmonyos-guides/audio-output-device-switcher.md#实现媒体流输出设备路由切换)。注意，此时AVCastPicker组件需使用customPicker，否则不显示默认组件。
 
 **Q：创建'audio'或'video'类型的AVSession并接入AVCastPicker组件能不能选择听筒扬声器设备切换？**
 
@@ -890,7 +890,7 @@ export struct PickerComponent {
 
 **Q：音频文件非PCM格式，无法使用AudioRenderer播放，但又希望使用Interface(AudioRenderer)中的[setDefaultOutputDevice](../harmonyos-references/arkts-apis-audio-audiorenderer.md#setdefaultoutputdevice12)进行音频路由切换怎么办？**
 
-**A：**使用Interface(AudioSessionManager)中的[setDefaultOutputDevice](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#setdefaultoutputdevice20)进行音频路由切换，不受AudioRenderer播放的限制。也可以参考[音频转码转换格式](../architecture-guides/socialcontact-v1_2-ts_23-0000002371749653.md)，将原音频解码为PCM数据使用AudioRenderer播放。
+**A：**使用Interface(AudioSessionManager)中的[setDefaultOutputDevice](../harmonyos-references/arkts-apis-audio-audiosessionmanager.md#setdefaultoutputdevice20)进行音频路由切换，不受AudioRenderer播放的限制。也可以参考[音频转码转换格式](../doccenter-dev-faq/avcodec-kit-faq-0001.md)，将原音频解码为PCM数据使用AudioRenderer播放。
 
 注：AudioRenderer也可以播放由PCM直接封装的WAV格式文件。
 

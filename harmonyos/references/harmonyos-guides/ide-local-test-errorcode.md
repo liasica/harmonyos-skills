@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-local-tes
 title: 本地测试错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 测试框架 > 测试框架错误码 > 本地测试错误码
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:20+08:00
+scraped_at: 2026-12-10T16:47:49+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:5876fe82a1e39df250b7dd322772812fc1524cce95ec9d3f1e3c65acd37958b7
+content_hash: sha256:578a7c291ac3f172038b4124f98536301ef38586a08e98df69a18c8138238fb9
 ---
 
 ## 00521001 测试用例名称存在非法字符
@@ -155,7 +155,7 @@ The function where the method XXX is located is not registered in the 'List.test
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/9bi-ddioRE6xT-i8I_YgTA/zh-cn_image_0000002821823163.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=97C606965F43CAC1D3CC4A788F6DE4489CE5D83DF470E804F961AF768038C807)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Rbucva2tRZqwWFGv-qY3xQ/zh-cn_image_0000002821823163.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F79C0766673006D97934B890B7C1BA9CC9E784116C6D11CEDD9508B249DCA5)
 
 ## 00522002 函数未在List.test.ets文件中注册
 
@@ -175,7 +175,7 @@ The function where the suite XXX is located is not registered in the ''List.test
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/21r8aAeKSbK16wlNT-b0mw/zh-cn_image_0000002793023216.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=550899C3676E60B53EBE2F590F82AFA22011DF54D55953109BB15C6803C1BD8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/3652YOYfR1S1NUYLZuLmcw/zh-cn_image_0000002793023216.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=88EB4EF5822F5C3B64BF4584A2EF62CAA6291B8F6C4CE80AAACDD691295B22B8)
 
 ## 00522005 文件中所有函数都没有在List.test.ets文件中注册
 
@@ -195,7 +195,7 @@ None of the functions in the file XXX have been registered in the 'List.test.ets
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/lRlUQlBWSv-GO2bAq_EKmA/zh-cn_image_0000002821743161.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C53998433E1F68EA31F834DE8B8A34508666A0027D6E1342DFBFFD239145DA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/c3-XFLFXR0qSwJaPIzBQPQ/zh-cn_image_0000002821743161.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=95E52C1CA1C063AB84FC6914233BFEA8655DDDD760DF3F47F3384F4DD6CE515C)
 
 ## 00522006 测试文件中找不到测试用例
 
@@ -216,7 +216,7 @@ Current test case XXX not found in the test file.
 * 选择要运行的测试用例，重新运行。
 * 在运行配置窗口修改Method name。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/kNkD_G_2QsWRDg2d2KcP0Q/zh-cn_image_0000002821823165.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=3351A605AE74948789EA74D21D80FFD5CAC523EBED9D526D840BFB3D2CD152AF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yTdWO0TbSYeW0eFQtIw54Q/zh-cn_image_0000002821823165.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AF48DC58A4DE22713B97006A06CD0867FB56E616D9847DC6ADE4DD5EC127216)
 
 ## 00522007 找不到任何测试用例
 
@@ -292,7 +292,7 @@ Failed to start local test, please check the XXX path!
 1. 点击菜单栏**Build > Clean Project**清理缓存，再重新执行测试。
 2. 检查运行配置是否取消了构建任务，如果取消就重新添加构建任务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/T2NWBaZvTW6dmDBVsPAFQA/zh-cn_image_0000002792863250.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=40B37E65C93A1FBBB1EFDE147CB55C0D294F3CB5C1B3393EF9F02864F2D94544)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/KUeR57olRxqtFjHkbDH18g/zh-cn_image_0000002792863250.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F8B0C7B25A37488DDBEC2FF6230821311F7C19F7ADFB2BEBB596D7F07ED4784)
 
 ## 00523004 内存不足
 

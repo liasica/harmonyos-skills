@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-import-so
 title: 批量导入和批量移除so库
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 批量导入和批量移除so库
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:09+08:00
+scraped_at: 2026-12-10T16:47:38+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:bcae6e41a07efb599a1e7cb31daf7682b7f70efeec210d47d7cba4da6a87088e
+content_hash: sha256:d9538397bd94575c8883e0358e36cf5488b7ee9a273f6943b6949bc5dd303b3a
 ---
 
 从26.0.1版本开始，DevEco Studio支持批量导入和批量移除基于CMake工程构建生成的so库。若当前工程引用了其他工程模块构建的so库，开发者在当前工程中批量导入so库后，可直接查看so库的源码，实现代码阅读、断点调试与问题定位等功能，避免在多个工程间来回切换，提升开发效率。
@@ -47,48 +47,48 @@ CMake工程的构建目录中需包含compile\_commands.json文件、CMake File 
    ```
 5. 构建目录结构如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/14DCwNg9S669ZX4FbCg_8g/zh-cn_image_0000002821742721.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1AB5C46F38B1468230EBE891484583E7789CAE1D92A3F0A242AD91EFBC3B77F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/LUHrH5TkSyuMs-2gAXg20g/zh-cn_image_0000002821742721.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ACA43D72E6882A767F595863007CAA8EDC66D71E55EA3747A1D27436D3E3D97)
 
 ## 批量导入so库
 
 1. 点击左侧导航栏的**Project**展开工程目录，将需要导入的so库文件复制到模块的libs目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/2owR071uQJy35_S_qWi5GA/zh-cn_image_0000002793022776.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=E81D4242A7728135C37FD8B7E52E860386CAE0EF0088C86CD074BFF1CF7A9A6F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/paugnLurTj2G5rb_PhhQng/zh-cn_image_0000002793022776.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B065A5F7FC46512C4E3C06FC83441F8563171E495949518CBD98D10CEA7F5FF5)
 2. 点击**File > Sync and Refresh Project**进行工程同步。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/69tVtL3FQaeLFHRgIz623g/zh-cn_image_0000002792862814.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB98734CE31E861CE39D6179A6A7AC4A2E6D87BB6110723D16016BBC4F26670D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/xyhWBw4sTZ6HSdFGmpT8AQ/zh-cn_image_0000002792862814.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EA32AE12F6A4D6CBFBEC3836FFC88B969C9ACA27DBA8DA9AD91CE50C1C42E63)
 3. 在**External Libraries**上右键，点击**Import Source Code of .so Library**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Vn2-LoBKT32gaObtV3mXOQ/zh-cn_image_0000002792862804.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=C046286B8FEC10995069C39BBF65F8CD993EDE6F4EBBEF2C1009D03C3B11B71E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/CMSRbk1_RLuFudt-ILc_Eg/zh-cn_image_0000002792862804.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DC141D8CE57B3A865B2A01B544C15B00DCE6E60A53251C5C53C1D93ECFD7E05)
 4. 点击**.so Mapping File**尾部的文件夹图标，打开文件资源管理器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/hX5O9bLaRx-cCDR7wQH2GA/zh-cn_image_0000002821822717.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=442589E475B11D56EED6442C9A94252205ED1EC7E2E478AC744AADCC47053C37)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/JfWTkI0tTjeg5hqVCYY6Bg/zh-cn_image_0000002821822717.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E14FC961F5AFF78828A6D72B0540CDDADD442347044AD024BD84B62A0BD9E9F)
 5. 选择CMake项目的配置描述文件codemodel-v2-xxxx.json（文件路径为构建目录路径/.cmake/api/v1/reply/codemodel-v2-xxxx.json），点击**OK**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/XdiRcHeMTwGO0v2BijUmYA/zh-cn_image_0000002821822719.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=04A3E829B005CEC8F87C5B31574DA26C3BBF41AB10DEBEBB9A9305161688CB8C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/PhLU204TQbW5j90iGq4_XQ/zh-cn_image_0000002821822719.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C499CCF200242B1054FCB8A520B9D8F11B03B68CF5C7BDE4FFFEA49BC929DCB)
 6. 工具自动解析并展示匹配的so库，可选择单个或多个so库，也可在搜索栏输入关键字搜索，勾选后点击**OK**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vZPQ97z_RaqnUgttYRpyDw/zh-cn_image_0000002821822711.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7C6C0A688F00692BEC62C67C2EA38C9F4698589606E46B878ACFD417DB70F3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/7gF7GL87QQeaXxak5SS6uw/zh-cn_image_0000002821822711.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=879FB88BD60D5BF39CB276D325CFC3C2255A1D77FB4F28760DC77D302ABC2352)
 7. 导入完成后，点击**OK**确认。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/RBdZHsK0QGOcXaWppsWaWg/zh-cn_image_0000002821822721.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90332070BB4D81750080E73F9FE1F5B10BF743A243E5EE7BEF993F80BECCB7B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/4t_DI50zRM2N7WZaG8LNcw/zh-cn_image_0000002821822721.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E8B6B2D4635CAE1750B42A33806DD6146C7DD70A780F828E82D7536D0C0BE0)
 8. 点击**File > Sync and Refresh Project**进行工程同步， 等待索引完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/z8QTY4p-TIi0m72SuiiNgQ/zh-cn_image_0000002821742709.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBBC5BFC2C9A058CEB94A92164C9EEEFA27DABA367E5CB795915D65517CFB2ED)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/s0nhQOKBQGmfpRK6AmV-uw/zh-cn_image_0000002821742709.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=BECCE2623CADC78D6341549D268F07767F6A0D3569E87B9697BCE47B8240AAD1)
 
 ## 批量移除so库
 
 1. 点击左侧导航栏的****Project****展开工程目录，在****External Libraries****上右键，点击**Remove SO**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/pJcCcADqSI6mqvGbAWpZNA/zh-cn_image_0000002793022768.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC531B7DEF8A9CBE1C3A0924EC23D948727E743AAEC0DFEC72EF26718E3722D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/SYSXQw9ZQAaVismXZI2Fcw/zh-cn_image_0000002793022768.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA154DB261808607AEC33FEC00C29D38D9C4B04ADC7C547B021060B4F77E0C90)
 2. 在弹出的对话框中，列表仅展示已成功导入的so库，可直接勾选或通过搜索框过滤，选中需移除的so库，点击**OK**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/DRWBX3_TQcaiPb45fg_5jw/zh-cn_image_0000002793022780.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A4615B160DE416C8FE8059D159A3BCBB25D0EE48979E3A4F9606D087D90F1EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/to42GGyhQIinrj_SjuWQIQ/zh-cn_image_0000002793022780.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C530F17CCDF83BFE252AF7542EDE81F3AE16751184D3420ECBD246F977EE3F2)
 3. 移除操作完成后，点击**OK**确认。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/WYHUfMWiTTmay6GTBUvWrQ/zh-cn_image_0000002793022774.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=63BAE8C20C876C2BAA43642112AC813151D4DBFF7536335E43C3A2001FE65A22)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Bvvcm7z8Ql6SzmsWSTevqg/zh-cn_image_0000002793022774.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A0D29220B3BFAE18335DCE80C82BCC2169697861591252BB961959500B85374)
 4. 同步工程
 
    点击File，选择**Sync and Refresh Project**进行工程同步，然后等待索引完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/e8rGDj9VS6e2iLKlLif4rA/zh-cn_image_0000002793022772.png?HW-CC-KV=V1&HW-CC-Date=20261209T043909Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCC53A4EB8CFB89EA0D35F72E9BB7AC3661DFD417DDB9518040CB4322B8F8F50)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/IGy-CgUHQG6UoI4t0Ad2HQ/zh-cn_image_0000002793022772.png?HW-CC-KV=V1&HW-CC-Date=20261210T084738Z&HW-CC-Expire=31536000000&HW-CC-Sign=575E33F742FCBF44F42C7ACCD59C5DE8E2F0609430CBD5646D18B965A1A17E64)

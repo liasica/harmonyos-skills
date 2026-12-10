@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-star
 title: "@performance/start-window-icon-check"
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Linter代码检查规则 > 性能规则@performance > @performance/start-window-icon-check
 category: harmonyos-guides
-scraped_at: 2026-10-09T08:15:32+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:5fe2ccbd9112b747eeb129824e8d6c06ace67ed7f78c4692fbe9a05ede4bc0a0
+scraped_at: 2026-12-10T16:48:03+08:00
+doc_updated_at: 2026-12-10
+content_hash: sha256:5ec68034ae4bc47386c50e0d80ef3760f548b9d5079c383455a2d82546c80b19
 ---
 
-启动页图标分辨率建议不超过256 \* 256，[冷启动响应时延场景](../best-practices/bpta-application-cold-start-optimization.md#section5953164714132)下，建议优先修改。
+启动页图标分辨率建议不超过256 \* 256，[冷启动响应时延场景](../doccenter-app-quality/bpta-application-cold-start-optimization.md#缩短应用进程创建和初始化阶段耗时)下，建议优先修改。
 
 **说明** 
 

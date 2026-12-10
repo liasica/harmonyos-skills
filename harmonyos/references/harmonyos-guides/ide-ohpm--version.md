@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm--ver
 title: ohpm --version
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm --version
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:27+08:00
+scraped_at: 2026-12-10T16:47:55+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:03a4161c22b7df286362fa2b129e5e75a53f38ed4225f88e2cc8d4b5a824810f
+content_hash: sha256:666cfa8eb71b8e66227094541f26ae85420f2ef652c87242f8f787852c9b80e7
 ---
 
 查询 ohpm cli 安装版本。
@@ -31,4 +31,4 @@ ohpm -v
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Dp-9PXBrQn2tG3-c_SBB2w/zh-cn_image_0000002821742991.png?HW-CC-KV=V1&HW-CC-Date=20261209T043926Z&HW-CC-Expire=31536000000&HW-CC-Sign=04AF1B0E0877953A1E261BF3154487EA18A4A5A13D8C8BD75A7947715A13132C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/jlp8-JydTCSkumiS9PIeTQ/zh-cn_image_0000002821742991.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0B59F4034DD7518BF0AB1B7EF618E10106DEB4FEBF8AF225DC59D5A9D8F5A50 "单击放大")

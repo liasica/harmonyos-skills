@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-inst
 title: ohpm install
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm install
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:26+08:00
+scraped_at: 2026-12-10T16:47:55+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:c98cec0754ad4037801b0de8d36ea769b2518f4a6eb416979a5084a0e41aede4
+content_hash: sha256:9c0058fd42eed39e033e40a3543c619ea1173798a55319b403a57fadfee31967
 ---
 
 安装三方库。
@@ -262,7 +262,7 @@ ohpm install @ohos/lottie
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/NdDyNBGxRCOM8f1bMcotvg/zh-cn_image_0000002821743865.png?HW-CC-KV=V1&HW-CC-Date=20261209T043926Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAD76D0B5CDCA7D967DE998D9FA047908E9D1FD6165EF216CAEF8AB3CAA6A405 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/PtnaJo1VSIeqfoJIedH1NA/zh-cn_image_0000002821743865.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4CD475F59CD81A26ACD065645EF8AFCEC4912DF667C673616C7AF7439E41174 "单击放大")
 
 ## oh\_modules
 

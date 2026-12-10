@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-re
 title: 版本说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 版本说明
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:21+08:00
+scraped_at: 2026-12-10T16:47:50+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:0b4e02373dfbaa3f8da39de0c68bb40ccf6ae169aecb96e6a36a228ec8d379dc
+content_hash: sha256:fc7b89ceffc0ac7206a0cf802d5a5ba523fdeec20484c6ef7208fccce2e1edfb
 ---
 
 ## DevEco Studio 26.0.1 Release
@@ -203,7 +203,7 @@ content_hash: sha256:0b4e02373dfbaa3f8da39de0c68bb40ccf6ae169aecb96e6a36a228ec8d
 
 如果历史工程的工程级build-profile.json5文件中signingConfigs下的name字段为空字符串，编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/qnnbmro9QyqiiAdAf3V5KQ/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261209T043921Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F40F0EDADCEA733B8D47B9D62BA225C610412B955E13EE1F3304354591FCDC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/LHjZynPnTUaYad7twQMgLQ/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261210T084750Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C37E960CB8DDA478741F8068F263D64607EF010DDE2174C56B6FAC7DD965803)
 
 **适配指导**
 
@@ -230,7 +230,7 @@ content_hash: sha256:0b4e02373dfbaa3f8da39de0c68bb40ccf6ae169aecb96e6a36a228ec8d
 
 如果历史工程使用了Form卡片并且在卡片页面文件（form\_config.json文件src字段对应的值）中直接或间接引用了HSP模块，则编译会报错，并提示相关文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qF3xfFJpTrWu6GJyl3B2DQ/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261209T043921Z&HW-CC-Expire=31536000000&HW-CC-Sign=462EBF1F716013B527BF6DAFE45AF25E334DE2EACE3AC9E359D55608A039D6BA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/VueG43zgQnW0DQN9CxSrbQ/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261210T084750Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A88EB5827E342B74DD513EC29363ED6982C846FC0CDC330D5B92915F1F6403D "单击放大")
 
 **适配指导**
 

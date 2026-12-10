@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: ohpm-repo restore
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 相关命令 > ohpm-repo restore
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:07+08:00
+scraped_at: 2026-12-10T16:47:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0ba120f2cdbea17a8efe2378b9441e83edfb4c91cc4862e861a5793ee6e8746f
+content_hash: sha256:6d3b1a19ce5e5c4d0bea3fb6c7eabbd8247bd524d6ec2c06fd0302a502d44252
 ---
 
 将ohpm-repo pack打包产物替换<deploy\_root>目录下相应文件，重启服务。
@@ -52,4 +52,4 @@ ohpm-repo restore "D:\pack_1702625827995.zip"
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/K0S__MP0RjGbOAuTgE01Tg/zh-cn_image_0000002792863638.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3157F8CE8B2A139C148E7EA7A71CEE6E767A356E2890220245B8D68235DDBB1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/LjlL8_CkS_OuS8phlVHuHg/zh-cn_image_0000002792863638.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8265F79B7A9ECF34D5630E2AE997E082AF86AB71970E7F7C572E7DCCE8F567C "单击放大")

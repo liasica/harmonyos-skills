@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-project-o
 title: 工程介绍
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 工程介绍
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:06+08:00
+scraped_at: 2026-12-10T16:47:35+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:a20aa9edbf7f987cdbdd1df9b56f6c140e42c5575e7c9400ff11f0c1de14d568
+content_hash: sha256:8a6f51153067fffb13be135316d28abc42566eaf7d59f8b6b3ef84900491212f
 ---
 
 ## 应用程序包基础知识
@@ -18,4 +18,4 @@ DevEco Studio工程目录结构提供工程视图和Ohos视图。工程视图（
 
 工程创建或打开后，默认显示工程视图，如果要切换到Ohos视图，在左上角单击**Project** > **Ohos**进行切换**。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/3fXKGq1BQNuSNXXH_53Gbg/zh-cn_image_0000002792863344.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=02890534A031F4FE3054BD6A9A70F1FDD1C495B0E799B591F88893E063F24FF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/B4yP4xGfRV6iGIt5TAiCXw/zh-cn_image_0000002792863344.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1DCD5C6CC8F0AC11FD34D01A186983A1A1D395ADF1B36C06C5F148CC4E7B576)

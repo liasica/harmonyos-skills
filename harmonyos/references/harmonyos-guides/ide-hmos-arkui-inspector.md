@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-arku
 title: 布局分析
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 应用调试 > 布局分析
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:35+08:00
+scraped_at: 2026-12-10T16:48:04+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3c5b7153be69d6b803f5cefdfe4bbd302c38beebd7675ee959f3f374e54692d4
+content_hash: sha256:4928f2d86ec3a8f0b38da4ad8b586b352c1d8358b7a86aed4dd896c06c8b31d8
 ---
 
 开发者可以使用ArkUI 界面检查器，在鸿蒙电脑DevEco Studio上查看应用在真机上的UI显示效果，并通过查看多次操作后的界面状态，快速分析定位UI界面存在的问题。
@@ -34,47 +34,47 @@ ArkUI 检查器支持的功能包括：
 
 ## 操作步骤
 
-1. 在DevEco Studio右侧边栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/X3PEDyWMTZaV22QbfX1NCA/zh-cn_image_0000002798751180.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=819881862D516E734756BC8D27AFCE2CF6FC62A5615DAEF22259F2B501A2DBD9 "单击放大")图标展开ArkUI 界面检查器。
+1. 在DevEco Studio右侧边栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/969WGinJR4uYR3y6D_S_pQ/zh-cn_image_0000002798751180.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C283AB988DB35F5FF17E6686A2068D0FECF9115668F36125046BC5CF8EC4B8C "单击放大")图标展开ArkUI 界面检查器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/kFmK7M8SQ5mGf4eR2NFEyg/zh-cn_image_0000002827191109.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D8F96EFD6BEE7E3F8A0AC8F4E66148C5E2C702A5B8FC34957220F61113927AB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Y_lErj94QYmLxCJWG2gJkQ/zh-cn_image_0000002827191109.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA5B1AB90FFA0A8E550B091C93AE948D0B6498CDAD72A9009C99B3F5EC86E0A)
 2. 在设备应用列表选择要查看的设备和设备上的进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ME6zDC5SRm2pafn85CrPNQ/zh-cn_image_0000002827031147.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=A268315FECA7CDA2BBDFC3CCE1274C00668503713FB098E9DCB66E9A68223710)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/NdzYKBjWQ1iftrKhJRjsxg/zh-cn_image_0000002827031147.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8041B71D60F54F632CF2EC5AC46CECBCE6EAFEC2067C893A1215B5160689D4C3)
 3. ArkUI 界面检查器上方区域显示当前设备的UI界面，左下方区域为当前的组件树结构，右下方区域为选中组件的属性信息。
 
-   可以在左下方区域组件树上或在上方UI界面点击选择组件。当设备上UI发生变化时，可点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/K8Mme4olTSC2_8p6aotj7w/zh-cn_image_0000002827191107.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6D7F997EDF98ED70744331F9BC31315EF43E1F692E4AF5F553493510CB6483D "单击放大")按钮同步设备上的UI效果。
+   可以在左下方区域组件树上或在上方UI界面点击选择组件。当设备上UI发生变化时，可点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-EhAQU13TieDIuGPsz1uYQ/zh-cn_image_0000002827191107.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B938AA8CBB679EBA1FD1B7530D5B48D51A595A4D368B6B9A7A3DB677DFFBFB8 "单击放大")按钮同步设备上的UI效果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/k9yfEhDXRLuZ8kCCGe4hQg/zh-cn_image_0000002798591260.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9C95EBE7A367208DE53C36DD676958AE79B18520F387D8210F06275B66FBA5)
-4. 点击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/W68fyH1LTAK7a0SharxYng/zh-cn_image_0000002798591268.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=A194D471426E96B77F6C49D8393F3C5AAB208C3CA77B04100F3CB0673EE8E69C)按钮，可断开与设备的连接。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qs9sKHQXQqih7G0ueINJ0g/zh-cn_image_0000002798591260.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=80BA9722DADD84D70B08FE883F28AAA9E8D04FDB4E2020D5D09DFB92DC8D0D1E)
+4. 点击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/PGtpOM9US0iDRkwO1oFPIw/zh-cn_image_0000002798591268.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=B643284A9F88B524C8D430E8E8A21639A6E077CA53F2519936EB3D0FE15BF90A)按钮，可断开与设备的连接。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/nnKzAdzuRZiiRX5UUfuxsg/zh-cn_image_0000002827191111.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AEF7C3B36ECEBD473ABB098987DE37F54D97646E8D7B88200CF0C95DCA0843E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/q33c1v-VRiy9Wc-vgxEEzQ/zh-cn_image_0000002827191111.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BEE47049E6D35C55D3D077AF3D866CFC99D423786356FB796530BCE0D3BE786)
 
 ## 显示组件信息
 
-* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/MVRbHv9VTwKJJuVORCYIaw/zh-cn_image_0000002798751178.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=C971FF6D070393E5223E2CA495AF7AB5B1A96BD04468C330B6092F8263ADA8E9)，勾选**显示统计数据**，可显示组件树组件信息。
+* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/l0oY92KtSryL7LNQ7riXMQ/zh-cn_image_0000002798751178.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B56D6B3C5BE5BEC9DAE6D5D77F65CF0072927579BF1EB16D5EFD298044CD868)，勾选**显示统计数据**，可显示组件树组件信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/JvAPyT3QQ6Gf6oFHhL5LEw/zh-cn_image_0000002827031155.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=26558A1E07E5B2E34C45060308B5010CDDDF5FB07BF1B273715718FF100F33CE)
-* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/1uyxtdHaTDKwIK_rkVKuUA/zh-cn_image_0000002798591266.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=8345C0FDFB1343EB38E80EF98E3BA658B929B4FAEF2A174928290FCBA7A4B833)，勾选**显示隐藏组件**，可显示隐藏的组件。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/M02THxTZTP26dwNaNazXcQ/zh-cn_image_0000002827031155.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAE5D80122854546B1586D40377B71B00BFA7F338A7B1A54DC78DC3D66AA3937)
+* 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/eFIJvpsRR1edbzz2OGujeQ/zh-cn_image_0000002798591266.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=746E8AE46F3240D30084512B3A34F332077AA4F6413C080001CA2E5CDB38DEB3)，勾选**显示隐藏组件**，可显示隐藏的组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/r_XaZ-c8SWeU7PdPgljw4Q/zh-cn_image_0000002827031157.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=40623D68A69AB6156280677C5EEF17184710573FE3E7C304BF547B6B0066967E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/38jCpYHcR0KbKnNm3S-kog/zh-cn_image_0000002827031157.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=767D1874FBB4074081D6E34EE392F0723EAA2ABD1AAABC8595135FD9A60EBFCE)
 
 ## UI组件源码跳转
 
-1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/YrKiq4fNSbK8-DL20noJtw/zh-cn_image_0000002827031153.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF812F56085662D0E0F41BC85C494CE0D6F903E8C1CE01C67747A1E86C70EF7C)按钮，在菜单中点击**Application**并选择相应模块，点击右侧编辑![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ODZKVQeBS2GPeVPe5WqUJw/zh-cn_image_0000002798591256.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=C28CC702E030AFC034EABF3FF161D60BA96BC901236319EDB92DF750EE99052E)按钮打开配置界面。在**通用**中，勾选**启用源码行跳转**，重新运行工程。
+1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/JK9nyX9dRgKoJWrQt10Orw/zh-cn_image_0000002827031153.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A92661A25430CB05BA84CE06084ACA9DC6B889EBC1B3CDBE2ECC1ABBAA779F9)按钮，在菜单中点击**Application**并选择相应模块，点击右侧编辑![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/geqQig9oTzi-7mxdjwENWA/zh-cn_image_0000002798591256.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8FF7913357451B0B03026EA4B9A5FAE2356B3B3F6721DA569B8D136FA14FFC5)按钮打开配置界面。在**通用**中，勾选**启用源码行跳转**，重新运行工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/dkcJft8xRzCc0xChJy7qtQ/zh-cn_image_0000002798751186.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=E744D959E8B5DA5C002A793E11748CBADA8B7DBBBA2F4ACF006BCD0FC1685220)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/M168fZpRT5WNrCV3YPPCJg/zh-cn_image_0000002798751186.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B8DA649A9E055199AFF11B7172381FE3450F9BC7B7BC98B7E6CC2E1859CA8D)
 2. 在ArkUI 检查器中，选中要进行源码跳转的UI组件。点击右下方的源码跳转，即可跳转到UI组件源码位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/VBn571veTvqYPDBywSEH8A/zh-cn_image_0000002827031145.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=F88129E340E6E1252940EEF1394B1BB813FBE88D996DD5BD033726222E5C7005)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/tjpCscjzRHOAJmD3G6RbrA/zh-cn_image_0000002827031145.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F932661838C801080496E05B4A8D2656D95347352396D9577496C5583569CBB)
 
 ## 显示布局边框
 
-点击组件树上方的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/e1pa_SxTSLi3798VeaMZhg/zh-cn_image_0000002827191105.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B816AB49F87DF4D91CDC553B6B528C2E841F0240596CC05CE8A16E32EBE0DF6 "单击放大")按钮，可显示当前页面组件的布局信息。
+点击组件树上方的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/1zN3g1-IQn-O7gLN_KAeOw/zh-cn_image_0000002827191105.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=62506FA082FAA0E799736ADD142737C23A1DB865313327648DC6625A8A9138A7 "单击放大")按钮，可显示当前页面组件的布局信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/kYwvlwEdRt2JMh8jlTGvew/zh-cn_image_0000002798751182.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=80793056EDB5460FE7FE6BF463256663D71BF8BC946135D4CB317F8AE57B5153)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/cj8-BLaLTKu_s4jK1MGb4Q/zh-cn_image_0000002798751182.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAAD4CA6966A5C5900D7F06C708CC6EBCE504505B91FEA4B893B861401819C65)
 
 ## 查看UI组件的状态变量
 
 点击组件，可以查看组件的状态变量，以及状态变量影响的下一层组件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/wStljcpMSK2j0BPeC20TjQ/zh-cn_image_0000002798751184.png?HW-CC-KV=V1&HW-CC-Date=20261209T043935Z&HW-CC-Expire=31536000000&HW-CC-Sign=51240914B44A5E89F89AB3B3A0EC3C9E41B11B40F43542780E769C88E0DCE8A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/fKGHhj0PTYiCWBdODxjpag/zh-cn_image_0000002798751184.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=E25F6F746513E5C9BA216F45571145FC64BC0CBCDB3E04F3E78A3A0A04D52651)

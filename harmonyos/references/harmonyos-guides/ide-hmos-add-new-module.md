@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-add-
 title: 添加和删除模块
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 工程创建 > 模块管理 > 添加和删除模块
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:30+08:00
+scraped_at: 2026-12-10T16:47:58+08:00
 doc_updated_at: 2026-11-23
-content_hash: sha256:cdd32445604f10adc4c2a62706bd10a5fdb180981eedf361cddba7601d16e268
+content_hash: sha256:d0fb2c2fe1ec0c6672153f2b46913e41e95f97c3b4630d3f75484708cff65220
 ---
 
 模块（Module）是应用/元服务的基本功能单元，包含了源代码、资源文件、第三方库及应用/元服务配置文件。每一个模块都可以独立进行编译和运行。一个应用/元服务通常会包含一个或多个模块。因此，可以在工程中创建多个模块。模块支持entry、feature、har、shared四种类型，具体请参考[module.json5配置文件](module-configuration-file.md#配置文件标签)。
@@ -33,7 +33,7 @@ content_hash: sha256:cdd32445604f10adc4c2a62706bd10a5fdb180981eedf361cddba7601d1
      + 勾选（true）：可以被其他应用/元服务调用。
      + 不勾选（false）：不可以被其他应用/元服务调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/dPaW1eHcRwC-3c7aBYT5-w/zh-cn_image_0000002798591190.png?HW-CC-KV=V1&HW-CC-Date=20261209T043929Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6845589AA956AB629ECE97B22C342ADCCE114C8EF35E606999DB6A9734DEE7B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/XU98BHVuT3ynqgfnG_IATA/zh-cn_image_0000002798591190.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=37904177B4F7DC21CAA5C01A882A88DF519627086D3B1C0B20D5518563487DC0 "单击放大")
 3. 单击**确认**，等待创建完成后，可以在工程目录中查看和编辑新增的模块。工程中所包含模块的信息可以在[build-profile.json5](ide-hvigor-build-profile-app.md)中modules字段进行配置。
 
 ## 删除模块

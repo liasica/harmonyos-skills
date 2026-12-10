@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-js-c
 title: "@performance/js-code-cache-by-precompile-check"
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Linter代码检查规则 > 性能规则@performance > @performance/js-code-cache-by-precompile-check
 category: harmonyos-guides
-scraped_at: 2026-10-09T08:15:32+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:df6d5a1c476b51ee24c90dad6218bd5b091baf4baafbdaa355da3fa46ad60d9c
+scraped_at: 2026-12-10T16:48:02+08:00
+doc_updated_at: 2026-12-10
+content_hash: sha256:217f97e71d8a5183d26698e811d893b7a52a97b2ba22daf7c76bd0bed52beeeb
 ---
 
 建议通过预编译生成JavaScript字节码缓存，可以降低Web页面第一次和第二次的加载时间。
 
-[Web完成时延](../best-practices/bpta-web-develop-optimization.md#section563844632917)场景下，建议优先修改。
+[Web完成时延](../doccenter-app-quality/bpta-web-develop-optimization.md#预编译javascript生成字节码缓存code-cache)场景下，建议优先修改。
 
 ## 规则配置
 

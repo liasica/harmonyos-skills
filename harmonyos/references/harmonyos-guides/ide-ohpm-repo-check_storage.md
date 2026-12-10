@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: ohpm-repo check_storage
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 相关命令 > ohpm-repo check_storage
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:07+08:00
+scraped_at: 2026-12-10T16:47:36+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:f391fe6a6a8618867a0de600e68bdddf1237e337d0cb836ad1a4ac7e13c2b09f
+content_hash: sha256:ea030ef633b3477372c192c5cdd968981100c19f79473e3a0d641401883b96dd
 ---
 
 检查sftp中存储包的完整性。
@@ -59,4 +59,4 @@ ohpm-repo check_storage @ohos/basic-ftp
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qL44nrkKQv-d8dOpE6ra3A/zh-cn_image_0000002793023612.png?HW-CC-KV=V1&HW-CC-Date=20261209T043907Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B8F64E09ADC6BE4CC70C1F76E3071BE09A9FBB6D0FBA02C8ED22BEBADDEE3B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/sA6Ro_GhRYWvK4UlzNZ14A/zh-cn_image_0000002793023612.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA507EC3F62F56DA230228526FE586907641595031474D43557B96E56C6F1488 "单击放大")

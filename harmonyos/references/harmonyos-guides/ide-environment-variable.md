@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-environme
 title: Terminal环境变量说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 附录 > Terminal环境变量说明
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:20+08:00
+scraped_at: 2026-12-10T16:47:49+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:441a3fc847e4d16ebd5727c8d114e94cf3f99cc971daddf016ae00fca38b1fde
+content_hash: sha256:66638351ed8ed6fbcbd032e56ac2117dbc68b6c67133067127f3f716fdcecc16
 ---
 
 在DevEco Studio的Terminal中执行hvigor、ohpm等命令时，默认使用内置的环境变量，无需额外配置。
@@ -14,7 +14,7 @@ DevEco Studio内置环境变量的设置方式如下：
 
 点击菜单栏**File > Settings**（macOS为**DevEco Studio > Preferences/Settings** ） **> Tools > Terminal**，勾选以下选项表示开启内置环境变量，重启DevEco Studio后生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/5pcIUWEURTKCPR7olVOw1w/zh-cn_image_0000002792863284.png?HW-CC-KV=V1&HW-CC-Date=20261209T043920Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13CB1252615D2847A968E04FDB9D2579BC0E9DBA5A8DEE9D22F414ABDE44562)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/X6lkQfmIQOClqEDL9dra2g/zh-cn_image_0000002792863284.png?HW-CC-KV=V1&HW-CC-Date=20261210T084749Z&HW-CC-Expire=31536000000&HW-CC-Sign=D19F0B6547922C34A2CAA60D817F063AC7FA8988938BDE05267266E789342F08)
 
 除了内置的环境变量外，开发者也可以在本地系统中配置PATH环境变量。如果同时配置了内置环境变量和本地系统环境变量，两者存在优先级关系，实际生效的环境变量如下。
 

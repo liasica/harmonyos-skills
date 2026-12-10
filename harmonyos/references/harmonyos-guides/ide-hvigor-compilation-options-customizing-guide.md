@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-co
 title: 能力说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 定制构建 > 灵活定制编译选项 > 能力说明
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:22+08:00
+scraped_at: 2026-12-10T16:47:51+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:868da37063a15e397f308e05225148a05372f49c2fd65b2db570a3139dca0862
+content_hash: sha256:b5e3a5957f4e96edb159223f3fb7b6ce220593e26520cce8af7354e5240d83d1
 ---
 
 Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio会自动创建debug、release和test构建模式。test模式虽然没有出现在工程级build-profile.json5配置文件中，但是用测试框架开启测试时，会自动使用test构建模式。
@@ -14,9 +14,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio�
 
 ### 界面设置
 
-DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ba_3Xpe1Sm6XSSer6dXTjw/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261209T043921Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD882ECE5B82F46F051F4883A040774919143D990C9E6BE68405E95845FD46F4)图标选择构建模式：
+DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mHA097pKTLeBuA5bwSg8gQ/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA1AD8DC9D14E66BF7FAE9508050A452008A1C1C721C2A8E482D81421D816A0D)图标选择构建模式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/E6W85jAzSSGeRWXanzU9aw/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261209T043921Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4C78C7C01990201AD2524CB5EDD4BC7E301FD5ECD3E9FF379DF800F5E8E9819)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/vS7wcLmRQo2B8vt-vK2W9Q/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=005AF1C0540C7C5F7C49F21DBA2CC83149E7A3E5F101664BC432204AA8BA3F48)
 
 内置三个选项：<Default>，debug，release。
 
@@ -95,4 +95,4 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/st_jhQxcSUGRIm0hJSg9fQ/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261209T043921Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BE6CB79C6A179F84F5B51DE368548515FB71D6BD15A18D7E115B2CBD4C47636)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/UzKwUBYoT5yW3J-k-Fdniw/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=79767665529C295F31201B454266883CBB3B502F28735BE9ABDA260B8A692921)

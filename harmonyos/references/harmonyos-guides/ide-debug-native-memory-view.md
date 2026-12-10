@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-nat
 title: 查看内存信息
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 查看内存信息
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:18+08:00
+scraped_at: 2026-12-10T16:47:47+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:81c29a1556149ffe304a143f245ac0c775b44dc71e89fa4bf012dbaa59370fb5
+content_hash: sha256:841d2861a8164a71c8d120ac151cc75f20b39cd5b6343fd88b06d1486c8c7385
 ---
 
 在 native 调试窗口中，点击“Layout Settings”，勾选 Memory View ，打开内存查看窗口。
@@ -14,11 +14,11 @@ content_hash: sha256:81c29a1556149ffe304a143f245ac0c775b44dc71e89fa4bf012dbaa593
 
 在内存视图中，填写地址，点击“View”按钮，查看对应地址处的内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/64_tp3nrSOCIWVu_jiGRJw/zh-cn_image_0000002821743437.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=06696B7B5451DAB5DC6B69C276B8B3B11716B256440EBAADB2635B83373A1F5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/qlJvj7CqToOnrEHMV_ShbA/zh-cn_image_0000002821743437.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C15B737704480188BF2C2A5F69141CB8C93105470DD3922848C9F525C34E6D34)
 
 点击“Settings”按钮，设置进制、偏移量和展示的内存字节数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/_Rx15wIrRxK3rNWQYuSnjA/zh-cn_image_0000002793023500.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A29173518B8B2213FA8A496406E0658C47704F9A64BDB4528D341E351E73A45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/VLIZfNmBQsmYuxrGI0VUGA/zh-cn_image_0000002793023500.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3671AA8988F2236E321DE2F372488D5D4E46142CA568C82B4A4775974D404373)
 
 ## 内存转换
 
@@ -28,7 +28,7 @@ content_hash: sha256:81c29a1556149ffe304a143f245ac0c775b44dc71e89fa4bf012dbaa593
 
 在“Variables”变量列表中的某一个变量处右键，在弹出菜单中选择“Inspect Memory”，自动跳转到内存视图展示变量存储地址处的内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/8JyBseZ1QR2BWAwy_u-3ZA/zh-cn_image_0000002792863528.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC00F283EAC9C2A446E61A37F3073109DF2ECA1C97F4AB44DB5A90BCCAA9AF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Z90Y3hIbS2aVjXDyCvklSQ/zh-cn_image_0000002792863528.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EB25FBAB26EEC5B3C888D25B941520DD7BE2FC6C91CF132D5704D1A8A2D5EF6)
 
 ## 内存修改
 

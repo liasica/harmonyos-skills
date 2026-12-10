@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 添加依赖项
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置构建流程 > 添加依赖项
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:36+08:00
+scraped_at: 2026-12-10T16:48:05+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:27888f113ec673df7830fe5355172d0a857457bd587e7b37745252cee58a61ab
+content_hash: sha256:097897633c6ce30b710a16bb26269f614676b3046b5e69270ee09bd6db3b22fd
 ---
 
 应用/元服务支持通过包管理工具ohpm来安装、共享、分发代码，管理项目的依赖关系。本文介绍了在您的项目中如何配置依赖项，以及不同的配置方式在编译期间的处理逻辑和编译结果。
@@ -90,7 +90,7 @@ content_hash: sha256:27888f113ec673df7830fe5355172d0a857457bd587e7b37745252cee58
 
 对比步骤2和3的构建日志，您会发现，步骤2会打印HAR相关的日志，如下图红框所示，步骤3并没有任何关于HAR的日志打印。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/L0Pm8XoWQReYkNBB7GvQew/zh-cn_image_0000002827031303.png?HW-CC-KV=V1&HW-CC-Date=20261209T043936Z&HW-CC-Expire=31536000000&HW-CC-Sign=5394AC9E130140917D17BA9EC3B4353668F435EB3843A1FA2CB4019630C8EF1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/zsASRV8NQQW8GUN3AIm70Q/zh-cn_image_0000002827031303.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51457045C54AB53998647BF8BADC1AFCFE877701036A35366E7F965DFAA44FF)
 
 以上仅仅是日志的差异，为了确保编译正常，不建议将依赖项配置在工程级oh-package.json5中，下文将通过表格说明编译时具体的处理逻辑和可能造成的异常结果。
 

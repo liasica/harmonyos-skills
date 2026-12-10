@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-js-code-c
 title: "@performance/js-code-cache-by-interception-check"
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Linter代码检查规则 > 性能规则@performance > @performance/js-code-cache-by-interception-check
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:58+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4be220317426e039786b6ce0242fc18f29fa5e660a0994d00654cd7d2f45e46f
+scraped_at: 2026-12-10T16:47:42+08:00
+doc_updated_at: 2026-12-10
+content_hash: sha256:b828fc1ac033954af28ca008dfbc1e2f62b34001e93db89493e37d8ee0404664
 ---
 
 在资源拦截场景下，建议生成JavaScript字节码缓存，可以降低Web页面非首次的加载时间。
 
-[Web完成时延](../best-practices/bpta-web-develop-optimization.md#section1495115588211)场景下，建议优先修改。
+[Web完成时延](../doccenter-app-quality/bpta-web-develop-optimization.md#资源拦截替换的javascript生成字节码缓存code-cache)场景下，建议优先修改。
 
 ## 规则配置
 

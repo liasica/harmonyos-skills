@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 调试云对象
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云对象 > 调试云对象
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:09+08:00
+scraped_at: 2026-12-10T16:47:38+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:386a708cd54cabc60527bcb116b6459e320b2fa050538592e8af7f56033253e6
+content_hash: sha256:d80d238749022056021176111787ee29fc66e7224377fd8ebd9989cf325486ec
 ---
 
 云对象开发完成后，您可以对其进行调试，以验证云对象代码运行是否正常。
@@ -35,18 +35,18 @@ content_hash: sha256:386a708cd54cabc60527bcb116b6459e320b2fa050538592e8af7f56033
 
    * 如需批量调试多个云对象，右击“cloudfunctions”目录，选择“Debug Cloud Functions”，即可启动该目录下所有云对象。如“cloudfunctions”目录下同时存在云函数和云对象，将会启动所有的云函数和云对象。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Ig9agHD3TEane81wR3ygyA/zh-cn_image_0000002179338428.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C005E052F2DAA26AA738BA5071B026F8F2051DF36A5D40C898C2CD758BF36B9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/GppCrT9qSBiODct9cdYCkQ/zh-cn_image_0000002179338428.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A097F07BBDB9E9928E0EEB9E95C6AEEEDF6736142EF861B0D6C2C408639D5F78)
 2. 在下方通知栏“cloudfunctions”窗口，查看调试日志。如果出现“Cloud Functions loaded successfully”，表示云对象已成功加载到本地运行的HTTP Server中，并生成对应的Function URI。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/eHASAL4FRLy4HUqoop3nWA/zh-cn_image_0000002179498092.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=21DC7A5177DE0E203A86A3E6FD261177A0329FEC5CDE23D1E3E6D3A0BFBA9786)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/0rvoT9rITk2cTJaw-evq6Q/zh-cn_image_0000002179498092.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF0A66F26321DD094C80B5E13CF1F512CA3BC69ED4F3E70A81C799DA82964E51)
 3. 如需设置断点调试，在函数代码中选定要设置断点的有效代码行，在行号（如下图行3）后单击鼠标左键设置断点（如下图的红点）。
 
    设置断点后，调试能够在断点处中断，并高亮显示该行。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/-yRcYLQmTRmbb8tiM4y3jA/zh-cn_image_0000002179498088.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9F6757E00A85E4A69FAA18BF3A4172A9104C34EA8C7F890BA46560B0C0B87B0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/A335yDEmQJ6nf4NP3ESaTg/zh-cn_image_0000002179498088.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=61A60210E6FC77DFD6A95AC3753017350DD608013036ABCF84E720ADA2CC272D)
 4. 在菜单栏选择“View > Tool Windows > Cloud Functions Requestor”，使用事件模拟器（Cloud Functions Requestor）触发云对象调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/aN_vc37wSy2L5Rya32TgbQ/zh-cn_image_0000002214704325.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2152A0E4D1CEB9F1C19740CB82580832DD28F3539934BDF78F8BFDA0085133)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/YJQ-x-qMQ4CQKIA4uBX6iw/zh-cn_image_0000002214704325.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=C956965C293CE35099DC18065548424C25B549AAC6B93BF647F4E462AFDFA837)
 5. 在弹出的“Cloud Functions Requestor”面板，配置触发事件参数。
    * Cloud Function：选择需要触发的云对象，此处以云对象“my-cloud-object”为例。
    * Environment：选择云对象调用环境。此处选择“Local”，表示本地调用。
@@ -57,23 +57,23 @@ content_hash: sha256:386a708cd54cabc60527bcb116b6459e320b2fa050538592e8af7f56033
 
      如果Method的入参中的某一个是数组[]类型，那么Event中将至少包含两层方括号，如'[[1, 2], 3]'，外层的方括号表示参数列表。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dqHv1Bw0Qamm_DkJxxXnvQ/zh-cn_image_0000002214858713.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0FBE9AD4EE23E734EE89630F08CBEAF229BCE586BCCA6CA6A6F46F3F10FF1E4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Vjae_bUkStyWF8O7OKuHtg/zh-cn_image_0000002214858713.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=E210CBBB79E7A1C7CB4AE1C1EAC9FBC728756D0AB3C357CFD92278C5552E950A)
 6. （可选）点击“Save”，可保存当前触发事件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/mJq3bw-FSoq_fhoBJ0t2zQ/zh-cn_image_0000002214704333.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=82A3A041F75263AF1D81EEA8286AD1B70E39E188B2B0944FEAACB25BD94BBE7F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/c-C6mTmtR5ioLZOlcpRfcQ/zh-cn_image_0000002214704333.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D8C8386C8379B72F84D09956DAAFD6BAEFE29CDD2808C46A33156D7F1DE20E)
 
-   点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/9SiORgixQM6JzQtO7GTYoA/zh-cn_image_0000002179498084.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=5097BD6CB9CE193EEF2C746BC633F2D37509AC478EDC12F630F9EF8627849DB2)可展开保存的触发事件，后续可直接点击“Load”加载事件。对于不需要保存的触发事件，也可以点击“Delete”删除。
+   点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/WOtJSevCTQ-41HKiL-RdhA/zh-cn_image_0000002179498084.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD4C15E53DAF6DC43811A908618F91F82B32E152C328DDF06309E2048BF74D3)可展开保存的触发事件，后续可直接点击“Load”加载事件。对于不需要保存的触发事件，也可以点击“Delete”删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/D8t0kYozS0qXDoVHPCcyJQ/zh-cn_image_0000002179498080.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5F373FE9F4D43A6D04D6BF51C1CD31876D3EC0742FD844B52B04AE5A4C75A6F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/U9utfcAZQciIFoAm5sCZnw/zh-cn_image_0000002179498080.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=980C4575834F7A4DC33F050B4260103E6EB5CAFA798F0276C1E386D00DBE5779)
 7. 点击“Trigger”， 将会触发执行云对象的方法，执行结果将展示在“Result”框内。
 
    **说明** 
 
    “Result”框右侧的“Logs”面板仅用于在[通过远程调用方式调试云对象](agc-harmonyos-clouddev-debugcloudobj.md#section123191549587)时查看日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/z_TJMBPVREiqQ51mv5YNhQ/zh-cn_image_0000002214704357.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DF5B76FE443DCF9C0BC9D059D8E4775A68110B6CF54068AA8C1D3FC1677B2C6)
-8. 点击菜单栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/-mZUjpTSSL6u8RPzX2QcGQ/zh-cn_image_0000002214704361.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD5C02132AFDC492CAF35B6B5135CE83B30CDD48E4019F3B320CF0F35A11CED1)，可停止调试。
-9. 根据调试结果修改云对象代码后，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Y6FGvdsuQFSyq9PREt6zmg/zh-cn_image_0000002179338408.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B3A88F74D4901BBDA55D84C9BC87BF06A69ED583C2A1DD5AC5F3A5CC3018590)重新以Debug模式启动调试，直至没有问题。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/kZ29K7eiRnyvk6e4aVSDag/zh-cn_image_0000002214704357.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE8626A8772CBD930D2FB85C90E295A0FADD3E4235FA3D788E7B4AF5071A480)
+8. 点击菜单栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/_EpepLiVQL6YYKasoMSRUw/zh-cn_image_0000002214704361.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E8E4421F6CEC18F5F70E56BE42DA966C9822BF0977137CC68A3200FBB4F28C6)，可停止调试。
+9. 根据调试结果修改云对象代码后，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/_AIzgbooRCe7qpeA8PI-ZA/zh-cn_image_0000002179338408.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDCBAC66A2F9811E79982F226A4EA9EFF3C6E8AEED3448E73858A5FD60071955)重新以Debug模式启动调试，直至没有问题。
 10. 参考步骤5~9，完成云对象其他方法或其他云对象的调试。
 
 ## 通过远程调用方式调试云对象
@@ -83,7 +83,7 @@ content_hash: sha256:386a708cd54cabc60527bcb116b6459e320b2fa050538592e8af7f56033
 1. 参考[部署云对象](agc-harmonyos-clouddev-deploycloudobj.md)将需要调试的云对象部署至HarmonyOS 开发者中心。
 2. 在菜单栏选择“View > Tool Windows > Cloud Functions Requestor”，使用事件模拟器（Cloud Functions Requestor）触发云对象调用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/XEtdAveWR82pWvd_K84SEA/zh-cn_image_0000002179338432.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED65BEE7B08F44D9485D1E60A226A9AD472E9C3AD7F873DE121C00081B3F5102)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/3AsVE69XQkuvDF44TtRz1Q/zh-cn_image_0000002179338432.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=E91B1F426B18C0A25D6E6C02602EC8D75B0FB3C08E1C0359BFD660CA3A0CA8D9)
 3. 在弹出的“Cloud Functions Requestor”面板，配置触发事件参数。
    * Cloud Function：选择需要触发的云对象，此处依然以“my-cloud-object”为例。
    * Environment：选择云对象调用环境。此处选择“Remote”，表示远程调用。
@@ -94,9 +94,9 @@ content_hash: sha256:386a708cd54cabc60527bcb116b6459e320b2fa050538592e8af7f56033
 
      如果Method的入参中的某一个是数组[]类型，那么Event中将至少包含两层方括号，如'[[1, 2], 3]'，外层的方括号表示参数列表。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/mw6li5Z6QFK5JsK6z1kwhA/zh-cn_image_0000002214704353.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=97C1761B3DEECC98FEC6F1D16ECF71DC96F3ACC2B8F445B9820874AB4C618117)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/wYCfP4d3QmKFn-WRwdj83A/zh-cn_image_0000002214704353.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=688BBF5A06A9B05A9C8F8789AE6C0DD7E0C44F52B7F858B59D1A2B50F5C0385A)
 4. 点击“Trigger”， 将会触发执行云对象方法，执行结果将展示在“Result”框内。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/I9JNQZtsQJOGSbqHJVEUbQ/zh-cn_image_0000002314529249.png?HW-CC-KV=V1&HW-CC-Date=20261209T043908Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7A5EADE47BD59C5F186D36D9D1866DC70885720BB027C7C53407846B8C366C3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/uM4YAJFNSn6fVde0g6ZnxA/zh-cn_image_0000002314529249.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BC1606001B13331A76118B996C0D69B3F50735B6DE05C08143F22FEC887AF58)
 5. 点击“Logs”页签，还可查看打印的日志定位问题。修改云对象代码、重新部署云对象后再次执行远程调用，直至没有问题。
 6. 参考步骤1~5，完成云对象其他方法或其他云对象的调试。

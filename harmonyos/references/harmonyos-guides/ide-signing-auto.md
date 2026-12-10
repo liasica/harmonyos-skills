@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-a
 title: 自动签名
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 配置调试签名 > 自动签名
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:17+08:00
+scraped_at: 2026-12-10T16:47:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:0aa286213ee35ac8d15811ec61068d237bdf3e1c6c25023eac363360ff6e1ccc
+content_hash: sha256:a43755c27f14ea95e2fa35793bb62f43e480a5f9d0dbc30644788d59bfb6a591
 ---
 
 ## 功能介绍
@@ -36,7 +36,7 @@ HarmonyOS应用调试时，自动签名分为关联注册应用和未关联注�
    * 如果同时连接多个设备，则使用自动签名时，会同时将这多个设备的信息写到证书文件中。
 2. 进入**File > Project Structure... > Project > Signing Configs**界面，勾选"**Associate with registered application**"。如果未登录，请先点击**Sign In**进行登录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/vuEChLAEQGCSD-gOGHEdiA/zh-cn_image_0000002821822539.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=501ACAF58B1E41252B3079F3D45E8169DF68E287812DA1DFA3EAF7F38727D28A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/oK4W_6n6QJG2lWgVmHmkCw/zh-cn_image_0000002821822539.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CB2E50A29ACB29FC71615E8481FF895D7EB8E7C8D7E2B84206CA1A257A99C06 "单击放大")
 
    **说明** 
 
@@ -51,7 +51,7 @@ HarmonyOS应用调试时，自动签名分为关联注册应用和未关联注�
 
    Push Kit（推送服务）开放能力接入后不可取消。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/xvcIMSHWQ_yckmvUJeXlaA/zh-cn_image_0000002821822555.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3338F16CD7AF5D52FC6076769369235339A0A68798B7CB7672F35D7B6486435 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/5Rb-ac_wQ-aqja1y8TwLUw/zh-cn_image_0000002821822555.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C5527D311256E520D89954C3D124E2E006FF198A46C7F8C72C004A4FADDB58C "单击放大")
 4. （可选）添加ACL权限信息，ACL权限清单请参考[自动签名支持的ACL权限](ide-signing-auto.md#section5301916183411)。
 
    **26.0.0及以上版本**
@@ -60,18 +60,18 @@ HarmonyOS应用调试时，自动签名分为关联注册应用和未关联注�
 
    Enable ACL Permissions功能仅支持中国境内（不包含中国香港、中国澳门、中国台湾）。
 
-   1. 点击**Enable ACL Permissions**进入ACL权限配置界面，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/9pjJr61rSZSJ1bsygvZ3RQ/zh-cn_image_0000002821742553.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=73708A169B841E1254548F8806404C13E6A59A625C9900F9CF03BB2CC3B3E40F)添加模块的ACL权限。添加的权限会同步至模块的module.json5文件，以及模块module.json5文件中添加的权限信息也会同步至ACL权限配置界面。
+   1. 点击**Enable ACL Permissions**进入ACL权限配置界面，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/PwLOgerYSf2nylZvg-g-Fw/zh-cn_image_0000002821742553.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5063F9C93F8E674D39091C57FC550AE1E9DEF7E78C762EE89FAD0F9469CE086)添加模块的ACL权限。添加的权限会同步至模块的module.json5文件，以及模块module.json5文件中添加的权限信息也会同步至ACL权限配置界面。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Xdu4RZxyTtaNTo6dgkCoMA/zh-cn_image_0000002792862644.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DF3D069F340CD5E27D02E1724C0D02F145B869BB0AE6C3D0D8AF63C13ABD2E3 "单击放大")
-   2. 选中ACL权限名称后点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/nUBz047MT7inujNBFHnFSw/zh-cn_image_0000002793022620.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=3408E8403CA35165E0DB0C8A6921D8C5059E274F696E4702300CEF05F3A87335)，选择权限适用模块（Module）、填写申请原因（Reason）、勾选调用时机（When）和Abilities，点击**OK**完成ACL权限配置。此外，开发者可点击编辑/删除按钮，对已填写的ACL权限配置进行修改或移除。
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/-_v_uMOZSUymAqpKJdNAtQ/zh-cn_image_0000002792862644.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA960D9DD575F39DDB55AD7374769F2AB3BC10E81869A269A17121FB44BA27E5 "单击放大")
+   2. 选中ACL权限名称后点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/6n0k61LGSieNlO7efbzg9w/zh-cn_image_0000002793022620.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A204DB0B1B77AB15B3B6BB1EB4FC817ADD3C2F02A2F706C3A9157360BB36BDE)，选择权限适用模块（Module）、填写申请原因（Reason）、勾选调用时机（When）和Abilities，点击**OK**完成ACL权限配置。此外，开发者可点击编辑/删除按钮，对已填写的ACL权限配置进行修改或移除。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Rq6kUF4wSROc7KurBW5V-A/zh-cn_image_0000002821822559.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F168DECA7733D459BF8BEEB7DB936900BB60184EA105F20CF3D8462CCFF959C)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7SLecL_gSPin6K0x02KlHQ/zh-cn_image_0000002821822559.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=386C161426417D750FCF141DD46B0EB73E33C0DB5112779898305D8F761B1CC0)
    3. 填写所有ACL权限的申请原因（Request reason）和上传附件（Attachment），点击**OK**提交申请。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/6GCGSJVCSjSfe38wwuG4yQ/zh-cn_image_0000002792862634.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=C645C96034BA760425157BBA98D95226B0E6B24C2CB32CE1D875CE28B7497C55)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9InvyRV3R6KvH-ZAd2gURw/zh-cn_image_0000002792862634.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE14AC1E4A6823687EED9F736EC97DDC9AFC092FE55776D73810B251BC96E143)
    4. 提交后可在AGC的[互动中心页面](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)查看ACL权限申请进度，或点击**Enable ACL Permissions**进入权限申请界面，过滤查看权限申请状态。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/hqKdvKsrQ7WXr0uiaJKbrQ/zh-cn_image_0000002793022602.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0E2523947E6C54970603BDAB6E3D29E45F9A48C996FBEEA274AFA83AA26350D)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/dTHnuD1mSbSevqoNK0PU0w/zh-cn_image_0000002793022602.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1F2EB8CE675871E5CA40A7098B68C28F0B3559B25932952D147B6CFDF11D661)
 
    **26.0.0以下版本**
 
@@ -87,7 +87,7 @@ HarmonyOS应用调试时，自动签名分为关联注册应用和未关联注�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/p0jwgIkwSD2kS_FrSJPHsA/zh-cn_image_0000002821822543.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1ABEA2CA017819E4AC85820A80456D5E55E6E2E095D435E0C6422DD8202E8E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/GJz6CvJPQl6XYxjYUdaEFA/zh-cn_image_0000002821822543.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6A4FB20BBDC10307B47E495A2718BC0C0F90EF32B9AC0308FA017A16967B42F)
 
    **说明** 
 
@@ -99,7 +99,7 @@ HarmonyOS应用调试时，自动签名分为关联注册应用和未关联注�
      + 在ACL权限申请审批完成后，可获取一个有效期较长的正式Profile证书。
 5. 配置完成后查看签名信息。
 
-   方式一：配置完成后，将鼠标悬停在**Provisioning Profile: DevEco Manage Profile**后![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/UaGnEvaWRvGaiLwMH5GI_w/zh-cn_image_0000002821742551.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F1EE452C627485E1A46C3690BBE845CDB36B10DDDE520D0B01A072004DF9748)，可查看证书有效期、包名（bundle name）、企业名称（common name）、ACL权限（acl）、开放能力（capability）相关信息。
+   方式一：配置完成后，将鼠标悬停在**Provisioning Profile: DevEco Manage Profile**后![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/umNa05hOSJioqQ8oUnwXZg/zh-cn_image_0000002821742551.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78FCDD912D91888F6129EFCE16797C41ABBB58E56E4632CD60A59B1F60E5E8B)，可查看证书有效期、包名（bundle name）、企业名称（common name）、ACL权限（acl）、开放能力（capability）相关信息。
 
    方式二：26.0.1之前版本，进入工程级build-profile.json5文件，在“signingConfigs”下查看到配置成功的签名信息。从26.0.1版本开始，根据${default}所在的签名文件（build-profile.json5/sign-config.json5）进行查看。
 
@@ -125,7 +125,7 @@ HarmonyOS应用调试时，自动签名分为关联注册应用和未关联注�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/lJw2sLfFR9CupC4pZEpUqg/zh-cn_image_0000002792862638.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=A02C33CE5A589CE1B42F094AF53C0B0193335A904C4222F0B0BA6433CFECC0B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/_9Olu-QmQsWlJ7xy1TBHWg/zh-cn_image_0000002792862638.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=6809187CDB0CB43FD6999B7D91C1DC64C064DED0D15E2913C352E5950F134660)
 
    **说明** 
 
@@ -133,11 +133,11 @@ HarmonyOS应用调试时，自动签名分为关联注册应用和未关联注�
    * 涉及受限权限的应用，上架时，应用市场（AGC）将根据应用的使用场景审核是否可以使用对应的受限权限，如不符合，应用的上架申请将被驳回。在配置ACL权限前，请审视是否符合[受限权限的使用场景](restricted-permissions.md)。当前仅少量符合特殊场景的应用可在通过审批后，使用受限权限，申请方式请见[申请使用受限权限](declare-permissions-in-acl.md)。
 3. 进入**File > Project Structure... > Project > Signing Configs**界面，勾选“**Automatically generate signature**”，点击**OK**即可完成签名。如果未登录，请先单击**Sign In**进行登录，然后自动完成签名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/zJDYwxLKQKmTsBTQfvqjaQ/zh-cn_image_0000002792862640.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CAD2727E75043E8EBAD895AAD53EE094E6D2DBAEF1329D15D86C2395CCCECE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/MoxeiLDdSpayotlwURHzew/zh-cn_image_0000002792862640.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA193391E1A4E3984DC4DD243DFC880CF02DDBB89198C6182914FB033204035F)
 4. 签名完成后，在本地生成密钥（.p12）、证书请求文件（.csr）、数字证书（.cer）及Profile文件（.p7b）。
 5. 配置完成后查看签名信息。
 
-   方式一：配置完成后，将鼠标悬停在**Provisioning Profile: DevEco Manage Profile**后![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/QMmeuunLSImHaDD61bt8LA/zh-cn_image_0000002821742547.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7A7EDBD6FE366CC952A21D0F32CB96FDE9B1FD5D14F4C75EFE241F03AE8900E)，可查看证书有效期、包名（bundle name）、企业名称（common name）、ACL权限（acl）、开放能力（capability）相关信息。
+   方式一：配置完成后，将鼠标悬停在**Provisioning Profile: DevEco Manage Profile**后![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/H2ccid0rQMuw-4eHPzIjXQ/zh-cn_image_0000002821742547.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=21313F6A480CB0F3E0D58107AAA2D3F9CF445AF8C02FDD9652F2F1ED5F48ECF8)，可查看证书有效期、包名（bundle name）、企业名称（common name）、ACL权限（acl）、开放能力（capability）相关信息。
 
    方式二：26.0.1之前版本，进入工程级build-profile.json5文件，在“signingConfigs”下查看到配置成功的签名信息。从26.0.1版本开始，根据${default}所在的签名文件（build-profile.json5/sign-config.json5）进行查看。
 
@@ -151,11 +151,11 @@ HarmonyOS应用调试时，自动签名分为关联注册应用和未关联注�
 1. 连接[本地真机设备](ide-run-device.md)/[模拟器设备](ide-run-emulator.md)，或将[真机调试设备注册到AGC设备列表](../app/agc-help-add-device-0000002283189937.md)后，开始签名。从26.0.0版本开始，支持在AGC注册设备后开始签名。
 2. 进入**File > Project Structure... > Project > Signing Configs**界面。仅勾选“**Automatically generate signature**”时，生成OpenHarmony签名；勾选“**Support HarmonyOS**”和“**Automatically generate signature**”时，生成HarmonyOS签名（如果未登录，请先单击**Sign In**进行登录）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Cj-rbb4xTQqJWDR40zNfag/zh-cn_image_0000002821822547.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=F22F5E2012902F65AAEBD840C887D2CEDA0DD60DBB76DADA89D7EEF91CEC01D1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/H7dZf05rS32rR3B-lNk0Mg/zh-cn_image_0000002821822547.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=2259C9898219EF0AD034A39E4566F7E4374E7C7C96FF19B9183352784AE1F4B6)
 
    签名完成后，如下图所示。在本地生成密钥（.p12）、证书请求文件（.csr）、数字证书（.cer）及Profile文件（.p7b），数字证书在AGC网站的“证书、APP ID和Profile”页签中可以查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/gOQiOtx8ThOZTPC0kt083Q/zh-cn_image_0000002821742557.png?HW-CC-KV=V1&HW-CC-Date=20261209T043917Z&HW-CC-Expire=31536000000&HW-CC-Sign=39A6A8D029D660F44652BEAB58072576061E394D138FEA48AE711118003C57FD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/gilaoqTgQiyM-sR7L7XGrQ/zh-cn_image_0000002821742557.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DAF49ABACC381AF85CFBBB6BC607AD2D1426D6CB7E21D82FBFB96E070FFEBB9)
 
 ## 附录
 

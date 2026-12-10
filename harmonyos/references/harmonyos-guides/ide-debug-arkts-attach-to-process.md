@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-ark
 title: 等待调试
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > ArkTS代码调试 > 等待调试
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:18+08:00
+scraped_at: 2026-12-10T16:47:47+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:856466664dc5bebe19d038c89d0d72d44d9fd6825311c894ef3e1a56be24341c
+content_hash: sha256:f62d58553b9bfdef475f002caea6c98d59b324b9588ac4ba2ae002c92f7df49f
 ---
 
 开发者可以通过将某个应用设置为“等待调试模式”，需要调试时拉起应用，即可快速进入调试状态。
@@ -19,14 +19,14 @@ content_hash: sha256:856466664dc5bebe19d038c89d0d72d44d9fd6825311c894ef3e1a56be2
 
 1. 在设备选择框中选择调试的设备，并点击**Run > Attach to Process by Name**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/b1HlIopgQ6qO1MDN9z_ULQ/zh-cn_image_0000002821743883.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=70411B1E83FC60243B5FE901204C72ED8CF8C87E7BD49612DDD4C82C4AF2F812)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/utmUKdDkRn2Elrx2xkMssw/zh-cn_image_0000002821743883.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EDB6F8AB4C7F673CC72816297DC2AE33496D5498B481CF3524CC5330F9090CF)
 2. 选择需要设置为“等待调试模式”的应用（默认为当前工程），选择调试类型，点击**Attach**，即可将该应用设置为“等待调试模式”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/s6QAOWDSRM2Qser8AAmCZw/zh-cn_image_0000002821823887.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F2C1949FCF977050F2616F1E8AF4273D0EBEE4F04120E72673107448F05DECE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/E-OF5yv2RDaX6iEBglOdrA/zh-cn_image_0000002821823887.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=91DE9768C8FAB50DEEF603EBB2874FC3B295D3761E01BB8AC879FEBB45E5A246)
 
    此时DevEco Studio底部会显示一个等待进度条，在应用被拉起之前，一直处于等待状态。可通过进度条右侧的取消按钮进行取消。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9nqFHpqOTlOyeyCFdeaomA/zh-cn_image_0000002792863980.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=20477F58F0F4513E0C3154F5883E447CFEDDC2472D93403F0254440D2046C194)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/KYKNLeCrRgCtKcI90Y8RVw/zh-cn_image_0000002792863980.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1C758B76154A8E65DE8A924539043AA2474550A39DFBD0E7F89DE4013B39411)
 3. 拉起设备端应用，此时将会进入调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/1G4eSPbKQ0qgGnyN7Gxxdw/zh-cn_image_0000002793023942.png?HW-CC-KV=V1&HW-CC-Date=20261209T043918Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAB21D84470BB79BBD41526441E26F200CDEDE1AEDE615EF158273F2859115D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/vxr0S0-zTs-sVzgjVz1NDQ/zh-cn_image_0000002793023942.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EA6CA17A84C9ABF2A0134321834A3E53D27FFAC0009E5729D66C5E4B835E23)

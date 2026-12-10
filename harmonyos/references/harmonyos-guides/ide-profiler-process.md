@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-
 title: 性能优化过程简介
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 使用Profiler进行性能调优 > 性能优化过程简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:24+08:00
+scraped_at: 2026-12-10T16:47:52+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:e6a7a46e3c3cce992e27f11f3ba53d72977d3f77567e9540c31e3e188f20d8da
+content_hash: sha256:51ac6220ffe764362afeef2318ce35ae7701b690212fa439f514fb0c7398724b
 ---
 
 在开发应用时，开发者会对应用的运行情况有一个预期的指标，当应用在某些方面不能满足预期的指标或者表现不佳时，意味着您的应用可能存在性能问题，需要对应用进行性能优化以达到您的预期。应用的性能优化是一个持续的过程，您需要在应用开发过程中观察应用的运行表现来识别性能瓶颈，通过运行时数据定位性能问题，定位根因后修复代码并验证优化措施的可行性，循环往复直到应用满足您的性能指标。
@@ -17,4 +17,4 @@ DevEco Profiler也遵循以上流程，在使用DevEco Profiler进行性能优�
 3. 根据性能分析的结果优化代码；
 4. 再次通过实时监控查看各项资源的使用情况是否符合预期，来验证代码修改的可行性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/yHSBoNySTWqh1RaFksOUCQ/zh-cn_image_0000002793023540.png?HW-CC-KV=V1&HW-CC-Date=20261209T043924Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BBEAB6CFDB65DBB0F5BA36C71608AB92D23EBA9D6783E1D3DF5706891E06CB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/xzWGxEudQeyKMjJj-TQqaw/zh-cn_image_0000002793023540.png?HW-CC-KV=V1&HW-CC-Date=20261210T084752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B676E2F8EC21DC411BF284F12697A62C48BF9B7A6C0D854036EB60249A1DBB0F)
