@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-b
 title: "如何解决编译报错“ Error: 'icon' value `$media:icons` invalid value.”的问题"
 breadcrumb: "FAQ > DevEco Studio > 编译构建 > 常见问题 > 如何解决编译报错“ Error: 'icon' value `$media:icons` invalid value.”的问题"
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-29
-content_hash: sha256:f2f653e8cec6372562e75e30b0c06c3e4068909fbbfce285d2be34709a1c3519
+scraped_at: 2026-12-14T17:05:14+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:11683374ffc0b69e1214ad22f989e153d50c8b48382c342e199e0c0de07a4102
 ---
 
 **Q：如何解决编译报错“ Error: 'icon' value $media:icons invalid value.”的问题？**
@@ -29,5 +29,3 @@ Detail: Please check the message from tools.
 2. 资源文件被意外删除。
 
 解决方案：根据报错的资源ID全局搜索，使用右上角的查找按钮，确认报错的资源是否存在。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/WRGoGuxGSBKCZziRhSCkaA/zh-cn_image_0000002804575767.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=61E9BF947894E2C0967723157742F85B86450924CC960B4DFF223E7E3F6A2E60 "点击放大")

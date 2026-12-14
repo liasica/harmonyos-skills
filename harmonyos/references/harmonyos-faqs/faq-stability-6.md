@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-6
 title: 应用点击某功能时卡死无响应
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 应用点击某功能时卡死无响应
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:46:39+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:f2f15324dc7bf8bef27226c698e1d8d2c3182737b79b4d19a418aab75b07dd85
+scraped_at: 2026-12-14T17:03:27+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:5d676a4617844324d9e2c6223c5922215e2c8d365d97be90996467e95172180c
 ---
 
 ## 问题现象
@@ -93,4 +93,4 @@ content_hash: sha256:f2f15324dc7bf8bef27226c698e1d8d2c3182737b79b4d19a418aab75b0
 
 ## 修改建议
 
-降低业务执行频次，或将其放到子线程执行，参考文档[使用多线程能力](../best-practices/bpta-time-optimization-of-the-main-thread.md#section32971936174416)。
+降低业务执行频次，或将其放到子线程执行，参考文档[使用多线程能力](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#使用多线程能力)。

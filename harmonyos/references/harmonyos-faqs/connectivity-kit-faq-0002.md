@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/connectivity-ki
 title: BLE扫描过滤连接与状态监听问题排查
 breadcrumb: FAQ > 系统开发 > 网络 > 短距通信（Connectivity） > 常见问题 > BLE扫描过滤连接与状态监听问题排查
 category: harmonyos-faqs
-scraped_at: 2026-11-27T10:51:23+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:f456ebda0e2fe70d31ced0d721ad29b0b6f9859905011efe9122b8924d412924
+scraped_at: 2026-12-14T17:04:46+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:c44209cdec58edfc255cad4651bcf96c1a9b1be857aea2603be9729ff35c31a3
 ---
 
 **Q：存在较大量的蓝牙设备时（车库场景），低功耗蓝牙连接效率低。当目标设备名称只能模糊匹配时，无法直接使用ScanFilter按名称精确过滤，扫描过程耗时较长。扫描到设备后，通过GattClientDevice订阅服务并匹配特征值的过程也需要额外耗时。**
@@ -493,8 +493,6 @@ this.stopScan();
 方案二：
 
 [ble.startBLEScan](../harmonyos-references/js-apis-bluetooth-ble.md#blestartblescan)发起BLE扫描流程时，可以选择SCAN\_MODE\_LOW\_LATENCY扫描模式，减少蓝牙扫描的时间，提高扫描发现效率。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/znuD0YiGTKm7e16EUUQ1Bg/zh-cn_image_0000002765862042.png?HW-CC-KV=V1&HW-CC-Date=20261127T025122Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5DF75842AC756459C889CB024B8B03CBE92BCEF30B8D54B9525A2C0B2B0AA7 "点击放大")
 
 方案三：
 

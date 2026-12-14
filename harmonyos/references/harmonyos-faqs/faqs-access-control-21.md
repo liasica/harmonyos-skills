@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-access-con
 title: 超级隐私模式下，应用权限申请异常
 breadcrumb: FAQ > 系统开发 > 安全 > 程序访问控制 > 超级隐私模式下，应用权限申请异常
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:27a01a1f34d3c1650a316b6a16df103109da3f0c26c4bc848eb7eded5778233b
+scraped_at: 2026-12-14T17:04:39+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:7ea6461f73a26444b03be28a4f5d6de09c49c5cbcf8fd5da1d4ffdd18c0deb9d
 ---
 
 ## 问题现象
@@ -14,7 +14,7 @@ content_hash: sha256:27a01a1f34d3c1650a316b6a16df103109da3f0c26c4bc848eb7eded577
 
 ## 背景知识
 
-* 开启超级隐私模式后，应用将无法获取手机的麦克风、摄像头、位置数据。此时，即使应用已经被授权相关权限，也不能完成访问目标的操作。应用需要检测到这种状态，并通过适当的方式来提醒用户并辅助开启对应的全局开关。详情可见[功能被禁用处理方式](../best-practices/bpta-permission-application.md#section109832047175018)。
+* 开启超级隐私模式后，应用将无法获取手机的麦克风、摄像头、位置数据。此时，即使应用已经被授权相关权限，也不能完成访问目标的操作。应用需要检测到这种状态，并通过适当的方式来提醒用户并辅助开启对应的全局开关。详情可见[功能被禁用处理方式](../doccenter-app-security/bpta-permission-application.md#功能被禁用处理方式)。
 * 以下为判断各全局开关是否打开的方法：
   + 位置：[isLocationEnabled](../harmonyos-references/js-apis-geolocationmanager.md#geolocationmanagerislocationenabled)判断位置服务是否已经使能，返回true表示位置信息开关已开启，false表示位置信息开关已关闭。
   + 相机：[isCameraMuted](../harmonyos-references/arkts-apis-camera-cameramanager.md#iscameramuted)查询相机当前的禁用状态（禁用/未禁用），返回true表示相机被禁用，false表示相机未被禁用。
@@ -26,10 +26,10 @@ content_hash: sha256:27a01a1f34d3c1650a316b6a16df103109da3f0c26c4bc848eb7eded577
 1. 点击相应需要申请权限的功能后，未拉起权限弹窗，而是未响应或提示未开启/无权限/失败等内容。
 2. 检查设备的状态栏，有盾牌外形锁孔图标，代表开启了超级隐私模式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/EnuIPiDoRcqKCsTn0rJXRw/zh-cn_image_0000002628608466.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=359E2EFD23567AF914D84859695EC368A5BE1E2B4EF0C0BBEE9862EBB1DD7F9D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tvC8C1inT4iyO1TTOeROFA/zh-cn_image_0000002628608466.png?HW-CC-KV=V1&HW-CC-Date=20261214T090438Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D927180D831CE715CD03FBA5540D893DA983FCCCCD781320D657B7DF9F16F7D "单击放大")
 3. 查看权限申请时的代码，检查是否存在校验全局开关的方法，以及是否调用了[requestGlobalSwitch()](../harmonyos-references/js-apis-abilityaccessctrl.md#requestglobalswitch12)方法提醒用户打开。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/aWAuk2t2S0yJp6vWmKVJ-g/zh-cn_image_0000002658847725.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF1364CCAFE9E2F5061D0E2D7AEC641823B88F4385B9AE24F29B31EADFA2D5F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/iwvyaftWS_GPYE8s9oqgCQ/zh-cn_image_0000002658847725.png?HW-CC-KV=V1&HW-CC-Date=20261214T090438Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C9B6353F5AA4B20A7BD7F0C2A883288D956568CF39449A9EEC4A115D33CE51 "单击放大")
 
 ## 分析结论
 
@@ -39,7 +39,7 @@ content_hash: sha256:27a01a1f34d3c1650a316b6a16df103109da3f0c26c4bc848eb7eded577
 
 添加校验全局开关是否开启的逻辑，调用[requestGlobalSwitch()](../harmonyos-references/js-apis-abilityaccessctrl.md#requestglobalswitch12)方法提醒用户重新开启。
 
-具体开发可以参考如下代码，更详细代码参考[功能被禁用处理方式](../best-practices/bpta-permission-application.md#section109832047175018)文档的示例代码。
+具体开发可以参考如下代码，更详细代码参考[功能被禁用处理方式](../doccenter-app-security/bpta-permission-application.md#功能被禁用处理方式)文档的示例代码。
 
 ```screen
 import { abilityAccessCtrl, common } from '@kit.AbilityKit';

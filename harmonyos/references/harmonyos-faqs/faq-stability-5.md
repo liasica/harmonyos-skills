@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-5
 title: 应用使用时卡死无响应
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 应用使用时卡死无响应
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:0b32edb798917d9f881403d6577fa0eec97ed3fa502ad65de4e855e0d724d996
+scraped_at: 2026-12-14T17:03:27+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:53fc1ea0fba69043969e0e73b9e5a165665cf9d4b0a622703946830373a16a9d
 ---
 
 ## 问题现象
@@ -243,7 +243,7 @@ content_hash: sha256:0b32edb798917d9f881403d6577fa0eec97ed3fa502ad65de4e855e0d72
    ```
 3. 使用[HiSmartPerf](../AppGallery-connect-Guides/smartperf-tool-0000001873208929.md)工具抓取该过程的Trace信息，观察该操作的执行耗时。
 
-   当前任务运行时间Duration已达到7s，长时间占用主线程。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/k0OMIx1hTzGg-iKQAIOA8Q/zh-cn_image_0000002658555527.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8BDF5DC3D9EA2B8F88F132E0BF92A7445C6362FA2A014918F1ECCA128D3189 "点击放大")
+   当前任务运行时间Duration已达到7s，长时间占用主线程。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/iESlxKpWQrG23BjGEOxQGQ/zh-cn_image_0000002658555527.png?HW-CC-KV=V1&HW-CC-Date=20261214T090326Z&HW-CC-Expire=31536000000&HW-CC-Sign=852460FAC365D259FBE7EB1A8627E0D23CA74A5DF1AF86DE6EAB118221DC6F77 "单击放大")
 
 ### 场景七
 
@@ -395,8 +395,8 @@ content_hash: sha256:0b32edb798917d9f881403d6577fa0eec97ed3fa502ad65de4e855e0d72
 
 参考文档[主线程耗时操作优化](../best-practices/bpta-time-optimization-of-the-main-thread.md)，当主线程中遇到一些难以避免的耗时操作时，例如同步网络请求、大文件读写、复杂计算、音频处理、数据传输等，可以从以下角度进行性能优化：
 
-* [避免使用耗时接口](../best-practices/bpta-time-optimization-of-the-main-thread.md#section193673511440)，同一接口的不同使用方式存在性能差异，选择耗时更少，性能更优的接口。
-* [使用多线程能力](../best-practices/bpta-time-optimization-of-the-main-thread.md#section32971936174416)，可以使用系统自带的Taskpool多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞。
+* [避免使用耗时接口](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#避免使用耗时接口)，同一接口的不同使用方式存在性能差异，选择耗时更少，性能更优的接口。
+* [使用多线程能力](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#使用多线程能力)，可以使用系统自带的Taskpool多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞。
 
 ### 场景二
 
@@ -406,14 +406,14 @@ lock()和unlock()需要成对使用，以确保锁得到正确的管理，在异
 
 参考文档[主线程耗时操作优化](../best-practices/bpta-time-optimization-of-the-main-thread.md)，当主线程中遇到一些难以避免的耗时操作时，例如同步网络请求、大文件读写、复杂计算、音频处理、数据传输等，可以从以下角度进行性能优化：
 
-* [避免使用耗时接口](../best-practices/bpta-time-optimization-of-the-main-thread.md#section193673511440)，同一接口的不同使用方式存在性能差异，选择耗时更少，性能更优的接口。
-* [使用多线程能力](../best-practices/bpta-time-optimization-of-the-main-thread.md#section32971936174416)，可以使用系统自带的Taskpool多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞。
+* [避免使用耗时接口](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#避免使用耗时接口)，同一接口的不同使用方式存在性能差异，选择耗时更少，性能更优的接口。
+* [使用多线程能力](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#使用多线程能力)，可以使用系统自带的Taskpool多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞。
 
 ### 场景四
 
 确保循环条件正常，避免死循环。
 
-降低业务执行频次，或将其放到子线程执行，参考文档[使用多线程能力](../best-practices/bpta-time-optimization-of-the-main-thread.md#section32971936174416)。
+降低业务执行频次，或将其放到子线程执行，参考文档[使用多线程能力](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#使用多线程能力)。
 
 ### 场景五
 
@@ -423,8 +423,8 @@ lock()和unlock()需要成对使用，以确保锁得到正确的管理，在异
 
 参考文档[主线程耗时操作优化](../best-practices/bpta-time-optimization-of-the-main-thread.md)，当主线程中遇到一些难以避免的耗时操作时，例如同步网络请求、大文件读写、复杂计算、音频处理、数据传输等，可以从以下角度进行性能优化：
 
-* [避免使用耗时接口](../best-practices/bpta-time-optimization-of-the-main-thread.md#section193673511440)，同一接口的不同使用方式存在性能差异，选择耗时更少，性能更优的接口。
-* [使用多线程能力](../best-practices/bpta-time-optimization-of-the-main-thread.md#section32971936174416)，可以使用系统自带的Taskpool多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞。
+* [避免使用耗时接口](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#避免使用耗时接口)，同一接口的不同使用方式存在性能差异，选择耗时更少，性能更优的接口。
+* [使用多线程能力](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#使用多线程能力)，可以使用系统自带的Taskpool多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞。
 
 ### 场景七
 
@@ -434,8 +434,8 @@ lock()和unlock()需要成对使用，以确保锁得到正确的管理，在异
 
 优化耗时，当主线程中遇到一些难以避免的耗时操作时，例如同步网络请求、大文件读写、复杂计算、音频处理、数据传输等，可以从以下角度进行性能优化：
 
-* [避免使用耗时接口](../best-practices/bpta-time-optimization-of-the-main-thread.md#section193673511440)，同一接口的不同使用方式存在性能差异，选择耗时更少，性能更优的接口。
-* [使用多线程能力](../best-practices/bpta-time-optimization-of-the-main-thread.md#section32971936174416)，可以使用系统自带的Taskpool多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞。
+* [避免使用耗时接口](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#避免使用耗时接口)，同一接口的不同使用方式存在性能差异，选择耗时更少，性能更优的接口。
+* [使用多线程能力](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#使用多线程能力)，可以使用系统自带的Taskpool多线程能力，将耗时任务交由子线程执行，避免主线程的长时间阻塞。
 
 控制执行次数，当遇到用户高频事件输入时，根据业务场景，可以选择节流、防抖或限制次数的方式进行优化：
 
@@ -455,4 +455,4 @@ A：async不会启动新的线程，所以耗时很长时，可能会导致THREA
 
 Q：后台的耗时处理应该使用什么方案才能避免THREAD\_BLOCK\_6S闪退？
 
-A：可以根据场景参考下：1.[使用多线程能力](../best-practices/bpta-concurrency-capability.md#section1912142113263)。2.[长时任务(ArkTS)](../harmonyos-guides/continuous-task.md)。
+A：可以根据场景参考下：1.[使用多线程能力](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#使用多线程能力)。2.[长时任务(ArkTS)](../harmonyos-guides/continuous-task.md)。

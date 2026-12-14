@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-performanc
 title: 动态变化的页面卡住一段时间无变化
 breadcrumb: FAQ > 应用质量 > 技术质量 > 性能 > 动态变化的页面卡住一段时间无变化
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:bb205b556c33ba303f3e10e00b68d906ae4d004e46248a763eaa125c744f8baf
+scraped_at: 2026-12-14T17:03:30+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:0ae57713a22586163551032b28781d2443f7ac9b27a07744e0bbdb1b0ceac0f6
 ---
 
 ## 问题现象
@@ -23,14 +23,14 @@ content_hash: sha256:bb205b556c33ba303f3e10e00b68d906ae4d004e46248a763eaa125c744
 1. 使用ArkUI Inspector抓取该页面布局，发现该动态变化的页面使用XComponent组件来完成渲染绘制。
 2. 使用DevEco Profiler Frame工具抓取该过程的Trace信息，在上方搜索框中输入H:NativeWindowFlushBuffer找到应用将自绘制内容传送到XComponent组件的Surface的相关线程。从下图中可看到该线程为应用的44780子线程，同时有持续1.6s左右未将自绘制内容传送到XComponent组件的Surface。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/JIn3W_8GTs6dzULctEly_g/zh-cn_image_0000002658914493.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2CDBBCAAB2678190B163626C8F9C0D5FF4F8D49BA783647F76A497D7DF65E24 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/DPSwFzeFRrOH50oBkpkhtQ/zh-cn_image_0000002658914493.png?HW-CC-KV=V1&HW-CC-Date=20261214T090330Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC61F1C9046C1CB3CF6E50FA72112008E16A44CD29B8849A16AF539DE4E1CB54 "单击放大")
 
    在过程该线程大部分时间处于Running状态，在执行耗时操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/l59An57MQ8CKKVVrwAGsNg/zh-cn_image_0000002628395264.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8FC2C84ECF651F9D3BCD1454B74FA55AF314BBFD102FF778F18A1E795650D80 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/XfeEN_bhTtqMs2cfnyt2qA/zh-cn_image_0000002628395264.png?HW-CC-KV=V1&HW-CC-Date=20261214T090330Z&HW-CC-Expire=31536000000&HW-CC-Sign=F39AB5D1675FBF4AB7F108EA40CF3D336934AC543D451327E3BBC02ED95A5268 "单击放大")
 3. 通过查看Callstack泳道中的XXX[44780]子泳道，可看到耗时主要集中在libxxx.so文件的函数中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/54n7DxMtTPavlUp00UA0rw/zh-cn_image_0000002658794539.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=626BF83D1CA6AA34E475962AA1CF17BF3B1DD04A92D0735969B802E0400D20B3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-5_ugGTESJWpqBsn9smVWg/zh-cn_image_0000002658794539.png?HW-CC-KV=V1&HW-CC-Date=20261214T090330Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF8A82593DCF1D16850EAB004C63F4F2978A9BA06B57590B9F1DFA147B768F9 "单击放大")
 
 ## 分析结论
 
@@ -38,4 +38,4 @@ content_hash: sha256:bb205b556c33ba303f3e10e00b68d906ae4d004e46248a763eaa125c744
 
 ## 修改建议
 
-[使用多线程能力](../best-practices/bpta-time-optimization-of-the-main-thread.md#section32971936174416)将耗时操作移到子线程中处理。
+[使用多线程能力](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#使用多线程能力)将耗时操作移到子线程中处理。

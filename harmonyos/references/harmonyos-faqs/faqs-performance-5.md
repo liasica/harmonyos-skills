@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-performanc
 title: ArkUI页面点击图片查看时加载缓慢
 breadcrumb: FAQ > 应用质量 > 技术质量 > 性能 > ArkUI页面点击图片查看时加载缓慢
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:4d1325a0ca58d74fa9bc6be9bdae9847c9a1756d166aef724fc3ab405d2988bb
+scraped_at: 2026-12-14T17:03:29+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:d22d2025d8d1f42935c4249c6664e27c49e2700eceaf194a74bd3e5999e1810d
 ---
 
 ## 问题现象
@@ -63,7 +63,7 @@ content_hash: sha256:4d1325a0ca58d74fa9bc6be9bdae9847c9a1756d166aef724fc3ab405d2
 
   具体如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Bv3Bxk2MTp20N4h3mhJ1Zg/zh-cn_image_0000002658914273.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA48265BAD95E3BA3D8681A099039DADCC6529E9850E542119A82A5D8C21F817)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kI1STJ0bTgK_PJJTC9dt8g/zh-cn_image_0000002658914273.png?HW-CC-KV=V1&HW-CC-Date=20261214T090329Z&HW-CC-Expire=31536000000&HW-CC-Sign=08985AFB65FD1864ADA61003BBF697411DC577641C2436D799D6986EDC0593EA)
 
 ## 问题定位
 
@@ -81,22 +81,22 @@ content_hash: sha256:4d1325a0ca58d74fa9bc6be9bdae9847c9a1756d166aef724fc3ab405d2
    ```
 2. 如网络环境正常，使用DevEco Profiler ArkUI分析工具抓取点击图片到图片全屏显示完成的Trace信息，点击应用主线程泳道，在下方弹框中的Slice List页使用H:OnImageLoadSuccess来过滤图片加载完成的Trace信息，发现一共有7个Image组件加载图片资源完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Dlg6uF6SShWUf_n2p1cVZA/zh-cn_image_0000002658794319.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A64909D5743D44559DC0BA0EAD9A68782248A5214851E970B0FFBFCECAFEA5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ZfkxH38RTtqp9IZTg6CMwg/zh-cn_image_0000002658794319.png?HW-CC-KV=V1&HW-CC-Date=20261214T090329Z&HW-CC-Expire=31536000000&HW-CC-Sign=15879A8EB8C4579D711B978345E899BE8EC1647A3A27B633B8E9771CDABFE1DA "单击放大")
 
    由于无法确认何时图片全屏显示完成，使用Ark Inspector查看全屏显示完成后的Image组件，发现该组件Id为5505，在右侧Attributes中的输入框输入src确认图片数据源为网络图片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/BUGbrM-0TCedVzmGkyrolg/zh-cn_image_0000002628554954.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=44D0AFF9311C58A5AE2BA47C37108A74DDAF1193C67A9064C71431F95C7FF1D7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/IYpwQBjrRDavufvx_sL1jQ/zh-cn_image_0000002628554954.png?HW-CC-KV=V1&HW-CC-Date=20261214T090329Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C598DCD36BB8792A34B9B7820F78DF0A7F5252827A467788F0ED5D1D91A17E8 "单击放大")
 
    在Profiler上方搜索框中分别输入type=1和H:OnImageLoadSuccess[self:5505]找到点击图片、图片全屏显示完成的位置，如下图所示，两者时间间隔3.6s，页面切换过程400ms左右，可知点击图片后400ms切换到新页面，过了3.2s后图片才全屏显示完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8duD-pNnSaST_DVtG2XZhw/zh-cn_image_0000002628395054.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B84F042AA635E4A806501D6DA9CC7152362F4AACFF59ACEBA24BA84E0F2A33 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tJgEaj5zSHuEaZLRPP-vGA/zh-cn_image_0000002628395054.png?HW-CC-KV=V1&HW-CC-Date=20261214T090329Z&HW-CC-Expire=31536000000&HW-CC-Sign=9421EFF6A2F91D0D96437B3206FF11A50F5BDCD2819A8A021C37E52889679A1E "单击放大")
 3. 查看图片资源下载完成Trace点（H:DownloadImage）左侧的Runnable状态信息，可知应用主线程是由OS\_NET\_HttpWork线程唤醒，即该图片资源是应用通过http请求访问服务器下载的。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/T4PD5ozgQXe1gTSKaUL-5A/zh-cn_image_0000002658914275.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=09ACD4D1C47211FA3B99EF09D4784BB82358F1A4B1A72F4B71F1B22BF270F1E8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/DumwXURJS2q4fDdueANkqw/zh-cn_image_0000002658914275.png?HW-CC-KV=V1&HW-CC-Date=20261214T090329Z&HW-CC-Expire=31536000000&HW-CC-Sign=305C415F6905BE10954B5E4C3B484CAF0F9795D574A26EBB66766BCA6D74D92D "单击放大")
 
    查看http请求Trace点信息，可知该图片下载耗时达到3.2s。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/zlP5YqQZSiSPn_FnWiPkGg/zh-cn_image_0000002658794321.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=43E68246AC2EB8E9A073A826121DD208587A9242801CC6CC6A6E1AAFDE5F14DB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/VRVzFzVtQ1uJREYGnQdVlg/zh-cn_image_0000002658794321.png?HW-CC-KV=V1&HW-CC-Date=20261214T090329Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE15725EAFD2E33762B7AFFC99715B54281C7DAA0DC53F5DE6D8802125D9BBBF "单击放大")
 
    排查日志中NETSTACK、Download image关键日志，发现该图片大小为6.95M，图片资源较大导致查看图片时图片加载慢的问题。
 
@@ -115,4 +115,4 @@ content_hash: sha256:4d1325a0ca58d74fa9bc6be9bdae9847c9a1756d166aef724fc3ab405d2
 ## 修改建议
 
 * 使用[LoadingProgress](../harmonyos-references/ts-basic-components-loadingprogress.md)，增加加载动效过渡。
-* [通过预下载的方式](../best-practices/bpta-image-white-lump-solution.md#section66762818562)可以将网络图片通过应用沙箱的方式进行提前缓存，将图片下载解码提前到组件创建之前执行，当Image组件加载时从应用沙箱中获取缓存数据。非首次请求时会判断应用沙箱里是否存在资源，如存在直接从缓存里获取，不再重复下载，减少Image加载大的网络图片时图片放大查看加载慢的问题，提升用户体验。
+* [通过预下载的方式](../doccenter-app-quality/bpta-image-white-lump-solution.md#优化后通过预下载的方式)可以将网络图片通过应用沙箱的方式进行提前缓存，将图片下载解码提前到组件创建之前执行，当Image组件加载时从应用沙箱中获取缓存数据。非首次请求时会判断应用沙箱里是否存在资源，如存在直接从缓存里获取，不再重复下载，减少Image加载大的网络图片时图片放大查看加载慢的问题，提升用户体验。

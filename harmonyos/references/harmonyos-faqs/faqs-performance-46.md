@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-performanc
 title: 快速滑动列表时数据加载延迟
 breadcrumb: FAQ > 应用质量 > 技术质量 > 性能 > 快速滑动列表时数据加载延迟
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:ca8f9ecb64cfd3dc8c77d5eefac1753558b59bdca3a97e76a2e36d5d4b1da1b7
+scraped_at: 2026-12-14T17:03:30+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:cdbbd6597ea7a9a06922bd06cdad2d7314883a3fc7610cca370ad4b0f76baf6b
 ---
 
 ## 问题现象
@@ -22,19 +22,19 @@ content_hash: sha256:ca8f9ecb64cfd3dc8c77d5eefac1753558b59bdca3a97e76a2e36d5d4b1
 
 1. 使用DevEco Profiler的Frame模板抓取应用列表页快速滑动后加载内容的Trace。在应用包名主泳道的H:APP\_LIST\_FLING泳道找到抛滑过程结束的时间点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/_OZLxCeTTsuCzuR2MDcU0g/zh-cn_image_0000002658914517.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=B007B8C7C8F33FD78B9D202693F2A01767F484E553E590188FEFF9AEE37D0B93 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/CZEjI9OeTzK1_44My_RtjA/zh-cn_image_0000002658914517.png?HW-CC-KV=V1&HW-CC-Date=20261214T090330Z&HW-CC-Expire=31536000000&HW-CC-Sign=6275A94D9C486943C7E2B8582D2B783CDD05BA1ADB498499F3DAE71B50E40CC4 "单击放大")
 2. 查看应用包名主泳道发现在结束抛滑过程后存在耗时Trace点。可以明显看到Stack、Scroll、List组件的测量任务耗时较长。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qDA0krfNRPSh4TpAsF2BZw/zh-cn_image_0000002628395286.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=57691F64664D9B6ABD078109252A87CF051614A46B42DA620766B3A329F7DA53 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ZeYgu0UhTPS-SNmh0PdoYA/zh-cn_image_0000002628395286.png?HW-CC-KV=V1&HW-CC-Date=20261214T090330Z&HW-CC-Expire=31536000000&HW-CC-Sign=35ACE5FCBA06FBF91B4C1F9E57E9C069A884E8EEB27535B4FEEBE7B2766072FB "单击放大")
 3. 结合ArkUI Inspector中看到的页面组件结构，可以发现列表中的每一项都是由相同类型的元素和布局构成，列表项组件名为XXXView。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/6xuJxjk5QJ6qjgPxq9YqMw/zh-cn_image_0000002658794563.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=0291D18A54512149A0F1C7B80C77258740FD04632E8DA3283BA431B91A171989 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/G9ooYYwKStmF1f8NTmOdsw/zh-cn_image_0000002658794563.png?HW-CC-KV=V1&HW-CC-Date=20261214T090330Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5130F30B4DC70455407BA9A49CD862F21BFE07534E6DB4CE4CEBA2354943EA0 "单击放大")
 4. 根据组件名搜索关键字H:CustomNode:BuildRecycle XXXView，可以看到组件复用13次，平均每次复用时耗时7.9ms，耗时较长。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/gkc1sB_tTZKjYbekrF_69A/zh-cn_image_0000002628555198.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=56BA9DD9E48364C334836F5206F7146E266380029EFA2268683EB64FD12CE910 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/64sh690gTNagKyuyH9Cr2w/zh-cn_image_0000002628555198.png?HW-CC-KV=V1&HW-CC-Date=20261214T090330Z&HW-CC-Expire=31536000000&HW-CC-Sign=8269EB851B11741F263B158F31E699130B1DC25A29E982BF3E38BAF2CA0163EC "单击放大")
 5. 框选单次复用的Trace，在下方Slices中过滤关键字H:Create，可以看到在此过程中创建了27个子组件。结合ArkUI Inspector查看页面组件结构，组件嵌套层数为17层，且其中包含大量并未在当前页面中展示的节点。因此是页面整体组件嵌套层级复杂且复用组件中节点过多导致绘制耗时。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/jzJ1BZqTTtCKWZ8sA04XcA/zh-cn_image_0000002658914519.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=473EE1CC58D05E3CFCDBA105C53582E78EE774E7EFF21982BA0B81CB377DEEB3 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ZG9G1AfYTmi9_aowE7-MHw/zh-cn_image_0000002628395288.png?HW-CC-KV=V1&HW-CC-Date=20261112T233216Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23725FB179E6A21036409B16262F51131D161D4E1A7B79AF17DE86199724EA8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/XhS2G8g8QY2CX6B423ADIQ/zh-cn_image_0000002658914519.png?HW-CC-KV=V1&HW-CC-Date=20261214T090330Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94EBC8AD6225436C269EDE5D2C822EC2C688B6E90732CC3321D7B986D86BAA0 "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/aqva8HruRY-PsPOazdi0zg/zh-cn_image_0000002628395288.png?HW-CC-KV=V1&HW-CC-Date=20261214T090330Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F88D2A77A4FFFAE47CAAF8B2B56420B7622F08F11B080DE3A977298A37E79BC "单击放大")
 
 ## 分析结论
 
@@ -43,4 +43,4 @@ content_hash: sha256:ca8f9ecb64cfd3dc8c77d5eefac1753558b59bdca3a97e76a2e36d5d4b1
 ## 修改建议
 
 * [组件嵌套优化](../best-practices/bpta-component-nesting-optimization.md)，避免冗余的嵌套或者使用扁平化布局来优化嵌套层次。
-* 参考高负载场景分帧渲染中的[滑动场景](../best-practices/bpta-dispose-highly-loaded-component-render.md#section15195122915243)，在业务需要一次性加载大量数据时采用分帧渲染，减少卡顿。
+* 参考高负载场景分帧渲染中的[滑动场景](../doccenter-app-quality/bpta-dispose-highly-loaded-component-render.md#滑动场景)，在业务需要一次性加载大量数据时采用分帧渲染，减少卡顿。

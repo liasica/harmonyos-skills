@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-sensor-ser
 title: 权限申请和使用的顺序不合理
 breadcrumb: FAQ > 系统开发 > 硬件 > 传感器（Sensor Service） > 权限申请和使用的顺序不合理
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:23+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:1394f581c21895e195ba8f559895de90542f52050a45c86ef5dc1720bea037d6
+scraped_at: 2026-12-14T17:04:50+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:193014603592cb5905945679955d94bfa1e7205e8df9f449ec8af5ed58c6ee45
 ---
 
 ## 问题现象
@@ -14,7 +14,7 @@ content_hash: sha256:1394f581c21895e195ba8f559895de90542f52050a45c86ef5dc1720bea
 
 ## 背景知识
 
-* 为了应用发挥完整功能，需要访问系统特定资源，这些资源的访问需要获得相应权限许可。在应用进行权限申请时，选择合适的[权限申请时机](../best-practices/bpta-permission-application.md#section44096197551)是提升用户体验和保护用户隐私安全的关键。具体来说，权限请求与应用内的具体功能场景紧密结合。
+* 为了应用发挥完整功能，需要访问系统特定资源，这些资源的访问需要获得相应权限许可。在应用进行权限申请时，选择合适的[权限申请时机](../doccenter-app-security/bpta-permission-application.md#权限申请时机)是提升用户体验和保护用户隐私安全的关键。具体来说，权限请求与应用内的具体功能场景紧密结合。
 * 获取步数时，使用[Sensor Service Kit（传感器服务）](../harmonyos-guides/sensor-service-kit.md)能力。订阅计步器传感器数据，需要配置权限[ohos.permission.ACTIVITY\_MOTION](../harmonyos-guides/permissions-for-all-user.md#ohospermissionactivity_motion)。
 
 ## 问题定位

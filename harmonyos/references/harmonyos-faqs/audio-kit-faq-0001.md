@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/audio-kit-faq-0
 title: 音频播放与通话场景投播及路由常见问题
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 音频（Audio） > 常见问题 > 音频播放与通话场景投播及路由常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-10T16:54:03+08:00
-doc_updated_at: 2026-12-10
-content_hash: sha256:a1764b8166ffe0689d787f402a63d035d0f1e4cd731b097008926638b7dac8a0
+scraped_at: 2026-12-14T17:04:55+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:829275f765554801d1c1307d8f20b9bc78ade54a960ebc65525ed09e7e41f309
 ---
 
 **Q：音频播放场景，有没有API可以切换扬声器或听筒播放声音？**
@@ -243,7 +243,7 @@ function genTestPCM(): Uint8Array {
 
    setDefaultOutputDevice接口的设备切换范围为本机设备（扬声器、听筒切换）。
 
-setDefaultOutputDevice是切换**本机**音频默认输出设备，是一个受限制的自动选择音频输出设备的接口，参考[实现音频输出设备路由切换](../harmonyos-guides/audio-output-device-switcher.md#媒体类应用实现输出设备路由切换)以下为两者对比：
+setDefaultOutputDevice是切换**本机**音频默认输出设备，是一个受限制的自动选择音频输出设备的接口，参考[实现音频输出设备路由切换](../doccenter-capabilities/audio-output-device-switcher.md)以下为两者对比：
 
 差异点：
 

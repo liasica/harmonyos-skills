@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-calendar-5
 title: ohos.calendarManager创建日历账户Calendar报未知类型错误
 breadcrumb: FAQ > 应用服务开发 > 日历服务（Calendar Kit） > ohos.calendarManager创建日历账户Calendar报未知类型错误
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:41+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:889f9c1bdf25f3e4db45b9f0b794f36956b3c61fb88ab881cf64d535fa839df7
+scraped_at: 2026-12-14T17:05:05+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:b54bde822d85844d4de2a71e17d549b4c7c3041615852dd3743c351e681ee2ed
 ---
 
 ## 问题现象
@@ -300,6 +300,6 @@ struct Index {
   ```
 * 使用Calendar Kit时，需要在module.json5中声明申请读写日历日程所需的权限：ohos.permission.READ\_CALENDAR和ohos.permission.WRITE\_CALENDAR。具体指导可见[声明权限](../harmonyos-guides/declare-permissions.md)。
 
-* 应用权限申请可以参考[应用权限申请开发实践](../best-practices/bpta-permission-application.md#section1816918297167)。
+* 应用权限申请可以参考[应用权限申请开发实践](../doccenter-app-security/bpta-permission-application.md)。
 
 场景二：在获取Context的时候指定this来明确上下文信息，但是getContext(this)接口已经废弃，Context获取方式可参考场景一的示例代码。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-b
 title: App加固与代码混淆配置常见问题
 breadcrumb: FAQ > DevEco Studio > 编译构建 > 常见问题 > App加固与代码混淆配置常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-21T09:19:24+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:db9b106184605f7b7fa74080d0aa3896792eb69cfc1327fab9c02ebaade2a711
+scraped_at: 2026-12-14T17:05:13+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:a07ceaad5bf987c1a975f64b299699f62162354bc6e9c73b677636cb78822ad4
 ---
 
 **Q：开发的过程中，为了保护开发的App不被恶意破解，如何对App进行加密，混淆操作？**
@@ -24,7 +24,7 @@ content_hash: sha256:db9b106184605f7b7fa74080d0aa3896792eb69cfc1327fab9c02ebaade
 
 **Q：如果不使用代码加密能力，还能采取什么手段来保护应用代码资产？**
 
-**A**：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](../best-practices/bpta-app-asset-protection-design.md#section24320461547)。
+**A**：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](../doccenter-architecture/bpta-app-asset-protection-design.md#保护应用代码场景)。
 
 **Q：代码加密会对应用包产生什么影响？**
 

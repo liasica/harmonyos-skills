@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-basics-serv
 title: 弹窗点击允许后没有进行后续对应操作
 breadcrumb: FAQ > 系统开发 > 基础功能 > 基础服务（Basics Service） > 弹窗点击允许后没有进行后续对应操作
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:54:39+08:00
-doc_updated_at: 2026-06-26
-content_hash: sha256:e19b349eecdc6aa698f049e9bbfb696bee612b10fab81f1a95b22fe6c31e00d5
+scraped_at: 2026-12-14T17:04:47+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:ec35c8790a14c8e8b3e145f76db015bbd8308c2fb28569f2522b288ce9c6bdb1
 ---
 
 ## 问题现象
@@ -67,7 +67,7 @@ content_hash: sha256:e19b349eecdc6aa698f049e9bbfb696bee612b10fab81f1a95b22fe6c31
        }
      });
      ```
-  4. 在进行权限申请之前，需要在module.json5中按需声明ohos.permission.READ\_PASTEBOARD权限以访问剪贴板。参考[向用户申请授权](../best-practices/bpta-permission-application.md#section1816918297167)。
+  4. 在进行权限申请之前，需要在module.json5中按需声明ohos.permission.READ\_PASTEBOARD权限以访问剪贴板。参考[向用户申请授权](../doccenter-app-security/bpta-permission-application.md#向用户申请授权)。
   5. 当权限被授予时，尝试从系统剪贴板获取数据，如果成功则从pasteData中获取主要文本数据。如果权限未被授予，则根据this.permission\_state的状态来决定是否向用户请求权限或者进行其他处理。
 
      ```ts

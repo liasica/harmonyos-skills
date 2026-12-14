@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-7
 title: 应用闪退无faultlog日志，如何定位解决
 breadcrumb: FAQ > 应用质量 > 技术质量 > 稳定性 > 应用闪退无faultlog日志，如何定位解决
 category: harmonyos-faqs
-scraped_at: 2026-09-02T14:53:50+08:00
-doc_updated_at: 2026-07-24
-content_hash: sha256:b86e90ac7e87dc4f92fd364318ae512e2b1f39459a675b7037563c3edf60ee5b
+scraped_at: 2026-12-14T17:03:28+08:00
+doc_updated_at: 2026-12-14
+content_hash: sha256:b7cd7540e4766680941aa480b3e987c65945f0bead9b74e3a69dbdf203196a77
 ---
 
 ## 问题现象
@@ -23,7 +23,7 @@ content_hash: sha256:b86e90ac7e87dc4f92fd364318ae512e2b1f39459a675b7037563c3edf6
   | --- | --- | --- |
   | Kill Reason:ILLEGAL\_AUDIO\_RENDERER\_BY\_SUSPEND | 未申请音频播放后台长时任务，但是在后台时有大量音频播放 | 方法一：申请[长时任务](../harmonyos-guides/continuous-task.md) 。  方法二：应用退到后台时，停止音频播放，参考[音频资源合理使用](../best-practices/bpta-reasonable-audio-use.md)。 |
   | Kill Reason:ILLEGAL\_AUDIO\_CAPTURER\_BY\_SUSPEND | 未申请合理的后台任务，但是在后台时有录音 | 方法一：申请[长时任务](../harmonyos-guides/continuous-task.md) 。  方法二：应用退到后台时，停止录音，参考[音频资源合理使用](../best-practices/bpta-reasonable-audio-use.md)。 |
-  | Kill Reason:ResourceLeak:Gpu\_rs Leak | 应用在Render Service进程内的GPU内存占用超标 | 排查是否使用高分辨率图片，是否[使用autoResize对Image组件进行降采样](../best-practices/bpta-texture-compression-improve-performance.md#section14375239203519)减少内存占用，使用[createPixelMap](../harmonyos-references/arkts-apis-image-imagesource.md#createpixelmap7)或[createPixelMapUsingAllocator](../harmonyos-references/arkts-apis-image-imagesource.md#createpixelmapusingallocator15)接口时是否在[DecodingOptions（解码参数）](../harmonyos-references/arkts-apis-image-i.md#decodingoptions7)中设置desiredSize进行下采样解码。 |
+  | Kill Reason:ResourceLeak:Gpu\_rs Leak | 应用在Render Service进程内的GPU内存占用超标 | 排查是否使用高分辨率图片，是否[使用autoResize对Image组件进行降采样](../doccenter-app-quality/bpta-texture-compression-improve-performance.md#使用autoresize对image组件进行降采样)减少内存占用，使用[createPixelMap](../harmonyos-references/arkts-apis-image-imagesource.md#createpixelmap7)或[createPixelMapUsingAllocator](../harmonyos-references/arkts-apis-image-imagesource.md#createpixelmapusingallocator15)接口时是否在[DecodingOptions（解码参数）](../harmonyos-references/arkts-apis-image-i.md#decodingoptions7)中设置desiredSize进行下采样解码。 |
   | Kill Reason:ResourceLeak:Thread Leak | 应用进程的总线程数超标 | 参考[线程泄漏问题定位](faq-stability-18.md)。 |
   | Kill Reason:ResourceLeak:Fd Leak | 应用进程fd句柄总数超标 | 参考[句柄泄漏分析方法](../best-practices/bpta-stability-leak-way.md#section9594173320417)。 |
   | Kill Reason:ResourceLeak:Ion Leak | 应用占用的ION内存超标 | 参考[ION泄漏](../best-practices/bpta-stability-leak-way.md#section5493141412410)。 |
