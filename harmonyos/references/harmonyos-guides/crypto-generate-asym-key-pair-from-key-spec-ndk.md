@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 指定密钥参数生成非对称密钥对(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 指定密钥参数生成非对称密钥对(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:50+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:e986d366a8360e4f24efb380ca4ef6042373577926646bcf357da2fa6e743625
+scraped_at: 2026-12-15T22:57:21+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:62e1b433102544ac13e2c15d3df1d0d5ad845b50fb6ff08adbb3494988fe9c1c
 ---
+
+从API版本20开始，支持使用密钥参数生成非对称密钥对。
 
 以RSA、ECC、SM2为例，根据指定的密钥参数，生成非对称密钥对（KeyPair），并获取密钥参数属性。
 

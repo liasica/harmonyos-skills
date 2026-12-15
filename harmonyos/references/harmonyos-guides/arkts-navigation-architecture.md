@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigat
 title: Navigation基础架构介绍
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 设置组件导航和页面路由 > 组件导航(Navigation) (推荐) > Navigation基础架构介绍
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:30+08:00
+scraped_at: 2026-12-15T22:57:00+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:85183169335c0be566bd6eeff2ffebbbef31a1c40c30ba5fc124bd71dd7ede72
+content_hash: sha256:e907ecb52d5cb984e844576e2672189aa39084b5cf10435e72bcaf63c172fc79
 ---
 
 导航组件（[Navigation](../harmonyos-references/ts-basic-components-navigation.md)）主要用于实现[NavDestination](../harmonyos-references/ts-basic-components-navdestination.md)页面间的跳转，支持在不同NavDestination间传递参数，提供灵活的跳转栈操作，从而更便捷地实现对不同页面的访问和复用。
@@ -29,7 +29,7 @@ Navigation组件结构较为复杂，包含几个关键概念：
 
 **图1** Navigation总体架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/e7nAsfntRmC_hGWWT178cg/zh-cn_image_0000002801306506.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=05EEE87D640ADB4BFC70F0358D97D3CBE3E8616C0F1F1510C744DF704C029A3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/TIjWkUxWR6ubVzVr3nIHDQ/zh-cn_image_0000002805984842.png?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B96C806C75D47029EAFD3EB3704C58AD8964AE34B8677251E9D483B2B898DB)
 
 此外Navigation提供两种布局模式：单栏模式、分栏模式，不同模式下的结构如下。
 
@@ -39,18 +39,18 @@ Navigation组件结构较为复杂，包含几个关键概念：
 
   **图2** 单栏布局示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/7U3qGfY6QoqVi-PWXqJ65w/zh-cn_image_0000002801146564.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA5E1FF0626D375C6F0FF8118F6421899299D1E3760964304F4F19ADF9FAF27)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/1bhcaC-UQiuRo-eaZvhrzg/zh-cn_image_0000002834464529.png?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=D47DB9AB7BDE57FBB6F3BF0424233F699AC53AA6D4AF92F27C92B11E2D877997)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/k5nd8S0ISJaNKUYM3EAVpg/zh-cn_image_0000002829706421.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D8516CA59DF709DF80876936EFE93C42A3714F3953EC63461C755849200564B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/BvUbE57aQVGJW4bRUMf1fw/zh-cn_image_0000002806144778.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4654D5E56D0DC3028CD582659E11955BEABAA516A6DE79AB08D6EA3B85987A3)
 * 分栏模式：
 
   当Navigation容器宽度大于等于600vp时，建议使用分栏模式。此模式下Navigation分为左右两部分，左侧为导航栏（NavBar），右侧为子页面（NavDestination）。发生路由跳转时，只有右边子页会被替换。
 
   **图3** 分栏布局示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/0YHmxDwwRSWEAFXNhdjAjg/zh-cn_image_0000002829746365.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=461F09ED83127E4E2F5933ACD1005DEF8BF1B2C6E79DC1C7D4C6147B0E9609A6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/_T2c2Nx6Rc-ufyg8aCWAwg/zh-cn_image_0000002834384537.png?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=825D0A6FE86090BA18BDC30AF82119A8C898AB1EACBCBA1D436534F0A114B53D)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/O9ghL3IURraEYNYK_DVNmg/zh-cn_image_0000002801306508.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCC046D0445E4E5957CAD2FD3A2E4D4EC075B5D258AB2121AC7F44B945BB3E7D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/7P-VImAzQCqQqawjOsbCog/zh-cn_image_0000002805984844.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7541ACC7A3D2F7A60759638AA35BFA74D06AF66D99E39BDFDDF20609F617160)
 
 ## Navigation（导航容器）
 
@@ -186,7 +186,7 @@ Navigation未设置[title](../harmonyos-references/ts-basic-components-navigatio
 
   **图4** Mini模式标题栏
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/88hEJ0PcQ8G-eZsWwOVcGA/zh-cn_image_0000002801146566.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7E3C7E32EA34DB744B6ABBB6165A2624E33A43A04FA3A145D7B8DDF0885936B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/mFppz6qcSvKqPSiCJA2kaQ/zh-cn_image_0000002834464531.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=2601914AC2A6F4DB8E6F1C03B3A3D36108C8B5C136D58635089996BA8596E8B7)
 
   ```typescript
   Navigation() {
@@ -200,7 +200,7 @@ Navigation未设置[title](../harmonyos-references/ts-basic-components-navigatio
 
   **图5** Full模式标题栏
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/YaK96vvGSUWIjkX-D_aQcw/zh-cn_image_0000002829706423.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=78984870F54669B01B95AEC67827C556D8AFE46502D8D5224710B6AF3F4D861C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/SLzJMV79TKuy-254bsk7Kg/zh-cn_image_0000002806144780.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B82929519F579D9E9C2B258C288DC5E5D7C2FF3BC34F67F38E3738B7FF5EA8)
 
   ```typescript
   Navigation() {
@@ -215,7 +215,7 @@ Navigation未设置[title](../harmonyos-references/ts-basic-components-navigatio
 
 **图6** 设置了3个图标的菜单栏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ichD1E3RQjC9OkAkI6I8_Q/zh-cn_image_0000002829746367.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4FE5B0DCB99F97DCE50D38B76029A6239962CB0BF6EB8C6122F6606DAA2C6B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ZUdGnsoISROGEPyz8fCPGw/zh-cn_image_0000002834384539.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4F484E785015699C389B8A283606ABA78EB8D3FCF44F747B4315B33BF591014)
 
 ```typescript
 let menuItem: NavigationMenuItem  = {
@@ -247,7 +247,7 @@ let menuItem: NavigationMenuItem  = {
 
 **图7** 设置了4个图标的菜单栏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/mQ7w4WmrQlO-sS0oOs7DMw/zh-cn_image_0000002801306510.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C54757518DC52237E2C7CC34A318EA45A0AB70ADC2A66A21E8EBD91165E4C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/8jFgRTSQQ6mvodVRGgbKJg/zh-cn_image_0000002805984846.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B027EA7269489B84827E652F4A6704A29E163FAEB56EDAD41F9FCB6AB97B507)
 
 竖屏状态下菜单栏，最多支持显示3个图标，当图标超过3个时，多余的图标会被放入自动生成的更多图标。
 
@@ -271,7 +271,7 @@ let menuItem: NavigationMenuItem  = {
 
 **图8** 工具栏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/m_7wbZ_URsuyGzYkLCc-jA/zh-cn_image_0000002801146568.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4381710FAA9D937476F68E30DCBFD34374A0FEF26A665882C9E77C4F3CBB4DEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/z34cUXP7SsSa7do49_3TCg/zh-cn_image_0000002834464533.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6925DC3F2F8B1D61C0BD8162925C26E0860F5739DCC74D70C28A8B6D1120949)
 
 ```typescript
 let toolTmp: ToolbarItem = {

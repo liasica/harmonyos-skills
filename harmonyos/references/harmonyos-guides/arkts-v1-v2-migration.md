@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: V1-V2迁移概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > V1-V2迁移概述
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:02+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:3311a50275218bcd2c23cefede37d2b5c723e13ca86f3d10dc2b835013f46c80
+scraped_at: 2026-12-15T22:56:59+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:2b9c10f800cdbe5e40e6f547d3b18efa6a5ee60b96fdfbd218a41f5a632af5c2
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:3311a50275218bcd2c23cefede37d2b5c723e13ca86f3d10dc2b835013f
 
 为帮助已基于V1开发的应用平滑迁移至V2，本文提供了[状态管理V1向V2的迁移指导](arkts-state-management-v1-v2-migration-guide.md)，涵盖迁移过程中的常见场景，便于开发者结合自身业务灵活适配。同时，针对迁移过渡阶段可能出现的[状态管理V1和V2混用场景](v1v2-mixing.md)，文章讲解了V1使用V2组件的规则和实操方法，并根据API version 19前后的差异，分别提供了针对性解决方案，帮助开发者实现逐步改造。
 
-## V1V2使用指引
+## V1与V2使用指引
 
 针对V1与V2的使用，建议依据应用需求选择。鉴于V2为V1的增强版本，且正持续迭代优化，功能上更推荐新开发时使用。主要参考策略如下：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-data-typ
 title: Node-API支持的数据类型和接口
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API支持的数据类型和接口
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:12:50+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:01c6a336a2875f28883fb4386c027ed60437db100e146e634dfa145c6165d33b
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:ffda75646b99ded3adba2832eaab6b223b0e25f8bfdd5a60500bba36be05f708
 ---
 
 ## Node-API的数据类型
@@ -583,7 +583,7 @@ napi_status napi_queue_async_work_with_qos(napi_env env,
                                            napi_qos_t qos);
 ```
 
-用法同napi\_queue\_async\_work，但可以指定QoS等级。napi\_queue\_async\_work\_with\_qos使用方法可参考指定异步任务调度优先级。QoS详细介绍可参考[QoS 开发指导](qos-guidelines.md)。
+用法同napi\_queue\_async\_work，但可以指定QoS等级。接口定义及参数说明见[napi\_queue\_async\_work\_with\_qos](../harmonyos-references/napi.md#napi_queue_async_work_with_qos)。QoS详细介绍可参考[QoS 开发指导](qos-guidelines.md)。
 
 **napi\_run\_script\_path**
 
@@ -845,13 +845,13 @@ napi_status napi_create_strong_reference(napi_env env, napi_value value, napi_st
 **napi\_delete\_strong\_reference**
 
 ```c
-napi_status napi_delete_strong_reference(napi_env env, napi_strong_ref ref)
+napi_status napi_delete_strong_reference(napi_env env, napi_strong_ref ref);
 ```
 
 **napi\_get\_strong\_reference\_value**
 
 ```c
-napi_status napi_get_strong_reference_value(napi_env env, napi_strong_ref ref, napi_value* result)
+napi_status napi_get_strong_reference_value(napi_env env, napi_strong_ref ref, napi_value* result);
 ```
 
 **napi\_create\_external\_string\_utf16**

@@ -3,20 +3,17 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-t
 title: tagSession (标准NFC-Tag TagSession)
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > tag > tagSession (标准NFC-Tag TagSession)
 category: harmonyos-references
-scraped_at: 2026-11-04T08:34:43+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:915d6c2e57a766360599a77d3bf2a4b606cd57c4adf275eb639d3262b1c72cb2
+scraped_at: 2026-12-15T23:01:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:bf83b4ff0c0ba1caaf354d4d1d0264cb4e8ae8ffea9ca614c0a2aeb48aa1678f
 ---
 
 本模块是对NFC TagSession的使用说明。
 
 **说明** 
 
-本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
-
-**注意** 
-
-导入tag模块编辑器报错，在某个具体设备型号上能力可能超出工程默认设备定义的能力集范围，如需要使用此部分能力需额外配置自定义syscap，参考[syscap开发指南](syscap.md)。
+* 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+* 导入tag模块编辑器报错，在某个具体设备型号上能力可能超出工程默认设备定义的能力集范围，如需要使用此部分能力需额外配置自定义syscap，参考[syscap开发指南](syscap.md)。
 
 ## **导入模块**
 
@@ -127,6 +124,7 @@ import { tag } from '@kit.ConnectivityKit';
 // getXXX，可以是getIsoDep、getNdef、getMifareClassic...
 
 try {
+    // connect是同步接口存在耗时，实际调用时请按需处理
     tag.getIsoDep(tagInfo).connect();
     console.info("tag connect success");
 } catch (businessError) {
@@ -655,6 +653,7 @@ function tagSessionDemo() {
     // 如果没有连接，请先连接tag
     try {
         if (!tag.getIsoDep(tagInfo).isConnected()) {
+            // connect是同步接口存在耗时，实际调用时请按需处理
             tag.getIsoDep(tagInfo).connect();
         }
     } catch (businessError) {
@@ -719,6 +718,7 @@ function tagSessionDemo() {
     // 如果没有连接，请先连接tag
     try {
         if (!tag.getIsoDep(tagInfo).isConnected()) {
+            // connect是同步接口存在耗时，实际调用时请按需处理
             tag.getIsoDep(tagInfo).connect();
         }
     } catch (businessError) {

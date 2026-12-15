@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-loc
 title: "@Local装饰器：组件内部状态"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理组件拥有的状态 > @Local装饰器：组件内部状态
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:28+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:600084fba6b4a7c34e5898042575c360cf8fc98f668c9785e90cf3c40356f4b5
+scraped_at: 2026-12-15T22:56:59+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:240263cc5f4a24b47a87f755a67762b49b516e65bcf18cacdd4f85346a4841c1
 ---
 
 为了实现对@ComponentV2装饰的自定义组件中变量变化的观测，开发者可以使用[@Local](../harmonyos-references/ts-state-management-local.md#local)装饰器装饰变量。
@@ -26,7 +26,7 @@ content_hash: sha256:600084fba6b4a7c34e5898042575c360cf8fc98f668c9785e90cf3c4035
 
 * 被@Local装饰的变量无法从外部初始化，因此必须在组件内部进行初始化。
 * 当被@Local装饰的变量变化时，会刷新使用该变量的组件。
-* @Local支持观测number、boolean、string、Object、class等基本类型以及[Array](arkts-new-local.md#装饰array类型变量)、[Set](arkts-new-local.md#装饰set类型变量)、[Map](arkts-new-local.md#装饰map类型变量)、[Date](arkts-new-local.md#装饰date类型变量)等内置类型。
+* @Local支持观测number、boolean、string等基本类型，Object、class等对象类型以及[Array](arkts-new-local.md#装饰array类型变量)、[Set](arkts-new-local.md#装饰set类型变量)、[Map](arkts-new-local.md#装饰map类型变量)、[Date](arkts-new-local.md#装饰date类型变量)等内置类型。
 * @Local的观测能力仅限于被装饰的变量本身。当装饰简单类型时，能够观测到对变量的赋值；当装饰对象类型时，仅能观测到对对象整体的赋值；当装饰数组类型时，能观测到数组整体以及数组元素项的变化；当装饰Array、Set、Map、Date等内置类型时，可以观测到通过API调用带来的变化。详见[观察变化](arkts-new-local.md#观察变化)。
 * @Local支持null、undefined以及[联合类型](arkts-new-local.md#联合类型)。
 
@@ -76,7 +76,7 @@ struct Index {
 | @Local变量装饰器 | 说明 |
 | --- | --- |
 | 装饰器参数 | 无。 |
-| 可装饰的变量类型 | Object、class、string、number、boolean、enum等基本类型以及Array、Date、Map、Set等内置类型。支持null、undefined以及联合类型。 |
+| 可装饰的变量类型 | string、number、boolean、enum等基本类型，Object、class等对象类型，以及Array、Date、Map、Set等内置类型。支持null、undefined以及联合类型。 |
 | 装饰变量的初始值 | 必须本地初始化，不允许外部传入初始化。 |
 
 ## 变量传递
@@ -117,7 +117,7 @@ struct Index {
     }
   }
   ```
-* 当装饰的变量类型为类对象时，仅可以观察到对类对象整体赋值的变化，无法直接观察到对类成员属性赋值的变化，对类成员属性的观察依赖[@ObservedV2](arkts-new-observedv2-and-trace.md)和[@Trace](arkts-new-observedv2-and-trace.md)装饰器，也可以使用[makeObserved](arkts-new-makeobserved.md)将该对象变为可观察对象。注意，API version 19之前，@Local无法和[@Observed](arkts-observed-and-objectlink.md)装饰的类实例对象混用。API version 19及以后，支持部分状态管理V1V2混用能力，允许@Local和@Observed同时使用，详情见[状态管理V1和V2混用指导（API version 19及之后）](arkts-v1-v2-mixusage.md)。
+* 当装饰的变量类型为类对象时，仅可以观察到对类对象整体赋值的变化，无法直接观察到对类成员属性赋值的变化，对类成员属性的观察依赖[@ObservedV2](arkts-new-observedv2-and-trace.md)和[@Trace](arkts-new-observedv2-and-trace.md)装饰器，也可以使用[makeObserved](arkts-new-makeobserved.md)将该对象变为可观察对象。注意，API version 19之前，@Local无法和[@Observed](arkts-observed-and-objectlink.md)装饰的类实例对象混用。API version 19及以后，支持部分状态管理V1和V2混用能力，允许@Local和@Observed同时使用，详情见[状态管理V1和V2混用指导（API version 19及之后）](arkts-v1-v2-mixusage.md)。
 
   ```typescript
   class RawObject {
@@ -362,7 +362,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/2CL0osPbRTCZLR7NoS6wNw/zh-cn_image_0000002829706277.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D630F9FD2C4831EFFCAC5D7067553E27C47D7AD00B0C69BDF7ED609EAB9EBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ioQ885RLTgWdJBf39n7m0A/zh-cn_image_0000002806144636.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F131FF19195635C294E6D26C7F89876A39074E6BED5682E6AF09D446119BE3A)
 
 ### 装饰Array类型变量
 
@@ -426,7 +426,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/_9Q23Uk_QC6k3fm9PCxL3w/zh-cn_image_0000002829746221.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0859EBA2BDC441C400E9D909E5096A9A1A6C1CB55579595069D198196267618)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/kWkTYoCMRlaAnYa6DZG5gQ/zh-cn_image_0000002834384393.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=86AA3828AF36CB309381A5AC613189134C9D0FD53EB2C0927D094B4B9AE0E08F)
 
 ### 装饰Date类型变量
 
@@ -482,7 +482,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/lNyec-DBStGvRyMIFOnOdw/zh-cn_image_0000002801306366.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2CB853CFE77B75B83E7ECC3D02D665F94FE83C08A53374BE22432646B56BFF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Dh_HOYkmRYGfyIl8KYGuVQ/zh-cn_image_0000002805984702.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=233729A729E1A370DB29778B545BB0CF1899B4692320DB9DF392EA150FECDC9E)
 
 ### 装饰Map类型变量
 
@@ -545,7 +545,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ThH87r_bT0iQZiBmZvR_mw/zh-cn_image_0000002801146424.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8119870CA90DFDBFB189540834088DBA0DFBD82DC112943DE44C795CB9E6FBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/UFAL2052R2qbHvzzhL8n8Q/zh-cn_image_0000002834464389.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=845EA40FDC95127CFE71A2860DF1334D82789F2D27F71A22EBADB100C72CD0B7)
 
 ### 装饰Set类型变量
 
@@ -601,7 +601,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/oFZFGvwGSrylAc5pl60HSA/zh-cn_image_0000002829706279.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4BD7EF4640CF241FC471C3171463F65B0BDFD77B912ED6C9A68186D4269D29A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7G4MamwKTam2ps0Rruc8oQ/zh-cn_image_0000002806144638.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=6245D3538BB440BEB000860C2EE38D2A5204855A3E637F023E5979E6529873B3)
 
 ### 联合类型
 
@@ -639,7 +639,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/z3lWvfRKRCm2VxUCIIX-hg/zh-cn_image_0000002829746223.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9D038C2BAEDAEEB4F2F069F76314469747A86D3720347221C68DF9CF112E89A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/-jw2K8iPSvCtf3SE5kyLnA/zh-cn_image_0000002834384395.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAD899A700318B46120493440E49B9C5FA27338D40E13ABB55A13F8FDAB9597)
 
 ## 常见问题
 
@@ -685,7 +685,7 @@ struct Index {
 
 上述代码中，开发者预期的动画效果是：绿色矩形从长宽100变为200，字符串从Hello World变为Hello ArkUI。但由于当前animateTo与V2的刷新机制不兼容，执行动画前的额外修改未生效，实际显示的动画效果是：绿色矩形从长宽50变为200，字符串从Hello变为Hello ArkUI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/OV5lzRiBSO2RMAffE73xWw/zh-cn_image_0000002801306368.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF57819C5E3D521BF2549F981D8E7E0CB854577B11C07B4CC6C37A21F660D811)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/8u4YJUjlT6qsW5NdBj7P_g/zh-cn_image_0000002805984704.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1CA131887F80525B8BF7ECF692CA3CD79EAAFEB16575AF98CDD8FD66CB1400C)
 
 从API version 22开始，可以使用[applySync接口](arkts-new-applysync-flushupdates-flushuiupdates.md)实现预期的显示效果。
 
@@ -731,4 +731,4 @@ struct Index {
 
 原理为使用applySync接口同步刷新闭包函数内的状态变量变化，再执行原来的动画达成预期的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/z1vAsu6YRmKouMk3hKjZlA/zh-cn_image_0000002801146426.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0665B57EDEC06044E215F128633F162E90AE90E13BFF766590E0ABBD30DA2CB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PNlMloqZTQqYp91gqInZuA/zh-cn_image_0000002834464391.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9E8F5F835F36C3A533EFECFA81CFCFA1DEDC0962056125698CB86A8CB0065E9)

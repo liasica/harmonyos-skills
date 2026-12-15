@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-s
 title: CPU活动分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > CPU活动分析
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:53+08:00
+scraped_at: 2026-12-15T22:58:53+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:13cf46798b21494b9416f56fd6d03a36f7aa302859e4f797652be66fbaae8466
+content_hash: sha256:fa2ecb240696aba971e9bb9223e07f54e1caf522d361b448f6629c1ac5b64612
 ---
 
 ## 功能介绍
@@ -26,50 +26,50 @@ CPU模板支持的泳道包括：Energy、CPU Core、Process。本文介绍CPU C
 
    框选主泳道，可对所选时间段内的CPU使用情况进行汇总统计，可查询多时间片的进程维度统计信息、线程维度状态统计信息、线程状态统计信息、状态分类统计信息，以及所有时间片的数据统计信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/2eDlVp8zS2yLeR7e4-lx7Q/zh-cn_image_0000002793023284.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=50290D166C0B03AACFBE3C9331391FACDAC30873B4D5E3E141246E0CF0341F9F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/6CTlxwZUQWmF2L0EskLKGQ/zh-cn_image_0000002793023284.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=45107CBC222CB4FE577AE70A0AEE6C280AFB0326B6203A365E8C7A48040D4087 "单击放大")
 2. 将其展开，子泳道显示各CPU核心调度信息、各CPU核心频率信息以及各CPU核心使用率信息。
 
    **说明** 
 
    将鼠标悬浮在某时间片上时，能够置灰非同进程时间片，通过此方法可以确定时间片的关联性。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/rFjTnnyQTiiGNfzcEVQ5XA/zh-cn_image_0000002793023286.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C654E0CA387EEAD24A07BB00E16D8D625E17B0C7FCCDF41C25AEEEFCE2B277A4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ATRUAsQBR3m_s3LLo8PESA/zh-cn_image_0000002793023286.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=5083B750E61CD4740CFB3ACCA3A94505920B9B5A82D65594171244212CFE6C0D "单击放大")
 3. 指定时间片，查看统计信息。
    * 单击某个运行状态的时间片，可查询这个时间片的基本运行信息及调度时延信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/zcFYqNpwTxum7WdgdaNvnw/zh-cn_image_0000002793023292.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C33FE488DA882433786A06473B888245904645050EDDD4B8D5012C37A2F2FAC "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/C5kjJppwRLmTIoJFQshsJg/zh-cn_image_0000002793023292.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=181C429300841728557A18BFE0DFDB002F6F677E8CD7DCA6655C259985A4BA8C "单击放大")
    * 框选多个时间片，则可查询多时间片的进程维度统计信息以及所有时间片的数据统计信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/56VAZgR7RueaQEa3leub5A/zh-cn_image_0000002792863332.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=75C370C36CC98EFBBB549571A00C43E2FDE82274D57B555B5F58D2A13C4C4F32 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/_S0CSw3lQt2REgLg_0SCXg/zh-cn_image_0000002792863332.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D63D7B85BA25BFBE6341F217344244B509AF2A5088627BA7837B29BD70EAC55 "单击放大")
    * 开启"View Integrated Scheduling Chain"后，点击CPU时间片泳道的节点可以查看某一个CPU运行线程的完整唤醒调度链。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/NuoJKzxpRwmeo7nZ4Fo5Ww/zh-cn_image_0000002821743237.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA54BD5EA46523199938AD83502D54CB5A851E35004D6017A9A53936CCBA2E66 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/k3HgmAjKTFqNbDnQFffJ2g/zh-cn_image_0000002821743237.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5EAECD90E643E1237C54F42EE815AAF7E6C4FCE3652A83486567DFB257CBD60 "单击放大")
 
 ## 查询进程详情
 
-单击工具控制栏中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/-jhiH_WiRba1m7Q3-5InMA/zh-cn_image_0000002821743241.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B501D03B268DABCEF5F111530D2C8F9ABBB88D844BE108116AFD78E25DC0DC9B "单击放大")按钮，可以设置是否为精简模式。精简模式下，trace数据量将大幅减少，主要采集当前进程、大桌面进程和render\_service进程的trace数据。
+单击工具控制栏中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/kbHh6PGqQkSx1iOp9ubblQ/zh-cn_image_0000002821743241.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E96F409C495DE01F8777CFBBF43C5CBDA9D1E6A24C3B3BCAEA60AEA40067991 "单击放大")按钮，可以设置是否为精简模式。精简模式下，trace数据量将大幅减少，主要采集当前进程、大桌面进程和render\_service进程的trace数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/WnqITbOZQsOZtveXTBa9CQ/zh-cn_image_0000002792863322.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B389590BF6682A027C4771AC06C8F3A5273C6AC5920691481488AAC964FAC4E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/3uwJJ7MWTS-g5VH5VarVAw/zh-cn_image_0000002792863322.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=967824212EEFCE9CA8F13831925056369A982E982BD735A90D14315B2EED49D7 "单击放大")
 
 进程泳道显示进程对各CPU核心的占用情况。展开进程泳道，显示进程下的线程列表以及线程的运行状态。
 
 * 单击运行状态的时间片，显示线程在该片段的运行详情，包括起始时间、持续时长、运行状态、频率、线程优先级、所属进程、所属线程、上一运行状态、下一运行状态、唤醒线程，支持跳转到上个或者下个线程运行状态，支持跳转到唤醒线程状态等。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/z1ICeV-9RRWUc0KJmZqDNw/zh-cn_image_0000002821823241.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=079A2FC66C7B41FF62229AEBA2994887DFA72A08A7F501F0744DC6B9C15D36DE "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/bwkor57lQzeUkX_7dQmzgg/zh-cn_image_0000002821823241.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=47C0FD590E878E3B4C188C71AF63E417E090C760E61A6E2136DF6AE53DC06FCA "单击放大")
 * 框选Thread泳道中多个运行状态的时间片，可查看此时间段内的不同运行状态的线程的统计信息，包括总耗时时长、最大耗时、最小耗时、平均耗时、处于当前状态的线程数量以及线程中的中载和重载数据统计。
 
   **说明** 
 
   中载、重载数据每100ms做一次统计，24ms < Running时长 ≤ 48ms 记为中载，Running时长大于48ms记为重载。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ryWNxsR2S6-9x31ybbL70g/zh-cn_image_0000002821823233.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFF5B5F96248CE9CF2B7A567DABF0808890B2CB498C2603607F030D20DC4F08 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8wtomjV3QjSpmM5629HgyQ/zh-cn_image_0000002821823233.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B3FE68907B925FA5D9F33EE098BE18BEA5BADB1621ABBBBBAD32531BB292DB "单击放大")
 * 框选应用进程Process主泳道，可查看此时间段内该进程下的线程并行度统计信息。并行度数据每100ms做一次统计，可以查看100ms内运行的总线程数量、各线程并行的总时间和并行度。点选某一行，可以查看对应线程编号和运行时间段。
 
   **说明** 
 
   并行度（Parallelism）取值范围是[1,CPU核数]，数值越小代表并行度越低。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/IEDC28qsThGwTjsmumz8Dg/zh-cn_image_0000002793023288.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=63337811FF1F69873931101409CEA25C638B10C20BA582591405785ADFFB3F3F "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/z519eXUcSUSdn2-gmvgUAg/zh-cn_image_0000002793023288.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=F46CA23F76B47D95732926719A14EE6DEA5D92BD795052196003A2F43FD34B3E "单击放大")
 
 ## 查看Trace详情
 
@@ -82,7 +82,7 @@ CPU模板支持的泳道包括：Energy、CPU Core、Process。本文介绍CPU C
   + 如果用户对线程进行了自定义打点，在此处亦可查看到对应的User Trace打点信息。
   + 从所在线程名称可分辨当前Trace的类型，系统Trace对应的线程名称为“线程名+线程号”，User Trace对应的线程名称为“打点任务名”。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/a7qM5OelSvGSO0GBPDasAw/zh-cn_image_0000002821823231.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5F1EE6C1C6F3532DDEA0A4CA3DD0606C2A6D28E95ABF9E3EC1AE04641FCDC4 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/8Vo8ctvkTsGALwrCK5PHlA/zh-cn_image_0000002821823231.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=E11C77FF56A71915FA8D30DCA1A64DA9897D3DC7F4B4143B258E1077FAAAC5CD "单击放大")
 * 框选多个Trace片段，可查看到Trace统计信息列表，包括Trace名称、此类Trace的总耗时、单个Trace的平均耗时、以及该时间段内该类Trace的触发次数等。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/PmTRLHsDS96_o9VDC-__Mg/zh-cn_image_0000002821743245.png?HW-CC-KV=V1&HW-CC-Date=20261210T084753Z&HW-CC-Expire=31536000000&HW-CC-Sign=94192F00C550FAAB54F6548B97C7B68B83FECB5D43039D2BEF5C605FBBAB8DFC "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/KFdOmjQmTD25TmL_GjHyrw/zh-cn_image_0000002821743245.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A390E3184BE3081B2251C34E74E7B07CD277D8BED6FEA25B4B3A7EA420D6216 "单击放大")

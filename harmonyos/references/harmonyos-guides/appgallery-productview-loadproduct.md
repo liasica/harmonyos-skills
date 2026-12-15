@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-pr
 title: 展示应用详情页面
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用市场推荐 > 展示应用详情页面
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:35+08:00
+scraped_at: 2026-12-15T22:58:03+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:c516e55898252e1fb90b5492849044d7b0f0bbbf8d7deb0c06aa5ff27ca97b15
+content_hash: sha256:628677411412772899bddf5071815e532ab8493a96deea4d870ca2fcffe01059
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:c516e55898252e1fb90b5492849044d7b0f0bbbf8d7deb0c06aa5ff27ca
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/_3T2ffLvQEu_Idganh32DQ/zh-cn_image_0000002801307948.png?HW-CC-KV=V1&HW-CC-Date=20261209T043834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCBA604481B9DE319F9944B28B42F7E6EDE27A9CB925D35775F5C5936C7694B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/99LXLMr7R0et2J_qhzctnQ/zh-cn_image_0000002834465959.png?HW-CC-KV=V1&HW-CC-Date=20261215T145803Z&HW-CC-Expire=31536000000&HW-CC-Sign=07673E13CA3D7F2B8DA1B865B684A5EF49D50A946BA696C3B42B7BC5E6133F40)
 
 1. 用户使用打开应用详情页功能。
 2. 应用调用AppGallery Kit的[loadProduct](../harmonyos-references/store-productviewmanager.md#productviewmanagerloadproduct)接口。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-join
 title: 接入联调测试
 breadcrumb: 指南 > 应用服务 > Live View Kit（实况窗服务） > 开发准备 > 接入联调测试
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:45+08:00
+scraped_at: 2026-12-15T22:58:13+08:00
 doc_updated_at: 2026-06-27
-content_hash: sha256:c95a1106502f88efaedcd55fa83c300ad222f5b79e08ced41b15bfcc8cc97a60
+content_hash: sha256:b9376b556cacfe76aef8908c0541e819ad767d1194cd90bba1e4bb2410b370e5
 ---
 
 若开发者需要在设备上调试、验证实况窗，可通过“调测设备管理”入口，添加设备进行调测。添加到调测名单中的设备，不做本地构建实况窗权限的校验。
@@ -24,6 +24,6 @@ content_hash: sha256:c95a1106502f88efaedcd55fa83c300ad222f5b79e08ced41b15bfcc8cc
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”，在项目列表中找到开发者的项目，通过“增长 > 推送服务 > 配置”导航到“配置”页签。
 2. 选择开发者的应用，点击实况窗-调测设备管理，根据[Push Token](push-get-token.md)添加调测设备后即可进行接入调测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/69KihTfRTXe79PVP90Uw-Q/zh-cn_image_0000002829748013.png?HW-CC-KV=V1&HW-CC-Date=20261209T043844Z&HW-CC-Expire=31536000000&HW-CC-Sign=A768FD45338AEC8A440E58E9AF2796D13BCCF8CC374FA4C0E88AD561FBA639E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/e5wvFVdPR9yLTiALkcKpHg/zh-cn_image_0000002805986488.png?HW-CC-KV=V1&HW-CC-Date=20261215T145813Z&HW-CC-Expire=31536000000&HW-CC-Sign=3048DD33CB73BF739A109350EA06EFED37F046FC1969777BA651EEA38A3409ED)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/X1iyzlKOQBOVLCU7elvtlw/zh-cn_image_0000002801308158.png?HW-CC-KV=V1&HW-CC-Date=20261209T043844Z&HW-CC-Expire=31536000000&HW-CC-Sign=20FF8B59403E5084C6123E54622653800F417B1E62DE496A4945E01CF0CCBDFB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Q78QOz5oTYKe3XhCTIB0-w/zh-cn_image_0000002834466171.png?HW-CC-KV=V1&HW-CC-Date=20261215T145813Z&HW-CC-Expire=31536000000&HW-CC-Sign=12CC944798AD196A38182DB38D51BC2C5C8F343BCC2E911FF215D657E56D346C)

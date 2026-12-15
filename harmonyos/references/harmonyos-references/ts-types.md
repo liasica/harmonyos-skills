@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types
 title: 基础类型定义
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 公共定义 > 基础类型定义
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:51+08:00
+scraped_at: 2026-12-15T23:00:21+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:8fa1c881192f382f54fa14f6f5b1ba4de122511df042a978db83c6b6169b02c7
+content_hash: sha256:b11b1aa24bc35023244391dca8b59e5207e73679c607f8f08e9d902f157ce648
 ---
 
 **说明** 
@@ -1039,11 +1039,11 @@ type ResponsiveFillType = PresetFillType
 
 以水平方向Bias为例，其值为组件到左锚点的距离 Dstart与组件到水平方向锚点间总距离 Dstart + Dend的比值。镜像语言下，Dstart为组件到右锚点的距离。下图中Dwidth表示组件宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/cyJUs6QrQV-7fMDCHpdcjQ/zh-cn_image_0000002801149548.png?HW-CC-KV=V1&HW-CC-Date=20261209T044049Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3CD990517C1AC8DE67F31FFDA8C4DABB3DCA1DAD457165A6F96CF61B1AB242)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/RJOHNCdAQQOxb_QB8nJeUQ/zh-cn_image_0000002806147758.png?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DA0622C51E9A326D25231CAAC7EA4C44F0037128CD8334EA96523C0B73EBB0F)
 
 竖直方向同理，其值为组件到上锚点的距离Dtop与组件到竖直方向锚点间总距离Dtop + Dbottom的比值。下图中Dheight表示组件高度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7-3WK2jATYWq3RPWs0Xhjg/zh-cn_image_0000002829709403.png?HW-CC-KV=V1&HW-CC-Date=20261209T044049Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A5851DF39E16CE8EA7CF2F53152956725BB14A4F16D08771A618189508FDEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/A3OA8X8sRtKqta4vtK4agQ/zh-cn_image_0000002834387513.png?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE0EC7F7750F39926F88528BC6F3C5E3DDD1B9A66257EB81F10BC343730C0D3)
 
 **卡片能力：** 从API version 11开始，该接口支持在ArkTS卡片中使用。
 

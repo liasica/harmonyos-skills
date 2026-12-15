@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avplayer-netw
 title: 基于AVPlayer播放网络视频实践
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 媒体开发实践 > 基于AVPlayer播放网络视频实践
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:25+08:00
+scraped_at: 2026-12-15T22:57:54+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:0d3b3d7f1d0cb9fef0994b23bea27b81ff202e75f1117f465b6434c1a5fd132b
+content_hash: sha256:ae6dd6d1f22f2a492756ca0b723b497f49eab133a0528cc73276c9d55e874b1f
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ content_hash: sha256:0d3b3d7f1d0cb9fef0994b23bea27b81ff202e75f1117f465b6434c1a5f
 
 ### 场景描述
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/q0VYmxEaRiuswVzcjWN3tQ/zh-cn_image_0000002801307734.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043824Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F2B5C98CF85D347CDE4CC8F1E2D1F2DEF4C4DC2219A7BF55FF2B70DE423497)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/RUsl-QPVTaGxNWz1zpo6tw/zh-cn_image_0000002834465745.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF06C8396EC774C08A6FD7B9C8CC70A98D55BA05AB8BFDAD6A1470E84C4146F6)
 
 使用AVPlayer开发播放功能时，需根据应用场景配置URL。AVPlayer主要用于播放网络流媒体资源，包括在线流媒体链接及本地M3U8流媒体文件。在线流媒体支持以下协议：
 
@@ -119,7 +119,7 @@ AVPlayer通过URL形式配置播放源，有以下两种方式：
 
 网络视频缓冲条是影音娱乐类应用中的典型场景之一，如用户播放在线视频时，缓冲条显示当前缓冲的可播放进度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/RXdBDcg9TJK41xTXrrkbsg/zh-cn_image_0000002801147790.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043824Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A9AE6A57B5801A4E92A9A581A20B1FCB145AAAD2DD7B50D8917B2D8DC058A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YTVaIsH_SEiieEQCtjrZUw/zh-cn_image_0000002806145994.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BAD324D20DB475B8BFFDAC72DC7A19F92195312AB082E049DC20999038A4D3F)
 
 ### 实现原理
 
@@ -244,13 +244,13 @@ AVPlayer通过URL形式配置播放源，有以下两种方式：
 
 网络视频边缓冲边播放是影音娱乐类应用中的典型场景之一，如用户播放在线视频时，不用等待视频资源完全加载（缓冲）后再进行播放，可以缓冲到一定资源后，就可直接起播。AVPlayer自带边缓冲边播放的特性，本章节介绍AVPlayer缓冲区相关参数配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/7JHKXB74Sk-M75NVpr5i9Q/zh-cn_image_0000002829707647.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043824Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F9195A8B45FEF74763A64BD1708034F10D3DB94A136E15B3920C50917E19D86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/MvqZaYOmTcm7u_Pka3-bZw/zh-cn_image_0000002834385755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=81C9BC2A807590535984DB8A50FFBEA81AAF5B03E92720F1883FE15060A081C2)
 
 ### AVPlayer缓冲区工作过程
 
 对于缓冲区而言，下载线程是生产端，读取线程则是消费端。生产端将数据写入到缓冲区中，消费端则从缓冲区读取数据，下面将介绍缓冲区中的几个水位线概念。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/gWAU3B6kQVab5_Sa-zIaTw/zh-cn_image_0000002829747587.png?HW-CC-KV=V1&HW-CC-Date=20261209T043824Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D806FD0F02D32DB4743115B9E80809681FCF0CB094FC74C002FF17FDA82526)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/7_D2-WhXTqaitgC4xSpOew/zh-cn_image_0000002805986066.png?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E136AADD61514C4F7A1967ACD61DC73CF0264AD8A1D794DA6AA4E96642DA7CE2)
 
 以上四个水位线取值情况如下，其中起播水位线和下载暂停水位线（缓冲区大小）可通过配置AVPlayer的播放策略来控制，其他两个暂未提供配置接口。
 

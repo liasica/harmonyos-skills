@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-genera
 title: 安全随机数生成(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 随机数 > 安全随机数生成(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6715bfdb25d56f04efe049748fb366a262fcec8aa6d8f34bad6d5414507b9fab
+scraped_at: 2026-12-15T22:57:22+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:3b37ce3f4d4e0af3f4de2e6b5f044517bd7ea3baa49bd0597861bdc8c4a27d53
 ---
 
 **说明** 
 
-从API版本12开始，轻量级智能穿戴设备支持获取随机数相关操作。
+从API版本20开始，轻量级智能穿戴设备支持获取随机数相关操作。
 
 随机数主要用于临时会话密钥生成和非对称加密算法密钥生成等场景。在加解密场景中，安全随机数生成器需要具备随机性、不可预测性与不可重现性。当前系统生成的随机数满足密码学安全伪随机性要求。
 

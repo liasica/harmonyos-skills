@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ipc-capi-deve
 title: IPC与RPC通信开发指导(C/C++)
 breadcrumb: 指南 > 应用框架 > IPC Kit（进程间通信服务） > IPC与RPC通信开发指导(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:46+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:cd3f63879da2c70f7bcd11b903117ec65777728d776e400221f599e349290296
+scraped_at: 2026-12-15T22:57:16+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:59a695649495b82eaa409b391fcdda74eb31b46e34d3b02e839b2f6f59abdf8a
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ IPC让运行在不同进程间的Proxy和Stub实现互相通信。IPC CAPI是IPC
 
 IPC CAPI接口不直接提供获取通信代理对象的能力，该功能由[Ability Kit](abilitykit-overview.md)提供。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/KTRSqewmTGGRCejwUzoFQA/zh-cn_image_0000002801307350.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9C0872E0127076635977B012D67FA0E407AC305CB95FBF9D9E398C12B311A3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/qcHi2UcLQ0mtXgCcYzRe8g/zh-cn_image_0000002805985682.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50B298623A73D077AEDAAFE515AB1EF526309117F94AE0EA0D366A226BA2819)
 
 进程间IPC通道的建立，请参考[子进程开发指导（C/C++）](capi-nativechildprocess-development-guideline.md)。本文重点介绍IPC CAPI的使用。
 
@@ -142,8 +142,15 @@ static void OnNativeChildProcessStarted(int errCode, OHIPCRemoteProxy *remotePro
 
 void CreateNativeChildProcess()
 {
+    // 创建子进程配置信息对象
+    Ability_ChildProcessConfigs *configs = OH_Ability_CreateChildProcessConfigs();
+    // 设置子进程的进程名
+    OH_Ability_ChildProcessConfigs_SetProcessName(configs, "childprocess_ipc");
     // 第一个参数"libchildprocesssample.so"为实现了子进程必要导出方法的动态库文件名称
-    int32_t ret = OH_Ability_CreateNativeChildProcess("libchildprocesssample.so", OnNativeChildProcessStarted);
+    Ability_NativeChildProcess_ErrCode ret = OH_Ability_CreateNativeChildProcessWithConfigs("libchildprocesssample.so",
+        configs, OnNativeChildProcessStarted);
+    // configs对象使用完毕后需要销毁，避免内存泄漏
+    OH_Ability_DestroyChildProcessConfigs(configs);
     if (ret != NCP_NO_ERROR) {
         // 子进程未能正常启动时的异常处理
         // ...
@@ -336,7 +343,7 @@ int IpcStub::OnRemoteRequest(uint32_t code, const OHIPCParcel *data, OHIPCParcel
 
 void* IpcStub::OnIpcMemAlloc(int32_t len)
 {
-    // limit ipc memory alloc size to 128 bytes
+    // 限制IPC内存分配大小为128字节
     if (len > 128) {
         return nullptr;
     }

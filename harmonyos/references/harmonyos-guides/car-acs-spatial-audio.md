@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-acs-spati
 title: 设置座舱空间音频
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 管理车机音频 > 设置座舱空间音频
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:07+08:00
+scraped_at: 2026-12-15T22:57:36+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ff4c52a3702c4ae1162e6e403cf7d910a9184247a87faa88ae9152accaf1d697
+content_hash: sha256:2115e2118829344fc382aa2c57a8e7b68b938dac8750561066f8379f84cb7d8d
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:ff4c52a3702c4ae1162e6e403cf7d910a9184247a87faa88ae9152accaf
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/osvtbmE2TSWP2Lo91M1pfg/zh-cn_image_0000002801147598.png?HW-CC-KV=V1&HW-CC-Date=20261209T043807Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC6932E2798CF27F81409CED8D13EF280AAB8B4596F95BCE36B75167569AC5CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/dN12sMJPTYi8S7pdfKS0HA/zh-cn_image_0000002806145810.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F41C7D1262686E6CF1D5A6AD9EA209D754A80587A1FFC0567798F9B3F7B2E9FD)
 
 1. 获取SpatialAudioManager： 调用[getSpatialAudioManager](../harmonyos-references/js-apis-car-service-audio-control.md#autoaudiogetspatialaudiomanager)()获取到SpatialAudioManager对象。
 2. 设置座舱空间音频效果： 应用根据需要发起设置座舱空间音频效果的请求。

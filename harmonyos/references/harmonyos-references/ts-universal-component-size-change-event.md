@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 组件尺寸变化事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 组件变化事件 > 组件尺寸变化事件
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:24+08:00
+scraped_at: 2026-12-15T22:59:54+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0051d31542bb34564269546009819c7183bd9760543849808830a341505fdf1e
+content_hash: sha256:ce672469a393ed62f3b693d4daf12f3a84b9eacbf5b2d031ad5743acb6d2c287
 ---
 
 该事件指组件显示的尺寸发生变化时触发的事件，可用于监听组件因布局变化导致的尺寸更新，获取变化前后的宽高信息，适用于需要根据组件实际绘制尺寸处理后续逻辑的场景。
@@ -96,4 +96,4 @@ struct AreaExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/tlIqy4qnS2CeiMGEHUqKAw/zh-cn_image_0000002829748607.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=9959F445EA8AEA1D95E6824327185B5F538283568239A44B9CDA1EE89FA55872)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ysUuS4l0T7yivCYXxZd5vg/zh-cn_image_0000002805987084.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145953Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FEA5AA272346DA76002BB85ED6D75B54BD9865B2A55BC1B2986167CE8054929)

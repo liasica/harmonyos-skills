@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 统一风控凭证
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全检测 > 统一风控凭证
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:54+08:00
+scraped_at: 2026-12-15T22:57:24+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:bb2f1b27b9c005ca2a7147244fd4b5e087b14a8f005bde7c3c9a723f7f1dc502
+content_hash: sha256:4feea63d73939537270fa1fe6387087ec26067c2950cccc7dbb39347b2ef687b
 ---
 
 ## 场景介绍
@@ -25,7 +25,7 @@ content_hash: sha256:bb2f1b27b9c005ca2a7147244fd4b5e087b14a8f005bde7c3c9a723f7f1
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/jpa8eZlXR9W6DsWifflMKg/zh-cn_image_0000002801147478.png?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=9609BC91033C48F213C7CD633D00845363152004206EA8BCB8A5F673BE93E183)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Nw9mPo-hR8WOEsBo0-MeuQ/zh-cn_image_0000002806145692.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62B6284B157E35851634C478C5AA7B1565B614377C71B7ADB617D9431D15B56)
 
 **流程说明：**
 

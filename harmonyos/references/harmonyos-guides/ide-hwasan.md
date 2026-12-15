@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hwasan
 title: 使用HWASan检测内存错误
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 日志与故障分析 > 故障分析 > 使用HWASan检测内存错误
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:48+08:00
+scraped_at: 2026-12-15T22:58:47+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:987e541d4e0b8c034e70a5fcdb9868c224064a249048771dbd6e8f2a4a9674ea
+content_hash: sha256:2d6fba9502d1bd1b807ec265fbe2b03d8a81f7c1b480f90185b2c4c0ccfd3df6
 ---
 
 HWASan（Hardware-Assisted Address Sanitizer）是一款类似于[ASan](ide-asan.md)的内存错误检测工具。与ASan相比，HWASan使用的内存减少很多，因而更适合用于整个系统的检测。关于HWASan的检测原理请参考[HWASan检测原理](../best-practices/bpta-stability-address-sanitizer-principle.md#section187526511146)。
@@ -29,7 +29,7 @@ DevEco Studio 6.1.0 Beta1之前的版本，仅支持对C++源码开启HWASan。
 
    从DevEco Studio 6.1.0 Beta1版本开始，可以同时勾选**BinXO check**，开启无源码的so文件的HWASan检测插桩。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/XCTUw0iPR-OSEha6dzK9rQ/zh-cn_image_0000002821823197.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97E7AC2A1A3D8A19759A00BB4A6844203A895F2289D1512DB04335AB0A69E10)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/gPsPp3J8QOSjM19NCdwscg/zh-cn_image_0000002821823197.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=618CBBF295FD8F88B5A23FE328D8BD3B86935A852E477C09C0AF68B362D8DEAE)
 2. （可选）如果部分无源码so不需要进行HWASan检测插桩，可以在工程级或模块级build-profile.json5文件中，配置excludeSoFromBinXO字段，填写需要忽略的so列表，支持正则匹配。
 
    ```json5
@@ -48,7 +48,7 @@ DevEco Studio 6.1.0 Beta1之前的版本，仅支持对C++源码开启HWASan。
    "hwasanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/yRJ4YymZSBqqTyJ2ky2caw/zh-cn_image_0000002793023252.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=64DFC077ED93F4340884E45E16F6E66245A0CC60D2BF30FB3483565DA7766EDE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/5Y73WQuCSbKY9bmMlIPQkw/zh-cn_image_0000002793023252.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=66767F6281FEA983A42ACC6F59D33F229AC966C801A3224788FCE51B3897D314)
 2. 在需要开启HWASan的模块级build-profile.json5中，添加构建参数开启HWASan检测插桩。
 
    ```json5
@@ -84,10 +84,10 @@ DevEco Studio 6.1.0 Beta1之前的版本，仅支持对C++源码开启HWASan。
 
    为确保正确解析堆栈，需保留代码中的调试信息，具体请参考[注意事项](ide-hwasan.md#section1665820539148)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/MSoslMfgST28LwVySWg29w/zh-cn_image_0000002793023250.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2DDF72DB080DA4554EEE2D3D644F72256CE6CE0DB7CA512CF1928C8BF791D9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/sdqQcoM5Tc2p_bSJ7Zbm7g/zh-cn_image_0000002793023250.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DF3DED204DD6906CCC1C5CBCDBDDF23720E7ACAF49CB224E85A349A8AD1582F)
 3. 如果是release应用，本地无工程代码，可以使用AnalyzeStackTrace功能，提供要解析堆栈的so，解析结果为源码地址。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/KPJb88TFRquMMp_ZR_JLsA/zh-cn_image_0000002821823199.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B073EA9C0F9A93CB6DC81E873DBB35D7A7E71E8C0069C1109A751D10DEE63BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/31SFeKS7QCGMdoCeAo3-Fw/zh-cn_image_0000002821823199.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=B02AC9797F5C8F4863C77043E9CFBE31305AC41A66686F018F82AC3D8AB4DAFF)
 
 ## 注意事项
 

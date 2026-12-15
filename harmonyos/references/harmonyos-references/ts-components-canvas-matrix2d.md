@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-compon
 title: Matrix2D
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > Matrix2D
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:40+08:00
+scraped_at: 2026-12-15T23:00:11+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:dc5eb0007cc07a82e95850616296495bd439b62a02410e679f97603e6159778e
+content_hash: sha256:0a6def338ee6ea23a00147a32e50c51506c27b9fe21dafe69034dfe5724d4e5a
 ---
 
 用于[CanvasRenderingContext2D](ts-canvasrenderingcontext2d.md)、[OffscreenCanvasRenderingContext2D](ts-offscreencanvasrenderingcontext2d.md)、[CanvasPattern](ts-components-canvas-canvaspattern.md)和[Path2D](ts-components-canvas-path2d.md)图形变换的矩阵对象，可以对矩阵进行缩放、旋转和平移等变换。
@@ -110,7 +110,7 @@ struct Parameter {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/6sWXZ3qnSI-z-oPXKJYUoA/zh-cn_image_0000002829709181.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB86376118E089508941885704A7208E13E5EE4EB51376F86BEE8676A5551D4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/mS0Wmta7SlCQe5o2oiXZ6A/zh-cn_image_0000002834387293.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A846CE4DEE786CAD7013A6F8C3A441BDA5C0F6CFF4EB114C1D920A39786ED6E)
 
 ## identity
 
@@ -160,7 +160,7 @@ struct Identity {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/a8DSfUHjTPGap2d6lSUWFg/zh-cn_image_0000002829749127.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E90BBBAA1411098EAA4910258DFF517CD3E5EA5E43029BFFE17BCFAFA7C0172)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/tSCXFm4WRTGiEU-KFLVvXg/zh-cn_image_0000002805987604.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=8029A33A2939564F2BED195B124BB29A813F8807AC4DAE694B42666C86686326)
 
 ## invert
 
@@ -216,7 +216,7 @@ struct Invert {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/LbX4V0hdSHO5aCV8iv_M8A/zh-cn_image_0000002801309274.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F8307DF4D68F1C94C476DAE59B9733A48EDD34D02854A50F4B227CE5FB9BD6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/RZgHudoKTJ-lVgiOxFROmQ/zh-cn_image_0000002834467293.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=C122229C52E1F72EF010BE3E1168EDD9F4806946F1398C169BD9FE2C6A2D0553)
 
 ## multiply(deprecated)
 
@@ -301,7 +301,7 @@ struct Rotate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Y-Zb_YQNTWK9L5psSyF6ew/zh-cn_image_0000002801149330.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=C18DCFB434D1EE66722F1246D6712086AEA635C061D392A572ACC712665BEE76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/_jniBnr5QGOq41-uNH0htg/zh-cn_image_0000002806147538.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=03A207B0C3DEBA159554325BCC92EAD750E27FB89F7589CEE478AAFF02E5F8E6)
 
 ## rotate10+
 
@@ -367,7 +367,7 @@ struct Rotate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/lEQaGja3SByvVfknG3u3hA/zh-cn_image_0000002829709183.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAF0330AE4FD531539BC02FACFED9826DF80EFDF0663EE9903A8DCF44A1A9667)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/OMeG0AQGQ8C9yWAwK7OsLA/zh-cn_image_0000002834387295.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF28F920CE73FC32CD9A45F0E395E3AFB32A2BE45D252560C391C40818BA26D1)
 
 ## translate
 
@@ -430,7 +430,7 @@ struct Translate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/jtNrA0lDROy0sJZvKG13vQ/zh-cn_image_0000002829749129.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=0003986154803B77946C7C2E6F29BA7232349FDC3118EBF1140DB42CA0A12407)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/hfNZ0TiNR4afw66LXtvq_A/zh-cn_image_0000002805987606.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=53F868FA6E0328D66E0F2B6545BEA940431203A619435CCEFFF39527C69F09BD)
 
 ## scale
 
@@ -493,4 +493,4 @@ struct Scale {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/z56jQsgaSauUQeyzlaVzNQ/zh-cn_image_0000002801309276.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA6F949F16E2E2E68108F19066687816DF26D12C48F28413E40F853100E08B33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/n99T0rjAQgumY58q5Dq7yA/zh-cn_image_0000002834467295.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=972B1C7D65CBD4B2EDD6BB6226BE63618D95DAA59055321BC3AEDCB472E50D4E)

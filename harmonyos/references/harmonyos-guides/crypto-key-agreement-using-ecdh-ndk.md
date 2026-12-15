@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-ag
 title: 使用ECDH进行密钥协商(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥协商 > 使用ECDH进行密钥协商(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:273d3d860e36d617ec80478601649d12c35d4570bb5b8f60c83ed4d4210340ea
+scraped_at: 2026-12-15T22:57:22+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:6e964f453fa10533f0670b60c4e2697587b090d787bf90b10b49a6529ef7a131
 ---
+
+从API版本20开始，支持使用ECDH进行密钥协商。
 
 对应的算法规格请查看[密钥协商算法规格：ECDH](crypto-key-agreement-overview.md#ecdh)。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-smooth-fo
 title: 转场操作流畅
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 附录 > 体检规则 > 转场操作流畅
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:49+08:00
+scraped_at: 2026-12-15T22:58:48+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:7be32523d34bccbf65f2252ebf43f9535db4c256fe45f0a597c39a8bb55bbc9f
+content_hash: sha256:6b6c7cdce35c92399988b85c26ff83bf0ad23cb06b63e10320ba44924f6f8879
 ---
 
 ## 规则详情
@@ -29,20 +29,20 @@ content_hash: sha256:7be32523d34bccbf65f2252ebf43f9535db4c256fe45f0a597c39a8bb55
 
   H:APP\_TABS\_FLING
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/nnOPCzudTdu0tsdKJxyutw/zh-cn_image_0000002792863232.png?HW-CC-KV=V1&HW-CC-Date=20261210T084749Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD34A8566EC5D30D296F38863044A8CAFD87AEC50987B5FD479762561689033D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/hJL7EJ5UTwitJ-r0N-rfmQ/zh-cn_image_0000002792863232.png?HW-CC-KV=V1&HW-CC-Date=20261215T145848Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F72D876F479915D9B770DF82790BC12EE8884421179D3564F46C93BD4CDFF92)
 
 * 总时长(s)：【最后一个“H:Waiting for Present Fence xxxx” 时间（如图标记2）】 - 【第一个“H:Waiting for Present Fence xxxx” 时间（如图标记1）】。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Nc9HEDV3TY2tejinYsX4RA/zh-cn_image_0000002793023198.png?HW-CC-KV=V1&HW-CC-Date=20261210T084749Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E329CBDC52540F12187CC6D0659BB925E35485FE15FDE05A0E6301F5F0DB204)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/1Zacv7oiQLG164WV0KHv-Q/zh-cn_image_0000002793023198.png?HW-CC-KV=V1&HW-CC-Date=20261215T145848Z&HW-CC-Expire=31536000000&HW-CC-Sign=20C16DB22D81C8FFD12D2C96CC2ECDA2D8DD6A8981B92C2E30DE2D4FF3D94BF0)
 
 * 每帧时长(ms)：1000ms / 刷新率。
 * 刷新率：在泳道范围内查找关键词H:RSHardwareThread::CommitAndReleaseLayers rate，如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/SMeNkRT4TTG-103KIcsD4Q/zh-cn_image_0000002821823143.png?HW-CC-KV=V1&HW-CC-Date=20261210T084749Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78CC1EB152226D7A49BE2E6AE414678758C65BDEB181C8C43DE54C977852638)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/krIqCG4PQGuoutmG52Q3RQ/zh-cn_image_0000002821823143.png?HW-CC-KV=V1&HW-CC-Date=20261215T145848Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECA5415F696992065C1C6EFCB8F9220CAA553CE49396E113B74BA3D29F8596A7)
 
 * 每帧渲染实际耗时(ms)：【下一个H:Waiting for Present Fence xxxx的起始时间】 - 【当前H:Waiting for Present Fence xxxx的起始时间】如下图 【标记2 - 标记1】。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/y237CZFISRSO4FJKjUbN7g/zh-cn_image_0000002821823147.png?HW-CC-KV=V1&HW-CC-Date=20261210T084749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C735DFD1DF257559A7F6BA7DC55B5213E7627080F7268A6C3A6DF0CE58CF8EAE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/2M-PoGvKRpyWK69-Vx6jDA/zh-cn_image_0000002821823147.png?HW-CC-KV=V1&HW-CC-Date=20261215T145848Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A809F438FCDE955650DC435C1748A4CACD3B990999993881745816AA6AB6F7)
 
 * 每帧丢帧时间(ms)：max（【每帧渲染实际耗时(ms)】- 【每帧时长(ms)】 \* 1.5, 0）；即每帧耗时大于标准耗时1.5倍时则判定为丢帧。
 

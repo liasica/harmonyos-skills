@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Progress
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > Progress
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:40+08:00
+scraped_at: 2026-12-15T23:00:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:dbc64431c1d5fcd2cef0e293f39a8e54a75274b2b5ab819ee57799f5ac5fa59e
+content_hash: sha256:64bdba6ee35a0579eed9fa4619d650645578ad33d08734bbde7720f3708715c7
 ---
 
 进度条组件，用于显示内容加载或操作处理等进度。支持线性、环形、圆形、胶囊等多种样式，可自定义颜色、渐变效果和动效，适用于文件下载、数据加载、任务处理等需要展示进度状态的场景。通过丰富的样式与动效配置，可快速实现进度可视化，提升用户体验。
@@ -439,7 +439,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/R2pnoY2ERzaD26dUMQYCxg/zh-cn_image_0000002801149304.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=87C7FF1F0D1EE24FCB6164C272CF4819A90CCF8BE1CF23464235B569ADD2C224)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/CUNW2zjsTUO7V32MTVkvgw/zh-cn_image_0000002806147512.png?HW-CC-KV=V1&HW-CC-Date=20261215T150009Z&HW-CC-Expire=31536000000&HW-CC-Sign=60269857AD309BF8555D9618C8DD8618BA2BF000CC02208B285796C9A06A2A25)
 
 ### 示例2（设置环形进度条属性）
 
@@ -469,7 +469,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/-VkEzcluQCSwzFM50oqajA/zh-cn_image_0000002829709157.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=63B4AA1DCFA0D5545851C239609AEF6CF41D439DF532F246381BD68F65C30378)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/C0WmSuPZQpyhyVCHbtm3Xg/zh-cn_image_0000002834387269.png?HW-CC-KV=V1&HW-CC-Date=20261215T150009Z&HW-CC-Expire=31536000000&HW-CC-Sign=44EE5ABE00AA59FB19DC29516395CE34B3F5348B94B56804CBEE8E34D7EB0A16)
 
 ### 示例3（设置环形进度条动画）
 
@@ -496,7 +496,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/JG8c6-40TgO3bZVca_dUxA/zh-cn_image_0000002829749103.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A0776EC5DB6ECF16094F3150107F4D229A1AA935051FE145E8CB3EC7611521)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/5bMNfRa-TYGoSd6r8nm0lA/zh-cn_image_0000002805987580.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150009Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBFBFABB7BA1B51DAADCD71E96DE4F333D1558A57EC83593801DD77420294AB5)
 
 ### 示例4（设置胶囊形进度条属性）
 
@@ -526,7 +526,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/C2eWvD07TmyVq4TD1bykFw/zh-cn_image_0000002801309250.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=919308EE388641592D28E02F5C49D2A8C47E6E83A220F999E8060AFB1D205CA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/p9uXvYsuRV6RchiXHnmhZA/zh-cn_image_0000002834467269.png?HW-CC-KV=V1&HW-CC-Date=20261215T150009Z&HW-CC-Expire=31536000000&HW-CC-Sign=01BB7CDE5F7202C06823CC353A3753C42DEAD8C4D2D6886BA60E625FF31F11AE)
 
 ### 示例5（设置进度平滑动效）
 
@@ -568,7 +568,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/DGWONBR8SAyk8surLvWDaQ/zh-cn_image_0000002801149306.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=12FB97ED2E526B780B1C5EFE516696E0AFEC996234769652E98240D39DBBE144)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/P9GxM43gSxiqtLVVdXfMzg/zh-cn_image_0000002806147514.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150009Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DBB5758CBA943E788FCFFD679520A3FFB4A1BC7AECB6CFF9072EC10335DE7DF)
 
 ### 示例6（设置定制内容区）
 
@@ -648,7 +648,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/5vsAiOyUQE2hbyJbYKNmsg/zh-cn_image_0000002829709159.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7F0DA097691115E7604688B818013F6DDCD598AA9621956BF36B0917373B22E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/MlPFtwLlSAWhOI-unm2Jag/zh-cn_image_0000002834387271.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150009Z&HW-CC-Expire=31536000000&HW-CC-Sign=F61B5FFCB968EA9893AA8767E1055327F15803CD980A4A3C139DE19971AD55C4)
 
 ### 示例7（设置隐私隐藏）
 
@@ -685,7 +685,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/4y3-lzgnQESWMKbvSajNtw/zh-cn_image_0000002829749105.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F0FB66F4BE4B727B2EE8DF6BC2BBA016EF0D4E275742716905B711394CBD41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Ba7tRYf0RJexCVNa86xhZw/zh-cn_image_0000002805987582.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150009Z&HW-CC-Expire=31536000000&HW-CC-Sign=29B64DE77F9C04240C034F0F7521C1A111AC174B9D4C62AEC739331D9E824C1D)
 
 ### 示例8（设置Capsule进度条圆角半径）
 
@@ -722,7 +722,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/xr603ghnQPytlwhEfMYsuw/zh-cn_image_0000002801309252.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=E192C5E11663FB9955925A9FC3640417714872A3DE00512B81356E79F61372EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/7Ke-YsmORl-uABMtA__x3g/zh-cn_image_0000002834467271.png?HW-CC-KV=V1&HW-CC-Date=20261215T150009Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB7AE278C54D1D60D8F77821DD0CF94F9B9A70208F76419C60C47FB048C58D00)
 
 ### 示例9（设置线性进度条和胶囊进度条属性）
 
@@ -754,4 +754,4 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/sG1oQ8usQpOKHl1kMIehAQ/zh-cn_image_0000002801149308.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=639B10B3D66D953DC237951D42B9D5F7F6242D6129A927155240C253296CE804)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/vWkNlg_iSfq-wsv4eJmLqw/zh-cn_image_0000002806147516.png?HW-CC-KV=V1&HW-CC-Date=20261215T150009Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB9720CA23C3EEC426E35DCD3641234A1038188BF4DA86262F5A3725D870198B)

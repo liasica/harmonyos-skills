@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/build-with-nd
 title: 使用DevEco Studio模板构建NDK工程
 breadcrumb: 指南 > NDK开发 > 构建NDK工程 > 使用DevEco Studio模板构建NDK工程
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:02+08:00
-doc_updated_at: 2026-10-16
-content_hash: sha256:537ba0b8a187914b162239a8a29a01eeb7b07876e0b6f426cbf9dcfc280411c1
+scraped_at: 2026-12-15T22:58:30+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:d13eaf2cd6c53de150538da6f81187c81fa64aaffe25abf0f059a1cbb60f15d3
 ---
 
 NDK通过CMake和Ninja编译应用的C/C++代码，编译过程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/D62zCbUPSUunQcYD4KfZLQ/zh-cn_image_0000002829708481.png?HW-CC-KV=V1&HW-CC-Date=20261209T043902Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4CFC079FC28A8CF72604C4F0C5440DF900D60862CF7AC831C807DD41CC64BC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/K5wnp6PaQfy4GrEhfqvaxg/zh-cn_image_0000002834386589.png?HW-CC-KV=V1&HW-CC-Date=20261215T145830Z&HW-CC-Expire=31536000000&HW-CC-Sign=54C988B11E9F7411227BC3C2B7C9DF862285904C8CAD58FBF53B01E36D596F67)
 
 核心编译过程如下：
 
@@ -38,12 +38,12 @@ include_directories(${NATIVERENDER_ROOT_PATH}
 # 声明一个产物libentry.so，SHARED表示产物为动态库，hello.cpp为产物的源代码
 add_library(entry SHARED hello.cpp)
 
-# 声明产物entry链接时需要的三方库libace_napi.z.so
-# 这里直接写三方库的名称是因为它是在ndk中，已在链接寻址路径中，无需额外声明
+# 声明产物entry链接时需要的系统库libace_napi.z.so
+# 这里直接写系统库的名称是因为它是在ndk中，已在链接寻址路径中，无需额外声明
 target_link_libraries(entry PUBLIC libace_napi.z.so)
 ```
 
-默认的CMakeLists.txt脚本中添加了编译所需的源代码、头文件以及三方库，开发者可根据实际工程添加自定义编译参数、函数声明、简单的逻辑控制等。
+默认的CMakeLists.txt脚本中添加了编译所需的源代码、头文件以及系统库，开发者可根据实际工程添加自定义编译参数、函数声明、简单的逻辑控制等。
 
 ## externalNativeOptions
 

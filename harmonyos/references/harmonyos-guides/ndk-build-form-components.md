@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-build-for
 title: 构建表单组件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > 构建表单组件
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:17+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fd1b6cc032580ed4aa913dfc80daa2f73dae89f96c00dbbdba18d34298304526
+scraped_at: 2026-12-15T22:57:07+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:053813b4ced9f6d79e54aeef31b988672aa4cf8e2c2eef1a01053a46d7918988
 ---
 
 ArkUI NDK提供了多种表单组件，包括[按钮（Button）](arkts-common-components-button.md)、滑动条[Slider](../harmonyos-references/ts-basic-components-slider.md)、[切换按钮（Toggle）](arkts-common-components-switch.md)、多选框[Checkbox](../harmonyos-references/ts-basic-components-checkbox.md)、多选框群组[CheckboxGroup](../harmonyos-references/ts-basic-components-checkboxgroup.md)和[单选框（Radio）](arkts-common-components-radio-button.md)。这些组件是用户交互的基础元素，可以用于构建丰富的表单界面。
 
 表单组件的相关接口定义在[native\_node.h](../harmonyos-references/capi-native-node-h.md)中。
 
-本文提供表单组件NDK开发指导，查询之前需要先接入ArkTS页面，具体请参考[接入ArkTS页面](ndk-access-the-arkts-page.md)。
+本文提供表单组件NDK开发指导，开发之前需要先接入ArkTS页面，具体请参考[接入ArkTS页面](ndk-access-the-arkts-page.md)。
 
 ## Button按钮组件
 
@@ -106,10 +106,7 @@ std::shared_ptr<NativeModule::ArkUIBaseNode> CreateSliderExample()
 
 ### 设置Slider样式
 
-Slider支持两种样式，通过[ARKUI\_SliderStyle](../harmonyos-references/capi-slider-h.md#arkui_sliderstyle)枚举定义：
-
-* ARKUI\_SLIDER\_STYLE\_OUT\_SET：滑块在滑动条外（默认值）。
-* ARKUI\_SLIDER\_STYLE\_IN\_SET：滑块在滑动条内。
+Slider支持多种样式，通过[ArkUI\_SliderStyle](../harmonyos-references/capi-slider-h.md#arkui_sliderstyle)枚举定义。
 
 如下示例代码创建了ARKUI\_SLIDER\_STYLE\_IN\_SET样式的Slider组件并设置了滑块和滑轨颜色。
 

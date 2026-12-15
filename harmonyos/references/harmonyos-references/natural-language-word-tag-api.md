@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/natural-l
 title: wordTag（词性）
 breadcrumb: API参考 > AI > Natural Language Kit（自然语言理解服务） > ArkTS API > wordTag（词性）
 category: harmonyos-references
-scraped_at: 2026-09-02T15:20:56+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:7e722aab89260f48a22553ff1b9eba0a4c4e4c23a7c48c7d437339caac66c81d
+scraped_at: 2026-12-15T23:03:55+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:673d028f19f63fbd9833a1b66e02726e18b5b66cb45da5ef4ffad1f2c57b5934
 ---
 
 下表为词性参考表。
@@ -99,7 +99,7 @@ content_hash: sha256:7e722aab89260f48a22553ff1b9eba0a4c4e4c23a7c48c7d437339caac6
 | xw | 未知的非中、韩、日字符 |
 | w | 标点符号 |
 | wkz | 左括号，全角：（ 〔 ［ ｛ 《 【 〖 〈 半角：( [ { < |
-| wky | 右括号，全角：） 〕 ］ ｝ 》 】 〗 〉 半角： ) ] { > |
+| wky | 右括号，全角：） 〕 ］ ｝ 》 】 〗 〉 半角： ) ] } > |
 | wyz | 左引号，全角：“ ‘ 『 |
 | wyy | 右引号，全角：” ’ 』 |
 | wj | 句号，全角：。 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture
 title: 单一手势
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 添加手势响应 > 单一手势
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:33+08:00
+scraped_at: 2026-12-15T22:57:04+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6ddcb37bcd87d7079e54b4d1d01f5f298c8b401fafcb095e75a8a11ab15bc94a
+content_hash: sha256:c50a9726cb920f4fce66982e759a4bae4f629201b26babd110d1d9163099e9ad
 ---
 
 ## 点击事件（onClick）
@@ -117,7 +117,7 @@ export struct Tap {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/PbQyWUywTCq19YmxzG6R6g/zh-cn_image_0000002801146938.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=7568D0D09B1A909E6F58072A8977FED35FB4B5668216B026F26263545FD7FAD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/_yUDFlKzQcuVm-lRoh_cfw/zh-cn_image_0000002834464901.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=D509CD5115A324FB66AC10233FEB42C24A0AD85397246686BDB3EE1FDB795709)
 
 ## 长按手势（LongPressGesture）
 
@@ -172,7 +172,7 @@ export struct LongPress {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/ihnumr8ZSlKM-JcO5gYHTA/zh-cn_image_0000002829706793.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=71BE3D85D9A5334092D9050EBF2737D64534E4F0358734C56E9A8C786794A9A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/hkK8klH2SsaiyxqFcEVClA/zh-cn_image_0000002806145152.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ED2FDBC8C8251D2CC021E2AF9F746EAFB224C84FF375BEE93C74B96B4CF652D)
 
 ## 滑动手势（PanGesture）
 
@@ -273,7 +273,7 @@ export struct VolumeControlDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uqahST_2SR-w6t137HZS-A/zh-cn_image_0000002829746737.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF78F22462FCE5E46F1A12615784C38D25BDD88B83DDBB588086855CAFDC3C71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YHNDpxhNSRyBfUHcO0xIMA/zh-cn_image_0000002834384909.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4464868435FD94CBC1057898DE505075229793BE264F0A0E381804902B3246C9)
 
 **说明** 
 
@@ -345,7 +345,7 @@ export struct Pinch {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/DLxH2JEtQqeTBiMt10SzNw/zh-cn_image_0000002801306884.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=1538B03C51ED144869704346B1A0A48A462E89805546A475652CEB2421BB124C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/LXTgbofORoaxel1xw8SoCg/zh-cn_image_0000002805985216.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA62AE0EC081AE0EC546A6540B73743054854FE11DA503691F8378F7D8FED2E0)
 
 ## 旋转手势（RotationGesture）
 
@@ -410,7 +410,7 @@ export struct Rotation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/EpNhjgAITEGkJAKvEUy17Q/zh-cn_image_0000002801146940.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFA06B4AB043458EE29C9893E7EDEF0D0EC4CDCA1C1625DB4A71FADA9E002E22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/oMZGBYaIRoiTkp1WJLUQ8Q/zh-cn_image_0000002834464903.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B93C4B5085862D553C5A8D18DBFB19B69DAE2B0CD7E97C8231C4FB20EA69869)
 
 ## 快滑手势（SwipeGesture）
 
@@ -467,7 +467,7 @@ export struct Swipe {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/oLbJMaV0ShmvKoko8LEMVw/zh-cn_image_0000002829706795.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA1262E8C4B344E0CB552E6448941EAE517D7108DD3723AD8A0B9E78B25036B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/oqWaMRQbQ5aotzPuNZ2zoQ/zh-cn_image_0000002806145154.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=15C95692B57A60881B0D7EF76462E8D8E96142690B3BA03F3906E16B589F37D6)
 
 **说明** 
 

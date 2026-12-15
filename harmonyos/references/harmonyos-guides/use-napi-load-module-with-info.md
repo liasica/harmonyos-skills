@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-load
 title: 使用Node-API接口进行模块加载
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API典型使用场景 > 使用Node-API接口进行模块加载
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:04+08:00
+scraped_at: 2026-12-15T22:58:32+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:34d8ac4c2f2791f51709b1e5dac170ced761bf7c00c7113f020a52a751a3c39a
+content_hash: sha256:9599125f9b03fb7e617d4aaf83a8850582a4f8bd5de6150b17f08245dc627d54
 ---
 
 Node-API中的napi\_load\_module\_with\_info接口的功能是进行模块的加载，当模块加载出来之后，可以使用函数napi\_get\_property获取模块导出的变量，也可以使用napi\_get\_named\_property获取模块导出的函数，该函数可以在[新创建的ArkTS基础运行时环境](use-napi-ark-runtime.md)中使用，即napi\_create\_ark\_runtime接口创建的运行时环境。
@@ -50,7 +50,7 @@ napi_status napi_load_module_with_info(napi_env env, const char* path, const cha
 
 1. 在模块加载过程中，若出现包内未找到对应文件或build-profile.json5配置错误等问题，返回错误码napi\_generic\_failure，并打印报错日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/0OCNyRDDSEyVvrU1xlzWSQ/zh-cn_image_0000002801148648.png?HW-CC-KV=V1&HW-CC-Date=20261209T043904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D04F7DDDC7B430C279A57C08C4D405C132149E01B0A2F97FE99FE34B089A67)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/j2tdeo6YQhaAY1WIY8Jbeg/zh-cn_image_0000002806146850.png?HW-CC-KV=V1&HW-CC-Date=20261215T145832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEBFCFEFBFB46EDBD23CD3D9EA1BED58E65FF746033B8E342E96A7BEE9B5419F)
 2. 系统侧发生非预期行为导致加载模块无法正常执行，将抛出cppcrash。
 
 ## 使用示例

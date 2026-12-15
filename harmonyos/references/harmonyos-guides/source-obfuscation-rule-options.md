@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆配置选项
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆配置选项
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:da645558350f2c67138292e47151f05f07a4806c3c0b88634fe17f6d110fe759
+scraped_at: 2026-12-15T22:56:56+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f5b417737d4832aa07dbdbb6440dec1ed252df22baaf609946f3d8a21ff6adaf
 ---
 
 从API version 10开始，ArkGuard提供混淆配置选项来控制混淆效果。开发者可在[obfuscation-rules.txt](source-obfuscation-guide.md#混淆配置文件)文件中自定义这些选项。若开启混淆但未配置任何选项，则仅应用默认混淆效果，即混淆局部变量和参数名。
@@ -26,8 +26,8 @@ content_hash: sha256:da645558350f2c67138292e47151f05f07a4806c3c0b88634fe17f6d110
 | 名称缓存输出 | [-print-namecache](source-obfuscation-rule-options.md#section-print-namecache) | 10 |
 | 名称缓存复用 | [-apply-namecache](source-obfuscation-rule-options.md#section-apply-namecache) | 10 |
 | 输出未混淆名单 | [-print-kept-names](source-obfuscation-rule-options.md#section-print-kept-names) | 18 |
-| 缩减语言预置白名单 | [-extra-options strip-language-default](source-obfuscation-rule-options.md#section-extra-options-strip-language-default) | 18 |
-| 缩减系统预置白名单 | [-extra-options strip-system-api-args](source-obfuscation-rule-options.md#section-extra-options-strip-system-api-args) | 18 |
+| 缩减预置语言白名单 | [-extra-options strip-language-default](source-obfuscation-rule-options.md#section-extra-options-strip-language-default) | 18 |
+| 缩减预置系统白名单 | [-extra-options strip-system-api-args](source-obfuscation-rule-options.md#section-extra-options-strip-system-api-args) | 18 |
 | 不保留未参与编译模块名称 | [-extra-options strip-not-compiled-module-name](source-obfuscation-rule-options.md#section-extra-options-strip-not-compiled-module-name) | 22 |
 | 保留声明文件参数 | [-keep-parameter-names](source-obfuscation-rule-options.md#section-keep-parameter-names) | 18 |
 | 合并依赖模块选项 | [-enable-lib-obfuscation-options](source-obfuscation-rule-options.md#section-enable-lib-obfuscation-options) | 18 |
@@ -131,7 +131,7 @@ person["exampleAge"] = 22;
 
 ```typescript
 // 混淆后：
-// example.ts
+// ArkGuardAbility.ts
 let person = {"a": "abc"};
 person["b"] = 22;
 ```
@@ -408,7 +408,7 @@ function add(a: number, b: number) {
 
 一次全量编译流程中收集到的白名单分为以下七种：
 
-(1)'sdk'：表示系统api。
+(1)'sdk'：表示系统API。
 
 (2)'lang'：表示语言中的关键字。
 
@@ -437,7 +437,7 @@ function add(a: number, b: number) {
    }
    ```
 
-   enum白名单内容为['member1', 'member2']。这是由于历史版本的har模块的编译中间产物为js文件，在js文件中enum类型会转换为一个立即执行函数，而enum成员会被转化为一个字符串属性和一个字符串常量。因此，为了保证开启属性混淆的情况下功能正常，需要将enum成员名称收集为白名单。在编译新版字节码har模块时，此特性仍然被保留。
+   enum白名单内容为['member1', 'member2']。这是由于历史版本的HAR模块的编译中间产物为JS文件，在JS文件中enum类型会转换为一个立即执行函数，而enum成员会被转化为一个字符串属性和一个字符串常量。因此，为了保证开启属性混淆的情况下功能正常，需要将enum成员名称收集为白名单。在编译新版字节码HAR模块时，此特性仍然被保留。
 2. 在编译HAP/HSP/字节码HAR模块且开启属性混淆的情况下，当enum的成员被初始化时，'enum'白名单会收集初始化表达式中包含的变量名称。
 
    ```typescript
@@ -473,9 +473,9 @@ function add(a: number, b: number) {
 
 系统API白名单文件（systemApiCache.json）的ReservedLocalNames、ReservedPropertyNames和ReservedGlobalNames字段可以查看系统API白名单的具体内容。系统API白名单文件位于模块目录下build/default/cache/{...}/release/obfuscation路径中，记录了SDK中的接口与属性名称，与其重名的源码不会被混淆。
 
-开发者可通过以下方式确定系统白名单减少的具体范围：
+开发者可通过以下方式确定系统API白名单减少的具体范围：
 
-通过对比开启和关闭-extra-options strip-system-api-args选项时系统API白名单文件（systemApiCache.json）中ReservedLocalNames和ReservedPropertyNames字段的内容差异，该差异即为系统白名单的具体减少范围，ReservedGlobalNames字段的内容不会产生变化。
+通过对比开启和关闭-extra-options strip-system-api-args选项时系统API白名单文件（systemApiCache.json）中ReservedLocalNames和ReservedPropertyNames字段的内容差异，该差异即为系统API白名单的具体减少范围，ReservedGlobalNames字段的内容不会产生变化。
 
 ## -extra-options strip-not-compiled-module-name
 
@@ -485,7 +485,7 @@ function add(a: number, b: number) {
 
 从API version 22开始，支持此选项。
 
-开启该选项后，仅编译的模块及其直接和间接依赖的本地源码Har模块名称加入混淆白名单，其余模块名称不会被保留。
+开启该选项后，仅编译的模块及其直接和间接依赖的本地源码HAR模块名称加入混淆白名单，其余模块名称不会被保留。
 
 **使用-extra-options选项的方法如下**：
 
@@ -638,7 +638,7 @@ function add(a: number, b: number) {
      BLUE01
    }
 
-   // 保留枚举名指定的枚举成员名
+   // 保留枚举名和指定的枚举成员名
    enum Color02 {
      RED02,
      // @KeepSymbol
@@ -771,7 +771,7 @@ const stringPropertyObj = {
 
 1. 开启属性混淆时，如果配置了-keep-object-props选项，对于对象字面量中的属性名称，将不会被混淆。
 
-   混淆配置选项文件obfuscation-rules.txt如下：
+   混淆配置文件obfuscation-rules.txt如下：
 
    ```text
    -keep-object-props
@@ -781,7 +781,7 @@ const stringPropertyObj = {
    开启上述obfuscation-rules.txt配置文件的混淆选项后，示例代码中的属性名称propertyKey1、propertyKey2、propertyKey3将被收集到白名单中，不会被混淆。
 2. 开启属性混淆和字符串属性混淆时，如果配置了-keep-object-props选项，对于对象字面量中的属性名称和字符串属性名称，将不会被混淆。
 
-   混淆配置选项文件obfuscation-rules.txt如下：
+   混淆配置文件obfuscation-rules.txt如下：
 
    ```text
    -keep-object-props
@@ -807,7 +807,7 @@ interface TypeLiteralDemo {
   'typeLiteral5': string
 }
 
-// -keep-object-props不生效场景：Symbol.iterator、dynamic、Property均为复杂的计算属性，在开启属性混淆或者开启属性混淆和字符串属性混淆的前提下，开启-keep-object-props选项前后均不会被混淆。
+// -keep-object-props不生效场景：Symbol.iterator及"dynamic"+"Property"均为复杂的计算属性，在开启属性混淆或者开启属性混淆和字符串属性混淆的前提下，开启-keep-object-props选项前后均不会被混淆。
 const complexComputedPropertyObj = {
   [Symbol.iterator]: 'value',
   ["dynamic" + "Property"]: 'value'

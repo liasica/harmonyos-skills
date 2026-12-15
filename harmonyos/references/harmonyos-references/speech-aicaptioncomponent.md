@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/speech-ai
 title: AICaptionComponent（AI字幕组件）
 breadcrumb: API参考 > AI > Speech Kit（场景化语音服务） > ArkTS组件 > AICaptionComponent（AI字幕组件）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:21+08:00
+scraped_at: 2026-12-15T23:03:57+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c7e45cd3183b1dbc49966982dd63f512326f6330e2473b0aba02e68d7d94f400
+content_hash: sha256:c50933888dc60d1bbaf9560298d38b4d5856dd499941a6d990059212c5a8db47
 ---
 
 AI字幕控件使用AI能力将语音实时转化成文本并翻译，提供原文、译文的展示。适用于一些音乐类、视频类等音视频内容App，帮助用户在一些无法直接浏览音频内容或者对音频源语言不熟悉的场景下，通过字幕来高效获取信息。
@@ -91,7 +91,7 @@ struct Index {
 
 组件如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/CIyO7g5tQnig_IWi12vyng/zh-cn_image_0000002801150398.png?HW-CC-KV=V1&HW-CC-Date=20261209T044420Z&HW-CC-Expire=31536000000&HW-CC-Sign=781B6461EF308F489731B40DC47A4F27FB9E1EE69C4DEF80296F768FBC725CC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/KYVcHETYT8ml93qipKeIAQ/zh-cn_image_0000002806148548.png?HW-CC-KV=V1&HW-CC-Date=20261215T150356Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8765A506C6C10FD2C9517C9E44FA4D4440FD51826151E72B22CC84A6D848AD7)
 
 ## AICaptionController
 

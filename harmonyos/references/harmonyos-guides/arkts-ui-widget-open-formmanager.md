@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: 在应用内将ArkTS卡片添加到桌面
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > 在应用内将ArkTS卡片添加到桌面
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:45+08:00
+scraped_at: 2026-12-15T22:57:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8ddfad49b7580056bac6ef6587755d96ba0716355fc05d4878c004d86d8e1e22
+content_hash: sha256:0a400abeb17b7d5befb0edb93b52953a7220ef66aecd4bbfcca4c28f05966095
 ---
 
 从API version 18开始，Form Kit提供在应用内将ArkTS卡片添加到桌面的能力，以方便用户后续便捷查看信息或快速进入应用。
@@ -78,4 +78,4 @@ content_hash: sha256:8ddfad49b7580056bac6ef6587755d96ba0716355fc05d4878c004d86d8
    ```
 3. 用户可在卡片管理页面，点击“添加至桌面”或者“添加至负一屏”，此时在桌面或者负一屏即可看到新添加的卡片。结果示例如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pjq6HsZmQtmGMiS4YOqq6A/zh-cn_image_0000002829707205.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=5451B9E3DF52684B0776A58983507640D497CD473A7696D6EC30BDA7C5900DAB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Dy2L9V8qQpitoveWd9_S8Q/zh-cn_image_0000002806145560.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0DE1F13D4FC06E99C6D49B0A121CE98FDE6894DAD9DFAE3FA26B19607D27BE7)

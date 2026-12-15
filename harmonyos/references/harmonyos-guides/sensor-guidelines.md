@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/sensor-guidel
 title: 传感器开发指导(ArkTS)
 breadcrumb: 指南 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > 传感器 > 传感器开发指导(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:09+08:00
+scraped_at: 2026-12-15T22:57:38+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6aed23269e0350c01ce7a54954ebacb00396e962147fefd340a2b615e5af4d23
+content_hash: sha256:93df696a702c576c144da8fb864fb240e5b59b8e2a345db4571eb9929fdfcaf9
 ---
 
 ## 场景介绍
@@ -32,7 +32,7 @@ content_hash: sha256:6aed23269e0350c01ce7a54954ebacb00396e962147fefd340a2b615e5a
 
 1. 新建一个工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/1BIlLIIATd-SktDrxfHATg/zh-cn_image_0000002801147608.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE3777868BD835B215ADE92F3B565C3F6762E201A18BD90333B5F2864567482)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/PagpffGPTUeGLshyj--Cnw/zh-cn_image_0000002806145820.png?HW-CC-KV=V1&HW-CC-Date=20261215T145737Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F562B8274CDE6E2CB053EB2E0A955A0D9EE08BBC5058BF14C96F3A0282DAFF5)
 2. 配置加速度传感器权限，具体配置方式请参考[声明权限](declare-permissions.md)。
 
    ```json5
@@ -75,7 +75,7 @@ content_hash: sha256:6aed23269e0350c01ce7a54954ebacb00396e962147fefd340a2b615e5a
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/XMEOTkLqR3qimibQCYjCoA/zh-cn_image_0000002829707469.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD3E2A4157365F68B536B4302B84910FACF2EACFE7623833C4A3D15DB475EBA4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/OcE0M8xuQxCPZkdiDUnlLA/zh-cn_image_0000002834385577.png?HW-CC-KV=V1&HW-CC-Date=20261215T145737Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAEF3CE9CFE6D2739DD6A8BEAF90BB34CC27D2DE8645F9FB7014CC14568B2C73)
 
    该传感器支持的最小采样周期为5000000纳秒，最大采样周期是200000000纳秒。不同传感器支持的采样周期范围也不同，interval应该设置在传感器支持范围内，大于最大值时以最大值上报数据，小于最小值时以最小值上报数据。设置数值越小数据上报越频繁，其功耗越大。
 
@@ -140,7 +140,7 @@ content_hash: sha256:6aed23269e0350c01ce7a54954ebacb00396e962147fefd340a2b615e5a
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/oFOEhYlOQmuOMv2Vcwcltw/zh-cn_image_0000002829747409.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DC9C014CB4F20E1CBA3312974C259037123FB0D7D797BB6E5222DF1935235D9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/O5XIq0SqTxKlepsysHNjtQ/zh-cn_image_0000002805985888.png?HW-CC-KV=V1&HW-CC-Date=20261215T145737Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD1842483701C5CB14A830225A318BEC65CC672F97D72570E9AF8B3BDB4E0331)
 
    通过once()接口，实现对传感器的一次监听。
 
@@ -156,7 +156,7 @@ content_hash: sha256:6aed23269e0350c01ce7a54954ebacb00396e962147fefd340a2b615e5a
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/WKuigNtrQ36lon0SPdejYg/zh-cn_image_0000002801307558.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=F20F10A73A782D83A4EEBAAED7A2F2D71835FBABFE08A3FACC14B7692091A2FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/rI3W8hbnS3K5Wl6GswVNlg/zh-cn_image_0000002834465571.png?HW-CC-KV=V1&HW-CC-Date=20261215T145737Z&HW-CC-Expire=31536000000&HW-CC-Sign=30182D20893C23E356259BB7B40375B5E61A4509E84321576BBDDE392E5D6CBB)
 7. 取消持续监听。
 
    取消持续监听，此场景下未订阅而取消监听为异常行为，需处理异常。

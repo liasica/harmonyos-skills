@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-embedde
 title: 同应用进程嵌入式组件 (EmbeddedComponent)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > UI系统场景化能力 > 嵌入式组件 > 同应用进程嵌入式组件 (EmbeddedComponent)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:36+08:00
+scraped_at: 2026-12-15T22:57:06+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:763f7eaeb16e7a6700a9d81be37d7fb4b71d3efcae10d87e72a0f25b8ee8c9fd
+content_hash: sha256:358d78683898f966ee88be76291b17943ef56ea6e2d73143537bd5c6851f1a42
 ---
 
 EmbeddedComponent组件允许当前页面嵌入同一应用内其他EmbeddedUIExtensionAbility提供的UI内容，这些UI运行在独立进程中，提供更高的安全性和稳定性。
@@ -247,5 +247,5 @@ struct Extension {
 
 1. 在支持EmbeddedUIExtensionAbility的设备上启动应用；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/4BWHz0PxQ82CgN2ZXo-Y0A/zh-cn_image_0000002801307018.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD50F76C145DBBABEAE20CC9153A5D96B05EDF73BCCBB777698253E3F6FE2F3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/323vy8n8SOik5rJ2E6MdLg/zh-cn_image_0000002805985350.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145706Z&HW-CC-Expire=31536000000&HW-CC-Sign=E61EB7C50CF3ACDC140049A5A4F939BD6F6C5582965CADBC181CBAE2B2DA1D76)
 2. 点击terminateSelfWithResult按钮，提供方内容消失，页面显示onTerminated信息。

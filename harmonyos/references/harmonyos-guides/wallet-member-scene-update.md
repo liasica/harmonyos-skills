@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-member
 title: 更新会员卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 会员卡 > 开发场景 > 更新会员卡
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:55+08:00
+scraped_at: 2026-12-15T22:58:23+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:bbd25a3a86114d244fc2adcef03276ca44b88b9f24d93fe2b1551fea8dd913db
+content_hash: sha256:292f2dc9c77e6f302acaadee245fb17098cccdedfaf5184f9c5a882cb5272d85
 ---
 
 当会员卡信息发生变更时，如会员信息修改、权益发生变更等，更新钱包中的会员卡数据。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/VfePlg0ZQo6ionmF2g0sZQ/zh-cn_image_0000002829708337.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E62318078F0843989B39575A7B2636192FF4E96B6A027B208B62C821D85DC9FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/rCo9ZeCVSaaO6BU5MhqDxQ/zh-cn_image_0000002834386443.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=B69792840DED6E68E9E5E58159AC1E5CC89E9F94A3270DE1C586A1B22328B2FF)
 
 ## 服务端开发
 

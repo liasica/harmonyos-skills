@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/sensor-overvi
 title: 传感器开发概述
 breadcrumb: 指南 > 系统 > 硬件 > Sensor Service Kit（传感器服务） > 传感器 > 传感器开发概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:08+08:00
+scraped_at: 2026-12-15T22:57:38+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:1d021881a76a2c78b756d07a87e7f1001af50b80d12c87a033c0e981abcd9d7e
+content_hash: sha256:0947747d565a4eadf5b187d64e28631f0abf2baec433daedfe9342cdd7b3c1d8
 ---
 
 ## 传感器类型
@@ -56,7 +56,7 @@ Z轴：垂直于屏幕，从屏幕向外指向用户的方向。
 
 **图1** 传感器
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/lwzFFLZzTxaQr_7NBl1zKQ/zh-cn_image_0000002801307556.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=835338E68F47CD116A768CDDF5D41E8D8FF2E39C5075C80BC5101384BD4E1975)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/rZUwDBOLS3i6JIuc8AZy8A/zh-cn_image_0000002834465569.png?HW-CC-KV=V1&HW-CC-Date=20261215T145737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A62EC6FC146AC45675F7BBE4146D3F2F9F6C1565C3DB2301DE3648A3D57372F2)
 
 * Sensor API：提供传感器的基础API，主要包含查询传感器列表，订阅/取消传感器的数据、执行控制命令等，简化应用开发。
 * Sensor Framework：主要实现传感器的订阅管理，数据通道的创建、销毁、订阅与取消订阅，实现与SensorService的通信。

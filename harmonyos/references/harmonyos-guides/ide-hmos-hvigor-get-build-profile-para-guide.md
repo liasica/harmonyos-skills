@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 能力说明
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 定制构建 > 获取自定义编译参数 > 能力说明
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:48:06+08:00
+scraped_at: 2026-12-15T22:59:05+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:7faa4193447592657b515cad4e2cbf0e582460baa3f81b9755a8149336edf6cf
+content_hash: sha256:1729f19de473f5de757901caf83cdbabaa3aade7783dbef5ca9e1153d1e16701
 ---
 
 在编译构建时，Hvigor会生成BuildProfile类，开发者可以通过该类在运行时获取编译构建参数，也可以在build-profile.json5中通过buildProfileFields增加自定义字段，从而在运行时获取自定义的参数。
@@ -32,7 +32,7 @@ buildProfileFields的优先级：模块级target > 模块级buildOptionSet > 模
 
 执行完上述操作后，将在“${moduleName} / build / ${productName} / generated / profile / ${targetName} ”目录下生成BuildProfile.ets文件。示例如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fQMH6VMOQx2sCFkOHR4jSQ/zh-cn_image_0000002798591376.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BA0D0FD0B1FBC92FEF0C0514328B2BB285663F20569B56420B2518F083151E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1cptcz0tQYetB9KNGlSH_w/zh-cn_image_0000002798591376.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFCE8E0DD46A45DCA322A4C5D0EDD459EDA711C3C5BF8FDBAC33FC639EC78D4F)
 
 ### 在代码中获取构建参数
 
@@ -157,7 +157,7 @@ import BuildProfile from '${packageName}/BuildProfile';
 
 执行完上述操作后，将在模块根目录下生成BuildProfile.ets文件（该文件可放置在.gitignore文件中进行忽略）。示例如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kinr3pndSkGtb0eI1aIuPw/zh-cn_image_0000002827191217.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CE97348A34ACC336D1CBA0C9F0C68666A1FF677134D4704DB428D0095877332)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/YZHhLu_CTOWetbeMTKYTMw/zh-cn_image_0000002827191217.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F46764B0C0327673ED1074C71C1B43E2A6F3D79830B0CC14192EDE849280744)
 
 ### 在代码中获取构建参数
 
@@ -173,7 +173,7 @@ import BuildProfile from './BuildProfile';
 const HAR_VERSION: string = BuildProfile.HAR_VERSION;
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/1XnpsP73RAqO4OoAEQ9VwQ/zh-cn_image_0000002827031269.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=C69D2AC5EFA46C65708136C463C63976FEBFA3AE2515AB5CBF791571A299C18B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/1Q8EZqFNQVqLEvoxzLJv1w/zh-cn_image_0000002827031269.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=4351DEE0E183582B981D5F19FB4676139FD1C51304BB7E5722790556BA632854)
 
 ### 默认参数
 

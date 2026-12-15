@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-attribu
 title: 管理归因角色
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用归因服务 > 开发准备 > 管理归因角色
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:35+08:00
+scraped_at: 2026-12-15T22:58:04+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:3257f32217f02cd60490efc4c2d0c2858bd100542d7b0bc4369a041faf173182
+content_hash: sha256:b69155ec05a582a891def2bcb8941965567efec2fa21b8d81d01770d216dcaa7
 ---
 
 应用生态伙伴通过应用归因服务云端管理台注册归因角色及配置信息，包括：角色、名称、回传地址（用于接收归因结果回传的URL）、公钥。注册成功后平台生成归因角色ID。
@@ -51,7 +51,7 @@ content_hash: sha256:3257f32217f02cd60490efc4c2d0c2858bd100542d7b0bc4369a041faf1
 3. 点击“生态服务 > 应用服务 > 开发服务”下的“应用市场服务”卡片，进入应用归因云端管理台。
 4. 点击右上角“去注册”，进入“归因注册”信息填写页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/fkur18wqSbGYDd54V_sYOw/zh-cn_image_0000002829747809.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC510A6EC39806D00DD3A41DFF9D55CB8035E41378CA5F663C5A6B9685E0F2F9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/lAABpC1CT5SHksG4uOFzzQ/zh-cn_image_0000002805986286.png?HW-CC-KV=V1&HW-CC-Date=20261215T145803Z&HW-CC-Expire=31536000000&HW-CC-Sign=03357003F8A2D3867088F25530772D1821FC67CB891D70E7405BFAF7FCA19A0F)
 
    参数填写说明如下：
 
@@ -63,7 +63,7 @@ content_hash: sha256:3257f32217f02cd60490efc4c2d0c2858bd100542d7b0bc4369a041faf1
    | 回传地址 | 填写用于接收华为应用归因回传归因结果的URL，推荐使用HTTPS协议。 |
 5. 注册信息填写完毕后，点击“提交”，生成一条状态是“新建待审核”的注册信息，后台运营人员进行审核，审核生效后，完成注册。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hWWHTtxmR8ylI9AayL2mSQ/zh-cn_image_0000002801307956.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E967B44072870E2B1A283075E635902F420B70AFA673CC4A89A0956770EDFB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/UQ28ie8FQdS4SmI3S2a5Jg/zh-cn_image_0000002834465967.png?HW-CC-KV=V1&HW-CC-Date=20261215T145803Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D6340DFC6AC3BF181F2C5FF7F54C7D28498A48399B30F29924EA4A62817CD47)
 
    **说明** 
 
@@ -74,4 +74,4 @@ content_hash: sha256:3257f32217f02cd60490efc4c2d0c2858bd100542d7b0bc4369a041faf1
    状态为驳回，表示未完成注册。编辑该条注册信息，需要重新提交运营人员审核；删除该条注册信息，无需审核。
 6. 注册成功后，平台生成合作伙伴唯一标识（归因角色ID，用于归因过程中，标识相应的归因角色），在注册列表页展示已注册的信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/9vvSwZioRZqeYuxhlhjdPA/zh-cn_image_0000002801148014.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B64659F2642C01EC7AA288D81A2DE433D20EFB480438001768DC4832FA4905)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Pe7u2Rz-TEGVvK4w35ictA/zh-cn_image_0000002806146216.png?HW-CC-KV=V1&HW-CC-Date=20261215T145803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B24DD102E70A91A002D6A456982C5D6CB614164AB2DC5D4C4EB8855091222475)

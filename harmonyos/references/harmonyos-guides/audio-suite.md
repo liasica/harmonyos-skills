@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-suite
 title: 音频编创开发概述(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频编创 > 音频编创开发概述(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:17+08:00
+scraped_at: 2026-12-15T22:57:46+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:3c35c3e172422e425fe1b2479ddcfd932c47bc7a730563df6827f690da0ae004
+content_hash: sha256:0e1e0fb88821de8c44d8ada802da98ef6585aea22236f1a9b6ed1355d62040d3
 ---
 
 从API version 22开始，支持音频编创（[OHAudioSuite](../harmonyos-references/capi-ohaudiosuite.md)）功能。音频编创是一款提供专业级音频效果处理的开发接口，旨在帮助开发者高效构建各种音频创作应用。该套件提供高品质、低延迟、智能化的音频处理能力，集成了降噪、均衡器、人声分离等丰富音效功能。开发者可以根据具体的应用场景，轻松地将所需音频功能集成到应用中。
@@ -14,7 +14,7 @@ content_hash: sha256:3c35c3e172422e425fe1b2479ddcfd932c47bc7a730563df6827f690da0
 
 **图1**：音频编创实现原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/pkbneRu3SJei6MCC4SgGbg/zh-cn_image_0000002829747479.png?HW-CC-KV=V1&HW-CC-Date=20261209T043817Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EB0370D117B73D390E4C91CA299736A0BFA15614EA0F2E878EB44D9A41B0566)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/W1n-qDB3RHeOsy9Vxc1Ubg/zh-cn_image_0000002805985956.png?HW-CC-KV=V1&HW-CC-Date=20261215T145746Z&HW-CC-Expire=31536000000&HW-CC-Sign=391FEDAB992EE2B68A54CA44A28A949837C31BC0545CF781EFB16141BAC7A164)
 
 ## 引擎
 
@@ -54,7 +54,7 @@ content_hash: sha256:3c35c3e172422e425fe1b2479ddcfd932c47bc7a730563df6827f690da0
 
 **图2**：管线运行状态图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ZwSAXn7JQq-9NH5SkVM-kg/zh-cn_image_0000002801307628.png?HW-CC-KV=V1&HW-CC-Date=20261209T043817Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED8B5E5536325826E301C7948AB0689EA15E8A8932AA0D436961F924CCC2642E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/YD46qG9MQxmFSyZEw5O2pw/zh-cn_image_0000002834465639.png?HW-CC-KV=V1&HW-CC-Date=20261215T145746Z&HW-CC-Expire=31536000000&HW-CC-Sign=C02A5419E4C7541FFF03971D993925FCA21965AE87F77C02015CB3D7423B0409)
 
 状态的功能如下表所示。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-dialog-
 title: 弹出框蒙层控制
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 弹出框 (Dialog) > 弹出框蒙层控制
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:32+08:00
+scraped_at: 2026-12-15T22:57:03+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d7faf38c153c96d10570bb2cece342b0a73cbc79783ff10ef04362b4cfda8aba
+content_hash: sha256:aee4c99b8f67ba14e89f84142f5ab42515e51a4f0cf8cbc0e4d479b7ab2666c7
 ---
 
 开发者对弹出框的定制不仅限于弹出框里的内容，对弹出框蒙层的定制需求也逐渐增加。本文介绍ArkUI弹出框的蒙层控制，包括点击蒙层时是否消失、蒙层区域、蒙层颜色和蒙层动画等特性。
@@ -93,7 +93,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/6PGc5wAkSdq9FfZ6cqh16A/zh-cn_image_0000002829706729.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=2681C88531E67F28819DB27F201683A0A0F5CDC2F06DD2100007A56F19639C41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hqyUP11HRzqFGZpybmziSA/zh-cn_image_0000002806145088.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=7567281FBA2451348F010452B7D37105C46A7B6E4C909962B170ACE200B30B90)
 
 设置isModal为false，将默认的模态弹出框变为非模态弹出框。
 
@@ -124,7 +124,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/HvLGIdvFTlalybh1wMdYrw/zh-cn_image_0000002829746673.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=9778A467F1836BFD5DFCDFC842F1C580B121203DC710BAD2D5BE2ECD3A21F97E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/bAuxzTq5Ryubw1rwGelEbQ/zh-cn_image_0000002834384845.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F7AE2C7F8262E5983274FA9D04FE52C62BAF173197F91B6A9987C698E24155)
 
 ## 弹出框蒙层样式控制
 
@@ -165,7 +165,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/D-NLYAn7RsW90GmM_W86QQ/zh-cn_image_0000002801306820.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=630A21CD66C4A9B45336EF153D4391C0E73808D34101B03AA0B0B271DB1227B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/tR9UJloTQ7OBCjXZOwpN8Q/zh-cn_image_0000002805985152.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=79759F1CCC362ABB51847BBAEF92B06DDCC24B8ED84B1FF6F2D49DED3EA829FF)
 
 在levelMode为LevelMode.EMBEDDED下，展示不同immersiveMode对蒙层在导航栏和状态栏的延伸效果。
 
@@ -199,7 +199,7 @@ build() {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/RGtk3haVQcisd5kN0YKKfA/zh-cn_image_0000002801146876.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4E38BDC12EDF4D00213E31CB85762C4F9754E406B5B675B0C2D3999E7A6CE90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/KCahBSxWTlS0h-25qCD_mA/zh-cn_image_0000002834464839.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66A4065EC7498B3AAAD981B5EA561C64BBC2C62BF8A6E8D839EB297B4C7A476)
 
 ## 弹出框蒙层动画控制
 
@@ -234,7 +234,7 @@ build() {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/IlxQPrzNTI-Ir27dxJ38Dg/zh-cn_image_0000002829706731.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4626BF3522FA1664BD634DFE00A1E85EF239BEBCA7CA8BD5B2548EB672F368B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/P7yVsQoaRQW2209w821NvQ/zh-cn_image_0000002806145090.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9055A38C06E17DAD1029B3DCDCC7E846E0258D2B72425801C16895C77A80E1)
 
 设置maskTransition，实现弹出框中蒙层单独的动画定制能力。
 
@@ -253,7 +253,7 @@ Button('openCustomDialog maskTransition')
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/DQPPy4yVT4OnwebjD4dk9g/zh-cn_image_0000002829746675.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=00424655E55827FCAD8C697F25A29188CAADABC69740AE6B1F9D8A096086816B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LNgex5GnR1aLurJwFhtIHQ/zh-cn_image_0000002834384847.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB38C5F60A3E35864E34CE04747D945BE3E62C73DECBB6D61D481070AF593533)
 
 [CustomDialog](arkts-common-components-custom-dialog.md)虽然不支持transition接口，但与之对应的openAnimation和closeAnimation接口在动画的打开和关闭时可进行定制，示例代码如下：
 
@@ -316,7 +316,7 @@ export struct CustomDialogAnimation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/IYRn6_RHQiyNqNC5gysmOA/zh-cn_image_0000002801306822.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=134D3E6C30036F0121482B08772525CA01A8EB1D2F86561C25B7E5B9FCFD62B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/AB4oCa0cQK64THYdDgmdgw/zh-cn_image_0000002805985154.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=019479A533A277BE8CF1BD7C25C2999F93CD6FEDD83C30148ECFED0AC03DA4C1)
 
 ## 完整示例
 
@@ -438,4 +438,4 @@ export struct CustomDialogControl {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/qnCjaDYnQMW8J16EEF6VdA/zh-cn_image_0000002801146878.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=21B4A19A0D9848DA04D994D20BDB236EFBB29C5979A02317BC1E081C41A55A85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/4Wx79S2_Txip-vv_warU0g/zh-cn_image_0000002834464841.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=C580EB80C483C35599508C6B5617C88EF77D767960B07550F684F23CC2D134EE)

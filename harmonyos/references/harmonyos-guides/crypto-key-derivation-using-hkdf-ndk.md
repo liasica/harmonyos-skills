@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-de
 title: 使用HKDF进行密钥派生(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥派生 > 使用HKDF进行密钥派生(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b45247d2cbb79b6614ec9cac57a91f1239b414f32c524cb83089a3fb511f47d3
+scraped_at: 2026-12-15T22:57:22+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:369fca65c78b37d1a318daff41618a56a2c12fb6a3d45c79daf9d1896e95e223
 ---
+
+从API版本20开始，支持使用HKDF进行密钥派生。
 
 对应算法规格请查看[密钥派生算法规格：HKDF](crypto-key-derivation-overview.md#hkdf算法)。
 

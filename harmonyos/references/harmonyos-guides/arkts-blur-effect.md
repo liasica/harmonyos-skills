@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-blur-ef
 title: 动态模糊
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画效果 > 模糊 > 动态模糊
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:34+08:00
+scraped_at: 2026-12-15T22:57:05+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9f7ec222eb6dcdb1db45ea100e19e8c63e77c9f378fdb31445f0d97ea0fd57b2
+content_hash: sha256:dc4e64fa3fafc99d06b594d384ffeed221f15650902832023f1f123ec563ade7
 ---
 
 动画效果可以丰富界面的细节，提升UI界面的真实感和品质感。例如，模糊和阴影效果可以让物体看起来更加立体，使得动画更加生动。ArkUI提供了丰富的效果接口，开发者可快速打造出精致、个性化的效果。本章主要介绍常用的模糊、阴影和色彩效果等接口。
@@ -50,7 +50,7 @@ struct BlurEffectsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/SYD_BOwcQ82yVKj36bkR2Q/zh-cn_image_0000002829706841.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=A21F33934BFBDFB0B41605EA022EFFDCA3F8E93E8A4B10182031B6CE3D4D83D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Z81dsH8aRGKL2TU8FJl1zw/zh-cn_image_0000002806145200.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=9591DA1DE53609521BF2E399777F170A4A0033A0D6D83A7D137CCBF13CED8506)
 
 ## 使用blur为组件添加内容模糊
 
@@ -112,7 +112,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4Y9JUX6nRkyIhCw7zJnYow/zh-cn_image_0000002829746785.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2739A2C5BD844FF3229D69B55325249BD51DE669822825A035406AA13219A5D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QPZrBICvQcuKozgVcGhhzQ/zh-cn_image_0000002834384957.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF6E47424F67DC1694DB8CAFC04B37B82D3D29C1D2F99557CD72EAB2D00D08FB)
 
 ## 使用backgroundBlurStyle为组件添加背景模糊效果
 
@@ -382,7 +382,7 @@ struct BackDropBlurStyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/hllu1Zk0SDOuEfJ7gWN3eg/zh-cn_image_0000002801306932.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2A640207348C123C82BC5BCFF342C0043A4C85345E8A55FA807BA773B7ADCC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/54CiTPm6TuO9-QE1QSmtTg/zh-cn_image_0000002805985264.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD0C0307C74B8519D41C779E1A1745A5187D5767EB25A0F5FD9519CC01469BB1)
 
 ## 使用foregroundBlurStyle为组件添加内容模糊效果
 
@@ -650,7 +650,7 @@ struct ForegroundBlurStyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ltVGEhN7QOKc46zJutJgFg/zh-cn_image_0000002801146988.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72E6CA4F04650F08DF374579D31F3627B3C9F78AA729C604C079A2F3B63F6EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/nhzE4pqhT72WVmO6JIK8yg/zh-cn_image_0000002834464951.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=120CA6D59B81D03AEB566F3046DAA68C127C64662B10590A5EB504C9820CE2B9)
 
 ## 使用motionBlur为组件添加运动模糊效果
 
@@ -696,4 +696,4 @@ struct MotionBlurTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ZWWaQgvuS7akWxVLQfzw0Q/zh-cn_image_0000002829706843.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=141DD764962AD87EA0A49FCCD90BDF69271202E442318FE284D9BA53C46365F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Loc2v4RnQeq2-zWt7bsE0Q/zh-cn_image_0000002806145202.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACD36EE46A667658AE9006537EFA2CD7F8F9C73ADFF6ADCDC82CDB713B3D2A30)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-mvt-overl
 title: 矢量图层
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 矢量图层
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:46+08:00
+scraped_at: 2026-12-15T22:58:15+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:f853e362d949d795d4ffc0239b38364a0128e28d6c043f44a5dedf360c47aa5a
+content_hash: sha256:60b7e7c2795eba234e1b20f539d82faa23e61e60a9a9d923602b88193ae85b8d
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:f853e362d949d795d4ffc0239b38364a0128e28d6c043f44a5dedf360c4
 
 6.0.0(20)开始，支持矢量图层功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qx_n8hwISfCFAuZAN1zWqQ/zh-cn_image_0000002829708147.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043846Z&HW-CC-Expire=31536000000&HW-CC-Sign=87AB70C5FDC3489C39C19A7E8AF68E02D50BADED428154D719D6301D308505BD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/e_f-Aj8tRvC299gtGuMhRA/zh-cn_image_0000002834386251.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145815Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD57C7575429AB08F8121288E302E47C33473598917351C439144F541FBF8B4A "单击放大")
 
 ## 接口说明
 

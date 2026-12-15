@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-advance
 title: 弧形按钮 (ArcButton)(圆形屏幕推荐使用)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 按钮与选择 > 弧形按钮 (ArcButton)(圆形屏幕推荐使用)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:32+08:00
+scraped_at: 2026-12-15T22:57:03+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:12587f6d7371e74962bbd06f18d25adec1fb1e1d2a726518eaa38d017a38101d
+content_hash: sha256:5d9abce74445eaf55634c02be359341a353fa165f1a1c9e8a7b8f1472b78d32c
 ---
 
 从API version 18开始支持ArcButton。ArcButton是弧形按钮组件，推荐用于圆形屏幕。为用户提供强调、普通、警告等样式按钮。具体用法请参考[ArcButton](../harmonyos-references/ohos-arkui-advanced-arcbutton.md)。
@@ -27,7 +27,7 @@ ArcButton({
 
 其中，[label](../harmonyos-references/ohos-arkui-advanced-arcbutton.md#arcbuttonoptions)设置按钮文字，[position](../harmonyos-references/ohos-arkui-advanced-arcbutton.md#arcbuttonoptions)设置按钮位置，[styleMode](../harmonyos-references/ohos-arkui-advanced-arcbutton.md#arcbuttonoptions)设置按钮样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/RzwqyQwyTWmiC4zP4K3pSA/zh-cn_image_0000002801146844.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B95F8549BF7CDAB3AE03BCE0F786D0D59857121388685B07A9C2F0F80EBF97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/kLb4LnVeT6C5Jz41tm8avQ/zh-cn_image_0000002834464807.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=771165361CBCF9550C447DD65AF13B8895F03212191AC66042A35E512B65EB2B)
 
 ## 设置按钮类型
 
@@ -49,7 +49,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](../
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/yZw27-TLRjyE2kRjIGVvjw/zh-cn_image_0000002829706699.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABDDBD07045627883EF162B29F73163365B6492D040DF2423918EC8B912BBED5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/HsChWW1hRf-0blHFCg78Pw/zh-cn_image_0000002806145058.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF7FB55999290E31E0BCA39E76403BA208446F5A86885386C27770737134ABB)
 * 上弧形按钮。
 
   通过将[position](../harmonyos-references/ohos-arkui-advanced-arcbutton.md#arcbuttonoptions)属性设置为ArcButtonPosition.TOP\_EDGE，可以将按钮设置为上弧形按钮。
@@ -65,7 +65,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](../
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XrIdmO80QbWvNU_-AE2pzw/zh-cn_image_0000002829746643.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1A9ABF24ED2EC9DB2A3F4F73CFDA66F8B2F5BF202171C227A935B66C4FB43A8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/CF09C7z0RRKYoUJBY8sb0g/zh-cn_image_0000002834384815.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=22CF84A94EB745E807E95A4BEE06A3684A64B23C9BF0BAA06025869F470C9E2A)
 
 ## 自定义样式
 
@@ -83,7 +83,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](../
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/5QE_QGj2RaaEYNAXiXn1Mw/zh-cn_image_0000002801306790.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0C713759EA53326969BFF232CFB25FDE7C6F19D13F3F23101DC2D7509BAB1A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/_g07N8rDRdGBQvadUFgt9A/zh-cn_image_0000002805985122.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD2BE5D0AA2B424A150AC8832E65AA39CB0F79CC1ABE0D0697EE9E2B8B5493A4)
 * 设置文本颜色。
 
   使用[fontColor](../harmonyos-references/ohos-arkui-advanced-arcbutton.md#arcbuttonoptions)属性设置按钮的文本颜色。
@@ -99,7 +99,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](../
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/99RimoSaQ92h6UTZdBl1KA/zh-cn_image_0000002801146846.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F52BC7C8D17F81390BCC5C3696C7F26F3A5CD4EA52ED4A85D189DF20C293BC0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/NVASF3LxShmrkuAszzQjsA/zh-cn_image_0000002834464809.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C461AFDA7C8BB7F3550CE592C0C2235D7DAD05CC098337EA72EEEB073568A82)
 * 设置阴影颜色。
 
   使用[shadowEnabled](../harmonyos-references/ohos-arkui-advanced-arcbutton.md#arcbuttonoptions)属性启用按钮阴影，并通过[shadowColor](../harmonyos-references/ohos-arkui-advanced-arcbutton.md#arcbuttonoptions)属性设置按钮的阴影颜色。
@@ -114,7 +114,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](../
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/q68-c9neRgeaJtUGRcYLDg/zh-cn_image_0000002829706701.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=CADC38C2E1A054664AF87FEEE7238AD6D534F6E335419E9BFA9262BCD829DE76)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/2BypZqW0Qlm9oTuuFRoeXA/zh-cn_image_0000002806145060.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=763243ACDD1763C7E7494E79B1A32DA030120AFD5733CDEF858BC7926768B695)
 
 ## 添加事件
 
@@ -239,4 +239,4 @@ struct BrightnessPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/NmU59hOPRFam17NDeIpxHQ/zh-cn_image_0000002829746645.png?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC7AB880842179ECC5AC2C080ACDF937B2EAFC2AC53B8EB5DC284D4F595446C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/9BC51JVcQAa_9dyjXp7n-A/zh-cn_image_0000002834384817.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=195E1BE07D729BC401FBC2356EBC4195180A08E75B191DF1900D638E7D57717A)

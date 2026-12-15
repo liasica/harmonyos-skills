@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-as
 title: 使用RSA非对称密钥加解密(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用RSA非对称密钥加解密(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a70b6dde02dbfeec36a12eb11e2ddea17010073f3e56400b54dd214cfe0fa69d
+scraped_at: 2026-12-15T22:57:21+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:bbac7f276907444d82b1af566e0042a642d1341d07dee63b8f475cb67e65cdfe
 ---
+
+从API版本20开始，支持使用RSA非对称密钥加解密。
 
 ## 在CMake脚本中链接相关动态库
 

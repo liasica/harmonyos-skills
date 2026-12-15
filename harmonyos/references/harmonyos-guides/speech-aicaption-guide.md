@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/speech-aicapt
 title: AI字幕控件
 breadcrumb: 指南 > AI > Speech Kit（场景化语音服务） > AI字幕控件
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:02+08:00
+scraped_at: 2026-12-15T22:58:30+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2722f165c78758daaa7e392f2ad964c10017a8a77bf66c4e18c2063526cea089
+content_hash: sha256:a3d3f51152ca740ecad8619e5d06ea706e4d53a561b35093bc0b36cf6abd0abf
 ---
 
 ## 适用场景
@@ -14,7 +14,7 @@ AI字幕控件应用广泛，例如在用户不熟悉音频源语言或者静音
 
 本章节将向您介绍如何使用AI字幕组件[AICaptionComponent](../harmonyos-references/speech-aicaptioncomponent.md)和[AICaptionController](../harmonyos-references/speech-aicaptioncomponent.md#aicaptioncontroller)展示AI字幕，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/nCjUOk48S1iYHq1Iiomezg/zh-cn_image_0000002801148622.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043901Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E34D9125D56EA51B004D18AD0FF5ED50185F3C9F86158B392C28476936324D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/YH15MWxtQFm3HSJD_tH7GA/zh-cn_image_0000002806146824.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D4855AB8FED94AFB94435188EC71D3C943ED77CDA222BF481F98EFECA06ED52)
 
 ## 接口说明
 

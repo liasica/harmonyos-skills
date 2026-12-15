@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq
 title: 字体设置与效果常见问题
 breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > 常见问题 > 字体设置与效果常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-21T09:17:36+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:563ef6cdceaa1fad27b121dceafb0982afa405d4a6cc954fc98f0b083a9758ec
+scraped_at: 2026-12-15T23:04:30+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:dc2ee464b7c4ca0a3adbb35147a7e2d48185da11f0eb53bdd589cef0d7ec9891
 ---
 
 **Q：在系统【设置】中，可以调整字体大小、显示大小缩放、字体粗细的字体样式。如何设置应用配置，使应用内字体样式，具备是否跟随系统字体样式变化的能力。**
@@ -54,7 +54,7 @@ content_hash: sha256:563ef6cdceaa1fad27b121dceafb0982afa405d4a6cc954fc98f0b083a9
      }
      ```
 
-     注意：如需要监听系统缩放比例系数来修改应用内字体大小，参考：[如何获取系统缩放比例系数来修改应用内字体大小](../best-practices/bpta-custom-font-settings.md#section1079883442818)。
+     注意：如需要监听系统缩放比例系数来修改应用内字体大小，参考：[如何获取系统缩放比例系数来修改应用内字体大小](../doccenter-scenario/bpta-custom-font-settings.md#如何获取系统缩放比例系数来修改应用内字体大小)。
 2. 显示大小缩放是否跟随系统实施方案：
    * 设置应用显示大小缩放不跟随系统变化的功能：
 

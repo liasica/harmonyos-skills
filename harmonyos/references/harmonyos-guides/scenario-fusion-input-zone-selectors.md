@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: 省市区选择器Input
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 场景化Input > 省市区选择器Input
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:52+08:00
+scraped_at: 2026-12-15T22:58:20+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:67917236d124f355c12cad2020e5166ce5b2f3b6fd907a1e1c2345834ba513b5
+content_hash: sha256:59495cf4671db98f4931e787023c89142b20e963708d33ee396a0920b34cd95b
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:67917236d124f355c12cad2020e5166ce5b2f3b6fd907a1e1c2345834ba
 
 运行示例代码后单击“所在地区”文本框，拉起选择地区页面，按照需求选择地址信息，选择完成后将所选地址回填至文本框中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Ra2Q93kQQd6wGykXSGhjjg/zh-cn_image_0000002829748199.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECBEFD03FC2773A09DA6925D8E93B196EC5FE582FD00718C0BE257BF326D8702)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/gY12JZ_UQ1O2R34o2cO3cQ/zh-cn_image_0000002805986674.png?HW-CC-KV=V1&HW-CC-Date=20261215T145820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F8737C457AE42604B60FCD06C6B67C04C79715740B369710EDA9427FFE94AE5)
 
 ## 前提条件
 

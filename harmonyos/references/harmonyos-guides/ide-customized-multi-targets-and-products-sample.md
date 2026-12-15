@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customize
 title: 实践说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 配置构建流程 > 配置多目标产物 > 实践说明
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:50+08:00
+scraped_at: 2026-12-15T22:58:49+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ddebdab49ee3ae81b4bb4b265e7eb44529e79ea07ce186123b1a07cca26fe38f
+content_hash: sha256:f3a1ee2e39305858eb072bf5b3fa04fb09e6523d36696e9ed8bfbf8c14e5eb68
 ---
 
 某对外发布应用共有两个版本：
@@ -16,7 +16,7 @@ content_hash: sha256:ddebdab49ee3ae81b4bb4b265e7eb44529e79ea07ce186123b1a07cca26
 
 可以看出在Community版本与Ultimate版本之间，部分功能存在重合，同时也存在某些特定功能，因此期望通过一次开发实现差异化，根据不同配置完成多种特定运行环境的开发、预览、打包、调试等功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/eu9nTIMKSHamFzuw--gR9A/zh-cn_image_0000002821743149.png?HW-CC-KV=V1&HW-CC-Date=20261210T084750Z&HW-CC-Expire=31536000000&HW-CC-Sign=95C02685EF13AFF514E55A93EA130D7DAB70D687ED0AB450C00F3D4B7270657C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/chpK85MQQziaft9mAb4EUQ/zh-cn_image_0000002821743149.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0EF9C916D41F654F5A756D6222B2EFF0CFCCE80085C87F0335E94C01C8A233B)
 
 1. 两个不同版本的软件，可能存在差异：如不同的应用标题、应用图标、版本声明。我们可以在工程级build-profile.json5->app{}->products[]中，可以对两种不同的外发版本进行差异化定制，新增两个product：Community和Ultimate。根据已支持的字段进行定制修改。
 
@@ -169,8 +169,8 @@ content_hash: sha256:ddebdab49ee3ae81b4bb4b265e7eb44529e79ea07ce186123b1a07cca26
 
    例：用户需要构建Ultimate版本的且具有vip特性的应用，可以选择product：Ultimate，target：vip，点击**Apply**执行构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/zl0hrkwPT-eIEmEXjt1j3g/zh-cn_image_0000002793023206.png?HW-CC-KV=V1&HW-CC-Date=20261210T084750Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCE008C96E847139BEBD7A4DB36BE8DFBEF0B50010072847086CBFD0C5863CB5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/JT2zOEBXTbuVu4jpWWKlgw/zh-cn_image_0000002793023206.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0F8CAB7358ECFCC47FB3E5329AB8083851EC5D2819EF225C268125DB50D72E)
 
    查看构建产物：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/_cGYi3p8QoSFeFveedVllA/zh-cn_image_0000002792863240.png?HW-CC-KV=V1&HW-CC-Date=20261210T084750Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEC1BD43FCDF3C3748A3FECDE5FBE69CC45330AE95B63C52AB4204C332A12682)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/gmQipsH3S0mYfNN1bNSDpQ/zh-cn_image_0000002792863240.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE9B55CA5773D2DB61F61B51AE13CB69BD8D369D3A84326B92D9E1093468A80A)

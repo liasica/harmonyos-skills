@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-two-way
 title: $$语法：系统组件双向同步
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 语法糖 > $$语法：系统组件双向同步
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:29+08:00
+scraped_at: 2026-12-15T22:56:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b552d7a08f17f946bd9f58a46af4823dde33d7b1699fef0c6355abff3113ef7d
+content_hash: sha256:42f6a1dc16027437775fd82c6080281de3dc0c756e9277db5af715fe68bcb878
 ---
 
 $$运算符为系统组件提供TS变量的引用，使得TS变量和系统组件的内部状态保持同步。
@@ -75,4 +75,4 @@ struct TextInputExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/I3kxuLDBR7Gp0L3K5mEjuA/zh-cn_image_0000002801146484.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E22991CF246F8A9889A8DE8DAADCD61BA9C13A7925F0DA5F751F52A1FE5B44B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/GIgqTxExRqiO3l5-kVLT5A/zh-cn_image_0000002834464449.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=804C4339D1545B73F331969D18A481CDA824EB9D0DB932309AC96D4F26585FE6)

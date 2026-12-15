@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 查看资源包分发数据
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏资源加速服务 > 资源包后台下载 > 查看资源包分发数据
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:31+08:00
+scraped_at: 2026-12-15T22:57:59+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:40606d90171d6176db9ecf735ba1ed8d39c5df5377502c9926c1e4a451dbefa9
+content_hash: sha256:ac985529a62c2391023886c8e579e0a470304b4ffe9cd9f861fa66cfbd6ef70b
 ---
 
 资源包下载任务正式发布后，开发者可以前往AppGallery Connect查看资源包分发情况。
@@ -13,7 +13,7 @@ content_hash: sha256:40606d90171d6176db9ecf735ba1ed8d39c5df5377502c9926c1e4a451d
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，点击“分析”，在应用列表中选择对应的游戏。
 2. 选择“分发分析 > 资源包后台下载分析”，在页面右侧切换“资源包版本”和“日期”为展示依据查看资源包下载数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/bkFzXysQSe--5P2TDezx1g/zh-cn_image_0000002801307892.png?HW-CC-KV=V1&HW-CC-Date=20261209T043831Z&HW-CC-Expire=31536000000&HW-CC-Sign=31499CA4E2126AB9EF2B2CD5D7F0058C611E7B5EC355670A51B55127813364C6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/YKY_0B0vQpShcCiyJ3rIxQ/zh-cn_image_0000002834465901.png?HW-CC-KV=V1&HW-CC-Date=20261215T145759Z&HW-CC-Expire=31536000000&HW-CC-Sign=65F2DF59704E7BEB9274614749EBD6B09F503D5DD3C24B892F05D592DA412B02)
 
    | 参数 | 单位 | 说明 |
    | --- | --- | --- |

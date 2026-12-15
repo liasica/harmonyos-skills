@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: API错误码
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > API错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:14+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9e3030c8e2a71f2536671ce20120ccb444bd35644f488f7d385e085fe9eae129
+scraped_at: 2026-12-15T23:01:46+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:7f10ffd2140d8d65bd78bb8d88d62ece3fc3449c1ae51634582af9cb71966db8
 ---
 
 **说明** 
@@ -518,7 +518,7 @@ client和server协商的加密算法系统不支持。
 
 抓包分析协商的算法。
 
-## 1007900060 远程服务器SSL证书或SSH秘钥不正确
+## 1007900060 远程服务器SSL证书或SSH密钥不正确
 
 **错误信息**
 
@@ -526,7 +526,7 @@ SSL peer certificate or SSH remote key was not OK.
 
 **错误描述**
 
-远程服务器SSL证书或SSH秘钥错误或者无效。
+远程服务器SSL证书或SSH密钥错误或者无效。
 
 **可能原因**
 

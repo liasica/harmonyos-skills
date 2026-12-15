@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-prepa
 title: 开发准备
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 开发准备
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e2e18c84a0a0e71678cb950134c445353849a0db68baaee94ef657d87659e4a1
+scraped_at: 2026-12-15T22:58:25+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:547656f407564a2a468895e77ae3a2c74bcb7eece3da31cca14b55ecb96d78f9
 ---
 
 ## 环境准备
@@ -18,16 +18,16 @@ content_hash: sha256:e2e18c84a0a0e71678cb950134c445353849a0db68baaee94ef657d8765
 
 | Tools名称 | Tools说明 | Tools下载 |
 | --- | --- | --- |
-| CANN基础包 | CANN基础包包含ATC、AscendC/PyPTO算子开发工具。  ATC工具：模型转换工具,将三方模型转为om或者omc。  AscendC/PyPTO自定义算子开发：提供AscendC/PyPTO算子开发、性能调优等能力。 | [Ascend-cann-toolkit-9.2.0-linux-x86\_64-mobile-station.run](https://gitcode.com/cann/cann-recipes-harmony-infer/blob/master/docs/quick_install.md) |
-| CANN扩展包 | CANN扩展包包含模型dopt量化、模型profiling和dump能力，以及ATC扩展能力(支持内置算子编译)。  轻量化工具（tools\_dopt）：对原始模型进行轻量化，以减少模型体积及加快模型推理速度。 | [CANN-Kit-tools-7.0.1.0](https://gitcode.com/cann/cann-recipes-harmony-infer/blob/master/docs/quick_install.md) |
-| 平台插件包  包名：  Kirin9020 | Kirin9020内置AscendC算子包。 | [Kirin9020-plugin-next\_7.0.1.0\_linux-x86\_64.run](https://gitcode.com/cann/cann-recipes-harmony-infer/blob/master/docs/quick_install.md) |
-| 平台插件包  包名：  KirinX90 | KirinX90内置AscendC算子包。 | [KirinX90-plugin-next\_7.0.1.0\_linux-x86\_64.run](https://gitcode.com/cann/cann-recipes-harmony-infer/blob/master/docs/quick_install.md) |
-| 平台插件包  包名：  Kirin9030 | Kirin9030内置AscendC算子包。 | [Kirin9030-plugin-next\_7.0.1.0\_linux-x86\_64.run](https://gitcode.com/cann/cann-recipes-harmony-infer/blob/master/docs/quick_install.md) |
-| 平台插件包  包名：  Kirin9050 | Kirin9050内置AscendC算子包。 | [Kirin9050-plugin-next\_7.0.1.0\_linux-x86\_64.run](https://gitcode.com/cann/cann-recipes-harmony-infer/blob/master/docs/quick_install.md) |
+| CANN基础包 | CANN基础包包含ATC、AscendC/PyPTO算子开发工具。  ATC工具：模型转换工具,将三方模型转为om或者omc。  AscendC/PyPTO自定义算子开发：提供AscendC/PyPTO算子开发、性能调优等能力。 | [Ascend-cann-toolkit-9.2.0-linux-x86\_64-mobile-station.run](https://kiri-obs.obs.cn-north-4.myhuaweicloud.com/Cann Large Model Foundation 8.5.0.rc005/Ascend-cann-toolkit_9.2.0_linux-x86_64-mobile-station.run) |
+| CANN扩展包 | CANN扩展包包含模型dopt量化、模型profiling和dump能力，以及ATC扩展能力(支持内置算子编译)。  轻量化工具（tools\_dopt）：对原始模型进行轻量化，以减少模型体积及加快模型推理速度。 | [CANN-Kit-tools-7.0.1.1](https://kiri-obs.obs.cn-north-4.myhuaweicloud.com/Cann Large Model Foundation 8.5.0.rc005/CANN-Kit-tools-7.0.1.1.run) |
+| 平台插件包  包名：  kirin9020 | Kirin9020内置AscendC算子包。 | [kirin9020.run](https://kiri-obs.obs.cn-north-4.myhuaweicloud.com/Cann Large Model Foundation 8.5.0.rc005/kirin9020.run) |
+| 平台插件包  包名：  kirinx90 | KirinX90内置AscendC算子包。 | [kirinx90.run](https://kiri-obs.obs.cn-north-4.myhuaweicloud.com/Cann Large Model Foundation 8.5.0.rc005/kirinx90.run) |
+| 平台插件包  包名：  kirin9030 | Kirin9030内置AscendC算子包。 | [kirin9030.run](https://kiri-obs.obs.cn-north-4.myhuaweicloud.com/Cann Large Model Foundation 8.5.0.rc005/kirin9030.run) |
+| 平台插件包  包名：  kirin9050 | Kirin9050内置AscendC算子包。 | [kirin9050.run](https://kiri-obs.obs.cn-north-4.myhuaweicloud.com/Cann Large Model Foundation 8.5.0.rc005/kirin9050.run) |
 
 ## CANN工具包安装流程
 
-当前CANN工具包包含两个安装包：**基础包**Ascend-cann-toolkit\_9.2.0\_linux-x86\_64-mobile-station.run与**扩展包**CANN-Kit-tools-7.0.1.0.run，需要先安装基础包，再安装扩展包。
+当前CANN工具包包含两个安装包：**基础包**Ascend-cann-toolkit\_9.2.0\_linux-x86\_64-mobile-station.run与**扩展包**CANN-Kit-tools-7.0.1.1.run，需要先安装基础包，再安装扩展包。
 
 1. **安装基础包**
 
@@ -42,22 +42,22 @@ content_hash: sha256:e2e18c84a0a0e71678cb950134c445353849a0db68baaee94ef657d8765
    ${install\_path}：表示指定安装路径，默认安装在/usr/local/Ascend目录。
 2. **安装扩展包**
 
-   基础包安装完成后，再安装CANN-Kit-tools-7.0.1.0.run扩展包。
+   基础包安装完成后，再安装CANN-Kit-tools-7.0.1.1.run扩展包。
 
    ```bash
-   chmod +x CANN-Kit-tools-7.0.1.0.run
+   chmod +x CANN-Kit-tools-7.0.1.1.run
    # 安装命令
-   ./CANN-Kit-tools-7.0.1.0.run --full --install-path=${install_path}
+   ./CANN-Kit-tools-7.0.1.1.run --full --install-path=${install_path}
    ```
 
    * ${install\_path}：表示指定安装路径，需与基础包安装路径保持一致。
 3. **算子插件包安装**
 
-   若要使用对应平台的内置AscendC算子，需要单独下载算子run包，以Kirin9030为例，下载Kirin9030.run包后，安装命令如下：
+   若要使用对应平台的内置AscendC算子，需要单独下载算子run包，以Kirin9030为例，下载kirin9030.run包后，安装命令如下：
 
    ```bash
-   chmod +x Kirin9030.run
-   ./Kirin9030.run --install-path=${install_path}
+   chmod +x kirin9030.run
+   ./kirin9030.run --install-path=${install_path}
    ```
 
    * ${install\_path}：表示指定安装路径，默认安装在/usr/local/Ascend目录。

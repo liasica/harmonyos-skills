@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-co
 title: rcp（数据请求）
 breadcrumb: API参考 > 系统 > 网络 > Remote Communication Kit（远场通信服务） > ArkTS API > rcp（数据请求）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:12+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:35fce8fe3f4d1d03b9c4aa9fc649f52723f0597e9eba6b1b290dd8c0f4501cd4
+scraped_at: 2026-12-15T23:01:45+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:157f3a1b7142e8d0fed533b42fce5af1aaf95ec5e4cbbf6d7fe6e9a5d33f2186
 ---
 
 本模块提供HTTP数据请求功能。应用程序可通过HTTP发起数据请求。常见的HTTP方法包括GET、POST、HEAD、PUT、DELETE、PATCH、OPTIONS等。
@@ -5025,7 +5025,7 @@ HttpEventsHandler接口使开发者能够定义自定义逻辑，用于处理会
 | --- | --- | --- | --- | --- |
 | onDataReceive | [OnDataReceive](remote-communication-rcp.md#ondatareceive) | 否 | 是 | 当接收到HTTP响应正文的一部分时调用的回调。默认为undefined。当开发者需要请求超过50M字节的数据时，使用此回调接受数据。使用后，返回的[Response](remote-communication-rcp.md#response)对象的body字段将不再含有数据。 |
 | onUploadProgress | [OnUploadProgress](remote-communication-rcp.md#onuploadprogress) | 否 | 是 | 用于在响应期间处理上传进度的回调。默认为undefined。 |
-| onDownloadProgress | [OnDownloadProgress](remote-communication-rcp.md#ondownloadprogress) | 否 | 是 | 用于在响应期间处理下载进度的的回调。默认为undefined。 |
+| onDownloadProgress | [OnDownloadProgress](remote-communication-rcp.md#ondownloadprogress) | 否 | 是 | 用于在响应期间处理下载进度的回调。默认为undefined。 |
 | onHeaderReceive | [OnHeaderReceive](remote-communication-rcp.md#onheaderreceive) | 否 | 是 | 用于在响应期间处理接收到的headers的回调。默认为undefined。 |
 | onDataEnd | [OnDataEnd](remote-communication-rcp.md#ondataend) | 否 | 是 | 数据传输完成时触发的回调。默认为undefined。 |
 | onCanceled | [OnCanceled](remote-communication-rcp.md#oncanceled) | 否 | 是 | 取消请求/响应时触发的回调。默认为undefined。 |

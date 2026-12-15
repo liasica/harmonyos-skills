@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/distributed-p
 title: 播控特性简介
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 分布式媒体会话 > 使用投播组件 > 播控特性简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:20+08:00
+scraped_at: 2026-12-15T22:57:49+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:c3e9b1251f194c708a084abf8ddd42589dae1f06f46dfbc9e266b51b3b55735b
+content_hash: sha256:aa2273afea5642a13cddaa0de90cfcbd1aae68d88596a70954bfda30029c88d3
 ---
 
 使用媒体播控，可以简单高效地将音视频投放到其他HarmonyOS设备上播放，如在手机上播放的音视频，可以投到PC/2in1设备上继续播放。
@@ -35,7 +35,7 @@ HarmonyOS提供了统一的应用内音视频投播功能设计，通过使用�
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/0M1YERxGSIeKjYOmUczc_Q/zh-cn_image_0000002801307666.png?HW-CC-KV=V1&HW-CC-Date=20261209T043820Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D0D444E1871C6A776D3429AC3D404FA5F1969A6526B0064237832D7776184F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/RVZpd-ALSzWEBaNZsdNfig/zh-cn_image_0000002834465677.png?HW-CC-KV=V1&HW-CC-Date=20261215T145749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C176BF327643EA78162AD3B26E46FD0CB40CD08FF0C768E2EA0DC6185CB10197)
 
 * **发现和连接设备**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 实践说明
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 定制构建 > 获取自定义编译参数 > 实践说明
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:48:06+08:00
+scraped_at: 2026-12-15T22:59:05+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:c5fdbfd9315813b284bcdffe8cdb3455fba5abc53336211c23497dba0a90a6c7
+content_hash: sha256:b6935017fa4e1cc7afd7eaf80bbf69d922746ecbae18626966ed32c8fe546dca
 ---
 
 示例：配置工程级和模块级的自定义参数并通过切换product来展示不同的message。
@@ -211,24 +211,24 @@ struct Index {
 
 右键点击har模块，在菜单中点击**生成BuildProfile文件**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/3ghxuPyNR5qMAbSoFihCJQ/zh-cn_image_0000002798750980.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC29536DBFD4B6BEA2386B67A11131D49243EDD5B27E388824E307F317BC1B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xj92CMvtQeCpo5UJ5tR2OA/zh-cn_image_0000002798750980.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=5228E73DADA48E3B42D7D982D5B09F7D49C6ADF38307888B9D0B46A81ABC5643)
 
 default模式下初始化的message为defaultMessage。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/HxePRY_JRAi0lXcaOKqYiw/zh-cn_image_0000002827190907.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=562B3AF9654221033B4BD3C3220BADFAAC1CAD0E974DF4EDC44723E152ACF089)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/pSDTEyoWRVCo7N1Yr1tSfg/zh-cn_image_0000002827190907.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=329BB42A20AE4838314D7582D19AC06EDD843FCCCB1CA8C38610E82DD152C0A6)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/puqj0AkvQIiIQ6mboEaT2A/zh-cn_image_0000002798591064.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=E82643C1C32561CA28E87A00114D9F9F394B495EB7FB5711449691C723710387)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/71W-cUyHQQ29ctC1qp2UHA/zh-cn_image_0000002798591064.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCE431EEC594B7DB5A83094BE4E9A6D9AD4FE2CDEF84322227DE31D782E2EEA5)
 
 通过切换不同的product，可以使用不同的自定义参数来初始化message。
 
 切换product为mirror，可以观察到初始化参数为mirrorMessage。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/t4Vc9eBwRIGq_vYYzGKP3w/zh-cn_image_0000002827030955.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=404AE49126121E28D76C08474B7F402DD41AEC2A57EB8B4C2AC106F1CFA07420)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/IqjnsEAXSB20C8E47whlIg/zh-cn_image_0000002827030955.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=99FF51EAEDD6A97EF11F93E940FB20F93011EA95EC36DD4DD03C02C23AFE0578)
 
 点击不同的Button，message会变为对应的自定义参数：
 
 **图1** 点击Button1  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ZOvEin9DQMG_svXq4cPsrg/zh-cn_image_0000002798591062.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=522C9A15B0FA2F2EC1763B6C0642FF7A03BC51D64DB66A39C889412FBC118621)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/EdZ9PZi3SJmn-yQihXAqww/zh-cn_image_0000002798591062.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F399D2B27F8E79E7FA25E5E53365F2292B0C25E0FBEAB1652EA42DB0CB8B9E9)
 
 **图2** 点击Button2  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/9FjgqNm6RZ2y0yDXWYsOwA/zh-cn_image_0000002827030953.png?HW-CC-KV=V1&HW-CC-Date=20261210T084805Z&HW-CC-Expire=31536000000&HW-CC-Sign=791B2EB48256899AD4B1CCA99B4C0B2403FB854D8A7B647B0C1ADFDDC128579B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/dID3QuXeRZa4kbE4TZTHBg/zh-cn_image_0000002827030953.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=74D8CF05789E426F9D493A1ED86655357243FB314432F742AA62D962FB6BBBC6)

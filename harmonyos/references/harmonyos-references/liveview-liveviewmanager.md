@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-
 title: liveViewManager
 breadcrumb: API参考 > 应用服务 > Live View Kit（实况窗服务） > ArkTS API > liveViewManager
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:55+08:00
+scraped_at: 2026-12-15T23:03:32+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:1fafa808785dfb4559e27106711508afff395171d000c3ff8d992a244b309665
+content_hash: sha256:131afa0b0ebf1c4c407f8b9f92802a862305483b1273de85b615e6d903394571
 ---
 
 ## 模块概述
@@ -1159,7 +1159,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **辅助区元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/CPwHQc2ySK6m8gFrytvthQ/zh-cn_image_0000002801150372.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E7E007AE3A91B575DFAFA4DEBAD723321E8E24440701EBFC6CA82884669FE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/HXBoowlvRCalnzTHH85iYg/zh-cn_image_0000002806148522.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=1271BACAE71E96C714F799E2E4CE94F0BA5629062578BBBE8D10A94744205F47)
 
 * 1 实况卡片辅助区类型，对应type字段:
   + 当辅助区类型为ExtensionType.EXTENSION\_TYPE\_COMMON\_TEXT时，辅助区显示普通文本，使用API字段text传入文本内容。
@@ -1306,7 +1306,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **卡片元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/SK2yYKeuSQSYE9_k4dzO0w/zh-cn_image_0000002829710229.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=149F55656EA38E23FAF1488C810FE656FF9371CC7F93933E368AE349749A0E82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/koIWHFfYTCS1dHaCZQPiIA/zh-cn_image_0000002834388283.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=914BFD7BF2E57410EEC0979F053B0DDED9C77757BC084CEB1FE29846787A76D7)
 
 * 1 进度百分比，对应progress字段。
 * 2 进度条进度的颜色，对应color字段。
@@ -1338,7 +1338,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **卡片元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/SfFbQDE9R4mZCPF0eB9aBg/zh-cn_image_0000002829750171.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=99784542DC2F1C61638288B8519D0A6358E29E244F0218F4BF1AC8907257B90B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/b2yLgyzxQ9K2a8zxaE2PSQ/zh-cn_image_0000002805988590.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CDE86505AC1C4D1FF501B39D371ED4590DBD213670A7FAB8C2E6083823C8119)
 
 * 1 扩展区标题，对应title字段。
 * 2 扩展区内容，对应content字段。
@@ -1366,7 +1366,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **卡片元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/8kVPsC06Rh257Za9IQk2CQ/zh-cn_image_0000002801310320.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=40C2513B3435EECC430AF8B6B7A890EF74FAFB5C4DE11ADA4A2C00E7F3D70AAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/JPV79TlgTqyQ6pdTnw9W5g/zh-cn_image_0000002834468281.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A7BDB0A3F9EDAD5B9B71F1E0F3A9B156B2FBE4551FF4879DB08398D960E8E28)
 
 * 1 左侧文本标题，对应firstTitle字段。
 * 2 左侧文本内容，对应firstContent字段。
@@ -1408,7 +1408,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **卡片元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/NwmHhGpnSguR1I6l9eggmw/zh-cn_image_0000002801150374.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=120BA30CA8B8768D4304CDFB69A60AD7DDC58F2459853914252AF1E6A1B34419)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/AnzstWV3Qey-0HlBTEG4xA/zh-cn_image_0000002806148524.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFB67B84199046EA6F230DEBB7D65E0BA2FF1CEC37A12B92A336CE36779C2077)
 
 * 1 左侧主队名称，对应hostName字段。
 * 2 左侧主队图标，对应hostIcon字段。
@@ -1446,7 +1446,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **卡片元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/gnPJhsUgSk-3GN-SA2LtNQ/zh-cn_image_0000002829710231.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9D0208269D873DD0D7A54594680E2A85464243F24D9A3A80FEA706FABBF134)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/jaWj-B4KQ427b-fVsomC5Q/zh-cn_image_0000002834388285.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7CF40FAD10F3F0FBABE5F35CA37FA1BF3EA90BBBFDFD75B361B9A3C5FBC4DD7)
 
 * 1 当前导航方向，对应currentNavigationIcon字段。
 * 2 导航方向的箭头集合图片，对应navigationIcons字段。
@@ -1489,7 +1489,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **胶囊元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/7joqXQ4TSEa4y9jfFa5tOA/zh-cn_image_0000002829750173.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B33BD34860750D6350A63DF7C9FF956ECDA9149DECE0BE5DA4B935E56E7A71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/_GStEct6QTCvsq3Yj97enA/zh-cn_image_0000002805988592.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=50827DEDECBE34D6FC29A4F68DAD55F29B5AA86E2B37C6ED3538EDFB0F149333)
 
 * 1 实况胶囊类型，对应type字段。
 * 2 实况胶囊的图标，对应icon字段。
@@ -1521,7 +1521,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **胶囊元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/pABcpUSsS4-lcnNAkXkB2Q/zh-cn_image_0000002801310322.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=228B85B95DDB2FAE8E19140998E94ADCA382335A52A8344DCDF66D35291ED247)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/J6q5uwQqQx2ER0I9HcyLPg/zh-cn_image_0000002834468283.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=99143FA81F11338CC6E7DD5306DDEE03940B253D6743FFE5484DB6D2BDF88A70)
 
 * 1 实况胶囊主文本，对应title字段。
 * 2 实况胶囊副文本，对应content字段。
@@ -1545,7 +1545,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **胶囊元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/J-RY3n3bQ9WMVF7_7eqmDA/zh-cn_image_0000002801150376.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=9011FA3B7E899217F7DF5C5A2CAB5F2A5AC64D14356B0BB7FB52851FEAF3C5EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/KHmskyiBSru81raprAH9Zw/zh-cn_image_0000002806148526.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=2439AF0287872BFBE885696F970CAEA0DF10F5130EEEE15206F4319D5ADCAC32)
 
 * 1 实况胶囊副文本，对应content字段。
 * 2 实况胶囊计时器初始值，对应time字段。计时器正计时或倒计时，由isCountdown字段控制。计时器是否暂停，由isPaused字段控制。
@@ -1571,7 +1571,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **胶囊元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Dgj0ygflT0Cql39bLF-KRQ/zh-cn_image_0000002829710233.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=E275FAA6C48DBFCF950C70FC21DDFC04D1C8AA0F266F1B9E43EB8C2D692D5D19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/orcj8YXRTPKmybUhnxjy7g/zh-cn_image_0000002834388287.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8203A443A49B073FA3014791BB2376993FA25EE40EFCD9FBD32043D5AADA66)
 
 * 1 进度值显示数值占比或百分比，由indeterminate字段控制：
   + indeterminate为false：展示数值占比，格式为x/y（x对应progress字段，y对应max字段）。
@@ -1599,7 +1599,7 @@ async function buildWantAgent(): Promise<Want> {
 
 **外屏元素对应的API字段：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/PZFsO6jGQGG5YJL-Bi7Hdw/zh-cn_image_0000002829750175.png?HW-CC-KV=V1&HW-CC-Date=20261209T044354Z&HW-CC-Expire=31536000000&HW-CC-Sign=60E022AE6D759ACE30CD0D6F09B0E0E6362EE1AC945B08D71C675EC2AEA8696D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/lVLBwcNRRg-Rxf6B2ygDsg/zh-cn_image_0000002805988594.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=E82A862348F54FCBC327F697B3214016D7C3F29530D4CE6A530734E203867201)
 
 * 1 外屏标题，对应title字段。
 * 2 外屏内容，对应content字段。

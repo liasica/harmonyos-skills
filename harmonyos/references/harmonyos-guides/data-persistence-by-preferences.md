@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-persiste
 title: 通过用户首选项实现数据持久化 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 应用数据持久化 > 通过用户首选项实现数据持久化 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:21+08:00
+scraped_at: 2026-12-15T22:56:51+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d2ee2ace61624c29256d13fdb39d5a6cf4eca458c7fc6b539047aa6e3e5053f1
+content_hash: sha256:d4f0f156ae7386471220fc12deed1db6aaecd2b11971253e3fcb85feeeae4df9
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:d2ee2ace61624c29256d13fdb39d5a6cf4eca458c7fc6b539047aa6e3e5
 
 **图1** 用户首选项运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/fL5mba75QNaDhagASH37-A/zh-cn_image_0000002801306194.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043721Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A9401CAAB95FCA7E9BDA89F27450E422A415B9E688227671FCD9E95A198485F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/N8R2KCx6RZeWL_Kha_RRmw/zh-cn_image_0000002805984530.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145651Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F151A592839F45429B55A0E05E9D06537722ABE91C14E121EC10D7297DEF6CD)
 
 ## 存储模式说明
 

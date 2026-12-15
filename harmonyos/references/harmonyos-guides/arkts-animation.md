@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-animati
 title: 动画概述
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用动画 > 动画概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:33+08:00
+scraped_at: 2026-12-15T22:57:04+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:afe87de070e11f484e42748ac1be8237d67a5e2f35f3b251ba941b9ab0954fd8
+content_hash: sha256:db0e8f0d2f0a53fba0cb017f58f80345f6f5121d52ab47d1c09a9f439422c756
 ---
 
 UI（用户界面）是用户与设备进行交互的界面，包含各种可视化组件（如按钮、列表等）。属性作为接口，用于控制组件的行为，属性值的变化会引起UI的变化。动画可在UI发生改变时，添加流畅的过渡效果，使属性值从起始状态逐渐变化到终点状态，避免因瞬间变化造成的突兀感，保持用户的视觉焦点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/cNIAbfwZQ76Pq3UtxkHUTQ/zh-cn_image_0000002801306906.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EB6E9C6B0DD1CC68D2395C1FCB4D97F5A05DF994A0AD3D1933EBCB745DC17B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/eXGJdj3zS4Kdjhp9eXMIZQ/zh-cn_image_0000002805985238.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C9B0F65B6D2A35788344637616061972F5EACE9343C56EBCAE0D8762E73A57B)
 
 动画的目的包括：
 

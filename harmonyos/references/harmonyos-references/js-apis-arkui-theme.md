@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.arkui.theme(主题换肤)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.theme(主题换肤)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:14+08:00
+scraped_at: 2026-12-15T22:59:43+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ba43ead5618f255ce28a87512cd5f6cafef1e0a831f492026920f174da7ab9f4
+content_hash: sha256:3dadc953896d98d4de69aacf96427c4860513a69b38930bc07ebf4edda5cbc8b
 ---
 
 支持自定义主题风格，实现App组件风格跟随Theme切换。
@@ -219,9 +219,9 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/WiEhaQbWSsKTET4BjpVWmg/zh-cn_image_0000002801308654.png?HW-CC-KV=V1&HW-CC-Date=20261209T044013Z&HW-CC-Expire=31536000000&HW-CC-Sign=B75C629C6DED3CAEBF55B01736057C517FD99EC79FC22D6BC9C35595CF8B5718)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/pW4sb64JT06sF09ZkQAvrg/zh-cn_image_0000002834466667.png?HW-CC-KV=V1&HW-CC-Date=20261215T145942Z&HW-CC-Expire=31536000000&HW-CC-Sign=3110149FFC2A56A2EC57055E591378CFBCBBA6FAAC4C8E68E8E1C8BA5EEA4CB2)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/gHAtjef7TCyHnOWxQ3W5xQ/zh-cn_image_0000002801148712.png?HW-CC-KV=V1&HW-CC-Date=20261209T044013Z&HW-CC-Expire=31536000000&HW-CC-Sign=09B834976E19F7685C37C82F5281ED921B257A8758EEA9ACAD4BC557FC97058E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/T5z5f3lDS6SS5SM0NJzfKg/zh-cn_image_0000002806146914.png?HW-CC-KV=V1&HW-CC-Date=20261215T145942Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F745995707265E8D576F38AF390622A77572A2E5BC5D3793EC41703B96AFEE)
 
 ### 示例2（设置组件主题色）
 
@@ -283,4 +283,4 @@ struct TextPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/pq3xiTbJTVy3X1XNj7dpJQ/zh-cn_image_0000002829708567.png?HW-CC-KV=V1&HW-CC-Date=20261209T044013Z&HW-CC-Expire=31536000000&HW-CC-Sign=89765D761C66938AC65947FDAA427B549E0633A1F181342E6EE2DB407E5DE593)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/NozKwo5sRPuCQQ8vyTbfZw/zh-cn_image_0000002834386677.png?HW-CC-KV=V1&HW-CC-Date=20261215T145942Z&HW-CC-Expire=31536000000&HW-CC-Sign=C29F9EF148DBCBF4519AEEDB2EB7751354B2F48F33BD8300E0B746EE62FCFD42)

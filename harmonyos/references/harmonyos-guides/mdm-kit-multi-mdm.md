@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-multi
 title: 多应用管控
 breadcrumb: 指南 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > 多应用管控
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:50+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fc9a5e6b66e5448428adc68afd2cbc9b4e6941b8aac33cf82b63c98597fe6cdc
+scraped_at: 2026-12-15T22:57:36+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:8e0b64a52d8ad1ad8e47a3b147b8b1c39c8931af9eb26eddd7d59329c2fd9f06
 ---
 
 ## 概述
@@ -40,9 +40,9 @@ MDM Kit不支持自定义策略冲突处理机制，如果现有策略冲突处�
   最终结果：摄像头被禁用。
 * Admin组件激活状态变更：
 
-  设备上存在多个MDM应用：Admin组件被取消激活或MDM应用被卸载时，剩余MDM应用下发的策略基于从严管控策略生效逻辑重新计算最终状态。只要任一MDM应用仍要求禁用，禁用即保持。
+  设备上存在多个MDM应用：Admin组件被解除激活或MDM应用被卸载时，剩余MDM应用下发的策略基于从严管控策略生效逻辑重新计算最终状态。只要任一MDM应用仍要求禁用，禁用即保持。
 
-  设备上仅有一个MDM应用：Admin组件被取消激活或MDM应用被卸载时，相关策略被完全移除。
+  设备上仅有一个MDM应用：Admin组件被解除激活或MDM应用被卸载时，相关策略被完全移除。
 
 ### 规则2：独占
 
@@ -50,7 +50,7 @@ MDM Kit不支持自定义策略冲突处理机制，如果现有策略冲突处�
 * 策略生效逻辑：首个成功下发策略的MDM应用获得独占权，不允许后续其他MDM应用尝试下发同类策略，系统将报策略冲突。
 * 示例1：若MDM A先通过[setLocationPolicy](../harmonyos-references/js-apis-enterprise-locationmanager.md#locationmanagersetlocationpolicy)接口设置了位置策略-强制开启位置服务策略，则MDM B尝试再设置位置策略-禁用位置服务策略将报策略冲突。
 * 示例2：若MDM A先通过[setLocationPolicy](../harmonyos-references/js-apis-enterprise-locationmanager.md#locationmanagersetlocationpolicy)接口设置了位置策略-禁用位置服务策略，则MDM B尝试再设置位置策略-强制开启位置服务策略将报策略冲突。
-* Admin组件激活状态变更：Admin组件被取消激活或MDM应用被卸载时，无论设备上是否还有其他MDM应用，该策略立即失效，相关设备设置恢复至系统默认状态，其他MDM应用即可重新配置该策略。
+* Admin组件激活状态变更：Admin组件被解除激活或MDM应用被卸载时，无论设备上是否还有其他MDM应用，该策略立即失效，相关设备设置恢复至系统默认状态，其他MDM应用即可重新配置该策略。
 
 ### 规则3：配置
 
@@ -65,12 +65,12 @@ MDM Kit不支持自定义策略冲突处理机制，如果现有策略冲突处�
   最终结果：NTP服务器为ntp.b.com（最新的配置生效）。
 * 示例2：
 
-  MDM A：配置Wi-Fi1，使设备连接到Wi-Fi1网络
+  MDM A：配置Wi-Fi1，使设备连接到Wi-Fi1网络。
 
   MDM B：配置Wi-Fi2，使设备连接到Wi-Fi2网络。
 
   最终结果：Wi-Fi1与Wi-Fi2数据都会保留，但设备当前连接的是Wi-Fi2网络。
-* Admin组件激活状态变更：Admin组件被取消激活或MDM应用被卸载时，无论设备上是否还有其他MDM应用，已生效的配置均被保留，不受卸载影响。
+* Admin组件激活状态变更：Admin组件被解除激活或MDM应用被卸载时，无论设备上是否还有其他MDM应用，已生效的配置均被保留，不受卸载影响。
 
 ### 规则4：合并
 
@@ -89,6 +89,6 @@ MDM Kit不支持自定义策略冲突处理机制，如果现有策略冲突处�
   最终名单：[应用1, 应用2]。
 * Admin组件激活状态变更：
 
-  设备存在多个MDM应用：Admin组件被取消激活或MDM应用被卸载时，基于剩余MDM应用的列表数据重新计算并集。
+  设备存在多个MDM应用：Admin组件被解除激活或MDM应用被卸载时，基于剩余MDM应用的列表数据重新计算并集。
 
-  设备仅此一个MDM应用：Admin组件被取消激活或MDM应用被卸载时，相关策略被完全移除，对应名单清空。
+  设备仅此一个MDM应用：Admin组件被解除激活或MDM应用被卸载时，相关策略被完全移除，对应名单清空。

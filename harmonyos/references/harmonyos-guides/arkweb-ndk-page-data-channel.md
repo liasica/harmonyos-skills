@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkweb-ndk-pa
 title: 建立应用侧与前端页面数据通道(C/C++)
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 在应用中使用前端页面JavaScript > 建立应用侧与前端页面数据通道(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:41+08:00
+scraped_at: 2026-12-15T22:57:12+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2025376437e482fcb81aad05aea883dcfe6048c50ddc8fe30a19560dfdf37868
+content_hash: sha256:f812948fadddb991e1b82edb6c376c4cae5efd0f47d13bc559d04eca310a6899
 ---
 
 前端页面和应用侧之间可以使用Native方法实现两端通信（以下简称Native PostWebMessage），可解决ArkTS环境的冗余切换，同时允许发送消息、回调在非UI线程上运行，避免造成UI阻塞。当前只支持string和buffer数据类型。
@@ -14,13 +14,13 @@ content_hash: sha256:2025376437e482fcb81aad05aea883dcfe6048c50ddc8fe30a19560dfdf
 
 应用使用ArkTS、C++语言混合开发，或本身应用架构较贴近于小程序架构，自带C++侧环境，推荐使用ArkWeb在Native侧提供的[ArkWeb\_ControllerAPI](../harmonyos-references/capi-web-arkweb-controllerapi.md)、[ArkWeb\_WebMessageAPI](../harmonyos-references/capi-web-arkweb-webmessageapi.md)、[ArkWeb\_WebMessagePortAPI](../harmonyos-references/capi-web-arkweb-webmessageportapi.md)实现PostWebMessage功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Zrqq1gy9QlKS4elhhtZG5g/zh-cn_image_0000002829747039.png?HW-CC-KV=V1&HW-CC-Date=20261209T043741Z&HW-CC-Expire=31536000000&HW-CC-Sign=690B191190FF5B7C840B82A23F7253ECC5A8B9486985354DA2F3D19675ED9F4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/_6c_xdtxTYC_Bm6h_WtOpw/zh-cn_image_0000002834385211.png?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA3F2B9E77EA3A90A89B8FD8CBE7A2C3302E43EE9BA09801D26E95FA25C42B1A)
 
 上图展示了具有普遍适用性的小程序的通用架构。在这一架构中，逻辑层依赖于应用程序自带的JavaScript运行时，该运行时在一个已有的C++环境中运行。通过Native接口，逻辑层能够直接在C++环境中与视图层（其中ArkWeb充当渲染器）进行通信，无需回退至ArkTS环境使用ArkTS PostWebMessage接口。
 
 左图是使用ArkTS PostWebMessage接口构建小程序的方案，如红框所示，应用需要先调用到ArkTS环境，再调用到C++环境。右图是使用Native PostWebMessage接口构建小程序的方案，不需要ArkTS环境和C++环境的切换，执行效率更高。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/7ZEo5HqPQX-EHCo9QpSK_g/zh-cn_image_0000002801147242.png?HW-CC-KV=V1&HW-CC-Date=20261209T043741Z&HW-CC-Expire=31536000000&HW-CC-Sign=D22CDAB52D84E279CA9A13A0EAFC859EF84AE88AC91B5D4A4D8161A3D514651E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/B6Wk_xH5Q6mWdGyyaRwrhA/zh-cn_image_0000002834465205.png?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A6673BEDB0B4B784DAFABAA83AA7BB8CD377152B6C08A91B11151DD40DCE13A)
 
 ## 使用Native接口实现PostWebMessage通信
 

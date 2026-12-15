@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0
 title: px2vp单位转换方法及常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > px2vp单位转换方法及常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-20
-content_hash: sha256:ebb7cf6969cafb93ce3d63e32ee307bd226284670e3235da260ad69886d2dc51
+scraped_at: 2026-12-15T23:04:40+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:846797ec57e46a98151bbefb6b73adbde25ef4c20058ec4cec4be1f31accc6bc
 ---
 
 **Q：在使用px单位进行UI开发时，发现不同设备上实际显示尺寸与设计稿预期效果存在偏差。由于px是物理像素的绝对单位，而不同设备的屏幕像素密度（DPI）不同，导致固定px值的元素在高密度屏幕上显示过小，在低密度屏幕上显示过大。**
@@ -83,7 +83,7 @@ struct Example {
 
 运行结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/bto2agZBRvKhqPxgmZRUQg/zh-cn_image_0000002793763795.png?HW-CC-KV=V1&HW-CC-Date=20261112T233141Z&HW-CC-Expire=31536000000&HW-CC-Sign=1544BED0D2CA896940DD76EF016428BA878BF76C476FB5BD63CB39D1EE3C732C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/pIjZ5QgjRfK-QQWxEfLM4g/zh-cn_image_0000002834862961.png?HW-CC-KV=V1&HW-CC-Date=20261215T150439Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E35FCA32F73144C060C22565E96510A491170053C8E434BEA7D7AE1FE6B6227 "单击放大")
 
 **Q：既然推荐使用vp，那lpx和designWidth有什么用？**
 
@@ -91,6 +91,58 @@ struct Example {
 
 * vp的价值：同一按钮在6英寸手机和10英寸平板上触控区域物理大小一致（如1cm²），避免高密度屏显示过小。
 * lpx+designWidth的价值：设计稿中占满宽度的元素（如720lpx），通过designWidth映射到任意屏幕宽度（如手机720p→占满，平板1440px→仍占满），实现"一次设计，全端等比适配"。
+
+**Q：设计稿宽度为375px、高度为811.23px，弹窗标注高度为246px。手动乘以高度缩放比（设备高÷811.23）后设置Row().height(246×高度缩放比)，实际显示高度为250多而非246。系统会按设计稿比例自动缩放吗？UI绘制时是否还需要手动乘以缩放比？**
+
+**A：**数值不带单位时默认单位为vp，系统只按屏幕密度将vp换算为物理像素，不会以375设计稿为基准自动等比缩放，详细说明可参考[像素单位](../harmonyos-references/ts-pixel-units.md)文档。
+
+等比还原设计稿推荐使用lpx。lpx为实际屏幕宽度与逻辑宽度（通过designWidth配置）的比值，designWidth默认值为720。将designWidth配置为375后，设计稿标注值可直接以lpx为单位书写，系统以宽度为唯一基准自动等比换算，无需手动计算任何缩放比。designWidth与autoDesignWidth在pages标签指向的profile文件中的window对象下配置，pages标签说明可参考[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)，配置示例如下：
+
+```json
+// resources/base/profile/main_pages.json
+{
+  "src": [
+    "pages/Index"
+  ],
+  "window": {
+    "designWidth": 375,
+    "autoDesignWidth": false
+  }
+}
+```
+
+页面代码中lpx与直接vp两种方式的对比：
+
+```ts
+@Entry
+@Component
+struct UnitDemoPage {
+  build() {
+    Column({ space: 20 }) {
+      // lpx严格按375基准等比缩放，依赖main_pages.json中window对象下的designWidth配置
+      Row()
+        .height('246lpx')
+        .width('100%')
+        .backgroundColor('#FF6B6B')
+
+      // 直接写数值即246vp，密度自适应，不做屏幕等比缩放
+      Row()
+        .height(246)
+        .width('100%')
+        .backgroundColor('#45B7D1')
+    }
+    .width('100%')
+    .height('100%')
+    .padding(20)
+  }
+}
+```
+
+配置和使用lpx时需要注意以下事项：
+
+* autoDesignWidth为true时designWidth被忽略，设计基准宽度由设备宽度与屏幕密度自动计算，等比还原方案要求该项保持false。
+* designWidth是module级配置，对当前module所有lpx生效。若工程中已有按默认720基准书写的lpx，改为375后需同步换算，否则全部错位。
+* lpx严格等比在平板、折叠屏等宽屏设备上会把UI整体放大，空间利用率低；多设备应用建议以vp加断点自适应为主，lpx适合以手机为主、需严格还原设计稿的场景。
 
 **Q：HarmonyOS的vp单位与其他平台的dp有什么联系？**
 

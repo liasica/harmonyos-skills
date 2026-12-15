@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-store-k
 title: Asset Store Kit简介
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > Asset Store Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:49+08:00
+scraped_at: 2026-12-15T22:57:20+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:93dda6f0fd2c5a1e427754ba85fe369e484861ddca0b2814fee0d569aeea08f3
+content_hash: sha256:4f8ba1ab30c8a4ddfefeb8dff3fac900885c77da04610fd3f63cd96e627ed94c
 ---
 
 Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短敏感数据的安全存储及管理功能。这类短敏感数据包括但不限于密码类（账号/密码）、Token类（应用凭据）以及其他关键明文（如银行卡号）等长度较短的敏感信息。
@@ -18,7 +18,7 @@ Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短
 
 ASSET数据存储结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/IsRyPkbLRL2vJWFgH6IbKA/zh-cn_image_0000002801147458.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B37B6620CDFD05BD36890163FCC7B0F0A3E395C0A96A7131D8934C13AD8FBCA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yfVBEkk4T_ekv1ZC71Bgng/zh-cn_image_0000002834465421.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF768F77D2A5E3B6B17B8175F3A767F63419416BEF51A7762B58CF8E046EA3E)
 
 ## 基本概念
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-root
 title: ohpm root
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm root
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:55+08:00
+scraped_at: 2026-12-15T22:58:54+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:d7acf1aa994568666218cf991911dc10037c04a27d061d0dc7c76b161e5164fb
+content_hash: sha256:fd9bbda7c9241bd815299044448da1e1b18db9ef32f49a3f16c6ffcd8c71e41f
 ---
 
 在标准输出中打印有效的 oh\_modules 目录路径信息。
@@ -47,7 +47,7 @@ ohpm root
 
 项目结构为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/TAMxbWOdRp2HPLgOMeRHnA/zh-cn_image_0000002793022500.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=877D5263C54C88F5BEB50128C615CD26D408553FE5A4E917CD31BE575D7952D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/cWRgqhbsTSO4uPxpNyjzKw/zh-cn_image_0000002793022500.png?HW-CC-KV=V1&HW-CC-Date=20261215T145854Z&HW-CC-Expire=31536000000&HW-CC-Sign=0309DA67A05939D6F87B2DAC9555835B0381F64405590DEDED744268B6E0F5CC)
 
 在entry模块的src目录下执行：
 
@@ -57,4 +57,4 @@ ohpm root
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/7_S6i5sZRaiDk6gYEV5Vxw/zh-cn_image_0000002792862528.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F47E0CB467D603A7F1E72038C36ADDFCA9777426CFD7D5973D88E0426129D894)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/z1mz-YQ5R4mSFjuI87KdHA/zh-cn_image_0000002792862528.png?HW-CC-KV=V1&HW-CC-Date=20261215T145854Z&HW-CC-Expire=31536000000&HW-CC-Sign=74844FD1500554289FD5BCD6E56DE6D68D4223B83CB2577B8AD8AB8E408CF950)

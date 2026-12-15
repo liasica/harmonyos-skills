@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-extensio
 title: CryptoExtensionAbility扩展能力介绍
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 密钥管理扩展 > CryptoExtensionAbility适配 > CryptoExtensionAbility扩展能力介绍
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:41+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:227be82fc141f1d206ced31162c1e67117dd6426ff1e65e0c21b49bc35853c7c
+scraped_at: 2026-12-15T22:57:28+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:7d44baf9552df5926363749a6fe1131e73a7195548c1dd8df9632c76524ee2c1
 ---
 
 CryptoExtensionAbility作为Stage模型中扩展组件[ExtensionAbility](extensionability-overview.md)的派生类，适配底层外部密钥管理能力的实现差异，将外部密钥管理能力接入HUKS框架，向上层应用提供签名验签、密钥使用、证书查询、PIN认证等能力。
@@ -17,8 +17,8 @@ CryptoExtensionAbility作为Stage模型中扩展组件[ExtensionAbility](extensi
 密钥管理扩展应用从开发、注册到注销的完整生命周期分为三个阶段：
 
 1. 接口实现：继承CryptoExtensionAbility，根据业务需要实现[核心能力实现](huks-extension-ability-support-overview.md#核心能力实现)中的回调接口，封装对底层外部密钥管理后端的调用。
-2. 注册到HUKS：在密钥管理扩展设备/服务可用时调用[registerProvider](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptoregisterprovider)将CryptoExtensionAbility注册到HUKS。注册成功后，HUKS和证书管理将对应的密钥管理扩展能力开放给应用。
-3. 注销下线：在设备拔出、服务停止等不可用场景下调用[unregisterProvider](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptounregisterprovider)注销已注册的能力，避免资源残留。
+2. 注册到HUKS：在密钥管理扩展设备/服务可用时调用[registerProvider()](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptoregisterprovider)将CryptoExtensionAbility注册到HUKS。注册成功后，HUKS和证书管理将对应的密钥管理扩展能力开放给应用。
+3. 注销下线：在设备拔出、服务停止等不可用场景下调用[unregisterProvider()](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptounregisterprovider)注销已注册的能力，避免资源残留。
 
 ## 接入能力
 
@@ -33,7 +33,7 @@ CryptoExtensionAbility作为Stage模型中扩展组件[ExtensionAbility](extensi
 
 ### 可用性检测与注册/注销时机
 
-密钥管理扩展应用需根据接入的设备/服务形态，检测其可用性。当设备或服务可用时调用[registerProvider](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptoregisterprovider)接口注册CryptoExtensionAbility，不可用时调用[unregisterProvider](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptounregisterprovider)接口注销CryptoExtensionAbility，可参考[CryptoExtensionAbility注册与注销](huks-extension-registration-and-unregistration-arkts-ndk.md)。
+密钥管理扩展应用需根据接入的设备/服务形态，检测其可用性。当设备或服务可用时调用[registerProvider()](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptoregisterprovider)接口注册CryptoExtensionAbility，不可用时调用[unregisterProvider()](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptounregisterprovider)接口注销CryptoExtensionAbility，可参考[CryptoExtensionAbility注册与注销](huks-extension-registration-and-unregistration-arkts-ndk.md)。
 
 检测机制因设备形态而异：
 
@@ -90,18 +90,18 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
 
 1. CryptoExtensionAbility所有接口的params中都会携带调用方身份信息（通过HUKS\_EXT\_CRYPTO\_TAG\_UID标识）。密钥管理扩展应用可基于业务需要决定是否使用，例如在句柄管理、会话管理、认证管理等场景下基于UID进行隔离与校验。
 2. 接口函数的resultCode不支持自定义，必须按[HuksCryptoExtensionResultCode](../harmonyos-references/js-apis-cryptoextensionability.md#hukscryptoextensionresultcode)枚举定义的错误码返回，否则可能导致异常。
-3. 从API版本26.0.0开始，厂商如需传递自定义的细粒度错误信息，可通过返回值的errInfo字段传入，errInfo为[HuksExternalErrorInfo](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalerrorinfo)类型。上层应用可通过[huksExternalCrypto.getErrorInfo](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptogeterrorinfo)接口获取。
+3. 从API版本26.0.0开始，厂商如需传递自定义的细粒度错误信息，可通过返回值的errInfo字段传入，errInfo为[HuksExternalErrorInfo](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalerrorinfo)类型。上层应用可通过[huksExternalCrypto.getErrorInfo()](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptogeterrorinfo)接口获取。
 
 ### 句柄管理
 
-针对同一个密钥管理扩展资源（例如容器下的密钥），需要通过句柄管理来控制资源访问的生命周期。
+从API版本22开始，针对同一个密钥管理扩展资源（例如容器下的密钥），需要通过句柄管理来控制资源访问的生命周期。
 
-* 打开资源：通过[onOpenResource](../harmonyos-references/js-apis-cryptoextensionability.md#onopenresource)接口打开resourceId标识的资源。
+* 打开资源：通过[onOpenResource()](../harmonyos-references/js-apis-cryptoextensionability.md#onopenresource)接口打开resourceId标识的资源。
 
   密钥管理扩展应用需在内部建立resourceId与新句柄的映射（具体实现由接入的设备/服务决定，如UKey打开会话、数字盾启动服务等），并返回给HUKS，句柄值由密钥管理扩展应用自行生成并保证唯一性。
 
   业务身份通过params参数中的HUKS\_EXT\_CRYPTO\_TAG\_UID携带，建议密钥管理扩展应用基于此UID做句柄资源的隔离存储。
-* 关闭资源：通过[onCloseResource](../harmonyos-references/js-apis-cryptoextensionability.md#oncloseresource)接口关闭handle对应的资源，密钥管理扩展应用需在内部释放resourceId与句柄的映射关系（具体实现由接入的设备/服务决定，如UKey关闭会话等），并通知HUKS资源已关闭。
+* 关闭资源：通过[onCloseResource()](../harmonyos-references/js-apis-cryptoextensionability.md#oncloseresource)接口关闭handle对应的资源，密钥管理扩展应用需在内部释放resourceId与句柄的映射关系（具体实现由接入的设备/服务决定，如UKey关闭会话等），并通知HUKS资源已关闭。
 * 句柄映射：
 
   + 建议支持多个HarmonyOS应用可同时打开/关闭同一资源，每个应用应获得独立的映射句柄。例如：HarmonyOS应用1打开资源A后，HarmonyOS应用2也可以再次打开资源A。
@@ -113,35 +113,35 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
 
 ### 认证状态管理
 
-支持应用维度的PIN码认证状态管理（认证/查询/重置）。每个HarmonyOS应用需独立完成PIN认证。
+从API版本22开始，支持应用维度的PIN码认证状态管理（认证/查询/重置）。每个HarmonyOS应用需独立完成PIN认证。
 
 * 认证状态维度：建议PIN认证以GM/T 0016-2023中定义的Application为单位，不同Application需独立认证。HarmonyOS应用1完成Application A的PIN认证后，HarmonyOS应用2访问Application A仍需独立认证。同一应用访问不同Application，也需分别进行认证。
-* PIN加密传输：调用方传入的PIN是通过[onGetProperty](../harmonyos-references/js-apis-cryptoextensionability.md#ongetproperty)中导出的公钥加密后的密文，密钥管理扩展应用在[onAuthUkeyPin](../harmonyos-references/js-apis-cryptoextensionability.md#onauthukeypin)中需先使用对应私钥解密，再调用底层驱动进行验证。[onGetUkeyPinAuthState](../harmonyos-references/js-apis-cryptoextensionability.md#ongetukeypinauthstate)用于查询PIN认证状态。
-* 重置认证状态范围：[onClearUkeyPinAuthState](../harmonyos-references/js-apis-cryptoextensionability.md#onclearukeypinauthstate)用于清除应用维度的认证状态（不解除外部密钥管理能力或设备本身的PIN锁定）。例如UKey物理PIN解锁需通过UKey物理按键或厂商私有通道完成，不通过CryptoExtensionAbility接口暴露。
+* PIN加密传输：调用方传入的PIN是通过[onGetProperty()](../harmonyos-references/js-apis-cryptoextensionability.md#ongetproperty)中导出的公钥加密后的密文，密钥管理扩展应用在[onAuthUkeyPin()](../harmonyos-references/js-apis-cryptoextensionability.md#onauthukeypin)中需先使用对应私钥解密，再调用底层驱动进行验证。[onGetUkeyPinAuthState()](../harmonyos-references/js-apis-cryptoextensionability.md#ongetukeypinauthstate)用于查询PIN认证状态。
+* 重置认证状态范围：[onClearUkeyPinAuthState()](../harmonyos-references/js-apis-cryptoextensionability.md#onclearukeypinauthstate)用于清除应用维度的认证状态（不解除外部密钥管理能力或设备本身的PIN锁定）。例如UKey物理PIN解锁需通过UKey物理按键或厂商私有通道完成，不通过CryptoExtensionAbility接口暴露。
 
 ### 密钥生成/导入/导出
 
 从API版本26.0.0开始，提供密钥的生成、公钥导出、加密封装密钥导入能力（密钥存储在外部密钥管理能力内）。
 
-* 生成密钥：通过[onGenerateKeyItem](../harmonyos-references/js-apis-cryptoextensionability.md#ongeneratekeyitem)接口在密钥管理扩展服务中生成密钥对。入参支持指定算法、密钥长度、用途，密钥管理扩展应用需设置合理默认值（如RSA-2048、签名用途）。返回成功表示密钥对已生成。
-* 导出公钥：通过[onExportKeyItem](../harmonyos-references/js-apis-cryptoextensionability.md#onexportkeyitem)接口从密钥管理扩展服务导出公钥。推荐传入密钥用途参数以导出指定用途的公钥，建议未指定时默认签名用途。导出的公钥数据通过result.outData返回。
-* 导入封装密钥：通过[onImportWrappedKeyItem](../harmonyos-references/js-apis-cryptoextensionability.md#onimportwrappedkeyitem)接口将加密封装的密钥对导入到密钥管理扩展服务。需配合密钥管理扩展服务内的传输密钥（wrappingHandle）使用，wrappedKey数据格式由密钥管理扩展应用定义。典型场景：通过密钥管理扩展服务内的传输密钥安全导入外部生成的密钥对。
+* 生成密钥：通过[onGenerateKeyItem()](../harmonyos-references/js-apis-cryptoextensionability.md#ongeneratekeyitem)接口在密钥管理扩展服务中生成密钥对。入参支持指定算法、密钥长度、用途，密钥管理扩展应用需设置合理默认值（如RSA-2048、签名用途）。返回成功表示密钥对已生成。
+* 导出公钥：通过[onExportKeyItem()](../harmonyos-references/js-apis-cryptoextensionability.md#onexportkeyitem)接口从密钥管理扩展服务导出公钥。推荐传入密钥用途参数以导出指定用途的公钥，建议未指定时默认签名用途。导出的公钥数据通过result.outData返回。
+* 导入封装密钥：通过[onImportWrappedKeyItem()](../harmonyos-references/js-apis-cryptoextensionability.md#onimportwrappedkeyitem)接口将加密封装的密钥对导入到密钥管理扩展服务。需配合密钥管理扩展服务内的传输密钥（wrappingHandle）使用，wrappedKey数据格式由密钥管理扩展应用定义。典型场景：通过密钥管理扩展服务内的传输密钥安全导入外部生成的密钥对。
 
 ### 密钥会话管理
 
-签名/验签、加解密等操作采用三段式协议完成。
+从API版本22开始，签名/验签、加解密等操作采用三段式协议完成。
 
 * 会话模型：
 
-  + [onInitSession](../harmonyos-references/js-apis-cryptoextensionability.md#oninitsession)：初始化密钥会话，返回新的会话handle。
-  + [onUpdateSession](../harmonyos-references/js-apis-cryptoextensionability.md#onupdatesession)：传入分段数据（可调用0次或多次），执行中间密码运算。
-  + [onFinishSession](../harmonyos-references/js-apis-cryptoextensionability.md#onfinishsession)：传入最后一段数据，执行最终密码运算，结束会话并返回最终结果。
+  + [onInitSession()](../harmonyos-references/js-apis-cryptoextensionability.md#oninitsession)：初始化密钥会话，返回新的会话handle。
+  + [onUpdateSession()](../harmonyos-references/js-apis-cryptoextensionability.md#onupdatesession)：传入分段数据（可调用0次或多次），执行中间密码运算。
+  + [onFinishSession()](../harmonyos-references/js-apis-cryptoextensionability.md#onfinishsession)：传入最后一段数据，执行最终密码运算，结束会话并返回最终结果。
 * 状态缓存：厂商需缓存会话状态，至少应包含会话句柄与底层会话的映射、累积的中间数据、业务身份（通过HUKS\_EXT\_CRYPTO\_TAG\_UID传入）。
 * 生命周期：底层资源不可用或ExtensionAbility销毁时，所有未结束的会话应被主动清理。
 
 ### 证书查询与导入
 
-密钥管理扩展应用可支持按证书用途[HUKS\_EXT\_CRYPTO\_TAG\_PURPOSE](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptotag)查询、枚举和导入证书。如未指定，密钥管理扩展应用需设置合理默认值（如签名用途的证书）。
+从API版本22开始，密钥管理扩展应用可支持按证书用途[HUKS\_EXT\_CRYPTO\_TAG\_PURPOSE](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptotag)查询、枚举和导入证书。如未指定，密钥管理扩展应用需设置合理默认值（如签名用途的证书）。
 
 * 证书用途过滤：通过HUKS\_EXT\_CRYPTO\_TAG\_PURPOSE参数指定，建议支持以下取值：
 
@@ -150,16 +150,16 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
   + 2：凭据签名
   + 3：凭据加密
   + 未指定时默认获取签名证书
-* 证书查询：[onExportCertificate](../harmonyos-references/js-apis-cryptoextensionability.md#onexportcertificate)查询resourceId下的单个证书。
-* 证书枚举：[onEnumCertificates](../harmonyos-references/js-apis-cryptoextensionability.md#onenumcertificates)枚举当前CryptoExtensionAbility下的所有证书。
+* 证书查询：[onExportCertificate()](../harmonyos-references/js-apis-cryptoextensionability.md#onexportcertificate)查询resourceId下的单个证书。
+* 证书枚举：[onEnumCertificates()](../harmonyos-references/js-apis-cryptoextensionability.md#onenumcertificates)枚举当前CryptoExtensionAbility下的所有证书。
 * 返回结构：通过result.certs返回，元素类型为Array<[HuksCryptoExtensionCertInfo](../harmonyos-references/js-apis-cryptoextensionability.md#hukscryptoextensioncertinfo)>。
-* 证书导入（从API版本26.0.0起支持）：通过[onImportCertificate](../harmonyos-references/js-apis-cryptoextensionability.md#onimportcertificate)接口将证书导入密钥管理扩展服务。
+* 证书导入（从API版本26.0.0起支持）：通过[onImportCertificate()](../harmonyos-references/js-apis-cryptoextensionability.md#onimportcertificate)接口将证书导入密钥管理扩展服务。
 
 ### 属性查询与设置
 
-密钥管理扩展应用可支持对密钥管理扩展服务信息的查询与设置。
+从API版本22开始，密钥管理扩展应用可支持对密钥管理扩展服务信息的查询与设置。
 
-通过[onGetProperty](../harmonyos-references/js-apis-cryptoextensionability.md#ongetproperty)接口可实现对设备信息、公钥等属性的查询；在API版本26.0.0之后，可通过[onSetProperty](../harmonyos-references/js-apis-cryptoextensionability.md#onsetproperty)接口设置属性。
+通过[onGetProperty()](../harmonyos-references/js-apis-cryptoextensionability.md#ongetproperty)接口可实现对设备信息、公钥等属性的查询；在API版本26.0.0之后，可通过[onSetProperty()](../harmonyos-references/js-apis-cryptoextensionability.md#onsetproperty)接口设置属性。
 
 * propertyId命名约定：propertyId是上层应用与密钥管理扩展应用之间的调用契约，且长度必须介于1-100字节。上层应用调用时指定propertyId，密钥管理扩展应用在onGetProperty/onSetProperty中识别该propertyId并执行对应操作。两端需约定以下三项内容：
 
@@ -174,7 +174,7 @@ CryptoExtensionAbility接口按职责可分为7个能力域，部分能力域在
 
 ### 资源标识
 
-从API版本26.0.0开始，提供[onGetResourceId](../harmonyos-references/js-apis-cryptoextensionability.md#ongetresourceid)接口。根据密钥管理扩展应用自定义的Provider/Ability/Bundle名称、调用方UID等参数，返回对应的resourceId。
+从API版本26.0.0开始，提供[onGetResourceId()](../harmonyos-references/js-apis-cryptoextensionability.md#ongetresourceid)接口。根据密钥管理扩展应用自定义的Provider/Ability/Bundle名称、调用方UID等参数，返回对应的resourceId。
 
 * 接口职责：密钥管理扩展应用根据上层应用传入的业务标识，返回对应的resourceId，使上层应用后续可通过openResource等接口访问该资源。
 * 实现要点：上层应用调用时会在params中携带Ability名称、Bundle名称、业务标识（通过[HUKS\_EXT\_CRYPTO\_TAG\_RESOURCE\_INFO](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptotag)传入）等参数。密钥管理扩展应用需基于业务标识区分上层应用要访问的资源，并将该业务标识映射为对应的resourceId。业务标识的具体形态由密钥管理扩展应用根据底层资源管理方式自行定义。

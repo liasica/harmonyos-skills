@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: PinchGesture
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 基础手势 > PinchGesture
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:27+08:00
+scraped_at: 2026-12-15T22:59:58+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:700e0b6fb8c71012f6c957989205612819e5066f581df1900ae272c685aaa09e
+content_hash: sha256:9be3dbbb6e6e9b81a05854a50bc191b782be9d467d3145cc233505a81d944a25
 ---
 
 用于触发捏合手势，常用于实现图片、页面内容等对象的缩放交互。最少需要2指，最多5指，最小识别距离为5vp。在支持鼠标和键盘输入的设备上，通过“Ctrl+鼠标滚轮”也可以触发捏合手势。
@@ -193,7 +193,7 @@ struct PinchGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/rUjLKTsiQPyBGt7LSN0PdQ/zh-cn_image_0000002801308874.png?HW-CC-KV=V1&HW-CC-Date=20261209T044027Z&HW-CC-Expire=31536000000&HW-CC-Sign=44DB4D12523D7B9757C44F85D7660AA570CF91E2A69FC65790E46BE566DCFF4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/W_l2kD8DS2Cb9guoAVdQUw/zh-cn_image_0000002834466891.png?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=382794561ECCD71CE8C6475F3137B412D3CF5246E47B28845B17A6F95BE7CF3F)
 
 ### 示例2（实现图片跟手缩放）
 
@@ -291,4 +291,4 @@ struct PinchGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/oYCo2NkISdiztPM8yFih3Q/zh-cn_image_0000002801148930.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044027Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EF5E45D1E2A6F3135F0E8343F6F19C99A1167D60B0BDA61C6F731BB5CA5062F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/LVkubbtqRxGQ5kbxCyizBA/zh-cn_image_0000002806147136.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F0527F17FA5363DD128FF59299BE6003AE95DA81F2CC733FBDBA52DC95A0B6)

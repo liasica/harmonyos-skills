@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-event
 title: 场景体验
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 事件推荐方案 > 场景体验
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:00+08:00
+scraped_at: 2026-12-15T22:58:28+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:da586378f277cd01db45b08b4fa65a7dbd7dbf8c7c26344b8f632f503bc1048d
+content_hash: sha256:00ff194bb81309b7e90b7d61ff26d896c3f6fc06491eba8049b9752995a33823
 ---
 
 ## 典型场景
@@ -18,14 +18,14 @@ content_hash: sha256:da586378f277cd01db45b08b4fa65a7dbd7dbf8c7c26344b8f632f503bc
 
 各垂域也可根据垂域的实际情况定义具体的事件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/gZ18FN2vQ7iskvWHau1SMQ/zh-cn_image_0000002829748373.png?HW-CC-KV=V1&HW-CC-Date=20261209T043900Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3D0B78312B5C4B2A931E62A65DC69A6B24E3D7AF430F5153EB01C04A7E48B98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/YLImdbKQQ4qr7s6P5PQxYw/zh-cn_image_0000002805986846.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=71D85C18BB5F8C50FBB0FF84A9A8B1F07B157A33DA94CBD0FF55B22DC07E98FD)
 
 以电影开场提醒为例，用户在应用/元服务中购买了电影票，在电影开场前半小时（具体生效时间将根据具体垂域的情况和用户最佳体验确定），用户可在小艺建议入口看到电影取票提醒的卡片，点击卡片可跳转到应用/元服务的订单详情页，用户可在该页面完成电影取票。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/XYf6wwKET9S8w2xql1lbzg/zh-cn_image_0000002801308518.png?HW-CC-KV=V1&HW-CC-Date=20261209T043900Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8E14BF6AF0D31DE74CA1A05C47E0FE0F0AF6EDB45B8F35BAB2B6BC28F727B70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/1TbfR4ocREm8HVK7up0Ztg/zh-cn_image_0000002834466529.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A951FE7E636226754E602AE373163B0A59208C628BFD2C942983BAEEB6A4AF2)
 
 ## 卡片展示效果
 
 意图框架将提供系统标准的事件模板卡片，无需开发者开发，开发者只需按照具体垂域事件的[意图Schema](../service/intents-schema-0000001901962713.md)将事件推送至智慧分发平台服务器即可。各垂域事件卡片样式的示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/4x04k7lTTWuABvl2H1wbng/zh-cn_image_0000002801148576.png?HW-CC-KV=V1&HW-CC-Date=20261209T043900Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CFE7884221EA419EA9EC641F680DD8DF7A90F508AC8BA7B3FAAD102C22C925D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/FqxpauPLTj-aG3LLJWNuRw/zh-cn_image_0000002806146778.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=918240615D521F46826C39DB50A8F93B7E7D34BB199A72E8308E76D4854C4179)

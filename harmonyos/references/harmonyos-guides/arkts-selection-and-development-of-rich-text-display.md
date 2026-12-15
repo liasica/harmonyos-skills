@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-selecti
 title: 富文本显示的选型与开发
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用文本 > 富文本显示的选型与开发
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:32+08:00
+scraped_at: 2026-12-15T22:57:02+08:00
 doc_updated_at: 2026-09-14
-content_hash: sha256:2ce41984f657aeeed6893f34b915435f0159518a7e28b27eb5d88c3f31703248
+content_hash: sha256:fb6825d32f61a3da211db42a8c3767ef3d9ed464927418e3d3fd06980ca43a60
 ---
 
 ## 概述
@@ -56,7 +56,7 @@ content_hash: sha256:2ce41984f657aeeed6893f34b915435f0159518a7e28b27eb5d88c3f317
 
 **选择路线图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/xgvujxHUTb2L7up_dtJTKA/zh-cn_image_0000002829746591.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7B6482343FCA4B0E7B7B73BA0AD8750AE8D4627611CC54D1CB78EAD5B51FD9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/5cY7HcueTfiV565BpDfi4Q/zh-cn_image_0000002834384763.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=D890710FCF5E7E84F3F1DAAC23157EDA0078870E0F3172D50873BDB59B64129E)
 
 从上图可以看出，在简单场景中通常使用[Text](../harmonyos-references/ts-basic-components-text.md)+[Span](../harmonyos-references/ts-basic-components-span.md)组件，因为其使用简便且能满足需求，可以优先考虑。相比之下，[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)+[addTextSpan()](../harmonyos-references/ts-basic-components-richeditor.md#addtextspan)较为复杂，适用于更复杂的场景。而[Text](../harmonyos-references/ts-basic-components-text.md)/[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)+[StyledString](../harmonyos-references/ts-universal-styled-string.md#styledstring)属性字符串的使用虽然更为复杂，但其兼容性更高，功能更丰富，可以根据具体场景自定义组件，适用范围更广。以下将详细介绍几种常见属性字符串的应用案例。
 
@@ -66,13 +66,13 @@ content_hash: sha256:2ce41984f657aeeed6893f34b915435f0159518a7e28b27eb5d88c3f317
 
 在社交和聊天等应用平台中，常见的文本元素包括@昵称、#话题和https链接等高亮显示的内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/AhRhLz1ASkOoiaWMgR0FSQ/zh-cn_image_0000002801306736.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A2EE2E788DD6CA17CAD2B0EFEEE235D29156C0E9A70FF1EF3CA002AAC0A3027)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sYKzs4X_RAit_9J1jdWKew/zh-cn_image_0000002805985070.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FA91F82043E61E7D5E865837A63092A062D263E624648EDDFA4E1A70EDD51AA)
 
 ### 实现原理
 
 只需对文中的@昵称和#话题等文字设置高亮样式，并添加点击跳转事件，点击后跳转至相应的话题详情页面或用户详情页面。选择的方案如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/9lWLqeU3SfibP-ds0ZxByg/zh-cn_image_0000002801146794.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4348BB0A209A72DF4470155F94E9F2A5D6AC74D6F67489E2B4DB091E1E3E430E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/H_NPiuZJTL2b3gXvNsjUrA/zh-cn_image_0000002834464757.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8801D7CE9CAB4BA1F9A29FFE6FBF31D5E9FC31287F44E52D6DB3AE66B7C18EC)
 
 可以通过属性字符串[StyledString](../harmonyos-references/ts-universal-styled-string.md#styledstring)中的[TextStyle](../harmonyos-references/ts-universal-styled-string.md#textstyle)属性设置样式，并通过[GestureStyle](../harmonyos-references/ts-universal-styled-string.md#gesturestyle)属性实现点击事件。
 
@@ -157,13 +157,13 @@ content_hash: sha256:2ce41984f657aeeed6893f34b915435f0159518a7e28b27eb5d88c3f317
 
 文本中的自定义emoji表情通常使用类似[哈哈]这样的字符进行传输，但在显示时会被替换为本地或网络图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/x15khdCLSR2rqt42XkBH_g/zh-cn_image_0000002829706649.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=89C4F75F77728F0BCD2279EBBBE2F056D29136FF7C43BFFED57617CF5E3BC3A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/XhIQhUYZR9WYe3FM-rBM6A/zh-cn_image_0000002806145008.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=11BA4EB7EA3BE564D5EA0E00AF2A67BC7BEEAA1FCEE50752FA74343060249E8C)
 
 ### 实现原理
 
 文本中显示为表情图片，需要调整其样式设置，而无需编辑文本信息。以下是可选方案：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/b-hMu0-hQJugC_Vonfz9jg/zh-cn_image_0000002829746593.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C7A82795358D7A8EF70C9FF2FF175BDF6155ED131C1C358AC1BAD408A035FCA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ooRkKSEJQd6MqE_deEiEWA/zh-cn_image_0000002834384765.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=77CA100E823E952CA099959CB8B31FFDAA5E110E4079EA56CC51E002759E6E44)
 
 可以先获取输入字符对应的图片，然后通过属性字符串[StyledString](../harmonyos-references/ts-universal-styled-string.md#styledstring)的[ImageAttachment](../harmonyos-references/ts-universal-styled-string.md#imageattachment)属性加载图片，并使用[UserDataSpan](../harmonyos-references/ts-universal-styled-string.md#userdataspan)属性存储自定义扩展信息。
 
@@ -223,13 +223,13 @@ content_hash: sha256:2ce41984f657aeeed6893f34b915435f0159518a7e28b27eb5d88c3f317
 
 文中包含小图标与文本的组合，点击可跳转至详情页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/g99syFdHRCG9kZHZC277pg/zh-cn_image_0000002801306738.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3CFDE4B83F1E755A89A91DF353BB3BDA10C5127BB7B8C393B06B1475B1F0B4C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2_KX8iM5SZiklqrjkx5w8A/zh-cn_image_0000002805985072.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=594D60F11F53412077DCE2206BB20EDFDC4C3C82611D85EC5F107DDB34A55879)
 
 ### 实现原理
 
 文本中包含一个系统小图标和一段高亮显示的文字，点击可跳转至详情页面。选择方案如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/INbLfD29QHq3Q2rS938zPA/zh-cn_image_0000002801146796.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B72F3C89AFDA9B41671AE889407417078F7C329717F1131913319D8579217996)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/-f5ac-B2T16P17LSjNUoAw/zh-cn_image_0000002834464759.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=0935C6590FA8868BE7CC51F242E3CEFD111A21449345D850D3FEBF583ED09FEC)
 
 需要自定义一个包含系统图标的超链接文本，可以通过属性字符串[StyledString](../harmonyos-references/ts-universal-styled-string.md#styledstring)中的[ImageAttachment](../harmonyos-references/ts-universal-styled-string.md#imageattachment)属性来加载系统图片，并通过[TextStyle](../harmonyos-references/ts-universal-styled-string.md#textstyle)属性设置来调整字体样式，点击事件则可以通过[GestureStyle](../harmonyos-references/ts-universal-styled-string.md#gesturestyle)属性来实现。
 
@@ -337,13 +337,13 @@ content_hash: sha256:2ce41984f657aeeed6893f34b915435f0159518a7e28b27eb5d88c3f317
 
 文中包含自定义的小图标与文本的组合。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/fETXvSy1R-6yW6nUjzYviA/zh-cn_image_0000002829706651.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5FF57EB25D558D48567F12F8F9AD9B9125569162498B1D5BF5BD0D688FDD4BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/LKLlrTV6S8q7A_g7m_IJBA/zh-cn_image_0000002806145010.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=5002FC43947472FAC358052D33AFE2BC71F9BB3F00E1142059A955CB11B5986B)
 
 ### 实现原理
 
 文本中包含一个小图标、文字和背景颜色的复杂样式。以下是选择方案：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/e9lNfrDRSwSrK_BFzdNZKg/zh-cn_image_0000002829746595.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E647D3220345DA2BD63A719580EE8E9BC95E8BDFC1D16F8AECB922936E4D951B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/qluKDNrGRUG5C7OoID9fCQ/zh-cn_image_0000002834384767.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=5085A6B926638DF352383877D8500074299B75E4FFBE2420B9CC7DF7C4DC046F)
 
 需要通过属性字符串[StyledString](../harmonyos-references/ts-universal-styled-string.md#styledstring)属性中的自定义[CustomSpan](../harmonyos-references/ts-universal-styled-string.md#customspan)来进行绘制。
 

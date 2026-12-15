@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/storage-usage
 title: 存储空间使用与文件生命周期管理
 breadcrumb: 指南 > 应用体验建议 > 应用系统资源管理体验建议 > 存储空间使用与文件生命周期管理
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:35:01+08:00
-doc_updated_at: 2026-11-27
+scraped_at: 2026-12-15T22:59:09+08:00
+doc_updated_at: 2026-12-15
 content_hash: sha256:da03638a65559a860502352148147d4715c18c2a6e2d168f9475f12022f74880
 ---
 

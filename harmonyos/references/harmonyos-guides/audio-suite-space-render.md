@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-suite-s
 title: 空间音频渲染(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频编创 > 空间音频渲染(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:59427b86170b71033c73476a56090bc31278f6546096c29e01ad91b5a94db5f3
+scraped_at: 2026-12-15T22:57:46+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:fd1760c2d1bc4c453e3c975444f2a15870756d140b893eccb419b58c44bec980
 ---
 
 从API version 23开始，[OHAudioSuite](../harmonyos-references/capi-ohaudiosuite.md)给开发者提供空间渲染效果节点[EFFECT\_NODE\_TYPE\_SPACE\_RENDER](../harmonyos-references/capi-native-audio-suite-base-h.md#oh_audionode_type)，用于实现三维空间音频渲染能力。空间渲染效果节点提供固定摆位、旋转及扩展三种[工作模式](audio-suite-space-render.md#工作模式)，将音频源在三维空间中进行定位、旋转和扩展处理，助力开发者高效构建沉浸式空间音频体验。
@@ -28,21 +28,21 @@ content_hash: sha256:59427b86170b71033c73476a56090bc31278f6546096c29e01ad91b5a94
 
 ### 固定摆位模式
 
-固定摆位模式用于将音频源放置在特定空间的固定位置，适用于需要固定音源位置的场景，用户可通过调用[OH\_AudioSuiteEngine\_SetSpaceRenderPositionParams](../harmonyos-references/capi-native-audio-suite-engine-h.md#oh_audiosuiteengine_setspacerenderpositionparams)对空间渲染节点进行参数配置。固定摆位示意图如下：
+固定摆位模式用于将音频源放置在特定空间的固定位置，适用于需要固定音频源位置的场景，用户可通过调用[OH\_AudioSuiteEngine\_SetSpaceRenderPositionParams](../harmonyos-references/capi-native-audio-suite-engine-h.md#oh_audiosuiteengine_setspacerenderpositionparams)对空间渲染效果节点进行参数配置。固定摆位示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/wESsT1fFT1q94jwFFBFlag/zh-cn_image_0000002801147682.png?HW-CC-KV=V1&HW-CC-Date=20261209T043817Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93DD34AEA5EF7557824C8C2A704F972FB116A3098D3AD595FFFEA46ECC30DE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Mdj31cBsTNKO7xWXPQV_7g/zh-cn_image_0000002806145892.png?HW-CC-KV=V1&HW-CC-Date=20261215T145746Z&HW-CC-Expire=31536000000&HW-CC-Sign=1021E73CD9BFA0B98E9A958B41ABE7524D00DE71B57DE809DBA5F265DA8C2A7B)
 
 ### 旋转模式
 
-旋转模式让音频源在指定位置设定单周环绕时间与时针方向进行动态渲染，用户可通过调用[OH\_AudioSuiteEngine\_SetSpaceRenderRotationParams](../harmonyos-references/capi-native-audio-suite-engine-h.md#oh_audiosuiteengine_setspacerenderrotationparams)对空间渲染节点进行参数配置。旋转模式示意图如下：
+旋转模式让音频源在指定位置设定单周环绕时间与时针方向进行动态渲染，用户可通过调用[OH\_AudioSuiteEngine\_SetSpaceRenderRotationParams](../harmonyos-references/capi-native-audio-suite-engine-h.md#oh_audiosuiteengine_setspacerenderrotationparams)对空间渲染效果节点进行参数配置。旋转模式示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/fyXE6v_HTI-AE9sAfAjbrQ/zh-cn_image_0000002829707543.png?HW-CC-KV=V1&HW-CC-Date=20261209T043817Z&HW-CC-Expire=31536000000&HW-CC-Sign=459508C050F2A187A78691A45C9299B9328248FEE9F95BA1B77879724F50C3AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/0ohkP4yQQdSrvMDLmyQHsQ/zh-cn_image_0000002834385651.png?HW-CC-KV=V1&HW-CC-Date=20261215T145746Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A7537935CB98CB1426274B09756E4270CE5C90A9F90CFC9A00C587092A9FE20)
 
 ### 扩展模式
 
-扩展模式将音频源按照半径和角度进行扩展，用户可通过调用[OH\_AudioSuiteEngine\_SetSpaceRenderExtensionParams](../harmonyos-references/capi-native-audio-suite-engine-h.md#oh_audiosuiteengine_setspacerenderextensionparams)对空间渲染节点进行参数配置。扩展模式示意图如下：
+扩展模式将音频源按照半径和角度进行扩展，用户可通过调用[OH\_AudioSuiteEngine\_SetSpaceRenderExtensionParams](../harmonyos-references/capi-native-audio-suite-engine-h.md#oh_audiosuiteengine_setspacerenderextensionparams)对空间渲染效果节点进行参数配置。扩展模式示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/ntP15cMHQNWaJmXw3vJNmQ/zh-cn_image_0000002829747483.png?HW-CC-KV=V1&HW-CC-Date=20261209T043817Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECB36F49ADABB295D5E4A488EF5F39F617C40BFE1B1E57A4923110C3AB221B21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/UHaYSDnHQGuJyhBcp2lmFQ/zh-cn_image_0000002805985960.png?HW-CC-KV=V1&HW-CC-Date=20261215T145746Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F3BD43638C0E43F4EDE6364FDD702389B5E39B4F1926E3DAB3293727DA58383)
 
 ## 开发基础配置
 

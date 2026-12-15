@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-media-
 title: Video
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图片与视频 > Video
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:38+08:00
+scraped_at: 2026-12-15T23:00:09+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:dab0fa3466bdb18608d9b30657f60874d5562e8010c367b6c19f6466778cb3db
+content_hash: sha256:94e69ca16468011d95950bc68ba691f4a6eb8a5e019d0f7a7401186ecad2d79b
 ---
 
 Video组件用于播放视频文件并控制其播放状态，支持播放、暂停、进度控制、倍速播放、全屏切换等功能。
@@ -953,7 +953,7 @@ interface FullscreenObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/sbXXsXiVQC-1USL5JzlAKg/zh-cn_image_0000002801309178.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ADA18C1F0D86F8DF1F248398934942E876B224843EF4B2213D0F56AA9D0F74E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/9-Bsx2x-TvGee4fkiLDHYw/zh-cn_image_0000002834467199.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=586FF13A138098BCBBA8F3C7BCC2828D50116BBE0732594D1C67532CFE6CA0D5)
 
 ### 示例2（图像分析功能）
 
@@ -1111,7 +1111,7 @@ struct VideoObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/eFu5A_Z5SvWG0hc66PQbgA/zh-cn_image_0000002801149234.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3FFA118F48BA3F7E654917D2CBDAB505ECAB8D2E0F4AD7705AD49F8DB1FC27E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pfqv3iEmSj6mkI6nTyMd_w/zh-cn_image_0000002806147444.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B4B6E3B40D7210C6905823A1B6FDF48A1B15092DFF6712F9CEF8852920D8A1B)
 
 ### 示例5（onError事件上报错误码）
 
@@ -1154,7 +1154,7 @@ struct VideoErrorComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/FL0AlXkfSIemt8l4b4OHGQ/zh-cn_image_0000002829709089.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=59A94C990C242BC2C99A8B8901B0083D738E6CD8B6001969361ED33DC781EBA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KdLlqff3RweWWzLXD9kgBg/zh-cn_image_0000002834387201.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=70B7441547E675287CAFC1378CE7C8336879598ECA6B3980C8381A49C3C01CE0)
 
 ### 示例6（使用attributeModifier动态设置Video组件的属性及方法）
 
@@ -1276,7 +1276,7 @@ interface FullscreenObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/i8zLpB2_QAaDb8JQEz-aiQ/zh-cn_image_0000002829749035.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=A66945D2709868583A3B35ECED1C7AAFFCF90E1327B616B4FA55C12CB36DF9BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/dhrYO-RsTcOQ_C5xUwTM8Q/zh-cn_image_0000002805987512.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=8620ED7B27AEC73B4A76D159624473B870F0D1CAAF8EAD37316DD77E0ECDFF00)
 
 ### 示例7（VideoControllerAsync用法）
 

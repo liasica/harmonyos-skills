@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebCookieManager)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebCookieManager)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:18+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:267ca21944fbc075dc26c808a3811910c5555c6c7bc1b27d6ad4f3c599e8ad35
+scraped_at: 2026-12-15T23:00:49+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:59ec0426559146f67d7c14728746ddcb268d6631db91782df125693d4908a930
 ---
 
 WebCookieManager是Web组件的cookie管理器，提供对Web组件中cookie的全局管理能力。开发者通过该类可以实现cookie的获取、设置、保存、清除以及权限控制等操作。该类的所有方法均为静态方法，应用中的所有Web组件共享一个WebCookieManager实例。cookie的格式遵循[RFC6265](https://www.rfc-editor.org/info/rfc6265/)标准。
@@ -43,7 +43,7 @@ static fetchCookieSync(url: string, incognito?: boolean): string
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| url | string | 是 | 要获取cookies的URL，建议使用完整的URL。 |
+| url | string | 是 | 要获取cookies所属的URL，建议使用完整的URL。 |
 | incognito | boolean | 否 | true表示获取隐私模式下webview的内存cookies，false表示正常非隐私模式下的cookies。  默认值：false。  传入undefined或null会抛出异常错误码401。 |
 
 **返回值：**
@@ -171,7 +171,7 @@ static fetchCookie(url: string, callback: AsyncCallback<string>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| url | string | 是 | 要获取cookies的URL，建议使用完整的URL。 |
+| url | string | 是 | 要获取cookies所属的URL，建议使用完整的URL。 |
 | callback | AsyncCallback<string> | 是 | 回调函数，用于获取cookies。 |
 
 **错误码：**
@@ -231,7 +231,7 @@ static fetchCookie(url: string): Promise<string>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| url | string | 是 | 要获取cookies的URL，建议使用完整的URL。 |
+| url | string | 是 | 要获取cookies所属的URL，建议使用完整的URL。 |
 
 **返回值：**
 
@@ -294,7 +294,7 @@ static fetchCookie(url: string, incognito: boolean): Promise<string>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| url | string | 是 | 要获取cookies的URL，建议使用完整的URL。 |
+| url | string | 是 | 要获取cookies所属的URL，建议使用完整的URL。 |
 | incognito | boolean | 是 | true表示获取隐私模式下webview的内存cookies，false表示正常非隐私模式下的cookies。 |
 
 **返回值：**
@@ -873,7 +873,7 @@ static saveCookieAsync(callback: AsyncCallback<void>): void
 
 **说明** 
 
-* saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookie，即使调用saveCookieAsync，也不会将session cookie写入磁盘。
+* saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookies，即使调用saveCookieAsync，也不会将session cookies写入磁盘。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -931,7 +931,7 @@ static saveCookieAsync(): Promise<void>
 
 **说明** 
 
-* saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookie，即使调用saveCookieAsync，也不会将session cookie写入磁盘。
+* saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookies，即使调用saveCookieAsync，也不会将session cookies写入磁盘。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -1549,7 +1549,7 @@ static getCookie(url: string): string
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| url | string | 是 | 要获取cookies的URL，建议使用完整的URL。 |
+| url | string | 是 | 要获取cookies所属的URL，建议使用完整的URL。 |
 
 **返回值：**
 

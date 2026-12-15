@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-add-txt-i
 title: PDF页面文本、图片和批注
 breadcrumb: 指南 > 应用服务 > PDF Kit（PDF服务） > pdfService能力 > PDF页面文本、图片和批注
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:49+08:00
+scraped_at: 2026-12-15T22:58:18+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:ad259016d0ed1b35a5a66d5359a2db1b5adcb20e09a0014ae93310841f9ec242
+content_hash: sha256:d50eeebd23833712357aae91bf01d7337cef996d3cb6f41b4366131e99cc2c04
 ---
 
 支持编辑PDF页面内容，包括：
@@ -16,7 +16,7 @@ content_hash: sha256:ad259016d0ed1b35a5a66d5359a2db1b5adcb20e09a0014ae93310841f9
 
   通过索引指定PDF页面添加批注，并对批注在页面中的位置，字体、批注边框等设置，批注提供了多种风格样式，包括：文本批注[TextAnnotationInfo](../harmonyos-references/pdf-arkts-pdfservice.md#textannotationinfo)、下划线批注[LineAnnotationInfo](../harmonyos-references/pdf-arkts-pdfservice.md#lineannotationinfo)、高亮批注[HighlightAnnotationInfo](../harmonyos-references/pdf-arkts-pdfservice.md#highlightannotationinfo)、删除线批注[StrikethroughAnnotationInfo](../harmonyos-references/pdf-arkts-pdfservice.md#strikethroughannotationinfo)等共13种。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/UIBE6ANxRuujm8lKrFZYRA/zh-cn_image_0000002801148354.png?HW-CC-KV=V1&HW-CC-Date=20261209T043849Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACBE28C861C1A889C4053982202DBCCE3453A481DDFADB31B72A47E2F4CD8FF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/znU0rhlHRy2UR0IdGOl5ZQ/zh-cn_image_0000002806146554.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1C68654C8664BC4E0893584F13268341FDA156D5D1B09B19804D128FF2B2E07)
 
 ## 接口说明
 

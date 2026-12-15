@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-handw
 title: HandwriteController (手写套件功能)
 breadcrumb: API参考 > 系统 > 硬件 > Pen Kit（手写笔服务） > ArkTS API > HandwriteController (手写套件功能)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:10+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7ddc0ed8afdda9ebe05f825695bbe292c265ebd6e58fc11e90aa1b879a231117
+scraped_at: 2026-12-15T23:02:11+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:403cff96f29a2dc3c47f66d1c7c93bb78337421868831fe7b6263071be26162f
 ---
 
 手写套件的主要功能入口类，用于管理手写内容的加载、保存等核心功能。
@@ -120,6 +120,10 @@ onLoad(callback: AsyncCallback<string>): void
 | --- | --- |
 | 1010400001 | load failed. |
 
+**示例**：
+
+具体代码示例见[示例](pen-handwritecontroller.md#示例)。
+
 ### getContentRange
 
 getContentRange(): Rect
@@ -137,6 +141,10 @@ getContentRange(): Rect
 | 类型 | 说明 |
 | --- | --- |
 | [Rect](pen-handwritecontroller.md#rect) | Rect信息参数，表示内容涵盖的矩形区域。 |
+
+**示例**：
+
+具体代码示例见[示例](pen-handwritecontroller.md#示例)。
 
 ### getThumbnail
 
@@ -161,6 +169,10 @@ getThumbnail(rect: Rect): Promise<PixelMap>
 | 类型 | 说明 |
 | --- | --- |
 | Promise<[PixelMap](arkts-apis-image-pixelmap.md)> | Promise对象，返回缩略图的数据。 |
+
+**示例**：
+
+具体代码示例见[示例](pen-handwritecontroller.md#示例)。
 
 ### scrollTo
 
@@ -201,7 +213,7 @@ Rect信息参数，表示矩形区域。
 | right | number | 矩形右侧的位置。单位：手写套件组件[HandwriteComponent](pen-handwritecomponent.md)宽度的1/1000。 |
 | bottom | number | 矩形底部的位置。单位：手写套件组件[HandwriteComponent](pen-handwritecomponent.md)宽度的1/1000。 |
 
-## **示例**
+## 示例
 
 ```typescript
 import {

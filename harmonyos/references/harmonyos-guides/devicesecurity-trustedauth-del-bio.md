@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 关闭指定生物类型认证能力
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 数字盾服务 > 生物特征绑定、认证与解绑 > 关闭指定生物类型认证能力
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:54+08:00
+scraped_at: 2026-12-15T22:57:24+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:608c5aed62ad488648b46905fb3b578e37ac5b035da3df5a2a7463ff8273e0cd
+content_hash: sha256:ec1d822de647e496143a4c8c371612406c320bc72e858a8293eff7c994a48dc9
 ---
 
 ## 场景介绍
@@ -19,7 +19,7 @@ content_hash: sha256:608c5aed62ad488648b46905fb3b578e37ac5b035da3df5a2a7463ff827
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7TLPbTviSTel2nKD9NcXhw/zh-cn_image_0000002829747287.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=551F4EFF2A9C3587F71E794E4C92A62E0804A176E32E6FC119EFCF4AE87DF96B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/19qfKuWqTmSrlZt0yiW7FQ/zh-cn_image_0000002805985770.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F37928072B97BE4AF3D7D068ECC0BF092CAAD7246C23E5256764767468380A)
 
 ## 接口说明
 

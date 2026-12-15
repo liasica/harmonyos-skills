@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multimedia-de
 title: 媒体开发概览
 breadcrumb: 指南 > 媒体 > 媒体开发概览
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:17+08:00
+scraped_at: 2026-12-15T22:57:46+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:48f48f5b6bb8a39803f1f22136e76329841eef85165581326b626535a4013b39
+content_hash: sha256:606c70ed951ff912c6018e6a79b2cb02cad9913a076931670bd9636a46703559
 ---
 
 HarmonyOS提供丰富的一站式媒体业务开放能力，开发者能够在系统上快速开发主流的媒体业务，满足常规高频使用场景，并提供优秀的性能表现。
 
 ## 媒体系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/mlRzbP47R3WR1luEt3Dpkg/zh-cn_image_0000002801147668.png?HW-CC-KV=V1&HW-CC-Date=20261209T043816Z&HW-CC-Expire=31536000000&HW-CC-Sign=13F4C033E6CBA04B56255F85C65C95E4DFA47490C10E0156B1557B542F2720E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Y0HABELzRW-4Cavly1mHAA/zh-cn_image_0000002806145878.png?HW-CC-KV=V1&HW-CC-Date=20261215T145745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B78838328B4357BF08CEEB14700AA7C2410253926C4E9CDC0585B942F3DF69D7)
 
 媒体系统架构提供用户视觉、听觉信息的处理能力，例如音视频信息的采集、编码存储、解码播放等。操作系统实现中，根据不同的媒体信息处理内容，将媒体划分为不同的模块，包括音频、视频、图片等。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-asy
 title: 查看异步函数堆栈
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > ArkTS代码调试 > 查看异步函数堆栈
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:47+08:00
+scraped_at: 2026-12-15T22:58:46+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:e1550134e44ceb0652f3c907c93e2e8e01e328d453fa037b9fdb3ffb558776e0
+content_hash: sha256:53866b4421999c8fe7ee989a0aaf043975e7106176ff70050306cc6f1d488a6e
 ---
 
 从DevEco Studio 5.1.1 Beta1版本开始，开发者可通过打开异步堆栈跟踪开关、设置异步调用链深度来跟踪异步函数调用的顺序。
@@ -21,7 +21,7 @@ content_hash: sha256:e1550134e44ceb0652f3c907c93e2e8e01e328d453fa037b9fdb3ffb558
    * 勾选**Enable async stack traces**打开异步堆栈跟踪开关。
    * 设置异步调用链深度**Async call chain depth**大于0，才能在调试堆栈时展示调用链对应层数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_caAYSriQdqCTkFUK_uumA/zh-cn_image_0000002821743833.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5114FCC4DD9808E0C6C5F6FA13888D425A170EABAC9C036FFEBD6A8897ED4947)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ZqHwwQX6QUi-8Q7bwC4xeg/zh-cn_image_0000002821743833.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9C7B96EECBE04084A58D5B1DE215AEE418477CC45281F5BDA083CD0547B6108)
 2. 在异步调用链中设置断点，启动调试，命中断点后，堆栈列表将展示对应调用链层数。如果实际的调用链层数比设置的异步调用链深度小，则只展示实际调用链层数。每个异步调用链以**Async call from**分隔，后面是调用函数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/G7fdLxqjR66-qfl3wNAO2w/zh-cn_image_0000002821823839.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A05130DCFF6533243710F41F3A204BFCC81FF074EE3255D537B3F7146A9AEC10)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/01Ei2ifSR3OLXjn80tqtaA/zh-cn_image_0000002821823839.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F1C06350330867E3A942184AA736CCA472638083EF920C03EFDC4B78C33BACC)

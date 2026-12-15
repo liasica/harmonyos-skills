@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 位置设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 布局与边框 > 位置设置
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:25+08:00
+scraped_at: 2026-12-15T22:59:54+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:92a01ba5b06716b582a50bc8cd9e4e1c6753a8a840461ac402449ef5441e6a03
+content_hash: sha256:932e4b71bc04fc2ecaa9b32206fbe439edabd6ca5f381fe4e1cc0051b1a69388
 ---
 
 设置组件对齐方式、布局方向及显示位置。
@@ -479,7 +479,7 @@ struct PositionExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/T1i-OVQJQ2mDfsOKt0xihA/zh-cn_image_0000002801148826.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=C38FAC56277533CB6851D3C7A6C0B4A37544968E7285A8C3FE9BCAC0EDBBE1CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/DdaY4n2cSJmwWhrlZRWvOA/zh-cn_image_0000002806147032.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E9B4ED4C1674507182C1A87226EC7B39A83FA87DEE9ACA5EB31D89693D13903)
 
 ### 示例2（位置偏移）
 
@@ -568,7 +568,7 @@ struct PositionExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Ii3GxFEvToekX3BR7JgX0Q/zh-cn_image_0000002829708681.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=112C62BA6EB7E6008566DC96D0E00E63D529C27A1E209124A5F8CDD1DB467C25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/eHvcb0wzTgmjaENEeotKcA/zh-cn_image_0000002834386793.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF18805CB63D0002AE92740EDD7EF3CA6EFCBDB85916867DCDF1FA3FAFB3278D)
 
 ### 示例3（绝对定位和相对偏移）
 
@@ -647,7 +647,7 @@ struct Example3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/a3FP085gRsS_vUKyWG0Fqw/zh-cn_image_0000002829748625.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9EE3C11BEF4431E057D2F1F11ED7BED49A57F612AD90118623732F2AABED589)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/prsqtOz5TbOcqP6XtE8gvw/zh-cn_image_0000002805987102.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA0F654E32F776566D62E269C2A70F80F9F55FFEEE1D2BEF584516A8F63C21A8)
 
 ### 示例4（镜像效果）
 
@@ -749,11 +749,11 @@ struct Example4 {
 
 镜像前效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/p9dLaC0NQ3-h6sRBe_GNrw/zh-cn_image_0000002801308772.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=A021DA5242135328EA9C4BA30640AFA9C9C6BD4B9CDAD8F97916ADB6830B3F2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ucmGyHiaQuG2WtjJ6RSQyg/zh-cn_image_0000002834466787.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAAC640E92B4544D9F8628BCA4A9455468FCE4D6CAFE3FA914E785C51D0594C7)
 
 镜像后效果如下，镜像生效条件请参考[使用镜像能力](../harmonyos-guides/arkts-internationalization.md#使用镜像能力)：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/AmTrF2S9TPmO_AqJ2eq97A/zh-cn_image_0000002801148828.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EE05F2125690ADEB917961A96E060386A16D735469DDB13ACAD7159B8B3BFFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Tz2gIUeEQc-AcxBMqWN_eA/zh-cn_image_0000002806147034.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A17E544FCD08C34D04C545D4C007C33F3AA014D310BC7FAE210D57475D1237)
 
 ### 示例5（align属性适配镜像特性）
 
@@ -822,7 +822,7 @@ struct buttonTestDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/765Kc3HJTqG2Px6toclUyg/zh-cn_image_0000002829708683.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DB85B211942BA920B1BE3D7A1CAA2D3384C30EA38C1674AF2A10CFCE9CD2B32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/KiHoG1ZjQDKZeSwZaZbXIg/zh-cn_image_0000002834386795.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9FBFF33E461FB743F7CA8FA6012F968A96E8D412065378BDFD051344A28C56D)
 
 ### 示例6（layoutGravity属性单独设置Stack组件中子组件的对齐规则）
 
@@ -884,4 +884,4 @@ struct Index5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/zptleCiRQCStG8S2-yuYRQ/zh-cn_image_0000002829748627.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1785B2606A5E61753F133B2A97EFFF823AF8BFB727ACE48C48CA556FE4C673D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/EuqMks2KTl6Cn8McoPBAiQ/zh-cn_image_0000002805987104.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=82604F45F0CB37D155632E2279854825882BAFC7C11B77E2CABB67933925ADF8)

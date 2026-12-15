@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: chart开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > chart开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:38+08:00
+scraped_at: 2026-12-15T22:57:09+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:46ed1c08265de80af4b7c65336eb4494899cacb5a668c2582fe4d7faa6348507
+content_hash: sha256:703e4318789e91a2357cd8b5ba82d9f19c678804357d4ddd0e410f51f937d2e7
 ---
 
 chart为图表组件，用于呈现线形图、柱状图和量规图界面。具体用法请参考[chart](../harmonyos-references/js-components-basic-chart.md)。
@@ -67,7 +67,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/NVw25vCtTSy4HgdBg44uYw/zh-cn_image_0000002829706991.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B46D5EF3959323B43AE45753FD8EE5544B77CBA09DB0AEB4CEE2F7FFA3C710BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/NAekeiOsTVa5AJuzna7h4A/zh-cn_image_0000002806145348.png?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA9D0DCDFA535D244752C893293116ED7D01E0D588516E2D9DAA0E5443F3E8DC)
 
 ## 设置图表类型
 
@@ -210,7 +210,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/QdtAOspdRKGmNNM1IMQm6A/zh-cn_image_0000002829746933.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=27C6B0BC35CE81016450455AB8785CF22598FCBAD6C720D3494940A11C4A762B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/jvkoGiBlSyeMPjviIrqb8w/zh-cn_image_0000002834385105.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC63154D339DB0B6DF5D207B4F5A109E9C3A288E47DC2604D28094D467E5C843)
 
 **说明** 
 
@@ -512,4 +512,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/5FadzPYQSkCQf762cA8R-Q/zh-cn_image_0000002801307082.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1AA229168BEE64BE380D1D77428CD1C151D897ADC03D601681E58CDB5CFB6C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/cW_uN8h7Qya8-8EPJC5KHw/zh-cn_image_0000002805985412.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0827CDC04B94EE6AB17F5B2D283867E68282FBC8708137BB19365DF6D7045B6)

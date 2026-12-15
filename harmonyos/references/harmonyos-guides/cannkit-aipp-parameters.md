@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-aipp-
 title: AIPP参数
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型转换 > AIPP转换后数据预处理 > AIPP参数
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:57+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:dfefec8c5c2cc6d8e4fdbeaffc9e2e5591daa8feb59bd543d3fb4841ef4d3f2c
+scraped_at: 2026-12-15T22:58:26+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:b025e06e4fac7fd06c13e5d1b1aa9e0840bcce5477b0d457bfab720d29ea22b7
 ---
 
 AIPP分为静态AIPP和动态AIPP，两者使用严格区分，静态AIPP模型不能接收模型推理时传入的AIPP参数，不兼容动态AIPP场景，静态与动态AIPP区别详见下表。
@@ -95,22 +95,22 @@ RB/UV通道交换丰富了输入图片的格式，开启RB/UV通道交换后，A
 
 * YUV转BGR
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/3IB0Q_FPQoathauALaVx-w/zh-cn_image_0000002801148512.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=E16C2C8FFD8BBD3F63D3C67C4D4DBDF17B126251B1AC72682235D95EF4BC2BE5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BDbHnrMBT9CcZ7sJlE7YCg/zh-cn_image_0000002806146712.png?HW-CC-KV=V1&HW-CC-Date=20261215T145825Z&HW-CC-Expire=31536000000&HW-CC-Sign=64C0C08984670FE35482D626B70078CDAF7D7777FE888D3342C12E42FB6421A0)
 * BGR转YUV
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/NPtB8dFcTdOyAxM_5YMXzg/zh-cn_image_0000002829708367.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=64CB04A5CA15CF976CF672ACC612EFA072849B837217418D10643DBF9839B007)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/JJLEVyOkSFe3B4uu4F7Mhw/zh-cn_image_0000002834386475.png?HW-CC-KV=V1&HW-CC-Date=20261215T145825Z&HW-CC-Expire=31536000000&HW-CC-Sign=B139F0A3CF788744A1C955934830588F0F657D7FE4751B5ACB5723B332E700FC)
 
 参考2：BT-601 narrow、JPEG和BT-709 narrow三种类型图片的转换公式。
 
 * BT-601 narrow
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/dxcGCyGVTIWWd-MVwsUpVQ/zh-cn_image_0000002829748311.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C35BE988B62AEF6492C6C89C8D4F4DBF1A96C1CD936EBE4FFCC81616A830A7E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/OVUv-VGYSIyZSbU8vST0Gw/zh-cn_image_0000002805986784.png?HW-CC-KV=V1&HW-CC-Date=20261215T145825Z&HW-CC-Expire=31536000000&HW-CC-Sign=17815CBCBA441D18C45B0AB272CB6555B3700F60EE0F1CB82D2B759DD1D9BB1A)
 * JPEG
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/OylVlhR2S4mugmfisyGoWA/zh-cn_image_0000002801308454.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF6FBB549539BCA13CC0558DA19BB9BD3849C6E5E59C9A9021C26496B1E6EA6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/glWBg6YeTVCpfGebEJP_iA/zh-cn_image_0000002834466467.png?HW-CC-KV=V1&HW-CC-Date=20261215T145825Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D6332BDA879A2B487D28EE46F65CA9051FD3E546B21AFF26E6B61B23336579)
 * BT-709 narrow
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/F2hxaKIESVGl1ce90WGESg/zh-cn_image_0000002801148514.png?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=16FC98B75DAB1CFEB181551E4A1FD1149EE8921553CD16F47BAC8B8FFA595B7B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/9i1a0XWUTgGp2NrUbppgEg/zh-cn_image_0000002806146714.png?HW-CC-KV=V1&HW-CC-Date=20261215T145825Z&HW-CC-Expire=31536000000&HW-CC-Sign=A04BC7E8BC9443554959F9D34BADD297408E4418065B67A0E53CCA502752D9E2)
 
 使用配置文件生成静态AIPP模型时，需要根据以上的公式配置CSC矩阵以及"input\_bias"或者"output\_bias"的值。使用IR定义AIPP CSC功能算子，以及使用CANN Kit接口配置CSC参数时，支持传入目标类型，由系统来填充CSC配置参数。
 
@@ -160,7 +160,7 @@ RB/UV通道交换丰富了输入图片的格式，开启RB/UV通道交换后，A
 | switch | 缩放使能开关 | false/true | false/true |
 | resize\_input\_w | 缩放前图像宽度 | [16, 4096] | [16, 1280] |
 | resize\_input\_h | 缩放前图像高度 | [16, 4096] | [16, 4096] |
-| resize\_output\_w | 缩放后图像宽度 | [16, 1280] | [16, 448] |
+| resize\_output\_w | 缩放后图像宽度 | [16, 1280] | [16, 1792] |
 | resize\_output\_h | 缩放后图像高度 | [16, 4096] | [16, 4096] |
 
 图片缩放倍数约束如下：

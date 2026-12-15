@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/nfc-tag-acces
 title: NFC标签读写开发指南
 breadcrumb: 指南 > 系统 > 网络 > Connectivity Kit（短距通信服务） > NFC > NFC标签读写开发指南
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:35+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:5e06408d836a9b0651b42e8c9435168b2e999e56b6f5911f38d4f8fca98988a1
+scraped_at: 2026-12-15T22:57:30+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f201d41ccb27f7bdf927acc6c68ac9d27a2a0614ad6fa16f327e899ef4ad72e8
 ---
 
 ## 简介
@@ -182,6 +182,7 @@ async function readerModeCb(error: BusinessError, tagInfo: tag.TagInfo) {
 
     // 使用IsoDep技术连接到NFC标签
     try {
+      // connect是同步接口存在耗时，实际调用时请按需处理
       isoDep.connect();
     } catch (error) {
       hilog.error(0x0000, 'testTag', 'readerModeCb isoDep.connect() error = %{public}s', JSON.stringify(error));
@@ -215,7 +216,7 @@ export default class EntryAbility extends UIAbility {
     hilog.info(0x0000, 'testTag', '%{public}s', 'Ability onCreate');
 
     // 判断设备是否支持NFC能力
-    if (!canIUse("SystemCapability.Communication.NFC.Core")) {
+    if (!canIUse("SystemCapability.Communication.NFC.Tag")) {
       hilog.error(0x0000, 'testTag', 'NFC System Capability not supported.');
       return;
     }
@@ -378,6 +379,7 @@ export default class EntryAbility extends UIAbility {
 
     // 使用IsoDep技术连接到NFC标签
     try {
+      // connect是同步接口存在耗时，实际调用时请按需处理
       isoDep.connect();
     } catch (error) {
       hilog.error(0x0000, 'testTag', 'isoDep.connect() error = %{public}s', JSON.stringify(error));

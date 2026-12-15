@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-ap
 title: 通过HarmonyOS 开发者中心动态管理应用图标
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 图标管理服务 > 通过HarmonyOS 开发者中心动态管理应用图标
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:35+08:00
+scraped_at: 2026-12-15T22:58:04+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:cc0d71ed6f7a068d9e17a77a28ba1e588b748eece632a422a79371b51319b993
+content_hash: sha256:9e81da25b1b33e96ff75238e3ed4b5e720b2ca8ea0833ae95e0abae89db2e65b
 ---
 
 图标管理服务支持开发者在应用客户端完成接口适配（查询、切换、恢复默认图标）并发布新版本后，通过HarmonyOS 开发者中心页面动态管理应用的个性化图标，实现应用侧图标动态切换，开发者无需再升级应用版本。
@@ -37,7 +37,7 @@ content_hash: sha256:cc0d71ed6f7a068d9e17a77a28ba1e588b748eece632a422a79371b5131
 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/101653523124949886)，在“所有应用”列表中找到并点击已开通图标管理服务的HarmonyOS应用，进入应用管理页面。在左侧导航栏中，依次选择“分发 >更多服务> 图标管理”，进入图标管理页面后，就可以管理HarmonyOS应用的个性化图标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/11uIbX7STMO6HUuSWQYo1Q/zh-cn_image_0000002829747819.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDC1373627C3174FB900567DE885A640FD587C1AE603E190B15564E301FE0F7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/LptsHfmoRni8VyqhRa126g/zh-cn_image_0000002805986296.png?HW-CC-KV=V1&HW-CC-Date=20261215T145804Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBBA234B42EC32EC7A77D02B8692D25F648DCD35F0D8F15BF26348403263DBA9)
 
 **说明** 
 
@@ -48,7 +48,7 @@ content_hash: sha256:cc0d71ed6f7a068d9e17a77a28ba1e588b748eece632a422a79371b5131
 
 1. 在图标管理页面点击“新增图标”按钮，进入创建图标页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/D_NzwXWoS_CKiiVP3H_tXw/zh-cn_image_0000002801307966.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF237E254EE8E6C6798E841482A6277113DD4821983994234F380C6C7EAEB40)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/t_Rek3JPRYqTJ4PLih5RSQ/zh-cn_image_0000002834465977.png?HW-CC-KV=V1&HW-CC-Date=20261215T145804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9746AFE7A9C12071DC57B9148F9B42FB295689F995C4B17393DB41297CAC04C8)
 2. 输入图标ID、图标名称，选择设备类型，上传图标文件，点击“保存”或者“提交”按钮，将图标保存为草稿状态或提交审核。
 
 **说明** 
@@ -60,7 +60,7 @@ content_hash: sha256:cc0d71ed6f7a068d9e17a77a28ba1e588b748eece632a422a79371b5131
 
 1. 在图标管理页面选择一个草稿或审核不通过的图标，点击“编辑”按钮，或选择一个审核通过的图标，点击“更新”按钮，进入图标编辑页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/iKRM46NaTDyUm3V7nIZKmQ/zh-cn_image_0000002801148024.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B64A44A2B2EE3B542737A358E4518BD9E07525DC1595BC1F0FA2EEEF9D201F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/HHfsYAbVRZObqscyHhp96g/zh-cn_image_0000002806146226.png?HW-CC-KV=V1&HW-CC-Date=20261215T145804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CCBA6388408DB621CD8F7CF31285A71AD57C8040C0C80F8C351AB62431F7EE3)
 2. 输入图标ID、图标名称，选择设备类型，上传图标文件，点击“保存”或者“提交”按钮，将图标保存为草稿状态或提交审核。
 
 **说明** 
@@ -72,7 +72,7 @@ content_hash: sha256:cc0d71ed6f7a068d9e17a77a28ba1e588b748eece632a422a79371b5131
 
 1. 在图标管理页面选择一个图标，点击“删除”按钮，再点击提示框中的“确认”按钮，就可以删除指定图标。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-JIeeRB4Qjevtmoc5gkmyA/zh-cn_image_0000002829707879.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=09BE5AA49D901E21252A9A7331CB098712467AC32B30B2EB0BA1A17AC0A1FF07)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/tkoqTSeDRpy4gWF00uTwjQ/zh-cn_image_0000002834385985.png?HW-CC-KV=V1&HW-CC-Date=20261215T145804Z&HW-CC-Expire=31536000000&HW-CC-Sign=36BDB955A6CBAC73C531D64C486834347E90CF4FA64D8FFA4DCF6C19A2348B2E)
 
 **说明** 
 

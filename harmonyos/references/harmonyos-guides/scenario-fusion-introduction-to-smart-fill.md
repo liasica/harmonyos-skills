@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: 智能填充概述
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 智能填充概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:52+08:00
+scraped_at: 2026-12-15T22:58:21+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac055ae5
+content_hash: sha256:bba055a3509d98a3e25d829464f3fe11c0bad1d27f2b917168168a454c63858c
 ---
 
 智能填充服务提供场景化的输入建议，完善应用/元服务的系统开发能力，实现用户对复杂表单的一键填充，助力打造HarmonyOS极致输入效率。开发ArkUI输入组件后（[TextInput](../harmonyos-references/ts-basic-components-textinput.md)、[TextArea](../harmonyos-references/ts-basic-components-textarea.md)以下统称输入组件），一行代码配置快速启用功能。
@@ -30,13 +30,13 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 2. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择“**开发与服务**”。
 3. 选择应用后，在“开放能力管理”栏，找到智能填充服务的开放能力，点击右侧“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/lgFbUqwyS-GnY-jJOQIo0w/zh-cn_image_0000002829708259.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF73863B3B5D75A6FFB4571611CE056A3210EE9B703DC9997488E97636074171)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/z7srjMRYQBi__A4fTRf3jg/zh-cn_image_0000002834386365.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BA72F686A3E1E775AAF4FFD4C0521C3EACE1E7D10CD68E6A1C5B9636DB974E3)
 4. 在“新建业务申请”窗口填写申请原因，选择上传附件，然后点击“提交”。
 
    * 申请原因：请详细描述使用**智能填充的具体场景**。（例如：\*\*\*应用是\*\*\*（应用简介），希望在\*\*\*场景中使用智能填充\*\*\*字段信息，以提升用户表单填写效率。）字段信息请参考[ContentType使用场景说明](scenario-fusion-intelligentfilling-appendix.md)。
    * 上传附件：提供接入智能填充场景的页面图片或视频。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/6Mih1nxGTquMCKSnCj7jfg/zh-cn_image_0000002829748201.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BBB043E303CBF62A5FC956DCC30564AD6F719BCB76CFA5F523EC581513E06C0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/bNsNjVykSkG0Ccq_GPtMag/zh-cn_image_0000002805986676.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=38EF4BFDD9F15B261E1B224A73A8190A651BBFBFC324A0D643CADA4636CB583F)
 
    **说明** 
 
@@ -53,7 +53,7 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 * 设备智能填充开关必须处于打开状态，请前往“设置 > 隐私和安全 > 智能填充”页面开启开关，页面中可查看“关于智能填充与隐私的声明”和“权限使用说明”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ZPIoIWMWSbujoD6qAMx3RA/zh-cn_image_0000002801308346.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=434FBCC6F2177545433437EA1C92D15EE77FB39220BCF5CFECA0189D974347B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/H7zJlULpQ1iNpe9pBeB93g/zh-cn_image_0000002834466359.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7C81BC35DCAAA58DFB893D0DC46AA8C4F2B8696E1122C352A6234D46C339A8)
 
 * 应用/元服务的输入组件的[ContentType](scenario-fusion-intelligentfilling-appendix.md)属性配置对应场景，即可触发智能填充功能。
 * 设备已连接互联网。
@@ -66,27 +66,27 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 * 点击表单中ContentType为“PERSON\_FULL\_NAME”（姓名）或“PERSON\_LAST\_NAME”（姓氏）、“PERSON\_FIRST\_NAME”（名字）的输入组件时，将同时推荐表单中其他ContentType类型的数据（以下统称多输入框场景）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/5MeKJj4NQGyTatFFtlsNkw/zh-cn_image_0000002801148406.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF983FF6E44A5194F1C22CF385CE99D3D4A316632C8CEB024BA599EAD2DE1599)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/1C8W_BU_S32v5PmehshgMg/zh-cn_image_0000002806146606.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E865FAC38B898745CC52080509BABFEA6D7E051532EA6A41CF6A1B82B1EEB2E)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/13XpUe8-SVKQNeZ4KGSeog/zh-cn_image_0000002829708261.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC0D7FEC5973BF342F3F62A60F52A617892556CC2214D5127D648CBEEEDE5AE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/IjIYkvclRGepAjVxfGmo2w/zh-cn_image_0000002834386367.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=1520C54A5D225C1EAE90B7BACAD05D177CD2AD4B5EB568111A56CE9FE5737475)
 
 * 点击其他ContentType的输入组件时，只会推荐对应场景数据。例如点击ContentType为“NICKNAME”（昵称）的输入组件时，仅会在弹窗中推荐昵称数据（以下统称单输入框场景）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/OqgNT8OERKm3QDm-V8c5wA/zh-cn_image_0000002829748203.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2D6093BDDE9B23E45167C7B80DA03CE3F774558716C6FCD673C1D9E85BED36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/nD5nDJJIQWCnzTrUyUfRnw/zh-cn_image_0000002805986678.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C71530CAC9B963F11C11E878BE0DB85BB9C189ACF063E395531E9FE559E322)
 
 * 表单中存在ContentType为“PERSON\_FULL\_NAME”（姓名）或“PERSON\_LAST\_NAME”（姓氏）、“PERSON\_FIRST\_NAME”（名字）的输入组件且其中已填入信息，在点击其他已配置ContentType的输入组件时，将根据已填入的姓名信息进行信息匹配推荐。例如姓名填写“张三”，点击“手机号码”输入组件仅推荐数据源中“张三”相关的信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0g6AwhoQR3eKMsES2jXpVQ/zh-cn_image_0000002801308348.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=14A7144D7891C766C890E845B0E0E579900A4779B8752D59380131C989F1E678)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/EuDet7WEQ-OBYbR6E2UWtA/zh-cn_image_0000002834466361.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4F93455CBC5CF9659B0B5056C728BC021BCB7669F120E1444A3CC61CF9CA7B)
 
 * 表单中存在ContentType为“PERSON\_FULL\_NAME”（姓名）或“PERSON\_LAST\_NAME”（姓氏）、“PERSON\_FIRST\_NAME”（名字）的输入组件且存在地址输入组件，在点击用户姓名类和地址信息类的ContentType输入组件时，若推荐的数据包含华为账号数据源的数据，且华为账号数据源的推荐数目少于华为账号收货地址总数时，可点击“更多地址”按钮拉起选择其他收货地址页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/mTk7JaEaQpGnJ8he915a5g/zh-cn_image_0000002801148408.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=987F9034E531F515A40C1EC09159A2F64EE494CDEA571523FB0E936268A2844B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/RkGNrNt5RISTx6o8WMEUpA/zh-cn_image_0000002806146608.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A1AB9904CB295496F2A89F30AD23090975170E6701162D6D7C779C56368D8A0)
 
 ### 昵称填写推荐场景
 
 当表单中需要昵称填写时，可从华为账号信息来源获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/3Qk-TNK2QcWWnlz34gJCwg/zh-cn_image_0000002829748203.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C47D9D9AE879450626283592FDB1E90351FC466071EF4393A9696C8F567B98B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/3BoYXaTURoORoDZ4iDVdVA/zh-cn_image_0000002805986678.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A62DE8D5E816ACF614E348EC0E1D0FAE1DBBC99303A6D93F47EFD926F4428D5)
 
 ### 日程信息推荐场景
 
@@ -96,13 +96,13 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 日程数据源推荐场景目前仅支持中文地址。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/4BfR3u1gQKixBF_qV80eaQ/zh-cn_image_0000002829708263.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=39C5EC0BBD9B7B3CC22ADA0E77EBB934937F6BF20204CA56FAE856A69636859E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/n05LZi7oQquaKQO6w2jV9Q/zh-cn_image_0000002834386369.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=19EE7E25151DC6F9B3CEF751035215EC9137AB1B09C28A35830577AEB21FE34F)
 
 ### 联系人信息推荐场景
 
 点击配置了ContentType为“PHONE\_NUMBER”（手机号）的输入组件时，若表单中存在ContentType为“PERSON\_FULL\_NAME”（姓名）或“PERSON\_LAST\_NAME”（姓氏）、“PERSON\_FIRST\_NAME”（名字）的输入组件且已填入信息，将根据其填入的信息来推荐联系人数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/WLVhyDlXQRmULBCo6Tku9Q/zh-cn_image_0000002829748205.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=C458544637A35DEB1C3C658067572B76B1FDC9ECB5DA8DABAA12D99BAEA87F01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/HMXqruT6Q2W1DjvVw-NAqg/zh-cn_image_0000002805986680.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A103B1CE5802187F3FE4D63728EF5640EC87A4731263A9F1005636148D2433)
 
 ### 车牌信息推荐场景
 
@@ -114,7 +114,7 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 从API版本26.0.0开始，支持华为账号数据源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/IQOhZwT6S5ypWuK-kbicQA/zh-cn_image_0000002801308350.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B14DB56F9619CD7D24A4785E3AA4303B36F33BF5B42DF627309AD374A8A6F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/oFbsvZ2wR6qlD4InS79F2Q/zh-cn_image_0000002834466363.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=167FB088951FEE1283EE96511EF5E807439E5D7CCFCD3BEC58B6952AE72F2CF9)
 
 ### 护照信息推荐场景
 
@@ -122,7 +122,7 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 表单中存在ContentType为“COUNTRY\_ADDRESS”（国籍）、“PASSPORT\_NUMBER”（护照号）、“VALIDITY”（有效期至）、“ISSUE\_AT”（签发地）的输入组件，在点击姓名类输入组件时，可从历史表单输入数据源中推荐护照信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/BFN8Ah7fQDejqnWrtF-BGw/zh-cn_image_0000002801148410.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1394CC5D15F10598515CC4E7840427E8D253E0D96B6C50EF3BF795D6B76EFB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/C4wjBi0oQmq3rF0flXEivA/zh-cn_image_0000002806146610.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=2542C75AA4699E2A5A05D27CE24F1C33BC83FD5B717B047F19DF0814A6F85125)
 
 ### 发票抬头推荐场景
 
@@ -130,7 +130,7 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 当表单中存在ContentType为“ORGANIZATION”（名称）和“TAX\_ID”（税号）时，点击名称框可从华为账号数据源获取数据进行主动推荐，或根据输入内容进行匹配推荐，名称单框不支持推荐；税号框则根据名称框内容进行匹配推荐，名称框为空则进行主动推荐，税号单框不支持匹配推荐。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/kgyu-0bdSWWbLUXtFn5PDQ/zh-cn_image_0000002829708265.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=59634F7086741A749C9728C1FBA75A2B6224E6C536FDFD286D141F58A458A81C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/eF4MTxDcT5iCghFtMchPjA/zh-cn_image_0000002834386371.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FBF8D9CF5023CF95D7DA2E29BF00C7525C8B57BA09B4CA713EBE7310F7286D4)
 
 ### 智能识别模式下通过导航条拉起智能填充进行填充推荐场景
 
@@ -143,7 +143,7 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 当表单输入组件未配置ContentType时，可通过智能识别页面表单字段类型完成填充数据推荐。在进入到表单页面时，若有能够填充的表单数据，导航条会提示智能填充选项，用户点击后拉起推荐数据半模态，选择其中一条数据即可完成表单填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/iGDjqPE3S5WpI3tql9RWJQ/zh-cn_image_0000002829748207.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D48D12993DBC9EECDDAEE17E473EC671697578AEFB6AD2FD61ADC525D6858F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/NzERHI-xS_i1bepXTekbwA/zh-cn_image_0000002805986682.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C7E9CFA01AB63D5DC103AB6A41FF22446C77CC6A6016A6770C2C47196311701)
 
 若进入到表单页面时，表单有“姓名”或“姓+名”的输入组件且已有数据，会进行匹配推荐，若有能够填充的表单数据，导航条会提示智能填充选项，用户点击后拉起推荐数据半模态，选择其中一条数据即可完成表单填充。
 
@@ -151,11 +151,11 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 若需要使用小艺帮记数据源进行填充，请在设备上选择“设置 > 隐私和安全 > 智能填充 > 小艺帮记”，开启“使用小艺帮记作为填充建议”开关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/9yRSIuR3QBClV5IGangd4g/zh-cn_image_0000002801308352.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=690C8EB763978ADD34812D36E33CF742CE4C9972469C3B428E71EAB9FD865729)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/TxhniksGSb-dkZgz4xjz4g/zh-cn_image_0000002834466365.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3448835D0F5B7DEF1331B8C5CF50E0304DCC00229AAE118540B8739809E5E8)
 
 当处在表单页面时，用户可通过长按导航条触发智能填充，若有能够填充的表单数据，导航条会提示智能填充选项，用户点击后拉起推荐数据半模态，选择其中一条数据即可完成表单填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/4DGB7jNHSLGL73-WFeZllg/zh-cn_image_0000002801148412.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=90761CF1C5210C963256C34AF9039E6A317D33EE26242F12921D899350154171)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/OPw8wjAaS9mz8T0nqAfdzw/zh-cn_image_0000002806146612.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=73D80752AE9F51C22627E1698BD13B4F6FD8EDE01C37AD3F3F1220F58DA7E2EB)
 
 ## 历史表单输入
 
@@ -165,7 +165,7 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 填写表单信息时，表单中存在配置了ContentType属性的输入组件触发历史表单输入保存页面，选择“保存”后智能填充弹窗提示开通服务，开启智能填充开关后填写表单进行一键填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/S1qbisexSuirp3NlZKG1yw/zh-cn_image_0000002829708267.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=636BFE9A8D308C1AD66A86E74A6E250E4107E8A6142C59F5CAF321995DB4B47E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/BQ-mjf5AS4qR4H0tsBnpXw/zh-cn_image_0000002834386373.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C5F3AF86713E3CFAE8A235FFC6471273182DC0A2669C2C3CBB5F469FB82F388)
 
 **说明** 
 
@@ -178,13 +178,13 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 当表单中存在ContentType为“PERSON\_FULL\_NAME”（姓名）的输入组件时，且表单还存在其他任一配置了ContentType的输入组件，在触发保存时，若历史表单输入记录中存在该姓名的记录且其他数据存在差异，则拉起页面提示“更新已有记录”或“保存为新记录”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/xbROnYhqTpWUeoJUuxJR2g/zh-cn_image_0000002829748209.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D7253CC73A99E533924F8352A4BF236468613EA2ED26A791AD55FD6BED81141)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/AAlcH-3tQvevPrk-NfoxvA/zh-cn_image_0000002805986684.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1CF398393FBE369EDDBBA6B4FB9E9EE41BA99DB2FB95F5EED74B0A886889474)
 
 ### 手动新增/修改历史表单输入场景
 
 在智能填充页面或个人信息页面可以对历史表单输入进行管理。当历史表单输入中无数据，可点击“新增表单信息”进行新增；也可对已保存的信息进行修改或删除（当设备设置锁屏密码，进入历史表单输入时，需要输入锁屏密码）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/zv3Uewx_RLqOHHxpn-PB2A/zh-cn_image_0000002801308354.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=427565B38A7B44C30E7ABE4E780415DC220936C4AE97EF6F9DDA27C79DAE850A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/5R57IHplT_uIcc_DiGMr5w/zh-cn_image_0000002834466367.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1256770EE1DC1B9C5CEB7392FA16B1CE0FC1A4AAD730EBE859344AFCE6D2D9)
 
 ## 云空间同步数据
 
@@ -194,4 +194,4 @@ content_hash: sha256:9f59ca2c83f493e378da28d4b504d485d473d6131848b653545980f1ac0
 
 登录华为账号后“云空间服务 ”中 智能填充开关默认开启，可以实现多设备同步历史表单输入数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/eVGPrpB9SDmkpCSQR8pWSQ/zh-cn_image_0000002801148414.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=16EB9E40F16CF85BD16642A7E43BE850ACA6744F6E018DE8BD3E74727E93779A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/F7HR1UFHTSCajBwzO726PQ/zh-cn_image_0000002806146614.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=77FC14DA88D5E56CB5EE7783D1EC2F7604D6A8F30AF2C1ACA8BF9D6671781CCF)

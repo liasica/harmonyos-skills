@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-data-migr
 title: 常见问题与异常处理
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用数据备份恢复 > 设备升级应用数据迁移适配指导 > 常见问题与异常处理
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:43+08:00
+scraped_at: 2026-12-15T22:57:14+08:00
 doc_updated_at: 2026-05-26
-content_hash: sha256:e3eac40d142d3a725966c537c1ef42d63949acb5235f2bdbe21ea64e57b4fe4d
+content_hash: sha256:95b3827f55c0e3067701bf8499e30a5b651e405a02bae9fe923f9dc5221776b0
 ---
 
 ## 应用数据迁移暂停
@@ -14,7 +14,7 @@ content_hash: sha256:e3eac40d142d3a725966c537c1ef42d63949acb5235f2bdbe21ea64e57b
 
 在数据加载界面，应用数据迁移暂停。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/wYMgMy9yTT6ori2M6aQFSg/zh-cn_image_0000002801307262.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED3F7507C63B939F46346AF1C7B1202308F74A4530CBEDD8582737E9C057AADB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/3R-hEhlMSNSSQBzMWVXbLg/zh-cn_image_0000002805985596.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB4D1B86622860E981137651BE2FF92ED5E6BCA3B2566C102EC9DCF044FA235)
 
 **可能原因**
 
@@ -24,7 +24,7 @@ content_hash: sha256:e3eac40d142d3a725966c537c1ef42d63949acb5235f2bdbe21ea64e57b
 
 单击“稍后连接WLAN加载”按钮，进入桌面后连接网络，终端设备网络可用后，恢复应用数据迁移。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/TvBnz5caSreUSYjib2d9Gg/zh-cn_image_0000002801147316.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADC51E5F41287E5877EBD0B6A40E71558F8BB018E128C5802B603318200CDB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/cGrgk0cUSketB0xAWAPGzA/zh-cn_image_0000002834465279.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=61838A84149BD0957926D8BCEF8EFF741D8D9B9DC5869DFBABD1184C62166CF2)
 
 **问题现象2**
 
@@ -32,7 +32,7 @@ content_hash: sha256:e3eac40d142d3a725966c537c1ef42d63949acb5235f2bdbe21ea64e57b
 
 在应用加载界面，应用数据迁移暂停。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/IkbWw-3sRyGUjhsdbvUVCQ/zh-cn_image_0000002829707175.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=1403EDD072E29A7F7F353E24A4A62B304D48D1FA1F4FBAEFFE1A957C3BC2CCCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/CItzHRDBRCu8eUy_8KbaCw/zh-cn_image_0000002806145530.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=669CC2B2B4BFBC8A4C646246F8A2BD242E9B4C8D58E3F81DB7BEBFA50ECDDEB6)
 
 **可能原因**
 
@@ -42,7 +42,7 @@ content_hash: sha256:e3eac40d142d3a725966c537c1ef42d63949acb5235f2bdbe21ea64e57b
 
 单击“稍后连接WLAN加载”按钮，进入桌面后连接网络，终端设备网络可用后，恢复应用数据迁移。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/HTWSai37TvWgWpcJoyy7sg/zh-cn_image_0000002829747115.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ECFD64507371FB1D8D79DC4DFC628AB25635FBB7F759FE1B4D9473ADF6E83F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ltlBMM2ORealN-mVahC_Ww/zh-cn_image_0000002834385287.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=736CF0667D8CF1B72DDBE38E10DFED08084CDC5DFE5406DA34068F73933997F4)
 
 ## 应用数据迁移执行十五分钟后失败
 
@@ -50,7 +50,7 @@ content_hash: sha256:e3eac40d142d3a725966c537c1ef42d63949acb5235f2bdbe21ea64e57b
 
 应用数据迁移执行十五分钟后显示失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KXAf3vpBQ0-D619TtPqzCA/zh-cn_image_0000002829707173.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1FE623587A61408A5C56FFC003DF03067E4526E2D9A9158442D1203BD9960C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_7EVeh3mRnaKsNhchtUcCg/zh-cn_image_0000002806145528.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9276B3553FB9AD804A786A0B236903DD790CBFD0B5B07410DAD55113B53EFB2F)
 
 **可能原因**
 
@@ -70,7 +70,7 @@ content_hash: sha256:e3eac40d142d3a725966c537c1ef42d63949acb5235f2bdbe21ea64e57b
 
 在迁移调试界面，输入应用包名后启动迁移按钮无法点亮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/HUMHPKs2QHG-pHle4upS5w/zh-cn_image_0000002801307264.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=B48180566500AF7ED00C8B5BA3B5539899E4669EBC8989935C2D89531B9B5002)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/lq0yy-xuQiu65JkzLK6j_A/zh-cn_image_0000002805985598.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE5720013E96ACF751C60752D0D73857FBA67BB3C04364392123B398F861DF2)
 
 **可能原因**
 

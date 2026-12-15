@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-s
 title: 单机游戏登录
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 基础游戏服务（必选） > 游戏登录 > 单机游戏登录
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:39+08:00
+scraped_at: 2026-12-15T22:58:08+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:8d5ccf437866ea8b119a84f1c9fcf6b3c6bfe5d428014c9fdbdf5890d6de8aac
+content_hash: sha256:41e7aa27b9074077de46c032e5c13105bcd17f1e1f150262b7cf5213601daaea
 ---
 
 单机游戏是指数据本地化存储，不依赖服务器的游戏。
@@ -52,7 +52,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的游戏，获取“应用”下的APP ID和Client ID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/nFqGdKnMRvqcP_FP2uppnQ/zh-cn_image_0000002801148120.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=305C832B417F22B63A7014C1C03888704BB5CC42F6430685E451CD8C660F439F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/m6kEC9YcSi-LSSMJ0n0lwg/zh-cn_image_0000002806146322.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CCE205D21DB4C226949F04B0098615BFAEE35D9995EB80635AA3B875FE6A2EC)
 2. 在工程的entry模块module.json5文件中，新增metadata并配置client\_id和app\_id，同时新增requestPermissions以配置网络权限。如下所示：
 
 ```json5
@@ -100,14 +100,14 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的游戏，左侧菜单选择“构建 > 游戏服务”，在右侧点击“新增配置”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/PngXEqE7RaCv9EEKaL5SKw/zh-cn_image_0000002829707975.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5BE7F9A07C98A6C9DE0C39978FC1EC1C1BB15EC0B72FBD180DAAF6EA6180A18)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/v1DO235yRDSdQIxXI7rQOw/zh-cn_image_0000002834386081.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2A48021A2216ABFC0F0312EB1AB8D1DA75B132E6ADB752D9F3A743357609E7A)
 2. 在弹出的“新增配置信息”窗口中选择HAP游戏和APK游戏，完成后点击“下一步”。
 
    **说明** 
 
    请正确配置HAP游戏与APK游戏的映射关系。若开发者配置错误类型的游戏，将有提示框提示重新选择游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/jdhM7_ugTJqaZyTLVRMP6g/zh-cn_image_0000002829747917.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=30FDB0BB8A204AFC4DAFDF98A551AE3A5D26B3DD56F460FA2D7C453ABFFDFE6A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/WHmHKYkaTAeDln64fatI2A/zh-cn_image_0000002805986394.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=31797BB9C51971A055E7EFE9B3681D93B13F24111BFA4CC51A6B68EA051E3526)
 
    | 信息项 | 说明 |
    | --- | --- |
@@ -115,26 +115,26 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
    | HarmonyOS 4及以下游戏 | 请选择已上架或待上架的APK游戏。 |
 3. 在弹出的窗口中继续填写信息，完成后点击“下一步”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/TOGDXwUPSjODVLQVhuqodg/zh-cn_image_0000002801308064.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2D936C0932B02389BA61E6CAB3AFD09F0B485F4A550E61653390C8BCE5A62BB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/krhiCqDtSOO9zFb21QpAPw/zh-cn_image_0000002834466075.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CEDF14217D1E23BD1CA02741F1072F093C13536E5108CFEF3F0ED24F9FBEA28)
 4. （可选）填写开发者服务器的回调地址，完成后点击“确定”提交APP ID映射关系的审批申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/j4YTzYggSm66aunQnqqakA/zh-cn_image_0000002801148122.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E800BA77A24EB218B2BB7CCD3905B1129FCC0216721D1A7D9F62BDCBC5B2E56)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/r4Jxf64tTVqOT9YldnuJ9A/zh-cn_image_0000002806146324.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=A17DD5C7392A0DB6CC6379999318556A40DC48EA1ADF5482E4FC8285E32556C4)
 5. 若出现异常情况（例如在架状态不符合要求），将在提示框以红字提醒，建议点击“取消”并重新配置映射关系。若忽略异常情况点击“确定”继续提交申请，可能会造成映射关系审批不通过。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/66_tlUkqT9uuLHIC6skn-g/zh-cn_image_0000002829707977.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03C1EEF2FA1D71C21BDAC59C3FBA8EC2C99C5C94FA44233CB1A4C2B43816B8B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/hDY7OqRfTpeVw_hL_ooyqg/zh-cn_image_0000002834386083.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D930C43A3E3D7DCDAA554C2C407B5D3801860EE50B8666DBFDA200C874C583A)
 6. 提交申请后，华为工作人员完成审核需要1-3个工作日，请耐心等待。
 
    APP ID映射关系生效后如需重新配置，请先提交映射关系的删除申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/kVzRf6kWTJ6AgjBOv10cQA/zh-cn_image_0000002829747919.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E5719CA7204E3BD18D12841CB272C1AAD3852CA502C47DA405889841E1E8896)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/yuhALDIFRYGAE0IXWbUPbw/zh-cn_image_0000002805986396.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A735773B7540257659377ADA87CBE8B5FD7CB192647155B0E864C67BB782DA5)
 
    配置/删除APP ID映射关系的审核结果将通过互动中心或邮件进行通知。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/RnN86HIuToWwFaIwGyFS0A/zh-cn_image_0000002801308066.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AA2539CE2E9CE82E9D74D7B123E3B788E3F5FE14C682E7206C27D41B96BA4A3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/nbseIyhPSgG55da873W1ZQ/zh-cn_image_0000002834466077.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=8702AE2F7346DF1C7740AF2DBB1D563F3066C220C63090B7C35CD93906628EC6)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/JGdyjjmXRoOBoQmkdvW6iA/zh-cn_image_0000002829747925.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C60B36E685A4AFF77C9CA3F796022568CEF2C68F566ECD77F2DDCA22E7D38A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/GA6WqO1cQYaN4zw0wksy8g/zh-cn_image_0000002805986402.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7CB14BB41F2E4C62D646776BB0439F2CDE2FCB962C351C74028EFAB2BB228C3)
 
 1. 玩家启动游戏。
 2. 游戏调用[init()](../harmonyos-references/gameservice-gameplayer.md#gameplayerinit-1)接口初始化Game Service Kit。初始化后，弹出华为游戏服务与隐私的声明窗口，玩家确认同意后，则继续往下执行。
@@ -194,7 +194,7 @@ onWindowStageCreate(windowStage: window.WindowStage) {
 
 初始化后，游戏弹出华为游戏服务与隐私的声明窗口，用户同意签署，则继续往下执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/STPpyKBFTv-ArOjAcu-4NQ/zh-cn_image_0000002829747921.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=47BB6C3FF2D927F9BFE8755336C14FF5EE1808FFDF41D077E53BD3935CA77814)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/mRO1wUqUTtmTwUqTzo2tRg/zh-cn_image_0000002805986398.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFAF8E5AFEB2953DA9536A2A88F4CA06E2BD56534DC019484071898F653B5A66)
 
 若当前华为账号同意过华为游戏服务与隐私的声明，后续使用该华为账号登录的游戏将不再弹出该窗口。
 
@@ -237,7 +237,7 @@ try {
 
 用户完成登录流程后，游戏顶部弹出欢迎横幅，并向游戏返回accountName（华为账号登录返回值为hw\_account）、gamePlayerId等信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/XTiA4GE1SrWZUBzGOJkvHg/zh-cn_image_0000002801308068.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E0C0561E40159767A6AA4F70A8CB090E96C347AB96BB06918385B5CE31FF807)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/NL-X4rPXRquhxrb1X3P8rQ/zh-cn_image_0000002834466079.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F4956A1F57FEC63A4D0860778476EF1B0C1860F6FA158043B96423EC3BA315)
 
 ### 合规校验
 
@@ -277,4 +277,4 @@ try {
 | 未成年人防沉迷 | 校验已实名认证为未成年人的华为账号是否在规定时间内登录游戏。 | 根据国家新闻出版署的最新规定，所有网络游戏企业仅可在周五、周六、周日和法定节假日每日20时至21时向未成年人提供1小时网络游戏服务，其他时间均不得以任何形式向未成年人提供网络游戏服务。 | - 已实名认证为未成年人的华为账号在规定时间内登录游戏，当游戏进行到晚上21时，基础游戏服务会弹窗提示玩家已到游戏时间，强制玩家退出游戏并返回[1002000006](../harmonyos-references/errorcode-gameservice.md#section1002000006-玩家未成年并且当前不在可游戏时间)错误码。  - 已实名认证为未成年人的华为账号在非规定游戏时间内登录游戏，基础游戏服务会弹框提示玩家不允许游戏，强制玩家退出游戏并返回[1002000006](../harmonyos-references/errorcode-gameservice.md#section1002000006-玩家未成年并且当前不在可游戏时间)错误码。 |
 | 未成年人支付限额 | 校验已实名认证为未成年人的华为账号是否限额付费。 | 根据国家新闻出版署的最新规定，网络游戏企业不得为未满8周岁的用户提供游戏付费服务。同一网络游戏企业所提供的游戏付费服务，8周岁以上未满16周岁的用户，单次充值金额不得超过50元人民币，每月充值金额累计不得超过200元人民币；16周岁以上未满18周岁的用户，单次充值金额不得超过100元人民币，每月充值金额累计不得超过400元人民币。 | 已实名认证为未成年人的华为账号在游戏内超额付费，IAP Kit会弹窗提示消费金额超出限制。  用户在使用华为应用内支付时，华为会自动根据国家新闻出版署的要求进行支付限额控制，开发者无需处理。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/jUopcEM-T5C5Wd682TEXMQ/zh-cn_image_0000002829707981.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3624334C5017B20F273117A63C17F8592EF6E739C6C2CB98F3299F04B5922C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/VymGJJegSQeORgGIBtW8jQ/zh-cn_image_0000002834386087.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA90155FC6E92D9FFD33CF0176A992E13185DD93075E910E55F6780253BCA8CC)

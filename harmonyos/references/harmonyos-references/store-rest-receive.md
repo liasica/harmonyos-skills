@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-res
 title: 归因结果回传
 breadcrumb: API参考 > 应用服务 > AppGallery Kit（应用市场服务） > REST API > 归因结果回传
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:44+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a5f0b81dc4395a6c7512b5ef0458d1f878d250cfe316890fa617ace6cb7b1131
+scraped_at: 2026-12-15T23:03:20+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:18637f629c2524b4a30b7deb33405978c200a9822743ebb5395d2b067678c169
 ---
 
 ## 功能介绍
@@ -46,7 +46,6 @@ content_hash: sha256:a5f0b81dc4395a6c7512b5ef0458d1f878d250cfe316890fa617ace6cb7
 ## 请求示例
 
 ```json
-Content-Type: application/json
 {
     "ad_tech_id":"12345678",
     "campaign_id":"50",
@@ -78,8 +77,6 @@ Content-Type: application/json
 ## 响应示例
 
 ```json
-HTTP/1.1 200 OK
-Content-Type: application/json; charset=UTF-8
 {
   "resultCode": "0",
   "resultDesc": "Success."

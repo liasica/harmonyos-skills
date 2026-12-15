@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-plugi
 title: CNN插件式量化
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > CNN结构量化 > CNN插件式量化
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:53+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:4acc4d408652dafd200ccb20effb9b054c1b96b69712f4cba42973d9ac63a00f
+scraped_at: 2026-12-15T22:58:25+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:1a1326b7a86b5d52d5ae7b4c3625171f8893e34a23e3ce68371ef7eef732ff27
 ---
 
 ## 依赖环境准备
@@ -86,8 +86,7 @@ generate_config_file(sess, dst_path="./config_gen.json")
         "model/resnet_model/conv2d_1/Conv2D": {
             "op_type": "Conv2D",
             "quant_strategy": "float"
-        },
-
+        }
     }
 }
 ```
@@ -112,8 +111,7 @@ generate_config_file(sess, dst_path="./config_gen.json")
         "model/resnet_model/conv2d_1/Conv2D": {
             "op_type": "Conv2D",
             "quant_strategy": "Quant_INT8-8"
-        },
-
+        }
     }
 }
 ```
@@ -312,8 +310,7 @@ generate_config_file(model, input_shape, dst_path="./config_gen.json") # model�
         "conv2/Conv2D": {
             "op_type": "<class 'torch.nn.modules.conv.Conv2d'>",
             "quant_strategy": "float"
-        },
-
+        }
     }
 }
 ```
@@ -344,8 +341,7 @@ generate_config_file(model, input_shape, dst_path="./config_gen.json") # model�
         "conv2/Conv2D": {
             "op_type": "<class 'torch.nn.modules.conv.Conv2d'>",
             "quant_strategy": "float"
-        },
-
+        }
     }
 }
 ```

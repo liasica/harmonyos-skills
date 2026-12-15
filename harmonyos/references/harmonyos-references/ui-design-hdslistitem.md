@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsListItem (列表项)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsListItem (列表项)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:39+08:00
+scraped_at: 2026-12-15T23:01:11+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ff93eb0244d25401cb6c45a8633bbd8a9aada90970ec9d707c56eb404a093bfb
+content_hash: sha256:283e9542d114985ea8d3ea174ca0a8892a408787db42b7a1d0d21056abf3ac12
 ---
 
 该组件可设置ListItem的横滑动效，可以承载HdsListItemCard组件。
@@ -409,4 +409,4 @@ export class LazyDataSource<T> implements IDataSource {
 
 执行上述示例中的代码效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/taNsDehpTiGcWD7vJp1ReQ/zh-cn_image_0000002801309884.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044139Z&HW-CC-Expire=31536000000&HW-CC-Sign=78586B2A1C8DC898D54FD7DC85FE924E4098F90EC1DD7C2B2C83475586C01167)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/hDOEp9z8RBSV6zC5IQdUIw/zh-cn_image_0000002834467907.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150110Z&HW-CC-Expire=31536000000&HW-CC-Sign=122EB2F9B23EABB8B4757E9FE9A8B98CC31C8AB704AD9D44183AB5D57C2FFC88)

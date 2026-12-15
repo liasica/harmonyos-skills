@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-prop
 title: "@Prop装饰器：父子单向同步"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V1） > 管理组件拥有的状态 > @Prop装饰器：父子单向同步
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:28+08:00
+scraped_at: 2026-12-15T22:56:58+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:d9fcd1d3893a0b76d78d1ec8187698de7627d39ac77a459b0790bc833e676b93
+content_hash: sha256:7cc8e26748794f0e6aa5a2a67b1f8c6243cedb9119ea2f4e7183febfb16d4e37
 ---
 
 [@Prop](../harmonyos-references/ts-state-management-prop.md#prop)装饰的变量可以和父组件建立单向同步关系。
@@ -46,7 +46,7 @@ content_hash: sha256:d9fcd1d3893a0b76d78d1ec8187698de7627d39ac77a459b0790bc833e6
 
 初始化规则图示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/NlWQq5IiRkSg2sEyj3Mj7Q/zh-cn_image_0000002801146376.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D638D1B4DD56704469521E97E557CFDA1CEF195CBCA50D3C7DE4230EDF5360B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/CkcNmxJtTcmAqA8rwdDvRQ/zh-cn_image_0000002834464341.png?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=305699F59FA5210F3C738155ABA51FB530E3D27912333343E803EE932F95F72E)
 
 ## 观察变化和行为表现
 
@@ -566,7 +566,7 @@ class Book {
 
 @Observed装饰的类的实例会被不透明的代理对象包装，此代理可以检测到包装对象内的所有属性更改。如果发生这种情况，此时，代理通知@Prop，@Prop对象值被更新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/xmbSNaJrRGiPwCz6lzipVQ/zh-cn_image_0000002829706231.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=516831D917F95EB28270B6155B76D0EC7769848C982F2F43B92683AABC5F81A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/bgLak0dyQLe7A3UJGEWEwQ/zh-cn_image_0000002806144590.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9E5FD1AE8342A3786AC5B008D2B3D0DC4E1CA29FBE92FBF69D7A38B6F7642B2)
 
 ### @Prop本地初始化不和父组件同步
 
@@ -640,7 +640,7 @@ struct MainProgram {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Mavsdz3RT52niCcfHE6bGQ/zh-cn_image_0000002829746175.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=104EADA3AB91A0A49199AF126D1F7D0179867A8DAD81926EA3871CF712B557B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1i7IRi3aT_KVIVLm6ICvmQ/zh-cn_image_0000002834384347.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC9F4592BD05AD88D5721267C1DD5945D711A60C93350EA6AF173277538788EA)
 
 ### @Prop嵌套场景
 
@@ -749,7 +749,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/bI4tVlAFQuOkYur0a5MeUw/zh-cn_image_0000002801306320.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C252A276AE0219E64A6539A6770E6BD6827E424207D0F7FA3C6A65264A4BC2F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/GOfChHNESYKhAOE1LHj78A/zh-cn_image_0000002805984656.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA669C15EE4E8081ACB7A212BB731C9EF54B34BA638E1979B33FFB7EEB9DE085)
 
 ### 装饰Array类型变量
 

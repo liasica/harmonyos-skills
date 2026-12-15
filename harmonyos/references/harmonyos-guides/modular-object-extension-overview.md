@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/modular-objec
 title: 模块化对象模型概述 (C/C++)
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 基于ModularObjectExtensionAbility的模块化对象开发指导 (C/C++) > 模块化对象模型概述 (C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:20+08:00
+scraped_at: 2026-12-15T22:56:50+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:c9ddd2804b1ba5cf8e6abde5fede5d40768171d23c951d7f61591c9eb18f7ddb
+content_hash: sha256:ddea9732b27e01492be0dc6e7a2171f3d68a2d80ac116e253989983c66d79701
 ---
 
 模块化对象是一种跨应用的能力开放方式。应用通过ModularObjectExtensionAbility（相关C API定义见[modular\_object\_extension\_ability.h](../harmonyos-references/capi-modular-object-extension-ability-h.md)）组件将特定功能封装为独立的功能模块并对外暴露Proxy对象，其他应用获取Proxy对象后，即可跨进程调用这些能力。例如，文档编辑类应用可以提供文档处理能力，其他应用可调用该能力实现文档协同编辑；邮件类应用可以提供邮件发送能力，其他应用可调用该能力实现邮件群发等。
@@ -25,7 +25,7 @@ content_hash: sha256:c9ddd2804b1ba5cf8e6abde5fede5d40768171d23c951d7f61591c9eb18
 2. 服务端返回Proxy对象：连接成功后，系统会加载服务端对应Ability的so库，并调用OnNativeExtensionCreate入口函数。然后系统会依次触发服务端的OnCreateFunc和OnConnectFunc回调，开发者在OnConnectFunc回调中返回Stub对象。系统将Stub转换为Proxy对象返回给客户端。
 3. 客户端通过Proxy与服务端通信：客户端在OnConnectCallback回调中收到服务端返回的Proxy对象后，通过该对象与服务端通信。当不再需要通信时，客户端可以通过Disconnect断开连接。连接断开后，系统会依次触发服务端的OnDisconnectFunc回调和OnDestroyFunc回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Ciw52Y6jRdWgXO3MG_oBTw/zh-cn_image_0000002801306186.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=30089A90F0CDB04694BC35F9A9C08A90394C149D1F43F478A811999EDA77DE91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/qZuDkJ_GRKGlP8U5s82yUw/zh-cn_image_0000002805984522.png?HW-CC-KV=V1&HW-CC-Date=20261215T145650Z&HW-CC-Expire=31536000000&HW-CC-Sign=C15901F3A4532C60FE646E4C2E5AAB407C42E00D9499968E2DD74502B8754780)
 
 上述步骤中涉及的简写与完整接口名称的对应关系如下表所示：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/usbhost-overv
 title: USB服务开发概述
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > USB服务 > 开发USB服务 > USB服务开发概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:04+08:00
+scraped_at: 2026-12-15T22:57:33+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:82a8762a4ad668cf6e2bd2ff976351649caaac6acb0120e87f1440828d3a5ecb
+content_hash: sha256:a6b2179edc7597c593bbcaaaed433f3ef142da4b50d6925e581edcf45feaa3b3
 ---
 
 ## 基本概念
@@ -20,7 +20,7 @@ USB服务系统包含USB API、USB Service、USB HAL。
 
 **图1** USB服务运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/iejUkhHfQFuG36S5U8-q1w/zh-cn_image_0000002829707425.png?HW-CC-KV=V1&HW-CC-Date=20261209T043804Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B34F0821A6186EA346B5EF3E4D265F4E50591A46BAA58CF20B88295961D811)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/aofQ844rQWWPHdGD92H74A/zh-cn_image_0000002834385535.png?HW-CC-KV=V1&HW-CC-Date=20261215T145733Z&HW-CC-Expire=31536000000&HW-CC-Sign=4232FFD628405FA1A194A9E474D1664AF16F254024683AC50380802175CF6050)
 
 * USB API：提供USB的基础API，主要包含查询USB设备列表、批量数据传输、控制命令传输、权限控制等。
 * USB Service：主要实现HAL层数据的接收、解析、分发以及对设备的管理等。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-llm-u
 title: 环境准备
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > LLM大模型对接 > CANN LLM模型量化 > 量化使用步骤 > 环境准备
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:56+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:308f85bdc07add4cb155b27b631f93f60fe432a4ffe1f6450bdebedde37a018a
+scraped_at: 2026-12-15T22:58:27+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:16b8a20051eefe9a054aadc5f503c563a5b0af1d4de1972f541a960d00012af3
 ---
 
 将大模型部署到资源受限的PC设备时，通常需要对模型进行量化，CANN LLM模型量化提供了对应的量化工具链。
@@ -46,13 +46,14 @@ content_hash: sha256:308f85bdc07add4cb155b27b631f93f60fe432a4ffe1f6450bdebedde37
 数据样本格式示例：
 
 ```json
-{
-    "text": " prompt1 , ..."
-},
-{
-    "text": " prompt2 , ..."
-},
-...
+[
+    {
+        "text": "prompt1, ..."
+    },
+    {
+        "text": "prompt2, ..."
+    }
+]
 ```
 
 * 注意：开发者使用自己场景数据时需要将数据文本格式规范到上述格式，按照以上json格式和提问的方式进行数据集制作。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/reader-settin
 title: 自定义字体
 breadcrumb: 指南 > 应用服务 > Reader Kit（阅读服务） > 书籍内容排版 > 修改阅读设置 > 自定义字体
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:51+08:00
+scraped_at: 2026-12-15T22:58:20+08:00
 doc_updated_at: 2026-10-14
-content_hash: sha256:54951266cb11fc36e6a2d8f78dbc7af53f114053652fb4898a116391a65b9010
+content_hash: sha256:27b942e4f5aeebf4cead514a40905584c2117c8992808c0c10c1a58bd1cac504
 ---
 
 当应用需要支持自定义字体时，开发者可通过[ReaderSetting](../harmonyos-references/reader-read-core.md#readersetting)的fontPath属性，实现对阅读内容字体的实时修改。
@@ -17,7 +17,7 @@ content_hash: sha256:54951266cb11fc36e6a2d8f78dbc7af53f114053652fb4898a116391a65
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QpuM0xmJQq-cHzsrEz9eUg/zh-cn_image_0000002801308342.png?HW-CC-KV=V1&HW-CC-Date=20261209T043851Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9FB47B7866DF5445A580F2F9F330C1F053AECE53A989A03CA17300332924B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Q4lNXpQ8SX255JQ_AdwICQ/zh-cn_image_0000002834466355.png?HW-CC-KV=V1&HW-CC-Date=20261215T145820Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD9517014988AF3BC8E6B6DBBA7967F7ED1C6CA80F161FB2E87ACAA81E0DCA2)
 
 ## 接口说明
 

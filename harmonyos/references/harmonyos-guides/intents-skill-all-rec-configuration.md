@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-skill
 title: 任务执行类场景方案（配置文件接入方式）
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 技能调用方案 > 接入方案 > 任务执行类场景方案（配置文件接入方式）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:00+08:00
+scraped_at: 2026-12-15T22:58:28+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:d708a57d2abd24c7dab467e6835f9c09513b2e8bfa7c9ec8b653a42223fefa6c
+content_hash: sha256:5f9c422545447eae581c6bec0340a87cc2660c59eaf528511c6f33319f5efbc1
 ---
 
 ## 方案概述
 
 开发者需要按照意图定义，进行意图注册并实现意图调用；用户通过对小艺对话进行自然语言输入，小艺理解语义转换成意图调用（含意图参数），执行意图调用实现对应交互体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/iiqybnblSzmyN5GJxrHn7g/zh-cn_image_0000002801308522.png?HW-CC-KV=V1&HW-CC-Date=20261209T043900Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F4B2F2B04F150432F3BE9B806839DC8357BF7F73F49F64473C552E5554220F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/PEt-YLwlTOePpMZS8JjM_g/zh-cn_image_0000002834466533.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=3321BF29F03DA35AE768A179719F5D1DA5E1319E6786A4967E010B3A086BA69E)
 
 ## 意图声明
 

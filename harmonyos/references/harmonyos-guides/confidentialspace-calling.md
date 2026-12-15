@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/confidentials
 title: 运行数据应用处理数据
 breadcrumb: 指南 > 系统 > 安全 > Confidential Space Kit（机密空间服务） > 运行数据应用处理数据
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:50+08:00
+scraped_at: 2026-12-15T22:57:20+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:3b8a0ec5d0656167b2a3838c8c178072017e88a2eb7fee36af47360707babb0f
+content_hash: sha256:13587596d722d975538257e9ac752b36bc57b0ca861e03113024ed2e3862afa9
 ---
 
 ## 概述
@@ -33,7 +33,7 @@ content_hash: sha256:3b8a0ec5d0656167b2a3838c8c178072017e88a2eb7fee36af47360707b
 
 应用在机密空间中运行数据应用（以下简称DA）的业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/F3M8LY6oSQ-a8bgjrvm7nw/zh-cn_image_0000002801147460.png?HW-CC-KV=V1&HW-CC-Date=20261209T043750Z&HW-CC-Expire=31536000000&HW-CC-Sign=20982D463362FF8635CBD777133A47719A91886604DDCB1F2B8CA9B6E03EE4C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/OQg5bpYkTQilpcoqXdZNQg/zh-cn_image_0000002834465423.png?HW-CC-KV=V1&HW-CC-Date=20261215T145720Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBEB86F1D96CB6438CB1B0B9B49609FA3CF9F9E4E4AEB59EACFB421D607FCCE8)
 
 1. 应用调用[runApp](../harmonyos-references/confidentialspace-confidentialspace.md#confidentialspacerunapp)，异步发起运行DA请求：
 
@@ -71,7 +71,7 @@ content_hash: sha256:3b8a0ec5d0656167b2a3838c8c178072017e88a2eb7fee36af47360707b
 2. 在“选择应用”列表中选择您需要开通机密空间服务的应用。
 3. 找到机密空间服务，点击右侧“申请”链接。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/kRDCXI7cQBuMMhAdNoSzmA/zh-cn_image_0000002829707319.png?HW-CC-KV=V1&HW-CC-Date=20261209T043750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2DA0A37603CFE9FFB7022ADA93AEF9E0577336F9F137FAAB97E77D61DBDB5A8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/JeTSMWkYTBKDNogGMxi1zg/zh-cn_image_0000002806145674.png?HW-CC-KV=V1&HW-CC-Date=20261215T145720Z&HW-CC-Expire=31536000000&HW-CC-Sign=E46E2B71E378C6E31A6DA2D1B18BEE55B10CC305E162A826CFB63872BB3CA02C)
 4. 参照申请页面中的说明，检测应用是否满足申请条件。
 
    **说明** 
@@ -80,17 +80,17 @@ content_hash: sha256:3b8a0ec5d0656167b2a3838c8c178072017e88a2eb7fee36af47360707b
    2. 应用类型仅限银行、商城、移动支付行业的应用，请参考[配置应用分类、标签](../doccenter-submission/agc-help-release-app-class-tag-0000002271695234.md)。
    3. 机密空间服务仅面向注册地在中国大陆地区的开发者开放，请参考[配置发布国家或地区](../doccenter-submission/agc-help-release-app-area-0000002313510997.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/RT8zBIkBSy2B_HlW6qbaBg/zh-cn_image_0000002829747259.png?HW-CC-KV=V1&HW-CC-Date=20261209T043750Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF8BE523D5C3707AFAF1545127421AFDBE85CCFDF05E2F12EEAA3255CEA7376B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lvszn3NQSMeqa1bJ02awgA/zh-cn_image_0000002834385431.png?HW-CC-KV=V1&HW-CC-Date=20261215T145720Z&HW-CC-Expire=31536000000&HW-CC-Sign=4679642E5E5D6ECA9547AC9A7C017039E4AB59C9005D187C66EF54B357B12E77)
 5. 选择机密空间的使用场景，参考模板填写“申请原因”，在“举证材料”附件中提交安全报告说明和场景流程说明。填写完成后，点击“提交”按钮。
 
    **说明** 
 
    提交申请后，HarmonyOS开发者中心运营将审核相关材料，审核周期为1-3个工作日，请耐心等待。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/frRPImPASjm3sQd4FgTZAQ/zh-cn_image_0000002801307410.png?HW-CC-KV=V1&HW-CC-Date=20261209T043750Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D865038E646CB7B1DD622C99C15C4B78610F11427A84A9A01E6A3B3770A482E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/5OW6dzZVRTmByUIZngaQ_Q/zh-cn_image_0000002805985742.png?HW-CC-KV=V1&HW-CC-Date=20261215T145720Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C63217E72ADCCA7BDCB244A1F084455A5C8D887DA53A6742B1AB5E71E5151E0)
 6. 审核通过后，在“开放能力管理”标签页中勾选机密空间服务并点击“保存”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/pmll_vP3RMCj6_7rpXTw-A/zh-cn_image_0000002801147462.png?HW-CC-KV=V1&HW-CC-Date=20261209T043750Z&HW-CC-Expire=31536000000&HW-CC-Sign=098ED55AF0028D92DAEB773CEFF6F01B7374A7A4D61CC698409D880D678AC34A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/zH7zyDRmTZ6Lr-ds0MSaBg/zh-cn_image_0000002834465425.png?HW-CC-KV=V1&HW-CC-Date=20261215T145720Z&HW-CC-Expire=31536000000&HW-CC-Sign=76AAA2699D32DBA80600F1F4E98228296C8D713A359086B9F8E4D7872B94FD7E)
 
 ## 开发步骤
 

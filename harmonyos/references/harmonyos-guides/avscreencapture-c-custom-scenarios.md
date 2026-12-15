@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avscreencaptu
 title: AVScreenCapture录屏自定义场景
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 录制 > 使用AVScreenCapture录屏取码流(C/C++) > AVScreenCapture录屏自定义场景
 category: harmonyos-guides
-scraped_at: 2026-11-19T09:48:41+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:9f7e12a737472018ef4e1b3305924de1deff8d175cbd572af9c94f4ab97c537f
+scraped_at: 2026-12-15T22:57:54+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:2aae88041b0599922046463a18e4a6705797d19d98823abb4a06be1f464b3f07
 ---
 
 AVScreenCapture支持应用完成场景化的自定义配置，具体配置可参考下述指导。
@@ -164,13 +164,16 @@ OH_AVScreenCapture_SetMaxVideoFrameRate(g_avCapture, CAPTURE_VIDEO_FRAME_RATE);
 OH_AVScreenCapture_ResizeCanvas(g_avCapture, CANVAS_RESIZE_WIDTH, CANVAS_RESIZE_HEIGHT);
 ```
 
-## 设置内容过滤
+## 设置录屏内容过滤声音和窗口
 
 选择录屏时要过滤的声音和窗口。
 
-使用[OH\_AVScreenCapture\_ContentFilter\_AddAudioContent](../harmonyos-references/capi-native-avscreen-capture-h.md#oh_avscreencapture_contentfilter_addaudiocontent)设置可过滤的声音，包含系统音和应用自身声音。
+使用[OH\_AVScreenCapture\_ContentFilter\_AddAudioContent()](../harmonyos-references/capi-native-avscreen-capture-h.md#oh_avscreencapture_contentfilter_addaudiocontent)设置可过滤的声音，包含系统音和应用自身声音。
 
-使用[OH\_AVScreenCapture\_ContentFilter\_AddWindowContent](../harmonyos-references/capi-native-avscreen-capture-h.md#oh_avscreencapture_contentfilter_addwindowcontent)设置可过滤的窗口，通过窗口ID来指定。
+使用[OH\_AVScreenCapture\_ContentFilter\_AddWindowContent()](../harmonyos-references/capi-native-avscreen-capture-h.md#oh_avscreencapture_contentfilter_addwindowcontent)设置可过滤的窗口，通过窗口ID来指定。
+
+* **过滤本应用窗口**：通过[getWindowProperties()](../harmonyos-references/arkts-apis-window-window.md#getwindowproperties9)拿到窗口ID；在组件内也可用this.getUIContext().getWindowId()获取当前窗口ID。
+* **过滤其他应用窗口**：通过[getVisibleWindowInfo()](../harmonyos-references/arkts-apis-window-f.md#windowgetvisiblewindowinfo18)可以获取其他前台窗口ID。
 
 ```
 OH_AVScreenCapture_ContentFilter *contentFilter = OH_AVScreenCapture_CreateContentFilter();

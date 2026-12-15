@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-p
 title: 应用程序包概述
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用程序包基础知识 > 应用程序包概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:15+08:00
+scraped_at: 2026-12-15T22:56:45+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:363bd9cb689c9407fe8a583ed55e9f803df2ad0824b63a0127e8f3b901468ec6
+content_hash: sha256:19713e2e9b8a3bc5b2149a99d229b44c62f2870d32679d0fe07abf6ddb01fd40
 ---
 
 在开发应用之前，开发者需要了解应用的设计机制、应用程序包结构等基础知识。
@@ -47,7 +47,7 @@ Module按照使用场景可以分为两种类型：
 
   **图1** HAR和HSP在APP包中的形态示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/J7g2gTUwQIutovwZZYqo7g/zh-cn_image_0000002829745975.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C698ED9525DBB40F720177C05511CF4A6F7B361ED6E7AC7B84F6EB4F4D73CAE0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/60822ooxR0ihRbC7rbAjsA/zh-cn_image_0000002834384147.png?HW-CC-KV=V1&HW-CC-Date=20261215T145644Z&HW-CC-Expire=31536000000&HW-CC-Sign=88BD297E171939B400F4CF0C019D10D07611C8D685B4107D280B57EA48316BA9)
 
 ## 选择合适的包类型
 

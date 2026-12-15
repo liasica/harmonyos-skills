@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 键盘判断事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 交互响应事件 > 键盘判断事件
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:23+08:00
+scraped_at: 2026-12-15T22:59:53+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:da000e562abf6bcd334383e8df484df7bf52e8370fd1c4ce23e5351db7f3e8e1
+content_hash: sha256:46d4652d977c3cdc0918ba66d0bd99a14bd0048d4a47d470c96e118572657cb1
 ---
 
 当组件获得焦点时，获焦组件触发该事件，用于在焦点切换时灵活控制软键盘的显示与隐藏。系统会根据该事件回调函数返回值，判断是否需要键盘。主要适用于键盘接续场景，帮助开发者避免键盘频繁收起和拉起，优化用户交互体验。
@@ -103,4 +103,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/_SBmOncYSXmjVBDpfGeYmA/zh-cn_image_0000002801308748.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=856EA5FEBD1C3D34C96853C7E15D63893FDA7D52692E4D6A13183D5A79780B46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/2cWaoMtOQO2Q8jP_NPT7Ig/zh-cn_image_0000002834466765.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145953Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC563DBCA32D7D6A39BF653C25965B6422E061ACA5CE27343A3F1E90F909E69)

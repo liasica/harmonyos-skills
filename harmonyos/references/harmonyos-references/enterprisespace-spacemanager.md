@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/enterpris
 title: "@hms.enterpriseSpaceService.spaceManager(空间管理)"
 breadcrumb: API参考 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > ArkTS API > @hms.enterpriseSpaceService.spaceManager(空间管理)
 category: harmonyos-references
-scraped_at: 2026-11-14T08:53:24+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:62dcaf5dd25c856cd701f2b59d14c6ca40f7b0459a90afed17606932eca1f9fa
+scraped_at: 2026-12-15T23:03:22+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:fae30f5911e9e30fdc7a2ab852d0c8f0d4ef6f9aaa016b74f7e2ce79e15f79b9
 ---
 
 空间管理服务提供统一的空间管理能力，包括创建工作空间、移除工作空间、订阅空间事件等功能，满足用户空间使用和企业对空间的管理诉求。
@@ -314,7 +314,7 @@ createWorkspace(localName: string, workspaceType: WorkspaceType, params?: Create
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -378,7 +378,7 @@ enableWorkspace(enable: boolean): Promise<void>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -478,7 +478,7 @@ removeWorkspace(workspaceId: number): Promise<void>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -527,7 +527,7 @@ setWorkspaceInfo(workspaceId: number, domainInfo: WorkspaceDomainInfo): Promise<
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1000,7 +1000,7 @@ setWorkspacePolicy(key: string, value: number, workspaceId?: number): Promise<vo
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_LOCAL\_PUBLICSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1051,7 +1051,7 @@ getWorkspacePolicy(key: string, workspaceId?: number): Promise<number>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.QUERY\_LOCAL\_WORKSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES
+**需要权限：** ohos.permission.QUERY\_LOCAL\_WORKSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1154,7 +1154,7 @@ getLockdownExemptionApps(workspaceId?: number): Promise<string[]>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.QUERY\_LOCAL\_WORKSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES
+**需要权限：** ohos.permission.QUERY\_LOCAL\_WORKSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1455,7 +1455,7 @@ isEnterpriseWorkspaceEnabled(): Promise<boolean>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.QUERY\_LOCAL\_WORKSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES
+**需要权限：** ohos.permission.QUERY\_LOCAL\_WORKSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1494,7 +1494,7 @@ isEnterpriseWorkspace(workspaceId?: number): Promise<boolean>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.QUERY\_LOCAL\_WORKSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES
+**需要权限：** ohos.permission.QUERY\_LOCAL\_WORKSPACES或ohos.permission.MANAGE\_LOCAL\_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 

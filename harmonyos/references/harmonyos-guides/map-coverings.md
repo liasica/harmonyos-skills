@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-coverings
 title: 覆盖物
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 覆盖物
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:46+08:00
+scraped_at: 2026-12-15T22:58:15+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:4ec51bd179b1a6e8fa25b62000b9a4dbb54e41c698008ab9a2215d9a0e8f8acd
+content_hash: sha256:35c5340e107fbf8ac2c122c96cb3b1f5df481cdf18c956db97d57042bccfff3b
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:4ec51bd179b1a6e8fa25b62000b9a4dbb54e41c698008ab9a2215d9a0e8
 
 覆盖物是一种显示在地图表面的图像图层，它不会遮挡地图上的文字和图标标注，这种图层类型允许图片随地图操作自动调整位置和大小。通过[ImageOverlayParams](../harmonyos-references/map-common.md#imageoverlayparams)类来设置，开发者可以通过[ImageOverlayParams](../harmonyos-references/map-common.md#imageoverlayparams)类设置一张图片，该图片可随地图的平移、缩放、旋转等操作做相应的变换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/CfB8dQqYQNmai4Tg29bEsw/zh-cn_image_0000002801308230.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043846Z&HW-CC-Expire=31536000000&HW-CC-Sign=B693758E84D3E462FFD3746C1BE5DD97FF8C67BF8876D0E5139D131E28C83ED1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/nfIiTU9NSeazAC-WE5WN-A/zh-cn_image_0000002834466243.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145814Z&HW-CC-Expire=31536000000&HW-CC-Sign=30D783E0DB5BA82FAF622301ED71A15C680A62A462C9779962502C4591881AAE "单击放大")
 
 ## 接口说明
 

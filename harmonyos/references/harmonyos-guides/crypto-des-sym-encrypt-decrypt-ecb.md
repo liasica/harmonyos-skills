@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-des-sy
 title: 使用DES对称密钥加解密(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用DES对称密钥加解密(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:afb106ddb2e9fe06e6437c33d3730b839fce9dd64620792d0684ee0f442bfbde
+scraped_at: 2026-12-15T22:57:21+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f00c3ecf5f6563a4d9933f8981c8ea06d97c6cd92d569b3f5263627e35732a9e
 ---
+
+从API版本20开始，支持DES算法。
 
 对应的算法规格请查看[对称密钥加解密算法规格：DES](crypto-encryption-decryption.md#des)。
 

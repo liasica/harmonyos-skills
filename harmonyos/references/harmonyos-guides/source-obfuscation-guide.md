@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆开启指南
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆开启指南
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:25+08:00
+scraped_at: 2026-12-15T22:56:56+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:abb58639dc9198df360afe411ad47b03e3da4983627e18df07c7e1813fb4d4e1
+content_hash: sha256:f962626d76efbbc16d3b7408e27f9a597f77e7ef5acc3ba3725ed7628001ee02
 ---
 
 本指南旨在帮助开发者了解和使用ArkGuard源码混淆功能，保护应用代码安全。通过启用源码混淆，开发者可以对ArkTS代码中的变量名、属性名、文件名等进行混淆处理，增加代码逆向难度，提升应用的安全性。文章将详细介绍如何在DevEco Studio中开启混淆、配置混淆规则、适配不同混淆场景，以及如何查看混淆效果和还原混淆后的报错堆栈。
@@ -172,7 +172,7 @@ content_hash: sha256:abb58639dc9198df360afe411ad47b03e3da4983627e18df07c7e1813fb
   + 名称映射表文件：nameCache.json，该文件记录了源码名称混淆的映射关系。
   + 系统API白名单文件：systemApiCache.json，该文件记录了SDK中的接口与属性名称，工程源码中与其重名的元素不会被混淆。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/uB3XZr3ERDG-HrcoQPw8Aw/zh-cn_image_0000002829746085.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=F316CD3F90FE6E7ACA80AE60FCCF03685E22844B44A2EC56CAF5A2F52741206E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/RrT1Imf4SCC9wGt0Yz9WwA/zh-cn_image_0000002834384257.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=F596FA76FC2D13A0832029EF7A8F4D762302D89BAEB0033F443D11A570A7A033)
 
 ## 报错栈还原
 
@@ -184,4 +184,4 @@ content_hash: sha256:abb58639dc9198df360afe411ad47b03e3da4983627e18df07c7e1813fb
 
 源代码映射信息文件：sourceMaps.map，该文件记录了压缩/转换后的代码到原始源代码之间的映射关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/G6lsLOqzSLyC0BjFPWRUNg/zh-cn_image_0000002801306230.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A092409AC225F2730D599985212BDFE05AAA08CD527F014B7589708F72B5D7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/05BnmpaxTBCKfwr1l4KUfg/zh-cn_image_0000002805984566.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=5905548DC7BD64E54F223B980E115A25885A7C1840318C819A216842BE1A126B)

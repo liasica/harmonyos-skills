@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interac
 title: 交互基础机制说明
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 交互基础机制说明
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:33+08:00
+scraped_at: 2026-12-15T22:57:04+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:faf5669a47340ef2d1fe7be08a3bb18208ad207df281e33853411cd4e522c383
+content_hash: sha256:e824cd17def71ca7f1adf90470dd522cbdb31e6071fbee63fb1757f799ef0670
 ---
 
 对于[触摸事件](../harmonyos-references/ts-universal-events-touch.md)、[鼠标事件](../harmonyos-references/ts-universal-mouse-key.md)、[轴事件](../harmonyos-references/ts-universal-events-axis.md)等指向性事件的交互，交互框架基于坐标信息进行命中测试确定事件和手势的响应目标，即收集形成响应链，系统会根据触控事件的坐标、类型等信息，结合UI布局，将事件发送给对应UI组件。多个事件可以组合触发手势或其他功能，如长按、点击、拖拽。
@@ -66,29 +66,29 @@ build() {
 
 其中A是最外层组件，B和D是A的子组件，C是B的子组件，E是D的子组件。界面效果示例以及组件树结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/KIKKL_DLSVOYq4G0AkrNig/zh-cn_image_0000002801146914.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2264EC9C3F4547531E5E526CB81221211702F2C3CB2413B319A38445449E0FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ttxeTP5JTf-Ce-IM2j-Elw/zh-cn_image_0000002834464877.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C341E6030C506189800756DA2818451992E26AE5360B82DA95E012EA62BAE64)
 
 用户触摸的动作如果发生在组件C上，事件响应链收集的流程如下，根据右子树（按组件布局的先后层级）优先的后序遍历流程，因为触摸点不在右边的树上，所以事件会从左边树的C节点开始往上传，触摸事件（onTouch事件）是冒泡事件默认会向上一直传递下去，直到被消费或者丢弃，允许多个组件同时触发。最终收集到的响应链是C->B->A。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Ms1S073KScaJ1R_g8Tla0g/zh-cn_image_0000002829706769.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC8667902BD78C2A2DC0F3846B8B6EF2DACFF55D0F57B8DE2D45D1600920673A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/JjAPLHu2Q5-HvNcK5ZpLhw/zh-cn_image_0000002806145128.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=C70BB88B973C8519A34096C0219A2FB843F1A26725A0196D74E73A1AFC69115A)
 
 用户触摸的动作如果发生在组件E上，事件响应链收集的流程如下，根据右子树优先的后序遍历流程，所以事件会从右边树的D节点开始往上传。虽然触摸点在组件D和组件B的交集上，但组件D的[hitTestBehavior](../harmonyos-references/ts-universal-attributes-hit-test-behavior.md)属性默认为HitTestMode.Default，D组件收集到事件后会阻塞兄弟节点（组件B），所以没有收集组件A的左子树，最终收集到的响应链是E->D->A。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/N0Z4i2cQRHWl6tD_7KiV1g/zh-cn_image_0000002829746713.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=386DF0BCD1970F86BB390C9FCCF551B2D06AAEBEF3F7EC5EF6F76685D4A3CE56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/YaxRhNFsRACnDSrPaclqag/zh-cn_image_0000002834384885.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4EB01DD75660F74E77AE27636D25F28BCF09DDA80A1B6FE9E133EBF6C46F034)
 
 上面介绍的事件响应链是系统默认的行为，如果需要改变响应的成员，比如触摸组件E的时候，希望把事件传递给B，开发者可以通过设置D组件的hitTestBehavior属性为HitTestMode.None或者HitTestMode.Transparent来实现，比如设置为HitTestMode.Transparent，那么组件D自身进行触摸测试，同时不阻塞兄弟及父组件。最终收集到的响应链是E->D->B->A。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/AWjGEZpqRDml643aEQWJFw/zh-cn_image_0000002801306860.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEDA1CA55BCB46DFC6DC2D6972A4B28D07EE75CAB31B6B11B64BF185B6273AF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/kpMKaobVS9ev4Ykq8s30UA/zh-cn_image_0000002805985192.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5931E22BC4C94F9CC49278896FA64FA96063C411B24BA543170FA4F9D34FA98)
 
 如果触摸组件E时，仅组件E响应触摸事件，其它组件不响应触摸事件。可以通过[TouchEvent](../harmonyos-references/ts-universal-events-touch.md#touchevent对象说明)的stopPropagation()方法来阻止事件冒泡，阻止触摸事件往上传递；也可以通过设置E组件的hitTestBehavior属性为HitTestMode.Block来实现，那么最终收集到的响应链成员只有组件E。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/4ojfJ4vHT_-IRBBdSVo4oQ/zh-cn_image_0000002801146916.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC93A5BF2794B45CB8E86BD1BDCAFF2178E3015ECA6DB899A08CCEFB446D65FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/pG0b2AxmTZSlQDe5IoiMog/zh-cn_image_0000002834464879.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=13AD2BCFF192C6629D0AB0E26106F9ABB47954DC1132468ADFCC7371ADD1DF8C)
 
 除了hitTestBehavior和stopPropagation，影响事件响应链的更多因素可以参考：[触摸测试控制](../harmonyos-references/ts-universal-attributes-hit-test-behavior.md)。
 
 下图展示了组件树的层级结构与事件响应链的收集过程。图中父、子节点分别对应父组件和子组件，左子树和右子树对应兄弟组件，右子树对应的组件会显示在左子树对应组件的上方。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/RPqeKcaaRACOsCEREu27Sw/zh-cn_image_0000002829706771.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=554DBA5C429493DE0544F92CD406215D077E1F7CDCDDB1CCC0295ADC1D97082A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/0jwzI5d5R22R62EpEJtOtQ/zh-cn_image_0000002806145130.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0648DDDAD2BD684EEACE7FE54CA0EEF12AD541477FCE470F8DE052C0CC4FC0C)
 
 通过[hitTestBehavior](../harmonyos-references/ts-universal-attributes-hit-test-behavior.md#hittestbehavior)属性可以设置组件的触摸测试模式。在本示例中，所有组件的触摸测试模式均设置为[HitTestMode](../harmonyos-references/ts-appendix-enums.md#hittestmode9).Default。如果用户点按的动作发生在组件5上，则响应链收集过程如下：
 
@@ -107,7 +107,7 @@ build() {
 
 对于指向性基础事件的派发，系统不会直接从页面根节点递归遍历所有组件节点，而是在首次事件发生时确定能够响应此次交互的组件范围，即识别用户点击的组件。对于未被点击的组件，在此次交互中将不会有任何响应。这一过程称为命中测试（hit test/touch test）。系统依据组件响应热区是否包含事件坐标来判定是否被点击。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/9jsnsOcvRoiNSU_JWen-ug/zh-cn_image_0000002829746715.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=01515A726F93C6E0B297BCCAE5E0544A7F10CF4A62C8FCC3003A42F09AFD461C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zOx6jeunR1qBSrcOv3820w/zh-cn_image_0000002834384887.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=62AE21A3A0DF4CAE4C801F9DE87809A84309D446B11814565AD121C46CABA342)
 
 当用户触发按下事件时，系统将自上而下、自右向左遍历组件树，收集每个组件上绑定的手势和事件，然后将这些信息逐级向上冒泡至父组件进行整合，最终构建完整的事件响应链。
 
@@ -115,7 +115,7 @@ build() {
 
 以下是描述命中测试过程的流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ypTvQePeSCenzodlUgvONg/zh-cn_image_0000002801306862.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB94F7984A65CCFA1D07C8CA380FBFADFC130150AF9143299DC4DF6C5CEEDC7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Ehxjk_c3TKeTP-UP_0fSMg/zh-cn_image_0000002805985194.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF7B3F86AE7D6C059D93AC8E46F4EF6400BE418290725E750B437AC252FEEE45)
 
 如图所示，当起始事件被分发至组件时，组件会收集自身绑定的手势与事件，随后将收集结果传递给父组件，直至达到根节点。若组件透明、已从组件树中移除，或事件坐标不在组件响应热区范围内，将不会触发收集过程，父组件接收的反馈为空。除此之外，所有组件均会执行手势与事件的收集，并将结果反馈给父组件。
 
@@ -192,7 +192,7 @@ build() {
 
    上面的代码可以将按钮切分成了3部分，中间40%的区域不响应点击，而两侧的剩下部分可响应。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/p1IN-50FSFOzXSHWCnkUww/zh-cn_image_0000002801146918.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=1665C80ADC9222B955BBE043252E4F3536B94FB04C198ED4852DC7E431042C7C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/hrvTcB0ASYWZvnSk0bgIzA/zh-cn_image_0000002834464881.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=A461599C50A0C9EEB4D6A5993C719A6743ED82D470938A4AC1FD86C1A0A66F80)
 2. 触摸测试控制
 
    在组件上绑定[触摸测试控制](../harmonyos-references/ts-universal-attributes-hit-test-behavior.md)时，可能影响兄弟节点和父子节点的触摸测试。子组件对父组件的触摸测试影响程度取决于最后一个未被阻塞触摸测试的子组件状态。
@@ -201,22 +201,22 @@ build() {
 
    * HitTestMode.Default：默认不配置hitTestBehavior属性，自身如果命中会阻塞兄弟组件，但是不阻塞子组件。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7ZERdwn4SkmcSoAljFF3Wg/zh-cn_image_0000002829706773.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=05AA3CB774BD702BF37827A92D8E45591721DBA8548FB322D5B695CE7675BAAE)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/O33yCDdYRo63_qPWNFLpaQ/zh-cn_image_0000002806145132.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E731F7346C8D7C2133AA267E7D18D1A4596B329A2F06D38CB381EA47087AA17)
    * HitTestMode.None：自身不接收事件，但不会阻塞兄弟组件或子组件继续做触摸测试。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/4Pqt_63TSa-5hZFAdHwp8Q/zh-cn_image_0000002829746717.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=3460F070942290BC0ECC73250E6862AB7F154CF61EC4483A65DA1C67273C18DF)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ZnJGoY-GT_CflbE5ZPH8Lw/zh-cn_image_0000002834384889.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFDB5C454949CE55E0D734F60CF0E7FFD389CDB654C3F80A9BB10F9747479E6A)
    * HitTestMode.Block：阻塞子组件的触摸测试，如果自身触摸测试命中，会阻塞兄弟组件及父组件的触摸测试。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/grQ2OTSnRCGhUDV_XNO7Kg/zh-cn_image_0000002801306864.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE826B46C6102CA8013170A6E1204534ADF111DB3713219C05264A942698A8EB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/OrR2rjjjT7eNdwD_a-EXcA/zh-cn_image_0000002805985196.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35AFB190E70B58174BF04B16EA54D9A26B2ADB862EA89AEE0D30ED9BD7BF72C)
    * HitTestMode.Transparent：自身进行触摸测试，同时不阻塞兄弟组件及父组件。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/no8Jv2lnRnKmWUZJoWbwcA/zh-cn_image_0000002801146920.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A211FFFD8652A24119C86607F9B1C6EC62BC3FFB167D08643382B630716BCA1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/3LFXERCeQLmGwpmLMhFohA/zh-cn_image_0000002834464883.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA4396A9D8015B063F545A59CB1888072C47F66BC74C1773F26813C460312390)
    * HitTestMode.BLOCK\_HIERARCHY（从API version 20开始支持）: 自身和子节点响应触摸测试，阻止所有优先级较低的兄弟节点和父节点参与触摸测试。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/uOkKVgYvTraBk8BBEr7-Aw/zh-cn_image_0000002829706775.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D36FE37AEA972BDB8442BAC992AF9B755597D5ACBCD9D29E42F8A963591F390)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/SSSr1Oi4T06XEeR9T2Vwbg/zh-cn_image_0000002806145134.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=19BB65F65B2D30CCEA2A869992B4EF7DA7740FCBA384DA29D1E74861F40F3825)
    * HitTestMode.BLOCK\_DESCENDANTS（从API version 20开始支持）: 自身不响应触摸测试，并且所有的后代（孩子，孙子等）也不响应触摸测试，不会影响祖先节点的触摸测试。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/UcUYa3IwSc2kR5jg29Ub0Q/zh-cn_image_0000002829746719.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=70343363449F99216E048AF0DA5A98C95D8DB03411F2AEE23B7058984D580D85)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/bx5vc_DxRa2Z93tfVlkfgQ/zh-cn_image_0000002834384891.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CAD05E7E267F0EEDB22BD43A530FE8B569E1D22A05B4BCE7F1119A676FF3812)
 3. 自定义事件拦截
 
    当用户执行按下操作时，将触发组件上绑定的[自定义事件拦截](../harmonyos-references/ts-universal-attributes-on-touch-intercept.md)的回调。开发者可根据应用状态，动态调整组件的hitTestBehavior属性，进而影响触控测试的流程。
@@ -237,7 +237,7 @@ ArkUI包含的安全组件有：[使用粘贴控件](pastebutton.md)、[使用�
 
 stopPropagation可终止冒泡。如下图所示，以Touch事件为例，当一个Touch事件传递至C节点时，如果调用了该事件上的stopPropagation接口，则B节点和root节点将不再接收到此事件，但B节点上的手势对象仍能接收和处理该Touch事件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/8VOpnU-4SeCUGLJZoaAMAA/zh-cn_image_0000002801306866.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=B73CD227BE6F1E7070A599D8180B39696E16945160CC1CF93DD63B5A9F4451E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gNrOQntNTMCzEk_-4-O17Q/zh-cn_image_0000002805985198.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ABCD04663633719B35ABB2762E3DA48E81726D2C2602841FD50796A1DBA05D2)
 
 **说明** 
 

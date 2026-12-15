@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-can
 title: canBeObserved接口：判断对象是否可被观察
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 辅助接口 > canBeObserved接口：判断对象是否可被观察
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:09+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:6c44173be9ae8dd5345615cac9745b7666a9c2c5383886ce52c5aa83b3da0ede
+scraped_at: 2026-12-15T22:56:59+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:697eb395eb73f8ef583a339c53801b70e8df3ae96b0aa27cae9c5c945db6e5b1
 ---
 
 为了判断对象是否为可被观察对象和获取对象关联的组件信息，开发者可以使用[canBeObserved](../harmonyos-references/js-apis-statemanagement.md#canbeobserved23)。
@@ -31,7 +31,7 @@ import { UIUtils } from '@kit.ArkUI';
 canBeObserved仅支持非空的对象类型传参。如果传入undefined或null，isObserved返回false。如果传入非Object类型，则会编译报错。
 
 ```ts
-import { UIUtils } from '@kit.ArkUI';
+import { UIUtils, ObservedResult } from '@kit.ArkUI';
 
 let res1 = UIUtils.canBeObserved(2); // 非法类型入参，错误用法，编译报错
 let res2 = UIUtils.canBeObserved(undefined); // 非法类型入参，错误用法，isObserved返回false

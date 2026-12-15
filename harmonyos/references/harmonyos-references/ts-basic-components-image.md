@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Image
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图片与视频 > Image
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:38+08:00
+scraped_at: 2026-12-15T23:00:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:069152845f71794c58642851ad79297701a159660ef9a3632ccc7ca332192278
+content_hash: sha256:89039fae033677b5a510b0c06370e9832ab73fc4f194c37787cc883d04f88106
 ---
 
 Image为图片组件，常用于在应用中显示图片。Image支持加载[PixelMap](arkts-apis-image-pixelmap.md)、[ResourceStr](ts-types.md#resourcestr)和[DrawableDescriptor](ts-basic-components-image.md#drawabledescriptor10)类型的数据源，支持svg格式，其他需要解码的图片格式请参考[ImageSource](arkts-apis-image-imagesource.md#属性)的supportedFormats属性说明。支持的PixelMap类型请参考[图片绘制（ArkTS）](../harmonyos-guides/pixelmap-drawing-arkts.md)。
@@ -529,13 +529,13 @@ colorFilter(value: ColorFilter | DrawingColorFilter)
 
 如果输入的滤镜矩阵如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/yWY9pBEDRaKxOY-jtGfVrA/zh-cn_image_0000002801149192.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=608BBFB92620225009CF118A45C1B5CD8CAE4A1584CBB79B4CB73AD4BC0843B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ExEhPs1JTju50Zh_jr8AOA/zh-cn_image_0000002806147402.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF766A232E1187F3787F8E5DDF69CD5D7574793CDB86083E65DB7FF33640436)
 
 像素点为[R, G, B, A]，色值的范围[0, 255]
 
 则过滤后的颜色为 [R’, G’, B’, A’]
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/mZb2Hok8QqWrjlh82ZQUeA/zh-cn_image_0000002829709047.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=A183F8BBE5720033928171874AF48561583A2AE160795006E2F32388D01B2A13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/fz03bi3rQFCP3bbark_n_w/zh-cn_image_0000002834387159.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF8CE575AFA7BB3C83E334DBFCC2F0A32842081607ECCD094DA59E9DDF6A3577)
 
 该属性的具体使用可以参考[示例9](ts-basic-components-image.md#示例9为图像设置颜色滤镜效果)。
 
@@ -859,7 +859,7 @@ antialiased(isAntialiased: Optional<boolean>)
 
 **图1** 设置EdgeWidths效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/-HqyNXFoTTaDArVpf1qYkQ/zh-cn_image_0000002829709069.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=21684B5E1FADCD50EA741E559FEDCE3802A446976092AFFAC4A86AD338DFB7FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/EgUHC_WtS9aQqm9_OQGIOw/zh-cn_image_0000002834387181.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D1F3292282D8325636F4B40A0037DF2E896CA9B04B3D9BE5DBC94E2EE69AB2)
 
 ## ImageAlt22+
 
@@ -1230,7 +1230,7 @@ struct ImageExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/wJWUvbCvSBmzHSLix8U27Q/zh-cn_image_0000002829749019.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BEC7718B7A60A2FF1EC84E6B6B1C66980E439DCE6045C0542475DFA0E9AAA6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PQdKsntnTxaroidH-_JJMw/zh-cn_image_0000002805987496.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=C85FD24B43635B3C8B93F4CEF97CAA57D8A88EDB25ED63EF846736B663C17C12)
 
 ### 示例2（下载与显示静态网络图片）
 
@@ -1295,7 +1295,7 @@ struct ImageExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/7eBMj279QOapxYMNbJoNaA/zh-cn_image_0000002801309164.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A80A345D6E555D665678F0F554D6FBE367021A10186857F8977422737353AE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Cm-Bpv1xSiWzwdwJ9OJ6wg/zh-cn_image_0000002834467185.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=5714607B543BEC3E9FC8BFDE91DDCA5E45481F009393FD94ED181C5C6781A61F)
 
 ### 示例3（下载与显示网络gif图片）
 
@@ -1377,7 +1377,7 @@ struct ImageExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eSDGf_6iShCj_jOIATYy_A/zh-cn_image_0000002801149220.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E7B44D8E0175FA24E98249F939373A332643C291499481C46D5CCAB6F29153)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/i-svMQ03Q3Gg2TRu045FhA/zh-cn_image_0000002806147430.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6B38B24F9BABBD88392945B64D8A90675B00F2EBC03499FBEBF8BA8EEA8EF53)
 
 ### 示例5（开启图像AI分析）
 
@@ -1430,7 +1430,7 @@ struct ImageExample4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/ef6EYAyeRGehHAvGKIsgVA/zh-cn_image_0000002829709075.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3EEB5DE5CC5BA05D3028417981D1250A252A477D358277A9072EAB3172864CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/9Vsizg5pR9mRso7VGUFPPw/zh-cn_image_0000002834387187.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ACE8B7C440895CF3EF9E16435329529FB7ED8A1B1042D65E47B94C208387287)
 
 ### 示例6（通过slice拉伸图片）
 
@@ -1499,7 +1499,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/NvACUtGAS8ScqR-68XULIg/zh-cn_image_0000002829749021.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4BEDDFA6BDBBAC151E1C28D65FAE8A75C84BE8007D016FE7D0B17290A485955)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JCNfdtomQXCTjb_SR0QVCw/zh-cn_image_0000002805987498.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB53B06B8A838DB860EDD97196B686A993F7C1AFB3E1DD2660348B6D93A0229D)
 
 ### 示例7（通过lattice拉伸图片）
 
@@ -1545,7 +1545,7 @@ struct drawingLatticeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/_SFqT1JPRCu_8wavYIzDgg/zh-cn_image_0000002801309166.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DB8431E6B3BD384A5278BF89859C4444F0386E4262102FC99CF8BEECA295A6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/5MBMpF6mQgaEn4-FC7CYyw/zh-cn_image_0000002834467187.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=658FECE0D6D88C0C6D4787B78A2D33A54FA42F816B815F87D18B464D6E5D638E)
 
 ### 示例8（播放PixelMap数组动画）
 
@@ -1625,7 +1625,7 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/WnDRDlqxSiCVQW5wZH8OOw/zh-cn_image_0000002801149222.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=34C43B3B7705A0F0935A22D5FDC9A9128DDB88C8AB0BE387E021A9FA73CFF26A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/i80-fbuATWGilBkYmXgMdg/zh-cn_image_0000002806147432.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C095EFE94F5FC2149327303039640BA3C734340E6F8A2C9E80DFB314C27E23D)
 
 ### 示例9（为图像设置颜色滤镜效果）
 
@@ -1693,7 +1693,7 @@ struct ImageExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/B3Qy4MTwQu6CuIK6nEoiWw/zh-cn_image_0000002829709077.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E572959946E20798D09A38F82990E95F47FD94F940AFEBF27439DBC312D309D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/n2sJlyHIS-e8z4gl5ECUDA/zh-cn_image_0000002834387189.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=091E5DDCAC587888F6A38598EFEB3BA311586CEB0FCBDBBC81708142A1348186)
 
 ### 示例10（为图像设置填充效果）
 
@@ -1744,7 +1744,7 @@ struct ImageExample{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/pcFfWlY-TzC69thCv_ExvQ/zh-cn_image_0000002829749023.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA301A841E2CCE2CEA75D6AB54F07D29B28246463A2626AE200FF89D18B9D4AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/UW_EXiuKSSKFHrf2r1DZow/zh-cn_image_0000002805987500.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=839D3E0EB4DE2F2284421E756B374BBCED0DE26A1CBF1009191AB0FAF827747A)
 
 ### 示例11（切换显示不同类型图片）
 
@@ -1774,7 +1774,7 @@ struct ImageContentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/1SHI_uKFTqmu_C5vumZbrA/zh-cn_image_0000002801309168.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD42921577E144C8115FBFB2C811DBD239F1EBE7D4585DE165195B9C2AF2A90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/OmThCaOqTfW4VCjYFnFppQ/zh-cn_image_0000002834467189.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D81DF4CBF8102C3FC45DE8619D21AD7D1AA9594168B422CD9719CE1DA785D4)
 
 ### 示例12（配置隐私隐藏）
 
@@ -1799,7 +1799,7 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/IsdhEZ4fTgWc0VGz0pkxQg/zh-cn_image_0000002801149224.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEA3F82148971F71C144AFB6CC37DB57F2901A8EC99AB91A50A808EC98043F3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/YkK4ROK4SZqETEoe--Ebtg/zh-cn_image_0000002806147434.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=D520AA7EBB8279E24A07FF372BCB8A4A087E77743F3A3D8FF9A67EA1AB3B996B)
 
 ### 示例13（为图片设置扫光效果）
 
@@ -1888,7 +1888,7 @@ struct ImageExample11 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/DzW9GEaHTim3-nFhIvlyeg/zh-cn_image_0000002829709079.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9A1654CB0CF98235FFF9AE37BC597C19128AD8B293C757189E92605C56C522F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/cxdQycX7S3uOm6BBzmFc3g/zh-cn_image_0000002834387191.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=158475ED5DCC7F322D0FDE3F2F3D25FBC1181EA50BB83EAA7ACEC730C05F8E2C)
 
 ### 示例14（为图片添加变换效果）
 
@@ -1957,7 +1957,7 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/sVcCLDbFR32jrw2IAti2Gg/zh-cn_image_0000002829749025.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=20A645C0538375B559F4C9DB4BA6F5FF7ACCC284D781908215F0F0C46111C3FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/gBavD789SyKM1QgEQeAaZQ/zh-cn_image_0000002805987502.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A4D968DE969B648CBF11D58B6F2A66BAE56F530985BE41557DCD63C95C7B774)
 
 ### 示例15（通过sourceSize设置图片解码尺寸）
 
@@ -1990,7 +1990,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/q-HL2u4fSoOhE7auxfuYKQ/zh-cn_image_0000002801309170.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CEF2565D11D9A1313525AC13A767E60F6355A5C7BEF53553188D296ECA8D5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/izW6MoquT32rZ9eEz0TdrA/zh-cn_image_0000002834467191.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=22558B0BEA6ADD7EFBBD4E5D6DB9DCDFCA0A168D3CC3C0E681EBC3540FCCEDA9)
 
 ### 示例16（通过renderMode设置图片的渲染模式）
 
@@ -2016,7 +2016,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Vh-hoYxfRpOll-luhIzzwA/zh-cn_image_0000002801149226.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFC1AA595A80DB409A012C4CDC08E2C925C9F691E1A8AB78EF695FED4B48C360)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/-xEuUoVUQUOTNZKkjoUYow/zh-cn_image_0000002806147436.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9ABC2EF544E99FC68B1AD6E70B912D8382DE620EB0F6CAB8E78F9A54C80AAD1)
 
 ### 示例17（通过objectRepeat设置图片的重复样式）
 
@@ -2042,7 +2042,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Ktke4ZVWTHuxe9nuIGtAlw/zh-cn_image_0000002829709081.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A8D420B9D55357AA2A5A252D066C18A3FF5B292A760718C286048E20B0B53C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/e6CFVhJQQqyb47xRU45C3A/zh-cn_image_0000002834387193.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FC1979376CC0064F5DDD012593B5F7D9A3EDEAE687B0220E3E430B4538EF53B)
 
 ### 示例18（设置SVG图片的填充颜色）
 
@@ -2092,7 +2092,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ZEMqUPXhTNyB942Fw8iynA/zh-cn_image_0000002829749027.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EB1E378DC28E144AF36BAD6ACEAED32E1A643A9DF128F29D3C890082DC90770)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/M3p2DxdjThuRAJbQjbjPqg/zh-cn_image_0000002805987504.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F58FE31C328368C593013891BD6F4DF20A7FC3287ADEEB21FF855C70740B7C7)
 
 ### 示例19（设置HDR图源动态提亮）
 
@@ -2183,7 +2183,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Xnd8prD9RM6bx7X__DpFGA/zh-cn_image_0000002801309172.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=C409B3199E8CE7C693B6702ECDC6F2E75F74457E72906C589217BF2C01CE4B46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/QfbQP0k-T3yz07sSKjdCGA/zh-cn_image_0000002834467193.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CA97B6FDEA4C780EB36E3C90747356975E2107252F1AE539591C77B6791353E)
 
 ### 示例21（设置图像内容的显示方向）
 
@@ -2277,7 +2277,7 @@ struct OrientationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/UA4M85eoSBC97RoXSY-qXw/zh-cn_image_0000002801149228.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=22943A79081217080DD90C1304133BEBC200C3C159FBBF7735ED90A0BBF350F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/au7YnfyxTrujIHycHCZ86A/zh-cn_image_0000002806147438.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D3BA264DDCAD7B31DB779DCF445BF0B77326A41D4AF362A4A6E2696CD2BA57C)
 
 ### 示例22（获取图片的exif信息并设置图像内容的显示方向）
 
@@ -2397,7 +2397,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/bkB1IlDqR0muCuCN7v438Q/zh-cn_image_0000002829709083.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD03023FA80C2CBABD82017AA5EF406AB6B7E5862A4F26FD33B1C4B482A5B9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/J_DzdhGrT8GrSAjuEpsjYA/zh-cn_image_0000002834387195.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A4B9C0B07878E823EAB9B6991B61203F10603521588E94D553BBC2B09615E13)
 
 ### 示例23（动态切换SVG图片的填充颜色）
 
@@ -2457,7 +2457,7 @@ struct fillColorMetricsDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/8hklakSmSmWNq606BXfhIA/zh-cn_image_0000002829749029.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=42508F27621B7AA096F30E24B349CA3B3D5A9B86A40E31F8FB9E3258570642CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/NgjlPaFVTpmCom0Lo94lFA/zh-cn_image_0000002805987506.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=928D24CC76E3A064B0AB1BFC4F3234D68D9CAE56AAD4ADBFA8604E84E94A26C9)
 
 ### 示例24（使用应用沙箱路径显示图片）
 
@@ -2492,7 +2492,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NJmqERNmTJ2R3XpLi2qDEA/zh-cn_image_0000002801309174.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E6A31D082BC6BD154E14B3562409448825D91CB94CFDF9850DA028D3CD8CECE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/n30rl0QdSb6Xbig5Fbw-mQ/zh-cn_image_0000002834467195.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F98822CE8AB606A09E49A1D7FD8529D7687EF8E1EE67A504B3A2B9675A1138)
 
 ### 示例25（使用相对路径显示图片）
 
@@ -2514,7 +2514,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/3ZhFEQmqQT-UsGHmaHmong/zh-cn_image_0000002801309174.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5F5CD0A8B45ED7F4F2F80D8E79863AEA7F0908C0CDEC1942552B981A8724006)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/rxQLLQE6TcqP0_hVd1RE1g/zh-cn_image_0000002834467195.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B661064EF1B409E6B27C4484FBA00E18C3281F0119196D10C4686F4AF4EA5D5)
 
 ### 示例26（使用supportSvg2属性时，SVG图片的显示效果）
 
@@ -2551,7 +2551,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/b5D95X4dTlSNE---6Ut__A/zh-cn_image_0000002801149230.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=F110C0940C3B21A7F863D7A6402F0120310CF94B3A4D0167BEFC39C8767ADF62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/cjzWqZYLTEKNM5KYAk9u7A/zh-cn_image_0000002806147440.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=48CB50FC732FFAD0586371656D98ADF303667020FA3335462168EB0B29A6518A)
 
 ### 示例27（使用ContentTransition属性实现图片淡入淡出切换效果）
 
@@ -2584,7 +2584,7 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/XPI7LFaPR4auNouC8ASu6g/zh-cn_image_0000002829709085.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BFBDEBC06E492F88732F0F124AD15979088CC82CD1C727A67058A0B7E20EEF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/9zalqq6MTdaLKy7Lg6yomw/zh-cn_image_0000002834387197.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFC378F0D9C0D71AE475CA4A74E03958352F65FDD2FF06AD959FBCC6647CE9F7)
 
 ### 示例28（使用alt属性设置加载过程中和加载失败时的占位图）
 
@@ -2623,7 +2623,7 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/egtx6R4wS4GgzdeEi7fYeg/zh-cn_image_0000002829749031.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C03F4E33DC6DD15E59145FD850F970561D8037B5663DFF4B71ACFF32F43C851)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Ku_3VFAxT4yu5YHxLTuD-Q/zh-cn_image_0000002805987508.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CDB7E6DD6228338ED5C927099CD6FB70B67A3A41DA48A4AD81DF3028287E792)
 
 ### 示例29（使用onError回调监听网络图片加载异常信息）
 
@@ -2695,4 +2695,4 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zkcs8fLjQKqJOkSdHfaRog/zh-cn_image_0000002801309176.png?HW-CC-KV=V1&HW-CC-Date=20261209T044035Z&HW-CC-Expire=31536000000&HW-CC-Sign=B28F37A7E71C7E98A79FD6F3BEC7CE4808114A01F6A4ED580CA60589887D92B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/gxysPnVQSaa8jvnZv7CrbA/zh-cn_image_0000002834467197.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=23AFF5BA84E736750DD8DAB885DE14C80248A09B8EB5425A36C91C2F7D0C763A)

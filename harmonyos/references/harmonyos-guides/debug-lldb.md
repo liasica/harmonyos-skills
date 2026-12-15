@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/debug-lldb
 title: LLDB高性能调试器
 breadcrumb: 指南 > NDK开发 > 调试和性能分析 > LLDB高性能调试器
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:06+08:00
+scraped_at: 2026-12-15T22:58:35+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:abffa1c40ee0b77ca4d955d2040b49f95e0c7c20c058b5b452555ca3b356388d
+content_hash: sha256:ef6ea6f03e1782482fd0c222962d6eb290ac2cd60b21c608bf93fd3e376fe216
 ---
 
 ## 概述
@@ -224,7 +224,7 @@ lldb-server在运行时会对自身进行数字签名验证，只有通过华为
       ```
     - PC上准备lldb，如windows系统则使用**lldb.exe**, 稍后将使用lldb与OH设备上的lldb-server远程连接进行调试。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/PSY5x5iHQ7iKw0-rVC019g/zh-cn_image_0000002829748485.png?HW-CC-KV=V1&HW-CC-Date=20261209T043906Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C7990A58B50B86BEDEE4CCE21F8D2AF41DD256F55103015C86527041C49625)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/S3hGUCRzSOKb4LCinMsWrg/zh-cn_image_0000002805986960.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2D0311ECBEED87C7DABA309F149A5F8BBD09343633D60EC5D6CB05D651DB4F4)
   + 设备状态与调试支持矩阵（分三种情况）：
 
     | 设备状态 | 调试支持范围 | lldb-server部署路径 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-mutable
 title: mutableBuilder：实现全局@Builder动态更新
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 组件扩展 > mutableBuilder：实现全局@Builder动态更新
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:27+08:00
+scraped_at: 2026-12-15T22:56:58+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:797d225a1d7f65984b9729b5df1f8ccb98492fc35ad3a10b2dd7a3d41f3ca8ed
+content_hash: sha256:0619514a2a48d450a2eb8af0895860e80b157791df0047eee742bd06880b3744
 ---
 
 当在一个自定义组件内使用多个全局[@Builder](arkts-builder.md)函数实现UI的不同效果时，代码维护将变得非常困难，且页面不够整洁。此时，可以使用[wrapBuilder](arkts-wrapbuilder.md)封装全局@Builder。但是wrapBuilder不支持动态切换@Builder，引入[mutableBuilder](../harmonyos-references/ts-universal-mutablebuilder.md)实现全局@Builder的动态切换。
@@ -216,7 +216,7 @@ struct MyApp {
 
 点击Button，可将textBuilder动态更改为buttonBuilder，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/MrwlUFMDSWaNS8ulkpswkg/zh-cn_image_0000002829706213.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=30D477A219B13F9E3633E85679DE53A87D5233C12FCB339F98C9267BBDF3AA05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/J8wMvcBuQUqZL6X0X_jlqA/zh-cn_image_0000002806144572.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=2272873DE964FCA8F3C30B398907C52B9F49C2642E5AB18C7D9160F79F5E9ED4)
 
 ## 使用mutableBuilder显示弹出菜单
 
@@ -318,6 +318,6 @@ struct MyApp {
 
 点击Click to change按钮，可将textBuilder动态切换为buttonBuilder，this.message将自动加B，界面会显示initB按钮。点击initB按钮，buttonBuilder中的p.value将自动加b，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/F1J31CnbRTW5WzFjDZSgMg/zh-cn_image_0000002829746157.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AB2701F8790A6856BAFBC5965B39E9F97373944BF7D684C664458BC67D1EF1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/w2YMS-2eT5aP61iWUV0HuQ/zh-cn_image_0000002834384329.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145657Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE1B11CCC81686C9BD15F842FD184C27BE60F31284BDBED30C345846DA88E860)
 
 点击Click to change按钮将textBuilder动态切换为buttonBuilder时，@Monitor将监听到全局@Builder的变化，并打印日志Builder changed. is buttonBuilder: true。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-more-ca
 title: 适配指导案例
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > 从TypeScript到ArkTS的适配指导 > 适配指导案例
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:50:57+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:be530e617e7826fbcf490ae583ce5d28cacbe8a5aa88a1bfe26615f2edb2f88d
+scraped_at: 2026-12-15T22:56:47+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:65f6339ef57bafb5ffa363554b50754b898f1a44a8b9f44176733acdcff0a547
 ---
 
 本文通过具体应用场景中的案例，提供在ArkTS语法规则下将TS代码适配成ArkTS代码的建议。各章以ArkTS语法规则的英文名称命名，每个案例展示适配前的TS代码和适配后的ArkTS代码。
@@ -403,7 +403,7 @@ class C extends A {}
 
 let arr: Array<A> = [];
 
-let originMenusMap:Map<string, C> = new Map(arr.map(item => [item.str, (item instanceof C) ? item: null]));
+let originMenusMap: Map<string, C> = new Map(arr.map(item => [item.str, (item instanceof C) ? item: null]));
 ```
 
 **建议改法**
@@ -758,7 +758,7 @@ export default Test;
 // app.ets
 import test from './test';
 
-let option = { id: '', type: 0 };
+let option: test.I = { id: '', type: 0 };
 test.foo('', option);
 ```
 
@@ -1687,7 +1687,7 @@ a?.bar();
 
 ​ 方式(ii) prop?: A
 
-​ 方式三(iii) prop: A | undefined = undefined
+​ 方式(iii) prop: A | undefined = undefined
 
 * 从性能角度看，null类型仅用于编译期的类型检查，不会影响虚拟机性能。而undefined | A被视为联合类型，运行时可能产生额外开销。
 * 从代码可读性、简洁性的角度来说，prop?:A是prop: A | undefined = undefined的语法糖，**推荐使用可选属性的写法**。

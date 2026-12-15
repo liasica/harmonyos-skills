@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-
 title: 模拟器访问网络
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 使用模拟器运行应用 > 使用模拟器 > 模拟器访问网络
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:46+08:00
+scraped_at: 2026-12-15T22:58:45+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:467924f3d78365f53356e5d7972739b7ef1e1f01eae90811596cbb2b83a96da2
+content_hash: sha256:3e3554e4644b2a8341e8f2d45f0edd4d5878d98d62671beb09f85f6e7c333319
 ---
 
 ## 模拟器访问互联网
@@ -41,10 +41,10 @@ content_hash: sha256:467924f3d78365f53356e5d7972739b7ef1e1f01eae90811596cbb2b83a
    该命令中127.0.0.1:5555为模拟器B的HDC服务端口号，可通过hdc list targets命令查询。
 4. 在模拟器A上，设置客户端连接到10.0.2.2:<localPort>，其中10.0.2.2为模拟器的默认网关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/7j_NvqbfSs-1uG1fa-40sQ/zh-cn_image_0000002821741939.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=308771DD7A22FEBB684B3FBA69527989F793CC498E04D839F494EFA65EAB6EAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/crS7suPQSm6ng46eZQKiDw/zh-cn_image_0000002821741939.png?HW-CC-KV=V1&HW-CC-Date=20261215T145845Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAD2457634E472E260804E7CE1927B50882E212E044EEA98765E6ED75DE75BFF)
 
 ## 断网模拟
 
 从26.0.0版本开始，模拟器支持断网模拟。启动模拟器后，下拉控制中心，打开飞行模式，即可模拟断网场景，调试应用在断网状态下的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/gdc6gYLbTiWwa-Ncg48Uhw/zh-cn_image_0000002793021988.png?HW-CC-KV=V1&HW-CC-Date=20261210T084746Z&HW-CC-Expire=31536000000&HW-CC-Sign=C98CF986A35291B8FE72F7B760D073F899BC0D7353C504C79140F21EF8399662)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/k_R9_kypTNq-OrKpiM8dQw/zh-cn_image_0000002793021988.png?HW-CC-KV=V1&HW-CC-Date=20261215T145845Z&HW-CC-Expire=31536000000&HW-CC-Sign=1711D6EC2C644B84A8BAC19BBD2027515D28FB7CBC732608465F7EAF86D012CA)

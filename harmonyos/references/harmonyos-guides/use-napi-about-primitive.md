@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API接口进行primitive类相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API接口进行primitive类相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0f33879852f82869246331e407bd37e077f0956ba10d8a68b8869d01902ac67b
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f4ba50286e4ffb9c6f6effd57970238108f1dd6e7aa2418688ff353e6570810f
 ---
 
 ## 简介
@@ -28,7 +28,7 @@ content_hash: sha256:0f33879852f82869246331e407bd37e077f0956ba10d8a68b8869d01902
 | napi\_coerce\_to\_number | 将给定的ArkTS value强转成ArkTS number。 |
 | napi\_coerce\_to\_object | 将给定的ArkTS value强转成ArkTS Object。 |
 | napi\_coerce\_to\_string | 将给定的ArkTS value强转成ArkTS string。 |
-| napi\_get\_boolean | 将给定的C boolean值，获取ArkTS boolean值。 |
+| napi\_get\_boolean | 根据给定的C boolean值，获取等价的ArkTS boolean值。 |
 | napi\_get\_value\_bool | 根据给定的ArkTS boolean值，获取等价的C/C++布尔值。 |
 | napi\_get\_global | 获取全局ArkTS对象，以便在C/C++中访问和操纵全局对象。 |
 | napi\_get\_null | 获取ArkTS null。 |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-kit-faq-0
 title: bindSheet常见使用场景
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 常见问题 > bindSheet常见使用场景
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:05+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:9b37b097ec7ca181536fe63c5f9bf6860ddfdee2178dde0e70b3abded29cfa31
+scraped_at: 2026-12-15T23:04:40+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:0b2cb69f3a27ef6f6307a53f9ca98400ffaefde9e78954ddf4b36a18109ef04f
 ---
 
 **Q：组件使用bindSheet属性绑定半模态页面，竖屏时，半模态页面从底部弹出，期望应用在横屏时，从右边弹出半模态页面，如何实现？**
@@ -309,10 +309,6 @@ struct SheetBuilder2 {
   }
 }
 ```
-
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/_SfW1ajZRgKb_wc6u_ykwQ/zh-cn_image_0000002798605250.png?HW-CC-KV=V1&HW-CC-Date=20261202T160805Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E0C8568093DCEDF6D7B97C8D3FDFBB469D8882BFAAF19612D05163256339BE2 "点击放大")
 
 **Q：通过windowStage.createSubWindow创建应用子窗口，在该子窗口中给组件绑定bindSheet，点击该组件主窗口没有显示半模态窗口。如何在子窗口为主窗口打开半模态弹窗？**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encodin
 title: ROI视频编码
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > ROI视频编码
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:19+08:00
+scraped_at: 2026-12-15T22:57:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:11a7f3102be21ec5d341e60ba01d9b4808cc89d6672512499557ffa581db45ea
+content_hash: sha256:15eed4da8efc450742407a7788191694c2c663b4a44328a1165882fed8d83b5e
 ---
 
 ## 基础概念
@@ -83,7 +83,7 @@ ROI是一个矩形区域，Top,Left和Bottom,Right分别定义了ROI的区域在
 
 **图1：ROI坐标和最大允许面积占比示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/HUTVJxRpQRGHY9QUKtBSOQ/zh-cn_image_0000002829707555.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DC9F85E2B1B1A13041753F18351A74861EC5F71DE8D0FD0B29D58247F83E35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pVMEfBtUQq-hljjS45xoeA/zh-cn_image_0000002834385663.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F19EDC144516B267E8BD18C9B52AECDDFD8EEF1BF5D96148B80905B41EC819)
 
 ## 生效机制说明
 
@@ -124,7 +124,7 @@ Surface模式下，相机将视频帧输出到OH\_NativeImage的Surface上，开
 
 **图2：NativeBuffer元数据接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/GogVoJF7TR-ipt10cAODSQ/zh-cn_image_0000002829747495.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A92159F4B51AF99EEE21EEF7363A4B034096273F8149CB8ABCF18EFD2766686)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/hBVmSXvHRcKfOENinhZ-VA/zh-cn_image_0000002805985972.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03AAAFD97A78272280AD759862313521E522418D8447706A799C2C5194C8F2C)
 
 详细开发步骤如下：
 
@@ -278,7 +278,7 @@ Surface模式下，相机将视频帧输出到OH\_NativeImage的Surface上，开
 
 **图3：编码输入参数回调接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ZnwyhZD1Q2uC1_vL2zHL1Q/zh-cn_image_0000002801307644.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7666109DE9D30AFCAA4173B4B709AFDB13363A67E2678CCFE3DEE781514B28E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/UvRrXHATSMy4xX4RSMFfdw/zh-cn_image_0000002834465655.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F578DFCB4B985347494E1FA1C46C9D8C5051B0AB8B3CAA4F1B39DC60EC7374)
 
 详细开发步骤如下：
 
@@ -384,7 +384,7 @@ Buffer模式下，视频帧通过OH\_VideoEncoder\_PushInputBuffer送入编码�
 
 **图4：编码输入Buffer回调接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/x7Srhd7iRUiEBw5t1Oiaeg/zh-cn_image_0000002801147696.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=02FE93FD6F8A0DDE635004A52CEF9187BBA67E9F042887DD2A9B685F30FD6E87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eeuSbEtuQbO2_kOlkW2M8Q/zh-cn_image_0000002806145906.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=1369A3FEAA5B6370CB261045DE67400BD858A75390DD59D7C979E9B76EE356BB)
 
 详细开发步骤如下：
 

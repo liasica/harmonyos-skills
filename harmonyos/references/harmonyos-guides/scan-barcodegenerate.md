@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-barcodeg
 title: 通过文本生成码图
 breadcrumb: 指南 > 媒体 > Scan Kit（统一扫码服务） > 码图生成 > 通过文本生成码图
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:26+08:00
+scraped_at: 2026-12-15T22:57:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e656cdf61de2636ddeca55ccc7b6f16d17b28d47bc93b1e426025b9bca8e0a2e
+content_hash: sha256:f1f0ad02678cf0de63d24b0a9dee8c63ebae93b969890e16c84cb05e4ba3b1b3
 ---
 
 码图生成能力支持将字符串转换为自定义格式的码图。
@@ -22,7 +22,7 @@ content_hash: sha256:e656cdf61de2636ddeca55ccc7b6f16d17b28d47bc93b1e426025b9bca8
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/LZXgpPqRQJ-CXz1ls2ETvg/zh-cn_image_0000002801307760.png?HW-CC-KV=V1&HW-CC-Date=20261209T043826Z&HW-CC-Expire=31536000000&HW-CC-Sign=B07898B7D607492ECE98779D40A97FBC555E4EEAB46C5A2D638C40FD0A5DE8FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/z9mzQ_7qRS2iWDtf_XgyvA/zh-cn_image_0000002834465769.png?HW-CC-KV=V1&HW-CC-Date=20261215T145755Z&HW-CC-Expire=31536000000&HW-CC-Sign=A157D7CBC9BF55A0AD973A8E8F62724AC782753B90E17B38A63239C82D2BCFD1)
 
 1. 用户向应用发起生成码图请求后，输入需要生成的码图信息，包括码图的类型、宽高等。
 2. 应用通过调用Scan Kit的createBarcode()接口启动码图生成能力。

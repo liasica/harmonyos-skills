@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: dialog
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > dialog
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:51+08:00
+scraped_at: 2026-12-15T23:00:22+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:eb6907e7703baee41d2d7c91a1c9d656f26fba5fd1c790f989730eb809c7a4e2
+content_hash: sha256:eac9d706fd3028a5c6fa93a63ee0b02c6b9683fac2acd4ded51f27901138f4de
 ---
 
 **说明** 
@@ -164,4 +164,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JRZUNQb5QVSTLdrbJRuwdw/zh-cn_image_0000002801149584.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044050Z&HW-CC-Expire=31536000000&HW-CC-Sign=129F39B8A736849B2DB33D052A13437BD6774C42D0580E6C067D77232C28DEC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Bo3tHe0YTsmbpILtle_YaA/zh-cn_image_0000002806147794.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150022Z&HW-CC-Expire=31536000000&HW-CC-Sign=09B276DFDBA1E3A7FFFF45A6A28E355846057F967876A37B93B594C81016AC0B)

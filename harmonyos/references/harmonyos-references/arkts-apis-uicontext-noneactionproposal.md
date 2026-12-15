@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (NoneActionProposal)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (NoneActionProposal)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:15+08:00
+scraped_at: 2026-12-15T22:59:44+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:398a6464a879fb70ffcf242252474c8a8045cb699dc54f526dfc382c38b79e1b
+content_hash: sha256:812fa5e300a6263726c49d3a764c958a2727a75a88596f266e2227d2a72a30b1
 ---
 
 智慧手势空动作处理。当通过[registerMonitor](arkts-apis-uicontext-smartgesturecontroller.md#registermonitor)接口动态自定义智慧手势行为时，设置返回值[Class (GestureHandlingResolution)](arkts-apis-uicontext-gesturehandlingresolution.md)的selectedProposal为该类型对象，不会触发任何动作。
@@ -93,4 +93,4 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/cQPglGZuQk-OXAaelydniQ/zh-cn_image_0000002829748523.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC37AF0B4E4993E0A4345DA2FB68884ADE0A361478D4E4C80B7B38774705AFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/yWBTgPm9Q-eakj37UfS7SQ/zh-cn_image_0000002805987000.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBD3200230135C5B8769DED17DF94DC26DACD618489652A0DD0EEBD9F16539EC)

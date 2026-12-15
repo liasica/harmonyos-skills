@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-e
 title: "@ohos.enterprise.systemManager (系统管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > ArkTS API > @ohos.enterprise.systemManager (系统管理)
 category: harmonyos-references
-scraped_at: 2026-12-01T17:24:52+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:5f715e9fcc5779627d6df38bbe301500f35e90e3c8aedcb48214c0402916bfdd
+scraped_at: 2026-12-15T23:02:06+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f5d6f518a06158a568843b65a8f0b95a2e9f143206fad2223a84e90c0b1cf1e7
 ---
 
 本模块提供系统管理能力，包括NTP时间服务器设置、OTA升级策略管理、系统更新管理、按键事件处理策略、日志收集、设备激活锁管理等功能。适用于企业设备管理场景，帮助企业管理员统一管控设备系统配置、升级策略和安全策略，提升企业设备管理效率和安全性。
@@ -2208,7 +2208,7 @@ createExactTimer(config: ExactTimerConfig): Promise<number>
 **说明** 
 
 1. 该接口需与[systemManager.destroyExactTimer](js-apis-enterprise-systemmanager.md#systemmanagerdestroyexacttimer)接口配合使用，否则会导致内存泄漏。
-2. 当设备管理应用被取消激活或进程终止时，EDM服务会自动销毁该设备管理应用创建的所有定时器。
+2. 当设备管理应用被解除激活或进程终止时，EDM服务会自动销毁该设备管理应用创建的所有定时器。
 3. 若创建的定时器名称与已存在的定时器名称相同，则先前的同名定时器将被自动停止并销毁，新创建的定时器将被分配新的定时器ID，与被销毁的定时器ID不同。
 4. 单个设备管理应用最多可创建5个同时生效的定时器，超出上限时返回9201053错误码。
 5. 应用进程长时间后台运行时可能被系统冻结或终止，导致定时器被销毁，可通过[addFreezeExemptedApps](js-apis-enterprise-applicationmanager.md#applicationmanageraddfreezeexemptedapps22)接口将应用添加至防冻结名单以避免此问题。

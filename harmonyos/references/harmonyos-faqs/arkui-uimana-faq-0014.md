@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-fa
 title: ArkUI Canvas绘制与交互常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > ArkUI Canvas绘制与交互常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:35+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:157244b3be020d1f92ac0d41e9311349607e4a46a9fb0327dedd244b896faba9
+scraped_at: 2026-12-15T23:05:07+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:233f18c30a3f8e3344dc979f5d8da1afa7d801ed6ebc8e71e3bf5d3e09421f78
 ---
 
 **Q：如何使用canvas绘制圆角矩形？**
@@ -385,7 +385,7 @@ struct Index {
 
 **Q：将UI组件绘制到Canvas上后，如何截取Canvas获取图片？**
 
-**A：**使用[getPixelMap](../harmonyos-references/ts-canvasrenderingcontext2d.md#getpixelmap)方法即可。
+**A：**使用[getPixelMap](../doccenter-references/api/ts-components-canvas-common-method.md#getpixelmap)方法即可。
 
 **Q：解决方案里的方法能够实现多行文字的对齐效果吗？**
 

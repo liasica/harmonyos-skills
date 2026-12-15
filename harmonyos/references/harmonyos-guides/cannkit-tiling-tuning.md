@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-tilin
 title: Tiling调测功能
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子调试调优 > AscendC调测调优功能 > Tiling调测功能
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9bf7d4280cdae31e8d8678be0a9e11aa10ac228954e80f9d62ca7be597f3d3be
+scraped_at: 2026-12-15T22:58:27+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f3b74c02bab82de20cd6fd6ad65d9f2f944746180abb5043eff1414a58bb9501
 ---
 
 ## 功能介绍
@@ -28,7 +28,7 @@ Tiling是算子开发中独立且关键的部分，描述了Kirin AI处理器SoC
 
 mskl调测工具的完整用法，请参考[Simulator仿真功能—使用方法-mskl调测工具](cannkit-simulator-performance-simulation.md#使用方法-mskl调测工具)
 
-说明：
+**说明** 
 
 当前Kirin芯片仅支持simulator（仿真）模式。
 
@@ -102,7 +102,7 @@ Tiling函数的执行结果包含：
    ```
 5. 执行脚本。
 
-   注意：
+   **说明** 
 
    请在成功部署算子到CANN后再调用，否则会报错。
 

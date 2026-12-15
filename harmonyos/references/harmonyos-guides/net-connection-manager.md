@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/net-connectio
 title: 管理网络连接
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 连接网络 > 管理网络连接
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:51+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-15T22:57:31+08:00
+doc_updated_at: 2026-12-15
 content_hash: sha256:317eee07f7e811648e8a8a85069944f6a64e8163ffc4a52d9e913343a7c5b34b
 ---
 

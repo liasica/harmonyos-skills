@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-asyn
 title: 使用Node-API接口进行异步任务开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API典型使用场景 > 使用Node-API接口进行异步任务开发
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:03+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4205c5f55443d7601ecd5873b65a6513bc23ae3f9187d04741afa3d5d70f4768
+scraped_at: 2026-12-15T22:58:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:e10ade56db7b501de8e7f2be1f1adeec784870f6a0e740d6002ec79c5a1b3456
 ---
 
 ## 场景介绍
@@ -21,11 +21,11 @@ napi\_queue\_async\_work接口使用uv\_queue\_work能力，并管理回调中na
 
 异步调用支持callback和Promise两种方式，选择哪种方式由开发者决定。以下是两种方式的示例代码：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/vYmLgQYyTju0Rxy_PXtwvg/zh-cn_image_0000002829708501.png?HW-CC-KV=V1&HW-CC-Date=20261209T043903Z&HW-CC-Expire=31536000000&HW-CC-Sign=4716D15CE1CE5AD3CF3604D638AC6A16A1CFB8ACB30E7AF7EE345C288C8A63D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/66wI6IEvS5SIYgh4WxXy_g/zh-cn_image_0000002834386609.png?HW-CC-KV=V1&HW-CC-Date=20261215T145831Z&HW-CC-Expire=31536000000&HW-CC-Sign=092B4668F9C99D85FD10A5A867068C34B8B6FE4E2FFA4C1D47451D72D30299AB)
 
 ## 使用Promise方式示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/VYKljhxdSQuEWwyglDW1Nw/zh-cn_image_0000002829748445.png?HW-CC-KV=V1&HW-CC-Date=20261209T043903Z&HW-CC-Expire=31536000000&HW-CC-Sign=403F5D9844E95A2E31879912DA909FC65FCC1C264F106E6A39F8524739168D7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/gVsWF0bKSeqPgNtYIG4M7g/zh-cn_image_0000002805986920.png?HW-CC-KV=V1&HW-CC-Date=20261215T145831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D94C6BF15D119435BA5E7121DD770CC947A181ECDAA6EC31778F52AB165BEC6)
 
 1. CMakeLists.txt配置
 
@@ -43,9 +43,11 @@ napi\_queue\_async\_work接口使用uv\_queue\_work能力，并管理回调中na
    include_directories(${NATIVERENDER_ROOT_PATH}
                        ${NATIVERENDER_ROOT_PATH}/include)
 
+   # entry为本节Promise方式示例所使用的模块，对应napi_init.cpp
    add_library(entry SHARED napi_init.cpp)
    target_link_libraries(entry PUBLIC libace_napi.z.so)
 
+   # entry1为下方callback方式示例所使用的模块，对应callback.cpp
    add_library(entry1 SHARED callback.cpp)
    target_link_libraries(entry1 PUBLIC libace_napi.z.so)
    ```
@@ -156,7 +158,7 @@ napi\_queue\_async\_work接口使用uv\_queue\_work能力，并管理回调中na
 
 ## 使用callback方式示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/5DaczRl5R027t8gaWk5QEg/zh-cn_image_0000002801308590.png?HW-CC-KV=V1&HW-CC-Date=20261209T043903Z&HW-CC-Expire=31536000000&HW-CC-Sign=6455293C73D5D81A26423F749CB780606E4B39784A0F1FC3151F6EF942A225B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/uNmcxoSXRTyptRwget54jw/zh-cn_image_0000002834466603.png?HW-CC-KV=V1&HW-CC-Date=20261215T145831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A936D70F0F69ED86B4F21A4CD58CD31983B66F6E937C13F2EB30BA6C83AF8FF)
 
 1. 使用napi\_create\_async\_work创建异步任务，并使用napi\_queue\_async\_work将异步任务加入队列，等待执行。
 

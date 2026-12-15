@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/right-click-m
 title: 配置应用右键扩展菜单（PC/2in1）
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 典型场景的开发指导 > 配置应用右键扩展菜单（PC/2in1）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:16+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:fce8e99a8a0c59dc24b22ade8c325f678d3432f92f505cb7a27e35e7e4975673
+scraped_at: 2026-12-15T22:56:46+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:4b2537411c47582bd83bb250adfcf1d2df8ea4aa34220c361ef1dd28a8e472db
 ---
 
 应用通过配置右键菜单，可以在桌面、文件管理器的右键菜单中注册自定义菜单项，用户点击后拉起应用执行对应的操作，从而将应用的能力便捷地融入系统的文件操作流程中。典型场景如下：
@@ -97,9 +97,9 @@ resources/base/profile路径下的menu.json配置文件示例如下：
 
 **响应行为**
 
-应用进行右键菜单注册后，在文件管理器通过右键操作拉起菜单，该菜单中会有“更多”选项。单击“更多”选项后，会出现注册后的menuItem列表，单击任意一个选项后，文件管理器默认通过startAbility的方式拉起三方应用，除了指定三方应用的包名和Ability名之外，want中的parameter中，也会传入如下标签：
+应用进行右键菜单注册后，在文件管理器通过右键操作拉起菜单，该菜单中会有“更多”选项。单击“更多”选项后，会出现注册后的menuItem列表，单击任意一个选项后，文件管理器默认通过startAbility的方式拉起三方应用，除了指定三方应用的包名和Ability名之外，want中的parameters中，也会传入如下标签：
 
-**表3** want中parameter标签说明
+**表3** want中parameters标签说明
 
 | 参数名 | 值 | 类型 |
 | --- | --- | --- |
@@ -202,4 +202,4 @@ resources/base/profile路径下的menu.json配置文件示例如下：
 
 效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/IMuIlgdJQBOa9qtTubhm3g/zh-cn_image_0000002829745981.png?HW-CC-KV=V1&HW-CC-Date=20261209T043715Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4B39A988EF009D895EA349AA0478CE68EFFA8CB9BE0282C2158C5D05C0C618E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/yN13sUduSViR4bwfSslJHA/zh-cn_image_0000002834384153.png?HW-CC-KV=V1&HW-CC-Date=20261215T145646Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9C482867C02DFB9A6D34D718C9BF31B309CF8F25E52E9ADE1A9C7CAC995D31E)

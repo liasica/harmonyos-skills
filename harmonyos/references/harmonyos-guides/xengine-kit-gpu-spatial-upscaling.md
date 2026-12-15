@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xengine-kit-g
 title: 空域GPU超分
 breadcrumb: 指南 > 图形 > XEngine Kit（GPU加速引擎服务） > 空域GPU超分
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:32+08:00
+scraped_at: 2026-12-15T22:58:01+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6124af21400993d299bd9941a993cdf763bb9b65e0b70e370f4205061d32cb45
+content_hash: sha256:6e09b1e8bc502e1b8e652d3b86d008797fe86806bab00db8fd3e91ab4c72df0f
 ---
 
 XEngine Kit提供空域GPU超分特性，其基于单帧输入图像，使用空间邻域信息实现超采样，开销较小同时收益可观，建议使用超分倍率为[1.2, 1.5]。
@@ -45,7 +45,7 @@ XEngine Kit提供空域GPU超分特性，其基于单帧输入图像，使用空
 
 * 下面是基于OpenGL ES图形API平台集成空域GPU超分的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/lzr9PRdAQwmlL_EBCnA4mw/zh-cn_image_0000002829707815.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C195D7BCDBC74DA081F1441017FAD5E825BCDC4EBA91F6D39E913E8DFFDDF5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/wTk0Ci8eQVCxEppVIEdyWg/zh-cn_image_0000002834385919.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145800Z&HW-CC-Expire=31536000000&HW-CC-Sign=10ECE655101A40CDC2C4FAD4D60AB8342D8FEABF38EFD5A721F1B240BF52B1E6)
 
 1. 用户在进入游戏初始化场景时调用[HMS\_XEG\_GetString](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_getstring)接口查询XEngine Kit支持的特性。检查返回列表中是否包含[XEG\_SPATIAL\_UPSCALE\_EXTENSION\_NAME](../harmonyos-references/xengine-kit-xengine.md#xeg_spatial_upscale_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 调用[HMS\_XEG\_SpatialUpscaleParameter](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_spatialupscaleparameter)接口配置超分参数。
@@ -56,7 +56,7 @@ XEngine Kit提供空域GPU超分特性，其基于单帧输入图像，使用空
 
 * 下面是基于Vulkan图形API平台集成空域GPU超分的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/FOqYOIMpStqjBV-6Wbn-wg/zh-cn_image_0000002829747757.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F79FF20B05269A0549AB534BCCE430F28055A29BC32F963ABA78FD9879C0B39)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/7Lbqkoa_T8KO4twqWFzlZw/zh-cn_image_0000002805986232.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145800Z&HW-CC-Expire=31536000000&HW-CC-Sign=37F9F95CD481E9407F03474F9E191F04D75D7482B282656FE7366ACBD376D28D)
 
 1. 用户在进入游戏初始化场景时调用[HMS\_XEG\_EnumerateDeviceExtensionProperties](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性。检查返回列表中是否包含[XEG\_SPATIAL\_UPSCALE\_EXTENSION\_NAME](../harmonyos-references/xengine-kit-xengine.md#xeg_spatial_upscale_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 调用[HMS\_XEG\_CreateSpatialUpscale](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_createspatialupscale)接口创建超分实例。

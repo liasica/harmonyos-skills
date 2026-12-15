@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-member
 title: 开通会员卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 会员卡 > 开发场景 > 开通会员卡
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:55+08:00
+scraped_at: 2026-12-15T22:58:23+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:643a9565b97da2c480962f5284678d57532657aa4f436a8e51e9314fcaa2e1b9
+content_hash: sha256:40a0d34352f46f93fe37e01e57cc9bc5508664202bac9ebb2df77e9fc93a87e0
 ---
 
 用户开通会员卡后，可以将电子会员卡添加至钱包，在钱包中方便查看和管理会员信息。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Ij6qN1ZkRIiLCI085YYFaw/zh-cn_image_0000002801308422.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1BAC749CF48C1D6DA577590DAA13BD1FEDC569012BC9EC51588F219E34E44F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9MwGp0L8SG-_ujvbGAAqQw/zh-cn_image_0000002834466435.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEA94E72FA0015E7EC3C7115CDC6E7A753E0630CEFAE0775BB2E3BD456FFDC35)
 
 ## 开发流程
 

@@ -115,7 +115,7 @@
 - [实现列表标题吸顶效果的方式以及常见问题](arkui-kit-faq-0016.md)
 - [如何控制TextArea最多显示多少行，超出尺寸的显示滚动条](arkui-kit-faq-0017.md)
 - [Swiper嵌套Scroll组件滑动问题](arkui-kit-faq-0018.md)
-- [ArkUI-Image组件图片显示与处理常见问题](arkui-kit-faq-0019.md)
+- [ArkUI图片加载显示与处理常见问题](arkui-kit-faq-0019.md)
 - [Menu菜单使用常见问题](arkui-kit-faq-0020.md)
 - [ArkUI事件传递阻断常见问题](arkui-kit-faq-0021.md)
 - [ArkUI-Stack组件布局与功能使用常见问题](arkui-kit-faq-0022.md)

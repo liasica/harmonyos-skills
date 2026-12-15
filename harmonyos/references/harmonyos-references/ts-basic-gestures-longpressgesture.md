@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: LongPressGesture
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 基础手势 > LongPressGesture
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:28+08:00
+scraped_at: 2026-12-15T22:59:58+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5af7530bf445b0fd95b5ab5e1e3cd378bfc3d2b9a8356318aee0f73add38e22d
+content_hash: sha256:7beec7a1e13a9a037d066f9b8e20a8063d162ac3d37d520bc5078854afc992bc
 ---
 
 用于触发长按手势事件，触发长按手势的最少手指数为1，默认最短长按时间为500毫秒。可配置duration参数控制最短长按时长，适用于需要通过用户长按操作触发组件交互的场景。
@@ -179,4 +179,4 @@ struct LongPressGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/DC96FIHnRAO89EAftsL76w/zh-cn_image_0000002801148928.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044027Z&HW-CC-Expire=31536000000&HW-CC-Sign=9374E9200CA49D04A98D031EA58E25F67F93CA6A121A9C4A01788C8D5D2649F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/jvZcfGmjTWWc9rh4Mga0Vw/zh-cn_image_0000002806147134.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DD8F2059DF8EB750F61498CF604216E318C3A30011A9C4F9254A9663924907D)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-de
 title: 自定义占位节点
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义节点 > 自定义占位节点
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:35+08:00
+scraped_at: 2026-12-15T22:57:05+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b5f94f899e542f3fb8322b89238258460380df84b24ce23d6be6842cf4124307
+content_hash: sha256:107611eae34ddb29e93cafb4db90b85b336a55d013aeb7f78006f1d6dd7bbf65
 ---
 
 ArkUI提供了系统组件[NodeContainer](../harmonyos-references/ts-basic-components-nodecontainer.md)和[ContentSlot](../harmonyos-references/ts-components-contentslot.md)作为自定义节点的占位节点。主要用于自定义节点以及自定义节点树的显示。
@@ -276,4 +276,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Fba4BBc7RKS62LpQ7BIPxQ/zh-cn_image_0000002829706865.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBAC1B29CE8660B3E3221FD0D7C95733FB4C26605CA13786AA02CD578D50514)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/EsEIK1HrSFqPPy2ze4zopQ/zh-cn_image_0000002806145224.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=42F73E667D6E4520F256377DCB8E8E20D6F5B61397372A1B4A4E096268572A2A)

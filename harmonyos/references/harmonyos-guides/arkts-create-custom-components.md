@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-
 title: 创建自定义组件
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式基本语法 > 自定义组件 > 创建自定义组件
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:26+08:00
+scraped_at: 2026-12-15T22:56:57+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:45fe55b5123bdee10217b37aeff6b81485d9fd70fc122634a5e4e3b331f05679
+content_hash: sha256:2240addd5f760302cbc927b9d27911822e2ee808eca68fb4cb59315286a3665b
 ---
 
 在ArkUI中，UI显示的内容均为组件，由框架直接提供的称为系统组件，由开发者定义的称为自定义组件。进行UI界面开发时，不仅要组合使用系统组件，还需考虑代码的可复用性、业务逻辑与UI的分离，以及后续版本的演进等因素。因此，将UI和部分业务逻辑封装成自定义组件是不可或缺的能力。
@@ -69,7 +69,7 @@ struct ParentComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3Mcl3tc8Q3elC5jYJbZyuw/zh-cn_image_0000002801146294.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043726Z&HW-CC-Expire=31536000000&HW-CC-Sign=175871946CF6102F8C48346145955DC6038A995CA4A128B9E54BC02A138B01AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/kpUrFblUSnq6GjmFMAJBUA/zh-cn_image_0000002834464261.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=539EF7D7AE09A0BA523CCFEE5B4E2EC41E55F4079119F304A6B6F6F7965578CA)
 
 要完全理解上面的示例，需要了解自定义组件的以下概念定义，本文将在后面的小节中介绍：
 
@@ -196,7 +196,7 @@ struct MyComponent {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/W9a4_OBsRSO3qYpNRV8g4w/zh-cn_image_0000002829706151.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043726Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E87748E7639B908259FCA0F29359AA94D30D58B541EBE43FCE021549D15467E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bC0RqnSHSCu72uyqHU8edg/zh-cn_image_0000002806144508.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=C231C31BCD77418C225E67995162770DBCE71C9BE90C52D714BC559FCBBC9087)
 
 除非特别说明，@ComponentV2装饰的自定义组件将与@Component装饰的自定义组件保持相同的行为。
 
@@ -313,7 +313,7 @@ struct ParentComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6JhZcBvCQS6_Cm7d9E6LAA/zh-cn_image_0000002829746095.png?HW-CC-KV=V1&HW-CC-Date=20261209T043726Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D0468F012244AC437B7CEB100B3C2DB0D70B2CD50B5504DA1E7E3C6B781469)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/6illuRMbSxm6vJ14bQNk2Q/zh-cn_image_0000002834384267.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=8995BFFC256B8D36586C98FB2CBC7B7A1F1AC31AC8AFB9FD3EB91005A0103E71)
 
 以下示例代码将父组件中的函数传递给子组件，并在子组件中调用。
 
@@ -358,7 +358,7 @@ struct Son {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/4epQ3_34SYepm16mEVYLkA/zh-cn_image_0000002801306240.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043726Z&HW-CC-Expire=31536000000&HW-CC-Sign=F33BBE319D16F3210F8937333DFED493EE8628B49672AC52A16B750F94743D6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/7wz9DMeoTNG0swyOuungPw/zh-cn_image_0000002805984576.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBB36FA71FAFEB054480E2236672AEC0251444E0B9BE8CDDB8AE4C73463A2B8D)
 
 ## build()函数实现规则
 
@@ -549,7 +549,7 @@ struct Son {
 
   在ArkUI状态管理中，状态驱动UI更新。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/bKTMXFPQTxOrb3QRpePHLg/zh-cn_image_0000002801146296.png?HW-CC-KV=V1&HW-CC-Date=20261209T043726Z&HW-CC-Expire=31536000000&HW-CC-Sign=22B1698A2EE0CDCE9F39AA63B66730095AA5C2DB4A5F4EE6879E3B1AE34F7F8F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/YdQyV0AtTCi8uyE100zHpw/zh-cn_image_0000002834464263.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0AF6F1FC3A68A245EFB21E1BCC135242618B0F8FDE64B242F8294AC4F5C613E)
 
   所以，不能在自定义组件的build()或@Builder方法里直接改变状态变量，这可能会造成循环渲染的风险。Text(`${this.count++}`)在全量更新或最小化更新会产生不同的影响：
 
@@ -611,7 +611,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/qzPJ-lPMRGSlNBs0flq1oA/zh-cn_image_0000002829706153.png?HW-CC-KV=V1&HW-CC-Date=20261209T043726Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F9B0CFEDF5AAC608D885B14A0A60DB594C53716366B0A5B35B2CB1CF87C49D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1IMBuDjdStmceJcl01cbHA/zh-cn_image_0000002806144510.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C4957D745C092407D1A8010486BBAD8731DFEFCA158216C9A5BCFF19886FBA0)
 
 **说明** 
 
@@ -852,7 +852,7 @@ struct ExtraIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/9xutefhYS7Kt6Z5-AEGpEQ/zh-cn_image_0000002829746097.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043726Z&HW-CC-Expire=31536000000&HW-CC-Sign=27B174FBAB4FD71967C2DE4CF995BA332FDEA90D9EB1CFDB0B33F3BB2063548B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/mdNOXyXVST6Lv2gR-NJ9DQ/zh-cn_image_0000002834384269.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D1E48F3C0EDEA3CF72FBD41D3AD80FC12158E51BAB65C907DCA4471D6085966)
 
 ## 限制条件
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-apply
 title: 申请运动健康服务
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > 开发准备 > 申请运动健康服务
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:40+08:00
+scraped_at: 2026-12-15T22:58:09+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:36bc7e012e60dbb92ead824bd536c872df8e59a0fd19fd30bd15f1caa59437ba
+content_hash: sha256:fd5c25c0bac7f05693e65e5af2d268a4c15edb46be549bc6c2521ea5693eeeb5
 ---
 
 申请运动健康服务前，请先参考[应用开发准备](application-dev-overview.md)，确认开发环境并完成[创建HarmonyOS应用](../app/agc-help-create-app-0000002247955506.md)、[添加公钥指纹](application-dev-overview.md#条件必选添加公钥指纹)等基本准备工作，再继续进行以下开发活动。
@@ -13,14 +13,14 @@ content_hash: sha256:36bc7e012e60dbb92ead824bd536c872df8e59a0fd19fd30bd15f1caa59
 1. 登录[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入“开发者管理 > ID、证书和Profile > APP ID > 开放能力管理”页面，在应用列表下选择需要申请的应用。
 2. 点击**运动健康服务**对应的**管理**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/fYLmTU2sRiK5UKpfO7SuQw/zh-cn_image_0000002801308088.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=A575F98293A2F692F68CD061A881CD2C2099D7C4905606D93C8FF7D47B5FFABD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/3f9SfjhxRK6hDqmHGryS_w/zh-cn_image_0000002834466099.png?HW-CC-KV=V1&HW-CC-Date=20261215T145809Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D441D5E5FF6A842878DAB21741FE8C2EDEEB86257CBB93D6DB7C69DDC08DA3)
 
    **说明** 
 
    * 暂不支持团队账号下的成员账号独立使用运动健康开发服务，详情请参见[团队账号](../start/team-account-guides-0000001053785552.md)。
 3. 单击**申请Health Service Kit服务**，同意协议后，进入数据权限申请页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/kCwT-CAZQvSj0bL9_W18ZA/zh-cn_image_0000002801148146.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=4329DAF2870FB0949A44E89A895E3E7C1587A64A63416E974DD10EA95AE38FC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Yo_aG3ElQMOqKgpT3TQf8g/zh-cn_image_0000002806146348.png?HW-CC-KV=V1&HW-CC-Date=20261215T145809Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7FC616884526C2CB9374801F3A3DF4AD786997A4CB07CDB9CD26B14DE41B6AD)
 4. 产品类型选择**HarmonyOS应用**，并填写申请信息，勾选产品必需申请的数据权限。
 
    **说明** 
@@ -29,16 +29,16 @@ content_hash: sha256:36bc7e012e60dbb92ead824bd536c872df8e59a0fd19fd30bd15f1caa59
    * 在应用或服务发布后，华为会对权限使用情况进行不定期抽查，抽查形式包括但不限于对已发布的应用进行抽样检查、对API调用情况进行监控、派遣专员核查等。您可以通过在申请运动健康服务前签署的合作协议，了解核查标准以及核查后的处理方式。
    * 数据类型对应的OAuth权限请参见[权限说明](health-permission-description.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/czGP7hKrRsG1cayp-MZ9gg/zh-cn_image_0000002829708001.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE54A0B0B7BD552775639530EA4CF6D108A7F4C55155D5C2C3C2E0FEE9528344)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/OG9vtVLlT2uEDgs4fwN9Ng/zh-cn_image_0000002834386107.png?HW-CC-KV=V1&HW-CC-Date=20261215T145809Z&HW-CC-Expire=31536000000&HW-CC-Sign=22D45B0A4855DEDB71DDD01AA8090C972AAC1BBB601D14D559C8C37F9B092366)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/jmdvxsC7TZiJRuc6Ys-8bw/zh-cn_image_0000002829747943.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB30A4DBFDEB6D6C11E332D876635404759A6BA2EAF2BF414594549549A28D45)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/9LzRyVvBT4GDGxc7EkVXoQ/zh-cn_image_0000002805986420.png?HW-CC-KV=V1&HW-CC-Date=20261215T145809Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81DE82FE0FAB5709F89A3B842B730367BE0965AA3332834D6C8F8A0EFF68E0A)
 5. 为保障用户隐私和数据安全，运动健康服务需要开发者反馈相关材料和信息，以确保应用向用户请求数据权限是合理的。
 
    **说明** 
 
    请在提交材料前先阅读[申请运动健康被驳回的常见问题](health-faqs.md#申请运动健康被驳回的常见问题)，以避免在您的申请材料中出现同类问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/tNGa8dQ1QLGs2FCpdcWsmg/zh-cn_image_0000002801308090.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=28029BA0BC24862F8F23FDD0292D833C8DDAFC8A52514C9E1F94C76D2FA10DB9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/o-ES_K9bQ_OIY-EwJiJrYw/zh-cn_image_0000002834466101.png?HW-CC-KV=V1&HW-CC-Date=20261215T145809Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA7CE1BE7475354A9017F238ADBD348F4BCF0E719F1C3DC0DD296183CCD198DE)
 6. 申请开通测试权限。
 
    您提交的申请需要经过人工审核，审核周期约10个工作日，请耐心等待，审批结果将以短信和邮件的形式通知您。
@@ -52,11 +52,11 @@ content_hash: sha256:36bc7e012e60dbb92ead824bd536c872df8e59a0fd19fd30bd15f1caa59
      + 当前审核通过仅以开发测试为目的，测试阶段有用户数量的限制，仅前100位用户可使用您申请应用中的华为运动健康服务。为解除用户数量的限制，请在应用完成开发测试验证后提交验证申请，具体请参见[申请验证获取正式权限](health-verification.md)提交验证申请。
      + 测试权限开通后，请于一年内完成[申请验证获取正式权限](health-verification.md)操作，否则平台将关闭您已开通的测试权限。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/gfU1RxAfT5qNv6kzHM4PEg/zh-cn_image_0000002801148148.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE1E30D19CD4E713B83F5C25092AEBD8F71A0985FCECE14520DFD11D5A3132B5)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dWqlLm0iRLm1r--Y4vSg5A/zh-cn_image_0000002806146350.png?HW-CC-KV=V1&HW-CC-Date=20261215T145809Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8F9D0467287FBF1387E3502ED4212F4D8BFEC13117A2EA0A41FB256E495634E)
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/uLtMJyTkTliScLLx-cLpfw/zh-cn_image_0000002829708003.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=27C6CA842B323064C5449CD7D1C9EC98D66735FC3F16D9336EB0E7D5F6C05724)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/WUUC-72gQHGbVDXmdf_k2Q/zh-cn_image_0000002834386109.png?HW-CC-KV=V1&HW-CC-Date=20261215T145809Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D9C54FE3BFEA8A37665F52A85E8C4CE66179133D448577EBE0E20D63ED0DDDD)
 7. 权限管理。
 
 若您的业务范围发生变动，需要修改相应的数据权限，您可以单击“管理”更新权限再次提交申请。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Uw7VarNQRVWH4YTbprWwRQ/zh-cn_image_0000002829747945.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4C3D2853E9E46E74546D2B0C7BE2ED27D272A8455F545D79CA68E05570F6546)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/a1fLXjQCSAiuBBiowhMCUg/zh-cn_image_0000002805986422.png?HW-CC-KV=V1&HW-CC-Date=20261215T145809Z&HW-CC-Expire=31536000000&HW-CC-Sign=23C23820AD5A506FCDA0D780E8789A09DEC43EAD06C6F12B0EF517A2F451459A)

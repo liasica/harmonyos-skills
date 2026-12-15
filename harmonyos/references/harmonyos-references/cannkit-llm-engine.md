@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit-l
 title: llm_engine.h
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 头文件和结构体 > 头文件 > llm_engine.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:16+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9dc28058bd725a89b102c06b4a602f14fde1d48ab3764491a30b587f071c4e4b
+scraped_at: 2026-12-15T23:03:54+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:b577b9642cb4a6f3158f9ef15ee9ce24e297b971cba9dfb852e5cfe9929524c5
 ---
 
 ## 概述
@@ -37,7 +37,7 @@ content_hash: sha256:9dc28058bd725a89b102c06b4a602f14fde1d48ab3764491a30b587f071
 
 | 名称 | 描述 |
 | --- | --- |
-| [HMS\_LLMEngine\_InferPerfMode](cannkit.md#hms_llmengine_inferperfmode) {  [HMS\_LLMENGINE\_INFERPERF\_UNSET](cannkit.md) = 0, [HMS\_LLMENGINE\_INFERPERF\_LOW](cannkit.md), [HMS\_LLMENGINE\_INFERPERF\_MIDDLE](cannkit.md), [HMS\_LLMENGINE\_INFERPERF\_HIGH](cannkit.md),  [HMS\_LLMENGINE\_INFERPERF\_EXTREME\_HIGH](cannkit.md)  } | 推断性能模式。 |
+| [HMS\_LLMEngine\_InferPerfMode](cannkit.md#hms_llmengine_inferperfmode) {  HMS\_LLMENGINE\_INFERPERF\_UNSET = 0,  HMS\_LLMENGINE\_INFERPERF\_LOW,  HMS\_LLMENGINE\_INFERPERF\_MIDDLE,  HMS\_LLMENGINE\_INFERPERF\_HIGH,  HMS\_LLMENGINE\_INFERPERF\_EXTREME\_HIGH  } | 推断性能模式。 |
 
 ### 函数
 

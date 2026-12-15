@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-software-
 title: 下载与安装DevEco Studio
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 下载与安装DevEco Studio
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:35+08:00
+scraped_at: 2026-12-15T22:58:35+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:8dfea3f8fac31cc9d975b7b00a9af6cc8a7fbe66c5ac078f60686f8150a65b0d
+content_hash: sha256:a4a1fadf254100629fd8cfeb3c749fc2564fbb087f07ec939c8897f36470c855
 ---
 
 ## 下载软件
@@ -29,13 +29,13 @@ DevEco Studio支持Windows和macOS系统，下面将针对两种操作系统的�
 
 1. 下载并解压完成后，双击下载的“deveco-studio-xxxx.exe”，进入DevEco Studio安装向导。在如下界面选择安装路径，默认安装于C:\Program Files路径下，也可以单击**浏览（B）...**指定其他安装路径，然后单击**下一步**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/QI1WIlgUTSSipOgsX50hHQ/zh-cn_image_0000002821822763.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=30D5F3D9DBB4BE483632BE54B672594E4FAF7FB757C90628373BE4FD821FF07D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/y02O_MtcQDe0zpvUCFsUmA/zh-cn_image_0000002821822763.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE1D6C03A1451E580E09AC538CAEA87BCDAD45147CDC3650348DF07B8033B08C)
 2. 在如下安装选项界面勾选**DevEco Studio**后，单击**下一步**，直至安装完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/1_Uuim7fShyR1WtJLKnWQA/zh-cn_image_0000002793022816.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=37747CCC4E371F36890C94D5C06E1D22A1EF7AB972D6F1FE481F0B51032147E7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/uWj_2rtNRYWFhpteRfo1RQ/zh-cn_image_0000002793022816.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6D38B50F2892673E678C4D1B4FCD2B7538DCA5E37E72F16B05D082861344BD3)
 3. 单击**Finish**完成安装。安装完成后，如有需要请根据[配置代理](ide-environment-config.md)，检查和配置开发环境。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/0WFPTtM3RzSRKLhCV8T50Q/zh-cn_image_0000002821742753.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3EE16F46A526A8D524D2B62263DFC2A204415B6A917D71A8FBC6F4AF0916A80)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/o0CKDsPPSAiBt9YZVLahvA/zh-cn_image_0000002821742753.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A7FEE1A76AF8D781C9E2F0294F98AB2695BD8E44530E5ED33A3684AF6345A5)
 
    **说明** 
 
@@ -58,7 +58,7 @@ DevEco Studio支持Windows和macOS系统，下面将针对两种操作系统的�
 
 1. 在安装界面中，将“**DevEco-Studio.app**”拖拽到“**Applications**”中，等待安装完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/dF6dURM7SdGe_c1bEZlVwA/zh-cn_image_0000002821822759.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=606E9E1E22C8BFD45643EBFF1A1B1957B200910C667EA5C06BA9F232ABF0BEB5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ktz6x17KQJ6YyuEPrv5ygg/zh-cn_image_0000002821822759.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CF4036D5382AF9721AFB92CE400E75681F93209CB625AECE568FE189613244 "单击放大")
 2. 安装完成后，如有需要请根据[配置代理](ide-environment-config.md)，检查和配置开发环境。
 
    **说明** 
@@ -70,7 +70,7 @@ DevEco Studio支持Windows和macOS系统，下面将针对两种操作系统的�
 
 DevEco Studio提供开发环境诊断功能，帮助您检查开发环境是否完备。您可以在欢迎页面单击**Diagnose**进行诊断。如果您已经打开了工程开发界面，也可以在菜单栏单击**Help > Diagnostic Tools > Diagnose Development Environment**进行诊断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/__NHaIWRSFuAvITqaJeg1Q/zh-cn_image_0000002821742759.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDF0F4FBFB5BACF917FBDF2719AB8D038256E4DB31DC8DCE903FC5C0B1F900B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/C6gQtBU7QVG-MgnNvnL5nw/zh-cn_image_0000002821742759.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AADC7FAA8CD660D1CD68D5504402AEB90EBABE4106FB6AAB26C8C22194103B28)
 
 DevEco Studio开发环境诊断项包括电脑的配置、网络的连通情况、依赖的工具是否安装等。如果检测结果为未通过，请根据检查项的描述和修复建议进行处理。
 
@@ -84,8 +84,8 @@ DevEco Studio开发环境诊断项包括电脑的配置、网络的连通情况�
 
   从DevEco Studio 6.1.0 Beta1版本开始，语言选择时**Chinese**变更为**Chinese(Simplified)**简体中文。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/tSe2kgzoQsKaH5HVGRadtw/zh-cn_image_0000002792862844.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=175C78A60821AC92B9E226B92F2FDAF73492D6382C06132AF70C1834B6275ED8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/aBuFvglfTeWHrx6GKmDHUg/zh-cn_image_0000002792862844.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=050D6FC4054DEBACEC4E0A704A2745EE863237BB648A8F933C8C87A5B83C75FF)
 
 * 若使用DevEco Studio 6.0.0 Beta1以下版本，请在菜单栏进入**File > Settings** （macOS为**DevEco Studio > Preferences****/Settings** ）**> Plugins**，选择**Installed**页签，在搜索框输入“Chinese”，搜索结果里将出现**Chinese(Simplified)**，在右侧单击**Enable**，点击**OK**，在弹窗中单击**Restart**，重启DevEco Studio后即可生效。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/EFnVLo9FQlSX2P8SwuAk9A/zh-cn_image_0000002792862846.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=427628E91FE5C7E559A0976AFC76434F6115072DD1C8304A098DCE467365F1AA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/a-XY_rpzQGmxNBYeUPKGFA/zh-cn_image_0000002792862846.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D9DB271730A6D377E8207AF030BA364950781D2EC2F18855A35C1FBA1BCD15)

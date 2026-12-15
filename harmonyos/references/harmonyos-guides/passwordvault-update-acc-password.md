@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/passwordvault
 title: 账号密码更新
 breadcrumb: 指南 > 系统 > 安全 > 密码自动填充服务 > 应用接入密码保险箱 > 自动保存 > 账号密码更新
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:49+08:00
+scraped_at: 2026-12-15T22:57:19+08:00
 doc_updated_at: 2026-03-20
-content_hash: sha256:4e4b5d1431ee322ea8a88ed60d53c3821a1aef60eb89d931cba78bb13d4cf7c6
+content_hash: sha256:710f0b186245c84d72f8254cecd2c734dbab59e2d22d3b29daa8e20a49c78495
 ---
 
 应用界面触发账号密码自动保存时，若密码保险箱中已存在同应用下与本次使用账号相同的账号，则弹出密码更新提示框，用户点击更新按钮，即可更新密码保险箱内对应账号的密码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/QnNVVdAfRBSN2PKWUW0IsA/zh-cn_image_0000002801307394.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1916CA67C590E5EE8E4AADC27C56250DF0D5BF4F81E88AA4D978AFA78AC650C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/CNnPPsQ4Truqu3FDb32JBw/zh-cn_image_0000002805985726.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF44DCB39A00F6101A10D2B8D8B28351B259618A7D7E67952F6F5FA04CFBB7A)
 
 应用触发修改密码或使用已经保存过的账号手动登录时，均会触发密码更新功能。
 
@@ -20,7 +20,7 @@ content_hash: sha256:4e4b5d1431ee322ea8a88ed60d53c3821a1aef60eb89d931cba78bb13d4
 
 ## 修改账号密码
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/OBMAnWrgREScVIEKDGsAgw/zh-cn_image_0000002801147446.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=107CFB2B39253FE8FF117077E242E3E457AEB3317495E10312A1B846598C3826)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/GsvavuEmSJ2CGkgGISOPVw/zh-cn_image_0000002834465409.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BADAE9C5A31F635BB4E20428BA00BA766D56C30570BFAD08FBCF8B34B142D50)
 
 示例代码如下：
 

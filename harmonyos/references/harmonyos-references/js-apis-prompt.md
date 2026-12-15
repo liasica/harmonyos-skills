@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-p
 title: "@ohos.prompt (弹窗)"
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 已停止维护的接口 > @ohos.prompt (弹窗)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:22+08:00
+scraped_at: 2026-12-15T22:59:50+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:1dc6cc91fe660282e83e03557aa33cc7ffeedb7f886df98017b48525e2d383ba
+content_hash: sha256:f5e292f9456efd7754b1728f50f67767e86cce8d45f1c43384aea992ac2a7024
 ---
 
 创建并显示文本提示框、对话框和操作菜单。
@@ -46,7 +46,7 @@ prompt.showToast({
 });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/YMOsZeomQRO5NkkMx9ZgeA/zh-cn_image_0000002829708647.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044020Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6B60E88A844B322F85F24866B802151F82772143A5FEA4B2026DCBDE931F869)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/MMztqJYlTpOi10GrDZvJyg/zh-cn_image_0000002834386759.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145948Z&HW-CC-Expire=31536000000&HW-CC-Sign=65F6D15EE25FE3A81624B55E3E9C753402C5A4E214B6145B954CD6A7E2014700)
 
 ## ShowToastOptions
 
@@ -106,7 +106,7 @@ prompt.showDialog({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ucVNi4V2QY-1TlNpt-BhSg/zh-cn_image_0000002801308696.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044020Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE36E7C355414482D866C0911F90D22DA98EB6E85FB3BBAFAC67E010A415E58B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/sdq8Up5IT5aYlFLERIajuQ/zh-cn_image_0000002834466713.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145948Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D9C5A8010EBB52EB226D6460000BFD831F5DE474406EE8EE8EBEF5C3308D62A)
 
 ## prompt.showDialog
 
@@ -149,7 +149,7 @@ prompt.showDialog({
 });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-domx5tMQhKovKPc4OL_8w/zh-cn_image_0000002801148754.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044020Z&HW-CC-Expire=31536000000&HW-CC-Sign=8942DACBD5E956A2625B43BDF083BDEFE3E1C0C0648A282EFD36160CC18B61F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/US4vrnRETlSjX1g4slSbFA/zh-cn_image_0000002806146958.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145948Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7E2BA7E05BC9378D8CD8528710462F5C982EF6C51B2A3160DFE3D0325A40CE)
 
 ## ShowDialogOptions
 
@@ -213,7 +213,7 @@ prompt.showActionMenu({
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/ZHJRnqKDSZWIOZMkvIEVjw/zh-cn_image_0000002801308698.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044020Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2FCC65A6DA062C3B4F44E8A46E4C3E0740FFFDF0FCA09506E2DC7BB45C4C34E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/VxiSAvQjQYuPXvXSz7NoOg/zh-cn_image_0000002834466715.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145948Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1AD040AF422E550ECAD694EC8BE91F22E7A29DEAFE8F4266416B6F60D5BAE1)
 
 ## prompt.showActionMenu
 
@@ -260,7 +260,7 @@ prompt.showActionMenu({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/zc5egj-hQDWjh1cSGVHjaw/zh-cn_image_0000002829708611.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044020Z&HW-CC-Expire=31536000000&HW-CC-Sign=2135FCE011598C5B0A6E8A80335FD909CE9721BF86B96C63A4486CF09077527F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/aC6l99lcTt2GPANKmFaemg/zh-cn_image_0000002834386723.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145948Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C20C058ED52DB2DE254F6CBA21DC01BA5A0E2C18877B926632CC23C5CB0332)
 
 ## ActionMenuOptions
 

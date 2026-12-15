@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ime-kit-secur
 title: 输入法安全模式介绍
 breadcrumb: 指南 > 应用框架 > IME Kit（输入法开发服务） > 输入法安全模式介绍
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:46+08:00
+scraped_at: 2026-12-15T22:57:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4dc0aa1ea7a7de0fd4bc34d6d58ebb71eeef252c5f2a959f5323360eafeee63d
+content_hash: sha256:eef786fc2b4b3c01ba08bd32cb323ae289f9ef3be60109ebc7c947adba89dd39
 ---
 
 为了保护用户数据安全，系统增加了输入法安全模式功能，包括基础模式和完整体验模式。在基础模式下，输入法扩展无法调用任何可能涉及访问或泄漏用户隐私数据的系统能力；而在完整体验模式下，则没有该限制。
@@ -40,7 +40,7 @@ content_hash: sha256:4dc0aa1ea7a7de0fd4bc34d6d58ebb71eeef252c5f2a959f5323360eafe
 
    **图1** 共享沙箱
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/VSLajXQXRziV1S2U1z8p5g/zh-cn_image_0000002801307346.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20495A405E60C7640F121938086A79819A16D7E3DB98EEA8172D1338CD228EB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zAFI3NiXTHu6jBDp8L6nlg/zh-cn_image_0000002805985678.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4490F41238F0DDE809E62E4C8704FF079FD9B0D6F92A7526BA963251734CD33)
 3. 共享沙箱的配置流程。
 
    当应用主入口的[profile](../app/agc-help-add-releaseprofile-0000001914714796.md)和输入法扩展的[dataGroupIds](module-configuration-file.md#extensionabilities标签)中包含相同的data-group-id时，他们就可以使用这个data-group-id对应的共享沙箱。
@@ -55,26 +55,26 @@ content_hash: sha256:4dc0aa1ea7a7de0fd4bc34d6d58ebb71eeef252c5f2a959f5323360eafe
 
       1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择“APP与元服务”，选择要配置的应用，在应用信息中[配置应用分类、标签](../doccenter-submission/agc-help-release-app-class-tag-0000002271695234.md)为工具、输入法。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/h7C1X76aRCOQtgAzXNW0IQ/zh-cn_image_0000002801147398.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA557475E6385314B1A9737DD1B845A35426C47EE70B074F286519258CC27FDA)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/vhHE7aeHSEyRHWFmSgrKAA/zh-cn_image_0000002834465361.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=935B7AF61EC2FEF39DEDAC9471CA6712A502B373A73E44A41D5832247B8C8249)
       2. 选择“开发与服务”，在项目列表选择项目，并在应用列表下选择需要申请共享沙箱的应用。
       3. 进入“项目设置 > 开放能力管理”页面，点击“输入法应用内数据共享”对应的“申请”。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/crxByO3IRkKYJjqXbkE-zA/zh-cn_image_0000002829707257.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB5B2904E9F59CDAAD3BD1CFCDA60B208767929241A90C86D879175E5B04C8F5)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/zPD4tbXPSv2ipmcUhFV6WA/zh-cn_image_0000002806145612.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=48BE2E9CFA5636DB8D3EC63065DC5C1F9CD24A2FF280884F0C881F3ED1C1B254)
       4. 参考“申请原因”中的模板，提供申请必需的相关信息，包括应用名称、应用appId、开发者Id，并参考样例提供附件材料，然后点击“提交”按钮。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NR171wJfRHijUJLUqZJTlQ/zh-cn_image_0000002829747197.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3CE977C7EBFE95AB1796D5E540632DCB17B8404032B632C42FE45333CC3D21)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/HZL--TThQzS_uglBju8Lpw/zh-cn_image_0000002834385369.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B982B530D6C1298EFCD0044EF5343DAAF090997CE317D79B0203169B36C7E5)
 
          返回“开放能力管理”页面，原“申请”变为“申请中”，1~3个工作日内反馈申请结果，请留意互动中心的“服务开通申请”信息。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Qiw1S30QR6eCTNAFTY2HUw/zh-cn_image_0000002801307348.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=724E3E72277BDE67B479293A7B5F85764082DFB98DC1D92347123659CD4722F2)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/A4Gv6ogSQUK05u2devXymg/zh-cn_image_0000002805985680.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9BE0262C245B93D6D58F64DFA69C91FDAFC9B74E56B6D362ED3F45263A5C3BA)
 
          申请通过后，互动中心会发送通知给您，“申请中”会变为置灰显示的“申请”，同时，您将收到一个data-group-id。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/eYCk-ICxQ6iwPK1hKw7z6Q/zh-cn_image_0000002801147400.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=07691F883C05ADA124972DAF645A9723910B42A079B27960330CB298F30B4C8D)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/BXbKNOmQTGW3dbvSCdT19g/zh-cn_image_0000002834465363.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EDCC6C1F1DE16CA34D7D783EF25C7EAF0ADFECC7C3B86E50E44FC1A531238A9)
    3. 待您收到data-group-id申请成功的回复后，重新生成[应用的profile](../app/agc-help-add-releaseprofile-0000001914714796.md)，新生成的profile里面包含本次申请到的data-group-id；并使用DevEco Studio[配置工程的签名信息](ide-publish-app.md#section945904791115)，将新的profile配置到工程中。
    4. 将您本次申请获取到的data-group-id，配置到InputMethodExtensionAbility所在的module.json5中的[dataGroupIds](module-configuration-file.md#extensionabilities标签)中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/n2bH_iEzSiSu6BZqknquRA/zh-cn_image_0000002829707259.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=37734BBBE9D287434E3AF5F3C0F3433B1EE26F2610E829BA85506C1D1812BCBF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/nLFFdzY3SDGwbJ8VnG4nIw/zh-cn_image_0000002806145614.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=7186F9DCAE7D74B5EA5B2D7DE036ABCBFC8761C4132EEA99D54703F408BBCA58)
 4. 共享沙箱使用流程。
 
    a. 分别在输入法扩展和应用主入口通过[getGroupDir](../harmonyos-references/js-apis-inner-application-context.md#getgroupdir10)获取共享沙箱路径。

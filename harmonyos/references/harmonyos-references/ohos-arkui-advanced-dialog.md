@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: 弹出框 (Dialog)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 弹窗 > 弹出框 (Dialog)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:43+08:00
+scraped_at: 2026-12-15T23:00:14+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:df2eb539bf0db92ccd269102936b5f2fb8fd747266f16c8cd267e1d54ef0f41f
+content_hash: sha256:92a87ef03169949e0085153589f80bf1b5f95f401ff9dcafa2da529cd1c9b5cf
 ---
 
 弹出框是一种模态窗口，用于临时展示用户需关注的信息或待处理的操作，同时保持当前上下文环境。用户必须完成交互才能退出该模式。
@@ -276,7 +276,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/q2hMp3T0Q4-t1RZW8fIJ6g/zh-cn_image_0000002829749243.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=20F71CD7D1B7F0C2B8E4AB75F50F03F481F056B053D94CDF9439A7D980C4DD27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/FvzWQkzpSNK4PNghxcSZLQ/zh-cn_image_0000002805987720.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7C5F376E6011F4E39BB52E58F2A4BC79FDC880A86EA9AD9A936750E21CF67C)
 
 ### 示例2（纯列表弹出框）
 
@@ -343,7 +343,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/IvnBd0VgT-i4h4OuclsZiA/zh-cn_image_0000002801309390.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C2D14671CD84F70A3087F8A018B2B9FE6976E6E536A07E5AB677AFECC2BE927)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/t7ijWy2rQ0uXJzuuInKViw/zh-cn_image_0000002834467409.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7F20A1BA2A9CE7EF6C66B28433845C8087BB1C0148CEC40127AAC10E20960F)
 
 ### 示例3（文本与勾选弹出框）
 
@@ -406,7 +406,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ZEuqqypuSrKFsUY5WbZvVw/zh-cn_image_0000002801149446.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=A615E27700D5118C48143FAE9A64F1AAAF4F4D7DCA2BD9630E5262C8E6ED91E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_HcNn8gYTOyWW4j60uBUQg/zh-cn_image_0000002806147654.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=219DA73680D8770F49A358A219315B0FF4F004F6D9E7A5A3C11B157489DAA86A)
 
 ### 示例4（纯文本弹出框）
 
@@ -461,7 +461,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1irVKuG7SaiupbWnnWSdrQ/zh-cn_image_0000002829709299.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=54C211461DCEA128647C61FD3359E9BA1823ECD6B3BC104200E6AF7EA6E0EA3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/UBeIU8KAS_i-3oDqpkCPvQ/zh-cn_image_0000002834387411.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=1048DC1E84DBE072D54C8D675DB8CE44D029DFB96B898ABFBDA25C4614771C14)
 
 ### 示例5（进度加载类弹出框）
 
@@ -502,7 +502,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/E39pZuVXQ8iiz3sPatAlOw/zh-cn_image_0000002829749245.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=9608B3F2825AD5D244E6EECA049F99EC9CD40E4611C696D83216F1F90F4F2851)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/IXEHN5rNTEmPqcF8LGxzAw/zh-cn_image_0000002805987722.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC06E16921AC7C7CCCAF3FAF3E9127334BCBF42B77025F86C75FD3B11D7CDB53)
 
 ### 示例6（自定义主题风格弹出框）
 
@@ -559,7 +559,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4ArYsB3PSGK0MpSimyPrSw/zh-cn_image_0000002801309392.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=449D0820BC731374A03DF4E9F264FC25017D209500B0DA6A520F685C395C58A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Want-A0yQPu8qLgbeZgW5g/zh-cn_image_0000002834467411.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=94F7A918149752E48DBAF1294708E3A122BE7ECCA2B583C5C04B30EAF133ABDC)
 
 ### 示例7（自定义深浅色模式弹出框）
 
@@ -601,7 +601,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/YpbRuTT_QXC-8l8_47oZFQ/zh-cn_image_0000002801149448.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8871DBDF53A413D2563E39B322FFFBADCCFA5334197D12D0C6DB8711679D294)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/tKPhA7NBRsynlxp-3jxe7A/zh-cn_image_0000002806147656.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A633609F49667C4C3BD063FD27770BBB567B9B1377E8C7E45746556F229CCAC)
 
 ### 示例8（自定义内容弹出框）
 
@@ -660,7 +660,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/nB1HD8eCRBiRdmtLTDqYpw/zh-cn_image_0000002829709301.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=864EE15F119F72D063B6879A95326984342BA0292D944B8E13E66E6A8EB5AC39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ZEKldkCnStCuMRnKGbWE_A/zh-cn_image_0000002834387413.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F721C516E81DDEF9B01191D4899DB9AC5477A85E8A9E3724A2213E50C342FDD)
 
 ### 示例9（跟手弹出框）
 
@@ -721,7 +721,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/BGgirJDDTkCIu4VSiOzPpA/zh-cn_image_0000002829749247.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9EC012ACC1CEBCDF117F8A01FDB5F28DAA3AF0A384664A024FAD8BF88802181)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/SlS9q1ixRN-KyUIQdSGUEg/zh-cn_image_0000002805987724.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=126630E6DAEC976E99762234BED320A1CDCA086D193085B6E71464F8C773623E)
 
 ### 示例10（弹出框按钮设置默认获焦）
 
@@ -773,4 +773,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/o6q5eIDDTteEIhJq0LY_wg/zh-cn_image_0000002801309394.png?HW-CC-KV=V1&HW-CC-Date=20261209T044043Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4EF74B32619B9736589F31B031D7FEDC209143945FD014D59D4D579853CC124)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/e_yud8UqSQidjCrrcGWKhg/zh-cn_image_0000002834467413.png?HW-CC-KV=V1&HW-CC-Date=20261215T150014Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A68937349C419E21FA68EE6322F977D66387A70EB8056D74FAB24B0669CE110)

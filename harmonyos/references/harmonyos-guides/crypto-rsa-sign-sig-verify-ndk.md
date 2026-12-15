@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-si
 title: 使用RSA密钥对签名验签(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签 > 使用RSA密钥对签名验签(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:696d1a514a5f7c2afc967ebd3f0baf31f84a6a9bf46d306fd1e485fb53ab4273
+scraped_at: 2026-12-15T22:57:22+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:6a20268136371617569b4e341ca9760834aa54f7d1782c77e41063d1c0cde1cd
 ---
+
+从API版本20开始，支持RSA密钥对签名验签。
 
 对应的算法规格请查看[签名验签算法规格：RSA](crypto-sign-sig-verify-overview.md#rsa)。
 

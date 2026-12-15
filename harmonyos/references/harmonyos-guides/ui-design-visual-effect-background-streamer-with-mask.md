@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-vis
 title: 自带背景的双边流光
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 视效 > 自带背景的双边流光
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:48+08:00
+scraped_at: 2026-12-15T22:57:18+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:ff3afc6a4292f1f37e11be9c8b3d8fa8c79cbd2eb0debab8d7deeddb50166559
+content_hash: sha256:12ac2c642a06b0b9d3b1a2428dee2b9c16230a7c2a93293efd44c24b1068861a
 ---
 
 ## 场景介绍
@@ -61,4 +61,4 @@ content_hash: sha256:ff3afc6a4292f1f37e11be9c8b3d8fa8c79cbd2eb0debab8d7deeddb501
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/3S6yvcJ0RiuN3O-8yReM6Q/zh-cn_image_0000002829707295.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043748Z&HW-CC-Expire=31536000000&HW-CC-Sign=73FA35AA0B5C765F99AA350C21D485EFBF73A3DEACE011241EA455F97934A074)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/fdhuU-2GQ6C1UFDuRgPKrA/zh-cn_image_0000002806145650.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145718Z&HW-CC-Expire=31536000000&HW-CC-Sign=08FB67C64FC799889530ACA1301AF6F08294A1BB6368068215FF90173F68AA90)

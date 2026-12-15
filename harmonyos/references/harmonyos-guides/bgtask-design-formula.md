@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bgtask-design
 title: Background Tasks Kit接入规范
 breadcrumb: 指南 > 应用框架 > Background Tasks Kit（后台任务开发服务） > Background Tasks Kit接入规范
 category: harmonyos-guides
-scraped_at: 2026-09-24T06:49:47+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:2f88ced34679ea161d83280d710850d5097f9ab6c426fb4af4f9ece9f3c11194
+scraped_at: 2026-12-15T22:57:13+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:811401eb18f99549ad373ed668a43a520b5212f6e3cfc833d22ebeb4cd52e4c2
 ---
 
 ## 接入规范
 
-为维护华为通知生态秩序，保障用户合法权益和良好的使用体验，根据现行法律法规及[《华为开发者服务协议》](../start/agreement-0000001052728169.md)、[《华为APIs使用协议》](../20209.md)、[《应用审核指南》](../50104.md)、[《元服务审核指南》](../app/50129.md)，特制定本规范。所有发布上架到华为应用市场且使用后台任务的HarmonyOS应用、联运应用及元服务（以下简称应用）应当遵守本规范。
+为维护华为通知生态秩序，保障用户合法权益和良好的使用体验，根据现行法律法规及[《华为开发者服务协议》](../doccenter-getting-started/hdc-agreement-service-0000002765328539.md)、[《华为APIs使用协议》](../20209.md)、[《应用审核指南》](../50104.md)、[《元服务审核指南》](../app/50129.md)，特制定本规范。所有发布上架到华为应用市场且使用后台任务的HarmonyOS应用、联运应用及元服务（以下简称应用）应当遵守本规范。
 
 ### 长时任务使用基本原则
 

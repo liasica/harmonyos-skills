@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/js-framework-
 title: CSS语法参考
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 框架说明 > 语法 > CSS语法参考
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:37+08:00
+scraped_at: 2026-12-15T22:57:08+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:039121fe15f57d1f6ea0264b47242f7eb073a385e9c57148566f36136a32f735
+content_hash: sha256:9a4337a4dbb8a1b2d59f59566664356c7fab0aa6a644d7cd95615d8b977adf87
 ---
 
 CSS是描述[HML](js-framework-syntax-hml.md)页面结构的样式语言。所有组件均存在系统默认样式，也可在页面CSS样式文件中对组件、页面自定义不同的样式。请参考[通用样式](../harmonyos-references/js-components-common-styles.md)了解兼容JS的类Web开发范式支持的组件样式。
@@ -118,7 +118,7 @@ div {
 
 以上样式运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/O7QQPzVeSCCQ6AUyy_ls7A/zh-cn_image_0000002829706953.png?HW-CC-KV=V1&HW-CC-Date=20261209T043737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A85D7691632A54432629D183F506483718871AB7B23D27599A758411F66F8213)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/RaaOdPCgSbGjNYdldjH5Qg/zh-cn_image_0000002806145310.png?HW-CC-KV=V1&HW-CC-Date=20261215T145707Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A49566739931B047B0494A556A7422E33BD6342F92A70A302BC56A1C46384C5)
 
 其中“.container text”将“标题”和“内容”设置为蓝色，而“.container > text”直接后代选择器将“标题”设置为红色。两者优先级相同，但直接后代选择器声明顺序靠后，将前者样式覆盖（优先级计算见[选择器优先级](js-framework-syntax-css.md#选择器优先级)）。
 

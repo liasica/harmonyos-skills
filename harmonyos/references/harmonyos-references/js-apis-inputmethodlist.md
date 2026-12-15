@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i
 title: "@ohos.inputMethodList (输入法切换列表控件)"
 breadcrumb: API参考 > 应用框架 > IME Kit（输入法开发服务） > ArkTS API > @ohos.inputMethodList (输入法切换列表控件)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:31+08:00
+scraped_at: 2026-12-15T23:01:02+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:87bf8849349ce483960b1cff663ef09d8a66e2b7510949921284c082776000da
+content_hash: sha256:a8960ca993b64f299c9d634b85983d75ea64790d6e34a00f44e0f21228cbede5
 ---
 
 @ohos.inputMethodList模块是面向系统应用和输入法应用的UI控件模块，提供了输入法切换列表弹窗组件。
@@ -187,4 +187,4 @@ struct SettingsItem {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/jU2uMLpEQyKRcR___HNu2w/zh-cn_image_0000002829709779.png?HW-CC-KV=V1&HW-CC-Date=20261209T044130Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1BDCA4F549831290FA33739A01412C9AF3138049C8ACCCF45ABCEE39068100)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/J67_nogkS-yzGOZk_6cVUw/zh-cn_image_0000002834387889.png?HW-CC-KV=V1&HW-CC-Date=20261215T150102Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E5FADAF7CB6C10703D2B1203A3CB62BFE0411C7AE73E7EF3BE5EB8C1D7A289F)

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏实况窗后台保活（C/C++）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（C/C++） > 设置游戏实况窗后台保活（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:40+08:00
+scraped_at: 2026-12-15T22:58:08+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:295e2197da2c942f0bd9ebc67caa381eca8d1a2a58705fd9f9007d0d42eab3f6
+content_hash: sha256:6b8b7e4f46c30b7d2223eda66b16ca2111f7a762dc0b54664ce6e5e10a03ec33
 ---
 
 从API版本26.0.0开始，游戏场景感知服务支持实况窗后台保活能力；从API版本26.0.1开始，游戏场景感知实况窗后台保活能力支持本地调试。当游戏切换到后台时，游戏继续运行并上报当前游戏场景信息，通过对应场景ID配置的实况窗内容展示当前游戏状态。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/vw1smp59S5q0CbosAXyvVA/zh-cn_image_0000002801148140.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=661C690A0ED4D30ABAA44EE75B4B7B8FD29E9FE4CE0B41A2BE2D9BC646CCDD9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/X2dTyHlbQi2j-Vlo2eBCpQ/zh-cn_image_0000002806146342.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=7417D71EB758C8A6F2DD538EDE77EB0E8235D654DEF16FB06ECF0804F63F308E)
 
 1. 游戏启动后调用[HMS\_GamePerformance\_Init()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[HMS\_GamePerformance\_UpdateSceneInfo()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_updatesceneinfo)接口向游戏场景感知上报游戏场景信息。

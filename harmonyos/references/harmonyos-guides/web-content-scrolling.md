@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-content-s
 title: Web页面显示内容滚动
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 管理网页交互 > Web页面显示内容滚动
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:41+08:00
+scraped_at: 2026-12-15T22:57:12+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:26b45aeea015f02b455d4a9a9a7b0f8d2a73cbfdea17a57287ddac69953c8052
+content_hash: sha256:af391b1a5b904713f19cb082d872405bd65fcba8a49230d9cccf19fedee844bd
 ---
 
 当Web页面的内容高度或宽度超过可视区域时，页面才能滚动。Web页面滚动有多种方式，包括使用外接设备、ArkTS侧接口调用和JS侧接口调用。
@@ -128,4 +128,4 @@ content_hash: sha256:26b45aeea015f02b455d4a9a9a7b0f8d2a73cbfdea17a57287ddac69953
   ```
 * 效果展示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/htWwnfW1QimExz8hKsWYGw/zh-cn_image_0000002801307190.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043741Z&HW-CC-Expire=31536000000&HW-CC-Sign=540A50EA95C8E22C12BFDBF8EB6155D252567ECFF1C6812BB26E8688B386928E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/d67Z9lccQZyccJX2mwy9Kg/zh-cn_image_0000002805985522.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB6A0D3B8312F6AAC2741E0319B6DE2F6F92427643EA4AD1EDFEB914B151046A)

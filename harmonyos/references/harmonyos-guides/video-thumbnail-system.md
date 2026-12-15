@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-thumbna
 title: 基于系统能力获取视频缩略图
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(ArkTS) > 媒体开发实践 > 基于系统能力获取视频缩略图
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:24+08:00
+scraped_at: 2026-12-15T22:57:53+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:1c8cba2cdf039e19fd9b29bdd48ec6280f0832636e033d430696e7b20a4875b6
+content_hash: sha256:ae6d118b822db90ab28c2e5e399cdee510a3239ff29a2ee4da32e55b4c90f4f5
 ---
 
 ## 概述
@@ -77,7 +77,7 @@ content_hash: sha256:1c8cba2cdf039e19fd9b29bdd48ec6280f0832636e033d430696e7b20a4
 
 ### 实现效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/EsnDtFpiRmiONC9YFc2TDA/zh-cn_image_0000002801307738.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043824Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E6E33F7D4E227EEF5A309DAE54C4F3201458FCDABDC39B3BBD428E7A78BC2CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/yePOsZTkTea_vHd9Dzl2cA/zh-cn_image_0000002834465749.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=F12CD0739F524FB77337895EEC4FC6A4EE9560235AA8F8C9722B2606D78DFD6B)
 
 ## 选取视频帧作为缩略图
 
@@ -148,7 +148,7 @@ HarmonyOS提供视频缩略图获取类[Interface (AVImageGenerator)](../harmony
 
 ### 实现效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-kLs2Nc8SlyW-DVP1IJ-7Q/zh-cn_image_0000002801147794.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043824Z&HW-CC-Expire=31536000000&HW-CC-Sign=5171D6A07568060BC94E6E036650E49FC3DEAC36E6C36987443317555E158D99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/A0mXKPOjSByHb1-7Auxlww/zh-cn_image_0000002806145998.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145753Z&HW-CC-Expire=31536000000&HW-CC-Sign=49655890E25319443B00EC10AAB98EF30C0E50D389B58360F386805E2F218042)
 
 ## 常见问题
 

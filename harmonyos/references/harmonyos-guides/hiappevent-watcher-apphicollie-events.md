@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 任务执行超时事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 任务执行超时事件 > 任务执行超时事件介绍
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:46+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:33733d8e38a37fd31002664289331edf2ef4782c4edc96a221e43264cbc0d952
+scraped_at: 2026-12-15T22:57:41+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:7764766c20cc77f0debb8980800930583d6265f25d3a8cdb0b10e850cf096eb4
 ---
 
 ## 简介
@@ -45,7 +45,7 @@ content_hash: sha256:33733d8e38a37fd31002664289331edf2ef4782c4edc96a221e43264cbc
 | peer\_binder | string[] | binder调用信息，binder调用链及相关抓栈信息。 |
 | memory | object | 内存信息，详见[memory字段说明](hiappevent-watcher-apphicollie-events.md#memory字段说明)。 |
 | external\_log | string[] | 故障日志文件路径。**为避免目录空间超限（限制参考log\_over\_limit），导致新生成的日志文件写入失败，日志文件处理完后请及时删除。** |
-| log\_over\_limit | boolean | 生成的故障日志文件与已存在的日志文件总大小是否超过5MB上限。true表示超过上限，日志写入失败；false表示未超过上限。  启用[minidump](performance-analysis-kit-terminology.md#minidump)时，上限调整至35MB；关闭minidump时，上限恢复到5MB。 |
+| log\_over\_limit | boolean | 生成的故障日志文件与已存在的日志文件总大小是否超过5MB上限。true表示超过上限，日志写入失败；false表示未超过上限。  启用[minidump](performance-analysis-kit-terminology.md#minidump轻量化内存转储文件)时，上限调整至35MB；关闭minidump时，上限恢复到5MB。 |
 | external\_callback\_log | string | 自定义回调日志信息，可通过[OH\_HiCollie\_SetFreezeCallback](../harmonyos-references/capi-hicollie-h.md#oh_hicollie_setfreezecallback)写入。  **说明**：从API version 24开始支持。 |
 
 ### exception字段说明

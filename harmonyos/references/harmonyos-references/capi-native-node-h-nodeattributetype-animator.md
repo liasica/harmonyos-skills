@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: ArkUI_NodeAttributeType（动效、视效相关属性）
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > C API > 头文件 > native_node.h > ArkUI_NodeAttributeType（动效、视效相关属性）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:01+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a90e62997ba5147f4a78962412b1526c82256bfeed3f958a4e20d68c562a067a
+scraped_at: 2026-12-15T23:00:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:80c06a3b95255541fa8979782a85817b8d1f1714c05edc0eec95abcdfc3a96e5
 ---
 
 ```c
@@ -1395,7 +1395,7 @@ NODE_SYSTEM_MATERIAL = 127
 
 定义系统材质属性，支持属性设置，属性重置和属性获取接口。
 
-仅支持系统材质的设备可使用此属性。否则，当设置此属性时，将返回错误码[ARKUI\_ERROR\_CODE\_ATTRIBUTE\_OR\_EVENT\_NOT\_SUPPORTED](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode)。设备是否支持系统材质可通过调用[OH\_ArkUI\_NativeModule\_GetSystemMaterialSupported](capi-native-material-h.md#oh_arkui_nativemodule_getsystemmaterialsupported)获取。遇到此错误码时，建议先确认设备是否支持系统材质，若不支持则不应使用此属性。设备是否支持系统材质可通过调用[OH\_ArkUI\_NativeModule\_GetSystemMaterialSupported](capi-native-material-h.md#oh_arkui_nativemodule_getsystemmaterialsupported)获取。
+仅支持系统材质的设备可使用此属性。否则，当设置此属性时，将返回错误码[ARKUI\_ERROR\_CODE\_ATTRIBUTE\_OR\_EVENT\_NOT\_SUPPORTED](capi-arkui-nativemodule-arkui-error-code-h.md#arkui_errorcode)。遇到此错误码时，建议先确认设备是否支持系统材质，若不支持则不应使用此属性。设备是否支持系统材质可通过调用[OH\_ArkUI\_NativeModule\_GetSystemMaterialSupported](capi-native-material-h.md#oh_arkui_nativemodule_getsystemmaterialsupported)获取。
 
 材质效果在不同算力的设备上表现不同。算力等级由[ArkUI\_MaterialLevel](capi-native-material-h.md#arkui_materiallevel)定义，可通过[OH\_ArkUI\_NativeModule\_GetGlobalMaterialLevel](capi-native-material-h.md#oh_arkui_nativemodule_getglobalmateriallevel)获取。在算力等级为[ARKUI\_MATERIAL\_LEVEL\_SMOOTH](capi-native-material-h.md#arkui_materiallevel)的设备上，设置NODE\_SYSTEM\_MATERIAL会覆盖NODE\_SHADOW/NODE\_CUSTOM\_SHADOW的阴影效果、NODE\_OUTLINE\_COLOR的外描边颜色、NODE\_OUTLINE\_WIDTH的外描边宽度，并改变组件背景颜色。在算力等级为[ARKUI\_MATERIAL\_LEVEL\_EXQUISITE](capi-native-material-h.md#arkui_materiallevel)或[ARKUI\_MATERIAL\_LEVEL\_GENTLE](capi-native-material-h.md#arkui_materiallevel)的设备上，会影响阴影属性并在系统材质层添加滤镜效果，可产生类似玻璃的效果。
 

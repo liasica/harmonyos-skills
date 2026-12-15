@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-scenes-s
 title: 推送场景化消息
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 端云调试 > 推送场景化消息
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:51+08:00
+scraped_at: 2026-12-15T22:58:19+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:06f1b126993110c2778375aa2b963041b5d3edce55170dc223cf611bfc9afa9c
+content_hash: sha256:5f7c8c4edde5a9ec4f85f97eb73069081eb1d5a825c254db52234fa2de8c2432
 ---
 
 ## 场景介绍
@@ -90,15 +90,15 @@ Push Kit提供了基于Java语言的服务端示例代码（包括申请鉴权�
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击“开发与服务”，在项目列表中选择对应的项目，左侧导航栏选择“项目设置”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/DRP9IxUeTiaOgObn5B29sw/zh-cn_image_0000002829708239.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2522F9825888505856AA0D07D1DF6ECA6185E79BE083BACD78E962A7791B3A2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/R_LWQ2bWT_-3niYSe8GLXg/zh-cn_image_0000002834386345.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=869B6C57B424B688A240897A93C86A41109CFBFB806D505F1F99B7A1DF85043A)
 2. 在项目列表中找到您的项目，通过“增长 > 推送服务 > 推送通知（V3 Beta）”导航到“推送通知（V3 Beta）”页签。在该页签下点击“添加推送通知”新建推送任务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/NTWj09DQT5OHreAc5ewl5g/zh-cn_image_0000002829748181.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F453E36F79BD82438B65AC4FE6E36D9715FCFA1162DF5B9DB4319FD1E29459B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Vv5yctsaR1GdBdkVcgLv9g/zh-cn_image_0000002805986656.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97EBD042EEE96278C613717553C19482B5E8E9401ED296A4B87F2EC7700D504)
 3. 这里以Alert消息举例，配置参数如下。
 
    * **配置推送任务**
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/6wOlC3skSBmTAzoPPPZ0iQ/zh-cn_image_0000002801308326.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=A74C90E1BA767FC3306DD65EC7361CF471E5363FF3AC18E4CF1649A381450073)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/WBFmLLy5SCGZzhRmlBBn3Q/zh-cn_image_0000002834466339.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=3073B82849D4B82B7C817CB580898470D81A3910E3DC04A2DDA07BA643EC7F0F)
 
      | 字段值 | 说明 |
      | --- | --- |
@@ -107,7 +107,7 @@ Push Kit提供了基于Java语言的服务端示例代码（包括申请鉴权�
      | 场景化类型 | 场景化消息类型，**当前仅支持Alert消息**。 |
    * **配置推送内容-通用参数**
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/xl7Gb63iSh2Ahf_quus_AQ/zh-cn_image_0000002801148386.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A47C6182B74FE85551C59C0A15DF9C333C33F4473826C3AAC6EEE20180CBEA7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/oxxaoD8fTwaKqW7ZOJQECQ/zh-cn_image_0000002806146586.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=74723422EED9F688192C3757291B99EE29EECD3723CCB42729CE790E206762EE)
 
      | 字段值 | 说明 |
      | --- | --- |
@@ -118,14 +118,14 @@ Push Kit提供了基于Java语言的服务端示例代码（包括申请鉴权�
      | 回执ID (receiptId) | 对应场景化接口中的receiptId参数，此字段为可选字段。  回执ID指定本次下行消息的回执地址及配置。该回执ID可以在[配置回执参数](push-msg-receipt.md#配置回执参数)中查看。 |
    * **配置推送内容-发送目标设备**
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_QVkCIpfQWuvriFM1z4z-g/zh-cn_image_0000002829708241.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A0BAD3C9639E9B135C4D2056229E65A98928B871A1A5517E3E55B5FA4A888F9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/XVWvoFLxSOqCXZj6b2MFMA/zh-cn_image_0000002834386347.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=18840E2CFAC31343A3733A687D1F70222036C945D4221D19A7447BDA403224F8)
 
      | 字段值 | 说明 |
      | --- | --- |
      | 设备Token (token) | 对应场景化接口中的token参数，此字段为必填字段。  按照Token向目标用户推送消息。  **样例：MAMzL\*\*\*\*\*\*\*** |
    * **配置推送内容-消息内容**
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/A0KdEAZiQo2uSAtpxjD2eg/zh-cn_image_0000002829748183.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=2581457B4C4690602A93219AA3D739C958427D2AC7E7B976A8129ED1C7FBC422)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Dp4J6ND0S5Cnu0GTNdyP2w/zh-cn_image_0000002805986658.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=991348A6979892B3A211EF48F28B95316D2837887492EC97D2C9ED252DC67F55)
 
      | 字段值 | 说明 |
      | --- | --- |
@@ -135,7 +135,7 @@ Push Kit提供了基于Java语言的服务端示例代码（包括申请鉴权�
      | 点击通知动作 (actionType) | 对应场景化接口中的clickAction中actionType参数，此字段为必填字段。  点击消息后触发的动作，可选择打开应用首页、自定义action页面或自定义intentUri页面。 |
 4. 当您完成上述步骤后，点击右上方“提交”按钮即可推送消息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/4rIM5dQZTk2PvnBLdizlcg/zh-cn_image_0000002801308328.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E1CE23696F51FBD68A2EA17C6A5D4EB224F1538C26EAED6BD4198D0AA42DE1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/smlhJ8qeSK2lUjOcBs0wEA/zh-cn_image_0000002834466341.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=711CF70A383F106FF7525B36BBE0952C610A5BDFB11234C53C28C0C66D241547)
 
    **说明** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture
 title: 组合手势
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 添加手势响应 > 组合手势
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:33+08:00
+scraped_at: 2026-12-15T22:57:04+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a704848ddb9af125c84911f1773c8fd4f6c275cc6668441577e42c4be00a33a1
+content_hash: sha256:e91053ffd684dbe512812cb91b9fc25a37de335e7360d7bcf6bada4728aece91
 ---
 
 组合手势由多种单一手势组合而成，通过在[GestureGroup](../harmonyos-references/ts-combined-gestures.md)中使用不同的[GestureMode](../harmonyos-references/ts-combined-gestures.md#gesturemode枚举说明)来声明该组合手势的类型，支持[顺序识别](arkts-gesture-events-combined-gestures.md#顺序识别)、[并行识别](arkts-gesture-events-combined-gestures.md#并行识别)和[互斥识别](arkts-gesture-events-combined-gestures.md#互斥识别)三种类型。
@@ -100,7 +100,7 @@ struct sequenceIdentification {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/WKTyxn0uTtmvz4ezcVxVYg/zh-cn_image_0000002829746739.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB366D5DB5BEA62BD04C3448863B4091844697641551307288E963DEA80CA7DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gb-8RKEkQTmdv_CkBxVVnQ/zh-cn_image_0000002834384911.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B65F239D09522BD7A13EF214CCE7AF7B89C2A749C6ACD6E5E8EB025284F958)
 
 **说明** 
 
@@ -145,7 +145,7 @@ struct parallelRecognition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ULQIVg2MQwOORzSxn9d7_Q/zh-cn_image_0000002801306886.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D47E2AAD4FBCEFFE75A40026CFA261975A11685194A77470ECD62FD704F72DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/5milGnruReSVrfnuHCp3Ng/zh-cn_image_0000002805985218.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B42F5B2F00FC1402E11C0D0927F2425055AE8C820D82136DE89D4A72F462FABE)
 
 **说明** 
 
@@ -193,7 +193,7 @@ struct MutualExclusion {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_y-lQDQAQ8OFNEc8qKfdhg/zh-cn_image_0000002801146942.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6CEE03C6CBED4BDFC72E3529725D83A31210BCD7F6D28CD711DD448AA46CC79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/AoBhblczTcmkSoA7ic0bTw/zh-cn_image_0000002834464905.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7057D5E789A9EACC30694D204A3335E28BDCBA8855650F33B401B82E8D39FBB)
 
 **说明** 
 
@@ -266,4 +266,4 @@ struct CombinedGestureDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/fnXYlpfyQtqGNjVMOYuHCg/zh-cn_image_0000002829706797.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=E002A667B0EB868D68F48D620F5E2941DE8E835E6D97BF6BB84A3BF48C36FFCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/wCungwGPRkOqlbGR4JZodA/zh-cn_image_0000002806145156.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B064DD10B0B454FC491F5A19BDA2F8AA80026DCCE7E864CFF6392DBA05F5FFEB)

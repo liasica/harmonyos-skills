@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xengine-kit-r
 title: 光线追踪反射
 breadcrumb: 指南 > 图形 > XEngine Kit（GPU加速引擎服务） > 光线追踪反射
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:32+08:00
+scraped_at: 2026-12-15T22:58:01+08:00
 doc_updated_at: 2026-09-30
-content_hash: sha256:d24c9686c8188ac91f3a108d2e56a28c12f3149091dc9e46461cb25960d20716
+content_hash: sha256:97b10f44224576e20c4f4ee9c9aa2a5e22994a85e79c6e1a188d54f1db6af5b8
 ---
 
 从6.0.0(20) 版本开始，新增光线追踪反射特性。
@@ -32,7 +32,7 @@ XEngine Kit提供光线追踪反射（Ray-Traced Reflections）渲染能力。�
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/7P5pLKyOR4ClEazJ9Gvlgg/zh-cn_image_0000002801307908.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=0609FD0D37895660D867363DE2CBAD2D1B34C2566A38EAC853D9C887CD031367)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/XT3Xi6z0Sx27UIaMgZK4Fw/zh-cn_image_0000002834465919.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145800Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF075B0CB9A9FC909999679E29204B6564C6E396BD42E90E884E0D5492392003)
 
 1. 当用户进入游戏场景时，调用[HMS\_XEG\_EnumerateDeviceExtensionProperties](../harmonyos-references/xengine-kit-xengine.md#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性列表。
 2. 检查返回列表中是否包含[XEG\_RT\_REFLECTION\_EXTENSION\_NAME](../harmonyos-references/xengine-kit-xengine.md#xeg_rt_reflection_extension_name)。若不包含，则当前设备不支持此特性，流程终止。

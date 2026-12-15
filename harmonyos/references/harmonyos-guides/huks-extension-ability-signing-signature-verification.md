@@ -3,31 +3,31 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-extensio
 title: 签名/验签
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 密钥管理扩展 > 密钥管理扩展使用 > 签名/验签
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:41+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:46e842337aa9a2d221afde14d2aaf120fd1262ac40c004d8f5521ede755c0246
+scraped_at: 2026-12-15T22:57:28+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:a3b24ec13f423b373f3466e62347325b37c58eb6a1abaf2d751bc975906a9dde
 ---
 
-在密钥管理扩展场景下，完成密钥管理扩展PIN认证后，应用可通过resourceId操作对应密钥执行签名/验签操作。该能力通过HUKS提供的三段式接口实现，应用指定相应的算法参数即可（包括算法类型，目的，填充，摘要等）。
+从API版本22开始，在密钥管理扩展场景下，完成密钥管理扩展PIN码认证后，应用可通过resourceId操作对应密钥执行签名/验签操作。该能力通过HUKS提供的三段式接口实现，应用指定相应的算法参数即可（包括算法类型，目的，填充，摘要等）。
 
 ## 三段式接口说明
 
-签名/验签操作通过HUKS的三段式接口实现，通过指定[HUKS\_TAG\_KEY\_CLASS](../harmonyos-references/js-apis-huks.md#hukstag)为[HUKS\_KEY\_CLASS\_EXTENSION](../harmonyos-references/js-apis-huks.md#hukskeyclasstype22)，表示指定密钥由密钥管理扩展服务中的密钥。
+签名/验签操作通过HUKS的三段式接口实现，通过指定[HUKS\_TAG\_KEY\_CLASS](../harmonyos-references/js-apis-huks.md#hukstag)为[HUKS\_KEY\_CLASS\_EXTENSION](../harmonyos-references/js-apis-huks.md#hukskeyclasstype22)，表示指定密钥由密钥管理扩展管理。
 
 具体使用可参考[签名验签示例](huks-extension-ability-signing-signature-verification.md#签名验签示例)。
 
 | 步骤 | 接口 | 说明 |
 | --- | --- | --- |
-| 1 | [initSession](../harmonyos-references/js-apis-huks.md#huksinitsession9) | 初始化密钥会话，返回会话handle。 |
-| 2 | [updateSession](../harmonyos-references/js-apis-huks.md#huksupdatesession9) | （可选）传入分段数据，执行中间密码运算。 |
-| 3 | [finishSession](../harmonyos-references/js-apis-huks.md#huksfinishsession9) | 结束会话，返回最终结果（签名/验签结果）。 |
+| 1 | [initSession()](../harmonyos-references/js-apis-huks.md#huksinitsession9) | 初始化密钥会话，返回会话handle。 |
+| 2 | [updateSession()](../harmonyos-references/js-apis-huks.md#huksupdatesession9) | （可选）传入分段数据，执行中间密码运算。 |
+| 3 | [finishSession()](../harmonyos-references/js-apis-huks.md#huksfinishsession9) | 结束会话，返回最终结果（签名/验签结果）。 |
 
 **说明** 
 
 1. 通过[HUKS\_TAG\_KEY\_CLASS](../harmonyos-references/js-apis-huks.md#hukstag)指定密钥类别为[HUKS\_KEY\_CLASS\_EXTENSION](../harmonyos-references/js-apis-huks.md#hukskeyclasstype22)，表示该密钥由外部密钥管理扩展管理。
 2. 三段式操作过程中，keyAlias参数需指定为resourceId。
 3. finishSession完成后会释放会话句柄。
-4. 签名/验签是否需要PIN认证取决于密钥用途：私钥签名需要PIN认证，公钥验签无需。
+4. 签名/验签是否需要PIN码认证取决于密钥用途：私钥签名需要PIN码认证，公钥验签无需。
 
 ## 规格
 
@@ -55,40 +55,40 @@ content_hash: sha256:46e842337aa9a2d221afde14d2aaf120fd1262ac40c004d8f5521ede755
 **签名：**
 
 1. 通过[获取资源ID](huks-extension-ability-general-operation.md#获取资源id)操作，得到resourceId，并传入该resourceId进行打开资源，可参考[打开关闭资源](huks-extension-ability-general-operation.md#打开关闭资源)。
-2. 参考[PIN码访问控制](huks-extension-ability-pin-authentication-management.md)完成PIN认证。
+2. 参考[PIN码访问控制](huks-extension-ability-pin-authentication-management.md)完成PIN码认证。
 3. 设置属性参数[HuksOptions](../harmonyos-references/js-apis-huks.md#huksoptions)，properties传入算法参数配置。
-4. 调用[initSession](../harmonyos-references/js-apis-huks.md#huksinitsession9)初始化密钥会话，不传入inData，获取sessionHandle。
-5. （可选）调用[updateSession](../harmonyos-references/js-apis-huks.md#huksupdatesession9)更新密钥会话，inData传入明文数据。
-6. 调用[finishSession](../harmonyos-references/js-apis-huks.md#huksfinishsession9)结束会话，inData传入明文数据，从返回值的outData中获取signature。
+4. 调用[initSession()](../harmonyos-references/js-apis-huks.md#huksinitsession9)初始化密钥会话，不传入inData，获取sessionHandle。
+5. （可选）调用[updateSession()](../harmonyos-references/js-apis-huks.md#huksupdatesession9)更新密钥会话，inData传入明文数据。
+6. 调用[finishSession()](../harmonyos-references/js-apis-huks.md#huksfinishsession9)结束会话，inData传入明文数据，从返回值的outData中获取signature。
 7. 操作执行完后，关闭资源，可参考[打开关闭资源](huks-extension-ability-general-operation.md#打开关闭资源)。
 
 **验签：**
 
 1. 通过[获取资源ID](huks-extension-ability-general-operation.md#获取资源id)操作，得到resourceId，并传入该resourceId进行打开资源，可参考[打开关闭资源](huks-extension-ability-general-operation.md#打开关闭资源)。
 2. 设置属性参数[HuksOptions](../harmonyos-references/js-apis-huks.md#huksoptions)，properties传入算法参数配置。
-3. 调用[initSession](../harmonyos-references/js-apis-huks.md#huksinitsession9)初始化密钥会话，不传入inData，获取sessionHandle。
-4. （可选）调用[updateSession](../harmonyos-references/js-apis-huks.md#huksupdatesession9)更新会话，inData传入明文数据。
-5. 调用[finishSession](../harmonyos-references/js-apis-huks.md#huksfinishsession9)结束会话，inData传入签名。
+3. 调用[initSession()](../harmonyos-references/js-apis-huks.md#huksinitsession9)初始化密钥会话，不传入inData，获取sessionHandle。
+4. （可选）调用[updateSession()](../harmonyos-references/js-apis-huks.md#huksupdatesession9)更新会话，inData传入明文数据。
+5. 调用[finishSession()](../harmonyos-references/js-apis-huks.md#huksfinishsession9)结束会话，inData传入签名。
 6. 操作执行完后，关闭资源，可参考[打开关闭资源](huks-extension-ability-general-operation.md#打开关闭资源)。
 
 **C++接口**
 
 **签名：**
 
-1. 通过证书管理系统能力提供的[openAuthorizeDialog](../harmonyos-references/js-apis-certmanagerdialog.md#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](../harmonyos-references/js-apis-certmanagerdialog.md#certreference22)作为resourceId，并作为密钥别名，打开资源后完成PIN码认证，可参考[打开关闭资源](huks-extension-ability-general-operation.md#打开关闭资源)。
+1. 通过证书管理能力提供的[openAuthorizeDialog()](../harmonyos-references/js-apis-certmanagerdialog.md#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](../harmonyos-references/js-apis-certmanagerdialog.md#certreference22)作为resourceId，并作为密钥别名，打开资源后完成PIN码认证，可参考[打开关闭资源](huks-extension-ability-general-operation.md#打开关闭资源)。
 2. 指定待签名的明文数据。
-3. 调用[OH\_Huks\_InitParamSet](../harmonyos-references/capi-native-huks-param-h.md#oh_huks_initparamset)指定算法参数配置，并指定KeyClass参数，tag为[OH\_HUKS\_TAG\_KEY\_CLASS](../harmonyos-references/capi-native-huks-type-h.md#oh_huks_tag)，值为[OH\_HUKS\_KEY\_CLASS\_EXTENSION](../harmonyos-references/capi-native-huks-type-h.md#oh_huks_keyclasstype)。
-4. 调用[OH\_Huks\_InitSession](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_initsession)初始化密钥会话，并获取会话的句柄handle。
-5. 调用[OH\_Huks\_FinishSession](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_finishsession)结束密钥会话，获取签名signature。
+3. 调用[OH\_Huks\_InitParamSet()](../harmonyos-references/capi-native-huks-param-h.md#oh_huks_initparamset)指定算法参数配置，并指定KeyClass参数，tag为[OH\_HUKS\_TAG\_KEY\_CLASS](../harmonyos-references/capi-native-huks-type-h.md#oh_huks_tag)，值为[OH\_HUKS\_KEY\_CLASS\_EXTENSION](../harmonyos-references/capi-native-huks-type-h.md#oh_huks_keyclasstype)。
+4. 调用[OH\_Huks\_InitSession()](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_initsession)初始化密钥会话，并获取会话的句柄handle。
+5. 调用[OH\_Huks\_FinishSession()](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_finishsession)结束密钥会话，获取签名signature。
 
 **验签：**
 
-1. 通过证书管理系统能力提供的[openAuthorizeDialog](../harmonyos-references/js-apis-certmanagerdialog.md#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](../harmonyos-references/js-apis-certmanagerdialog.md#certreference22)作为resourceId，并作为密钥别名，然后打开资源，可参考[打开关闭资源](huks-extension-ability-general-operation.md#打开关闭资源)。
+1. 通过证书管理能力提供的[openAuthorizeDialog()](../harmonyos-references/js-apis-certmanagerdialog.md#certificatemanagerdialogopenauthorizedialog22)获取[keyUri](../harmonyos-references/js-apis-certmanagerdialog.md#certreference22)作为resourceId，并作为密钥别名，然后打开资源，可参考[打开关闭资源](huks-extension-ability-general-operation.md#打开关闭资源)。
 2. 获取待验证的签名。
-3. 调用[OH\_Huks\_InitParamSet](../harmonyos-references/capi-native-huks-param-h.md#oh_huks_initparamset)指定算法参数配置，并指定KeyClass参数，tag为[OH\_HUKS\_TAG\_KEY\_CLASS](../harmonyos-references/capi-native-huks-type-h.md#oh_huks_tag)，值为[OH\_HUKS\_KEY\_CLASS\_EXTENSION](../harmonyos-references/capi-native-huks-type-h.md#oh_huks_keyclasstype)。
-4. 调用[OH\_Huks\_InitSession](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_initsession)初始化密钥会话，并获取会话的句柄handle。
-5. 调用[OH\_Huks\_UpdateSession](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_updatesession)更新密钥会话。
-6. 调用[OH\_Huks\_FinishSession](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_finishsession)结束密钥会话，验证签名。
+3. 调用[OH\_Huks\_InitParamSet()](../harmonyos-references/capi-native-huks-param-h.md#oh_huks_initparamset)指定算法参数配置，并指定KeyClass参数，tag为[OH\_HUKS\_TAG\_KEY\_CLASS](../harmonyos-references/capi-native-huks-type-h.md#oh_huks_tag)，值为[OH\_HUKS\_KEY\_CLASS\_EXTENSION](../harmonyos-references/capi-native-huks-type-h.md#oh_huks_keyclasstype)。
+4. 调用[OH\_Huks\_InitSession()](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_initsession)初始化密钥会话，并获取会话的句柄handle。
+5. 调用[OH\_Huks\_UpdateSession()](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_updatesession)更新密钥会话。
+6. 调用[OH\_Huks\_FinishSession()](../harmonyos-references/capi-native-huks-api-h.md#oh_huks_finishsession)结束密钥会话，验证签名。
 
 ### 开发示例
 

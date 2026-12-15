@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-p
 title: 应用程序包术语
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用程序包术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:08+08:00
-doc_updated_at: 2026-06-16
-content_hash: sha256:0a9a05f3f244b94031a9bd9a0746eb1e1d3abca5ed15cca72c68b09d54caa5f7
+scraped_at: 2026-12-15T22:56:46+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:48b024523450268f1a04374a33b4167561e0ec5fa72bac4936f10322cd4ddd13
 ---
 
 ## A
@@ -58,10 +58,10 @@ Harmony Shared Package，动态共享包，运行时复用。可以包含代码�
 
 ## S
 
-### Static Library；静态共享库
-
-Library类型模块，编译后生成HAR文件，代码和资源跟随使用方编译，编译态复用。
-
 ### Shared Library；动态共享库
 
 Library类型模块，编译后生成HSP文件，代码和资源可以独立编译，在应用运行期间可被多个模块复用。
+
+### Static Library；静态共享库
+
+Library类型模块，编译后生成HAR文件，代码和资源跟随使用方编译，编译态复用。

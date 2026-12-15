@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-opera
 title: AscendC算子工程编译
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子实现 > AscendC算子工程开发 > AscendC算子工程编译安装 > AscendC算子工程编译
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:58+08:00
+scraped_at: 2026-12-15T22:58:27+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:09b59d7901e14be57013f8a8254272da057c5b5b75c897fb7976c032dce90510
+content_hash: sha256:c4bfc98ed917fafbfcb2106db08106b3c6f8039626c9897633080268b5f5ba72
 ---
 
 算子kernel侧和host侧实现开发完成后，需要对算子工程进行编译，将自定义算子部署到ATC工具中，详细的编译操作包括：
@@ -23,7 +23,7 @@ content_hash: sha256:09b59d7901e14be57013f8a8254272da057c5b5b75c897fb7976c032dce
 
 **图1** 算子工程编译示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/SjwwAMVJR7SBTfPQ2Sufpg/zh-cn_image_0000002801308484.png?HW-CC-KV=V1&HW-CC-Date=20261209T043858Z&HW-CC-Expire=31536000000&HW-CC-Sign=153927EEC1638BF30371ACA4696810CEDF65C1542891FC49F23FF82DCD64A4FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/uTa63-UZQQq5jNvEDsW75g/zh-cn_image_0000002834466497.png?HW-CC-KV=V1&HW-CC-Date=20261215T145826Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A6B70F5DD937306B1FD30A0FA45212BBCE319249B9D0590178AF58F7FD1716)
 
 ## 编译步骤
 

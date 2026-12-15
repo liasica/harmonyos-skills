@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-syn
 title: "@SyncMonitor装饰器：状态变量修改同步监听"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理数据对象的状态 > @SyncMonitor装饰器：状态变量修改同步监听
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:00+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:d7c29180da8bd9c174e031a8675bd21bf449cd86d1af2e525aedc863ba4d7181
+scraped_at: 2026-12-15T22:56:59+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:c9cd5f86d2aeaee882c25e159225c1b159600dd3cdd5a1ea981455609850ebde
 ---
 
 为了增强状态管理框架对状态变量变化的监听能力，开发者可以使用[@SyncMonitor](../harmonyos-references/ts-state-management-syncmonitor.md#syncmonitor)装饰器对状态变量进行监听。
@@ -48,7 +48,7 @@ content_hash: sha256:d7c29180da8bd9c174e031a8675bd21bf449cd86d1af2e525aedc863ba4
 | 通配符支持 | 否 | 默认不支持，从API版本26.0.0开始可以通过配置项支持 | 是（从API version 23开始） |
 | 回调调用时机 | 立即（同步） | 状态变更函数结束后（异步），多次变更，只触发一次。 | 立即（同步） |
 
-[addMonitor和clearMonitor](arkts-new-addmonitor-clearmonitor.md)API允许在应用程序执行期间动态添加和清除监听器。当isSynchronous设置为true，addMonitor类似于@SyncMonitor，当设置为false，addMonitor类似于@Monitor功能。
+[addMonitor和clearMonitor](arkts-new-addmonitor-clearmonitor.md)API允许在应用程序执行期间动态添加和清除监听器。当isSynchronous设置为true，addMonitor类似于@SyncMonitor，当设置为false，addMonitor类似于@Monitor的功能。
 
 @Monitor和@SyncMonitor分别是@ComponentV2和@ObservedV2类的成员函数装饰器，属于V2状态管理的一部分。@Watch是[@Component](arkts-create-custom-components.md#component)中使用的变量装饰器，属于V1状态管理的一部分。
 

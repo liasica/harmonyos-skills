@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-en
 title: 使用RSA私钥进行编码解码(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥生成与转换 > 使用RSA私钥进行编码解码(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:50+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:e05a41e109849b8f31979d3a968dd62ab98d8b7f73aafc1e253e7a4adf5d8c6c
+scraped_at: 2026-12-15T22:57:20+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:32ae97aea7410f22ac151175abc1e19147112484af03f4a30b058a45f1b6e813
 ---
+
+从API版本20开始，支持RSA私钥编码解码。
 
 ## 在CMake脚本中链接相关动态库
 

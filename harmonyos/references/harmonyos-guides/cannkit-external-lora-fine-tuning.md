@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-exter
 title: 量化基模外挂LoRA微调
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > Transformer结构量化 > 量化基模外挂LoRA微调
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:40+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:314aaec703004c13f60319d763e59e868bce37f267bd010001f74dddeb2c0ab5
+scraped_at: 2026-12-15T22:58:25+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:e8eeacb3d90851e27fdb001fe582d90908b79d941e3908ac71bd4db4bd207448
 ---
 
 ## 简介
@@ -201,12 +201,11 @@ tokenizer.save_pretrained(OUTPUT_DIR)
     "layer_strategy": {
         "model.layers.0.self_attn.q_proj": {
             "type": "<class 'torch.nn.modules.linear.Linear'>",
-            "quant_strategy": "XXX",  ### 基模量化策略
-            ### 新增外挂LoRA，追加以下内容
+            "quant_strategy": "XXX",
             "lora": {
-                "rank": 32,  ### LoRA秩大小，与adapter配置中的r一致
-                "quant_strategy": "Quant_INT16-8",  ### LoRA分支量化策略
-                "float_b": true  ### lora_B保持浮点
+                "rank": 32,
+                "quant_strategy": "Quant_INT16-8",
+                "float_b": true
             }
         }
     }

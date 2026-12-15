@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-tilin
 title: Host侧Tiling实现
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子实现 > AscendC算子工程开发 > AscendC算子工程实现 > Host侧Tiling实现
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:58+08:00
+scraped_at: 2026-12-15T22:58:27+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a99b1560346725d2342d77df1c4b2141aeaf379de57f0583ae4ec3f12ef63143
+content_hash: sha256:28a944b9a7a04ae622adafe2ab04d1d1a3fadd8e3b36a261760cad555edff727
 ---
 
 在[算子实现](cannkit-operator-implementation-overview.md)章节已经介绍了host侧tiling核心的实现方法，本章节侧重于介绍接入DDK框架时编程模式和API的使用。
@@ -16,7 +16,7 @@ Tiling实现完成后，获取到的Tiling切分算法相关参数，会传递�
 
 **图1** Tiling实现的输入输出
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/k0ITPBquSwShm4acIqKQyw/zh-cn_image_0000002829708397.png?HW-CC-KV=V1&HW-CC-Date=20261209T043858Z&HW-CC-Expire=31536000000&HW-CC-Sign=17F924E9B1E75A2F24AFD9C3B1B6ACE44BF36AE0A77FE2C4C49BDA3AFBEF909C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/kPCg9l6_T4-USfQHCsH2RA/zh-cn_image_0000002834386505.png?HW-CC-KV=V1&HW-CC-Date=20261215T145826Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E471EF125851E16F88DE0197E7EE2F94C19EC5D535634E809BD93D0F2B0C21)
 
 如上图所示，Tiling实现即为根据算子shape等信息来确定切分算法相关参数的过程，这里的算子shape等信息可以理解为是**Tiling实现的输入**，切分算法相关参数可以理解为是**Tiling实现的输出**。输入和输出都通过Tiling函数的参数（TilingContext\* context上下文结构）来承载。也就是说，开发者可以从上下文结构中获取算子的输入、输出以及属性信息，也就是**Tiling实现的输入**，经过Tiling计算后，获取到TilingData数据结构（切分算法相关参数）、BlockDim变量、用于选择不同的kernel实现分支的TilingKey、算子workspace的大小，也就是**Tiling实现的输出**，并将这些输出设置到上下文结构中。
 
@@ -161,7 +161,7 @@ Tiling实现开发的流程图如下。
 
 **图2** Tiling开发流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/P-CzslZaSB-Egf_vAWFUXw/zh-cn_image_0000002829748341.png?HW-CC-KV=V1&HW-CC-Date=20261209T043858Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E0BDA70136D65F557DBE9D8F1E6BF00A424365689416818F39FAFCE0CC33860)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/C3xi5-fzTN-G91lBmmbI9g/zh-cn_image_0000002805986814.png?HW-CC-KV=V1&HW-CC-Date=20261215T145826Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC35734B709A7122FC942B008A1A5160E4A56D0D285EAE8B7975AD8C145771A4)
 
 下面将从一个简单的Add算子为例介绍Tiling的实现流程。本样例中待处理数据的Shape大小可以平均分配到每个核上，并且可以对齐到一个datablock(32B)的大小。
 

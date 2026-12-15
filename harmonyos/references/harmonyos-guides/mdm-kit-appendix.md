@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-appen
 title: 附录
 breadcrumb: 指南 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > 附录
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:22:41+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:8e90a076602bc463dc89d3df58f2f044227c12e434acc43be359d0246644cef1
+scraped_at: 2026-12-15T22:57:36+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f1e4d3fcb15272b1061f97a64358df05a486f0eeaefea65df78786c8e30da682
 ---
 
 ## 可委托策略列表
@@ -79,7 +79,7 @@ content_hash: sha256:8e90a076602bc463dc89d3df58f2f044227c12e434acc43be359d024664
 | [updateApn](../harmonyos-references/js-apis-enterprise-networkmanager.md#networkmanagerupdateapn20) | {"apnInfo":{"apn":"CTENT","apnName":"CTENT","mcc":"460","mnc":"11"},"apnId":"1"} |
 | [setPreferredApn](../harmonyos-references/js-apis-enterprise-networkmanager.md#networkmanagersetpreferredapn20) | {"apnId":"3","apnName":"CTENT"} |
 | [setEthernetConfig](../harmonyos-references/js-apis-enterprise-networkmanager.md#networkmanagersetethernetconfig23) | {"networkInterface":"eth0"} |
-| [setPasswordPolicy](../harmonyos-references/js-apis-enterprise-securitymanager.md#securitymanagersetpasswordpolicy) | {"policy":{"complexityRegex":"^(?=.\*[a-zA-Z])(?=.\*\\d).{8},$","validityPeriod":1808309786000,"additionalDescription":"至少8个字符，且包含数字和字母。"}} |
+| [setPasswordPolicy](../harmonyos-references/js-apis-enterprise-securitymanager.md#securitymanagersetpasswordpolicy) | {"policy":{"complexityRegex":"^(?=.\*[a-zA-Z])(?=.\*\\d).{8,}$","validityPeriod":1808309786000,"additionalDescription":"至少8个字符，且包含数字和字母。"}} |
 | [uninstallEnterpriseReSignatureCertificate](../harmonyos-references/js-apis-enterprise-securitymanager.md#securitymanageruninstallenterpriseresignaturecertificate24) | {"certificateAlias":"test.cer","accountId":100} |
 | [installEnterpriseReSignatureCertificate](../harmonyos-references/js-apis-enterprise-securitymanager.md#securitymanagerinstallenterpriseresignaturecertificate24) | {"certificateAlias":"test.cer","accountId":100} |
 | [setNTPServer](../harmonyos-references/js-apis-enterprise-systemmanager.md#systemmanagersetntpserver) | {"server":"ntpserver.com"} |

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-codegenie
 title: 版本说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 版本说明
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:56+08:00
+scraped_at: 2026-12-15T22:58:55+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:8fe0d516c86d479e39bd3cfe9596a3e80bb20d07775e2edabfe0c208f808c9f8
+content_hash: sha256:fdd0d4ee02f90278837816083d563516f2047f74e7e9c576e080ce3463dc57d6
 ---
 
 ## 26.0.0.621
@@ -112,7 +112,7 @@ content_hash: sha256:8fe0d516c86d479e39bd3cfe9596a3e80bb20d07775e2edabfe0c208f80
 ### 增强特性
 
 * HarmonyOS Ask智能体可读取和修改工程代码，以及在问答区编译验证。
-* 删除对话框中用于上下文定位的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/p5dEmpomQieV5oa8Cg8NTQ/zh-cn_image_0000002793023854.png?HW-CC-KV=V1&HW-CC-Date=20261210T084755Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C8FFCC74E672F0208D932BF19E7F65D3D1B126722B4A55A86107A5348C282BE)图标，可直接对选中的代码段或代码文件分析。
+* 删除对话框中用于上下文定位的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/riKZd6pqTS6yqcGNDHmJAg/zh-cn_image_0000002793023854.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=B847E951B26D571188A1ED5110A3B6006C4D2F4CAEFBC4C8AE50D6395907819E)图标，可直接对选中的代码段或代码文件分析。
 * 智能问答和代码生成能力增强，更加高效理解用户意图。
 
 ## 6.0.1.246

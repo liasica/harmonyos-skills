@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/smart-photopi
 title: 使用PhotoPicker推荐图片
 breadcrumb: 指南 > 媒体 > Media Library Kit（媒体文件管理服务） > 使用PhotoPicker推荐图片
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:26+08:00
+scraped_at: 2026-12-15T22:57:54+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:6cb4eb2120382bad6da79621d2f6619c55dc9196177251c7bfd4b3127dcd3b86
+content_hash: sha256:8b383906a4581e64b0ed97e7d413d6a2873738694449c0e778908ae98c5e6570
 ---
 
 应用在调用PhotoPicker接口时，如果配置了PhotoPicker图片推荐参数，当设备中有满足图片推荐参数的图片，且设备中的图片已经分析完成时，PhotoPicker界面除了展示全量的图片外，还会展示符合条件的推荐图片供用户参考选择，从而缩短用户筛选图片的时间。
@@ -14,14 +14,14 @@ content_hash: sha256:6cb4eb2120382bad6da79621d2f6619c55dc9196177251c7bfd4b3127dc
 
   以指定图片类型为二维码为例，PhotoPicker界面上将出现“二维码”的Tab页，展示图库中的二维码图片。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/VSyBTxn7QvO08C_FoxcmVA/zh-cn_image_0000002801147806.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043825Z&HW-CC-Expire=31536000000&HW-CC-Sign=6270248FC615F4828780364652F736EECE0C08D4AA8C5EA80DF046C009908288)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/pXMb1qeERTaO6ShLgwBFRw/zh-cn_image_0000002806146010.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145754Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED2DEB1F605881D85D037F2F76AE1AB91AF216B87B01F3810413BC535349853)
 * 在图文编辑时选择图片，系统可以根据应用传入的文本信息，提取出时间、地点、事物或活动，并根据提取的信息，推荐对应的图片展示在PhotoPicker中。
 
   举例说明，如设置的推荐参数文本是“国庆节，带着女儿去了上海野生动物园，看到了凶猛的大象，漂亮的火烈鸟，还有她心心念念的大熊猫，小家伙可开心了。”
 
   而且手机中有相应的图片，图片分析完成时，会在“推荐”的Tab页中展示出时间是国庆节，地点是上海野生动物园的大熊猫、火烈鸟、大象的图片。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/tGKwnLEvQMy4dhJggM3U3Q/zh-cn_image_0000002829707663.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043825Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A7F61B4D7DA565153C5985E08E51136070FBEFB868B03C5231315E1B33E4688)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/vDhsidAGRKmTY5jklHfHpg/zh-cn_image_0000002834385771.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145754Z&HW-CC-Expire=31536000000&HW-CC-Sign=88871131ECE5A955670183DA283216FF20E3B7B5BAD43C01A99EF0156D86BADB)
 
 ## 约束与限制
 

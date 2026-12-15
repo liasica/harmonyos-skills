@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-add-bookm
 title: 添加、删除书签
 breadcrumb: 指南 > 应用服务 > PDF Kit（PDF服务） > pdfService能力 > 添加、删除书签
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:49+08:00
+scraped_at: 2026-12-15T22:58:18+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:a7ae3f5976f7b2ee07f264e1a6c926c313e93d4cd0d495b0baeda093502081ef
+content_hash: sha256:f40cf484ead15669a8a99bad5fe07ccd1a8a61c929e5e637918b493bbdb724e2
 ---
 
 PDF Kit支持添加和删除PDF文档书签。
 
 添加书签时，可设置标题、颜色，是否粗体、斜体、跳转信息等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/hGtAD5wGQ8WwIXxoe_JuVg/zh-cn_image_0000002829708209.png?HW-CC-KV=V1&HW-CC-Date=20261209T043849Z&HW-CC-Expire=31536000000&HW-CC-Sign=21E1F49D4C80459734FAAC2FBFE6E565B19E84810A02D337DB76F6FA3DF18A95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ldXt8qywTCqSXGgpbQLHFg/zh-cn_image_0000002834386315.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=843BCC1B9A118D151B07CD31B46472540434EF9A77FA14AEFCBC658DD665985D)
 
 ## 接口说明
 

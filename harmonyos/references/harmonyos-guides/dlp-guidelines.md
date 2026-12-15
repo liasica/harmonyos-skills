@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/dlp-guideline
 title: 数据防泄漏服务开发指导(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Data Protection Kit（数据保护服务） > 数据防泄漏服务 > 数据防泄漏服务开发指导(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-09-24T06:49:56+08:00
-doc_updated_at: 2026-09-23
-content_hash: sha256:01463dbcc7bc3c9172d01ba45c900e8101d406042ac6ed5466efa20b786bf13e
+scraped_at: 2026-12-15T22:57:23+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:a43484566f4380ccd3802f39e321e1ac97db3d4304c3188c1c81119e6584d8a1
 ---
 
 DLP是系统提供的系统级的数据防泄漏解决方案，提供一种称为DLP的文件格式。后缀格式为“原始文件名（包含原始文件后缀）.dlp”，例如“test.docx.dlp”，文件由授权凭证和原始文件密文组成。
@@ -83,13 +83,11 @@ DLP作为HarmonyOS系统级数据防泄漏方案，可以让应用在零适配�
 * 应用需要具备ohos.want.action.viewData或ohos.want.action.editData的skills，可在module.json5文件中增加相应配置：
 
   ```json
-    "skills":[
+    "skills": [
       {
-        "entities":[
-          ...
+        "entities": [
         ],
-        "actions":[
-          ...
+        "actions": [
           "ohos.want.action.viewData"
         ]
       }
@@ -217,7 +215,7 @@ function writeFileContent(dlpFuseUri: string, content: string): void {
 
 ### 应用根据DLP文件的权限对界面进行适配
 
-DLP沙箱分身中可以调用[getDLPPermissionInfo](../harmonyos-references/js-apis-dlppermission.md#dlppermissiongetdlppermissioninfo)方法查询当前系统登陆的域账号用户对本DLP文件的用户权限和操作权限，不同用户权限可以对应不同的对文档的操作权限。
+DLP沙箱分身中可以调用[getDLPPermissionInfo](../harmonyos-references/js-apis-dlppermission.md#dlppermissiongetdlppermissioninfo)方法查询当前系统登录的域账号用户对本DLP文件的用户权限和操作权限，不同用户权限可以对应不同的对文档的操作权限。
 
 ```ts
 import { dlpPermission } from '@kit.DataProtectionKit';

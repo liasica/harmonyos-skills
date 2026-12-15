@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Matrix)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Matrix)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:26+08:00
+scraped_at: 2026-12-15T23:03:01+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:26810e6b9c4668483226eb37545a8e20b9de8f9bcc890ee94a13c30ca766cc71
+content_hash: sha256:f26e1022b8030f71de7262151504d8b0cfd00af3deb9ff508dc9001a47085da2
 ---
 
 矩阵对象，用于图形的坐标变换，支持平移、旋转、缩放和倾斜等变换操作。通过矩阵变换可实现不同坐标系之间的映射。
 
 表示为3×3的矩阵，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/XMH0zLlFRimqiQEUMZanPQ/zh-cn_image_0000002801310282.png?HW-CC-KV=V1&HW-CC-Date=20261209T044324Z&HW-CC-Expire=31536000000&HW-CC-Sign=0833948490021CC279F4380FE0EE8F0F93A059631EDA7F3D3BDB6B5836255824)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/L-ZoRWvPQHywyWlKOmKsYA/zh-cn_image_0000002834468243.png?HW-CC-KV=V1&HW-CC-Date=20261215T150259Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACC020656B8E8EDA53F8CB7A71025A32DA15EA7F10D5949E20C82508749A5BC4)
 
 矩阵中的元素从左到右，从上到下分别表示水平缩放因子、水平倾斜系数、水平位移系数、垂直倾斜系数、垂直缩放因子、垂直位移系数、x轴透视系数、y轴透视系数、透视缩放因子。
 
 设(x1, y1)为源坐标点，(x2, y2)为源坐标点通过矩阵变换后的坐标点，则两个坐标点的关系如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/j_dNqF5GT6in8STTphadyw/zh-cn_image_0000002801150334.png?HW-CC-KV=V1&HW-CC-Date=20261209T044324Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAF600362F73DDF29CB8261D9C697CF368935C45A0C483230E7839B3006A4598)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cYF94SlKQdGFoVD-WfEWog/zh-cn_image_0000002806148486.png?HW-CC-KV=V1&HW-CC-Date=20261215T150259Z&HW-CC-Expire=31536000000&HW-CC-Sign=D440899B4AA2000F380883996AE983EA576C6758BFDD302A3C0C0AB8ABEC296D)
 
 **说明** 
 
@@ -977,7 +977,7 @@ mapRect(dst: common2D.Rect, src: common2D.Rect): boolean
 
 将目标矩形设置为源矩形通过矩阵变换后的图形的外接矩形。如下图所示，蓝色矩形为源矩形，假设黄色矩形为源矩形通过矩阵变换形成的图形，此时黄色矩形的边不与坐标轴平行，无法使用矩形对象表示，因此，将目标矩形设置为黄色矩形的外接矩形，即黑色矩形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/F4TofwicQjSpw9oR8IiMZQ/zh-cn_image_0000002829710193.png?HW-CC-KV=V1&HW-CC-Date=20261209T044324Z&HW-CC-Expire=31536000000&HW-CC-Sign=39F88F31637CD87AC03C7F82FA6C38E90ADF042C5711C54CF6800C61489FD76E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Mrx3NwxXQXaDes23R3sIPA/zh-cn_image_0000002834388247.png?HW-CC-KV=V1&HW-CC-Date=20261215T150259Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C8529BD6716367587155D99F422C56A1CB2381127D5505AB2C79C545922EA48)
 
 **系统能力：** SystemCapability.Graphics.Drawing
 

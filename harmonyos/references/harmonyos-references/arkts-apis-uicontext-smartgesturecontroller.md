@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (SmartGestureController)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (SmartGestureController)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:15+08:00
+scraped_at: 2026-12-15T22:59:44+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3982f224cdf1b5bac8752dfd3a2f6494554014dcefca055097b3577767253d3b
+content_hash: sha256:421fe265208ae09a88788c66348f43065f3d3af2fef689eb6a881849bacbe4f2
 ---
 
 提供智慧手势使能、监听、选中态控制，以及动态决策智慧手势行为的能力，适用于应用接入智慧手势、监听系统默认手势处理意图并自定义手势响应行为的场景，可帮助应用灵活控制智慧手势交互流程。
@@ -82,7 +82,7 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/SyK6G0YSTBy1cAktnz8I_A/zh-cn_image_0000002829748521.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2330689AD2191071FA252F250BA04D8314BDEC4F3448EC089F0F24E166F4FBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ipZc1BDqSjiVYiTxE0AoAQ/zh-cn_image_0000002805986998.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB60C5932574DF861D50D795A08CBBA0B5A0BF981F1067DC0E9984D1528D550A)
 
 ## registerMonitor
 
@@ -165,7 +165,7 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/oIZixlzfTlueZfMz_cUUuQ/zh-cn_image_0000002829748521.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D86E89D38E7A8F08C0C461A3F2D51BB0B60D62C7DF2084770B7139AAD763F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/j_hj02s-RDK420_glli-CA/zh-cn_image_0000002805986998.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=D78BBBD69A1E53AD3EA14338162019460557BC2EF3FE7D1C76562525E655B89A)
 
 ## unregisterMonitor
 
@@ -239,7 +239,7 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/lSiD2v0JQ6yXUMqS3boYQw/zh-cn_image_0000002829748521.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F298CCE3C009E7EBAD6AA308074EBEFD1B4E01DD1D0E0008AEF9214706E788)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/34c46yQYRZ2B4mKQOS4ZpA/zh-cn_image_0000002805986998.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=C819106DCF29021C0860044B3A655FDC567F6436168AFEA11C549926BB885DCE)
 
 ## clearMonitors
 
@@ -307,7 +307,7 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/fipA93wfS_iRN-DQa-3jSQ/zh-cn_image_0000002829748521.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=523C4EDE12F073EC7285CF4C02971F6C8AED3EC7FF73FA93800C705260E52242)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/rvyraWYkQ1icGP5QUtHW4A/zh-cn_image_0000002805986998.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B74FCA62DD72FC94069987DCEDA36D64A24B93B602A25FF39A5752BD547F6C)
 
 ## requestSelected
 
@@ -384,7 +384,7 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/IBzopDKYSo-4MnOC1weg5w/zh-cn_image_0000002801308666.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E90CC890381513B5BA212F5D1839317CA65C2E6DCCBC57E8B4E46DC1B1C2280)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Lq2AZKF8RT-MKYzN5EeZaA/zh-cn_image_0000002834466681.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2968CDD352BA904230B8A2E4AECB3637F4F8E3751C5D7443072724054E81EDF)
 
 ## clearSelected
 
@@ -450,7 +450,7 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/TpXL7L3kSIqmpDh073KjhA/zh-cn_image_0000002801308666.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF19538356DCDCFE8C873E00E09808D69F939CB9EC7B29AB37793B5FF39E2F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/l09mCnJ2T0KVipwYb0fzew/zh-cn_image_0000002834466681.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCE9DE97BE78E351CA6412D4DDE5E44B1DE792D9E5356623B6D030E865EBBC8A)
 
 ## 示例
 
@@ -613,4 +613,4 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/uwYuoXIfTomkeSq9WbhdYA/zh-cn_image_0000002801148724.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DD6CE032A64DDB0D557DEAF10F62635C7DBBBEF09BB1CCE6C1B56A268754B83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/HQeoBRnhR5yyZtkVa8Ay-w/zh-cn_image_0000002806146926.png?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC8001FAC5D7E065E646AB173CB985D2A21398DE3B5AA17E92A0E9B7286447B)

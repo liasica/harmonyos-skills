@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/core-vision-f
 title: 人脸比对
 breadcrumb: 指南 > AI > Core Vision Kit（基础视觉服务） > 人脸比对
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:00+08:00
+scraped_at: 2026-12-15T22:58:28+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:4a634fa51d4c781d50c867417881e28b768dc23ff79a53ad5eb6dcd300a62333
+content_hash: sha256:f38aaea9434985628cb804a6e25a988f8d0b987779264def75a5f46fd07a0470
 ---
 
 ## 适用场景
@@ -14,7 +14,7 @@ content_hash: sha256:4a634fa51d4c781d50c867417881e28b768dc23ff79a53ad5eb6dcd300a
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/P7H1xs3RSzGqOHGBJ318DA/zh-cn_image_0000002829708419.png?HW-CC-KV=V1&HW-CC-Date=20261209T043859Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ADC04BEBF4A7048761CB13BA0716F846460837824E888314EA6BD97F78957B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/af5q6QfLSquClbYKFiFDNg/zh-cn_image_0000002834386527.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BBECECDC3F4F5D4764EE30A6E9083F2FB0A1F8ED74D8DB6F479A91290294B81)
 
 ## 开发步骤
 

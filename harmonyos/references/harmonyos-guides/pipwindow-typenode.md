@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pipwindow-typ
 title: 使用typeNode实现画中画功能开发 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口类型 > 画中画开发指导 > 使用typeNode实现画中画功能开发 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:40+08:00
+scraped_at: 2026-12-15T22:57:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d37982968a3001714677ce9a752c0b8dd873eb6d92a9fafd800dc00ed9e8f2aa
+content_hash: sha256:acc510d8d4032568de596aa1983b08c23f405c2cd2c1769ab558ddf504aec3b9
 ---
 
 **说明** 
@@ -686,8 +686,8 @@ export class PipManager {
 
 应用使用typeNode自由节点（不添加到布局）实现画中画功能示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/duyPqRVVSPCZbb1hE_y1Jw/zh-cn_image_0000002801307148.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D291DAF405BECC17FB9BC0A1D4DCFCEC25F677E849B829CD1945AB08ED843786)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a3uNTSjWS0q3zz956nPXcg/zh-cn_image_0000002805985480.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4D30FB9E9B9F6FE02EC6BC8C16B8644F0A752C37D315B0B47201174BD71C60)
 
 应用将typeNode 添加到布局中（使用Router导航、Navigation导航、单界面Ability）实现画中画功能示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ufUeuI8vTU2E0sB9z1KOQA/zh-cn_image_0000002829707059.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=270999F7D745510C01C6BC46C1B35E404B0EA552A2AAD61A0CFB76C103D70DAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/m9YQJRSNRRChIlgmkw-Gdw/zh-cn_image_0000002806145414.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C3B55421BD9C65EC392E13F9A222F66A41AC2E4585F2EB5EB1A12671C5AAF10)

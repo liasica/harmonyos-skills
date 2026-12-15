@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-window-
 title: 顶部窗口控制条避让适配智慧多窗
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > 窗口管理 > 窗口模式 > 智慧多窗应用开发指导 > 顶部窗口控制条避让适配智慧多窗
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:40+08:00
+scraped_at: 2026-12-15T22:57:10+08:00
 doc_updated_at: 2026-09-01
-content_hash: sha256:f5ffb442309c771ff7f2ea226e1c2b19b744e1d4147eb6e4e5ceac0662e4c02b
+content_hash: sha256:70d82e57cffe52df958d94566c96a69fca49d56a999c7cc88ce54944cab78489
 ---
 
-顶部窗口控制条是应用窗口处于智慧多窗模式下，应用顶部的操作横条 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/FYTdYlHmR1ObgVow39ZHAw/zh-cn_image_0000002801147216.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E95E98DAFCFD1E03C9E4622652CC16FF60423DEFB9DC84E35070EABB9EE6B20) 。
+顶部窗口控制条是应用窗口处于智慧多窗模式下，应用顶部的操作横条 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/pFHixrN5TUyydgo8Lt3ZVQ/zh-cn_image_0000002834465179.png?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C6BD480C4639A970428EE1039BACC274AD0CC7B6BF6384D2C0CA8C0A12D5E29) 。
 
 顶部窗口控制条示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/mp1uskVZRp-qCFXlYAVhng/zh-cn_image_0000002829707075.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=217A09187C32ECCD10CC9EAEC6F6606946E3AA80D9735F0AFAA7A470589BEADB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/HzAs1XpeQr-IvdRlmdp2Pw/zh-cn_image_0000002806145430.png?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9785AAD8F5FDA24BC6CE5124AFAAEB0216ADFE1EE75E3D0D3CAD365F92EF9C)
 
 顶部横条的避让可通过以下两种方式适配：
 
@@ -20,7 +20,7 @@ content_hash: sha256:f5ffb442309c771ff7f2ea226e1c2b19b744e1d4147eb6e4e5ceac0662e
 
   沉浸式布局是指应用布局不避让状态栏、导航栏以及智慧多窗顶部横条，这可能发生组件与顶部横条的重叠，导致文字遮挡、点击事件冲突等情况。非沉浸式布局是指布局避让状态栏、导航栏以及智慧多窗顶部横条，组件不会与其重叠。因此可设置isLayoutFullScreen值为false使窗口的布局为非沉浸式布局。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/6A8DVvTJTeqMmBInNaZa4w/zh-cn_image_0000002829747015.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DBA2423A68BAFBDCB9BD0E6766F564343C1349CCBEFF2D98A5F4A8A8A037D0B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/i8fq4CSKSO2kK-6dgzengw/zh-cn_image_0000002834385187.png?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C034FF7981E6CD0530878952CCAFFEBA0845F92AE91E7BAEEBB3A159F6E9B7E)
 
   示例：
 
@@ -135,7 +135,7 @@ content_hash: sha256:f5ffb442309c771ff7f2ea226e1c2b19b744e1d4147eb6e4e5ceac0662e
 
   图1 设置窗口是否为沉浸式布局
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/lkpxhsLTTX-x-6fKlMuD_w/zh-cn_image_0000002801307164.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCD05AE63586117F823CD6A4AC28DCA901E17E8056620DC5AF694A12CB4EC4FF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/O0nYV6C6RfS_aog0D3iwtQ/zh-cn_image_0000002805985496.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0FBF5929C0741061D5C5100EE3860786ADAEA503C354CDB8DBFAAEFCDE29AE)
 * 应用主动避让：应用不使用窗口避让能力（即设置窗口为沉浸式布局）。首次通过[getWindowAvoidArea](../harmonyos-references/arkts-apis-window-window.md#getwindowavoidarea9)接口可获取屏幕顶部需要规避的矩阵区域topRect，获取到该值后应用可对应做布局避让，并且注册[on('avoidAreaChange')](../harmonyos-references/arkts-apis-window-window.md#onavoidareachange9)监听系统避让区域变化以进行布局的动态调整。
 
   ```ts
@@ -193,4 +193,4 @@ content_hash: sha256:f5ffb442309c771ff7f2ea226e1c2b19b744e1d4147eb6e4e5ceac0662e
 
   图2 应用主动做布局避让
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/RpjS84oqQqO95tkah-SxBw/zh-cn_image_0000002801147218.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8F2E1ABF4D87877A5EC5D51A979BC91BD9CE7FCE102FF91F1D04EBAB3040F2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Shp6nGrWSNeNz9HUtFhW-A/zh-cn_image_0000002834465181.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145710Z&HW-CC-Expire=31536000000&HW-CC-Sign=922BBB4CD438907055F92CD67B848B8E404543AE6B8DAAEFE36FCE24FA2AD03C)

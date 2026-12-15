@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-attribu
 title: 标准转化事件
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用归因服务 > 开发准备 > 管理转化事件 > 标准转化事件
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:35+08:00
+scraped_at: 2026-12-15T22:58:04+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:3a04c140ac740d0e052d39873dade248b56a442ff1ecae25e7e662661e67fa8b
+content_hash: sha256:3f788f4e9b6a858b63ddaedd433c7436dd5353b9c4f766e35bb5a212b3443eb9
 ---
 
 接入应用归因服务前，请先明确转化事件。应用归因支持标准转化事件和自定义转化事件，建议开发者优先选用标准转化事件登记上报。若无法满足业务需求，开发者可自行创建[自定义转化事件](store-attribution-trigger-custom.md)用于后续的归因服务。
@@ -14,11 +14,11 @@ content_hash: sha256:3a04c140ac740d0e052d39873dade248b56a442ff1ecae25e7e662661e6
 
 点击左侧“转化事件管理”菜单，点击页面中“标准转化事件”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/lP3pvgbzTUOv9lgJ41lCtQ/zh-cn_image_0000002829707869.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCAEC37E368B09300D38F38B798B30B312E22CA1062F9426C5326F6A54771744)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/dexhyb_nQ0WuK-zW4_M6HA/zh-cn_image_0000002834385975.png?HW-CC-KV=V1&HW-CC-Date=20261215T145804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D146E78789B17ED4330773422342A600A90D4E49266610932D0C1AEE826315B8)
 
 查看[标准转化事件信息](appgallery-attribution-appendix-triger.md#标准转化事件信息)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/lt2wqSH4Qg2E_fBaQ0d7pQ/zh-cn_image_0000002829747811.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDB4DF1190B8D6E9DDEE9C7748A2A566B57BD7D32373F93664117D0303ADC8FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/vKRWAocpRzS_v5KEjmXWbA/zh-cn_image_0000002805986288.png?HW-CC-KV=V1&HW-CC-Date=20261215T145804Z&HW-CC-Expire=31536000000&HW-CC-Sign=85B955A9D2E6AE2F59FA07E5A8BA20382B40DBEACDBC8BCC52BFE99F90F7A1FF)
 
 **说明** 
 

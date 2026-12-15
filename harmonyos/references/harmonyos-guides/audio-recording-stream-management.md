@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-recordi
 title: 查询和监听其他应用录制状态
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频录制 > 查询和监听其他应用录制状态
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:17+08:00
+scraped_at: 2026-12-15T22:57:46+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:cc45695b3a9caae399bc6a88b0b7249c69e32a4c21e465c5fcd56e03fdb708ae
+content_hash: sha256:8187f798e31182070b1446894a839d748896f53316570ca19a4b14621ae519cb
 ---
 
 对于录制音频类的应用，开发者需要关注该应用的音频流的状态以做出相应的操作，比如监听到状态为结束时，及时提示用户录制已结束。
@@ -54,7 +54,7 @@ content_hash: sha256:cc45695b3a9caae399bc6a88b0b7249c69e32a4c21e465c5fcd56e03fdb
 
 如下为音频流管理调用关系图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/J-LJuwXeSES5jw7zw_QEFQ/zh-cn_image_0000002829707533.png?HW-CC-KV=V1&HW-CC-Date=20261209T043817Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B1C7FE3BD74AFA0847724FCA17FD677F4AB312CD9B5499563BCC24C0F2E82E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/F5mzM38qS-G_k_ZVOhV6sQ/zh-cn_image_0000002834385643.png?HW-CC-KV=V1&HW-CC-Date=20261215T145746Z&HW-CC-Expire=31536000000&HW-CC-Sign=802E0E786727568FCF4D649CA8C582CE70DB3F0A0D75D3A1F965F541F9125390)
 
 在进行应用开发的过程中，开发者需要先调用[getStreamManager](../harmonyos-references/arkts-apis-audio-audiomanager.md#getstreammanager9)创建AudioStreamManager实例，进而通过该实例管理音频流。
 

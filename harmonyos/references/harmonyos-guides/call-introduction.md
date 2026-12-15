@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/call-introduc
 title: Call Service Kit简介
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > Call Service Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:37+08:00
+scraped_at: 2026-12-15T22:58:05+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:c4aec96f41547be2fc86fb6fcb112d33fe1ef0bf54d777ee920e9aef0903c2bf
+content_hash: sha256:b2b81c5b03d3a3449c5df572b922c80740bb55984d3fccb1dfdbcac910d75ca5
 ---
 
 Call Service Kit（通话服务）是HarmonyOS为开发者提供的应用内通话管理服务。
@@ -39,7 +39,7 @@ Call Service Kit（通话服务）是HarmonyOS为开发者提供的应用内通�
 
    业务流程如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/du0wjgqIQiuzeukuWh8kIw/zh-cn_image_0000002829707913.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B58A4AA14D7B97E4FFDBAB50634ADF0DF4F57A6CD2C514B8EE581F54EA974E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/_KxxDxU0R7GkY4wwtfVSxQ/zh-cn_image_0000002834386019.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBBE2652030936FFE0740C87B2005B89FAB73256797611EEB9635D063BEF911C)
 2. 来去电时，通过对端手机号隐私查询对应的企业服务信息，依赖[Data Protection Kit](dlp-overview.md)提供的隐私查询能力，保证查询号码以及返回数据的隐私和安全。
 
 ## 约束和限制

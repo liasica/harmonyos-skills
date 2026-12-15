@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-travel
 title: 开发准备
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 出行凭证 > 开发准备
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:55+08:00
+scraped_at: 2026-12-15T22:58:24+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:a6f8bf91376358593db4c518c87a18387c94b20b099e4e6fc857198c2fcfc724
+content_hash: sha256:9562beb61086db9067ec4920ab5f0f80e03ca1a4ae5dd8da48312331a49057bb
 ---
 
 ## 创建Wallet Kit服务
@@ -14,21 +14,21 @@ content_hash: sha256:a6f8bf91376358593db4c518c87a18387c94b20b099e4e6fc857198c2fc
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，点击“开发与服务”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/LVkONBnvRmWKJbTQ3tj6Xw/zh-cn_image_0000002801308398.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAA252AC868756EFE1DD0C7468617A2994DE0A0F1CC58F599C9774B2B3428C02)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/6o0LImEYT6CZ7_BIagXn5A/zh-cn_image_0000002834466411.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2549A24BC1BFAB96C3EB26B6E55FF7D32CCFAEA7FA28F5CC2228EC05C70A220)
 2. 选择对应项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1JtKHyC0StWk_bljPFAFUg/zh-cn_image_0000002801148458.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E9EFD23A8D8988034F184B3A8470FF76AFFFB6759AEE44B737D7FD4BEDA6763)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/H20Prb4WTvmYsnSzdt0cnw/zh-cn_image_0000002806146658.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9C713FD0D938D26BEF02B5351B3AE9BF219544C0B567AEE17F9AFE25D143100)
 3. 选择“钱包服务”，点击“申请服务”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/1LhzemMbTyCDGxqAJbQatQ/zh-cn_image_0000002801148460.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B6AF76B951918F301DCCDC5482CAAF8534BC24B964135CA991C50B55D73BC8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/94ZrcIKtQX-a6gORcCz-Kw/zh-cn_image_0000002806146660.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=877FC76DFBFCB6600D5129D6262E44FBCBABEBBE3C1824104FCDC47E5BBB79B4)
 4. 点击“点击申请”，并选择新版本。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/e5xhvPyASViPGSBKzBMXDA/zh-cn_image_0000002829708315.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2CA7AD14D5F788A275902B8DF0268BBF6694CF55F604F7A4DE5D0744DB1B132)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/-_YnTHEQTPaoEPUN9e-7gQ/zh-cn_image_0000002834386421.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8BCEBF292206F6E245AE996A202307A341454D8C891078B5F1CEACDA2AA167)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/5xZ21qQlRBa-LNbvxlS4Fg/zh-cn_image_0000002801148470.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC49CFB37E163626563CEC6C1109046141D3E153C0658DD50D281EF5C2ACCEDF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/Cu34knTPQTuipXKCqixtqA/zh-cn_image_0000002806146670.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=50747AF47416B83B45C1254D01A2CEC13D61E8D8B98B79FD4E66905C9285A81F)
 5. 配置Wallet Kit服务参数：服务类型选择票，服务子类型选择出行凭证，服务项目按需选择，并指定服务号、开发者服务公钥及开发者云侧服务地址前缀后，点击“下一步”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/6DwAlGX4RN-Y6W6TRmHAoQ/zh-cn_image_0000002829708325.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BB646D28EABA3A0F4FBED7DEC1E656CCCE5B7463A5EF0E98E925160DD156C2B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/eSIC-OCITdibaTixVYGwmg/zh-cn_image_0000002834386431.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF6769EE9CF2E3A370FC371B28EBC6DE65C5F59B2CDCA5EC87DABA48EC086FA)
 
    | **参数** | **说明** |
    | --- | --- |
@@ -42,31 +42,31 @@ content_hash: sha256:a6f8bf91376358593db4c518c87a18387c94b20b099e4e6fc857198c2fc
    | 服务器地址前缀 | 开发者服务器地址，用于Wallet Kit服务器在开卡或删卡成功后回调开发者。如果不需要回调结果，可以不填该字段。 |
 6. 配置NFC&二维码参数：可展码通行，但不涉及NFC，默认在用户华为账号登录的所有设备可见，不支持动态二维码，推荐配置如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/khfydR79T4e_basQOWwDSg/zh-cn_image_0000002829708347.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FA5F8B2A9AE83CCD8D16ADDC8FC51DBF68863D03BC153C34D23C49FE1AFACF5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/O98La-PrRUyhl31a0TvipA/zh-cn_image_0000002834386453.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F7EAA54DD8A8F4A4A35A0AB23B0D32D6725DE01DB9C8E57EF58BE0F3C78393)
 7. 配置添加预览信息：按要求上传卡面底图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/sn3vTSBHRl6uzSzCsVfnQg/zh-cn_image_0000002829748291.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D208D4F3BB84DA763ED004A2FF7D29D55FA742EF7EE62E5D5C697360E8416DB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/i8P2fjxVRhGMp-KO8YhVeg/zh-cn_image_0000002805986764.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9B0A6724D1C4775E68FB5B87F71750163B5D404AC24AF964F32F73F2D8E809)
 8. 配置卡详情页信息：按需配置卡面个性化信息，功能区，运营区以及官方App/元服务跳转。
 
    基本信息配置：可指定背景色、字体颜色、LOGO等，并输入样例信息查看实际出行凭证的效果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/RbMiZlX8QMKW_gsqMv_5JQ/zh-cn_image_0000002801308434.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06B3AB17006A226ACEF1B9CF5F0A91EC078056E5323FF37B97962339CCD12A4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/TWErosCoS_isl1X-h-zlqw/zh-cn_image_0000002834466447.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D971486AA29231D09279844323FEEB90F0D24AEC3F831F47BEB4C9AB05011FF)
 
    主要信息配置：支持自定义标签及内容，最多支持4个栏位。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/IcP3JKt3R02K4Y58vS3MmQ/zh-cn_image_0000002801148494.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B74C3623C5B32B0D1FA48AB888D0C49CD12B444F669BC9FFE7B394DC7FD8B84)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/i0Ci-zCFQBytJ9vIU1NEIQ/zh-cn_image_0000002806146694.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=4820BC97316E3EC1A7D6F9EDC81A6F32F26D6D706F90BEA34BD08661B731CC5B)
 
    次要信息配置：支持自定义标签及内容，最多支持4个栏位。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/vY3SAhgGQMiMdA9D08bbRQ/zh-cn_image_0000002829708349.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=356E789BA08AFA34DC12B28FB4CBDDEA3A325E326F143353F79C4A819FF47C61)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/3CJUYlM9Q5aKJAN7a1Qpww/zh-cn_image_0000002834386455.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=5422E718ACBF006718CD855B90D21F87229FBF62202C92E294F181C08B9A8A1D)
 
    补充信息区配置：该区域不展示标签，仅展示内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/P8kY9bNYTB-5wGEqW3O8Xg/zh-cn_image_0000002829748293.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFEB11FEFCB262C9513326D6C60DBE6727DCB4218DAF2CF0A96D98F2E1ECFB05)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/D8ca8QZhR6O-jZwkY20OXA/zh-cn_image_0000002805986766.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAD9B07B52EBC35E4BD3A36D001CCE3FE22A4D22B48522CE5E27FE19AA57406)
 
    功能区配置：支持卡片信息和删除功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/BvOPVaeuQ-ihdQrhI7hY-A/zh-cn_image_0000002801308436.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=BED01B88A065090686A29B1804C655F2D9BDA5A8AD8CE220E766928ADBEFF93E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ZhrumieAR82FcSnyTj90PQ/zh-cn_image_0000002834466449.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=A42CB4CC41F5294AB72FBCB78A365A831B80B7995DF970FA38540B8DFEF6AF96)
 
    | **参数** | **说明** |
    | --- | --- |
@@ -75,7 +75,7 @@ content_hash: sha256:a6f8bf91376358593db4c518c87a18387c94b20b099e4e6fc857198c2fc
 
    运营区配置：可以按需配置服务菜单（最多支持5个），按需配置是否提供使用记录查看链接以及华为服务号入口，右边可以查看配置的预览效果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/q8B--AsJRcalwROulGwBdg/zh-cn_image_0000002801148496.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA113491771F0EC72FF2458EBA8E76166B6404BC17D86DCAC53DFDFA222929A9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ZKL13rH3T9-Y8qjsA6pZ0w/zh-cn_image_0000002806146696.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=B41427F70A98CA6E849C67F10315A2EB39D6E8F7111D2193F37E2FC27712696D)
 
    | **参数** | **说明** |
    | --- | --- |
@@ -85,7 +85,7 @@ content_hash: sha256:a6f8bf91376358593db4c518c87a18387c94b20b099e4e6fc857198c2fc
 
    官方App/元服务跳转配置：按需配置官方App/元服务跳转，如果选择是，需要按需配置跳转链接，右边可以查看配置的预览效果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/4uF_BcqkTfyuMdNkWjTnBw/zh-cn_image_0000002829708351.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=A701479C0A4BBEF682BA004ED119955A448623BEFE2F18AF2DA1C8010E95512D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/TgrjGJIPTv2R-QLk-33McQ/zh-cn_image_0000002834386459.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=85FBB3897FAC5A6AED3E17CC98C4D5A40E46763192EE0020395D4469042DDBD5)
 9. 提交前进行信息核对及预览，确认无误后，点击“提交”完成出行凭证Wallet Kit服务接入配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nhMkBNxaTfyQuRClYwZTLw/zh-cn_image_0000002801148474.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=96DA43394136E670468A300324D541FDBA2E59A92DD5FB54A6CEDDB01A0D1842)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/lHD-Rxo0RFuJLVu-6HX7WA/zh-cn_image_0000002806146674.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=84BA40502D1BAEBC7A6D0EA5534B3F0A445389B8EF8AAB260D1942C6ED5BBD63)

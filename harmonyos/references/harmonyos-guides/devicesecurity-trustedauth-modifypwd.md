@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 修改数字盾密码
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 数字盾服务 > 数字盾密码管理 > 修改数字盾密码
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:54+08:00
+scraped_at: 2026-12-15T22:57:24+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:9e63b872b0c6fc9e53d61e87f94447cee557fa8fb43bb1f2370c064d4dc4ccf7
+content_hash: sha256:6ca6e4c32b8924eca714e4c3182f8a4e5c788627ff96f9d7e645b79be4354348
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:9e63b872b0c6fc9e53d61e87f94447cee557fa8fb43bb1f2370c064d4dc
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QKwQTXq_SSO3kcbQaQy90A/zh-cn_image_0000002801147482.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F04859AA75E950DB019FF7D8DBA0C7B755EB0BCE55B0687ADE620321809AF917)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/k4kEXshQQQ2FnVcMQCtDqA/zh-cn_image_0000002806145696.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=3711298CD5F2D8A20E44EAAE0DF4EACB8BD2DC675AC79136DA16C32EBCEA4A74)
 
 ## 接口说明
 
@@ -34,11 +34,11 @@ content_hash: sha256:9e63b872b0c6fc9e53d61e87f94447cee557fa8fb43bb1f2370c064d4dc
 
 **图1** 旧密码认证
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/BGVoG8mLQC65DvxY_arajg/zh-cn_image_0000002829707341.png?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F53CCDDF924E723F77F18ACB0463C4C4EC18F6B46A3CFF11D8D13C919D9B7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/KcrvTr2tSiSiWEQT5-FV-w/zh-cn_image_0000002834385453.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=048D5B169C0DC30FA32A656F93C6C6966BFDCD20BC5540FAF3AD3DCCE2165DF0)
 
 **图2** 新密码设置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/5sz7jpfzShesQg2gKReVkg/zh-cn_image_0000002829747281.png?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=E38E81A67B069C2D83E7C469A61E4032938ACFF89D7707A9F898F34B3785AD49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/xeIxhEgMROy8N_gdF3ogWw/zh-cn_image_0000002805985764.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB6BFF68625A4B400D3E4D15FAF265FE07A02FA68188C3E397D79DC4BC1F55CA)
 
 ## 开发步骤
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-offscr
 title: OffscreenCanvasRenderingContext2D
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 画布绘制 > OffscreenCanvasRenderingContext2D
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:41+08:00
+scraped_at: 2026-12-15T23:00:11+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3a9b0ee15eca17dd9b21095499e342bff505f53827897780c73b5ba24c45da98
+content_hash: sha256:7555cf151362c6e9aac47379de2482d659441c08ba69d7e15a8cf9b36b97a4c3
 ---
 
 使用OffscreenCanvasRenderingContext2D在Canvas上进行离屏绘制，绘制对象可以是形状、文本、图片等。离屏绘制是指将需要绘制的内容先绘制在缓冲区，然后将其转换成图片，一次性绘制到Canvas上。离屏绘制使用CPU进行绘制，绘制速度较慢，对绘制速度有要求的场景应避免使用离屏绘制。
@@ -116,7 +116,7 @@ struct ToDataURL {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/YdXLm1VZTKyhnscXU8bC6Q/zh-cn_image_0000002829709187.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7CC68E2BE8596D63507E09660B190A657FA89881A37D1D7E9DCE80D0EEE8D9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/9dNnpIM1ThmFHTrI22dq0g/zh-cn_image_0000002834387299.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F0381B6683400964EB1731B32335067C2146F2482B60D1FF2FADE09ABEA835)
 
 ## transferToImageBitmap
 
@@ -173,4 +173,4 @@ struct PutImageData {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/yAOEwpjCRSKleeyp1TNi7Q/zh-cn_image_0000002829749133.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=681E2B73151144E2E4F1D19CAB6CE20937B142AB2A8667D2A71485F5BE0CC6F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/gKGrhME9S8a5BWSS2a0Rog/zh-cn_image_0000002805987610.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AB0E70B9AB6AE905E58CF21AA940AE191B992BA04D5F91A61739D3D2FC44E99)

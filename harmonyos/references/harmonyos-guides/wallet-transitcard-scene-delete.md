@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-transi
 title: 删除交通卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 交通卡 > 开发场景 > 删除交通卡
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:55+08:00
+scraped_at: 2026-12-15T22:58:23+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:691ba95d61fcf276dfcf06e5535ccfa6137446f3101608c15d973deee2ac454c
+content_hash: sha256:fa1541984c09f5d8c4e5c29200cdec3de7765bd048428a306862310ac428f5bb
 ---
 
 删除钱包中的交通卡，同时取消与交通卡公司的关联关系。
@@ -14,7 +14,7 @@ content_hash: sha256:691ba95d61fcf276dfcf06e5535ccfa6137446f3101608c15d973deee2a
 
 交通卡的删卡过程分为：卡片展示、生成删卡业务订单和发起删卡三个步骤，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/oflemwCvQ-GIhaoMGDe6TA/zh-cn_image_0000002801148468.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F38CC451D981926C032BC3CE4390B46A0D374BBAD4F57DD794C8770C5071490E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/2s5M0_WfRla34UOWjaxsBg/zh-cn_image_0000002806146668.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=12D3B649D5071F3763F7C6EEF64B88926B46F170E1F99F267232446B6F596CA0)
 
 ## 开发步骤
 

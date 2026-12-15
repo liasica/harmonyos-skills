@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-appli
 title: 应用模型
 breadcrumb: 指南 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > 应用模型
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:7b601f184e72d9961671dc2b32452cff8920e24c141f516f60b38b7167af5972
+scraped_at: 2026-12-15T22:57:36+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:dbbae1e0d7c0ebe3c8a7cd69221df1fed363a55718a62f43cd1c8a7cf0b5eaf8
 ---
 
 ## 概述
@@ -18,11 +18,11 @@ content_hash: sha256:7b601f184e72d9961671dc2b32452cff8920e24c141f516f60b38b7167a
 
 ### 进程模型
 
-MDM应用进程模型继承于普通应用[进程模型](process-model-overview.md)，在普通应用模型基础上MDM应用会多一个独立的EnterpriseAdmin进程，MDM应用的Admin组件被激活后，EnterpriseAdmin进程会被创建，EnterpriseAdmin进程作为设备管理应用的后台进程，用于接收MDM应用的激活、取消激活等事件的回调。EnterpriseAdmin进程的生命周期不受到主进程的影响，由系统管理其生命周期。Admin组件的激活方式不同，EnterpriseAdmin进程的生命周期的[管理方式](mdm-kit-application-model.md#admin组件激活规格的差异)也不同。
+MDM应用进程模型继承于普通应用[进程模型](process-model-overview.md)，在普通应用模型基础上MDM应用会多一个独立的EnterpriseAdmin进程，MDM应用的Admin组件被激活后，EnterpriseAdmin进程会被创建，EnterpriseAdmin进程作为设备管理应用的后台进程，用于接收MDM应用的激活、解除激活等事件的回调。EnterpriseAdmin进程的生命周期不受到主进程的影响，由系统管理其生命周期。Admin组件的激活方式不同，EnterpriseAdmin进程的生命周期的[管理方式](mdm-kit-application-model.md#admin组件激活规格的差异)也不同。
 
 **图1** MDM应用进程模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/nLOvk9XrRFGenGxQOwlkJw/zh-cn_image_0000002801307530.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=A11DB0273896086003FE1C70473C0FB7F5A83BD519E27E1A68793363F4A5F19C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/hC8A1MdLTx-ZQKOmlWotTg/zh-cn_image_0000002834465543.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=83949FB853282D3579EBE434E476BA10843DB8C26B03661A7DDAA127C7DFE010)
 
 ### EnterpriseAdmin进程的生命周期
 
@@ -30,22 +30,22 @@ Admin组件被激活后有独立的进程，支持系统状态变更回调。与
 
 **图2** MDM应用处于前台并且已经激活时
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/ZbCIS_v6RNOM-yfErRG0ng/zh-cn_image_0000002801147582.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8863AC6007CA289A9B2DBA5F154412263900B60FD958F4D8F9FB21FA4B9469C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VPZB5-_CQfWjSAF2PFw8vw/zh-cn_image_0000002806145794.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=665DD72A1845A65E8FBFEB05486321849E0B9135A3A2F715464F7633196DEB30)
 
 **图3** 存在MDM应用的前台进程和EnterpriseAdmin进程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/ogp2ONvXS_mnp5Ewi2tsTA/zh-cn_image_0000002829707441.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7B7CE561128A4CA15CCA7C1862A090BB736C41B8879AE59758DB4163D201DAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Zw2Ojq-CRSe4cYuH63g4Vg/zh-cn_image_0000002834385551.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A471474E606CB217802E1320D9F224B2FB2B0E657DE1F80C8D39BE0D865006F6)
 
 **图4** 应用主进程停止时，EnterpriseAdmin进程仍然运行
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Ni4E_omHTuCrm47njlknJg/zh-cn_image_0000002829747381.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3AD6B5D01D2DC9BF4ED74F8E17057B0EC58820972998B2E5FB7611B39A99E9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/OLu2g51USoSHttVNgQVCJA/zh-cn_image_0000002805985862.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAE434A53809251A61A3A28188517D943E7A8505BA9F6981E82B2C06E27B468E)
 
 **图5** EnterpriseAdmin进程支持系统事件回调
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/lRe_vRZUTuCatCZ9VR_8Og/zh-cn_image_0000002801307532.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=8381AA4624B3BCF6A49A1D3F47378792C33393E54150BA10883A051E2E1C40FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sGJkcEm4THa9Cqff0SQtZQ/zh-cn_image_0000002834465545.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A6084263529F7370A0CF4775D813C3CA7F33F17A634994BDEBD24B424F37024)
 
 * onAdminEnabled：当MDM应用的Admin组件被激活时的事件回调。
-* onAdminDisabled：当MDM应用的Admin组件被取消激活时的事件回调。
+* onAdminDisabled：当MDM应用的Admin组件被解除激活时的事件回调。
 * onAppStart：应用启动的事件回调，回调的参数中包含应用包名。需要通过[adminManager.subscribeManagedEventSync](../harmonyos-references/js-apis-enterprise-adminmanager.md#adminmanagersubscribemanagedeventsync)接口注册MANAGED\_EVENT\_APP\_START事件才能收到此回调。
 * onAppStop：应用停止的事件回调，回调的参数中包含应用包名。需要通过[adminManager.subscribeManagedEventSync](../harmonyos-references/js-apis-enterprise-adminmanager.md#adminmanagersubscribemanagedeventsync)接口注册MANAGED\_EVENT\_APP\_STOP事件才能收到此回调。
 * onBundleAdded：应用安装事件回调，回调的参数中包含应用包名和用户ID。需要通过[adminManager.subscribeManagedEventSync](../harmonyos-references/js-apis-enterprise-adminmanager.md#adminmanagersubscribemanagedeventsync)接口注册MANAGED\_EVENT\_BUNDLE\_ADDED事件才能收到此回调。
@@ -65,7 +65,7 @@ Admin组件有不同的激活方式，可以通过不同的接口，例如[admin
 **说明** 
 
 1. BDA与其他Admin角色不能同时存在。
-2. SDA和DA同时存在的数量加起来最多10个。SDA具备管理其他DA应用的能力（激活/去激活），而DA仅能对设备进行管控，无法管理其他DA应用。当MDM应用激活为SDA时，具备管控其他DA的能力，可以通过调用[adminManager.enableDeviceAdmin](../harmonyos-references/js-apis-enterprise-adminmanager.md#adminmanagerenabledeviceadmin23)接口激活其他DA应用，或调用[adminManager.disableDeviceAdmin](../harmonyos-references/js-apis-enterprise-adminmanager.md#adminmanagerdisabledeviceadmin23)接口去激活其他DA应用。
+2. SDA和DA同时存在的数量加起来最多10个。SDA具备管理其他DA应用的能力（激活/解除激活），而DA仅能对设备进行管控，无法管理其他DA应用。当MDM应用激活为SDA时，具备管控其他DA的能力，可以通过调用[adminManager.enableDeviceAdmin](../harmonyos-references/js-apis-enterprise-adminmanager.md#adminmanagerenabledeviceadmin23)接口激活其他DA应用，或调用[adminManager.disableDeviceAdmin](../harmonyos-references/js-apis-enterprise-adminmanager.md#adminmanagerdisabledeviceadmin23)接口解除激活其他DA应用。
 
 ## 管控接口授权原理
 
@@ -77,4 +77,4 @@ MDM管控接口使用[ACL授权](app-permission-mgmt-overview.md#权限机制中
 
 **图6** EDM服务校验逻辑
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/JTfXKQYzRPCuEe-fDenosA/zh-cn_image_0000002801147584.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=08DD8762E10B0CFC7D5D05D43ACE77B3E2063F95DDAFAAD1B355A173326E6CCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/TNkhOk7DSC2EQGgUUQG5tA/zh-cn_image_0000002806145796.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE21D8C5285D4E0BCEE8737CB923C0F54167F3F23FA60A51CEE8761F9F9D3EC)

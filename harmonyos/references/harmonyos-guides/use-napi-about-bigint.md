@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API接口操作bigint类型值
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API接口操作bigint类型值
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0fab0cbcf4f0b43bf4f2178c2c911e01a1a0d5ae619c9797db68fc622d65c983
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:c53bbab1bbc534b4460fb33c6d86e79fbb3e53b1073cab8d2f746178cb0912d5
 ---
 
 ## 简介
@@ -160,7 +160,7 @@ try {
     testNapi.createBigintWords());
   // ...
 } catch (error) {
-  hilog.error(0x0000, 'testTag', 'Test Node-API NapiCreateValueBigint: %{public}s', error.message);
+  hilog.error(0x0000, 'testTag', 'Test Node-API napi_create_bigint_words error: %{public}s', error.message);
   // ...
 }
 ```
@@ -217,7 +217,7 @@ try {
     JSON.stringify(testNapi.getValueBigintInt64t(bigInt)));
   // ...
 } catch (error) {
-  hilog.error(0x0000, 'testTag', 'Test Node-API NapiGetValueBigint: %{public}s', error.message);
+  hilog.error(0x0000, 'testTag', 'Test Node-API napi_get_value_bigint_int64 error: %{public}s', error.message);
   // ...
 }
 ```
@@ -269,7 +269,7 @@ try {
     JSON.stringify(testNapi.getValueBigintUint64t(bigUint)));
   // ...
 } catch (error) {
-  hilog.error(0x0000, 'testTag', 'Test Node-API NapiGetValueBigint: %{public}s', error.message);
+  hilog.error(0x0000, 'testTag', 'Test Node-API napi_get_value_bigint_uint64 error: %{public}s', error.message);
   // ...
 }
 ```
@@ -352,7 +352,7 @@ try {
     testNapi.getValueBigintWords(bigUint));
   // ...
 } catch (error) {
-  hilog.error(0x0000, 'testTag', 'Test Node-API NapiGetValueBigint: %{public}s', error.message);
+  hilog.error(0x0000, 'testTag', 'Test Node-API napi_get_value_bigint_words error: %{public}s', error.message);
   // ...
 }
 ```

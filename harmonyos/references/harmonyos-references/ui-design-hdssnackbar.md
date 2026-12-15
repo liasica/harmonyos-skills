@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsSnackBar (即时操作)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsSnackBar (即时操作)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:39+08:00
+scraped_at: 2026-12-15T23:01:11+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9cf49457d1f2a115440a5c449d70fc0b6e35ba11e1caf82cbf93c9a4da33a12b
+content_hash: sha256:a84daaf5a3d166e2991650da7cd77c89a9a0b0b7322e4f1a75746412d95714cd
 ---
 
 提供简短通知的非模态弹窗，其内部默认包含了图标区、内容区和操作区。
@@ -266,4 +266,4 @@ struct TestSnackBar {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Qytq3ERySH2D2tcNnnAkpQ/zh-cn_image_0000002829709789.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044139Z&HW-CC-Expire=31536000000&HW-CC-Sign=80DBF0F0D12328201B53DF982ECB001D24266B2797B9C2A5F568B57350511893)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/fa6NitIxR-KMClGzmMOEXQ/zh-cn_image_0000002834387899.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150110Z&HW-CC-Expire=31536000000&HW-CC-Sign=4962472D786224B20725DBABF9C8F2AB9C7CCF0006C1F1ADB28D11FBE0EF70DB)

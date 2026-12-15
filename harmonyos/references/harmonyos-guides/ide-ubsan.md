@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ubsan
 title: 使用UBSan检测未定义行为
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 日志与故障分析 > 故障分析 > 使用UBSan检测未定义行为
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:48+08:00
+scraped_at: 2026-12-15T22:58:47+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:df81fecd8b23055844d1fef2b0d45482d9f2f9b630a9e3c2a49977a76b06e582
+content_hash: sha256:2d718fe2c71645960ae28cfca964f2893b092e875eb7852c3971d54f2654bdb3
 ---
 
 代码中出现未定义行为，最初可能不会产生任何问题，但是随着代码的复杂度提高，未定义行为可能造成程序崩溃或发生错误，检测出根源会变得更加困难。UBSan（Undefined Behavior Sanitizer）可以检测代码中出现的未定义行为，帮助用户清除未定义行为引起的运行时错误。
@@ -31,7 +31,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 
 点击****Run > Edit Configurations >** Diagnostics**，勾选**Undefined Behavior Sanitizer**开启检测。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/RiJRMnXASM6447gFG3sXMA/zh-cn_image_0000002793023242.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=854C57CCC466C0C1CF20E5E7908DD45E758939463927A9CF1880C8C3869AEEBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/vCq1SAXDQYGPFe5pGurMjw/zh-cn_image_0000002793023242.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D4B31E90DA4BE80FE1ADD79179841CDD9332C2E82C6683F5BB2072CDA0AAAC)
 
 ### 方式二
 
@@ -41,7 +41,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/wcNKKZzUQreHY_lxngfy6w/zh-cn_image_0000002793023240.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5134F8B733975F14FA24E7EC2EF73C5F78B8586F21999888CCC5A16CAA73B800)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/YIIPyigHSPu4tQnIoWpxlQ/zh-cn_image_0000002793023240.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A6A08B179103BCB5FAF2397A642011947CF45DBB49BD98E947A047A22093095)
 
 ## 使用UBSan
 
@@ -52,4 +52,4 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 
    无论[编译模式](ide-hvigor-compilation-options-customizing-guide.md#section192461528194916)是debug或release，均有链接可直接跳转至源码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/hCtm0SfpQM6oZ-xhRkODZg/zh-cn_image_0000002821823189.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=669FDB2E28BD4B33781E58DA36C779156ECF412E6C60756E997A1D36FA98BEA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/uxwCr5gBQle19V35VRDxyg/zh-cn_image_0000002821823189.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E1AB309672D503BCB755E84221F1FA5D5F03ADAED0AD2200C9E72E51E0A728)

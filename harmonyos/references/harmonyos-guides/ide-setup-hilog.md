@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-setup-hil
 title: 日志分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 日志与故障分析 > 日志分析
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:48+08:00
+scraped_at: 2026-12-15T22:58:47+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:650ea1a6dde9f7a544dbfa79fa82d8889b0c27a06e25467334bf167c6257d8d8
+content_hash: sha256:2e02222a207db05b47768bfee6513fa94ce13a7dce23b5345d13152e5a453bdd
 ---
 
 **说明** 
@@ -22,31 +22,31 @@ DevEco Studio提供了“Log > HiLog”窗口查看设备当前所有应用实�
 
 HiLog窗口左侧各个按钮的作用为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/1Ux07rDeSk6Dtb8tcf_xfA/zh-cn_image_0000002793023874.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0692F0E3B9CB98351A1302905DF466F034E0B6C6AE0EB97696E91DBDAABA0D7A)：单击该按钮可以向上翻页，日志窗口取消自动滚动。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/KUVUrO5aRdmoZOKKW6r7LA/zh-cn_image_0000002793023874.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF6277FF34D3419F8DD72C73A31C77862F9F814F84D0C3DEC5DD4A53CB1591CE)：单击该按钮可以向上翻页，日志窗口取消自动滚动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/jsHPYHLdR5eJUQONJnQXfw/zh-cn_image_0000002821743815.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D57F467CFF5BDB72D4454C93CE19477E88A1F6D8EF0955C991EA95B53BFBDCA6)：单击该按钮可以向下翻页，日志窗口取消自动滚动。如果翻页已到底部，日志窗口自动滚动。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ofH_eS40QByq_SJop6Q5ng/zh-cn_image_0000002821743815.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=F71DA4156DBADCE512656ECA7BEBEC612F67FAF1EA44DDBE204ECE3A4A0E6266)：单击该按钮可以向下翻页，日志窗口取消自动滚动。如果翻页已到底部，日志窗口自动滚动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/gSxxeoZsS0akRQk1dS8l5A/zh-cn_image_0000002821743805.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D5090CA6BBA27488FFC651C6DA206404C57B14873F0AD3389E7831E2EB5DB0)：当该按钮处于选中状态时，日志自动换行显示，否则日志按行显示。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/3V1i-C-kSUy_4x5kJJbGgw/zh-cn_image_0000002821743805.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F38B59E02F78C65368E64593A04F819B1EFC27D0DAA71247B62DC2AACB913B)：当该按钮处于选中状态时，日志自动换行显示，否则日志按行显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/kA7iOKWNSe6oHLg_91Tp5A/zh-cn_image_0000002792863904.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=009DF84859DC705606F26CD72C74F361C5BA4A0E86C5AF96D4432ADB53831FF6)：当该按钮处于选中状态时，日志自动滚动到窗口底部，否则停留在当前日志显示处。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/uwkwpboIRieB0LF4acFNAA/zh-cn_image_0000002792863904.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2D28980E93BE2DEA5AD3E8513D7DED4FF7E40B5730BC4666162075A1BD121F0)：当该按钮处于选中状态时，日志自动滚动到窗口底部，否则停留在当前日志显示处。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Rc20T83CTziKMSf866sOsg/zh-cn_image_0000002821823805.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A451A2235C1C01B048BBDB59F27415FB80C8F5840908F5DF7FD0E6C4F0F254)：单击该按钮可以重新开启日志接收，会重新加载设备缓存日志。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-VqS-_3jTEW4k9Gogza2KA/zh-cn_image_0000002821823805.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=73480F69AFCAF045BA3B6C7BABF1638F6DC4543590AB638793B613E41FFC19AE)：单击该按钮可以重新开启日志接收，会重新加载设备缓存日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/A-dI-PRJTL29omgIqH143A/zh-cn_image_0000002792863894.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=98092DAE2FE12F8B503F92E1097CD2D321A0C08C2B2574E822D0578B67F92A76)：单击该按钮可以清空窗口日志和设备缓存。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/jWvqp3h8RfWbEtxzAb1F3w/zh-cn_image_0000002792863894.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34ECB998EA4DBC4260798062F0D5C391A3CB21C2A3AA05B3B45A9C9C7D5480D)：单击该按钮可以清空窗口日志和设备缓存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/XlpWjZMmQ7Oi9vsq2szoOg/zh-cn_image_0000002792863910.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=89E2D9A1390145BDF717706CBEA03CDE396D38C3F5E880455A9696352D5A48E5)：单击该按钮可以对当前选择的设备屏幕进行截屏，并保存在本地。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Vb_UekNcT8WnBEBoK1YFIg/zh-cn_image_0000002792863910.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC810C331FBF260D6CDFFAC7ABA70F5981A7DC7C887F610EC090C484C6FE5055)：单击该按钮可以对当前选择的设备屏幕进行截屏，并保存在本地。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bQHpE-WpSCiSZb7RHmuoyQ/zh-cn_image_0000002821823807.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=99922052C95ACF84EEEE846A94CDC2DD0B22BF46C4ECBBCCDCDACB884D90C268)：单击该按钮可以对当前选择的设备进行录屏，并保存在本地。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/82QFgWdLQGWOhRA-kaaECA/zh-cn_image_0000002821823807.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=385255EF9BDD0E9D804D670C6F440E014C21F66AD8259C51A9353DBCAF8C9C71)：单击该按钮可以对当前选择的设备进行录屏，并保存在本地。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/pT_-KTdtT7OJqK3DU46PdA/zh-cn_image_0000002792863896.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F117D7335C9B71BE23247AAC8FA3F00A3B17C6F1CAB72969B575C82D3C21F0B)：单击该按钮可以保存日志缓存到指定文件（在线日志）或保存离线日志文件（离线日志）。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Od0IOfDgT5mD47V9voSJIQ/zh-cn_image_0000002792863896.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1187FD6FEB47D7E3082F92B2C7F08704E99F0216BC1B465EBD549CDA24053A1)：单击该按钮可以保存日志缓存到指定文件（在线日志）或保存离线日志文件（离线日志）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/2SCmeiG2SnCPHA-GRjESuw/zh-cn_image_0000002793023872.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD5883ADDCE6D74255D10929DB33C6DF3FB8609CB01E869D7F1AA7D0E04E7DB0)：单击该按钮可以自动选择和切换已连接的设备。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/OQG3RTmqRFaAxHOvCJBHUg/zh-cn_image_0000002793023872.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA3A593FD3D38423DC7AC070A4345ECF88C61A991A839D9E76EA635036592270)：单击该按钮可以自动选择和切换已连接的设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/HrSp3CSQRGSEFRgzcstO3w/zh-cn_image_0000002821823795.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED287AF29759FD8A287C73D400F3C8B8AB9D93CD1B51B1E96A55D213BE09AE37)：单击该按钮可以切换日志视图以及自定义日志格式。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Ce2F34XtRIWhX1ULfclERQ/zh-cn_image_0000002821823795.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=469B6289BFD4EE9BA8AA49A6C0ED67C5CDE26294C436B9ED02440396B202D154)：单击该按钮可以切换日志视图以及自定义日志格式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/HRNtN_LOTref0GLVkFv6EQ/zh-cn_image_0000002792863898.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE3AF00B877BAEC4D1DB6DF62E6B1511B29E41C2D048D42C8466934F3C40A8AF)：单击该按钮可以关闭当前日志窗口。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/avrWDFk-TfiTAsztPZVeyA/zh-cn_image_0000002792863898.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D0AA4BC04D0D0953D825B8E16022352C718D3D0B6015C738B85152F6D964798)：单击该按钮可以关闭当前日志窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/rExzzjVFTUGQhBNnzjoHDQ/zh-cn_image_0000002793023830.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E3198E2CC29B3E531885612B922AC851A27E31DD5541D79DA9DA84490BE184F)：单击该按钮可以跳转到HiLog日志相关的在线帮助文档。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/u2ZTrwDxReKT2zfI614rMw/zh-cn_image_0000002793023830.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C41AD6CC6F14669040AEDFECE021600F903C9A21B9C18FFA7568917B46090C08)：单击该按钮可以跳转到HiLog日志相关的在线帮助文档。
 
 ## 过滤日志
 
@@ -54,19 +54,19 @@ HiLog窗口左侧各个按钮的作用为：
 
 在HiLog搜索框中输入希望过滤的信息，即可过滤显示所有包含此信息的日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/u1diO8hzSQa_Z4LIRU8_ZQ/zh-cn_image_0000002821823815.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=84AD47E8EA2FD65A71B5CAF5FEAA8936D727802D6E896CDFC858444AB806FBD4 "单击放大")按钮表示是否区分大小写，![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/vy_3R8SpSFOsLdg44EDcEA/zh-cn_image_0000002821823831.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F755DDD2EA659BD12B861162D4C17DDFEFC281E967D4CD57ABCEB11F99069B3 "单击放大")按钮表示是否按照正则表达式匹配过滤，![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/-G9VmYKZTHGei6OONI5RSA/zh-cn_image_0000002793023834.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7D1A9B57565BCF878A9B93AC6B7395EBADD0B960493268FEC25F9A832C04A7)按钮表示关键字是否高亮。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/npFQGtuyTx6se5dVc_X2Iw/zh-cn_image_0000002821823815.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30118E2B617ADAA91FADF046C0741EEBC0CEE16129EF08C2772E48F77A4D024 "单击放大")按钮表示是否区分大小写，![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/PO7_8TTzTcON3QRArcF9jg/zh-cn_image_0000002821823831.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=6938FAEC0C334921ED1279520CA4C2C153500F142ABAB901367C76E43541F063 "单击放大")按钮表示是否按照正则表达式匹配过滤，![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Pp8VU1iPRGeeRbV5Kqu0-A/zh-cn_image_0000002793023834.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E1E5ACDFAD5A9D84CAE93504F6E88ECC284ED620F9D112CF89FC069CADADBA2)按钮表示关键字是否高亮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/VApHB63mRHSly1b_gHPB7g/zh-cn_image_0000002792863872.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EFE53184E86EAB1484EF4C76E10B0ABCC19B4A99FF10871B877F558B0D0A0F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ou2C-OklRemD12r6ANCuIQ/zh-cn_image_0000002792863872.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=9451FD686BE6685CFA6A1C71ACE7A84C31BD546CDF755684F2C6C87D187639B1)
 
 从DevEco Studio 6.0.2 Beta1版本开始，支持使用逻辑运算符&拼接多个关键字，精准搜索日志，&字符前后要有空格。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/HuugEad0SQ2Tmr8mZSJmOQ/zh-cn_image_0000002792863912.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5B74898AF06D555135C257A3059F5DB64F239AED61EB0EFB8F38D403C99E254)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/8p5Rm_pMTSG5A4ExvIC2nA/zh-cn_image_0000002792863912.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB8AC74B650CC5CE7A68C0040F9B8717D7A4BF86D16818D05A0CD524C36F5DD6)
 
 ### 使用默认提供的过滤配置
 
 HiLog提供多种默认的过滤模式，开发者不需要反复输入关键字过滤日志信息，只需要切换相应的过滤项，即可快速过滤所需的日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/-fynNOgWRbifSnJBWrZ1tQ/zh-cn_image_0000002792863870.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C1B04AB5FEF57F4E6C4A34E2872D53E710ED92E4B05DE551A83F137DA97E5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/9wxKyFIjQ2KOG0RTtz92Iw/zh-cn_image_0000002792863870.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=082A1B3DAD839F1FA05B126362823C76B763633CA45A7878FB276D1B1274B586)
 
 * All logs of selected app：按照应用进程过滤日志。
 * User logs of selected app：按照应用进程过滤用户输出的日志。
@@ -77,27 +77,27 @@ HiLog提供多种默认的过滤模式，开发者不需要反复输入关键字
 
 由于设备启动时，USB调试开关没有开启，部分系统应用没注册上，HiLog进程列表无法显示未注册上的系统应用，如需查看此部分的日志，可以[按关键字过滤](ide-setup-hilog.md#section1264082914019)查看，或者保持USB调试开关打开的状态，重启设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/oKtYMkC9QyC74iCsIz6CTA/zh-cn_image_0000002792863908.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=265A49BBBEB50B3F6C9D16E1ED491C7E68A3FE4FA21EBD77B20E241A9C8933F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/z60nOPcZSvm28qICtcH66A/zh-cn_image_0000002792863908.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C0CD0F9785D92F155F766AE45986F50F9DBDB589CB87CD7D4C6CB94E87A39E6)
 
 进程选择窗口可输入PID或应用名的关键字搜索要过滤的进程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/TIizwiweStWrjaGqmBRl5A/zh-cn_image_0000002793023846.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4F672F10D99ABEC23CAB0797B84288767D67FDEE67A9BA7F81483BDBB076007)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Rj2b2U1sRb6bJY-ib44zAA/zh-cn_image_0000002793023846.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94D91DBBF345756AB55A0CD736949D32D1201C0464C9B220BAA875633E2D9E1)
 
 ### 按日志级别过滤日志
 
 HiLog提供日志级别过滤，用来过滤某一级别及以上的日志。日志级别分为Debug、Info、Warn、Error、Fatal五个级别。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dtI8ZxEiQc-0M7KVY5cxXQ/zh-cn_image_0000002821823803.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC5FA0FDB58A2F620D563D5A6DACF73AB133925ABF1879DAFA2BE195E2B1E02C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/bL89-n6LQQSsElNUcfiMqw/zh-cn_image_0000002821823803.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A6437D0A4433CAEAFB22A35830FD471944BA2526158C566D7F1C6F2610DD7B5)
 
 如选择Warn级别，则过滤展示Warn级别与Warn级别以上的日志信息，即展示Warn、Error、Fatal三个级别。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/x_V-yYooSeG8nDoXTiVEFg/zh-cn_image_0000002821743821.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=817FD2C35A4B64C48A7CA00F3B82AE4F6CFA78A74C71578E5F4BEA2F4A52DF28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/IaYfb_6wS3Ss6WuhP3nJ0g/zh-cn_image_0000002821743821.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=110E83F28EA79A7A59A56D2EAC621ED5B62B9919581AE2C330017ACB475644B4)
 
 ### 按日志标签过滤日志
 
 从26.0.0版本开始，支持根据日志标签过滤日志，可输入多个标签，不同标签之间使用英文逗号分隔。如包含特殊字符，标签需要添加引号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/VSk9yh8sSB-JCcKPiOwoag/zh-cn_image_0000002821823783.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=23122BFDE152D850D2CEE8C7B22BA56BAA641479227DEE10BAF692FAED9006A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/1f3Z3ogERY25moA5Rm9usQ/zh-cn_image_0000002821823783.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=E36344729AFBAFE7D77E187C371B9B153C3DCFB3C080EEE5775789EDD1146F2D)
 
 ### 按自定义过滤项过滤日志
 
@@ -105,18 +105,18 @@ HiLog提供日志级别过滤，用来过滤某一级别及以上的日志。日
 
 点击**Config custom filter**时将弹出自定义过滤配置窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/JqocDz1LTrGKgu9-29UH9w/zh-cn_image_0000002821743813.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0934675E5C4585BE51A66630EE84F2532B667C0919A958A941296B0D21C3A562)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/w95mFhD7Soen18Tf6PGs-w/zh-cn_image_0000002821743813.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EE25F9A562EAEC611BA2163C529168A466EFCB623AB8EA5CB92DD5160AE4CEF)
 
 先前介绍的过滤选项此处均可配置，同时增加了Package name和Set to all projects配置项。
 
 * Set to all projects：此配置当前工程及其他所有工程均可用。
 * Package name：按应用包名过滤日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/AOuyEfx_T7OPjkCHlTpecw/zh-cn_image_0000002821743787.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE0449DF2922EACA5D0A8272BD7836F53BA2FBD7CE7120F2E4CBEC207F4F2383)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/1cNZJg1AR1CQBh-uE2b9yQ/zh-cn_image_0000002821743787.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=6627C990E57A0800AE8701C3F7C0B4A5E87CF29E02B27595C3BCDB0E3AE40207)
 
 当配置完后将自动切换至此过滤配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Y_2FfRKFS2Sf3DXUyv0Ibw/zh-cn_image_0000002821743795.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=385CD04B43D8F9C8876CC5E9B29392AD4B01403885CA4AA8AE61C97D5BC00942)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/oJwdtbpnQDifXTizc2eYhQ/zh-cn_image_0000002821743795.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=01CE8281CF8FD612085142B4853B6C601516EE3AE24B0EBC59A5455F2981723F)
 
 切换至此自定义配置时，日志级别过滤窗口和关键字过滤窗口将在此自定义配置过滤出的日志的基础上再进行过滤。
 
@@ -124,13 +124,13 @@ HiLog提供日志级别过滤，用来过滤某一级别及以上的日志。日
 
 开发者可以通过配置自定义格式，限制每条日志只显示用户关注的信息。
 
-点击左侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Wy3LkamtTbGlcYm0Y9D1ZA/zh-cn_image_0000002792863892.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=222AF619B9CB4B2277DC12548DD8B433E8B283BB5D6E23213DA174D2C343D751)图标，将弹出自定义格式窗口。
+点击左侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/076PpJFiTzecOAlN_nyvTQ/zh-cn_image_0000002792863892.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=50FFD3E30AF6328D4DB1184CE40D459A289FB51079ECBB5FCFF68A0D77709634)图标，将弹出自定义格式窗口。
 
 * Standard Views：默认显示所有信息。
 * Compact Views：默认显示日志级别与日志信息。
 * Modify Views：进入“Hilog Format”窗口后，可以按照需要自定义日志格式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Ibh1LdGFSN6Ikawq5r9cVw/zh-cn_image_0000002793023856.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D96EC2713568944E3D8CCC13CFF5250DE4F99EDDCDE59E144DC087D00A595768)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/zaBOoAKJQTq7pIE70bAI3g/zh-cn_image_0000002793023856.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=484F2CB5AAB155E0EE9069CBCD0DE58B084DDDE7246026740E6186040C536016)
 
 在“Hilog Format”中自定义日志格式：
 
@@ -154,31 +154,31 @@ HiLog提供日志级别过滤，用来过滤某一级别及以上的日志。日
 
   Package column width：包名列的最大宽度，超长信息将会缩略显示并以ToolTip形式显示完整信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/hD5eM9ZNRFW1jgKyPK-Aig/zh-cn_image_0000002792863902.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB5CA50B27294ACCD9A9B46A383629008D7A10E92328EB1223FB33201E294741)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/L7roPJfVSYCpnpFBBvM96A/zh-cn_image_0000002792863902.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC621E7AAA1CF0CB802261ACDA5EF7126363118538F1FE2EBEA99580972EC030)
 
 ## 超长日志自动换行
 
-当日志的消息过长时，日志窗口可能不能完整显示日志消息，需要拖动滚动条查看信息。此时开发者可以点击**Soft-Wrap**按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Bf5hVGq9TKClu2phOja_aw/zh-cn_image_0000002821823781.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBB8454A90E9F1D7A64C9979E76EE5FFAB42F8D9243A6191319EF5690877E45A)控制日志消息自动换行。
+当日志的消息过长时，日志窗口可能不能完整显示日志消息，需要拖动滚动条查看信息。此时开发者可以点击**Soft-Wrap**按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/IzYCtDMuRQuL7rlcYHWQog/zh-cn_image_0000002821823781.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F41293EE07754FCE5DC4ABF447D0B392B38AE3463DB1C648C57E357933280FE)控制日志消息自动换行。
 
 **图1** 未开启自动换行  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/jpNcrpq4RWmLzcA0wsgQ5Q/zh-cn_image_0000002792863920.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A70F479DDF9343E1F87AB076E72BB01C9473CA942436537081385C57D6AE6E8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/CoMbmT8DQyGwLXHSdXJn3g/zh-cn_image_0000002792863920.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=415C44343F184F2BD9466C44F32B7397CD44D633E1B8F7771B0B08A02A1F7F0A)
 
 **图2** 开启自动换行  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/eYyMyoSPRie6BfmV6Xg1HQ/zh-cn_image_0000002821823787.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=6479580BD58C5218FA052A7B6F058DE306AA3E3AF338194F247BFE0561BA405D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/gBUKmc5pTtyhTYmp-JLIJQ/zh-cn_image_0000002821823787.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=D135AD650C5AEC020545115BBE6F30FD93824FDC61528BEB80CAB25E4C601F18)
 
 ## 显示最新日志
 
-设备输出的日志信息会实时刷新到HiLog窗口底部，用户可点击**Scroll to End**按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/vEYTkeMuTMaHEpYLE9JIIA/zh-cn_image_0000002821823809.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD3907993D49F8B854A521E591A14F65E840639F1C3B8A862876B990B12AAB7)使HiLog一直显示底部的最新日志信息。当观察到需要的日志时，点击HiLog窗口，即可停止滚动，停留在当前行，以便查看日志信息。
+设备输出的日志信息会实时刷新到HiLog窗口底部，用户可点击**Scroll to End**按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/nGVmsCOuQKe48PGH6G-_QQ/zh-cn_image_0000002821823809.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B3D78C6199E00ACBECF430A3D99FF4F538A2355AE4327F54E3EDE0103BA3D6B)使HiLog一直显示底部的最新日志信息。当观察到需要的日志时，点击HiLog窗口，即可停止滚动，停留在当前行，以便查看日志信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/kAKR09pmQPaiIVM7oDIyaQ/zh-cn_image_0000002792863888.gif?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5202DB30A53993DBD1B278CC917CB6EAF4584DD608B729C673DF38B9AE0D0A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/0Lc5jQ9FSA6BIkBGA9jaPA/zh-cn_image_0000002792863888.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5141F6D6278AC3602B93B6A1AC99C128797819332B0C6E7F27D6FEBBBF9AD5E)
 
 ## 导出日志信息
 
 用户可将经上述步骤过滤后的关键日志信息保存到本地，以便进一步分析。
 
-点击**Export HiLog**按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/queObUnXShi0GOd9JHjaJw/zh-cn_image_0000002793023838.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB7BE146CFFBC8C629010B3C9C76B6E5CDD075789905BBC86F0C8F45A9A040D5)，在弹出的Export HiLog To窗口中选择保存路径。
+点击**Export HiLog**按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/WSj5OgDYSsWsOr1Rcgnehg/zh-cn_image_0000002793023838.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A51907CC6F4F089957656F852C4E42E24E981523B25B87433EC6A5A48E6D5E2)，在弹出的Export HiLog To窗口中选择保存路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/seZ-V2BfTKacCbE4nsj4PA/zh-cn_image_0000002821743785.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=36C8A9D8893B9D70024780A93ADD938046C18598C3FA3D7793479BB7EA18D798)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/a-kExc0TSh6MdehxWoXPaw/zh-cn_image_0000002821743785.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8069A5F9BCE8C6B1873315EC89B775222F02256619964724097B40BE9867B9B)
 
 ## 清除日志缓存
 
@@ -190,9 +190,9 @@ HiLog显示日志信息的流程为：
 2. Log组件将设备端日志缓存取出，保存在HiLog窗口缓存中；
 3. HiLog窗口根据过滤条件，将HiLog窗口缓存中的消息显示在界面中。
 
-点击**Clear All**按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/WiajuMbGSaio1QOccC9JJQ/zh-cn_image_0000002821743781.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4F15CBB168DE58BF536705AD60811000F7CBF8D653E53423E36C3C6A080B49A)，将同时清除设备日志缓存和HiLog窗口日志缓存，以及当前已经打印的日志。HiLog窗口将显示执行清除操作后，新输出至设备端缓存的日志信息。
+点击**Clear All**按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/CLuPNCRHSkaWDAbZcOEWbQ/zh-cn_image_0000002821743781.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=282B44E8A9512318EA44CB58D9A5B02BED1751397501DB178A09672EB51365EF)，将同时清除设备日志缓存和HiLog窗口日志缓存，以及当前已经打印的日志。HiLog窗口将显示执行清除操作后，新输出至设备端缓存的日志信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/pmm0VAHuSHq_whdaL8OC8Q/zh-cn_image_0000002793023842.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DA04FF516C5BA01BF6AB9F58F4D87EED90F55EB2FF5B9456562CA0BABA64901)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/HPTjZxAmRb-Po3GIRzxJxA/zh-cn_image_0000002793023842.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=3419D68523AA6DA30D72F7B161A1BC6304BAB8837E3B71953A49465F96DEF4A8)
 
 ## 设置HiLog窗口缓存
 
@@ -200,33 +200,33 @@ HiLog窗口显示的日志信息保存在此窗口的缓存中，缓存的大小
 
 点击**Settings > Buffer**，进入缓存设置窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/6uCgm9JHQ4Si0jC0-G4H8w/zh-cn_image_0000002793023868.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA80D453E16F82752678FBB8C61BAAF1BE3D32402404993BB3C5E5B38C953728)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/JtGeMf2WRxybhrIoEnJmSw/zh-cn_image_0000002793023868.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=54CBAB8B4EAF811D1900A7C4E05A3DF0EED0EA034751FE3DDB7E19D724E5B959)
 
 默认缓存大小为4096K，变更缓存大小需重启HiLog窗口后生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/BEkQMfKWQzS8IgvH8BQzvg/zh-cn_image_0000002793023852.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8A683932537B5DBECF54FC469E765E3560123C11BD05FEDEDFD83EB0A9A0088)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/yXAouWwAQc6KhHkfyKB22g/zh-cn_image_0000002793023852.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50701FDE308AB520E78E92F814FFD16A3EF4B8A11E526529ABA1B0269B1D64F)
 
-重启HiLog窗口操作：先点击下方的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/24XSrIreSPCD7o6VPDo5Pg/zh-cn_image_0000002821743797.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCAC4BC27C00C943B2B00E0A6B34118FCCC51DDDDAE7ED4CB00E02DE361DB091)按钮，再点击上方的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/8l_VEMNZS8C-AZtyAW9_eA/zh-cn_image_0000002793023832.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0E85F13FC130B3D1760B19B9DB844F84D3CEA49B9C74CCE5DECDA9E2B8E070E)按钮中的Online Log即可。
+重启HiLog窗口操作：先点击下方的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/7b8EvZ2XTb-E42Txl86tAg/zh-cn_image_0000002821743797.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A69BE8ABD901C3C8112484DECB89B5BD220AEAED2FFEE0335E22197B482BC0D)按钮，再点击上方的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/2DcyJZ_xSdqR2NTD0h0cBg/zh-cn_image_0000002793023832.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A86B04F1580AEE004A40C9F6DABD04931B8350A03456ED3DBAB27A9C42F9887)按钮中的Online Log即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/FooZF974SgabKS0taJsMZA/zh-cn_image_0000002821743773.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A49B4D3E70057025B738CCC7D22326CCA608348CD5B4FA8150A40CF44B66E5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Qyrac-QmTjuIvA8vVTgBbA/zh-cn_image_0000002821743773.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C363AD940EE2CDFAE6EFE94B972E21F35F720F4758EA39ACA89ECB81F7943081)
 
 当日志量超出缓存时，顶部的旧日志不断被清除，因而顶部日志信息处于不停滚动的状态。此时若想查看此处的日志信息，可在日志滚动时，点击右键，勾选**Pause Output**暂停窗口打印，查看完后再取消勾选，重新开始打印日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/PCLCIpFMS_O4r7rPynoOgg/zh-cn_image_0000002792863914.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=417012638A1BE3D37B6B4CF71770F421971AD3C47F49FBF85FD79A071494F614)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cnyCiskzSKym9wBppESoBg/zh-cn_image_0000002792863914.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=940810B4E044662050966333769DFCF7AAAC483C47617C9FECC51BEAAAC82805)
 
 ## 设置设备端日志缓存
 
 使用hdc shell hilog -g命令可查看当前设备端设置的日志缓存，默认为256K。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/wfgcZl8BRlSffwe308XgtQ/zh-cn_image_0000002821743811.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDC911DFAF0B8D343DAE9385CFA519AA50657154A25C00A1DF038DB8B1ABF980 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/sf9zKuAPQCmHoQphf64IWg/zh-cn_image_0000002821743811.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=9976345E404F146F4DA84D8F70852AEEDD858586DD5FBBA80D28431DEE2D5AC5 "单击放大")
 
 使用hdc shell hilog -G命令可更改设备端日志缓存大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/SXkDfwQaS4KOf-Wa5-V2Mg/zh-cn_image_0000002793023878.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=9383EAC01732A74D212F7378480CAE2B5E7A7A21F705337BA56E2C4B1641B527 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/l1WSdA0URSyDzEe52Flptg/zh-cn_image_0000002793023878.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC0B77C093B3AE5E89060C7EE669D6CFBEF01AD408153456480FB0C26D91FEA "单击放大")
 
 配合-t参数可单独设置某一类型的日志缓存大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/J2Ex7la_TYGczhYSZah-yA/zh-cn_image_0000002821743799.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C5DC7339AF382D44A6950C2122FB6E8A24DCB722669833DA7F80FA57B074DA2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/sfx1ctTyRhqnBG7i6MynYw/zh-cn_image_0000002821743799.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C9D93B9715BB3FA73463260C0553B15DD858EF029FB8CEEE9295FAA50887E59 "单击放大")
 
 超出设备端缓存日志将被落盘于设备data/log/hilog路径下，开发者可在此目录下载历史hilog日志并查看。
 
@@ -236,28 +236,28 @@ DevEco Studio提供查看设备离线日志的功能，支持查看设备中/dat
 
 点击HiLog窗口左上角New，随后点击Offline Log即可打开离线日志窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/UkgantDfQ-atlcqQbDvkmA/zh-cn_image_0000002793023862.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5A0BBEB3EE902B1FF1F11FD560478B2890973C1707A6269ABF8EE989D867FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/M6asiyxzTKe3qZ_r03oKVA/zh-cn_image_0000002793023862.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3794BB09F77173C3794DCB705AEBB7BEB1FF8E706303EE427040AB1F1A53BB)
 
 离线日志窗口左边工具栏中的按钮、日志级别下拉框和搜索框和在线日志的功能一致，设备下拉框仅支持选择真机和模拟器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ScWRBPZST9Gfq6pqXsaTGg/zh-cn_image_0000002821743801.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=C68E7E58DB1189DB581B1670E87C295177729C32B4DB6A020BFC38F72E5A044E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/jxbbn4YXS-KrZq6MXgRqzQ/zh-cn_image_0000002821743801.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B6B9DC0FE1AE354E448C8AF1C0A3DD0D1E85651DAE1F734A3889046561B8DF7)
 
 离线日志支持通过时间筛选设备上的日志文件，默认时间范围为打开窗口时的前三十分钟，除显示格式外，也支持通过键入yyyyMMddHHmm后回车进行时间输入。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fuOMFQLATK6kNE5p8T4RxA/zh-cn_image_0000002821823785.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E47A72D7119E5FD98ABB2EDCE09232909F030097E4D30CBA8C20ACB0B50663F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/SkVfjby_SVCx5j5RsA48lA/zh-cn_image_0000002821823785.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=0482673870E22E080BC368C6678B0A482C091307E62F4A1BC92E4D28BE326DF7)
 
 在输入时间之后，日志文件下拉框会进行刷新，点击文件会从设备端下载并自动解析后输出到离线日志窗口。
 
 由于最新的日志文件内容还在更新中，在达到设定的大小前，内容会不断增多。如果重新打开离线日志窗口或者修改时间，日志文件列表都会刷新，会从设备端重新下载最新的日志文件，解析的内容会更多。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/PZFDWipCTgCCCj8pRMjPSQ/zh-cn_image_0000002821743793.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=887305CD1D27516E8B8AA74D0BE2082F01668A8C9964713BE96A8EB3D7ECD8EF)离线日志窗口能输出的文本量可参考[设置HiLog窗口缓存](ide-setup-hilog.md#section106741332995)进行设置，设置较小可能无法显示选择文件的所有日志，推荐设置6M(6144K)。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ipYcmLRpRxS1P7XSLT4lTQ/zh-cn_image_0000002821743793.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=485BEC6264BBC1E562B7FF7F19D6E303FAF5044D215293E18D4F96736CC3BE4C)离线日志窗口能输出的文本量可参考[设置HiLog窗口缓存](ide-setup-hilog.md#section106741332995)进行设置，设置较小可能无法显示选择文件的所有日志，推荐设置6M(6144K)。
 
 通过设置窗口的缓存大小可能无法展示完整的日志，可点击左侧工具栏的保存按钮导出离线日志，支持导出解析后未经DevEco Studio格式化的原始日志文件，导出的文件可以看到完整日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/n7uzs6wUTUmbAq6zT8ngfQ/zh-cn_image_0000002793023840.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7D1FCC7C0344EF3F9BFC8C97322969EC4C99FD26C8B4AF313415D741D5F21AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/GpNpE55BT8-7m32d9rx8Gg/zh-cn_image_0000002793023840.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AAA9B7148DF2120A262FA6238CDE67A133D95C40A7459B865BC824BB2450286)
 
 ## 终止应用
 
 从DevEco Studio 6.0.0 Beta5版本开始，在日志窗口点击**右键 > Force Stop App**，可以终止该日志所属进程的应用，不支持系统应用和release签名的应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/uagZUm-6QIaA8RKKBgYsRg/zh-cn_image_0000002821823825.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A2F1C7167B3DECEE55D42D29F0195A9DD8B934B4994B1B18F0451E774285B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/nskdcMmJTRq1RjN8SnxuxQ/zh-cn_image_0000002821823825.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=620E1AA4CD51A835ED15D9940B240D0E83830A152B040EC493FD4720F39F6CE4)

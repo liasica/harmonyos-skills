@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 字符串
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 字符串
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:58+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-15T22:56:47+08:00
+doc_updated_at: 2026-12-15
 content_hash: sha256:febf5be62e85d58a36353d317585911f33f533c3de7480e6ca09966dcfe85c24
 ---
 

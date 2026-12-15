@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: 不同包类型的字节码混淆建议
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > 不同包类型的字节码混淆建议
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:21:59+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:f32c07731abdcff664cb5e43983389db46c1b33b9ee272095d4d40f4ad4dfb3d
+scraped_at: 2026-12-15T22:56:56+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:ca7b9881e5d852a0edbab0a1d7f5b08afe4739ab2b6cbeabdbfcd0d82b12acc4
 ---
 
 由于不同包类型的用途及构建流程的差异，开发者对不同包类型使用混淆有不同的注意事项。本文对[HAP](hap-package.md)、[HAR](har-package.md)和[HSP](in-app-hsp.md)三种包类型分别提供建议，帮助开发者高效使用混淆。
@@ -39,7 +39,7 @@ content_hash: sha256:f32c07731abdcff664cb5e43983389db46c1b33b9ee272095d4d40f4ad4
 
    1. 当依赖本地HAR包时，它的代码会跟随本模块一起混淆，因此在这部分代码中混淆前后的名称会一起体现在编译中间产物的obfuscation/nameCache.json文件中。
    2. 当依赖发布态源码HAR包时，它被安装在工程级的oh\_modules目录下的代码会跟随本模块一起混淆，因此在这部分代码中混淆前后的名称也会一起体现在编译中间产物的obfuscation/nameCache.json文件中。
-   3. 当依赖发布态字节码HAR包或HSP包时，参与编译的是其中的二进制字节码和声明文件，由于ArkGuard工具是字节码混淆，且为了保证声明文件中的接口与二进制中的实现的一致性，不会对这部分代码进行混淆。但是，若三方库未正确提供接口的声明或者未在consumer-rules中配置白名单，在HAP中使用这些三方库接口的地方可能会被混淆，此时HAP包开发者可以自行配置，来保证运行时的正确性。
+   3. 当依赖发布态字节码HAR包或HSP包时，参与编译的是其中的二进制字节码和声明文件。由于ArkGuard工具采用字节码混淆，且为保证声明文件中的接口与二进制实现的一致性，不会对这部分代码进行混淆。但是，若三方库未正确提供接口声明，或未在consumer-rules.txt中配置白名单，则HAP中使用这些三方库接口的地方可能会被混淆。此时，HAP包开发者可自行配置白名单，以保证运行时的正确性。
 4. 为保证与发布态三方库交互使用的正确性，ArkGuard会自动收集本模块依赖的安装到oh\_modules中的模块的export导出名称及其相关属性等名称到不混淆名单中，由于开发者可以引用依赖模块中的任意路径下的文件，因此导出名称的收集不仅限于入口文件（如Index.ets），而是涵盖了oh\_modules三方库中所有文件的export导出名称。
 5. 对于本地源码HAR包和本地HSP包，ArkGuard不会自动收集所有文件中的export导出名称到不混淆名单中。
 

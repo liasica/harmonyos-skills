@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-singl
 title: 单算子应用
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 单算子应用
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:58+08:00
+scraped_at: 2026-12-15T22:58:26+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:210206a7e519ca73768a7eb0855efb68d513140226ffa92119bd4aab98f25064
+content_hash: sha256:73f6e58f15c2d2f8e641809ba9ff3d829ca04b0fe3b8f5a6eaaa6f79ae13856f
 ---
 
 ## 概述
 
 CANN Kit提供独立的算子创建和计算通路，三方框架可以在模型加载、推理过程中，将卷积、深度卷积等算子通过单算子对接的方式迁移至NPU，经过硬件平台的加速计算，与整网模式对比灵活度更高，相比于整网CPU计算性能更优。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Gvw6W-wUTpydF4X5_KhSVA/zh-cn_image_0000002801148518.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043857Z&HW-CC-Expire=31536000000&HW-CC-Sign=089A440D1BBF5F36DF1655B13AD08F7B22D305AF699F4A500EEA29D0B255F245)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/v9VtVU6YTiiKUK3lPd1Gfw/zh-cn_image_0000002806146718.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145826Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E42281BDB8A82D4391D09D5BBBECC266CC04038986ECAB82BE0558DEE1265B2)
 
 以下为单算子Tensor创建，单算子执行器创建、加载、执行接口，接口使用请参见[开发步骤](cannkit-single-operator-application.md#开发步骤)。如要使用更丰富的设置和查询接口，请参见[API参考](../harmonyos-references/cannkit.md)。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/graphics-
 title: assetDownloadManager（资源包下载管理）
 breadcrumb: API参考 > 图形 > Graphics Accelerate Kit（图形加速服务） > ArkTS API > assetDownloadManager（资源包下载管理）
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:07+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0cf98321d5af75b48a28e65c80e667c0a6fd1d91b2fd9556f42882b0fc56e847
+scraped_at: 2026-12-15T23:03:13+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:a6baeecb6e79402dd946cfa7d0b7b2e96dfb1089ff611c8c8b22ee3174d5f5e0
 ---
 
 本模块提供资源包下载管理能力。
@@ -202,7 +202,7 @@ off(type: 'progress', callback?: Callback<DownloadProgressInfo[]>): void
 | **参数名** | **类型** | **必填** | **说明** |
 | --- | --- | --- | --- |
 | type | string | 是 | 取消事件回调类型，固定为'progress'，表示资源包下载进度。 |
-| callback | Callback<[DownloadProgressInfo[]](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/graphics-accelerate-assetdownloadmanager#downloadprogressinfo)> | 否 | 回调函数。返回任务进度信息。需要取消监听的回调函数，需与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。 |
+| callback | Callback<[DownloadProgressInfo[]](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/graphics-accelerate-assetdownloadmanager#downloadprogressinfo)> | 否 | 回调函数。返回任务进度信息。待取消监听的回调函数，需要与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。 |
 
 **错误码**：
 
@@ -286,7 +286,7 @@ off(type: 'pause', callback?: Callback<AssetDownloadTask>): void
 | **参数名** | **类型** | **必填** | **说明** |
 | --- | --- | --- | --- |
 | type | string | 是 | 取消事件回调类型，固定为'pause'，表示资源暂停事件。 |
-| callback | Callback<[AssetDownloadTask](graphics-accelerate-assetdownloadmanager.md#assetdownloadtask)> | 否 | 回调函数。返回任务进度信息。需要取消监听的回调函数，需与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。 |
+| callback | Callback<[AssetDownloadTask](graphics-accelerate-assetdownloadmanager.md#assetdownloadtask)> | 否 | 回调函数。返回任务信息。待取消监听的回调函数，需要与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。 |
 
 **错误码**：
 
@@ -370,7 +370,7 @@ off(type: 'complete', callback?: Callback<DownloadCompletedInfo>): void
 | **参数名** | **类型** | **必填** | **说明** |
 | --- | --- | --- | --- |
 | type | string | 是 | 取消事件回调类型，固定为'complete'，表示资源包下载成功事件。 |
-| callback | Callback<[DownloadCompletedInfo](graphics-accelerate-assetdownloadmanager.md#downloadcompletedinfo)> | 否 | 回调函数。返回任务进度信息。需要取消监听的回调函数，需与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。 |
+| callback | Callback<[DownloadCompletedInfo](graphics-accelerate-assetdownloadmanager.md#downloadcompletedinfo)> | 否 | 回调函数。返回任务完成信息。待取消监听的回调函数，需要与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。 |
 
 **错误码**：
 
@@ -454,7 +454,7 @@ off(type: 'fail', callback?: Callback<DownloadFailedInfo>): void
 | **参数名** | **类型** | **必填** | **说明** |
 | --- | --- | --- | --- |
 | type | string | 是 | 取消事件回调类型，固定为'fail'，表示资源包下载失败事件。 |
-| callback | Callback<[DownloadFailedInfo](graphics-accelerate-assetdownloadmanager.md#downloadfailedinfo)> | 否 | 回调函数。返回任务进度信息。需要取消监听的回调函数，需与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。 |
+| callback | Callback<[DownloadFailedInfo](graphics-accelerate-assetdownloadmanager.md#downloadfailedinfo)> | 否 | 回调函数。返回任务失败信息。待取消监听的回调函数，需要与订阅时传入的回调函数一致。若不填，则取消当前监听该事件的所有回调函数。 |
 
 **错误码**：
 

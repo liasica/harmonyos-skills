@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-gloss
 title: Payment Kit术语
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > Payment Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:44+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:75370f66d2a54bc8a351a5d877bf92a47bab36b83d58fa354962e66fc7318e1a
+scraped_at: 2026-12-15T22:58:17+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:54aa04a1203a541a282e26011f2dc32e7a19e9452becc9c0c536c58a37a5423e
 ---
 
 ## D
@@ -58,10 +58,10 @@ content_hash: sha256:75370f66d2a54bc8a351a5d877bf92a47bab36b83d58fa354962e66fc73
 
 ## U
 
-**User Identity Verification；用户身份验证服务**
-
-用户身份验证服务是鸿蒙支付服务针对元服务和应用开发提供的开放能力，包括[实名信息验证/授权场景](payment-real-name-verification.md)和[人脸核身实人验证场景](payment-real-name-face-verification.md)。
-
 **Unified Checkout；通用收银台**
 
 通用收银台为鸿蒙生态下的应用和元服务提供收款能力的收银台。
+
+**User Identity Verification；用户身份验证服务**
+
+用户身份验证服务是Payment Kit针对元服务和应用开发提供的开放能力，包括[实名信息验证/授权场景](payment-real-name-verification.md)和[人脸核身实人验证场景](payment-real-name-face-verification.md)。

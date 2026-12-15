@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-config-ap
 title: 配置应用身份信息
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 开发准备 > 配置应用身份信息
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:43+08:00
+scraped_at: 2026-12-15T22:58:12+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:8477888a04fe8bd545165a82563e76d2c59674c0f58aff4024828d1d3c12c2a5
+content_hash: sha256:e4ca96a557dfbd07ce34427c004efe95627876f9c385a11615fa57be702afe68
 ---
 
 ## bundleName配置
@@ -31,7 +31,7 @@ content_hash: sha256:8477888a04fe8bd545165a82563e76d2c59674c0f58aff4024828d1d3c1
    * 下图中的APP ID可用于服务器API接口请求。
    * 如果开发者应用的compatibleSdkVersion>=14，则接入IAP Kit不要求开发者[添加公钥指纹](application-dev-overview.md#条件必选添加公钥指纹)以及配置应用身份信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/kq2FQXd2SdqVdQzs0WJBEg/zh-cn_image_0000002829747959.png?HW-CC-KV=V1&HW-CC-Date=20261209T043843Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE3DE3AF4BEEB9D5648BE9C746F22AF625B17F8BC8D23D8693BDF92268C9D422)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/WRACuPaDQ9GZdQiKZc2rYg/zh-cn_image_0000002805986434.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=092DD99F2DBDF0E78AB4AEA8807AC9CFDD541B4D1CC9A5875D442B87BC0AD607)
 2. 在工程“entry/src/main/module.json5”的**module**节点增加如下**client\_id**属性配置，用于IAP Kit接口的应用身份鉴权。
 
    ```json

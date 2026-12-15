@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-app
 title: applySync/flushUpdates/flushUIUpdates接口：同步刷新
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 辅助接口 > applySync/flushUpdates/flushUIUpdates接口：同步刷新
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:28+08:00
+scraped_at: 2026-12-15T22:56:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7410867552d36d7590c2eacf474ca67e50a0ef0037d634e4dd9760b632e5867d
+content_hash: sha256:91c1c38b168493fcff57e8354410934e24bf0ff41ac811b2f8c95f7087a338bb
 ---
 
 为了实现状态管理V2与[animateTo](../harmonyos-references/arkts-apis-uicontext-uicontext.md#animateto)等动效的同步刷新，开发者可以使用[applySync](../harmonyos-references/js-apis-statemanagement.md#applysync22)、[flushUpdates](../harmonyos-references/js-apis-statemanagement.md#flushupdates22)或[flushUIUpdates](../harmonyos-references/js-apis-statemanagement.md#flushuiupdates22)接口。
@@ -77,7 +77,7 @@ import { UIUtils } from '@kit.ArkUI';
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/iAlf_Ai2T3y3EglIEsB1Ow/zh-cn_image_0000002829706339.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C98CB421CB599F58668265F1F56A824C6E0FFF95C18857C89DD007EC672A496)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uKy0JCJxQ2W-PxELaUwVpA/zh-cn_image_0000002806144696.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E349A2280C6C8C0E18151A797F6F0C26BCC3E776BAA9272294365B5CB588D384)
 * flushUpdates接口用于同步刷新在调用该函数之前所有的状态变量修改，包括更新@Computed计算、@Monitor回调以及重新渲染UI节点。
 
   ```typescript
@@ -128,7 +128,7 @@ import { UIUtils } from '@kit.ArkUI';
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/t4s7yWOWSSavGD7LDf0RKQ/zh-cn_image_0000002829706339.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=687D3D7506FF805F11EB0080B09725BEB1CF5AEFF79F6543F9FC62BCC22CC37F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/R-XzmFtSToyTc2YYegRcxg/zh-cn_image_0000002806144696.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F2BE8882323149639E390404CEE4513BC1A9EB8093C36148C89FFD8A8AD9F58)
 * 上述的applySync、flushUpdates接口都会同步执行@Computed计算和@Monitor回调，这会使得在上述示例代码中，一次点击事件里触发了两次@Monitor回调，这可能会与开发者的预期不符，因此引入了flushUIUpdates接口，该接口仅用于同步刷新在调用该函数之前所有的UI节点，不会执行@Computed计算和@Monitor回调。
 
   ```typescript
@@ -390,7 +390,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/zpwsIPbISySFf-9ZB_XhGg/zh-cn_image_0000002829746281.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A64C8E43FE2FBA8B1DDC7B516EC6138CE836275270303D7FD1967534B94D155)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/R5MIQJYJRMmsjlb4G3RWGQ/zh-cn_image_0000002834384455.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=D90522D676056B29E2FCDCDCBB09AD4898530E0651B350D0E80F67563F58B0E0)
 
 ### 路由场景
 
@@ -464,4 +464,4 @@ struct PageBExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Uj_sLqvzQzWhqpQEIZ4pOQ/zh-cn_image_0000002801306426.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9D37EA7A6CB4C484F5EAB1467B782570A3168375A7087EB56D137995B16C7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/gwGDzFhfQz6BfghGj31OaQ/zh-cn_image_0000002805984762.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC9076F83DA69C9CFFACF23280954D26354EDF6F8663D30CDBA0A0A7BD89B4A1)

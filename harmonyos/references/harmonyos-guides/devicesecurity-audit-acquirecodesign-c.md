@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 代码签名信息查询场景（C/C++）
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 代码签名信息查询场景（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:55+08:00
+scraped_at: 2026-12-15T22:57:24+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d4acd9d5bc3afb3a2ac41372914c0fd0fc18cafe801422bed1a104df7649f7fd
+content_hash: sha256:6bd50a8adc1ea83b4d462ed650b26b6507b2502692d8c7297fcffadeb9a95326
 ---
 
 从6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
@@ -21,7 +21,7 @@ content_hash: sha256:d4acd9d5bc3afb3a2ac41372914c0fd0fc18cafe801422bed1a104df764
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/fvtyb6N6THCaA31LHH_Qeg/zh-cn_image_0000002829707351.png?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=072B9B89AEF890505B1430FF452FAD1F92B6047D127BF028EC11870A3380ABAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/qGGbybvlQimzYzjTV4pMYg/zh-cn_image_0000002834385463.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=C63BF5872757B20C05247C1CC5CBBF6619B5FA5D56FC4EA4E778A7E133AB4376)
 
 **流程说明：**
 

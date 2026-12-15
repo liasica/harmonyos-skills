@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-code-cont
 title: 代码续写
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 编辑区代码生成 > 代码续写
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:56+08:00
+scraped_at: 2026-12-15T22:58:55+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:ba48e7da924d6721b1cb35929864e9ae23cc150e467d5c377c676a4349aca483
+content_hash: sha256:949a612067509c68097a53f0f0873298bbdeb5e29314fcf26f42a4522a457f9e
 ---
 
 利用AI大模型分析并理解开发者在代码编辑区的上下文信息或自然语言描述信息，智能续写符合上下文的ArkTS代码片段，减少重复编码工作。
@@ -21,7 +21,7 @@ content_hash: sha256:ba48e7da924d6721b1cb35929864e9ae23cc150e467d5c377c676a4349a
 
 进入**File > Settings...**（macOS为**DevEco Studio > Preferences/Settings） > CodeGenie > Code Suggestion**，勾选**Enable Flow Editor**，点击**OK**或**Apply**，开启续写设置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/aiXwVNgaQW-qAPdFMo9OjA/zh-cn_image_0000002792863884.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=116074A5D174AEB0AD34F368AA2FFF451DCED7C6586B204E122F11814883B22F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/iKSwwOJSQeKVWghEU6OTTg/zh-cn_image_0000002792863884.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4B1DA2960D70763959F016C1053AD83B5A584A37677D87B33D5AB27F86E8098)
 
 ### DevEco Studio 6.1.0 Release及以上版本
 
@@ -46,7 +46,7 @@ CodeGenie为续写功能提供了内置的模型，也可使用三方模型和�
 * **Model**：选择代码续写的模型，模型内容请参考：[模型（Model）配置](ide-agent-model.md)。
 * **Prompt format**：提示词格式，此处列出了主流的FIM提示词格式，并自动与模型选项联动。设置时需要选择与模型匹配的提示词格式，续写才能正常工作，开发者可在模型官网或者模型技术报告获取提示词格式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/muphh2DGRN6zO50QUgGKbQ/zh-cn_image_0000002793023844.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3B0088CE91375DDD7E59CCA11C6F6DC5C06BEA11263E8C6C0AF2F92403C5D87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/tAEiKXORReyf5wKNRzipWA/zh-cn_image_0000002793023844.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F00B14C04BA30AEBF0D29937EA5A5C498C304E15018C96527492AC266EDB5C14)
 
 ### DevEco Studio 6.1.0 Beta2
 
@@ -71,7 +71,7 @@ CodeGenie为续写功能提供了内置的模型，也可使用三方模型和�
 * **Model**：选择代码续写的模型，模型内容请参考：[模型（Model）配置](ide-agent-model.md)。
 * **Prompt format**：提示词格式，此处列出了主流的FIM提示词格式，并自动与模型选项联动。设置时需要选择与模型匹配的提示词格式，续写才能正常工作，开发者可在模型官网或者模型技术报告获取提示词格式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/haJM0QccQey0cVpe-s4PfA/zh-cn_image_0000002821823791.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=04A9B4E42B807BBEA4642676EA4DEF977CADFEAD167595F4095797D9EBAAA18C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/YfTh3fWMSKiVA8iH6-aGKA/zh-cn_image_0000002821823791.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A6EB4515DCDC2B757931EA33FA3D56C647F8D8DD805688DC9805A0FAECA8CFF)
 
 ### DevEco Studio 6.1.0 Beta2以下版本
 
@@ -79,7 +79,7 @@ CodeGenie为续写功能提供了内置的模型，也可使用三方模型和�
 
 同时，根据编码习惯，选择**Enable snippet generation**（片段续写）和**Enable inline generation**（行内续写），以及设置续写时延。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/jtXwEc20SFuWY-4CivRZ_Q/zh-cn_image_0000002821743791.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=634F7F8AFFE27520E9CBBDFBB3408D5711C49D13B93A32B3FAECFEE81C6E7AA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/AwwtYxQYQj-7XStsTsaENw/zh-cn_image_0000002821743791.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B93B8BDB7B144E79011FD72298A4C1141520089D84DCA67116F16E5785F61CD)
 
 ## 续写触发和采纳
 
@@ -95,13 +95,13 @@ CodeGenie为续写功能提供了内置的模型，也可使用三方模型和�
 
 Enable inline generation（行内续写）与Enable snippet generation（片段续写）合并为**Auto Suggestion**，取消了**Delay**设置项，通过设置**Frequency**调整自动续写的触发频次。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/_zRsTJLhRJqsH1YgVEIveA/zh-cn_image_0000002821823799.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F094E1587B4A42ED04DB63C6E68E446F3175ECC5018C3F49E09B3136D289737)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/pn_gKQohTwatWvhomaTbHg/zh-cn_image_0000002821823799.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C564D02AA63AAD69E10158F3AAB91C887FBDD76BA9DCC6C30CE9634235A9183)
 
 **DevEco Studio 6.1.0 Beta2**
 
 Enable inline generation（行内续写）与Enable snippet generation（片段续写）合并为**Enable code auto completion**，取消了**Delay**设置项，通过设置**Frequency**调整自动续写的触发频次。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xPsFCPYYQaas-J-rhUieaQ/zh-cn_image_0000002821823789.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2F95475E320D35C1C1CF28F29B93F6434B535F93B3AC684E3CDDBF63572DB22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/lRss9nvJTEyHXEirm87joQ/zh-cn_image_0000002821823789.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9F4548A07BE61214A21151F8206E5DC4332BB8B09619D700E3D50683549E08C)
 
 **DevEco Studio 6.1.0 Beta2以下版本**
 
@@ -109,7 +109,7 @@ Enable inline generation（行内续写）与Enable snippet generation（片段�
 * **Enable snippet generation**（片段续写）：输入回车，CodeGenie将根据上下文生成代码片段。
 * 在编辑区输入**Alt+C**快捷键（macOS上为**Option+C**）触发代码续写。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/hxKYTiZxQv2-WoI7LTkSjw/zh-cn_image_0000002792863886.png?HW-CC-KV=V1&HW-CC-Date=20261210T084756Z&HW-CC-Expire=31536000000&HW-CC-Sign=901BA81DF6ABDC8EA78D07A6D3612D1329B0DF48E5D80509CA9F21394382F9BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/0Y7mjeyuSZGQYceDW1KN-g/zh-cn_image_0000002792863886.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F86FAC57387479A554DB7F6AA256ABF4A06B8460EFE65F3DEF591FF8D86EE846)
 
 ### 续写触发和采纳快捷键
 

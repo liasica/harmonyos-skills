@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆开启指南
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆开启指南
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:26+08:00
+scraped_at: 2026-12-15T22:56:56+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:05ee444ae638f49fedbd4110a4b76d82df7129a11586bf07be828997030800bf
+content_hash: sha256:fab452554a03e6b19383253241cbd4cba0dc17f7bd75dcebd5ef4cdd6c3a7375
 ---
 
 **注意** 
@@ -181,7 +181,7 @@ content_hash: sha256:05ee444ae638f49fedbd4110a4b76d82df7129a11586bf07be828997030
 * origin目录：混淆前的modules.abc文件。
 * 配置信息文件：config.json，该文件记录了混淆的配置项和白名单列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/k8P9v-GSRgqBOiRRUeRgIg/zh-cn_image_0000002829746089.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EDC673EBC46EFBF0CA9FA24D2767A449D0B687B28B195560EEBD2D33196A5D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/WRz2GWzbTB2f6C11eGJusQ/zh-cn_image_0000002834384261.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF2EC590E0F8A1991405E3391537E020A0A3ECE7A9D0231062B1DBFACC3B87A)
 
 ## 报错栈还原
 
@@ -189,4 +189,4 @@ content_hash: sha256:05ee444ae638f49fedbd4110a4b76d82df7129a11586bf07be828997030
 
 反混淆工具需要使用应用编译过程中生成的sourceMaps.json文件以及混淆名称映射文件nameCache.json文件，因此请本地备份它们；为方便问题定位，建议备份release目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/H8rJQLZNQHaS6rUQeMPDCQ/zh-cn_image_0000002801306234.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E982CDEA9BAD72A1FCCFB833782E14535C74647114F11DDC5F20BB25FE78F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iG6EH7EUQQWrRYCse9K_TQ/zh-cn_image_0000002805984570.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=23B9E1199B2CAC119F16E635C51EBADE40996DD39AF6285402AAA49285A1A619)

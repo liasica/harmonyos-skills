@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-faqs
 title: Node-API常见问题
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API常见问题汇总 > Node-API常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:01+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:68e112bb6bd8eb4f45e0c4bc7dcdda152a0d85d56f6e8895e477b044703ac5f6
+scraped_at: 2026-12-15T22:58:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f028c7a1b2178e8659783372bad786e5ccc883926d727672b721ac86f762d5a3
 ---
 
 ## 稳定性
@@ -15,6 +15,7 @@ content_hash: sha256:68e112bb6bd8eb4f45e0c4bc7dcdda152a0d85d56f6e8895e477b044703
 3. [napi\_value非预期，napi\_value创建时类型是napi\_function，保存一段时间后napi\_value类型发生变化](napi-faq-about-stability.md#napi_value内容产生变化)
 4. [是否存在获取最新napi\_env的方法？](napi-faq-about-stability.md#是否存在获取最新napi_env的方法)
 5. [napi\_add\_env\_cleanup\_hook/napi\_remove\_env\_cleanup\_hook调用报错，该如何处理？](napi-faq-about-stability.md#napi_add_env_cleanup_hook调用报错该如何处理)
+6. [napi\_open\_handle\_scope与napi\_close\_handle\_scope进行生命周期相关开发的典型错误场景](napi-faq-about-stability.md#napi_open_handle_scope与napi_close_handle_scope进行生命周期相关开发典型错误场景)
 
 ## 内存泄漏
 

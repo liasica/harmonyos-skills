@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-handw
 title: HandWrite
 breadcrumb: API参考 > 系统 > 硬件 > Pen Kit（手写笔服务） > C API > 模块 > HandWrite
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:38+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7fb4b956fd8ea3d1853f60d68e54a5d84d3c790c96aedaa48b803cbe9d91a44b
+scraped_at: 2026-12-15T23:02:11+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:7ec0a1e73a1512b78104ea8d849e2301882d2fe992406dc778e30d727283b9fe
 ---
 
 ## 概述
@@ -38,7 +38,7 @@ content_hash: sha256:7fb4b956fd8ea3d1853f60d68e54a5d84d3c790c96aedaa48b803cbe9d9
 
 ### 函数
 
-| 名称 | 函数 |
+| 名称 | 描述 |
 | --- | --- |
 | int32\_t [HMS\_HandWrite\_GetPredictPoint](pen-handwrite-c.md#hms_handwrite_getpredictpoint)(const [HandWrite\_HistoricalPoint](pen-handwrite-struct-historicalpoint.md)\* event,  int32\_t size, float \*predictPointX, float \*predictPointY) | 此接口用于获取预测点。 |
 | int32\_t [HMS\_HandWrite\_SetRefreshDelayOff](pen-handwrite-c.md#hms_handwrite_setrefreshdelayoff)(const char\* xcomponentId, const bool enable) | 此接口用于降低手写笔书写时延。 |

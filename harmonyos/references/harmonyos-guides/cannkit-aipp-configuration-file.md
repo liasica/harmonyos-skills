@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-aipp-
 title: 模型转换AIPP配置文件说明
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型转换 > AIPP转换后数据预处理 > 模型转换AIPP配置文件说明
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:53+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:847582d33101c758451114ebbba70639182efc8d891f57495c85e1696d366a08
+scraped_at: 2026-12-15T22:58:25+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:73ab60d332c34334c2361450d38ff3db77b9b6b98aef9318a3820d8e3df12e83
 ---
 
 ## 模型转换AIPP配置文件说明
@@ -267,7 +267,7 @@ csc_func {
 
 ## 图片缩放(Resize)
 
-图片缩放功能支持图片放大缩小，采用双线性插值方式进行缩放。缩放输出图片最小为16x16，缩放输出最大为448x4096。
+图片缩放功能支持图片放大缩小，采用双线性插值方式进行缩放。缩放输出图片最小为16x16，缩放输出最大为1792x4096。
 
 dynamic不写或者写成"false"表示静态配置，写成"true"表示动态配置。
 

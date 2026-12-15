@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_interface_arkweb.h
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 头文件 > native_interface_arkweb.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:22+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:600079465701c672a7fc47d23cea8a5c222a4854c5396ad7380dd0d73f24c7cf
+scraped_at: 2026-12-15T23:00:53+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:0d80bc216ef0199ce7fb90bc316899fc9a97876e583176f6f2a12b030c8b6921
 ---
 
 ## 概述
@@ -366,7 +366,7 @@ ArkWeb_ErrorCode OH_NativeArkWeb_LoadData(const char* webTag, const char* data, 
 | const char\* data | "Base64"或"URL"编码的字符串，不能为空。 |
 | const char\* mimeType | 媒体类型，例如"text/html"，不能为空。 |
 | const char\* encoding | 编码类型，例如"UTF-8"，不能为空。 |
-| const char\* baseUrl | 指定的URL路径("http"/"https"/"data"协议)，由Web组件分配给window.origin。 |
+| const char\* baseUrl | 指定的URL路径（"http"/"https"/"data"协议），由Web组件分配给window.origin。 |
 | const char\* historyUrl | 历史URL，当它不为空时，可以通过历史记录来管理，实现前进和后退功能。 |
 
 **返回：**

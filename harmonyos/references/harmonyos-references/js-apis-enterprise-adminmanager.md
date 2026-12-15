@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-e
 title: "@ohos.enterprise.adminManager (admin权限管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > ArkTS API > @ohos.enterprise.adminManager (admin权限管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:05+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:38a6c985487816a3f43e6a5f6e400bef585e7d085ae235dd3753167044f20762
+scraped_at: 2026-12-15T23:02:04+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:dadd6fc1d31b25a05fe36bd0ad74b95162fde88dc7d9c9525575656ef4d9dd93
 ---
 
 本模块为企业MDM应用提供admin权限管理能力，包括激活/解除激活admin权限、事件订阅、委托授权等。
@@ -430,7 +430,7 @@ startAdminProvision(admin: Want, type: AdminType, context: common.Context, param
 | admin | [Want](js-apis-app-ability-want.md) | 是 | 企业设备管理扩展组件。Want中必须包含企业设备管理扩展能力的abilityName和所在应用的bundleName。 |
 | type | [AdminType](js-apis-enterprise-adminmanager.md#admintype15) | 是 | 激活的设备管理应用类型，仅支持ADMIN\_TYPE\_BYOD类型。 |
 | context | [common.Context](js-apis-app-ability-common.md#context) | 是 | 管理应用的上下文信息。 |
-| parameters | Record<string, string> | 是 | 自定义参数信息，其中Key值必须包含："activateId"，可以包含"customizedInfo"、"localDeactivationPolicy"。  - activateId：项目激活ID。  - customizedInfo：企业自定义信息。  - localDeactivationPolicy：本地延迟取消激活时间（单位：小时），端侧传入时长要小于等于云侧配置时长，否则会激活失败并提示为无效的激活参数，实际生效以端侧传入时长为准，从API version 22开始支持。 |
+| parameters | Record<string, string> | 是 | 自定义参数信息，其中Key值必须包含："activateId"，可以包含"customizedInfo"、"localDeactivationPolicy"。  - activateId：项目激活ID。  - customizedInfo：企业自定义信息。  - localDeactivationPolicy：本地延迟解除激活时间（单位：小时），端侧传入时长要小于等于云侧配置时长，否则会激活失败并提示为无效的激活参数，实际生效以端侧传入时长为准，从API version 22开始支持。 |
 
 **错误码**：
 

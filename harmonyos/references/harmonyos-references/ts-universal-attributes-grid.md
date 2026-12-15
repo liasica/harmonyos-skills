@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 栅格设置
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 已停止维护的组件与接口 > 栅格设置
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:50+08:00
+scraped_at: 2026-12-15T23:00:21+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:aaf5f20b2be20d090292ca2f45bb1d5a529697a4a684e4464a033c3b564db264
+content_hash: sha256:785faf5eedd8c024115949355a76aee2a0b0b1f00abe62ff3b6221e6db376e90
 ---
 
 栅格设置可以为布局提供规律性的结构，解决多尺寸多设备的动态布局问题，保证不同设备上各个模块的布局一致性，适用于响应式布局开发、多设备UI适配、跨设备布局统一等场景。
@@ -116,16 +116,16 @@ struct GridContainerExample1 {
 
 **图1** 设备宽度为SM
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/kLuNQoyARpW1TznMJUYD2g/zh-cn_image_0000002829709427.png?HW-CC-KV=V1&HW-CC-Date=20261209T044049Z&HW-CC-Expire=31536000000&HW-CC-Sign=98C2BEB6FB562F801566CC145A855A7F2CEC8F688A345C9AA7834F7D3EFF4991)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/maTkb3VWQXGN18XfhZaVQw/zh-cn_image_0000002834387537.png?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC2F6D01E0E073C01457AAD7D1EEE495C4B1969F00A01D13FAD0F6DD0A897FAE)
 
 **图2** 设备宽度为MD
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/BdsCNUPfSZS_bxB7mrDofg/zh-cn_image_0000002829749371.png?HW-CC-KV=V1&HW-CC-Date=20261209T044049Z&HW-CC-Expire=31536000000&HW-CC-Sign=98538FE9A37E13F7448DC7581C2681C0DF6CB5E6B1FF80AFB7097FA7B27F9C0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/s8HRbZ_3QPaBV5xayCe64A/zh-cn_image_0000002805987848.png?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=A29CB3181CE43B76772E7C2CB77B388D68D6EB88317421554A50C5193069FFB3)
 
 **图3** 设备宽度为LG
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/kZW4jb6oTySflisUVa8wSg/zh-cn_image_0000002801309520.png?HW-CC-KV=V1&HW-CC-Date=20261209T044049Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DD090128C4646EF2D9B186BB2F886D1CA0836F79C76F75952650F5563ABA66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/coug8nzgSrq92sVt_7hVvQ/zh-cn_image_0000002834467537.png?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A08C35E0967B74970DC992239D875E3E438998B2097B8A34E03CE90852BD5E3)
 
 **图4** 单独设置gridSpan和gridOffset在特定屏幕大小下的效果与useSizeType效果一致
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/6yy2J_U0TjG0z1l1h_P_wQ/zh-cn_image_0000002801149574.png?HW-CC-KV=V1&HW-CC-Date=20261209T044049Z&HW-CC-Expire=31536000000&HW-CC-Sign=827646917B3E377C570168910CBE51A43026874924D24793FA1184DF0AC95E59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/fA2ynxs6Qdaar5sEEx4M_Q/zh-cn_image_0000002806147784.png?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=D491257CF9B1F727967F9B8039C45E652E938BBB26DDA0E26CDDC5B00EE14A03)

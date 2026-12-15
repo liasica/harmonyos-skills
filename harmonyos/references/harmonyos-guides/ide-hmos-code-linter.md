@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-code
 title: Code Linter代码检查
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Linter代码检查
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:59+08:00
+scraped_at: 2026-12-15T22:58:58+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:6fa34705161defbbf4b786ee9694686c29e2b794891d2621f53e41b566be5a95
+content_hash: sha256:2b856ebf455a8e6560abec15f1e7ac40adfdb1927b2cadd1461ba1370a44ec63
 ---
 
 Code Linter针对ArkTS/TS代码进行最佳实践、编程规范方面的检查。开发者可根据扫描结果中告警提示手动修复代码缺陷，或者执行一键式自动修复，在代码开发阶段，确保代码质量。
@@ -98,7 +98,7 @@ Code Linter针对ArkTS/TS代码进行最佳实践、编程规范方面的检查�
 
 在已打开的代码编辑器窗口单击右键选择**代码静态检查**，或在工程管理窗口中鼠标选中单个或多个工程文件/目录，右键选择**代码静态检查** **> 全量检查**执行代码全量检查。如只需对Git工程中增量文件（包含新增/修改/重命名）进行检查，右键选择**代码静态检查** **>** **增量检查**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/iSv4yoeBSMmy5_CZWpZvfQ/zh-cn_image_0000002798591102.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E86C72D64AC2F70FA9D0F78D4E5EE1204AEBBB7EE0038EDD513490DAE9F1E2E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/sx1kwdjCSb-eSmd7vY-Jqg/zh-cn_image_0000002798591102.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A10CB779C962EBA3928AC09BB6A52E4B71E4EEA272F2CE249698C6B85E5B17 "单击放大")
 
 **说明** 
 
@@ -118,20 +118,20 @@ Code Linter针对ArkTS/TS代码进行最佳实践、编程规范方面的检查�
 
 扫描完成后，在底部工具面板查看检查结果，具体包括：
 
-* 单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/tAb1wYfHSz26IUKfFNnNRw/zh-cn_image_0000002798751024.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDD102625633A5C8D90EF8E68AFD4F95750E2D3453555B65682A50F5AE97E2AE "单击放大")图标，查看可修复的代码；点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/iXJxu9-8T3OEqNdgBCv1qg/zh-cn_image_0000002798751020.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=25AB6696D94E5F75599D4AA49B5F776AABC6A165091FCFAF4F9CC31D710AD8FF "单击放大")图标，可以一键式批量修复，并刷新检查结果；点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/AxlAjHfnTgKmFmovB8_uFw/zh-cn_image_0000002827190949.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=F43C5D1359083E69642492796E53E4D6478DA01FB87BF93B41CF2DE282C88D31 "单击放大")图标，可以重新进行检查；点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/a346z3SAQDCU-qGW-Yj-1g/zh-cn_image_0000002798591104.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=02C5C417C96DD33C39460DB5A21540C95F1DDFE1D8F9698001CE5A2C25EEF7DB "单击放大")图标，可以收起或者展开检查结果。
-* 点击不同告警等级，可分别查看对应告警级别的信息，其中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ZzjzoZKSTCKjBUs0l-0brA/zh-cn_image_0000002827030995.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=23461044866B8CD75D7C63CE5C077770518B878C8870E16999E3C48A878BF795 "单击放大")表示错误、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/y_RmHhBJTNWpTtAFKSsUIQ/zh-cn_image_0000002798591106.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=04E5774CC857A3A11F917DE3DBBE59AE7067A933352278F26C79BA15A58F5D51 "单击放大")表示警告、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/e6cwsst_Tz6dlqRmloLcMw/zh-cn_image_0000002827030993.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=52394EF4CB116108B250971EC1176A451E8559B172E1B7BA747CE28BA60E8CC4 "单击放大")表示建议。
+* 单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ky0vvpC_SOq5U2daviuNBQ/zh-cn_image_0000002798751024.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=6795C0646E91B952911865DDD174FD8D3C00771D107F3C98BED433938A3C87E5 "单击放大")图标，查看可修复的代码；点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/r817K53dSpWtuiKRPUuebw/zh-cn_image_0000002798751020.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB64F4CADF606AF5F9142F373C09D3BAE4D40A1F414DF993EA5D0418878FEBE3 "单击放大")图标，可以一键式批量修复，并刷新检查结果；点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/3P_4Ja1aQ-mTkw4B19zx1A/zh-cn_image_0000002827190949.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=19282A1881630594D99DACEAB45A60A22A7CCCF9ED0197A70766ECB6D5964C4C "单击放大")图标，可以重新进行检查；点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-AQKv2VwQ0uLjQmDWhX7tQ/zh-cn_image_0000002798591104.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA65A4AB09813ED0BA9B150660B27E310618173311F6A4AE08F7ECA015715C0 "单击放大")图标，可以收起或者展开检查结果。
+* 点击不同告警等级，可分别查看对应告警级别的信息，其中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ODiFw6yPRwW5hTBe-Eu68g/zh-cn_image_0000002827030995.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=13F3422F76A5C07FF848E8AD48DE51428BD9B9174D0A83029C8E2D25C6B5EBD3 "单击放大")表示错误、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/dT-3F-DbScCzAQZyyKt9Cw/zh-cn_image_0000002798591106.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=B557ACAD58A064E1C6021F5B5E59B18895BC6261DC39D7B565D47D9F8AB00B47 "单击放大")表示警告、![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/nI918jxATjW73IyDWvBRgQ/zh-cn_image_0000002827030993.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1B0E9447DB86D90013CB5B2D7C67F429CB5C661718F2292BB7B1C2CA0ACC6C8 "单击放大")表示建议。
 * 点击**按场景筛选**下拉菜单，可以筛选不同规则的检查结果。
 * 选中某条告警结果，可以在右侧**缺陷详情**查看告警对应的规则详细说明，其中包含正向和反向示例，并根据其中的建议修改代码。
 * 双击某条告警结果，可以跳转到对应代码缺陷位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LPJNpWYVQjWfgHjWQA5Jgg/zh-cn_image_0000002827030991.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF020BF4513997E665C72366995BB3B96E80984D078B33BD8BBD78AD1ABF3C0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/6rREgfEvQF6adJ7tc3el9w/zh-cn_image_0000002827030991.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF4379B7C8A3D32A9ED246E9B107C2B0643A18172B1AA423C0263D436C9DB0D6 "单击放大")
 
 **屏蔽告警信息：**
 
-* 在某些特殊场景下，若扫描结果中出现误报，鼠标悬浮在该条告警结果后点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/-kvLPU2yTYCHj8_aR-e5bQ/zh-cn_image_0000002827190951.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=254C79224392691E8AA1D43C5A343B909963DBB1EB3D82FAD742A8C3150B21AC "单击放大")图标，可以忽略对告警所在行的code linter检查；或勾选多条待屏蔽的告警，点击工具面板![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/sQcasS7dTlWGowM30PzD4g/zh-cn_image_0000002798751022.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=55541EEE99688DE8BC2688B2A7C6A30951B689077CDBDE379936F31EBE645F1B "单击放大")图标批量执行。
+* 在某些特殊场景下，若扫描结果中出现误报，鼠标悬浮在该条告警结果后点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/va-AbOeLRhOMvQAPyT4Fgg/zh-cn_image_0000002827190951.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0894ACFE4197099CEA031DEB13FA71B7F195DE372558294030422CD86C061C7 "单击放大")图标，可以忽略对告警所在行的code linter检查；或勾选多条待屏蔽的告警，点击工具面板![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/LbF1rvulR6uBBaaqx0qB3A/zh-cn_image_0000002798751022.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EEDFE03B57A391980122E064871BDD71CD534F43D739C542FF9D87D285D5189 "单击放大")图标批量执行。
 * 在文件顶部添加注释/\* eslint-disable \*/可以屏蔽整个文件执行code linter检查，在eslint-disable 后加入一个或多个以逗号分隔的规则Id，可以屏蔽具体检查规则。
 * 在需要忽略检查的代码块前后分别添加/\* eslint-disable \*/和/\* eslint-enable \*/添加注释信息，再执行Code Linter，将不再显示该代码块扫描结果；在待屏蔽的代码行前一行添加/\* eslint-disable-next-line \*/，也可屏蔽对该代码行的codelinter检查。
 
-**导出检查结果：**点击工具面板![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9c0UdaFuS3-6wcgOljPfUA/zh-cn_image_0000002827190947.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=95C6E8CD44E4AE40022C1381ABF476CEE4C37BC8E9DEC6A6528F2993C88721F8 "单击放大")图标，即可导出检查结果到csv文件，包含告警所在行，告警明细，告警级别等信息。
+**导出检查结果：**点击工具面板![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/0_GkJk94R4KcOr0iY0bc9g/zh-cn_image_0000002827190947.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EF851A638894F1B4A4DB761210A157B20A50E17EFA45024EC608C2BA4390418 "单击放大")图标，即可导出检查结果到csv文件，包含告警所在行，告警明细，告警级别等信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/TNrzfkOARF-VlLFtkpeO6Q/zh-cn_image_0000002798591100.png?HW-CC-KV=V1&HW-CC-Date=20261210T084758Z&HW-CC-Expire=31536000000&HW-CC-Sign=6577F72B97DE522A032D63B893309B9B20E56CB33EC57CD929811F2AB5281FAB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/8suhJoCERza-lIXHMdXa0w/zh-cn_image_0000002798591100.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB6758077506DE29F93D9BBD303B7434960E1CD9B671CF505F3FFD2F7BDEE84C "单击放大")

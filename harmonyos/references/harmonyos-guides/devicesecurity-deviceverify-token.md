@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 基于服务账号生成鉴权令牌
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 开发准备 > 基于服务账号生成鉴权令牌
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:54+08:00
+scraped_at: 2026-12-15T22:57:24+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:851c1d41ebec458d2a18f6e0e2f532e03a678e51204665c0f32b951135ad2d96
+content_hash: sha256:fe34d1642ac78d78758ecec01f7c1482498bba3fdc8c3d85ab7f54ae59270ed2
 ---
 
 **注意** 
@@ -40,7 +40,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
    开发者需要在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/overview)上创建并下载服务账号的密钥文件，相关创建步骤请参见[API Console操作指南-服务账号密钥](../doccenter-getting-started/hdc-credential-0000002723016406.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/o1PPc1naRbK5yzZg51r7tw/zh-cn_image_0000002829747273.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F3302651276A54C18E0432C1A7C7A72C271586AADC6ECA0546BF917D6A4824)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/b_Y4hgWjRDCRTe-CI05kcw/zh-cn_image_0000002805985756.png?HW-CC-KV=V1&HW-CC-Date=20261215T145723Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FD07BC27BF4B9D094B6E3B3630FE7DC1FBFD2C98E94021BA3F4C2DACD69D0E8)
 
    **说明** 
 

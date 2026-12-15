@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: EmbeddedComponent
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 渲染绘制 > EmbeddedComponent
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:41+08:00
+scraped_at: 2026-12-15T23:00:12+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d91ef9a696338845d083cd20d01737bebd2884d78f9aa8860885d74bee0db316
+content_hash: sha256:a8a0ef092fc8b51c3e11297a3ee908a788035a9a9d63c9084d28e5e173ef1b6f
 ---
 
 EmbeddedComponent用于支持在当前页面嵌入本应用内或满足跨应用权限条件的其他[EmbeddedUIExtensionAbility](js-apis-app-ability-embeddeduiextensionability.md)提供的UI。EmbeddedUIExtensionAbility在独立进程中运行，完成页面布局和渲染。
@@ -410,4 +410,4 @@ DPI跟随策略，用于设置DPI，使其能够跟随宿主或EmbeddedUIExtensi
   ```
 * 示例图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/x6Q_7ps1S0i4q3o1PfFyBw/zh-cn_image_0000002801149390.png?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD6DE261AC52489298F2D8C547F4848BB535DAC59C643E1E9AFC4BA04234C220)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/L1yA-z3TTfyFUs2d5TGRXg/zh-cn_image_0000002806147598.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=489E4A7C7E3D7A775121BB20F532141E1F01D9E905417216D807ED52DE6C4FEF)

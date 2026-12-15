@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/vision-im
 title: visionImageAnalyzer（AI识图控件）
 breadcrumb: API参考 > AI > Vision Kit（场景化视觉服务） > ArkTS API > visionImageAnalyzer（AI识图控件）
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:21+08:00
+scraped_at: 2026-12-15T23:03:58+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:18db23e3a494ccdd21e964fd521ca9ffa1bdaa78a363bd20a256ce78cc1b5c19
+content_hash: sha256:d66a883330cc6a5a553983437e9a431acf758d8b6336066d58c6e24788fb0480
 ---
 
 AI识图是通过聚合OCR（Optical Character Recognition，光学字符识别，指通过图像处理和模式识别技术将图像中的文字转换为机器编码的技术）、主体分割、实体识别、多目标识别等AI能力，提供场景化的文本识别、主体分割、识图搜索功能。
@@ -258,7 +258,7 @@ struct ImageDemo {
 
 示例图如下，AIButton离底部300vp
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/dX-XEHWFTJ2DVHbY-97UWg/zh-cn_image_0000002829710257.png?HW-CC-KV=V1&HW-CC-Date=20261209T044420Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5ABAA512C467DA9099D1ABA8FC543D0F3ACE3F6DDFCBB024F7204240102113C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/G_qIenjuSgC6agNumphf3g/zh-cn_image_0000002834388309.png?HW-CC-KV=V1&HW-CC-Date=20261215T150356Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6D3FC64B20C5F2F76E214CB30621F5B663DA1BE9371A3DB428F81FD827CB1F2)
 
 ### setAIButtonVisibility
 
@@ -309,7 +309,7 @@ struct ImageDemo {
 
 AIButton可见时如下图所示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WYi5c5dNTBK8L9OIi6jf2A/zh-cn_image_0000002829750197.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044420Z&HW-CC-Expire=31536000000&HW-CC-Sign=3234C56FF5D062B12509E3DBF8E7848346B11F543B9D07D11DEA5339552F58DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/86NCLeneSWqSbP25sv4ycA/zh-cn_image_0000002805988616.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150356Z&HW-CC-Expire=31536000000&HW-CC-Sign=97A88A08A4238C61A662AAB39DF8F406E0D18E543355F9ED6BB28CE4C97FA640)
 
 ### setCustomTextMenuItems
 
@@ -368,7 +368,7 @@ struct ImageDemo {
 
 示例如下图所示，菜单右侧增加自定义菜单项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/1Oll6o3pTPG8A6usEIZv-g/zh-cn_image_0000002801310346.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044420Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5E1B80AC29625B104CB4FB9C02F0ED36889FB8B21C1CD4DAB32FD8E5D409072)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/TPxHy2j9S-Wl3-sxnGrlRA/zh-cn_image_0000002834468307.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150356Z&HW-CC-Expire=31536000000&HW-CC-Sign=D900AFF60B06C1F89C90CA81DF307DFEFF5E0B9B2119EB50AC8BCAE0FB0A02D8)
 
 ### startSubjectAnalyzer
 

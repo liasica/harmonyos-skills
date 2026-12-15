@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API进行自定义异步操作相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API进行自定义异步操作相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:181a541899c7e16213c6d3209e7839d1fc3dd48efcf4e67ec5bccf57485057ab
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f1ba0e5b705e450d2b8ff9e9b9dbe2434f682eca81ba67a57133cf7abb00cc04
 ---
 
 ## 简介
@@ -38,13 +38,19 @@ Node-API接口开发流程参考[使用Node-API实现跨语言交互开发流程
 
 在需要管理异步资源上下文环境的创建和销毁时，可以使用napi\_async\_init和napi\_async\_destroy来管理这些环境。需要注意的是，这些函数不支持与async\_hook相关的能力，所以在使用时需要注意可能存在的一些限制。
 
+napi\_async\_init与napi\_async\_destroy的使用示例合并在下方napi\_open\_callback\_scope、napi\_close\_callback\_scope小节中：先通过napi\_async\_init创建异步资源上下文环境，在异步操作结束后再通过napi\_async\_destroy销毁。
+
 ### napi\_make\_callback
 
 在编写Node-API模块时，异步操作完成后需调用ArkTS回调函数。可使用napi\_async\_init创建异步资源上下文，再使用napi\_make\_callback执行ArkTS回调函数。
 
+napi\_make\_callback的使用示例见下方napi\_open\_callback\_scope、napi\_close\_callback\_scope小节。
+
 ### napi\_open\_callback\_scope、napi\_close\_callback\_scope
 
 在需要创建一个回调作用域来确保异步操作期间ArkTS环境仍然可用时，可以使用napi\_open\_callback\_scope创建回调作用域，然后在异步操作完成后使用napi\_close\_callback\_scope关闭该作用域。
+
+以下示例将上述接口组合使用，演示一次完整的自定义异步操作流程：通过napi\_async\_init初始化异步上下文，通过napi\_open\_callback\_scope打开回调作用域，通过napi\_make\_callback执行ArkTS回调函数，再通过napi\_close\_callback\_scope关闭回调作用域，最后通过napi\_async\_destroy销毁异步上下文。
 
 cpp部分代码
 
@@ -56,7 +62,7 @@ static constexpr int INT_ARG_3 = 3; // 入参索引
 
 static napi_value AsynchronousWork(napi_env env, napi_callback_info info)
 {
-    // 接受四个参数
+    // 接收四个参数
     size_t argc = 4;
     napi_value args[4] = {nullptr};
     // 从回调信息中获取参数

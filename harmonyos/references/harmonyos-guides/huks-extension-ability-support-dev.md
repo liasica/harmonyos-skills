@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-extensio
 title: CryptoExtensionAbility适配开发指导
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 密钥管理扩展 > CryptoExtensionAbility适配 > CryptoExtensionAbility适配开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:41+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:837ff5cd5df1bdc49ee64e5b9a0f85dbfb367ceec4bc7bdf837aaefbac8c3930
+scraped_at: 2026-12-15T22:57:28+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:def75265971d7ce3909b1d1097b33b0029e7898188d5d40f5d2e68feafbfa7dc
 ---
 
 ## 约束限制
@@ -143,7 +143,7 @@ content_hash: sha256:837ff5cd5df1bdc49ee64e5b9a0f85dbfb367ceec4bc7bdf837aaefbac8
 
 ### 调用onOpenResource打开资源
 
-onOpenResource用于打开指定资源（如建立会话或连接），handle为资源句柄。当调用成功时，返回值中的resultCode成员需设置为0，handle成员非空；调用失败时，resultCode携带错误码信息。
+从API版本22开始，onOpenResource用于打开指定资源（如建立会话或连接），handle为资源句柄。当调用成功时，返回值中的resultCode成员需设置为0，handle成员非空；调用失败时，resultCode携带错误码信息。
 
 ```typescript
 onOpenResource(resourceId: string, params: Array<huksExternalCrypto.HuksExternalCryptoParam>): Promise<HuksCryptoExtensionResult> {
@@ -200,7 +200,7 @@ onOpenResource(resourceId: string, params: Array<huksExternalCrypto.HuksExternal
 
 ### 调用onCloseResource关闭资源
 
-onCloseResource用于关闭指定资源（如释放会话或连接）,handle为待关闭资源的句柄。当调用成功时，返回值中的resultCode成员需设置为0；调用失败时，resultCode携带错误码信息。
+从API版本22开始，onCloseResource用于关闭指定资源（如释放会话或连接）,handle为待关闭资源的句柄。当调用成功时，返回值中的resultCode成员需设置为0；调用失败时，resultCode携带错误码信息。
 
 ```typescript
 onCloseResource(handle: string, params: Array<huksExternalCrypto.HuksExternalCryptoParam> | HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult> {
@@ -236,7 +236,7 @@ onCloseResource(handle: string, params: Array<huksExternalCrypto.HuksExternalCry
 
 ### 调用onGetProperty获取资源信息
 
-onGetProperty用于获取指定资源的属性信息，handle为资源句柄，propertyId为待获取的属性标识。当调用成功时，返回值中的resultCode成员需设置为0，返回值中的property成员包含属性信息。调用失败时，resultCode携带错误码信息。
+从API版本22开始，onGetProperty用于获取指定资源的属性信息，handle为资源句柄，propertyId为待获取的属性标识。当调用成功时，返回值中的resultCode成员需设置为0，返回值中的property成员包含属性信息。调用失败时，resultCode携带错误码信息。
 
 在onGetProperty中必须实现导出公钥功能，以便上游业务使用PIN加密传输并完成PIN码认证。加密算法支持RSA、SM2等。当入参propertyId为SKF\_ExportPublicKey时，返回的公钥信息采用JSON格式，包含以下4个必选字段，分别是publicKey（公钥数据）、algo（算法类型及密钥长度）、transformation（密码学操作参数，如填充模式）、size（公钥数据长度）。具体实现可参考下方示例代码中onGetProperty接口的相关部分。
 
@@ -303,7 +303,7 @@ onGetProperty(handle: string, propertyId: string, params: Array<huksExternalCryp
 
 ### 调用onAuthUkeyPin验证PIN码
 
-onAuthUkeyPin用于在使用私钥进行签名之前验证PIN码。加密后的PIN码通过param中传入[HUKS\_EXT\_CRYPTO\_TAG\_UKEY\_PIN](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptotag)参数携带，需使用onGetProperty中保存的私钥进行解密。
+从API版本22开始，onAuthUkeyPin用于在使用私钥进行签名之前验证PIN码。加密后的PIN码通过param中传入[HUKS\_EXT\_CRYPTO\_TAG\_UKEY\_PIN](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptotag)参数携带，需使用onGetProperty中保存的私钥进行解密。
 
 * **验证成功**：当PIN码校验成功时，返回值中的resultCode成员需设置为0，返回值中的authState设置为[HUKS\_EXT\_CRYPTO\_PIN\_AUTH\_SUCCEEDED](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalpinauthstate)。
 * **验证失败**：当PIN码不正确时，resultCode携带错误码信息，返回值中的retryCount设置为剩余重试次数，每次认证失败重试次数减1。
@@ -377,7 +377,7 @@ onAuthUkeyPin用于在使用私钥进行签名之前验证PIN码。加密后的P
 
 ### 调用onGetUkeyPinAuthState查询PIN码认证状态
 
-onGetUkeyPinAuthState用于查询PIN码认证状态。当调用成功时，返回值中的resultCode成员需设置为0，返回值中的authState设置为对应的认证状态。调用失败时，resultCode携带错误码信息。
+从API版本22开始，onGetUkeyPinAuthState用于查询PIN码认证状态。当调用成功时，返回值中的resultCode成员需设置为0，返回值中的authState设置为对应的认证状态。调用失败时，resultCode携带错误码信息。
 
 ```typescript
 onGetUkeyPinAuthState(handle: string, params: Array<huksExternalCrypto.HuksExternalCryptoParam> | HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult> {
@@ -401,7 +401,7 @@ onGetUkeyPinAuthState(handle: string, params: Array<huksExternalCrypto.HuksExter
 
 ### 调用onClearUkeyPinAuthState重置PIN码状态
 
-onClearUkeyPinAuthState用于重置PIN码认证状态。当调用成功时，返回值中的resultCode成员需设置为0。调用失败时，resultCode携带错误码信息。
+从API版本22开始，onClearUkeyPinAuthState用于重置PIN码认证状态。当调用成功时，返回值中的resultCode成员需设置为0。调用失败时，resultCode携带错误码信息。
 
 ```typescript
 onClearUkeyPinAuthState(handle: string, params: Array<huksExternalCrypto.HuksExternalCryptoParam> | HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult> {
@@ -424,7 +424,7 @@ onClearUkeyPinAuthState(handle: string, params: Array<huksExternalCrypto.HuksExt
 
 ### 调用onInitSession初始化密钥会话
 
-onInitSession用于初始化密钥会话。当调用成功时，返回值中的resultCode成员需设置为0，handle成员非空。调用失败时，resultCode携带错误码信息。
+从API版本22开始，onInitSession用于初始化密钥会话。当调用成功时，返回值中的resultCode成员需设置为0，handle成员非空。调用失败时，resultCode携带错误码信息。
 
 ```typescript
 onInitSession(handle: string, params: huks.HuksOptions | HuksCryptoExtensionParams): Promise<HuksCryptoExtensionResult> {
@@ -482,7 +482,7 @@ onInitSession(handle: string, params: huks.HuksOptions | HuksCryptoExtensionPara
 
 ### 调用onUpdateSession分段传输数据
 
-onUpdateSession用于分段传输大批量数据。当调用成功时，返回值中的resultCode成员需设置为0。调用失败时，resultCode携带错误码信息。
+从API版本22开始，onUpdateSession用于分段传输大批量数据。当调用成功时，返回值中的resultCode成员需设置为0。调用失败时，resultCode携带错误码信息。
 
 ```typescript
 onUpdateSession(initHandle: string, params: huks.HuksOptions | HuksCryptoExtensionParams): Promise<HuksCryptoExtensionResult> {
@@ -517,7 +517,7 @@ onUpdateSession(initHandle: string, params: huks.HuksOptions | HuksCryptoExtensi
 
 ### 调用onFinishSession完成数据传输
 
-onFinishSession用于传输最后一段明文，在验签操作中用于传输签名。当调用成功时，返回值中的resultCode成员需设置为0。调用失败时，resultCode携带错误码信息。
+从API版本22开始，onFinishSession用于传输最后一段明文，在验签操作中用于传输签名。当调用成功时，返回值中的resultCode成员需设置为0。调用失败时，resultCode携带错误码信息。
 
 ```typescript
 onFinishSession(initHandle: string, params: huks.HuksOptions | HuksCryptoExtensionParams): Promise<HuksCryptoExtensionResult> {
@@ -555,7 +555,7 @@ onFinishSession(initHandle: string, params: huks.HuksOptions | HuksCryptoExtensi
 
 ### 调用onExportCertificate查询证书
 
-onExportCertificate用于查询某个resourceId下的证书。可以通过解析参数[HUKS\_EXT\_CRYPTO\_TAG\_PURPOSE](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptotag)获取业务希望的证书类型。如未指定，密钥管理扩展应用实现方需设置默认类型（建议签名证书）。
+从API版本22开始，onExportCertificate用于查询某个resourceId下的证书。可以通过解析参数[HUKS\_EXT\_CRYPTO\_TAG\_PURPOSE](../harmonyos-references/js-apis-huksexternalcrypto.md#huksexternalcryptotag)获取业务希望的证书类型。如未指定，密钥管理扩展应用实现方需设置默认类型（建议签名证书）。
 
 ```typescript
 onExportCertificate(resourceId: string, params?: Array<huksExternalCrypto.HuksExternalCryptoParam> | HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult> {
@@ -584,7 +584,7 @@ onExportCertificate(resourceId: string, params?: Array<huksExternalCrypto.HuksEx
 
 ### 调用onEnumCertificates查询证书列表
 
-onEnumCertificates用于枚举证书列表。当调用成功时，返回值中的resultCode成员需设置为0，返回值中的certs成员包含证书列表（类型为Array<[HuksCryptoExtensionCertInfo](../harmonyos-references/js-apis-cryptoextensionability.md#hukscryptoextensioncertinfo)>）。调用失败时，resultCode携带错误码信息。
+从API版本22开始，onEnumCertificates用于枚举证书列表。当调用成功时，返回值中的resultCode成员需设置为0，返回值中的certs成员包含证书列表（类型为Array<[HuksCryptoExtensionCertInfo](../harmonyos-references/js-apis-cryptoextensionability.md#hukscryptoextensioncertinfo)>）。调用失败时，resultCode携带错误码信息。
 
 ```typescript
 onEnumCertificates(params?: Array<huksExternalCrypto.HuksExternalCryptoParam> | HuksCryptoExtensionParam[]): Promise<HuksCryptoExtensionResult> {

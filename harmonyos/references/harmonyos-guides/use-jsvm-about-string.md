@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-abou
 title: 使用JSVM-API接口创建和获取string值
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用JSVM-API实现JS与C/C++语言交互 > JSVM-API使用指导 > 使用JSVM-API接口创建和获取string值
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:05+08:00
+scraped_at: 2026-12-15T22:58:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7a87dcd2828a0fe3d77c142235e2824ef11d4beee386c99c3673c15cbfb57b62
+content_hash: sha256:7c2284b7744cf8ddd8eb469285afbdd8a76ef0aef1573cfc7c60e7554d2e780b
 ---
 
 ## 简介
@@ -326,7 +326,7 @@ const char *SRC_CALL_NATIVE = R"JS(
 
 预期输出结果（ISO-8859-1编码不支持中文，传入中文字符会导致乱码）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/q6cpGX21RZ2MXSKaXTieRw/zh-cn_image_0000002801148650.png?HW-CC-KV=V1&HW-CC-Date=20261209T043904Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE82876244120194F2CF4B9E06200C3AD592D65F2EABC574F89D0C8EBE9029F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/qHyxGDW1RzmTUn08HyJGlw/zh-cn_image_0000002806146852.png?HW-CC-KV=V1&HW-CC-Date=20261215T145833Z&HW-CC-Expire=31536000000&HW-CC-Sign=188557345945452A357A76EBD1CA814E998952CEDA6E79A5790317E781FC3018)
 
 **注意事项**：getValueStringLatin1(arg)入参arg必须为字符串类型，否则接口调用会失败。
 

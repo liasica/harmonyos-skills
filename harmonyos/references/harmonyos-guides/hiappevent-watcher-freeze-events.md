@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 应用冻屏事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 应用冻屏事件 > 应用冻屏事件介绍
 category: harmonyos-guides
-scraped_at: 2026-11-14T08:47:46+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:2ac366906a68fbea19ea772bf03868ff8a9028d29244eae74e6a637979e0f09b
+scraped_at: 2026-12-15T22:57:40+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:9bb3d48363c1fce8d53e4f6be8ee088e33dd5f80f9baa0c04eef06b03127da70
 ---
 
 ## 简介
@@ -93,7 +93,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 | threads | object[] | 全量线程调用栈，详见[thread字段说明](hiappevent-watcher-freeze-events.md#thread字段说明)。 |
 | memory | object | 内存信息，详见[memory字段说明](hiappevent-watcher-freeze-events.md#memory字段说明)。 |
 | external\_log12+ | string[] | 故障日志文件路径。**为避免目录空间超限（参考log\_over\_limit），导致新生成的日志文件写入失败，日志文件处理完后请及时删除。** |
-| log\_over\_limit12+ | boolean | 生成的故障日志文件与已存在的日志文件总大小是否超过5MB上限。true表示超过上限，日志写入失败；false表示未超过上限。  启用[minidump](performance-analysis-kit-terminology.md#minidump)时，上限调整至35MB；关闭minidump时，上限恢复到5MB。 |
+| log\_over\_limit12+ | boolean | 生成的故障日志文件与已存在的日志文件总大小是否超过5MB上限。true表示超过上限，日志写入失败；false表示未超过上限。  启用[minidump](performance-analysis-kit-terminology.md#minidump轻量化内存转储文件)时，上限调整至35MB；关闭minidump时，上限恢复到5MB。 |
 | process\_life\_time | number | 故障进程存活时间。  **说明**：从API version 22开始支持。 |
 | external\_callback\_log | string | 自定义回调日志信息，可通过[OH\_HiCollie\_SetFreezeCallback](../harmonyos-references/capi-hicollie-h.md#oh_hicollie_setfreezecallback)写入。  **说明**：从API version 24开始支持。 |
 | page\_switch\_log | string | 页面切换日志路径，日志介绍详见[页面切换日志](pageswitch-log.md)。  **说明**：从API version 24开始支持。 |

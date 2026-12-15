@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/data-sync-of-
 title: 关系型数据库跨设备数据同步 (ArkTS)
 breadcrumb: 指南 > 应用框架 > ArkData（方舟数据管理） > 同应用跨设备数据同步（分布式） > 关系型数据库跨设备数据同步 (ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:22+08:00
+scraped_at: 2026-12-15T22:56:52+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:ae151c7169ab9c3e55a2c7701fc571c263bd01b9dba018e90d22b0dbb9ccca6b
+content_hash: sha256:cc7794f6534461143ee8813902cb98f830d432b7f735f2f9ed851d55288c7acb
 ---
 
 ## 场景介绍
@@ -26,7 +26,7 @@ content_hash: sha256:ae151c7169ab9c3e55a2c7701fc571c263bd01b9dba018e90d22b0dbb9c
 
 ### 数据跨设备同步机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/16k2n51lTbCUa6POkuCmQg/zh-cn_image_0000002829706109.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043722Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECD972BC3243927081448553C46BFE8DC9EC9E2268297C127E4A9792583C2A39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4lCJN-VPT3yT0gAuoy1iQw/zh-cn_image_0000002806144466.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA497242B7299EA128220B388A69B81D8080007899E4EF617651DC326AB859F7)
 
 业务将数据写入关系型数据库后，向数据管理服务发起同步请求。
 
@@ -51,7 +51,7 @@ content_hash: sha256:ae151c7169ab9c3e55a2c7701fc571c263bd01b9dba018e90d22b0dbb9c
 
 需要注意的是，该模式下不支持对其他设备同步过来的数据进行修改。这一限制旨在保障数据一致性与同步逻辑的稳定性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/XjjIYItJSwaY57Rkz7t6oA/zh-cn_image_0000002829746053.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043722Z&HW-CC-Expire=31536000000&HW-CC-Sign=482FE0781DD908FB6414191FE71BE102F390FB3FB0354C8989AF13E7EA61AE58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/A18ZP7zHRQaK6kvdy-zPSg/zh-cn_image_0000002834384225.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C50485559381AC8D886D6AE049B72C7A809BED4EB550BDB4390C5E088E7F00F)
 
 **单版本表模式**
 
@@ -59,7 +59,7 @@ content_hash: sha256:ae151c7169ab9c3e55a2c7701fc571c263bd01b9dba018e90d22b0dbb9c
 
 使用单版本表模式跨设备同步，需要配置schema文件，指定所需同步列以及解冲突列；单版本表模式同步数据支持修改对端设备同步过来的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/YO6h0werTe6HZimgIruKjw/zh-cn_image_0000002801306198.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043722Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F38E9016DB12FA39E2AD4A8E83664643142375151F721C2289A0E9A9699ADA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ql6j8hEuQeCzXJ0bHyN7xw/zh-cn_image_0000002805984534.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145652Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B6DE801420B40059C486919CFDC7342A8977E5919D29D592E9328FAEDB4E2CD)
 
 ## 约束限制
 

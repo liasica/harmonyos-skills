@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-enviro
 title: 获取用户目录环境(C/C++)
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 用户文件 > 获取用户目录环境(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:21+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:5276164e1089d7b5ce07534f4503bc81f36632ddac3f4d8373bd1c1ddeff8174
+scraped_at: 2026-12-15T22:57:14+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:bfffd9c7b40e6ce2a1080162ba381e3bc32d2c81389dd45e391aa5269964363e
 ---
 
 ## 场景介绍
@@ -15,7 +15,7 @@ content_hash: sha256:5276164e1089d7b5ce07534f4503bc81f36632ddac3f4d8373bd1c1ddef
 ## 约束限制
 
 * 使用此接口，需确认设备具有以下系统能力：SystemCapability.FileManagement.File.Environment.FolderObtain。
-* 此接口仅用作公共沙箱目录路径的获取接口，操作对应的公共目录及其子目录需获取通过弹窗授权方式向用户申请授予对应目录的权限，具体参考[访问控制-向用户申请授权](request-user-authorization.md)。
+* 此接口仅用作公共沙箱目录路径的获取接口，操作公共目录及其子目录时，需通过弹窗授权的方式向用户申请授予对应目录的权限，具体参考[访问控制-向用户申请授权](request-user-authorization.md)。
 
 ## 接口说明
 

@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pdf-pdfview-s
 title: 搜索关键字
 breadcrumb: 指南 > 应用服务 > PDF Kit（PDF服务） > PdfView预览组件 > 搜索关键字
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:50+08:00
+scraped_at: 2026-12-15T22:58:18+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:c2ef124758c50f90863b877677de482583a6d7d5f3c7ac64e68e298e8b128a66
+content_hash: sha256:4df6912ad308fe9ec2c7d3c620f7557cfa0df8da823655dbe46f33b9081e2e4b
 ---
 
 预览PDF文档时，可以对页面的关键词（英文字符不区分大小写）进行搜索并高亮显示，同时使用[setSearchIndex](../harmonyos-references/pdf-arkts-pdfviewmanage.md#setsearchindex)方法高亮显示指定的搜索结果。
 
 使用[getSearchIndex](../harmonyos-references/pdf-arkts-pdfviewmanage.md#getsearchindex)方法获取当前高亮的索引，可以使用[clearSearch](../harmonyos-references/pdf-arkts-pdfviewmanage.md#clearsearch)方法清除所有搜索结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/C_bEiF1ISYOfUC5qfJGkLw/zh-cn_image_0000002829748153.png?HW-CC-KV=V1&HW-CC-Date=20261209T043849Z&HW-CC-Expire=31536000000&HW-CC-Sign=48E4663AD58F4A14E849372296FDC339F0D66BF300BCC598CA51CCCE31FB2E6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/dFhege47SqCOADIYwcse5w/zh-cn_image_0000002805986628.png?HW-CC-KV=V1&HW-CC-Date=20261215T145818Z&HW-CC-Expire=31536000000&HW-CC-Sign=C14910D93D23C785ADF249085E14752338FD137B7456FF0126F2F90D3C66A3D6)
 
 ## 接口说明
 

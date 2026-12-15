@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-suite-e
 title: 音频效果(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频编创 > 音频效果(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:49027b2c67e6274644672ae0c67e1c0ab0b570feb833129e4d9c86028d1c7a81
+scraped_at: 2026-12-15T22:57:47+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:982b4c129e5a3908501c436b17f493748bb550cbdc0297a051c93e38736b696c
 ---
 
 从API版本22开始，[OHAudioSuite](../harmonyos-references/capi-ohaudiosuite.md)提供多种音频效果节点，开发者可根据业务需求选择合适的效果节点对音频进行处理。
@@ -33,7 +33,7 @@ content_hash: sha256:49027b2c67e6274644672ae0c67e1c0ab0b570feb833129e4d9c86028d1
 
 ### 均衡器频段
 
-均衡器效果节点支持10个频段的增益调节，每个频段可以独立设置增益值。增益值范围为[-10, 10]，单位为分贝（dB）。开发者可以使用预设效果或自定义各频段增益。
+均衡器效果节点支持10个频段的增益调节，每个频段可以独立设置增益值。增益值范围为[-10, 10]，单位为分贝（dB）。开发者可以使用预置效果或自定义各频段增益。
 
 10个频段对应的频率如下表所示：
 
@@ -145,7 +145,7 @@ OH_AudioSuiteEngine_SetSoundFieldType(*node, static_cast<OH_SoundFieldType>(para
 | VOICE\_BEAUTIFIER\_TYPE\_CLEAR = 1 | 清澈效果 | 使声音更加清晰明亮，适合需要突出细节的场景。 |
 | VOICE\_BEAUTIFIER\_TYPE\_THEATRE = 2 | 剧场效果 | 营造剧场般的空间感和回响效果，适合戏剧、演出等场景。 |
 | VOICE\_BEAUTIFIER\_TYPE\_CD = 3 | CD效果 | 提供专业CD音质的听感，适合高品质音乐播放场景。 |
-| VOICE\_BEAUTIFIER\_TYPE\_RECORDING\_STUDIO = 4 | 录音棚效果 | 录音棚效果，营造专业录音棚的声音质感，适合录音制作场景。 |
+| VOICE\_BEAUTIFIER\_TYPE\_RECORDING\_STUDIO = 4 | 录音棚效果 | 营造专业录音棚的声音质感，适合录音制作场景。 |
 
 ### 美化效果节点设置方法
 

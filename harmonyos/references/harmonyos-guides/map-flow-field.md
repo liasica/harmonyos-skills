@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-flow-fiel
 title: 流场图层
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 在地图上绘制 > 流场图层
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:46+08:00
+scraped_at: 2026-12-15T22:58:15+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:1d3d92c7dbeae420b843daea165e7015eb5411986959571f65272734c8f3b7d3
+content_hash: sha256:d8b22437ed1ae8f7009496120f0417840d8aaa9800d5abd469d994872e2dc45a
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:1d3d92c7dbeae420b843daea165e7015eb5411986959571f65272734c8f
 
 6.0.0(20)开始，支持流场图层功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/rJ02XwVxS0GZK97ZxOLXHA/zh-cn_image_0000002829748089.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043846Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F4F0BE4F639B21DA792DD27FA252C0E074A44F01C00EA16584B247D03C71617 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/yRRC-FQDRwaaiQZ53ub4HQ/zh-cn_image_0000002805986564.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145815Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D16BF75C940CCC1250500CC119CA6D3B862FFD655A2FD363B5B60DFEBE70467 "单击放大")
 
 ## 接口说明
 

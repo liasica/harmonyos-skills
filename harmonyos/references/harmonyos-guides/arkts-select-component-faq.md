@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-select-
 title: 按钮与选择组件常见问题
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发调试调优 > UI开发常见问题 > 按钮与选择组件常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:39+08:00
+scraped_at: 2026-12-15T22:57:09+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6213f354282b70a4e6afe97d0456d9754b181c63ccff2afdff0ad123597c7b4d
+content_hash: sha256:274653786df2c5cd7676cd3413a39257b117b0f49046c975a803542273bbef35
 ---
 
 本文档介绍按钮与选择组件的常见问题并提供参考。
@@ -16,11 +16,11 @@ Slider的滑块与滑轨显示样式[SliderStyle](../harmonyos-references/ts-bas
 
 SliderStyle.OutSet模式下，滑块的中心与滑轨的端点对齐，示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/p5VEPRDERom33g0KjDDxfQ/zh-cn_image_0000002801307128.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=C58A85E3EB2AB7094A2FD219247FAA946AFB9122B0CC9BA9B7B11E4B1EDE854D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/HbKaXwmWT4S6HYNhgjTD2Q/zh-cn_image_0000002805985460.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=D826F199325EE79C1B1EDBF0D3B094E7C51953D76B72CA3D7DBC5C50D396F7ED)
 
 SliderStyle.InSet模式下，滑块与滑轨的中心对齐，即距离端点滑轨高度的一半的位置，示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/paPWGs7xR5KqqCucB85dOw/zh-cn_image_0000002801147182.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=2429CD924174EDC857874BFFC7AE968D0B3ADB26141394C48292A3D35A44D578)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_B87eLpARciMUKWlDAc0_w/zh-cn_image_0000002834465145.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E007E4F6810EB227E728EA342E3BC337C82F9A5FFF7331CEECCED07485193E7)
 
 **示例**
 
@@ -117,7 +117,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/q9SeodnrQ6aN0-W2CILv6A/zh-cn_image_0000002829707041.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=C51CB34E04F6EA67DF120532AB2266E1F8C6B5B71FE58FB9690F16EE50E3C77C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ejzCgTSxSu2x-6Kb8TX9-w/zh-cn_image_0000002806145396.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F1E55271C039EBF22A358C6C390CE59621AE340EC3D532FDCB98A97C95511D)
 
 ## Button组件设置type时，ButtonType枚举值与数字值不一致
 
@@ -186,4 +186,4 @@ struct ButtonTypeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/fW7yJdnpSvuabLXjtmt7RA/zh-cn_image_0000002829746981.png?HW-CC-KV=V1&HW-CC-Date=20261209T043739Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCDEED94576E43EBEBB1E038F557DA8793AF3F703B7150E277A3615806AEF39A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/d77XL1T2T8am-ETdA0-twg/zh-cn_image_0000002834385153.png?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=B87CD21A64DE65C85A3783E8E5B53AE47C0F655CFA23935DF79A79D7F86C592A)

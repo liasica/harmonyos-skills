@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-web-
 title: 前台页面
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 页面功能介绍 > 前台页面
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:36+08:00
+scraped_at: 2026-12-15T22:58:36+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:16a257ab12fddbd80faebe08d9b9b82cbd0132a99599184112d3b0d12cf19402
+content_hash: sha256:8acadc0dec8d893a38b49b507fdb3f2abf7b43441e1818806ed4e825901776ee
 ---
 
 启动ohpm-repo私仓后，可以通过浏览器访问ohpm-repo页面，访问路径为http://<部署机器IP>:<监听端口>或者https://<部署机器IP>:<监听端口>。其中，http或者https是ohpm-repo网络协议，<部署机器IP> 是部署ohpm-repo服务器的IP地址，<监听端口> 是所设置的监听端口，均可在ohpm-repo配置文件[listen](ide-ohpm-repo-configuration.md#zh-cn_topic_0000001745376470_listen)选项中编辑。
@@ -21,17 +21,17 @@ content_hash: sha256:16a257ab12fddbd80faebe08d9b9b82cbd0132a99599184112d3b0d12cf
 
 首页主要展示当前ohpm-repo私仓存储的包信息，同时提供搜索功能，页面效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ow-PAUKcRVqNKS71dKFIFg/zh-cn_image_0000002792863586.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D780C9078878D303541344BCA4A56580B90229EBF4F567B6795FBD726C63C74 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4rgoe-fOQe-exLI-11FSPA/zh-cn_image_0000002792863586.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6F606341A24C2C0D8A1F2325626C28DC239404C4327C575B691A4ACABFEA42C "单击放大")
 
 * 区域1：搜索区域，搜索功能采用两级筛选：先通过下拉菜单选择目标仓库，然后基于所选仓库进行包名的模糊查询。
 * 区域2：登录注册区域，注册和登录后可通过此区域进入后台管理页面。
-* 区域3：包列表区域，全量展示符合查询条件的所有包。点击列表中包的摘要信息可进入包的详情页，查看更多关于该包的信息。若包名前显示![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/h5P7GVUQTyKOAWldzyvUxg/zh-cn_image_0000002821823495.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=C679723401E5F861846A68030D9C8AEF7DB38CE00D6C3626D4AE3E706D0FB9B9 "单击放大")锁图标，表示您暂无该包的访问权限。
+* 区域3：包列表区域，全量展示符合查询条件的所有包。点击列表中包的摘要信息可进入包的详情页，查看更多关于该包的信息。若包名前显示![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/n5vXl7oVToKi7uMG9lG0Uw/zh-cn_image_0000002821823495.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=81BE3B73DC4F15202ABA8E459EB8F9E579E9925DFCA2C3F5ECCD3A2455950433 "单击放大")锁图标，表示您暂无该包的访问权限。
 
 ## 包详情页
 
 包详情页主要展示当前包的详细信息，这些信息主要来源于包的内部文件，同时记录了包的版本信息和下载量数据，页面效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/my8IwsaKQGyJR4Y-C0WKdg/zh-cn_image_0000002793023544.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F62F581108FA58E561311CE1214BA7E642AB4EC362BDC0E543E7807E268B030 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/F8RCDHEwRwuknMZfDW9Fng/zh-cn_image_0000002793023544.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA910F310C725DB8967D4B6408671DBA81286508B2D5B08B3E95A1F6FCD281C3 "单击放大")
 
 * 区域1：包的基本信息区域，取自包的oh-package.json5文件。
 * 区域2：标签页区域，通过选择不同的标签展示包的更多信息。

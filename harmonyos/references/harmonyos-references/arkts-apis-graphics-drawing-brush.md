@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Brush)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Brush)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:24+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2a8eae6a74ecaeed1d50e04a9f59004c63db254fb3155e444d7b93044c0956b8
+scraped_at: 2026-12-15T23:03:01+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:dee367ae2b97370e0f91dd1b27e1f825efbe24ac61df68604d252eb87db854b6
 ---
 
 画刷对象，用于设置图形的填充样式，包括颜色、抗锯齿、混合模式、颜色滤波器、蒙版滤波器、着色器效果、阴影层效果及图像滤波器等，并支持获取颜色、透明度、抗锯齿等属性及重置画刷为初始状态。
@@ -85,7 +85,7 @@ setColor(color: common2D.Color) : void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| color | [common2D.Color](js-apis-graphics-common2d.md#color) | 是 | ARGB格式的颜色，每个颜色通道的取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
+| color | [common2D.Color](js-apis-graphics-common2d.md#color) | 是 | ARGB格式的颜色，每个颜色通道的取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
 
 **错误码：**
 
@@ -117,10 +117,10 @@ setColor(alpha: number, red: number, green: number, blue: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| alpha | number | 是 | ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
-| red | number | 是 | ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
-| green | number | 是 | ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
-| blue | number | 是 | ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
+| alpha | number | 是 | ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
+| red | number | 是 | ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
+| green | number | 是 | ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
+| blue | number | 是 | ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
 
 **错误码：**
 
@@ -339,7 +339,7 @@ setAlpha(alpha: number) : void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| alpha | number | 是 | 用于表示透明度的取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
+| alpha | number | 是 | 用于表示透明度的取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
 
 **错误码：**
 

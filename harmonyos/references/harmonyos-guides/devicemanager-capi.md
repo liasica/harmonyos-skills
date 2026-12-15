@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicemanager
 title: USB设备管理（C/C++）
 breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > USB服务 > 开发USB服务 > USB Host模式开发 > USB设备管理（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:04+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:0a4290820fab9cf615cb1701a2925604b0832bf26db47c527d7fc9392d16d8e9
+scraped_at: 2026-12-15T22:57:34+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:e6ef6250a262df4fac2e2570d9716ba662b255efbed79513ed5689beb6dd75d0
 ---
 
 ## 概述
 
-OH\_UsbManager是HarmonyOS提供的USB设备管理C接口模块，支持开发者在C/C++层完成USB Host侧的设备枚举、权限管理、设备连接和底层通信等操作。该接口与ArkTS层的@ohos.usbManager接口功能对应，适用于需要使用C/C++进行原生USB设备管理的开发场景。
+OH\_UsbManager是HarmonyOS提供的USB设备管理C接口模块，从API版本26开始支持，支持开发者在C/C++层完成USB Host侧的设备枚举、权限管理、设备连接和底层通信等操作。该接口与ArkTS层的@ohos.usbManager接口功能对应，适用于需要使用C/C++进行原生USB设备管理的开发场景。
 
 **系统能力**：SystemCapability.USB.USBManager
 
@@ -51,7 +51,7 @@ USB服务系统包含USB API、USB Service、USB HAL三层架构。
 
 **图1** USB服务运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Pj9zxCFLSAC6dTkbiAIvYA/zh-cn_image_0000002829707425.png?HW-CC-KV=V1&HW-CC-Date=20261209T043804Z&HW-CC-Expire=31536000000&HW-CC-Sign=607194B02EFAE032CA80F3CA3AD90347A4E7FCBF42BCB2BA30EF254020B2D0BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/iX3m0VLaRWGy6VYz27rNvg/zh-cn_image_0000002834385535.png?HW-CC-KV=V1&HW-CC-Date=20261215T145733Z&HW-CC-Expire=31536000000&HW-CC-Sign=97E0730779E5CC214C01D012BE97ACAB8A118A354AFF21B87BD34CC8A6A08E2A)
 
 * **USB API层**：提供USB基础API，包含查询USB设备列表、权限控制、设备连接等接口。OH\_UsbManager C接口属于该层，通过libohusb\_manager.so动态链接库提供。
 * **USB Service层**：实现HAL层数据的接收、解析、分发以及对设备的管理。

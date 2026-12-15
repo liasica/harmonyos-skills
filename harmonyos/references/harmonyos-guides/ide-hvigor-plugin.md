@@ -3,20 +3,62 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-pl
 title: 开发Hvigor插件
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 扩展构建能力 > 开发Hvigor插件
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:51+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:5febf58800cecc9b2ff512d764b2293e0b40d40af3c61d9600670d57556478c3
+scraped_at: 2026-12-15T22:58:51+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:5e61c9314dcaf3cf1b4b3083b443eca3f93a66ac8d68535b11600543587cd407
 ---
 
-Hvigor允许开发者实现自己的插件，开发者可以定义自己的构建逻辑，并与他人共享。
+## 概述
 
-Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发插件、基于typescript项目开发。
+在进行编译构建的过程中，开发者可以通过定制Hvigor插件，扩展构建逻辑，实现个性化的打包流程。
 
-关于插件开发的具体实践请参考[定制hvigor插件开发实践](../best-practices/bpta-custom-hvigor-plugin.md)。
+开发Hvigor插件，通常有以下目的：
+
+* 满足自定义任务需求：
+
+  每个项目可能有独特的构建需求和流程，开发插件可以根据项目的具体要求来扩展Hvigor构建的功能。
+* 提升构建任务可维护性：
+
+  插件可以将某些复杂的构建逻辑封装在同一个地方，使得项目的构建配置更加清晰和易于维护；插件还可以自动化执行某些特定任务，减少手动干预，确保构建过程一致可靠。
+* 提升团队协作效率：
+
+  在团队开发中，开发插件可以确保所有团队成员使用相同的构建流程和标准，减少因个人配置差异导致的问题，从而提升团队协作的效率。
+
+具体到应用场景上，开发插件可以根据不同的构建需求调整编译产物属性，从而实现灵活的构建管理。
 
 **说明** 
 
 建议使用DevEco Studio内置的Node.js，如需另行安装，推荐使用DevEco Studio配套的Node.js版本，具体配套关系请参考[DevEco Studio兼容性配套关系](../harmonyos-releases/ide-overview-releasenote.md)。
+
+## 实现原理
+
+开发Hvigor插件，就是在编译构建的过程中插入开发者需要的自定义任务，将这些自定义任务抽象后封装成可复用的部分，通过输出插件的形式，实现编译构建个性化逻辑的复用和共享分发。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Hn7CWrm_Ts-GaI9tTqHbiA/zh-cn_image_0000002808269308.png?HW-CC-KV=V1&HW-CC-Date=20261215T145850Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B5C05E2E98E0C892113AAD719077D740A1817329616E10733370C95946AF7FA "单击放大")
+
+如上图所示，Hvigor插件的工作原理：
+
+1. 开发者编写自定义插件（plugin），在插件中自定义任务（Task），然后在项目构建脚本中应用插件。
+2. hvigor-ohos-plugin将默认构建任务和自定义插件任务都装进Hvigor任务流。
+3. Hvigor任务流按序执行的过程中，Hvigor在节点处检查，如果有自定义任务注册，执行相应的自定义任务逻辑。
+
+## 开发Hvigor插件方案对比
+
+Hvigor主要提供两种插件开发方式：
+
+* [基于hvigorfile脚本开发](ide-hvigor-plugin.md#section552855418188)
+* [基于typescript项目开发](ide-hvigor-plugin.md#section1825121193616)
+
+两种方式的核心逻辑类似，都是使用TS语言编写Task任务方法，区别主要在共享和应用方式上。二者对比如下：
+
+**表1** 开发Hvigor插件的两种方式对比
+
+|  | 插件项目 | 代码开发 | 共享方式 | 插件使用 | 特点总结 |
+| --- | --- | --- | --- | --- | --- |
+| **基于hvigorfile脚本** | 不创建项目 | 直接编辑工程/模块中hvigorfile.ts文件 | 不发布，复制代码实现共享 | 代码逻辑直接应用于当前工程/模块 | 开发使用快速；共享复用不方便 |
+| **基于typescript项目** | 新建npm项目 | 新建custom-plugin.ts文件 | npm打包发布共享，或离线包共享 | hvigor-config.json5中配置插件依赖，或安装离线包 | 易于分发、共享和维护；发布使用流程相对较多 |
+
+开发Hvigor插件涉及的能力，可查阅[扩展构建API](ide-hvigor-apis.md)。
 
 ## 基于hvigorfile脚本开发
 
@@ -26,7 +68,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
 
 若开发者需要创建新的构建脚本，推荐将这些脚本统一放在工程或模块的scripts目录下，以便与应用代码进行隔离，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/XNZfWH-ARTSdKXtrRaw0FQ/zh-cn_image_0000002821822881.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3952A20B1896D6FBFB0FB83DA5632B0AED7227A088FF08321DF346F8B674B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/HpOrZa-HRBC7WNobONw8eA/zh-cn_image_0000002821822881.png?HW-CC-KV=V1&HW-CC-Date=20261215T145850Z&HW-CC-Expire=31536000000&HW-CC-Sign=481347C4C0F941AF82212B368E7EFFF1664276099EC07102705FC845420170E9)
 
 以工程级hvigorfile.ts脚本为例，开发步骤如下。
 
@@ -66,7 +108,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
 
    执行Hvigor命令时，在Hvigor生命周期配置阶段执行插件中的apply方法。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/wpKXwrToTG23QDnzlL20fw/zh-cn_image_0000002821742873.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA7289400F2799B76CE6DC647C653A6F973BCC9E64A77401F64989F3382CB36)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/RqjEDYvWRGOM8_CJXFoAgA/zh-cn_image_0000002821742873.png?HW-CC-KV=V1&HW-CC-Date=20261215T145850Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF35B1C4A4E7CC23AA4F8F455DCC9814C798A35D16F1B448D4C4B7C1FF084AAE)
 
 ## 基于typescript项目开发
 
@@ -100,7 +142,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
    tsc --init
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/1sFimiOxQ_iPdbHmmE4Sig/zh-cn_image_0000002792862968.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=35E7CAEF326F40B6C0F95AEA7F6BB732307F8EA9D2AD2291D95D8032B12D04B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/s8LI3P-KTMKACtVOs-yKGA/zh-cn_image_0000002792862968.png?HW-CC-KV=V1&HW-CC-Date=20261215T145850Z&HW-CC-Expire=31536000000&HW-CC-Sign=904BB6800C19B66A2A89C1A40B560AE42E31F451C0B633AB41148B9BB297B2E7)
 5. 删除verbatimModuleSyntax字段。
 
    检查tsconfig.json文件是否存在verbatimModuleSyntax字段，如果存在且配置为true，会导致无法使用ESM语法，编译时会报错，因此需要删除该字段。
@@ -187,7 +229,7 @@ typescript项目本质上是一种npm项目，插件发布流程遵循npm发布�
 
    如果编译时报以下错误，请检查初始化项目时是否[删除了verbatimModuleSyntax](ide-hvigor-plugin.md#li88369101451)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/MCpvkiCyT2eQ17ZDdkSLbQ/zh-cn_image_0000002821742869.png?HW-CC-KV=V1&HW-CC-Date=20261210T084751Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C201095EC103A56452DD551F822F8D6FDA14228124164EEBED6A639E403F9F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/47LLJaZHTpiueGurQFBCLA/zh-cn_image_0000002821742869.png?HW-CC-KV=V1&HW-CC-Date=20261215T145850Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1C0ED998E080D81102FED7104E68ED53E2EACC099EFC3B32F8B7D4F09A7D82E)
 4. 发布npm包。
 
    执行如下命令，将npm项目打包并发布至镜像仓库。

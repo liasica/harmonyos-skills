@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ChipV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > ChipV2
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:46+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0a8256eb03d2a6511819477342f2ad5c81bd8de70567b80e1a8becf58cda11ae
+scraped_at: 2026-12-15T23:00:16+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:0ddba48e7f94d4a9fbd6088419453c5242035c45f1921e934e64d31af8412004
 ---
 
-ChipV2是提供丰富样式和交互能力的操作块组件，支持前缀图标、后缀图标、激活状态、关闭按钮等特性，支持Symbol和Image两种图标类型，并提供完善的无障碍访问能力。该组件适用于搜索历史记录、邮件发送列表、标签选择、过滤器、联系人展示等场景。
+ChipV2是提供丰富样式和交互能力的操作块组件，支持前缀图标、后缀图标、激活状态、关闭图标等特性，支持Symbol和Image两种图标类型，并提供完善的无障碍访问能力。该组件适用于搜索历史记录、邮件发送列表、标签选择、过滤器、联系人展示等场景。
 
 该组件基于[状态管理（V2）](../harmonyos-guides/arkts-state-management-overview.md#状态管理v2)实现，相较于[状态管理（V1）](../harmonyos-guides/arkts-state-management-overview.md#状态管理v1)，状态管理（V2）增强了对数据对象的深度观察与管理能力，不再局限于组件层级。借助状态管理（V2），开发者可以更灵活地控制组件的数据和状态，实现更高效的用户界面刷新。
 
@@ -96,10 +96,10 @@ ChipV2Options定义ChipV2的样式及具体样式参数。
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | label | [ChipV2Label](ohos-arkui-advanced-chipv2.md#chipv2label) | 否 | 否 | ChipV2文本属性。  **装饰器类型：** @Trace |
-| prefixIcon | [ChipV2Icon](ohos-arkui-advanced-chipv2.md#chipv2icon) | 否 | 是 | ChipV2前缀图标。  默认值：不显示前缀图标。  值为undefined时，按默认值处理。  图标为Symbol类型时，fontColor默认值为：normalFontColor：[$r('sys.color.chip\_usually\_icon\_color')]、activatedFontColor：[$r('sys.color.chip\_active\_icon\_color')]。fontSize默认值为16。  图标为Image类型时，fillColor默认值为：$r('sys.color.chip\_usually\_icon\_color')，activatedFillColor默认值为：$r('sys.color.chip\_active\_icon\_color')，fillColor和activatedFillColor对颜色的解析与Image组件保持一致。仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效；非SVG图片不应用默认值。  **装饰器类型：** @Trace |
-| suffixIcon | [ChipV2Icon](ohos-arkui-advanced-chipv2.md#chipv2icon) | 否 | 是 | ChipV2后缀图标。  默认值：不显示后缀图标。  值为undefined时，按默认值处理。  说明：当suffixIcon有传入参数时，allowClose属性不生效。  图标为Symbol类型时，fontColor默认值为：normalFontColor：[$r('sys.color.chip\_usually\_icon\_color')]、activatedFontColor：[$r('sys.color.chip\_active\_icon\_color')]。fontSize默认值为16。  图标为Image类型时，fillColor默认值为：$r('sys.color.chip\_usually\_icon\_color')，activatedFillColor默认值为：$r('sys.color.chip\_active\_icon\_color')。fillColor和activatedFillColor对颜色的解析与Image组件保持一致，仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效。  **装饰器类型：** @Trace |
+| prefixIcon | [ChipV2Icon](ohos-arkui-advanced-chipv2.md#chipv2icon) | 否 | 是 | ChipV2前缀图标。  默认值：不显示前缀图标。  值为undefined时，按默认值处理。  图标为Symbol类型时，非激活态下图标颜色fontColor默认值为[$r('sys.color.chip\_usually\_icon\_color')]，激活态下图标颜色fontColor默认值为[$r('sys.color.chip\_active\_icon\_color')]。fontSize默认值为16。  图标为Image类型时，fillColor默认值为：$r('sys.color.chip\_usually\_icon\_color')，activatedFillColor默认值为：$r('sys.color.chip\_active\_icon\_color')，fillColor和activatedFillColor对颜色的解析与Image组件保持一致。仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效；非SVG图片不应用默认值。  **装饰器类型：** @Trace |
+| suffixIcon | [ChipV2Icon](ohos-arkui-advanced-chipv2.md#chipv2icon) | 否 | 是 | ChipV2后缀图标。  默认值：不显示后缀图标。  值为undefined时，按默认值处理。  说明：当suffixIcon有传入参数时，allowClose属性不生效。  图标为Symbol类型时，非激活态下图标颜色fontColor默认值为[$r('sys.color.chip\_usually\_icon\_color')]，激活态下图标颜色fontColor默认值为[$r('sys.color.chip\_active\_icon\_color')]。fontSize默认值为16。  图标为Image类型时，fillColor默认值为：$r('sys.color.chip\_usually\_icon\_color')，activatedFillColor默认值为：$r('sys.color.chip\_active\_icon\_color')。fillColor和activatedFillColor对颜色的解析与Image组件保持一致，仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效。  **装饰器类型：** @Trace |
 | allowClose | boolean | 否 | 是 | 关闭图标是否显示。  当suffixIcon有传入参数时，allowClose不生效；suffixIcon没有传入参数时，allowClose决定是否显示关闭图标。  默认值：true  true：关闭图标显示；false：关闭图标不显示。  值为undefined时，按默认值处理。  **装饰器类型：** @Trace |
-| closeIcon | [ChipV2CloseIcon](ohos-arkui-advanced-chipv2.md#chipv2closeicon) | 否 | 是 | 关闭图标的配置，包括无障碍属性配置。当需要自定义关闭图标的大小或无障碍属性时设置此属性。  默认值：  - 尺寸默认值：size为ChipV2Size.SMALL时，默认值为$r('sys.float.chip\_small\_font\_size')；其他情况默认值为$r('sys.float.chip\_normal\_font\_size')。  - 无障碍默认值：无无障碍描述。  fontSize不支持百分比设置，异常值按默认值处理。  值为undefined时，按默认值处理。  **装饰器类型：** @Trace |
+| closeIcon | [ChipV2CloseIcon](ohos-arkui-advanced-chipv2.md#chipv2closeicon) | 否 | 是 | 关闭图标的配置，包括无障碍属性配置。当需要自定义关闭图标的大小或无障碍属性时设置此属性。  默认值：  - 尺寸默认值：size为ChipV2Size.SMALL时，默认值为$r('sys.float.chip\_small\_font\_size')；其他情况默认值为$r('sys.float.chip\_normal\_font\_size')。  - 无障碍默认值：无无障碍描述。  fontSize不支持百分比设置，传入百分比时按默认值处理。  值为undefined时，按默认值处理。  **装饰器类型：** @Trace |
 | enabled | boolean | 否 | 是 | ChipV2是否可用。  默认值：true  true：ChipV2可用；false：ChipV2不可用。  值为undefined时，按默认值处理。  **装饰器类型：** @Trace |
 | activated | boolean | 否 | 是 | ChipV2是否为激活态。  默认值：false  true：ChipV2为激活态；false：ChipV2为非激活态。  值为undefined时，按默认值处理。  **装饰器类型：** @Trace |
 | backgroundColor | [ColorMetrics](js-apis-arkui-graphics.md#colormetrics12) | 否 | 是 | ChipV2背景颜色。  默认值：$r('sys.color.chip\_background\_color')  值为undefined时，按默认值处理。  值为非法值时，背景颜色透明。  **装饰器类型：** @Trace |
@@ -582,7 +582,7 @@ ChipV2ImageIcon定义图标图片的基类。
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
 | src | [ResourceStr](ts-types.md#resourcestr) | 否 | 否 | 图标图片或图片地址引用。  **装饰器类型：** @Trace |
-| size | [SizeT](js-apis-arkui-graphics.md#sizett12)<[LengthMetrics](js-apis-arkui-graphics.md#lengthmetrics12)> | 否 | 是 | 图标大小，不支持百分比。异常值按默认值处理。  默认值：  - 当ChipV2Options.size为ChipV2Size.SMALL时，默认值为：{width: $r('sys.float.chip\_small\_icon\_size'), height: $r('sys.float.chip\_small\_icon\_size')}。  - 当ChipV2Options.size为ChipV2Size.NORMAL时，默认值为：{width: $r('sys.float.chip\_normal\_icon\_size'), height: $r('sys.float.chip\_normal\_icon\_size')}。  单位：vp  值为undefined时，按默认值处理。  **装饰器类型：** @Trace |
+| size | [SizeT](js-apis-arkui-graphics.md#sizett12)<[LengthMetrics](js-apis-arkui-graphics.md#lengthmetrics12)> | 否 | 是 | 图标大小，不支持百分比。传入百分比时按默认值处理。  默认值：  - 当ChipV2Options.size为ChipV2Size.SMALL时，默认值为：{width: $r('sys.float.chip\_small\_icon\_size'), height: $r('sys.float.chip\_small\_icon\_size')}。  - 当ChipV2Options.size为ChipV2Size.NORMAL时，默认值为：{width: $r('sys.float.chip\_normal\_icon\_size'), height: $r('sys.float.chip\_normal\_icon\_size')}。  单位：vp  值为undefined时，按默认值处理。  **装饰器类型：** @Trace |
 | fillColor | [ColorMetrics](js-apis-arkui-graphics.md#colormetrics12) | 否 | 是 | 图标填充颜色。  默认值：$r('sys.color.chip\_usually\_icon\_color')，非SVG图片不应用默认值。  值为undefined时，按默认值处理。  仅在图片格式为SVG时，fillColor属性才生效。  **装饰器类型：** @Trace |
 | activatedFillColor | [ColorMetrics](js-apis-arkui-graphics.md#colormetrics12) | 否 | 是 | ChipV2激活时图标填充颜色。  默认值：$r('sys.color.chip\_active\_icon\_color')，非SVG图片不应用默认值。  值为undefined时，按默认值处理。  仅在图片格式为SVG时，activatedFillColor属性才生效。  **装饰器类型：** @Trace |
 | modifier | [ImageModifier](ts-universal-attributes-attribute-modifier.md#自定义modifier) | 否 | 是 | 图标修饰器，用于设置图标的通用属性。当需要通过modifier动态修改图标属性（如opacity、objectFit等）时传入此参数。不传入或传入undefined时，不应用修饰器，图标使用默认属性设置。  默认值：undefined，不应用修饰器。  **装饰器类型：** @Trace |
@@ -607,7 +607,7 @@ ChipV2ImageIcon的构造函数。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| config | [ChipV2ImageIconConfig](ohos-arkui-advanced-chipv2.md#chipv2imageiconconfig) | 是 | 图标共通属性配置，用于设置Image类型图标的基本显示属性，包含src、size、fillColor、activatedFillColor等配置项。 |
+| config | [ChipV2ImageIconConfig](ohos-arkui-advanced-chipv2.md#chipv2imageiconconfig) | 是 | 图标通用属性配置，用于设置Image类型图标的基本显示属性，包含src、size、fillColor、activatedFillColor等配置项。 |
 
 ## ChipV2ImageIconConfig
 
@@ -920,7 +920,7 @@ ChipV2AccessibilityConfig定义无障碍属性配置。
 
 ## ChipV2Size
 
-ChipV2Size是ChipV2可指定的尺寸类型，如普通型ChipV2。
+ChipV2Size是ChipV2可指定的尺寸类型，如普通尺寸ChipV2。
 
 **起始版本：** 26.0.0
 
@@ -1015,7 +1015,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/GGj6FRiyRbKZVCvl8RhAXg/zh-cn_image_0000002829709329.png?HW-CC-KV=V1&HW-CC-Date=20261209T044045Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C9379EA245C8AB16A182C3A320A3A219A7DD75AEA21E7426D2ABF97DFF4BFB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/DO8ksuv7RvOYHv2X76mkUA/zh-cn_image_0000002834387441.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B03584C22A8C923108A2B9E654128279A71D22D15522011F27624A0AC5F348)
 
 ### 示例2（设置ChipV2激活状态）
 
@@ -1080,7 +1080,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/66Estb4hQLeP3FBaKRGgpw/zh-cn_image_0000002829749275.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044045Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC49CA596793BF8530DA9E1935B013907CCD1BB6F40C3019CD01AF4089332928)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/aUrvm4AETnCKIBSo7qZ2DQ/zh-cn_image_0000002805987752.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=06625243DCF6BEA71635EBDCDC4857CFC9AF8C9A173E08EE4415CFA6102C8808)
 
 ### 示例3（设置Symbol类型图标）
 
@@ -1139,7 +1139,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZTfaHDUlT229Sw9-472lCw/zh-cn_image_0000002801309422.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044045Z&HW-CC-Expire=31536000000&HW-CC-Sign=E000A1C52FB988C9CD6B101E75182D44B896E4C1738A7056E59B0B1E1F40216D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4M9jMGvETFiHEqqd4geUeg/zh-cn_image_0000002834467441.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=70047D446622EE009625ADA6069F9D5666E22EBCFE5A91F4441DC16E64115925)
 
 ### 示例4（监听ChipV2Options内对象类型属性的内部属性变化）
 
@@ -1182,7 +1182,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/mcLQOZjIT9674K3H2LVTEQ/zh-cn_image_0000002801149478.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044045Z&HW-CC-Expire=31536000000&HW-CC-Sign=33D85DA759EA5B6C7A81DB3B9876E467E6B7EAA042E63B710D8ADFFD05BEE773)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/xVrVW1xRSti_3VbyYLI79A/zh-cn_image_0000002806147686.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D610186B6051137A94C6C4C4A8964F9E71D2FD6D2923CCCC8949664E472642)
 
 ### 示例5（设置系统材质样式）
 
@@ -1209,7 +1209,6 @@ struct Index {
     borderRadius: LengthMetrics.resource($r('sys.float.ohos_id_corner_radius_button')),
     enabled: true,
   });
-  @Local currentPadding: number = 20;
 
   @Builder
   NavigationTitle() {
@@ -1241,4 +1240,4 @@ struct Index {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/8Hb1sGYHRk29uY_NlGjmAw/zh-cn_image_0000002829709331.png?HW-CC-KV=V1&HW-CC-Date=20261209T044045Z&HW-CC-Expire=31536000000&HW-CC-Sign=20E98EE81B11E8279D33CCEF7E6514424BB0CACC70EF3125618DFF1BC598078A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/z44CvDWyRXCWRkUeTrPSZA/zh-cn_image_0000002834387443.png?HW-CC-KV=V1&HW-CC-Date=20261215T150015Z&HW-CC-Expire=31536000000&HW-CC-Sign=2517ED3FD9ADC8ECD7B496BCE1275B2E36359B10B30250658C5D98E64A020660)

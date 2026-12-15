@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-config
 title: module.json5配置文件
 breadcrumb: 指南 > 基础入门 > 开发基础知识 > 应用配置文件 > module.json5配置文件
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:16+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:1c9ad9dcccc117b830a175972019a4afe74c32566bbe5da8cc27d7e4c27a14ec
+scraped_at: 2026-12-15T22:56:47+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:cdf1ce1d1ee8e162d1d77402c6a6a6235f5d55c3b984d22ea060520624390c1b
 ---
 
 模块级配置文件，包含模块的基本配置信息、UIAbility组件和ExtensionAbility组件信息，以及应用运行过程中需要的权限信息，用于向编译工具、操作系统和应用市场提供应用的基本信息。每个模块下必须包括一个module.json5配置文件，文件所在目录为工程名称/模块名称（例如entry）/src/main/module.json5。
@@ -130,7 +130,7 @@ module.json5配置文件包含以下标签。
 | description | 标识当前Module的描述信息，开发者可以通过该标签描述当前模块的功能与作用，取值为长度不超过255字节的字符串，可以采用字符串资源索引格式。 | 字符串 | 该标签可缺省，缺省值为空。 |
 | mainElement | 标识当前Module的入口UIAbility名称，取值为长度不超过255字节的字符串，详情请参考配置应用图标和名称中的[配置优先级和生成策略](layered-image.md#配置优先级和生成策略)。 | 字符串 | 该标签可缺省，缺省值为空。 |
 | [deviceTypes](module-configuration-file.md#devicetypes标签) | 标识当前Module可以运行在哪类设备上。  **说明：**  当存在多个模块时，各模块的配置可以不同，但都必须包含将要安装的设备类型，以确保正常运行。 | 字符串数组 | 该标签不可缺省。 |
-| deliveryWithInstall | 标识当前Module是否在用户主动安装的时候安装，即该Module对应的HAP/HSP是否跟随应用一起安装。  - true：跟随应用一起安装。  - false：不跟随应用一起安装。通过[按需分发](store-moduleinstall_arkts.md)的方式安装。 | 布尔值 | 当前Module类型为HAP或HSP时，该标签不可缺省。 |
+| deliveryWithInstall | 标识当前Module是否在用户主动安装的时候安装，即该Module对应的HAP/HSP是否跟随应用一起安装。  - true：跟随应用一起安装。  - false：不跟随应用一起安装。通过[按需分发](store-moduleinstall-arkts.md)的方式安装。 | 布尔值 | 当前Module类型为HAP或HSP时，该标签不可缺省。 |
 | installationFree | 标识当前Module是否支持免安装特性。  - true：表示支持免安装特性，且符合免安装约束。  - false：表示不支持免安装特性。 | 布尔值 | 该标签可缺省。该标签在编译构建时自动生成，手动配置不生效。  **说明：**  当[bundleType](app-configuration-file.md#配置文件标签)为元服务时，该标签自动配置为true。反之，该标签自动配置为false。 |
 | virtualMachine | 标识当前Module运行的目标虚拟机类型，供云端分发使用，如应用市场和分发中心。如果目标虚拟机类型为ArkTS引擎，则其值为“ark+版本号”。 | 字符串 | 该标签可缺省，手动配置不生效，由编译构建时自动生成。 |
 | [pages](module-configuration-file.md#pages标签) | 标识当前Module的profile资源，用于列举每个页面信息，取值为长度不超过255字节的字符串。 | 字符串 | 该标签可缺省，缺省值为空。 |

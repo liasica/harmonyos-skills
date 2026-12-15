@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scen
 title: 响应参数
 breadcrumb: API参考 > 应用服务 > Push Kit（推送服务） > REST API > 场景化消息推送 > 响应参数
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:12+08:00
+scraped_at: 2026-12-15T23:03:49+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:2e4c9c6a9ea89688365165c4e844460b76742cdc187ebb31e450cc6683c3b22f
+content_hash: sha256:3cdfcb7b11f157639f87d4243a1ef4e1b36e194802463ef4b0977ac043eb4810
 ---
 
 ## Response Body
@@ -107,7 +107,7 @@ Check Parameter Partial Success.
 1. noPushTypeRight：请开通请求头中push-type对应场景的权益，语音播报消息（push-type为2）权益申请可参考[申请推送语音播报消息权益](../harmonyos-guides/push-apply-right.md#申请推送语音播报消息权益)，应用内通话消息（push-type为10）权益申请可参考[申请推送应用内通话消息权益](../harmonyos-guides/push-apply-right.md#申请推送应用内通话消息权益)，MDM消息（push-type为11）权益申请可参考[申请推送MDM消息权益](../harmonyos-guides/push-apply-right.md#申请推送mdm消息权益)。
 2. noRight：请检查生成Push Token的应用是否属于请求url中projectId对应的项目，即确保请求URL（https://push-api.cloud.huawei.com/v3/**[projectId]**/messages:send）中的**projectId**与[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站中该应用所属的“项目ID”一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/B7KpaeSMSzGjiZsbl0aSAg/zh-cn_image_0000002801310338.png?HW-CC-KV=V1&HW-CC-Date=20261209T044411Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4D08233DBAB65A94B7C79C0D5D0A7A45FC871CC2EA2DE2C9BBAEA8420593385)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/9DcVap34TGaz1cQJIL63TQ/zh-cn_image_0000002834468299.png?HW-CC-KV=V1&HW-CC-Date=20261215T150348Z&HW-CC-Expire=31536000000&HW-CC-Sign=75D0D3960B9E6394192C60AA6295A1D1330784D6C64B4E7247B4D25A6FA7934F)
 3. atomicUnableSendUnsubscribedMsg：元服务**仅支持**发送授权订阅消息、卡片刷新消息，请排查消息体内容。
 4. tokenFormatError：请检查Push Token格式是否错误，并重新[申请Push Token](../harmonyos-guides/push-get-token.md)。
 5. countryNotSupport：请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
@@ -298,7 +298,7 @@ All the tokens are invalid.
 1. noPushTypeRight：请开通请求头中对应push-type场景的权益，语音播报消息（push-type为2）权益申请可参考[申请推送语音播报消息权益](../harmonyos-guides/push-apply-right.md#申请推送语音播报消息权益)，应用内通话消息（push-type为10）权益申请可参考[申请推送应用内通话消息权益](../harmonyos-guides/push-apply-right.md#申请推送应用内通话消息权益)，MDM消息（push-type为11）权益申请可参考[申请推送MDM消息权益](../harmonyos-guides/push-apply-right.md#申请推送mdm消息权益)。
 2. noRight：请检查生成Push Token的应用是否属于请求url中projectId对应的项目，即确保请求URL（https://push-api.cloud.huawei.com/v3/**[projectId]**/messages:send）中的**projectId**与[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站中该应用所属的“项目ID”一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/uay63ElSS1uGdEmJtxnFeQ/zh-cn_image_0000002801150392.png?HW-CC-KV=V1&HW-CC-Date=20261209T044411Z&HW-CC-Expire=31536000000&HW-CC-Sign=26388D70B34659FA9CC1F7B9A440ABCB67574A16C97DE0A742DC5DF97F0DBDBA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/QljZSeMSTOOWtXCXHXBdbw/zh-cn_image_0000002806148542.png?HW-CC-KV=V1&HW-CC-Date=20261215T150348Z&HW-CC-Expire=31536000000&HW-CC-Sign=F280FB4C5A1C4524BB8F148B6B59E2566CDCAFD3F3AF5C22B2D5E48019A1301F)
 
    若终端设备升级至HarmonyOS NEXT版本后，需重新生成对应的Push Token（建议您在应用启动时调用getToken接口，若设备的Push Token发生变化，及时上报到您的应用服务器更新Push Token）。并使用[请求体参数说明](push-scenariozed-api-request-param.md)、V3版本的请求URL（https://push-api.cloud.huawei.com**/v3**/[projectId]/messages:send）发送REST API请求。
 3. atomicUnableSendUnsubscribedMsg：元服务**仅支持**发送授权订阅消息、卡片刷新消息，请排查消息体内容。

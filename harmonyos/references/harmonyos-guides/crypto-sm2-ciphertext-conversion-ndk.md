@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sm2-ci
 title: 使用SM2密文格式转换(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用SM2密文格式转换(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4eb6590735e6605386e99515a3c96ce5e6fb2c2c83b9fcf6dd3503b7da0a57ae
+scraped_at: 2026-12-15T22:57:21+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:3c0c92eb222fb7645e26a261213da895a4b7e0371e462e79218eddc7c22ac22f
 ---
+
+从API版本20开始，支持SM2密文格式转换。
 
 当前支持的SM2密文格式为国密标准的ASN.1格式，其中各参数组合顺序为C1C3C2，具体参数含义请参考非对称密钥加解密算法规格中的[SM2](crypto-encryption-decryption.md#sm2)。
 

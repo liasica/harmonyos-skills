@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkgraphics3d
 title: ArkGraphics 3D简介
 breadcrumb: 指南 > 图形 > ArkGraphics 3D（方舟3D图形） > ArkGraphics 3D简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:30+08:00
+scraped_at: 2026-12-15T22:57:58+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:da41432352518077c4c00eb4155d37ff542e5f77a4fb3fe087f648afd811dbe3
+content_hash: sha256:6226b53fb6d74d17f751b9f684db87ba7372fcc427f50917271f7f173691afbd
 ---
 
 ArkGraphics 3D（方舟3D图形）基于轻量级的3D引擎以及渲染管线为开发者提供基础3D场景绘制能力，供开发者便捷、高效地构建3D场景并完成渲染。
@@ -26,7 +26,7 @@ ArkGraphics 3D以自定义场景模式为核心能力，支持开发者自行构
 
 ## 框架原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/drJoQXnoTHimCv8Ih6pJxg/zh-cn_image_0000002801147924.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C7D1DE87E0BEADD7F3492E0A9F6D64EE712DFB29F6950F8FF6743688FDC9D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/agApnkNhS5-wq2jRoaaUvA/zh-cn_image_0000002806146126.png?HW-CC-KV=V1&HW-CC-Date=20261215T145758Z&HW-CC-Expire=31536000000&HW-CC-Sign=4031D22DE17A94CEA8F545CC11FABA203C0674759AAF27DBA4CADC37059C25B3)
 
 如上图 ArkGraphics 3D接口能力由图形后端、引擎层以及接口层三个关键部分共同组成。
 

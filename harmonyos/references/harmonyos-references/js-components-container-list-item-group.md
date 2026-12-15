@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: list-item-group
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > list-item-group
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:52+08:00
+scraped_at: 2026-12-15T23:00:23+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:30f9d1995c5672db3770ed7705ea1da788a08b7fe4b1d374bfb71bc9cb3e9a6a
+content_hash: sha256:8087c489abcc7dd9d7f31e82ae06b1bc6e80c8bf8634f21253981f9026718dfc
 ---
 
 **说明** 
@@ -174,4 +174,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/COi7U4skQbmrLL3FEoVOPQ/zh-cn_image_0000002829709443.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044051Z&HW-CC-Expire=31536000000&HW-CC-Sign=B255CAEE9284C99BB9A2F37242011315C50931AF89441323AED8AD0DA8D35CC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/_mwraZRYShSN1WjkuJ9sbQ/zh-cn_image_0000002834387553.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150022Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B61C56B39257190F32E5239AD59C5D07F13E496B8E6888CFD0BF58DF3D21CB)

@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: Content Embed Kit简介
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > Content Embed Kit简介
 category: harmonyos-guides
-scraped_at: 2026-10-17T06:41:25+08:00
-doc_updated_at: 2026-10-16
-content_hash: sha256:557196d2d8c9b54cf2ab9866cb5bed6a6d8cc7f0c5e071d9305e4216c4dbb3e3
+scraped_at: 2026-12-15T22:57:13+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:ba4684cbaf9fc204917180ee3d690d10a65daad6db2887ecdef6c34caa7c3b29
 ---
 
-从API version 24开始，Content Embed Kit（内容嵌入服务）为开发者提供应用间文档互相嵌入与协同编辑的能力，帮助用户在本应用文档中嵌入其他格式的文档，并实现跨应用的文档编辑能力，丰富应用编辑体验。
+从API版本24开始，Content Embed Kit（内容嵌入服务）为开发者提供应用间文档互相嵌入与协同编辑的能力，帮助用户在本应用文档中嵌入其他格式的文档，并实现跨应用的文档编辑能力，丰富应用编辑体验。
 
 在Content Embed Kit套件中，按应用承担的职责不同，有如下应用分类模型：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: slider
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > slider
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:52+08:00
+scraped_at: 2026-12-15T23:00:23+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:97671040c2db80ef9a9976c71353c055b065b98bab7c63714cf6dba5bbb4a367
+content_hash: sha256:c31308e86fcc86d6471f18c0af478d5451cb3cf0b02a69f4928130eed31a8cb9
 ---
 
 **说明** 
@@ -80,4 +80,4 @@ content_hash: sha256:97671040c2db80ef9a9976c71353c055b065b98bab7c63714cf6dba5bbb
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/qLr3ugSURNSJ9BjXeWev3g/zh-cn_image_0000002801149606.png?HW-CC-KV=V1&HW-CC-Date=20261209T044052Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F53BFC1028BB5DEB2BB82CF0420DF378F8D69BCAF4A389FBAFE64EE34FCB9BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/L5zHQYLYSj-tfr0sCMZHHQ/zh-cn_image_0000002806147816.png?HW-CC-KV=V1&HW-CC-Date=20261215T150023Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B3AA284E5B919463F45DE56250FDAE7D41E570ECF57B23C845625E29A695350)

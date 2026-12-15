@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotati
 title: 适配相机旋转角度(C/C++)
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 相机旋转 > 适配相机旋转角度(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:22+08:00
+scraped_at: 2026-12-15T22:57:51+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:fe60dd700d1b49dca40765aa3c55d65b0e4bc87045aa362cd4708f30ee538ac5
+content_hash: sha256:b0145d8c86ef0202aaa7c0f30377f675ff1689d37b52fb663f4e2f101bc2183a
 ---
 
 屏幕处于不同的屏幕状态时，原始图像需旋转不同的角度，以确保图像在合适的方向显示，效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/zLRZh3MTRc2LBtCjZdx0-Q/zh-cn_image_0000002829707605.png?HW-CC-KV=V1&HW-CC-Date=20261209T043822Z&HW-CC-Expire=31536000000&HW-CC-Sign=462CC8B4817ADDA4F9A4218B6842BD1FB2BF290D2109F3D2F6CD9F58CB1397E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/jWBr25wYSGePe2FIqqIWTQ/zh-cn_image_0000002834385713.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3231CF55E23528458DD4437F401CB1EF9A3E18573F0699D784E1F07463574C)
 
 本开发指导将指导开发者在预览、拍照、录像等不同场景下，如何适配相机的旋转角度。
 

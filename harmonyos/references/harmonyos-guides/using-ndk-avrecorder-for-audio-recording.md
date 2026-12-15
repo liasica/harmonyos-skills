@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-avr
 title: 使用AVRecorder录制音频(C/C++)
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 录制 > 使用AVRecorder录制音频(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:25+08:00
+scraped_at: 2026-12-15T22:57:54+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:d2313a89ee0c6113459e91f96e1d8c207d0270701519598ff309371d3116870f
+content_hash: sha256:c797dcabaacb690d66c6b4f6c37f63237ed47d460cbe1c0f2d73fcebf9e710e7
 ---
 
 AVRecorder支持开发音频或视频单独录制，集成了音频捕获、音频编码、视频编码、音视频封装功能，适用于实现简单音视频录制并直接得到本地媒体文件的场景。
@@ -16,7 +16,7 @@ AVRecorder支持开发音频或视频单独录制，集成了音频捕获、音�
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/DfUNUUxCRKOgLwtKznuwHw/zh-cn_image_0000002829747573.png?HW-CC-KV=V1&HW-CC-Date=20261209T043824Z&HW-CC-Expire=31536000000&HW-CC-Sign=3835F91CEB1D51722A15024EE41771CBF8B2E90F19458714F629E5BB6B367E42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/i8JqfF0DS9ul5FcWCNaudg/zh-cn_image_0000002805986050.png?HW-CC-KV=V1&HW-CC-Date=20261215T145754Z&HW-CC-Expire=31536000000&HW-CC-Sign=0771A09EDFAA023EE42F791B5A1CBB523A45A04D6CA1433C225FB2F551E9FF84)
 
 状态的详细说明请参考[OH\_AVRecorder\_State](../harmonyos-references/capi-avrecorder-base-h.md#oh_avrecorder_state)。
 

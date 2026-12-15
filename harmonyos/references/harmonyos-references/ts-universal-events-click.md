@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 点击事件
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用事件 > 交互响应事件 > 点击事件
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:23+08:00
+scraped_at: 2026-12-15T22:59:53+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:cc61e25ad9dc380fc863deeaa94718978895c8d91f3b300dd74933d67d59410d
+content_hash: sha256:0a12833a282cd6a78e9a0536dcdaccd94f04d40681dc8506977071e430dc1efd
 ---
 
 点击事件用于监听组件被点击时触发的交互行为，开发者可通过该事件获取点击位置、触发来源等点击事件信息，并可在支持的接口中设置点击手势移动阈值，适用于处理组件点击响应、区分触发来源和控制点击识别范围的场景。
@@ -257,7 +257,7 @@ struct ClickExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Mil27y1HSWeKxwEFNlKSLA/zh-cn_image_0000002829708653.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044022Z&HW-CC-Expire=31536000000&HW-CC-Sign=43FFB4CEAD00515E54A69B6FEE7DC869D873F6C8E0D666917092967672220017)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hSuUpx7pRaeuWreUpm49-Q/zh-cn_image_0000002834386765.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145952Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C402D4144117A4876C272D0340DE35F9255E56A7664B8610617EC767B372ACF)
 
 ### 示例2（获取组件实时位置）
 
@@ -293,4 +293,4 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/FQxcNz53SDKiNtfm3-hWkw/zh-cn_image_0000002801308738.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044022Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6BCADE968E91F45A8457C012DB16A1B716858F33E743F52A964FFB344E54467)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/sAN4EJQ9T5ah5_1N0fgqhA/zh-cn_image_0000002834466755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145952Z&HW-CC-Expire=31536000000&HW-CC-Sign=0090DD43A62F6198A6E06D7420F589D1BA42B85765AB83A6EF28DFB0664F50F6)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/process-model
 title: 进程模型概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 进程模型 > 进程模型概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:18+08:00
+scraped_at: 2026-12-15T22:56:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8d59a89b283ae8b7de6e755150aaadc2f9017ed7d1b8af35fa195d0654a969b7
+content_hash: sha256:7f543be51ddb72a33113e058f2c6f49f30e969a88bb7c823c75ae5b9c37597cf
 ---
 
 进程是系统分配资源的基本单位，也是操作系统运行结构的重要基础。下面从应用全局视角介绍系统的进程模型。
@@ -32,7 +32,7 @@ HarmonyOS的进程模型则以组件为中心，大多数情况下应用并不�
 
 **图1** 基本进程类型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/YQusjhaMRMqKOppA_y0i1w/zh-cn_image_0000002829706065.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=433F48038075D8101FDBD0E1FDBD2DFC292CF0CEBECA8B23F6081B13DF44E49E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/EPqWteK6ROutyuqVnBlfYQ/zh-cn_image_0000002806144422.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=20A0BE3E93FD96C4F6DA13185EB72A5558337E653AE5FE275C072D0BE898A7BF)
 
 **说明** 
 
@@ -53,4 +53,4 @@ HarmonyOS的进程模型则以组件为中心，大多数情况下应用并不�
 
 **图2** 独立进程配置和子进程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IKi7hJCRQuWDGc_NBzmrfg/zh-cn_image_0000002829746009.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=4108A8F7E9010AD44324BA745EE059C8444F3B6984F7625A307D6B9128941279)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ba-G9xkxTzWIMW0vyotjVA/zh-cn_image_0000002834384181.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD7A712CCC8A358B4492FC4660835D6C4C0D20AE8E307CD4C5CA3D5A4C630192)

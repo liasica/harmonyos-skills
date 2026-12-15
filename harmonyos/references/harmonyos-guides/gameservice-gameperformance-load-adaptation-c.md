@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 设置游戏负载自适应（C/C++）
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 游戏场景感知（可选） > 开发指导（C/C++） > 设置游戏负载自适应（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:40+08:00
+scraped_at: 2026-12-15T22:58:09+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:90fdc952767479134c08e25600ae4251a475150c97ff60242c8d3e13dff37b76
+content_hash: sha256:2e64432cd7afe56de89df5755fa68daf243916a258a2d1f180f6f4ae3ffcbed4
 ---
 
 从5.0.0(12)版本开始，游戏场景感知服务支持负载自适应能力。
@@ -15,7 +15,7 @@ content_hash: sha256:90fdc952767479134c08e25600ae4251a475150c97ff60242c8d3e13dff
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/jSsZ4RzIRpyFHNfdSStHtg/zh-cn_image_0000002829707995.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E234A832E9EA1572E46C552479B2E33BC10CC03307E1A97E204D76B669859CEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Zuz7OMoAQwC6iBeEYKZUZA/zh-cn_image_0000002834386101.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=6199206DAA9B2FF82D22C71B6FF915080884899D480C2B6E6BD85500EF82FCB5)
 
 1. 游戏启动后调用[HMS\_GamePerformance\_Init()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 2. 初始化成功后，游戏调用[HMS\_GamePerformance\_RegisterThermalLevelChangedCallback()](../harmonyos-references/gameservice-game-performance.md#hms_gameperformance_registerthermallevelchangedcallback)接口注册设备状态变化事件监听，订阅设备状态变化通知。

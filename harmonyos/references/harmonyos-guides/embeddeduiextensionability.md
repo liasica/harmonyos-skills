@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/embeddeduiext
 title: EmbeddedUIExtensionAbility
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用模型 > 应用组件 > ExtensionAbility组件 > EmbeddedUIExtensionAbility
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:17+08:00
+scraped_at: 2026-12-15T22:56:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:deeb4174d1a58f973182313083e3a40ca6ce6c70c9d1aa34615f822d05fdb66f
+content_hash: sha256:f37dbcb19a5230a17add76495fa490f2c48e759479ec4aecfb9ef28810f4c12a
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ EmbeddedUIExtensionAbility需要和[EmbeddedComponent](../harmonyos-references/t
 
 **图1** EmbeddedUIExtensionAbility示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/qXYjH5HAS8Shu-L2Re3uAg/zh-cn_image_0000002829706059.png?HW-CC-KV=V1&HW-CC-Date=20261209T043717Z&HW-CC-Expire=31536000000&HW-CC-Sign=273D3E94AE1C11A224062AFA135EBA34CC250280FD5CD9A911B54E037AC4919B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/jkkYqpJkRDCFKVmjjYVpUQ/zh-cn_image_0000002806144416.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=67159B26354E522349C7BE68F0E947CFED7F47C1F8FFD3FFE7152A02604F089E)
 
 ## 约束限制
 

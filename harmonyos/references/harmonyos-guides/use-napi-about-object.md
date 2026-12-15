@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API接口进行object相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API接口进行object相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:94ccf84cb7321269af1c2150c1edfbdf28eda583b615535a84a772ee577a032a
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:7ea10231afc13de5b7dbee98a5edb477f64c1288a8d3fe7003e3d970e9f7296b
 ---
 
 ## 简介
@@ -14,7 +14,7 @@ Node-API提供了相关接口对object进行基本操作，例如创建对象、
 
 ## 基本概念
 
-在Node-API接口开发中，经常需要定义和操作对象。例如，创建一个API接口，该接口接受一个对象作为输入参数，对该对象执行某些操作，并返回一个结果对象。在这个过程中，需要确保接口的定义清晰、规范，并且与对象的属性和方法相兼容。
+在Node-API接口开发中，经常需要定义和操作对象。例如，创建一个API接口，该接口接收一个对象作为输入参数，对该对象执行某些操作，并返回一个结果对象。在这个过程中，需要确保接口的定义清晰、规范，并且与对象的属性和方法相兼容。
 
 * **接口（API）**：接口定义了组件之间的交互协议，包括输入参数、输出结果以及可能的错误处理。通过接口，组件可以相互调用和交换数据，而无需了解对方的内部实现细节。
 * **对象（Object）**：在ArkTS中，对象是一种复合数据类型，允许存储多个不同类型的值作为一个单独的实体。对象是属性和方法的集合。属性是与对象相关联的值，而方法则是对象可以执行的操作。
@@ -157,7 +157,7 @@ cpp部分代码
 // napi_object_freeze
 static napi_value ObjectFreeze(napi_env env, napi_callback_info info)
 {
-    // 接受一个ArkTS侧传入的object
+    // 接收一个ArkTS侧传入的object
     size_t argc = 1;
     napi_value argv[1] = {nullptr};
     napi_get_cb_info(env, info, &argc, argv, nullptr, nullptr);
@@ -214,7 +214,7 @@ cpp部分代码
 // napi_object_seal
 static napi_value ObjectSeal(napi_env env, napi_callback_info info)
 {
-    // 接受一个ArkTS侧传入的object
+    // 接收一个ArkTS侧传入的object
     size_t argc = 1;
     napi_value argv[1] = {nullptr};
     napi_get_cb_info(env, info, &argc, argv, nullptr, nullptr);
@@ -292,7 +292,7 @@ cpp部分代码
 // napi_typeof
 static napi_value NapiTypeOf(napi_env env, napi_callback_info info)
 {
-    // 接受一个入参
+    // 接收一个入参
     size_t argc = 1;
     napi_value args[1] = {nullptr};
     napi_get_cb_info(env, info, &argc, args, nullptr, nullptr);
@@ -396,7 +396,7 @@ cpp部分代码
 // napi_instanceof
 static napi_value NapiInstanceOf(napi_env env, napi_callback_info info)
 {
-    // 接受两个入参
+    // 接收两个入参
     size_t argc = 2;
     napi_value args[2] = {nullptr};
     napi_get_cb_info(env, info, &argc, args, nullptr, nullptr);

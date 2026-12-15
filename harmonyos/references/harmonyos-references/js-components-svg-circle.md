@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: circle
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > circle
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:53+08:00
+scraped_at: 2026-12-15T23:00:24+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b44938e4888e71abf2e9aedd9e58e24a8fb4b8fec82490bd9f5b65379d3ea79d
+content_hash: sha256:ba04b9aa7e4352b0243613dab5c407d5f29e6129ef203c2b09ed0970f99d52f0
 ---
 
 **说明** 
@@ -45,4 +45,4 @@ content_hash: sha256:b44938e4888e71abf2e9aedd9e58e24a8fb4b8fec82490bd9f5b65379d3
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/RS07y0GKT9G2eNdtOnL-Qw/zh-cn_image_0000002829749447.png?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=382C4B0CA7BF75D59B88EBFE6B38AFF091556D59E723FCA5D12348136F3AD7D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/p2bbySumSwKePgbdJ9Cr0w/zh-cn_image_0000002805987922.png?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=52CF6001F2F1DC2937FB14735BCA6173AB2B325235AEC1EC0C69EFB28FF54E7D)

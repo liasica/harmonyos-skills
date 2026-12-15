@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hyperstartup-
 title: 应用快启
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用生命周期 > 应用启动 > 应用快启
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:18+08:00
+scraped_at: 2026-12-15T22:56:49+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9a1e34d8e7c22a767b34db75f1db5aaf3a0887264d45b7262a8bc917c296a8a7
+content_hash: sha256:417ceaf5314e4f4b920b12b25098be88c1934ed59161b25b792e273cae78e2e7
 ---
 
 ## 概述
@@ -45,7 +45,7 @@ content_hash: sha256:9a1e34d8e7c22a767b34db75f1db5aaf3a0887264d45b7262a8bc917c29
 
 快启技术会提前完成启动流程中可复用部分的初始化工作。应用启动时，可复用相关初始化结果，从而跳过这部分启动流程，达到启动加速的目标。如下图所示，快启相较于普通启动可跳过启动过程中的部分阶段，从而减少启动时延：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/o923Q8KZR6-7yEizjRowpg/zh-cn_image_0000002829746017.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF2418F02F8B29C309A026AB460B55F831B7578693683399221860B64AB7F47D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/B5YdxaeHRyeWc66NNYDyzA/zh-cn_image_0000002834384189.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDFEDB01D1F69D9AA035DFDF55EBAA7A7CEE9EBA200BE8BFACD5A15298EA12DF)
 
 **包含在快启点内的流程有**：AbilityStage模块加载、[AbilityStage.onCreate](../harmonyos-references/js-apis-app-ability-abilitystage.md#oncreate)和UIAbility模块加载。其中，在[模块加载](arkts-module-side-effects.md)过程中将执行部分代码，包括顶层代码（top level）、so的constructor和类静态变量初始化等。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-concurre
 title: Function Flow Runtime图依赖并发(C)
 breadcrumb: 指南 > 系统 > 基础功能 > Function Flow Runtime Kit（任务并发调度服务） > Function Flow Runtime开发样例(C) > Function Flow Runtime图依赖并发(C)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:06+08:00
+scraped_at: 2026-12-15T22:57:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ec6ccb50941ae454889c2630b7a962ece29ddc2dc2f6d5d0d06c6b7290202191
+content_hash: sha256:e8ffff66376a707cbe56e6c2a33d74b1a8cc5d6c74acd95ce76c014ddefd6229
 ---
 
 ## 概述
@@ -65,7 +65,7 @@ task4(OUT A);
 task5(OUT A);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/v2moW-jPSCq4cGJq3ZrCtQ/zh-cn_image_0000002829707437.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3A844D1018BB0A44285C08AB6F833CD0934A3D88A47965B17240DF2B5591029)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GiY_T9tHQ7KLdknJp4wfkQ/zh-cn_image_0000002834385547.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=557DDE517219175375A5A194ED6BF8C565494F472B12C4D5BCEBA90FA52A4FE4)
 
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
 
@@ -79,7 +79,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/0bUCA9CRTEGq_w-gDLHMmA/zh-cn_image_0000002829747377.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=36049CF867070F6EFF2FFD3E8C3618BE59ABA2ABDE4C53CC272061E03B9A72E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/-R_p5OJ4RuG2bkj5QfGx8A/zh-cn_image_0000002805985858.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=4145312B5327F52B5ECEAA12BFD43FEE02FD47C12983F91F210FB1A68FF589AF)
 
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
 
@@ -253,7 +253,7 @@ ffrt\_submit\_f接口可以接收裸函数指针任务作为参数，如果任�
 
 各个任务在FFRT内部形成了一棵调用树：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/SXb4nGWhQSuJgjlE1yOKDA/zh-cn_image_0000002801307528.png?HW-CC-KV=V1&HW-CC-Date=20261209T043806Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8EF674E7FFD5EB2CD17B3F0C44A0F94864196C927E669698FF7E5E392095FC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/sxNFqWJgQgu8n9h3IMcDXg/zh-cn_image_0000002834465541.png?HW-CC-KV=V1&HW-CC-Date=20261215T145735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A5EEE0864A174E0D9BCBF094C18131CFACBDFEF366A3729914B30BFF36A0B48)
 
 ## 接口说明
 

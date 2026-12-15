@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-utd-lin
 title: 分享链接
 breadcrumb: 指南 > 应用服务 > Share Kit（分享服务） > 系统分享 > 常见分享场景 > 分享链接
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:54+08:00
+scraped_at: 2026-12-15T22:58:22+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:6583e5cbecf6c386e253c346791331dfc538752b906d057f0d060f2756b3dff2
+content_hash: sha256:24e8c5b09c8d41d4fe44355d57300fc76bb1d06516971c841e17b8b1acb19bac
 ---
 
 ## 分享App Linking直达应用
 
 使用App Linking分享应用，目标设备接收后可直达应用，参见：[使用App Linking实现应用间跳转](app-linking-startup.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/RaILqrPRQjKXENFFATcDqQ/zh-cn_image_0000002829748235.png?HW-CC-KV=V1&HW-CC-Date=20261209T043853Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1F13ECB5B99BE30AEF5CDA81E13FFCFCD76837EE3D06630FB5ED2CA1B6A810)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/zPyqtRIES_KC8JBPz7212A/zh-cn_image_0000002805986710.png?HW-CC-KV=V1&HW-CC-Date=20261215T145822Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA2029D302675C16BBFE2E074C80CB5DB7FA3BD2D656FDF9D7C99D9D0990575)
 
 ### 开发步骤
 

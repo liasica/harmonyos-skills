@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-data
 title: 设置数据处理位置
 breadcrumb: 指南 > 应用服务 > Live View Kit（实况窗服务） > 开发准备 > 设置数据处理位置
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:45+08:00
+scraped_at: 2026-12-15T22:58:13+08:00
 doc_updated_at: 2026-04-30
-content_hash: sha256:c27742d1a81cae3ef22a5a577c2b977758d5050c2cd9caf534eb57011da377cf
+content_hash: sha256:12281e25d5fa7b078e4b014abd7e289e2086b9de5dcbf5e684d5b52f128f0005
 ---
 
 若开发者要[通过Push Kit更新实况窗](liveview-update-by-push.md)，需要设置默认数据处理位置为“中国”，否则可能导致推送消息无法正常下发，从而影响通过Push Kit更新实况窗的功能。
@@ -17,7 +17,7 @@ content_hash: sha256:c27742d1a81cae3ef22a5a577c2b977758d5050c2cd9caf534eb57011da
 3. 进入“项目设置 > 数据处理位置”页面，点击“管理”。
 4. 在“是否已启用”栏勾选“中国”，并在“是否设为默认”栏将中国设置为默认数据处理位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NaFF417mSy-D-PausRbo3A/zh-cn_image_0000002801148212.png?HW-CC-KV=V1&HW-CC-Date=20261209T043844Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C489E04DF713F5DA6D4B3C8C28F88DFD0A4D56F32652C7D450915495FC9D8EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/8ycnNd8KRzGNTaahcISWTA/zh-cn_image_0000002806146412.png?HW-CC-KV=V1&HW-CC-Date=20261215T145813Z&HW-CC-Expire=31536000000&HW-CC-Sign=B943B9102C841983AEE7F35B235E8887B2C62D4DBFB48431E3B114278F1944BC)
 5. 设置完成后，点击“保存”。
 
 **说明** 

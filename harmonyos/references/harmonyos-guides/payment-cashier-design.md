@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-cashi
 title: 收银台设计规范
 breadcrumb: 指南 > 应用服务 > Payment Kit（鸿蒙支付服务） > 收银台设计规范
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:48+08:00
+scraped_at: 2026-12-15T22:58:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:5b646e2388b5593a0d9f3e124ca23abd010dda2ed6a8f43a0650bb581d5123bc
+content_hash: sha256:c2bf583d64c3426c798dc7e9cfa6b7ae8ad3f843bbeaec4042c965e60c8e39ee
 ---
 
 ## 功能需求
@@ -14,7 +14,7 @@ content_hash: sha256:5b646e2388b5593a0d9f3e124ca23abd010dda2ed6a8f43a0650bb581d5
 
 实现效果如下（具体实现可参见[示例代码](https://gitcode.com/HarmonyOS_Samples/paymentkit-samplecode-uxcodeproject-arkts)）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/OJsRzsFEQPWsdq9HTfO_dQ/zh-cn_image_0000002829708179.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6DDA290521B46A87EDEE7724C8B145C62619EBBBB39E82695EA671258F83ECF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/L7DubEfQSmKAw209gh38Cg/zh-cn_image_0000002834386283.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=63B734D1156CC05357792029B23E3792A4C2D192070AC5643197C4ED9888A548)
 
 ## 定义收银台页面容器
 
@@ -164,7 +164,7 @@ export struct CashierComponent {
 
 **运行结果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/5nznbfdwSRS9kZCI_WnsJA/zh-cn_image_0000002829708179.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=24DDBDA35C20683DAAAFAF717341510940E064A9368C543B0FF4454E33F29CEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/8wuy1EecSuONOy0A9wRgjA/zh-cn_image_0000002834386283.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A42EFF14B6482D7D387B8986C92DD6C0D078A216E812E252BB2A4E1F8709D1B)
 
 ### 展示商户信息
 
@@ -251,7 +251,7 @@ export struct Amount {
 
 **运行结果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/fzAKrOG4QFSf2kL3B76nDg/zh-cn_image_0000002829748121.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=30E664EB547D5FD357BA20199A1EC7B5D839EEAE09796214CFB6DAE12CCE762D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/oZH1-hhMT7yaFE7m_7VhgA/zh-cn_image_0000002805986596.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2756CEF6F2550E529B241D0096E7BE0298875B3057BD63D5D7587EB6AD2791E)
 
 ### 构造支付方式列表
 
@@ -512,7 +512,7 @@ select(paymentType: PaymentType) {
 
 **运行结果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/HD7s42QNT6ORsteQUCXjGQ/zh-cn_image_0000002801308266.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E21655EF66094A5B6E9BA0F1E508CF97EAA5BF31577A6C30AF305E6A54D5CD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/rC98ko4IRlu1En9saYUKUA/zh-cn_image_0000002834466279.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=9115791BC34502D2AD2400DB0EE78AB536BF9885D7C25FACC83001677A837748)
 
 ### 添加支付按钮
 
@@ -589,7 +589,7 @@ export struct ConfirmButton {
 
 **运行结果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bD44RHH9Tlm68UImo-CpgQ/zh-cn_image_0000002801148326.png?HW-CC-KV=V1&HW-CC-Date=20261209T043848Z&HW-CC-Expire=31536000000&HW-CC-Sign=2293E893E301E9B73EB413F6E6CE12930D4F153CE1D9E5CC7D903C5088D6A0A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/wkJYG-_XSx6yKWbQ8u0ClQ/zh-cn_image_0000002806146526.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=590E143BCCA38B3E609286F1D0B09D5D8A6F96C7B88345A95E0C8FEB4E8C712E)
 
 ## 页面数据定义
 

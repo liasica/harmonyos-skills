@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: 业务概述
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏启动加速服务 > 游戏预启动 > 业务概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:31+08:00
+scraped_at: 2026-12-15T22:58:00+08:00
 doc_updated_at: 2026-06-12
-content_hash: sha256:0571f202dd60b9c026cdc8d64c4d9bdd4cf5bfbdcf4ada1180146b1a8e04085b
+content_hash: sha256:4e9458e3f895de93a5481f6cbde78569ad75b68c7fab47ac5252c04c382fc7f0
 ---
 
 从API版本26.0.0开始，支持游戏预启动能力。
@@ -22,7 +22,7 @@ content_hash: sha256:0571f202dd60b9c026cdc8d64c4d9bdd4cf5bfbdcf4ada1180146b1a8e0
 
 * 游戏预启动
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/cu8jpaZpQ5iMwlo04WC0oQ/zh-cn_image_0000002801147954.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D49558FEFBD088EBE81B54C0C3C31EAFD2FC20419F381C189B28736DDFEBDA6 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/pDMG5dd6TYyw4CVixPotpQ/zh-cn_image_0000002806146154.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145800Z&HW-CC-Expire=31536000000&HW-CC-Sign=91099C4207158285AD84D2DA74C3B3E915255B9F98B8D3EB15E69DA8F41B39EA "单击放大")
 * 游戏未预启动
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZN5PFMcfTJGU1-iPI6F_JA/zh-cn_image_0000002829707809.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8172D242A9EC8980BFC91E0E85418E1A3AA73642CB3281AB5D6DF8479213155E "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/JpWNfleDTWad2O43WeEG5g/zh-cn_image_0000002834385913.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145800Z&HW-CC-Expire=31536000000&HW-CC-Sign=5253E3E298E1080408DC5ABED84E6FD7BFF652DEAC0982964CEA5B256CA902DA "单击放大")

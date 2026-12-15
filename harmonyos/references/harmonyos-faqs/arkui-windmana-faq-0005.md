@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-windmana-
 title: 自定义弹窗和窗口间的层级关系
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 常见问题 > 自定义弹窗和窗口间的层级关系
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:31+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:8ece68d62a3d19f79c7d411ee204095293d7f5b28f3d7de8ce4fc201529d4ee1
+scraped_at: 2026-12-15T23:05:04+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:faba7c6384032ccb5d16498f4ca77a860c592b2c4f3e8f1a6cd6a9e5d49f46d1
 ---
 
 **Q：自定义弹窗和子窗口间的层级关系是怎样的，是否按照唤起顺序叠放？**
@@ -14,17 +14,11 @@ content_hash: sha256:8ece68d62a3d19f79c7d411ee204095293d7f5b28f3d7de8ce4fc201529
 
 * 场景一：在主窗口界面先打开子窗口，然后在主窗口界面打开自定义弹窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jSY-qzc3RJ6oC-o4gXoTDg/zh-cn_image_0000002797216541.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=53FCDC297C1E3CB183206E9C89A67DFE82B23F53C30E0C416282231E83B99E8B "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/vhpwpLS2QUWKEIrJN4HyCw/zh-cn_image_0000002797336521.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8FD332FFD9771875E585E35775976250A4F7B62B5B57EEFA2558BF1D7F3FFFD "点击放大")
-
   此时，两种自定义弹窗的层级都在主窗口之上，子窗口之下，且弹出位置在主窗口中间。
 * 场景二：在主窗口界面先打开子窗口，然后在子窗口界面打开自定义弹窗：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/j_6ngNKtTLqFAy6couV5Pg/zh-cn_image_0000002797336523.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A410968AF80F0F05E2B28E3A40D5C492B4937FD3CD426D42E6EFAF1AAD1132EA "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/KLq1wgHmSFWtp2b_aupixg/zh-cn_image_0000002767936596.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD536C68AE8B05C62273B7348E8EFBFB22EE506BDD3D6EB6A30CBC527D9600F2 "点击放大")
-
   此时，两种自定义弹窗的层级都在子窗口之上，且弹出位置在子窗口中间。
 * 场景三：在主窗口界面通过一次点击操作，先打开子窗口，然后在一个setTimeout的延时后打开自定义弹窗。
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/0TIbSoVyTiqotsLAs_T9Aw/zh-cn_image_0000002797336543.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F5B5B0F0A39548B505D57BF06B70917250A9427D2CD4205AE163C0A52A5D55 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/2f-xQRqwTsWvTVawu8Thow/zh-cn_image_0000002768056596.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEC2727A76C859175D783A96ED104BEB5C89995F07E37634D2F621EBBBF76D7D "点击放大")
 
   此时，基础自定义弹窗的层级在主窗口之上，子窗口之下，且弹出位置在主窗口中间；全局自定义弹窗的层级在子窗口之上，且弹出位置在子窗口中间。
 

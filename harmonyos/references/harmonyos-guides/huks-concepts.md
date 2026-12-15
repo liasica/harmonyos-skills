@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-concepts
 title: 本地密钥管理基础概念
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 本地密钥管理 > 本地密钥管理基础概念
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:57+08:00
+scraped_at: 2026-12-15T22:57:26+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:9385b005f350cbb3d6b769e13c47bc8ee2d24ca31a58ab92e489c3704ab90890
+content_hash: sha256:71e7bd590dba220bf4309aba49b7d937fd911899f9f9689931df196fb2b8967a
 ---
 
 在使用通用密钥库完成应用开发前，开发者需要了解以下相关概念，以下概念将贯穿整个开发过程。
@@ -26,7 +26,7 @@ content_hash: sha256:9385b005f350cbb3d6b769e13c47bc8ee2d24ca31a58ab92e489c3704ab
 
 下图以RSA密钥材料内存结构为例，其他算法格式见样例下方表格。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/JXuYcrc-R1apgwFSHwy3Gw/zh-cn_image_0000002801307456.png?HW-CC-KV=V1&HW-CC-Date=20261209T043756Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D45FF89439CBD587E3C91F0AF6F438EA8CAAD75729C02E2FB5D49B8A969225)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/SY4gPUO4Rpi7Aw7NJqlegw/zh-cn_image_0000002834465471.png?HW-CC-KV=V1&HW-CC-Date=20261215T145726Z&HW-CC-Expire=31536000000&HW-CC-Sign=28289EDEF5294699DCF8BD213EB2F58956155576A9412E870BA08143021B3E20)
 
 其中，密钥算法的值取自枚举类[HuksKeyAlg](../harmonyos-references/js-apis-huks.md#hukskeyalg)。
 
@@ -127,7 +127,7 @@ let eccP256PubKey = new Uint8Array([
 
 以RSA私钥材料为例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/WVrZrvyoTzqxmvwjWZuOMQ/zh-cn_image_0000002801147508.png?HW-CC-KV=V1&HW-CC-Date=20261209T043756Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D333C82AA15657D4DCC63F7DAF9EA9FE15106D032C3DEDC80727263F3F614A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/VMWxzF2XSVWmr2SB5nSEPQ/zh-cn_image_0000002806145722.png?HW-CC-KV=V1&HW-CC-Date=20261215T145726Z&HW-CC-Expire=31536000000&HW-CC-Sign=15E913D21A25AB456B938AF8FAAE1736C879E60F8BB5EEDAFDAE7F7F9964B763)
 
 ```ts
 let rsa2048PrivateKeyMaterial = new Uint8Array([

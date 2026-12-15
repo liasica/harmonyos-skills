@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-server-i
 title: 端云调试概述
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 端云调试 > 端云调试概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:50+08:00
+scraped_at: 2026-12-15T22:58:19+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:03575c4dcf5c594969e9224477a142aca302b8b32b7b76ae5c2740541bcba337
+content_hash: sha256:ec9e128c4bab1ef138ee28d2cf3811ab5bbbacb98eb26515135797e929f41452
 ---
 
 [推送场景化消息](push-scenes-send.md)章节中囊括了Push Kit的所有推送场景，每个推送场景的开发可大致分为两大步骤：
@@ -17,7 +17,7 @@ content_hash: sha256:03575c4dcf5c594969e9224477a142aca302b8b32b7b76ae5c2740541bc
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/zPYF-GKqTrq22GQ7Fmb5Aw/zh-cn_image_0000002829708237.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72131D94D6A626AF99D1740B16C67B0DF2E47EF72ACBEA269C428899C878660)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/CfFtqyPETYOXhJocbDIN8w/zh-cn_image_0000002834386343.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF1C75995D032D401DE829C12E2E33CE3603BF87FBE31319F436BEADF192419D)
 
 Push Kit云侧主要业务流程如下：
 

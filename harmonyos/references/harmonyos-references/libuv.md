@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/libuv
 title: libuv
 breadcrumb: API参考 > 标准库 > libuv
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:23+08:00
+scraped_at: 2026-12-15T23:04:00+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:6b908effa7e1a0adc3774ef29fd2436d678e293ea57d859f9ac3d1ce2af0d6eb
+content_hash: sha256:b377b9c55d6903e42acbd0bec32721a10f38c9b66d295d23dfc8342720148437
 ---
 
 ## 简介
@@ -1255,7 +1255,7 @@ handle：线程间通信句柄。
 1. uv\_async\_t从调用uv\_async\_init开始后就一直处于活跃状态，除非用uv\_close将其关闭。
 2. uv\_async\_t的执行顺序严格按照uv\_async\_init的顺序，而非通过uv\_async\_send的顺序来执行的。因此按照初始化的顺序来管理好时序问题是必要的。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/JT06loKPROyQNQAL0BKskA/zh-cn_image_0000002801150400.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044423Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF214368D74CCEF231C0421B98044C7909F5620746EF21F2D24E19C9BC919643)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/qoOYA0UJTqGHJBpK5XJXpw/zh-cn_image_0000002806148550.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150359Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA487F5F216FE76891BC6CEDF2A97F5D2F8251870C54B22921B21176E1BEF736)
 
 示例代码：
 
@@ -1352,7 +1352,7 @@ work\_cb与after\_work\_cb的执行有一个时序问题，只有work\_cb执行�
 
 下图为原生libuv的线程池工作流程，图中流程已简化，默认句柄的pending标志为1，worker线程个数不代表线程池中线程的真实数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/5k99UMQiRiGz8oRfVZBcJQ/zh-cn_image_0000002829710259.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044423Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A828FEE46A6C3B2B12FAAAEF4623850FA3330B0A4D254409BCFC164611357D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/vT4ULWAXSuuXwfqwEVO0rQ/zh-cn_image_0000002834388311.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150359Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5CF4AEA4311E3F122AE65A0FF43855FFD3341467E3968BC52AF8E209F876B5)
 
 **2. 异步任务提交注意事项**
 
@@ -1372,7 +1372,7 @@ work\_cb与after\_work\_cb的执行有一个时序问题，只有work\_cb执行�
 
 另外，在应用主线程中，所有的异步任务尽管最终都是通过libuv得到执行的。但是在当前系统中，libuv的线程池已经对接到了FFRT中，任何抛向libuv的异步任务都会在FFRT的线程中得到调度。应用主线程的回调函数也通过PostTask接口插入到eventhandler的队列上。这就意味着FFRT线程上的异步任务完成后不再通过uv\_async\_send的方式触发主线程的回调。过程如下图:
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/eMO1uOV-T4uWno5fcIv1gg/zh-cn_image_0000002829750199.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044423Z&HW-CC-Expire=31536000000&HW-CC-Sign=F45845A2631ADA6C65580A59F303FAEAFAE243ADD9023DDFF7C1143C6F06D072)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/izZSIOFbTK6VGJnS6ZHQYw/zh-cn_image_0000002805988618.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150359Z&HW-CC-Expire=31536000000&HW-CC-Sign=B196F319E3DDD39A47527E6089F995A183CDC139A854C4C08B75E62544AB335F)
 
 我们总结了五种类型的请求任务是直接可以按照正常用法在应用主循环中生效的：
 

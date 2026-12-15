@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: animateTransform
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > svg组件 > animateTransform
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:54+08:00
+scraped_at: 2026-12-15T23:00:25+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5f896422269d4225ec0538a6c94c453cb320ee097a015df06e61de0ce7086f60
+content_hash: sha256:57d07c5c4f383d334b5abd653c133ada967a42428c4675df9012e98cbfdf94b0
 ---
 
 **说明** 
@@ -93,7 +93,7 @@ transform动效，支持的组件范围：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/MjOatXtPTr6TPtNIuUPrkg/zh-cn_image_0000002801149660.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044054Z&HW-CC-Expire=31536000000&HW-CC-Sign=055590B663E560FFE1F3E36610C8479790615B479ADE98EFB63C9FFEE202C616)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/WmDzuYmSSdWCYClEmocR6Q/zh-cn_image_0000002806147872.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBABCDF7A00FE393E109344160BCA11D2A0A8EA8B7A6E45D759168F1A52B5773)
 
 动画叠加
 
@@ -148,7 +148,7 @@ transform动效，支持的组件范围：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Yt8RW41pTJS0-5E9rNQOrA/zh-cn_image_0000002829709515.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044054Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4A408C64B5204C38C141A373B5E94E3B03F5A81A3F7F9576B66B4A98253FD21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Su1neQJSQp65hmOEydFG9w/zh-cn_image_0000002834387625.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A970F80A7E630528A974A9D35D994D525C8058C4BD51290B48AE1E29626A1E4)
 
 涉及组件示例
 
@@ -216,4 +216,4 @@ transform动效，支持的组件范围：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/785SACciSrSWJaUY_13wRg/zh-cn_image_0000002829749461.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044054Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E6726E5312459081BBE061B193C5894FEEE58E2A2081756C6A725DD8134E623)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/sBk2f67FRdqqYbvKh4LFYw/zh-cn_image_0000002805987936.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FFD78E8F8F20ECE0AFB06FD256734202185B9E1E798A76B6718565D098718AB)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/inputmethod-a
 title: 实现一个输入法应用
 breadcrumb: 指南 > 应用框架 > IME Kit（输入法开发服务） > 实现一个输入法应用
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:46+08:00
+scraped_at: 2026-12-15T22:57:16+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:da51cc1bd2c9d0eb26c673a56419bc7c2a204a09d457c5cebea99ef4dcf31bc8
+content_hash: sha256:8b65628622844d2d235ca3b4d0007ee80d33d392bb10c2422c0fcb6066b4cc3e
 ---
 
 [InputMethodExtensionAbility](../harmonyos-references/js-apis-inputmethod-extension-ability.md)提供了onCreate()和onDestroy()生命周期回调，根据需要重写对应的回调方法。InputMethodExtensionAbility的生命周期如下：
@@ -71,7 +71,7 @@ content_hash: sha256:da51cc1bd2c9d0eb26c673a56419bc7c2a204a09d457c5cebea99ef4dcf
    ```
 2. KeyboardController.ets文件。KeyboardController中除创建输入法窗口，设置输入法事件监听，实现文本插入、删除之外，还可以使用Panel对象的[getSystemPanelCurrentInsets](../harmonyos-references/js-apis-inputmethodengine.md#getsystempanelcurrentinsets21)获取输入法键盘与系统面板的偏移区域，输入法系统面板在不同设备上存在差异，当设备有系统面板时，输入法软键盘相对系统面板的偏移区域如图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/5SUWZ-kXQ-qWX0N4Wj6V9w/zh-cn_image_0000002801307344.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDCE6E2FAFCF82FC8CE22B6B9514C3EE81C8BBBC7C0C76FA1EA47C4C2853500D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ITv3sWU_Rv6UApSc-eFyTQ/zh-cn_image_0000002805985676.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF6DCF39025DE2E3C61C970039C8FC7607643788FC0E69E6FC94A945F663EA71)
 
    ```typescript
    // 定义输入法的两个子类型
@@ -954,4 +954,4 @@ content_hash: sha256:da51cc1bd2c9d0eb26c673a56419bc7c2a204a09d457c5cebea99ef4dcf
 
 ## 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/9plPU5adRaaG8d4ZBWGh0A/zh-cn_image_0000002801147396.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD9B61753BFAA060E075D94E1485BB97B3D0B89B9E568381EB1B8C41A82EDA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Qq6nB7PiSZ6WER-r3IFkrQ/zh-cn_image_0000002834465359.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9514E1A5B1D2FC4946EAEF03CC2A7A972DB11DB581E9F020EBA84D108B30511)

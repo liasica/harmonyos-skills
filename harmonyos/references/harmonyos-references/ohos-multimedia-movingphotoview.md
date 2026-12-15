@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-mult
 title: "@ohos.multimedia.movingphotoview (动态照片)"
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS组件 > @ohos.multimedia.movingphotoview (动态照片)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:21+08:00
+scraped_at: 2026-12-15T23:02:57+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:bcec11461dc5fc79a52d4f0b1c133f88caea35c3afd2a8a99f80d6256d2a6022
+content_hash: sha256:c7692186401a911d427e7864f453475d62c7879527292751bce8c6d624cf39ea
 ---
 
 用于播放动态照片文件并控制其播放状态的组件。
@@ -483,7 +483,7 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/dAMiA8KySPCP4zlPBwi9Kw/zh-cn_image_0000002829750123.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044320Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3D8C73939432AA6E192BCC6E15E34D86FE50FF32F1210ECA5FD7C8075D226DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1xrEIDM6RNe0WgVl8IGFoQ/zh-cn_image_0000002805988542.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150256Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87E3356E72F3FF7BB4213A88BFCF0231B2AE7362116F4600E9096388B2AF049)
 
 ## 示例2：在元服务中使用动态照片
 
@@ -579,7 +579,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/2bShejDPQW27T1J9YQHwYA/zh-cn_image_0000002801310272.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044320Z&HW-CC-Expire=31536000000&HW-CC-Sign=21C5B11080C9F187EC87C17D4C44850094528C4582C504FF4445734A0050561D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/qsByLSSPQS2ajqXos8-SgQ/zh-cn_image_0000002834468235.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150256Z&HW-CC-Expire=31536000000&HW-CC-Sign=1556A4374FCEBE3CE6E67B4074E8A62A9C0CC5EA2161B20B2ED0F86B9B0C2DD7)
 
 ## 示例3：图像分析功能使用
 
@@ -735,4 +735,4 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/KjgGR5_mQ_OV8fDYiH3paw/zh-cn_image_0000002801150326.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044320Z&HW-CC-Expire=31536000000&HW-CC-Sign=8784CBC96FC785AA6CD037C25A3876F0DD86D219DDE0DC44732EFB6A90BE6538)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/iJaGQNlCRMeTswDgdCnAbA/zh-cn_image_0000002806148478.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150256Z&HW-CC-Expire=31536000000&HW-CC-Sign=B30240066EC3412E39A7AA25348AE0E9116C8066EDADB352F7EC14D29E871679)

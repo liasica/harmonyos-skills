@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-fa
 title: Tabs组件功能实现与问题排查
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > Tabs组件功能实现与问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:35+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:3f2b249c26dcd5daa6a7fc682b20c316d2b4f93c366b5ad7b25a0d61f7bafb84
+scraped_at: 2026-12-15T23:05:07+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:212c978318f0782a56abd6b55bcbb49cf95b099418240735ac7ad5de11771943
 ---
 
 **Q：在使用Tabs组件构建页面时，如何实现沉浸式效果？**
@@ -67,10 +67,6 @@ content_hash: sha256:3f2b249c26dcd5daa6a7fc682b20c316d2b4f93c366b5ad7b25a0d61f7b
     }
   }
   ```
-
-  参考图如下所示：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/E0lD7dPvRAuOZKfyBrOTbg/zh-cn_image_0000002801204549.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=393AE1023D43F2D174AF612F6935F1F9AA672F453331B90DE5E5C26CB363939C "点击放大")
 * 方案二：安全区域拓展实现沉浸式。
 
   Tabs的expandSafeArea属性具有默认值，默认对底部导航条实现沉浸式效果，本文设置expandSafeArea属性为expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP, SafeAreaEdge.BOTTOM])，将组件的安全区域延伸至状态栏和导航条区域，同时保持子组件在安全区内布局，对子组件TabContent设置expandSafeArea时，可实现对指定页签内容实现沉浸式。代码如下：
@@ -123,10 +119,6 @@ content_hash: sha256:3f2b249c26dcd5daa6a7fc682b20c316d2b4f93c366b5ad7b25a0d61f7b
     }
   }
   ```
-
-  参考图如下所示：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/adDgmF4CQ9GQRO4tiCLvdQ/zh-cn_image_0000002771924890.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC3B0C892B8C17F17BF071B9FFECF1D253AA4623D7223CAD4CD2AC50345E1AF "点击放大")
 * 方案三：设置页面沉浸。
 
   对Tabs组件设置ignoreLayoutSafeArea属性并设置高度为LayoutPolicy.matchParent，页面背景与布局均扩展至顶部状态栏和底部导航条。代码如下：
@@ -241,10 +233,6 @@ content_hash: sha256:3f2b249c26dcd5daa6a7fc682b20c316d2b4f93c366b5ad7b25a0d61f7b
        }
      };
      ```
-
-     参考图如下所示：
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/MOFM9EB5TCuPOtrSuCbdag/zh-cn_image_0000002771925790.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F644BE19E9AE7486C99CE87DA2A0FFAA4C37A8F61C69013A7006B9A2F6EBDAA "点击放大")
 * 方案四：设置窗口沉浸。
 
   调用aboutToAppear，在执行build()函数前，设置主窗为沉浸式布局，可实现对整个应用实现沉浸式效果。代码如下：
@@ -318,10 +306,6 @@ content_hash: sha256:3f2b249c26dcd5daa6a7fc682b20c316d2b4f93c366b5ad7b25a0d61f7b
   ```
 
   避让操作与方案三类似，不再赘述。
-
-  参考图如下所示：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2q42LhfFRiCLx2Qnk_KulA/zh-cn_image_0000002801085839.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F381B0A724AB4CA6B981222451DD28CDF4021082C9D7059807A8C2218D85008 "点击放大")
 
 **Q：设置沉浸式时，如何将TabBar隐藏？**
 

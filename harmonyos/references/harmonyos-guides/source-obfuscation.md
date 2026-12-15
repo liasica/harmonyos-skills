@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆原理
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆原理
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:25+08:00
+scraped_at: 2026-12-15T22:56:55+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2f37e96cd599ff19435a70e2cf2f1378c2e1df78dd56827e8622ebf16f543f07
+content_hash: sha256:62deed4f6ff22cc91e23aa404a013e5dbc7122a9cc8092af606a31bf6a0bfde2
 ---
 
 ArkGuard在编译时读取模块的build-profile.json5配置文件，解析并合并当前模块与依赖模块的混淆规则，然后对中间文件进行混淆处理，最终将结果输出至build目录。
@@ -86,7 +86,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/MdIKjmt7SaeoN6tfyop8VA/zh-cn_image_0000002801146284.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D5AADF9AB6E7288CB28D145E3DE1C673C5A89461094FF0ACBA157C879DAE14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ig4Yr3w2TSSIoZxvX6-HXg/zh-cn_image_0000002834464251.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=B228A4E2CAF562B7D2B36C45A611902995B41E54B76891BBCE76AEA906A6B181)
 
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[ArkGuard混淆开启指南](source-obfuscation-guide.md)，从而在编译打包的过程中自动对源码进行混淆处理。
 

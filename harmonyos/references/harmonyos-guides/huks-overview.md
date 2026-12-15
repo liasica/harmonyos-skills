@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-overview
 title: Universal Keystore Kit简介
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > Universal Keystore Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:56+08:00
+scraped_at: 2026-12-15T22:57:26+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:2962bf059dd5abc557ad2c248c4b3bd246010b00e5efd091879de219396fd062
+content_hash: sha256:3b8c118c1530b3e699dba65d624c663d70b14948acf99c77256b799e0b337c5d
 ---
 
 Universal Keystore Kit（密钥管理服务，下述简称为HUKS）向业务/应用提供各类密钥的统一安全操作能力，包括密钥管理（密钥生成/销毁、密钥导入、密钥证明、密钥协商、密钥派生）及密钥使用（加密/解密、签名/验签、访问控制）等功能。
@@ -24,7 +24,7 @@ HUKS管理的密钥可以由业务/应用导入或调用HUKS的接口生成。�
 
   对于具备安全环境（如[TEE](huks-concepts.md#可信执行环境tee)）的系统、设备，HUKS核心层必须运行在安全环境内。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/DVhPZMwsQyW8guz3M_b3SA/zh-cn_image_0000002829747305.png?HW-CC-KV=V1&HW-CC-Date=20261209T043756Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4AF91BA42CC0CCFAE96C47727CCE1C0081C02DABCC8FACC08CBE52CDCFF7FE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/d40YKYmeTVS3FAlSqJs6HQ/zh-cn_image_0000002805985788.png?HW-CC-KV=V1&HW-CC-Date=20261215T145726Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C49028E9EC99040378A6F535F65F33B1D23FFC1D0E76288D614239E09756FC0)
 
 ## 核心功能
 

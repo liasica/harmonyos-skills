@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-
 title: 界面布局
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > DevEco Profiler调优工具简介 > 界面布局
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:52+08:00
+scraped_at: 2026-12-15T22:58:52+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:0aea0978690a66841f00f052d30ce4527cbf7e67e44c9539da25fb3de1945820
+content_hash: sha256:0d5bd4dac26b727bf730f09bfc755ddcd4dd5c93c0ab313116cea098befde66f
 ---
 
 您可以通过如下三种方式打开Profiler：
@@ -19,7 +19,7 @@ content_hash: sha256:0aea0978690a66841f00f052d30ce4527cbf7e67e44c9539da25fb3de19
 * 在DevEco Studio底部/左侧的工具栏中单击“Profiler”。
 * 使用“Ctrl+Shift+A”（macOS中为双击“Shift”）打开搜索功能，搜索“Profiler”。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/wTjtUg5oQ1OY5Is51Qymnw/zh-cn_image_0000002821743475.png?HW-CC-KV=V1&HW-CC-Date=20261210T084752Z&HW-CC-Expire=31536000000&HW-CC-Sign=97C16C29C421EDB6BF26826EACAA0A31CDF9982D71104444B4DC406C9355BF4A "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/SHje_Fh9QLm0BuxHd31mWA/zh-cn_image_0000002821743475.png?HW-CC-KV=V1&HW-CC-Date=20261215T145851Z&HW-CC-Expire=31536000000&HW-CC-Sign=210FC64296C8820379136ED93FE7E6E831802184CF1F4DB1B3EEE035389F5190 "单击放大")
 
 DevEco Profiler工具的界面分为两大区域：
 
@@ -31,4 +31,4 @@ DevEco Profiler工具的界面分为两大区域：
 
 ②[数据区](ide-profiler-data.md)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/gx632KBeQQaQpmadOqga0w/zh-cn_image_0000002793023532.png?HW-CC-KV=V1&HW-CC-Date=20261210T084752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A39BC988F1ECE7BE613D125C25ED3C4213B95C76BA7BFB1596622490F33354 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/5dXCofFzTDWrIA1d1DbCNQ/zh-cn_image_0000002793023532.png?HW-CC-KV=V1&HW-CC-Date=20261215T145851Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03D1897095D4A5774821DD02008BF1A281D4074D86818B4C89A5352BBCB80E0 "单击放大")

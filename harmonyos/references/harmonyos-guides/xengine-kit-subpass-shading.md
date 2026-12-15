@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/xengine-kit-s
 title: Subpass Shading
 breadcrumb: 指南 > 图形 > XEngine Kit（GPU加速引擎服务） > Subpass Shading
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:32+08:00
+scraped_at: 2026-12-15T22:58:01+08:00
 doc_updated_at: 2026-08-03
-content_hash: sha256:ab6bb0ae8721c46b31b3fbafb62d7ecf4fcc3c20d80dc8b27318642b168fea9d
+content_hash: sha256:5504c98b86b654f14519804ce2eeadf91d8f46880b63ce183135ab5fdb5152b9
 ---
 
 随着游戏场景的复杂化，越来越多的光照效果被应用到游戏场景中，随之也带来大量的光照计算以及带宽消耗。目前通过Tile-Based Deferred Rendering（TBDR）和Forward+等方法可以解决大量光照的渲染时间消耗，但是大量带宽的占用问题还是没有解决，Subpass Shading（子通道着色）能力主要减少计算过程中的读写从而减少带宽的占用。
@@ -14,11 +14,11 @@ content_hash: sha256:ab6bb0ae8721c46b31b3fbafb62d7ecf4fcc3c20d80dc8b27318642b168
 
 **图1** Forward+读取过程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/X5zxT0XhTz-PeFiJhmmmNg/zh-cn_image_0000002829707819.png?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=6684BEDBE877EEC86A019F1C1BD5540B85E7ED9661FB15D4B78785F5133F6389)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/sC_CMDJMR1es0f3q9uP9oA/zh-cn_image_0000002834385923.png?HW-CC-KV=V1&HW-CC-Date=20261215T145800Z&HW-CC-Expire=31536000000&HW-CC-Sign=56708F1AEEAA4368EDDE6B71AFE615B8BF11BC0E9441953F14EEF70C44BA424E)
 
 **图2** Subpass Shading读取过程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/IxfYNnVbS1mRjgIyX2266Q/zh-cn_image_0000002829747761.png?HW-CC-KV=V1&HW-CC-Date=20261209T043832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4AAC312FF69BF1614C5C93A25B78861750D507C61FCBB1F2E5E9DEC218D1F18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/N-RPZpQ7SwaeBd1uPt_KPA/zh-cn_image_0000002805986236.png?HW-CC-KV=V1&HW-CC-Date=20261215T145800Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF397D11253FB091B278CEBC6841CAAA8B6EEEA357A837DCE30CA0F11FA1E40)
 
 ## 约束与限制
 

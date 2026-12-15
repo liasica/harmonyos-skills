@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-
 title: 通知订阅扩展能力概述
 breadcrumb: 指南 > 应用服务 > Notification Kit（用户通知服务） > 通知订阅扩展能力 > 通知订阅扩展能力概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:47+08:00
+scraped_at: 2026-12-15T22:58:16+08:00
 doc_updated_at: 2026-08-21
-content_hash: sha256:93125b000083bccb49882971ef974726d8ce3db200293e9fba20a74102213c5b
+content_hash: sha256:5bc581665cc0b64e5f07e2cc35827e4024087449c64810d44839f75df8c04959
 ---
 
 ## 功能简介
@@ -32,4 +32,4 @@ content_hash: sha256:93125b000083bccb49882971ef974726d8ce3db200293e9fba20a741022
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/nw1HnVXeSze3ry3qPw4jOw/zh-cn_image_0000002801148312.png?HW-CC-KV=V1&HW-CC-Date=20261209T043847Z&HW-CC-Expire=31536000000&HW-CC-Sign=43BB5A7D49FFA0906FB866122FE1A9951724E4F43C4AB6850BA2C52A76F27F6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/u2GINP3nTIqfeXCRF1VBcw/zh-cn_image_0000002806146512.png?HW-CC-KV=V1&HW-CC-Date=20261215T145816Z&HW-CC-Expire=31536000000&HW-CC-Sign=24787AD6BACB574D30D405396C2F883797BA67DDBF43E11AB998253DB726618A)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: 不同包类型的源码混淆建议
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > 不同包类型的源码混淆建议
 category: harmonyos-guides
-scraped_at: 2026-09-10T06:21:59+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:591c899f1be5d0cf905b35c87d8ee5f238d8f8c8ed3e1b77dfddd9b8b788bf5b
+scraped_at: 2026-12-15T22:56:56+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:a51a2fef2d66cb410891b063f61d32f83179525dde32f5b979b267519e4798ce
 ---
 
 不同包类型的用途和构建流程存在差异，对不同包类型使用混淆时，开发者需要注意不同事项。本文针对[HAP](hap-package.md)、[HAR](har-package.md)和[HSP](in-app-hsp.md)三种包类型，分别提供混淆建议，帮助开发者高效使用混淆。简要对应关系如下：**HAP**为应用安装与运行的功能模块，适用于**应用端功能开发与发布**；**HAR**为静态共享包，适用于**组件化、能力沉淀与多模块/多工程复用**；**HSP**为应用内动态共享包，适用于**同一应用内多模块在运行时共享代码与资源**。
@@ -65,7 +65,7 @@ content_hash: sha256:591c899f1be5d0cf905b35c87d8ee5f238d8f8c8ed3e1b77dfddd9b8b78
 
 作为一个未发布的静态包，本地源码HAR包不会独立进行编译混淆，而是会跟随依赖它的主模块（如HAP）一同进行编译混淆，开发者需参阅[HAP包混淆建议](source-obfuscation-practice.md#hap包混淆建议)了解相关行为。
 
-由于本地源码HAR包会随着主模块一同进行混淆，多个HAP或HSP依赖相同本地源码HAR时，本地源码HAR在不同模块中的混淆结果可能不同。当开启useNormalizedOHMUrl（即在工程级build-profile.json5文件中，将strictMode属性的useNormalizedOHMUrl字段设置为true）时，运行时只会加载一份HAR，导致HAP和HSP无法找到对应的HAR，从而在调用HAR的方法时出现找不到的问题。
+由于本地源码HAR包会随着主模块一同进行混淆，多个HAP或HSP依赖相同本地源码HAR时，本地源码HAR在不同模块中的混淆结果可能不同。开启useNormalizedOHMUrl（即在工程级build-profile.json5中将strictMode.useNormalizedOHMUrl设为true）后，运行时仅会加载一份HAR，导致HAP或HSP无法找到对应的HAR，进而在调用HAR中的方法时报错。
 
 解决方案：
 
@@ -108,7 +108,7 @@ content_hash: sha256:591c899f1be5d0cf905b35c87d8ee5f238d8f8c8ed3e1b77dfddd9b8b78
 
 ### 集成态HSP包
 
-1. 集成态HSP包要明确对外提供哪些接口及其相关属性，并将这些名称配置到obfuscation-rules.txt中。consumer-rules.txt文件中无需配置，因为编译产物中的tgz压缩包中包含har与hsp两个子压缩包，har包中的声明文件内定义的对外导出接口及其属性会被自动收集到白名单中。
+1. 集成态HSP包需明确对外提供哪些接口及其相关属性，并将这些名称配置到obfuscation-rules.txt中。consumer-rules.txt文件无需配置，因为编译产物中的tgz压缩包包含HAR与HSP两个子压缩包，HAR包中声明文件内定义的对外导出接口及其属性会被自动收集到白名单中。
 2. 对于集成态HSP包的内部混淆效果，开发者可以参阅[HAP包混淆建议](source-obfuscation-practice.md#hap包混淆建议)中的所有建议。
 3. 集成态HSP包在发布后会被各方依赖，需要充分验证使用方开启混淆时HSP包接口可以被正常调用。
 

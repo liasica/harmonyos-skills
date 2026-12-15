@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 阻断类客户端信息查询场景（C/C++）
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 安全审计 > 阻断类客户端信息查询场景（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:55+08:00
+scraped_at: 2026-12-15T22:57:25+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:bf06abc78bf7d91840303cfdcd572203ddfb46b98ab12aa4ea2c6a29cb73b345
+content_hash: sha256:33ca27faec4d4162d02093e8528f75d8b73b17fd3d8a2d37934e849c17f44ffd
 ---
 
 从API版本26.0.0开始，新增阻断类客户端信息查询功能，支持应用获取设备上订阅了阻断类事件的所有客户端信息。其中，阻断类信息是指被系统拦截并阻止执行的安全审计事件记录。
@@ -21,7 +21,7 @@ content_hash: sha256:bf06abc78bf7d91840303cfdcd572203ddfb46b98ab12aa4ea2c6a29cb7
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/7UctPU1oR2O9rXqkfKxN7g/zh-cn_image_0000002801307442.png?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=9164BDB3F80D0060635EE857E24B94F734A700104A7086AFDD581CB2533B5983)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/SA1OHiysSUC7Z9prrsCfvw/zh-cn_image_0000002834465457.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=36BF5047287D4FC397D2A081DFAE43FE52A4557C8327755D9F0F4E84E412E377)
 
 **流程说明：**
 

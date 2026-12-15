@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkweb-178
 title: Web组件页面加载失败后如何获取加载异常的信息
 breadcrumb: FAQ > 应用框架开发 > Web框架 > Web开发（ArkWeb） > Web组件页面加载失败后如何获取加载异常的信息
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:48:08+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:6df26525da8d514bc608edecabc06c8cf3b3646c1862e6a61d672d874f5a7e1a
+scraped_at: 2026-12-15T23:05:37+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:02976c92429507384f86630b7cc24479878fdf04e6aa245bb3fbb5542a463b32
 ---
 
 ## 问题现象
@@ -55,7 +55,7 @@ Web组件加载页面时可能会出现加载异常的情况，此时如何获�
     }
   })
   ```
-* 场景三：如果只加载主资源可以使用onSslErrorEventReceive监听SSL校验错误。如果加载的资源有主资源和子资源需要使用onSslErrorEvent监听SSL校验错误。SSL校验出错时推荐使用[handleCancel](../harmonyos-references/arkts-basic-components-web-sslerrorhandler.md#handlecancel9)通知Web取消此请求，[避免在SSL校验出错时继续加载页面](../best-practices/bpta-harmony-application-security.md#section1256314434316)，以避免中间人攻击风险。
+* 场景三：如果只加载主资源可以使用onSslErrorEventReceive监听SSL校验错误。如果加载的资源有主资源和子资源需要使用onSslErrorEvent监听SSL校验错误。SSL校验出错时推荐使用[handleCancel](../harmonyos-references/arkts-basic-components-web-sslerrorhandler.md#handlecancel9)通知Web取消此请求，[避免在SSL校验出错时继续加载页面](../doccenter-app-security/bpta-harmony-application-security.md#避免在ssl校验出错时继续加载页面)，以避免中间人攻击风险。
 
   示例代码如下：
 

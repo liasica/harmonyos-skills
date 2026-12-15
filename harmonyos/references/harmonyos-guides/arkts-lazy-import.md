@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-lazy-im
 title: 延迟加载 (lazy import)
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS模块化 > 延迟加载 (lazy import)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:25+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5caea22e7146126045ea7b083d9bdaecc2797c38ee7ba45e2c51347092ebca60
+scraped_at: 2026-12-15T22:56:55+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f4a70d96bb96f6aca8cac1b23b932706f74ccfc803eba2ddbb409d16fc725341
 ---
 
 随着应用程序功能的扩展，冷启动时间显著增加，主要是因为启动初期加载了大量未实际执行的模块。这不仅延长了应用的初始化时间，还浪费了资源。需要精简加载流程，剔除非必需的文件执行，优化冷启动性能，确保用户体验流畅。
@@ -22,7 +22,7 @@ content_hash: sha256:5caea22e7146126045ea7b083d9bdaecc2797c38ee7ba45e2c51347092e
 
 ## 使用方式
 
-开发者可以参考[Launch模板基本操作](ide-insight-session-launch.md)、[可延迟加载文件检测](arkts-lazy-import.md#可延迟加载文件检测)、常用Trace使用指导，利用工具或日志记录等手段，识别冷启动期间未被实际调用的文件，分析方法可参考[延迟加载lazy-import使用指导](../best-practices/bpta-arkts-high-performance.md#section12861143418213)。通过对这些数据的分析，开发者可以精准定位启动阶段不必预先加载的文件列表，并在这些文件的调用点增加lazy标识。但需要注意，后续执行的加载是同步加载，可能阻塞任务执行（如单击任务，触发了延迟加载，那么运行时会去执行冷启动未加载的文件，从而增加耗时），因此是否使用lazy需要开发者自行评估。
+开发者可以参考[Launch模板基本操作](ide-insight-session-launch.md)、[可延迟加载文件检测](arkts-lazy-import.md#可延迟加载文件检测)、常用Trace使用指导，利用工具或日志记录等手段，识别冷启动期间未被实际调用的文件。通过对这些数据的分析，开发者可以精准定位启动阶段不必预先加载的文件列表，并在这些文件的调用点增加lazy标识。但需要注意，后续执行的加载是同步加载，可能阻塞任务执行（如单击任务，触发了延迟加载，那么运行时会去执行冷启动未加载的文件，从而增加耗时），因此是否使用lazy需要开发者自行评估。
 
 **说明** 
 
@@ -340,7 +340,7 @@ ReferenceError: module environment is undefined
 
 子线程文件名：data/app/el2/100/base/com.example.myapplication/files/com.example.myapplication\_18089\_redundant\_file.txt
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/26C365oyTKGpxRtdVnxOjA/zh-cn_image_0000002829746075.png?HW-CC-KV=V1&HW-CC-Date=20261209T043724Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C0DEE591857BC6310946364E6EF0D33A8183C5F84F293E1E21341A14502462)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/UkLEQ8Z-Qoqwu5kYgWMoUA/zh-cn_image_0000002834384247.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1BB5AEC02AB53D9ED67A17308C6A2F7F1DA1B8DF8C074635E9B1F4917C07BB)
 
 ### 检测原理
 
@@ -547,7 +547,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ZHoCzdeQThenmmqsJxUV_Q/zh-cn_image_0000002801306220.png?HW-CC-KV=V1&HW-CC-Date=20261209T043724Z&HW-CC-Expire=31536000000&HW-CC-Sign=361F8E8EE5AF7165ED19F6080F87C7270A736DA0E001FA1A31E7BAF56D5B319B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/zdQbmLPUSm2x4nBY-xHFpA/zh-cn_image_0000002805984556.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9B602F03E4D3D7A4A8429D0208D929CB02D4AD2FF316A7CB394A8A1A7DDB5F4)
 
 通过抓取Trace图查看调用栈，可以发现应用在冷启动时加载了A文件。
 
@@ -566,7 +566,7 @@ struct Index {
    ```
 4. 对上述示例代码获取到的文件进行分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/n9JkakqHSUqm91MuW9yTeQ/zh-cn_image_0000002801146276.png?HW-CC-KV=V1&HW-CC-Date=20261209T043724Z&HW-CC-Expire=31536000000&HW-CC-Sign=655B18B2FDF1C691500758713CA027C3DDE38813E94A89FF01FE1457FF7D782A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/nv_-N31oSyO0YvYpnaBE8A/zh-cn_image_0000002834464243.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=39A7B1D7F8B2EAB302F8079AA07E89041197F0326AE06CE9088DFDA3E1AB7F66)
 
 **修改方式**
 
@@ -597,7 +597,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MFqdiv5kRdeWNUvCIh5ZaA/zh-cn_image_0000002829706133.png?HW-CC-KV=V1&HW-CC-Date=20261209T043724Z&HW-CC-Expire=31536000000&HW-CC-Sign=36A664D583051095E233E317FB685AEA186A28533A0FD20BD2135E1D43CCE29A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/7aj9cFN2T7KmLz2qB4WxHQ/zh-cn_image_0000002806144490.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A08197B560EFB987142C2BBE6EACCCA8BA86927E62FFAC4661BB9C387A058DB)
 
 通过抓取Trace图查看调用栈可以发现，使用lazy-import标识后，应用在冷启动时不再加载A文件。
 

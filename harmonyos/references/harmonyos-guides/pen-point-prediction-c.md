@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pen-point-pre
 title: 接入报点预测
 breadcrumb: 指南 > 系统 > 硬件 > Pen Kit（手写笔服务） > 手写功能开发指导（C/C++） > 接入报点预测
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:08+08:00
+scraped_at: 2026-12-15T22:57:37+08:00
 doc_updated_at: 2026-10-30
-content_hash: sha256:37b17c5ae8f43a0c177ca26a898413eb7d7643e6434cf9bc73cb14971b70c16a
+content_hash: sha256:0aa50f069e9955137e831eb712f19da55aaec0707ec1b78446be5847c0a14611
 ---
 
 从6.0.0(20)开始，报点预测新增C API接口。
@@ -16,7 +16,7 @@ content_hash: sha256:37b17c5ae8f43a0c177ca26a898413eb7d7643e6434cf9bc73cb14971b7
 
 在应用的自定义界面中，获取到界面的触摸事件，通过调用报点预测的接口，可以得到预测的下一个报点的位置信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/6C9LwJxoSE2tyIIsiV-ykQ/zh-cn_image_0000002829707467.png?HW-CC-KV=V1&HW-CC-Date=20261209T043808Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F774D741C3EEA7B59E5D5E973FACA74BB6D16D3AF9CFF08215896D140E0C709)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/uYpDJvtXQ0SqJtlJHvgDCA/zh-cn_image_0000002834385575.png?HW-CC-KV=V1&HW-CC-Date=20261215T145737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A181D2488F70E38452FF3B32320C0E0351BF9AE83F082F4118282F3E4238922D)
 
 ## 接口说明
 

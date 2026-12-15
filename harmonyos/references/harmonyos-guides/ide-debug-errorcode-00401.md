@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-err
 title: 运行配置错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 调试错误码 > 运行配置错误码
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:48+08:00
+scraped_at: 2026-12-15T22:58:47+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:57ba8dd93eae14585239d784e2114b99ade3b1a8a84e3b0a0d141b18c1d2b5ff
+content_hash: sha256:9798ed26692e215246469d62557a42247cd5c6eddfabdd6edbacdf1aaa0de92e
 ---
 
 ## 00401000 获取包名信息失败
@@ -133,7 +133,7 @@ Error running entry : Ability not specified.
 
 打开运行/调试配置面板，在Specified Ability下设置Ability。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/QY7tDEWqRZSj29wyPrk2aQ/zh-cn_image_0000002821822423.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=618AD39111BE5D701BA7237D1518D3A37887BBB44FF06A6675E3A8EDFE5B7F27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/XkbO4AEtRNOMAoXtXrA_3Q/zh-cn_image_0000002821822423.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9741B02952E3302AFA4248A41644946F864C1C8198179DB3A5B06A051CAADE0)
 
 ## 00401006 预览器不支持以release构建模式进行调试
 
@@ -395,9 +395,9 @@ compatibleSdkVersion and releaseType of the app do not match the apiVersion and 
 
 方法一：请升级设备系统版本以匹配当前工程版本。在系统设置界面升级设备系统。
 
-方法二：降低工程的API版本，点击DevEco Studio右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/1L5plsHTTNCBCCtI0cbEJA/zh-cn_image_0000002792862518.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B811C33650DBFCEB52AF679B9552FCDE2EE93BE8F687B387ED041B1072A3FB)，Compatible SDK选择更低的版本号，以兼容设备的API版本。
+方法二：降低工程的API版本，点击DevEco Studio右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/jBBpUSiuTwy7qHlSzX8IIg/zh-cn_image_0000002792862518.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=7928513BCE8D14EBC9CAFE2CD6E8C61EECD8AC84993CF0D1755E32D0D8A8A13F)，Compatible SDK选择更低的版本号，以兼容设备的API版本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/UhojQYUJTw6w3dpRVc8_5w/zh-cn_image_0000002821742429.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0517FB34DECE7166BCD41051B4722AD7B98BCB4F98A0D0BCE180D30C5A9D8A32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/lCKXUZwBQ1K1kySRdKhC8A/zh-cn_image_0000002821742429.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=04ADA31398875668FFA021E568510890630B59647A98EB78BB2775B117C4AE6C)
 
 ## 00401020 没有可用的端口号
 
@@ -457,7 +457,7 @@ The local package does not exist.
 1. 点击菜单栏**Build > Clean Project**清理缓存，再重新运行。
 2. 检查运行配置是否取消了构建任务，如果取消就重新添加构建任务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/FhDHuKWwRCyhzS4V0E4fXA/zh-cn_image_0000002793022486.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=194686DE5D96AFB83F203D81A90E1ADCFA44E727B1A79B8E20FAEBC4B65FF175)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/LRrMmSJXQNSr4MQ6oaB9kQ/zh-cn_image_0000002793022486.png?HW-CC-KV=V1&HW-CC-Date=20261215T145847Z&HW-CC-Expire=31536000000&HW-CC-Sign=50C20318C936AE656B469E20BB053E6499ED4E809E84F3351BB61C4E8CDC5006)
 3. 点击菜单栏**File > Sync and Refresh Project**重新同步工程，等待同步成功后再运行。
 
 ## 00401023 hap包中config.json或module.json文件不存在

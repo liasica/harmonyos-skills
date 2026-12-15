@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.app.ability.hyperSnapManager (应用快启管理)"
 breadcrumb: API参考 > 应用框架 > Ability Kit（程序框架服务） > ArkTS API > 通用能力的接口(推荐) > @ohos.app.ability.hyperSnapManager (应用快启管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:39:46+08:00
+scraped_at: 2026-12-15T22:59:14+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b2a7155f65a60c0026a3653108ac724cd09e1d2a4259ddb9aba5c198c8d09820
+content_hash: sha256:d0af7fd491df683de9092421d15c9ea7675067dcb39262be3762c7e079f52741
 ---
 
 应用启动过程中的初始化流程可以提前进行快启初始化，快启启动的应用不再重复执行初始化流程，从而起到加速启动的作用。hyperSnapManager模块提供应用快启管理的能力，包括启用或禁用应用的快启功能、请求重新初始化应用快启、查询快启错误信息等。
@@ -20,7 +20,7 @@ content_hash: sha256:b2a7155f65a60c0026a3653108ac724cd09e1d2a4259ddb9aba5c198c8d
 
 **图1** 快启启动流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QOBpFP39TIusYTxfqw__Sw/zh-cn_image_0000002801308644.png?HW-CC-KV=V1&HW-CC-Date=20261209T043946Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C10BA4626A6A451C954A34EB8A3B2EA21D20C77D8D534A7976B09873EFCE335)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/FNtl7XlwQnGQKuXeyLddRA/zh-cn_image_0000002834466657.png?HW-CC-KV=V1&HW-CC-Date=20261215T145914Z&HW-CC-Expire=31536000000&HW-CC-Sign=226ECCB44442654411AA267137782F6A902D8C5E25B2F456CDBFBE35040DF241)
 
 ## 导入模块
 

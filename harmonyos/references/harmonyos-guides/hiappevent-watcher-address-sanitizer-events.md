@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-wa
 title: 地址越界事件介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 事件订阅 > 使用HiAppEvent订阅事件 > 系统事件 > 地址越界事件 > 地址越界事件介绍
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:20:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:6eac9e25398a22fe7052d41da72fdd9ffdc82748ffc32c05002ddb9cbbce7b5d
+scraped_at: 2026-12-15T22:57:41+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:9f89fec31929ec6a903b29adce24905b854718eb7193ffb414b182f6b7b4041a
 ---
 
 ## 概述
@@ -76,7 +76,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 | uid | number | 应用的用户id。 |
 | type | string | 地址越界错误类型，取值范围详见[type字段说明](hiappevent-watcher-address-sanitizer-events.md#type字段说明)。 |
 | external\_log | string[] | 故障日志文件路径。**为避免目录空间超限（限制参考log\_over\_limit），导致新生成的日志文件写入失败，日志文件处理完后请及时删除。** |
-| log\_over\_limit | boolean | 生成的故障日志文件与已存在的日志文件总大小是否超过5MB上限。true表示超过上限，日志写入失败；false表示未超过上限。  启用[minidump](performance-analysis-kit-terminology.md#minidump)时，上限调整至35MB；关闭minidump时，上限恢复到5MB。 |
+| log\_over\_limit | boolean | 生成的故障日志文件与已存在的日志文件总大小是否超过5MB上限。true表示超过上限，日志写入失败；false表示未超过上限。  启用[minidump](performance-analysis-kit-terminology.md#minidump轻量化内存转储文件)时，上限调整至35MB；关闭minidump时，上限恢复到5MB。 |
 | page\_switch\_log | string | 页面切换日志路径，日志介绍详见[页面切换日志](pageswitch-log.md)。  **说明**：从API version 24开始支持。 |
 
 ### type字段说明

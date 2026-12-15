@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-oper
 title: 网络连接中断播报
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 网络连接中断播报
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:20+08:00
+scraped_at: 2026-12-15T22:56:50+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2b71efb5c6bf8d1a15cb23b1b4b1b68789d011a750e1089e039ff896e52b8e80
+content_hash: sha256:0d8759e9654b9511a24bd759a822fdab27602e194eedfe32db29ced1dd230472
 ---
 
 ## 设计场景
 
 比如网络连接错误，或者其他警告信息，不能仅仅以颜色区分，需要实时告诉用户错误提示和改进方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/FTGlgUI-TaGh2CSIvQmHvA/zh-cn_image_0000002829746047.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A61702E57F2659F81262154E03147363AB41365320BE80AE14E6628B4249F98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/T0AwOnPfR-qHNIThKvbxCg/zh-cn_image_0000002834384219.png?HW-CC-KV=V1&HW-CC-Date=20261215T145650Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC416C616D549FECD4093C99C71395A51FC73B81EC1CCED9AD924B7059516EE4)
 
 ## 开发流程
 

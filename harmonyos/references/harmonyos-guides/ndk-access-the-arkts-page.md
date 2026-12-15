@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-access-th
 title: 接入ArkTS页面
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (基于NDK构建UI) > NDK对接ArkTS > 接入ArkTS页面
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:36+08:00
+scraped_at: 2026-12-15T22:57:07+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6ea7a838edb8ce7bee79d7c7effe39ed9527aeb2c3ab48866b7b859c1d6c03d1
+content_hash: sha256:1cad52cceb7c42f930ae10bd07f75bf9a173c36993818b948ba736b044dbe6a8
 ---
 
 ## 占位组件
@@ -163,7 +163,7 @@ OH_ArkUI_GetModuleInterface(ARKUI_NATIVE_NODE, ArkUI_NativeNodeAPI_1, arkUINativ
 
 **图1** Native文本列表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/cTfelGeUQUOGnsR3JFexGA/zh-cn_image_0000002801307020.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043736Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0068E8D4FC32AEE8E4EDED69AD22BA436AC2F6EC43FC70D694B947BC3696A11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/8_i6BZAgTuO14t8IOQb2NA/zh-cn_image_0000002805985352.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145706Z&HW-CC-Expire=31536000000&HW-CC-Sign=17FEE3D5EF249CA72A406423E39331FCF3B271E79EAF6F0126BE4357D2539119)
 
 1. 在ArkTS页面上声明用于Native页面挂载的占位组件，并在页面创建时通知Native侧创建文本列表。
 

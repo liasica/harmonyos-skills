@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: HdsNavDestination (导航子页面容器)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS组件 > HdsNavDestination (导航子页面容器)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:39+08:00
+scraped_at: 2026-12-15T23:01:11+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:215792e2d022faaabdc5a9c02c3dc559a41ca65b5c040fd08b8243a57f0f7adb
+content_hash: sha256:17166b36ef01252035d2aeefa4ee51d5a03a950c1a5c6bef035fa64380fb9bac
 ---
 
 作为子页面的根容器，用于显示[HdsNavigation (导航根视图容器)](ui-design-hdsnavigation.md)的内容区，默认支持标题栏随内容区滚动的动态模糊样式。6.0.0(20)版本以后，推荐使用[bindToScrollable](ui-design-hdsnavdestination.md#bindtoscrollable)、[bindToNestedScrollable](ui-design-hdsnavdestination.md#bindtonestedscrollable)属性绑定导航组件和可滚动容器组件后，再使用导航组件滚动相关的功能，从而获得更优的体验。如滚动生效动态模糊样式，标题栏随内容区滚动动态显隐功能等。
@@ -732,6 +732,6 @@ struct PageOne {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/xMo-M8RyTTevlfWTjXtYkQ/zh-cn_image_0000002801309878.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044138Z&HW-CC-Expire=31536000000&HW-CC-Sign=170AD091F606C00B7E15C8213DE8AD3D130B9E9728B9F6E68A169B85598FDB47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/a1rgvlr_TcCSPjjjDO5j9w/zh-cn_image_0000002834467901.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150110Z&HW-CC-Expire=31536000000&HW-CC-Sign=83424E556FF5D5E0A1731E0B6B155BCF1D9258E7381A1F9770948F6F4EE3EEC7)
 
 HdsNavDestination更多示例可以参考HdsNavigation[示例](ui-design-hdsnavigation.md#示例)。

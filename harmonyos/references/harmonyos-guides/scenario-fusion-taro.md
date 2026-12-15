@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: Taro框架+H5接入智能填充
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 三方框架+H5接入智能填充 > Taro框架+H5接入智能填充
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:52+08:00
+scraped_at: 2026-12-15T22:58:21+08:00
 doc_updated_at: 2026-09-01
-content_hash: sha256:1939be9351f7f20ce512d29eac821ff3acc60ff7c4bfb504af7ae2b9560344ca
+content_hash: sha256:4e6e073dc1ab4a83031873f3bebd8a06986686bf5bf5033a04b10fbd551cb7aa
 ---
 
 **说明** 
@@ -27,7 +27,7 @@ Taro及HarmonyOS版工程的搭建请参考官方文档[Harmony Hybrid | Taro �
 
 ## 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/X7_Iia4WQT6CZOK0P0staA/zh-cn_image_0000002801308360.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=24725672A19D8EEE6AB06636C69ABB8991C17C4A4DC4AB86E64F5F07ADD06BDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/9G4I-udbTequSlbSLabyQw/zh-cn_image_0000002834466373.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0DADEA08ADA6179562B866DDB6E7D897227036A6E0B4B95D37DDC05B457D533)
 
 ## 示例代码
 

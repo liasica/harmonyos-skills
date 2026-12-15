@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: text
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 基础组件 > text
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:55+08:00
+scraped_at: 2026-12-15T23:00:26+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d054293cc94e45cd4fb0cb7959512e35aa7145be7b41f987b2e28e1b5137440e
+content_hash: sha256:19fcd9bb3b97fd7984771b09fa230c4dd17340875452fb57f8deace6f100d3e9
 ---
 
 文本，用于呈现一段信息。
@@ -100,4 +100,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Wu4XLOSXTzWs4kviz-Zdmg/zh-cn_image_0000002829749619.png?HW-CC-KV=V1&HW-CC-Date=20261209T044055Z&HW-CC-Expire=31536000000&HW-CC-Sign=F60F2C38D29F47CF3DCF74B7B9E4F58701445725EF17D0F4E572063FFA798ABB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/VLNwTRs7Qt2kh9Re1NbDtg/zh-cn_image_0000002805988094.png?HW-CC-KV=V1&HW-CC-Date=20261215T150026Z&HW-CC-Expire=31536000000&HW-CC-Sign=32FE66170213F14FDD2E73A2E2D2C691040E38D4C8DE53BD33AF8703BF6DCF16)

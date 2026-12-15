@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/theme-font-ar
 title: 使用主题字体（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 字体管理 > 使用主题字体（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:29+08:00
+scraped_at: 2026-12-15T22:57:58+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:3fe95c3122111cced07d4c767ac64e450d75d0f67adc31ce6358517bffd2fc36
+content_hash: sha256:11d0b845be6ef76801da8c1ea612f1f40ea7d1ade0aa1bf988b0ea3c7d1cdd2f
 ---
 
 ## 场景介绍
@@ -16,7 +16,7 @@ content_hash: sha256:3fe95c3122111cced07d4c767ac64e450d75d0f67adc31ce6358517bffd
 
 **图1** 主题字体的切换和使用
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/J3U12j3MTvOtYnlQ2TeusA/zh-cn_image_0000002829707735.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED703EAC0004E699DDB9497D52F88DEF6E1DC13C68F5700D03C0AABE8F5D66AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/EpB489yRRjeXk68W2WkBdQ/zh-cn_image_0000002834385841.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8CC39817DEE3AE43D88E90FC037BD3331D0EDA115A21A16FDA6B975470E4DB)
 
 针对主题字体的切换使用，应用方应确保订阅主题字体变更事件，当接收到字体变更事件后，由应用方主动调用页面刷新才能实现主题字体的切换，否则主题字体只能在重启应用后才生效。
 
@@ -163,8 +163,8 @@ content_hash: sha256:3fe95c3122111cced07d4c767ac64e450d75d0f67adc31ce6358517bffd
 
 **图2** 主题字体1的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/8FYevJU5Tfi5hLX_uz0LJA/zh-cn_image_0000002829747677.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D0E0F69FD5458C63D4CB7500DEBB945AD10B804B68215CF145A5414B560935)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/xk68F75MSSWAn9itCuQDZw/zh-cn_image_0000002805986152.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=294EB464D042135BAADF29C8E6B11851662AE71683AFC8914404D7341363137F)
 
 **图3** 主题字体2的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/n-oStD_OT2yV9kqveLS23A/zh-cn_image_0000002801307826.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=71F0917587CDB1232EC0779D22A526C15A947A3D587A0CDACF5CAE899F5A421C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/kAdWJiR_TjiQeNbdKNbLzg/zh-cn_image_0000002834465835.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=695216D30AB94F6C750DA37F22E38BFFB595FD1FCB687DE7960008A07FBB4DEA)

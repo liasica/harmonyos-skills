@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-gl
 title: AppGallery Kit术语
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > AppGallery Kit术语
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:53+08:00
-doc_updated_at: 2026-08-29
-content_hash: sha256:ebfa7ed3541ace3cc632b4b9b49e539ba2bfc5f788dcf94baf6e6481530a625a
+scraped_at: 2026-12-15T22:58:05+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:a41272e1c0e2e2fe030351c2a44373cbae7704476dab2ee3b841819de756425a
 ---
 
 ## A
@@ -13,10 +13,6 @@ content_hash: sha256:ebfa7ed3541ace3cc632b4b9b49e539ba2bfc5f788dcf94baf6e6481530
 ### Attribution Policy；归因策略
 
 定义归因窗口期、归因优先级等参数的规则集合，作为端侧归因计算判定转化来源归属的依据。
-
-### Attribution Window；归因窗口期
-
-归因结果的有效时间窗口，在归因窗口期内可以完成归因匹配，超过该时间窗口的归因来源将不再参与归因匹配。
 
 ### Attribution Priority；归因优先级
 
@@ -29,6 +25,10 @@ content_hash: sha256:ebfa7ed3541ace3cc632b4b9b49e539ba2bfc5f788dcf94baf6e6481530
 ### Attribution Source；归因来源
 
 用户接触应用推广信息的渠道和触点，包括用户通过哪些渠道、在什么时间接触到了应用的推广信息，以及用户的点击、曝光等行为数据。
+
+### Attribution Window；归因窗口期
+
+归因结果的有效时间窗口，在归因窗口期内可以完成归因匹配，超过该时间窗口的归因来源将不再参与归因匹配。
 
 ## C
 
@@ -54,7 +54,7 @@ content_hash: sha256:ebfa7ed3541ace3cc632b4b9b49e539ba2bfc5f788dcf94baf6e6481530
 
 ## S
 
-## Scene Value；场景值
+### Scene Value；场景值
 
 用于描述用户进入元服务的路径标识，通过特定的编码标识用户进入元服务的不同路径，如应用市场、桌面卡片、快捷方式等。
 

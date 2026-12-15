@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: DataPanel
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 信息展示 > DataPanel
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:40+08:00
+scraped_at: 2026-12-15T23:00:09+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0e50450ee47d9dd728007241024f94a39b9d22b339a3397709b4e4eca5659883
+content_hash: sha256:9821a78eb05f315dce2d48cc0bec0a951336d938144137e5f49c429d40c632d1
 ---
 
 数据面板组件，用于将多个数据占比情况使用占比图进行展示，支持环形和线性两种展示类型，可自定义颜色、阴影、底板等视觉效果，适用于存储容量、任务进度、资源占比等数据可视化场景，帮助用户直观了解数据分布情况。
@@ -300,7 +300,7 @@ struct DataPanelExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/3T_Hdmq1SHSGKaZR5h6tXg/zh-cn_image_0000002801149294.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D106798480B602456D5E980CF5AC6F8361F60F01AE2714D204A8B05F7850BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/5FVBvinUSmWadLtczvre0Q/zh-cn_image_0000002806147502.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=334967EE9653F73F8A77F2D298B043E330AFC94EFC7AB2770E65C0716C3CCEB6)
 
 ### 示例2（设置渐变色和阴影）
 
@@ -359,7 +359,7 @@ struct LinearGradientDataPanelExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4p-bcnYVQLurhEWaUEEvYg/zh-cn_image_0000002829709147.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=567AA5F1E61576F1C9BD3F0609E9E1A5D125CCD52036D67F0D8E55ECA116825C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/dc_5-Cc9QyOEi9i-rNAAGg/zh-cn_image_0000002834387259.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=24FB9C3C9FB6FBF0340D77771D2419EB8332837C19CB03BE3A96BB2D11182FA3)
 
 ### 示例3（设置关闭动画和阴影）
 
@@ -400,7 +400,7 @@ struct LinearGradientDataPanelExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/IG4n1Uu4S8q4qhlvc-6TiA/zh-cn_image_0000002829749093.png?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B62B4659773E8DFBCDA5ED850CF5B06E71F77849A5FD8FDA074778AA8147195)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/X89u1YW8STmp4NOK9QTHzw/zh-cn_image_0000002805987570.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6DBFF0E4365EAF8D20DC7CC510A406E973A4BECA42D4F736F74FA3BD347935)
 
 ### 示例4（设置定制内容区）
 
@@ -486,4 +486,4 @@ struct ChildItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/zNaXbrf5QCmiwON1S5n7NA/zh-cn_image_0000002801309240.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044039Z&HW-CC-Expire=31536000000&HW-CC-Sign=13BDF1129A505210F5D66AB6C27C4A6D7DF650BBC55B07B9B7999564AC814AD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/gU7XizJeRPecQGjNsM2_6A/zh-cn_image_0000002834467259.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6C980B55129FA40A9389B151A3D0C6351C982923F97AC1D1433AFC6159B7AB)

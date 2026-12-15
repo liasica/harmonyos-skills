@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commandli
 title: 应用与元服务体检工具（appanalyzer）
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 应用与元服务体检工具（appanalyzer）
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:55+08:00
+scraped_at: 2026-12-15T22:58:54+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fe13d47d686a4e6103bf6acdf0a15598b17470d2616d67cf01542bfcf92604ac
+content_hash: sha256:cbd12248f250a9cf53c7d4c7c13039ec9ebd41af3418f172fa5647379a8b8979
 ---
 
 从26.0.1版本开始，Command Line Tools集成[应用与元服务体检工具appanalyzer](ide-app-analyzer.md)，用于对应用和元服务进行本地测试体检，并给出体检报告、分析指导以及修改建议，帮助开发者提升应用与元服务质量。
@@ -174,4 +174,4 @@ appanalyzer uxAnalyze -b com.example.demo -p ./demoProject -s D03 -d 127.0.0.1:5
 
 zip报告可以导入到DevEco Studio中的AppAnalyzer进行查看，具体请参考[导入报告](ide-app-analyzer-history-reports.md#section438013151813)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kZDXaqjkQ7auRnl-s6XRuQ/zh-cn_image_0000002793023730.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CF60F2359279D6268E655CBE0B4B2765BA9AB94D2CEB0059D8C3ACFDCE152A6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/yFMQh_v2RkCg6xUmX7fZfw/zh-cn_image_0000002793023730.png?HW-CC-KV=V1&HW-CC-Date=20261215T145853Z&HW-CC-Expire=31536000000&HW-CC-Sign=4806B853F3337C443838E0C2D5E1C004B3D3CDF4508F4C3DA1F3236149E4B1DB "单击放大")

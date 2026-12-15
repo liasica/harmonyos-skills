@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (UIContext)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (UIContext)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:17+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7b9cee62669a2305c80cb45861107e3a99674003547366f7edb632cba511c71e
+scraped_at: 2026-12-15T22:59:45+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:877f473385c55adcdc747c6dee15afb084989a89a47e3ae1f0e536d80d3150fe
 ---
 
 UIContext实例对象，用于提供与当前UI实例关联的上下文能力，支持获取UI相关控制器、管理弹窗与动画、查询节点和窗口信息、进行像素单位转换等，适用于在指定UI实例中管理页面、组件和交互行为的场景。
@@ -477,7 +477,7 @@ struct UIContextCompare {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/wAuLhxyISnWrJWh2Ep7iNg/zh-cn_image_0000002829708581.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF9130873549E4F1308B8B94CC52D5791A438ABD2FF672A78591599FD06C8FA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1cN3A8MAQViXZkjhHQ2Ynw/zh-cn_image_0000002834386693.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2444A44C8B6A4017914D8D464AB1CE6157AAEBCD8DE57265222325A9E5037E)
 
 ## getFont
 
@@ -888,7 +888,7 @@ struct AnimateToImmediatelyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Aqyl51vlSDynqZUXdIMk1g/zh-cn_image_0000002829748525.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=C808C6E9BAE417166CCCD88AD128453717B9833C5AFCFA7FC2AF3E8FEA93E055)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/C4uHHwhxTtiqRdXJlA3aDw/zh-cn_image_0000002805987002.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6994FB26869C34E05BD13325CEA518CFAAF4623D6D7040657F8223B654F3B5)
 
 ## animateTo
 
@@ -1413,7 +1413,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/S0lL9n0lS4yJ9PrEGsLJ6Q/zh-cn_image_0000002801308670.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B02F41D351942E50F0628715BC64E3B23FE297673ED51DDC15703501E01165)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iWQo6OauSL6SVNCIvXecWQ/zh-cn_image_0000002834466685.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4A6554E2A9C1998FEF24AB5E0C975EC61AA87FF334CC75107483183BB315C6)
 
 ## showActionSheet
 
@@ -1487,7 +1487,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/3wdD96_HQd2uDEH0uI6ftg/zh-cn_image_0000002801148728.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=79791E9D2E5C196D6C74D763FD7F2BC4AE36E19A2570B280945316BFE7C160F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/moU1IwytRXmyuip-fWnlRQ/zh-cn_image_0000002806146930.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=671FF962D53216DBF0506F1257354CC2BC28D0D51424A81A20627020B4F1AE81)
 
 ## showDatePickerDialog
 
@@ -1566,7 +1566,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/c4XcX2ZOQIm4pkVb9q_IvA/zh-cn_image_0000002829708583.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F83FEE94BF2F5B40DF204A46DDB7E70E214A1DAE6BF49E94B26712CAAACCBA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/CdUryEqzQJ-Z__IO1yBZYQ/zh-cn_image_0000002834386695.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4E5A00B8C2E639715F7751F0F8EBD1D1D40354D4F83682042A367C002A917A)
 
 ## showTimePickerDialog
 
@@ -1716,7 +1716,7 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/kcbGOpg5QBWlbS6E4_lQ_Q/zh-cn_image_0000002829748527.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA5853EEB6F5B5767206D8CA716082C235F38371FD63C7C4ABD9AEB893B43837)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/2A_euSMyRcCJJ9s4EaDitw/zh-cn_image_0000002805987004.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=228F4BE43BB219A508076A1D1B4AC806FF062D8A809D76D80A447DF59534E44D)
 
 ## showTextPickerDialog20+
 
@@ -3213,7 +3213,7 @@ openBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOpti
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[半模态错误码](errorcode-bindsheet.md)错误码。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[半模态错误码](errorcode-bindsheet.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -3345,7 +3345,7 @@ updateBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOp
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[半模态错误码](errorcode-bindsheet.md)错误码。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[半模态错误码](errorcode-bindsheet.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -3472,7 +3472,7 @@ closeBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>): Promise
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[半模态错误码](errorcode-bindsheet.md)错误码。
+以下错误码的详细介绍请参见[通用错误码](errorcode-universal.md)和[半模态错误码](errorcode-bindsheet.md)。
 
 | 错误码ID | 错误信息 |
 | --- | --- |
@@ -3761,7 +3761,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/I18iymn1RfyRapsRF9diaw/zh-cn_image_0000002801308672.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=292D23572154031B9D559BD7A4983963A5C989E90362DC5CB4D1081468F24EC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/UHHs1WfsQCm3Z-g7SWmoSQ/zh-cn_image_0000002834466689.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFD4B16C6355134DF3CF31C8A04A62AE349FFBD88AEF839B9888EC86E9C27AD)
 
 ## unbindTabsFromScrollable13+
 
@@ -4418,7 +4418,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/EmFGBihvSWu4kI6xkbRBYA/zh-cn_image_0000002801148730.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=862A2B0CDB9D52A3FBD489E8166CE26567F4B756F26AD1B3A0BA72D6B56B0E1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/zwtOSMKBTdKOkfdMqRk62w/zh-cn_image_0000002806146932.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=13068331740214543870BF45A3E3D772489D1911D3939CD583E6A6B4E55CDCBA)
 
 ## getPageRootNode24+
 
@@ -4571,7 +4571,7 @@ export struct PageThree {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/dR1Z0MwbTVGA7gPkwAbkXQ/zh-cn_image_0000002829708585.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044015Z&HW-CC-Expire=31536000000&HW-CC-Sign=72D35277BD5A149FE480E87C885BBC9A19D8A694A4270931524B3BD134368678)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MkjsVYXQSDKgSIEgTyhIUg/zh-cn_image_0000002834386697.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145944Z&HW-CC-Expire=31536000000&HW-CC-Sign=6370816090AA8FD322DB4ADB73B9A27F5FBA7FCC23CB05F1015A1432E6CB914F)
 
 ## isEasySplit24+
 

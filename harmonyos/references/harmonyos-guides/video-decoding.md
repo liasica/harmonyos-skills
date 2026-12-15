@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-decodin
 title: 视频解码
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 视频解码
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:19+08:00
+scraped_at: 2026-12-15T22:57:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d3429f6fe4871b6af8b62820a605bf795daf87fd03a728f29e81f7c24b69f0d4
+content_hash: sha256:276960532e804dc5af17b00cf6d08466822fa216656773859d3a1510304c77f7
 ---
 
 视频解码是多媒体处理的核心环节，功能是将压缩的视频码流解码为原始像素数据。视频解码支持同步模式与异步模式两种运行机制，两者主要区别为buffer获取方式的同异步之分，开发者可根据自身业务选择适合的接口调用模式。
@@ -53,7 +53,7 @@ AVCodec支持的视频解码格式请参考[视频解码](avcodec-support-format
 
 **图1** 状态机调用关系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/h_xL7qBBQzaDEPp48ane9g/zh-cn_image_0000002829747489.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=2194E437923F3AE23B5A0FB05FC262375B58F8EEB92ED0E51054C3F317BB6CA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/NXdAtsYjS56LTIev-uS06A/zh-cn_image_0000002805985966.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A580F2C5DCDBD20EDD777F4B3BAE1DAED19ADB78F9AA7BB58F2DD6B2ED8537)
 
 ## 开发指导
 
@@ -66,7 +66,7 @@ AVCodec支持的视频解码格式请参考[视频解码](avcodec-support-format
 * 虚线表示可选。
 * 实线表示必选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/NVaMEMCxQUuks1kfvDVuYg/zh-cn_image_0000002829747497.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=B16544980017BECA3F5E8F6CBB02EED2FE43AFB095D5A44A7B23006DEA2FC814)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/DW6RL067RcuFHHPkwdth3w/zh-cn_image_0000002805985974.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C9D177A43C2A05EB9CEFF6883583DEBC98DADE333B6AA3E0B5B0A26C871D3FC)
 
 ### 在 CMake 脚本中链接动态库
 
@@ -1147,7 +1147,7 @@ target_link_libraries(sample PUBLIC libnative_media_vdec.so)
     * OH\_MD\_KEY\_VIDEO\_STRIDE表示wStride；
     * OH\_MD\_KEY\_VIDEO\_SLICE\_HEIGHT表示hStride。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/VN61HWvxSQ6m9piPeSV7oA/zh-cn_image_0000002801307646.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E9E741C64B34A1E1C02D83C4B73AAFB1816B6B620696312E44085EB11B8FE66)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/cEvoxe8RQlWVB0nYNj6_Yg/zh-cn_image_0000002834465657.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9025BCA48FAF3B9AEC54DD50C546D0D4EEB36D16DDD08DE8A70C89D52D9B848F)
 
     添加头文件。
 

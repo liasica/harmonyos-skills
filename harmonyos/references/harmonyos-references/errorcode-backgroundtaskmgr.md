@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode
 title: backgroundTaskManager错误码
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > 错误码 > backgroundTaskManager错误码
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:24+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:55cb1bc8059ce565b7207d5d0e89bad343ae92ec506f88e310330665e8c9da2e
+scraped_at: 2026-12-15T23:00:55+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:7dc67793bb327f3951e688fcf3825122e351ee192a632930bdb727176ea36eed
 ---
 
 **说明** 
@@ -121,9 +121,9 @@ Continuous task verification failed.
 
 **处理步骤**
 
-1. 请检查应用代码与日志，确认是否存在重复申请操作。
+1. 请检查应用代码与日志，确认是否存在重复申请操作，参考：[数量限制](../harmonyos-guides/continuous-task.md#约束与限制)。
 2. 请检查应用代码与日志，确认是否存在重复取消操作。
-3. 请检查应用配置属性backgroundModes是否已配置申请的长时任务类型，是否配置在申请长时任务所属的UIAbility配置项。
+3. 请检查应用配置属性backgroundModes是否已配置申请的长时任务类型，是否配置在申请长时任务所属的UIAbility配置项，参考：[声明后台模式类型](../harmonyos-guides/continuous-task.md#stage模型)。
 4. 请检查应用所在设备类型。
 5. 请检查长时任务主类型和子类型是否已配置。
 6. 请检查长时任务主类型和子类型的长度是否一致或者类型是否匹配。

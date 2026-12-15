@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: SubHeaderV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > SubHeaderV2
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:48+08:00
+scraped_at: 2026-12-15T23:00:18+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5dedc142174370ad40ecc8b170df74aa33991e99b834b39dd7785279313c2c55
+content_hash: sha256:ffcc7df3a75faa3250ba13e576661734c64434c5703a9f62eaff9f419f7e8ae3
 ---
 
 子标题，用于列表项或内容项顶部，将该列表或内容划分为一个区块，子标题名称用来概括该区块内容。
@@ -378,7 +378,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/u3DH2X4xTFaZimMGc90ugA/zh-cn_image_0000002829749329.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=F785D1A0F8E9285AF195689E028A181F942278C541212BFD657D67CA270D5244)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/b_GWr2SXRY-U78yQXfx1ww/zh-cn_image_0000002805987806.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=535458480754ABA8FCC191344138851ACA94085BA074222E67E9EDEF3D486304)
 
 ### 示例2（双行文本内容型子标题）
 
@@ -430,7 +430,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/NqiKIcuSTYS-KZ8OIxU9WQ/zh-cn_image_0000002801309478.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D8D42C5318A46A666C23A38CD7B3748891963C362F3A2585737D599E4E4BA08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/S8XYo3wKTgWpVYTVZla0Ng/zh-cn_image_0000002834467495.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF570E5AF18A2E6AF491941CCFF9CFAACA1692F27DFFB77A5118FF1833FF6F6)
 
 ### 示例3（spinner型内容型子标题）
 
@@ -508,7 +508,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qmwf1O7mRoCw1XsZx5IRCg/zh-cn_image_0000002801149532.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B06F76D3A95335B685BA75976A9276CB661CF691DC84666568E275D64F8EB95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/_IZ3l6QrRoKrwG6V5hXUgw/zh-cn_image_0000002806147740.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB413C3F1119A86BC2D595226828A9A0574C1E38581D49190E5FC9C3281E3601)
 
 ### 示例4（设置左侧symbol图标）
 
@@ -552,7 +552,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qeNTcsBcRnWg44idYSU81w/zh-cn_image_0000002829709387.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=D76F9ABFEC95C549F7F763A11B35E6C7D3F61C88B0EAF29DBC1D4344144896DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/gY4X4IHsRY6-PYRgn_EqgA/zh-cn_image_0000002834387497.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1521F3A35C6A63738D58F282518EEDC180DC3CFA789936C5DF9535EB2DF14F5)
 
 ### 示例5（设置右侧symbol图标）
 
@@ -638,7 +638,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/6SFv9E1HQaqq9TBwULETxA/zh-cn_image_0000002829749331.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=310CE77C021210C8F5CC0B831906AC04A498B0E10B24B298AB38250C6CF51AC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Fmpvs621Qm2S4KwDEd7P9w/zh-cn_image_0000002805987808.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=252D224C3A44E0E571842575995462417AF07307B16913229D958C3D955B4FA3)
 
 ### 示例6（自定义标题内容）
 
@@ -696,7 +696,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/PuFKrTd5RkS3h0hGPhzyqQ/zh-cn_image_0000002801309480.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D484FAB65912BB8BD994DE259454D44230BE5742CA9D7F1DEB3671FAFC6E56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/wCa8HHF8RVucaPC2v1EPvA/zh-cn_image_0000002834467497.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15C48E5A5A135621877F56DD6FFC3B3C64AEE8E379CD8F5DAE561FABD5148CB)
 
 ### 示例7（自定义标题样式）
 
@@ -747,7 +747,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/raAPimmqRp2Zgrb5nsthQA/zh-cn_image_0000002801149536.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD2EBAC14E9E479DA87B7C7547B3E34F8D25494BE2E385C872B8ACAAEA43B186)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/YKe1Nc4SRc6oinQiaCdEhQ/zh-cn_image_0000002806147744.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=789E90D700D294F826A18D3093D4CB81D15292850F0183C4CC7D7767A0281E8E)
 
 ### 示例8（右侧按钮自定义播报）
 
@@ -847,7 +847,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/rI3GyJ7pQMe7nbHovT5CzQ/zh-cn_image_0000002829709389.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=04248E7A21B4971156798C59D09579753EBCCA6642E70377BC5D3A6C337F7D84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/TYuu2RG-SR-c7MbpIiL9Qg/zh-cn_image_0000002834387499.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A11138EBB2AF58176EAD503033A87471E24E62FAD5FB0000D4D6BA0A4CB8BA)
 
 ### 示例9（右侧按钮设置默认获焦）
 
@@ -909,7 +909,7 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/OedA06FqS4qD1A8KFXkEDA/zh-cn_image_0000002829749333.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DA9DA4F48644E0EFD52D71BAB5CC818030ADDF37A6B0025762CC35A261B1831)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9LbGWCN8TlabHMAfOnDUBg/zh-cn_image_0000002805987810.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1B06682D434992F4892D03B96AF2F3D9D10A889383A037BD97A2B007ABA48B6)
 
 ### 示例10（设置子标题尾部图标）
 
@@ -961,4 +961,4 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/asgawHtSSdWFxSIdaDN-8g/zh-cn_image_0000002829709391.png?HW-CC-KV=V1&HW-CC-Date=20261209T044047Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A262A3FB024E5CD4E6A07001002B3B90BBCE27CFF15E9A6051901BFAA952B7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Z0JagRqKT-6_LxmG1yhEeA/zh-cn_image_0000002834387501.png?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB96B2E59A32E89FFD4A6D73ED1D267C0812D1245D8DD243C62AB924C9D6AF6F)

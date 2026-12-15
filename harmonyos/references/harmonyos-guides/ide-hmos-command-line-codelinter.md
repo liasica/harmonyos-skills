@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-comm
 title: 代码检查工具（codelinter）
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 命令行工具 > 代码检查工具（codelinter）
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:48:07+08:00
+scraped_at: 2026-12-15T22:59:06+08:00
 doc_updated_at: 2026-10-10
-content_hash: sha256:8793d76df9278341100dc3ab60df85df6627d431447fc062eb3ff69f12335534
+content_hash: sha256:bc93ec98c91f4a7bced37663a883330c41f653f5d37d91dfddd20ace990fc6a4
 ---
 
 codelinter同时支持使用命令行执行代码检查与修复，可将codelinter工具集成到门禁或持续集成环境中。
@@ -42,21 +42,21 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter // 进行codelinter检查
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/XFOn8U-KQ16SwkznAS3b3w/zh-cn_image_0000002798751018.png?HW-CC-KV=V1&HW-CC-Date=20261210T084807Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C35FBA7A69597DF1FB274868529CBE2A0C418B2F322066DF18EFD1BE8B3F31 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/6-6CeS6ZQwSylape9-U1Rw/zh-cn_image_0000002798751018.png?HW-CC-KV=V1&HW-CC-Date=20261215T145906Z&HW-CC-Expire=31536000000&HW-CC-Sign=15FDFDE8CB6F6168FEEBC3B9D5E7119911A1C65420EC91C9FD4B478E4AAE324B "单击放大")
      2. 执行如下命令，指定codelinter检查所使用的code-linter.json5规则配置文件，并进行代码检查。
 
         ```screen
         codelinter -c filepath // 指定执行检查的规则配置文件位置
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/mxlSoTxFSiWx96XzZw2CdA/zh-cn_image_0000002827190941.png?HW-CC-KV=V1&HW-CC-Date=20261210T084807Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FDD7B9BB15917CA2340BDB8FEE1ACF726345DEFCA9AEE275379B347CAD3E160 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/MnEKeTa9RBOnkmhLdGDdPA/zh-cn_image_0000002827190941.png?HW-CC-KV=V1&HW-CC-Date=20261215T145906Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7FC8DB3FBB7933FD42C891100E0020463ACD220E0D9928C634D2A2322F5AF61 "单击放大")
      3. 执行如下命令，对指定工程将根据指定的规则配置文件执行codelinter检查，并对部分支持修复的告警信息进行自动修复。
 
         ```screen
         codelinter -c filepath --fix // 对工程中的告警进行修复
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/hP__lJ-VT-G1Tpysot3RXg/zh-cn_image_0000002827030985.png?HW-CC-KV=V1&HW-CC-Date=20261210T084807Z&HW-CC-Expire=31536000000&HW-CC-Sign=49334A53EBFA77BDF7455204B2E504F0B01510BDE2F9901EDAFDCA5FDE0DFAB0 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/k5wnDSl9S2Klwx0ldWIlQg/zh-cn_image_0000002827030985.png?HW-CC-KV=V1&HW-CC-Date=20261215T145906Z&HW-CC-Expire=31536000000&HW-CC-Sign=F65424E0DD860B14BB5C4B09FC695BDFC57C525B687CF4DC7B097E6F9E1CA6E8 "单击放大")
    * 在非工程根目录下使用命令行工具：
      1. 执行如下命令，指定需要进行检查的工程目录或文件路径。此时根据默认codelinter检查规则，对该工程中的TS/ArkTS文件进行代码检查。默认的规则清单可在检查完成后，根据命令行提示，查看相应位置的code-linter.json5文件。
 
@@ -64,32 +64,32 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter dir [filepath] [dir1] // 指定执行检查的工程目录或文件路径。支持同时配置多个文件/文件夹路径。 filepath为待检查的文件所在位置，dir、dir1指定待检查的工程目录
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/E3IatUqqSiO5bz__OaeMjg/zh-cn_image_0000002798591098.png?HW-CC-KV=V1&HW-CC-Date=20261210T084807Z&HW-CC-Expire=31536000000&HW-CC-Sign=E55D83B6C1D03D76B63031D2ED5A6AD94FABC671B8B537D817CDAF2710905CAD "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/uhmaJt_8SbOtT7A7ZO_gbg/zh-cn_image_0000002798591098.png?HW-CC-KV=V1&HW-CC-Date=20261215T145906Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A083FBDEBCAB3673BD52248A76AE6599C6A1FDCE02F3FF03AD9B796E479CD8C "单击放大")
      2. 在指定的工程目录下，根据指定的codelinter规则配置文件进行代码检查。
 
         ```screen
         codelinter -c filepath dir // filepath为指定的规则配置文件所在位置，dir指定执行检查的工程根目录
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/RLeogs6JRZO6tX2QOJgqNA/zh-cn_image_0000002798591096.png?HW-CC-KV=V1&HW-CC-Date=20261210T084807Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6F996AADD055A36D92CFD5CB52CF72E4031B3DE2EDA908C301BD3A518826258 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/W32E1SncSTiL96nzIHU8Zw/zh-cn_image_0000002798591096.png?HW-CC-KV=V1&HW-CC-Date=20261215T145906Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ED25561CE1A468D0BC210ADDAD40D6D263F0258F93A8945F1CE23DDE3E82170 "单击放大")
      3. 执行如下命令，对指定工程重新执行codelinter检查，并对部分支持修复的告警进行自动修复。
 
         ```screen
         codelinter -c filepath dir --fix // 对指定工程中的告警进行修复。支持配置同时多个工程路径
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/v8tajrWvT-S3lQnst1S_JQ/zh-cn_image_0000002827030989.png?HW-CC-KV=V1&HW-CC-Date=20261210T084807Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CE0B31479CC720D85BF7DCDF5FBDF9968B129EC0206C6F54926E3A4467A13A8 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/vUgBpOEFTsOzKVi1w5cq4w/zh-cn_image_0000002827030989.png?HW-CC-KV=V1&HW-CC-Date=20261215T145906Z&HW-CC-Expire=31536000000&HW-CC-Sign=11A78AC379E78A2B7BFED0DC248319D2B50D43A27D4C5A3B0A01E501A60392DC "单击放大")
 2. 如需指定检查结果输出格式（以json格式为例），执行如下指令。检查结果将在命令行窗口展示。
 
    ```screen
    codelinter [dir] -f json  //[dir]为待检查的工程根目录
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hDfuoWYiRaaNOFkRF1XmVw/zh-cn_image_0000002798751016.png?HW-CC-KV=V1&HW-CC-Date=20261210T084807Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C49565845624D4895C3B84762029354B46240EFDF38798A43A7D3B6905DAF83 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/NIcPTHCESjCr-bUzFgVNKA/zh-cn_image_0000002798751016.png?HW-CC-KV=V1&HW-CC-Date=20261215T145906Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA4BEA97F9E7306FF7F4241094F5FB681AC0D646558A239A794D1242337E887 "单击放大")
 3. 执行如下指令，指定代码检查输出格式及结果保存位置。检查结果不在命令行窗口打印，可在指定的文件存放路径下查看。
 
    ```screen
    codelinter [dir] -f json -o filepath2     // [dir]为待检查的工程根目录，filepath2为指定存放代码检查结果的文件路径
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/7X-AO5nTTWehzZd_Mqt4Kg/zh-cn_image_0000002827190945.png?HW-CC-KV=V1&HW-CC-Date=20261210T084807Z&HW-CC-Expire=31536000000&HW-CC-Sign=421EEB3A3A22E93A516F20EBBE3D28D49E4D256CA8B212B8454CDB67EDB0CBCA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/U5SLoDLXQqqSdSrErAKujg/zh-cn_image_0000002827190945.png?HW-CC-KV=V1&HW-CC-Date=20261215T145906Z&HW-CC-Expire=31536000000&HW-CC-Sign=95C083FBC196B1629213625AE0B3E377986BD9734B25B00E47A3E4ECD19AB83B "单击放大")

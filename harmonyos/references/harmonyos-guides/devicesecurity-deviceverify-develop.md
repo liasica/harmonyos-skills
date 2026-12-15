@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 应用设备状态检测
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 应用设备状态检测
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:54+08:00
+scraped_at: 2026-12-15T22:57:24+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:66d78bada44e1e5bc4e330e7449b7d0a41f374ef27b067ea6575db0ca4239715
+content_hash: sha256:4bda5070dfb52ee0b33b89a6d171cd7dfbb7d9d134fb882c34ca6f67ca52accb
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:66d78bada44e1e5bc4e330e7449b7d0a41f374ef27b067ea6575db0ca42
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/dItvsyFjSBmRBR4_UdZc7w/zh-cn_image_0000002801307424.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=55FA1A249C5CB2EBBF907FC973965961E5F47C049863C364FCCC4BCBF4D67A0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KBb5PzjfSUayV3o2rqe55w/zh-cn_image_0000002834465439.png?HW-CC-KV=V1&HW-CC-Date=20261215T145723Z&HW-CC-Expire=31536000000&HW-CC-Sign=85D2E009BBD4C9A0660C4CC374A98086BA1AE42CD11329A641D02B194FAA9DB4)
 
 流程说明：
 

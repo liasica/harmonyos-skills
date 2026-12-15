@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/http-request
 title: 使用HTTP访问网络
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用HTTP访问网络
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:41+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:5ef192da180ee864e05c4ed6da01e66c445d5e1bd7fb18e078e75d789bd24c66
+scraped_at: 2026-12-15T22:57:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f294cc02f0a76efa902f1f64be79d9c835d24c5511f52c624fd0c3736f00035a
 ---
 
 ## 场景介绍
@@ -24,7 +24,7 @@ HTTP模块提供了标准的HTTP网络服务能力，Remote Communication Kit（
 | 基础功能 | 设置请求额外数据 | 支持发送请求时同步携带额外数据，默认无此字段。 | API version 6 |
 | 基础功能 | 设置读取超时时间 | 该参数设置的是从请求开始到请求结束的总时间，包括DNS解析、连接建立、传输等。单位为毫秒（ms），默认为60000ms。 | API version 6 |
 | 基础功能 | 设置连接超时时间 | 该参数设置的是连接超时时间。单位为毫秒（ms），默认为60000ms。 | API version 6 |
-| 基础功能 | 设置HTTP请求头 | 当请求方式为"POST" "PUT" "DELETE" 或者""时，默认{'content-Type': 'application/json'}， 否则默认{'content-Type': 'application/x-www-form-urlencoded'}。 | API version 6 |
+| 基础功能 | 设置HTTP请求头 | 当请求方式为“POST”、“PUT”、“DELETE”或者为空时，默认{'content-Type': 'application/json'}，否则默认{'content-Type': 'application/x-www-form-urlencoded'}。 | API version 6 |
 | 基础功能 | 设置响应数据类型 | 可以指定HTTP响应数据的类型，默认无此字段。如果设置了此参数，系统将优先返回指定的类型。 | API version 9 |
 | 基础功能 | 设置请求并发优先级 | 指定HTTP/HTTPS请求并发优先级，值越大优先级越高，范围[1,1000]，默认为1。 | API version 9 |
 | 基础功能 | 设置是否使用缓存 | 可以指定是否使用缓存，默认为true，请求时优先读取缓存。 缓存跟随当前进程生效。新缓存会替换旧缓存，设置为false表示不使用缓存。 | API version 9 |

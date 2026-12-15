@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotati
 title: 相机旋转角度的术语
 breadcrumb: 指南 > 媒体 > Camera Kit（相机服务） > 开发相机应用基础能力(C/C++) > 相机旋转 > 相机旋转角度的术语
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:22+08:00
+scraped_at: 2026-12-15T22:57:51+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:9879d6005a4f28f83e44a9c3831d7eb434517c2bdf65a5edd7bed0d39d625f13
+content_hash: sha256:bcf85f069ff928ae4cb03a2429586c01f2aac03a6b9c0abfcc32c83396e46760
 ---
 
 在适配相机旋转角度中涉及设备方向、镜头角度、屏幕显示角度等多个术语，开发者可以了解相关概念，帮助理解框架的运作机制。
@@ -14,13 +14,13 @@ content_hash: sha256:9879d6005a4f28f83e44a9c3831d7eb434517c2bdf65a5edd7bed0d39d6
 
 **设备自然方向**指设备默认的使用方向，以手机为例，如图所示，手机的自然方向为竖屏且充电口向下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/j6Buf8eKTce8G-os69LQKw/zh-cn_image_0000002801147750.png?HW-CC-KV=V1&HW-CC-Date=20261209T043822Z&HW-CC-Expire=31536000000&HW-CC-Sign=74DD0D776B961DA9322B4BBAB4EC84B8A291CF399477BE76B5FFBD9C01127D14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Xo2e6kDuT9GBcOHbYvnRvg/zh-cn_image_0000002806145956.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA110D8B80AD50783EA4B3BD4AEF599F289AF1E982B99B55CEAD8DCAFC90ABFE)
 
 ## 屏幕显示方向
 
 **屏幕显示方向**指当前用户视角下，设备正确的显示方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/GoVxKfW_Raib--9Rb5bj2Q/zh-cn_image_0000002829707607.png?HW-CC-KV=V1&HW-CC-Date=20261209T043822Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F3BCCE96BE4EE40413CDAA9438D63631F882C086DC4AB95A54435A78339C5ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/1Vj3I23VS0Civ0ZoPrebnQ/zh-cn_image_0000002834385715.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=21051A42D2DFC58652DC83F44E613DD1CD53987BBBB781FF59E8D93A4F9F67EF)
 
 ## 屏幕旋转角度
 
@@ -28,7 +28,7 @@ content_hash: sha256:9879d6005a4f28f83e44a9c3831d7eb434517c2bdf65a5edd7bed0d39d6
 
 如图所示，图示夹角即为屏幕旋转角度，可通过[OH\_NativeDisplayManager\_GetDefaultDisplayRotation](../harmonyos-references/capi-oh-display-manager-h.md#oh_nativedisplaymanager_getdefaultdisplayrotation)获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/mBGL3z2bTk--BNYBA-UUiw/zh-cn_image_0000002829747549.png?HW-CC-KV=V1&HW-CC-Date=20261209T043822Z&HW-CC-Expire=31536000000&HW-CC-Sign=86152DD4C5850F486F0D925C361ECAB34FAE65009285AA6CBE8EE2852060C417)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/LUDtVSMnSEOLm67HV2z3TA/zh-cn_image_0000002805986026.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B019531B04D399BCEF05D2F38541E4D43ACF9842ED2188EE7FAC21415A7BE7)
 
 ## 相机镜头安装角度
 
@@ -38,11 +38,11 @@ content_hash: sha256:9879d6005a4f28f83e44a9c3831d7eb434517c2bdf65a5edd7bed0d39d6
 
 此时图像需要顺时针旋转90度，才能与设备自然方向保持一致，所以**后置相机的镜头角度为90度**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/I6hyWcjCSNiUvsMF6Nl5Gw/zh-cn_image_0000002801307698.png?HW-CC-KV=V1&HW-CC-Date=20261209T043822Z&HW-CC-Expire=31536000000&HW-CC-Sign=4302C3ED77CA967455B9284E8864A39BFB3121B80E2880D2C1050D9F358BF5E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ZoTIlnGXRQm9JBNaFvpPpw/zh-cn_image_0000002834465709.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E321B09C50DF0993FAF9A62DCCFCC8E3AAA7B1A9EAD84998B7E42AB746D38D2)
 
 而手机前置镜头，是朝向使用者的，当手机在竖屏方向使用前置相机镜头拍摄时，出图方向与后置出图方向互为镜像，如下图所示，**前置相机的镜头角度为270度**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/IUU-3wxnRDyTyucgftdmCQ/zh-cn_image_0000002801147752.png?HW-CC-KV=V1&HW-CC-Date=20261209T043822Z&HW-CC-Expire=31536000000&HW-CC-Sign=28410A383466B530CA1D2D0C279707BDA1296DAA3A0164E81A5F5A90CE9ED753)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/vYHLzoexQxeMQ3-bkgJOEA/zh-cn_image_0000002806145958.png?HW-CC-KV=V1&HW-CC-Date=20261215T145751Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6E8325D4C6434BEB5596ECF2B64D413C80EFFD7F5870F128DC7F0C13F8B63B0)
 
 ## 预览旋转角度
 

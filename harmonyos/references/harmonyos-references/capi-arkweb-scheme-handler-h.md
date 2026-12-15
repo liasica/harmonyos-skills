@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkw
 title: arkweb_scheme_handler.h
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > C API > 头文件 > arkweb_scheme_handler.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:22+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:947689598b6c83cc73517acb86f600281752c4366093dd3a28cf218ae1c6b4db
+scraped_at: 2026-12-15T23:00:53+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f8522df71a6f17e8c128aaf4cece2d0d2c1a13705998a894674a5b086975c065
 ---
 
 ## 概述
@@ -377,7 +377,7 @@ void OH_ArkWebRequestHeaderList_GetHeader(const ArkWeb_RequestHeaderList* reques
 | 参数项 | 描述 |
 | --- | --- |
 | const ArkWeb\_RequestHeaderList\* requestHeaderList | 请求头列表。 |
-| int32\_t index | 请求头的索引。取值范围为[0, size-1]，其中size是请求头列表的大小。 |
+| int32\_t index | 请求头的索引。取值范围为[0, size-1]，其中size是请求头列表的大小。超出范围时行为未定义。 |
 | char\*\* key | 请求头的键（key）。调用者必须使用OH\_ArkWeb\_ReleaseString函数来释放这个字符串。 |
 | char\*\* value | 请求头的值（value）。调用者必须使用OH\_ArkWeb\_ReleaseString函数来释放这个字符串。 |
 
@@ -1106,7 +1106,7 @@ bool OH_ArkWeb_SetSchemeHandler(const char* scheme, const char* webTag, ArkWeb_S
 
 | 参数项 | 描述 |
 | --- | --- |
-| const char\* scheme | 需要被拦截的scheme。 |
+| const char\* scheme | 需要被拦截的scheme，需符合RFC 3986规范。 |
 | const char\* webTag | Web组件的标签名称，用于标识某个唯一组件，由开发者来保证名称唯一性。建议长度不超过256字符。 |
 | [ArkWeb\_SchemeHandler](capi-web-arkweb-schemehandler.md)\* schemeHandler | 该scheme的拦截器ArkWeb\_SchemeHandler。只有从指定web触发的请求才会通过这个schemeHandler进行通知。 |
 

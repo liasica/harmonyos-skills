@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: popup
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 容器组件 > popup
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:52+08:00
+scraped_at: 2026-12-15T23:00:23+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:247470f48da6b2d0926fd2d791a1ae4d0c7c383ea5e9199e26f9277f1adb7271
+content_hash: sha256:643d20b154892975e08b61d43f78616c2302be7b480e77f1582b59b3ef79cfc5
 ---
 
 **说明** 
@@ -129,4 +129,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/DQ-J3bJRTSi1sQt__2D5xg/zh-cn_image_0000002801309536.png?HW-CC-KV=V1&HW-CC-Date=20261209T044051Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B74F96E8D6340D3441EBDEE05EA43A19B19993334385568D0E9B2507AAFAE15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fR4Q0p-XQUy0F-cYze-l8A/zh-cn_image_0000002834467553.png?HW-CC-KV=V1&HW-CC-Date=20261215T150022Z&HW-CC-Expire=31536000000&HW-CC-Sign=B986B84F15A63A2C6B8356910E07937D61BB04FE224F854EE3E52C51A2C4D28A)

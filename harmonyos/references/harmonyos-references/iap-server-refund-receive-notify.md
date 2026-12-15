@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-serve
 title: 接收退款申请事件通知
 breadcrumb: API参考 > 应用服务 > IAP Kit（应用内支付服务） > REST API > 退款申请通知与处理 > 接收退款申请事件通知
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:54+08:00
+scraped_at: 2026-12-15T23:03:30+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:8fcc87aadbe0e2bfe26d6b851d68138d517409774ad38f6e3859b498980a535c
+content_hash: sha256:55320317627439b57134fa3a203b5a1d0f39d5f1a2e5bafbe2fcd73cc0839f1a
 ---
 
 ## 功能介绍
@@ -22,7 +22,7 @@ content_hash: sha256:8fcc87aadbe0e2bfe26d6b851d68138d517409774ad38f6e3859b498980
 
 关键事件通知处理流程建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/cjSz02I8QU69x3DIxt7AtQ/zh-cn_image_0000002801310318.png?HW-CC-KV=V1&HW-CC-Date=20261209T044353Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E9EE5AC7A4B3CD2BEDA804757F8805C50F65887077F29925D237ED0F96BFE3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Qs6gzOn8S36nVKa47e0bQg/zh-cn_image_0000002834468279.png?HW-CC-KV=V1&HW-CC-Date=20261215T150330Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECFE9CAB122353E462F8704E3BEAB7D2D72B9F615E1EA5C769431A8A04A787B7)
 
 1. IAP服务器发送退款请求关键事件通知。
 2. 应用服务器收到通知请求后，从通知中获取用户申请的退款信息，决策该笔退款订单的处理方式。

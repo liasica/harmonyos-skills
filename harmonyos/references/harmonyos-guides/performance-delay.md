@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/performance-d
 title: 时延
 breadcrumb: 指南 > 应用体验建议 > 应用性能体验建议 > 时延
 category: harmonyos-guides
-scraped_at: 2026-09-30T07:35:45+08:00
-doc_updated_at: 2026-09-29
-content_hash: sha256:75e9f54c7d9f7a24cc3e95adb975915cfe63c3dfd3bb7f03f34f22c269b0a50c
+scraped_at: 2026-12-15T22:59:10+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:0c7fdfeca524661d3bb9744984e498d687938d03a6dc2daa74e91b61fe3088f7
 ---
 
 ## 应用或元服务启动加载完成快
@@ -16,7 +16,7 @@ content_hash: sha256:75e9f54c7d9f7a24cc3e95adb975915cfe63c3dfd3bb7f03f34f22c269b
 | **类型** | | 规则 |
 | **适用设备** | | 手机，平板，PC/2in1，智慧屏，车机，智能穿戴，轻量级智能穿戴 |
 | **应用形态适用性** | | 鸿蒙应用，鸿蒙元服务 |
-| **说明** | | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../best-practices/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../app/agc-help-cloudtest-performancetest-0000002289647209.md) |
+| **说明** | | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../doccenter-app-quality/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](../doccenter-testing/performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../doccenter-testing/agc-help-cloudtest-performancetest-0000002289647209.md) |
 
 ## 应用或元服务冷启动过程动画/视频时延
 
@@ -36,7 +36,7 @@ content_hash: sha256:75e9f54c7d9f7a24cc3e95adb975915cfe63c3dfd3bb7f03f34f22c269b
 | **类型** | | 规则 |
 | **适用设备** | | 手机，平板，PC/2in1，智慧屏，车机，智能穿戴，轻量级智能穿戴 |
 | **应用形态适用性** | | 鸿蒙应用，鸿蒙元服务 |
-| **说明** | | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../best-practices/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../app/agc-help-cloudtest-performancetest-0000002289647209.md) |
+| **说明** | | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../doccenter-app-quality/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](../doccenter-testing/performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../doccenter-testing/agc-help-cloudtest-performancetest-0000002289647209.md) |
 
 ## 应用或元服务应用内点击操作完成快
 
@@ -46,7 +46,7 @@ content_hash: sha256:75e9f54c7d9f7a24cc3e95adb975915cfe63c3dfd3bb7f03f34f22c269b
 | **类型** | | 规则 |
 | **适用设备** | | 手机，平板，PC/2in1，智慧屏，车机，智能穿戴，轻量级智能穿戴 |
 | **应用形态适用性** | | 鸿蒙应用，鸿蒙元服务 |
-| **说明** | | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../best-practices/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../app/agc-help-cloudtest-performancetest-0000002289647209.md) |
+| **说明** | | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../doccenter-app-quality/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](../doccenter-testing/performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../doccenter-testing/agc-help-cloudtest-performancetest-0000002289647209.md) |
 
 ## 应用或元服务内滑动操作响应快
 
@@ -56,7 +56,7 @@ content_hash: sha256:75e9f54c7d9f7a24cc3e95adb975915cfe63c3dfd3bb7f03f34f22c269b
 | **类型** | | 规则 |
 | **适用设备** | | 手机，平板，PC/2in1，智慧屏，车机，智能穿戴，轻量级智能穿戴 |
 | **应用形态适用性** | | 鸿蒙应用，鸿蒙元服务 |
-| **说明** | | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../best-practices/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../app/agc-help-cloudtest-performancetest-0000002289647209.md) |
+| **说明** | | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../doccenter-app-quality/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](../doccenter-testing/performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../doccenter-testing/agc-help-cloudtest-performancetest-0000002289647209.md) |
 
 ## 在线长视频类应用播放起播快
 
@@ -66,7 +66,7 @@ content_hash: sha256:75e9f54c7d9f7a24cc3e95adb975915cfe63c3dfd3bb7f03f34f22c269b
 | **类型** | 规则 |
 | **适用设备** | 手机，平板，PC/2in1，智慧屏，车机，智能穿戴 |
 | **应用形态适用性** | 鸿蒙应用 |
-| **说明** | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../best-practices/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../app/agc-help-cloudtest-performancetest-0000002289647209.md) |
+| **说明** | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../doccenter-app-quality/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](../doccenter-testing/performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../doccenter-testing/agc-help-cloudtest-performancetest-0000002289647209.md) |
 
 ## 在线长视频类应用Seek操作播放快
 
@@ -76,7 +76,7 @@ content_hash: sha256:75e9f54c7d9f7a24cc3e95adb975915cfe63c3dfd3bb7f03f34f22c269b
 | **类型** | 规则 |
 | **适用设备** | 手机，平板，PC/2in1，智慧屏，车机，智能穿戴 |
 | **应用形态适用性** | 鸿蒙应用 |
-| **说明** | [云端自测试：AppGallery Connect 云测试性能检测](../app/agc-help-cloudtest-performancetest-0000002289647209.md) |
+| **说明** | [云端自测试：AppGallery Connect 云测试性能检测](../doccenter-testing/agc-help-cloudtest-performancetest-0000002289647209.md) |
 
 ## 在线短视频类应用快速切换播放起播快
 
@@ -86,7 +86,7 @@ content_hash: sha256:75e9f54c7d9f7a24cc3e95adb975915cfe63c3dfd3bb7f03f34f22c269b
 | **类型** | 规则 |
 | **适用设备** | 手机，平板，PC/2in1，智慧屏，车机，智能穿戴 |
 | **应用形态适用性** | 鸿蒙应用 |
-| **说明** | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../best-practices/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../app/agc-help-cloudtest-performancetest-0000002289647209.md) |
+| **说明** | [开发自测试：DevEco Studio AppAnalyzer 性能分析诊断](../doccenter-app-quality/bpta-performance-detection.md#section135451444171)  [本地自测试：DevEco Testing 性能测试](../doccenter-testing/performance-testing.md)  [云端自测试：AppGallery Connect 云测试性能检测](../doccenter-testing/agc-help-cloudtest-performancetest-0000002289647209.md) |
 
 ## 在线短视频类应用Seek操作播放快
 
@@ -96,4 +96,4 @@ content_hash: sha256:75e9f54c7d9f7a24cc3e95adb975915cfe63c3dfd3bb7f03f34f22c269b
 | **类型** | 规则 |
 | **适用设备** | 手机，平板，PC/2in1，智慧屏，车机，智能穿戴 |
 | **应用形态适用性** | 鸿蒙应用 |
-| **说明** | [云端自测试：AppGallery Connect 云测试性能检测](../app/agc-help-cloudtest-performancetest-0000002289647209.md) |
+| **说明** | [云端自测试：AppGallery Connect 云测试性能检测](../doccenter-testing/agc-help-cloudtest-performancetest-0000002289647209.md) |

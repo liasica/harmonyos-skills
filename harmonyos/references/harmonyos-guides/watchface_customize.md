@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/watchface_cus
 title: 自定义表盘的样式和功能
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > 穿戴侧应用开发 > 自定义表盘的样式和功能
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:09+08:00
+scraped_at: 2026-12-15T22:57:38+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:8037c7181d2d8eaf3a61876994469d91999140dd936363e86f86ec26a51ba5aa
+content_hash: sha256:8cb1769a5d18e8e0a892e150a5631738a584d3fb329900b9dbbc907ae021d63c
 ---
 
 ## 功能介绍
@@ -24,13 +24,13 @@ content_hash: sha256:8037c7181d2d8eaf3a61876994469d91999140dd936363e86f86ec26a51
 
 下图展示的是元气样式下的萌宠模块表盘。其中，卡片中展示的 “Hello World” 即为该2x2卡片当前所配置的展示信息，开发者可参照此示例理解卡片信息与表盘样式的呈现效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/QqA5xBDSR4GkDCwc5xpaCw/zh-cn_image_0000002801307566.png?HW-CC-KV=V1&HW-CC-Date=20261209T043809Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D11A7C04F76A52E9A8CDD49137FC526D69C9AEF3843C5950B9DFD8CF79F3037)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/xbOuMRj2Tqe7EfNCfkVpbQ/zh-cn_image_0000002834465579.png?HW-CC-KV=V1&HW-CC-Date=20261215T145738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74099CC80192671F1A9A406017152EDBA945B8568C8721D4676E21C4158F103)
 
 ## 实现原理
 
 应用调用相关接口后，通过跨进程访问穿戴设备的大桌面服务。大桌面服务根据传入的表盘配置完成表盘创建、卡片绑定和预览图渲染，最终将表盘添加到穿戴设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/T_Y7Bm1DTCW1bf_wAS-Uaw/zh-cn_image_0000002801147618.png?HW-CC-KV=V1&HW-CC-Date=20261209T043809Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEDB4F1068CF66DEDAD5F8F16F31209461DC62F48D878D7F0D990553D0DD7F18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/efa3ff6DTJKopC6AjnufVw/zh-cn_image_0000002806145830.png?HW-CC-KV=V1&HW-CC-Date=20261215T145738Z&HW-CC-Expire=31536000000&HW-CC-Sign=210739AD64AFAA89395D67C2DCC09FF634C91FB919A93D122ED21DEF59E02D70)
 
 1. 检查当前设备是否支持表盘能力。
 2. 构造表盘配置，按需绑定应用的2x2卡片。

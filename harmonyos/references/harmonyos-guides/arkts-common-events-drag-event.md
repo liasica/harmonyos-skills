@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 支持统一拖拽
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 添加交互响应 > 支持统一拖拽
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:34+08:00
+scraped_at: 2026-12-15T22:57:04+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7f1973b6a5ec7aa58d0c5ac571375dfbd0927d9535596cd35b2289fd5d8665f7
+content_hash: sha256:085b54c34726745df5fff9354773fecf3032911a771506b967cce39a7d9c0f04
 ---
 
 统一拖拽提供了一种通过鼠标或手势触屏传递数据的机制，即从一个组件位置拖出（drag）数据并将其拖入（drop）到另一个组件位置，以触发响应。在这一过程中，拖出方提供数据，而拖入方负责接收和处理数据。这一操作使用户能够便捷地移动、复制或删除指定内容。
@@ -29,7 +29,7 @@ content_hash: sha256:7f1973b6a5ec7aa58d0c5ac571375dfbd0927d9535596cd35b2289fd5d8
 
 手势拖拽（手指/手写笔）触发拖拽流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/G9j0eKqRQdOFVUGDFKGXxw/zh-cn_image_0000002801146946.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=120E00DC718D327D7B4C1E9FCF6815F4C2B1AF98732747B190B9B28C100263F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/oiZsmanWRiiAXRi9KK5MQg/zh-cn_image_0000002834464909.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB97DB3B4C91F13F45D52CD861381F008282C0B8FE77CA177B1420596F83CBD1)
 
 ### ​鼠标拖拽
 
@@ -90,7 +90,7 @@ content_hash: sha256:7f1973b6a5ec7aa58d0c5ac571375dfbd0927d9535596cd35b2289fd5d8
 
 拖拽背板图当前支持设置透明度、圆角、阴影和模糊，具体用法见[拖拽控制](../harmonyos-references/ts-universal-attributes-drag-drop.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/CFBuMfIzTIqzpxQ0ZJMqXg/zh-cn_image_0000002829706801.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5A75B8EC1B0E45AE586EE1855333F94EE53BBBBD0549CE081EDE93F574CDE40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ZHYHPvYFT6ONxITYRyIItQ/zh-cn_image_0000002806145160.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A0533791F1CB3274BD737D2C854AAAEB6C01D11AB161FE1AD11E44B027B2556)
 
 **约束限制：**
 
@@ -466,7 +466,7 @@ export struct DefaultDrag {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Ie3zuc7VQU2pnKBaRuQalw/zh-cn_image_0000002829746745.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E49651ABB3534A856B1449FC72A785F7306D37AF3504C863D179AD95DDD3454)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/7GDFNLx3RgiYrRrHD3kl0Q/zh-cn_image_0000002834384917.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=D43A2A9A21C548761206291A44BB57698DDD72CE127602739FEAE2AC61D2E79D)
 
 ### 多选拖拽适配
 
@@ -751,7 +751,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0Yx3xDSsTWKsj-kUHaQC_g/zh-cn_image_0000002801306892.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9B688A4C9E79ED7643419C443D1E0797384576E37CB0D093C96E356CE1940C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/d6DVgAcTRDqVSOvP37SC1g/zh-cn_image_0000002805985224.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEAE43C5253F1FAF903215B6E8490ED75282DED3393F18013BA01B5E1A7EE038)
 
 ### 适配自定义落位动效
 
@@ -903,7 +903,7 @@ export struct DropAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/TXm0UzoHR2qQmJdF1L97mA/zh-cn_image_0000002801146948.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=A83A277EB70B12B0F338096C95464DC0638EA88703F145401524EC75D9B23689)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/AgnaRQdOQ1eSlAfByAdjwA/zh-cn_image_0000002834464911.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=33D56B21628D39269590F4180E6791D602BE992033854DEC183C7E63DCE7E374)
 
 ### 处理大批量数据
 
@@ -1198,7 +1198,7 @@ struct GridEts {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ylIyvF3OQoW0oTAWIZwyOQ/zh-cn_image_0000002829706803.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=B19359C2CA6E7B8469ED0FCEB675CB89C187BF10660896DE60A0DCE3113BD988)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/62QTy1IBSAOBLTD_t5dpTw/zh-cn_image_0000002806145162.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=C533664CC03BEE3EDAF319CAB59ADB4C68DF6BCD273BE9357B813EE8B583EC60)
 
 ## 支持悬停检测
 
@@ -1213,7 +1213,7 @@ Spring Loading，即拖拽悬停检测（又叫弹簧加载）是拖拽操作的
 
 除了实现视图切换跳转功能，该能力也可用于特定视图的激活。例如，在用户将一段文本拖拽至按钮上停留后，可激活一个文本输入框。用户随后可将所拖拽文本移动至该输入框上方释放，触发搜索结果展示，实现单手高效完成整个操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/6oXXcWzKTZKYBxPcTec5oQ/zh-cn_image_0000002829746747.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=92631F51F7E4981D9A1905DCFC3ED68C9DD56C0EF13417D1D7F953599867A4CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/0Z7Aztk9SN6LUO8JXHlJbA/zh-cn_image_0000002834384919.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA718F5ED24DD46DA83DBCCD37F6F2B3D6C4CE7FBD325FC3030107E117E90B10)
 
 ### 触发原理
 
@@ -1221,7 +1221,7 @@ Spring Loading，即拖拽悬停检测（又叫弹簧加载）是拖拽操作的
 
 Spring Loading的整个过程包含三个阶段：悬停检测 -> 回调通知 -> 结束。在结束之前，如果用户重新开始移动，会自动中断Spring Loading，并通知应用取消。如果在悬停检测期间移动，且尚未进入Spring Loading状态，则不会触发取消通知。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/-GBj_vz2QGCKWOjY_4k60Q/zh-cn_image_0000002801306894.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=41A4C73F79715989642AC8BB296C8FB04CEC1B83DEC59B3E368C8621C9232EB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/hFqA9dXQSNOVbgwRmyGzcQ/zh-cn_image_0000002805985226.png?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D3B174FB2A59EB81B69137E06201771A7D408D9C82DF0EE3FAA561F4471C291)
 
 应用通过回调接收当前的状态，动态改变UI显示，从而达到用户提醒的效果。
 
@@ -1553,7 +1553,7 @@ export struct SpringLoadingPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/lnkXJU9SRIuhHhinKelMvg/zh-cn_image_0000002801146950.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=A74FF511835082AB4B0F7E5BB24D1A0239B09C099B0C6371C30A5C0BBD641EE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/49LvkHAQSM-FgwlAbq2OEQ/zh-cn_image_0000002834464913.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145704Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A51FE2E14AB03197D8BDDEE4825ADF593D387825F21DF64947FCBC9920674F4)
 
 ## 示例代码
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-
 title: 容器断点 (ContainerReader)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 组件布局 > 构建布局 > 容器断点 (ContainerReader)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:31+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:1b6ea6cbb270faef02c5289448da8075a3011a84e8732f0b09ce8f96e38dfb16
+scraped_at: 2026-12-15T22:57:01+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:dd0a9aacc8ecddffdc41ff5ea8982b4230abaf11a317567809a6a2ffd31f72b5
 ---
 
 容器断点组件[ContainerReader](../harmonyos-references/ts-container-containerreader.md)是ArkUI提供的一种响应式布局解决方案，从API版本26.0.0开始，允许开发者基于容器尺寸而非窗口尺寸实现自适应布局。与传统的窗口断点相比，容器断点提供了更细粒度的布局控制能力，使得组件能够在不同的容器尺寸下呈现不同的布局效果。
@@ -23,14 +23,14 @@ ContainerReader在实际开发中常用于[Flex](../harmonyos-references/ts-cont
 
 **说明** 
 
-* 当父容器为Flex组件、Row组件或Column组件时，ContainerReader会占满父容器剩余空间，Flex的弹性特性生效优先级不变。
+* 当父容器为Flex组件、Row组件或Column组件时，ContainerReader会撑满父容器剩余空间，Flex的弹性特性生效优先级不变。
 * 当父容器为其他容器类型时，ContainerReader会撑满父容器。
 * ContainerReader的尺寸由父容器和自身布局确定，不受子组件影响。
 
 | 父容器类型 | 无兄弟节点 | 有兄弟节点 |
 | --- | --- | --- |
 | Flex、Row、Column | 撑满父容器。 | 撑满父容器剩余空间。 |
-| 其他类型组件 | 撑满父组件。 | 撑满父组件。 |
+| 其他类型组件 | 撑满父容器。 | 撑满父容器。 |
 
 [ContainerReader](../harmonyos-references/ts-container-containerreader.md)作为子组件时，其尺寸由父容器决定。当父容器为Flex、Row或Column时，ContainerReader会根据父容器的布局方向自动撑满父容器剩余空间。
 
@@ -63,7 +63,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/5JCtzqAQSz-FJ4ica4-CTw/zh-cn_image_0000002829706497.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2767326E2FC5861A12B5670272CF057D90FA34F55E0F8A7E7AE55316FE0EA219)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Z0B01Uk9R22Nw76q9_oKLQ/zh-cn_image_0000002806144856.png?HW-CC-KV=V1&HW-CC-Date=20261215T145701Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AFF3B19A8753560BD750F9D5B4F381124EFA4985C62BAA8112201338F96B0A0)
 
 [ContainerReader](../harmonyos-references/ts-container-containerreader.md)作为Flex、Row或Column的子组件使用时，会优先为非ContainerReader类型的子组件测算尺寸，再结合父容器剩余空间与开发者设置为ContainerReader组件分配空间。这在固定内容与自适应内容并存的场景中较为适用。
 
@@ -105,9 +105,9 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/W1ADX1h2TkSZW5tQKhdqbQ/zh-cn_image_0000002829746441.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A7408D162590F2C2BC9C34F86170156FBA8F857DE5D4C9581997F34C0F5F801)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/vgrrGcMTTaepIQXCdl3NKw/zh-cn_image_0000002834384613.png?HW-CC-KV=V1&HW-CC-Date=20261215T145701Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB99CF3B6279E36504A85788DEE3C7514E544F41E1222518DC6B155623A5BD4D)
 
-当Flex、Row或Column容器中有多个[ContainerReader](../harmonyos-references/ts-container-containerreader.md)子组件时，按开发者书写顺序第一个ContainerReader会占满剩余空间，此时其余ContainerReader组件的主轴大小为0。但开发者可以通过layoutWeight属性使多个ContainerReader平分剩余空间。
+当Flex、Row或Column容器中有多个[ContainerReader](../harmonyos-references/ts-container-containerreader.md)子组件时，按开发者书写顺序第一个ContainerReader会撑满剩余空间，此时其余ContainerReader组件的主轴大小为0。但开发者可以通过layoutWeight属性使多个ContainerReader平分剩余空间。
 
 ```typescript
 import {ContainerReader,  Size} from '@kit.ArkUI';
@@ -169,7 +169,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/yT8SO-_eS3CZB4x5A7f-Kw/zh-cn_image_0000002801306584.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B04A7D5225D3685505D6629162BC588083C1F5F7892CA81E4EA88F5CB4F48EC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/VVk5Z2VCTm2_8nyOxd9FrQ/zh-cn_image_0000002805984920.png?HW-CC-KV=V1&HW-CC-Date=20261215T145701Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ABDC38288495A31B6CD66AFDEC27E4333CDA0E400491A1C01BF439112CA77D0)
 
 ## 约束与限制
 
@@ -204,13 +204,13 @@ ContainerReader({
 
 **尺寸计算时机**
 
-[ContainerReader](../harmonyos-references/ts-container-containerreader.md)的尺寸由父容器和自身布局确定，不受子组件影响。在ContainerReader组件尺寸测算时，先根据父组件和自身设置确认自身尺寸，然后再做子组件的展开尺寸测算。为防止在节点未尺寸测算前的生命周期中使用ContainerReader组件双向绑定的size状态变量，需要给双向绑定状态变量一个初始值。
+[ContainerReader](../harmonyos-references/ts-container-containerreader.md)的尺寸由父容器和自身布局确定，不受子组件影响。在ContainerReader组件尺寸测算时，先根据父容器和自身设置确认自身尺寸，然后再做子组件的展开尺寸测算。为防止在节点未尺寸测算前的生命周期中使用ContainerReader组件双向绑定的size状态变量，需要给双向绑定状态变量一个初始值。
 
 因此请确保，父容器有明确尺寸，含有ContainerReader组件的父容器不应依赖子节点确认自身大小，ContainerReader组件不依赖自身子节点大小确认尺寸。
 
 ## 获取ContainerReader容器尺寸
 
-ContainerReader的主要接口包括ContainerReader和breakpointConfig。
+ContainerReader的主要接口和属性包括ContainerReader和breakpointConfig。
 
 * ContainerReader接口
 
@@ -231,7 +231,7 @@ ContainerReader的主要接口包括ContainerReader和breakpointConfig。
 
   ```typescript
   // 示例1：数组超过最大长度[320, 600, 840, 1440, 2000, 3000]
-  // 超过部分被忽略，使用系统默认：[320, 600, 840, 1440]
+  // 数组超过最大长度，使用系统默认断点：[320, 600, 840, 1440]
   .breakpointConfig({ width: [320, 600, 840, 1440, 2000, 3000] })
 
   // 示例2：数组非递增[100, 50, 300, 400]
@@ -274,10 +274,10 @@ ContainerReader的主要接口包括ContainerReader和breakpointConfig。
    情况一：ContainerReader不显式设置尺寸，它通过以下方式自动获取尺寸。
 
    * **撑满父容器**：当ContainerReader是父容器的唯一子组件时，自动撑满父容器。
-   * **撑满剩余空间**：当父容器Flex、Row或Column有非ContainerReader类型的子组件时，ContainerReader占满剩余空间。
+   * **撑满剩余空间**：当父容器Flex、Row或Column有非ContainerReader类型的子组件时，ContainerReader撑满剩余空间。
    * **按比例分配剩余空间**：当父容器Flex、Row或Column有多个ContainerReader子组件时，ContainerReader通过layoutWeight分配剩余空间。
 
-   情况二：可以为ContainerReader设置布局约束等尺寸属性来约束其尺寸。当Flex、Row或Column容器中有多个ContainerReader子组件时，一般情况下按开发者书写顺序第一个ContainerReader会占满剩余空间，此时其余ContainerReader组件的主轴大小为0。当开发者给书写顺序靠前的ContainerReader设置了尺寸约束时，会按尺寸约束分配给ContainerReader空间，再将剩余空间分配给开发者写的下一个ContainerReader。
+   情况二：可以为ContainerReader设置布局约束等尺寸属性来约束其尺寸。当Flex、Row或Column容器中有多个ContainerReader子组件时，一般情况下按开发者书写顺序第一个ContainerReader会撑满剩余空间，此时其余ContainerReader组件的主轴大小为0。当开发者给书写顺序靠前的ContainerReader设置了尺寸约束时，会按尺寸约束分配给ContainerReader空间，再将剩余空间分配给开发者写的下一个ContainerReader。
 
    以情况一的撑满父容器为例，Flex给子组件ContainerReader分配与Flex等大的空间。
 
@@ -310,7 +310,7 @@ ContainerReader的主要接口包括ContainerReader和breakpointConfig。
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/In2r3CvWSEO5iOvMSpyvCA/zh-cn_image_0000002829706497.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=91D2A22428B5112F4D1A58387DDA22C5D144360D22BBEFC52426D55351150E57)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ZQfeywhHSY-GjcA3lJ0R0g/zh-cn_image_0000002806144856.png?HW-CC-KV=V1&HW-CC-Date=20261215T145701Z&HW-CC-Expire=31536000000&HW-CC-Sign=56C2135D387E8A90710F3B6AF88075976A9463EA18E70A2A576BC6A436237E83)
 
 ## 实现独立断点
 
@@ -373,11 +373,11 @@ struct MultiContainerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/T_JpjvJGRZu1Y0dviLhtCQ/zh-cn_image_0000002801146642.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CAC416EDAF751ABB49D0BC1234CCE4BABEC84F4B0F58DBDF9E36A21F795DFA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8M01b9qsSxi7WufLsCrgXw/zh-cn_image_0000002834464607.png?HW-CC-KV=V1&HW-CC-Date=20261215T145701Z&HW-CC-Expire=31536000000&HW-CC-Sign=15402BFE14D0E93EBC5AB45D98C42AC23B722A836A20E3994F2893972596D8FA)
 
 ## 网格组件根据自身容器断点设置列数
 
-在多设备开发中，网格组件（如[Grid](../harmonyos-references/ts-container-grid.md)）可以根据自身容器尺寸设置不同的列数，实现自适应的列表布局。
+在多设备开发中，网格组件（如[Grid](../harmonyos-references/ts-container-grid.md)）可以根据自身容器尺寸设置不同的列数，实现自适应的网格布局。
 
 ```typescript
 import {ContainerReader,  Size} from '@kit.ArkUI';
@@ -450,7 +450,7 @@ struct GridBreakpointExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/N9u_yVNjTgCw1FDprKguoA/zh-cn_image_0000002829706499.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DDCA204E71961D6A13FDAC3463F255552CB2CD555A5A9F9428191A7A86064DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/rV4LqsHpQemwdFPX6XTpcQ/zh-cn_image_0000002806144858.png?HW-CC-KV=V1&HW-CC-Date=20261215T145701Z&HW-CC-Expire=31536000000&HW-CC-Sign=66E97882E20B69F94A0323DAA1845727D0DE4F89FB01DC9A8C1CA5A3DEBE828C)
 
 ## 自定义组件根据容器断点自适应布局
 
@@ -521,7 +521,7 @@ struct AdaptiveCardExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/PYys5zcjStuLrZwIcGLakw/zh-cn_image_0000002829746443.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCC354DE32B592637F6262DB62F552BB8E5519C64DCAFDA2C2191781EEF01324)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/eHCqI3ZtSr6MIdlYOXrQKg/zh-cn_image_0000002834384615.png?HW-CC-KV=V1&HW-CC-Date=20261215T145701Z&HW-CC-Expire=31536000000&HW-CC-Sign=0535746C07ABBBB6A2C63EBB8456D4BBA691161012BE8335303864CCC2D72374)
 
 ## 左右分栏布局自适应
 
@@ -638,8 +638,8 @@ struct SplitLayoutExample {
 
 窄屏时上下排列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/TsR9xABhTVaIgTcb_XWsxg/zh-cn_image_0000002801306586.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B879CC9500C562F1125B765EA0E75E2D1F93EAA4A6BC954B099018F267800D82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/cS6R9PL9QKW42dI2au-Neg/zh-cn_image_0000002805984922.png?HW-CC-KV=V1&HW-CC-Date=20261215T145701Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C071A96370A7D64FFF9F77BB732BE50D259BE4A898864821D51F1B0F2ADB11)
 
 宽屏时左右排列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/3572Q3AYQaW2fTOtRSS5pQ/zh-cn_image_0000002801146644.png?HW-CC-KV=V1&HW-CC-Date=20261209T043730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C33C9FBAC44A3FB5A43A9C04F22356039CF663A55D88E0CFD0D4EB67FE34C091)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/bTB3vYjuRlSTZv8fsDZieg/zh-cn_image_0000002834464609.png?HW-CC-KV=V1&HW-CC-Date=20261215T145701Z&HW-CC-Expire=31536000000&HW-CC-Sign=91EB5962434404C3C2DFC2CDEA647A74A9556601CF1208C550DE731127E752BA)

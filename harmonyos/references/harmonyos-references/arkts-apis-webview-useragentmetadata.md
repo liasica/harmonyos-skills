@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (UserAgentMetadata)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (UserAgentMetadata)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:18+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:675006953f09d7e56c873e236fd39f20721b083a67683cdeafcd6abc858acfe7
+scraped_at: 2026-12-15T23:00:49+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:2a1a8a93dbd8d7881c0090c33ffbd6da44991f195cd87cdc583c805122f21b61
 ---
 
 UserAgentMetadata是ArkWeb框架中用于配置User-Agent Client Hints（UA客户端提示）完整元数据的类。User-Agent Client Hints是一种现代化的HTTP请求标头机制，通过一组Sec-CH-UA系列标头向服务器报告客户端信息，替代传统User-Agent字符串实现更安全、更细粒度的浏览器身份标识。通过UserAgentMetadata，应用可以自定义Web组件向服务器报告的所有客户端信息字段。
@@ -269,7 +269,7 @@ getMobile(): boolean
 
 **说明** 
 
-* 开发者未针对当前User-Agent调用[setUserAgentMetadata](arkts-apis-webview-webviewcontroller.md#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机: true，手表、车机、平板、大屏: false。
+* 开发者未针对当前User-Agent调用[setUserAgentMetadata](arkts-apis-webview-webviewcontroller.md#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机: true，手表、车机、平板、大屏、PC: false。
 * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
 
 **系统能力：** SystemCapability.Web.Webview.Core

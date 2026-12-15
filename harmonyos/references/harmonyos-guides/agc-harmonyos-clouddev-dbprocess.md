@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 开发流程
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云数据库 > 开发流程
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:37+08:00
+scraped_at: 2026-12-15T22:58:37+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:0b8c23244936ff854d225338dcc68a5cbd455859c4c505ef08c502a4ce39c004
+content_hash: sha256:5d935a50b98840d888706c885fa753631b1c2c8899d979ed74eac46aad45a746
 ---
 
 |  |  |
@@ -14,7 +14,7 @@ content_hash: sha256:0b8c23244936ff854d225338dcc68a5cbd455859c4c505ef08c502a4ce3
 
 您可以使用DevEco Studio在端云一体化云侧工程下开发云数据库，总体流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/BKhjGJ7CTeajlnRsdnJJtw/zh-cn_image_0000002314347097.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD044F74B20F0B4EBC6ABE49230A9CC219046EB942910C22B2193A61472E1E81 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/coeG9nfNQdSN9DaMyUs99A/zh-cn_image_0000002314347097.png?HW-CC-KV=V1&HW-CC-Date=20261215T145837Z&HW-CC-Expire=31536000000&HW-CC-Sign=1914439FBC20E9550EA7EAD374DB5CD13C70500541B4FE6E515D1341BBADEC71 "单击放大")
 
 1. [创建对象类型](agc-harmonyos-clouddev-objecttype.md)：创建一个用于存储数据条目的对象类型。
 2. [添加数据条目](agc-harmonyos-clouddev-dataentry.md)：在刚刚创建的对象类型内添加一条条数据，并配置数据所在的存储区。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-basi
 title: 使用Node-API接口创建基本数据类型
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API接口创建基本数据类型
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:9ac3530c2f7e2e554ea2b4fbb53b1801e5d44085963abcb17e8cee966dcf1730
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:933ecc8233ef732f9b6415e42fcdee561c80782136a6691a290d88e76b6c0f3c
 ---
 
 ## 简介
@@ -144,7 +144,7 @@ hilog.info(0x0000, 'Node-API', 'get_value_int32_number %{public}d', testNapi.get
 // 传入68719476735，此数字的二进制为111111111111111111111111111111111111，在int32类型中此二进制代表数字-1
 hilog.info(0x0000, 'Node-API', 'get_value_int32_oversize %{public}d',
   testNapi.getValueInt32(68719476735));
-// 大于2的31次-1的数字且不是二进制为111111111111111111111111111111111111这样的在int32中有特殊含义的数字也会溢出，导致数值发生改变，返回值按后32位二进制编码解码
+// 大于2的31次方-1的数字且不是二进制为111111111111111111111111111111111111这样的在int32中有特殊含义的数字也会溢出，导致数值发生改变，返回值按后32位二进制编码解码
 hilog.info(0x0000, 'Node-API', 'get_value_int32_oversize %{public}d',
   testNapi.getValueInt32(687194767355));
 // 传入NaN（not a number）、+Infinity（正无穷）或-Infinity（负无穷），会返回数字0

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-simul
 title: Simulator仿真功能
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > AscendC算子调试调优 > AscendC调测调优功能 > Simulator仿真功能
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:ca842baf6489b2ca8fead19fe964766d1d0fbb6009358b6543ae90639dadee1c
+scraped_at: 2026-12-15T22:58:27+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:fb87ee71c065548c98c15e0505a8d8b507a6f61da5d2992a1b2c71457e93784f
 ---
 
 ## CAModel性能仿真
@@ -26,7 +26,7 @@ CAModel仿真器基于一系列host侧的so（动态共享库）实现算子运�
 
 算子直调工程通过CMake编译生成可执行程序，在仿真模式下链接CAModel仿真器的动态共享库，从而在Host侧完成算子的功能验证与性能仿真。下面以Add算子样例为例，介绍工程的结构与运行步骤。
 
-说明：
+**说明** 
 
 准备工作仍参考本篇文档“准备工作”一节的CANN包，请忽略上述样例工程中的README.md，仅下载工程代码。
 
@@ -107,7 +107,7 @@ export LD_LIBRARY_PATH=$_ASCEND_INSTALL_PATH/x86_64-linux/simulator/${_SOC_VERSI
 
 mskl调测工具提供了一组Python接口，开发者无需依赖ACLNN框架，即可在Python脚本中快速实现Kernel的下发、编译与运行，适用于算子的Tiling逻辑验证与功能验证。
 
-说明：
+**说明** 
 
 * 当前Kirin芯片仅支持 simulator（仿真）模式。
 * 使用mskl前需先完成算子工程准备并执行 build\_and\_install.sh 将算子部署到CANN环境。
@@ -170,7 +170,7 @@ mskl调测工具提供了一组Python接口，开发者无需依赖ACLNN框架�
    ```
 5. 执行脚本，调用算子。
 
-   注意：
+   **说明** 
 
    请在成功部署算子到CANN后再调用，否则会报错。
 

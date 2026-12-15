@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-acs-micfr
 title: 接入无麦K歌
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > 管理车机音频 > 接入无麦K歌
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:07+08:00
+scraped_at: 2026-12-15T22:57:37+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5f85cd57fd42976661e815d4dc3b5ce5a37134bc0ce6e5b25b47c7bcc8cc11fa
+content_hash: sha256:d80d5a1011e4faf7238201daad47ec06da75e7a5b6db9288de30151239c16bec
 ---
 
 ## 场景介绍
@@ -32,7 +32,7 @@ content_hash: sha256:5f85cd57fd42976661e815d4dc3b5ce5a37134bc0ce6e5b25b47c7bcc8c
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/pzZUp7lNSJmxHu_wgkoUWA/zh-cn_image_0000002801307546.png?HW-CC-KV=V1&HW-CC-Date=20261209T043807Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD7EE5CCA9E0B1A057B0C6CD23B418CAB7F8767CFC90469844709251DAEB37A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Ae1PqvGwRj2vcQ1qnh6p3A/zh-cn_image_0000002834465559.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C196E6F099045ECE56C85F289BA2F0B33B773BBFCE1C3DE182037F498E6C034)
 
 1. 获取MicFreeKaraokeManager： 调用[getMicFreeKaraokeManager](../harmonyos-references/js-apis-car-service-audio-control.md#autoaudiogetmicfreekaraokemanager)()获取到MicFreeKaraokeManager对象。
 2. 查询是否可用： 应用使用无麦K歌功能之前，需要查询该功能是否可用，包括车辆是否支持无麦K歌、无麦K歌是否需要订阅、无麦K歌是否已经订阅。只有在可用的情况下，后续操作才会生效。

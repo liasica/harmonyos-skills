@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-g
 title: 开发准备
 breadcrumb: 指南 > 应用服务 > Game Service Kit（游戏服务） > 基础游戏服务（必选） > 小游戏 > 开发准备
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:39+08:00
+scraped_at: 2026-12-15T22:58:08+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:798aedc55760e51f8bb3444f8aadc7cd1c5ce8ee5eb3d7ba5b87376e78e4a377
+content_hash: sha256:bcd3d90809bf47004cc86d6d473846211d9c8e7b5f7c2d83f5a4ad71a91284a1
 ---
 
 ## 创建小游戏
@@ -50,7 +50,7 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的小游戏，获取“应用”下的APP ID和Client ID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/PdtVYph0QRSVpQUcZaisaQ/zh-cn_image_0000002801308072.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4B8898CBC33D287B7D1B573BFD0D88651DBFAF58BB519E28F89AE3E0A5C1DB5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/gqiP_Ce7QvGutrYhsryUZA/zh-cn_image_0000002834466083.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=084E716093FF9C56A9A2898E2C12147E83B2BFE1C394CDBDD4FFA2B15D5B3B6C)
 2. 在工程的entry模块module.json5文件中，新增metadata并配置client\_id和app\_id，同时新增requestPermissions以配置ACL权限和开放能力。如下所示：
 
    ```json5
@@ -97,14 +97,14 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在“开发与服务”下选择项目及项目下的小游戏，左侧菜单选择“构建 > 游戏服务”，在右侧点击“新增配置”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/kLbXKh8YRCO2jBB4lAP9Kw/zh-cn_image_0000002801148130.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D52F15F4EB3DAAC7DA46F4252D28FF2DF215527EB1B6A2061BAD6EDED7B459E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Z2ByyLgrQIqtQXrnI5rZew/zh-cn_image_0000002806146332.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=684B4EDEE058B7463D6BB7AD305C346D258A829771C8651A1932FFE695CA8309)
 2. 在弹出的“新增配置信息”窗口中填写信息，完成后点击“下一步”。
 
    **说明** 
 
    请正确配置HAP小游戏与RPK快游戏的映射关系。若开发者配置错误类型的游戏，将会提示重新选择游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/t4fGq_tDSeW2eKelzVlOeA/zh-cn_image_0000002829707985.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=67BAAB7C9F38A97108969BF6AE69261EB8E9932E00AA54533BB58C85FFCE4FE7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/zTZc9GtKTw-CBnnJfBoi0A/zh-cn_image_0000002834386091.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD78273D1DCFB1D40CFC09255E7073BAAE2B17BD466B8FEFE9C975F6E4FBA67)
 
    | 信息项 | 说明 |
    | --- | --- |
@@ -112,14 +112,14 @@ AppGallery Connect会自动生成证书对应的公钥信息，并计算出对�
    | HarmonyOS 4及以下游戏 | 请选择已上架或草稿态的RPK快游戏。 |
 3. （可选）填写开发者服务器的回调地址，完成后点击“确定”提交APP ID映射关系的审批申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/6BXTi5ttR4m366tTRxoQdg/zh-cn_image_0000002829747927.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E07EC282397F14D703A68EDC6636C9F33534C0ABBDEAB0F4CF3E636F1D92C1CC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/aVR_GOfYSaWmsaSTQJR2hQ/zh-cn_image_0000002805986404.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E0B4EC09ECB9A2D520F8DCF190DD2D48C3503509FB161E7A0D13C8A8154186E)
 4. 若出现异常情况（例如在架状态不符合要求），将在提示框以红字提醒，建议点击“取消”并重新配置映射关系。若忽略异常情况点击“确定”继续提交申请，可能会造成映射关系审批不通过。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/UARbooOOQ36WHfCgAORpnQ/zh-cn_image_0000002801308074.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC7B6DF5B43361936619FAA0A0392E9C0DA2BB6B9297E965A6890AF37245BDF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/s2YpjtmLS9KJNDepRE2j6A/zh-cn_image_0000002834466085.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1869FE066409A261BE2D6BC8A065ECCDD7FD2DDFAB99FF8ED400A322A64D28)
 5. 提交申请后，华为工作人员完成审核需要1-3个工作日，请耐心等待。APP ID映射关系生效后如需重新配置，请先提交映射关系的删除申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/rRzQV1VCT9GOl8LiYkno1A/zh-cn_image_0000002801148132.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=95E37AF98C89686BAA51AB6F140F5CF54FF54B975A2C4B017A547C38572F51F4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/onUJ82YBRq60HYEAFchs3w/zh-cn_image_0000002806146334.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=856DB1937E41210D19EDB928189A99380EBF998E8EAD2372CFFCFEF840F26ED3)
 
    配置/删除APP ID映射关系的审核结果将通过互动中心或邮件进行通知。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/jFtTyMmcQLqih3QzO7cwMQ/zh-cn_image_0000002829707987.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=92682CF7B84DD9517702E63F597756A4E6541B9036CEF56E0F0E65D35F94B3A1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/N-cfysEjT727kErKs0z9BQ/zh-cn_image_0000002834386093.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2DE03CFF00AFCD53C27794B2764CC9C7008A39942D54B51E3A30E64D842217C)

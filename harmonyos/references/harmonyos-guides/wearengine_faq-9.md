@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_fa
 title: 如何获取应用指纹
 breadcrumb: 指南 > 系统 > 硬件 > Wear Engine Kit（穿戴服务） > Wear Engine常见问题 > 如何获取应用指纹
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:09+08:00
+scraped_at: 2026-12-15T22:57:38+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:eeab807174f9b05b2ff7687e506734f2ff0187011e8778258fdedc71d924089e
+content_hash: sha256:82e16eec7d7e72fa722a6c53cdd460c4c1027bd0693e00b72829dc1da99e017d
 ---
 
 ## iOS手机侧应用
@@ -43,7 +43,7 @@ Android手机侧应用开发时，应用指纹信息是SHA256指纹，操作如�
    ```
 3. 获取SHA256指纹，下图为Windows示例。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/g2o3AzzFSwu0Bnink-vNsw/zh-cn_image_0000002829707479.png?HW-CC-KV=V1&HW-CC-Date=20261209T043809Z&HW-CC-Expire=31536000000&HW-CC-Sign=832BBA5A66F9532AC6D81A020E53EAEDF5E9915234E279B5BB0FC47D656B140A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/6SuETlYqSxyAvlVDhmbQHw/zh-cn_image_0000002834385587.png?HW-CC-KV=V1&HW-CC-Date=20261215T145738Z&HW-CC-Expire=31536000000&HW-CC-Sign=981F1F8EF3AB70896C43E367D2B3389157CAADBB0511E1D5DBFCD3397573C6FB)
 
 ## HarmonyOS 5.0之前版本手机侧应用
 
@@ -55,21 +55,21 @@ HarmonyOS 5.0之前（如HarmonyOS 2.x/3.x/4.x）版本的手机侧应用开发�
 
   登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)平台，在“开发与服务”中选择目标应用，获取“项目设置 > 常规 > 应用”的APP ID。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YH7GlP4iTMy-qumTAVz96Q/zh-cn_image_0000002829747419.png?HW-CC-KV=V1&HW-CC-Date=20261209T043809Z&HW-CC-Expire=31536000000&HW-CC-Sign=A70B60A87BED06780AB250EC45B4C8CA32F582C8A4836CC226A09A2E4CF220C0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Mp58L8j2TBGh_tu4V8x6_Q/zh-cn_image_0000002805985898.png?HW-CC-KV=V1&HW-CC-Date=20261215T145738Z&HW-CC-Expire=31536000000&HW-CC-Sign=92434759C2769301A33FEBE38DFF24AC40FFD7C0D02AAD360FE56439453949D4)
 * Lite Wearable设备的应用，应用指纹信息是应用包名\_base64Encode(公钥)，操作如下。
 
   1. 用文本格式打开[数字证书.cer文件](ide-signing.md)，将最后BEGIN CERTIFICATE、END CERTIFICATE以及中间信息复制到新的文本，创建一个新的.cer文件。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/-aZYm7zRSemJCB6m4apvug/zh-cn_image_0000002801307568.png?HW-CC-KV=V1&HW-CC-Date=20261209T043809Z&HW-CC-Expire=31536000000&HW-CC-Sign=51BCC0F1E345D0AB6055D0C79AA7E517F2E12CDBA152ADDE6014B68EB5C41E3B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ekdDt73jTo-IPncBpr0vDA/zh-cn_image_0000002834465581.png?HW-CC-KV=V1&HW-CC-Date=20261215T145738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B271CC093916348902ED722F98887AF5B246CA6EE27DDF47BB61001CC8167AE6)
   2. 获取公钥信息pubKey。
 
      **Windows系统** ：打开新的cer文件，点击“详细信息”，点击“公钥”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/SDQgGgRQRLuo7839_rfpiQ/zh-cn_image_0000002801147620.png?HW-CC-KV=V1&HW-CC-Date=20261209T043809Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F74AC9498FFA8A74C9F28F0AE1EA4B08C4FD4F50AFEE2AB6517FC375DDCA1E2)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/sBJiQL01Qg6AAVkwjIhzKg/zh-cn_image_0000002806145832.png?HW-CC-KV=V1&HW-CC-Date=20261215T145738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AC2C5846F27F42E1B425AB9A41F1575DFE6245EFC7B603D74652DC489131350)
 
      **MacOS系统**：执行openssl x509 -in test.cer -text -noout命令，其中test.cer替换为新cer文件的名称。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/VCuICk0ORhuwKNvmKoztfg/zh-cn_image_0000002829707481.png?HW-CC-KV=V1&HW-CC-Date=20261209T043809Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFEB6D518F399DB187ABC8017606A953531AF0D9B9D383F49FC9C7BB628D7C66)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/pd_Kh_26T16fpOB8CLejjQ/zh-cn_image_0000002834385591.png?HW-CC-KV=V1&HW-CC-Date=20261215T145738Z&HW-CC-Expire=31536000000&HW-CC-Sign=94DABA6CA3918DF18CD0140E241F1992FF512DF64A2B990007F5738F06DC93BE)
   3. 将pubKey进行base64Encode编码。
 
      删除前一步获取的证书公钥信息中空格/冒号，删除后如04d929a057d784d95dcf7a15dcdea9d88aeb0a7b86fdafdf5b83bc5435917f2a3dcaa6f97b355462bc5301e00c4ed8aa4165e2111ec77f4b03abca02b06a212b，然后进行base64编码，结果为BNkXKaBX14TZXc96FdzeqdiK6wp7hv2v31uDvFQ1kX8qPcqm+Xs1VGK8UwHgDE7YqkFl4hEex39LA6vKArBqISs=。开发者可以通过第三方网站（如[tomeko.net](https://www.tomeko.net/online_tools/hex_to_base64.php?lang=en)）进行转码。

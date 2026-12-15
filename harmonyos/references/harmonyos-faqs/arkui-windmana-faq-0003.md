@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-windmana-
 title: 应用无交互超时弹窗提示功能实现常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 常见问题 > 应用无交互超时弹窗提示功能实现常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-20
-content_hash: sha256:17145e80d95e6681d1ea003367cdab75497f9372a7beb771954d62ca31a88e78
+scraped_at: 2026-12-15T23:05:04+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:0bea5100078b3317746b9eecc9ea0013e194bbe48fd891e6c3d9ec89ca790027
 ---
 
 **Q：超过一定时间没操作过应用，则弹出弹窗提示。如何实现？例如检测用户无操作达到指定时长后自动退出登录，需要一个全局的交互事件监听机制。**
@@ -154,10 +154,6 @@ content_hash: sha256:17145e80d95e6681d1ea003367cdab75497f9372a7beb771954d62ca31a
      };
    };
    ```
-
-   效果：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/j7tNPwJlQjaPB6wDOUhABA/zh-cn_image_0000002764286444.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FDDAC18D79AFCC548B9F51C4E1F2B61FC0ACCFA99CE4CF64497217913336EA7 "点击放大")
 
 方案二：使用全局时间戳手动检测
 

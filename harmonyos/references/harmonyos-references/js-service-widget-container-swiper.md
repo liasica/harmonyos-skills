@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: swiper
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 容器组件 > swiper
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:56+08:00
+scraped_at: 2026-12-15T23:00:27+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:f2d335f2b4ce92d4a1f03847607f2b6fc6e5aaa1f586a1ca8152099492ae2fb4
+content_hash: sha256:453bcca0f895aaf9bbf27c40d751a0190be8286abdbb6484c8a16913b4f4e21a
 ---
 
 滑动容器，提供切换子组件显示的能力。
@@ -94,4 +94,4 @@ content_hash: sha256:f2d335f2b4ce92d4a1f03847607f2b6fc6e5aaa1f586a1ca8152099492a
 
 **4×4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/YbSiS7DVQXeYxGKPX9p_xQ/zh-cn_image_0000002801149832.png?HW-CC-KV=V1&HW-CC-Date=20261209T044056Z&HW-CC-Expire=31536000000&HW-CC-Sign=487C4DB1D6C9CDA06D38BDF24FFE7DF7CACB1FB46EA0226089095794D6B34D82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/3tbhySWRRDKNlCYyG_ZEvg/zh-cn_image_0000002806148044.png?HW-CC-KV=V1&HW-CC-Date=20261215T150027Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A07AE7C649B02132C80A8F0527A02B2850C7F0880826F5B50F197335F21FEA)

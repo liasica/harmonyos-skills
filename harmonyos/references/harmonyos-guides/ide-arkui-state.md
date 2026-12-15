@@ -3,27 +3,27 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkui-sta
 title: 查看ArkUI状态变量
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > 查看ArkUI状态变量
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:47+08:00
+scraped_at: 2026-12-15T22:58:47+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:bb2a13434ebaef5ff9815982e5d77cc58a58a0f8454122792980cffe85dbdf07
+content_hash: sha256:fbf7dd3ed6192f422eb5f19c22f2f8c536ecf0c30dda81f3ae20050648a967ff
 ---
 
 从DevEco Studio 6.0.2 Beta1版本开始，支持在调试时查看ArkUI状态变量的实时变化情况。
 
-在调试窗口中，点击**Layout Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Rt1Q5LP4R3y3tmsiZZousg/zh-cn_image_0000002793022614.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=697E23C066A243B850CF50C5A1B73F0B483483D8A4D8A328498B4A7C1014F400)，勾选**ArkUI State**，打开ArkUI状态变量面板。
+在调试窗口中，点击**Layout Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/5Yy-zvYfTVKEuI5uWd_24Q/zh-cn_image_0000002793022614.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABDA6970F53E312C939BFEEF3E12BF169D8B1B96FD8F27D3AA36C0B8B6E75CE3)，勾选**ArkUI State**，打开ArkUI状态变量面板。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Q1nZXDyTSS-j2poSFxPMZQ/zh-cn_image_0000002793022616.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE7D43DFF56D2F3D92E34A8E04DE247668BC9AF7894488B52ACB5234B0D06214)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/iOXxmz5pT9a75bi1KZdpcg/zh-cn_image_0000002793022616.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=3450509970E3F9D659C212ED17468D4122D57F1BF594B07AC5B3A9617BDB6ECE)
 
 状态变量面板分为总览（Summary）和当前值（Current Value）两个子面板：
 
 * 总览面板显示了当前应用运行时，状态变量更新的总体情况，包含了状态变量的名称、更新次数、装饰器类型、所属组件、所属类、当前值。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ha8vnWyZTMOudX_h5Qh3jg/zh-cn_image_0000002821742559.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD2D58CC79D2834509A9AF726DA4BF502055D84B50968750EBC87DA810B6C6F8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/027WoQ5AR_yXCpCG2g6Yvw/zh-cn_image_0000002821742559.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE8BA0B2A7CEEBF1F33DF4410112413D01DED53E3B6940C92B3557FC8D2B783)
 * 当前值面板记录了状态变量实时变化的数据，包含了状态变量的更新时间、名称、所属组件、所属类、装饰器类型、当前值、影响的组件数量。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/77_H5gQoSbqrS3A4z7yD9g/zh-cn_image_0000002821822551.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4FA0014BF2376956E08F6E28AB5FD65D165ADF395B7B3A4C12D580A74F26FDE)当点击右侧的箭头时，新弹出的面板将显示当前选中状态变量影响的组件列表，包含影响组件的组件名、组件ID、是否为自定义组件。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/-oXgmKRkTZ6JI8XbnRs-VA/zh-cn_image_0000002821822551.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F444D5E4F733D991D1E95459CE723BE044EA8A3AE262379518FDBF2E2F72937)当点击右侧的箭头时，新弹出的面板将显示当前选中状态变量影响的组件列表，包含影响组件的组件名、组件ID、是否为自定义组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/NcWJHl58TzOjjNwr-OmkCA/zh-cn_image_0000002793022610.png?HW-CC-KV=V1&HW-CC-Date=20261210T084747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CC922DEC428FF2A967A54BDF781EAB9EB0FCC52CFDA3159EE8D4261502A76C0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/yQNuZLNvTZ6UbcImgT21og/zh-cn_image_0000002793022610.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=B14503E3058AC5195F02B3F5E26E9FB83CFEB52B0AE7C54F635B71B1FC117F15)
 
 **说明** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/work-schedule
 title: 延迟任务(ArkTS)
 breadcrumb: 指南 > 应用框架 > Background Tasks Kit（后台任务开发服务） > 延迟任务(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:43+08:00
+scraped_at: 2026-12-15T22:57:13+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:7e22c3a6c62648a626b351d59e9a58857a8e4c9b0da155531c64b7c27ae58392
+content_hash: sha256:c528ac05ef0f77530c1b17cc5094f7af2cb75bff136f37476085b792612e6afc
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:7e22c3a6c62648a626b351d59e9a58857a8e4c9b0da155531c64b7c27ae
 
 **图1** 延迟任务实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/uW65-f_jR_KFBOz7YGJMdw/zh-cn_image_0000002801147294.png?HW-CC-KV=V1&HW-CC-Date=20261209T043743Z&HW-CC-Expire=31536000000&HW-CC-Sign=006F99328998695429571FBB00EF038CB94AC32625DFFACB8F6967EE46CF93AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/S_8hnyh4TYyfp8YSyBcOfQ/zh-cn_image_0000002834465257.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=41A3DA34059F65451356BB32B4F9CE5BC3C6BD2585FDA44CE5EA240ABC377FE8)
 
 应用调用延迟任务接口添加、删除、查询延迟任务，延迟任务管理模块会根据任务设置的条件（通过[WorkInfo](../harmonyos-references/js-apis-resourceschedule-workscheduler.md#workinfo)参数设置，包括网络类型、充电类型、存储状态等）和系统状态（包括内存、功耗、设备温度、用户使用习惯等）统一决策调度时机。
 

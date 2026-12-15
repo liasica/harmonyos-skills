@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-c
 title: stack
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Lite） > 容器组件 > stack
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:55+08:00
+scraped_at: 2026-12-15T23:00:26+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:75e48190a002e01a272459fc0470fcf42ef19bb27b553df114cb8af7149a0509
+content_hash: sha256:c2fa01d222bd20e11019e37321431fa37acbda11317719c6c668a12d0b320b1d
 ---
 
 堆叠容器，子组件按照顺序依次入栈，后一个子组件覆盖前一个子组件。
@@ -99,4 +99,4 @@ content_hash: sha256:75e48190a002e01a272459fc0470fcf42ef19bb27b553df114cb8af7149
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/U2yK0MWvSOeMbKoxvGZeVw/zh-cn_image_0000002801309758.png?HW-CC-KV=V1&HW-CC-Date=20261209T044055Z&HW-CC-Expire=31536000000&HW-CC-Sign=62AD1829F5555BAF523573E62DC7461D06D6D0E0CC4D822A25B1C8B61B441ACB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/AcOxTi8wRe-ahGbEPWPk3A/zh-cn_image_0000002834467777.png?HW-CC-KV=V1&HW-CC-Date=20261215T150025Z&HW-CC-Expire=31536000000&HW-CC-Sign=693486E138036A999C7A0FB3C28C55C1EA25CF7292EA9582460E5F9DCF9AE375)

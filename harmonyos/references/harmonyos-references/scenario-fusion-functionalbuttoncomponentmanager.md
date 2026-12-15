@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scenario-
 title: functionalButtonComponentManager(场景化融合Button组件管理)
 breadcrumb: API参考 > 应用服务 > Scenario Fusion Kit（融合场景服务） > ArkTS组件 > functionalButtonComponentManager(场景化融合Button组件管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:14+08:00
+scraped_at: 2026-12-15T23:03:50+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9da5dd6368ee5ba66119cd47f44d1759437f508462583c274f0690c89c001324
+content_hash: sha256:2cc25f2128a81ce0d59cddc2f6a137a0ece5c41117248b7441e340baea9f323f
 ---
 
 本模块提供Button组件的逻辑管理，辅助HarmonyOS应用和元服务通过Button组件完成相应功能。
@@ -3106,4 +3106,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/k3ZjjO6kRDOd5oaImjoB-Q/zh-cn_image_0000002829710253.png?HW-CC-KV=V1&HW-CC-Date=20261209T044412Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D0C65A84FE2FE22EC1AEFAD0DECFABBB475615193F64B65A3F7187CFF177927)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/I_Z3aGtHS4-jg7kCPFdESw/zh-cn_image_0000002834388305.png?HW-CC-KV=V1&HW-CC-Date=20261215T150349Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C8E5854BEE5E17EE9EB7E912816C4A8621016D72E5C1D8A0867205AF4D4BF9)

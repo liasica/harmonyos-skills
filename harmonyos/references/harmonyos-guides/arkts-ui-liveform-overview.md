@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-live
 title: 互动卡片概述
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > 互动卡片开发 > 互动卡片概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:45+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:16a8fa78a95bfb9c7d7426244a2783e3e4dfa27a2adc7cd3727754bf33b4a258
+scraped_at: 2026-12-15T22:57:16+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:88459fe3e64be3cb686233f7ed05edf7b23a98f716810fb0a5b667b0d5d29200
 ---
 
 从API version 20开始，支持互动卡片。互动卡片提供卡片动效能力，例如卡片破框动效，丰富信息提醒、浅层交互功能，显著提升用户体验。
@@ -16,11 +16,11 @@ content_hash: sha256:16a8fa78a95bfb9c7d7426244a2783e3e4dfa27a2adc7cd3727754bf33b
 
 ### 趣味交互类型
 
-趣味交互类型互动卡片，提供卡片小游戏功能，当用户点击卡片时，开始体验对应卡片小游戏。当前仅支持基于[快游戏](../quickApp-Guides/quickgame-interact-card-0000002045917828.md)开发。详细请参考[趣味交互类型互动卡片开发指导](arkts-ui-liveform-funinteraction-development.md)。
+趣味交互类型互动卡片，提供卡片小游戏功能，当用户点击卡片时，开始体验对应卡片小游戏。当前仅支持基于[创新互动卡片](../doccenter-games/games-quickgame-interact-card-0000002317894952.md)开发。详细请参考[趣味交互类型互动卡片开发指导](arkts-ui-liveform-funinteraction-development.md)。
 
 **图1** 趣味交互类型互动卡片样例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/rW11RU3nSsSd-9UcQ3GsWQ/zh-cn_image_0000002829747157.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=29C34E73BD5FDC78EA6A5C0B9B56677827CA6E7A978FFD1CBB599DB2B2122E65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/cPNg0KQZRdCVSXbzsDazng/zh-cn_image_0000002834385329.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B95AEFDFB5ECFFF9A06D5F0CB97EDE2953EF0120C8C353B167065BBD83B5EC03)
 
 ### 场景动效类型
 

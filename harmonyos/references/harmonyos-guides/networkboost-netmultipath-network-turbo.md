@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: 多网并发网络加速
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > 连接迁移（多网并发） > 多网并发网络加速
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:02+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:dc4973c2ac007b8b543393e21d461f890b8fd504f3faeaa79c86e6efc03cedfb
+scraped_at: 2026-12-15T22:57:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:e5a2c710d858ec2138943e88716de61bf88b8e8a773cbea3922e3bca0535d97a
 ---
 
 ## 概述
@@ -55,7 +55,7 @@ content_hash: sha256:dc4973c2ac007b8b543393e21d461f890b8fd504f3faeaa79c86e6efc03
 
 ### 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/S2K9agbkRoyTGPwSnHUYXg/zh-cn_image_0000002829707407.png?HW-CC-KV=V1&HW-CC-Date=20261209T043802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1583DA0956B2BE02EB9771E8A6C0E739FDAC372CCA454C0F1D3A4766603567E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/5zW_FJp_SAay4teAvgE-Fg/zh-cn_image_0000002834385517.png?HW-CC-KV=V1&HW-CC-Date=20261215T145731Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F058BC7E2BEA14EC5F42BC6A6B824E7017C8AEF392B2102CF54ABAF1C3CAE1)
 
 ### 代码实现
 
@@ -277,7 +277,7 @@ content_hash: sha256:dc4973c2ac007b8b543393e21d461f890b8fd504f3faeaa79c86e6efc03
        return chunks;
      } catch (error) {
        const err: BusinessError = error as BusinessError;
-       hilog.error(DOMAIN, TAG, `[splitFile] errror:${err.code},${err.name}`);
+       hilog.error(DOMAIN, TAG, `[splitFile] error:${err.code},${err.name}`);
        return [];
      }
    }
@@ -407,13 +407,13 @@ content_hash: sha256:dc4973c2ac007b8b543393e21d461f890b8fd504f3faeaa79c86e6efc03
            } as UploadPartResult);
          } else {
            hilog.error(0x0000, 'FilePartsUploadManager',
-             `[uploadPart] onMessage--> fileChunkId:${fileChunk.chunkNumber} upload Faild`);
+             `[uploadSegment] onMessage--> fileChunkId:${fileChunk.chunkNumber} upload Failed`);
            return undefined;
          }
        } catch (error) {
          const err: BusinessError = error as BusinessError;
          hilog.error(0x0000, 'FilePartsUploadManager',
-           `[uploadPart] buffer.from error:${err.code},${err.name},fileChunkId:${fileChunk.chunkNumber}`);
+           `[uploadSegment] buffer.from error:${err.code},${err.name},fileChunkId:${fileChunk.chunkNumber}`);
          return undefined;
        }
      } else {
@@ -559,7 +559,7 @@ content_hash: sha256:dc4973c2ac007b8b543393e21d461f890b8fd504f3faeaa79c86e6efc03
 
 ### 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/KM7aD1vtSx6DEUCL3UelXQ/zh-cn_image_0000002829747347.png?HW-CC-KV=V1&HW-CC-Date=20261209T043802Z&HW-CC-Expire=31536000000&HW-CC-Sign=D93547D739C9B75CBEF7ED984F40BB045112DD86593C527560263263EDD16046)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IXS86m44RG6GirD0MeMAtA/zh-cn_image_0000002805985828.png?HW-CC-KV=V1&HW-CC-Date=20261215T145731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F60D23F82A7288EBA2C22F6EABB2C71B67D740D988AF13A5AC03A3F106CBC29F)
 
 ### 代码实现
 
@@ -598,7 +598,7 @@ public async startDownload() {
       } else {
         // download failed,retry again
         this.retryDownload();
-        hilog.error(DOMAIN, TAG, `[startDownload] upload failed`);
+        hilog.error(DOMAIN, TAG, `[startDownload] download failed`);
       }
     } catch (error) {
       // download failed,retry again

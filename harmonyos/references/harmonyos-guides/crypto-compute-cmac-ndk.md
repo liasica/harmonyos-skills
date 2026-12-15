@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-comput
 title: 消息认证码计算CMAC(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息认证码计算 > 消息认证码计算CMAC(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:fc5501d30574718f8e05a33115acbcf4a1b6eddd5fc26c2f77adfc2b0ecf4867
+scraped_at: 2026-12-15T22:57:22+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:2156fc8e0fee0727205a69644ee187ede0c7c11a63ec8b1299ffd18a3dce2b22
 ---
 
-CMAC通过使用分组密码（如AES）和一个密钥来生成认证码，确保消息在传输过程中未被篡改。
+从API版本20开始，支持CMAC算法。该算法基于分组密码（如AES）和密钥生成认证码，有效确保消息在传输过程中未被篡改。
 
 ## 在CMake脚本中链接相关动态库
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-asan
 title: 使用ASan检测内存错误
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 日志与故障分析 > 故障分析 > 使用ASan检测内存错误
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:48:04+08:00
+scraped_at: 2026-12-15T22:59:03+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:effbce437f62e1dfc6770df774746e7279e283befacd68b42cf319c5de20d8fe
+content_hash: sha256:5e4b381467322c7814a5a8fa754a7c3c0b3dd6d3eb84953cb460dbcdc85b2cb0
 ---
 
 为追求C/C++的极致性能，编译器和OS运行框架不会对内存操作进行安全检测。针对该场景，鸿蒙电脑DevEco Studio集成ASan（Address-Sanitizer）为开发者提供面向C/C++的地址越界检测能力，并通过FaultLog展示错误的堆栈详情及导致错误的代码行。关于ASan的检测原理请参考[ASan检测原理](../best-practices/bpta-stability-address-sanitizer-principle.md#section159561141247)。
@@ -21,15 +21,15 @@ content_hash: sha256:effbce437f62e1dfc6770df774746e7279e283befacd68b42cf319c5de2
 
 ### 方式一
 
-1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/IzSThUe4QCeqve3Trcc6TA/zh-cn_image_0000002827191233.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=40367BAF7C9B8A84197799DA27DEF4F73006ABD37C357367A3DF54A5DB8AC43D)按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/j1HxDVY0Tk-d_muazfV2Gw/zh-cn_image_0000002827031281.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=721FC0B346DB0B8591EC37725ABDBA8FB0FE93D05DA1575CD4C0C2119635842C "单击放大")按钮打开配置界面。
+1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/cB8-37gxRam1cH_s-kN_Dw/zh-cn_image_0000002827191233.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=89730C3D6CBE56532BB4674A7F724DEC3A5DB2FCEB8725335A88F5AE8462B1D5)按钮，在菜单中点击**Application**并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-tYv1_E1SxmUQMnfUPX5nA/zh-cn_image_0000002827031281.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=6438ADCA465D689AD29550EC4CA207D23AD4FCF35646F060F7361FF50A09C8EF "单击放大")按钮打开配置界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/5sABtnpDTeKKVG48bUAYVQ/zh-cn_image_0000002827191237.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=43D7A3E7953D756C625D674C0B6F9337A240D8D18EEAF8B544332CC00CE4FF8C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/U1ZHFeTAS86sDCveK0Umdw/zh-cn_image_0000002827191237.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A8645D8B5D6CE6CE52CF689793AA07578B444E0C8D91B0C570B83616A9C408)
 2. 在配置界面点击**故障分析**，勾选**地址越界检测**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/J9IST3oJRka6UV7hBz8ZkQ/zh-cn_image_0000002798751308.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E8CE194761C8E016C14A00642923B8589181883392732C59B07CF5F67DC7158)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Y-2M8JR9TBGuPMZFFLc49Q/zh-cn_image_0000002798751308.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=05B5A292458012AB7FC57035363E1190E126170543A9BB8772C26AEF6DEF849C)
 3. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为“-DOHOS\_ENABLE\_ASAN=ON”，表示以ASan模式编译so文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/q4a5nwbzRdGxpr7lrcaHdQ/zh-cn_image_0000002798591388.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0C5125DB8C536C64D9CB6F06E9D51083100CABB06D91B29A0C1D119C95C9444)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Io5llaIHQNieUQjoMiRCUA/zh-cn_image_0000002798591388.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5EA56028B351D6D5633EEB2E88D35E362A63830C940648983ABFDBAC49F27CB)
 
 ### 方式二
 
@@ -39,7 +39,7 @@ content_hash: sha256:effbce437f62e1dfc6770df774746e7279e283befacd68b42cf319c5de2
     "asanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/6kGgQt3KQHW_IEF5SzmE3w/zh-cn_image_0000002798751310.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=7371E6E4920E9990CD34B56243FED532280F33B11CFA6235F4A9B0B6EC959CE4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/QxrKQh7lT6Kb2_LwyxkdAg/zh-cn_image_0000002798751310.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1907D6EFDD979553678583396E07C321F7B7B8A5C87EA9DB5F3474FECA04006)
 2. 设置模块级构建ASan插桩。
 
    在需要开启ASan的模块中，通过添加构建参数开启ASan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
@@ -48,7 +48,7 @@ content_hash: sha256:effbce437f62e1dfc6770df774746e7279e283befacd68b42cf319c5de2
    "arguments": "-DOHOS_ENABLE_ASAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Sutas_axToy6hd1H-vN0IQ/zh-cn_image_0000002798591390.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C13F21BF8545CDC0610FF4422C75EBE24644F2807B2F4ECFE1B5D49FB1B9B05)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/cW4Rent3RgmXNl4uNcd74g/zh-cn_image_0000002798591390.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=852A235A71065B8E8108DE481C1F4B8416A0A1AD412B496B22DE7398F977A9AA)
 
    **说明** 
 
@@ -63,4 +63,4 @@ ASAN\_OPTIONS用于在运行时配置ASan的行为，包括设置检测级别、
 1. 运行或调试当前应用。
 2. 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。日志中各字段的说明请参考[ASan日志规格](address-sanitizer-guidelines.md#asan日志规格)，异常检测类型请参考[ASan异常检测类型](../best-practices/bpta-stability-asan-detection.md#section12508111110451)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/CmZF3ZxeThmz681Fzya6DQ/zh-cn_image_0000002827031283.png?HW-CC-KV=V1&HW-CC-Date=20261210T084804Z&HW-CC-Expire=31536000000&HW-CC-Sign=590D8CE8A2D9A79E2062F1C6BF004B85C1CC799931269D8EF26423E7D7DF81DC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Hsc1fTvdQhuDMkwTx7yrEA/zh-cn_image_0000002827031283.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=5674B3A642D4613BE6C9215754FDBAFC3DE1E5A8FFDF0C8E5497F04028337186)

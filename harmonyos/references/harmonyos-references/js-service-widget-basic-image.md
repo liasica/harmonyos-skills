@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-servic
 title: image
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > JS服务卡片UI组件 > 基础组件 > image
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:56+08:00
+scraped_at: 2026-12-15T23:00:27+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:333e68991441a4ab36a1b274ce20d3ae3da5ff029a6184b04f5398b7a678f3c2
+content_hash: sha256:c20e533a65d6a0f4bad585a89c26bb54a50360eaf56bcb135398a5a50c14841d
 ---
 
 图片组件，用来渲染展示图片。
@@ -84,4 +84,4 @@ content_hash: sha256:333e68991441a4ab36a1b274ce20d3ae3da5ff029a6184b04f5398b7a67
 
 **4\*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/PYhNApCPTfe44vNBuYf8zA/zh-cn_image_0000002829709691.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044056Z&HW-CC-Expire=31536000000&HW-CC-Sign=29055615BCC4E855DBE7F53C72CED602FBD0193174E16A4B3B19C3B6DF1E0F3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/a1q1TXMZSUmMg6bGuS1VwA/zh-cn_image_0000002834387803.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150027Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0007B9B6EDF213152BB8E90CFBFF2BCF27E4675F35B8D15933C42CA7630B6A)

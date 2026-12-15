@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certmanager-p
 title: 应用证书凭据开发指导
 breadcrumb: 指南 > 系统 > 安全 > Device Certificate Kit（设备证书服务） > 证书管理服务 > 应用证书凭据开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:53+08:00
+scraped_at: 2026-12-15T22:57:23+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:933ab39fa6dc521aac5659d16a4680c9e9069c25d9347a11a8406e518aad45da
+content_hash: sha256:22524849569347329065c4a47a4c025de35d607064f73b233790df933111a1c1
 ---
 
 如果您的应用服务器需要为您的应用颁发证书凭据，并在您的应用访问服务器接口时通过证书凭据进行身份认证，则您的应用可以使用本功能进行应用证书凭据的安装和使用。
@@ -14,7 +14,7 @@ content_hash: sha256:933ab39fa6dc521aac5659d16a4680c9e9069c25d9347a11a8406e518aa
 
 您的应用可以读取已安装应用证书凭据的证书链，及使用对应私钥进行签名，但不能读取私钥数据（保护私钥数据的安全）。应用证书凭据的公私钥对存储在[Universal Keystore Kit](huks-overview.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/RkUO77uGQuO8wfHxDhq1Ug/zh-cn_image_0000002801147468.png?HW-CC-KV=V1&HW-CC-Date=20261209T043753Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D41D346FAA3E48D1F41DCD84859E4B24C9C4B0DB62DC3A595CA062FE96755BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/3fLWMqoEQbulOl29cU7o2Q/zh-cn_image_0000002834465431.png?HW-CC-KV=V1&HW-CC-Date=20261215T145723Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F0E6008C264E1E19534A9668A3BEA36AEA2D4FE86B2E363AA302F10E7B294B)
 
 **说明** 
 

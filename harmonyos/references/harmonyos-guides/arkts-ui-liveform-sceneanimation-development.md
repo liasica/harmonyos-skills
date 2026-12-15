@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-live
 title: 场景动效类型互动卡片开发指导
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > 互动卡片开发 > 场景动效类型互动卡片开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:46+08:00
+scraped_at: 2026-12-15T22:57:16+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:22af2fc3b52d32bfa19f5ca8a5fc32eb7f12d50184ec1d0c8d856c62d3106683
+content_hash: sha256:0fdae38c0a4470d5397838a64048d65fd6a923afb5b05fd06f34f9d0702d100c
 ---
 
 从API version 20开始，场景动效类型互动卡片支持在特定场景下触发互动卡片的特有效果。例如，开发者可以选择将动效渲染区域扩展到卡片自身的渲染区域之外，营造“破框”效果。本文档提供了场景动效类型互动卡片的开发指导，包括场景动效类型互动卡片概念、约束与限制、卡片非激活态、激活态UI界面开发和卡片配置文件开发。
@@ -20,11 +20,11 @@ content_hash: sha256:22af2fc3b52d32bfa19f5ca8a5fc32eb7f12d50184ec1d0c8d856c62d31
 
 **图1** 互动卡片状态切换说明
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/3UW6T5hBSSCGT9vt-FJUcA/zh-cn_image_0000002829747159.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B221FDACFCB4B328D9EFE0C3F4870695F9C586709E0545CE54EA5D47059DBFC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-KozE6xxRoGb_UwZm3q5DQ/zh-cn_image_0000002834385331.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D8E9D77DD4C8001E237C3F5A9990546A17652B4E044AF0CBCCEDC51EBF21D32)
 
 **图2** 互动卡片动效触发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/CKJ7AmVmQv6sitbSJStVRw/zh-cn_image_0000002801307308.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=C65072F8A97CCAF3BB6DBA3C80EF67E7139ADBC008D4CFAA72025264DF9A4FC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Y4Djv8KkQRGyxh-phMleOQ/zh-cn_image_0000002805985642.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=8137F8C852A5E6817A6C43A59CA6F1C8B7D0D68ADC8DD9BC484E477F14841CB9)
 
 ## 实现原理
 
@@ -32,15 +32,15 @@ content_hash: sha256:22af2fc3b52d32bfa19f5ca8a5fc32eb7f12d50184ec1d0c8d856c62d31
 
 **图3** 点击触发互动卡片动效时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/C1alnoNuSvWtmjHO8woxow/zh-cn_image_0000002801147362.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B2A5AAF09B7C97EEE2D8BB94FEDE729B9FF08A272147C5162182C0763640913)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/1soUqrCvSMaOkhQz2ByEjg/zh-cn_image_0000002834465325.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C666D4E16475855DECBF11A9F96F8BCC44F9518D0BDF28340E7D7B17B69F3B9)
 
 **图4** 定时定点触发互动卡片动效时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ReJdS_6FSUGNnGmVJ5x34Q/zh-cn_image_0000002829707221.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA7A3E89E74230A63EEA50198CA3373B2264C8174F375CD5C86E7340149D445E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/y2_nL3puQXWJAs0HZQJHnQ/zh-cn_image_0000002806145576.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B906C6C58A6430219186696F4630DF4F45ED34CAC57BED9468D919A80472A44B)
 
 **图5** 摇一摇触发互动卡片动效时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/2a1i8BodRseJXBeyaR9BaA/zh-cn_image_0000002829747161.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=538DFC396773B2954CA2F009E7B35E36A304127BD952E0BA2CD753B795A69147)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/NZ2PbrXVQ46MXq-Vy5hv0w/zh-cn_image_0000002834385333.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9AC6E73F6E07E8703175F82194E33467543717BD81A626D8A8A5D34C5FCB83)
 
 ## 约束与限制
 
@@ -65,7 +65,7 @@ content_hash: sha256:22af2fc3b52d32bfa19f5ca8a5fc32eb7f12d50184ec1d0c8d856c62d31
 
 **图6** 互动卡片动效区域申请规则说明
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/D49MDtfcQcqacfn7qcUxog/zh-cn_image_0000002801307310.png?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3BFE454BE77523E3865366290CB846A5FB37B7ABC27253A1A10F1BBFB8898F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/3WP5CVmvROelXajIkLepAg/zh-cn_image_0000002805985644.png?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=353E963B80FFD7B665A511B2226FC1D9ABE34F1F83050B12A11F41787B1CDACC)
 
 例如：某设备上一个2\*2卡片宽度为158vp，高度为158vp。对应上图则有：
 
@@ -509,4 +509,4 @@ content_hash: sha256:22af2fc3b52d32bfa19f5ca8a5fc32eb7f12d50184ec1d0c8d856c62d31
 
 以下是按照本文档代码示例开发而成的效果demo，demo执行动效时，点击按钮，将调用 [formProvider.cancelOverflow](../harmonyos-references/js-apis-app-form-formprovider.md#formprovidercanceloverflow20) 接口，打断当前破框动效，卡片切换为非激活态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/UdI9A5vkSDWq1dFMeV5g8w/zh-cn_image_0000002801147364.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=0634EE76DA2C60C43D06C6113707871CF14BCAF4B653503262FA0341210EB729)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/kSwyM3JcRw-ZzbzcTtRI-A/zh-cn_image_0000002834465327.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145716Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AF6C302040E32A0E860044B0606FD0360FD7B2F86A9D0AA8E2C6623D7061987)

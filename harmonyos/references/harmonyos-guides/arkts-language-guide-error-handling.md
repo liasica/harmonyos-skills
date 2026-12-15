@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-languag
 title: 错误处理
 breadcrumb: 指南 > 基础入门 > 学习ArkTS语言 > ArkTS语法 > 错误处理
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:18:59+08:00
-doc_updated_at: 2026-11-30
+scraped_at: 2026-12-15T22:56:47+08:00
+doc_updated_at: 2026-12-15
 content_hash: sha256:af169d54a6823f9adfe06b4b83abe990070349d7e122fb5de2963ae1f7a2b544
 ---
 

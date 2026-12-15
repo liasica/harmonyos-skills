@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-even
 title: 使用扩展的Node-API接口在异步线程中运行和停止事件循环
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API典型使用场景 > 使用扩展的Node-API接口在异步线程中运行和停止事件循环
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:011bb96a5d4b28810729fd797cbd1b855dd96cfeb142d2113983bf2da3248db4
+scraped_at: 2026-12-15T22:58:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:ee5e81837697bc8e49d0bbec53306444bc70f92b5afaf69492684d8532a9ab38
 ---
 
 ## 场景介绍
@@ -228,7 +228,7 @@ content_hash: sha256:011bb96a5d4b28810729fd797cbd1b855dd96cfeb142d2113983bf2da32
 * ArkTS代码示例
 
   ```typescript
-  // 导入头文件
+  // 导入模块
   import testNapi from 'libentry.so'
   ```
 

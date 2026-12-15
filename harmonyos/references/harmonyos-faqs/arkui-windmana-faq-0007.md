@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-windmana-
 title: 应用窗口大小变化监听常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 常见问题 > 应用窗口大小变化监听常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:31+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:8d7e5e1e72aff2b08c3d722bd23e423581e96ee50bf53354307b26e135c3268a
+scraped_at: 2026-12-15T23:05:04+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f5d0b3905deaad83b1278c099b08c73f55ac5e03720db49d15eb2e43a555ac45
 ---
 
 **Q：如何动态监听应用窗口大小的变化？**
@@ -78,12 +78,6 @@ struct Index {
   }
 }
 ```
-
-效果如下：
-
-| 竖屏 | 横屏 |
-| --- | --- |
-|  |  |
 
 方案二：通过on('windowRectChange')方法开启窗口位置及窗口大小变化的监听。
 
@@ -161,10 +155,6 @@ struct Index {
   }
 }
 ```
-
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/oDLi3w_IS-OlLFixWXzrwg/zh-cn_image_0000002772679744.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A90DD5AEA357952144CDE24CA428C55037A6D6ECD2C2D816DAD13CDAA50A35 "点击放大")
 
 方案三：通过on('windowSizeChange')方法开启窗口尺寸变化的监听。
 
@@ -248,10 +238,6 @@ struct Index {
 }
 ```
 
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/H7SSUft6TQiiU7JL3HYmAQ/zh-cn_image_0000002802119573.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1069F02675E92D00D390224A6971CA9B87BEEA561CACBB64EE6AAAA2BA3186CB "点击放大")
-
 方案四：通过display.on('foldDisplayModeChange')监听折叠屏折叠状态的变化，再通过getLastWindow方法返回的窗口实例中的getGlobalRect方法获取窗口的宽度和高度。该方法适用于折叠屏折叠状态变化时，获取窗口当前的宽度和高度，以达到折叠屏适配的效果。
 
 ```ts
@@ -327,10 +313,6 @@ struct Index {
   }
 }
 ```
-
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/HxxPZ0k4QF-Ks74yV2BQGg/zh-cn_image_0000002802039477.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2110F0C0C0C3769C9EAD155DFE90ABB56E1334EEEE2B079D140CFC93279FB914 "点击放大")
 
 方案五：通过display.on('foldStatusChange')监听折叠屏折叠状态的变化，再通过getLastWindow方法返回的窗口实例中的getGlobalRect方法获取窗口的宽度和高度。
 
@@ -408,10 +390,6 @@ struct Index {
   }
 }
 ```
-
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/EtRcVOwtT6iRijz8-4X8vA/zh-cn_image_0000002772839720.png?HW-CC-KV=V1&HW-CC-Date=20261202T160831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEEC21F875D203F94C2A945D9875271EB0D462B66A970EB86701C7960836D00B "点击放大")
 
 **Q：Pura X折叠设备布局存在显示问题，需要进行适配，是否有直接判断可折叠的API，便于做适配？**
 
@@ -519,4 +497,4 @@ struct Index {
 
 **Q：内屏（锁屏或非锁屏状态）切换到外屏时，默认显示和解锁后的应用界面接续规则是什么？**
 
-**A**：内屏（锁屏或非锁屏状态）切换到外屏，默认显示为锁屏的亮屏状态。用户解锁后，如果应用已适配外屏，应用界面将接续到外屏。详情参考[开合接续规则](../best-practices/bpta-purax-guide.md#section1159145510419)。
+**A：**内屏（锁屏或非锁屏状态）切换到外屏，默认显示为锁屏的亮屏状态。用户解锁后，如果应用已适配外屏，应用界面将接续到外屏。详情参考[开合接续规则](../best-practices/bpta-purax-guide.md#section1159145510419)。

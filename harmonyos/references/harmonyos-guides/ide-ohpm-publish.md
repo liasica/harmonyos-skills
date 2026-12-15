@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-publ
 title: ohpm publish
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm publish
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:55+08:00
+scraped_at: 2026-12-15T22:58:54+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:a5b9ef77a0991cb351da413fa979801c0e0011389a9a0221a2f4464aa618b1b3
+content_hash: sha256:5986cb96daebe7d1dde839d8b853191132081be617403c7cc0cf24b7bb526589
 ---
 
 发布一个三方库。
@@ -177,4 +177,4 @@ ohpm publish publish_test.har
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/JboiNtLzQXq8ecUuoidEpQ/zh-cn_image_0000002821742461.png?HW-CC-KV=V1&HW-CC-Date=20261210T084754Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C090375D6C4CC63E42BD6837B2640A67D4A195EFCBCC939C8357C3E98FC8E96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/EIfx0HKdTwKnj-q2PGl-0A/zh-cn_image_0000002821742461.png?HW-CC-KV=V1&HW-CC-Date=20261215T145854Z&HW-CC-Expire=31536000000&HW-CC-Sign=3702A6D97402C3A590079F9272247463D753F8D4A5120CE6677587352842E5D2)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/textblock-dra
 title: 字块绘制（C/C++）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 图元绘制 > 字块绘制（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:29+08:00
+scraped_at: 2026-12-15T22:57:58+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:020eb6da601431efd9a89d77758ec2fa4686c8b159f87c47e26681125488f2b3
+content_hash: sha256:00109b3867180c64fb1591ceb7e17691cf234e6d17e938c9ba82ae9d1041a8ca
 ---
 
 ## 场景介绍
@@ -50,7 +50,7 @@ OH_Drawing_TextBlobDestroy(textBlob);
 OH_Drawing_FontDestroy(font);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/31llojQcQpKBQ-PMdgKb_g/zh-cn_image_0000002801307816.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=86755C536DA85870B695F4C73EF01209D30AB19476D09E2CC5AC853A0AB6F3D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/AO8CX_JyTT-cCJMmuD1aAw/zh-cn_image_0000002834465827.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A541DE9C693D5A2EC9B959FBAAFE23DF481014C30CD010A1E4FD34FDFB9CD6D)
 
 ## 文字描边
 
@@ -91,7 +91,7 @@ OH_Drawing_FontDestroy(font);
 OH_Drawing_PenDestroy(pen);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/3AysCLwJSrOaE4ZO2YQUbQ/zh-cn_image_0000002801147874.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1F9845BC3347A0D6988F257F5F2D4A1EEFB44C920AF922E6E5633A3838DE1E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/lIvYpSXDRXmXJX5YvvO7Xw/zh-cn_image_0000002806146076.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA1058539308E2DC1E42CDBF834A200145FAA2BDAD05F0963C7EF4F1937428E)
 
 ### 中文文字描边
 
@@ -141,7 +141,7 @@ OH_Drawing_PenDestroy(pen);
 OH_Drawing_BrushDestroy(brush);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/6lEFjTOaQNCfMAb5XLrflw/zh-cn_image_0000002829707729.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C88722AE7B17288E6C01FD44E77CA830AD7FDDCED1284979E5C6C231F3B37978)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8csB_LtXTeG4BNMhsRvR9w/zh-cn_image_0000002834385835.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=F62350A870F1070D8181783E6801D7F9818FE1F6072C12A33448A13BF793076F)
 
 ## 文字渐变
 
@@ -188,7 +188,7 @@ OH_Drawing_PointDestroy(startPt);
 OH_Drawing_PointDestroy(endPt);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wkNIni4HR7i2pLxAisvzhw/zh-cn_image_0000002829747669.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0BD3A673326B12C61C0E6A5EA07B4762DBA1CF9E698C7DF452561E56AACD82B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/tgTXwPJSRM6EIMuTVCEUVg/zh-cn_image_0000002805986146.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F66B80DA519E8B5E70F2CBD8530F2C427A0343803F981F92F7916B2AF79766)
 
 ## 主题字体
 
@@ -253,7 +253,7 @@ for (int i = 0; i < strLen; ++i) {
 OH_Drawing_FontDestroy(font);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/yvJfmgg3ReikNNgI6d9GaQ/zh-cn_image_0000002801147866.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=909F87AC4BA5E4FF772C3C1253F3A409DC3886CB26DBC4FCC20A3E80DEA6C363)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GT8GLTOjQ02qokhh-MrAug/zh-cn_image_0000002806146068.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BFFE3681F1A42E3DD7158D9CEABD857F1CBB4F2A048171D486A2C4DA2E65F41)
 
 进阶场景：绘制带字体特征的字符。
 
@@ -285,7 +285,7 @@ OH_Drawing_FontFeaturesDestroy(features);
 OH_Drawing_FontDestroy(font);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/9vqt0058TL-DM0qEmgC3VQ/zh-cn_image_0000002829707721.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F3CA0FDC945DF9D7408EBB6CC0E2AFD3B14BC261F221D56C70C42A2A770F806)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/MLCsAiIGRUWT4dEnCDfptw/zh-cn_image_0000002834385827.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=9993BC6C1754C61115C209254147568520A37D979875E43077C9FA97BB706BDB)
 
 **说明** 
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-d
 title: "@ohos.application.DistributedExtensionAbility (协同Extension)"
 breadcrumb: API参考 > 系统 > 网络 > Distributed Service Kit（分布式管理服务） > ArkTS API > @ohos.application.DistributedExtensionAbility (协同Extension)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:59+08:00
+scraped_at: 2026-12-15T23:01:33+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0b3baacb21369f77de83ed689a2349fdbe3f8c1fe6d0b53c9de00d232be64858
+content_hash: sha256:c56d8874a5da21a0716d9e0a1aa282bdebb42e9c8bb5718553259547c32e08ea
 ---
 
 DistributedExtensionAbility（分布式扩展能力）模块提供了面向多设备限定协同场景（如：面向穿戴和手机间的专有通讯服务）下的扩展能力基类。
@@ -18,7 +18,7 @@ DistributedExtensionAbility（分布式扩展能力）模块提供了面向多�
 
 协同Extension的核心类结构及其与上下文、自定义子类的关系如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/WB7dHV4rTzGHJ75EOuez3A/zh-cn_image_0000002801309892.png?HW-CC-KV=V1&HW-CC-Date=20261209T044159Z&HW-CC-Expire=31536000000&HW-CC-Sign=86AF270900E41ED9D9EBEECE2D7020B9B77939474A006ECB62CC7463D0CDF656)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Y7uQo5KVTs-0kUr_ylhlxQ/zh-cn_image_0000002834467913.png?HW-CC-KV=V1&HW-CC-Date=20261215T150132Z&HW-CC-Expire=31536000000&HW-CC-Sign=C978EAE3E10CDF62643146F253B0C0DC50609ECFA781E89398B933F36FEF9D4B)
 
 如上图所示：
 

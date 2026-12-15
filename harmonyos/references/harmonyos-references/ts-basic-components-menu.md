@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: Menu
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 菜单 > Menu
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:41+08:00
+scraped_at: 2026-12-15T23:00:12+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:27c550600700cf5481988215ce0f7ba70e40a267c1e1fca2ca4c6bff8544ca37
+content_hash: sha256:d02ca655b01ce17510d19660577d9c96ca6e2bbb10a548ef5dbb19aa35f0bc1d
 ---
 
 以垂直列表形式显示的菜单。Menu组件支持配置菜单项、子菜单、图标、分隔线等内容，可用于展示操作选项、功能入口等场景。
@@ -275,7 +275,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/P2LiZhQDTA6hExquSLiRkg/zh-cn_image_0000002829709243.png?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3D1C3264D9BF16EA9AAB5AE4225A74CBF871A1B87E74C0DFFA5BFFFF28D8A51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/oQ0h_CnbRpWIYQmI3DaSWQ/zh-cn_image_0000002834387355.png?HW-CC-KV=V1&HW-CC-Date=20261215T150012Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4D2D17E6F8B12B2C6FB815F7504EECBBE3B25C2A28E8B769FEF44B1986B513)
 
 ### 示例2（设置symbol类型图标）
 
@@ -349,7 +349,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/sQkUv7SYSKaTSO8g-0SP8g/zh-cn_image_0000002829749189.png?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=23B295A08FA24E1D1371527C1FD60FB406822D9BB979DE4888D2D169EF1F83E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/VvLsdZhsTqSwg8y8nPTo5A/zh-cn_image_0000002805987666.png?HW-CC-KV=V1&HW-CC-Date=20261215T150012Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A339463837E783E27A66E73E1194D32997E417809F6ACEADD20E1B61BF5546)
 
 ### 示例3（设置Menu子菜单展开符号）
 
@@ -415,7 +415,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ldcOHdF0SZqgQw39-BTr9A/zh-cn_image_0000002801309336.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=30D5DD2129656103C7A8E62EA3184981650E95EBDA9662437FD72239853A2843)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/qo9EOQ9jQ_uJa1J8meN7qg/zh-cn_image_0000002834467355.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150012Z&HW-CC-Expire=31536000000&HW-CC-Sign=F091F01BD42097FACDF992EEC1A01F4BD4A35742393BCD3BCA9D0C74EEFF1F5E)
 
 ### 示例4（设置分割线样式）
 
@@ -465,7 +465,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/JTbCC9FPRQOiZ4RPY03OXQ/zh-cn_image_0000002801149392.png?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB1C1658B0C5178A0B03B5270931CF41DC63F4DDAE17AC19F68DF2602D2D19A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/5hbUUDhZTc2-H6zd4sD6sA/zh-cn_image_0000002806147600.png?HW-CC-KV=V1&HW-CC-Date=20261215T150012Z&HW-CC-Expire=31536000000&HW-CC-Sign=957654BF9F2F9E5408E5EECAB01E17F9F376987B22CE863C8900BC0C89642475)
 
 ### 示例5（设置自定义菜单项的多级菜单）
 
@@ -522,4 +522,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/F744_CRySvKNIgyyCKxgwA/zh-cn_image_0000002829709245.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044041Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF1E26676E25ED619627E91879D27F437CAC2F19DCD7B9199CB45B21B007E6E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/UbHze166TTmEFrpo028KbQ/zh-cn_image_0000002834387357.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T150012Z&HW-CC-Expire=31536000000&HW-CC-Sign=35F0C0EDCA3893AB8C4E68FAA452A1E4714391F361343355D5A92DFB03261C9F)

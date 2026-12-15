@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-offscr
 title: OffscreenCanvasRenderingContext2D对象
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 画布组件 > OffscreenCanvasRenderingContext2D对象
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:53+08:00
+scraped_at: 2026-12-15T23:00:24+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b1fb03688fb50b38eb6cbb46a5fe1ae04b709a5209e5c70e61700d82b9a6b32c
+content_hash: sha256:e8af874f962e8d7c5b9a4b2d8a3e7333d81f3ad706b612ae9664eb8a45d3c08c
 ---
 
 **说明** 
@@ -77,7 +77,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/agybVjaORHmpgcXA0dts1Q/zh-cn_image_0000002829749443.png?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC57619346D54A83F5DD64A249A8D9C4CF3D61F760776823031ADA6022482EF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/5YE3hK15T4WkYKTGcryxfw/zh-cn_image_0000002805987918.png?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBB8CC1445C2378B5637CD6B7C5B069EDBA9EF6FCF79B3104630AF7A5EB676F5)
 
 ## 方法
 
@@ -158,7 +158,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/EanksOj9R-i11MahijvkLQ/zh-cn_image_0000002801309590.png?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=B965CEA9A552F0163B9C4A93C21F17C16BF153AB2758CBFE07813D2D80317338)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/u__MCihxRjmqU6Z39yPwYg/zh-cn_image_0000002834467607.png?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B660F9D3B99921A719174EB616FB76BCF164884BBA5CAC2A1CDF5DB1389F54)
 
 ### isPointInStroke
 
@@ -235,7 +235,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/1tDEWJulR4OWsyApXwwcyg/zh-cn_image_0000002801149644.png?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF459B3885BA5AAA85909DAC38EC8064A6325FEC083F19FBA04DB29F978712A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/5AKvSmO8Taum1mDL402z5A/zh-cn_image_0000002806147856.png?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=313B4B9DC1A25378FD1088F3EAA17103B07598948F4D52D92F8F852851609796)
 
 ### resetTransform
 
@@ -305,4 +305,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/KNyH633jTMOuoaVscY5Ieg/zh-cn_image_0000002829709499.png?HW-CC-KV=V1&HW-CC-Date=20261209T044053Z&HW-CC-Expire=31536000000&HW-CC-Sign=4379D2968D51F7C2EB250361E93A646E812F70CC6CBF8441792A8A21BAF77390)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jDcFs5K0T5aN6WXYOLsI4A/zh-cn_image_0000002834387609.png?HW-CC-KV=V1&HW-CC-Date=20261215T150024Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD016BFEA13EE96E956E6317BCD84619BA8BC651651195C8C6E100322AC1EEF8)

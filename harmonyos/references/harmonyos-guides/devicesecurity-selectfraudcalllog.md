@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 获取诈骗通话记录
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 反诈选择器 > 获取诈骗通话记录
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:55+08:00
+scraped_at: 2026-12-15T22:57:25+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:b37c693b7cabe89364b7156363a496e9ff9c9157272059f632ffa3b283914bfd
+content_hash: sha256:98921efc425c3d0862f70ed918be9b7876782fc4c4f86ea73c84540d9088e2bc
 ---
 
 ## 场景介绍
@@ -18,7 +18,7 @@ content_hash: sha256:b37c693b7cabe89364b7156363a496e9ff9c9157272059f632ffa3b2839
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/9gBRVGbfTsePLxpl882uJA/zh-cn_image_0000002829707355.png?HW-CC-KV=V1&HW-CC-Date=20261209T043755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9C891B7339890E149C50C51CB304D3B0ADBFE1D994CDF3D44CF34F5A6F76FC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/HmWZzKoDRdWSRFgqaMrYfg/zh-cn_image_0000002834385467.png?HW-CC-KV=V1&HW-CC-Date=20261215T145725Z&HW-CC-Expire=31536000000&HW-CC-Sign=80E245F776F896546DCECE0FEFF4167DBE620652BC270E2A493AE0B8D496D031)
 
 **流程说明：**
 

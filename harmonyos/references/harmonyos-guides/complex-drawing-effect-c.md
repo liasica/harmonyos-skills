@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/complex-drawi
 title: 复杂绘制效果（C/C++）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 绘制效果 > 复杂绘制效果（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:29+08:00
+scraped_at: 2026-12-15T22:57:58+08:00
 doc_updated_at: 2026-11-20
-content_hash: sha256:f2e8068b41adfae027b97994ac712d86f6449bc107f0cc8027c018f2bb357db1
+content_hash: sha256:8e0dd1533dbc1441fa27bcf1061e45b37035a4cce76ee7d9345c609f3580ba81
 ---
 
 除了基础填充颜色、描边颜色和一些样式设置的绘制效果外，还支持通过画刷和画笔实现更多复杂的绘制效果。比如：
@@ -52,7 +52,7 @@ OH_Drawing_BrushDestroy(brush);
 OH_Drawing_PointDestroy(point);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jaRwW_seRL-i1MBdS7Ihxw/zh-cn_image_0000002829747647.png?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=08B0B63C9AB535489282E4783C87F16C70DF6B3C75E73E75ADCACA9393AE080D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0TlHmLIIRWC8hAfxHwjudA/zh-cn_image_0000002805986124.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=99D6A11B8B3E38E9157E0221DF02E822389393EB1B6D49340BBEB56DB456FA2D)
 
 ## 路径效果
 
@@ -151,7 +151,7 @@ OH_Drawing_PointDestroy(endPt);
 
 此例绘制的具有线性渐变着色器效果的矩形如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/-VzbtheqQ6yjUZOzbFN6LA/zh-cn_image_0000002829707709.png?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=4270FA24B8F8DA515E1C90105850FE5BCD20DE47B8204CB0674DFE48F8609CF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/-2jpgTTvSPKgHHIj8C_wdw/zh-cn_image_0000002834385815.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=B616260060F81B9E26161B4C0BE691D64DF99A5E4ED03C804DCDF69F9B1A5C7A)
 
 ### 径向渐变着色器效果
 
@@ -193,7 +193,7 @@ OH_Drawing_PointDestroy(centerPt);
 
 此例绘制的具有径向渐变着色器效果的矩形如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/JB1XCgwRRFSzQrmPUWjJ0Q/zh-cn_image_0000002829747649.png?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C36DE65D7349441356685B56CBD51B4F5B3C2DAEA7B14E23A791C79F8986E4BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/HkyISz9qQ9eDSZoDhRkyyQ/zh-cn_image_0000002805986126.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=84BBB0A0EBA52F8EECE9EF796D6E0BFAD75BF156F030759594431B67516AE8F8)
 
 ### 扇形渐变着色器效果
 
@@ -233,7 +233,7 @@ OH_Drawing_PointDestroy(centerPt);
 
 此例绘制的具有扇形渐变着色器效果的矩形如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/aGJT9GA6QjWoweoi1HN8fg/zh-cn_image_0000002801307798.png?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F72B14362492373D474FBCC5FA2BF9ADE2D64FA39522B8685E0FE761FE50D0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/DKxEHB6USYehA-_qnYSZ6A/zh-cn_image_0000002834465809.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF0A8401548102958B22E1DC59410C50B9E4865C045195E5E4B2E7BF782775A9)
 
 ## 滤波器效果
 

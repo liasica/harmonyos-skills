@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-update
 title: 应用市场更新功能
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > 应用市场更新功能
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:35+08:00
+scraped_at: 2026-12-15T22:58:04+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:9e97900027be9558b6dd5e73569268b07f548b6cc2a69e413ad524e5445b168f
+content_hash: sha256:1f914079852a36049859792872c50f4dbf5c6382f7624f78926391e7f4719992
 ---
 
 应用市场更新功能为已上架应用提供版本检测、显示更新提醒能力。开发者使用应用市场更新功能可以在应用内提醒用户及时更新到最新版本。
@@ -14,11 +14,11 @@ content_hash: sha256:9e97900027be9558b6dd5e73569268b07f548b6cc2a69e413ad524e5445
 
 当应用启动完成或用户在应用中主动检查应用新版本时，开发者可以通过本服务，来查询应用是否有可更新的版本。如果存在可更新版本，您可以通过本服务为用户显示更新提醒。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/RZVe7e96TOa0loAyYk0ADA/zh-cn_image_0000002801307954.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A128CC6207F8ADC14093E5FF83E1B98F4CA73DEDD51A62534F96DF3ACBC867FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/dFpO0NHLR9-ZWgut-iN_sw/zh-cn_image_0000002834465965.png?HW-CC-KV=V1&HW-CC-Date=20261215T145803Z&HW-CC-Expire=31536000000&HW-CC-Sign=34124F70DEA378BD5963435409FEAE3BF3014AAF0E119A87033B0B7CD12B740A)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1DrQwRTxSWOM7yeB9X3NQg/zh-cn_image_0000002801148012.png?HW-CC-KV=V1&HW-CC-Date=20261209T043835Z&HW-CC-Expire=31536000000&HW-CC-Sign=153FBEC9117C023399E59E72D5D29F994D2137A01945F7688956C062F4ADAE59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0nnOEpAPTbagvFjBy_5_sA/zh-cn_image_0000002806146214.png?HW-CC-KV=V1&HW-CC-Date=20261215T145803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2DC42C71C8FAC14D1469C572781E0FE3BE264C83753F1B921A8174F4D86EEF0)
 
 1. 应用调用检查更新接口。
 2. 升级服务API返回是否有新版本。

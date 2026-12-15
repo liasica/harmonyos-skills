@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-module-
 title: 模块加载副作用及优化
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS运行时 > ArkTS模块化 > 模块加载副作用及优化
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:05+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:45aacbe3af95ec9db2ab12e154614a1080259ce23a96a68714b2005f4f1304d1
+scraped_at: 2026-12-15T22:56:55+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f25a8f5439203173eeda4c3d25631a517bfef833cfd89bb41ed918fc745c8742
 ---
 
 ## 概述
@@ -41,7 +41,7 @@ data is  1
 
 **产生的副作用**
 
-即使只需要data，console.info("Module loaded!") 仍会运行，导致开发者可能预期只输出data的值，但却额外输出了“Module loaded!”，**影响输出内容**。
+即使只需要data，console.info('Module loaded!') 仍会运行，导致开发者可能预期只输出data的值，但却额外输出了"Module loaded!"，**影响输出内容**。
 
 **优化方式**
 
@@ -440,7 +440,7 @@ export const One: string = '1';
 console.info('expandPathHar NumberString.ets execute.');
 ```
 
-1. 如果Index.ets只需要依赖expandPathHar中的NumberString模块，import xxx from "expandPathHar"的写法会导致expandPathHar整条链路上的模块被解析、执行，**导致模块解析及执行耗时增加**。上述例子中的expandPathHar/Index、OtherModule1、OtherModule2、Utils、OtherModule3、OtherModule4、NumberString模块均会被解析、执行。
+1. 如果Index.ets只需要依赖expandPathHar中的NumberString模块，import xxx from 'expandPathHar'的写法会导致expandPathHar整条链路上的模块被解析、执行，**导致模块解析及执行耗时增加**。上述例子中的expandPathHar/Index、OtherModule1、OtherModule2、Utils、OtherModule3、OtherModule4、NumberString模块均会被解析、执行。
 2. 在模块解析阶段会通过深度优先遍历的方式建立变量的绑定关系，Index.ets中使用的har.One变量是由expandPathHar/src/main/ets/NumberString.ets导出的，由于使用了export 的写法，建立变量的绑定关系时需要递归去进行变量名的匹配，从而\*导致模块解析耗时增加。
 
 在上述例子中，会先查找 expandPathHar/Index.ets 文件。该文件中有多个 export \* 语句，因此会依次检查 OtherModule1 和 OtherModule2 是否导出 One 变量。接着，找到 Utils 模块，该模块也有 export \* 语句，因此会继续检查 OtherModule3 和 OtherModule4，最终确定 One 变量是从 NumberString 模块导出的。
@@ -542,7 +542,7 @@ ServiceManager is not inited.
 
 **产生的副作用**
 
-由于serviceManagerHar/Index模块中存在顶层代码进行ServiceManager的初始化，如果在Index模块中进行import路径展开，将不会执行serviceManagerHar/Index模块，从而导致ServiceManager未初始化，可能引起业务异常。
+由于servicemanagerhar/Index模块中存在顶层代码进行ServiceManager的初始化，如果在Index模块中进行import路径展开，将不会执行servicemanagerhar/Index模块，从而导致ServiceManager未初始化，可能引起业务异常。
 
 **优化方式**
 

@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-comput
 title: 消息认证码计算CMAC(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 消息认证码计算 > 消息认证码计算CMAC(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:5b2f1cbbd4f6862807f46546b558123d44b1e57f6c383e884b68c7937f7502f7
+scraped_at: 2026-12-15T22:57:23+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:84b66f548e7f7a2ccaa1aacbbeb6c2fee0bb4712bf488a9cc70900f2ccd2f7c0
 ---
 
-CMAC通过使用分组密码（如AES）和一个密钥生成认证码，确保消息在传输过程中未被篡改。
+从API版本18开始，支持CMAC算法。该算法基于分组密码（如AES）和密钥生成认证码，有效确保消息在传输过程中未被篡改。
 
 ## 开发步骤
 

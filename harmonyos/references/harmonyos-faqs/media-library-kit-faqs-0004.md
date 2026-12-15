@@ -3,14 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/media-library-k
 title: 图库媒体选择上传与访问常见问题
 breadcrumb: FAQ > 应用框架开发 > 本地数据和文件 > 媒体文件管理（Media Library） > 常见问题 > 图库媒体选择上传与访问常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:09:00+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:4cace61e9d871e9f90a186fc40872213ed0c1deb1cc14fe8d16347c4a593341c
+scraped_at: 2026-12-15T23:05:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:8510b64f262cd02bf98ddb82063d5f4aff974d14671fad3404661f572173225c
 ---
 
-**Q：使用PhotoPicker拉起图库选择器，应该如何去除拍照选项只保留视频和图片的选择，如下图所示。**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/AJRrZZiJSRWcddoRLoKijw/zh-cn_image_0000002827237871.png?HW-CC-KV=V1&HW-CC-Date=20261202T160859Z&HW-CC-Expire=31536000000&HW-CC-Sign=58A87B124DE2937DF3F5DB3E79AA32DF9AB279C40B2DFC60692910EEDF28F659 "点击放大")
+**Q：使用PhotoPicker拉起图库选择器，应该如何去除拍照选项只保留视频和图片的选择。**
 
 **A：**开发者可以通过以下步骤实现去除拍照选项的效果：
 

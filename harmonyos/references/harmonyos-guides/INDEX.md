@@ -1,6 +1,6 @@
 # 指南（harmonyos-guides）
 
-共 5619 篇文档。
+共 5620 篇文档。
 
 - [24h功耗器件分解统计事件](24-hour-battery-usage-event.md)
 - [aa工具](aa-tool.md)
@@ -3932,6 +3932,7 @@
 - [媒体信息查询](media-info-c.md)
 - [媒体开发指导(ArkTS)](media-kit-dev--arkts.md)
 - [媒体开发指导(C/C++)](media-kit-dev--c.md)
+- [Media Kit常见问题](media-kit-frequently-asked-questions.md)
 - [Media Kit简介](media-kit-intro.md)
 - [Media Kit（媒体服务）](media-kit.md)
 - [Media Library Kit常见问题](media-library-kit-frequently-asked-questions.md)
@@ -4775,7 +4776,7 @@
 - [Sensor Service Kit（传感器服务）](sensor-service-kit.md)
 - [传感器](sensor.md)
 - [Sensor Service Kit开发简介](sensorservice-kit-intro.md)
-- [串口通信开发指导](serial-guidelines.md)
+- [串口通信服务开发指导](serial-guidelines.md)
 - [线程间通信对象概述](serializable-overview.md)
 - [Service Collaboration Kit（协同服务）](service-collaboration-kit-guide.md)
 - [检测设备硬件一致性](service-support-devicedetection.md)
@@ -4967,9 +4968,9 @@
 - [数字商品服务](store-iap.md)
 - [AppGallery Kit简介](store-introduction.md)
 - [AppGallery Kit（应用市场服务）](store-kit-guide.md)
+- [产品特性按需分发(ArkTS)](store-moduleinstall-arkts.md)
+- [产品特性按需分发(C/C++)](store-moduleinstall-c.md)
 - [产品特性按需分发](store-moduleinstall.md)
-- [产品特性按需分发(ArkTS)](store-moduleinstall_arkts.md)
-- [产品特性按需分发(C/C++)](store-moduleinstall_c.md)
 - [隐私管理服务](store-privacy.md)
 - [应用市场推荐](store-productview.md)
 - [应用市场更新功能](store-update.md)

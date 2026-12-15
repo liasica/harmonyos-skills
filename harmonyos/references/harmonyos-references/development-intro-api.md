@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/developme
 title: 开发说明
 breadcrumb: API参考 > API参考概述 > 开发说明
 category: harmonyos-references
-scraped_at: 2026-12-09T12:39:43+08:00
+scraped_at: 2026-12-15T22:59:11+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:553964eb67f7c9d459c0c54c8bd474b8c11115c86be9e2fbcb353fe7ba24800f
+content_hash: sha256:2d00fad7c0b0ad9e02be69a5c84390dcfa232eca6ae227264391b957be1adafc
 ---
 
 API参考主要用于开发者查阅应用开发相关的各类API说明。为了方便开发者使用API文档，对文档描述中的常用字段进行说明。
@@ -23,7 +23,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
 
 建议开发者同步勾选"只看筛选内容"，查阅当前使用的SDK支持的API接口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/3dm0RW6_RDiEKu61_iGgHw/zh-cn_image_0000002801308634.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043943Z&HW-CC-Expire=31536000000&HW-CC-Sign=D12FFC8460597EA36310D8175AC11C820214439006ABED2D4756F59683869534)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/xiqRaSdCTsmiXXvim4wlRw/zh-cn_image_0000002834466647.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145911Z&HW-CC-Expire=31536000000&HW-CC-Sign=6022D128B241584D5FEFCA50C2493CC071B915554C962F989DA2E836A74CDFC4)
 
 ## 支持设备说明
 
@@ -37,7 +37,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
 
 建议开发者同步勾选"只看筛选内容"，查阅对应设备支持的API接口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3GgHAerhSCKHna8DMyeZkw/zh-cn_image_0000002801148692.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043943Z&HW-CC-Expire=31536000000&HW-CC-Sign=E363FABD113627BBB19C18E56B89D36B3FF08B9470B8802621ADAFD0CB887DA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/H_4xYxy1SqiidkhqUZpzCA/zh-cn_image_0000002806146894.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145911Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCF89EC6B539E6A044AB76BF2B6C0175A343ADDAB651C54568FF9607DD64DC17)
 
 ### 接口在各设备类型的起始版本标记
 
@@ -45,7 +45,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
 
 标记示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/GoMVZlRaSHa0oe-5-6s0HA/zh-cn_image_0000002829708547.png?HW-CC-KV=V1&HW-CC-Date=20261209T043943Z&HW-CC-Expire=31536000000&HW-CC-Sign=67DE5E055C3C36BE81CB2E2E95B076A93FB99AA06A1F75053A6F30DDE0C4E93A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/MhsBPfLbS0ChZw3uUU-QXw/zh-cn_image_0000002834386655.png?HW-CC-KV=V1&HW-CC-Date=20261215T145911Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E74C49FE4270582AE2F8DD098F582744111DA32E185B8BC66D836EF5FA8EEC)
 
 **标记适用范围说明：**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-clip-sh
 title: 形状裁剪（clipShape）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 几何图形绘制 > 形状裁剪（clipShape）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:33+08:00
+scraped_at: 2026-12-15T22:57:03+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:9b5b174389e27acc06f7091d337f25421de2ea2efed10b9a68edf00c2c818f6a
+content_hash: sha256:356f6ecc97b56ea1d525b687d4f0d53cea6ef4d88060d4d38a4a4004fb70debc
 ---
 
 可利用[clipShape](../harmonyos-references/ts-universal-attributes-sharp-clipping.md#clipshape12)接口将组件裁剪为所需的形状。调用该接口后，可以保留该形状覆盖的组件部分，同时移除组件的其余部分。裁剪形状本身是不可见的。
@@ -49,7 +49,7 @@ struct ClipShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LA-3mCe-QfKNzA04K_u-3g/zh-cn_image_0000002801146912.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92364F5CC5C43421106F21569445ACABD6D04B3F241BE4661905239079DA870)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/bxtqzuAYQmuvxMyg8OMNlA/zh-cn_image_0000002834464875.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5690687C1D8EDA8D081102F093307301B1171F305849B5E2F5238E111DD7F00)
 
 ## 裁剪椭圆形
 
@@ -80,7 +80,7 @@ struct ClipShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/J45Om6pmTkSykw1qrhFOyQ/zh-cn_image_0000002829706767.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=344F8BBCBFE71BE1D3464DBC16E21EAADDECA7DA4EA5E0C86DFE98FBA37408F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/dEAyZuZvQS2JNZOJYk-ktQ/zh-cn_image_0000002806145126.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=8951BD63198468E0F236214BEA51548119C57E24CBEB5584FF49228CF861593E)
 
 ## 裁剪矩形
 
@@ -111,7 +111,7 @@ struct ClipShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ovKCEWrlRpK7g0LSKUHjjw/zh-cn_image_0000002829746711.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7DD3DAB9DC86EB6AB5CE9172D07DDB7920D5DA066141170AAC51FE7B2C4CA98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/5TNL9KT7QJiE53mGa7A09Q/zh-cn_image_0000002834384883.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DA54C48DC7262E4DB5F4DE403B8B736BFF99DFA29D5FB10C1CC3FA24A4F864E)
 
 ## 裁剪不规则形状
 
@@ -141,4 +141,4 @@ struct ClipShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/CiKiRNarRrKHpYSKgx3rxw/zh-cn_image_0000002801306858.png?HW-CC-KV=V1&HW-CC-Date=20261209T043733Z&HW-CC-Expire=31536000000&HW-CC-Sign=992F84FC61FFF90A45C19A4ACA6A04EA2F91C1CAF5EE9979EC099503AD77482D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/d6C9DhvbT0y6Ver67eJFDQ/zh-cn_image_0000002805985190.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE9735FC3F2BC78900F07452955B38CC750EB005B4DEA39AFD8BE002721C0AE)

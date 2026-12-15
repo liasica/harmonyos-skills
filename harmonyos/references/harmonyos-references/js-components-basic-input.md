@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-compon
 title: input
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > JS组件 > 兼容JS的类Web开发范式（ArkUI.Full） > 基础组件 > input
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:52+08:00
+scraped_at: 2026-12-15T23:00:23+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:bc56846caa4cc398c56c8db5558861e7cd4ffd24780d874c536eb8f394b8aa18
+content_hash: sha256:ef8c0b913cb542ae4273825d9689d15a6ad738dfb6d67315f6735a60d22c4509
 ---
 
 **说明** 
@@ -152,7 +152,7 @@ content_hash: sha256:bc56846caa4cc398c56c8db5558861e7cd4ffd24780d874c536eb8f394b
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/C--6LNlyQWG4HZPxecFoSA/zh-cn_image_0000002829709451.png?HW-CC-KV=V1&HW-CC-Date=20261209T044052Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8FD9BAEDE8AB6BE1162B581901B8B4290D09FA99862481A5E0A585669E185F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kmFEmu-qRh27M73q6TOFZQ/zh-cn_image_0000002834387561.png?HW-CC-KV=V1&HW-CC-Date=20261215T150023Z&HW-CC-Expire=31536000000&HW-CC-Sign=594461A56E5E785D61DA9F7D4556D123452ACA8B0219C8570C83D9701D066476)
 2. type为button
 
    ```html
@@ -174,7 +174,7 @@ content_hash: sha256:bc56846caa4cc398c56c8db5558861e7cd4ffd24780d874c536eb8f394b
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/wpJrjMrRQvutAEhMTlRDUg/zh-cn_image_0000002829749397.png?HW-CC-KV=V1&HW-CC-Date=20261209T044052Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE9C3B08769731AB4DDFCA2FA43496C7DF3CE2A9485E33AB07883CAEFCB56810)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/XQiC6WEISxaeKEXBIQMvZA/zh-cn_image_0000002805987872.png?HW-CC-KV=V1&HW-CC-Date=20261215T150023Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED292D7D456C3F2E631502FD8BB86FC66C6BA1980BEB3EFDD5315D4C691D0489)
 3. type为checkbox
 
    ```html
@@ -207,7 +207,7 @@ content_hash: sha256:bc56846caa4cc398c56c8db5558861e7cd4ffd24780d874c536eb8f394b
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dmz5sSWRSsu7PKeCTSBXEQ/zh-cn_image_0000002801309544.png?HW-CC-KV=V1&HW-CC-Date=20261209T044052Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB7C6A634B6635F1B695171EA5DB4921209219A6BA4853BB8C8C3283466AF4F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/UUkwd_k4QaaNeJQkIwODQw/zh-cn_image_0000002834467561.png?HW-CC-KV=V1&HW-CC-Date=20261215T150023Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B27AEBD6F29C6EBECA61CB0DCBCFD1EED5A22C8F03B5D7062497E2228D8098A)
 4. type为radio
 
    ```html
@@ -244,4 +244,4 @@ content_hash: sha256:bc56846caa4cc398c56c8db5558861e7cd4ffd24780d874c536eb8f394b
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/tfACs6M-TXmGamf28NjcKQ/zh-cn_image_0000002801149598.png?HW-CC-KV=V1&HW-CC-Date=20261209T044052Z&HW-CC-Expire=31536000000&HW-CC-Sign=548E29667E7AB412AFDF3225C8E81BFA10CE53A32A6C7DA05F0CBDA5DA0D9A13)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/q0P-Fp71TLWvedIl5b5R1Q/zh-cn_image_0000002806147808.png?HW-CC-KV=V1&HW-CC-Date=20261215T150023Z&HW-CC-Expire=31536000000&HW-CC-Sign=846B7025EEFFD3FF3C46825239A1D2693D2FB6C36E3629A56B7B0B8C6D75D333)

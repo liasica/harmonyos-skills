@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ListItem
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > ListItem
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:29+08:00
+scraped_at: 2026-12-15T22:59:59+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:4c00836caeccbd291e102483b4c10384c6dd016218810026d01b2890bc09c325
+content_hash: sha256:ef2df1c8aa14da75b2eefefe19a984e675543c660017ec755f105077ca47cd2c
 ---
 
 ListItem用于展示列表中的具体列表项，支持设置划出菜单、选中状态、鼠标框选和卡片样式等能力，必须配合List组件使用，适用于需要在列表中展示内容并对单个列表项进行交互操作（如滑动删除、选中标记）的场景。
@@ -443,7 +443,7 @@ struct ListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/QZbbAq6VRvaawBmBOFzzdA/zh-cn_image_0000002829748765.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=77811DBB1FC1DB3D75DE4CA6908C3BA0E9461BAB759B8D764457D29172A4322A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/CUvLotjeS-iGAbz8ZkPu0A/zh-cn_image_0000002805987240.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145959Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA834C2A05214A6DD9F8BFED7600364E9E26F40A4589C56F44C0CD579BB1CDC0)
 
 ### 示例2（设置划出组件）
 
@@ -525,7 +525,7 @@ struct ListItemExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/7kTnCbeCT4ySzNWVZ9NxWw/zh-cn_image_0000002801308910.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA818B5BCF032D17CDC4FDFD59BCC5D979C69B59F4878B2B51AC5C73A82DC9C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/2BIhQQ_DSRaX29P-_nsMVA/zh-cn_image_0000002834466927.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145959Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1D4CC108A5A472D4F211C7D599EF4F00C9F43EE26A2A01E999BA5B4C9C7E0AD)
 
 ### 示例3（设置卡片样式）
 
@@ -567,7 +567,7 @@ struct ListItemExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/ePw0W3UdTe-2h7oHlnXGGg/zh-cn_image_0000002801148966.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF7BC3592E63276DD074D3E4CF10857BEB6F06A4A5C350EC9B367A284E44F71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/32nUj5F7QnysYnb5kv4dPw/zh-cn_image_0000002806147172.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145959Z&HW-CC-Expire=31536000000&HW-CC-Sign=282F41D3FB0E1F1559D9FF01AACB438FC76EC05D255633D40AB9B470CA1A9606)
 
 ### 示例4（通过ComponentContent设置划出组件）
 
@@ -688,7 +688,7 @@ struct ListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/TxiHo_hjQzaWHGHJIyC-HA/zh-cn_image_0000002829708821.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C2851687A7BCFA706626605E63822D583E971709FE6B3B73FCEA1244E98B97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Rqtso6ylSnCOXBOAjSc9TQ/zh-cn_image_0000002834386933.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145959Z&HW-CC-Expire=31536000000&HW-CC-Sign=27FBC2B6B29B44FC003A61D202A221517656F6CE89C0DD3129D6CD7F92A0708C)
 
 ### 示例5（通过ListItemSwipeActionManager管理划出菜单）
 
@@ -787,4 +787,4 @@ struct ListItemExample5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/7Z9o8IZZTfaG8TndiDNqmg/zh-cn_image_0000002829748767.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B686756CBBDA410BEFFA33215D20410DFE08DA2DACCB7C375098BBCB234894)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QmGvc8ZbRSOMT6dxw_6wMw/zh-cn_image_0000002805987242.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145959Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D304F974C8FD06A2AFDEB61557482E8441DFD572964FF0686040D35BCE1BD56)

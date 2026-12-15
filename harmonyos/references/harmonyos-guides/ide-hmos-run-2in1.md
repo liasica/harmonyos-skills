@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-run-
 title: 使用本机运行应用
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 使用本机运行应用
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:48:03+08:00
+scraped_at: 2026-12-15T22:59:02+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:65db1537f9bb0d05dd1d58ddc710958e9b3cc5ab29a71771cb306255b4193574
+content_hash: sha256:15beb9132c1b8617b473976d23201ed38a0827fb8b7718a60be4c1449a9c20b5
 ---
 
 鸿蒙电脑DevEco Studio允许开发者直接在本机上运行或调试应用/元服务。
@@ -18,4 +18,4 @@ content_hash: sha256:65db1537f9bb0d05dd1d58ddc710958e9b3cc5ab29a71771cb306255b41
 
 打开DevEco Studio，无需其他操作，在顶部设备选择框中显示**此电脑**，说明已自动连接本机。连接后可将应用推送到本机运行或调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ip1YLRP0QmSvH2oC59i7nQ/zh-cn_image_0000002827030951.png?HW-CC-KV=V1&HW-CC-Date=20261210T084803Z&HW-CC-Expire=31536000000&HW-CC-Sign=01035AE56BB0D4BA5EB4FB3A55F613769663077E0921272D8F4F8B4CB24345E3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/B0pE-mElR0qBXfT_I41oUQ/zh-cn_image_0000002827030951.png?HW-CC-KV=V1&HW-CC-Date=20261215T145902Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8035799C7AE7FB53614E27386846D9F07B5C757B8A715102536A6A5FEEBE12E "单击放大")

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 设置数字盾密码
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 数字盾服务 > 数字盾密码管理 > 设置数字盾密码
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:55+08:00
+scraped_at: 2026-12-15T22:57:24+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:ec792d8ae25e847f5540577328aed8b24da9cc76a8e54a21d180b9dfcd9b34fd
+content_hash: sha256:f2665398de1f0415a13246bbe675e220d4b9f3e6844d48bddcac52f9b64fc043
 ---
 
 ## 场景介绍
@@ -19,7 +19,7 @@ content_hash: sha256:ec792d8ae25e847f5540577328aed8b24da9cc76a8e54a21d180b9dfcd9
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/to3fTbf9RmC_J_QXkkvKdQ/zh-cn_image_0000002829747279.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=699F3D460E3092B5647625DB8EC398B390A390F0B0616D037DECD6056B3C311C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/oI-oLB-BRMuVsxjcp7GviQ/zh-cn_image_0000002805985762.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BB134B93256058DCE244FF5BBB462E41C77B3C81EFBA40B89F7FABB65206B70)
 
 数字盾开通时，需由应用服务器、应用客户端、Universal Keystore Kit和Device Security Kit共同协作完成。流程如下：
 
@@ -46,7 +46,7 @@ content_hash: sha256:ec792d8ae25e847f5540577328aed8b24da9cc76a8e54a21d180b9dfcd9
 
 下图为开通数字盾服务时对应的TUI（Trusted User Interface）界面示例，其中密码长度、对应TUI应用图标以及当前应用场景说明均由开发者调用接口时传入，当设置盾密码长度不符合要求、密码强度低、两次密码设置不一致时，均会有对应失败报错提醒。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/8hALMJq4SfShT0QEMorLeg/zh-cn_image_0000002801307430.png?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=234D031234BF225CCA091CBB9ECB6745D19D9B61EE7269BB9E59AEC306B91A68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/BEzTIJgjTUKexw1knp14Vw/zh-cn_image_0000002834465445.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=781FFCFF43E2525E932C4684B2A42C303FC1A9106DF1147606B66E9B4394B372)
 
 ## 开发步骤
 

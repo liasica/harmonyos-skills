@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (DragController)
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > @ohos.arkui.UIContext (UIContext) > Class (DragController)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:14+08:00
+scraped_at: 2026-12-15T22:59:44+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:62a3f9abd16db39552ef429bd1e4ba1215d4713a92f5fbb565869a0056e7a326
+content_hash: sha256:3074d8730448c44777e7d9c7ffbc9502583d82862700d2fbd95721c6a3c82cd8
 ---
 
 提供拖拽控制能力，支持在应用接收到触摸或长按等事件时主动发起拖拽并携带拖拽信息，也支持创建拖拽Action、获取拖拽背板、控制拖拽事件上报和拖拽启动请求、取消拖拽数据加载，以及设置不允许落入目标区域时的禁止角标显示。
@@ -104,7 +104,7 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/GU6sYTojT-y6GE5esSSJpA/zh-cn_image_0000002829748515.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BD31ACCC1F4FE3F7E5914E30FED570C9A988CA6BCE67FBB6B00131CD57EF03B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/skCUC6kjTnilC2ICZdKZvw/zh-cn_image_0000002805986992.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145943Z&HW-CC-Expire=31536000000&HW-CC-Sign=C18D0BAADBEBEE24B4BEDCE695EACEB52018052E6BE6AB029A0A0BD842D8A0E4)
 
 ## executeDrag11+
 
@@ -225,7 +225,7 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ob5jASWbT9q5yU0sydQG3A/zh-cn_image_0000002801308660.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6F57F1F0B104D78010D394E731C0D439CCFF2048D10CC92F9520B8D9850072C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Zrm7Qv0QQUyFh3imaq1DAg/zh-cn_image_0000002834466673.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145943Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F0F1774BB58BDDAB3A001CABE8E1BDF4535F59E33EF334F8770D6DF3B79DBD5)
 
 ## createDragAction11+
 
@@ -408,7 +408,7 @@ createDragAction(customArray: Array<CustomBuilder | DragItemInfo>, dragInfo: dra
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/aS8UxDfeTDW9XS87jHPe6w/zh-cn_image_0000002801148718.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=67E5269CAEAD13D8B275A9DB2ED497831541FC26DE5315F7C57A4F1D0C533FBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/b_2katvJSwWKEUj6LtZR0g/zh-cn_image_0000002806146920.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145943Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E845E330ACD0B420D6C735C0853FA5664503C28155B16DB1B2C69BAC498E126)
 
 ## getDragPreview11+
 
@@ -590,7 +590,7 @@ struct NormalEts {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/MREpfCzBTEaHlYIkGE0d-Q/zh-cn_image_0000002829708573.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA8FCA6B60F4F5B92102E544C28FB71FBF8A133CFBA4AB6F81F7036191471C68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Cw_BlBNWRk-YWsG6sqD_Bw/zh-cn_image_0000002834386683.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145943Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B165884134954F4E6C8D05BC4B31DDC6920377B764980C105B25132519205F)
 
 ## enableDropDisallowedBadge20+
 
@@ -660,4 +660,4 @@ enableDropDisallowedBadge(enabled: boolean): void
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/a2G_jBZpTBuwKR-fp-IWew/zh-cn_image_0000002829748517.png?HW-CC-KV=V1&HW-CC-Date=20261209T044014Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF75566695A436EBB527832EAC1F4BFAB985ACA3F4C3FE2FCDB99F888D06C662)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/FL8OeYIcTAubVV8ReMst_g/zh-cn_image_0000002805986994.png?HW-CC-KV=V1&HW-CC-Date=20261215T145943Z&HW-CC-Expire=31536000000&HW-CC-Sign=E598F00F4BAFD786912625CCBD3708F73A07715520BB530F9171F7D13CAD4619)

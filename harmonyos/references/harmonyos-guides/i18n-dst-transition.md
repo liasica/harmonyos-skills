@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/i18n-dst-tran
 title: 夏令时跳变
 breadcrumb: 指南 > 应用框架 > Localization Kit（本地化开发服务） > 应用国际化 > 时区与夏令时国际化 > 夏令时跳变
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:47+08:00
+scraped_at: 2026-12-15T22:57:17+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:53399f1d50b6df41db3a397cc7e62e1fd55c0566efa0c47595bfefbcfc938aab
+content_hash: sha256:6092fd7b8a8d37102ebe2dfd8fb698bb9074bdbd7b4957cb520c7557ce94faf3
 ---
 
 ## 功能介绍
@@ -45,7 +45,7 @@ content_hash: sha256:53399f1d50b6df41db3a397cc7e62e1fd55c0566efa0c47595bfefbcfc9
 
 在夏令时内，本地时间显示建议添加夏令时标识。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/MxHfF71AQVGjluuTV56UUA/zh-cn_image_0000002829707263.png?HW-CC-KV=V1&HW-CC-Date=20261209T043747Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E5AACF7263866E799028A8036AA22D26A7D27B65BFC142F7E3932C89BCF725E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/lBcF89g_R0WGhF31xqS2IQ/zh-cn_image_0000002806145618.png?HW-CC-KV=V1&HW-CC-Date=20261215T145717Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02BCB3676BD37042DF2828193BB110EC17E6B602D50E22A3CA1F83D8BC3CE58)
 
 ### 存储和传输时间数据
 

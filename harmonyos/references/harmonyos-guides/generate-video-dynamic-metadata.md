@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/generate-vide
 title: 视频动态元数据生成
 breadcrumb: 指南 > 媒体 > Media Kit（媒体服务） > 媒体开发指导(C/C++) > 视频处理 > 视频动态元数据生成
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:25+08:00
+scraped_at: 2026-12-15T22:57:55+08:00
 doc_updated_at: 2026-04-30
-content_hash: sha256:b776800b6c0bcf32b887d35f0f33e705a7676f95e723a46511e5c1714b400e2d
+content_hash: sha256:031dcda4df57c3a5cb052ab0e2faac707b54f10224514cf6c9909984b9f2ab68
 ---
 
 调用者可以调用本模块提供的[C API接口](../harmonyos-references/capi-videoprocessing.md)，实现HDRVivid标准动态元数据生成。
 
 该能力常用于视频编辑中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/pzgeiHndS8Cb17FhgVbRIg/zh-cn_image_0000002829747597.png?HW-CC-KV=V1&HW-CC-Date=20261209T043825Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6BBE2D82E8D61B9E20ED11F5B075992DDBCBD02FF3874CFB33A2292331A0C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/QnEqpYj8Q5uhYCdOgSD9dg/zh-cn_image_0000002805986076.png?HW-CC-KV=V1&HW-CC-Date=20261215T145754Z&HW-CC-Expire=31536000000&HW-CC-Sign=20EEB16F7A972C2A10530488DD554EA7CC3942618A6C94987C5E9F1E2E6A437E)
 
 ## 规格说明
 

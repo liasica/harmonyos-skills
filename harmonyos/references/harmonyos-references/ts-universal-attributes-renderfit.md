@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 组件内容填充方式
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 视效与模糊 > 组件内容填充方式
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:25+08:00
+scraped_at: 2026-12-15T22:59:56+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:6cffe962a8b660c887c541d5266fc97d5f2ac4a23e4bb6072ee4aa3a024588d1
+content_hash: sha256:d20840d66bcfe3e166e785b529deee919cb2a0d72024bc7dce13f784427ad3e5
 ---
 
 用于决定在组件的宽高动画过程中，动画终态的组件内容在组件上的填充方式。适用于卡片展开、弹窗缩放等需要控制动画内容填充方式的场景。
@@ -122,4 +122,4 @@ struct RenderFitExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/QHoyi8XhSJuUaqFBFsysTg/zh-cn_image_0000002829748661.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DCB06E5255E7BCBEB991C29C74F7DACA87F39812A87A1261E4E5E29AAF602C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/JDXOT4IqSsCcnhqP0ZNAdA/zh-cn_image_0000002805987136.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145955Z&HW-CC-Expire=31536000000&HW-CC-Sign=B44A0FC2A461F56F0C6A557CC70069EBE684A6936A6919127E05F03A6E215997)

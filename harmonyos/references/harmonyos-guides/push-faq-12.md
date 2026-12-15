@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-faq-12
 title: 如何更换回执服务器证书的问题
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > Push Kit常见问题 > 如何更换回执服务器证书的问题
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:51+08:00
+scraped_at: 2026-12-15T22:58:20+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:15fdfa81aed7289f80b122adf96f489438af362281d67376768c2cbb6cb39c50
+content_hash: sha256:90d3b326576116278f074c276edd1fef39198445eae15bb240ca43a3ab7838e9
 ---
 
 * 场景1：新旧证书均为商用CA签发证书或自签证书但CA未改变。
@@ -21,7 +21,7 @@ content_hash: sha256:15fdfa81aed7289f80b122adf96f489438af362281d67376768c2cbb6cb
   2. 选择需要修改回执的应用，点击“修改”应用回执状态。
   3. 在“选择回执”页面，选择需要更换证书的回执，点击“修改”。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ap0Je6oRRfCrnwcpYgyrWg/zh-cn_image_0000002829708253.png?HW-CC-KV=V1&HW-CC-Date=20261209T043851Z&HW-CC-Expire=31536000000&HW-CC-Sign=B498E7865CCF82DC9AE61885F92937859900740DD3EE626D4EE082D598616551)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/wa8F3LrWQsGWWogpCXeEmQ/zh-cn_image_0000002834386359.png?HW-CC-KV=V1&HW-CC-Date=20261215T145820Z&HW-CC-Expire=31536000000&HW-CC-Sign=392D856E4BEEEC2D72AE66B28104F0E733A9236BE8B660E489CA30874FB17A6F)
   4. 在“回执配置”页面，回执服务会检测最新的证书信息，您无需做任何修改。
   5. 点击“提交”，保存回执信息。
   6. 点击“确定”，返回“配置”页面。
@@ -36,7 +36,7 @@ content_hash: sha256:15fdfa81aed7289f80b122adf96f489438af362281d67376768c2cbb6cb
   1. 参考场景2，进入“回执配置”页面。
   2. 在“回执配置”页面，点击“设置备用证书”，填入新证书信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/iygIas6VQgCoDUuOg_PMHQ/zh-cn_image_0000002829748195.png?HW-CC-KV=V1&HW-CC-Date=20261209T043851Z&HW-CC-Expire=31536000000&HW-CC-Sign=202DD933D81F2125B1CEEDBB5669090610720B6D42ED34C1F80209D498BF5F28)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/HBp0NYXlTaOlssapAmYmgA/zh-cn_image_0000002805986670.png?HW-CC-KV=V1&HW-CC-Date=20261215T145820Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA902FD108A3BB2905DF6455B4831A2CB0F99254AAC38E37739236833E35E306)
   3. 点击“提交”，保存回执信息。
   4. 点击“确定”，返回“配置”页面。
 

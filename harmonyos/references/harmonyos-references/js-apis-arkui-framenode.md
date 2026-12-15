@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: FrameNode
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > UI界面 > arkui > FrameNode
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:19+08:00
+scraped_at: 2026-12-15T22:59:49+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0bd56cdb3e1504692f68b19cdd21334d3fae6f8d29db323fd64b47e45dab6803
+content_hash: sha256:267aac073b882a86cc895c40cf3a23610f83cdf51fccfd33a72e20d3b1a4f77a
 ---
 
 FrameNode表示组件树的实体节点，支持节点树操作、自定义绘制与布局、位置查询、动画等能力。[NodeController](js-apis-arkui-nodecontroller.md)可通过[BuilderNode](js-apis-arkui-buildernode.md)持有的FrameNode将其挂载到[NodeContainer](ts-basic-components-nodecontainer.md)上，也可通过FrameNode获取[RenderNode](js-apis-arkui-rendernode.md)，挂载到其他FrameNode上。适用于需要通过代码动态创建和管理组件节点树的场景，可实现声明式组件无法直接满足的灵活UI组合与自定义渲染需求。最佳实践请参考[组件动态创建](../harmonyos-guides/arkts-ui-component-dynamic-creation.md)。
@@ -1886,7 +1886,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/nO5xrVOMTyOOPUwV_2KY0A/zh-cn_image_0000002829708629.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF73E8019111B44D84182B37758F43A7C6CEBCB1960139B5587A6AC23E420A02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ijVfhYFQTgmdXDV98zehoA/zh-cn_image_0000002834386741.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ACCCF0CD1D8CAC6BFB8C61B4C42B9E6FE70364B152B55363805264ED8821DF1)
 
 ### commonAttribute12+
 
@@ -2418,7 +2418,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/o1ujkgR_QL-9kkEmXRznZw/zh-cn_image_0000002829748573.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A762D2717C51BEFC767A255068FAC196C5F6E6A7FBDE3E5785A506174DB003)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/gAbxMhT1RMSZ8WJ6VW_sBQ/zh-cn_image_0000002805987050.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=740FBF888DA0D079764E14076509D177BC86F5F08A35407C37B4191ED6C54ACB)
 
 ### setCrossLanguageOptions15+
 
@@ -9303,7 +9303,7 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/F4UGadwvQt-F_AKLc2GDjw/zh-cn_image_0000002801308718.png?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=2293CE6C12A8B6BEAE41DCDE1F5696A3B24B54C8E652404B74ECAA7EF7C7F311)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/pWW7Nou4TB6518ciabS8MQ/zh-cn_image_0000002834466735.png?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=BACEA67686EC4EE58A828C50BE4F0860092AC0AC31705ED41F9A7F38CAC3B05B)
 
 ## 节点操作示例
 
@@ -11164,7 +11164,7 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_VCoxqckRGuw1j3V4bZ3jg/zh-cn_image_0000002801148776.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=92DAAE69ED78F49F641F928A4788657FD7B7C709AA4ECA448A4A3E4D5D0EA4E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/gT-FAkMvTCi8C8y7gJ5B8A/zh-cn_image_0000002806146980.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0176596A2D8DC06F13595E372BE70BB53968DD3A929958C5ACE1A4D51AB3543)
 
 ## 动画创建与取消示例
 
@@ -11267,7 +11267,7 @@ struct CreateAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/qlyVTY_HQCeRA7YTRTv2eg/zh-cn_image_0000002829708631.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9108AA8E011AD10A181A1264FD5F723AA6B57039599C83EDC6D5DDF08EF8933)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/4zRED6NjQjOQTyADB48eGQ/zh-cn_image_0000002834386743.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAAE689C9B85EEF10C254D2C8D64DE4705121A1B73EC59A3E6D0388157C18FF2)
 
 ## 滚动事件示例
 
@@ -11473,7 +11473,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/WF3Lb59MTLqa0yI3IzSyNQ/zh-cn_image_0000002829748575.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DCC95D89F40F179FDC901B2BCBA956BA4C092180EDEC048960F1AA20FF87782)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cp9iSzfqSe6RTp8WGqR-dA/zh-cn_image_0000002805987052.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC29FB0A3E63EE9157CD46FB5110BD4B8CAE39915937D4B717AD0175BBF4F3A5)
 
 ## 检验NodeAdapter是否有效示例
 
@@ -11592,7 +11592,7 @@ struct ListNodeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/1ucl-MQ_TdO8juVsmVfnvQ/zh-cn_image_0000002801308720.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044017Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F77558DB8DB5407E8258A7CEF4A33E69FBFAF676C447CB9F82FC5E957684CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/t6PSIbaFTd2CdqcU3NGdyw/zh-cn_image_0000002834466737.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145947Z&HW-CC-Expire=31536000000&HW-CC-Sign=1179F16D311C83C15C900973D048AB28ECA6BE8193620C703C287F37107A467B)
 
 ## 获取根节点示例
 

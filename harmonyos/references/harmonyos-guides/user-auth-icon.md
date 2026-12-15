@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/user-auth-ico
 title: 使用嵌入式用户身份认证控件
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 使用嵌入式用户身份认证控件
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:59+08:00
+scraped_at: 2026-12-15T22:57:29+08:00
 doc_updated_at: 2026-08-07
-content_hash: sha256:6ce01ba382a20cdeb9810de03ea823c84982e3df1c15025c5da759dd0c66bcab
+content_hash: sha256:0e14f569fb873d4bdf9b3771bc3d0c55b7c472c95732865296baa7c1d70d45eb
 ---
 
 提供应用界面上展示的人脸、指纹认证图标，功能包括：
@@ -24,7 +24,7 @@ content_hash: sha256:6ce01ba382a20cdeb9810de03ea823c84982e3df1c15025c5da759dd0c6
 
 以指纹认证为例，控件使用效果如图所示。应用集成嵌入式用户身份认证控件后，用户点击左图中的指纹图标（即嵌入式用户身份认证控件），系统将自动拉起右图中的系统身份认证控件，完成身份认证。开发者无需通过接口发起身份认证请求，简化了认证流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/3EBcBar1RHiOFn_yBX3JiQ/zh-cn_image_0000002829707375.png?HW-CC-KV=V1&HW-CC-Date=20261209T043759Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCA7322E95827833CABEF3B4472F3B656DDFA7AC47DEEEC181B994CF9C6E32AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/TquTpu-3T4miIf-sytUQJA/zh-cn_image_0000002834385487.png?HW-CC-KV=V1&HW-CC-Date=20261215T145728Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFCEB4BB7DFA2B7369B2562E19EA6931566A30A366BDB5E46AACA040977D30D6)
 
 ## 示例
 

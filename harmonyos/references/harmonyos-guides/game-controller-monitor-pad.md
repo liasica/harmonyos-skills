@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/game-controll
 title: 监听游戏手柄的轴和按键事件（C/C++）
 breadcrumb: 指南 > 应用服务 > Game Controller Kit（游戏控制器服务） > 监听游戏手柄的轴和按键事件（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:39+08:00
+scraped_at: 2026-12-15T22:58:08+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d95b1b8ab42b0751dddc6e1003ada59de00e448b9c59a8a578d6c374348f4f9f
+content_hash: sha256:616c348b07010ff03c1e29d7ac90d4ac1cfe82b5d00c7791ee65ecf0b418149d
 ---
 
 **说明** 
@@ -20,7 +20,7 @@ content_hash: sha256:d95b1b8ab42b0751dddc6e1003ada59de00e448b9c59a8a578d6c374348
 
 Game Controller Kit支持的手柄键位参考图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/9rLgeCdATt6UNNpGk-jnnw/zh-cn_image_0000002801148118.png?HW-CC-KV=V1&HW-CC-Date=20261209T043839Z&HW-CC-Expire=31536000000&HW-CC-Sign=9664321F538C67B6AE4DC517D15121EC46E0F9BF70A099F95E98A24B61D3BD2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3wHri8G8RSqlUBuh5f90lw/zh-cn_image_0000002806146320.png?HW-CC-KV=V1&HW-CC-Date=20261215T145807Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB0BB46DF4C5E94C7247E6CB9FC2D1BB0541B1D9EFB8DEE653E3C4C857E746FD)
 
 ## 接口说明
 

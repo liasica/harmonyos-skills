@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-w
 title: "@ohos.worker (启动一个Worker)"
 breadcrumb: API参考 > 应用框架 > ArkTS（方舟编程语言） > ArkTS API > @ohos.worker (启动一个Worker)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:13+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f6bbb77982b175c2a8f4a45cf28ae6682fcb4d6f7526b0a02f51b495a6358a88
+scraped_at: 2026-12-15T22:59:43+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:0afc343a485301d30b7a462b83548d4bb00336531e432cfd7a4ba1bcb063ee7f
 ---
 
 Worker是与宿主线程并行的独立线程。创建Worker的线程称为宿主线程，Worker自身的线程称为Worker线程。创建Worker时传入的URL文件在Worker线程中执行，可以处理耗时操作，但不能直接操作UI。
@@ -79,7 +79,11 @@ Worker线程的优先级枚举，各优先级对应关系请参考[QoS等级定�
 | onmessage9+ | (event: [MessageEvents](js-apis-worker.md#messageevents9)) => void | 否 | 是 | 回调函数。表示宿主线程接收到来自其创建的Worker通过workerPort.[postMessage](js-apis-worker.md#postmessage9-3)或workerPort.[postMessageWithSharedSendable](js-apis-worker.md#postmessagewithsharedsendable12-1)接口发送的消息时被调用的事件处理程序，处理程序在宿主线程中执行。其中回调函数中event类型为[MessageEvents](js-apis-worker.md#messageevents9)，表示收到的Worker线程发送的消息数据。默认值为undefined。  以下错误码的详细介绍请参见[语言基础类库错误码](errorcode-utils.md)。  - 10200004：The Worker instance is not running.  - 10200005：The called API is not supported in the worker thread.  **元服务API**：从API version 11开始，该属性支持在元服务中使用。 |
 | onmessageerror9+ | (event: [MessageEvents](js-apis-worker.md#messageevents9)) => void | 否 | 是 | 回调函数。用于处理Worker对象接收到的无法被序列化的消息。该处理程序在宿主线程中执行，event类型为[MessageEvents](js-apis-worker.md#messageevents9)，表示收到的Worker消息数据。默认值为undefined。  以下错误码的详细介绍请参见[语言基础类库错误码](errorcode-utils.md)。  - 10200004：The Worker instance is not running.  - 10200005：The called API is not supported in the worker thread.  **元服务API**：从API version 11开始，该属性支持在元服务中使用。 |
 
-使用Worker模块时，API version 18及之后的版本建议在宿主线程中注册onAllErrors回调，以捕获Worker线程生命周期内的各种异常。API version 18之前的版本应注册onerror回调。如果未注册onAllErrors或onerror回调，当Worker线程出现异常时会发生崩溃问题。注意，onerror接口仅能捕获onmessage回调中的同步异常，捕获异常后，Worker线程将进入销毁流程，无法继续使用。
+使用Worker模块时，API version 18及之后的版本建议在宿主线程中注册onAllErrors回调，以捕获Worker线程生命周期内的各种异常。API version 18之前的版本应注册onerror回调。
+
+**注意** 
+
+onerror接口仅能捕获onmessage回调中的同步异常，捕获异常后，Worker线程将进入销毁流程，无法继续使用。
 
 onAllErrors接口与onerror接口之间的行为差异如下：
 
@@ -93,7 +97,10 @@ onAllErrors接口与onerror接口之间的行为差异如下：
    onAllErrors接口捕获异常后，Worker线程仍然存活并可以继续使用。这使开发者可以在捕获异常后执行其他操作，无需担心线程终止。
 
    onerror接口捕获异常后，Worker线程会进入销毁流程，无法继续使用。这意味着在onerror触发后，Worker线程将被终止，后续操作将无法进行。
-3. 适用场景
+3. 回调未注册或注册值为undefined时的行为
+
+   onAllErrors注册值为undefined时，Worker线程中发生的异常会被静默吞掉，不会向外抛出，Worker线程也不会终止；未注册时才按onerror的逻辑处理，此时若onerror也未注册或注册值为undefined，异常仍会以JS Error形式抛出，可能导致应用崩溃。
+4. 适用场景
 
    onAllErrors接口适用于捕获Worker线程中所有类型异常的场景，特别是确保异常发生后Worker线程仍能继续运行的复杂场景。
 

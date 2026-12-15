@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-onc
 title: "@Once装饰器：初始化同步一次"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V2） > 管理组件拥有的状态 > @Once装饰器：初始化同步一次
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:28+08:00
+scraped_at: 2026-12-15T22:56:59+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f5a5cff815cea4e88edb6505a41d1c06498f6f46b240dac753d04bed868670e9
+content_hash: sha256:07e7c36d72e0f772ece9f72e77b97c5a7adc422b38d3199f767f87a35a6135ef
 ---
 
 想要实现仅从外部初始化一次且不接受后续同步变化的能力，可以使用[@Once](../harmonyos-references/ts-state-management-once.md#once)装饰器搭配@Param装饰器。
@@ -107,7 +107,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WtLIshe-QMC-IIrXgBNaQw/zh-cn_image_0000002801146432.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1C3E86759DDC0A56A30F8BCC138B0BA7EE397E9A8B1973395912A18D182306D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/oubhzoonRvGRU0wLF2QkEQ/zh-cn_image_0000002834464397.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=C813CB856CFABBDD819EE183C43BADE1E632C1FE4AC3CAE3AA3BDB3C2C1A1826)
 
 ### 本地修改@Param变量
 
@@ -187,4 +187,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/I97WmqxaQX22nM-KlVTQJQ/zh-cn_image_0000002829706287.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043728Z&HW-CC-Expire=31536000000&HW-CC-Sign=D50B5AFBB2E0BB77B4E22C1FC1B87D2B84C9B75AF8E610CCD83AE6AEB550E2AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_RVJVqXpRommLkty3AuiEA/zh-cn_image_0000002806144646.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6084A79CD30BFD237BA4C017E5EDBCD4FF997B8AA14B0B3EEE8CA848BFFE24)

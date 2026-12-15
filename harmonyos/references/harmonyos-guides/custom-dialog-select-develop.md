@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/custom-dialog
 title: 自定义弹窗选型与开发
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 自定义弹窗选型与开发
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:33+08:00
+scraped_at: 2026-12-15T22:57:03+08:00
 doc_updated_at: 2026-10-26
-content_hash: sha256:1d7da0ec8253461ea135263f4d119c87665a2446409fccfbc8315c65ddeacae6
+content_hash: sha256:8a06249f2b436a31c856692dfd85c9fab05632c13d67be2853e8c58f5317a543
 ---
 
 ## 概述
@@ -85,7 +85,7 @@ content_hash: sha256:1d7da0ec8253461ea135263f4d119c87665a2446409fccfbc8315c65dde
 
 图文提示弹窗常用于显示用户操作的结果，如成功或失败提示，也可以在等待系统响应时展示加载动画等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/88gqcW1TS6im7T2evShhJw/zh-cn_image_0000002801146896.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=03D7C7604A2E3690EFB0EBF1F684E6E85847401633E77BA64B2A113148D51368)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/WOigIGbQT5u7UQaQMhQnGA/zh-cn_image_0000002834464859.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE249948F72B43F49CC14F020875815FF4658BE66A99CBD23D17D3A7D997C136)
 
 **实现方案**
 
@@ -148,7 +148,7 @@ PromptActionClass.setOptions({
 
 隐私弹窗主要用于确保法律合规性，要求应用在收集用户数据前必须获得用户的同意。当用户打开隐私弹窗时，可以通过点击弹窗内的超链接跳转至详细的隐私协议页面。返回后，隐私弹窗依旧保持显示状态，确保用户能够在充分了解相关信息的基础上做出选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/h6MjJ75MRz-kNqlKqk6TjA/zh-cn_image_0000002829706751.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=AED985AC9BEA98885B89930A7955642F1C88B9C42C82E3C5EAC969E138CD609B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/mvUheYR5StSZUA1yPPPEcA/zh-cn_image_0000002806145110.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC2B0A6E2EAE5F36D7C08B0A13BF2EDAC1985742B04876C686DFD592888A9D2)
 
 在隐私页面中，需要关注的点主要有两个：
 
@@ -269,7 +269,7 @@ API version 16之前的版本，可以使用NavDestinationMode.DIALOG弹窗实�
 
 展示进度条的弹窗是一种常见的弹窗组件，用于在耗时操作中向用户反馈任务进度，此类弹窗中主要涉及的特点在于弹窗与页面之间的数据交互，刷新弹窗的内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/hrUQdllNStqTfYpd1zjgDA/zh-cn_image_0000002829746695.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4E60A355119282B19D6FF8FBF664821C4AD60E29B16F29E7D31E3AFBF6DF9E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/1oukglrHT4-Eo5Hk0WLQiA/zh-cn_image_0000002834384867.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=216644CE7D595AEBE4157F74059A8A2CC55A90D9646A930459ED488E66890E3D)
 
 **实现方案**
 
@@ -334,7 +334,7 @@ API version 16之前的版本，可以使用NavDestinationMode.DIALOG弹窗实�
 
 操作栏弹窗通常是指在应用界面中，用户点击操作栏（如右上角的“更多”按钮）后触发的半模态菜单，通常具备分享、增删改查类功能。操作列表弹窗的内容主体是列表，分为固定高度，可变高度两种。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/9qOEYkqrRR-cenQe5mOF8A/zh-cn_image_0000002801306842.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E2877AA6CC8700D1A9CB23E12870F99243E25D7586C5062712BD7A83BE5E9CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/n8S8iYVRSwO73yqVzRuqnw/zh-cn_image_0000002805985174.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCE0D17FBAD66957598DF74EB0C58BE10CC78BCCDFA96BCF4586AF27AA250906)
 
 **实现方案**
 
@@ -388,7 +388,7 @@ API version 16之前的版本，可以使用NavDestinationMode.DIALOG弹窗实�
     })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/1UazSZnXTW27jCImOPqQJA/zh-cn_image_0000002801146898.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=D21C3518CA1554808C5B60ABDFAAF7C54817C9B97A3BC1D193D56FBEF6A1FD11)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/nEPKHWluRPWXX_5LN4ptpQ/zh-cn_image_0000002834464861.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6EB15C40E9FAFC3170C63A1515BFAFFA18BB9AD39D7302FEA94D41FCA34A2CA)
 
 ### 实现评论回复弹窗
 

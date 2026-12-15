@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-carkey
 title: 概述
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 数字车钥匙 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:54+08:00
+scraped_at: 2026-12-15T22:58:23+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:41f0934429a442bdb41c6008b70b53c646e20fe3878d84e0b80c114d77daf362
+content_hash: sha256:012f9ce7d572351941350f72c0f0a7231171baab473c611a5a0d57e6537ea427
 ---
 
 华为数字车钥匙基于华为钱包"芯-端-云"一体化安全能力，集成SE、TEE等安全芯片能力，满足ICCE标准，支持NFC、蓝牙、星闪等多种连接方式，可将车钥匙功能数字化集成至移动终端，无需实体钥匙即可实现车辆开门、启动、无感解闭锁等功能。
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/X3D4vxYsRrONRqcY0Heopg/zh-cn_image_0000002829708309.png?HW-CC-KV=V1&HW-CC-Date=20261209T043854Z&HW-CC-Expire=31536000000&HW-CC-Sign=53EBAD18C2287FF25AB009BD7B9BA512CE3FFEE916501B60BDFA56D608D7806A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/8QvMphmMTyOXEugm8ao7ug/zh-cn_image_0000002834386415.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=5285BF9CEFC755A3EC23A1D519D441859B08A922E4B7EFEE13B38BCE25FCAB5E)
 
 | 角色 | 说明 |
 | --- | --- |
@@ -29,11 +29,11 @@ content_hash: sha256:41f0934429a442bdb41c6008b70b53c646e20fe3878d84e0b80c114d77d
 
 ### 车钥匙开通
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/6wPofb1PRvK-FFnk3MptwQ/zh-cn_image_0000002829748251.png?HW-CC-KV=V1&HW-CC-Date=20261209T043854Z&HW-CC-Expire=31536000000&HW-CC-Sign=38C1C4F22607E5064514DABA1B59ED9E80AFE54872DCA6E443DA0503E09CF898)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/n4g-yMqASwKk6I9Voby9FQ/zh-cn_image_0000002805986726.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AF31402E39D876F44BA15D0CC9419CFC1C26B0D2470A95BFA61B93CD0BF2FD4)
 
 ### 车钥匙展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/d2RLEbrTRLmEY89XJbsgRg/zh-cn_image_0000002801308396.png?HW-CC-KV=V1&HW-CC-Date=20261209T043854Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE20991505F8BFE205F17D74722095CFD90F7807FCF9C81CADFEAA8F62B903A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/gdJnj0BaRMGRIL8GNhIcDw/zh-cn_image_0000002834466409.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=7930B292FAF87C6980EFE5F6B50A1130BAA280CE2FCEF06665640AB7351C9398)
 
 ## 典型交互场景
 

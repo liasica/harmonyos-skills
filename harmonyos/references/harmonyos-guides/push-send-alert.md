@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-send-ale
 title: 发送通知消息
 breadcrumb: 指南 > 应用服务 > Push Kit（推送服务） > 推送场景化消息 > 推送通知消息 > 发送通知消息
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:51+08:00
+scraped_at: 2026-12-15T22:58:19+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:5196dc68a1095f257e5ebdda1d299235ad7d177939032a4914ff00f5bc109f21
+content_hash: sha256:40d487388ce539e34e40b8de6b12c1510e2865a2cff809b5f5dfa6eac035812e
 ---
 
 ## 场景介绍
@@ -421,7 +421,7 @@ Push Kit提供了多种通知消息样式，您可以自定义其中内容来吸
 
 您在发送通知消息时[notification](../harmonyos-references/push-scenariozed-api-request-param.md#notification)参数中必须携带**title**与**body**字段，来设置应用收到通知消息后展示在通知中心的标题与内容。文本内容最多显示3行，超出3行以“...”截断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/t7_M_yJBReaUXfXrp4ZXxQ/zh-cn_image_0000002829748171.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C5C3AFFFE2772AF82A1F9686AA68AC4A532B301A9AA5D71FF90DEF7A29362A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/gX9s3XP0SKiuMLqDDJpTBA/zh-cn_image_0000002805986646.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=60470D05042873DAF19F886B6ABBE5B654DF47694242E4BB7D8ADCB4484955CD)
 
 消息体示例：
 
@@ -454,7 +454,7 @@ Wearable、TV不支持此通知样式。
 
 您可以发送通知消息时携带[badge](../harmonyos-references/push-scenariozed-api-request-param.md#badge)字段来设置应用收到通知消息后以数字的形式展示角标，提醒用户查看消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/CWgn3JqDTbuRdYKCRrnp-g/zh-cn_image_0000002801308316.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE94E14554E6647380AE97400162A2DD49454034DCDEA9D3C340AD756414D96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/9dgvUb7bTXObt0PNiywlkA/zh-cn_image_0000002834466329.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB1F04274CA290CAD6A45225AA470C2DB4B6A676A7C13989F6FB6F05F00380A)
 
 消息体示例：
 
@@ -500,7 +500,7 @@ Wearable、Car不支持此通知样式。
 
 您可以发送通知消息时携带[image](../harmonyos-references/push-scenariozed-api-request-param.md#notification)字段设置消息大图标内容，提醒用户查看消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SfpsBE99SBGOMXjraShJZQ/zh-cn_image_0000002801148376.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C63D0FC228A3930CFA381A0A27C27B90C58A625F4CCAE4C3BD6AC36379F7EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/QmkewQq6TZaC2TKGZpuELA/zh-cn_image_0000002806146576.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A5D4F2E6EDA853131F1408F94BC6D9982518FD166C92B4D5E1C7F58B812461)
 
 消息体示例：
 
@@ -534,7 +534,7 @@ Wearable不支持此通知样式。
 
 您可以发送通知消息时在[notification](../harmonyos-references/push-scenariozed-api-request-param.md#notification)中携带**inboxContent**和**style**字段设置通知消息为多行文本样式。最多可展示3行内容，每行内容无法完全展示时以“...”截断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ASHpnpFxSbCUVrXjoqVMkw/zh-cn_image_0000002829708231.png?HW-CC-KV=V1&HW-CC-Date=20261209T043850Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D774C1D468743DC5F9EE597268BB075D695BD8593696C8ABD12AF2E66A83039)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/MOYEV32JTUa2v47O5wZ8IA/zh-cn_image_0000002834386337.png?HW-CC-KV=V1&HW-CC-Date=20261215T145819Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8561AA57FE72E9CA6A0CCDC8750585ED615520A8AC3D5BC36C6966215532120)
 
 消息体示例：
 

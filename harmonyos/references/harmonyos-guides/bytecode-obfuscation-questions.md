@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆常见问题
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:26+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:06e2042a83028887c932b9be0a3dd8d001de8322e931c958bed1d1735440197c
+scraped_at: 2026-12-15T22:56:57+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:4ac998f447654b918f1210fcf68ce3127ffa866d0ad97155a9073c970704dbf9
 ---
 
 ## 字节码混淆与源码混淆差异
@@ -25,7 +25,7 @@ content_hash: sha256:06e2042a83028887c932b9be0a3dd8d001de8322e931c958bed1d173544
 
 **目录差异**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/I1QEDcpxQhuiQytbZFPM_w/zh-cn_image_0000002801146290.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=129FCDA537169EDA94C7BF9CD63B4D5ACFEEC017E78D1DB1444DB2A53F21D60B) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Qf3zOs4ZTfeMmEORUvMWlw/zh-cn_image_0000002829706147.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=A782E8441FAA70D54CEEA73DA7DF79C934484E35C5496A81982088DAB1553981)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/YWkq_yoXTuy9A1edMDZjIQ/zh-cn_image_0000002834464257.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E33A0599BA6104E12828B0B2DA7E8FC8C73CFE13A418573F46305C51C569732) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lACAqeBmQH-GlHdndqAgsw/zh-cn_image_0000002806144504.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FBAE0680F081FDBCCE216121315BD3E39EC9CC5B631D098E81A6FC125B14A17)
 
 字节码混淆后，obfuscation目录中多了obf、origin文件夹和config.json文件，具体详见[混淆效果](bytecode-obfuscation-guide.md#查看混淆效果)。
 
@@ -221,7 +221,7 @@ callargs2 0x2e, v2, v3
 * 混淆后的文件目录：build/default/[...]/release/obfuscation/obf。
 * 混淆名称映射表及系统API白名单目录：build/default/[...]/release/obfuscation。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ErHsa9D9QISM-cdYsVr2iw/zh-cn_image_0000002829746089.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5EC61475D2171D996AB49293A96839D8BD69339328048F3DB421DEBA3113343)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/jjPtprQ5RSuOtnI3WnqJog/zh-cn_image_0000002834384261.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=79ACACA639BC3F2FE53DF0A74BB6BA72525A58D029B9AC480D05B53898B2859E)
 
 * 名称映射表文件：nameCache.json，该文件记录了字节码名称混淆的映射关系。
 * 系统API白名单文件：systemApiCache.json，该文件记录了SDK中的接口与属性名称，与其重名的源码不会被混淆。
@@ -514,7 +514,7 @@ city1
 
 HSP需要将给其他模块用的方法配置到白名单中。因为主模块里也需要配置相同的白名单，所以推荐将HSP配置了白名单的混淆文件（假设名称为hsp-white-list.txt）添加到依赖它的模块的混淆配置项里，即下图files字段里。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XO1FWsHfSMKw3woGCxpx3A/zh-cn_image_0000002829746091.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4DB82A9E9896529CE8B6D00BC5C3EA9FE49DC6A412E368FCD1CF98353C9C53B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/2gU1bcXkRLmCAaMqcmP_Ow/zh-cn_image_0000002834384263.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AE081EB41ED728278EECA51A23106DB19F8DA7CED7811AE608ED0879D9F3E65)
 
 **案例一：动态导入某个类，类定义的地方被混淆，导入类名时却没有混淆，导致报错**
 
@@ -640,7 +640,7 @@ declare a2 {
 
 ```txt
 Error message: is not callable
-Stacktrace: Cannot get SourceMap info, dump raw stack: at anonymous (ads_service|@hw-ads/ohos-ads-model|1.0.1|src/main/ets/annotations/FieldType.ts:6:1。
+Stacktrace: Cannot get SourceMap info, dump raw stack: at anonymous (ads_service|@hw-ads/ohos-ads-model|1.0.1|src/main/ets/annotations/FieldType.ts:6:1
 ```
 
 ```js
@@ -686,7 +686,7 @@ person["myAge"] = 20;
 ```
 
 ```typescript
-// file.ts
+// ExportInterface.ts
 // 混淆后
 const person = {
     myAge: 18
@@ -702,11 +702,11 @@ person["m"] = 20;
 
 ### 开启-enable-filename-obfuscation选项后，可能会出现的问题
 
-**案例一：报错为Error Failed to get a resolved OhmUrl for 'D:code/MyApplication/f12/library1/pages/d.ets' imported by 'undefined'**
+**案例一：报错为Error Failed to get a resolved OhmUrl for 'D:/code/MyApplication/f12/library1/pages/d.ets' imported by 'undefined'**
 
 工程的目录结构如下图所示，模块library1的外层还有目录"directory"，开启文件名混淆后，"directory" 被混淆为f12，导致路径找不到。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/skexhHxLSJO48BGiHTESgw/zh-cn_image_0000002801306236.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=43281DE9D9532025F36E58DFCCEC157ECC1CFD186F16EC133B5FBE381C36E36D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OdCr5AI6SZuIGfjy9P1Xpw/zh-cn_image_0000002805984572.png?HW-CC-KV=V1&HW-CC-Date=20261215T145656Z&HW-CC-Expire=31536000000&HW-CC-Sign=51CCD8009483B8503CEA330DCB48345400B18938E2A1FFC96CD74EC0E0A45426)
 
 **解决方案**：
 

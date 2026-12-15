@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Lattice)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Lattice)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:26+08:00
+scraped_at: 2026-12-15T23:03:01+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:8c6a9e12a9e57d4142fbeb817e1c00572c06fb0d0985932badc3a8dc764f1908
+content_hash: sha256:1e3f151602a0296d594fd3b57e30cb5501407f29600d8e05bd45ccb75c1302ad
 ---
 
 矩形网格对象。该对象用于将图像按照矩形网格进行划分，支持固定指定网格区域、缩放其余网格实现局部拉伸、自定义网格绘制类型、网格颜色填充以及指定绘制边界矩形等能力。创建Lattice对象后，需配合[Canvas.drawImageLattice](arkts-apis-graphics-drawing-canvas.md#drawimagelattice18)方法使用以实现图像的局部拉伸绘制。
@@ -72,7 +72,7 @@ class DrawingRenderNode extends RenderNode {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/I6ABQdBJTMiMHS-woSpQWQ/zh-cn_image_0000002829750131.png?HW-CC-KV=V1&HW-CC-Date=20261209T044324Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEBF2178D3D441DF2D9C87EDB9CD7BCE6778AACD937BFB317962456D414A304E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/MWRtbFkKRyec8Y-B0nSh9g/zh-cn_image_0000002805988550.png?HW-CC-KV=V1&HW-CC-Date=20261215T150259Z&HW-CC-Expire=31536000000&HW-CC-Sign=F667135ABA5BFA4A4837F51D2B80D019176D45EA66F278FEA5D0E5C87DB8132E)
 
 ## createImageLattice18+
 

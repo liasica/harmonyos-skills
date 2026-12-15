@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfu
 title: ArkGuard字节码混淆原理及功能
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard字节码混淆工具 > ArkGuard字节码混淆原理及功能
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:26+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:3e3a9f9123d6d0b6414e665dac300deb82c53dbb925052206e05c039a590689e
+scraped_at: 2026-12-15T22:56:56+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:31f7daa3029a73ee6ae37cfb39cfb504e2e57032046f8f62455f9d77d41be5ff
 ---
 
 ## 术语清单
@@ -99,7 +99,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/SuT856dfTei0sVX179xmXA/zh-cn_image_0000002829706145.png?HW-CC-KV=V1&HW-CC-Date=20261209T043725Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7BAED12CCA645F730771BEAACDF8DC763C480EE857BD2BC6BCA4515528D94E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jkyh0YLEQe60bcMBAt5DSw/zh-cn_image_0000002806144502.png?HW-CC-KV=V1&HW-CC-Date=20261215T145655Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CCB039CEFE0C8FACDBBB78D24452D8D59A64963807D6EE228EE687847F654EB)
 
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[字节码混淆开启指南](bytecode-obfuscation-guide.md)，从而在编译打包的过程中自动对abc进行混淆处理。
 
@@ -521,7 +521,7 @@ lastName
      person = {firstName: '123', personAge: 100};
    }
    ```
-3. 在ArkTS/TS/JS文件中使用so库的API（例如示例中的foo）时，需手动保留API名称。
+3. 在ArkTS/TS/JS文件中使用so库的API（例如示例中的add）时，需手动保留API名称。
 
    ```typescript
    export const add: (a: number, b: number) => number;

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-location-
 title: 地点详情展示
 breadcrumb: 指南 > 应用服务 > Map Kit（地图服务） > 地图Picker > 地点详情展示
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:47+08:00
+scraped_at: 2026-12-15T22:58:15+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fd9c03f8fe74fac00074002a56a11802126298a3686395e272b3fda104919d11
+content_hash: sha256:1992ea63b486cacb3e8e80cbff2404fd094a3ce36376a805cab33dac109778e0
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:fd9c03f8fe74fac00074002a56a11802126298a3686395e272b3fda1049
 
 **图1** 地点详情
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/_7_3M7g9SAackHLCsqGnNg/zh-cn_image_0000002829748091.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043847Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC0F164C822424AA06C8D8C7B064ABC23268C0E173AB4821F6555980FF59EADC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/syyIftMbSiWW8oT41AJcJw/zh-cn_image_0000002805986566.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145815Z&HW-CC-Expire=31536000000&HW-CC-Sign=00436A740490E96CACB80C3CCDBE174C4059BC103694597CC43E2B07AC30E893 "单击放大")
 
 ## 约束与限制
 

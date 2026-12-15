@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/networkboost-
 title: Network Boost Kit简介
 breadcrumb: 指南 > 系统 > 网络 > Network Boost Kit（网络加速服务） > Network Boost Kit简介
 category: harmonyos-guides
-scraped_at: 2026-09-02T14:59:34+08:00
-doc_updated_at: 2026-08-03
-content_hash: sha256:7355dc5c4ec31ca5ff770d3e1c0cdaaa9dc85676525f92c998fec9f05062c1a8
+scraped_at: 2026-12-15T22:57:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:822ce43fd4af9ccc80543a3aa7fce60aeb06ba2c6a11402d042b385a338cd07f
 ---
 
 Network Boost Kit（网络加速服务）提供网络加速能力以及网络感知、网络质量预测等能力，通过软、硬、芯、端、管、云等全方位的协同解决方案实现网络资源的调优和加速，从而构筑更可靠、更流畅、更高速的上网体验。
@@ -14,7 +14,7 @@ Network Boost Kit（网络加速服务）提供网络加速能力以及网络感
 
 ### 支持的设备
 
-本Kit仅适用于Phone、Tablet和PC/2in1设备。
+本Kit仅适用于Phone、Tablet、PC/2in1设备；从API版本26.0.1开始，新增支持Car设备。
 
 ### 功能使用限制
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-integrate
 title: 接入自动续期订阅
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > 商品购买 > 自动续期订阅商品购买 > 接入自动续期订阅
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:44+08:00
+scraped_at: 2026-12-15T22:58:12+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:e72e83e718654aebcdfe82c72b6c1e853d1604930e8e4d95f62edd09540438a8
+content_hash: sha256:b3b82f7311ebce83daf5f8684d90cb3f2bf20520c326e2462a9473a856ac539b
 ---
 
 ## 约束与限制
@@ -18,7 +18,7 @@ content_hash: sha256:e72e83e718654aebcdfe82c72b6c1e853d1604930e8e4d95f62edd09540
 
 如下业务流程对于单机应用同样适用。在单机应用中，应用服务器和应用客户端的交互放在应用客户端完成，应用服务器和IAP服务器交互的部分可不处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/WGtcdx87QNCGXIpfGYW4vQ/zh-cn_image_0000002801148166.png?HW-CC-KV=V1&HW-CC-Date=20261209T043843Z&HW-CC-Expire=31536000000&HW-CC-Sign=428ECA3EC9738F70CEC758AB0B4E674207D10FB2E58120436854B73DE765E965)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/bme16L0XTDyDIbWUuNfhVA/zh-cn_image_0000002806146368.png?HW-CC-KV=V1&HW-CC-Date=20261215T145812Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBDDFA7DC5D3AC18CD7A3D7A3FC8B28E86E7FECE8EE4E4D9AE0DFC1099B0317D)
 
 **展示商品**
 

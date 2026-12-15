@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-sna
 title: 设置常驻通知弹窗
 breadcrumb: 指南 > 应用框架 > UI Design Kit（UI设计套件） > 即时操作 > 设置常驻通知弹窗
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:48+08:00
+scraped_at: 2026-12-15T22:57:18+08:00
 doc_updated_at: 2026-09-09
-content_hash: sha256:b252f969cb3417125a0d7d4562d3310c92889dcc583a75ced2f02dcc1dd0154b
+content_hash: sha256:0c312ecd94e59c6c09e3e3c765ed5921d716834b6714662496b74bff7289b9dc
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:b252f969cb3417125a0d7d4562d3310c92889dcc583a75ced2f02dcc1dd
 
 [HdsSnackBar (即时操作)](../harmonyos-references/ui-design-hdssnackbar.md)支持常驻通知弹窗。当应用开发者需要常驻通知提醒弹窗时，可以通过HdsSnackBar的show方法显示HdsSnackBar弹窗，设置duration是-1表示常驻弹窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/zFJKFWEkSfycjjPRvStITA/zh-cn_image_0000002801147430.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C304AB76E65CCE40549D47A5305881F1DF2E450E6D7333F276702BC5184EF3A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/45_gKDjJSgWNdkcfHmZTHQ/zh-cn_image_0000002834465393.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145718Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEC0304FE6D1B8111EFDD5449CBD2D83F0B7B6B59A5E2DA27121ADAAEAF45824)
 
 ## 开发步骤
 

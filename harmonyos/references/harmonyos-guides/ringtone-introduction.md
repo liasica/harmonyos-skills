@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ringtone-intr
 title: Ringtone Kit简介
 breadcrumb: 指南 > 媒体 > Ringtone Kit（铃声服务） > Ringtone Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:26+08:00
+scraped_at: 2026-12-15T22:57:55+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:1ce14ddee186b935e2a9deb1882d10fe3057981715c35fcbcdba43b11eeb089e
+content_hash: sha256:6c5726bae4bf666bd72282ed2f75f4ebda7d19e75b231533bb364c40e1fa2b10
 ---
 
 Ringtone Kit（铃声服务）是一个用于设置铃声的工具库。通过使用Ringtone Kit，开发者可以在HarmonyOS应用中提供铃声设置的功能，为用户提供简单一致、安全高品质的铃声设置体验。
@@ -20,7 +20,7 @@ Ringtone Kit支持将音视频文件设置成多种铃声类型，满足各类�
 
 铃声设置组件效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/A9kj1PpDSRWkohQjOzmDnw/zh-cn_image_0000002829747605.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043826Z&HW-CC-Expire=31536000000&HW-CC-Sign=1702E3562521B6C524E88BA018E6CDF12B70979D013428AFE937249DF0442974 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/tkCYvwR9Q5WYHXdSiPQi9Q/zh-cn_image_0000002805986084.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5B13E809521C5917888823F32BA31975600D776C8FBBA188A0A2562885811BA "单击放大")
 
 ## 约束与限制
 

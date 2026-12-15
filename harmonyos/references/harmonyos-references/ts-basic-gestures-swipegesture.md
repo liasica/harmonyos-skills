@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: SwipeGesture
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 基础手势 > SwipeGesture
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:27+08:00
+scraped_at: 2026-12-15T22:59:58+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:88480437e4c669e39c8e60d89c4db041bedb24c668d6b7ce3ed96c206b06708c
+content_hash: sha256:ee4d0aaa2a0a68b5841a106e2bf1431089e26297ea27ead73bbf0948ecd7f6db
 ---
 
 用于触发快滑手势，适用于快速翻页、轮播图切换、列表项快速切换等需要识别快速滑动操作的场景，滑动速度需大于速度阈值，默认最小速度为100vp/s。
@@ -125,4 +125,4 @@ struct SwipeGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/M5y9_lDeQESh3--cIqiNmg/zh-cn_image_0000002829748731.png?HW-CC-KV=V1&HW-CC-Date=20261209T044027Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB174988C2A880B1BEF4C28EF1C94C6D5D3F7C440749488D85AC2DC954F94227)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/PWJx752EQhiyPZjqYkkZ8w/zh-cn_image_0000002805987206.png?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7296B9A15170257CB09C8F0B8B35F717E1C7EDA6EA375AFD3A5FE8CCA49A327)

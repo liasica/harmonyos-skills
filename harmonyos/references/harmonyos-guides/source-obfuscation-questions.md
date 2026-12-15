@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfusc
 title: ArkGuard混淆常见问题
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS编译工具链 > ArkGuard源码混淆工具 > ArkGuard混淆常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:26+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:dd5e16d19ff8475c6f8aa6e2bdc8e5fa28a8b97f875211a5cd852355e13013ec
+scraped_at: 2026-12-15T22:56:56+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:becc23b249a36ab6996118ccf0f018e3db92317c81b98b4ae9700543dd22fbf8
 ---
 
 ## 如何排查功能异常
@@ -262,8 +262,8 @@ export const addNum: (a: number, b: number) => number;
 // example.ets
 // 混淆前
 import testNapi from 'libentry.so';
-  // ...
-  let sun = testNapi.addNum(1, 2);
+// ...
+testNapi.addNum(1, 2);
 ```
 
 ```typescript

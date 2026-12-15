@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-faq-23
 title: 自动续期订阅商品，A切换B且立即生效时，新订阅有效期的组成
 breadcrumb: 指南 > 应用服务 > IAP Kit（应用内支付服务） > IAP Kit常见问题 > 自动续期订阅商品，A切换B且立即生效时，新订阅有效期的组成
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:44+08:00
+scraped_at: 2026-12-15T22:58:13+08:00
 doc_updated_at: 2026-04-20
-content_hash: sha256:4be6bb29650fccf2ed3eaf02fea542de76b3ac7bfff311791e524fb6eb4f4d4a
+content_hash: sha256:9f2aed74e798280d0e7b6805e8da237a3e0cd29a5d51cba47b75b456368efe97
 ---
 
 订阅在发生切换且立即生效时，原订阅的剩余权益价值会自动按照比例，折算并叠加至新订阅。所以，切换后订阅有效期的组成 = 原订阅剩余权益的折算时间 + 新订阅原本的周期时间。
@@ -14,8 +14,8 @@ content_hash: sha256:4be6bb29650fccf2ed3eaf02fea542de76b3ac7bfff311791e524fb6eb4
 
 时间轴（MM/dd）如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/bPe9NzFcTkuEOJ2_ZKGlQA/zh-cn_image_0000002801308128.png?HW-CC-KV=V1&HW-CC-Date=20261209T043844Z&HW-CC-Expire=31536000000&HW-CC-Sign=565739BDC17A8989C95F2B082548AA512EC3563E6C6F4E7C26A1BA2CEB6A6123)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/CIlT8KgaROKQO5_kzH39LQ/zh-cn_image_0000002834466141.png?HW-CC-KV=V1&HW-CC-Date=20261215T145813Z&HW-CC-Expire=31536000000&HW-CC-Sign=749B0C7362C90E0BF8F187360CF5B43E55B2366928D7796BC45168FAD2B17AA7)
 
 对于沙盒环境，按照生产1天 = 沙盒10s换算，等效时间轴（hh:mm:ss）如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/wA8dQQywRMSWbwD2oNWIvg/zh-cn_image_0000002801148188.png?HW-CC-KV=V1&HW-CC-Date=20261209T043844Z&HW-CC-Expire=31536000000&HW-CC-Sign=712CE66385222EF3552F049DADA26D979F5D42191DA8A7F06F5D954EF8A18EE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/zvLM_QinTCqTwRNfbzGJjw/zh-cn_image_0000002806146388.png?HW-CC-KV=V1&HW-CC-Date=20261215T145813Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA747FD554CF93215327D2BE2075C4128A7931E074B5C9DCA897B69B8D916D9)

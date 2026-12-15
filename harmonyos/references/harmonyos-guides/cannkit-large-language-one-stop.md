@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-large
 title: LLM模型一站式量化
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 模型优化 > 模型轻量化 > Transformer结构量化 > LLM模型一站式量化
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:57+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:2a030a4f2d398aa6b5219910b6a66f51d778582a4e6b89aa784f31287d7ab1bb
+scraped_at: 2026-12-15T22:58:25+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:c3994f2ce80ab33df05938cee22c5399a699a81d7458f2ac13088bb74b709afd
 ---
 
 ## 简介
@@ -102,13 +102,14 @@ num_samples: 256
 ## 数据样本格式示例
 
 ```json
-{
-    "text": " prompt1 , ..."
-},
-{
-    "text": " prompt2 , ..."
-},
-...
+[
+    {
+        "text": "prompt1, ..."
+    },
+    {
+        "text": "prompt2, ..."
+    }
+]
 ```
 
 ## 执行分步量化
@@ -126,9 +127,11 @@ num_samples: 256
       输出：[dopt\_config.json](cannkit-large-language-one-stop.md#dopt_configjson量化配置文件说明)，修改量化配置：
 
       ```json
-      Quant_INT8-4_ECO       decode层策略
-      Quant_INT8-4_ECO       lm_head层策略
-      Quant_Embed_MinMax     embedding层策略
+      {
+          "decode": "Quant_INT8-4_ECO",
+          "lm_head": "Quant_INT8-4_ECO",
+          "embedding": "Quant_Embed_MinMax"
+      }
       ```
    2. 手动修改dopt\_config.json文件中的量化策略配置后，再次执行该命令，进行权重量化。
 
@@ -239,7 +242,7 @@ python -u \
 
 量化完成后，开发者可进行量化仿真推理，通过对比量化模型与原始浮点模型的输出结果，来评估量化模型精度是否满足要求。量化仿真推理工程可参考[qwen2模型量化仿真推理demo](cannkit-large-language-one-stop.md#qwen2模型量化仿真推理demo)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KCgl6QO5Rdeyfg4EIAfvkg/zh-cn_image_0000002829708365.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043856Z&HW-CC-Expire=31536000000&HW-CC-Sign=25478B4F5E43363E4FF0F3E23E1649DA583E0F0B711D162BC238E08CA4400C5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/g06k2f97TMOgaOa6UNnShQ/zh-cn_image_0000002834386473.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145825Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0F722FC44BC72154A061522B5FB6611635A78D510DB441690F4BA03C7734451)
 
 ### 插件方法
 

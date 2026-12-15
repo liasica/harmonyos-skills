@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-websoc
 title: 使用WebSocket访问网络(C/C++)
 breadcrumb: 指南 > 系统 > 网络 > Network Kit（网络服务） > 访问网络 > 使用WebSocket访问网络(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:01+08:00
+scraped_at: 2026-12-15T22:57:30+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:bc7ad3fbf2744c1dbedcb3192c63001c1fec3acfdf8d37687e4fde63ffad3517
+content_hash: sha256:bfb2c108f3976fb4cb0608d57e3285cf48d5586d52a1b1cee657d83b63dd4e1d
 ---
 
 ## 场景介绍
@@ -333,7 +333,7 @@ libnet_websocket.so
 
    注意：如图所示，在add\_library中的entry是工程自动生成的modename，若要做修改，需和步骤3中.nm\_modname保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/FeKqLZ8DTYOBB0lj7rWIxg/zh-cn_image_0000002829707385.png?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6AB503C2096D748D41056185BB403DFD9BA4B100F0E14BAF3C60ADB36E7CDD6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/syA6chzDRPOyfvu0LiX8Cw/zh-cn_image_0000002834385497.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=53DC6465503659A02299EBA7BD2FEB62700A2D189E250AEEC4A9A0FE7E482D38)
 7. 调用WebSocket C API接口要求应用拥有ohos.permission.INTERNET权限，在module.json5中的requestPermissions项添加该权限。
 
    经过以上步骤，整个工程的搭建已经完成，接下来就可以连接设备运行工程进行日志查看了。
@@ -343,7 +343,7 @@ libnet_websocket.so
 1. 连接设备，使用DevEco Studio打开搭建好的工程。
 2. 运行工程，设备上会弹出以下图片所示界面：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/N3EK0drOQQyKPbezdjrLuw/zh-cn_image_0000002829747327.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=53D0D7EF63BFCACECC65B221F94DED0EA960DCC5BA1E33840D37F52D22BF03A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Cs3NcWEQQWGqebXp8G3rug/zh-cn_image_0000002805985808.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8EFC6FB09FEE4B235EDA166FAE99808BFF5ED219C7E3ABCDFA92BFEB0278BC)
 
    简要说明：
 
@@ -352,6 +352,6 @@ libnet_websocket.so
    * 在Content输入框里输入要发送给服务器的内容，点击Send按钮发送。如果服务器返回消息，会触发onMessage回调，打印日志。
    * 点击Close按钮，WebSocket连接释放，可以重新输入新的WebSocket URL。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/BiAqXmx5QsSWlQGNR5CknQ/zh-cn_image_0000002801307476.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=8477116770358A3A736D22E64B53640244CADF84606187D70BED5483D4D31AEA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2j_HcoMVT0afA8IrfW73cg/zh-cn_image_0000002834465491.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC302B1C4E022A5334B223A2396B0ACA6DE529B039A40896A6034F590769634D)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/NzMSFSZPRUaTCKxroLSc3Q/zh-cn_image_0000002801147528.png?HW-CC-KV=V1&HW-CC-Date=20261209T043801Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3D28B3D9930829D8E179650DDAF96FB0BE6873E29FB50FA19A0DB1F75793C6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mAlwieWBTkCaq37UEs1cVQ/zh-cn_image_0000002806145742.png?HW-CC-KV=V1&HW-CC-Date=20261215T145730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CEB202B77E1785874471CF3D06BA09683EBFDF3EA7F547275A34E415F81CE4B)

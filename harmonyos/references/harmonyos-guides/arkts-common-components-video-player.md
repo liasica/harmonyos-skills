@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-
 title: 视频播放 (Video)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 媒体展示 > 视频播放 (Video)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:31+08:00
+scraped_at: 2026-12-15T22:57:02+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:7b92eaf2763d31fc060c7f92f188debfdb432f2cbdfac4ecfab5760b833bd3d8
+content_hash: sha256:ac819e6f4d1b1a9441d3d12f507374a436bc4845403a5fa36c35527f88cf6173
 ---
 
 Video组件用于播放视频文件并控制其播放状态，常用于短视频和应用内部视频的列表页面。当视频完整出现时会自动播放，用户点击视频区域则会暂停播放，同时显示播放进度条，通过拖动播放进度条指定视频播放到具体位置。具体用法请参考[Video](../harmonyos-references/ts-media-components-video.md)。
@@ -26,7 +26,7 @@ Video组件支持加载本地视频和网络视频。具体的数据源配置请
 
   加载本地视频时，需在工程资源的rawfile目录中放置视频文件，如下图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/RL4otngYRVedPVeW2tjH-g/zh-cn_image_0000002829706665.png?HW-CC-KV=V1&HW-CC-Date=20261209T043731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8492AB6690BFAE79C815454822F2184EFDC32CCE7780ADB005A4A31276FD520)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/549khOocS7an3IWrRBlWWQ/zh-cn_image_0000002806145024.png?HW-CC-KV=V1&HW-CC-Date=20261215T145702Z&HW-CC-Expire=31536000000&HW-CC-Sign=1760929AF320C4FEBEE58737AA11AE59BFB8A1865BB7EFCAD36660869F6C66BC)
 
   再使用资源访问符$rawfile()引用视频资源。
 

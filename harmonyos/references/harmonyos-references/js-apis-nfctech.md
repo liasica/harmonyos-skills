@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-n
 title: nfctech (标准NFC-Tag Nfc 技术)
 breadcrumb: API参考 > 系统 > 网络 > Connectivity Kit（短距通信服务） > ArkTS API > tag > nfctech (标准NFC-Tag Nfc 技术)
 category: harmonyos-references
-scraped_at: 2026-11-19T09:52:32+08:00
-doc_updated_at: 2026-11-18
-content_hash: sha256:9684a36c6fcda16763040a7682594ef70fc4fd6c12283e6078718b8e041a1cd7
+scraped_at: 2026-12-15T23:01:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:c78cc41b6ab7c27dc0733035facce34f9890b8b3d8b90056799f98a026d79ede
 ---
 
 本模块主要用于采用不同Nfc技术的Tag的读写操作。
@@ -2572,7 +2572,7 @@ format(message: [NdefMessage](js-apis-nfctech.md#ndefmessage9), callback: AsyncC
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| message | [NdefMessage](js-apis-nfctech.md#ndefmessage9) | 是 | 格式化成功时要写入的Ndef消息。可以为null，为null时仅格式化标签，不写入内容。 |
+| message | [NdefMessage](js-apis-nfctech.md#ndefmessage9) | 是 | 格式化成功时要写入的NDEF消息。可以为null，为null时仅格式化标签，不写入内容。 |
 | callback | AsyncCallback<void> | 是 | 回调函数。当NDEF消息写入标签成功时，err为undefined，否则为错误对象。 |
 
 **错误码：**

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-new-ui
 title: 使用新UI
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 使用新UI
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:35+08:00
+scraped_at: 2026-12-15T22:58:35+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:0f31097f77bb989fe83a257bf346239dc1f9fca9885c1871b45a2e1eec117f6f
+content_hash: sha256:aff07e55b4f6e4344b3fa4711e366fd6d9b1dd78b078a132d04d93527f03f247
 ---
 
 从DevEco Studio 6.0.0 Beta1版本开始，IntelliJ 2024.3.3底座升级，提供全新的用户界面（User Interface，简称UI），简化工具布局，优化图标、窗口等显示效果，带来更简洁的外观及开发体验。
@@ -14,39 +14,39 @@ content_hash: sha256:0f31097f77bb989fe83a257bf346239dc1f9fca9885c1871b45a2e1eec1
 
 从26.0.0版本开始，启动DevEco Studio时，默认开启新UI。26.0.0以下版本，启动DevEco Studio时，将有弹窗提示是否启用新UI。点击**Enable and Restart**，将重启DevEco Studio开始体验新UI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/t4dGg_ISSk6c4ZKaLZsppg/zh-cn_image_0000002821823647.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAABEA57AEFFBA876894486705938B7EA7CA8A061E2F0F201BD1CBCDA264E868)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-oEA_R63SxWrTYC27xHvqg/zh-cn_image_0000002821823647.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14D726B6A2707B8AAF33A5E7D6D06008EE5B53C982CCB8B43A1681E71BA057D)
 
 此外，也可以在菜单栏进入**File > Settings...**（macOS系统为**DevEco Studio > Preferences/Settings...**）**> Appearance & Behavior > New UI**，勾选**Enable new UI**，点击**Apply**，在弹窗中点击**Restart**重启完成后体验新UI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/oxQ28LesQTqyIjySiRyYBw/zh-cn_image_0000002821743649.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=413234E051E8B4934542408F82838BEE3ACBA03035B4D3CD362351C0E5BDF1F2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/LcXe-5CIQ-iZdYycnPx4gA/zh-cn_image_0000002821743649.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE194EF9CF2ED240FC45427D1A79A06017EB796D0739AFF302C476548D4516F "单击放大")
 
-如需切换回原有的经典UI，在界面左上角点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/O9FXfwY3T2eLG4AMFAF0Rw/zh-cn_image_0000002821743655.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2ADA92D4067463A1EDADF0EB36A871BEEEF3BA9CA5B3DB2F170692C01539FB "单击放大")图标，进入**File > Settings...** （macOS系统为**DevEco Studio > Preferences/Settings...**）**> Appearance & Behavior > New UI**，取消勾选**Enable new UI**，点击**Apply**，在弹窗中点击**Restart**重启即可完成切换。
+如需切换回原有的经典UI，在界面左上角点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/KncrR5ceTquL4mrs7dzQ4w/zh-cn_image_0000002821743655.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AA4EF1C070918DEF9480AA2DDC880003F942582F09D3084A896706D2208909A "单击放大")图标，进入**File > Settings...** （macOS系统为**DevEco Studio > Preferences/Settings...**）**> Appearance & Behavior > New UI**，取消勾选**Enable new UI**，点击**Apply**，在弹窗中点击**Restart**重启即可完成切换。
 
 ## 菜单栏体验变化
 
-原有固定于界面上方的菜单栏，在新UI中收起到页面左上角工具栏中Main Menu主菜单![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/sZj7Ibf6Tb6cm4mDge0xsQ/zh-cn_image_0000002792863740.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA17F4D85E38300F497B72FD18DEA4954A8490746BFECC8EEB94E4FF84F30539 "单击放大")图标内。点击图标即可展开菜单，继续选择需要执行的功能或操作。
+原有固定于界面上方的菜单栏，在新UI中收起到页面左上角工具栏中Main Menu主菜单![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Sjkk3MLKS_OT_8Hr4fO8Ig/zh-cn_image_0000002792863740.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D62AA01E0B79445BBD551F3FDDAC3432F428724A50D8962EF680700AB4D0FC "单击放大")图标内。点击图标即可展开菜单，继续选择需要执行的功能或操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/96SM5ETBTDSjuCnw1wjBpA/zh-cn_image_0000002821823655.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADEE1CBE478CCCD9F3FBA9BF0663303877C2B26A8B78A774DDC4EC7646F3E2C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/f4fldkEsTmG6QiAlsD9uvg/zh-cn_image_0000002821823655.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B238CEC9806269078A4768399FA8348DE798D38A6EEC97373ABA8B6D549BBD1A "单击放大")
 
 如需将菜单栏展开并固定在主界面。从26.0.0版本开始，在菜单栏进入**File > Settings... > Appearance & Behavior > Appearance** > **UI Options**，在Main menu下拉选项中选择**Show above Main Toolbar**，点击**Apply**；26.0.0及以下版本，在菜单栏进入**File > Settings... > Appearance & Behavior > Appearance** > **UI Options**，勾选**Show main menu in a separate toolbar**，点击**Apply**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/NKfxwWYqS8Sm_ZrC3pDtCQ/zh-cn_image_0000002793023704.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D49D1A7B4EC97DC1E662ECAA38D9C188D5A30E40E8554D9FEE2294437C7D458C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/EXF7iU3SRH2Xd68IVjcvlA/zh-cn_image_0000002793023704.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BAE679812FAFE4C44CAEC5F7505772790C06BBBADFB11467C519DF9D3FB45A2)
 
 ## 工具窗口优化
 
-主窗口两侧的工具窗口提供更丰富的功能选择。与经典UI相比，ArkUI Inspector、Services、Terminal、Problems、Version Control等功能图标在左侧工具窗口中呈现。点击工具窗口中Project![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/G773XrSdSKCciNWKQYrIEg/zh-cn_image_0000002821743653.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=50DC31111EDD2FA3FC4F76E52A8F01E5E1F03EA4B11D5341E5D8DAD7056DA573 "单击放大")图标，显示当前工程目录。
+主窗口两侧的工具窗口提供更丰富的功能选择。与经典UI相比，ArkUI Inspector、Services、Terminal、Problems、Version Control等功能图标在左侧工具窗口中呈现。点击工具窗口中Project![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/0M0vIcj9SBqvavuPKHSLWg/zh-cn_image_0000002821743653.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BCE6E315CA812E7C76FE502E686AC3D79BADEB232D248E81828A3F3D4753B80 "单击放大")图标，显示当前工程目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/B89dVbcfTI6f-R4Dn1F6yQ/zh-cn_image_0000002821743641.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A736A13D75A22B8240984FD9131B763DC411418AC84B1288F7DF5BBB383424 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/E5iFv4BzQJOSeW5I5B1ctg/zh-cn_image_0000002821743641.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1608AAF959B093C3564F382CF5E507B06F8BD8D40244F820CE86114ED3A17DDE "单击放大")
 
 在菜单栏进入**File > Settings... > Appearance & Behavior > Appearance** > **Tool Windows，**勾选**Show tool window names**后点击**Apply**，或将鼠标放置于工具窗口区域右键选择**Show Tool Window Names**，选择在界面中展示各功能图标的名称。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/sCyGrK8FQuWsjVhPVaFF0g/zh-cn_image_0000002792863750.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=56D4167B0E83951ED78054386FBD376B1C8269E740E854C89706F918201018C6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/-3CxT3z3TW-7BehayCrvkA/zh-cn_image_0000002792863750.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B26333163E65069F0DC9D7B09EADB23D493088779BF01EC3FD940F497B48C37 "单击放大")
 
 ## 文件路径展示位置变化
 
 在新UI中，当前编辑的文件所在的工程路径将展示在页面左下方。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/7oJlsAXKSwGwjX8TRPhrNQ/zh-cn_image_0000002792863752.png?HW-CC-KV=V1&HW-CC-Date=20261210T084735Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4206F0325780DCFCCF14B8E29933708437490482C7E9D9D91C02E768C69F372 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/5k0fXlqARc2RHjCpVy5fBA/zh-cn_image_0000002792863752.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=36CA83866877B863A296D2C49552EA8E3E9AEA661AA4348D167FBF99F22176A6 "单击放大")
 
 **说明** 
 

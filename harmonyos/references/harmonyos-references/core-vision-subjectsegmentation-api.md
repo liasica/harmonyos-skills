@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/core-visi
 title: subjectSegmentation（主体分割）
 breadcrumb: API参考 > AI > Core Vision Kit（基础视觉服务） > ArkTS API > subjectSegmentation（主体分割）
 category: harmonyos-references
-scraped_at: 2026-09-10T06:29:48+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:abbcebc64198357c7cb380dd653b93925bcfaba3cffa58993955c9b116253362
+scraped_at: 2026-12-15T23:03:54+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:059dd1f42d1506629290c43249c845b4e57f4f6a0353c2563b0de6987e4e4afc
 ---
 
 Core Vision Kit根据配置参数（如最多检测多少个物体、是否输出每个物体的详细信息等）可将一张普通的图片进行分割，分割后的信息包括图片整体的分割结果和每个显著物体的详细信息。
@@ -46,7 +46,7 @@ import { subjectSegmentation } from '@kit.CoreVisionKit';
 | --- | --- | --- | --- | --- |
 | maxCount | number | 否 | 是 | 最多输出主体个数。取值范围为[1,20]个，以主体在原图中的面积占比降序排序，默认为6，超出范围则报错。 |
 | enableSubjectDetails | boolean | 否 | 是 | 是否输出每个主体的前景信息（subjectDetails），默认为false，true代表输出每个主体的前景信息。 |
-| enableSubjectForegroundImage | boolean | 否 | 是 | 是否输出前景图，默认为false，true代表输出前景图。 |
+| enableSubjectForegroundImage | boolean | 否 | 是 | 是否输出前景图，默认为false，代表不输出前景图，true代表输出前景图。 |
 
 ## Rectangle
 

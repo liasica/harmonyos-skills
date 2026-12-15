@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/canvas-operat
 title: 画布操作及状态处理（ArkTS）
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 图形绘制与显示 > 画布操作及状态 > 画布操作及状态处理（ArkTS）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:28+08:00
+scraped_at: 2026-12-15T22:57:57+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:575990af4821dc3404b3c44bd3d3fe687dbe07cc239f2822059ab812e857a0db
+content_hash: sha256:2f8d80c1a4f656f344e3f02dffec83edb44cd03b07ff81cc924324842f8a489f
 ---
 
 ## 场景介绍
@@ -208,7 +208,7 @@ canvas.drawCircle(VALUE_300, VALUE_300, VALUE_200);
 canvas.detachPen();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/MJP3giU8SAuZD8nZX0Tp2A/zh-cn_image_0000002801307782.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79C5C865FEA2D4F820CA01ADAF98A1B5D802D52E8B6055C8B2C0269F39B5856)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/wPd1wweWQ5OU20DsSxt03g/zh-cn_image_0000002834465791.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=32D0C769EC04F6E4E366BA4A4BCBF23D09FDBFE1BC4090FAC78C52BE16BCC0FA)
 
 ## 示例代码
 

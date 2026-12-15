@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-h
 title: "@ohos.hiviewdfx.hiAppEvent (应用事件打点)"
 breadcrumb: API参考 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > ArkTS API > @ohos.hiviewdfx.hiAppEvent (应用事件打点)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:43+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:442ecf9cd525c86103ae458d5308ff015848845baff928fa425405fc7092d7e9
+scraped_at: 2026-12-15T23:02:17+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:da8feb4335fba11042015b54ae2445a6d0158d87dfbdc91a450eee86323de287
 ---
 
 本模块提供应用打点和事件订阅能力，包括事件存储、事件订阅、事件清理、打点配置等功能。HiAppEvent将应用运行过程中触发的事件信息统一归纳到[AppEventInfo](js-apis-hiviewdfx-hiappevent.md#appeventinfo)中，并将事件分为系统事件和应用事件两类。
@@ -1172,7 +1172,7 @@ hiAppEvent.configure(config2);
 | extendPcLrPrinting | boolean | 否 | 是 | 设置崩溃日志中是否打印pc和lr寄存器前后的内存值。  true：64位系统打印pc和lr寄存器地址向前248字节、向后256字节范围的内存值。32位系统打印pc和lr寄存器地址向前124字节、向后128字节范围的内存值。  false：64位系统打印pc和lr寄存器地址向前16字节、向后232字节范围的内存值。32位系统打印pc和lr寄存器地址向前8字节、向后116字节范围的内存值。  默认值：false。  **起始版本**：26.0.0  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
 | logFileCutoffSzBytes | number | 否 | 是 | 设置崩溃日志截断大小。单位为byte，取值范围为[0, 5242880]。默认值取0，表示不截断崩溃日志。  **起始版本**：26.0.0  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
 | simplifyVmaPrinting | boolean | 否 | 是 | 设置崩溃日志是否打印所有VMA（Virtual Memory Area，虚拟内存空间）的映射信息，即崩溃日志中Maps。  true：只打印崩溃日志中出现的地址所属的VMA映射信息，以减小日志大小。  false：打印所有VMA映射信息。  默认值：false。  **起始版本**：26.0.0  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
-| collectMinidump | boolean | 否 | 是 | 是否使能[minidump](../harmonyos-guides/performance-analysis-kit-terminology.md#minidump)，默认值为false。  true：在Native Crash场景同时生成minidump。  false：在Native Crash场景不生成minidump。  生成minidump日志文件以.dmp结尾，跟随APP\_CRASH事件一起返回，保存在external\_log字段中。  **说明**：该配置项为持久化配置，应用未重新设置前，值不变。  **起始版本**：26.0.0  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
+| collectMinidump | boolean | 否 | 是 | 是否使能[minidump](../harmonyos-guides/performance-analysis-kit-terminology.md#minidump轻量化内存转储文件)，默认值为false。  true：在Native Crash场景同时生成minidump。  false：在Native Crash场景不生成minidump。  生成minidump日志文件以.dmp结尾，跟随APP\_CRASH事件一起返回，保存在external\_log字段中。  **说明**：该配置项为持久化配置，应用未重新设置前，值不变。  **起始版本**：26.0.0  **元服务API：** 从API版本26.0.0开始，该接口支持在元服务中使用。 |
 
 ## AppFreezePolicy24+
 

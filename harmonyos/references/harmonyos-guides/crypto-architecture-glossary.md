@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-archit
 title: Crypto Architecture Kit术语
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > Crypto Architecture Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:41+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:593098a9861e24e4406531f4efb48777f46e9d480160df447068c9ef04bd381b
+scraped_at: 2026-12-15T22:57:23+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:88c490966f4e443ee35d9916ec61865e7bce37e7402974e546925bb5a2a4705a
 ---
 
 ## 数字
@@ -98,13 +98,13 @@ Ed25519是一种基于EdDSA算法、采用Edwards曲线（Curve25519）的数字
 
 通过HUKS从安全环境（如TEE、安全芯片）获取的硬件随机数熵源，用于生成更具“真随机性”的安全随机数，使结果更难以被猜测或复现。
 
-### HMAC Hash-based Message Authentication Code；基于哈希的消息认证码
-
-一种基于哈希的消息认证码算法，以通信双方共享的密钥和消息作为输入生成固定长度的认证码，用于检验消息完整性。在消息摘要算法基础上增加了密钥输入以确保信息正确性。
-
 ### HKDF HMAC-based Extract-and-Expand Key Derivation Function；基于HMAC的提取扩展密钥派生函数
 
 基于HMAC消息认证码的密钥派生算法，用于从较短的输入密钥派生出更长的输出密钥。包含提取（EXTRACT\_ONLY）、扩展（EXPAND\_ONLY）、提取和扩展（EXTRACT\_AND\_EXPAND）三个模式。
+
+### HMAC Hash-based Message Authentication Code；基于哈希的消息认证码
+
+一种基于哈希的消息认证码算法，以通信双方共享的密钥和消息作为输入生成固定长度的认证码，用于检验消息完整性。在消息摘要算法基础上增加了密钥输入以确保信息正确性。
 
 ## K
 
@@ -170,6 +170,10 @@ RFC3447规范中的RSASSA-PSS模式，PSS 是 RSA 签名的概率性填充方案
 
 ## R
 
+### Random Seed；随机种子
+
+用来对伪随机数生成器内部状态进行初始化的数据，生成器通过种子生成一系列的随机序列。
+
 ### RC2；分组密码算法
 
 一种分组密码算法，分组长度为64位（8字节），密钥长度支持8位～1024位（须为8的倍数），支持ECB、CBC、OFB、CFB分组模式。不安全的算法，不建议使用。
@@ -177,10 +181,6 @@ RFC3447规范中的RSASSA-PSS模式，PSS 是 RSA 签名的概率性填充方案
 ### RC4；流密码算法
 
 一种流密码算法，无需分组与填充，密钥长度支持8位～4096位（须为8的倍数）。不安全的算法，不建议使用。
-
-### Random Seed；随机种子
-
-用来对伪随机数生成器内部状态进行初始化的数据，生成器通过种子生成一系列的随机序列。
 
 ### RIPEMD160；消息摘要算法
 

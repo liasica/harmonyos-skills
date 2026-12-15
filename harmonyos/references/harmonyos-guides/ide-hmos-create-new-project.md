@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-crea
 title: 创建一个新的工程
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 工程创建 > 创建一个新的工程
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:58+08:00
+scraped_at: 2026-12-15T22:58:58+08:00
 doc_updated_at: 2026-11-23
-content_hash: sha256:d8ddf70722eddfddad5efc6ce9b1871d61f19433a63c060df85650bf952a6a06
+content_hash: sha256:d7d5fdf013c368770def001d85eed60ae6ff4336c2c0902be48062b9befee5f7
 ---
 
 当开发者开始开发一个应用/元服务时，首先需要根据工程创建向导，创建一个新的工程。工具会自动生成对应的代码和资源模板。
@@ -20,7 +20,7 @@ content_hash: sha256:d8ddf70722eddfddad5efc6ce9b1871d61f19433a63c060df85650bf952
    * 如果当前未打开任何工程，可以在鸿蒙电脑DevEco Studio的欢迎页，选择**新建工程**。
    * 如果已经打开了工程，可以在菜单栏选择**新建 > 工程**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/YDbj_kIbSmumFhKwPjKCDw/zh-cn_image_0000002798751200.png?HW-CC-KV=V1&HW-CC-Date=20261210T084757Z&HW-CC-Expire=31536000000&HW-CC-Sign=8197FE719FEB2DBC8964E6DA2173D4184C914F789F98BCF2E061CE4F419103C9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/uY5N1wuFSFyeaUv0u8kP-w/zh-cn_image_0000002798751200.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D59361515929A1EEBA134655AB3301661807DC47211F210B3B5E15E1A8A5BED "单击放大")
 2. 根据工程创建向导，在应用下所需的Ability工程模板，填写工程的基本信息。
    * **工程名**：工程的名称，可以自定义，由大小写字母、数字和下划线组成，必须由大小写字母开头，长度为1~200个字符。
    * **包名**：标识应用的包名，用于标识应用的唯一性。
@@ -38,12 +38,12 @@ content_hash: sha256:d8ddf70722eddfddad5efc6ce9b1871d61f19433a63c060df85650bf952
    * **模块名**： 模块的名称。
    * **设备类型：**该工程模板支持的设备类型。设备类型说明请参考[deviceTypes标签](module-configuration-file.md#devicetypes标签)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/iTmWJyB2SKW2lOPItIj_RQ/zh-cn_image_0000002827191123.png?HW-CC-KV=V1&HW-CC-Date=20261210T084757Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3264FE7CD86A3422CCE4E21F81642ECAC2522C8B31C4E68D50938A9FD4D0623 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/mpV4D3ZGTfyAJc5MbX69BA/zh-cn_image_0000002827191123.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=98AD85C39DA004AE8D3FFB243EBB5AEEA1749A98FC548169A6FBAB0E64688FFA "单击放大")
 3. 单击**确认**，工具会自动生成示例代码和相关资源。
 
 ## 创建元服务工程
 
-1. 若首次打开DevEco Studio，请选择**新建工程**。若已经打开了一个工程，请在菜单栏选择**新建** > **工程**。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/TTJ0pLbzS2yox9J64L0vMA/zh-cn_image_0000002827031167.png?HW-CC-KV=V1&HW-CC-Date=20261210T084757Z&HW-CC-Expire=31536000000&HW-CC-Sign=7156D9434819F56293730773D2A9B3A1108CFDFE53D5937BB2B03AF8607AB5A9 "单击放大")
+1. 若首次打开DevEco Studio，请选择**新建工程**。若已经打开了一个工程，请在菜单栏选择**新建** > **工程**。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/h3PxHKE8RoS-TRNhXZKfxQ/zh-cn_image_0000002827031167.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E23D8C7A92D6445C05384AAB786F5D2C548C4589D36CA48FD99774EF587DFEA "单击放大")
 2. 在元服务下选择所需的模板。
 
    选择**华为账号**后点击**登录**，登录华为开发者账号进行开发，或选择**访客模式**后点击**确认**。
@@ -54,8 +54,8 @@ content_hash: sha256:d8ddf70722eddfddad5efc6ce9b1871d61f19433a63c060df85650bf952
 
    访客模式仅用于体验元服务开发功能。如需将访客模式下开发的元服务工程或历史元服务工程在真机上运行并安装，需在**AppScope > app.json5**文件中补充当前开发者账号下已在AppGallery注册且真实存在的包名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/_10AKVSnSQaBqccQ_bDXGQ/zh-cn_image_0000002827191121.png?HW-CC-KV=V1&HW-CC-Date=20261210T084757Z&HW-CC-Expire=31536000000&HW-CC-Sign=679CAB3D3C59E36F166BF11264AF04721B0EEC83C7AC4AFAEA9782319054E85B "单击放大")
-3. 若您DevEco Studio中登录的华为账号尚未进行实名制认证，请点击**实名认证**进行认证。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/cSC3EonIQja0PjaqvSmZ2Q/zh-cn_image_0000002798751198.png?HW-CC-KV=V1&HW-CC-Date=20261210T084757Z&HW-CC-Expire=31536000000&HW-CC-Sign=34FDE1E63481978C67F52E94CFB6DB235057B77343371D090D6765A2AE5F6730 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/OvEBeSDIS3KUSPDVPMi42A/zh-cn_image_0000002827191121.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=26195BE75049AFCFAFF8052ECC217398571745E22F3C7BA8846FC1D702C8B42D "单击放大")
+3. 若您DevEco Studio中登录的华为账号尚未进行实名制认证，请点击**实名认证**进行认证。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/-kLSDU9oRzuFdnE3XpMwZA/zh-cn_image_0000002798751198.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C507242913CEE835DB1AAA46BB3624B586F928A3CC08672EA9E2793F56609A7 "单击放大")
 4. 选择登录华为账号下已经在AppGallery中注册的应用ID。如您未在AppGallery中注册元服务应用，或者需要使用新应用ID时，请点击**注册应用ID**进行注册。
 
    **说明** 
@@ -64,14 +64,14 @@ content_hash: sha256:d8ddf70722eddfddad5efc6ce9b1871d61f19433a63c060df85650bf952
 
    在AppGallery注册应用ID时应用分类请选择“元服务”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/HFCvnwNaSsyWuecHl7X00w/zh-cn_image_0000002798751196.png?HW-CC-KV=V1&HW-CC-Date=20261210T084757Z&HW-CC-Expire=31536000000&HW-CC-Sign=63333F78C81F1CCA9B97B28ED52FCB98BCF0A3E0A4C906117F7C9F1ADD49E20B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/OF3RaiG-SOKxvyWnIjCsjg/zh-cn_image_0000002798751196.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=0781DB116D8F9913B4275AB20732CFA50497FE308A4FAE1156C3FF5FA7E58849 "单击放大")
 5. 点击**注册应用ID**，在弹窗中填写元服务的基本信息后，点击**确认**。
    * **项目**：项目名称。可以输入一个新项目名称，或在下拉框中选择已有项目。
    * **应用类型**：应用类型为元服务。此处不支持修改。
    * **应用名称：**元服务在华为应用市场详情页展示的名称。关于元服务名称要求请参考[为元服务创建APP ID](../doccenter-getting-started/agc-help-create-atomic-service-0000002247795706.md)。
    * **应用分类：**应用和游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/VvASi9-8S8yeZvPXeQfeTQ/zh-cn_image_0000002827191125.png?HW-CC-KV=V1&HW-CC-Date=20261210T084757Z&HW-CC-Expire=31536000000&HW-CC-Sign=80EBBFFD5054EDB5980EBDB370ECBA589DC82978B523D2FFB4A2111BF7420A6D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/IulgEnTIQL6ldv2VNgKUVA/zh-cn_image_0000002827191125.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=E96F6E197507D5DDC77400C66D58AB1416C63AB83395547B26D07A669FB924BC "单击放大")
 6. 完成注册后，返回DevEco Studio界面刷新，选择所需的应用ID。填写**工程名**，其他参数保持默认设置即可。点击**确认**，工具会自动生成示例代码和相关资源，等待工程创建完成。
 
    **说明** 

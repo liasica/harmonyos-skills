@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-c-m
 title: ModuleInstall
 breadcrumb: API参考 > 应用服务 > AppGallery Kit（应用市场服务） > C API > 模块 > ModuleInstall
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:45+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0d1edfa5bb983641e59d0605c409fc237e92410642ef2d22810d6613775df9c7
+scraped_at: 2026-12-15T23:03:20+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f0ee5bc9d4feac16087c148c12f20185bb983312c73065a633939c21928baec5
 ---
 
 ## 概述
@@ -20,8 +20,8 @@ content_hash: sha256:0d1edfa5bb983641e59d0605c409fc237e92410642ef2d22810d6613775
 
 | 名称 | 描述 |
 | --- | --- |
-| [module\_install.h](store-c-module_install.md) | 声明按需分发能力提供的API。 |
-| [module\_install\_v2.h](appgallery-c-module_install_v2.md) | 声明按需分发能力提供的API。 |
+| [module\_install.h](store-c-module-install.md) | 声明按需分发能力提供的API。 |
+| [module\_install\_v2.h](appgallery-c-module-install-v2.md) | 声明按需分发能力提供的API。 |
 
 ### 类型定义
 

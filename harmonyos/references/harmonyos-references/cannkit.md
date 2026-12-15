@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit
 title: CANN
 breadcrumb: API参考 > AI > CANN Kit（CANN异构计算框架服务） > C API > 模块 > CANN
 category: harmonyos-references
-scraped_at: 2026-12-09T12:44:17+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ebce26691c0b04e1134ad9269bbe907dd1ea6fe5c1cb0f060ce5b0fe5cd608f4
+scraped_at: 2026-12-15T23:03:54+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:ce9a147e9f6c86c2ff560c12c0221d8023e9bd9a13813775ac7bb46d31c1048e
 ---
 
 ## 概述
@@ -1657,7 +1657,7 @@ OH_NN_ReturnCode HMS_HiAIAippParam_SetResizeConfig (HiAI_AippParam * aippParam, 
 | --- | --- |
 | aippParam | [HiAI\_AippParam](cannkit.md#hiai_aippparam)指针实例，非空，否则返回失败。 |
 | batchIndex | 对于多batch单crop场景，对应输入的图像索引；对于单batch多crop场景，对应crop出来的图像索引。 |
-| resizedW | 缩放后图像宽度，单位为px，取值范围[16, 448]，图像宽度缩放倍数的范围[1/16, 16]。 |
+| resizedW | 缩放后图像宽度，单位为px，取值范围[16, 1792]，图像宽度缩放倍数的范围[1/16, 16]。 |
 | resizedH | 缩放后图像高度，单位为px，取值范围[16, 4096]，图像高度缩放倍数的范围[1/16, 16]。 |
 
 **返回：**

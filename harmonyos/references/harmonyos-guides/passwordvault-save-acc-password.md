@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/passwordvault
 title: 账号密码保存
 breadcrumb: 指南 > 系统 > 安全 > 密码自动填充服务 > 应用接入密码保险箱 > 自动保存 > 账号密码保存
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:49+08:00
+scraped_at: 2026-12-15T22:57:19+08:00
 doc_updated_at: 2026-03-20
-content_hash: sha256:53a49b45c08f9872c2a368e47652d0d194082117c1c0dd42e879fc4563692f22
+content_hash: sha256:42ccc9b10c912914ebdf4ddbef2f043cdb1656474614c9c4bf086830a5d24b25
 ---
 
 密码保险箱在应用的登录、注册、修改密码等场景中具备自动保存用户名和密码的能力。
@@ -14,7 +14,7 @@ content_hash: sha256:53a49b45c08f9872c2a368e47652d0d194082117c1c0dd42e879fc45636
 
 当应用界面触发账号密码自动保存时，若密码保险箱中不存在同应用下的相同账号，系统将弹出账号密码保存提示框，用户点击“保存密码”按钮后，本次使用的账号和密码将被保存至密码保险箱。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/pKidDCh7RAeuZiYIz4r20g/zh-cn_image_0000002801147444.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1257358696F3E10D9FAB63C727E0E3D5BB82B99188EBE8D6C573BF04A80750)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/v5UMy6BDTSu9zTbaMYgHhA/zh-cn_image_0000002834465407.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFE2578DECDE375C6286A3B0E2F93D5E07B76A006F2796FD3D74291C6A1838C)
 
 当应用触发账号登录或注册时，均可触发保存功能，以下分别介绍两种布局的标准适配场景。
 
@@ -37,7 +37,7 @@ content_hash: sha256:53a49b45c08f9872c2a368e47652d0d194082117c1c0dd42e879fc45636
 
 ## 账号密码登录
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/mvxDjQ7JTFGy156cA84buQ/zh-cn_image_0000002829707303.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=44224EDF8DB8006A2FA6037E01C7F33A5FE98F57D92A1C796A5A6B26B0B97C6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/79kup_tPSEeZUPx_uHmIvg/zh-cn_image_0000002806145658.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9FED15783DF72B058C7BD76CB90CE63027471222A98B88D798295F204DF51A7)
 
 示例代码如下：
 
@@ -135,7 +135,7 @@ function commonButtonStyles() {
 
 ## 账号密码注册
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/VfQx8ZU-Qj-SVbPbnGFKbg/zh-cn_image_0000002829747243.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCD3CB4D231499B88EF6553F6A4BCC5CF3B94B0FA88191AE2B62249676011D1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/38h8KxtGT2ytdXp6X_xeZg/zh-cn_image_0000002834385415.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB85E1675A165B5B1772581A675FD9363E6C98C93D3CB1CB26007485C1D6775F)
 
 示例代码如下：
 

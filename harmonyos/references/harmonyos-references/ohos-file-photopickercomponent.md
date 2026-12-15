@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-file
 title: "@ohos.file.PhotoPickerComponent (PhotoPicker组件)"
 breadcrumb: API参考 > 媒体 > Media Library Kit（媒体文件管理服务） > ArkTS组件 > @ohos.file.PhotoPickerComponent (PhotoPicker组件)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:21+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:719b2ac5e71d039c23873e8667bbdc8cb39b0ddb14ee9f966b0f2f2fbfdb1fca
+scraped_at: 2026-12-15T23:02:57+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:6a711c134bb75a80b4da019a3fd0165f4d82d52d33c74de5cc0796ec13b49c24
 ---
 
 PhotoPickerComponent是图片选择器组件，应用可以在布局中嵌入图片选择器组件，通过此组件，应用无需申请权限，即可实现媒体文件选择功能。图片选择器组件支持宫格浏览和大图预览两种视图模式，提供单选和多选两种选择模式，支持相机入口让用户拍摄新照片，并支持动态照片的预览和选择。在用户选择媒体文件后，应用即可访问用户选中的图片或视频文件。仅包含读权限。
@@ -944,23 +944,6 @@ Picker上次退出时现场的信息。
 | photoUris | Array<string> | 否 | 否 | 已选择的图片或视频URI。该URI数组仅支持通过临时授权方式调用photoAccessHelper.getAssets使用。 |
 | contextRecoveryInfo | [photoAccessHelper.ContextRecoveryInfo](arkts-apis-photoaccesshelper-class.md#contextrecoveryinfo21) | 否 | 否 | 图片选择器组件退出状态的上下文信息。 |
 | movingPhotoBadgeStates | Array<[photoAccessHelper.MovingPhotoBadgeStateType](arkts-apis-photoaccesshelper-e.md#movingphotobadgestatetype22)> | 否 | 否 | 已选择媒体文件的动态照片状态。当isMovingPhotoBadgeShown为true时，movingPhotoBadgeStates包含动态照片状态；否则为空。 |
-
-## UnselectableItemInfo
-
-被点击的不可选中的图片详情。
-
-**起始版本：** 26.0.1
-
-**模型约束：** 此接口仅可在Stage模型下使用。
-
-**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
-
-**系统能力：** SystemCapability.FileManagement.PhotoAccessHelper.Core
-
-| 名称 | 类型 | 只读 | 可选 | 说明 |
-| --- | --- | --- | --- | --- |
-| mimeType | string | 否 | 是 | 媒体文件类型。 |
-| photoSubType | [photoAccessHelper.PhotoSubtype](arkts-apis-photoaccesshelper-e.md#photosubtype12) | 否 | 是 | 图片资源的子类型。 |
 
 ## UnselectableItemInfo
 

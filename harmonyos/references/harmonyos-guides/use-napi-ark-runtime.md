@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-ark-
 title: 使用Node-API接口创建ArkTS运行时环境
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API典型使用场景 > 使用Node-API接口创建ArkTS运行时环境
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:00+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:9ee6489dfcf4f05d27d7b6897e6f7597b36d3809679bec4d35781b1eb394de2c
+scraped_at: 2026-12-15T22:58:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:45676aac09ec0b28812c1c6a74812757a6d5722c495b21da59330055ad7dd007
 ---
 
 ## 场景介绍
@@ -155,7 +155,7 @@ content_hash: sha256:9ee6489dfcf4f05d27d7b6897e6f7597b36d3809679bec4d35781b1eb39
       return nullptr;
   }
   ```
-* ArkTS导入头文件
+* ArkTS导入模块
 
   ```typescript
   import testNapi from 'libentry.so';

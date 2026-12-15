@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: React Native框架+H5接入智能填充
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 三方框架+H5接入智能填充 > React Native框架+H5接入智能填充
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:52+08:00
+scraped_at: 2026-12-15T22:58:21+08:00
 doc_updated_at: 2026-09-01
-content_hash: sha256:6ea9da5506dff7ae77fb964e902bb1867031324ffe59c6cfffd60965974e9d26
+content_hash: sha256:86c0f24e6cee8dd54e4b3484774793e22d883ea3a558db3a482f98d6540ba74a
 ---
 
 **说明** 
@@ -26,7 +26,7 @@ HarmonyOS版React Native环境搭建请参考官方文档[React Native环境搭�
 
 ## React Native输入框效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/xRos9RN4TVaYcHJassmTHg/zh-cn_image_0000002829708273.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F5D741C161BE176B250B19F162BF6D2F577831D0F4E4A2ACB55DB6ADCE4E72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/cG1NtrJOTZSN1KQFaq8eXg/zh-cn_image_0000002834386379.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD6148F01527BED51B773947828A920E764EFC16EE0C19BF3B48295ED273203F)
 
 ## 示例代码
 
@@ -106,7 +106,7 @@ export default RNTesterApp;
 
 ## React Native框架中加载的H5页面效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/sxiOjHF0R0OfHn07GM2NzQ/zh-cn_image_0000002829748215.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=983A6BBF57A7625A78CC66144E77776E575AB14EB31933C3104B6CEFEC02AD85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/0kY6HqTaSr-AMaIQd4aDgQ/zh-cn_image_0000002805986690.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=D36E7812EC241B263EB0B38F424B961CDDDCC5C234690B765142EFBD2675D688)
 
 React Native框架加载H5页面场景，通过给form表单的input输入框（form表单的子节点）配置[autocomplete](scenario-fusion-mappingrelationship.md#h5-autocomplete和harmonyos的contenttype的映射关系)属性来支持智能填充，代码如下：
 

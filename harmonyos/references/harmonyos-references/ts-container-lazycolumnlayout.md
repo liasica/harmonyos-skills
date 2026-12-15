@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: LazyColumnLayout
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 滚动与滑动 > LazyColumnLayout
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:29+08:00
+scraped_at: 2026-12-15T23:00:01+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:810d643706ea7236539add3d1babb1df73972e206d478cd9d908c08babac4db5
+content_hash: sha256:1cd785371d493a7c3b75e6be027ba953502438ec221f1444b1033d8e69057f88
 ---
 
 该组件用于实现支持懒加载的垂直线性布局，其父组件仅限于[List](ts-container-list.md)、[Scroll](ts-container-scroll.md)、[WaterFlow](ts-container-waterflow.md)或[FlowItem](ts-container-flowitem.md)，并支持使用[自定义组件](../harmonyos-guides/arkts-create-custom-components.md)或[NodeContainer](ts-basic-components-nodecontainer.md)组件封装后应用在上述组件中。
@@ -341,7 +341,7 @@ struct LazyColumnLayoutSample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/JFV6WA6gQ9y3HxonFf7bCA/zh-cn_image_0000002801308952.png?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=9637A8929666C57F7BD393DDE69B377AF0A3F41DE54BA58303B4E249B23E797B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/kjYUQcraTESaTsev3mAiyQ/zh-cn_image_0000002834466971.png?HW-CC-KV=V1&HW-CC-Date=20261215T150000Z&HW-CC-Expire=31536000000&HW-CC-Sign=F87082CE766094694A8166E8EDBBCCEA184A067922F54B872D1608F649B013DD)
 
 ### 示例2（设置头部组件或尾部组件及吸附效果）
 
@@ -512,4 +512,4 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/y6pDZ8lVTzSXtWfZpSZ85Q/zh-cn_image_0000002801149008.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044029Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDA476C0D7E982CFCDBE4F65CE86F09D58B50CF5FC79945A9A175053A780B1B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/whP0y1N-RWCtg_7LcGeDmA/zh-cn_image_0000002806147218.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150000Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FB8E979FE088C214441FE3A923C2A36BF452094EBD0AAC72551985B61A5651D)

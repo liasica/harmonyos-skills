@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-nati
 title: native_audiostream_base.h
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > C API > 头文件 > native_audiostream_base.h
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:50+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:95ae928ef83d2f84ca53e1cea722835255a52ad794d4e6b49bb7db7b08568ef5
+scraped_at: 2026-12-15T23:02:24+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:d1a945adfcfb6cb80da0b25a9e5f3a019ac8a8ae4f6fe3774126d3373d739a5a
 ---
 
 ## 概述
@@ -492,8 +492,8 @@ enum OH_AudioStream_PlaybackCaptureMode
 | 枚举项 | 描述 |
 | --- | --- |
 | AUDIOSTREAM\_PLAYBACKCAPTURE\_MODE\_DEFAULT = 0x0 | 默认模式。录制大部分音频流，但不包括提示音流和隐私流。  **起始版本：** 23 |
-| AUDIOSTREAM\_PLAYBACKCAPTURE\_MODE\_MEDIA = 0x1 | 媒体模式。获取媒体、语音消息和未知流等。  **起始版本：** 23 |
-| AUDIOSTREAM\_PLAYBACKCAPTURE\_MODE\_EXCLUDING\_SELF = 0x8000 | 排除自身模式。获取除应用自身播放的音频以外的流。  **起始版本：** 23 |
+| AUDIOSTREAM\_PLAYBACKCAPTURE\_MODE\_MEDIA = 0x1 | 媒体模式。录制媒体、语音消息和未知类型的音频流。  **起始版本：** 23 |
+| AUDIOSTREAM\_PLAYBACKCAPTURE\_MODE\_EXCLUDING\_SELF = 0x8000 | 排除自身模式。不录制发起内录的进程播放的音频。  **起始版本：** 23 |
 
 ### OH\_AudioStream\_PlaybackCaptureStartState
 

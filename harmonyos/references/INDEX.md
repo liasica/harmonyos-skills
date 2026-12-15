@@ -1,6 +1,6 @@
 # HarmonyOS 文档全量索引
 
-共 16728 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
+共 16729 篇文档。先在本文件 grep 关键词获取相对路径，再 Read 对应 `.md`。
 
 ## 版本说明（`harmonyos-releases`）— 1319 篇
 
@@ -1324,7 +1324,7 @@
 - [应用升级适配指导——向26.0.0升级](harmonyos-releases/upgrade-adaptation.md)
 - [版本号格式调整说明](harmonyos-releases/version-number-26.md)
 
-## 指南（`harmonyos-guides`）— 5619 篇
+## 指南（`harmonyos-guides`）— 5620 篇
 
 - [24h功耗器件分解统计事件](harmonyos-guides/24-hour-battery-usage-event.md)
 - [aa工具](harmonyos-guides/aa-tool.md)
@@ -5256,6 +5256,7 @@
 - [媒体信息查询](harmonyos-guides/media-info-c.md)
 - [媒体开发指导(ArkTS)](harmonyos-guides/media-kit-dev--arkts.md)
 - [媒体开发指导(C/C++)](harmonyos-guides/media-kit-dev--c.md)
+- [Media Kit常见问题](harmonyos-guides/media-kit-frequently-asked-questions.md)
 - [Media Kit简介](harmonyos-guides/media-kit-intro.md)
 - [Media Kit（媒体服务）](harmonyos-guides/media-kit.md)
 - [Media Library Kit常见问题](harmonyos-guides/media-library-kit-frequently-asked-questions.md)
@@ -6099,7 +6100,7 @@
 - [Sensor Service Kit（传感器服务）](harmonyos-guides/sensor-service-kit.md)
 - [传感器](harmonyos-guides/sensor.md)
 - [Sensor Service Kit开发简介](harmonyos-guides/sensorservice-kit-intro.md)
-- [串口通信开发指导](harmonyos-guides/serial-guidelines.md)
+- [串口通信服务开发指导](harmonyos-guides/serial-guidelines.md)
 - [线程间通信对象概述](harmonyos-guides/serializable-overview.md)
 - [Service Collaboration Kit（协同服务）](harmonyos-guides/service-collaboration-kit-guide.md)
 - [检测设备硬件一致性](harmonyos-guides/service-support-devicedetection.md)
@@ -6291,9 +6292,9 @@
 - [数字商品服务](harmonyos-guides/store-iap.md)
 - [AppGallery Kit简介](harmonyos-guides/store-introduction.md)
 - [AppGallery Kit（应用市场服务）](harmonyos-guides/store-kit-guide.md)
+- [产品特性按需分发(ArkTS)](harmonyos-guides/store-moduleinstall-arkts.md)
+- [产品特性按需分发(C/C++)](harmonyos-guides/store-moduleinstall-c.md)
 - [产品特性按需分发](harmonyos-guides/store-moduleinstall.md)
-- [产品特性按需分发(ArkTS)](harmonyos-guides/store-moduleinstall_arkts.md)
-- [产品特性按需分发(C/C++)](harmonyos-guides/store-moduleinstall_c.md)
 - [隐私管理服务](harmonyos-guides/store-privacy.md)
 - [应用市场推荐](harmonyos-guides/store-productview.md)
 - [应用市场更新功能](harmonyos-guides/store-update.md)
@@ -7127,7 +7128,7 @@
 - [系统账号特权列表](harmonyos-references/appendix-osaccount-authorization-privileges.md)
 - [附录](harmonyos-references/appendixes.md)
 - [appInfoManager（应用元数据管理服务）](harmonyos-references/appgallery-appinfomanager.md)
-- [module_install_v2.h](harmonyos-references/appgallery-c-module_install_v2.md)
+- [module_install_v2.h](harmonyos-references/appgallery-c-module-install-v2.md)
 - [commentManager（应用评论服务）](harmonyos-references/appgallery-commentmanager.md)
 - [ArkTS API](harmonyos-references/applinking-arkts-api.md)
 - [deferredLink (延迟链接能力)](harmonyos-references/applinking-deferredlink-api.md)
@@ -11339,8 +11340,8 @@
 - [attributionManager（应用归因服务）](harmonyos-references/store-attributionmanager.md)
 - [attributionTestManager（应用归因接入调试功能）](harmonyos-references/store-attributiontestmanager.md)
 - [头文件](harmonyos-references/store-c-h.md)
+- [module_install.h](harmonyos-references/store-c-module-install.md)
 - [模块](harmonyos-references/store-c-module.md)
-- [module_install.h](harmonyos-references/store-c-module_install.md)
 - [ModuleInstall](harmonyos-references/store-c-moduleinstall.md)
 - [C API](harmonyos-references/store-c.md)
 - [moduleInstallManager (产品特性按需分发)](harmonyos-references/store-moduleinstallmanager.md)
@@ -12418,7 +12419,7 @@
 - [实现列表标题吸顶效果的方式以及常见问题](harmonyos-faqs/arkui-kit-faq-0016.md)
 - [如何控制TextArea最多显示多少行，超出尺寸的显示滚动条](harmonyos-faqs/arkui-kit-faq-0017.md)
 - [Swiper嵌套Scroll组件滑动问题](harmonyos-faqs/arkui-kit-faq-0018.md)
-- [ArkUI-Image组件图片显示与处理常见问题](harmonyos-faqs/arkui-kit-faq-0019.md)
+- [ArkUI图片加载显示与处理常见问题](harmonyos-faqs/arkui-kit-faq-0019.md)
 - [Menu菜单使用常见问题](harmonyos-faqs/arkui-kit-faq-0020.md)
 - [ArkUI事件传递阻断常见问题](harmonyos-faqs/arkui-kit-faq-0021.md)
 - [ArkUI-Stack组件布局与功能使用常见问题](harmonyos-faqs/arkui-kit-faq-0022.md)

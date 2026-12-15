@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 生物特征认证交易
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 数字盾服务 > 生物特征绑定、认证与解绑 > 生物特征认证交易
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:54+08:00
+scraped_at: 2026-12-15T22:57:24+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:23fee4f1fc2edd69a547d3799c78879ebd198f1d72bb8193e0591611615984b6
+content_hash: sha256:8655741bb6e5180b0d7a10e37b518ded8fb2b5bd9f5ef6605b77decd5360319b
 ---
 
 ## 场景介绍
@@ -20,7 +20,7 @@ content_hash: sha256:23fee4f1fc2edd69a547d3799c78879ebd198f1d72bb8193e0591611615
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/snKXrYDmSHKeSLrRfKtquA/zh-cn_image_0000002801147488.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=02638EC07881457DB1252318B3A24B2F6859D5B6448FD1F56FA39C850F1BD3AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/5Tj_OeNRQz2YMHGwD89_fw/zh-cn_image_0000002806145702.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF0755EF0EE579A0D5DE33A534C0B7A123C1E5DA7F521C631A9B4E272AB816A)
 
 ## 接口说明
 
@@ -35,7 +35,7 @@ content_hash: sha256:23fee4f1fc2edd69a547d3799c78879ebd198f1d72bb8193e0591611615
 
 如图表示使用人脸进行交易认证对应的UI界面示例，当用户确认交易信息内容后，则会拉起系统人脸认证界面完成对应生物特征认证交易。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_vippUlfTJixRP6yMfCNhg/zh-cn_image_0000002829707347.png?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=93A5008037E3BA3BB6F0CE5A3616A50DC6DFDE197416D5A079FADBC53D27A715)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/xT9mkQSwSi66qTiZKC8sLA/zh-cn_image_0000002834385459.png?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A65D51170F254C16566D46F3CD4981838A7073691C15A28EF5C34D6E2BB1105)
 
 ## 开发步骤
 

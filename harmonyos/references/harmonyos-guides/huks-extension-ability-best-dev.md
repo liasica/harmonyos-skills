@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-extensio
 title: 浏览器双向SSL登录
 breadcrumb: 指南 > 系统 > 安全 > Universal Keystore Kit（密钥管理服务） > 应用场景 > 浏览器双向SSL登录
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:41+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:05ab31d77567c28898633912aae89f2b497c45f46b6623285a6edd433019996b
+scraped_at: 2026-12-15T22:57:29+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:d2d8dddc3cf4dd6c8742d4d4da542244c9555bfa66c4a6733430e8b1af7cdd7c
 ---
 
 ## 开发模式选择
 
-当前针对双向SSL认证场景，通常有以下两种开发模式。
+从API版本22开始，支持浏览器双向SSL登录场景。当前针对双向SSL认证场景，通常有以下两种开发模式。
 
 ### 浏览器使用系统ArkWeb能力并自定义客户端
 
@@ -25,7 +25,7 @@ content_hash: sha256:05ab31d77567c28898633912aae89f2b497c45f46b6623285a6edd43301
 3. 根据认证结果，进行处理：
 
    * 如果未认证，需要让端侧应用拉起PIN认证，此时端侧应用收到认证请求并处理事件，调用证书管理能力拉起PIN认证弹窗，获得认证结果后返回给Web组件，接着执行已认证的流程。
-   * 如果已认证，Web组件可以直接调用HUKS的三段式接口[initSession](../harmonyos-references/js-apis-huks.md#huksinitsession9)/[updateSession](../harmonyos-references/js-apis-huks.md#huksupdatesession9)/[finishSession](../harmonyos-references/js-apis-huks.md#huksfinishsession9)进行签名。
+   * 如果已认证，Web组件可以直接调用HUKS的三段式接口[initSession()](../harmonyos-references/js-apis-huks.md#huksinitsession9)/[updateSession()](../harmonyos-references/js-apis-huks.md#huksupdatesession9)/[finishSession()](../harmonyos-references/js-apis-huks.md#huksfinishsession9)进行签名。
 
 **注意** 
 
@@ -35,7 +35,7 @@ content_hash: sha256:05ab31d77567c28898633912aae89f2b497c45f46b6623285a6edd43301
 
 以下是浏览器使用系统能力进行双向SSL认证开发举例。
 
-1. 端侧应用调用证书管理的能力，拉起证书选择弹框[certificateManagerDialog.openAuthorizeDialog](../harmonyos-references/js-apis-certmanagerdialog.md#certificatemanagerdialogopenauthorizedialog22)，等待用户选择证书。
+1. 端侧应用调用证书管理的能力，拉起证书选择弹框[certificateManagerDialog.openAuthorizeDialog()](../harmonyos-references/js-apis-certmanagerdialog.md#certificatemanagerdialogopenauthorizedialog22)，等待用户选择证书。
 
    ```typescript
    import { certificateManagerDialog, certificateManager } from '@kit.DeviceCertificateKit';
@@ -85,13 +85,13 @@ content_hash: sha256:05ab31d77567c28898633912aae89f2b497c45f46b6623285a6edd43301
      }
    }
    ```
-2. Web组件解析证书，调用HUKS打开资源，并查询PIN认证状态。
+2. ArkWeb组件解析证书，调用HUKS打开资源，并查询PIN认证状态。
 
-   首先调用证书管理的NDK接口解析用户选择的证书[OH\_CertManager\_GetUkeyCertificate](../harmonyos-references/capi-cm-native-api-h.md#oh_certmanager_getukeycertificate)，获取对应的证书数据。
+   首先调用证书管理的NDK接口解析用户选择的证书[OH\_CertManager\_GetUkeyCertificate()](../harmonyos-references/capi-cm-native-api-h.md#oh_certmanager_getukeycertificate)，获取对应的证书数据。
 
-   其次，根据用户选中的keyUri作为resourceId调用HUKS的NDK接口打开资源[OH\_Huks\_OpenResource](../harmonyos-references/capi-native-huks-external-crypto-api-h.md#oh_huks_openresource)。
+   其次，根据用户选中的keyUri作为resourceId调用HUKS的NDK接口打开资源[OH\_Huks\_OpenResource()](../harmonyos-references/capi-native-huks-external-crypto-api-h.md#oh_huks_openresource)。
 
-   最后，调用HUKS的NDK接口查询PIN认证状态[OH\_Huks\_GetUkeyPinAuthState](../harmonyos-references/capi-native-huks-external-crypto-api-h.md#oh_huks_getukeypinauthstate)。
+   最后，调用HUKS的NDK接口查询PIN认证状态[OH\_Huks\_GetUkeyPinAuthState()](../harmonyos-references/capi-native-huks-external-crypto-api-h.md#oh_huks_getukeypinauthstate)。
 
    ```
    /* 1. 调用证书管理接口解析用户选择的证书，获取对应的证书数据 */
@@ -301,7 +301,7 @@ content_hash: sha256:05ab31d77567c28898633912aae89f2b497c45f46b6623285a6edd43301
    ```
 3. 根据认证结果进行处理。
 
-   如果未认证，需让端侧应用拉起PIN认证，此时端侧应用收到认证请求，处理事件，调用证书管理能力拉起PIN认证弹窗[certificateManagerDialog.openUkeyAuthDialog](../harmonyos-references/js-apis-certmanagerdialog.md#certificatemanagerdialogopenukeyauthdialog22)，获得认证结果之后返回给Web组件，接着执行已认证的流程。
+   如果未认证，需让端侧应用拉起PIN认证，此时端侧应用收到认证请求，处理事件，调用证书管理能力拉起PIN认证弹窗[certificateManagerDialog.openUkeyAuthDialog()](../harmonyos-references/js-apis-certmanagerdialog.md#certificatemanagerdialogopenukeyauthdialog22)，获得认证结果之后返回给ArkWeb组件，接着执行已认证的流程。
 
    ```typescript
    import { certificateManagerDialog } from '@kit.DeviceCertificateKit';
@@ -343,7 +343,7 @@ content_hash: sha256:05ab31d77567c28898633912aae89f2b497c45f46b6623285a6edd43301
    }
    ```
 
-   如果已认证，Web组件可以直接调用HUKS的三段式接口进行签名。
+   如果已认证，ArkWeb组件可以直接调用HUKS的三段式接口进行签名。
 
    ```
    /* 调用huks三段式接口获取签名后的数据 */

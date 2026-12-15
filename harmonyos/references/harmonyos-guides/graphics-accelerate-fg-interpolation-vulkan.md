@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-acce
 title: Vulkan平台
 breadcrumb: 指南 > 图形 > Graphics Accelerate Kit（图形加速服务） > 游戏渲染加速服务 > 超帧功能开发 > 内插模式 > Vulkan平台
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:30+08:00
+scraped_at: 2026-12-15T22:57:59+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:0c1232655b6b7ffa2c63d1a53a31a2117b38fcf570951ba816558add2e17a964
+content_hash: sha256:433c5ef18c2fbc10e3dbc7e7ea72ce0da31035e4c36f81ac71874386f8655077
 ---
 
 ## 业务流程
 
 基于Vulkan图形API平台，超帧内插模式的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/R5nZ3zv-Qr20dvVxOixIMQ/zh-cn_image_0000002829747727.png?HW-CC-KV=V1&HW-CC-Date=20261209T043830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1171D586EA61B2A667ABE773C48D78BCA87AF89AF84688E458CD34F9043FBEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/pq3gt3xyS_i-ek3X10rKjA/zh-cn_image_0000002805986200.png?HW-CC-KV=V1&HW-CC-Date=20261215T145759Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2144A268490CDA1D129EFB5B471D91D2A7D6B5AD2B24FCEE521E83F16F324DA)
 
 1. 用户进入超帧适用的游戏场景。
 2. 游戏应用调用[HMS\_FG\_CreateContext\_VK](../harmonyos-references/_graphics_accelerate.md#hms_fg_createcontext_vk)接口创建超帧上下文实例。如超帧上下文实例创建失败，则无需进入步骤6到步骤10的预测帧、真实帧交替渲染送显的循环流程，只需逐帧对场景进行渲染送显即可。

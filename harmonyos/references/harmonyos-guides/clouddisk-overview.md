@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/clouddisk-ove
 title: 网盘服务底座概述
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 网盘服务底座 > 网盘服务底座概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:44+08:00
+scraped_at: 2026-12-15T22:57:14+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:f8c5016b88dbbb022296c6bb813b96fc157c022b5593e9342eedbc3b16b3e3f9
+content_hash: sha256:85db97ee2262c2df4d0d7fb24feadfc302bd106ccd9cb25d7fd20de543b55680
 ---
 
 网盘服务底座为网盘接入方应用提供云端文件在本地文件系统中的映射能力。应用将网盘目录注册为同步根后，即可通过网盘服务底座的开放API（[oh\_cloud\_disk\_manager.h](../harmonyos-references/capi-oh-cloud-disk-manager-h.md)）将云端文件以占位符文件形式映射到本地，本地仅保留文件名、逻辑大小、修改时间等元数据，真实内容按需下载。
@@ -61,4 +61,4 @@ content_hash: sha256:f8c5016b88dbbb022296c6bb813b96fc157c022b5593e9342eedbc3b16b
 * **CloudDiskService（数据面）**：负责注册/解注册/监听同步根、文件变化通知、操作记录查询、设置/查询文件同步状态等数据面逻辑。
 * **内核文件系统**：负责文件目录树访问、文件增删改查与占位符文件处理，为占位符文件提供受保护的文件系统语义。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Tj8aV17-Si6PFFEUebxclg/zh-cn_image_0000002829707179.png?HW-CC-KV=V1&HW-CC-Date=20261209T043744Z&HW-CC-Expire=31536000000&HW-CC-Sign=6615968F3E17DF5C78F9D5970235EE7F37E14AE9A94B6AC39BD7599B299727CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/6PmWoELJQ9i2J9djtTQijw/zh-cn_image_0000002806145534.png?HW-CC-KV=V1&HW-CC-Date=20261215T145714Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED5704841EC607F1DCB0CA43AFB2672E50743310BFC7A7A294C76975C37564BE)

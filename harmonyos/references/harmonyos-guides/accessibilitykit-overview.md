@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/accessibility
 title: Accessibility Kit 简介
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > Accessibility Kit 简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:20+08:00
+scraped_at: 2026-12-15T22:56:50+08:00
 doc_updated_at: 2026-09-23
-content_hash: sha256:dd8c1242d52a60db5a3f5e5c413f712fb6e9138658a3e8efda883ac7b5cfc04f
+content_hash: sha256:49a5bcf8262b65fcf08f7bdb0cdd94fd536205e081b348911fb62af74b795f57
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ Accessibility（信息无障碍）指的是确保任何人在任何情况下都�
 
 所以，无论是开发新的应用，还是对已有应用的更新，都应该考虑到无障碍需求，让应用能够被更多的人所使用。Accessibility Kit（无障碍服务）则为应用更好的适配无障碍，开放了必要的能力，如为组件添加无障碍焦点、无障碍朗读文本等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/wAeoS510SVSWbJUNN8x41A/zh-cn_image_0000002829706099.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BFEA17BDC08308B9E77E9ACA0CD32C9F78E4BFA1456C118A036D358CDB8A677)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/zTelsZQNQ-e7OVAyIq_zVQ/zh-cn_image_0000002806144456.png?HW-CC-KV=V1&HW-CC-Date=20261215T145650Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE589EB34AE49A1F3DD7FB74005A2199BF546B59EB13B433D43C093263DD36E1)
 
 * **系统服务：** 系统针对不同的障碍人群和障碍场景，提供了多种辅助服务能力，如屏幕朗读、大字体、高对比度文字、色彩校正、颜色反转、单声道音频、音量平衡、屏幕触控等。
 * **开放能力：** 基于系统服务，为应用提供了无障碍开放能力，如屏幕朗读开启状态的查询，无障碍朗读文本的设置、主动播报等。

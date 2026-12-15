@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-contai
 title: ContainerReader
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 行列与堆叠 > ContainerReader
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:28+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:6e3b54234774c6905e4ae9c5cf60343ba1b7a392b46efb14f941896e773550c8
+scraped_at: 2026-12-15T22:59:59+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:e8ee173326d8b1c0031a37a2e8c491723efb3dad4116aafd8272fc9589e655e4
 ---
 
-ContainerReader是容器断点组件，用于在动态场景下根据容器尺寸获取断点信息并进行响应式布局。该组件通过[双向绑定](../harmonyos-guides/arkts-new-binding.md#系统组件参数双向绑定)实时返回容器的尺寸和断点，使开发者能够基于容器大小进行差异化的组件创建和布局。
+ContainerReader是容器断点组件，用于在动态场景下根据容器尺寸获取断点信息并进行响应式布局。该组件通过[双向绑定](../harmonyos-guides/arkts-new-binding.md#系统组件参数双向绑定)实时返回容器的尺寸和断点，使开发者能够基于容器尺寸进行差异化的组件创建和布局。
 
 **说明** 
 
@@ -116,8 +116,8 @@ breakpointConfig(value?: BreakpointOptions)
 
 | 名称 | 类型 | 只读 | 可选 | 说明 |
 | --- | --- | --- | --- | --- |
-| width | Array<number> | 否 | 是 | 宽度断点值数组。数组必须为单调递增数组。  默认值：[320, 600, 840, 1440]，单位vp，与窗口宽度断点默认值一致。  **说明：**  最多可支持5个断点，即数组最大长度为4。 |
-| height | Array<number> | 否 | 是 | 高度断点值数组，高度断点值是组件高度与宽度的比值。无单位。数组必须为单调递增数组。  默认值：[0.8, 1.2]，与窗口高度断点默认值一致。  **说明：**  最多支持3个断点，即数组最大长度为2。 |
+| width | Array<number> | 否 | 是 | 宽度断点阈值数组。数组必须为单调递增数组。  默认值：[320, 600, 840, 1440]，单位vp，与窗口宽度断点默认值一致。  **说明：**  最多可支持5个断点，即数组最大长度为4。 |
+| height | Array<number> | 否 | 是 | 高度断点阈值数组，高度断点阈值是组件高度与宽度的比值。无单位。数组必须为单调递增数组。  默认值：[0.8, 1.2]，与窗口高度断点默认值一致。  **说明：**  最多支持3个断点，即数组最大长度为2。 |
 
 ## 事件
 
@@ -191,7 +191,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/7WvXyhfcQwa-TRe9sgvwLg/zh-cn_image_0000002801148950.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A27C62699B266C0D604F97039AA6097C8DD78996499CD8108119CD6458A3B81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/7l9D5a5QSiGhFvGAq-Z-kQ/zh-cn_image_0000002806147156.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=D18B749F2E064E31FE6BE86942966722315EA652DF95721FDBC2116F74169BF2)
 
 ### 示例2 （自定义断点配置）
 
@@ -266,7 +266,7 @@ struct Index {
 
 通过单击按钮改变父容器的宽度，返回不同的宽度断点值，从而调整布局方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/MG0qJA-tSdGJFn1e2lsUZw/zh-cn_image_0000002829708805.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=392FC9ADF3B4EA7493FD89A60EF3C13ABE52F875A1CD191D8A3A2686923ECDEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/OU5xAvG5Q-egLPpU0wKHTw/zh-cn_image_0000002834386917.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BDD02C4C858FE7D0B15FAC91A3913791AD9926688472B11C35EAE72BA137DC9)
 
 ### 示例3 （利用宽度断点动态调整列数）
 
@@ -351,4 +351,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/mgCS_mqCQNaQh022yR4_9A/zh-cn_image_0000002829748751.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044028Z&HW-CC-Expire=31536000000&HW-CC-Sign=522CC0B884687D26DFC455CA0A3DDD28CA499AC3EE6473487D7CC2EB92C3C0BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/kX9F-gm9TiaqVIhGEZaRgQ/zh-cn_image_0000002805987226.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=049CF6814F6E6999454279A8F5CE3201617BA06D2E980CE467281C55FCBFB674)

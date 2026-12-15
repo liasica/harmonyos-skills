@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-get-
 title: 图像跟踪介绍
 breadcrumb: 指南 > 图形 > AR Engine（AR引擎服务） > 图像跟踪 > 图像跟踪介绍
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:28+08:00
+scraped_at: 2026-12-15T22:57:56+08:00
 doc_updated_at: 2026-04-24
-content_hash: sha256:cf21fc67a4a7744b6999952a67451bb8d0238e9cacd3da80e881a0ad6d7d463c
+content_hash: sha256:75b11f64bd0720b7f3325786e758c144921896d0c0170d792e33628df0b71578
 ---
 
 AR Engine可以检测场景中是否存在用户提供的图像，识别之后输出图像的位姿。
@@ -14,4 +14,4 @@ AR Engine可以检测场景中是否存在用户提供的图像，识别之后�
 
 **图1** 图像跟踪示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/QDzb35lGTSOc4G_E_63BUw/zh-cn_image_0000002801307772.png?HW-CC-KV=V1&HW-CC-Date=20261209T043828Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA813191BDF6446C68286C33A09C2BD012C12060208AA37CCF5E54BB52056516)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/wuyYp7RxQnGQn58B6QBheA/zh-cn_image_0000002834465781.png?HW-CC-KV=V1&HW-CC-Date=20261215T145756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F181AEFEA185CF204D102FA4837228839567309ED9A1354F03A42E332FDD512A)

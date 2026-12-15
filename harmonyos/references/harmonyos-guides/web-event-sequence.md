@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-event-seq
 title: Web组件的生命周期
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > Web组件的生命周期
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:41+08:00
+scraped_at: 2026-12-15T22:57:11+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7afbaf0591dd92ec4dfcdd75fa1eb698132082132fc0363b95b06ba4f07de1fe
+content_hash: sha256:779b28cbee2838d1757b184f4d4ef40779360fa65d69a752e659e6768ed7e05a
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ Web页面保活可以参考[使用离线Web组件](web-offline-mode.md)。
 
 **图1** Web组件网页正常加载过程中的回调事件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/0IMpQKviRWqf_4rSTEYZoQ/zh-cn_image_0000002829707093.png?HW-CC-KV=V1&HW-CC-Date=20261209T043740Z&HW-CC-Expire=31536000000&HW-CC-Sign=D412E8EEB02857317AA856201E77FDB4BDF9989008346499236D1B44773952AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/3-saO154SdSWlJ26nJbzGA/zh-cn_image_0000002806145448.png?HW-CC-KV=V1&HW-CC-Date=20261215T145711Z&HW-CC-Expire=31536000000&HW-CC-Sign=A131595201FA8C31B5C3871D5C5B64FDCAF699888FA1CCA7543E4E54633649B3)
 
 ## Web组件网页正常加载过程所涉及的状态说明
 

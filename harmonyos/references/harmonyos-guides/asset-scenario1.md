@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-scenari
 title: 保护密码类数据
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > 常见场景 > 保护密码类数据
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:49+08:00
+scraped_at: 2026-12-15T22:57:19+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:5cc3b1af3f2b8ae0732b3c6784c09c74e6ab199b28d55788973d26d31880f333
+content_hash: sha256:784d2a0bdf993ceafd069b8b9d1327774b4ee56325153f7f99bf112e0dc4c84d
 ---
 
 **说明** 
@@ -18,13 +18,13 @@ content_hash: sha256:5cc3b1af3f2b8ae0732b3c6784c09c74e6ab199b28d55788973d26d3188
 
 用户再次打开登录界面时，应用/浏览器可以从ASSET中查询用户密码，并将其自动填充到密码输入框，用户只需点击“登录”按钮即可完成账号登录，极大地提升了用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/pJI5lXR_SzuvgcZu81qv0w/zh-cn_image_0000002829707317.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=3233C410C7B3FE325990B23CDD35CD12B7E7790916C0B153222AC7E0BAB10AFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-hgF8HjmSdSwF2tSY56QhQ/zh-cn_image_0000002806145672.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EDE560B7F4A95183A39E376754A52CF10312983F7143388F02C9CD9B3A60B3D)
 
 ## 关键流程
 
 业务调用ASSET保护密码类数据（后文统称为“关键资产”），可以参照以下流程进行开发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/ARZVcW8WS1iyfyuVktlPRg/zh-cn_image_0000002829747257.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=834425F713A902E07622B43B201A78B1F2198BFEE70207D041499EFE3FC95DC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/PiE9sIJlRp67Un6O0bd0jg/zh-cn_image_0000002834385429.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6A0FAFC4C117FC5614A6E5BF426448F057296E404701B4E4E28DE5192A0C07)
 
 1. 业务查询符合条件的关键资产属性，根据查询成功/失败，判断关键资产是否存在。
 

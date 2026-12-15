@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-guid
 title: 获取设备的位置信息开发指导(C/C++)
 breadcrumb: 指南 > 应用服务 > Location Kit（位置服务） > 获取设备的位置信息开发指导 > 获取设备的位置信息开发指导(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:45+08:00
+scraped_at: 2026-12-15T22:58:14+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:49faf807a46ca222456aaefa496c0f4255e1d8105e3e7d0bad2e4d3c15f69929
+content_hash: sha256:d5f9951a390664930ca252f21a1b50f476a23c8b643de703604d063447ff8ff1
 ---
 
 ## 场景介绍
@@ -32,7 +32,7 @@ content_hash: sha256:49faf807a46ca222456aaefa496c0f4255e1d8105e3e7d0bad2e4d3c15f
 
 1. 新建一个Native C++工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/2E84ONzcR16RYmiy2HQ7sQ/zh-cn_image_0000002829708093.png?HW-CC-KV=V1&HW-CC-Date=20261209T043845Z&HW-CC-Expire=31536000000&HW-CC-Sign=4112A7458D7D8A92208F051B38FC465BD6C0DD7240B100B363FE89166BD7BA64)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/tzi-pLDnRUCmD4BwIIfG7A/zh-cn_image_0000002834386197.png?HW-CC-KV=V1&HW-CC-Date=20261215T145813Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB24475BC49845FF05D4D7D4CC5590414DC57733282C8273661632919D79A5DE)
 2. 获取设备的位置信息，需要有位置权限，位置权限申请的方法和步骤见[申请位置权限开发指导](location-permission-guidelines.md)。
 3. CMakeLists.txt文件中引入动态依赖库。
 

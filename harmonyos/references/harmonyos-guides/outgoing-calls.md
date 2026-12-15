@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/outgoing-call
 title: 去电场景
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 去电场景
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:37+08:00
+scraped_at: 2026-12-15T22:58:06+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:3db3cb4730a633e192e16892e9cc21d54b483d6f320c0c05c2db8ead9837d9c0
+content_hash: sha256:bf632e6dd2ad8407ac3ab09498388f3a1b4dc4510345044a7a774d66dbcfb57b
 ---
 
 ## 场景介绍
@@ -30,7 +30,7 @@ content_hash: sha256:3db3cb4730a633e192e16892e9cc21d54b483d6f320c0c05c2db8ead983
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/y1e6ndCJRM6XJg5w_xB6Yg/zh-cn_image_0000002829747863.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9E3A21C9EA4BC3DA5B06DD52A836EF9AD6D2A1D80AB1D655B483F8D4441D3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/d1ab_ZpvRr2xrNArpZv3lQ/zh-cn_image_0000002805986340.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B9619CE8199A16B3348C7B37503D3CD91D85DD412878074FEB7F86BE2D628F)
 
 ## 接口说明
 

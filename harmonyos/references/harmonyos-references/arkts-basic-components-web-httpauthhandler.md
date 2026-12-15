@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-bas
 title: Class (HttpAuthHandler)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS 组件 > Web > Class (HttpAuthHandler)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:20+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7986d6a6e901d9cfef5045b96d1decd92bb2b70dd11499ae0114aabeaa6c561b
+scraped_at: 2026-12-15T23:00:51+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:54c2690265dfa8ff8c6062e48d1597fa10bb0a5ef63e2f52d48e9af3059b98d2
 ---
 
 HttpAuthHandler是Web组件用于处理HTTP认证请求的处理类。当服务器返回401 Unauthorized要求身份认证时，Web组件通过onHttpAuthRequest事件回调获取HttpAuthHandler实例，由应用决定是否提供认证凭据。示例代码参考[onHttpAuthRequest](arkts-basic-components-web-events.md#onhttpauthrequest9)事件。
@@ -44,8 +44,8 @@ confirm(userName: string, password: string): boolean
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| userName | string | 是 | HTTP认证用户名，建议传入非空字符串。 |
-| password | string | 是 | HTTP认证密码，建议传入非空字符串。 |
+| userName | string | 是 | HTTP认证用户名，需为非空字符串。 |
+| password | string | 是 | HTTP认证密码，需为非空字符串。 |
 
 **返回值：**
 

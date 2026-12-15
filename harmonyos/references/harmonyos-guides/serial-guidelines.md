@@ -1,16 +1,16 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/serial-guidelines
-title: 串口通信开发指导
-breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 串口通信服务 > 开发串口通信服务 > 串口通信开发指导
+title: 串口通信服务开发指导
+breadcrumb: 指南 > 系统 > 基础功能 > Basic Services Kit（基础服务） > 串口通信服务 > 开发串口通信服务 > 串口通信服务开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:90afa5eaf395da8abb6aa39b6329354591da499f08840cf1c0bb7cef2b97c3d1
+scraped_at: 2026-12-15T22:57:34+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:7ef3aec63e7f47160e35d6a9a843a70a9723b91679bd21a22501e336f5ff7d44
 ---
 
 ## 场景介绍
 
-串口通信模块（@ohos.busManager.serial）提供面向对象的串口管理能力，支持获取设备可用串口列表、打开/关闭串口、数据读写、硬件信号控制（RTS/CTS、DTR/DSR）、断开事件监听以及流控配置等功能。该模块适用于工业自动化、物联网设备互联、嵌入式设备调试、GPS模块通信等需要通过串口进行数据交换的场景。
+串口通信模块（@ohos.busManager.serial）提供面向对象的串口管理能力，从 API version 19开始支持，支持获取设备可用串口列表、打开/关闭串口、数据读写、硬件信号控制（RTS/CTS、DTR/DSR）、断开事件监听以及流控配置等功能。该模块适用于工业自动化、物联网设备互联、嵌入式设备调试、GPS模块通信等需要通过串口进行数据交换的场景。
 
 ## 基本概念
 

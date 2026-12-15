@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/text-overview
 title: 文本开发概述
 breadcrumb: 指南 > 图形 > ArkGraphics 2D（方舟2D图形服务） > 文本 > 文本开发概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:29+08:00
+scraped_at: 2026-12-15T22:57:57+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:e210fce525f77b63397f6da515d6a3dda76195c91fa2b9000532e2ddbc09dd09
+content_hash: sha256:5d6d37735710cc54d80c9764c472307b8427abf5f00814a428ae4ed7760e70c1
 ---
 
 应用在开发和布局时，经常需要针对文本元素和内容进行排版、测量、绘制和显示等。字体引擎开发框架提供了一系列接口能力用于支持应用布局文本和管理字体。
@@ -14,7 +14,7 @@ content_hash: sha256:e210fce525f77b63397f6da515d6a3dda76195c91fa2b9000532e2ddbc0
 
 **图1** 字体引擎能力结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/qM12fFRgQreOd_E6ExfwXQ/zh-cn_image_0000002801307824.png?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E020E7A0ABC5AED1634340412C19161CE7BA1DC29423FC9F8BE7A8F051328E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/d1shu6lvTcOcR9_MEjQU_w/zh-cn_image_0000002834465833.png?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=6449C59BE438D4F6E5DFBCA4D36BBABD6805B243B8EBB745415C1B4E7C873D14)
 
 当前字体引擎开发框架支持在应用中对文字、emoji表情、placeholder等文本元素进行塑形、排版、测量和绘制显示。
 
@@ -34,4 +34,4 @@ content_hash: sha256:e210fce525f77b63397f6da515d6a3dda76195c91fa2b9000532e2ddbc0
 
 **图2** 文本测量与文本绘制显示的实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/eHM6mH3OQii0tKLyfCJhoA/zh-cn_image_0000002801147880.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043829Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFE003B5E9EEFC3ECDC77DEAAA2503EC5D27B82BCA822ECE75B540D121BE4A3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/o6ru4SemQ4qXoqCywGGsng/zh-cn_image_0000002806146082.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145757Z&HW-CC-Expire=31536000000&HW-CC-Sign=124FFD296EC4719080E671B6864643AF7F33DC9BD26EE9F0E74C382D303B051E)

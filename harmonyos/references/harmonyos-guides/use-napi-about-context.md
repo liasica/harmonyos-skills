@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用扩展的Node-API接口在当前线程中创建、切换和销毁上下文环境
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API典型使用场景 > 使用扩展的Node-API接口在当前线程中创建、切换和销毁上下文环境
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:48+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5e3e1ba3dce8c278208d93dc932abc0a176b91c8b29e07553a238cc2b3c7ef5a
+scraped_at: 2026-12-15T22:58:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:8cd5750a19c16295be2638c81bd0e6d8f8de8d459a7bb75d7d712c3dc3635475
 ---
 
 在应用被拉起时，应用的主线程即为一个ArkTS线程，该线程中存在一个由系统管理的上下文环境，当ArkTS需要和C/C++交互时，在C/C++侧，napi\_env即代表该上下文环境，每个上下文环境中存在着独立的globalThis对象。
@@ -30,7 +30,7 @@ content_hash: sha256:5e3e1ba3dce8c278208d93dc932abc0a176b91c8b29e07553a238cc2b3c
 
 当然部分的Node-API标准接口和扩展接口也进行上下文的适配，这意味着调用这些Node-API的接口，上下文环境会根据接口入参的napi\_env来主动进行上下文的切换动作，开发者不需要主动调用napi\_switch\_ark\_context来进行上下文环境的切换。
 
-需要注意的是从C++/C侧回到ArkTS侧时，要主动调用napi\_switch\_ark\_context接口将上下文环境切回到对应的上下文环境，否则会造成ArkTS侧的代码执行在另外一个上下文环境导致不可预知的稳定性问题。
+需要注意的是从C/C++侧回到ArkTS侧时，要主动调用napi\_switch\_ark\_context接口将上下文环境切回到对应的上下文环境，否则会造成ArkTS侧的代码执行在另外一个上下文环境导致不可预知的稳定性问题。
 
 ## 支持多运行时上下文环境调用的NAPI接口
 

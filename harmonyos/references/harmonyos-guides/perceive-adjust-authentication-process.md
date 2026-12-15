@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/perceive-adju
 title: 感知和调整认证过程
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 感知和调整认证过程
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:23ec3e5216946cba7b3b0e32957531f6cca4510ef045d541904bfc6e2d1cce83
+scraped_at: 2026-12-15T22:57:29+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:2934a9a4e07f123c8caf94c1e178cb54ed75d613b62344671d6f1eca0033b2cc
 ---
 
 从API version 20开始，在应用发起身份认证时，可通过接口调整认证过程，以及感知认证过程。
 
-调整认证过程：应用发起认证时通过[AuthParam](../harmonyos-references/js-apis-useriam-userauth.md#authparam10)参数的skipLockedBiometricAuth属性控制是否跳过已禁用的生物认证。
+调整认证过程：应用发起认证时通过[AuthParam](../harmonyos-references/js-apis-useriam-userauth.md#authparam10)参数的skipLockedBiometricAuth属性控制是否跳过已冻结的生物认证。
 
 感知认证过程：通过[on('authTip')](../harmonyos-references/js-apis-useriam-userauth.md#onauthtip20)接口注册回调来获取认证过程中控件的拉起和退出提示，以及认证过程中用户的每一次认证失败结果。正确的顺序为先通过on注册回调，再通过[start](../harmonyos-references/js-apis-useriam-userauth.md#start10)发起认证，start成功发起认证后on注册的回调才会收到信息。
 
@@ -20,7 +20,7 @@ content_hash: sha256:23ec3e5216946cba7b3b0e32957531f6cca4510ef045d541904bfc6e2d1
 
 | 接口名称 | 功能描述 |
 | --- | --- |
-| AuthParam | 用户认证相关参数，包括挑战值、认证类型列表、认证等级等。  可通过skipLockedBiometricAuth参数控制是否跳过禁用的生物认证。  true表示生物认证冻结时自动跳过倒计时界面直接切换到其他方式的认证。  false表示不跳过；默认为false。 |
+| AuthParam | 用户认证相关参数，包括挑战值、认证类型列表、认证等级等。  可通过skipLockedBiometricAuth参数控制是否跳过已冻结的生物认证。  true表示生物认证冻结时自动跳过倒计时界面直接切换到其他方式的认证。  false表示不跳过；默认为false。 |
 | on(type: 'authTip', callback: AuthTipCallback): void | 订阅身份认证过程中的提示信息。 |
 | off(type: 'authTip', callback?: AuthTipCallback): void | 取消订阅认证过程中的提示信息。 |
 
@@ -32,7 +32,7 @@ content_hash: sha256:23ec3e5216946cba7b3b0e32957531f6cca4510ef045d541904bfc6e2d1
 4. 调用[UserAuthInstance.start](../harmonyos-references/js-apis-useriam-userauth.md#start10)接口发起认证，通过[AuthTipCallback](../harmonyos-references/js-apis-useriam-userauth.md#authtipcallback20)回调返回认证中间状态[AuthTipInfo](../harmonyos-references/js-apis-useriam-userauth.md#authtipinfo20)。
 5. 认证成功后，调用[UserAuthInstance.off('authTip')](../harmonyos-references/js-apis-useriam-userauth.md#offauthtip20)接口取消订阅认证过程中的提示信息。
 
-以跳过禁用的生物认证，订阅认证信息为例：
+以跳过已冻结的生物认证，订阅认证信息为例：
 
 ```typescript
 perceiveAndAdjustAuthentication() {

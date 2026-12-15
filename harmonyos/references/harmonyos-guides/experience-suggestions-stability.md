@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/experience-su
 title: 应用稳定性体验建议
 breadcrumb: 指南 > 应用体验建议 > 应用稳定性体验建议
 category: harmonyos-guides
-scraped_at: 2026-11-27T10:45:10+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:21e605c7bb8466cd33b62ed96c518508503095b419375992714d430f25ccfbf8
+scraped_at: 2026-12-15T22:59:10+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:290f889fb91c85e6ce110abdd36bfdccd63e641740cc2e427f20a8b58cbdc916
 ---
 
 ## 背景及目的
@@ -36,11 +36,11 @@ content_hash: sha256:21e605c7bb8466cd33b62ed96c518508503095b419375992714d430f25c
 | **应用形态适用性** | 鸿蒙应用，鸿蒙元服务 |
 | **说明** | 无 |
 
-## 内存泄露
+## 内存泄漏
 
 |  |  |
 | --- | --- |
-| **描述** | 应用或元服务运行无内存泄露异常。 |
+| **描述** | 应用或元服务运行无内存泄漏异常。 |
 | **类型** | 规则 |
 | **适用设备** | 手机，平板，PC/2in1，智慧屏，车机，智能穿戴，轻量级智能穿戴 |
 | **应用形态适用性** | 鸿蒙应用，鸿蒙元服务 |

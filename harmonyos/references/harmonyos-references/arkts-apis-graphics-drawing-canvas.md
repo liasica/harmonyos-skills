@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (Canvas)
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Class (Canvas)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:27+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:8c30aed6e653f1bf5ebc13f096e0dd44f490a8d6d2ca0619c0e20acd95cb7e83
+scraped_at: 2026-12-15T23:03:02+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:0840b6c05084187bf0cd34a69cfeba284b8c85117ece778381f5eb90a2a9f42d
 ---
 
 承载绘制内容与绘制状态的载体。Canvas提供矩形、圆形、椭圆、弧线、路径、文字、图片等多种图形的绘制能力，支持通过画笔和画刷设置绘制样式，支持画布裁剪、矩阵变换、画布状态保存与恢复等功能。
@@ -15,10 +15,7 @@ content_hash: sha256:8c30aed6e653f1bf5ebc13f096e0dd44f490a8d6d2ca0619c0e20acd95c
 * 本模块首批接口从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 * 本模块使用屏幕物理像素单位px。
 * 本模块为单线程模型策略，需要调用方自行管理线程安全和上下文状态的切换。
-
-**说明** 
-
-画布自带一个默认画刷，该画刷为黑色，具备抗锯齿，不具备其他任何样式效果。当画布中没有主动设置画刷和画笔时，该默认画刷生效。
+* 画布自带一个默认画刷，该画刷为黑色，具备抗锯齿，不具备其他任何样式效果。当画布中没有主动设置画刷和画笔时，该默认画刷生效。
 
 ## 导入模块
 
@@ -740,10 +737,10 @@ drawColor(alpha: number, red: number, green: number, blue: number, blendMode?: B
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| alpha | number | 是 | ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
-| red | number | 是 | ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
-| green | number | 是 | ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
-| blue | number | 是 | ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。 |
+| alpha | number | 是 | ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
+| red | number | 是 | ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
+| green | number | 是 | ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
+| blue | number | 是 | ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。 |
 | blendMode | [BlendMode](arkts-apis-graphics-drawing-e.md#blendmode) | 否 | 颜色混合模式，用于指定绘制颜色与画布已有内容的混合方式。当需要自定义颜色叠加效果时传入此参数，不传入时默认模式为SRC\_OVER。 |
 
 **错误码：**
@@ -1335,7 +1332,7 @@ drawTextBlob(blob: TextBlob, x: number, y: number): void
 | x | number | 是 | 所绘制出的文字基线（下图蓝线）的左端点（下图红点）的横坐标，该参数为浮点数。单位为物理像素px。 |
 | y | number | 是 | 所绘制出的文字基线（下图蓝线）的左端点（下图红点）的纵坐标，该参数为浮点数。单位为物理像素px。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/D8bcl5QvTmegnVewiE8l1Q/zh-cn_image_0000002829710191.png?HW-CC-KV=V1&HW-CC-Date=20261209T044323Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAC00D09D8884A9DC6537A94F9EE2C07F40AABCA47F7E34633EC0EBDDE77BCD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/0LvRHUR5RB-du4KpoYNYIA/zh-cn_image_0000002834388245.png?HW-CC-KV=V1&HW-CC-Date=20261215T150258Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE7F6299E3FA13665F0F4F4F9BA2576AE1912129754ED7C6E28919EE5C53065)
 
 **错误码：**
 
@@ -1442,7 +1439,7 @@ drawSingleCharacter(text: string, font: Font, x: number, y: number): void
 | x | number | 是 | 所绘制出的字符基线（下图蓝线）的左端点（下图红点）的x轴坐标，该参数为浮点数。单位为物理像素px。 |
 | y | number | 是 | 所绘制出的字符基线（下图蓝线）的左端点（下图红点）的y轴坐标，该参数为浮点数。单位为物理像素px。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ew2YVqftRFK3qdW9SXzKlA/zh-cn_image_0000002829710191.png?HW-CC-KV=V1&HW-CC-Date=20261209T044323Z&HW-CC-Expire=31536000000&HW-CC-Sign=169713D908371131F142C9355814F95439ABBE7B0A3566C66CCDE71C09CD1152)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/uxUDLFmKTIaeOdF992Ey-w/zh-cn_image_0000002834388245.png?HW-CC-KV=V1&HW-CC-Date=20261215T150258Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DEFE036ADE9C5C2C761709DE228F01ABDA741B914FF3AA3DCB26CD4029AB6AA)
 
 **错误码：**
 

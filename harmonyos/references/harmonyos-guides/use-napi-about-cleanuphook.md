@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API接口注册和使用环境清理钩子
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API接口注册和使用环境清理钩子
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:754f4d4c9e37bf85b60e7423a81c96f3092e323a37b79981ea381a13b719deee
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:cbe0536ade895f2a90d1c1d04178cffa4ee878aeebd122be8134749dff5ebf96
 ---
 
 ## 简介
@@ -74,7 +74,7 @@ void ExternalFinalize(napi_env env, void *finalizeData, void *finalizeHint)
 static void Cleanup(void *arg)
 {
     // 执行清理操作
-    OH_LOG_INFO(LOG_APP, "Node-API napi_add_env_cleanup_hook cleanuped: %{public}d", *(int *)(arg));
+    OH_LOG_INFO(LOG_APP, "Node-API napi_add_env_cleanup_hook cleaned up: %{public}d", *(int *)(arg));
 }
 
 // 创建外部缓冲区并注册环境清理钩子函数

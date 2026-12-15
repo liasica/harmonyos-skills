@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: XComponentNode
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS API > 已停止维护的接口 > XComponentNode
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:23+08:00
+scraped_at: 2026-12-15T22:59:53+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ccfb7198db5303c6668ef98d79585dde55d43210911d7083e705baf099f81de4
+content_hash: sha256:adb81fcb7edc5bc9b1cd8c1136cd8dda34932a5230f210c117541f13f6443ef9
 ---
 
 提供XComponent节点XComponentNode，表示组件树中的[XComponent](ts-basic-components-xcomponent.md)组件，用于[EGL](egl.md)/[OpenGL ES](opengles.md)渲染和媒体数据写入，并支持动态修改节点渲染类型，适用于需要在ArkUI组件树中嵌入Native自渲染内容的场景。
@@ -158,4 +158,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hioOwpgqRjqk7TmXShBoaw/zh-cn_image_0000002801308736.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T044023Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EFBBA415B690BC5EE6ECDE88F05CC07C324ACB399AA4F8A637AFD50211E4897)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/leXl3qiYT5CPdc284lTmBg/zh-cn_image_0000002834466753.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145952Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD2EEAE28211BC835FE8A28ED42CCB3BEDB05FE84C9A81A44B38E603FEBA900C)

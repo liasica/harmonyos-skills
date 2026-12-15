@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-fa
 title: 软键盘避让与布局弹起常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > 软键盘避让与布局弹起常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:7b2f080d9d49af3d13ee67d17e35e0473a2d5f7a830566b02edd4cac21cc0938
+scraped_at: 2026-12-15T23:05:07+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:131b12deea5037f83f6875f53a228cbbd13c0b8b490a8cd4b730ddc76f098b1e
 ---
 
 **Q：用户与软键盘进行交互时，可能会出现重要信息被软键盘遮挡、软键盘弹出导致布局错位、软键盘弹出导致弹窗过度上抬问题，如何实现软键盘避让，提高用户体验？**
@@ -148,7 +148,7 @@ content_hash: sha256:7b2f080d9d49af3d13ee67d17e35e0473a2d5f7a830566b02edd4cac21c
 
     效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/nz2yRD6mRTqdi0EU4ABuGw/zh-cn_image_0000002801460809.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3AFAFD3EA7FC3D63DF57B6FC49C33C3343E2B0B27AFF2D1E9DED1CAE9A6D9F9 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/L8g0gYGiTSSAWD8LzvWmtw/zh-cn_image_0000002834317301.png?HW-CC-KV=V1&HW-CC-Date=20261215T150507Z&HW-CC-Expire=31536000000&HW-CC-Sign=04F458803C7AC038DECD1FB3D39B42A7B9C75D06F1A20C863FD62FC6566ADF78 "单击放大")
   + 更多场景案例请参考官网：[软键盘布局适配](../best-practices/bpta-keyboard-layout-adapt.md)。
 
 **Q：设置软键盘避让模式时报错，报错信息如下所示：**

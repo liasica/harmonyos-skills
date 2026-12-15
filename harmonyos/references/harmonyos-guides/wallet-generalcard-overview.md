@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-genera
 title: 概述
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 通用凭证 > 概述
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:55+08:00
+scraped_at: 2026-12-15T22:58:24+08:00
 doc_updated_at: 2026-07-28
-content_hash: sha256:aee85486fd4f911b415705de6a9f2113cb3f8c385069c171e297dee5a596c07b
+content_hash: sha256:3e71934a288266ae5010c1247b915eba2a8268020b7731025e32635d3fe9b69c
 ---
 
 通用凭证为开发者提供了票券、会员卡、出行凭证等业务之外，没有明确且清晰业务划分的灵活选择，适用于预订凭证、行业资格证、服务预约单等多种场景。
@@ -18,7 +18,7 @@ content_hash: sha256:aee85486fd4f911b415705de6a9f2113cb3f8c385069c171e297dee5a59
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/dDhqlrHyTraVsdx0nuYvuQ/zh-cn_image_0000002829748273.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=588DBA3EBC3F46EA675D5C30A136C33CE2339516AC457273E079C7C493932E53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/7gCl5LPvSNCd09XeVWbEoQ/zh-cn_image_0000002805986748.png?HW-CC-KV=V1&HW-CC-Date=20261215T145824Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABACD8F53A931C9D868402ECC9F42379DB075F70EEA46887B9A98023701439FD)
 
 | 角色 | 说明 |
 | --- | --- |
@@ -33,11 +33,11 @@ content_hash: sha256:aee85486fd4f911b415705de6a9f2113cb3f8c385069c171e297dee5a59
 
 ### 通用凭证开通
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/6zQ9pBixTjGCn8fHl_NVwg/zh-cn_image_0000002801308440.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=56E6249AC8E77FEBD545E0FD383A9EB5921CBD6334BB044ED22C42B8650F308A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/dH8iU_InRzSkMnafkw5h1Q/zh-cn_image_0000002834466453.png?HW-CC-KV=V1&HW-CC-Date=20261215T145824Z&HW-CC-Expire=31536000000&HW-CC-Sign=85FE819501CA45098FA2A979F0177021B3E1DBED7595115D7A016265B2F806B1)
 
 ### 通用凭证展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/QTy4Q8WrQiu2Y2wzH8GzeQ/zh-cn_image_0000002801148500.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E52734959AB648372D243F47FDC710E0117D064539EFE3DCAED739F473CBCE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/i849IbqmTTeyj1mgQJxFiQ/zh-cn_image_0000002806146700.png?HW-CC-KV=V1&HW-CC-Date=20261215T145824Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4F1EA5F672B045C84783B7D7F7316B54D833A77F2D586AEB30108CF5BE98F3E)
 
 ## 接入流程
 

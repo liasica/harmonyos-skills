@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-union
 title: 使用“华为账号登录”按钮登录
 breadcrumb: 指南 > 应用服务 > Account Kit（华为账号服务） > 登录 > 华为账号登录（获取UnionID/OpenID） > 使用“华为账号登录”按钮登录
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:33+08:00
+scraped_at: 2026-12-15T22:58:01+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8c43fe664623cd4cac3aa8c96e43d2f8000f4ffb35fb0561fe43fe06d2baa6ea
+content_hash: sha256:ee2692f502f0be14285a21863d71f1d3bd247c54fc92362257b0be26423d5a1f
 ---
 
 ## 场景介绍
@@ -14,7 +14,7 @@ content_hash: sha256:8c43fe664623cd4cac3aa8c96e43d2f8000f4ffb35fb0561fe43fe06d2b
 
 华为账号登录按钮包含文本、标志和文本、标志三种样式，以满足应用对界面风格一致性和灵活性的要求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/AWfAjj35S0iYGDDmFQN0-Q/zh-cn_image_0000002829707833.png?HW-CC-KV=V1&HW-CC-Date=20261209T043833Z&HW-CC-Expire=31536000000&HW-CC-Sign=85FE3283A65BA9FC90FDD9EF0E8ADE40446C6B52754770944F701ABD66483B2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/-6XPc3SIQneskyrM4xFn_A/zh-cn_image_0000002834385937.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=77C42F1A583E14A522BE87AE612D08371423C244039BE416D1670A3A7EE2B288)
 
 ## 约束与限制
 
@@ -22,13 +22,13 @@ content_hash: sha256:8c43fe664623cd4cac3aa8c96e43d2f8000f4ffb35fb0561fe43fe06d2b
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/p-QKjS5URS-qO3W-obk1gA/zh-cn_image_0000002829747775.png?HW-CC-KV=V1&HW-CC-Date=20261209T043833Z&HW-CC-Expire=31536000000&HW-CC-Sign=49F6F4B75B68F050BDE9A9E2334454F1B819C0C87DDF311692A483FD1A1DFB9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Jx1qeyHNQVOx_U_JvtyaMA/zh-cn_image_0000002805986250.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A54D7B7E7DB623B260913A5BE78999FDA8733D68C11016DED667F0850D60A3)
 
 账号登录按钮的用户体验和UX设计需符合[【华为账号登录】按钮](../design-guides/id-0000001880001344.md#section2624430102713)规范，不符合规范的UX设计可能会对应用上架和用户体验带来影响。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/7dXtVF9KT3KXOSzNHZDGeQ/zh-cn_image_0000002801307922.png?HW-CC-KV=V1&HW-CC-Date=20261209T043833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD01C92EBB6FEF06A27BAE70751424E01B3D70B239B23C027F120CDEAA29345)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/T_aJ0324TLm3J_KVcjx0lQ/zh-cn_image_0000002834465933.png?HW-CC-KV=V1&HW-CC-Date=20261215T145801Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE2DC433F975BC8099F92BC9E9D7E81C08104BC59F419BB82B3D88D746BD1FF)
 
 流程说明：
 

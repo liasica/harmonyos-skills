@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-r
 title: "@ohos.resourceschedule.backgroundTaskManager (后台任务管理)"
 breadcrumb: API参考 > 应用框架 > Background Tasks Kit（后台任务开发服务） > ArkTS API > @ohos.resourceschedule.backgroundTaskManager (后台任务管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:24+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:970753e7d29915a0408024b9d428b76fea4ebf67b87be11bf5bb1875ad218ef4
+scraped_at: 2026-12-15T23:00:55+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:2955027fed96d0e8d16d8ab7c79b6145d2572835586d5f28d89fb4d5acd26219
 ---
 
 本模块提供申请后台任务的接口。当应用退至后台时，开发者可以通过本模块接口为应用申请短时、长时任务，避免应用进程被终止或挂起。开发指导请参考[长时任务开发指南](../harmonyos-guides/continuous-task.md)、[短时任务开发指南](../harmonyos-guides/transient-task.md)。
@@ -1861,7 +1861,7 @@ export default class EntryAbility extends UIAbility {
 | SYSTEM\_SUSPEND\_USED\_ILLEGALLY | 11 | 使用非法类型的长时任务，如申请AUDIO\_PLAYBACK类型长时任务，但是使用音视频播放及定位导航业务。预留接口，暂未启用。 |
 | SYSTEM\_SUSPEND\_SYSTEM\_LOAD\_WARNING | 12 | 系统高负载暂停长时任务。预留接口，暂未启用。 |
 | SYSTEM\_SUSPEND\_VOIP\_NOT\_USED | 13 | 申请VOIP类型长时任务，但是未检测到音频流或者录音流。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
-| SYSTEM\_SUSPEND\_BLUETOOTH\_DATA\_NOT\_EXIST | 14 | 申请BLUETOOTH\_INTERACTION类型长时任务，但是一段时间没有蓝牙数据流。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
+| SYSTEM\_SUSPEND\_BLUETOOTH\_DATA\_NOT\_EXIST | 14 | 申请BLUETOOTH\_INTERACTION类型长时任务，但是一段时间没有蓝牙数据流且应用负载高。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
 | SYSTEM\_SUSPEND\_POSITION\_NOT\_MOVED | 15 | 申请LOCATION类型长时任务，但是一段时间内设备处于绝对静止状态。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
 | SYSTEM\_SUSPEND\_AUDIO\_PLAYBACK\_MUTE | 16 | 申请AUDIO\_PLAYBACK类型长时任务，但是一段时间内处于整机静音状态。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |
 | SYSTEM\_SUSPEND\_NEARLINK\_NOT\_USED | 17 | 申请星闪类型长时任务，但是一段时间没有星闪配对连接。  **起始版本：** 26.0.0  **模型约束：** 此接口仅可在Stage模型下使用。 |

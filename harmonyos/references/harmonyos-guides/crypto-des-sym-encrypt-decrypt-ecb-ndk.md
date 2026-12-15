@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-des-sy
 title: 使用DES对称密钥加解密(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用DES对称密钥加解密(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:307a829824975f8e3ce5df2e97fd6329312d3cc6815e791c13204e4d341d277c
+scraped_at: 2026-12-15T22:57:21+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:9c5e2ee0301e80ab3b6c0dd510c899cb96234274669e6f60e3841d89e4cd9bf1
 ---
+
+从API版本20开始，支持DES算法。
 
 对应的算法规格请查看[对称密钥加解密算法规格：DES](crypto-encryption-decryption.md#des)。
 

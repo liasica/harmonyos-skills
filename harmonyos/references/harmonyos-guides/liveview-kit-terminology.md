@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-kit-
 title: Live View Kit术语
 breadcrumb: 指南 > 应用服务 > Live View Kit（实况窗服务） > Live View Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:45+08:00
+scraped_at: 2026-12-15T22:58:13+08:00
 doc_updated_at: 2026-08-29
-content_hash: sha256:24b648a9bc77c2fa09e1fe1903d869df5adc839413dc50f35853681cc9b4d9e4
+content_hash: sha256:7dd527324eff9d3b2d3c0864e4ce37368ff271b4066a67bf00eda07df3a73c17
 ---
 
 ## Location-based Live View Alert；基于地理位置的实况窗提醒
@@ -16,7 +16,7 @@ content_hash: sha256:24b648a9bc77c2fa09e1fe1903d869df5adc839413dc50f35853681cc9b
 
 卡片模板设计通过固定区、辅助区、扩展区的三分区布局，实现实时活动信息的高效展示和交互逻辑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/BpoQMCRrTe-dEG5jAZZRxA/zh-cn_image_0000002801308172.png?HW-CC-KV=V1&HW-CC-Date=20261209T043845Z&HW-CC-Expire=31536000000&HW-CC-Sign=7383D0B356FAFC71FD520C83D3062FDE071ED8A8691247379784D9F9FDE67CEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/g4M2660jRAGTwst3hFAU0A/zh-cn_image_0000002834466185.png?HW-CC-KV=V1&HW-CC-Date=20261215T145813Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5505E95A9A31D39292052DE3C2C77A713E160DEA9EEA33BF6009ADDB5AE5DA7)
 
 ### Fixed area；固定区
 

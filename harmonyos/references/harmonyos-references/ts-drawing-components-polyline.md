@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawin
 title: Polyline
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 图形绘制 > Polyline
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:40+08:00
+scraped_at: 2026-12-15T23:00:12+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:c741133dfef9ab739a345fcdf8956d745f3342834f56ab21fbc56c26792e844a
+content_hash: sha256:73354f4ce670b184c460e815c378efd8d8474fa2316b38905cc7e0fb5e7da2b1
 ---
 
 折线绘制组件。
@@ -137,7 +137,7 @@ struct PolylineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/MU3IDL9_T5CpWcya7zitJw/zh-cn_image_0000002829709233.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1ED73AA791AAF214751FB7EFE9365AE1FC86ABD2CF5EA8894602A8498F91B6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/kWrsWcCNQZeAuVhvhXN72Q/zh-cn_image_0000002834387345.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=79620E38C2F5C3DC56BEA4649D6B972F9CA28928A3A3D93AC6C1C216FF897BA2)
 
 ### 示例2（宽和高使用不同参数类型绘制折线）
 
@@ -171,7 +171,7 @@ struct PolylineTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/xwHS9h0JThOwT9hTTz6Ogg/zh-cn_image_0000002829749179.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE82FCE7E772F5955DE6B4BEA7EE6C0076188E6FCFB65BD19710D33B45D8DA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/MRYKVSzQS3CO4GxHIvQx7Q/zh-cn_image_0000002805987656.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF84BEB60AB54B7AE0590FFABA481473E2035A828A311661C04CC850B8F9CC2)
 
 ### 示例3（使用attributeModifier动态设置Polyline组件的属性）
 
@@ -214,4 +214,4 @@ struct PolylineModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/FWrYQKlJQTqHfjCI51jOUg/zh-cn_image_0000002801309326.png?HW-CC-KV=V1&HW-CC-Date=20261209T044040Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB229926F983CEBDF3FCB85300AF2CE26117019957E61B79DC76723330106D87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/TM3GcR4sSDW7ge0zXsBLOQ/zh-cn_image_0000002834467345.png?HW-CC-KV=V1&HW-CC-Date=20261215T150011Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2B373A2D2603A29E146E2B0029487E014F51FDDEE16E7FFD1A2E66049649B96)

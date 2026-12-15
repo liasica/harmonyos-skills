@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-tr
 title: ArkUI一多适配布局问题定位
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 故障排查 > ArkUI一多适配布局问题定位
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:35+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:b63ede454e17d52842cc8da27a80c10c347f5420ed52ec2b547d3370f02446e7
+scraped_at: 2026-12-15T23:05:08+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:6f5ca2a7be35f4e0538a45dfe42dafadd051573db1eafcbcf4c76969b5d92b5e
 ---
 
 ## 平板竖屏场景，底部组件位置错乱
@@ -159,8 +159,6 @@ struct ShoppingPage {
 ### 定位过程
 
 1. 使用UIView查看平板上的页面布局，可见组件存在，只是挤压到了屏幕之外。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/W2uY7EUYRk2AT606mxG7Sw/zh-cn_image_0000002798744224.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=71442ACDF7974A57EB4306399E2442095B4956059B362CE9E1BF75ABB80E1DD2 "点击放大")
 2. 检查页面的相关组件的尺寸属性是否设置成了固定值。
 
 ### 分析结论
@@ -358,8 +356,6 @@ struct BottomRectDemo {
     }
   };
   ```
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/GkhrTB7yT4-bMwWktrdjzA/zh-cn_image_0000002798746682.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6171E9181323F30FAF1B21501CF30F8FCE34E107C1A0FBDD0640B4D1086631 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/u3OC_ZdMTEK_4FbuNAugbg/zh-cn_image_0000002798746692.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=96A23F5B1D3D55C00140DCDFA64D3E827BD9D00BE4F45A3447BC674AB7573B12 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/kV8r-cDKS6WhmTxfci9b3A/zh-cn_image_0000002827026657.png?HW-CC-KV=V1&HW-CC-Date=20261202T160835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC8D2AACD398EEECAA9F69905F61FB0452F5352C6BC675F794EF06B21B9B0CD8 "点击放大")
 * 在页面获取当前窗口的尺寸BreakPoint，并根据BreakPoint结合栅格布局来对页面中的组件进行适配。
 
   ```ts

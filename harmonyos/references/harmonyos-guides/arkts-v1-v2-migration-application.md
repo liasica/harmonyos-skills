@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 应用内状态变量迁移
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1向V2迁移场景 > 应用内状态变量迁移
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:13+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:953ee51ed85ced6c2d8144d1f3c7fecad4b5ef1119b707d991c9096670476709
+scraped_at: 2026-12-15T22:57:00+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:cfd3415d93823b80ec5084f17b371373cf186d153cf131c44d9f223d2192542c
 ---
 
 本文档主要介绍应用内状态变量迁移，包含以下场景。
@@ -229,7 +229,7 @@ struct Page2 {
 
 如果开发者需要实现类似于@LocalStorageProp的效果，但希望本地的修改不同步回LocalStorage中，可参考以下示例：
 
-* 在Page1中改变count值，由于count被@LocalStorageProp装饰的，因此其更改仅在本地生效，不会同步到LocalStorage。
+* 在Page1中改变count值，由于count被@LocalStorageProp装饰，因此其更改仅在本地生效，不会同步到LocalStorage。
 * 点击push to Page2按钮，跳转到Page2。由于在Page1中改变count值不会同步到LocalStorage，因此Page2中的Text组件仍显示初始值47。
 * 点击change Storage Count按钮，调用LocalStorage的setOrCreate，改变count对应的值，并通知所有绑定该key的变量。
 
@@ -269,7 +269,7 @@ struct Page1 {
 
 ```typescript
 // Page2.ets
-import { storage } from './Page1'
+import { storage } from './Page1';
 
 @Builder
 export function Page2Builder() {
@@ -834,13 +834,15 @@ import { UIAbility } from '@kit.AbilityKit';
 import { window } from '@kit.ArkUI';
 import PDFData from './model/PDFData';
 
-export default class PDFAbility extends UIAbility {
+export default class PdfEntryAbility extends UIAbility {
   onWindowStageCreate(windowStage: window.WindowStage): void {
     // 用单例存储数据
     const data = this.launchWant.parameters as Record<string, string>;
     PDFData.getInstance().setData(data.key, data.value);
     PDFData.getInstance().setFlag(this.launchWant.uri || '');
-    windowStage.loadContent('pages/internalmigrate/LocalStorageMultiInstance/PDF').catch();
+    windowStage.loadContent('pages/internalmigrate/LocalStorageMultiInstance/PDF').catch((err: BusinessError) => {
+      console.error(`PdfEntryAbility failed, ${JSON.stringify(err)}.`);
+    });
   }
 }
 ```
@@ -1343,7 +1345,7 @@ V2:
 下面的案例展示了：
 
 * 将PersistentStorage的持久化数据迁移到V2的PersistenceV2中。V2对被@Trace标记的数据可以自动持久化，对于非@Trace数据，需要手动调用save进行持久化。
-* 示例中的move函数和需要显示的组件放在了一个ets中，开发者可以定义自己的move函数，并放入合适的位置进行统一迁移操作。
+* 示例中的move函数和需要显示的组件放在了一个ets文件中，开发者可以定义自己的move函数，并放入合适的位置进行统一迁移操作。
 
 ```typescript
 // 迁移到globalConnect

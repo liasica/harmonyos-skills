@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sm2-si
 title: SM2签名数据格式转换(ArkTS)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 签名验签 > SM2签名数据格式转换(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4eade4841863aaf36e3910f9bc2afc8701fc9118c77661d0efa95c7816cc2218
+scraped_at: 2026-12-15T22:57:22+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:0aa65f2bfd93d5abe9b76ab447a6a055a6c5ba24262db1dd6742a762d8a0280f
 ---
 
-当前支持DER格式与（r、s）格式互转的能力。
+从API版本20开始，支持SM2签名数据格式转换，即DER格式与（r、s）格式之间的互转。SM2签名数据通常以（r、s）形式表示，其中r和s均为大整数；DER格式则是采用ASN.1 DER编码的签名数据。
 
-开发者可指定SM2签名数据，将其转换成DER格式签名数据。反之，也可以从DER格式签名数据中取出具体的SM2签名数据。
+开发者可将（r、s）格式的SM2签名数据转换为DER格式签名数据，反之，也可从DER格式签名数据中解析出（r、s）格式的签名数据。
 
 **指定签名参数，转换为DER格式**
 

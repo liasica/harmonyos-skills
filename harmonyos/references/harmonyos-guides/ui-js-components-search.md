@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-compone
 title: search开发指导
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 常见组件开发指导 > 基础组件 > search开发指导
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:38+08:00
+scraped_at: 2026-12-15T22:57:08+08:00
 doc_updated_at: 2026-07-09
-content_hash: sha256:6a969aff4d67960375d81e67838a8d8b9ee0b971de54f65bec469925a6dd66de
+content_hash: sha256:b61d554696853d8e2fe726de56c8ba9e5260b9bced0365165f5d71b28dc95a04
 ---
 
 提供搜索框组件，用于提供用户搜索内容的输入区域，具体用法请参考[search](../harmonyos-references/js-components-basic-search.md)。
@@ -33,7 +33,7 @@ content_hash: sha256:6a969aff4d67960375d81e67838a8d8b9ee0b971de54f65bec469925a6d
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/nMB0SbhKSl6wRhdsykQ3VA/zh-cn_image_0000002801307092.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ABEC8C878B5A9C826602589FD5D30B75D62D4203399650EECBF1803D9D9DD25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/8g6yW0baSGeMG617YISWcg/zh-cn_image_0000002805985422.png?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=890B2B3B28DE5FE495D32FB6026D4F5DF304C5DB9E07F440C7D135C2AA2479ED)
 
 ## 设置属性
 
@@ -58,7 +58,7 @@ content_hash: sha256:6a969aff4d67960375d81e67838a8d8b9ee0b971de54f65bec469925a6d
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/upO6a4A4RRGPqHzSeUK6nA/zh-cn_image_0000002801147146.png?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=8350A41EF9EBBE192A7B9DF377F9535DF64204E1631F8968BEF25480EB7518E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/2q4aJ-bHTQqmxfM7POC7KQ/zh-cn_image_0000002834465109.png?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=B420D5989B6F4D020B03B2E17405C632DB1F549266ED6068197A020502BF4985)
 
 ## 添加样式
 
@@ -88,7 +88,7 @@ search{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/8qnDVVc6Sf-GyZQz6HqApw/zh-cn_image_0000002829707005.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4AB7A43247A2364F53285BC6E6E3A8E8E493D9FED66D0BDD78D7440442521D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/BDlJbTc2SZSh9Kk6OB9n8w/zh-cn_image_0000002806145360.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E47A769E185572949146C40817769BA14E6D19D5476BFBE66CDEBA47A6212B5)
 
 ## 绑定事件
 
@@ -161,7 +161,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/PEcQns1bQ4yDiPN4D3DAdg/zh-cn_image_0000002829746945.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F1AA02E226F0A358E90F00C6B88A77D8EA6CB939E6B6B6062851432797DBE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/r3LbSpkASMioxH3xyHj5WA/zh-cn_image_0000002834385117.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=3664BDD02F28938519967AFF6939F5E02B877CE26FDB2C85434FD0145B7CF8E5)
 
 ## 场景示例
 
@@ -247,4 +247,4 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/TJpnzUM0RiCka0vkru8Psw/zh-cn_image_0000002801307094.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE1607C705FD82D79E17EDBDF72FBBA85AC0F3697E61CB03213FD8BC8EDF257)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/7pRkgg98QWeJaWniRjgJJw/zh-cn_image_0000002805985424.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145708Z&HW-CC-Expire=31536000000&HW-CC-Sign=E27303984E7F80B40523B0081504C941D5727F3B8F111B61382D2DDE4A99E250)

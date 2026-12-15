@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 拖拽排序
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 交互属性 > 拖拽排序
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:26+08:00
+scraped_at: 2026-12-15T22:59:56+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:5b57ed546df5432235f69c03e4ba6a4f4ab4ce1531b4a8fc6999eb7034eaf270
+content_hash: sha256:cabb1a51863c894367af35bce9e5de4b03bcb6c5908b754234c5a200e3149b0e
 ---
 
 拖拽排序用于实现列表条目或网格条目的手动排序，适用于待办列表排序、歌单管理等需要用户自定义条目顺序的场景。在List或Grid组件下使用ForEach/LazyForEach/Repeat，并设置onMove事件，每次迭代生成一个ListItem或GridItem时，可以使能拖拽排序。拖拽排序离手后，如果数据位置发生变化，将触发onMove事件，上报数据移动起始索引号和目标索引号。在onMove事件中，需要根据上报的起始索引号和目标索引号修改数据源。确保数据仅顺序发生变化，才能正常执行落位动画。
@@ -260,7 +260,7 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/3sNsdoBzQYa4qyO8uMWkUg/zh-cn_image_0000002829708733.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=670331CE5E3E665F0B9F7347E10B680C2411B52D831D58A663C8063487240A3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/lPoEYk3bTPmrEcd9Xl31rA/zh-cn_image_0000002834386845.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145955Z&HW-CC-Expire=31536000000&HW-CC-Sign=C005BBBE0208FE9572BBAB4CCE97B38516B2E56D1C89F6D4E12D87BEB18BE253)
 
 ### 示例4（Grid不规则布局使用ForEach的onMove进行拖拽，并设置拖拽事件回调）
 
@@ -404,7 +404,7 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/T5Cmi9_KSl-045CEJbc3OA/zh-cn_image_0000002829748679.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C34CE86C9CE10829BB360EEF86B68C130DBA39B986E4874FF425D70B03146B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/lnp_3OThSwCNLZ3aVMqcgg/zh-cn_image_0000002805987154.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145955Z&HW-CC-Expire=31536000000&HW-CC-Sign=77307BC9C5A9B1E69C4DC6D463ED2FFEBB15B6AC0494641BD5FF19EE84AE3238)
 
 ### 示例5（Grid不规则布局使用LazyForEach的onMove进行拖拽，并设置拖拽事件回调）
 
@@ -617,7 +617,7 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/-Eq32fisSdOa8wxtItEgTg/zh-cn_image_0000002801308824.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F04E9D98422FA12A14C152221CE2694F0E41CBA9439614A275A7ABCDD4C8624)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/w84m1nTnRfePh9r3jemBfA/zh-cn_image_0000002834466841.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145955Z&HW-CC-Expire=31536000000&HW-CC-Sign=8966D5C7F8784B15E38A0B0B0B275473F640CEEC1052C0A8A1F63EB82F5CC455)
 
 ### 示例6（Grid不规则布局使用Repeat的onMove进行拖拽，并设置拖拽事件回调）
 
@@ -778,4 +778,4 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/RkXJ0d3jQO2AiaSUvPERZg/zh-cn_image_0000002801148880.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044025Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB17C6865ACBF9163FF995116BE0765E1BF1B06502587968632DE98D8B17C23C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/5HO6CIDxTTSnOCi1-kkCmg/zh-cn_image_0000002806147086.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145955Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E6A65BC54772A1E041F7856D26BB3094AC79B0F9AB8FD05AEAF20F1E9B6CF2A)

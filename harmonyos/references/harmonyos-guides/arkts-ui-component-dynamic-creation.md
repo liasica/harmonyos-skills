@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-comp
 title: 组件动态创建
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用自定义能力 > 自定义节点 > 组件动态创建
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:35+08:00
+scraped_at: 2026-12-15T22:57:05+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:71a3f006bd1a5bc9965fd52fbfc7127ce2ef660aa7a2b6086f63b936628fb030
+content_hash: sha256:8608203910ce653d98388ac29561e08d492d9d1d8bd3e2ff7206585b37f6f890
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:71a3f006bd1a5bc9965fd52fbfc7127ce2ef660aa7a2b6086f63b936628
 
 **图 1** 组件预创建原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/jij18OauQyS7K-QkeD6ppg/zh-cn_image_0000002801306970.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=7790A56FC2BC704D150CA4A8BA9ABF3A1F95692E5AF12D392151EA8B3B2E2FDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8dtJoC7sSUq5miKZa06DHQ/zh-cn_image_0000002805985302.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=6148B598B291245F05CBC46567CA27AB5FF1E088D1097103E3EC2343604980D6)
 
 ## FrameNode自定义节点在动态布局场景下的优势
 
@@ -36,13 +36,13 @@ content_hash: sha256:71a3f006bd1a5bc9965fd52fbfc7127ce2ef660aa7a2b6086f63b936628
 
 在动态布局类框架的更新场景中，通常存在一个由树形数据结构ViewModelA创建的UI组件树TreeA。当需要使用新的数据结构ViewModelB来更新TreeA时，尽管声明式开发范式可以实现数据驱动的自动更新，但这一过程中却伴随着大量的diff操作，如下图所示。对于ArkTS引擎而言，在对一个复杂组件树（深度超过30层，包含100至200个组件）执行diff算法时，几乎无法在120Hz的刷新率下保持满帧运行。然而，使用ArkUI的FrameNode扩展，框架能够自主掌控更新流程，实现高效的按需剪枝。特别是针对那些仅服务于少数特定业务的动态布局框架，利用这一扩展，可以实现快速的更新操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/uQuw5qCYTMa32W1xQQIWLQ/zh-cn_image_0000002801147026.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD60F590B5309D2AF1FD7067F0B66AB75EA91C9F49C0C3618D79F9015E405CAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/QxZB1oV7TKaMwDe5IQnQQg/zh-cn_image_0000002834464989.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E798052BE84181DFD499B698564ABB96F38F322D21767E29646EFCA591661DF)
 
 ### 直接操作组件树
 
 使用声明式开发范式还存在组件树结构更新操作困难的痛点，比如将组件树中的一个子树从当前子节点完整移到另一个子节点，使用声明式开发范式无法直接调整组件实例的结构关系，只能通过重新渲染整棵组件树的方式实现上述操作。而使用ArkUI的FrameNode扩展，则可以通过操作FrameNode来很方便的操控该子树，将其移植到另一个节点，这样只会进行局部渲染刷新，性能更优。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/5BseodmdSKGYZxYYpNf3yw/zh-cn_image_0000002829706881.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=77AE096B1C1D4A7A92506728D0D46A87F08CEF6E8EB78E9A0C773DC787581303)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/EZ_JbMQcRN2s_WJnem1Yxg/zh-cn_image_0000002806145240.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CA390D7636FB996C06F528DA05092E85533A6BCB0DA3BE6955EF5CF379B6A4)
 
 ## 组件动态添加、更新和删除：
 
@@ -299,7 +299,7 @@ App广告有一种场景是列表流广告，即在应用的列表流中穿插�
 
 这种广告的布局和内容在开发阶段不确定（可能是图文、视频等形式中的一种），其通常是在运行阶段，依赖服务器下发的数据进行逻辑映射后，再执行布局的构建、内容的加载显示。所以在实际的开发中，应用需要使用动态创建组件的能力去实现该列表流广告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/iwLFMoFvTMeU035eX9-gmw/zh-cn_image_0000002829746825.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6B446BD6A51F0A63285E7D507063B1BA168E0A8AF137882532520EA6424C626)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/6eWygYxkSvO6LtMpC0oTfg/zh-cn_image_0000002834384997.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=2250D2B1613B85A6DF045961BBFD4BF259B0C22793D809FB1B1BB9C083C30FCB)
 
 ### 实现方案
 
@@ -586,10 +586,10 @@ App广告有一种场景是列表流广告，即在应用的列表流中穿插�
 
 1. 以上示例场景在声明式开发范式下的完成时延为13.7ms（根据设备和场景不同，数据会有差异，本数据仅供参考），如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/tz6fJpmpRoK8eD5EmNDEzg/zh-cn_image_0000002801306972.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FE7AC8AA675EC1D5CAB9BBDBA3E76FB1BE042B167825308E93A1C579209018B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/u0a_RWmBTrS_COMkzhlnlw/zh-cn_image_0000002805985304.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDCC722B9C8FB023A554E5A13718D0225DD573BB0FA9ECC1E665F8A629C84CCA)
 2. 以上示例场景在FrameNode扩展模式下的完成时延为6.1ms（根据设备和场景不同，数据会有差异，本数据仅供参考），如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/M2DDPASkRgyymnf_DArCIQ/zh-cn_image_0000002801147028.png?HW-CC-KV=V1&HW-CC-Date=20261209T043734Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D57CAC91652EE1C7111FFFAF49B8FF317AF6BD52015FC0AA70B33AB2869368C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/7gSCGCKkQJGjB16Y-dY_iw/zh-cn_image_0000002834464991.png?HW-CC-KV=V1&HW-CC-Date=20261215T145705Z&HW-CC-Expire=31536000000&HW-CC-Sign=67B4636317669CA40A8F12C9415A5B44BB74FD220D1E7A0510E7F075F6FAD2E3)
 
 ## 示例代码
 

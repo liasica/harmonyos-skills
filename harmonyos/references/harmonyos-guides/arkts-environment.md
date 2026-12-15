@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-environ
 title: Environment：设备环境查询
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V1） > 管理应用拥有的状态 > Environment：设备环境查询
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:28+08:00
+scraped_at: 2026-12-15T22:56:58+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:2a8e77e514abd16c18088108a8fafbc301cf466964354ad42cf773bdb7d0540b
+content_hash: sha256:ab908fe199c1f9b66e24b6c48dd7ac37c656ca10a1a404387093fec924b9be5e
 ---
 
 如果开发者需要获取应用程序运行设备的环境参数（如多语言、深浅色模式等）以进行不同的场景判断，可以使用Environment设备环境查询。
@@ -96,7 +96,7 @@ struct UiEnvironment {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5RUZOKQfR4eUic3JPFlz0g/zh-cn_image_0000002801146422.png?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AC71B64D4B3023A52B7353FA4BA9C5F4D6729F9C88B6C8EC80B879DA312B414)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/rJTegV-NTROuSbawmbYMmA/zh-cn_image_0000002834464387.png?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA457398F1CB15DB3704E0FD5286B1AE718D0AE4480A9EB16C3B15E177234D4)
 
 ### 应用逻辑使用Environment
 

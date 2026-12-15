@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/distributed-p
 title: 投播开发指导
 breadcrumb: 指南 > 媒体 > AVSession Kit（音视频播控服务） > 分布式媒体会话 > 使用投播组件 > 投播开发指导
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:03+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c64db6adfec15f4d5c2674f0a08eb82bfa798f564fd4d659cf586c905bf936c6
+scraped_at: 2026-12-15T22:57:49+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:da3f2307f6c1c5b33f6cd2d2dfe75856cca0464d99cdd36aa9955d689d1994ce
 ---
 
 系统提供了音视频发声设备统一投播组件AVCastPicker，作为播控中心系统级设备切换、投播能力选择入口。应用通过接入统一投播组件，可以实现在应用内及系统播控中心，将音视频资源通过Cast+协议/DLNA协议投播到远端设备。
@@ -49,8 +49,8 @@ content_hash: sha256:c64db6adfec15f4d5c2674f0a08eb82bfa798f564fd4d659cf586c905bf
 | AVCastController | sendControlCommand(command: AVCastControlCommand, callback: AsyncCallback<void>): void | 投播会话的控制接口，用于进行投播中的各种播控指令。 |
 | AVCastController | prepare(item: AVQueueItem, callback: AsyncCallback<void>): void | 准备播放，进行资源加载和缓冲，不会触发真正的播放。 |
 | AVCastController | start(item: AVQueueItem, callback: AsyncCallback<void>): void | 开始播放媒体资源。 |
-| AVCastController | processMediaKeyResponse(assetId: string, response: Uint8Array): Promise<void> | 提供DRM资源所需的秘钥。 |
-| AVCastController | on(type: 'keyRequest', callback: KeyRequestCallback): void | 注册DRM秘钥请求的回调。 |
+| AVCastController | processMediaKeyResponse(assetId: string, response: Uint8Array): Promise<void> | 提供DRM资源所需的密钥。 |
+| AVCastController | on(type: 'keyRequest', callback: KeyRequestCallback): void | 注册DRM密钥请求的回调。 |
 | AVCastController | on(type: 'playbackStateChange', filter: Array<string> | 'all', callback: (state: AVPlaybackState) => void): void | 注册播放状态变化的回调。 |
 | AVCastController | on(type: 'mediaItemChange', callback: Callback<AVQueueItem>): void | 注册当前播放内容更新的回调，返回当前播放的内容的信息。 |
 

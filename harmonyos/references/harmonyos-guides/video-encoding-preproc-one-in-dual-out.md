@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encodin
 title: 编码支持一入二出
 breadcrumb: 指南 > 媒体 > AVCodec Kit（音视频编解码服务） > 音视频编解码 > 编码支持一入二出
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:19+08:00
+scraped_at: 2026-12-15T22:57:48+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:87f479c4d10b8257960a91a78c09afb58adb3df831a2f719b06a059c3190033c
+content_hash: sha256:5f7c0dffd6d540c2e23516c02e9d9956978a87f59fa55c45294e5c5ccdbf877e
 ---
 
 从API版本26.0.0开始，对于视频编码场景，支持一入二出编码，即通过同一份视频输入数据，同时驱动**两个独立编码器**产生两路不同编码码流的能力。
@@ -23,7 +23,7 @@ content_hash: sha256:87f479c4d10b8257960a91a78c09afb58adb3df831a2f719b06a059c319
 
 以下为一入二出架构图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/I0Hd_frhRY-qqVhhauaUzw/zh-cn_image_0000002829707557.png?HW-CC-KV=V1&HW-CC-Date=20261209T043818Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BB0B2E742A40BD48C838DBFD62445960D5205E885F3BF6AF7BE4285972567C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/6h3tRUHrTea0X9Vg9owXbQ/zh-cn_image_0000002834385665.png?HW-CC-KV=V1&HW-CC-Date=20261215T145747Z&HW-CC-Expire=31536000000&HW-CC-Sign=04CAEFCA61305282A1F03B1E6AE7CDBC9FC9249FDBBAA20BF7C67B2DDB1A52C1)
 
 ### 使用场景
 

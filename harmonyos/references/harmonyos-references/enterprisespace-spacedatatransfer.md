@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/enterpris
 title: "@hms.enterpriseSpaceService.fileTransfer(空间数据传输)"
 breadcrumb: API参考 > 应用服务 > Enterprise Space Kit（企业数字空间服务） > ArkTS API > @hms.enterpriseSpaceService.fileTransfer(空间数据传输)
 category: harmonyos-references
-scraped_at: 2026-09-25T07:13:57+08:00
-doc_updated_at: 2026-09-24
-content_hash: sha256:e404fe1d48da2e7a6669b80fa348beac90c8dcc503a5f721622ef505667a9a8d
+scraped_at: 2026-12-15T23:03:23+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:342bed4430890ecd9e8a998c9b7913e1883db9139c49b5e7d49c0480f4c17d45
 ---
 
 空间数据传输为企业安全管控类[MDM](../harmonyos-guides/mdm-kit.md)应用提供下发空间互传策略能力，提供设置审批信息、获取审批信息的能力。
@@ -170,7 +170,7 @@ policyPush(policyContext: string): void
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE\_FILE\_TRANSFER\_AUDIT\_POLICY\_MANAGEMENT或ohos.permission.FILE\_TRANSFER\_OPERATION
+**需要权限：** ohos.permission.ENTERPRISE\_FILE\_TRANSFER\_AUDIT\_POLICY\_MANAGEMENT或ohos.permission.FILE\_TRANSFER\_OPERATION（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.SpaceDataTransfer
 

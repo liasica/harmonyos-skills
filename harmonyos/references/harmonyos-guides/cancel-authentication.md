@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cancel-authen
 title: 认证过程中取消认证
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 认证过程中取消认证
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:42+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:dabf808b209de1248c19963ca927431f9062083cb4cff7c9498d2b6b7b7bdbdd
+scraped_at: 2026-12-15T22:57:28+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:a879aedc63ca396851b4313022f686e69bd77f453086d405da5b6254c1aab1a6
 ---
 
 统一用户认证框架提供了cancel接口，当应用在认证过程中，需要取消认证时可调用该接口。
@@ -54,7 +54,7 @@ cancelingUserAuthentication() {
     // 设置认证参数
     const authParam: userAuth.AuthParam = {
       challenge: randData,
-      authType: [userAuth.UserAuthType.PIN, userAuth.UserAuthType.FACE, userAuth.UserAuthType.FINGERPRINT],
+      authType: [userAuth.UserAuthType.PIN, userAuth.UserAuthType.FACE],
       authTrustLevel: userAuth.AuthTrustLevel.ATL3,
     };
     // 配置认证界面

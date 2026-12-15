@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-de
 title: 使用SCRYPT进行密钥派生(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 密钥派生 > 使用SCRYPT进行密钥派生(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3b16f7026a2d34154e640563a1c0e69b52b42f7c1044d61f27484e6a45a3e63d
+scraped_at: 2026-12-15T22:57:23+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:4c46d241175aa9d46b1904abe0b694faa3b0d869d6b4f5c624fcea02b6aba813
 ---
+
+从API版本20开始，支持使用SCRYPT进行密钥派生。
 
 对应的算法规格请查看[密钥派生算法规格：SCRYPT](crypto-key-derivation-overview.md#scrypt算法)。
 

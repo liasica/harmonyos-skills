@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos
 title: 开发云对象
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 端云一体化开发 > 开发端云工程 > 开发云侧工程 > 开发云对象 > 开发云对象
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:37+08:00
+scraped_at: 2026-12-15T22:58:37+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:7e0bcf6092d3a3642db98bb8a58c9da09f8a9e7f8fd9c81fd0082328cdfc890f
+content_hash: sha256:aa254e7cc0d93283786f1f0b10e8535e83159c227be6e0c6524fc0b31d4a5017
 ---
 
 云对象创建完成后，您便可以直接在云对象中编写需要实现的方法。例如，通过云对象实现add与subtract两个方法。
@@ -23,7 +23,7 @@ content_hash: sha256:7e0bcf6092d3a3642db98bb8a58c9da09f8a9e7f8fd9c81fd0082328cdf
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/MYBV9X7XSqetBPekDD65Bg/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=980BF9FD70ABEA7BE8C5A656183620160C887B0072675BEED78A131A96BC1E65)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/X5TeUK-AT3yq97Q1ADwxEA/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261215T145837Z&HW-CC-Expire=31536000000&HW-CC-Sign=765933F70D7CE996784527D2A988CE5EA7F8778BA999039DB2E29FFE198A3E56)
 
    **注意** 
 
@@ -41,8 +41,8 @@ content_hash: sha256:7e0bcf6092d3a3642db98bb8a58c9da09f8a9e7f8fd9c81fd0082328cdf
 
    右击“package.json”文件，选择“Run 'npm install'”菜单，也可以实现依赖包安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/AUcNC9pOQjic27xPGzBfGA/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C9E506045FDE926E4A1BFA27910847A939292CD41CF231F8E429726E569C78)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Vhi8h9J3QfClbMqWcd9bKg/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261215T145837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F202CA9EEB21C1FF403ED196180DC70E9791B0D8B0FF1CD87CACF080A584ADC)
 
    所有安装的依赖包都会存储在当前云对象的“node\_modules”目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/7kvNX6uLTSapEpOQCmCzRA/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261210T084737Z&HW-CC-Expire=31536000000&HW-CC-Sign=078F647CF71BACEF9BBD9D80819BB0B009857823CB4B054CA9E57278DA588328)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Gm4pFgUYSXmyJtmF7oxMuQ/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261215T145837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D550EF7E1626E29787ED163AF62D905EF4FFA2B3693EC60ABD8B5316B2BD0DA)

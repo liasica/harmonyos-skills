@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design
 title: hdsDrawable (图标处理)
 breadcrumb: API参考 > 应用框架 > UI Design Kit（UI设计套件） > ArkTS API > hdsDrawable (图标处理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:39+08:00
+scraped_at: 2026-12-15T23:01:10+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:ae607202ef7aae9af9a7f54d4bdbe291df6b2d9575784bfc4323fc9e1a27b8f0
+content_hash: sha256:754bf9134df5f6b2bb9da03f1cbb170c7882a1e3d38e56098518c74a4338d585
 ---
 
 本模块提供图标处理能力，包括对前后景合成、剪切、缩放、描边处理，支持分层图标和单层图标处理。
@@ -91,7 +91,7 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/mprtI0CbReaZU2GuKbxBiA/zh-cn_image_0000002829749723.png?HW-CC-KV=V1&HW-CC-Date=20261209T044138Z&HW-CC-Expire=31536000000&HW-CC-Sign=28ED446CCDF2ECD10D04C545469454876A9C0114238F15FB2C923B57F252DA6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/KsxZjwD-QfCUwsMQ7wHLHw/zh-cn_image_0000002805988198.png?HW-CC-KV=V1&HW-CC-Date=20261215T150108Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF8558063ECC063CE3CB2BC1787DC7417B742BB064DF5ABC732097B95C2147F6)
 
 ## hdsDrawable.getHdsLayeredIconAsync
 
@@ -156,7 +156,7 @@ hdsDrawable.getHdsLayeredIconAsync(bundleName, layeredDrawableDescriptor, 48, tr
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/5GH9gzZhQxa3YSkhxJvusg/zh-cn_image_0000002829749723.png?HW-CC-KV=V1&HW-CC-Date=20261209T044138Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5DEECFE86C0DEEB0308287B49ABF30B01B0D9B621F9D7D83B4C946C9470A533)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/yNcKWhKdRQCsMcLJGff4NA/zh-cn_image_0000002805988198.png?HW-CC-KV=V1&HW-CC-Date=20261215T150108Z&HW-CC-Expire=31536000000&HW-CC-Sign=2268F481C015020BFF3F4494F0FBD6AB123851713E402AE5AB123326783D905A)
 
 ## hdsDrawable.getHdsIcon
 
@@ -228,7 +228,7 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QMQWTk66QgyRLn9EiizXSA/zh-cn_image_0000002801309870.png?HW-CC-KV=V1&HW-CC-Date=20261209T044138Z&HW-CC-Expire=31536000000&HW-CC-Sign=D31A3B66E0ED80740C07A33F4B4581022B3FE26AA44B2FF83BDBE9D5A5B77160)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Htyv_ZsQSk6P-_bA-vMqsA/zh-cn_image_0000002834467891.png?HW-CC-KV=V1&HW-CC-Date=20261215T150108Z&HW-CC-Expire=31536000000&HW-CC-Sign=14CBA4E84E5CCCCBD18868DCC7901B49F4FD6C10BBB3C2194E19B5A02A3B597F)
 
 ## hdsDrawable.getHdsIconAsync
 
@@ -303,7 +303,7 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/1VyrBDfAT8Kpk_X1wM0q2Q/zh-cn_image_0000002801309870.png?HW-CC-KV=V1&HW-CC-Date=20261209T044138Z&HW-CC-Expire=31536000000&HW-CC-Sign=781FBEBB8E0B73518F1DF24839C930A005F4D657E65D98B2D70089D6C9CC0105)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7Qb43eY8TAuMnG0e8y4TGg/zh-cn_image_0000002834467891.png?HW-CC-KV=V1&HW-CC-Date=20261215T150108Z&HW-CC-Expire=31536000000&HW-CC-Sign=87377925FD9E5B8E9047EEF47751EF2686332D109B160369D5F352DB91C6FF37)
 
 ## hdsDrawable.getHdsLayeredIcons
 
@@ -386,7 +386,7 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ezALZ_GyQJuvtbuvt5vsjw/zh-cn_image_0000002829749723.png?HW-CC-KV=V1&HW-CC-Date=20261209T044138Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A24EBB4D99C01B1D2A418A81F14746A14FF818878E782DFA99A2BFA9846C295)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/8skZc-okTWGrWreC-dYNFQ/zh-cn_image_0000002805988198.png?HW-CC-KV=V1&HW-CC-Date=20261215T150108Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3FEACB18F9FAAA0D0B4E0BC46DCA5AAFAE851A57BFA0B48BB89FCD955430A9D)
 
 ## hdsDrawable.getHdsIcons
 
@@ -473,7 +473,7 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Xiz-OQbHTLqtPGmw3BPG2g/zh-cn_image_0000002801309870.png?HW-CC-KV=V1&HW-CC-Date=20261209T044138Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A28160130CA5DE7EDD2C06D632A24A14C8516D1E241A0B76ECB7D8AB816E9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/m2o5w84bTCqHExfeperZuQ/zh-cn_image_0000002834467891.png?HW-CC-KV=V1&HW-CC-Date=20261215T150108Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E1F84030A1637027274A7A82D4182FD58ED375D189C229651C79E5420C8C2E)
 
 ## LayeredIcon
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-startup
 title: 应用启动框架AppStartup
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 应用生命周期 > 应用启动 > 应用启动框架AppStartup
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:18+08:00
+scraped_at: 2026-12-15T22:56:49+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a065a6cafba2b7988ce243e665893cdd85474f6b782298a6b54dfdb2028781ba
+content_hash: sha256:2172b94d75824d0419922122cc22fefe11056fd3e87311e7a1b596b42e6fed03
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
 
 **图1** 启动框架使用场景
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ayc0sT5pR86aMvsUUWPMOg/zh-cn_image_0000002801306156.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=2387C0F9580A908A59CA6D8BE7482D51E6A4B88826F35B0C17E8BF0191BA27F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/WhI-2cGEQCa9If6qvIxHMg/zh-cn_image_0000002805984492.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD9C164AF9CE6CA5DB7A32802C2A739C4FA6E2E705B2C4E7874CDFD1FB0AF29)
 
 ## 运行机制
 
@@ -24,13 +24,13 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
 
 **图2** 启动框架自动模式执行时机
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Y6SIRJm9Sb-AeSAkEIBEOQ/zh-cn_image_0000002801146212.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=34E0B8F15FECF587CCBACDF6034757D3E1BAC309C9B9AC5D85304D3D3F143B38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/WuVEiEmmRfefS1lhQBPUJw/zh-cn_image_0000002834464179.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=B903232F04A2CB7704CE5F1549307ECD7B7F6EBFC0A4666D1E76F544C09C9209)
 
 开发者也可以在AbilityStage创建完后调用[startupManager.run](../harmonyos-references/js-apis-app-appstartup-startupmanager.md#startupmanagerrun)方法，执行手动模式的启动任务。
 
 **图3** 启动框架手动模式执行时机
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/EhJJIHeIR663zbBh3IHJBg/zh-cn_image_0000002829706069.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=F86911AFD5EB2D80F7B13361168847B05A351EE6463A723972A31DC2D26A2F2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/DMfFdmlnR52DRN62XG4X1w/zh-cn_image_0000002806144426.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=A56CEDA42BD22B6E2121AA98F7CCAA5222F5EAE6F78912DE81C67BC05973FEE3)
 
 ## 支持的范围
 
@@ -117,7 +117,7 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
 
 **图4** 启动任务依赖关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/lwUQRwVaTeCXzqTRSMuFlQ/zh-cn_image_0000002829746013.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BE82411AF341DB08CB2F60F05D086F8706FDEC222E479E251CB1FE72CE77459)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/G26hQugnR524K7g551d_aw/zh-cn_image_0000002834384185.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DA53EC440766D373C45783CC50171334B77312BFFB18154A61D17808C50F95)
 
 1. 在“ets/startup”路径下，依次创建6个启动任务文件。文件名称必须确保唯一性。本例中的6个文件名分别为StartupTask\_001.ets~StartupTask\_006.ets。
 2. 在启动框架配置文件startup\_config.json中，添加启动任务配置。
@@ -206,7 +206,7 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
 
 **图5** so预加载任务依赖关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/vFCZ5PwISuym_CM7o9m6mw/zh-cn_image_0000002801306158.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FCA09035BFEB2D849E0830A1D779D59843CD02A608B15C710AED0F151A033CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/6gUngMN7Re-JHNnKFtVfgw/zh-cn_image_0000002805984494.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=042197153F93CB749CCB02E4AC56DA05FF43DA0C53B02EF1740983A60DBA6CAD)
 
 1. 参考[Node-API](use-napi-process.md)创建so文件。本例中的6个so文件名称分别为libentry\_001.so~libentry\_006.so。
 2. 在启动框架配置文件startup\_config.json中，添加预加载so任务配置。
@@ -372,7 +372,7 @@ export default class StartupTask_001 extends StartupTask {
 
 **图6** 启动任务与so预加载依赖关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/5RA_-6_LRaGZq-ec2PeiWQ/zh-cn_image_0000002801146214.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=0587C1C31E852F709477050654C022DE2498CD1B1CD049FB8BA8A0E13F2DFE42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1YDzlntuRBqUwzSQC_Ziew/zh-cn_image_0000002834464181.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B00F52B6350275FC96F2D43449D9BDAAF86E60CFBBB5EFCF3683D963C7661DB)
 
 开发步骤如下：
 
@@ -574,7 +574,7 @@ struct Index {
 
 **图7** 启动任务设置匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/dR-_FqDWS9elyKmk-1DCsg/zh-cn_image_0000002829706071.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=23CDBE3EFBC1BFA9813BAD00F711D2B025A3379AA35CC896DC8212A8209AE3A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/VwfUKHuNS0-7GY2dJJL66w/zh-cn_image_0000002806144428.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB0EB9355B16EB58C408F883FA200DF90B101F15C2C82A82C89E3FF33496A29)
 
 可以通过以下两种方式添加匹配规则：
 
@@ -688,7 +688,7 @@ struct Index {
 
 **图8** 设置启动任务提前调度
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/4MIAxJWgSNOvqPS_u74d3w/zh-cn_image_0000002829746015.png?HW-CC-KV=V1&HW-CC-Date=20261209T043718Z&HW-CC-Expire=31536000000&HW-CC-Sign=26848F8C9DD68A0FC024C5C4E03410194564756E40F4C4B2D8651518AD000A3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/8AMLE1lgTr-0aegWzmMohg/zh-cn_image_0000002834384187.png?HW-CC-KV=V1&HW-CC-Date=20261215T145648Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E7B79A1370D0D2757112FCF55AEC8A61AC533240747F2ECD6A09E9CAB65215)
 
 例如，应用首页需要通过网络请求获取Feed流数据，且希望该任务能在异步线程中与AbilityStage模块加载并发执行。假设网络请求任务为[定义启动任务配置](app-startup.md#定义启动任务配置)步骤中的StartupTask\_004，开发步骤如下：
 

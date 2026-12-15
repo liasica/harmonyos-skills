@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API接口进行Date相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API接口进行Date相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:46+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:2a7e5328b10bd4f94d3973847d0a6c33b822afb4086005d34b39deb0c6c75bb7
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:a2048277f6177196550d6d395440d09bbacf2a42573ddb68982aa4652aebb0cd
 ---
 
 ## 简介
@@ -135,7 +135,7 @@ cpp部分代码
 // napi_is_date
 static napi_value IsDate(napi_env env, napi_callback_info info)
 {
-    // 接受一个入参
+    // 接收一个入参
     size_t argc = 1;
     napi_value args[1] = {nullptr};
     napi_get_cb_info(env, info, &argc, args, nullptr, nullptr);

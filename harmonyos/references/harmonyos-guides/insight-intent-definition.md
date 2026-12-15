@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/insight-inten
 title: 意图开发概述
 breadcrumb: 指南 > 应用框架 > Ability Kit（程序框架服务） > 方舟智能开发框架开发指导 > 意图框架开发指导 > 开发意图 > 意图开发概述
 category: harmonyos-guides
-scraped_at: 2026-09-02T15:16:57+08:00
-doc_updated_at: 2026-03-09
-content_hash: sha256:ab356d837f23e7fda44625168a1a7aaab81c35627fa83324ac2d0820de3536a3
+scraped_at: 2026-12-15T22:56:50+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:3698d66925bed37b885f7f001665e8bbcded607f8e60c7576cdbe928da3a3e5a
 ---
 
 开发者可以通过如下两种方式来定义意图：
@@ -30,7 +30,7 @@ content_hash: sha256:ab356d837f23e7fda44625168a1a7aaab81c35627fa83324ac2d0820de3
 
 ## 创建自定义意图
 
-当现有标准意图定义无法覆盖应用的功能时，开发者可以自定义意图。系统入口需要解析开发者定义的意图描述和参数规范，意图匹配用户语义后，触发意图执行。自定义意图的属性通过[IntentDecoratorInfo](../harmonyos-references/js-apis-app-ability-insightintentdecorator.md#intentdecoratorinfo)及其子类定义，需要包含如下要素：
+从API版本20开始，支持创建自定义意图。当现有标准意图定义无法覆盖应用的功能时，开发者可以自定义意图。系统入口需要解析开发者定义的意图描述和参数规范，意图匹配用户语义后，触发意图执行。自定义意图的属性通过[IntentDecoratorInfo](../harmonyos-references/js-apis-app-ability-insightintentdecorator.md#intentdecoratorinfo)及其子类定义，需要包含如下要素：
 
 * 大语言模型描述：自然语言描述意图功能，供系统入口解析语义。该描述应尽可能的精确并全面，涵盖该意图提供的能力范围，包括功能定义、约束限制等。
 * 参数类型定义：自定义的意图参数格式定义，符合Json Schema规范。参数类型定义需要包含参数的功能描述、参数类型，定义参数的必选或可选。

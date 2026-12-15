@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/reader-catalo
 title: 获取目录列表
 breadcrumb: 指南 > 应用服务 > Reader Kit（阅读服务） > 书籍内容解析 > 获取目录列表
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:51+08:00
+scraped_at: 2026-12-15T22:58:20+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:91824cc158c0e65fcad2070d8a38488b3b1cb06cb77b73ded3ad06fa08e86217
+content_hash: sha256:6e6cbfe834f1ff4f1c758e7e39102c6369e9c8d5658cfab4f2409747e9ab26f6
 ---
 
 当应用需要展示书籍目录列表时，开发者可通过解析能力获取目录节点列表，实现目录列表中章节名称按顺序、层级的展示。当用户点击目录节点时，开发者也需要获取目录位置及资源信息，用于跳转到指定位置。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ssrX7eNLTICd9ynjxv5Vjg/zh-cn_image_0000002829708255.png?HW-CC-KV=V1&HW-CC-Date=20261209T043851Z&HW-CC-Expire=31536000000&HW-CC-Sign=930D214C37BF06AFE5967B8217177DAD874FEB8DD2E47FC4C99CD80EA666CBB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/PEFvz3V0RtqpERfn98vn_w/zh-cn_image_0000002834386361.png?HW-CC-KV=V1&HW-CC-Date=20261215T145820Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A16ECC5556DEBF9CD40F3A724EFD558A6464283F81A97A1CAA90B64056064A)
 
 ## 接口说明
 

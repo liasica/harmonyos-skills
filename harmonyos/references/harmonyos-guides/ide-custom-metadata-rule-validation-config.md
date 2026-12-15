@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-custom-me
 title: 自定义元数据规则校验插件配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 附录 > 自定义元数据规则校验插件 > 自定义元数据规则校验插件配置
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:37+08:00
+scraped_at: 2026-12-15T22:58:37+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:cf3fe000e86e0c5b6e85d59f2b97ebc02b2f937a06ab34d39c7ce8861d10a49b
+content_hash: sha256:65f25aef4373574f318b1645aff7ee1ec3e1f322b3eb0bc2af777b9634ecee03
 ---
 
 ohpm-repo 5.1.3版本开始支持自定义元数据规则校验，允许通过插件对oh-package.json5中部分字段开发定制化的校验规则。
@@ -20,9 +20,9 @@ ohpm-repo 5.1.3版本开始支持自定义元数据规则校验，允许通过�
 2. 根据[模板文件](ide-rule-verification-template-file.md)中的操作指示，创建三个必要模板文件：[checkField.ts](ide-rule-verification-template-file.md#section14072085013)，[CustomExtensionValidationConfig.json](ide-rule-verification-template-file.md#section1076523392)和[tsconfig.json](ide-rule-verification-template-file.md#section1613602518915)。
 3. 将文件[tsconfig.json](ide-rule-verification-template-file.md#section1613602518915)文件移动到ohpm-repo解压根目录内；建议将文件[checkField.ts](ide-rule-verification-template-file.md#section14072085013)和[CustomExtensionValidationConfig.json](ide-rule-verification-template-file.md#section1076523392)文件移动到ohpm-repo解压根目录的plugins/fieldCheckPlugin文件夹内。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/i6dF7EmjTye8cXjXvxsE8Q/zh-cn_image_0000002821823427.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=C93530EC4786FBB249FB5367D06962EA790B9C629B41B8CF5C0333E552666595)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/QGh60T_fSfqj49ffrSx_8w/zh-cn_image_0000002821823427.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=83B399E938D128B897AC87AECCD6E83D7569B5554689334D549879C9316E4986)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/7Cs8Pli5R2OCGeqYFPbnpA/zh-cn_image_0000002821823433.png?HW-CC-KV=V1&HW-CC-Date=20261210T084736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5E206C2E7E2188A7B1CCDC0C33DEE7F324A4CCCF1AB08FD0844D6C4C9A4ED2A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/mCgtJkt0Qi-Xgb2gyjA0ow/zh-cn_image_0000002821823433.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8489178F93ED6D5BC7E09AF6D7B3DC6BCB8E88D5D2B4345CAB656416E39EB04B "单击放大")
 
 ## 编写自定义规则校验函数文件checkField.ts
 

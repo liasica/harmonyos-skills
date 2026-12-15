@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wallet-hotel-
 title: 查看酒店房卡
 breadcrumb: 指南 > 应用服务 > Wallet Kit（钱包服务） > 酒店房卡 > 开发场景 > 查看酒店房卡
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:55+08:00
+scraped_at: 2026-12-15T22:58:24+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:6f5cd6a2a0f66448d059d5cbf8a91e9a52abd8958772f24e85810415bb0dd9cd
+content_hash: sha256:0f56990e9b7a08cc1883356e2689a4afdb89084d8aa1da09f77ad5e073605815
 ---
 
 查询已开通酒店房卡的状态并展示，用户可以点击跳转钱包酒店房卡详情页，查看和使用更多功能。
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/UCgipvWKQnmmx_8LLFRJFQ/zh-cn_image_0000002829748287.png?HW-CC-KV=V1&HW-CC-Date=20261209T043855Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC9DB1CE9B62B60881AC16B01AF2C8C45E866CBD01F22B20BE49AF7987ADDB4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/LYfr0wldTHSvcc-1X-rYUQ/zh-cn_image_0000002805986760.png?HW-CC-KV=V1&HW-CC-Date=20261215T145823Z&HW-CC-Expire=31536000000&HW-CC-Sign=302F76ABF1238CA37290E155A1AFF540E624FBD2C7AF1901F072816C68315C86)
 
 ## 客户端开发
 

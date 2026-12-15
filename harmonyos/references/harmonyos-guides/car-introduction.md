@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-introduct
 title: Car Kit简介
 breadcrumb: 指南 > 系统 > 硬件 > Car Kit（车服务） > Car Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:07+08:00
+scraped_at: 2026-12-15T22:57:36+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:928652354b8740fecab5fee1800f81dab6f1d364e94cc6bb47865b9e2bf8af75
+content_hash: sha256:dd2a01a18a76720e28d79e9ec49214d6b1fc4881bf0a167329536ad5c0bc842a
 ---
 
 Car Kit（车服务）为开发者提供一套便捷接入出行服务的能力，开发者通过集成Car Kit，可以轻松实现在手机与鸿蒙智行车机之间无缝传递导航信息、通过超级桌面在鸿蒙智行车机上使用手机上的应用、同一应用在中控屏和副驾屏同时显示，以及通过HiCar在认证车机上使用手机上的应用等功能，为用户提供更加良好的出行体验。
@@ -14,7 +14,7 @@ Car Kit（车服务）为开发者提供一套便捷接入出行服务的能力�
 
 从API版本26.0.1开始，新增车辆控制能力，该能力支持在车载环境中控制氛围灯，以及获取方向盘转角、车辆底盘状态和燃油系统状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/L3_AlYM1TGyAM-FbhkgwMg/zh-cn_image_0000002801307538.png?HW-CC-KV=V1&HW-CC-Date=20261209T043807Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C0DB463BB7ABCEA02ED4EE1E995154A968B8E4D0431F37D16C8161D779A7686)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/W4ns56tVTNuDhVTMGJHang/zh-cn_image_0000002834465551.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0311AB22BF955DC2B8E101C7CCAABEDF28989549695F0ABB5164C3E1F3716BF)
 
 ## 场景介绍
 
@@ -62,7 +62,7 @@ Car Kit为华为手机用户提供驾驶鸿蒙智行车辆的出行场景和驾�
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/mEZHU4mDTJCJGyULhloPAA/zh-cn_image_0000002801147590.png?HW-CC-KV=V1&HW-CC-Date=20261209T043807Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB236CF4B313678E55CD64C4DA1CA9EA0E94835FC484D2A53423633B54FAF50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/0SxkxXyTRcasXJ48BJe_Pw/zh-cn_image_0000002806145802.png?HW-CC-KV=V1&HW-CC-Date=20261215T145736Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A916EE850F681894466CBD0DF229421CD785535F912D9AFFD899A31966ECD36)
 
 Car Kit处于HarmonyOS的框架层，作为生态应用和系统应用之间的桥梁。
 

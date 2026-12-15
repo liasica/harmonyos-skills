@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/obtain-suppor
 title: 查询支持的认证能力
 breadcrumb: 指南 > 系统 > 安全 > User Authentication Kit（用户认证服务） > 查询支持的认证能力
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:51:41+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:68cc6c95236780f222257dcb8d5770ee2c229c4d1600db95ef366c55da076e29
+scraped_at: 2026-12-15T22:57:28+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:5909b8d3f258cee8cf8af332ac6344a32379d4b793d8a98cee967d5d4230f805
 ---
 
-不同的设备对于认证能力（人脸、指纹、口令）的支持性各有差异，开发者在发起认证前应当先查询当前设备支持的用户认证能力。
+不同的设备对于认证能力（人脸、指纹、口令、伴随设备）的支持性各有差异，开发者在发起认证前应当先查询当前设备支持的用户认证能力。
 
 ## 接口说明
 

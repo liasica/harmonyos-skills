@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-js-animate
 title: background-position样式动画
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (兼容JS的类Web开发范式) > 动效开发指导 > CSS动画 > background-position样式动画
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:38+08:00
+scraped_at: 2026-12-15T22:57:09+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:a5dc007d437d3bc88492f01e88d62c6a66cab03ad22c14df8a27e4844d8ff1ea
+content_hash: sha256:7590a142155a594b6e746423a1c9d3956b2f8383dcec1f21077c3b4f3596f011
 ---
 
 通过改变background-position属性（第一个值为X轴的位置，第二个值为Y轴的位置）移动背景图片位置，若背景图位置超出组件则超出部分的背景图不显示。
@@ -88,4 +88,4 @@ content_hash: sha256:a5dc007d437d3bc88492f01e88d62c6a66cab03ad22c14df8a27e4844d8
 
 background-position仅支持背景图片的移动，不支持背景颜色（background-color）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/EHsNKjaEQT2R4cnL2eMubg/zh-cn_image_0000002829746961.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043738Z&HW-CC-Expire=31536000000&HW-CC-Sign=F547BD5E54AB21C0689E03DEAFF04B5E7F2B46198DF60E95CC5FA7406F374F99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/jf4eQztJRh-uuE2FMwRMmA/zh-cn_image_0000002834385133.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145709Z&HW-CC-Expire=31536000000&HW-CC-Sign=6872ABDC2AAA6C2B9152CA6A840E37424D603F7C42AE2BF8DCA23B8483C55256)

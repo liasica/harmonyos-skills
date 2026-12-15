@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: SymbolSpan
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 文本与输入 > SymbolSpan
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:35+08:00
+scraped_at: 2026-12-15T23:00:08+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:50a4a20e346b83f20a9f95230387d0ad472f218cd25a956258b82e7ff24d207c
+content_hash: sha256:fa96d7428b1762803b1fae6e07f0ac0de19d932a7e9029fc33b25ca563851151
 ---
 
 SymbolSpan作为Text组件的子组件，用于在文本中显示系统预置的图标小符号（Symbol图标）。支持设置颜色、大小、粗细、渲染策略和动效策略等属性，适用于需要在文本中嵌入图标符号的场景，如状态指示、功能标识等。SymbolSpan仅支持系统预置的symbol资源，可继承父组件Text的属性设置。
@@ -164,7 +164,7 @@ SINGLE表示单色渲染，适用于需要统一颜色的图标显示场景；MU
 
 不同渲染策略效果可参考以下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LtPD-JuAR82bqnN--lT-xw/zh-cn_image_0000002829748999.png?HW-CC-KV=V1&HW-CC-Date=20261209T044034Z&HW-CC-Expire=31536000000&HW-CC-Sign=437F1CC64C8589B90A2870E33C393B23B932E290888F756A94043B36E24B0EAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/KqNrpv-PTc2_c2wxNb0L5w/zh-cn_image_0000002805987476.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=78E19ACB92E1BC0732288BC1AA3D2D28B5ECB28720D2A8E786B7C7A405FB7849)
 
 ### effectStrategy
 
@@ -319,7 +319,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/F58M4KZgT4qAURSXx9k9yw/zh-cn_image_0000002801309144.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044034Z&HW-CC-Expire=31536000000&HW-CC-Sign=8854476445B15FBA90C3C6F3BE288966E89EC415F303E310E4D16DA7F93B20A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/DbEg_hcuTIackFH0E1jeyA/zh-cn_image_0000002834467165.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=492D95FB7528F129F5E9E3BE002A5798E87ABD0FA7C5B4C2B044222862FE8107)
 
 ### 示例2（设置动态属性）
 
@@ -353,7 +353,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/ade1CltUSgW4IyTf3jgbSA/zh-cn_image_0000002801149200.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044034Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F71AC24474944D96A8BA554BC4DE555040D48021F13E68475E0958BD20CEEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/e64JJSu5QJWF1ZUFABPQ9Q/zh-cn_image_0000002806147410.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E074A6197F274E326F1D82C8095C8F6F43F847A342F6D571AE22073448590B3)
 
 ### 示例3（设置字体粗细）
 
@@ -425,4 +425,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7g2o5CzDQ9SDgM4uZDd2hA/zh-cn_image_0000002829709055.png?HW-CC-KV=V1&HW-CC-Date=20261209T044034Z&HW-CC-Expire=31536000000&HW-CC-Sign=851E42B15DA77E5301B4955C2AD69206F757248981C7DBC5EE0C817728BD5BAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/INocnoaGSQChodRwUeLtYg/zh-cn_image_0000002834387167.png?HW-CC-KV=V1&HW-CC-Date=20261215T150008Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA0FA6031FD25BBF260CBAB129911B0E8A3DFF9E3472F8560675BD5FC15DC19)

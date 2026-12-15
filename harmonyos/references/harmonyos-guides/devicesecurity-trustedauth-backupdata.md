@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurit
 title: 数字盾签名密钥备份与恢复
 breadcrumb: 指南 > 系统 > 安全 > Device Security Kit（设备安全服务） > 数字盾服务 > 数字盾签名密钥备份与恢复
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:54+08:00
+scraped_at: 2026-12-15T22:57:24+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:4e45e7043c2855d863ae01fd2e4a8169b6cc6ac1a83c85206bef9008d7765aef
+content_hash: sha256:788e1dfe6b69ac47974a48ad2084f44c005c21fbc1d0fafc8660f6bde9c9522b
 ---
 
 ## 场景介绍
@@ -33,7 +33,7 @@ content_hash: sha256:4e45e7043c2855d863ae01fd2e4a8169b6cc6ac1a83c85206bef9008d77
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/1p_0vIK3TxS3JG_oSUkdpw/zh-cn_image_0000002801307438.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T043754Z&HW-CC-Expire=31536000000&HW-CC-Sign=83DA65DDDF75BFE08CB6EA5525AAF823A1829A986509324D53C1D8A2F5A04B6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/63Nm4IvHQvewrjVy63WW9A/zh-cn_image_0000002834465453.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T145724Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB8C27F7F4E10A6D8288B8329A4D72FEE29DB3BFAC833441B80266FD2E06226D)
 
 ## 接口说明
 

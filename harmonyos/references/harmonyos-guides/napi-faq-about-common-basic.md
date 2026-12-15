@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-faq-abou
 title: 常见基本功能问题汇总
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API常见问题汇总 > 常见基本功能问题汇总
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:21:01+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:e7caa19cb42d2cd69fcb88e851430a43b3cf775ba4d3d4bbaf127214465e1232
+scraped_at: 2026-12-15T22:58:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:e42474746c789e7659e2a6b0172d2fac9b29f9f7df33c41514d64458887b8b1b
 ---
 
 ## 模块加载失败，报错信息显示Error message: is not callable.
@@ -217,11 +217,11 @@ napi\_call\_threadsafe\_function执行顺序不符合预期
 
 原本期望的执行顺序是 a -> b -> c
 
+```cpp
 posttask(a);
-
 posttask(b);
-
 posttask(c);
+```
 
 但是实际的执行顺序是 b -> a -> c
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-popup-a
 title: 不依赖UI组件的全局菜单 (openMenu)
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 使用弹窗 > 菜单 > 不依赖UI组件的全局菜单 (openMenu)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:32+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:4eb8dc5fa69390d0d0f0e92f95960e7e0a4ca33d509a7051dbe9bdf0287f44bb
+scraped_at: 2026-12-15T22:57:03+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:06e81e64f9c0824c9ce88968b40979cce344ad8cdf2c8300892564d225aacfee
 ---
 
 [菜单控制 (Menu)](arkts-popup-and-menu-components-menu.md)在使用时依赖绑定UI组件，否则无法使用。从API version 18开始，可以通过使用全局接口[openMenu](../harmonyos-references/arkts-apis-uicontext-promptaction.md#openmenu18)的方式，在无UI组件的场景下直接或封装使用，例如在事件回调中使用或封装后对外提供能力。
@@ -16,7 +16,7 @@ content_hash: sha256:4eb8dc5fa69390d0d0f0e92f95960e7e0a4ca33d509a7051dbe9bdf0287
 
 ```typescript
 this.getUIContext().getPromptAction()
-  .openMenu(this.contentNode, { id: targetId }, {
+  .openMenu(this.contentNode, { id: 'button' }, {
     enableArrow: true
   })
   .then(() => {
@@ -27,7 +27,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/raIN38FOQPiaQNFDtM_3WA/zh-cn_image_0000002829746679.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9EBF00A2739EC519251410D7EA0AAE21FDE430AA909ED12F09680C559382A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/sFw1HeueSuuroNL6VQMKBw/zh-cn_image_0000002834384851.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DFBD0964963FE75A15CD8BC556413CA6D5E556A02431EEF7BEB40731AC6433E)
 
 ### 创建ComponentContent
 
@@ -43,51 +43,15 @@ private contentNode: ComponentContent<Object> =
 ```typescript
 @Builder
 export function buildText(params: Params) {
-  Popup({
-    // 设置图标内容
-    icon: {
-      // 请将$r('app.media.app_icon')替换为实际资源文件
-      image: $r('app.media.app_icon'),
-      width: 32,
-      height: 32,
-      fillColor: Color.White,
-      borderRadius: 10
-    } as PopupIconOptions,
-    // 设置文字内容
-    title: {
-      text: `This is a Popup title 1`,
-      fontSize: 20,
-      fontColor: Color.Black,
-      fontWeight: FontWeight.Normal
-    } as PopupTextOptions,
-    // 设置消息内容
-    message: {
-      text: `This is a Popup message 1`,
-      fontSize: 15,
-      fontColor: Color.Black
-    } as PopupTextOptions,
-    // 设置按钮内容
-    buttons: [{
-      text: 'confirm',
-      action: () => {
-        hilog.info(0xFF00, 'globalOpenMenu', 'confirm button click');
-      },
-      fontSize: 15,
-      fontColor: Color.Black,
-    },
-      {
-        text: 'cancel',
-        action: () => {
-          hilog.info(0xFF00, 'globalOpenMenu', 'cancel button click');
-        },
-        fontSize: 15,
-        fontColor: Color.Black
-      },] as [PopupButtonOptions?, PopupButtonOptions?]
-  })
+  Column() {
+    Menu() {
+      MenuItem({ startIcon: $r('app.media.startIcon'), content: '菜单选项1' })
+      MenuItem({ startIcon: $r('app.media.startIcon'), content: '菜单选项2' })
+    }
+  }
+  .width('80%')
+  .padding('20lpx')
 }
-
-let contentNode: ComponentContent<Object> =
-  new ComponentContent(uiContext, wrapBuilder(buildText), message, { nestingBuilderSupported: true });
 ```
 
 ### 绑定组件信息
@@ -167,7 +131,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/gbrWCzGNTbqfW4_VtFXu_w/zh-cn_image_0000002829746679.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DBE67D3EA24AACEFBBC219DB0124350A8DF9F8EB12663FC376D4F5C69F36B38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nKWbOvllQCq-O0iNNOOlhQ/zh-cn_image_0000002834384851.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDCD7C92D925D3349552A5334E5E031F584C386C5D91457CC32BEC354939C8F4)
 
 ## 关闭菜单
 
@@ -184,7 +148,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/CGTI0lZaTn2PI2if5fgnww/zh-cn_image_0000002829746679.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043732Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CEF6182C75CB360276DB6AB0A8A4519EEF5F593921FB09EB5A11BCDDA16435E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/MHl0B5AETa6XopAzPdZOwA/zh-cn_image_0000002834384851.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=04D84B81DD25F0B9BF6821793733B62072FB96CC2555AE5CFB6D95CC721A16E6)
 
 **说明** 
 

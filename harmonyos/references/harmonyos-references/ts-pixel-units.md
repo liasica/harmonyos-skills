@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-pixel-
 title: 像素单位
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 公共定义 > 像素单位
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:50+08:00
+scraped_at: 2026-12-15T23:00:21+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:cd1a7146e783e26f11529191b85ac06bebd2a0af70e56c82f1f006b804117ab8
+content_hash: sha256:8fa4d4d1750d4097ed6d5153747d52b338d3715b6bcbe59e403db0485d73274b
 ---
 
 ArkUI为开发者提供4种像素单位，采用vp为基准数据单位。
@@ -281,4 +281,4 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Fzy9SRQdTBCUTJ2CGbaZHg/zh-cn_image_0000002829749347.png?HW-CC-KV=V1&HW-CC-Date=20261209T044049Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B2571A19803C646853B8E420A19D5DCED1A245E60606C5BA6AAC42073840A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/IuZdamltQAqUW36OzPiO8A/zh-cn_image_0000002805987824.png?HW-CC-KV=V1&HW-CC-Date=20261215T150020Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8DADA4177A0D393D679FFBC9DCF3C2A034B57E0EF62FB0C86174FA90CA4FD0C)

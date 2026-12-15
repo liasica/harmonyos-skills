@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Class (WebviewController)
 breadcrumb: API参考 > 应用框架 > ArkWeb（方舟Web） > ArkTS API > @ohos.web.webview (Webview) > Class (WebviewController)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:41:19+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:21fba3eddd9ef7038cffa4360346a4142a0ebb72c6d97ea9c39b7643f3e98c19
+scraped_at: 2026-12-15T23:00:50+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:b6131e6c4f5b11e389a0381b5ed5b95a3f25e466b2670a114ee57b0baa97d8a2
 ---
 
 WebviewController是Web组件各种行为的核心控制器，提供网页加载与导航控制、JavaScript交互、生命周期、滚动控制、页面缩放与内容查找、消息端口通信、缓存与证书管理等广泛功能。一个WebviewController对象只能控制一个Web组件，且必须在Web组件和WebviewController绑定后，才能调用WebviewController上的方法（静态方法除外）。
@@ -7297,7 +7297,7 @@ struct WebComponent {
 
 ## setServiceWorkerWebSchemeHandler12+
 
-setServiceWorkerWebSchemeHandler(scheme: string, handler: WebSchemeHandler): void
+static setServiceWorkerWebSchemeHandler(scheme: string, handler: WebSchemeHandler): void
 
 为当前应用的所有Web组件设置WebSchemeHandler，用于拦截ServiceWorker中指定scheme的请求。
 
@@ -7349,7 +7349,7 @@ struct WebComponent {
 
 ## clearServiceWorkerWebSchemeHandler12+
 
-clearServiceWorkerWebSchemeHandler(): void
+static clearServiceWorkerWebSchemeHandler(): void
 
 清除应用中设置的所有用于拦截ServiceWorker的WebSchemeHandler。
 

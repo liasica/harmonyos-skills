@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-neur
 title: neural_network_runtime_type.h
 breadcrumb: API参考 > AI > Neural Network Runtime Kit（Neural Network运行时服务） > C API > 头文件 > neural_network_runtime_type.h
 category: harmonyos-references
-scraped_at: 2026-09-10T06:29:52+08:00
-doc_updated_at: 2026-09-09
-content_hash: sha256:0fc7cfa3e7517046c426948e493beb899cfa89c5433183a44da4d483ee281a43
+scraped_at: 2026-12-15T23:03:57+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:1dccf32d4e9ab970112dbd0c056884a559525ec38bc0eb2d25c5fd158c6e0c2c
 ---
 
 ## 概述
@@ -489,7 +489,7 @@ enum OH_NN_TensorType
 | OH\_NN\_CROP\_OFFSET = 130 | 当张量作为Crop算子的offset参数时，使用本枚举值。  **起始版本：** 12 |
 | OH\_NN\_DETECTION\_POST\_PROCESS\_INPUT\_SIZE = 131 | 当张量作为DetectionPostProcess算子的inputSize参数时，使用本枚举值。  **起始版本：** 12 |
 | OH\_NN\_DETECTION\_POST\_PROCESS\_SCALE = 132 | 当张量作为DetectionPostProcess算子的scale参数时，使用本枚举值。  **起始版本：** 12 |
-| OH\_NN\_DETECTION\_POST\_PROCESS\_NMS\_IOU\_THRESHOLD = 133 | 当张量作为DetectionPostProcess算子的nmsIouThreshold参数时，使用本枚举值。  **起始版本：** 12 |
+| OH\_NN\_DETECTION\_POST\_PROCESS\_NMS\_IOU\_THRESHOLD = 133 | 当张量作为DetectionPostProcess算子的nmsIoUThreshold参数时，使用本枚举值。  **起始版本：** 12 |
 | OH\_NN\_DETECTION\_POST\_PROCESS\_NMS\_SCORE\_THRESHOLD = 134 | 当张量作为DetectionPostProcess算子的nmsScoreThreshold参数时，使用本枚举值。  **起始版本：** 12 |
 | OH\_NN\_DETECTION\_POST\_PROCESS\_MAX\_DETECTIONS = 135 | 当张量作为DetectionPostProcess算子的maxDetections参数时，使用本枚举值。  **起始版本：** 12 |
 | OH\_NN\_DETECTION\_POST\_PROCESS\_DETECTIONS\_PER\_CLASS = 136 | 当张量作为DetectionPostProcess算子的perClass参数时，使用本枚举值。  **起始版本：** 12 |

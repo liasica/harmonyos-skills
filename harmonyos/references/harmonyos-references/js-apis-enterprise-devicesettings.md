@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-e
 title: "@ohos.enterprise.deviceSettings (设备设置管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > ArkTS API > @ohos.enterprise.deviceSettings (设备设置管理)
 category: harmonyos-references
-scraped_at: 2026-10-11T07:26:43+08:00
-doc_updated_at: 2026-10-10
-content_hash: sha256:df4981ebf6d70a367b025f47198aa721d553012326bfbe465839f5baa98a185c
+scraped_at: 2026-12-15T23:02:04+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:1817174b13897956bb08fa617e4d4e68e98524a7330867a765d292e303b443d9
 ---
 
 本模块提供企业设备设置能力，支持设置和获取设备息屏时间、系统时间、电源策略、护眼模式、默认输入法、壁纸、隐藏设置项等。
@@ -421,7 +421,7 @@ getValueForAccount(admin: Want, item: SettingsItem, accountId: number): string
 
 | 类型 | 说明 |
 | --- | --- |
-| string | 策略类型值。  当item为[SettingsItem.DEVICE\_NAME](js-apis-enterprise-devicesettings.md#settingsitem24)时，返回当前用户的设备名称，查询非当前用户的设备名称返回9200012错误码。  当item为[SettingsItem.FLOATING\_NAVIGATION](js-apis-enterprise-devicesettings.md#settingsitem24)时，返回指定用户的三键导航的开关状态。  当item为[SettingsItem.FLOATING\_NAVIGATION](js-apis-enterprise-devicesettings.md#settingsitem24)时，该接口在Phone和Tablet设备中可正常调用，在其他设备中返回801错误码。 |
+| string | 策略类型值。  当item为[SettingsItem.DEVICE\_NAME](js-apis-enterprise-devicesettings.md#settingsitem24)时，返回当前用户的设备名称，查询非当前用户的设备名称返回9200012错误码。  当item为[SettingsItem.FLOATING\_NAVIGATION](js-apis-enterprise-devicesettings.md#settingsitem24)时，返回指定用户的三键导航的开关状态。该特性在Phone和Tablet设备中可正常调用，在其他设备中返回801错误码。 |
 
 **错误码**：
 

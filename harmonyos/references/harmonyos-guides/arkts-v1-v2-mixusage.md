@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-m
 title: 状态管理V1和V2混用指导（API version 19及之后）
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理V1-V2迁移指导 > 状态管理V1和V2混用场景 > 状态管理V1和V2混用指导（API version 19及之后）
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:30+08:00
+scraped_at: 2026-12-15T22:57:00+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:66494faa22350795db5228c8746e1f4a0bfe09fb6f522c5ad05928d1efef7522
+content_hash: sha256:d17ada3aef8983d226e847a230777a566d0945b4a33c1817ebfe6297f68a65e1
 ---
 
 ## 概述
@@ -108,7 +108,7 @@ content_hash: sha256:66494faa22350795db5228c8746e1f4a0bfe09fb6f522c5ad05928d1efe
 
 开发者在使用这两个接口混用V1V2时，可遵循下图逻辑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/h-Eflr9CRMm0YjGlQr12aQ/zh-cn_image_0000002801146504.png?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=02FE3A35F643C594B6756D4FA4AFF0DF97EEFA1E0E9D62139419BDF21E2D1EE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/POvGtpNMTMa0cqaGDePZfQ/zh-cn_image_0000002834464469.png?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8C81A6B48770AD6EC72F0F1E6098D1883B8C8FF858EC09F1949F2BFE39EF3DD)
 
 ## V1中使用V2的自定义组件
 
@@ -161,7 +161,7 @@ struct CompV2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/LZLGsuqxTq2SWdv8xm2CkQ/zh-cn_image_0000002829706361.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F27732591B390272E14B6B0FBAC85A649DE314D327AB9ED634D6E2FFFE2A60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Up9I-jRzQuOPmT-MPbWgsA/zh-cn_image_0000002806144718.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA8E85A0D90F5D8726ABEC45C0BD31A07D6C358C6E8454150EFFDB1875B644E6)
 
 **@Observed+@Track装饰的class**
 
@@ -231,7 +231,7 @@ struct CompV2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/9IUE0uYkRXq7zaRP5MvAkw/zh-cn_image_0000002829746305.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=013777F0188A456595E3B3164E590131CDA3BEF827CB8F226E1D220D106185CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/DcPRSYraTX6Asl9f6TyiAQ/zh-cn_image_0000002834384477.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=0164E97C21D435E62D235B89602CA6A09B232C77BFD44C0506B813BC15DC83CF)
 
 ### 传递内置类型（V1->V2）
 
@@ -282,7 +282,7 @@ struct ArrayCompV2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/-TwRQ8uuTUOvllkjZvEuqw/zh-cn_image_0000002801306448.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=703D73B91F41C606E0B9364E2A52F1988B6C8770137D07CB549619C8A9049A8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/aPjCzQEMQRicpjTchxq9JA/zh-cn_image_0000002805984784.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=487EC0CCF468865ED893D891E23BA34C7771F81C81CFDBFED119A901B0B71EA2)
 
 ### 传递二维数组（V1->V2）
 
@@ -362,7 +362,7 @@ struct IndexPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/CkR-VZPnRPeAQAqCv0CxWg/zh-cn_image_0000002801146506.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=961C630DC67EA25C26A0AFCB2673B7898F5E34C7F3CB2E87DAA958943813A9D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/-3DClqnfS-iXfLmQX_y2Sg/zh-cn_image_0000002834464471.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC33238654D2273A764771B6A9E794B0D6FB75A8FA48D9FBC669AA331847732)
 
 ### 传递嵌套类型（V1->V2）
 
@@ -504,7 +504,7 @@ struct NestedClassV2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/lfCdOY8zQj-Z2Y0RZqGx-g/zh-cn_image_0000002829706363.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0891FFBFAC6CA11FA0FB733038F1592125309FD586CE1E3556AF5FAED0C3105)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/U8A3Ugq2Sj6YhaE5aFIdUA/zh-cn_image_0000002806144720.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=761FC1968CA3804B5E0A4CC6856A69E944B9D79C09794CE29F6386C95714F7BD)
 
 以上例子刷新行为可总结为：
 
@@ -567,7 +567,7 @@ struct CompV1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/EXIFuLOWR8iO7aMbVS4yEg/zh-cn_image_0000002829746307.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BB626DBD46F2A06427BAA281D9407C378A59E69CE68B40B0A3CAFC492C86D67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/MydsJoSIRo-cgoik4d0thw/zh-cn_image_0000002834384479.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C0AE234D10BF080C93F251FCFE4FB14A91F4A9A56ADCFF8CBC99927356EC8D)
 
 **@Observed+@Track装饰的class**
 
@@ -632,7 +632,7 @@ struct CompV1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/395sDdtfT6yTd7VpT4MnjQ/zh-cn_image_0000002801306450.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B180329AA5722C49D77C1A2B00E56A7616B14D464CC565FF48F1C6957AB46D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/EDcxoYXnS9KUQNbjwDVh2A/zh-cn_image_0000002805984786.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C2C62FA24098056FB3C50F21E8BAD6A1E3F67C390A5A3A3C58F6DCBFF891493)
 
 ### 传递内置类型（V2->V1）
 
@@ -681,7 +681,7 @@ struct ArrayCompV1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/4_0sGFdDSCO931DuHs2IUA/zh-cn_image_0000002801146508.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=2626AC2A9C80E592E31E8838EE2EBF0B38CE4E7D36E93E990E06E91CCC4EC2CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/eznscFZLSh272G-3Voc9Mg/zh-cn_image_0000002834464473.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=743102348A654EBCCBEE784B25FE2E644395F03F63B3F988D3541000F5FEDEB1)
 
 ### 传递二维数组（V2->V1）
 
@@ -762,7 +762,7 @@ struct IndexPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/LK0pj6i1S3eokfYUOg8qhQ/zh-cn_image_0000002829706365.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E340F7155D5EBA61109047CCF4266A618317391D152BD0B12A398F951B17A7F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/OYWSDRk5TFKnE0IHlov3wg/zh-cn_image_0000002806144722.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2DB44181EB2B16F5B1B73262EB6125A7DE1F5601A4F89D67F73ACA96A49079F)
 
 ### 传递嵌套类型（V2->V1）
 
@@ -899,4 +899,4 @@ struct NestedClassV1ObjectLinkArrayItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/oH1WK5QGTqS6tCvo7ZP8Ig/zh-cn_image_0000002829746309.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043729Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FCD00B9152058D2B53020077B5E05683462750022782FDF970019A57E1E9FDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/OfOKNh27RN67vZ4ixI9JFw/zh-cn_image_0000002834384481.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145659Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFA1BB8E55D7644458C7B25D7CEC653D747B6FFB035481D8210040B7D0284C4E)

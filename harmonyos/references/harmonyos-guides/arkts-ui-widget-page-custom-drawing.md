@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widg
 title: ArkTS卡片使用画布组件绘制自定义图形
 breadcrumb: 指南 > 应用框架 > Form Kit（卡片开发服务） > ArkTS卡片开发（推荐） > ArkTS卡片提供方开发指导 > ArkTS卡片UI界面开发 > ArkTS卡片使用画布组件绘制自定义图形
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:45+08:00
+scraped_at: 2026-12-15T22:57:15+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:272465c0ca2960e8d176f7299eb169d29a95722449506872c8e8e96f6c12476f
+content_hash: sha256:af6a8d007a30202f4c2efae3773b2dc646cfeb50adcfd19054ccd1110c98f58f
 ---
 
 ArkTS卡片开放了自定义绘制的能力，在卡片上可以通过[Canvas](../harmonyos-references/ts-components-canvas-canvas.md)组件创建一块画布，然后通过[CanvasRenderingContext2D](../harmonyos-references/ts-canvasrenderingcontext2d.md)对象在画布上进行自定义图形的绘制，如下示例代码实现了在画布的中心绘制了一个笑脸。
@@ -95,4 +95,4 @@ struct CustomCanvasDrawingCard {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UU6kr6ClQDONLTG2U9AeTA/zh-cn_image_0000002829747137.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T043745Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9B63B27CFA58A65BB022A66FF9408C44ADBEDC0DC0F7341734E182B5993DBF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/muxSiGitTw-aty4wu2OJjQ/zh-cn_image_0000002834385309.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A5A552E73A6B2AA5DDF8ACED3A94B91AA93DDA40BFE9EDDF91921815F31D421)

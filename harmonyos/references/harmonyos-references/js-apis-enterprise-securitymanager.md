@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-e
 title: "@ohos.enterprise.securityManager (安全管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > MDM Kit（企业设备管理服务） > ArkTS API > @ohos.enterprise.securityManager (安全管理)
 category: harmonyos-references
-scraped_at: 2026-11-12T09:56:06+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:92b26207f2a3700e42760dd008e637fdf3b1d0fda9d28bd35ddd3730929e5957
+scraped_at: 2026-12-15T23:02:07+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:119eab61510ecc9f2b08c7f523e7e3a8b1e00ad7552a99404f6890a057978072
 ---
 
 本模块提供企业设备安全管理能力，支持证书管理、设备安全策略管理、口令策略管理、剪贴板策略管理、水印策略管理、权限管理等功能。企业可使用本模块实现设备安全状态的实时监控、企业证书的生命周期管理、设备口令策略的统一配置、应用剪贴板使用行为的管控、屏幕和应用水印的设置以防止信息泄露、以及应用权限的精细化管理等场景，帮助企业提升设备安全防护能力，降低数据泄露风险。
@@ -335,7 +335,7 @@ setPasswordPolicy(admin: Want, policy: PasswordPolicy): void
 
 **说明** 
 
-在多个MDM应用场景下，遵循[配置](../harmonyos-guides/mdm-kit-multi-mdm.md#规则3配置)规则，任意MDM应用取消激活时，该应用设置的设备锁屏口令策略会被清除。
+在多个MDM应用场景下，遵循[配置](../harmonyos-guides/mdm-kit-multi-mdm.md#规则3配置)规则，任意MDM应用解除激活时，该应用设置的设备锁屏口令策略会被清除。
 
 **需要权限：** ohos.permission.ENTERPRISE\_MANAGE\_SECURITY
 
@@ -1386,7 +1386,7 @@ installEnterpriseReSignatureCertificate(admin: Want, certificateAlias: string, f
 
 同一用户下最多可下发10本不同证书。证书别名作为证书的唯一标识，不支持重复下发相同别名的证书。如需更新同一别名的证书，需先调用[uninstallEnterpriseReSignatureCertificate](js-apis-enterprise-securitymanager.md#securitymanageruninstallenterpriseresignaturecertificate24)进行卸载。
 
-在MDM应用卸载或admin取消激活场景下，已安装的证书会保留在设备上，不会被移除。
+在MDM应用卸载或admin解除激活场景下，已安装的证书会保留在设备上，不会被移除。
 
 在企业应用分发场景下，由开发者到[华为AGC](https://developer.huawei.com/consumer/cn/agconnect)申请企业应用重签名证书，开发者可以使用重签名证书对企业应用进行二次签名，签名完成后将应用包提供给企业管理员。企业管理员可以将重签名后的应用安装在已部署重签名证书的企业设备上。
 
@@ -1480,7 +1480,7 @@ uninstallEnterpriseReSignatureCertificate(admin: Want, certificateAlias: string,
 
 使用场景：
 
-1.安装新证书：调用[installEnterpriseReSignatureCertificate](js-apis-enterprise-securitymanager.md#securitymanagerinstallenterpriseresignaturecertificate24)接口安装新证书后，经新证书重签名的应用可正常运行。如果旧签名证书对应的应用为超级设备管理应用，需先取消激活后才能卸载证书，否则卸载证书后该应用无法卸载且无法运行。
+1.安装新证书：调用[installEnterpriseReSignatureCertificate](js-apis-enterprise-securitymanager.md#securitymanagerinstallenterpriseresignaturecertificate24)接口安装新证书后，经新证书重签名的应用可正常运行。如果旧签名证书对应的应用为超级设备管理应用，需先解除激活后才能卸载证书，否则卸载证书后该应用无法卸载且无法运行。
 
 2.恢复误删证书：调用[installEnterpriseReSignatureCertificate](js-apis-enterprise-securitymanager.md#securitymanagerinstallenterpriseresignaturecertificate24)接口重新安装误删除的证书后，已重签名的应用可正常运行，不受影响。
 

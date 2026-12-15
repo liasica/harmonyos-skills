@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-suite-f
 title: 音频格式转换(C/C++)
 breadcrumb: 指南 > 媒体 > Audio Kit（音频服务） > 音频编创 > 音频格式转换(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:00+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c99654a7416f7efae70a86b980c4bd2355e61728e1f02f3ff6605b64ae9b56cd
+scraped_at: 2026-12-15T22:57:46+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:1ebc9e64722b14f32155baa52fd31c743e4e6ddf9748445c8dba65a050c0be54
 ---
 
 从API版本26.0.0开始，[OHAudioSuite](../harmonyos-references/capi-ohaudiosuite.md)给开发者提供PCM（Pulse Code Modulation）音频格式转换能力，在纯音频转码等场景下支持开发者使用格式转换接口将PCM音频数据从一种格式转换为另一种格式，包括采样率、声道布局、采样格式（位深）的转换。
@@ -44,7 +44,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
 
 * 仅支持PCM格式的音频数据进行转换。
 * 回调数据大小限制：单次回调最多返回400KB数据，超出部分需要分多次返回。
-* 输出缓冲区容量：输出缓冲区容量必须至少能容纳一个完整音频帧（采样率 × 声道数 × 采样格式字节数）。
+* 输出缓冲区容量：必须至少能容纳一个完整音频帧（声道数 × 采样格式字节数）。
 * 数据流结束处理：当输入回调函数返回AUDIOCONVERTER\_INPUT\_DATA\_FINISHED表示输入数据已经输入完成时，仍需要继续调用[OH\_AudioConverter\_Process()](../harmonyos-references/capi-native-audio-converter-h.md#oh_audioconverter_process)直到outputSize为0，以确保所有缓存的转换数据都被输出。
 * 数据指针有效性：回调函数返回的数据指针在[OH\_AudioConverter\_Process()](../harmonyos-references/capi-native-audio-converter-h.md#oh_audioconverter_process)返回前必须保持有效，不能在回调返回后立即释放。
 
@@ -116,14 +116,14 @@ if (result != AUDIOCONVERTER_SUCCESS) {
 
 ### 设置输入数据回调函数
 
-创建输入数据回调函数RequestDataCallback，函数类型为[OH\_AudioConverter\_RequestDataCallback()](../harmonyos-references/capi-native-audio-converter-h.md#oh_audioconverter_requestdatacallback)，调用[OH\_AudioConverter\_SetInputCallback()](../harmonyos-references/capi-native-audio-converter-h.md#oh_audioconverter_setinputcallback)接口设置回调函数。
+创建输入数据回调函数AudioConverterRequestDataCallback，函数类型为[OH\_AudioConverter\_RequestDataCallback()](../harmonyos-references/capi-native-audio-converter-h.md#oh_audioconverter_requestdatacallback)，调用[OH\_AudioConverter\_SetInputCallback()](../harmonyos-references/capi-native-audio-converter-h.md#oh_audioconverter_setinputcallback)接口设置回调函数。
 
 输入数据回调函数。
 
 ```
 // 设置输入数据指针。
 // 注意：数据指针的值并不一定要从userData中获取，也可以是存储数据的缓存地址。
-// 例如：从文件中读取数据放入缓存，然后将该缓存地址赋值给输出数据指针。
+// 例如：从文件中读取数据放入缓存，然后将该缓存地址赋值给输入数据指针。
 // 只要确保数据指针在OH_AudioConverter_Process()返回前保持有效即可。
 *outInputData = dataInfo->buffer + dataInfo->readDataOffset;
 

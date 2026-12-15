@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-
 title: PanGesture
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 手势处理 > 基础手势 > PanGesture
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:28+08:00
+scraped_at: 2026-12-15T22:59:59+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d3c97076155b64ca5acc3e788a6497cb412e0d6f6b09de0d5a9b4ad4a145a815
+content_hash: sha256:63df1bc4c8c341e4aaa3cb837ae55428d280656a360b73c909929e684b63f50a
 ---
 
 当滑动距离达到设定的最小值时，触发滑动手势事件。
@@ -334,8 +334,8 @@ struct PanGestureExample {
 
 向左滑动：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/OUQaaAJyRjGU5ZVSnJf-tA/zh-cn_image_0000002829708783.png?HW-CC-KV=V1&HW-CC-Date=20261209T044027Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EDC62B0E6EDF0B7D857AAF5C0900C41AADF43599F97B5D4FD0D00A1958A6B8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/DSwoy8AiScaHgz-Fvmn1gA/zh-cn_image_0000002834386895.png?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=73E11A8A403077365AD9FBB2158B2A08A5877FBFDD6B9574DA70F3222559C25A)
 
 点击按钮时，修改PanGesture触发条件为双指向任意方向滑动：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/IsCcnUX3Ru2Lv7prUjrojQ/zh-cn_image_0000002829748729.png?HW-CC-KV=V1&HW-CC-Date=20261209T044027Z&HW-CC-Expire=31536000000&HW-CC-Sign=49D21BC22B7A627643E487F601E9666A6858292001B3540F07454AF5A1AB104D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/KX-kHGwaRjGFUn6hb2eeeQ/zh-cn_image_0000002805987204.png?HW-CC-KV=V1&HW-CC-Date=20261215T145958Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A7E7D94B9AE9A2AA770D89BA154C4EC73F352ED3D3F0C7E6C16ECB42C246969)

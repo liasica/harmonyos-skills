@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-contr
 title: 控制单元
 breadcrumb: 指南 > AI > CANN Kit（CANN异构计算框架服务） > 自定义算子开发 > AscendC算子开发 > 基本概念 > 硬件架构 > 控制单元
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:58+08:00
+scraped_at: 2026-12-15T22:58:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e5c3b2d9158f5835acca311275eb316dfc8095392421ed3746e5f30bec027a88
+content_hash: sha256:688f766c17de40386524e47e4c2c264455aeea3329dd4a31d883f79df1ddca9e
 ---
 
 控制单元为整个计算过程提供了指令控制，负责整个AI Core的运行。AI Core包含的控制单元如图1所示，每个模块的具体介绍请参考表1。
 
 **图1** 控制单元
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/X0NA5Ly8QgOwYHgcj0jgpQ/zh-cn_image_0000002829708377.png?HW-CC-KV=V1&HW-CC-Date=20261209T043857Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB27B29B739ED51942F5E275102B21D4B8CFF8B13E5EAE876395F566CB313A1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/-eRRMXvlQ7C94tnphSsdqA/zh-cn_image_0000002834386485.png?HW-CC-KV=V1&HW-CC-Date=20261215T145826Z&HW-CC-Expire=31536000000&HW-CC-Sign=E32207FDE379A9E186563A437512224BEB82BCCF9ADBFEEBED1B705731659067)
 
 **表1** 控制单元及相关的指令队列介绍
 

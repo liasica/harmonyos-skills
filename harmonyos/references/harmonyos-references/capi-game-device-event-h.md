@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game
 title: game_device_event.h
 breadcrumb: API参考 > 应用服务 > Game Controller Kit（游戏控制器服务） > C API > 头文件 > game_device_event.h
 category: harmonyos-references
-scraped_at: 2026-11-12T09:57:17+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:e965b3e7f0f04d28809dea34e070ae24a904ddf40a89eb7b8b1673257d04509e
+scraped_at: 2026-12-15T23:03:24+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:299fb6f7ef0c5000e99fc760bd64d02edde6cc0251dcbcb46c7c26b22da2bf13
 ---
 
 ## 概述
@@ -275,7 +275,7 @@ GameController_ErrorCode OH_GameDevice_DeviceInfo_GetProduct(const struct GameDe
 
 | 类型 | 说明 |
 | --- | --- |
-| [GameController\_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | * 如果执行成功，返回[GAME\_CONTROLLER\_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode)。 * 如果参数deviceInfo为null，返回[GAME\_CONTROLLER\_PARAM\_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode)。 |
+| [GameController\_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | * 如果执行成功，返回[GAME\_CONTROLLER\_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode)。 * 如果参数deviceInfo或product为null，返回[GAME\_CONTROLLER\_PARAM\_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode)。 |
 
 ### OH\_GameDevice\_DeviceInfo\_GetVendor()
 
@@ -296,13 +296,13 @@ GameController_ErrorCode OH_GameDevice_DeviceInfo_GetVendor(const struct GameDev
 | 参数项 | 描述 |
 | --- | --- |
 | [const struct GameDevice\_DeviceInfo](capi-gamecontroller-gamedevice-deviceinfo.md)\* deviceInfo | [in]指向[GameDevice\_DeviceInfo](capi-gamecontroller-gamedevice-deviceinfo.md)实例的指针。指针不能为空。 |
-| int32\_t\* vendor | [out]输出参数。供应商信息。 |
+| int32\_t\* vendor | [out]输出参数。厂商信息。 |
 
-**返回值：**
+**返回：**
 
 | 类型 | 说明 |
 | --- | --- |
-| GameController\_ErrorCode | * 如果操作成功，则返回[GAME\_CONTROLLER\_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode)。 * 如果deviceInfo或vendor参数为空，返回[GAME\_CONTROLLER\_PARAM\_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode)。 |
+| GameController\_ErrorCode | * 如果执行成功，则返回[GAME\_CONTROLLER\_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode)。 * 如果参数deviceInfo或vendor为null，返回[GAME\_CONTROLLER\_PARAM\_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode)。 |
 
 ### OH\_GameDevice\_DeviceInfo\_GetVersion()
 
@@ -329,7 +329,7 @@ GameController_ErrorCode OH_GameDevice_DeviceInfo_GetVersion(const struct GameDe
 
 | 类型 | 说明 |
 | --- | --- |
-| [GameController\_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | * 如果执行成功，返回[GAME\_CONTROLLER\_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode)。 * 如果参数deviceInfo为null，返回[GAME\_CONTROLLER\_PARAM\_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode)。 |
+| [GameController\_ErrorCode](capi-game-controller-type-h.md#gamecontroller_errorcode) | * 如果执行成功，返回[GAME\_CONTROLLER\_SUCCESS](capi-game-controller-type-h.md#gamecontroller_errorcode)。 * 如果参数deviceInfo或version为null，返回[GAME\_CONTROLLER\_PARAM\_ERROR](capi-game-controller-type-h.md#gamecontroller_errorcode)。 |
 
 ### OH\_GameDevice\_DeviceInfo\_GetPhysicalAddress()
 

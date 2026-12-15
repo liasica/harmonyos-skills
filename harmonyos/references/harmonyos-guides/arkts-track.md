@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-track
 title: "@Track装饰器：class对象属性级更新"
 breadcrumb: 指南 > 应用框架 > ArkUI（方舟UI框架） > UI开发 (ArkTS声明式开发范式) > 学习UI范式状态管理 > 状态管理（V1） > 管理数据对象的状态 > @Track装饰器：class对象属性级更新
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:28+08:00
+scraped_at: 2026-12-15T22:56:58+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:6e9415dc0573aa47d91b043fecba41d9f88f0b33b9dbbfac69ef3488a7df6f75
+content_hash: sha256:08e6988bcc812bb7cd3a9ddc8a501701e89de023e925533410636754d177bb55
 ---
 
 [@Track](../harmonyos-references/ts-state-management-track.md#track)应用于class对象的属性级更新。@Track装饰的属性变化时，只会触发该属性关联的UI更新。
@@ -81,7 +81,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/lYocquiFRGW6XnlpJEtzFw/zh-cn_image_0000002829746201.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=44189ACD7DBCAF1FF7C29933F329DABC173E641ACC2C49E02397B895DF7257D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/KsPGPli5RT2oYI2IS6GvSQ/zh-cn_image_0000002834384373.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=343B341BFBFF1AA330CBEC6C7478897F223C81E0A0294F99F2F3761279A5D5AA)
 
 **说明** 
 
@@ -202,7 +202,7 @@ struct AddLog {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/uFhTUCY2SqiKOjGG9u5-Ug/zh-cn_image_0000002801306346.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8685C143927622329CA045B439F3DD1B318633F926CCBF7BECA1A88A32D89C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/Q5bVSBlbRsOh4vdJHYrPHg/zh-cn_image_0000002805984682.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E60849572D18D944F010A36B74C46CA48684AA87E02FAE5F9525E2FEF231D9)
 
 在上面的示例中：
 
@@ -282,7 +282,7 @@ struct AddLog {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/8k1zbu4jQ0qA0m0pWHdzRA/zh-cn_image_0000002801146404.gif?HW-CC-KV=V1&HW-CC-Date=20261209T043727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8674FAB91FA92E9C034B96B9273DFD20FA9705458E218CBA9613F22E84639E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/qasG-rMHQyqwNilSyawbEg/zh-cn_image_0000002834464369.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145658Z&HW-CC-Expire=31536000000&HW-CC-Sign=073A92DEA248B81686D26EAA984E77DE93A08E983DC3BB5AE19267208DD1E7F6)
 
 处理步骤：
 

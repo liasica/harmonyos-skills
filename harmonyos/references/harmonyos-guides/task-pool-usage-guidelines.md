@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/task-pool-usa
 title: TaskPool使用规范
 breadcrumb: 指南 > 应用框架 > ArkTS（方舟编程语言） > ArkTS并发 > 多线程并发 > TaskPool使用规范
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:23+08:00
+scraped_at: 2026-12-15T22:56:54+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:7964584eaadefb9b48ab57f916e404c64e303dcd60e0d47f13bcd4700d71ca3f
+content_hash: sha256:a6f8ea6ecfab928a39448bcd3a154c01094920460443fe0000d99bbffdd1414c
 ---
 
 ## 概述
@@ -22,7 +22,7 @@ content_hash: sha256:7964584eaadefb9b48ab57f916e404c64e303dcd60e0d47f13bcd4700d7
 
 在工程中导入文件和HAR时，某些文件使用了如[@Observed装饰器和@ObjectLink装饰器：嵌套类对象属性变化](../doccenter-capabilities/arkts-observed-and-objectlink.md)、[AppStorage：应用全局的UI状态存储](../doccenter-capabilities/arkts-appstorage.md)等UI装饰器或状态变量，这些UI装饰器或状态变量即使没有被显式调用也可能会被解析执行。然而目前子线程并不支持UI属性，当解析到这些UI装饰器或状态变量时，会抛出异常并返回，导致本模块的解析会被中断。访问这些包含UI的文件中的某些变量时可能会抛出错误：xxx is not initialized，导致功能失效甚至crash。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0tDqg0Z5SzWNkHFzDzLFjQ/zh-cn_image_0000002801306202.png?HW-CC-KV=V1&HW-CC-Date=20261209T043723Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E32A4F188C7D624BED76FF42B78BC6279FE092C46C39780EE31538BCB21AD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ZupvRWf-RpyARwsdKveBiw/zh-cn_image_0000002805984538.png?HW-CC-KV=V1&HW-CC-Date=20261215T145653Z&HW-CC-Expire=31536000000&HW-CC-Sign=061E54E21F05073CBAF4F7FF60A733B0156AEA303A0FFED9C55CADFE260CCE58)
 
 另外在一些复杂项目中，即使本模块未发生改动，也可能由于SDK或其他依赖模块发生变更而导致该问题。此类问题排查起来较为困难，因此推荐在开发和迭代阶段就做好相应的约束和验证。
 
@@ -145,7 +145,7 @@ taskpool.execute(correctConcurrentFunc)
 
 因此，当开发者有监听需求时，推荐使用长时任务，主动管理任务所在线程的生命周期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ijjH3O63T7edzzFfFqJfLg/zh-cn_image_0000002801146258.png?HW-CC-KV=V1&HW-CC-Date=20261209T043723Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA169B7AFC3B9547638A0EA15DA03A966A32C1233B0D1278F350C86C261BC14B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/5JbC9ltEQfeDrh_6q-eHXg/zh-cn_image_0000002834464225.png?HW-CC-KV=V1&HW-CC-Date=20261215T145653Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB65C5F4BC6897AF3D8681CAA0F08E3E7CBF23BDD05D2F5798762D3673CB8ADF)
 
 **反例**
 
@@ -237,7 +237,7 @@ TaskPool提供了支持TaskPool子线程和宿主线程通信的接口[sendData(
 
 如果有需要，推荐使用emitter，emitter能够方便地实现宿主线程和子线程之间的双向通信。另外emitter的on()接口具有监听性质，在没有取消注册的情况下，能在任意时间被触发，因此需要在LongTask中注册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WbxxUm4oRlaYPfVVfTIQow/zh-cn_image_0000002829706115.png?HW-CC-KV=V1&HW-CC-Date=20261209T043723Z&HW-CC-Expire=31536000000&HW-CC-Sign=857BF2FD8C47971BA02D5100EB9750F6F93A9BF84185389E1E4BC6D1B78DAD75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/JeVDqJaNTLKEaD8DoD394w/zh-cn_image_0000002806144472.png?HW-CC-KV=V1&HW-CC-Date=20261215T145653Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1413A269EAB3F7841001D44C441731254AE24FA7DCC0122E9C4A722FF17C91)
 
 **反例**
 
@@ -328,7 +328,7 @@ taskpool.execute(task)
 
 在合适的场景下也可以使用[SequenceRunner](../harmonyos-references/js-apis-taskpool.md#sequencerunner11)()等API，以避免短时间内大量任务连续进入任务池，使线程数瞬间提升到最大。主线程连续处理大量任务密集返回时的回调和微任务会阻塞UI，影响用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/kPaWRrhIT12oXhZ-T7xI7A/zh-cn_image_0000002829746059.png?HW-CC-KV=V1&HW-CC-Date=20261209T043723Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D14E989F5B212815BF9BBFDA624FB743DCCE383C7107CFDA2886A9EB86B0B88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/BQK8THbaRQuF5EgIcGZOpA/zh-cn_image_0000002834384231.png?HW-CC-KV=V1&HW-CC-Date=20261215T145653Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7D7CDE8B80F232E9330EAAC2E97AADA90577E0F960E0BC9A6239E72532F2409)
 
 ```ts
 // Sample5.ets

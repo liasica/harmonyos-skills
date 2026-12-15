@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Enums
 breadcrumb: API参考 > 图形 > ArkGraphics 2D（方舟2D图形服务） > ArkTS API > @ohos.graphics.drawing (绘制模块) > Enums
 category: harmonyos-references
-scraped_at: 2026-12-09T12:43:28+08:00
+scraped_at: 2026-12-15T23:03:03+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:e9d87b122af8a0c210c7c2c32e06fded8db8791e7c6f6a7e9a6e2c429c8014ea
+content_hash: sha256:acf587736b6fe737658d8a6bf5f55e1b0d60a1aaa7601c9f1bca3608a1f47aa0
 ---
 
 **说明** 
@@ -195,7 +195,7 @@ r : 如果4个通道（透明度、红、绿、蓝）的计算方式相同，用
 
 **说明** 
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/wbcFDI3RRN6YVdTvUMXM5A/zh-cn_image_0000002829710211.png?HW-CC-KV=V1&HW-CC-Date=20261209T044327Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF609D66C59FBE8D24FA011CB672A62DDDECB16291E4E994FE0D5BBAF13CC26E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/D0f08a4DRVat87rkYIgtNA/zh-cn_image_0000002834388265.png?HW-CC-KV=V1&HW-CC-Date=20261215T150302Z&HW-CC-Expire=31536000000&HW-CC-Sign=483922B6D41A2BFAA2A870E1843007AFC11184FE24E45A9973A5533B5EF1FC6A)
 
 如图所示圆环为路径，箭头指示路径的方向，p为区域内任意一点，蓝色线条为点p出发的射线，黑色箭头所指为对应填充规则下使用蓝色填充路径的结果。WINDING填充规则下，射线与路径的交点计数为2，不为0，点p被涂色；EVEN\_ODD填充规则下，射线与路径的相交次数为2，是偶数，点p不被涂色。
 

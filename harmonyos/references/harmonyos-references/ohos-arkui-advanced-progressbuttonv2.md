@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arku
 title: ProgressButtonV2
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 系统预置UI组件库 > ProgressButtonV2
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:47+08:00
+scraped_at: 2026-12-15T23:00:18+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:2aba0ef28f79ca098f16bc9e208965ad507bd4aaa5ea294bde915bc176a61a39
+content_hash: sha256:86ef9cbd03b107e79335f46ea8004e71e19b3ff12b9ecc30724aafe87f20431b
 ---
 
 文本下载按钮，可显示具体的下载进度。
@@ -178,4 +178,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/yPWMFxNlQsCDu8cQJ_dSjA/zh-cn_image_0000002801309462.gif?HW-CC-KV=V1&HW-CC-Date=20261209T044046Z&HW-CC-Expire=31536000000&HW-CC-Sign=371E5F5ACDD0D8E7DF757FE897BF9E77B2579D3539E9F9EAC7FEB328D518EFE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/nuRx-qZiTOyNR7IFv39jJA/zh-cn_image_0000002834467481.gif?HW-CC-KV=V1&HW-CC-Date=20261215T150017Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE89BDB75EF4FA2DCE35EF8741A902529D59CA4464EC91ED243C8212BE783A9F)

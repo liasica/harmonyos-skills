@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/standard-priv
 title: 通知
 breadcrumb: 指南 > 应用体验建议 > 应用安全隐私体验建议 > 隐私 > 通知
 category: harmonyos-guides
-scraped_at: 2026-11-27T10:45:11+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:19126a743772589593133a129e093987b61cc5420ef79960aa3a61e4cdaf4372
+scraped_at: 2026-12-15T22:59:10+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:9162c793e13c8c871493856b1939803a23c178f1d5b5c607f6fe4b5692ccec1b
 ---
 
 |  |  |
@@ -86,4 +86,4 @@ content_hash: sha256:19126a743772589593133a129e093987b61cc5420ef79960aa3a61e4cda
 | 类型 | 规则 |
 | 适用设备 | 手机，平板，PC/2in1，智慧屏，车机 |
 | 应用形态适用性 | 鸿蒙元服务 |
-| 说明 | 接入方法请参考：[托管隐私声明](../app/agc-help-privacy-policy-0000002316794885.md) |
+| 说明 | 接入方法请参考：[托管隐私声明](../doccenter-submission/agc-help-privacy-policy-overview-0000002316881805.md) |

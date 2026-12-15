@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-ability-16
 title: HarmonyOS媒体库相关权限申请及配置
 breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > HarmonyOS媒体库相关权限申请及配置
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:0c02c90756bfa58e489016413111b6dc48aa4da5baa12e50851a10be3ddb4dde
+scraped_at: 2026-12-15T23:04:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f71c46bb835c78376696c661c348deb91e183472fe519c6fec6801ca353ec4ea
 ---
 
 ## 问题现象
@@ -16,7 +16,7 @@ content_hash: sha256:0c02c90756bfa58e489016413111b6dc48aa4da5baa12e50851a10be3dd
 
 应用在访问数据或者执行操作时，需要评估该行为是否需要应用具备相关的权限。如果确认需要目标权限，则需要在应用安装包中申请目标权限，开发者可以依据下述流程图判断是否可以申请[受限权限](../harmonyos-guides/restricted-permissions.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QCIkjcZCTvq1oDnRzgBvPw/zh-cn_image_0000002628631568.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA911E6C7833B04D5F0220F9B7A240C7D6D466BA81507869F51EF6BF1FBDEBC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/68exndBFSjy3GCahaQHUWQ/zh-cn_image_0000002628631568.png?HW-CC-KV=V1&HW-CC-Date=20261215T150431Z&HW-CC-Expire=31536000000&HW-CC-Sign=0036AE1814636CD881B1062C85A58C6AE3F8172A86A173E6F9631ECE0DD0F5B9 "单击放大")
 
 ## 解决方案
 
@@ -45,7 +45,7 @@ content_hash: sha256:0c02c90756bfa58e489016413111b6dc48aa4da5baa12e50851a10be3dd
 | reason | 申请权限的原因。 | string |
 | usedScene | 权限使用的场景，该字段用于应用上架校验。包括abilities和when两个子项。abilities是使用权限的UIAbility或者ExtensionAbility组件的名称；when是权限调用时机。 | 对象 |
 
-4. 在UIAbility中向用户申请授权，调用[requestPermissionsFromUser](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissionsfromuser9)拉起弹框请求用户授权。如果用户拒绝授权，将无法再次拉起弹框，需要用户在系统应用“设置”的界面中，手动授予权限。或是调用[requestPermissionOnSetting](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissiononsetting12)，拉起权限设置弹框，引导用户授权。需要注意的是，在进行权限申请之前，需要先检查当前应用程序是否已经被授予权限。参考[向用户申请授权](../best-practices/bpta-permission-application.md#section1816918297167)。
+4. 在UIAbility中向用户申请授权，调用[requestPermissionsFromUser](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissionsfromuser9)拉起弹框请求用户授权。如果用户拒绝授权，将无法再次拉起弹框，需要用户在系统应用“设置”的界面中，手动授予权限。或是调用[requestPermissionOnSetting](../harmonyos-references/js-apis-abilityaccessctrl.md#requestpermissiononsetting12)，拉起权限设置弹框，引导用户授权。需要注意的是，在进行权限申请之前，需要先检查当前应用程序是否已经被授予权限。参考[向用户申请授权](../doccenter-app-security/bpta-permission-application.md#向用户申请授权)。
 
 ## 常见FAQ
 

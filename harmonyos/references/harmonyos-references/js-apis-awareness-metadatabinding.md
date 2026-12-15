@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-a
 title: "@ohos.multimodalAwareness.metadataBinding (元数据绑定)"
 breadcrumb: API参考 > 系统 > 硬件 > Multimodal Awareness Kit（多模态融合感知服务） > ArkTS API > @ohos.multimodalAwareness.metadataBinding (元数据绑定)
 category: harmonyos-references
-scraped_at: 2026-10-15T07:10:41+08:00
-doc_updated_at: 2026-10-14
-content_hash: sha256:20ca3cb29c6d247c5b2561090e3311edbf7827c5f5de818f1e77c2961c00a6bb
+scraped_at: 2026-12-15T23:02:11+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:444fee3271cd6b9186700c17f437e954f28d0b46d51d24ec34e4c034cc71cffb
 ---
 
 本模块提供元数据绑定能力调用，包括编码内容传递、订阅事件和取消订阅事件。元数据绑定允许系统应用获取第三方应用的编码内容，支持实时事件监听和回调机制，适用于系统应用请求（如截图）并获取应用链接数据的场景，通过跨应用数据传递提升用户体验。
@@ -61,7 +61,7 @@ try {
 
 ## metadataBinding.on('operationSubmitMetadata')
 
-on(type: 'operationSubmitMetadata', bundleName: string, callback: Callback<number>): void
+on(type: 'operationSubmitMetadata', bundleName: string, callback: Callback<int>): void
 
 订阅系统应用请求获取编码内容的事件。当系统应用（如截图）请求获取应用的编码内容时触发该事件，应用注册回调后，事件发生时通过回调通知应用。调用on()方法订阅事件后，必须在不再需要监听事件时调用off()方法取消订阅，释放监听资源。
 
@@ -107,7 +107,7 @@ try {
 
 ## metadataBinding.off('operationSubmitMetadata')
 
-off(type: 'operationSubmitMetadata', bundleName: string, callback?: Callback<number>): void
+off(type: 'operationSubmitMetadata', bundleName: string, callback?: Callback<int>): void
 
 取消订阅系统获取编码内容的事件。需先调用on('operationSubmitMetadata')方法订阅事件，未订阅时调用不产生效果。取消订阅后，应用将不再接收编码内容传递事件。
 

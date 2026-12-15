@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-glossary
 title: DRM Kit术语
 breadcrumb: 指南 > 媒体 > DRM Kit（数字版权保护服务） > DRM Kit术语
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:22+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:94d358e44887e77062ba3ff5b17c26d6157f7d3744d14260279fc88a21c42c3b
+scraped_at: 2026-12-15T22:57:51+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:74c338bb678fa26a0205ac33aa491c506d9b34bec8441f25f7dbe7b5da597d49
 ---
 
 ## C
@@ -34,7 +34,7 @@ DRM解决方案正常工作所需的设备证书，用于验证设备的合法�
 
 ### DRM Content License；DRM内容许可证
 
-DRM解决方案使用许可证实现对设备的DRM授权。许可证包含内容密钥和权限控制信息，支持的权限控制策略包括安全级别、输出控制、起始播放时间、结束播放时间等。不同的DRM解决方案采用的许可证格式和支持的权限控制策略不同。
+DRM解决方案使用许可证实现对设备的DRM授权。许可证包含媒体密钥和权限控制信息，支持的权限控制策略包括安全级别、输出控制、起始播放时间、结束播放时间等。不同的DRM解决方案采用的许可证格式和支持的权限控制策略不同。
 
 ### DRM Kit；数字版权保护服务
 
@@ -42,7 +42,7 @@ DRM解决方案使用许可证实现对设备的DRM授权。许可证包含内�
 
 ### DRM MediaKeySystemInfo；DRM信息
 
-DRM节目加密的描述信息，包括DRM解决方案UUID及pssh数据等。应用可以通过业务提供的DRM描述得到节目的DRM信息，也可以根据Media Kit或AVCodec Kit在ArkTS环境下抛出的mediaKeySystemInfoUpdate事件或在C/C++环境下抛出的MediaKeySystemInfo回调得到节目的DRM信息。
+DRM节目加密的描述信息，包括DRM解决方案UUID及PSSH数据等。应用可以通过业务提供的DRM描述得到节目的DRM信息，也可以根据Media Kit或AVCodec Kit在ArkTS环境下抛出的mediaKeySystemInfoUpdate事件或在C/C++环境下抛出的MediaKeySystemInfo回调得到节目的DRM信息。
 
 ### DRM Plugin；DRM插件
 

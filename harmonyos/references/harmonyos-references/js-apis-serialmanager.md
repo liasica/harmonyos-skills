@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-s
 title: "@ohos.usbManager.serial (串口管理)"
 breadcrumb: API参考 > 系统 > 基础功能 > Basic Services Kit（基础服务） > ArkTS API > 设备管理 > @ohos.usbManager.serial (串口管理)
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:19+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:15484e8f28ad3e67c46cbb7d6e3fe684e05491c4590eef2e373f9c680801f284
+scraped_at: 2026-12-15T23:01:51+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:263605d90743f18708dfb1589e1cac83561400da876cf2939d69c817d6094d85
 ---
 
 本模块主要用于管理串口设备的访问和通信，提供打开和关闭设备、读写数据、配置参数、权限管理等功能，解决了应用与串口设备通信时的权限申请、设备配置、数据传输等问题，使用该模块可以简化串口设备访问流程，提高开发效率。
 
 **典型使用流程：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xRgjQ79BQ36NOKqrgJQsnQ/zh-cn_image_0000002801149956.png?HW-CC-KV=V1&HW-CC-Date=20261209T044217Z&HW-CC-Expire=31536000000&HW-CC-Sign=557E33CD0C506495861479E1D132B9B0ECC3979B1692DF3B8EAB21A96E9B7196)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/c8xZ5rKhSZyRGpD5Y_2_IA/zh-cn_image_0000002806148162.png?HW-CC-KV=V1&HW-CC-Date=20261215T150150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3992180AB6C8A60FCA9EE045AE1E939EC1BC7C241DA4204CDEC60830CC01EE9D)
 
 **使用场景**：
 
@@ -599,13 +599,6 @@ async function readExample() {
 }
 ```
 
-## read与readSync差异说明
-
-* read：异步读取，使用Promise异步回调，不会阻塞主线程，适合需要非阻塞操作或并行处理多个任务的场景。
-* readSync：同步读取，会阻塞当前线程直到读取完成或超时，适合简单场景或需要顺序执行的场景。
-
-根据应用架构和性能需求选择合适的读取方式。
-
 ## serialManager.readSync
 
 readSync(portId: number, buffer: Uint8Array, timeout?: number): number
@@ -815,13 +808,6 @@ async function writeExample() {
   }
 }
 ```
-
-## write与writeSync差异说明
-
-* write：异步写入，使用Promise异步回调，不会阻塞主线程，适合需要非阻塞操作或并行处理多个任务的场景。
-* writeSync：同步写入，会阻塞当前线程直到写入完成或超时，适合简单场景或需要顺序执行的场景。
-
-根据应用架构和性能需求选择合适的写入方式。
 
 ## serialManager.writeSync
 

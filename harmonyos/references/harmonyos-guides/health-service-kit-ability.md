@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-servic
 title: Health Service Kit简介
 breadcrumb: 指南 > 应用服务 > Health Service Kit（运动健康服务） > Health Service Kit简介
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:40+08:00
+scraped_at: 2026-12-15T22:58:09+08:00
 doc_updated_at: 2026-07-21
-content_hash: sha256:8a98fc1a3036bcc8de7791dd4d6fc38a80233dc6738647d8568e9e35a087db35
+content_hash: sha256:d8827f6044a7999c603eb58b1054dc787dd3354ad45737d6536516835f5def28
 ---
 
 Health Service Kit（运动健康服务）是为华为生态应用打造的基于华为账号和用户授权的运动健康数据开放平台。在获取用户授权后，开发者可以使用Health Service Kit提供的开放能力获取运动健康数据，基于多种类型数据构建运动健康领域应用与服务，为用户打造丰富、便捷、专业的运动健康场景体验。
 
 ## 业务介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ozEdn8YTRRePmjw_TcpVKw/zh-cn_image_0000002829707999.png?HW-CC-KV=V1&HW-CC-Date=20261209T043840Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9AB9293B62B30CA221A87FDDF602BBF3BE4D854018D6C52C91D543F1F19A985)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/UOZo0yAcRFaKlQTRbzA8Hg/zh-cn_image_0000002834386105.png?HW-CC-KV=V1&HW-CC-Date=20261215T145808Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6ED7DEA2F095AE136B6F3C8916D849A1AC0A904AF97C1704AE9413EF6578648)
 
 ## 应用服务
 

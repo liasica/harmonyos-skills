@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API进行class相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API进行class相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:46+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:c626d224507447fe9f0f01cc8db2652137b51c227fc2f35924b8e3299f0b74c1
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:47305f181f11a3a93af6024d87c8b6ecd1e126f272ed601aaf764f8fa70ea7c6
 ---
 
 ## 简介
@@ -113,6 +113,8 @@ hilog.info(0x0000, 'Node-API', 'napi_new_instance %{public}s', JSON.stringify(ob
 
 参数js\_object不为object类型或function类型时返回napi\_object\_expected。
 
+napi\_wrap的使用示例与napi\_unwrap、napi\_remove\_wrap合并在下方napi\_remove\_wrap小节中：三个接口作用于同一ArkTS对象，需先通过napi\_wrap完成绑定，再调用napi\_unwrap或napi\_remove\_wrap。
+
 ### napi\_unwrap
 
 从一个被包装的对象中获取与之关联的数据指针。
@@ -120,6 +122,8 @@ hilog.info(0x0000, 'Node-API', 'napi_new_instance %{public}s', JSON.stringify(ob
 **说明** 
 
 参数js\_object不为object类型或function类型时返回napi\_object\_expected。
+
+napi\_unwrap的使用示例见下方napi\_remove\_wrap小节。
 
 ### napi\_remove\_wrap
 
@@ -130,6 +134,8 @@ hilog.info(0x0000, 'Node-API', 'napi_new_instance %{public}s', JSON.stringify(ob
 参数js\_object不为object类型或function类型时返回napi\_object\_expected。
 
 如果封装中关联有finalize回调，本接口将在移除封装前调用它。
+
+以下示例将napi\_wrap、napi\_unwrap、napi\_remove\_wrap组合使用：先通过napi\_wrap将native对象绑定到ArkTS对象上，再通过napi\_unwrap获取绑定的native对象，最后通过napi\_remove\_wrap获取并解除绑定。
 
 cpp部分代码
 

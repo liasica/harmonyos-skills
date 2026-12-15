@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusi
 title: 推荐车牌号场景
 breadcrumb: 指南 > 应用服务 > Scenario Fusion Kit（融合场景服务） > 智能填充服务 > 推荐车牌号场景
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:52+08:00
+scraped_at: 2026-12-15T22:58:21+08:00
 doc_updated_at: 2026-11-18
-content_hash: sha256:962fc2725e8e9df2f7a0d432877b095e235e6a6a1cfde2683bb9344b37303566
+content_hash: sha256:e6084349b79e3535cd17d9b7a08d5bbea7011674ac47727d8cea992aba0111c6
 ---
 
 从5.1.0(18)开始，支持智能填充的推荐车牌号场景。
@@ -18,7 +18,7 @@ content_hash: sha256:962fc2725e8e9df2f7a0d432877b095e235e6a6a1cfde2683bb9344b373
 
 ## 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/AxFwTiVAS--7bJW9hnFWbw/zh-cn_image_0000002801308358.png?HW-CC-KV=V1&HW-CC-Date=20261209T043852Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B85004AB3AD6BD856DBC43E829699F5176490648071EEABFA418A70E8EEE15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/327GGMqWQnKugK12pqhjtA/zh-cn_image_0000002834466371.png?HW-CC-KV=V1&HW-CC-Date=20261215T145821Z&HW-CC-Expire=31536000000&HW-CC-Sign=61A69B936EBD75E259086FD43F7EC79B8B6747957B883D7694F5430ADF3CC9FE)
 
 ## 示例代码
 

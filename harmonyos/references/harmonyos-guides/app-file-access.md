@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-file-acce
 title: 应用文件访问(ArkTS)
 breadcrumb: 指南 > 应用框架 > Core File Kit（文件基础服务） > 应用文件 > 应用文件访问与管理 > 应用文件访问(ArkTS)
 category: harmonyos-guides
-scraped_at: 2026-11-21T09:11:20+08:00
-doc_updated_at: 2026-11-20
-content_hash: sha256:765836433bd1317cd184d57828cbd63ad1f551536d27fad1e0bd65bf650e18b8
+scraped_at: 2026-12-15T22:57:14+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:24824a6343d4c8a5ade61013c2ea30ef599e9380d1bfc928fec1dec202cc2824
 ---
 
 应用需要对应用文件目录下的应用文件进行查看、创建、读写、删除、移动、复制、获取属性等访问操作，下文介绍具体方法。
@@ -37,7 +37,7 @@ content_hash: sha256:765836433bd1317cd184d57828cbd63ad1f551536d27fad1e0bd65bf650
 | Stream.write | 将数据写入流文件 | 方法 | √ | √ |
 | Stream.read | 从流文件读取数据 | 方法 | √ | √ |
 | File.fd | 获取文件描述符 | 属性 | - | - |
-| OpenMode | 设置文件打开标签 | 属性 | - | - |
+| OpenMode | 设置文件打开标签 | 枚举 | - | - |
 | Filter | 设置文件过滤配置项 | 类型 | - | - |
 
 **注意** 

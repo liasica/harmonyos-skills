@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiretrieval-i
 title: 应用灰度采集介绍
 breadcrumb: 指南 > 系统 > 调测调优 > Performance Analysis Kit（性能分析服务） > 应用灰度采集 > 应用灰度采集介绍
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:13+08:00
-doc_updated_at: 2026-07-09
-content_hash: sha256:540b9b514e00d3f1bf76d3ec2c723aba1ac9a637187f4e0cc4427b3494eb1ec5
+scraped_at: 2026-12-15T22:57:42+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:be038143fccf80ce29a3b26a364e5d7c2d58fca17a644e05229f76406c4e283d
 ---
 
 ## 简介
@@ -32,12 +32,12 @@ content_hash: sha256:540b9b514e00d3f1bf76d3ec2c723aba1ac9a637187f4e0cc4427b3494e
 
 ### 整体架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/cKmKkX09Qw21_sugRbEmaw/zh-cn_image_0000002829707501.png?HW-CC-KV=V1&HW-CC-Date=20261209T043813Z&HW-CC-Expire=31536000000&HW-CC-Sign=D449791506D9667703C2D567AC46A0F72D322E6CF8399710563F8796593C56BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5--9fMGoQFC7a6hsmfpHyQ/zh-cn_image_0000002834385611.png?HW-CC-KV=V1&HW-CC-Date=20261215T145742Z&HW-CC-Expire=31536000000&HW-CC-Sign=608A171D0E638B9CFE54C60A2B4F7B7D1FA9452433BFBC63DF08431A798C1BA5)
 
 ### 集成步骤
 
 1. 应用开发者在云端平台注册账户，并通过应用开发者的认证。
-2. 应用开发者在端侧的应用开发中集成应用灰度能力，并做适当的初始化使得应用能力功能开始运行。
+2. 应用开发者在端侧的应用开发中集成应用灰度能力，并做适当的初始化使得应用灰度功能开始运行。
 3. 应用开发者在云端平台登录账号以后，在平台发起灰度任务。通过填写任务时间，故障类型等信息，执行圈选算法，最终圈定参与此次任务的设备。随后任务会从云端下发到这些设备。
 4. 上述圈选设备在收到任务以后，在任务激活时间内如果该应用处于运行状态，并且发生了对应的故障，设备会抓取各项故障日志（包括一些正常商用版本不会采集的重载日志）并上传到云端。在任务结束时，还会发送一份任务报告至云端。
 5. 应用开发者可以在云端平台查看和下载上报的故障日志和任务报告，也可以查看平台智能分析的故障根因，以更好地分析定位问题。

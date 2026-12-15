@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API进行扩展能力功能开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API进行扩展能力功能开发
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:03+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5bb69dd36d3dbeeae391bf00aab6f525c2e1a769d060ce0cc155a77ee16b5a85
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:656692fc2dc905baf2723aba2a880862225ce3478551762bb1109628d9ea1f07
 ---
 
 ## 简介
@@ -63,7 +63,7 @@ cpp部分代码
 // 模块加载
 static napi_value Add(napi_env env, napi_callback_info info)
 {
-    // 接受传入两个参数
+    // 接收传入两个参数
     size_t requireArgc = 2;
     size_t argc = 2;
     napi_value args[2] = {nullptr};
@@ -641,7 +641,7 @@ test01();
 
 对ArkTS对象A调用napi\_coerce\_to\_native\_binding\_object将开发者实现的detach/attach回调和native对象信息加到A上，再将A跨线程传递。跨线程传递需要对A进行序列化和反序列化。此处的序列化与反序列化是人为控制的，需要调用后文介绍的napi\_serialize、napi\_deserialize接口。过程如下图所示：在当前线程thread1序列化A得到数据data，序列化阶段执行detach回调。然后将data传给目标线程thread2，在thread2中反序列化data，执行attach回调，最终得到ArkTS对象A。此处的detach/attach是告知开发者序列化与反序列化执行完毕的回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Gidv18ilSFW_bdYEybpRaA/zh-cn_image_0000002801148646.png?HW-CC-KV=V1&HW-CC-Date=20261209T043902Z&HW-CC-Expire=31536000000&HW-CC-Sign=93C361A8B6A0B95A920E47BE709DBAF47639C6117E3B9B71BD582CA21FB4CB39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/J9_jYY10TAGoOQ8iWlBPpA/zh-cn_image_0000002806146848.png?HW-CC-KV=V1&HW-CC-Date=20261215T145830Z&HW-CC-Expire=31536000000&HW-CC-Sign=063689401CB0ECA3FD0B4DC48263E263DEBD5846215A5367ACB40F0D697A68ED)
 
 ## 事件循环
 
@@ -1275,6 +1275,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so)
 cpp部分代码
 
 ```cpp
+#include <cstring>
 #include "napi/native_api.h"
 
 static napi_value TestNapiWrapEnhance(napi_env env, napi_callback_info info)

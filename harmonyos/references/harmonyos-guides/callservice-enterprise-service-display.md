@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/callservice-e
 title: 企业服务信息来去电页面显示
 breadcrumb: 指南 > 应用服务 > Call Service Kit（通话服务） > 企业服务信息来去电页面显示
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:38:37+08:00
+scraped_at: 2026-12-15T22:58:06+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:18a8c4f505cc565227e5fef40fa1cbe7418aba525f9013be76908ac374d65639
+content_hash: sha256:0e4a1539d8690e56c1828f76582e9b7aa178bafe10328c6b607fb0642c6b7bfb
 ---
 
 从API版本6.1.1(24)开始，新增支持企业服务信息来去电页面显示。
@@ -39,10 +39,10 @@ content_hash: sha256:18a8c4f505cc565227e5fef40fa1cbe7418aba525f9013be76908ac374d
 2. 在项目列表选择项目，并在应用列表下选择需要申请企业服务信息展示的应用。
 3. 进入“项目设置 > 开放能力管理”页面，点击“企业服务信息展示”对应的“申请”。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/j-PeMYUbTySBmn8mz4wyFQ/zh-cn_image_0000002829707923.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8980768D68BEA46CC5809D1D3C09D385DC2E4F21E09F72EBAF8C38595B807BF1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ooWYkwOdRdqnhCZwLW2nKw/zh-cn_image_0000002834386029.png?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=281641BD7152D0B1BCDF8A8634A3F044D4178B312B5246EB2787FCA44EB4D0E2)
 4. 请根据实际业务需求在弹框中填写对应信息，完成后，点击右上角“提交”，提交后将在3个工作日内完成审核，审核结果请在[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/vM0umY5BTiWPb5EX5Essqg/zh-cn_image_0000002829747865.png?HW-CC-KV=V1&HW-CC-Date=20261209T043836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA662DBFA0CB9E34D830C9228E90201FEACCF38DEEB40628484CC786D02D9D93)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ZZqMQ7NDTRWUFOeCKCZ-Ww/zh-cn_image_0000002805986342.png?HW-CC-KV=V1&HW-CC-Date=20261215T145805Z&HW-CC-Expire=31536000000&HW-CC-Sign=255BFF2DA7966591A044BD3A3908238EA869DECEFFDAD47A1D236A45026925E7)
 
 ## 替换调试Profile
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-skill
 title: 场景体验
 breadcrumb: 指南 > AI > Intents Kit（意图框架服务） > 技能调用方案 > 场景体验
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:00+08:00
+scraped_at: 2026-12-15T22:58:28+08:00
 doc_updated_at: 2026-06-12
-content_hash: sha256:fee1737e7bf55488d0ce0a167295ae4cbab931587dd6d1e7f02ee03c525de05e
+content_hash: sha256:5ac8e684c27fe10e3fe1bd21b263827d8345d910b5b27b582f151c91818a7166
 ---
 
 用户通过小艺对话进行自然语言输入实现服务闭环和内容查询。主要场景分为两大类：任务执行和功能一步达。其中任务执行体验又分为两种：功能服务类和信息交互类。
@@ -33,4 +33,4 @@ content_hash: sha256:fee1737e7bf55488d0ce0a167295ae4cbab931587dd6d1e7f02ee03c525
 
 开发者将应用内的功能声明接入意图框架后，用户可以通过小艺直接打开相应功能页面，比如“打开XX视频的会员中心”，可直接拉起对应页面，实现一步直达。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/bVu-4rjSS7OXFO1Ftpsclg/zh-cn_image_0000002829748377.png?HW-CC-KV=V1&HW-CC-Date=20261209T043900Z&HW-CC-Expire=31536000000&HW-CC-Sign=634338EB9A08C1887594BFD02071D1DF44BD37F2E0E533837688DFA238F95E83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/rDgNDU3nRM-tzyklzpLeJA/zh-cn_image_0000002805986850.png?HW-CC-KV=V1&HW-CC-Date=20261215T145828Z&HW-CC-Expire=31536000000&HW-CC-Sign=12778EAA95F3D888CDBCCECE33DD7E1FF1C7A55BE853C0FBD1ADFCF78B34BC06)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/i18n-ui-desig
 title: 国际化界面设计
 breadcrumb: 指南 > 应用框架 > Localization Kit（本地化开发服务） > 应用国际化 > 国际化界面设计
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:46+08:00
+scraped_at: 2026-12-15T22:57:17+08:00
 doc_updated_at: 2026-09-04
-content_hash: sha256:a66f4f28fb88e6b4912222ceb02f4298c9541c77bd49680fa32b30e0723cf099
+content_hash: sha256:275410731eac1ccdd06a83cdf9fa39915535e0efcff6f1351f469d9a88d77915
 ---
 
 一套有效的国际化界面布局设计规则，既可以树立产品在国际化设计中产品调性，还可以保证操作的一致性，遵循以下设计规则可有效提升应用全球化质量。
@@ -36,20 +36,20 @@ content_hash: sha256:a66f4f28fb88e6b4912222ceb02f4298c9541c77bd49680fa32b30e0723
 
 **图1** 一般布局示例（英文）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/nDjvlUUdSz-itam5DaVAzg/zh-cn_image_0000002801147402.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE34EBA3B71E08B473C5F96844401E720F880ED4DF063E983D5EF7EF6B8287F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Mj-18l-4TTiekTmAdg4duQ/zh-cn_image_0000002834465365.png?HW-CC-KV=V1&HW-CC-Date=20261215T145717Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F5038C011C110D577D8F11F2004105DAFC838DAB1D5DE670A384359334D629E)
 
 **图2** 镜像布局示例（阿拉伯文）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/oJS5V4wmTiyKs7f3r3i4Jw/zh-cn_image_0000002829707261.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD58B5823D68C9FAAB308B313DCA16B88E11BCAFDC29576F26AA2C44A6901876)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/J0DHQ-2KQ1WidAg_VT2LvA/zh-cn_image_0000002806145616.png?HW-CC-KV=V1&HW-CC-Date=20261215T145717Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FE2284B6BD4A5BCF06AFB23BF2BBE9BFE8A619AFF64E3E52C6E0105B86BA8CB)
 
 **图3** 一般图标资源
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/B8yENkqNSX6LkUD4gKTz-Q/zh-cn_image_0000002829747201.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=17657556DC440FCCCA28F4C3B38F61512689091BFC315C83AE64D30AA77D61A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/vZtTwqF7Q6utGU5x-3uKaQ/zh-cn_image_0000002834385373.png?HW-CC-KV=V1&HW-CC-Date=20261215T145717Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE784CD0AC7D7F4CF9B817CB37A1BB87A77FFBC84AEFEAC4364EAEAEE64A7E10)
 
 **图4** RTL语言系统下提供的图标资源
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/_jCyKjIOTSO82kAqb1HftA/zh-cn_image_0000002801307352.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=66CB54A6B73B0AA5FF03037E642DF9231A2224487986EC05C952719ACA010770)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/k2YnyQNLT0uOjXt9wI6LpA/zh-cn_image_0000002805985684.png?HW-CC-KV=V1&HW-CC-Date=20261215T145717Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF512DC84B66A26F738241617B9B5910303765BF3533B157864068E0E4D63C9)
 
 **图5** RTL语言下提供的镜像控件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/mjYlrqFIQQ-bMcHM3CpTDg/zh-cn_image_0000002801147404.png?HW-CC-KV=V1&HW-CC-Date=20261209T043746Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BE2963C4C543AFAE13C8AFFF6F92A8424AA81C2DF1FEFD641CC1FCF23DA9971)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/x-9UMptpTxuZytxML9ADxA/zh-cn_image_0000002834465367.png?HW-CC-KV=V1&HW-CC-Date=20261215T145717Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDED2534EF671105FF47F89E4F7197C3FC84F4D3D83A7A9955A0C0705FD97D57)

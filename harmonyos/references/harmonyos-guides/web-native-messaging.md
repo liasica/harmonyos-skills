@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-native-me
 title: 使用WebNativeMessagingExtensionAbility组件实现浏览器扩展和应用通信场景
 breadcrumb: 指南 > 应用框架 > ArkWeb（方舟Web） > 使用WebNativeMessagingExtensionAbility组件实现浏览器扩展和应用通信场景
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:43+08:00
+scraped_at: 2026-12-15T22:57:13+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:5ea49c43c1d6fc7deaa982a7af0dcd4ccfe6670244e76a067b62aa346bfbb998
+content_hash: sha256:babdecdcf4e5339b2b08d1f060133628a76ce7d6641301c5390aacc32bf4831c
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:5ea49c43c1d6fc7deaa982a7af0dcd4ccfe6670244e76a067b62aa346bf
 
 浏览器扩展通过[WebExtensions runtime API](https://developer.mozilla.org/zh-CN/docs/Mozilla/Add-ons/WebExtensions/API/runtime)连接WebNativeMessagingExtensionAbility。连接建立后，扩展通过 runtime.Port 收发消息；应用则基于浏览器传递的文件描述符，调用文件 I/O接口完成消息收发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/T02nChUiRL2M2T_kxFQpJA/zh-cn_image_0000002801147284.png?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA4565E290F2184955C2C0AF5F22D16C2F1F8E32C98368989BA28EDBAAA820E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/kvn4FbYdSliRCJ6uzzd5hg/zh-cn_image_0000002834465247.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF162A206961FFB33726FBE479D45A516F6B6926A5C798ABB6CD3AB9194EB12)
 
 **说明** 
 
@@ -44,7 +44,7 @@ NativeMessaging面向两类开发者：应用开发者和浏览器应用开发�
 
 ### 整体流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/yoRkovrNSbmnzZhTAU9cVw/zh-cn_image_0000002829707143.png?HW-CC-KV=V1&HW-CC-Date=20261209T043742Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CC7A8334FB81C4C379F6AC22AD978D24B612FD45A6F506C9A343828B0AF287A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/MXaoYKjCRu2cXluui-VeqA/zh-cn_image_0000002806145498.png?HW-CC-KV=V1&HW-CC-Date=20261215T145713Z&HW-CC-Expire=31536000000&HW-CC-Sign=D38742AD412B5B9066B65349DDB74AF82AED94E4A14D142C6050859160DC3474)
 
 * **流程：**
 

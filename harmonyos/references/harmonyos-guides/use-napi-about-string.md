@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API接口创建和获取string值
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API接口创建和获取string值
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:47+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:a22333238bd8723f028b37844a91837907901f03fe33624486bc4ed7cf19b547
+scraped_at: 2026-12-15T22:58:32+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:f5afdd7b7ebeea2fb9a9e963e392a8ea2cbbcb2d874b3cb4a586fe474031c55c
 ---
 
 ## 简介
@@ -306,7 +306,7 @@ static void StringFinalizerUTF16(void* data, void* hint)
     // 由于回调是在其它非注册线程执行，因此需要保证回调是线程安全的。
 }
 
-static napi_value CreateExternalStringUtf16(napi_env env, napi_callback_info info)
+static napi_value createExternalStringUtf16(napi_env env, napi_callback_info info)
 {
     const char16_t source[] = u"你好, World!, successes to create UTF-16 string! 111";
     napi_value result = nullptr;
@@ -338,14 +338,14 @@ static napi_value CreateExternalStringUtf16(napi_env env, napi_callback_info inf
 接口声明
 
 ```typescript
-export const CreateExternalStringUtf16: () => string | undefined;
+export const createExternalStringUtf16: () => string | undefined;
 ```
 
 ArkTS侧示例代码
 
 ```typescript
 hilog.info(0x0000, 'testTag', 'Test Node-API  napi_create_external_string_utf16:%{public}s',
-  testNapi.CreateExternalStringUtf16());
+  testNapi.createExternalStringUtf16());
 ```
 
 通过napi\_create\_external\_string\_utf16接口创建出的ArkTS string对象受GC管理，其生命周期结束，GC会回收ArkTS string对象，同时触发StringFinalizerUTF16函数来回收ArkTS string对象指向的native侧资源。
@@ -367,7 +367,7 @@ static void StringFinalizerASCII(void* data, void* hint)
     // 由于回调是在其它非注册线程执行，因此需要保证回调是线程安全的。
 }
 
-static napi_value CreateExternalStringAscii(napi_env env, napi_callback_info info)
+static napi_value createExternalStringAscii(napi_env env, napi_callback_info info)
 {
     const char source[] = "hello, World!, successes to create ASCII string! 111";
     napi_value result = nullptr;
@@ -400,14 +400,14 @@ static napi_value CreateExternalStringAscii(napi_env env, napi_callback_info inf
 接口声明
 
 ```typescript
-export const CreateExternalStringAscii: () => string | undefined;
+export const createExternalStringAscii: () => string | undefined;
 ```
 
 ArkTS侧示例代码
 
 ```typescript
 hilog.info(0x0000, 'testTag', 'Test Node-API  napi_create_external_string_ascii:%{public}s',
-  testNapi.CreateExternalStringAscii());
+  testNapi.createExternalStringAscii());
 ```
 
 通过napi\_create\_external\_string\_ascii接口创建出的ArkTS string对象受GC管理，其生命周期结束，GC会回收ArkTS string对象，同时触发StringFinalizerASCII函数来回收ArkTS string对象指向的native侧资源。

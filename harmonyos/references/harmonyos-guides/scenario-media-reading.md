@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-medi
 title: 插画/视频/动画的播报
 breadcrumb: 指南 > 应用框架 > Accessibility Kit（无障碍服务） > 提升应用的无障碍体验 > 提升屏幕朗读无障碍体验 > 插画/视频/动画的播报
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:20+08:00
+scraped_at: 2026-12-15T22:56:50+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d0bfffab1f31f4f1e3b55e48a54b41f1fc87d7190edb466968f467a27835e8ad
+content_hash: sha256:569f7feeb7acf6969719cdee9bbbd44e0f3bcc8cb16a1ba98c9361342ff6c707
 ---
 
 ## 插画信息开发流程
 
 如下图，插画信息有一定提示作用，插画和对应的功能介绍应该组合在一起，当焦点落到插画或者包含插画的符合控件时，需要朗读出对应的功能描述。建议插画和功能介绍作为一个组合使用一个焦点朗读。它可以借助“accessibilityGroup(true)”属性来实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ipt0YvXTRoiQMur8DSuDsQ/zh-cn_image_0000002801306188.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=C22500FBF4402C294BE8F02BDDB7AB88E9639F48F25AE07E992980F2D73C530A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/fYcRut2VSy6kSQwXBIzYEQ/zh-cn_image_0000002805984524.png?HW-CC-KV=V1&HW-CC-Date=20261215T145650Z&HW-CC-Expire=31536000000&HW-CC-Sign=B61F53E6F5DDD5A0BA824FD103B49DE722CEF485A0034D87A2706207BC27D1EA)
 
 ```typescript
 @Entry
@@ -60,7 +60,7 @@ export struct Rule_2_1_6_1 {
 * 列表/网格控件，每个item应提供item包含的元素的所有信息。
 * 建议朗读列表每一项的所有嵌套元素的组合信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rru3kBCVQ76v-0i8P9zEqA/zh-cn_image_0000002801146244.png?HW-CC-KV=V1&HW-CC-Date=20261209T043720Z&HW-CC-Expire=31536000000&HW-CC-Sign=A072E2A8A59A08153C4FA0AC72351037C0E55A47E718CF2315893A1C5FBA471F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gzcP6yhERHuWQb0mSlPAaQ/zh-cn_image_0000002834464211.png?HW-CC-KV=V1&HW-CC-Date=20261215T145650Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9D8215C04F0228AB29DE32CB23114EA8E3D26C67A34DED4AAA5976A745F24F)
 
   它可以借助“accessibilityGroup(true)”属性来实现：
 

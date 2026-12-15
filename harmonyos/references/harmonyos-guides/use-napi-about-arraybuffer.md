@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-abou
 title: 使用Node-API接口进行ArrayBuffer相关开发
 breadcrumb: 指南 > NDK开发 > 代码开发 > 使用Node-API实现ArkTS/JS与C/C++语言交互 > Node-API使用指导 > 使用Node-API接口进行ArrayBuffer相关开发
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:46+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:f5a52ed7dc6b236ccfcd6e0e14ab7a3cd1bb880e6e671db0566dd4937cada3bd
+scraped_at: 2026-12-15T22:58:31+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:d4d1ced63f658aea84078ce3befc54defb7217a3dae897745f298dd11b11c70c
 ---
 
 ## 简介
@@ -57,7 +57,7 @@ cpp部分代码
 // napi_is_arraybuffer
 static napi_value IsArrayBuffer(napi_env env, napi_callback_info info)
 {
-    // 接受一个入参
+    // 接收一个入参
     size_t argc = 1;
     napi_value args[1] = {nullptr};
     napi_get_cb_info(env, info, &argc, args, nullptr, nullptr);
@@ -174,9 +174,9 @@ try {
   let buffer = typedArray.buffer;
   let result = testNapi.getArrayBufferInfo(buffer) as testNapi.ArrayBufferInfo;
   let resBuffer = new Uint8Array(result.buffer);
-  hilog.info(0x0000, 'testTag', 'Test Node-API get_arrayBuffer_info byteLength: %{public}d buffer: %{public}s', result.byteLength, JSON.stringify(resBuffer));
+  hilog.info(0x0000, 'testTag', 'Test Node-API napi_get_arraybuffer_info byteLength: %{public}d buffer: %{public}s', result.byteLength, JSON.stringify(resBuffer));
 } catch (error) {
-  hilog.error(0x0000, 'testTag', 'Test Node-API get_arrayBuffer_info error: %{public}s', error.message);
+  hilog.error(0x0000, 'testTag', 'Test Node-API napi_get_arraybuffer_info error: %{public}s', error.message);
 }
 ```
 
@@ -188,9 +188,13 @@ Test Node-API napi\_get\_arraybuffer\_info byteLength: 5 buffer: {"0":1,"1":2,"2
 
 分离给定ArrayBuffer的底层数据。
 
+napi\_detach\_arraybuffer的使用示例与napi\_is\_detached\_arraybuffer合并在下方napi\_is\_detached\_arraybuffer小节中：先调用napi\_detach\_arraybuffer分离ArrayBuffer，再调用napi\_is\_detached\_arraybuffer判断分离结果。
+
 ### napi\_is\_detached\_arraybuffer
 
 判断给定的ArrayBuffer是否已被分离。
+
+以下示例将napi\_detach\_arraybuffer与napi\_is\_detached\_arraybuffer组合使用：先分离ArrayBuffer，再判断分离结果。
 
 cpp部分代码
 
@@ -208,7 +212,7 @@ static napi_value DetachedArrayBuffer(napi_env env, napi_callback_info info)
     return arrayBuffer;
 }
 
-// napi_is_detach_arraybuffer
+// napi_is_detached_arraybuffer
 static napi_value IsDetachedArrayBuffer(napi_env env, napi_callback_info info)
 {
     // 调用napi_is_detached_arraybuffer判断给定的arraybuffer是否已被分离

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-scenari
 title: 保护需要用户认证的密码类数据
 breadcrumb: 指南 > 系统 > 安全 > Asset Store Kit（关键资产存储服务） > 常见场景 > 保护需要用户认证的密码类数据
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:49+08:00
+scraped_at: 2026-12-15T22:57:19+08:00
 doc_updated_at: 2026-03-09
-content_hash: sha256:ef9597e0cc84cfb5d2628fc7fe00169f18488ac8a2c40b987ecf620c394281a2
+content_hash: sha256:8c6059b6c0f110e046c5048a156ac4f0025bcef027dc3724bc4f083c323107e9
 ---
 
 **说明** 
@@ -26,7 +26,7 @@ content_hash: sha256:ef9597e0cc84cfb5d2628fc7fe00169f18488ac8a2c40b987ecf620c394
 
 由于统一用户认证（UserIAM）只提供ArkTS接口，故本场景只支持使用ArkTS语言开发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Dg4tmRkYSzu1kQxmntptYg/zh-cn_image_0000002801307408.png?HW-CC-KV=V1&HW-CC-Date=20261209T043749Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD4F70E63E56821E804F53021EBFA6D39335F8AD26B386A9EABF1A90897B3D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Lhy75I4nTnKn8O551Y5zmg/zh-cn_image_0000002805985740.png?HW-CC-KV=V1&HW-CC-Date=20261215T145719Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA564F2E87411599B6598DC665F62AFA1CAA136B355E6E2935F967C18F4EBB5C)
 
 1. 业务查询符合条件的关键资产属性，根据查询成功或失败，判断关键资产是否存在。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-screen-mi
 title: 设备投屏
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 设备投屏
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:48+08:00
+scraped_at: 2026-12-15T22:58:47+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:5f209542ca3756af8b5499c1d73a78359681ba7cf80be20e712de5b9e0770d80
+content_hash: sha256:9d2077658b39f854f1d7a328c84ae9a836b1a0fc4187b881fd89dd2c46602353
 ---
 
 从26.0.0版本开始，新增设备投屏功能，支持对已连接的设备进行投屏操作，方便查看设备屏幕内容并进行设备操控，提升开发调试效率。
@@ -19,25 +19,25 @@ content_hash: sha256:5f209542ca3756af8b5499c1d73a78359681ba7cf80be20e712de5b9e07
 
 1. 在DevEco Studio下方点击**Screen Mirroring，**或点击菜单栏**View > Tool Windows >** **Screen Mirroring**，打开设备投屏窗口。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NNiHQtfUTneMz-SeoIT7KQ/zh-cn_image_0000002793023068.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=12BB02BF4385769F1C1E90D83D9F60751BD2D28EA7C29A701ABEA0BE2536511D)
-2. 从设备下拉列表中选择设备（设备需已连接），点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/5_ab3d8NT9q01ay-Pxpqlg/zh-cn_image_0000002793023076.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCCB8128C5F84EB7E29D4194D2706ED6EA4623EDC49A3A5DBCABD19513A62F05)按钮开始投屏。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/5BjmRt-YSTWkB2ZuZd8uMw/zh-cn_image_0000002793023068.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=82EE0BA35A7BCC9F683F42EE86A3D42008C8D046ACC761DAD20397117BA721D7)
+2. 从设备下拉列表中选择设备（设备需已连接），点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/0BRZeRsaRCyDM6b09I7uNw/zh-cn_image_0000002793023076.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0216DCF8A95FF14C6C6D384DDB26879453D9D979388FEF57E9B7736CA09B69B)按钮开始投屏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/d6T4bhM1RhO-7lf48EO0pw/zh-cn_image_0000002792863096.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6A8711482A210F21A236F018DE6BD34E0EB5918353F25BE04061BAB49D165B0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/gHuKLmoET321xBLoj9VnJA/zh-cn_image_0000002792863096.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF02E215F1C39B889C02398C3953EF322DE68820021DF23190B86E0E998E8555)
 3. 设备投屏后，支持对设备进行如下操作：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/UEqYnONzRRi7y49A-Mlo5w/zh-cn_image_0000002793023056.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=C235630D0C4D1099DE913236EC611C6D03E4CE5D682A5560C004B23818C11A13)：停止投屏。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/CGa4vkO6REW3Y5mmbV6X3g/zh-cn_image_0000002793023056.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=06E0E4759A246949BFB7320A4656649CECF74A8CA14B014EFDE9C8ECAE56FCB3)：停止投屏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/xSJnLDTfS5C2JWrA6cBYIA/zh-cn_image_0000002821743005.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=52D0904DB420BBD790C351A4043EB5ECE12BEB57BB592F883AB786438E0A479F)：刷新重连设备。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/HiIvRyFGRfy9RTas8DpfAQ/zh-cn_image_0000002821743005.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=2756063DDA8468107FBAE6C06E64CF81A52789A25435D88C3819CC14DDF5924B)：刷新重连设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/yC0NDSg6SgissfzNOfEJpw/zh-cn_image_0000002821823013.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6DB3E37AB2DA21FD4DCF64E5FB1BE6FF32249FBE4DF99BF832B8114231F06F9)：对应设备返回键，返回上一屏幕或退出应用等。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/oNmkMCE9S7u-GTuWKMh5Nw/zh-cn_image_0000002821823013.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DA32DD78BF7C136471C9EFE7FAF43ECB157BA8B9C739DB71B5D33993F82C209)：对应设备返回键，返回上一屏幕或退出应用等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/tDDVAuKnRm6H1VFLkB-Row/zh-cn_image_0000002792863108.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE061148CE51B85BC72B474823BECEC492D13549FFEE4ED36E2F7788FE99345)：查看最近使用的应用列表。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/7gBSfK5rRle1CfB5UY7Tyw/zh-cn_image_0000002792863108.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=61E7B4C073DE6EA6DB974D702F980BCDE8F7AB0D6F3055F63DC7CD94AB5F7760)：查看最近使用的应用列表。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/bsWAh6mRTF-8Rz8dfXetnA/zh-cn_image_0000002792863104.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=33CBE5E314DFE853CE0F996CB23BB3127442CEBBDED3E127CB5500C049CF698D)：对应Home键，返回主屏幕。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/B3iYxGMsTka_INhMBxImoA/zh-cn_image_0000002792863104.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDA5FCA38821997E6D1C30AE1F88785C31879CF201EF1E92D32566BECE3386C4)：对应Home键，返回主屏幕。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ho891nAMSouzragEgskgUg/zh-cn_image_0000002821743019.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA3E3F4E5AD5F33556C86CD6DB45DFE866DCA2451BF18E3221C06C124E18203)：对应电源键，可以锁屏和亮屏。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/1EczNQdiSx63XG7x8oRB7g/zh-cn_image_0000002821743019.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=A065A600A48067C0A3A13046E4FDB4F6C5E24A30FBD34B9EC7F2C698E75887F0)：对应电源键，可以锁屏和亮屏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/X1RwmDVHRzaoc99w2bziyw/zh-cn_image_0000002821823017.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=85D5DBB9C8FFEAF3794524A4276258D29BE5CE5320E3C3E58E9279701E78B3D8)：屏幕点击模式，默认为鼠标模式，点击按钮后切换为触摸屏模式，同时图标切换为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/a4NDcOTZTDW1LvznMA0nTw/zh-cn_image_0000002793023062.png?HW-CC-KV=V1&HW-CC-Date=20261210T084748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C297EEA6C9B0B544782B70595FD4CBD054A17DF38B11B11E2A571E23847AD06)。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/N9AqCn7wSjOxcz0lv9YzCQ/zh-cn_image_0000002821823017.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=A948C30908BD8518D9B8BC09C1349D2C319FA942077FA91EB95F582B6D281FA4)：屏幕点击模式，默认为鼠标模式，点击按钮后切换为触摸屏模式，同时图标切换为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/4wl3rCXdQSWpL7rxKmM9pQ/zh-cn_image_0000002793023062.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5300518DADE28052476304FE9F5ACA588ED421CAB2E6BFE213386C4CEB83CA)。
 4. 支持使用鼠标操控屏幕、使用键盘输入等，具体参考下文介绍。
 
 ## 操控屏幕

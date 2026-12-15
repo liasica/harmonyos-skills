@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-re
 title: 版本说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 版本说明
 category: harmonyos-guides
-scraped_at: 2026-12-10T16:47:50+08:00
+scraped_at: 2026-12-15T22:58:49+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fc7b89ceffc0ac7206a0cf802d5a5ba523fdeec20484c6ef7208fccce2e1edfb
+content_hash: sha256:0fa1a5e10dd564f933d8f171c5f19de05894b68c6c71f2ccec7fbfc2ea657e69
 ---
 
 ## DevEco Studio 26.0.1 Release
@@ -203,7 +203,7 @@ content_hash: sha256:fc7b89ceffc0ac7206a0cf802d5a5ba523fdeec20484c6ef7208fccce2e
 
 如果历史工程的工程级build-profile.json5文件中signingConfigs下的name字段为空字符串，编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/LHjZynPnTUaYad7twQMgLQ/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261210T084750Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C37E960CB8DDA478741F8068F263D64607EF010DDE2174C56B6FAC7DD965803)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/DfBpc800QqeUhPXqgUBYqw/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261215T145848Z&HW-CC-Expire=31536000000&HW-CC-Sign=C50F4BE33C51CC4D1129D31653532A1BC428DB72203973926F9DB061A738DE33)
 
 **适配指导**
 
@@ -230,7 +230,7 @@ content_hash: sha256:fc7b89ceffc0ac7206a0cf802d5a5ba523fdeec20484c6ef7208fccce2e
 
 如果历史工程使用了Form卡片并且在卡片页面文件（form\_config.json文件src字段对应的值）中直接或间接引用了HSP模块，则编译会报错，并提示相关文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/VueG43zgQnW0DQN9CxSrbQ/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261210T084750Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A88EB5827E342B74DD513EC29363ED6982C846FC0CDC330D5B92915F1F6403D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/uDJGhjIGQwq5R5OtZ_Zeog/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261215T145848Z&HW-CC-Expire=31536000000&HW-CC-Sign=30E5917912E324D44D6171DA94F849915FAD29D8BE9F90A5AF16D6549EC8AD76 "单击放大")
 
 **适配指导**
 

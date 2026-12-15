@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-api
 title: Enums
 breadcrumb: API参考 > 媒体 > Audio Kit（音频服务） > ArkTS API > @ohos.multimedia.audio (音频管理) > Enums
 category: harmonyos-references
-scraped_at: 2026-12-09T12:42:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:113b7844e658c92427db66fdc298934f5f5c9edd66374bf69a456bb874bfe49f
+scraped_at: 2026-12-15T23:02:22+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:5b53e890a96e415425e7194e6a452f266eebacefad864d7b15c5af0dd055dca8
 ---
 
 **说明** 
@@ -561,7 +561,7 @@ content_hash: sha256:113b7844e658c92427db66fdc298934f5f5c9edd66374bf69a456bb874b
 | --- | --- | --- |
 | MODE\_DEFAULT | 0x0 | 默认模式。录制大部分音频流，但不包括提示音流和隐私流。 |
 | MODE\_MEDIA | 0x1 | 媒体模式。录制媒体、语音消息和未知类型的音频流。 |
-| MODE\_EXCLUDING\_SELF | 0x8000 | 排除自身模式。录制除应用自身播放的音频以外的音频流。 |
+| MODE\_EXCLUDING\_SELF | 0x8000 | 排除自身模式。不录制发起内录的进程播放的音频。 |
 
 ## PlaybackCaptureStartState
 

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/content-embed
 title: 客户端应用开发
 breadcrumb: 指南 > 应用框架 > Content Embed Kit（内容嵌入服务） > 客户端应用开发
 category: harmonyos-guides
-scraped_at: 2026-12-01T17:19:30+08:00
-doc_updated_at: 2026-11-30
-content_hash: sha256:fe39d655640c6f667c42f1b889c52ff9f4297b7673985f6d0180ad48dc751b72
+scraped_at: 2026-12-15T22:57:14+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:55ccc3dbce1bbeae34ff366d1bd11eb7a7864485e6bc2300b6b00f3dfc61f48e
 ---
 
 ## 场景介绍
 
-[OH\_ContentEmbed](../harmonyos-references/capi-contentembed.md)内容嵌入模块提供对象编辑框架与技术，支持应用间文档嵌入与协同编辑。
+从API版本24开始，Content Embed Kit提供对象编辑框架与技术，支持应用间文档嵌入与协同编辑。
 
 OE客户端应用指嵌入其他文档的应用，通过调用OE框架层[content\_embed\_proxy.h](../harmonyos-references/capi-content-embed-proxy-h.md)提供的接口实现嵌入外部文档、展示文档快照，以及按需启动OE服务端应用编辑文档的功能。
 

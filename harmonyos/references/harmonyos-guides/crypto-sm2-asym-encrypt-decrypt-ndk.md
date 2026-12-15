@@ -3,10 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sm2-as
 title: 使用SM2非对称密钥加解密(C/C++)
 breadcrumb: 指南 > 系统 > 安全 > Crypto Architecture Kit（加解密算法框架服务） > 加解密 > 使用SM2非对称密钥加解密(C/C++)
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:37:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2299299b54b4bd0f8c726b8a56406d2cdecce8185c30a8d5146655d0171ce2be
+scraped_at: 2026-12-15T22:57:21+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:fb55e336e30dd7f137fa68ee959695cbaf8bc16ed251a4e921e71f4ab1bbb3ea
 ---
+
+从API版本20开始，支持SM2非对称密钥加解密。
 
 对应的算法规格请查看[非对称密钥加解密算法规格：SM2](crypto-encryption-decryption.md#sm2)。
 

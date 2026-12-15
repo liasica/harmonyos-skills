@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-introdu
 title: AppGallery Kit简介
 breadcrumb: 指南 > 应用服务 > AppGallery Kit（应用市场服务） > AppGallery Kit简介
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:18+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:99ae8819424b1eff97800a462ceda50dfd254478ea1adad07d8e261cdfbeea0d
+scraped_at: 2026-12-15T22:58:03+08:00
+doc_updated_at: 2026-12-15
+content_hash: sha256:4a7298e179c9e5d25b83f65cbfa7f0db748b4781a2e808e373dbe9749500f8ae
 ---
 
 AppGallery Kit（应用市场服务）提供应用市场业务的对外开放能力，可以更好地支持应用的下载、推荐和分发等场景以提高在应用市场上的曝光度，以及为开发者提供便捷高效的数字商品服务的接入流程和交互体验，助力开发者商业变现。
@@ -16,7 +16,7 @@ AppGallery Kit（应用市场服务）提供应用市场业务的对外开放能
 
 **[应用市场推荐](appgallery-productview-loadservice.md)**：用户可直达应用市场详情页或卡片加桌页面，有效提高应用曝光率。同时提供应用内快捷方式，为用户快速访问应用功能与内容提供便捷途径。
 
-**[产品特性按需分发](store-moduleinstall_arkts.md)**：实现应用多子业务独立演进，能够提供动态分发和资源拆分，帮助提高分发效率。
+**[产品特性按需分发](store-moduleinstall-arkts.md)**：实现应用多子业务独立演进，能够提供动态分发和资源拆分，帮助提高分发效率。
 
 **[生态查询服务](store-erms.md)**：您可查询您的元服务/应用是通过何种场景被打开的，您还可基于场景值，做更多的业务设计和拓展。
 
@@ -30,21 +30,21 @@ AppGallery Kit（应用市场服务）提供应用市场业务的对外开放能
 
 **[应用评论服务](appgallery-comment.md)**：您可以通过本服务对应用进行评论，在应用内拉起应用评分弹窗。
 
-## 约束和限制
+## 约束与限制
 
 ### 支持的设备
 
-| 能力 | 支持设备 |
+| 能力 | 支持的设备 |
 | --- | --- |
 | 数字商品服务 | [支持的设备](iap-introduction.md#支持的设备)。 |
-| 应用市场推荐 | 支持Phone、PC/2in1、Tablet、TV、Car。 |
-| 产品特性按需分发 | 支持Phone、PC/2in1、Tablet、TV。 |
-| 生态查询服务 | 支持Phone、PC/2in1、Tablet、TV、Car。 |
-| 应用市场更新功能 | 支持Phone、PC/2in1、Tablet、Wearable、TV、Car。 |
-| 应用归因服务 | 支持Phone、PC/2in1、Tablet、TV、Car。 |
-| 隐私管理服务 | 支持Phone、PC/2in1、Tablet、TV、Car。 |
-| 图标管理服务 | 支持Phone、PC/2in1、Tablet、Wearable、TV、Car。 |
-| 应用评论服务 | 支持Phone、PC/2in1、Tablet。 |
+| 应用市场推荐 | Phone、PC/2in1、Tablet、TV、Car |
+| 产品特性按需分发 | Phone、PC/2in1、Tablet、TV、Car |
+| 生态查询服务 | Phone、PC/2in1、Tablet、TV、Car |
+| 应用市场更新功能 | Phone、PC/2in1、Tablet、Wearable、TV、Car |
+| 应用归因服务 | Phone、PC/2in1、Tablet、TV、Car |
+| 隐私管理服务 | Phone、PC/2in1、Tablet、TV、Car |
+| 图标管理服务 | Phone、PC/2in1、Tablet、Wearable、TV、Car |
+| 应用评论服务 | Phone、PC/2in1、Tablet |
 
 ### 支持的国家/地区
 

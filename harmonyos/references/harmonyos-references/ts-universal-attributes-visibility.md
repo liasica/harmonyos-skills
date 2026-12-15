@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-univer
 title: 显隐控制
 breadcrumb: API参考 > 应用框架 > ArkUI（方舟UI框架） > ArkTS组件 > 通用属性 > 基础属性 > 显隐控制
 category: harmonyos-references
-scraped_at: 2026-12-09T12:40:24+08:00
+scraped_at: 2026-12-15T22:59:54+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:87d6bf4dea9fd9c33ce431bf736d04da79a9068f5a16673c7bff6b601db6be05
+content_hash: sha256:ecaf4a18b49894bb50ad60d1ee156c9e0d54e20123a002cc7589349b2e7d5d96
 ---
 
 控制组件是否可见，适用于根据业务状态动态调整组件显示效果和页面布局的场景。
@@ -67,4 +67,4 @@ struct VisibilityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/S6jVy8srQhSMOd2E8P25Jw/zh-cn_image_0000002829708665.png?HW-CC-KV=V1&HW-CC-Date=20261209T044024Z&HW-CC-Expire=31536000000&HW-CC-Sign=34737A076ECB5B61B30B7BDA4E9937762804773A8BD27A0EF82DF2FDEE03BC77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/77fXAjz-SZC2_6y_YygAKg/zh-cn_image_0000002834386777.png?HW-CC-KV=V1&HW-CC-Date=20261215T145954Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADB4E0F0942CD52175065606921496949CA20DFE05D612639ABE1F9B5C770904)
