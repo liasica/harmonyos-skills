@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission
 title: 应用权限申请
 breadcrumb: 最佳实践 > 应用安全 > 应用权限申请
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:acc1892f93a06063a1a9bbed3abbeae338385287e73acd03b7fece827d9f0d41
+scraped_at: 2026-12-16T17:15:21+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:4d85c4e5b627470d6455cab060333ff4d9f368b63f7d00a225ee21170c3f6988
 ---
 
 ## 概述
@@ -61,7 +61,7 @@ content_hash: sha256:acc1892f93a06063a1a9bbed3abbeae338385287e73acd03b7fece827d9
 * 核心原则：尊重用户选择权，不应强制授予权限。
 * 实施策略：如果用户拒绝了某项权限申请，应用不应再次弹窗请求该权限。应在页面的适当位置添加明确的提示，指导用户开启权限或退出当前需要该权限的场景，直到用户重新触发时再引导其完成授权。例如，权限申请被拒绝后，按钮上方显示提示文字，具体效果见下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/9L7OXk5sSRi85_Zkl4cvgw/zh-cn_image_0000002829343167.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ACF1C9B2272E96991AB08A3EEB6C004965B27889A6350C4740FDB667C7D2ED5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/bszgkBR7SK6qBApm5_GsfA/zh-cn_image_0000002807328738.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=05316CF42F92E01F4F5DB7B13644B36AFE3E6604F09661C5466F857453EB5C9E)
 
 ## 明确声明原因
 
@@ -76,7 +76,7 @@ content_hash: sha256:acc1892f93a06063a1a9bbed3abbeae338385287e73acd03b7fece827d9
 * 简洁性：语言简洁明了，避免冗长复杂描述。
 * 尊重用户：强调信息保密性和安全性，体现应用诚信和责任感。
 
-以下是一些正反例来说明如何按照规范填写权限声明原因了，详细内容可参考指南[reason字段的内容写作规范及建议](../harmonyos-guides/declare-permissions.md#reason字段的内容写作规范及建议)。
+以下是一些正反例来说明如何按照规范填写权限声明原因，详细内容可参考指南[reason字段的内容写作规范及建议](../harmonyos-guides/declare-permissions.md#reason字段的内容写作规范及建议)。
 
 **正例**
 
@@ -88,7 +88,7 @@ content_hash: sha256:acc1892f93a06063a1a9bbed3abbeae338385287e73acd03b7fece827d9
 
   解释：此示例清晰地说明了应用为何需要位置信息（展示您的当前位置信息），并承诺了信息的使用范围及用途（仅用于本应用的展示），确保了信息的保密性，符合规范且易于用户理解。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4VSFoxevRCWgLsYP4wpiSg/zh-cn_image_0000002800943242.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=5094C0732712DCC633947576C2EBDC53272FB8905FB9DF583B8C6D0DE04B7BE9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/YppkjuqLTWG6QxwpwdsmOA/zh-cn_image_0000002807168806.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A7A8F5BBEACADF71B703E704A9486985FD8A7BA0D090B2FF15927E4595B435C)
 * 正例2
 
   权限：相机
@@ -132,11 +132,11 @@ content_hash: sha256:acc1892f93a06063a1a9bbed3abbeae338385287e73acd03b7fece827d9
 2. 本次使用允许：点击后将会对应用授予临时的权限，详情请参考[向用户申请单次授权](../harmonyos-guides/one-time-authorization.md)，若临时权限被取消，再次调用requestPermissionsFromUser()方法将会拉起该权限设置弹框；
 3. 不允许：点击后应用无法获取该权限，且再次调用requestPermissionsFromUser()方法无法拉起该权限设置弹框。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/GWncbvK4RWeOYrZ-xYLkNA/zh-cn_image_0000002800943242.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9225A7873FF70D3937AC2B1F090B1B8D461A6D20F0E93641E9A2AE0A80070F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/aIT4bHzzThaFFK7853tDVA/zh-cn_image_0000002807168806.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD52F013833A16D90BFAD53FB8623491B0308D1F916BE4D111F15ED77A2A8E7E)
 
 具体流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/717-hJjFRHCE9fLpoklTYg/zh-cn_image_0000002800783312.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EA029A90E8F13067D67A1E229E7ADB815F5B3B4F9249ED19A635449264F6A44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/HUOpXgAIS1yVFbtjrO-eNw/zh-cn_image_0000002835608443.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ED65B20F559C1357B5DBCBBE1D97179BC1915BF05095C8BAE654D92FB5DB93A)
 
 **示例代码**
 
@@ -242,7 +242,7 @@ private openPermissionsSetting(): void {
 
 用户可以在系统设置中，打开超级隐私模式或者关闭相机、麦克风、位置的全局开关，此时，即使应用已经被授权相关权限，也不能完成访问目标的操作。应用需要检测到这种状态，并通过适当的方式（如拉起全局开关的弹窗或一段描述性文字引导用户开启全局开关等）来提醒用户并辅助开启对应的全局开关。所以需要在调用接口前判断全局开关是否被关闭，如果全局开关被关闭，则需要调用[requestGlobalSwitch()](../harmonyos-references/js-apis-abilityaccessctrl.md#requestglobalswitch12)方法来打开它，之后才能继续调用所需的接口，具体流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Oj7e7hGMQKGnEAxPf8JKkQ/zh-cn_image_0000002829303115.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=633198444351FEAB89C6DADDBBDD1F4FD07F383380C0F839AF7DAB3102434C97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ia3XYNG2Q-iJV574M8bCbg/zh-cn_image_0000002835448455.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAE76CC18987409A83CC1F32A1415FC63A3BAEACB4C8CD77CE6BF0FB83FAEA3A)
 
 以下为判断各全局开关是否打开的方法：
 

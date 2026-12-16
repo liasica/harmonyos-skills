@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用冻屏故障检测机制及规格说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 应用冻屏故障模式说明 > 应用冻屏故障检测机制及规格说明
 category: best-practices
-scraped_at: 2026-10-29T08:03:25+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:045fce8e1035d68a53b55de719778cf01015d4dbe9c2be8bf9ec3aabd0e87ea8
+scraped_at: 2026-12-16T17:15:26+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:10236a59f13746e1980b9900c8f3cd0243aaf92c4bf653e2a3efe67df488168d
 ---
 
 ## 概述
@@ -30,23 +30,23 @@ content_hash: sha256:045fce8e1035d68a53b55de719778cf01015d4dbe9c2be8bf9ec3aabd0e
 
 | 一级根因 | 二级根因 | 三级根因 |
 | --- | --- | --- |
-| 应用冻屏 | 应用主线程阻塞 | [等锁](bpta-app-main-thread-block.md#section138261239153915) |
-| [同步Binder接口调用阻塞](bpta-app-main-thread-block.md#section715018255107) |
-| [对端Binder线程满](bpta-app-main-thread-block.md#section46121838121717) |
-| [同步耗时I/O操作](bpta-app-main-thread-block.md#section128357941815) |
-| [触发长时间GC](bpta-app-main-thread-block.md#section192572721819) |
-| [触发长时间抓取内存快照](bpta-app-main-thread-block.md#section763875871819) |
-| [执行耗时操作](bpta-app-main-thread-block.md#section1137920772012) |
-| 应用主线程繁忙 | [频繁等锁](bpta-app-main-thread-busy.md#section15741142111511) |
-| [频繁调用Binder接口](bpta-app-main-thread-busy.md#section1249193810202) |
-| [频繁执行I/O操作](bpta-app-main-thread-busy.md#section711018112112) |
-| [频繁执行UI操作](bpta-app-main-thread-busy.md#section6164181919215) |
-| [频繁执行特定业务](bpta-app-main-thread-busy.md#section5769184718215) |
-| [执行耗时操作](bpta-app-main-thread-busy.md#section9745134227) |
-| ArkWeb GPU进程卡死 | [I/O阻塞](bpta-arkweb-gpu-freeze.md#section119813221081) |
-| [等锁](bpta-arkweb-gpu-freeze.md#section156717367109) |
-| ArkWeb Render进程卡死 | [线程执行繁忙](bpta-arkweb-render-freeze.md#section5119151212336) |
-| [执行耗时JS](bpta-arkweb-render-freeze.md#section7907171716331) |
+| 应用冻屏 | 应用主线程阻塞 | [等锁](bpta-app-main-thread-block.md#等锁) |
+| 应用冻屏 | 应用主线程阻塞 | [同步Binder接口调用阻塞](bpta-app-main-thread-block.md#同步binder接口调用阻塞) |
+| 应用冻屏 | 应用主线程阻塞 | [对端Binder线程满](bpta-app-main-thread-block.md#对端binder线程) |
+| 应用冻屏 | 应用主线程阻塞 | [同步耗时I/O操作](bpta-app-main-thread-block.md#同步耗时io操作) |
+| 应用冻屏 | 应用主线程阻塞 | [触发长时间GC](bpta-app-main-thread-block.md#触发长时间gc) |
+| 应用冻屏 | 应用主线程阻塞 | [触发长时间抓取内存快照](bpta-app-main-thread-block.md#触发长时间抓取内存快照) |
+| 应用冻屏 | 应用主线程阻塞 | [执行耗时操作](bpta-app-main-thread-block.md#执行耗时操作) |
+| 应用冻屏 | 应用主线程繁忙 | [频繁等锁](bpta-app-main-thread-busy.md#频繁等锁) |
+| 应用冻屏 | 应用主线程繁忙 | [频繁调用Binder接口](bpta-app-main-thread-busy.md#频繁调用binder接口) |
+| 应用冻屏 | 应用主线程繁忙 | [频繁执行I/O操作](bpta-app-main-thread-busy.md#频繁执行io操作) |
+| 应用冻屏 | 应用主线程繁忙 | [频繁执行UI操作](bpta-app-main-thread-busy.md#频繁执行ui操作) |
+| 应用冻屏 | 应用主线程繁忙 | [频繁执行特定业务](bpta-app-main-thread-busy.md#频繁执行特定业务) |
+| 应用冻屏 | 应用主线程繁忙 | [执行耗时操作](bpta-app-main-thread-busy.md#执行耗时操作) |
+| 应用冻屏 | ArkWeb GPU进程卡死 | [I/O阻塞](bpta-arkweb-gpu-freeze.md#io阻塞) |
+| 应用冻屏 | ArkWeb GPU进程卡死 | [等锁](bpta-arkweb-gpu-freeze.md#等锁) |
+| 应用冻屏 | ArkWeb Render进程卡死 | [线程执行繁忙](bpta-arkweb-render-freeze.md#线程执行繁忙) |
+| 应用冻屏 | ArkWeb Render进程卡死 | [执行耗时JS](bpta-arkweb-render-freeze.md#执行耗时js) |
 
 ## 日志规格
 

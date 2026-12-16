@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 其他资源泄漏问题分析方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 资源泄漏类问题分析 > 其他资源泄漏问题分析方法
 category: best-practices
-scraped_at: 2026-12-08T14:48:54+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:42f9ef0bb46e7852e4c2712c41d660ae93f1744e64160302d6ede4846a02fa5c
+scraped_at: 2026-12-16T17:15:28+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:2ddbe937c819cd3cc0939c12ab2104f62d683a9bdf69eb5072cc2ff93a8f4aeb
 ---
 
 ## 概述
@@ -30,25 +30,25 @@ content_hash: sha256:42f9ef0bb46e7852e4c2712c41d660ae93f1744e64160302d6ede4846a0
 
 这些内存都是由图片编解码框架提供的编解码工具申请的，申请代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/udqwKb5eRfy0Td4ryqrmKg/zh-cn_image_0000002829086085.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=F952239A5DB5553A8338962A4F535AC9559252B8FF186FEFC05FE51C2E13EEDB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/2eXQXDaWRDuTAzkZiw-hzA/zh-cn_image_0000002807782734.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=44A3B81D9E32F72B4311AE7D4F6B735058CF180BF5FED42172BF37F53081D180)
 
 解码框架本身没有问题，一旦完成解码，ashmem的所有权会转移给C++的PixelMap对象，如果是ashmem泄漏，基本上可以断定是C++层的PixelMap泄漏。
 
 开发者首先排查是否存在如下可能：
 
-* 开发者的应用使用了JS层API（[setMemoryNameSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#setmemorynamesync13)），在native层创建并使用decode()解码获取PixelMap，但是可能存在申请未释放、把PixelMap缓存到应用生命周期的容器类中、引用计数多加等可能。
+* 开发者的应用使用了JS层API（[setMemoryNameSync()](https://developer.huawei.ditamap)），在native层创建并使用decode()解码获取PixelMap，但是可能存在申请未释放、把PixelMap缓存到应用生命周期的容器类中、引用计数多加等可能。
 * 如果应用根本就没有使用 Node-API 实现C++代码，那么排查是否使用JS层的PixelMap，可能存在JS对象泄漏或者缓存太多导致PixelMap大量占用，可以使用 DevEco Studio抓取两次snapshot，分析对象的增量。
-* **【推荐】**pixmap使用的ashmem内存，应用自定义绑定pixmap名字，当出现ashmem泄漏，快速根据ashmem块的名字锁定哪张图片存在问题，反推至对应的问题组件。
+* **【推荐】** pixmap使用的ashmem内存，应用自定义绑定pixmap名字，当出现ashmem泄漏，快速根据ashmem块的名字锁定哪张图片存在问题，反推至对应的问题组件。
 
 **说明** 
 
-提供的API接口使用方法可参考：[setMemoryNameSync](../harmonyos-references/arkts-apis-image-pixelmap.md#setmemorynamesync13) 和 [OH\_PixelmapNative\_SetMemoryName()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_setmemoryname)。
+提供的API接口使用方法可参考：[setMemoryNameSync](https://developer.huawei.ditamap) 和 [OH\_PixelmapNative\_SetMemoryName()](https://developer.huawei.ditamap)。
 
 ### **DMA(ION)泄漏**
 
 1. 对于DMA(ION)泄漏，开发者可在DMA(ION)泄漏维测日志[memleak-kernel-[module]-0-[timestamp].txt]中搜索“Total dmaheap size of”查看自身应用进程的DMA(ION)内存占用量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/5vaXWfDBTba4_qTrx3YLyA/zh-cn_image_0000002800686168.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=385D07D281E73562B28F6C4EDF7C295A5B83A7B0F835989CCA013143ACD495A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Ua-1bCLhRzOwXGECiu0rlw/zh-cn_image_0000002835662735.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD9259BE17F80256CC6C89334B036E420FDBE408153DAF4F9B9D50371CBCA4C8)
 2. 搜索magic这一列，magic相同表示属于用一块buffer，正常如下，应该是存在buffer流转，buffer被多个进程共享。
 
    ```screen
@@ -67,20 +67,19 @@ content_hash: sha256:42f9ef0bb46e7852e4c2712c41d660ae93f1744e64160302d6ede4846a0
 
    开发者首先排查是否存在如下可能：
 
-   **step1：**开发者的应用使用了Node-API在native层创建并使用decode()解码获取PixelMap，但是可能存在申请未释放、把PixelMap缓存到应用生命周期的容器类中、引用计数多加等可能。
+   **step1：** 开发者的应用使用了Node-API在native层创建并使用decode()解码获取PixelMap，但是可能存在申请未释放、把PixelMap缓存到应用生命周期的容器类中、引用计数多加等可能。
 
-   **step2：**如果应用根本就没有使用Node-API实现C++代码，那么排查是否使用JS层的PixelMap，可能存在JS对象泄漏或者缓存太多导致PixelMap大量占用，可使用IDE抓两次snapshot看一下对象的增量分析，操作方法见下图。
+   **step2：** 如果应用根本就没有使用Node-API实现C++代码，那么排查是否使用JS层的PixelMap，可能存在JS对象泄漏或者缓存太多导致PixelMap大量占用，可使用IDE抓两次snapshot看一下对象的增量分析，操作方法见下图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/w0SQlvLnSeCitmh3Zh4bwA/zh-cn_image_0000002800526220.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=14989DA1364D06DDA8CC2FA053AC5D7E45AC30A2504EB266DDDF38EFCE41FF14)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ZObGoaoRTBa5tj6dME6j1w/zh-cn_image_0000002835942737.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=004347CEE154D8A5586BF58FF2C4B529C305B6A6B54CEBC5B018A85552A1F87F)
 
-   **step3:**  **【推荐】**pixmap使用的DMA(ION)内存，应用自定义绑定pixmap名字，当出现DMA(ION)泄漏，快速根据DMA(ION)的buffer名锁定哪张图片存在问题，反推至对应的问题组件。
+   **step3：** **【推荐】** pixmap使用的DMA(ION)内存，应用自定义绑定pixmap名字，当出现DMA(ION)泄漏，快速根据DMA(ION)的buffer名锁定哪张图片存在问题，反推至对应的问题组件。
 
    如果上述两种情况都不存在，那么很有可能ArkUI组件内部实现存在PixelMap泄漏。
 5. 从HarmonyOS 6.0.0开始，如果应用未自行打标签，系统支持自动为DMA(ION)内存打tag标签信息，可通过查看维测日志[memleak-kernel-[module]-0-[timestamp].txt]中进程的DMA(ION)内存信息中的buf\_name、leak\_type等列定界可疑泄漏组件，组件分类如下：
 
-   |  |  |  |
-   | --- | --- | --- |
    | 组件/特性 | buf\_name | leak\_type |
+   | --- | --- | --- |
    | Image | 宽x高-url  覆盖如下三种图片路径：  本地 file://data/xxx/xxxxxx/xxx.png  网络  资源 resource://xxxxxxx.png  示例：  72x72-resource://xxx.webp  72x72 | pixelmap |
    | XComponent | / | xc-type-id  注：type取s(surface)、t(texture)，id取xcomponent id  示例：  xc-s-393064299264xc-t-396425487424 |
    | Web特性-渲染合成 | / | web-特性-组件id注：特性为surface和texture、组件id默认为内部的nodeid，外部三方应用不可设  示例：  web-surface-组件id  web-texture-组件id |
@@ -186,21 +185,21 @@ content_hash: sha256:42f9ef0bb46e7852e4c2712c41d660ae93f1744e64160302d6ede4846a0
 
    开发者可以将获取到的profiler文件（[内存栈](../harmonyos-guides/resource-leak-guidelines.md#内存栈-1)）导入DevEco Studio Profiler插件中进行分析，导入后会在界面展示进程的内存分配情况及其调用栈。按照如下步骤将解析结果展开，按照前置分析框选怀疑泄漏的泳道，选择Created & Existing，按照内存申请大小来排查可疑的泄漏点，并通过调用栈进一步确认泄漏位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/mZ7g0PFWS8uq8MGtYnAS1w/zh-cn_image_0000002829206029.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D5B0987CE1BA7ED65D850529A9198A8C78607E276D94FBDED54D35C4932B767)可本地搭建[Smartperf-Host](https://gitcode.com/openharmony-sig/smartperf)环境，并导入profiler日志进行解析，按照前置分析框选怀疑泄漏的泳道，选择Created & Existing，通过步骤二分析出异常size范围进行匹配，来排查可疑的泄漏点，并通过调用栈进一步确认泄漏位置。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/yRDUgG8GQgKacjrNtDW78w/zh-cn_image_0000002807502744.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AF887929E4C642752171B80D99AA8D8B66398B6D0F00C64A595DDE34ED406B1)可本地搭建[Smartperf-Host](https://gitcode.com/openharmony-sig/smartperf)环境，并导入profiler日志进行解析，按照前置分析框选怀疑泄漏的泳道，选择Created & Existing，通过步骤二分析出异常size范围进行匹配，来排查可疑的泄漏点，并通过调用栈进一步确认泄漏位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Ls9EeloTQTa78QZCeKPQfw/zh-cn_image_0000002829206025.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1CC83EB429A70EDEDCBD238D43A3E17A4C451F1B4AE9D622977B557865A91E3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/5RhoZ4VhQU6uFfg0Ss1Hxg/zh-cn_image_0000002807782736.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=6436D072C7CE88328558BAE6BEBCD3B69A279F33BEFEC42EE17D4534D5615602)
 
 ### gpu\_rs泄漏
 
 1. 对于gpu\_rs泄漏，开发者可以在维测日志[memleak-kernel-[module]-0-[timestamp].txt]中搜索“used summary:”字段，来查看renderservice的内存使用情况；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/rdnigTQlReObxQ59pABdfA/zh-cn_image_0000002800686170.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C8D6021AE9410737CDF0B8DA2E900287EA6B99094586159C97A473E74F1828B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/XeFmCDcLRiKJ9dNZelwXUw/zh-cn_image_0000002835662737.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5874036261F4B8440B0E5EB6DE1C34A07974FC8FB04D3F2392CEB1772A21CD1)
 2. 找到render\_service对应的GPU内存信息打印，gpu\_rs上报的进程泄漏是通过render\_service进行统一渲染的，因此需要分析render\_service的GPU内存信息占用来排查问题；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qAA-EMHZRsCTr050P37CKA/zh-cn_image_0000002800526218.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=756324DF51A081A81C6BAEF23AEEAC9DFBBDE9BD4FA5FC3E1ACF1430AA14EA93)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/6lFsxo8ORPuYkmo1s3arzw/zh-cn_image_0000002835942739.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF2B77859F0C26DB183759C7F9E80111003E604DC8E7DC4E1B1DE4000023BF6F)
 3. 进一步查看rs gpu的内存占用发现vulkan image和vulkan buffer占用比较高，重点排查一下框选的两处维测信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vARKgKJiSFevRPXdQvORCg/zh-cn_image_0000002800526216.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=254C35BDDE51FC584D291499119EE5306627CB262B25D0B9E95161887C5C16F2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/dUMeEtIeSPef6QAQehN5pw/zh-cn_image_0000002807502746.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=835CE5EDF8604BA986BFEDC3EAA045A6C2E1E3EC4C5739E8D85C36480CEF800B)
 
 ## 句柄泄漏分析方法
 
@@ -259,7 +258,7 @@ content_hash: sha256:42f9ef0bb46e7852e4c2712c41d660ae93f1744e64160302d6ede4846a0
    2	/dev/binder
    ```
 
-   **ashmem类型句柄或****dmabuf类型句柄**
+   **ashmem类型句柄或dmabuf类型句柄**
 
    如果泄漏日志中top句柄报的是ashmem、dmabuf（DMA(ION)），可按照ashmem、DMA(ION)泄漏问题进行分析：
 
@@ -275,7 +274,7 @@ content_hash: sha256:42f9ef0bb46e7852e4c2712c41d660ae93f1744e64160302d6ede4846a0
    1/log/updater/quickfix/log/...
    ```
 
-   分析方法可参考[ashmem泄漏](bpta-stability-leak-way.md#section2825227501)和[ION泄漏](bpta-stability-leak-way.md#section5493141412410)，判断是这两种句柄类型泄漏后同样会打印下述分析方法中的维测信息。
+   分析方法可参考[ashmem泄漏](bpta-stability-leak-way.md#ashmem泄漏)和[ION泄漏](bpta-stability-leak-way.md#dmaion泄漏)，判断是这两种句柄类型泄漏后同样会打印下述分析方法中的维测信息。
 
    **socket类型句柄**
 
@@ -288,11 +287,11 @@ content_hash: sha256:42f9ef0bb46e7852e4c2712c41d660ae93f1744e64160302d6ede4846a0
    1. 由于打印的维测信息是整机的，因此首先在日志中根据进程pid或者进程名搜索，查看本应用所占用的pipe句柄。
    2. 关注应用代码中是否使用pipe()和pipe2()等接口创建pipe句柄，排查其生命周期是否存在泄漏。
 
-   **sync\_file泄漏**
+   **sync-file泄漏**
 
    1. 由于打印的维测信息是整机的，因此首先在日志中根据进程pid或者进程名搜索，查看本应用所占用的sync句柄。
    2. 关注应用可能使用如[OH\_NativeImage\_AcquireNativeWindowBuffer()](../harmonyos-references-V5/_o_h___native_image-V5.md#oh_nativeimage_acquirenativewindowbuffer)接口，获取了sync\_file句柄，需严格按照指导文档，如该接口文档明确表示，应用使用该接口需要和[OH\_NativeImage\_ReleaseNativeWindowBuffer()](../harmonyos-references-V5/_o_h___native_image-V5.md#oh_nativeimage_releasenativewindowbuffer)接口配合使用，否则会存在内存泄漏。当fenceFd（即sync\_file）使用完，用户需要将其关闭。
-4. 基于初步分析结果，如果定位仍存在困难，建议开发者打开开发者选项-系统资源泄漏日志开关，基于流水日志分析场景复现。此时当判定句柄泄漏后，会hook该进程的pipe/open等系统调用10分钟，抓取调用栈，并基于相同调用栈聚类。如下每一行都是一个调用栈，调用顺序为从右到左，其中num后面的数字表示这个调用栈总共有多少个，bt后面为具体调用栈。具体栈信息可通过[通过SDK llvm-addr2line工具定位...](bpta-stability-app-crash-cpp-way.md#li186453444512)解析到对应的函数。
+4. 基于初步分析结果，如果定位仍存在困难，建议开发者打开开发者选项-系统资源泄漏日志开关，基于流水日志分析场景复现。此时当判定句柄泄漏后，会hook该进程的pipe/open等系统调用10分钟，抓取调用栈，并基于相同调用栈聚类。如下每一行都是一个调用栈，调用顺序为从右到左，其中num后面的数字表示这个调用栈总共有多少个，bt后面为具体调用栈。具体栈信息可通过[通过SDK llvm-addr2line工具定位行号](bpta-stability-app-crash-cpp-way.md#li186453444512)解析到对应的函数。
 
    ```screen
    *****************************
@@ -302,8 +301,8 @@ content_hash: sha256:42f9ef0bb46e7852e4c2712c41d660ae93f1744e64160302d6ede4846a0
    ==============================FdTrack Stack==============================
    Generated by HiviewDFX @OpenHarmony
    ==============================Sorted by num==============================
-   num 8272 bt [/system/lib64/libfdleak_tracker.so+0x1fb58] [/system/lib/ld-musl-aarch64.so.1+0x1d3154] [/system/lib/ld-musl-aarch64.so.1+0x148940] [/system/lib64/platformsdk/libuv.so+0x1ab30] [/system/lib64/platformsdk/libuv.so+0x1cbd0] [/system/lib64/module/file/libfs.z.so+0x17109c] [/system/lib64/module/file/libfs.z.so+0x170af4] [/system/lib64/module/file/libfs.z.so+0x1701c8] [/system/lib64/platformsdk/libace_napi.z.so+0x34828] 
-   num 3968 bt [/system/lib64/libfdleak_tracker.so+0x1fb58] [/system/lib/ld-musl-aarch64.so.1+0x1d3154] [/system/lib64/platformsdk/libipc_core.z.so+0x4ac64] [/system/lib64/platformsdk/libbackup_kit_inner.z.so+0x532d4] [/system/lib64/platformsdk/libbackup_kit_inner.z.so+0x4f8fc] [/system/lib64/platformsdk/libipc_core.z.so+0x38420] [/system/lib64/platformsdk/libipc_core.z.so+0x4e99c] [/system/lib64/platformsdk/libipc_core.z.so+0x4eb34] [/system/lib64/platformsdk/libipc_core.z.so+0x4edc8] 
+   num 8272 bt [/system/lib64/libfdleak_tracker.so+0x1fb58] [/system/lib/ld-musl-aarch64.so.1+0x1d3154] [/system/lib/ld-musl-aarch64.so.1+0x148940] [/system/lib64/platformsdk/libuv.so+0x1ab30] [/system/lib64/platformsdk/libuv.so+0x1cbd0] [/system/lib64/module/file/libfs.z.so+0x17109c] [/system/lib64/module/file/libfs.z.so+0x170af4] [/system/lib64/module/file/libfs.z.so+0x1701c8] [/system/lib64/platformsdk/libace_napi.z.so+0x34828]
+   num 3968 bt [/system/lib64/libfdleak_tracker.so+0x1fb58] [/system/lib/ld-musl-aarch64.so.1+0x1d3154] [/system/lib64/platformsdk/libipc_core.z.so+0x4ac64] [/system/lib64/platformsdk/libbackup_kit_inner.z.so+0x532d4] [/system/lib64/platformsdk/libbackup_kit_inner.z.so+0x4f8fc] [/system/lib64/platformsdk/libipc_core.z.so+0x38420] [/system/lib64/platformsdk/libipc_core.z.so+0x4e99c] [/system/lib64/platformsdk/libipc_core.z.so+0x4eb34] [/system/lib64/platformsdk/libipc_core.z.so+0x4edc8]
    num 3968 bt [/system/lib64/libfdleak_tracker.so+0x1fb58] [/system/lib/ld-musl-aarch64.so.1+0x1d3154] [/system/lib64/platformsdk/libipc_core.z.so+0x4ac64] [/system/lib64/platformsdk/libbackup_kit_inner.z.so+0x532b0] [/system/lib64/platformsdk/libbackup_kit_inner.z.so+0x4f8fc] [/system/lib64/platformsdk/libipc_core.z.so+0x38420] [/system/lib64/platformsdk/libipc_core.z.so+0x4e99c] [/system/lib64/platformsdk/libipc_core.z.so+0x4eb34] [/system/lib64/platformsdk/libipc_core.z.so+0x4edc8]
    ```
 
@@ -322,6 +321,7 @@ content_hash: sha256:42f9ef0bb46e7852e4c2712c41d660ae93f1744e64160302d6ede4846a0
    summary: XXXX
    ```
 2. 线程泄漏的详细信息中会按照线程名聚类，并列出top10的线程使用量、线程的启动时间等信息，支撑开发者识别定位。
+
    * TOP10泄漏线程
 
      可初步定位泄漏时主要占用的线程名和对应的个数。

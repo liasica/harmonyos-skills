@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-decrease-p
 title: 应用包体积优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 资源与存储优化 > 应用包体积优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3a6cede75d1e08a65d097b530604899c88773984ffbb82cb4ef0757db54aca62
+scraped_at: 2026-12-16T17:15:23+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:4c5d1ed960a4b1220ab146cfa8d7e0fa41b7ea27197fd17590257e19b5bc24a0
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:3a6cede75d1e08a65d097b530604899c88773984ffbb82cb4ef0757db54
 2. 在应用存在多包（HAP、HSP）的场景中，可以使用HSP动态共享包在多个包之间共享代码和资源。该方式可消除使用HAR静态共享包导致的代码和资源重复拷贝，从而减小应用包大小。
 
    但开发者需注意，大量使用HSP替代HAR会增加编译耗时和内存占用。因为在编译引用这些HSP共享包的模块时，会触发更多的语言编译任务。
-3. 使用ohpm的override机制或开启‘[resolve\_conflict](../harmonyos-guides/ide-ohpmrc.md#section368717475562)’解决依赖冲突，减少依赖包导致的重复编译问题。
+3. 使用ohpm的override机制或开启“[resolve\_conflict](../harmonyos-guides/ide-ohpmrc.md#section368717475562)”解决依赖冲突，减少依赖包导致的重复编译问题。
 4. 将不常用的功能作为按需加载的模块。
 
 ## 使用扫描工具分析App大小问题
@@ -48,7 +48,7 @@ content_hash: sha256:3a6cede75d1e08a65d097b530604899c88773984ffbb82cb4ef0757db54
 
 so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出的应用包更小，但运行时需要未压缩的so库，安装时必须解压到安装目录，导致包内和安装目录存储冗余。非压缩存储时，HarmonyOS 7.0及以上支持安装包免解压能力，通过文件映射机制直接从包内加载，消除冗余。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/AxuhFxVNTISOjJRApaExXg/zh-cn_image_0000002800943498.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D9ED6178E10605BB8CA02C27695799CF083BB216ACB2F51D286DB2A601A866)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/7kpT_NVDR1y1xM-bZl10gA/zh-cn_image_0000002835662521.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5B3A90C5692919F4EF8007D2429A97E7DBBA48312097F8782AF29144FD1BAD)
 
 **配置方法**
 
@@ -84,13 +84,13 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 
 以一个libs体积约700MB的示例工程为例，配置"so压缩"（左图）因解压产生冗余导致安装后占用更大，而配置"so不压缩"（右图）借助免解压机制仅保留一份，占用反而更小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ZMWDgihaTBaUxobro1ibVw/zh-cn_image_0000002800783570.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D7E69BF189F707C44553617DE17F585481AC49C7B6B95457ECA1680D932086)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/toImeGDaQbyzE2ZJyOAWyg/zh-cn_image_0000002835942523.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BA3155F3C157F3BE71D98C9E65E06BA26EC9A245CB6B4BA00DDD3BC7C2199FE)
 
 ### 解决依赖冲突，减少依赖包重复编译
 
 对于ohpm 1.5.0之前的版本，如果hap依赖了不同版本的har（例如下图中的V1版本的harC和V2版本的harC），默认情况下，V1和V2两个版本的harC都会被打包到hap中。开发者可以使用ohpm的override机制，指定只打包一个版本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/WQKGJJdrRgKG72su2OzBFA/zh-cn_image_0000002829343429.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BAEB132FC6FE4FA5B83458B15E0B8942B41A8F7F494D54FFA647D3CDA9B06E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/zaa79pE1SAeyHb6cRWiX5A/zh-cn_image_0000002807502530.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD673743F396B88F52B55EC2C6404D27F34E631E8A01C7713528F8B5400A769B)
 
 如果使用的是ohpm 1.4.0版本，可以使用override机制，开发者可以在项目级别的oh-package.json5（即项目根目录下的oh-package.json5）文件中添加overrides配置，将依赖树中的依赖替换为另一个版本。替换的版本既可以是一个具体的版本号，也可以是本地存在的HAR包或源码目录。
 
@@ -98,7 +98,7 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 
 必须在项目级别的oh-package.json5中配置[overrides](../doccenter-deveco-studio/ide-oh-package-json5.md#section13977152601510)，配置在模块级别的oh-package.json5中不会生效。
 
-例如，这里以‘foo’库为例，如果在项目中始终需要使用‘1.0.0’版本，可在项目级的oh-package.json5中添加以下配置：
+例如，这里以“foo”库为例，如果在项目中始终需要使用“1.0.0”版本，可在项目级的oh-package.json5中添加以下配置：
 
 ```json
 {
@@ -130,7 +130,7 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 }
 ```
 
-对于1.5.0版本之后的ohpm，可以通过开启‘[resolve\_conflict](../harmonyos-guides/ide-ohpmrc.md#section368717475562)’，自动解决依赖冲突。依赖冲突的处理策略为：当项目同时依赖某个三方库的不同版本时，ohpm会选择其中的最高版本进行安装。
+对于1.5.0版本之后的ohpm，可以通过开启“[resolve\_conflict](../harmonyos-guides/ide-ohpmrc.md#section368717475562)”，自动解决依赖冲突。依赖冲突的处理策略为：当项目同时依赖某个三方库的不同版本时，ohpm会选择其中的最高版本进行安装。
 
 ### 按需分发
 
@@ -146,8 +146,8 @@ HAR中的代码和资源跟随使用方编译，多个使用方会存在多份�
 
 如下图示例：应用模块HAP1和HAP2/HSP1都引用了HAR2和HAR3。打包后，HAR2和HAR3在App包中有多份重复拷贝，导致体积较大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mKBQWiVdQTWLVS76IWt2_Q/zh-cn_image_0000002829303381.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C61A7E854DF623C6046C7D53E346C562E0540E72DD11D5E80BFAF193444E8BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/YsOyli9sTTuQhulfkQIpDA/zh-cn_image_0000002807782522.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2D2203FEAB9559EDB701E8E4402427EABF0F67A55F5686F8179B24954666D6)
 
 推荐使用HSP代替HAR实现代码和资源共享。如下图示例，使用HSP2对原应用进行升级改造，打包后，APP包中HAR2和HAR3仅保留一份拷贝。当HAR2和HAR3的总大小超过HSP时，可以减小应用包大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/89W2IreWR4CtLZ5MOQdX2g/zh-cn_image_0000002800943500.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=10962FCF7C0F07C35B80F71A2C32BA9195A0B7CF13BD68BA1476C094CEA793DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/1LP_GJUTR6qeOQu4mXyvTA/zh-cn_image_0000002835662523.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=904EF932D1C6D26566426C425E4ADF22048D9C7E05995467D88686BA5F8430EF)

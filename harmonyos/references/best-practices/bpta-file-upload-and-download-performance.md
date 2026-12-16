@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-file-uploa
 title: 文件上传下载优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 资源与存储优化 > 文件上传下载优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:f010031b23f75e48e63cac1edbbe7aa458d5d351ab841f9bf44550924e326c9f
+scraped_at: 2026-12-16T17:15:23+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:5888e3949c3fcfe0067f6c98458b8327d708131d4442ec4ec725d04682bb4e9c
 ---
 
 ## 概述
@@ -16,26 +16,26 @@ content_hash: sha256:f010031b23f75e48e63cac1edbbe7aa458d5d351ab841f9bf44550924e3
 
 ## 上传下载接口
 
-目前系统内提供文件上传下载的模块有http模块和request模块。http模块提供基础的HTTP数据请求能力，功能较为基础，本文不做介绍。request模块主要为应用提供上传下载文件和后台传输代理的基础能力。它具备任务管理系统的默认并发功能，可简化下载功能的实现和管理，提升数据传输的安全性，整合通知机制，新增任务状态与进度查询功能，具有灵活性、高效性、可扩展性、可靠性和一致性等优势。
+目前系统内提供文件上传下载的模块有HTTP模块和request模块。HTTP模块提供基础的HTTP数据请求能力，功能较为基础，本文不做介绍。request模块主要为应用提供上传下载文件和后台传输代理的基础能力。它具备任务管理系统的默认并发功能，可简化下载功能的实现和管理，提升数据传输的安全性，整合通知机制，新增任务状态与进度查询功能，具有灵活性、高效性、可扩展性、可靠性和一致性等优势。
 
 具体来说，request模块包含以下功能：
 
 1. 任务管理：任务管理包括创建、暂停、恢复、删除任务、文件上传、下载及系统通知。创建的任务分为前端任务和后台任务。前端任务立即执行，模态界面，跟随应用生命周期，数据量小、耗时短，如发布微信朋友圈、微博，优先级高且倾斜带宽资源。后台任务可等待，任意界面，异步执行，数据量大、耗时长，如缓存电影、同步大量数据，优先级低且与应用生命周期无关。
 2. 任务查询管理：查询所有任务、过滤上传任务、过滤下载任务、过滤时间段内任务、过滤前端任务、过滤后台任务、查询指定任务信息、查询指定隐藏任务信息、清理指定任务。
 3. 任务自动恢复：网络条件不满足时任务暂停，条件满足后自动恢复（需HTTP服务器支持断点续传）。
-4. 安全隐私保护：安全隐私保护包括网络权限检查、接口操作安全处理、任务信息加密存储、接口查询隐匿敏感字段、防御遍历攻击和DOS攻击、管理恶意静默后台任务及系统管理接口权限。
+4. 安全隐私保护：安全隐私保护包括网络权限检查、接口操作安全处理、任务信息加密存储、接口查询隐匿敏感字段、防御遍历攻击和DoS攻击、管理恶意静默后台任务及系统管理接口权限。
 5. 日志：日志分为调试模式和发布模式。调试模式下，可打印所有内存修改、磁盘和网络读写、逻辑分支等日志。发布模式下，仅记录导致任务失败或服务异常的日志，其余日志关闭。
-6. 任务失败重试：对于不可恢复的原因，直接失败；对于可恢复的原因，网络断开、网络类型不匹配等，不现场重试，任务到等待网络恢复队列；网络超时则就地重试1次，仍网络超时，则立即失败。
-7. 服务按需启停：上传下载服务不随系统自启动。应用调用任意接口时，上传下载服务自动启动。网络连接事件也会触发上传下载服务启动。任务队列中无正在处理的任务或等待网络恢复的任务，延迟一段时间后，若仍无任务，则通知系统服务框架(SAMGR)停止并卸载上传下载服务。服务退出过程中，新的接口请求可能失败，客户端需检查服务状态并通过重试按需启动
+6. 任务失败重试：对于不可恢复的原因，直接失败；对于可恢复的原因（如网络断开、网络类型不匹配等），不现场重试，任务到等待网络恢复队列；网络超时则就地重试1次，仍网络超时，则立即失败。
+7. 服务按需启停：上传下载服务不随系统自启动。应用调用任意接口时，上传下载服务自动启动。网络连接事件也会触发上传下载服务启动。任务队列中无正在处理的任务或等待网络恢复的任务，延迟一段时间后，若仍无任务，则通知系统服务框架（SAMGR）停止并卸载上传下载服务。服务退出过程中，新的接口请求可能失败，客户端需检查服务状态并通过重试按需启动。
 8. 通知：任务从开始到结束都应有进度通知。目前，前台任务每1秒、后台任务每3秒触发一次进度通知。任务状态变化时也会触发进度通知。任务完成或失败时，将触发专用的进度通知。创建任务时可开启抑制开关，以减少频繁通知。
 
 ### 下载任务的状态迁移流程
 
-使用request模块执行下载的任务，具有四种运行状态：初始任务、就绪任务、挂起任务、待网任务。可以通过create()创建任务，start()开始任务，pause()挂起任务，resume()恢复任务，remove()移除任务，stop()停止任务，任务结果有final-failed任务失败，final-completed下载完成，recoverable-failed重试失败，并支持查询任务状态，具体流程如下图所示：
+使用request模块执行下载的任务，具有四种运行状态：初始任务、就绪任务、挂起任务、待网任务。可以通过create()创建任务，start()开始任务，pause()挂起任务，resume()恢复任务，remove()移除任务，stop()停止任务，任务结果包括：final-failed（任务失败）、final-completed（下载完成）、recoverable-failed（重试失败），并支持查询任务状态，具体流程如下图所示：
 
 **图1** 模块流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/7AI7crKDQV6k6_TTR1yPqQ/zh-cn_image_0000002800783572.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02759F95EF4B193C0227BA28A88A32F8647D0635D436D9BD014945710006D2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/9CT82wlFQr-2z-ykmTqALQ/zh-cn_image_0000002835942525.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9514B2F40C65F4B5237098E75121DBB8B506DC52EB6CF2FC6E6DE3571890F47B)
 
 ## 常见场景和解决方案
 
@@ -72,7 +72,7 @@ content_hash: sha256:f010031b23f75e48e63cac1edbbe7aa458d5d351ab841f9bf44550924e3
 
 **图2** 上传数量和耗时对比图表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/xMLMuofiQv-DOhY2UsUJww/zh-cn_image_0000002829343431.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=089594ECC00D100EC9C9FE706B07C30DD6850B774CF4297C4BC8B8875D7237DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/eOt7OqqJQ0Kb_ig2sm5AxQ/zh-cn_image_0000002807502532.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5338379DC2F0D13851AF8F37E6078C6FC30518C50075B1FC92CC182514721CD9)
 
 由于上传耗时受网络状态影响较大，结果取多次测量的最小值。尽管如此，数据仍显示优化前的耗时呈线性增长，而压缩优化后的耗时在上传文件数量较少时变化不明显，甚至因额外的压缩处理而增加耗时。然而，随着上传照片数量的增加，优化后的耗时与优化前的差距逐渐增大，优化效果更加显著。
 
@@ -139,7 +139,7 @@ async zipUploadFiles(fileUris: Array<string>): Promise<void> {
 
 应用端需要使用以下技术和API：
 
-* fileIo（文件管理）：用于处理文件上传操作，提供了读取文件内容，文件分片和组合的功能。
+* fileIo（文件管理）：用于处理文件上传操作，提供了读取文件内容、文件分片和组合的功能。
 * hash（文件哈希处理）：用于实现文件MD5的计算，将计算的MD5值预先传到服务器端进行预处理，实现文件秒传，同时确保传输的准确性和可靠性。
 * request（上传下载）：用于实现文件上传操作，并支持在上传过程中的断点续传功能。
 
@@ -158,7 +158,7 @@ async zipUploadFiles(fileUris: Array<string>): Promise<void> {
 
 **图3** 断点续传上传流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/jgRm6l4PR4eB9zenjh3yjA/zh-cn_image_0000002829303383.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFF1C183085F5D448C112D25A1E9975A334A6EEE4222D249DB5510594FAEF44D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/WZ17QJN1Q--klB9QPsxgoA/zh-cn_image_0000002807782524.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=437AE162AF6B34603BED66D894F4342765DC15656C75ADF9C53F871BF551A11E)
 
 1. 导入相关模块:
 
@@ -359,7 +359,7 @@ await downTask.start();
 
 以具体场景为例，下图是常见的多文件下载列表：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/0FqREf3uRU6GL8U8sgesCg/zh-cn_image_0000002800943502.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=4549B9B02031DE172157DF549E04FD7B47A0215190217963005645373A26147A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/-9ULeIiMQJ-4qwo0aOB5-A/zh-cn_image_0000002835662525.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=153DFC680E5047EB6701295A896D965910A24FF87A7B84BAFB3202BB67FE1E48)
 
 进入页面后，点击“全部开始”按钮，启动所有文件的下载任务。点击“全部暂停”按钮，暂停所有文件的下载任务。再次点击“全部开始”按钮，可重新启动未完成的下载任务。下载完成的文件将保存在应用的缓存路径下。如果下载失败，通常是因为网络不稳定，点击“全部开始”按钮可重新下载。
 
@@ -402,7 +402,7 @@ ForEach(this.downloadConfigArray, (item: request.agent.Config, index: number) =>
 }, (item: request.agent.Config, index: number) => JSON.stringify(item) + index)
 ```
 
-1. 创建下载任务并注册相关监听。本例中，在每个 FileDownloadItem 中使用 request.agent.create() 创建下载任务。下载任务创建成功后，注册以下回调：下载完成、下载失败、进度更新、暂停、重新启动以及响应头数据。在相应的回调中，获取当前文件的下载状态等数据。
+1. 创建下载任务并注册相关监听。本例中，在每个FileDownloadItem中使用request.agent.create()创建下载任务。下载任务创建成功后，注册以下回调：下载完成、下载失败、进度更新、暂停、重新启动以及响应头数据。在相应的回调中，获取当前文件的下载状态等数据。
 
 ```typescript
 request.agent.create(context, this.downloadConfig).then((task: request.agent.Task) => {
@@ -415,6 +415,9 @@ request.agent.create(context, this.downloadConfig).then((task: request.agent.Tas
 
   task.start().then(() => {
     this.downloadTask = task;
+    this.downloading = true;
+    this.isPaused = false;
+    this.onDownloadStateChange?.(true);
   }).catch((err: Error) => {
     hilog.error(0x0000, TAG, 'task start error:', err);
   })
@@ -439,6 +442,9 @@ private completedCallback = (progress: request.agent.Progress) => {
 ```typescript
 task.start().then(() => {
   this.downloadTask = task;
+  this.downloading = true;
+  this.isPaused = false;
+  this.onDownloadStateChange?.(true);
 }).catch((err: Error) => {
   hilog.error(0x0000, TAG, 'task start error:', err);
 })
@@ -473,6 +479,9 @@ pauseDownload(): void {
       if (this.downloadTask && (taskInfo.progress.state === request.agent.State.WAITING || taskInfo.progress.state
         === request.agent.State.RUNNING || taskInfo.progress.state === request.agent.State.RETRYING)) {
         this.downloadTask.pause().then(() => {
+          this.downloading = false;
+          this.isPaused = true;
+          this.onDownloadStateChange?.(false);
         }).catch((err: Error) => {
           hilog.error(0x0000, TAG, 'task pause error:', err);
         });
@@ -490,6 +499,9 @@ resumeDownload(): void {
       }
       if (this.downloadTask && taskInfo.progress.state === request.agent.State.PAUSED) {
         this.downloadTask.resume().then(() => {
+          this.downloading = true;
+          this.isPaused = false;
+          this.onDownloadStateChange?.(true);
         }).catch((err: Error) => {
           hilog.error(0x0000, TAG, 'task resume error:', err);
         });

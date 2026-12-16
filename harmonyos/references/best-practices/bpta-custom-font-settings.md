@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-custom-fon
 title: 自定义字体设置
 breadcrumb: 最佳实践 > 行业场景解决方案 > 新闻阅读 > 自定义字体设置
 category: best-practices
-scraped_at: 2026-12-08T14:48:45+08:00
+scraped_at: 2026-12-16T17:15:20+08:00
 doc_updated_at: 2026-12-01
-content_hash: sha256:cc45d18ebf8dd0099bd68d04eb762891202c2d73e9413c4da18d7ef456f1389b
+content_hash: sha256:d9bc8f19d787cb72a7b37adfbc8bd07d42f5a3b8248438b1cec66b045940ed2c
 ---
 
 ## 概述
@@ -27,7 +27,7 @@ ArkUI提供了全面的字体控制能力，如自定义设置字体大小和字
 
 在字体设置中，点击选择字体列表中的某个字体后，页面的字体样式会发生变化。在退出应用重新进入后，默认显示退出前选择的字体样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/cRZ5ezAiSrGMqR4a_FOyuA/zh-cn_image_0000002829205989.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEDB1582FCD498BF2554412874BA4C13CE52D544139EFB09629D9C0731869BAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/q7YeWk3jSU6dKEX2Djnreg/zh-cn_image_0000002806948254.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2254121662A85653426EAF8607C21A032A7B289CEE7440EEF41BD281110C0DE3)
 
 ### 实现原理
 
@@ -169,7 +169,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 在应用设置页面的字体设置中，点击选择系统默认字体，首页和设置页顶部的字体样式变为系统默认。退出应用并重新进入应用后，仍会显示系统默认字体。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/0b7LkR5HT2m8z_ksWGOTKA/zh-cn_image_0000002829086049.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA5BF0368C355BFB42CD80F09C0ACD61087842B65FD883B6A3D9DAB768261128)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/0m2Qp_XmTnK0jCZrAfF4WQ/zh-cn_image_0000002806948256.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FC1C3D180AF60B85223B0C69ECC925BF65474CA10B62B1778F0A1BBC1EDA105)
 
 ### 实现原理
 
@@ -209,7 +209,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 在设置页面中，点击打开跟随系统按钮，使页面字体大小跟随系统设置发生变化。此时，自定义字体大小和字重的Slider将被禁用，无法滑动或点击。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/vEBc0L4cQRS3C3Os5NONiA/zh-cn_image_0000002800686128.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9B8E3E7F72CCEE38E7B925F204DA4D38C11D359D9AC0D46019B59DF3B70DAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/jD6p88a9Tryb9_nQZfxVJw/zh-cn_image_0000002835547891.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B5CCC445F7EA5CF054915A1AB4C8A6D7F6D5E414FC88909037D0A7DF0ECA400)
 
 ### 实现原理
 
@@ -280,7 +280,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 在设置页中点击关闭跟随系统按钮，通过Slider组件可以调整页面字体大小。在系统设置中调整字体大小，页面字体大小不会发生变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/WZ3ggFcvQrGkh9H8Kh2n4Q/zh-cn_image_0000002800526182.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=17C80E980BB067E31AB24A5B7A592F7235FEF41C0FBABC2B2904B94EBB3AA5F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/eEZiKqVKSV6sq5JJzDM4_Q/zh-cn_image_0000002807108164.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9828117E6BE18250881D9424453238F41F6EE685F4C36421D84E1CA0A8DC7F2)
 
 ### 实现原理
 

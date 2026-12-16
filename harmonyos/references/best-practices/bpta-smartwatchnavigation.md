@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch
 title: 智能穿戴导航协同
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 典型全场景协同开发案例 > 智能穿戴导航协同
 category: best-practices
-scraped_at: 2026-12-08T14:48:38+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:5477de93a6154ddfc160af2f539293eff20ef5b3506accbfcd764efc7f3e3090
+scraped_at: 2026-12-16T17:15:14+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:42a1e083a8960c04e82962bfe339b327aafffcd6f69f18a357f6f927c003ab8e
 ---
 
 ## 概述
@@ -47,7 +47,7 @@ content_hash: sha256:5477de93a6154ddfc160af2f539293eff20ef5b3506accbfcd764efc7f3
 
 ### 实现方案
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/tzbWf210QOyXsCN7WaRebQ/zh-cn_image_0000002800525850.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E97EFBEC055653DC9F398C5A77B6C68EA96F85E8252336939126A2A3E932CCE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/H6RT5GeBRRS_b-_0wK2-8Q/zh-cn_image_0000002806947760.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA60AAD7513D21D3DE8C9B1241CB1BB377C44BA821B78E7487D60567B6DC5BBC "单击放大")
 
 ## 界面开发
 
@@ -64,7 +64,7 @@ content_hash: sha256:5477de93a6154ddfc160af2f539293eff20ef5b3506accbfcd764efc7f3
 
 沉浸式地图展示，开发者可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)。
 
-操作按钮的拉起，开发者可以参考[半模态转场](../harmonyos-references/ts-universal-attributes-sheet-transition.md)。
+操作按钮的唤起，开发者可以参考[半模态转场](../harmonyos-references/ts-universal-attributes-sheet-transition.md)。
 
 ### 智能穿戴设备端界面开发核心要点
 
@@ -90,7 +90,7 @@ content_hash: sha256:5477de93a6154ddfc160af2f539293eff20ef5b3506accbfcd764efc7f3
 **地图点击（目的地标记）：**
 
 **图1** 地图点击操作时序图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/kongzPKyRxyfU4JZEt9_cQ/zh-cn_image_0000002800685800.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA3E5931EA553EE03AB7B448FF57A756DAE9312F525FCA2ABBDB59C1657D6975 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/x6RKydOhSmS726g4REfkYA/zh-cn_image_0000002835387427.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=550EF353150DE5F28C73369E6A5332793DE6BE560DAFF04793C8B546BD9C58A7 "单击放大")
 
 开发步骤如下：
 
@@ -257,13 +257,13 @@ content_hash: sha256:5477de93a6154ddfc160af2f539293eff20ef5b3506accbfcd764efc7f3
 
 智能穿戴设备协同导航系统通过设备间通信协议实现双端数据同步，各类消息通过头部TAG标志位进行区分，具体消息类型定义如下表所示：
 
-**表2** 消息实体类消息类型表
+**表2** 消息实体类型表
 
 | 消息类型 | TAG标志位取值 | 作用 |
 | --- | --- | --- |
 | 路线信息 | 0 | 用于同步导航路线信息。 |
 | 目的地定位 | 1 | 用于同步目的地定位信息。 |
-| 信号信息 | 2及以上 | 用于信号，包括手机侧告知手表侧导航已开启、手表侧告知手机侧导航结束等。 |
+| 信号信息 | 2及以上 | 用于通知，包括手机侧告知手表侧导航已开启、手表侧告知手机侧导航结束等。 |
 
 在对端消息监听（手机端与智能穿戴设备端均使用，监听对方发来的消息）的回调中，会对发送的消息进行转码，并根据TAG标志位进行数据的存储，分别用于不同的逻辑。
 
@@ -346,11 +346,11 @@ notifyMessage() {
 
 **说明** 
 
-消息通知依赖wearengine服务，详情可参考[智能穿戴应用开发](bpta-smartwatch.md)与[穿戴设备模板化通知](../harmonyos-guides/device_notification.md)。
+消息通知依赖Wearengine服务，详情可参考[智能穿戴应用开发](bpta-smartwatch.md)与[穿戴设备模板化通知](../harmonyos-guides/device_notification.md)。
 
 ### 振感提示
 
-在导航过程中，智能穿戴设备需要使用振动向开发者提供振感提示。
+在导航过程中，智能穿戴设备需通过振动反馈机制向用户提供振动提示。
 
 ```typescript
 // Vibration Tools Class

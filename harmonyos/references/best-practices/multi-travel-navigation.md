@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-travel-na
 title: 多设备地图导航界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备地图导航界面
 category: best-practices
-scraped_at: 2026-12-08T14:48:44+08:00
+scraped_at: 2026-12-16T17:15:19+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:964930d547c5c642adfdbc5ff45c76861fd0226e4a81e07aa9136be49323b0ea
+content_hash: sha256:dff7b9f695b1f5117bc2408e6325dfa795861a0a295812a279c65a2ddb00ff52
 ---
 
 ## 概述
@@ -44,7 +44,7 @@ content_hash: sha256:964930d547c5c642adfdbc5ff45c76861fd0226e4a81e07aa9136be4932
 
 地图导航应用的UX设计可参考[出行导航类](../design-guides/travel-and-navigation-0000001957391017.md)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/GMV4-jlgSQO6ZaJZnDGqXQ/zh-cn_image_0000002829205659.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A8971F9BCD45B60B6403FAD4AF10A2C0900B4EDF7ADF40A3A66569007A85D85 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/HgonliSlQieJVGAyXPdixw/zh-cn_image_0000002835547371.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD00707E1993A7604F9EAF7B1C1FA266A640A282BF4A4BDE76CE91D303809D92 "单击放大")
 
 ## 工程管理
 
@@ -192,7 +192,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 地图容器页功能开发流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7coeC07lRJiwZ6qaONu_KQ/zh-cn_image_0000002800525854.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=47F41C0DB57A07AC6A76DFBFB80DE8D51D44F2A2060C9E355E52F42F401455CA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Nkc5C64aSwe36WDua9uypw/zh-cn_image_0000002835387419.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6C0872E0A8B3FC52D5519E8864A79E216A16BC55F08ED077DDB563DEE365686 "单击放大")
 
 地图容器页主要包含以下功能：
 
@@ -232,7 +232,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 * 搜索入口交互：用户点击搜索框时，通过点击事件触发回调自动将面板提升到高档位；以直板机为例，点击搜索框面板自动升高示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Q1eWGNZKQI2YzB8NqKj3jg/zh-cn_image_0000002829205693.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C680086D6CD3E09224DCABA38100FB23A1D262509DC80E25377C678D08DA07 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/BNhj7Ct0SNCbsk_t0uhl4Q/zh-cn_image_0000002807107638.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=46784B9AF320297EF4362E8678CACECA7A73CBDC64B5DFD8D2C03C1A3A2B0CF2 "单击放大")
 
 ### 地点搜索页
 
@@ -312,7 +312,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
   以直板机为例，返回清除路线并恢复地点标记的示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/v4MAmMq2Tb-Pld4uh4G76g/zh-cn_image_0000002829205707.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5B2334F2A4070499366F3E5E06321BD2FC899CDFCD6F14EDB1587B76D4E08D "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/gmopVn-iTjGUA5yvXPSJdg/zh-cn_image_0000002835547361.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=F14E1656FA810B5B4F10C24FC800CD5DC31D59B665002D7EE2C350ABA026714B "单击放大")
 
 **功能开发**
 
@@ -364,7 +364,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端地图容器页与移动端功能一致，信息面板固定在侧边栏，面板右侧承载地图画布和电脑端装饰工具栏。效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/GgYK50z7TDOIwqgXNsYgRw/zh-cn_image_0000002829085731.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=813D43C65D61C64D0F5BBE14FBF1C5FA555285B84705FDA9CD6A559D6EBD6F68 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Hl1NtMZMSZShB2ABG047zQ/zh-cn_image_0000002806947746.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=E51605A5D9E399361C8D389403D6D3D45F141963BA87570D3DF0E472D962CF52 "单击放大")
 
 **界面开发**
 
@@ -377,7 +377,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 | 2 | 地图画布 | 同[地图容器页](multi-travel-navigation.md#section1728173982316)地图画布区域的布局实现方案一致。 |
 | 3 | 地图操作区 | 使用[Stack](../harmonyos-references/ts-container-stack.md)组件，在地图主区域叠加工具栏区域。 |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/AjHpQ1DNSLiFzN4iBVPdZA/zh-cn_image_0000002800525880.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF8375A22AC3D4DA127DB0C820204F028B45F968668F514165E2DE904FCAACE5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hJytAtjAQV63h_pfzit35A/zh-cn_image_0000002835387413.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD0DC6EBE1088B1843AE3C5538BEEBABDD9AD6ED71E6774263B359EE353265A "单击放大")
 
 ### 首页
 
@@ -398,7 +398,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端地点搜索页在侧栏中展示搜索结果列表，在地图主区域同步展示搜索结果标记。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/1j3sStGVRF-9sc6hbMgY0Q/zh-cn_image_0000002800525864.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F51D1DA72B676115D3BC79CB22B37DED76F214064C71A085F4F345AD247ADE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9HPoMrGxT9mk-32YaJb_Vg/zh-cn_image_0000002806947720.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED6EBA22FDDF8D58A7AE49C4DB374A8481225716D57925CBF82E9FA85FA4C86 "单击放大")
 
 **界面开发**
 
@@ -413,7 +413,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端地点详情页固定在侧栏中，用户可以在确认地点信息的同时查看地图中的目的地位置。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Ktrup0OrQPGQVTIFzJIq-Q/zh-cn_image_0000002829205713.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=251085CCFA04F72AFA85BA596966C7E1B717816C8717359C84F36EA20193BBDB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Ef4Uk1LwTSaS4Zs5XLBjvQ/zh-cn_image_0000002835387387.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=078584D1FA35928CD4DF842669B8083E719E5531C28A6198907E3106057977CF "单击放大")
 
 **界面开发**
 
@@ -430,7 +430,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端路线规划页在侧栏中展示起终点和路线方案，在地图主区域展示完整路线走向。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/UZ6YFvpiQL6Xlm__e3XkQQ/zh-cn_image_0000002800525906.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F5B5D5422EBC3B911DCE46F5F33A6D19C33EBE1EF2209CC1030863E71248798 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/r0U8rHQWSLOCHM-MC7VyDQ/zh-cn_image_0000002807107610.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=B49EE82EAA1C7F824B08C661ECCA985CB81589DCBC6B5155A4A53CDD6643D831 "单击放大")
 
 **界面开发**
 

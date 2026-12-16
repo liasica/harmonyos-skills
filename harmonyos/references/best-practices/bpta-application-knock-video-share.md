@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 碰一碰链接分享
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 碰一碰链接分享
 category: best-practices
-scraped_at: 2026-12-08T14:48:38+08:00
+scraped_at: 2026-12-16T17:15:14+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:e93c8e36e41c5f4df305f53edba998519899356f0f426f55f9f4393c77ddde0d
+content_hash: sha256:f2dfae9a781c15e745cc4ab02c8e2763c1d6ef97bcbd7f42a77b116a623625fc
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:e93c8e36e41c5f4df305f53edba998519899356f0f426f55f9f4393c77d
 
 本文以视频分享场景为例，详细介绍碰一碰快速分享视频的原理与开发步骤。
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/e3/v3/LJZkYyfQTRS9yRebzVidIA/zh-cn_media_0000002829205397.mp4?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9524341F8834F8FA381924CF957BDB2A6818630FB8C714ECFFFF675F0A388CC)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/31/v3/3KswJAwSSziATXHYKmCcKw/zh-cn_media_0000002835547183.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=537E87FAA7755234D93C231600907CC83607CB5C1F6F812419AABEA44D78C86D)
 
 ## 典型场景
 
@@ -24,19 +24,19 @@ content_hash: sha256:e93c8e36e41c5f4df305f53edba998519899356f0f426f55f9f4393c77d
 
 系统直接拉起目标应用视频播放页面播放视频，无需经过浏览器中转，实现一键直达，极大提高便捷度和转化率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Sx8BYQWSRSyPvVSui61oEg/zh-cn_image_0000002800525594.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5DDDC03D2A02DA3A4FD955FAB26D24C84E0B2A9CAFC0BF6087ECA7A48A8CE5E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/NbNan8c0SrudORTpuJxeUA/zh-cn_image_0000002807107460.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C0596948599796BE93F6DF1A51BD8FDD5E5F277B4C29D6E2EBDA6C8A85F23F "单击放大")
 
 ### 场景二：目标应用未安装，已配置直达应用市场
 
 当对端未安装目标应用且开发者配置了直达应用市场功能时，将直接跳转到应用市场的应用详情页。安装完成后，首次打开应用将[通过延迟链接跳转至应用详情页](../harmonyos-guides/applinking-deferredlink.md)功能自动跳转到视频播放页面，无需用户重新搜索或操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/z4J6YT7jQv6rebrY86Vtig/zh-cn_image_0000002800525588.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D92ADDD36509F300FE1B96F3CFFF8BD532A882618B82AF5C77BD4D9C2978677 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/F1q4dBFKRMeTKCncVzIMYQ/zh-cn_image_0000002806947552.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=16590E82AD3100B9AFAE7EB2C746D19615A9E3E5810B964D1EAD12CEFC3BA2ED "单击放大")
 
 ### 场景三：目标应用未安装，未配置直达应用市场（有Web页面）
 
 对端收到分享的视频链接之后，系统通过浏览器打开Web页面，用户可直接查看内容。在Web页面可提供“下载”按钮，引导用户安装应用获取更佳体验，安装后仍可通过[延迟链接](../harmonyos-guides/applinking-deferredlink.md)直达原内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Yem1bMAqSiaX0qmb-tgYbg/zh-cn_image_0000002800685548.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFA612F7F841C5256040CC677505CB454164DDAA48C931F2B3EEF1065F50EF38 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/NRmCeJwBTs6JWbIQWq-qAg/zh-cn_image_0000002807107470.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=963453E728D7349C4EE71B88E759C200175B311C2E048A315163773BF6D0D391 "单击放大")
 
 **说明** 
 
@@ -48,11 +48,11 @@ content_hash: sha256:e93c8e36e41c5f4df305f53edba998519899356f0f426f55f9f4393c77d
 
 碰一碰视频分享后对端跳转目标应用的流程图如下，对端无论是否安装视频应用，用户都能获得连贯流畅的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/rJbZ04P_RP-kLvMUP4EAig/zh-cn_image_0000002829205409.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=200F4106793E14F32181DE1CD0BDAC2A12BA167FE2D29E4EB882A738417B6C8B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/4qz2vBizTaKVvmKCRDeQRA/zh-cn_image_0000002835387207.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF733793AB037940F40C7E02C6A9DB0D84280C447730DFD03B3BECF40E280D9 "单击放大")
 
 碰一碰视频分享时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/85R19bW_S4iF02ULKZ1mfg/zh-cn_image_0000002800685542.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=944D6E0BAD388459F96C5593D13B87D1F482242AD09F2C1E90407D364DD26B2C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/FXTHE-mPStKwIPAQ30p1DQ/zh-cn_image_0000002807107472.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF95EC3E3E9BC19B12989778EFF6800BF221263A3D1D92CC77392FB0A79396DA "单击放大")
 
 **说明** 
 
@@ -362,7 +362,7 @@ export class ImageUtil {
 
 卡片效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Vqi6elXnR6mK-XpVM6K9vg/zh-cn_image_0000002800525592.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=03739AA5CEC6A98BE4E7248383D4DA5A0E5B6FC3108F79FE4176DB6646A2CE83 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/53-lljetTa-tiSEMTrsf4w/zh-cn_image_0000002806947546.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF6B3D07D58C29EB65BED751A27C1CD3E53591B12390E5AFFB96E100DB5E0AA "单击放大")
 
 ### 对端跳转处理
 
@@ -496,11 +496,11 @@ export class ImageUtil {
 
    为提升用户未安装应用时的体验，可配置直达应用市场功能，引导用户下载安装应用，具体可参考：[通过直达应用市场能力跳转至应用市场下载详情页](../harmonyos-guides/applinking-direct-to-ag.md)。配置完成后，当对端收到源端分享的App Linking链接时，若设备未安装目标应用，系统将直接跳转至应用市场的应用详情页，支持一键下载安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/JG0HC07iTMGLm52O8-o2ew/zh-cn_image_0000002829205405.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=C04D32CA7924E760887000D2D5150419617231C6FABF40AC708FA2C00F9588F0 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/paQ66k8VQcyMsgH3FqFvUw/zh-cn_image_0000002807107474.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB3B0757E20E11C8D631DAC162722F46E26F444AA026AB1584D9C99B36A932D "单击放大")
 
    同时，需要实现[延迟链接](../harmonyos-guides/applinking-deferredlink.md)功能，确保安装后首次启动可直达内容。安装完应用之后，开发者可以在用户首次打开应用时，使用延迟链接，直接跳转到视频播放页面，这一流程不仅优化了用户体验，还有助于提升链接的转化率。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/hFeg3Gi4T4W5ptZYUV4Stw/zh-cn_image_0000002829205403.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=155C016A54D9F0326F7556280207823CFE12B9FD3F6472BA93CF8B3D20081192 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/GKm__-_eQVW0_LVjc_hCjQ/zh-cn_image_0000002806947548.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=33288C24C9A0DF307DC3961B1FC718D0FF2017D484E150F1C7EFF28083AD3591 "单击放大")
 
    通过deferredLink.[popDeferredLink()](../harmonyos-references/applinking-deferredlink-api.md#popdeferredlink)接口获取原始App Linking链接，并根据解析该链接直接跳转至视频播放页面。
 
@@ -533,7 +533,7 @@ export class ImageUtil {
 
    当应用未安装且未配置直达应用市场时，系统会打开浏览器加载视频播放Web页面来播放视频，保证应用在未安装的情况下也能体验播放视频功能，特别是与[通过延迟链接跳转至应用详情页功能](../harmonyos-guides/applinking-deferredlink.md)结合使用，详细请参见[Web页面开发与部署（可选）](../harmonyos-guides/social-sharing-redirection.md#web页面开发与部署可选)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/EL_8rDx8Q16st38h0MGirQ/zh-cn_image_0000002829085455.png?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=667973672C6DE6A0BBB82635ACBEFAAB6C94FCDF99E142C04CE642FEC2F727D1 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/yJ1u7Pn7RJ-rPreJq4mDpQ/zh-cn_image_0000002835547177.png?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=0914D61A9FDC2770A68A958F130CB6EE9AC8DCB255973CFE5FBB8FE76ABD3E78 "单击放大")
 
 ## 常见问题
 

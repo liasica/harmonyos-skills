@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: SIGILL非法指令故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > CppCrash故障模式说明 > SIGILL非法指令故障模式说明
 category: best-practices
-scraped_at: 2026-10-16T07:06:50+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:a5920309e02b6002d0b4e938fdd2cc4edb0db40d836fa621ecdc93a4aa66147f
+scraped_at: 2026-12-16T17:15:26+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:147497282cf31588859749a0f9219d991ce51b37cfeffbcdd161290e0c2860d4
 ---
 
 ## ILL\_ILLOPC非法操作码异常
@@ -36,12 +36,11 @@ napi_value TriggerUD2Instruction(napi_env env, napi_callback_info info)
 
 备注：CFI检测拦截也会使用此指令，如遇栈帧符号信息包含.cfi内容，按照CFI问题排查分析，CFI检查机制触发信号场景对照表：
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
 | 信号 | si\_code | 触发场景和机制 | 典型架构/实现 | 底层指令/异常 | 关键特征 |
-| SIGTRAP | TRAP\_BRKPT | 软件CFI校验失败 | ARM64(LLVM -fsanitize=cfi配置) | brk #0 | 编译器插入，内核按照断点信号处理 |
-| SIGILL | ILL\_ILLOPC | 软件CFI校验失败 | x86\_64/ARM64(udf配置) | ud2/udf #0 | CPU视为非法操作码 |
-| SIGILL | ILL\_ILLPACCFI | 硬件CFI后向校验失败 | ARM64 v8.3+ | RETAA/RETAB | 高版本内核专门扩展的si\_code |
+| --- | --- | --- | --- | --- | --- |
+| SIGTRAP | TRAP\_BRKPT | 软件CFI校验失败。 | ARM64（LLVM -fsanitize=cfi配置） | brk #0 | 编译器插入，内核按照断点信号处理。 |
+| SIGILL | ILL\_ILLOPC | 软件CFI校验失败。 | x86\_64/ARM64（udf配置） | ud2/udf #0 | CPU视为非法操作码。 |
+| SIGILL | ILL\_ILLPACCFI | 硬件CFI后向校验失败。 | ARM64 v8.3+ | RETAA/RETAB | 高版本内核专门扩展的si\_code。 |
 
 **2. 内联汇编嵌入未分配编码或不支持指令**
 
@@ -63,10 +62,10 @@ napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
 
 问题分析的步骤如下：
 
-1. **确****认类型：**查看CppCrash故障日志中的Reason字段，确认信号为SIGILL(ILL\_ILLOPC)。
-2. **分析PC地址值：**关注崩溃地址（PC值）是否在代码段地址范围。
-3. **地址是否4字节对齐：**关注PC对应地址是否4字节对齐。
-4. **指令有效性排查：**是否为当前CPU架构支持指令，是否为有效指令。
+1. **确认类型：** 查看CppCrash故障日志中的Reason字段，确认信号为SIGILL(ILL\_ILLOPC)。
+2. **分析PC地址值：** 关注崩溃地址（PC值）是否在代码段地址范围。
+3. **地址是否4字节对齐：** 关注PC对应地址是否4字节对齐。
+4. **指令有效性排查：** 是否为当前CPU架构支持指令，是否为有效指令。
 
 ### 关键字
 
@@ -101,7 +100,7 @@ napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
    Process life time:9s
    Process Memory(kB): 113418(Rss)
    Device Memory(kB): Total 11699072, Free 283332, Available 5270528
-   Reason:Signal:SIGILL(ILL_ILLOPC)@000000000000000000 
+   Reason:Signal:SIGILL(ILL_ILLOPC)@000000000000000000
    Fault thread info:
    Tid:40168, Name:ppcrashanalysis
    #00 pc 00000000000286b0 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerUD2Instruction(napi_env__*, napi_callback_info__*)+12)(4687a4d714038f89c2e644d7b764097814597256)
@@ -125,7 +124,7 @@ napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
    x28:0000000000000000 x29:0000007ea9ccb440
    lr:0000005a0b69dad4 sp:0000007ea9ccb200 pc:0000005a2e7e86b0
    pstate:0000000080001000 esr:0000000000000000
-   ... 
+   ...
    maps：
    5a2e7c0000-5a2e7d7000 r--p 00000000 /data/storage/el1/bundle/libs/arm64/libentry.so
    5a2e7d7000-5a2e804000 r-xp 00016000 /data/storage/el1/bundle/libs/arm64/libentry.so
@@ -137,7 +136,7 @@ napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
    证据3：0000005a2e7e86b0是4字节对齐地址。
 4. 反编译libentry.so分析汇编代码指令有效性。
 
-   证据4：对应指令DCD 0x3C00B0F，0F是双字节操作码，0B是扩展操作码，组合表示UD2（Undefined Operation）指令，属于无效指令。
+   证据4：对应指令DCD 0x3C00B0F，0F是双字节操作码，0B是扩展操作码，组合表示UD2(Undefined Operation)指令，属于无效指令。
 
    ```screen
    .text:0000000000092AEC      DCD 0x3C00B0F
@@ -189,7 +188,7 @@ napi_value TriggerUndefinedInstruction(napi_env env, napi_callback_info info)
    Process life time:27s
    Process Memory(kB): 80236(Rss)
    Device Memory(kB): Total 11699072, Free 464960, Available 5491712
-   Reason:Signal:SIGILL(ILL_ILLOPC)@000000000000000000 
+   Reason:Signal:SIGILL(ILL_ILLOPC)@000000000000000000
    Fault thread info:
    Tid:40645, Name:ppcrashanalysis
    #00 pc 00000000000286cc /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerUndefinedInstruction(napi_env__*, napi_callback_info__*)+12)(4687a4d714038f89c2e644d7b764097814597256)

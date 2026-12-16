@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-managing-a
 title: 管理音频输入设备开发实践
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 管理音频输入设备开发实践
 category: best-practices
-scraped_at: 2026-12-08T14:48:41+08:00
+scraped_at: 2026-12-16T17:15:17+08:00
 doc_updated_at: 2026-09-02
-content_hash: sha256:8edbcd8dd3f83b3ed17820f200cef56f952ee90b0cb280043cd527704d663dc5
+content_hash: sha256:d4c8706d59bcb217032006bbe7abe693faf02865ecb608cc84132edb538633e6
 ---
 
 ## 概述
@@ -27,7 +27,7 @@ content_hash: sha256:8edbcd8dd3f83b3ed17820f200cef56f952ee90b0cb280043cd527704d6
 
 在开始录制音频之前，获取系统的输入设备信息并展示；当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/hpX7IUOFS0GkctF_vvplAw/zh-cn_image_0000002829086231.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A4F7613F3212B54A5970F26277479F8E3667756EAF0C845AF25C0AA7E3D83E0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/b8wLF534SEKL7C9O2pQZsA/zh-cn_image_0000002807108232.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF07A91BF244444ECAC093289D4EE656DC5AEBE694FD5A82DD7C9523E6481DB "单击放大")
 
 ### 实现原理
 
@@ -178,7 +178,7 @@ content_hash: sha256:8edbcd8dd3f83b3ed17820f200cef56f952ee90b0cb280043cd527704d6
 
 音频流类型对输入设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输入设备。例如音频流类型是SOURCE\_TYPE\_MIC时，系统使用内置麦克风作为音频输入设备。如果默认的输入设备不符合使用需求，应用可以调用相关接口进行修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/6iOnHfHNTXuERDOQVpAJDQ/zh-cn_image_0000002800526360.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=F70ECFE38CCE80484596A98ABFC4FB76CDC2C93A8A884B9BF4EEE37DBACFD797 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/zGvo0tlfS6KNa2yDJzXS2Q/zh-cn_image_0000002835387987.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD3E9A6E3E6FECF098A85AB36C1167CC7EEF66E97E140A1BF191D92E04342BE6 "单击放大")
 
 ### 实现原理
 
@@ -186,7 +186,7 @@ content_hash: sha256:8edbcd8dd3f83b3ed17820f200cef56f952ee90b0cb280043cd527704d6
 
 整体流程如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/bqXTzQ2EReq4vAT8RbOGhA/zh-cn_image_0000002829086227.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=C670886C2EF82A7A39A3664FD9E5FEC6C601F9CF6CC3728EFAE51187E0F86461)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/evPwXIXNQwyq_TSbFo4j3A/zh-cn_image_0000002835547961.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=25BB395812321F7061D07074772A8D44C7F42BD25A4ED5C2761B70BC5C9AE9CB)
 
 **说明** 
 
@@ -275,7 +275,7 @@ content_hash: sha256:8edbcd8dd3f83b3ed17820f200cef56f952ee90b0cb280043cd527704d6
 
 在PC设备上，通过系统提供的录音设备选择组件[AVInputCastPicker](../harmonyos-references/ohos-multimedia-avinputcastpicker.md#avinputcastpicker)切换音频输入设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/FDLaSVGYSMaKA6G5rI9v4w/zh-cn_image_0000002800686312.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A34413A973AAC3D60DDA61C40EE8D7366193B48C6B43ABEA5FE25675921A1F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/enb1jzfoQrmigLSOBT_uNg/zh-cn_image_0000002807108234.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=0127272F4A5E153230E07A8B1F6E0C391CA3687298450DCDC417F94BCA820DFA "单击放大")
 
 ### 实现原理
 
@@ -308,7 +308,7 @@ content_hash: sha256:8edbcd8dd3f83b3ed17820f200cef56f952ee90b0cb280043cd527704d6
 
 当系统因音频输入设备上下线、用户主动切换设备、设备抢占或设备选择策略变更等导致音频流输入设备变更时，应用可以根据需要做出对应的处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/hD2a6YxIT5qqgPhE4_8AYA/zh-cn_image_0000002800686314.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=594E62C1726869CE263F726FF14ACD5ADC953F437E19340FFC5DAF578BC2EBF3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vZ0TKtdFQKmejcX0U3oHuA/zh-cn_image_0000002835547963.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C9493B94EF0CBD9FAB04C89CB2DB487747DA7E196AA9720A451B2A1398B8DCD "单击放大")
 
 ### 实现原理
 

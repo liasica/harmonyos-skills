@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pc
 title: 基于AudioRenderer播放PCM音频
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频播放系列开发实践 > 基于AudioRenderer播放PCM音频
 category: best-practices
-scraped_at: 2026-12-08T14:48:41+08:00
+scraped_at: 2026-12-16T17:15:17+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:9ce383e20479985447fd6f9497847ff567c01a8719f051b26b7fa0a09aec030a
+content_hash: sha256:c5962e6c4a9cf0227fcd62a968b3baba1581119866546de557f859e613bfdfd6
 ---
 
 ## 概述
@@ -14,9 +14,9 @@ AudioRenderer是用于音频播放的ArkTS API，仅支持PCM格式的音频。�
 
 本文是音频播放系列文章的第1篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/JQxpJZxeSF2DkExSdSsiyQ/zh-cn_image_0000002800526530.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC3370C3AAE7BD1819BBE5CD35431623B17172B629DC7A74A091AE180C74287 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/8mAagp9iRuyGTzT5Hoe5ig/zh-cn_image_0000002829086399.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ECAD5C285768F6AF0DAFD6C4D1C4A0A720652D43D210E65D741D1DC794FA373 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/7CE4rcEUQaWBmYh5oc67MA/zh-cn_image_0000002835548133.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=4617D3AB64398F1A07ADA00056729AFBE1E09C9D17155A64C0D9F15CE2B9AF46 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Epkte7aXRZGKSEUISRs8KA/zh-cn_image_0000002835388159.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD8D989A587BBE485A5AD67A9C942D0F15A1E09F65390949CACA86E884C74776 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/G_NKj4ZbSrWcEFtRb-CeDw/zh-cn_image_0000002800686480.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D62502D7FCB1C14E58A8275B132689B9EAAB6BE97CA55DCD741EB2374F58E500 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/KJFSpevXQPCNrOu47d_25w/zh-cn_image_0000002835548129.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C6E105B9766C170A3817BA758A59BCD0BA1B410A2ACEC94DCE2C9C295F0DC4A "单击放大")
 
 ## 场景分析
 
@@ -39,7 +39,7 @@ AudioRenderer是用于音频播放的ArkTS API，仅支持PCM格式的音频。�
 
 通过[Interface (AudioRenderer)](../harmonyos-references/arkts-apis-audio-audiorenderer.md)实现基础的音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wdZWKg3mSNmxOw6ZgXj1tA/zh-cn_image_0000002800686474.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFDB68A74367D853CF5660A69BC171391877402276548FADA466D71CD3FDC3D9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/MuHPS1kXSGWzJMLKUnvOWA/zh-cn_image_0000002807108406.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EED543561FC876C8E8F10CB034D0569D0A3B74059DB4CC9AF42D1AA9E3779BA "单击放大")
 
 ### 实现原理
 
@@ -260,7 +260,7 @@ public async release() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/QVtmWHCTQgaVWn975C-0Uw/zh-cn_image_0000002829206337.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BDDEA9345C14EFB9689BED0B21DE85993A299C93F8A8C76EA0CCDE87E79DAC2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kqUVEjMtS8CeSHwjFr_zow/zh-cn_image_0000002835388157.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A08C62CE978B35CD2AAFB01CB7031DEF00AAB72F50BA28811ACD9219EC95ECE "单击放大")
 
 ### 实现原理
 
@@ -384,7 +384,7 @@ private setWriteDataCallback() {
 
 通过界面按钮快捷切换音频播放静音模式，实现一键开启或关闭静音模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/AKhDg32XT7GDTk96A3AfQw/zh-cn_image_0000002829086401.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3CC2CE1402FE9D89B44DB88B3EE42D860C3BC65B48863F67BF7491CC1D5592D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/hx3--ZphTG6pEppCDUeewg/zh-cn_image_0000002806948488.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3B7DEF12BC056324CCF746858344E72C4AD796AF4CE075541011C2666A8BF10 "单击放大")
 
 ### 实现原理
 
@@ -411,7 +411,7 @@ public setSilentMode(isSupportSilent: boolean = false) {
 
 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Su7U6qGjSba0XxhE_7PfPQ/zh-cn_image_0000002829206345.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=9430AB1DCDB103C75785A33F3FAE5CB8AD6BE4A063DE6A3179963F9973BAC68C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/OGo0EBxhQduC68OX-ivfVQ/zh-cn_image_0000002835388161.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D63E74AEDA6BBCF6C945BA21F0D0DEF8B337BC5EBBE767E6E5D4512054ACBE0 "单击放大")
 
 ### 实现原理
 
@@ -485,7 +485,7 @@ public async playNext() {
 
 选择不同档位调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/tsQ6ZLLyRvy2civ2el3nJA/zh-cn_image_0000002829086397.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F57019ADDBD9AA9B9F4907DCEA4148E647BFD4B9611BABECFE7706A63376AB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/0y3xGC4rQP2SJD1TUy-qPQ/zh-cn_image_0000002806948504.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=8460313C19761A4C0CD2EEAFF857961416CEC504DD1B282D06C552A346A4D904 "单击放大")
 
 ### 实现原理
 
@@ -544,7 +544,7 @@ public setSpeed(speed: number) {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/jRaQn8e-Sim_AhBOUhm5AQ/zh-cn_image_0000002829086393.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=3510BF51D6E7EB9F9429FDCEAC5BB5334758D9FE1C04D2345F21BF1418D2B25A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/XNXjszGXQaeMO0Ygyerdvw/zh-cn_image_0000002806948502.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE019674162151087E66BF8B74A6D93FC04AE97BC114D5C6B940249A8E7E983A "单击放大")
 
 ### 实现原理
 
@@ -597,7 +597,7 @@ public setVolume(volume: number) {
 
 通过播控中心，控制播放、暂停、切换上一首或者下一首音频。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ucZrX-10T22CVcfUDdOW0A/zh-cn_image_0000002800526532.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=45AD5135686C1129F9B256E4EC418C4A66D7643777C49AFC9E4830C2D145679F "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/aGqvRnA2TWma0k-ZZBZxTw/zh-cn_image_0000002800526534.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E1462A6AA13C18BD58689366C6892D206F676C6F1BB30D1E3C90C273CDDB234 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/qECTKMqaT1-u0WTafR_gJA/zh-cn_image_0000002829086403.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB8B611687043E1FE27FD16BC6829C6476DC3E08D703A670A24398E0FD7923B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/kAK-XtAQTBSA2A2jZ0sVGA/zh-cn_image_0000002835548131.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD645CDF07B9673249063106CEBF29056A1AE2ADFD77029A13F98E383F83ECA "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mXmKtYqXScKxnqGpTzLW8w/zh-cn_image_0000002807108404.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=12D8B689ADF7837B5C22FA97BA6131699B6115A627CD5CBD7E1CA329286880F9 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/PAbbvCxhQpaOdEMQwr4pqQ/zh-cn_image_0000002806948500.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=73841E8B97643724DD1961E9BDBBDE89A8A4AEDF28A0DA568974C8802DBFA98A "单击放大")
 
 ### 实现原理
 
@@ -797,7 +797,7 @@ public setPlayState(isPlay: boolean) {
 
 音频切换到后台播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/-5_poXM_Q2uN_wsIGwmfAQ/zh-cn_image_0000002800526526.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EFB33C20CC6D0361DEFCC2092B341D9D06768A49738F7BE0AF9A7BD71A0BB62 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/4tCmPoFaQ3KewIUPGKB_uQ/zh-cn_image_0000002806948496.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F66BBDE9C197B3913D584C9225572917A3073E22BED7F3DFCDFAE82F04CB4B2 "单击放大")
 
 ### 实现原理
 
@@ -922,7 +922,7 @@ public pause() {
 
 用户在应用内播放后，上滑结束应用进程，再进入播控中心，点击播放键拉起应用播放，或者点击历史歌单拉起应用播放，播控中心正确显示当前播放信息及播放状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/xxLUljttTliyVfj1w-DxTw/zh-cn_image_0000002800686484.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A0E3506BC2191B54E1D9678FDF770929E51BB731ED6C92EDFE90B0D1513D66 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/g_VgiOHnQfm0IV75C-bUcQ/zh-cn_image_0000002800686482.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C63F50850E1A5EB90F3BC9CE4074DAA20C54E18266FFA935592845C6A1A496C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/oLEMJyriTcym5BbsRbmnKA/zh-cn_image_0000002835388155.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=44D8DDB0A09AAFAE4D3BA98B5F1057094DACFBCBA9DDC49CF874AA68F95B0EBF "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Qpc-jLNJRgajGB2c3fNMmQ/zh-cn_image_0000002806948498.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC0747F8C024983B5B24B7294C2119F1B58C1CBBC2F589F0892B749002BB3015 "单击放大")
 
 ### 实现原理
 

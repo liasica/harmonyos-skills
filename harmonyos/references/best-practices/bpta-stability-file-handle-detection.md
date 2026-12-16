@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 文件句柄泄漏类问题检测方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 资源泄漏类问题检测 > 文件句柄泄漏类问题检测方法
 category: best-practices
-scraped_at: 2026-09-02T15:03:23+08:00
-doc_updated_at: 2026-05-18
-content_hash: sha256:5648db92245e1d188ddfeeb805ef5a5a1e5ab2bba794f034ae4ac912843e5ae1
+scraped_at: 2026-12-16T17:15:25+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:196a5cb02eeb1a06651a982b4f4d9e602e4ed4df53c906905bc85b67d2fef6a7
 ---
 
 ## 概述
@@ -32,15 +32,15 @@ content_hash: sha256:5648db92245e1d188ddfeeb805ef5a5a1e5ab2bba794f034ae4ac912843
 
 如果不知道明确的复现步骤，可以尝试如下方法：
 
-1. 打开“开发者选项”，同时打开它下面的子开关“系统资源泄漏日志”；
-2. 在应用中调用HiDebug.setAppResourceLimit设置fd泄漏上限值，默认为5000，如果想快速复现问题，建议设置成2000左右（不建议设置成1000以下，因为系统框架默认会打开很多文件句柄，过小容易导致误报）；
+1. 打开“开发者选项”，同时打开它下面的子开关“系统资源泄漏日志”。
+2. 在应用中调用HiDebug.setAppResourceLimit设置fd泄漏上限值，默认为5000，如果想快速复现问题，建议设置成2000左右（不建议设置成1000以下，因为系统框架默认会打开很多文件句柄，过小容易导致误报）。
 3. 启动[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/)工具进行稳定性测试，开发者可以选择应用探索测试，如果检测到异常，从工具中能获取到异常日志。
 
 如果知道明确的复现步骤，可以尝试如下方法：
 
 1. 修改应用代码，做一个测试按钮，点击这个按钮枚举下进程的所有句柄。
 
-   ```screen
+   ```typescript
    import { fileIo, ListFileOptions } from '@kit.CoreFileKit';
    import { BusinessError } from '@kit.BasicServicesKit';
 

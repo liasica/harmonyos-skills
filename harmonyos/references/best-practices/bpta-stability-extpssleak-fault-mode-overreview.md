@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 泛PSS内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > 泛PSS内存泄漏故障模式说明 > 泛PSS内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-11-10T10:42:12+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:916db33e77419cf63c601e26cf2afdd7034e4ad30758142d4929aa3b398f277f
+scraped_at: 2026-12-16T17:15:28+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:102268339b58a4a1d473e5d4bcc924f1cff4af3c690184a4aea07b9dca9d0067
 ---
 
 系统周期监控应用泛PSS内存，如果应用的泛PSS内存使用量超过阈值，系统会抓取维测日志并通过资源泄漏事件通知给应用。如果应用切换到后台后未及时释放内存，那么系统会管控此应用。本文提供了泛PSS内存泄漏问题分析与定位实践系列文章，旨在系统梳理泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的内存使用习惯。文章如下：
@@ -17,8 +17,8 @@ content_hash: sha256:916db33e77419cf63c601e26cf2afdd7034e4ad30758142d4929aa3b398
 ### 泛PSS内存以及泄漏概念介绍
 
 * 泛PSS内存：应用实际占用的[PSS](../harmonyos-guides/performance-analysis-kit-terminology.md#pss)、DMA和GPU内存总和。
-* DMA内存：在HarmonyOS上，DMA内存指DMA驱动分配的，支持在多进程、多硬件之间共享访问的RAM内存。详情可见：[DMA内存及泄漏概念介绍](bpta-stability-dmaleak-fault-mode-overreview.md#section41401348165316)。
-* GPU内存：GPU专用板载显存或通过统一内存管理的图形/计算缓冲资源。详情可见：[GPU内存基础概念](bpta-stability-gpuleak-fault-mode-overreview.md#section84161216133017)。
+* DMA内存：在HarmonyOS上，DMA内存指DMA驱动分配的，支持在多进程、多硬件之间共享访问的RAM内存。详情可见：[DMA内存及泄漏概念介绍](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section41401348165316)。
+* GPU内存：GPU专用板载显存或通过统一内存管理的图形/计算缓冲资源。详情可见：[GPU内存基础概念](../doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview.md#gpu内存基础概念)。
 * [PSS](../harmonyos-guides/performance-analysis-kit-terminology.md#pss)内存：进程实际占用的物理内存总量。计算方式为：将RSS和Swap内存中的共享部分按使用该内存的进程数量进行分摊后，再将其与进程私有内存相加。
 
 ### 泛PSS内存大小获取方式
@@ -26,8 +26,8 @@ content_hash: sha256:916db33e77419cf63c601e26cf2afdd7034e4ad30758142d4929aa3b398
 开发者可分别获取应用的PSS、DMA、GPU内存占用大小，计算进程内存占用总和，与预期总内存占用对比，判断应用是否发生泛PSS内存泄漏故障。各类内存大小的获取方式如下：
 
 * PSS：使用[hidebug.getPss()](../harmonyos-references/js-apis-hidebug.md#hidebuggetpss)方法读取进程当前使用的PSS内存大小。
-* GPU：参考[GPU内存大小获取方式](bpta-stability-gpuleak-fault-mode-overreview.md#section133116064920)。
-* DMA：参考[DMA内存大小获取方式](bpta-stability-dmaleak-fault-mode-overreview.md#section714741117548)。
+* GPU：参考[GPU内存大小获取方式](../doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview.md#gpu内存大小获取方式)。
+* DMA：参考[DMA内存大小获取方式](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section714741117548)。
 
 ### 泛PSS内存泄漏检测原理
 
@@ -134,24 +134,24 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 
 泛PSS内存泄漏的运维态维测默认包含Smaps、jemalloc快照详细信息等基础维测日志。如果需要进一步定位到代码行，可参考以下方法获取内存栈日志进行下一步分析：
 
-* 应用自行通过[泛PSS内存大小获取方式](bpta-stability-extpssleak-fault-mode-overreview.md#section97711425164714)监听泛PSS内存大小，确定占用最大的内存类型，在合理的时机调用[OH\_HiDebug\_StartProfiler()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_startprofiler)方法主动采集对应内存类型的内存调用栈日志。
+* 应用自行通过[泛PSS内存大小获取方式](bpta-stability-extpssleak-fault-mode-overreview.md#泛pss内存大小获取方式)监听泛PSS内存大小，确定占用最大的内存类型，在合理的时机调用[OH\_HiDebug\_StartProfiler()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_startprofiler)方法主动采集对应内存类型的内存调用栈日志。
 * 通过用户描述、资源泄漏事件中的[页面切换日志](../harmonyos-guides/pageswitch-log.md)或流水日志等信息推测故障复现路径，通过DevEco Studio中Profiler工具的Allocation功能抓取相关内存调用栈日志。
 
 ## 运维态问题分析方法
 
-对于运维态泛PSS内存泄漏故障，开发者可以参考[订阅资源泄漏事件](bpta-stability-extpssleak-fault-mode-overreview.md#section151162273105)从事件提供的memory信息中找到占用最高的内存类型。开发者可以优先结合获取的维测日志分析top内存占用问题，不同内存类型及其分析方法见下表：
+对于运维态泛PSS内存泄漏故障，开发者可以参考[订阅资源泄漏事件](bpta-stability-extpssleak-fault-mode-overreview.md#订阅资源泄漏事件)从事件提供的memory信息中找到占用最高的内存类型。开发者可以优先结合获取的维测日志分析top内存占用问题，不同内存类型及其分析方法见下表：
 
 | 内存类型 | 问题分析方法 |
 | --- | --- |
-| PSS | 优先参考[PSS基础日志分析方法](../doccenter-app-quality/bpta-stability-extpssleak-fault-mode-overreview.md#section28196459359)初步定界至二级根因，如果已经通过[内存栈日志获取方法](bpta-stability-rssleak-fault-mode-overreview.md#section18531162841113)获取到了应用内存栈维测日志，那么可以根据[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)定位至泄漏点。 |
-| DMA | 参考DMA内存泄漏[运维态问题分析方法](bpta-stability-gpuleak-fault-mode-overreview.md#section1045562816)定位至内存泄漏点。 |
-| GPU | 参考GPU内存泄漏[运维态问题分析方法](bpta-stability-gpuleak-fault-mode-overreview.md#section1045562816)定位至内存泄漏点。 |
+| PSS | 优先参考[PSS基础日志分析方法](../doccenter-app-quality/bpta-stability-extpssleak-fault-mode-overreview.md#pss基础日志分析方法)初步定界至二级根因，如果已经通过[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志获取方法)获取到了应用内存栈维测日志，那么可以根据[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志分析方法)定位至泄漏点。 |
+| DMA | 参考DMA内存泄漏[运维态问题分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#运维态问题分析方法)定位至内存泄漏点。 |
+| GPU | 参考GPU内存泄漏[运维态问题分析方法](../doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview.md#运维态问题分析方法)定位至内存泄漏点。 |
 
 ### PSS基础日志分析方法
 
 对于PSS内存泄漏，开发者可以优先分析Smaps日志，将问题定界至NativeHeap堆过大、匿名映射过大等二级根因。
 
-将所有内存按照内存类别（Category）聚类并按照总内存占用排序，找到Pss+SwapPss占用最高的内存类型，并参考[基础日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section112542151112)映射出本次内存泄漏问题的二级根因。如：从以下维测信息中可以确定AnonPage other类型的内存使用了9947148KB的PSS内存和292948KB的SwapPss内存，占用最高。开发者可以明确此问题的二级根因为其他匿名页映射大，并参考[匿名映射过大导致内存泄漏故障模式说明](bpta-stability-anon-fault-mode.md)进行后续定位。
+将所有内存按照内存类别（Category）聚类并按照总内存占用排序，找到Pss+SwapPss占用最高的内存类型，并参考[基础日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#基础日志分析方法)映射出本次内存泄漏问题的二级根因。如：从以下维测信息中可以确定AnonPage other类型的内存使用了9947148KB的PSS内存和292948KB的SwapPss内存，占用最高。开发者可以明确此问题的二级根因为其他匿名页映射大，并参考[匿名映射过大导致内存泄漏故障模式说明](../doccenter-app-quality/bpta-stability-anon-fault-mode.md)进行后续定位。
 
 ```screen
                                     Shared      Shared      Private     Private
@@ -180,7 +180,7 @@ Size        Rss         Pss         Clean       Dirty       Clean       Dirty   
 
 * [hidumper](../harmonyos-guides/hidumper.md)：在内存泄漏故障问题定位分析过程中，开发者可以使用以下指令抓取维测日志辅助问题定位。
   + 使用[查询进程内存](../harmonyos-guides/hidumper.md#查询进程内存)中的“hidumper --mem pid”命令获取指定进程的内存使用情况，pid为指定的进程号。
-  + 使用[查询进程内存](../harmonyos-guides/hidumper.md#查询进程内存)中的“hidumper --mem-smaps pid”命令获取指定进程的详细内存使用情况，pid为指定的进程号。开发者可以参考[PSS基础日志分析方法](bpta-stability-extpssleak-fault-mode-overreview.md#section28196459359)对PSS内存泄漏问题作初步分析。执行命令后的输出结果如下：
+  + 使用[查询进程内存](../harmonyos-guides/hidumper.md#查询进程内存)中的“hidumper --mem-smaps pid”命令获取指定进程的详细内存使用情况，pid为指定的进程号。开发者可以参考[PSS基础日志分析方法](bpta-stability-extpssleak-fault-mode-overreview.md#pss基础日志分析方法)对PSS内存泄漏问题作初步分析。执行命令后的输出结果如下：
 
     ```screen
     # hidumper --mem-smaps 9598
@@ -214,7 +214,7 @@ Size        Rss         Pss         Clean       Dirty       Clean       Dirty   
     28          0           0           0           0           0           0           0           0           1           stack                            [anon:signal_stack:9820]
     ......
     ```
-  + 使用[查询进程内存](../harmonyos-guides/hidumper.md#查询进程内存)中的“hidumper --mem pid --show-dmabuf”命令获取指定pid的内存使用情况，并打印DMA内存详细信息。开发者获取的DMA内存详细信息等效于通过[订阅资源泄漏事件](bpta-stability-extpssleak-fault-mode-overreview.md#section151162273105)获取的DMA内存泄漏故障日志，开发者可以参考[DMA内存基础日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section170311436201)对DMA内存占用问题作初步分析。执行命令后的输出结果如下：
+  + 使用[查询进程内存](../harmonyos-guides/hidumper.md#查询进程内存)中的“hidumper --mem pid --show-dmabuf”命令获取指定pid的内存使用情况，并打印DMA内存详细信息。开发者获取的DMA内存详细信息等效于通过[订阅资源泄漏事件](bpta-stability-extpssleak-fault-mode-overreview.md#订阅资源泄漏事件)获取的DMA内存泄漏故障日志，开发者可以参考[DMA内存基础日志分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section170311436201)对DMA内存占用问题作初步分析。执行命令后的输出结果如下：
 
     ```screen
     -------------------------------[memory]-------------------------------
@@ -269,7 +269,7 @@ Size        Rss         Pss         Clean       Dirty       Clean       Dirty   
     Ashmem:
     Total Ashmem:3372 kB
     ```
-  + 使用[查询进程内存](../harmonyos-guides/hidumper.md#查询进程内存)中的“hidumper --mem pid --show-gpumem”命令获取指定pid的内存使用情况，并打印GPU内存详细信息。详细信息可参考[ASHMEM/DMA/GPU/GPU\_RS内存泄漏日志规格](../harmonyos-guides/resource-leak-guidelines.md#ashmemdmagpugpu_rs内存泄漏日志规格)中gpu内存泄漏字段说明。开发者可以参考[GPU内存基础维测分析方法](bpta-stability-gpuleak-fault-mode-overreview.md#section1971511522381)对GPU内存占用问题作初步分析。执行命令后的输出结果如下：
+  + 使用[查询进程内存](../harmonyos-guides/hidumper.md#查询进程内存)中的“hidumper --mem pid --show-gpumem”命令获取指定pid的内存使用情况，并打印GPU内存详细信息。详细信息可参考[ASHMEM/DMA/GPU/GPU\_RS内存泄漏日志规格](../harmonyos-guides/resource-leak-guidelines.md#ashmemdmagpugpu_rs内存泄漏日志规格)中gpu内存泄漏字段说明。开发者可以参考[GPU内存基础维测分析方法](../doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview.md#gpu内存基础维测分析方法)对GPU内存占用问题作初步分析。执行命令后的输出结果如下：
 
     ```screen
     # hidumper --mem 55126 --show-gpumem
@@ -361,10 +361,10 @@ hidumper命令行工具更多用于实时观察应用的内存占用和进程内
 
 ### 故障分析方法
 
-开发者在调试过程中，如果遇到应用后台业务中断或者应用冷启动问题，可以通过[订阅应用终止事件](bpta-stability-extpssleak-fault-mode-overreview.md#section19969124021018)或者[订阅资源泄漏事件](bpta-stability-extpssleak-fault-mode-overreview.md#section151162273105)感知当前是否发生了泛PSS内存泄漏故障，并根据资源泄漏事件中的memory字段确定此次泛PSS内存泄漏故障的top根因。开发者可以根据确定的top内存类型参考各自的分析方法抓取维测日志并分析，不同内存类型及其分析方法见下表：
+开发者在调试过程中，如果遇到应用后台业务中断或者应用冷启动问题，可以通过[订阅应用终止事件](bpta-stability-extpssleak-fault-mode-overreview.md#订阅应用终止事件)或者[订阅资源泄漏事件](bpta-stability-extpssleak-fault-mode-overreview.md#订阅资源泄漏事件)感知当前是否发生了泛PSS内存泄漏故障，并根据资源泄漏事件中的memory字段确定此次泛PSS内存泄漏故障的top根因。开发者可以根据确定的top内存类型参考各自的分析方法抓取维测日志并分析，不同内存类型及其分析方法见下表：
 
 | top内存类型 | 问题分析方法 |
 | --- | --- |
-| PSS | PSS实际为去重后的RSS内存，因此分析方法可参考RSS内存泄漏[故障分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section2982114911114)。 |
-| DMA | 参考DMA内存泄漏[故障分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section198045621516)。 |
-| GPU | 参考GPU内存泄漏[故障分析方法](bpta-stability-gpuleak-fault-mode-overreview.md#section113804961519)。 |
+| PSS | PSS实际为去重后的RSS内存，因此分析方法可参考RSS内存泄漏[故障分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#故障分析方法)。 |
+| DMA | 参考DMA内存泄漏[故障分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#故障分析方法)。 |
+| GPU | 参考GPU内存泄漏[故障分析方法](../doccenter-app-quality/bpta-stability-gpuleak-fault-mode-overreview.md#故障分析方法)。 |

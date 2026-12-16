@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-improve-ru
 title: 运行效率提高
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 运行效率提高
 category: best-practices
-scraped_at: 2026-12-08T14:48:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c662844f1369c7d037ed5088a5797bcf4d81de376d20a9d697965d525aaf6bb2
+scraped_at: 2026-12-16T17:15:22+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:5454add90a9465788c7052784c4722fc822abb9418999f676ae314df4253e755
 ---
 
 在开发过程中，优化影响性能的代码片段，以提高运行效率。以下实践总结了一些高性能的写法和建议：
@@ -145,7 +145,7 @@ oh-package.json如下增加模块依赖library包：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/bKHFsw_yR1GQw3mKHmUf2A/zh-cn_image_0000002829303291.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=E84E8DCBF804DB1705E4A4EFFAD567CE7CA79B4969100986B38C67DD213FE2A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/4QUK1DXZR_SWu778xMsFMw/zh-cn_image_0000002807782432.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=4216DBB2493D162381E833C6002CDDFBFA592E35921AABE61A22227D6F9B9F53)
 
 **使用路径展开**
 
@@ -184,4 +184,4 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HtrPtLVTTWqYAzyuBs0LNw/zh-cn_image_0000002800943410.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=00EAC6C6BBD35F3722C1249E2CC123A3A3B4BDBE7CEE31D62E9B23CC9CF9E820)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ueN06z1xQAmqbGfsrKn-3Q/zh-cn_image_0000002835662433.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=8931E21A5869E7A3E67375E2EF085F0B37A245DD0F70DB1D89EF2C93F31FFB27)

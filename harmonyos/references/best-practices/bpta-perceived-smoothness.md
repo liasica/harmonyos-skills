@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-perceived-
 title: 感知流畅优化
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 感知流畅优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4ee5359095a0aa28e214c4997686bf6c1b315f4887ce10b7c1b4c8b6fbde133a
+scraped_at: 2026-12-16T17:15:22+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:9da23e2d92e24cb6ce9cf295f2823f8946f224763aa30be5b73447d5dd4b7f49
 ---
 
 在应用开发中，动画可以为用户界面增添生动、流畅的交互效果，提升用户对应用的好感度。然而，滥用动画也会导致应用性能下降，消耗过多的系统资源，甚至影响用户体验。关于感知流畅度优化方法，请参阅[提升动画感知流畅度](../harmonyos-guides/arkts-animation-usage-guide.md#提升动画感知流畅度)。
@@ -18,7 +18,7 @@ content_hash: sha256:4ee5359095a0aa28e214c4997686bf6c1b315f4887ce10b7c1b4c8b6fbd
 
 **图1** 应用响应的两个视角
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/lU59Z2AMShOz0prsavWnaw/zh-cn_image_0000002800783482.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81840BDB4AD7B12497FE81AE5551901644AFFE8BCF497851050AAD5068C5EEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/gTaMooSzQU-87OVRNa5Vsg/zh-cn_image_0000002835942435.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=F70C6BC061F4E5683D5795589DD7E1F65486528E2C89616F2AFF79D3AD510C9E)
 
 ## 转场场景动效感知流畅
 
@@ -40,10 +40,10 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
 * [Tabs](../harmonyos-references/ts-container-tabs.md)组件设置TabContent切换动画时长，即[animationDuration](../harmonyos-references/ts-container-tabs.md#animationduration)属性。
 * [Swiper](../harmonyos-references/ts-container-swiper.md)组件设置子组件切换动画时长，即[duration](../harmonyos-references/ts-container-swiper.md#duration)属性。
-* [页面间转场（pageTransition）](../harmonyos-references/ts-page-transition-animation.md)设置转场动画时长，即[PageTransitionOptions对象说明](../harmonyos-references/ts-page-transition-animation.md#pagetransitionoptions对象说明)对象中的duration字段。具体案例可以参考[动画时延场景案例](../doccenter-app-quality/bpta-application-latency-optimization-cases.md#section36181326113013)。
+* [页面间转场（pageTransition）](../harmonyos-references/ts-page-transition-animation.md)设置转场动画时长，即[PageTransitionOptions对象说明](../harmonyos-references/ts-page-transition-animation.md#pagetransitionoptions对象说明)对象中的duration字段。具体案例可以参考[动画时延场景案例](../doccenter-app-quality/bpta-application-latency-optimization-cases.md#动画时延场景案例)。
 
 ## 使用连贯动画使应用快速响应
 
 通过连贯动画，让应用使用者在操作过程中感受到快速响应。
 
-应用识别拖动手势事件时需要设置合理的拖动距离，设置不合理的拖动距离会导致滑动不跟手、响应时延慢等问题。针对此类问题可以通过设置distance大小来解决。具体案例可以参考[减小拖动识别距离](../doccenter-app-quality/bpta-application-latency-optimization-cases.md#section1116134115286)。
+应用识别拖动手势事件时需要设置合理的拖动距离，设置不合理的拖动距离会导致滑动不跟手、响应时延慢等问题。针对此类问题可以通过设置distance大小来解决。具体案例可以参考[减小拖动识别距离](../doccenter-app-quality/bpta-application-latency-optimization-cases.md#减小拖动识别距离)。

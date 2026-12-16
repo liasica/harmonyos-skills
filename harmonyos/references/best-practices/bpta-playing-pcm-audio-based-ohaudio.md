@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pc
 title: 基于OHAudio播放PCM音频
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频播放系列开发实践 > 基于OHAudio播放PCM音频
 category: best-practices
-scraped_at: 2026-12-08T14:48:41+08:00
+scraped_at: 2026-12-16T17:15:17+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:c341eb9974ce7e54591048b2fa8a298be0266f49738c9d5b17e71c41589be778
+content_hash: sha256:32f84dfba831760a12749577292a65c37faa97381f03f591c6f50ce3da2b7c34
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 本文是音频播放系列文章的第2篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ez9NkyTPTACtQ9Rr-6e1Xw/zh-cn_image_0000002800685042.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=BADBAADDF031BF46CFFB1AA11DFEF50EFB6B97447F98A35A817990A30D0A9890 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0pC9soNHRHy3aDZTemosKA/zh-cn_image_0000002829084955.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C46367C633998F0AC94209C03DB8840B36AB8A8FF4284E8F03D5DC92CFBEA3 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/0ksHG7-5TZG1pa8ejxK_3w/zh-cn_image_0000002829204897.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0E44969154EB93349AD7FB2C99D5270D80B748E218B55CD13CB061EA0655B06 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/LJNh96P5QpiK5FwlVLeOoA/zh-cn_image_0000002835546621.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=44741A54865E1370A808A49D182C87527C6B236F1ED0BF31333C1A1F3090C59A "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/85iZDrK5QSmkaVn00VXODA/zh-cn_image_0000002835386643.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=A537AE8C8E4D8B4CA40DAC45823210F5F7C2807BFF23783D5C776D02F6CE56BD "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Ak30eMo5RN-UCWDC5whYHw/zh-cn_image_0000002806946988.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C9369DDA1D5168D0978BAFF3B0772EE20B02FBC576DA226E86FFA36751E0152 "单击放大")
 
 ## 场景分析
 
@@ -37,7 +37,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 通过[OHAudio](../harmonyos-references/capi-ohaudio.md)接口实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/qe82KZy6TkuHAJT7u9QlVA/zh-cn_image_0000002829204895.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF93750C09A46A821AA65D9655347C01E289FBB98DB2FBEA06C6E46274632545 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ixOgrwlDTVupvjM200JrTQ/zh-cn_image_0000002806946992.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=14646584309E045F94EC12B9D011B9F9B3B7226780336E4EFBAD194217112CDB "单击放大")
 
 ### 实现原理
 
@@ -251,7 +251,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/tJQUpBZ8RRWYwOkbUNKt5w/zh-cn_image_0000002800685040.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7EACE22D27D7EC1542547EED87D1199B022740A3084D2C19DBD57867F02A56A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/9Dv7l5vUQl2_Th-zA7L4Sw/zh-cn_image_0000002806946994.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=04F7FE3D7F053A9BFE120816D834F0216178076EB73FB7B2A482481EE1ACD10B "单击放大")
 
 ### 实现原理
 
@@ -367,7 +367,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 通过界面按钮切换音频播放静音状态，实现一键开启或关闭静音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/O_KXyTR_S9-jRmwEroM8EA/zh-cn_image_0000002829204891.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=82F58761D5E1A3E9A374FB86BE5FBE77141E11DDDD5448BFB00512B1CB777CE3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/OTSbhKxYRc6IaxeJqmi_ug/zh-cn_image_0000002807106908.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=2324EB86CAB9AEC8455F1B614BA97C30AECBCD8B181B4CEDC11EA9AC5A48C4E6 "单击放大")
 
 ### 实现原理
 
@@ -400,7 +400,7 @@ void OHAudioPlayer::SetSilentMode(bool isSilentMode) {
 
 点击上一首、下一首或歌单列表中的其他歌曲来进行切换歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/iB4GXSOWSNeVTWFiw6XoQw/zh-cn_image_0000002800525082.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC7ADA517F1D68DB7E8C5524F2AE8BB58A94C739294E687643060B46D70BEFB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/wrOSKAAUR8GeiOIMGp4oow/zh-cn_image_0000002806946980.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE6FCD5F5E2CC1E8A47F1B55EEE7D1FD44969EECAAFC5CCE97CF17742B9E5D8 "单击放大")
 
 ### 实现原理
 
@@ -497,7 +497,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 滑动倍速调节面板调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/uG9leWCfRt-0CpV5smEcQA/zh-cn_image_0000002829084953.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=B44748B8333622F55A68A4D34387B84182B260D5AA1040D695A2F9C4B879EC55 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/q9AsEKlXTRq4rjvB83aVzw/zh-cn_image_0000002835546609.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=7517CCE71FE82F4E47E1EFFBF4531D36C4380539F6E49CA4CD88F975137E325C "单击放大")
 
 ### 实现原理
 
@@ -549,7 +549,7 @@ void OHAudioPlayer::SetPlayingSpeed(float speed) {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/w_xrOyyiQeGZmlXmIE9etA/zh-cn_image_0000002829084947.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF2EA5E11CF2C7D0AEE2C896304B022427851FBECD885B04388DD05CBB9F751 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/o8xSrD5nS-CxWzrYn0advg/zh-cn_image_0000002807106890.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=794407D25EC2E2F5FD1BBCD3747320E4B742DA5D5691230FC6AAFBE099F12D90 "单击放大")
 
 ### 实现原理
 

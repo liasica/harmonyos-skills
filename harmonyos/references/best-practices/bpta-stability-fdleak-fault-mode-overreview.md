@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 句柄泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 句柄泄漏故障模式说明 > 句柄泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-08T14:48:54+08:00
-doc_updated_at: 2026-09-03
-content_hash: sha256:eb4ae2df93138248f9e14946c7084f0378bb0e083f52e3b1449d25c8dab8631e
+scraped_at: 2026-12-16T17:15:28+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:8f7934a67e32a55c1bbbddb4d65057eafbaaa9512203d19ac051177bf9dc4649
 ---
 
 系统会监控进程句柄数量，当进程持有的句柄数量超过阈值，系统会抓取维测并对异常应用进行管控。本文旨在介绍句柄泄漏检测机制，并提供开发态与运维态的问题分析思路。此外，本文还提供句柄泄漏问题分析与定位实践系列文章，旨在系统梳理句柄泄漏常见根因与问题分析方法，引导开发者在编码中建立良好的句柄资源使用习惯。文章如下：
@@ -31,7 +31,7 @@ content_hash: sha256:eb4ae2df93138248f9e14946c7084f0378bb0e083f52e3b1449d25c8dab
 
 * 应用自行查询/proc/self/fd\_num，获取自身持有的句柄数量。
 
-  ```screen
+  ```text
   # cat /proc/self/fd_num
   1008
   ```
@@ -71,26 +71,26 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 对于句柄泄漏故障，开发者可以结合以下几种维测日志进行问题分析：
 
 * 句柄基础维测日志：记录了应用申请句柄的详细分布。日志具体内容参考：[句柄泄漏日志规格](../harmonyos-guides/resource-leak-guidelines.md#句柄泄漏日志规格)。
-* 句柄栈日志：记录了句柄申请调用栈信息。注意：句柄栈日志无法直接打开，开发者可以参考[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#section1937413433216)将此日志导入DevEco Studio的Profiler工具分析。
+* 句柄栈日志：记录了句柄申请调用栈信息。注意：句柄栈日志无法直接打开，开发者可以参考[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)将此日志导入DevEco Studio的Profiler工具分析。
 
 ### 句柄栈日志获取方法
 
 句柄泄漏的运维态维测日志仅包含句柄基础维测日志，如果需要进一步定位到代码行，可以参考以下方法获取句柄栈日志进行下一步分析：
 
 * 通过订阅[应用灰度采集](../harmonyos-guides/hiretrieval.md)，在运维态订阅句柄调用栈日志。
-* 应用通过[句柄数量获取方式](bpta-stability-fdleak-fault-mode-overreview.md#section15612122912911)自行监听句柄水线，在合理的时机调用[OH\_HiDebug\_StartProfiler()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_startprofiler)方法主动采集句柄调用栈日志。
+* 应用通过[句柄数量获取方式](bpta-stability-fdleak-fault-mode-overreview.md#句柄数量获取方式)自行监听句柄水线，在合理的时机调用[OH\_HiDebug\_StartProfiler()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_startprofiler)方法主动采集句柄调用栈日志。
 * 结合用户描述或流水日志等推测故障的复现路径，通过DevEco Studio中Profiler工具的Allocation功能抓取相关句柄调用栈日志。
 
 ## 运维态分析方法
 
-运维态通过[订阅资源泄漏事件](bpta-stability-fdleak-fault-mode-overreview.md#section151162273105)感知到句柄泄漏故障后，开发者可以优先参考[句柄基础日志分析方法](bpta-stability-fdleak-fault-mode-overreview.md#section9627141273)对获取到的基础维测日志进行分析，初步定界获取句柄泄漏的二级根因。如果通过[句柄栈日志获取方法](bpta-stability-fdleak-fault-mode-overreview.md#section4734165151217)获取到了应用句柄栈维测日志，那么可以进一步根据[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#section1937413433216)定位至泄漏点。
+运维态通过[订阅资源泄漏事件](bpta-stability-fdleak-fault-mode-overreview.md#订阅资源泄漏事件)感知到句柄泄漏故障后，开发者可以优先参考[句柄基础日志分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄基础日志分析方法)对获取到的基础维测日志进行分析，初步定界获取句柄泄漏的二级根因。如果通过[句柄栈日志获取方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)获取到了应用句柄栈维测日志，那么可以进一步根据[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)定位至泄漏点。
 
 ### 句柄基础日志分析方法
 
 1. 通过订阅[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)，开发者可以在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE\_OVERLIMIT\_XXXX\_XXXX.log。
 2. 在故障日志中找到关键字Summary，并读取基础维测日志如下：
 
-   ```screen
+   ```text
    *****************************
    Summary:
    Leaked fd:socket
@@ -115,12 +115,12 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 
    | 句柄类型 | 二级故障根因 | 定位手段 |
    | --- | --- | --- |
-   | 文件 | 文件句柄泄漏 | 参考：[文件句柄泄漏](bpta-stability-app-fdleak-fault-mode.md#section1460613474513) |
-   | socket | socket句柄泄漏 | 参考：[socket句柄泄漏](bpta-stability-app-fdleak-fault-mode.md#section1232317539454) |
-   | pipe | pipe句柄泄漏 | 参考：[pipe句柄泄漏](bpta-stability-app-fdleak-fault-mode.md#section94463205454) |
-   | ASHMEM | ASHMEM句柄泄漏 | 参考：[ASHMEM句柄泄漏](bpta-stability-app-fdleak-fault-mode.md#section1338618214454) |
-   | dmabuf | dmabuf句柄泄漏 | 参考：[dmabuf句柄泄漏](bpta-stability-app-fdleak-fault-mode.md#section15702142194514) |
-4. 句柄泄漏的运维态维测日志仅包含基础维测，如果需要进一步定位到代码行，可以参考[句柄栈日志获取方法](bpta-stability-fdleak-fault-mode-overreview.md#section4734165151217)获取句柄栈，然后参考[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#section1937413433216)进行下一步分析。
+   | 文件 | 文件句柄泄漏 | 参考：[文件句柄泄漏](../doccenter-app-quality/bpta-stability-app-fdleak-fault-mode.md#section1460613474513) |
+   | socket | socket句柄泄漏 | 参考：[socket句柄泄漏](../doccenter-app-quality/bpta-stability-app-fdleak-fault-mode.md#section1232317539454) |
+   | pipe | pipe句柄泄漏 | 参考：[pipe句柄泄漏](../doccenter-app-quality/bpta-stability-app-fdleak-fault-mode.md#section94463205454) |
+   | ASHMEM | ASHMEM句柄泄漏 | 参考：[ASHMEM句柄泄漏](../doccenter-app-quality/bpta-stability-app-fdleak-fault-mode.md#section1338618214454) |
+   | dmabuf | dmabuf句柄泄漏 | 参考：[dmabuf句柄泄漏](../doccenter-app-quality/bpta-stability-app-fdleak-fault-mode.md#section15702142194514) |
+4. 句柄泄漏的运维态维测日志仅包含基础维测，如果需要进一步定位到代码行，可以参考[句柄栈日志获取方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈日志获取方法)获取句柄栈，然后参考[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)进行下一步分析。
 
 ### 句柄栈分析方法
 
@@ -134,7 +134,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 6. 单击想要排查的句柄，展开其调用栈，如下图6处。
 7. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/M0-N9EGLQZmIEIwQurKCLg/zh-cn_image_0000002829085843.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=46ECB7086AD0C3F0D19B40A55D1991DE1D7B369F15370EA9E47A35191C902C70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ffbP4x1KSZ-NOZfLW0TZug/zh-cn_image_0000002807782860.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=8112C9CBD7E1A48D916C028E696ECF7C594D1F4C958C15419201213C1CB50F23)
 
 ## 开发态分析方法
 
@@ -142,7 +142,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 
 ### 故障分析工具说明
 
-* [hidumper](../harmonyos-guides/hidumper.md)：使用[查询fd及线程信息](../harmonyos-guides/hidumper.md#查询fd及线程信息)中的“hidumper -p pid --fd”命令，查询进程详细fd信息。
+* [hidumper](../harmonyos-guides/hidumper.md)：使用[查询fd及线程信息](../harmonyos-guides/hidumper.md#查询fd及线程信息)中的"hidumper -p pid --fd"命令，查询进程详细fd信息。
 
   ```screen
   # hidumper -p 22519 --fd
@@ -178,7 +178,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 * [hiprofiler](../harmonyos-guides/hiprofiler.md)：开发者定界当前泄漏问题为句柄泄漏时，可以使用句柄抓取命令抓取句柄申请调用栈，进而分析此问题的泄漏点。
 * DevEco Profiler调优工具：开发者可以通过使用DevEco Studio中Profiler工具的Allocation功能抓取句柄申请调用栈，分析定位具体泄漏点。使用方法可参考[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。
 
-**说明** 
+说明
 
 开发阶段：推荐使用DevEco Studio的Profiler调优功能，不仅支持图形化展示应用的句柄增长趋势，也支持抓取录制过程中应用申请的句柄调用栈。
 
@@ -186,8 +186,8 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 
 ### 故障分析方法
 
-开发者在调试过程中，如果遇到应用后台业务中断或者应用冷启问题，可以通过[订阅资源泄漏事件](bpta-stability-fdleak-fault-mode-overreview.md#section151162273105)或者[订阅应用终止事件](bpta-stability-fdleak-fault-mode-overreview.md#section19969124021018)感知当前发生了句柄泄漏故障。对于开发态存在的问题，如果开发者大致能够推断出当前出现句柄泄漏的场景，推荐开发者使用DevEco Studio中Profiler工具的Allocation功能抓取句柄的异常增长点。
+开发者在调试过程中，如果遇到应用后台业务中断或者应用冷启问题，可以通过[订阅资源泄漏事件](bpta-stability-fdleak-fault-mode-overreview.md#订阅资源泄漏事件)或者[订阅应用终止事件](bpta-stability-fdleak-fault-mode-overreview.md#订阅应用终止事件)感知当前发生了句柄泄漏故障。对于开发态存在的问题，如果开发者大致能够推断出当前出现句柄泄漏的场景，推荐开发者使用DevEco Studio中Profiler工具的Allocation功能抓取句柄的异常增长点。
 
 1. 确认问题为句柄泄漏后，开发者可以使用DevEco Studio中Profiler工具的Allocation功能抓取句柄数量和申请调用栈，使用方法可参考[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。
 2. 启动录制后，不断尝试复现发生过句柄泄漏的场景。
-3. 录制完成后，可参考[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#section1937413433216)对句柄泄漏点进行定位。
+3. 录制完成后，可参考[句柄栈分析方法](bpta-stability-fdleak-fault-mode-overreview.md#句柄栈分析方法)对句柄泄漏点进行定位。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-financial
 title: 多设备银行理财界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备银行理财界面
 category: best-practices
-scraped_at: 2026-12-08T14:48:44+08:00
+scraped_at: 2026-12-16T17:15:19+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:cece4831bb0bbe281132522f27b12522dec2bd53ebed9352a39affc18bf2094b
+content_hash: sha256:e4ccd1700816647cef0be41856cce159b3f887022ac70055d9ca2a3c27ea5d9b
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:cece4831bb0bbe281132522f27b12522dec2bd53ebed9352a39affc18bf
 
 应用的UX设计可参考[金融理财类](../design-guides/responsive-design-examples6-0000001793536905.md)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/NVuBaKP_S8OihRrMT5eBVA/zh-cn_image_0000002800686356.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E1F47DAF28AF46A3C9F46FDD2415EEC6B1444145AF1D3A66C8E67F20699BD92 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/BjQ2jc1GTuqV4hS2DojWqQ/zh-cn_image_0000002806948382.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=01544073480A21ED6EC9EBB0765C02546B355459683D4330ED4457106C468574 "单击放大")
 
 ## 工程管理
 
@@ -212,7 +212,7 @@ content_hash: sha256:cece4831bb0bbe281132522f27b12522dec2bd53ebed9352a39affc18bf
 
 银行理财应用首页主要承担业务入口、消息公告、卡片内容和财富推荐的聚合展示。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/04aAYqUgRmy9J2soZGVyNw/zh-cn_image_0000002800686342.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=32F930DA930800CC2F375A2280B9FA51B4E9D136AE54C088E3BD029DA3311E9C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/A76UaGCNT5qb85c8Lakebw/zh-cn_image_0000002835388035.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF84C30934A53D07324F4539DE0F796F06A2BFDB8E6DB5D0A7413299B278E756 "单击放大")
 
 **界面开发**
 
@@ -231,7 +231,7 @@ content_hash: sha256:cece4831bb0bbe281132522f27b12522dec2bd53ebed9352a39affc18bf
 
 账户总览页用于展示用户总资产、昨日收益概览，及活期、投资、负债等资产模块的分区信息。根据功能设计，应用账户总览页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/I9epq7RdSXeusy32mmoO1Q/zh-cn_image_0000002829086267.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F41BB11A70BA0454498B42D63047E9516827662C79F73C26A14F6850034F9D1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Mjs1KALlToenyf5Su4Bq8A/zh-cn_image_0000002835388043.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97785A5ECBEA8049DD3351AC91CEE74885146651840B0BFC978DC8B0497DF0A "单击放大")
 
 **界面开发**
 
@@ -250,7 +250,7 @@ content_hash: sha256:cece4831bb0bbe281132522f27b12522dec2bd53ebed9352a39affc18bf
 
 理财详情页用于展示单个理财产品的关键信息、交易时间线及产品亮点，并提供“关注/买入”的底部操作入口。根据功能设计，将理财详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Zya6XmiATzmkFpKf1SMbnQ/zh-cn_image_0000002800686348.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE401BED5AA5098F8CBB3A3C179D830C9A7EBD4668B0F309334C984477407D6C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/4NrJYhhURSiMdAjpj2DKfg/zh-cn_image_0000002835388033.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=4248B294D18F08BA7BD6776F16D95327C60C091934A1D159C1CFAF9B66C1F387 "单击放大")
 
 **界面开发**
 
@@ -268,7 +268,7 @@ content_hash: sha256:cece4831bb0bbe281132522f27b12522dec2bd53ebed9352a39affc18bf
 
 购买页用于完成理财产品的申购确认，用户在此确认金额、选择付款方式并核对产品信息。根据功能设计，将购买页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ab3VCV2GR1e7uuA0UouhSQ/zh-cn_image_0000002800526400.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=A98400199B2E2BF9D4A7CCF891209B8BDB9E1B1629906E3BB99F2DB370DA2EA8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4lPmp1FnScq5xKefWkumWw/zh-cn_image_0000002835388045.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=963687EF47A44AB169884FCAB3B692C885E88C5E9216B22026A078AC4B30167A "单击放大")
 
 **界面开发**
 

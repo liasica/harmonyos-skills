@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-rich-text-
 title: 实现富文本编辑器
 breadcrumb: 最佳实践 > 行业场景解决方案 > 社交通讯 > 实现富文本编辑器
 category: best-practices
-scraped_at: 2026-12-08T14:48:46+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:2f32546fa5215b1ba65771c772e326e0aa17521f673b617737d31fe30b92ddef
+scraped_at: 2026-12-16T17:15:21+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:244d9d6b0423458c4ef018425b967884e5b5b444cd90b341b0712d87d21352a0
 ---
 
 ## 概述
@@ -14,13 +14,13 @@ content_hash: sha256:2f32546fa5215b1ba65771c772e326e0aa17521f673b617737d31fe30b9
 
 本文旨在探讨如何使用[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)组件，在内容发布场景中实现自定义表情、@好友、添加话题等功能，并提供示例代码详细拆解细节逻辑，如@好友如何被视为一个整体，编辑器中内容如何获取并归一化处理等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/IASeGX4ES5aKrKxfnwJLdw/zh-cn_image_0000002800685314.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC75EBED6A79B1CCA197A75C2CF877BB71ED3D43345E437D5FAAB19E5743B498 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/6NMpPQTNQda-YcuhbaJ-yw/zh-cn_image_0000002835546969.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=54AB9FC01B23162EA601405D69686C020555146B5593E5037AE3972E13881938 "单击放大")
 
 ## 实现原理
 
 ### RichEditor组件内容管理方式选型
 
-[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)组件提供两套内容管理接口，方式一使用[RichEditor(options: RichEditorStyledStringOptions)](../harmonyos-references/ts-basic-components-richeditor.md#richeditorstyledstringoptions12)接口创建基于[属性字符串（StyledString/MutableStyledString）](../harmonyos-guides/arkts-styled-string.md)进行内容管理的组件，方式二使用[RichEditor(value: RichEditorOptions)](../harmonyos-references/ts-basic-components-richeditor.md#richeditoroptions)接口创建基于Span进行内容管理的组件。在本文内容发布场景中需要频繁进行输入文字、添加表情、@好友、删除等操作，且无需复杂的样式操作，选择使用方式二基于Span进行内容管理更为合适。
+[RichEditor](../harmonyos-references/ts-basic-components-richeditor.md)组件提供两套内容管理接口，方式一使用RichEditor(options: [RichEditorStyledStringOptions](../harmonyos-references/ts-basic-components-richeditor.md#richeditorstyledstringoptions12))接口创建基于[属性字符串（StyledString/MutableStyledString）](../harmonyos-guides/arkts-styled-string.md)进行内容管理的组件，方式二使用RichEditor(value: [RichEditorOptions](../harmonyos-references/ts-basic-components-richeditor.md#richeditoroptions))接口创建基于Span进行内容管理的组件。在本文内容发布场景中需要频繁进行输入文字、添加表情、@好友、删除等操作，且无需复杂的样式操作，选择使用方式二基于Span进行内容管理更为合适。
 
 * 方式一：基于属性字符串管理
   + 进行内容样式更新，更加灵活便捷。
@@ -88,11 +88,11 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击下方表情按钮，系统键盘切换为表情面板。点击表情图标，会在编辑区域光标后方添加对应的表情内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/MhniKIF6RFm5rujJ3-xfJg/zh-cn_image_0000002800525362.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A5523E311A2A68C18F41389A7449F2F04681871260FF1DE2927A9DD505121D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/tcs2xWlXQYKfsmnsABg4nQ/zh-cn_image_0000002806947336.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DB2263FC3E6EF95280F8A707497BF8508912DA42FC092FC2612207A167E91B2 "单击放大")
 
 ### 开发步骤
 
-1. 使用[customKeyboard(value: CustomBuilder, options?: KeyboardOptions)](../harmonyos-references/ts-basic-components-richeditor.md#customkeyboard)属性给编辑区域绑定自定义键盘，通过状态变量isEmojiKeyboard控制系统键盘和自定义键盘（表情面板）的切换。并设置[KeyboardOptions](../harmonyos-references/ts-basic-components-richeditor.md#keyboardoptions12)参数中的supportAvoidance属性值为true，使自定义键盘也支持避让功能。
+1. 使用[customKeyboard](../harmonyos-references/ts-basic-components-richeditor.md#customkeyboard)属性给编辑区域绑定自定义键盘，通过状态变量isEmojiKeyboard控制系统键盘和自定义键盘（表情面板）的切换。并设置[KeyboardOptions](../harmonyos-references/ts-basic-components-richeditor.md#keyboardoptions12)参数中的supportAvoidance属性值为true，使自定义键盘也支持避让功能。
 
    ```typescript
    @Link isEmojiKeyboard: boolean;
@@ -136,7 +136,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 添加话题、标题与@好友逻辑一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/iS0pEtFRSHa8lrProBTuSQ/zh-cn_image_0000002829205179.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC9D2DF9327F27A905B41EC5CF87E5048CD866F326C12A6E7473DFE2A58B7783 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/tcW6e68oQi2zyvLlHfXTzw/zh-cn_image_0000002807107254.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE396F385CCBB225B1E575D40FE0B3864C87F14EC7AD086C1843C1FA9B2A09DE "单击放大")
 
 ### 开发步骤
 
@@ -231,7 +231,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 光标不可落入@好友文本的内部。当用户点击或选中@好友这种自定义内容时，光标应自动跳转到内容的开始或结束位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ci7YenOJS2ivvixe2B3Zhw/zh-cn_image_0000002829205177.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C3C7EF6A50D02D68B03DB1F8CA5BC0D9F9FEEDD5BAB5C0C6B88A546E47BB2B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/LaYqmJDAQE6i1j0Q7hDuuQ/zh-cn_image_0000002835386999.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA119C48090CB849152CCBFD91C3B2576FA52030739EEB548AC1871A1FB57764 "单击放大")
 
 ### 开发步骤
 
@@ -263,13 +263,13 @@ updateTextSpans(insertOffset: number, insertLength: number) {
    }
    ```
 3. 当选中内容发生变化时，在[onSelect()](../harmonyos-references/ts-basic-components-richeditor.md#onselect)事件的回调函数中获取选中内容的起始位置和结束位置。
-   * 当它们处于同一个自定义内容的textSpan中间时，更新两个光标的位置到该textSpan的起始位置和结束为止。
+   * 当它们处于同一个自定义内容的textSpan中间时，更新两个光标的位置到该textSpan的起始位置和结束位置。
    * 否则，更新两个光标的位置到各自就近的textSpan边缘。
 
    最后通过setSelection()方法设置计算后的选中区域。
 
    ```screen
-   onSelect: (selection: RichEditorSelection) => void = richEditorSelection => {
+   public onSelect: (selection: RichEditorSelection) => void = richEditorSelection => {
      const caretStart = richEditorSelection.selection[0];
      const caretEnd = richEditorSelection.selection[1];
      // Determine if the selected content lies within a single textSpan.
@@ -282,8 +282,8 @@ updateTextSpans(insertOffset: number, insertLength: number) {
        return;
      }
      // Both values being -1 indicates clear selection operation.
-     if (caretStart === -1 && caretEnd ===  -1) {
-       return
+     if (caretStart === -1 && caretEnd === -1) {
+       return;
      }
      const selectionStart = this.snapCaretToTextSpanBoundary(caretStart);
      const selectionEnd = this.snapCaretToTextSpanBoundary(caretEnd);
@@ -297,7 +297,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击软键盘删除按钮，光标前待删除的是@好友等自定义内容时，则作为整体删除。其余内容删除时无需额外处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/fXPxyZ0UT0u8CBpeydzczQ/zh-cn_image_0000002800525364.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=23CED3A7960AD50451151A285DDC19B5DC27D27A48E420B0BA162346E99462D2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YnLuP824R3SCGMMxzLl8Bw/zh-cn_image_0000002806947338.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=381D31E8806FAD3B435B960459F09D05E84C054E6516D3A8ABF67AEE8E5465ED "单击放大")
 
 ### 开发步骤
 
@@ -380,7 +380,7 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
    ```
 3. 图中内容通过getData()方法生成的数据序列化后的数据如下，如何与服务端交互或使用这些数据，根据业务需求调整即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/8D2KUbaITUirKkPWVWBZgA/zh-cn_image_0000002800685318.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5BBEFE80B261F08BAECD4D9752C33A707CE1FC699D613ADAFF540023560D3D7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/k7zxW-pUQPC4EQnPGSqWLA/zh-cn_image_0000002835546973.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=44D659C75883124C652FD5F53D6EFC40B988337B8020432B261C3DC60BB0F2A4 "单击放大")
 
    ```json
    [{

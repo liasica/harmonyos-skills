@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 后台音频播放合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台软件资源合理使用 > 后台音频播放合理使用
 category: best-practices
-scraped_at: 2026-12-08T14:48:50+08:00
-doc_updated_at: 2026-12-08
+scraped_at: 2026-12-16T17:15:24+08:00
+doc_updated_at: 2026-12-16
 content_hash: sha256:83f9851aed1ada29835b8603830fd982903969f6b445064d0917ea82c9c45577
 ---
 

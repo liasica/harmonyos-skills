@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 地址越界类问题分析方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用崩溃类问题分析 > 地址越界类问题分析方法
 category: best-practices
-scraped_at: 2026-12-08T14:48:54+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:5195254860193591d52d24fc237a01672e42696525ac85a5003494b8106e9df4
+scraped_at: 2026-12-16T17:15:28+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:bdf354bfb2c3074d7bf596cce37fca9c59e7ed5303925a4b75fac75ebc3f709b
 ---
 
 ## 概述
@@ -24,22 +24,22 @@ content_hash: sha256:5195254860193591d52d24fc237a01672e42696525ac85a5003494b8106
 
 如下，由于地址越界问题在应用的故障现象通常为崩溃闪退（Crash），且Crash的栈可能不是第一现场，而是受害者的栈，因此这类问题分析难度较高，且经常依赖于天网版本复现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Zqs4v-SFSsi4A1FdjkGN1w/zh-cn_image_0000002829205927.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=284C810BEE1A7E60FBB56DAB189A229F25ACDE7EFC94BA7F5B3C5250739C396D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/BO4qf_OhTteteCjF6iJ_qQ/zh-cn_image_0000002807502664.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E1AF535F9A522305FCF736EBBAA2DEE47B0C9BB725FB89DE710A5BAEBB32A6)
 
 以下为踩内存问题的通用分析流程，力求提升踩内存问题检测和定位效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/ucp60k9hRZ6X20QmiBx1Ig/zh-cn_image_0000002829085985.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=8922C2A1AA2137D80ABD8C17D90009DBE6C45DC06CD9E24E8ADAA1559937AE05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/GmTdPrR3QqWlBPRkzeYe3A/zh-cn_image_0000002807782656.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=4028E3C36D34EDDC0D994335DDEA487A86E6AAC8795712679C2955BACBDE024B)
 
-**第一步：****问题类型分析**
+**第一步：问题类型分析**
 
-识别CppCrash问题的类型，是否为地址越界导致，一般需要提供汇编（C++隐藏太多细节，建议查看汇编）、内存的分析，代码中此内存的生命周期。具体详细案例可参看[地址越界类问题案例](bpta-scenario-stability-address-sanitizer.md)。
+识别CppCrash问题的类型，是否为地址越界导致，一般需要提供汇编（C++隐藏太多细节，建议查看汇编）、内存的分析，代码中此内存的生命周期。具体详细案例可参看[地址越界经典问题类型](bpta-stability-address-sanitizer-category.md)。
 
-**第二步：****场景分析**
+**第二步：场景分析**
 
-1. **用户场景：**配合流水日志、崩溃栈（报错原因）、应用处理逻辑，分析用户或者测试在什么场景激发此问题（哪些页面、哪些控件，哪些功能，例如用户点击从App的页面1切换到页面2，再例如上面案例中某个进程崩在启动阶段），代码在什么场景下会走到这段流程。最好结合多份日志提炼共性，搞清楚场景有助于明确这个过程中用到了哪些部分的代码，针对性的测试，并且对这部分代码补充维测和天网插桩。
-2. **异常线程分析：**由于大部分内存分配器（比如jemalloc、scudo等）都是线程亲和，本线程前一个释放的内存会优先给到下一个分配者，因此如果崩溃线程非常聚焦，那说明凶手也和这个线程上跑的业务相关。同样有助于找到场景。
+1. **用户场景：** 配合流水日志、崩溃栈（报错原因）、应用处理逻辑，分析用户或者测试在什么场景激发此问题（哪些页面、哪些控件，哪些功能，例如用户点击从App的页面1切换到页面2，再例如上面案例中某个进程崩在启动阶段），代码在什么场景下会走到这段流程。最好结合多份日志提炼共性，搞清楚场景有助于明确这个过程中用到了哪些部分的代码，针对性的测试，并且对这部分代码补充维测和天网插桩。
+2. **异常线程分析：** 由于大部分内存分配器（比如jemalloc、scudo等）都是线程亲和，本线程前一个释放的内存会优先给到下一个分配者，因此如果崩溃线程非常聚焦，那说明凶手也和这个线程上跑的业务相关。同样有助于找到场景。
 
-**第三步：****内存特征分析**
+**第三步：内存特征分析**
 
 包含内存的大小、踩内存点在内存块的偏移、踩内存值的特征，最好结合多份日志提炼共性。
 
@@ -64,7 +64,7 @@ content_hash: sha256:5195254860193591d52d24fc237a01672e42696525ac85a5003494b8106
 
    如下图所示，IDA（反汇编工具）展示了一个典型的函数指针数组操作，w8是数组下标，从1开始，x9是reference解引用出来的，如果blr x8这条挂了，说明x9[x8]上面的值是坏的，而如果是ldr x8, [x9,x8,LSL#3]这条挂了，说明x9[x8]这个地址是无效的。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/u-rgtkzxTbWfiutNsiM0Bw/zh-cn_image_0000002800526120.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=547C2D4AF707BBE6350F7279F2D5D6902DEB5D784214CF13B1DC8A0FDA34D3E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vV7q0T4mRSu3RhuJiZU3xA/zh-cn_image_0000002835662657.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE25808915AD7A1577AE27893F3ED926ED96B29FEE24AA1037C09508A745F1EE)
 
 **找出现问题的内存大小**
 
@@ -72,27 +72,29 @@ content_hash: sha256:5195254860193591d52d24fc237a01672e42696525ac85a5003494b8106
 
 以native内存分配器jemalloc为例，内存统计布局如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/HSJOeHFmRTaUdOmU4QVTDw/zh-cn_image_0000002829205931.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A8AAB89816C100BEB82CC30D20F6F463E43513D574CAF54359355B34D9E2FCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/IOH2oc7yRA-GUNJpIhq4nw/zh-cn_image_0000002835942659.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=B592B9E2C0827CFEE4DCE6E293160D53C04BE567841F0B2B72E8DDD92CA1A0A6)
 
 假设踩内存大小为32，查看上图右边红框标记出来的地方表示128个32字节的内存会挤在1个page上，刚好是32\*128=4096字节。同样，下面80字节的内存块，每256个都挤在5个page上，80\*256=20480=4096\*5。17-32字节的内存分配，都会从这个32档位sizeclass的内存页上去分配，也就是说，如果发生overflow，凶手前后多半也是32字节的，因此受害者是32字节的，如果发生uaf（use-after-free），那么free的内存会被另一个17-32字节的申请者拿走，这个申请者就成为了受害者。
 
-**第四步：****用例部署**
+**第四步：用例部署**
 
 针对场景分析给出测试场景建议，以及测试部署规模的预测。
 
-1. **目标****：**复杂问题的测试往往需要分类分段。有这么几种：
-   1. 复现为了找到场景，明确用例是否有效。
-   2. 添加了更多的定位信息后，复现为了证明/排除某个怀疑方向。
+1. **目标：** 复杂问题的测试往往需要分类分段。有这么几种：
+
+   a. 复现为了找到场景，明确用例是否有效。
+
+   b. 添加了更多的定位信息后，复现为了证明/排除某个怀疑方向。
 
    当一个目标达成，要尽快制定策略进入下一个目标。例如当添加的日志已经证明输入参数是有问题的，那需要找到传参模块进行流程分析并给出维测和测试方案。
 2. **用例**：由于越界问题和特定代码相关，因此需要对应用例让故障代码执行到。
 
    最常规的用例就是UI随机测试，但是随机测试效率较低，需要根据场景和内存特征定制用例。同时应用的问题往往和内存的析构相关，因此要重点关注页面退出、资源关闭等场景。
-3. **规模：**开发应当了解Crash的发生频率，以此预估所需要的测试资源。
+3. **规模：** 开发应当了解Crash的发生频率，以此预估所需要的测试资源。
 
    例如某个Crash问题的APR为10（发生10次/千小时），也就是说此问题100小时复现1次，那么也就是在实验室和Beta测试这类综合场景中，大约4台手机测24小时能复现一次。如果在针对性的复现测试中，4台手机测试了24-48小时还不能出现一次同类的Crash，那么说明测试的场景不对。需要根据现场的hilog等日志，再分析出高效的场景。
 
-**第五步：****应用天网部署**
+**第五步：应用天网部署**
 
 明确应用进程中已经有哪些so插桩，有条件插桩的应用侧so都应该部署插桩。由于踩内存产生的Crash调用栈存在很多随机性，而且反复复现编译很浪费时间，因此建议插桩越全越好，进程加载的so可基于Crash文件的maps数据段确定，尽量都用HWASan编译。并且so链接时如果有静态库，静态库本身最好也用HWASan编译。插桩方法可见[配置HWASan](bpta-stability-hwasan-detection.md#section10791454125320)，继而基于上文部署的用例进行压测。
 
@@ -185,6 +187,6 @@ SUMMARY: HWAddressSanitizer: tag-mismatch (/data/local/tmp/test.out+0x1ad0)
 ==27137==End Hwasan report
 ```
 
-对应的日志结构如下，以#0栈为例，可使用CppCrash类问题分析方法章节[步骤四：基于崩溃栈定位行号](bpta-stability-app-crash-cpp-way.md#section14952241528)中介绍的反编译工具llvm-addr2line，输入地址的偏移0x1ad0，即可解析出对应的源代码行号。
+对应的日志结构如下，以#0栈为例，可使用CppCrash类问题分析方法章节[步骤四：基于崩溃栈定位行号](../doccenter-app-quality/bpta-stability-app-crash-cpp-way.md#section14952241528)中介绍的反编译工具llvm-addr2line，输入地址的偏移0x1ad0，即可解析出对应的源代码行号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/99ZbwzA2Qb2x6QyFd7b8fA/zh-cn_image_0000002800686066.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F0169463D233CE33D466824C40EA5FCD50719BA001C8A073978A8B7B89A2EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/IpMVw2OER8KOB8xDmig34A/zh-cn_image_0000002807502666.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=967CB99B35C3FDB65F7F50D0572A95AE60C3FFFADEA33D4240C70C4A920424DE)

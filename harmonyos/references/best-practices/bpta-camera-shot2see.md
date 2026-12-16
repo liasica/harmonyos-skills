@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-camera-sho
 title: 相机分段式拍照性能优化
 breadcrumb: 最佳实践 > 媒体 > 相机 > 相机分段式拍照性能优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:41+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:36f9329b0fb2f354899a61489496d2af3c8e8710f6086c23dbc5438edfe7e823
+scraped_at: 2026-12-16T17:15:17+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f63f1dfde7af0ecfff3ba6c4df5bce21f17c2c1ab5616bea6a9c470c9bc10928
 ---
 
 ## 概述
@@ -19,17 +19,17 @@ content_hash: sha256:36f9329b0fb2f354899a61489496d2af3c8e8710f6086c23dbc5438edfe
 分段式与单段式拍照的全质量图输出质量一致，但输出低质量图场景下单段式更优。如果开发者不需要获取全质量图并且也不考虑Shot2See的完成时延，建议使用单段式拍照，否则的话，建议使用分段式拍照。本篇文章主要以相机Shot2See场景为例，来展示分段式拍照Shot2See的完成时延要低于单段式拍照。
 
 **图1** **分段式拍照流程示意图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/TFlOeZjTQXmU133tNuQBtg/zh-cn_image_0000002800684936.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=944C8A4500BA35F233DB0032977530FB9D7E8A0584E7CDE4BAE9AB90CA2E8F36 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UiMzbMypQais7LvQ-HUSQQ/zh-cn_image_0000002835546489.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EAE2FDC5F7D9310FEAB53643A474B27845400BDDEC5748B3000AC946EBA9F1 "单击放大")
 
 ## 效果展示
 
 **图2** **单段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/1Aqm2ZSgRVWZuM6PmeA-Zg/zh-cn_image_0000002829204799.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D290FC153D0A368C886F17A2367A2282A9A71A537F31FED459314E8633D42305 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pPZKYN_wSbeqAGWgxM433Q/zh-cn_image_0000002807106778.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEA051CD538AB8CDFAFEB37A5EA2C7DBB65765B70225E1667AABE1A1527BBD2D "单击放大")
 
 **图3** **分段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UwULgrT9Q8-JsJdzJ9riKg/zh-cn_image_0000002829084857.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA272D451FB4B30704C998C0F01FF41880474F9481CBA733BC180040C68740DE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/e03sZOFnT_CeWCAZoGBi9A/zh-cn_image_0000002835386519.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=46FC5EE0E729901470CA4973347BB652826A4B60A5C5E1267695B9F1BF5A9662 "单击放大")
 
 从上述效果图中可以看出，分段式拍照从用户点击拍照控件到在缩略图显示区域显示缩略图的耗时比单段式拍照要短。
 
@@ -41,14 +41,14 @@ content_hash: sha256:36f9329b0fb2f354899a61489496d2af3c8e8710f6086c23dbc5438edfe
 
 **图4** **单段式拍照性能数据图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/u6l9UAIBTL2bZkX6Pff0Mg/zh-cn_image_0000002829084855.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ADC3A1CD367E8279E91C3892FFAB280F4B0E33EC2172606F80DB672E734087C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GcwEG6D0RCmIJvSxFXTB4w/zh-cn_image_0000002835386517.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C84F191943534072F0ABAD5C5A64A09EC809856A1852262B1DA42E4B96E1DA "单击放大")
 
 **图5** **分段式拍照耗时数据****图**  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OiZx29VGTfOwOsmqYPksZA/zh-cn_image_0000002800684940.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEFE8BE2F93E30E6AE6EB26DC3D24ED441330DC4DC6928A3DFD4033DE4B9574A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/f8tSSBiaSRmts2L5t3AcLQ/zh-cn_image_0000002835546491.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B660705C0B1BA338DC385E59CD77B8C18A02AF9CA19FD8BE70D7D6C4B795DF "单击放大")
 
 **性能对比分析表**
 
-| **拍照实现方式** | **耗时(局限不同设备和场景，数据仅供参考)** |
+| **拍照实现方式** | **耗时（局限不同设备和场景，数据仅供参考）** |
 | --- | --- |
 | 单段式拍照 | 1900ms |
 | 分段式拍照 | 672.7ms |

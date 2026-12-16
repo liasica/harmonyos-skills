@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-swiper_hig
 title: Swiper组件加载丢帧优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > Swiper组件加载丢帧优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:c67910e83ebcb073a7ff96fdbb07bb6ab1608c922ad7f9693e54064d534bef22
+scraped_at: 2026-12-16T17:15:23+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:536630fb237dbd3b5feca06d30a68cab8585901ca34896343328516c9f04c74b
 ---
 
 ## 概述
@@ -18,7 +18,7 @@ content_hash: sha256:c67910e83ebcb073a7ff96fdbb07bb6ab1608c922ad7f9693e54064d534
 
 ### 原理介绍
 
-懒加载从提供的数据源按需迭代数据，并在每次迭代过程中创建相应的组件，Swiper采用懒加载方式加载数据，在布局时会根据可视区域按需创建Swiper子组件，并在Swiper子组件滑出可视区域外时销毁以降低内存占用。Swiper组件的开发，属于滑动容器加载的一种场景，其LazyForEach懒加载原理可参考：[懒加载](bpta-best-practices-long-list.md#section182645364229)。
+懒加载从提供的数据源按需迭代数据，并在每次迭代过程中创建相应的组件，Swiper采用懒加载方式加载数据，在布局时会根据可视区域按需创建Swiper子组件，并在Swiper子组件滑出可视区域外时销毁以降低内存占用。Swiper组件的开发，属于滑动容器加载的一种场景，其LazyForEach懒加载原理可参考：[懒加载](../doccenter-app-quality/bpta-best-practices-long-list.md#懒加载)。
 
 ### 场景案例
 
@@ -105,7 +105,7 @@ Swiper(this.swiperController) {
 
 ### 原理介绍
 
-LazyForEach懒加载可以通过设置[cachedCount](../harmonyos-references/ts-container-swiper.md#cachedcount8)来指定缓存数量，详细原理参考：[缓存列表项](bpta-best-practices-long-list.md#section11667144010222)。
+LazyForEach懒加载可以通过设置[cachedCount](../harmonyos-references/ts-container-swiper.md#cachedcount8)来指定缓存数量，详细原理参考：[缓存列表项](../doccenter-app-quality/bpta-best-practices-long-list.md#缓存列表项)。
 
 ### 使用场景
 
@@ -219,7 +219,7 @@ struct TestCodeTwo {
 
 ### 场景案例
 
-Swiper子组件：在子组件首次构建(生命周期执行到[aboutToAppear()](../harmonyos-references/ts-custom-component-lifecycle.md#abouttoappear))时，先判断Swiper数据中图片资源是否已经存在，若不存在则先下载图片资源，再构建节点。
+Swiper子组件：在子组件首次构建（生命周期执行到[aboutToAppear()](../harmonyos-references/ts-custom-component-lifecycle.md#abouttoappear)）时，先判断Swiper数据中图片资源是否已经存在，若不存在则先下载图片资源，再构建节点。
 
 ```typescript
 @Reusable
@@ -248,7 +248,7 @@ struct PreloadSwiperItem {
         GridItem() {
           ImageItem({ item: item, swiperData: this.swiperData })
         }
-      }, (item: string): string => item.toString())
+      }, (item: string, index: number): string => `${this.swiperData.index}_${item}_${index}`)
     }
     .columnsTemplate('1fr 1fr 1fr 1fr')
     // ...
@@ -325,19 +325,19 @@ Swiper() {
 
 **图1** 没有提前加载数据的打点信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/059IJPGBQcGqG8FY_T9TBQ/zh-cn_image_0000002800783552.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5DFB24D73A2010188C1AA14058C741F4F3692997C733CFF18D3208C56D0151)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7-MMvJjOQaCa4tx4n_jclA/zh-cn_image_0000002835942505.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=810501F4B7263B9FFB4E189F1AE7A2206B1E790E537E904C70E2D43FD480CA92)
 
 如图2所示，采用onAnimationStart回调提前加载数据，通过自定义打点标签“H:preLoadData”，可以看出SwiperItem节点的构建耗时2ms左右。
 
 **图2** 使用了提前加载数据的打点信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/LAyP7bTFQ3qtL1fbBNZiVQ/zh-cn_image_0000002829343411.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=456A07423EB0BF57A05588D827296C9392BE9FF94C2BB7E26873B58F2DF0FA71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/UezUwSEwRCWH0YoOvCKbzQ/zh-cn_image_0000002807502512.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=31C7E9ADC56AE387DDD99D1F89E73BC2463DD5B63776C7382AAD9C0CF8BAB01E)
 
 观察“H:noPreLoadData”时间段的详细trace图，可以发现预加载构建SwiperItem时，aboutToAppear生命周期回调加载图片资源占用48毫秒。
 
 **图3** “H:noPreLoadData”时间段的trace详细信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/PD2SlYbZSz27Sj-ffzoxXg/zh-cn_image_0000002829303363.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=D139DAAC857922B7002F6B8C816AF65BEC1AE815C0598DD09473F2444DE836F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/mLyni89oQ96aryMRBVeNnw/zh-cn_image_0000002807782504.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=975DF1BC18A242B293288C9956FAAE16991AB9CE0EE860E7EF882305FCCD4382)
 
 使用onAnimationStart回调接口提前加载后续范围内子组件所需资源，能够减少cachedCount范围内子组件节点的加载时间。
 
@@ -345,7 +345,7 @@ Swiper() {
 
 在Swiper翻页场景中，子组件频繁创建和销毁。将子组件封装为自定义组件，并使用@Reusable装饰器修饰，以减少ArkUI框架内部反复创建和销毁节点的开销。
 
-详细原理及性能分析参考：[组件复用](bpta-best-practices-long-list.md#section36781044162218)。
+详细原理及性能分析参考：[组件复用](../doccenter-app-quality/bpta-best-practices-long-list.md#组件复用)。
 
 ## 总结
 

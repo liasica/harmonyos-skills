@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: APM能力建设
 breadcrumb: 最佳实践 > 稳定性 > 稳定性运维 > APM能力建设
 category: best-practices
-scraped_at: 2026-12-08T14:48:55+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:907f2f4fc68b2472b09d8f1dc990f37878f7c2c20683deb29555fc14321bb3c4
+scraped_at: 2026-12-16T17:15:29+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f0959f7064564a2638b42c4c6eaa2d7ce4462b6ad5ea7637a4958dcb7a7c7e92
 ---
 
 APM作为应用性能管理平台，可线上监控应用质量。系统提供采集质量数据的能力，开发者可以收集这类数据构建APM平台。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/HEvorMeDTGKMHWVTSihaaA/zh-cn_image_0000002829086087.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=003126C1BEDBDCB64A60FA34C7D808FDF36B1A38E9C80A995E21FA563D06E33E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/_gME2viRR5mpLMU9rrXngg/zh-cn_image_0000002807782942.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=C13F771F2875F8FC1F426F01095A929399F1662E5C7D7FCBE21E8440B0AED3F8)
 
-本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](../doccenter-references/api/js-apis-hiviewdfx-hiappevent.md)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
+本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent(应用事件打点)](../doccenter-references/api/js-apis-hiviewdfx-hiappevent.md)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
 
 ## HiAppEvent系统事件订阅能力
 
@@ -52,7 +52,7 @@ external\_log返回的路径是沙箱目录，非真实物理路径，应用有�
 
 原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/rKRGwutxSEm1Vp_IQeeDZA/zh-cn_image_0000002829086083.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB69D9CDD3B7D4DF025D38A0CA2674FDC7C0BD22929F3920FD4F3D482FBE8711 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Jv2ccTFISH67E688-1GsVg/zh-cn_image_0000002835662943.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE0026947561A568261EAD6A40EC86040BE4842698772269B178BD772F23BBBE)
 
 **说明** 
 
@@ -103,7 +103,7 @@ hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRAS
 
 以崩溃采集为例，可参考如下设计：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dQmA0ho-TPO3ckwIYrmbAw/zh-cn_image_0000002829206027.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=A496D62EB6C121CB310B32F5800BFBCE435A87CE902B369716E44E6F378D4BDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/PWYBD5xXQwGpPjhdukut3g/zh-cn_image_0000002835942945.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=F54A12F786FD5DDC5D6323D8F5D80D16E9ADA5B3980E21E4A7DBE1AF2B98D32C)
 
 1. APM代码早于业务代码。
 2. 应用启动阶段注册ErrorManager()，可以捕获JS异常，发生JsError崩溃时进程不会退出。参考[错误管理开发指导](../doccenter-capabilities/errormanager-guidelines.md)。

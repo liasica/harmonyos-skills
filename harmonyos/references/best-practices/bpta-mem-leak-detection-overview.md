@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-mem-leak-d
 title: 内存泄漏类问题检测方法概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 资源泄漏类问题检测 > 内存泄漏类问题检测方法 > 内存泄漏类问题检测方法概述
 category: best-practices
-scraped_at: 2026-12-01T17:27:10+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:a1d517b205221b00bb96435edc5770426cc814d8ea5b95933411c93574bcc833
+scraped_at: 2026-12-16T17:15:25+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:181332bb8d72432886f3b2ae5c3df5f3bac47b84d2f5f4e7e4f7605bee06f90b
 ---
 
 ## 概述
@@ -65,7 +65,7 @@ content_hash: sha256:a1d517b205221b00bb96435edc5770426cc814d8ea5b95933411c93574b
 
    一是应用可以自行调用hidebug的API计算出堆使用率的占比，超过阈值则调用hidebug的dumpJsRawHeapData方法导出快照。
 
-   **说明** 
+   说明
 
    调用[hidebug.getAppMemoryLimit()](../harmonyos-references/js-apis-hidebug.md#hidebuggetappmemorylimit12)可以获取到MemoryLimit对象，MemoryLimit对象的vmHeapLimit是当前虚拟机线程的虚拟机内存使用上限。
 
@@ -94,9 +94,9 @@ content_hash: sha256:a1d517b205221b00bb96435edc5770426cc814d8ea5b95933411c93574b
 
 系统也会对单个进程的不同内核类内存使用设置上限，当内存使用总量超过此门限时，会对应用触发管控。
 
-**说明** 
+说明
 
-目前内核类内存泄漏维测信息只能通过DevEco Testing工具压测获得，系统检测到异常后会自动生成，仅限开发态才能获取到，暂无线上获取方式
+目前内核类内存泄漏维测信息只能通过DevEco Testing工具压测获得，系统检测到异常后会自动生成，仅限开发态才能获取到，暂无线上获取方式。
 
 ## 约束与限制
 

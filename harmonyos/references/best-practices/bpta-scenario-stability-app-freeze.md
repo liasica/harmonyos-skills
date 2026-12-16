@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-s
 title: 应用冻屏类问题案例
 breadcrumb: 最佳实践 > 稳定性 > 稳定性案例 > 应用冻屏类问题案例
 category: best-practices
-scraped_at: 2026-12-08T14:48:56+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:9dc63641dd5ce995f7e745b5796315b027ba55c2be8a52b706583425d173fcce
+scraped_at: 2026-12-16T17:15:30+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:649b8235f44749889d87624f482812ac738fe30750bbc84ffcbfdd83e286412e
 ---
 
 ## ThreadBlock类问题案例-未正确使用锁
 
 ### 概述
 
-由于没有考虑到多线程操作时锁的时序问题，从而导致死锁，触发ThreadBlock检测，原理可参考[THREAD\_BLOCK\_6S 应用主线程卡死超时](../harmonyos-guides/appfreeze-guidelines.md#thread_block_6s应用主线程卡死超时)。
+由于没有考虑到多线程操作时锁的时序问题，从而导致死锁，触发ThreadBlock检测，原理可参考[THREAD\_BLOCK\_6S应用主线程卡死超时](../harmonyos-guides/appfreeze-guidelines.md#thread_block_6s应用主线程卡死超时)。
 
 ### 问题现象
 
@@ -22,7 +22,7 @@ xxxservice上报THREAD\_BLOCK\_6S的AppFreeze问题。后台应用卡死时，�
 
 代码中通过mutex\_.lock()加锁，但是在返回失败情况下未解锁，会导致其他线程一直等锁。
 
-```screen
+```cpp
 bool ContainTarget(int target) {
     auto ret = std::find(sharedVec.begin(), sharedVec.end(), target);
     if (ret == sharedVec.end()) {
@@ -96,7 +96,7 @@ PROCESS_NAME = com.xxx.xxx.xxx
 3s上报时会抓取此时的EventHandler信息，时间为08:24:29.413，符合预期上报的原因为：App main thread is not response! 主线程无响应，当前正在运行的任务开始时间为08:24:01.514。
 
 ```screen
-MSG = 
+MSG =
 Fault time:2024/04/08-08:24:29
 App main thread is not response!
 mainHandler dump is:
@@ -253,7 +253,7 @@ int AppFreezeAdvisePositive() {
 
 该函数用于生成桌面组件的key，并与themeStyle关联，当用户在桌面连续切换主题时，组件反复全量刷新，导致卡死。
 
-```screen
+```typescript
 function getForeachKey(item : ItemType) : string {
     // ...
     return `${item.xxx2}${item.xxx2}...${item.themeStyle}`;
@@ -290,7 +290,7 @@ PROCESS_NAME:com.example.sceneboard
 可以看到，当前任务在主线程（Thread ID == Pid）上运行，任务从**14:40:53.499**开始运行，直到Fault time**14:40:58**仍未运行完。
 
 ```screen
-MSG = 
+MSG =
 Fault time:2024/03/14-14:40:58
 User input does not respond!
 mainHandler dump is:
@@ -362,15 +362,17 @@ Tid:2918, Name:example.sceneboard
 
 首先找到上报APP\_INPUT\_BLOCK的时间点，大约在13:40:59.448。事件上报完后，dfx将卡死的scb杀掉。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/W9FCc-K7TNeOM8_EFLytPg/zh-cn_image_0000002800525722.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=186B86206B0BAF70248B251D5CD9F4D17BE9236BB0E8243069711E8D97B807BE)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/BmBehW-ZQ7Cu1raeSPd9Gg/zh-cn_image_0000002807782932.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED653FBC5DD8473D85CB8A66B8DCC55D561D10B4CB7F720497D453B7627A3821)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/FLNrWN9gSb-hjX5Uke2_vQ/zh-cn_image_0000002829085591.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C6DD0E8A7FB418996D3BA29D78639394A2A3DE361E3122BF96DF382EECD7DE4)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Nit95IkWTXSB4qZXyJJ0dA/zh-cn_image_0000002807782932.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=282C0D96C3470FA53BB57FA05A2D98ACA1D72D151DB529C3DA24302696C29765)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/2Mci431WQfS3vnAM70RFxQ/zh-cn_image_0000002829205531.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0D7103E2EF98335A3BA5CD302D0437CFCA0688F37FEDDD96739916A9D9C93B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/M97eonxST4e1qBi_KXNVDQ/zh-cn_image_0000002835662933.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BDC1C0541BC5514FF090DC9CB2DF470514A910FEF99521491EDC477C2EBA52D)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/FjLGMWbvSHu31PTZjiPqTw/zh-cn_image_0000002835942935.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=050F0E1888FC9E3595F29AB6CEF85AB68753E8E9037987166C11A82211E8F085)
 
 查看对应时间点的trace：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/KZMDC38STN6NOrcQ6wG-nw/zh-cn_image_0000002800525724.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BD4840FFE70DB534EFD3C0C7BFF07516D10A7F7B8A912E6DC9DF77C7CE9C2C9)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/h1WKAPBKQ_e4thWHZm9r8Q/zh-cn_image_0000002807502942.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FFC752CE828F06913AF78B68E681931836705368E53C66BF42EF36C880F0E5D)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
 
 对应领域排查后发现：swiperPage上将themeStyle加入到了key里面，key变化就会触发控件新建流程。
 
@@ -424,7 +426,7 @@ sysfreeze: LIFECYCLE_TIMEOUT LIFECYCLE_TIMEOUT at 20240201100459
 查看MSG信息：**foreground timeout，对应时长为5s**。
 
 ```screen
-MSG = 
+MSG =
 Fault time:2024/02/01-10:04:57
 ability:MainAbility foreground timeout.
 server:
@@ -543,7 +545,7 @@ Tid:5235, Name:edialibrarydata
 
 查看对应时间点的流水信息：进程调用datashare加载云图后卡死，与堆栈信息吻合。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WbkHaojaQJKgKnV0WjvmZw/zh-cn_image_0000002800685674.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=37BE7B93643F3B3A31BD93314FB233CA015FE17C6A1D90BFE6625CA8DAC081FD)查看具体代码：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WxdL7CKSRF6xo8oHdVp1bQ/zh-cn_image_0000002807782934.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=581645595A87C1B03BCE373E1C5D4EA8F226A3283A73FB8976BD407743392FEF)查看具体代码：
 
 在循环中同步加载fileUri是不合理的，当弱网环境或者同时加载大量数据时，极易出现卡死情况，应用侧需进行整改。
 
@@ -564,7 +566,7 @@ function xxxFunction1(fileUris : string[]): void {
 
 修改为：
 
-```screen
+```typescript
 async function xxxFunction2(fileUris : string[]) : Promise<void> {
     // ...
     AppStorage.setOrCreate<boolean>('isLoadingPic', true); // Used for page loading effect display

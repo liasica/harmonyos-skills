@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-harmony-ap
 title: 应用安全编码实践
 breadcrumb: 最佳实践 > 应用安全 > 应用安全编码实践
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:093edab6631d9ee2253b38a8f6a7a41f022a40e0823394171a24d9d6e76ce876
+scraped_at: 2026-12-16T17:15:21+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:46d7826806bfd75a5cfb065acb3364a75c3914cd5b9c812d36518622cb7f1501
 ---
 
 ## 概述
@@ -264,7 +264,7 @@ function publishEventWithData() {
 }
 ```
 
-通过subscriberPermissions字段设置接收权限，发布者要求订阅者具有“ohos.permission.READ\_CONTACTS””权限，才能接收携带联系人数据的公共事件。
+通过subscriberPermissions字段设置接收权限，发布者要求订阅者具有“ohos.permission.READ\_CONTACTS”权限，才能接收携带联系人数据的公共事件。
 
 ### 建议对涉及敏感功能的公共事件进行访问权限控制
 
@@ -367,7 +367,7 @@ try {
 
 ### 避免加载不安全的URL或页面
 
-Web组件或WebController均可以加载URL或页面。如果加载的URL或页面被攻击者控制，可能会加载恶意JS代码，从而调用ArkTS开放的敏感JS接口，获取用户个人数据或对应用进行攻击。
+Web组件或WebviewController均可以加载URL或页面。如果加载的URL或页面被攻击者控制，可能会加载恶意JS代码，从而调用ArkTS开放的敏感JS接口，获取用户个人数据或对应用进行攻击。
 
 需要在加载URL之前，通过Web组件的onLoadIntercept()方法拦截URL，获取并校验其字段值是否在业务预置的白名单内。
 
@@ -423,7 +423,7 @@ struct WebComponent {
 
 ### 避免加载不可信的JavaScript脚本
 
-WebController提供了runJavaScript()和runJavaScriptExt()函数用于异步执行JavaScript脚本，并通过回调方式返回脚本执行的结果。以runJavaScript为例：
+WebviewController提供了runJavaScript()和runJavaScriptExt()函数用于异步执行JavaScript脚本，并通过回调方式返回脚本执行的结果。以runJavaScript为例：
 
 ```typescript
 import { webview } from '@kit.ArkWeb';
@@ -653,7 +653,7 @@ struct WebComponent {
           if (event === undefined) {
             return;
           }
-          AlertDialog.show({
+          this.getUIContext().showAlertDialog({
             title: 'title',
             message: 'text',
             confirm: {
@@ -701,7 +701,7 @@ struct WebComponent {
 
 ### 避免注册返回含有全局认证凭据的JavaScriptProxy
 
-在HarmonyOS中，可以使用Web组件加载H5等页面。同时Web组件可以通过JavaScriptProxy()方法或者通过WebController的registerJavaScriptProxy()方法向H5提供JS接口，供H5访问。
+在HarmonyOS中，可以使用Web组件加载H5等页面。同时Web组件可以通过JavaScriptProxy()方法或者通过WebviewController的registerJavaScriptProxy()方法向H5提供JS接口，供H5访问。
 
 如果提供的JS接口返回敏感信息或涉及敏感操作，被恶意调用，则存在安全风险。特别是当JS接口返回用于认证用户身份的全局认证凭据ServiceToken（简称ST）或AccessToken（简称AT）时，攻击者获取这些凭据后，可以冒充用户恶意调用应用在云端的所有接口，扩大攻击影响。因此，禁止Web组件提供获取全局认证凭据ST或AT的JavaScriptProxy。
 
@@ -1129,7 +1129,7 @@ function readFile(fileName: string) {
         "minAPIVersion": 7,
         "targetAPIVersion": 8,
         "apiReleaseType": "Release",
-        "debug": true, // debug字段设置
+        "debug": true, // Debug field settings.
         "icon": "$media:app_icon",
         "label": "$string:app_name",
         "description": "$string:description_application",
@@ -1184,7 +1184,7 @@ function readFile(fileName: string) {
    
 # Obfuscation options:
 # -disable-obfuscation: disable all obfuscations
-# 开启对象属性混淆
+# Enable object attribute obfuscation
 -enable-property-obfuscation: obfuscate the property names
 # -enable-toplevel-obfuscation: obfuscate the names in the global scope
 # -compact: remove unnecessary blank spaces and all line feeds

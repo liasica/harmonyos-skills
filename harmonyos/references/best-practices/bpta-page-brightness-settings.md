@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-page-brigh
 title: 页面亮度设置
 breadcrumb: 最佳实践 > 主题与样式 > 页面亮度设置
 category: best-practices
-scraped_at: 2026-12-08T14:48:40+08:00
+scraped_at: 2026-12-16T17:15:15+08:00
 doc_updated_at: 2026-12-01
-content_hash: sha256:25907dd78eeeb12a676d4443309a6011ac2c53837fbee4af147c7ccab7a0a121
+content_hash: sha256:ebffe49ab9d4ae9bd4a3920223e99e7fa9cae253674c2492f36c687f0d6e9588
 ---
 
 ## 概述
@@ -113,7 +113,7 @@ content_hash: sha256:25907dd78eeeb12a676d4443309a6011ac2c53837fbee4af147c7ccab7a
 
 **图1**视频播放页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/YhsQVys3SBGo0B2F31HK_w/zh-cn_image_0000002800524986.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=874333A607012F33F8638473C6AF16B4D298F918BD4B9EE38657424FBB342DEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Ydrwdr6wTpSP6IJUnf7F0Q/zh-cn_image_0000002835546475.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3990563B65C4B036C34FA64EF99D7DA8825383A6A5C37D2EF39774554765A45)
 
 注：录屏无法录制亮度变化，以真机为准。
 
@@ -250,7 +250,7 @@ content_hash: sha256:25907dd78eeeb12a676d4443309a6011ac2c53837fbee4af147c7ccab7a
 
 **图2**付款码页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/r90u1T4FSZOB08Zsx9UQhA/zh-cn_image_0000002829084853.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=158EB7C21EF64B1CD6B603C500BB8A3BF275F2C7D3335DA354C66B0588771563)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/XCWugy-USHGoWEqbAoR5gg/zh-cn_image_0000002806946850.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1FBFEE84F945C925FFD717D191720A6AF973DDE634C49FFC20A08625D3ECB62)
 
 注：录屏无法录制亮度变化，以真机为准。
 

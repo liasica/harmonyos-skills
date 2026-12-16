@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 蓝牙资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台硬件资源合理使用 > 蓝牙资源合理使用
 category: best-practices
-scraped_at: 2026-12-08T14:48:50+08:00
-doc_updated_at: 2026-12-08
+scraped_at: 2026-12-16T17:15:24+08:00
+doc_updated_at: 2026-12-16
 content_hash: sha256:d55c11ac3edf4ab5fe854adcf2faec5ecdc3dbb7b30f49628245b0e360885194
 ---
 

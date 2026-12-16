@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 地址越界检测工具原理
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 地址越界检测工具原理
 category: best-practices
-scraped_at: 2026-12-08T14:48:51+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:fe9a9a02ff08245194b416e61e5a4905750cb5073203e177aa39c02c704a9f3f
+scraped_at: 2026-12-16T17:15:25+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:06ed9e4474d4a1becbe8c016bc1c51be71cda8b5995bde2b1003749f7e664feb
 ---
 
 ## ASan检测原理
 
-为追求C/C++的高性能，编译器和OS（Windows/Linux/Mac）运行时框架不会对内存操作进行安全检测。针对该场景，DevEco Studio集成ASan（Address Sanitizer）为开发者提供面向C/C++的地址越界检测能力，并通过FaultLog展示错误的堆栈详情及导致错误的代码行。常见的ASan异常检测类型有：heap-buffer-overflow、stack-buffer-overflow/underflow、heap-use-after-free和double-free等，详情请参考[ASan异常检测类型](bpta-stability-asan-detection.md#section12508111110451)。
+为追求C/C++的高性能，编译器和OS（Windows/Linux/Mac）运行时框架不会对内存操作进行安全检测。针对该场景，DevEco Studio集成ASan（Address Sanitizer）为开发者提供面向C/C++的地址越界检测能力，并通过FaultLog展示错误的堆栈详情及导致错误的代码行。常见的ASan异常检测类型有：heap-buffer-overflow、stack-buffer-overflow/underflow、heap-use-after-free和double-free等，详情请参考[ASan异常检测类型](../doccenter-app-quality/bpta-stability-asan-detection.md#section12508111110451)。
 
 ### 原理概述
 
@@ -32,14 +32,14 @@ ASan工具主要由插桩模块和动态运行库模块构成。
 
 ASan利用在运行时通过影子内存（shadow memory）来标记内存的状态，从而检测出非法的内存操作。默认8个字节内存对应1字节的shadow，也就是当malloc(13)时，ASan会将其按8字节对齐分配16字节有效内存，并在前后插入8字节的红区，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/r8LDBi1GSne2VABWk-xvuw/zh-cn_image_0000002829086069.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=D429A1ADCCC2B82FF6B73D3BCABCDD9C46D6820BC5891AD80D0195AF7F28147F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/G4Tadz4fRrKTDUDFilnOjA/zh-cn_image_0000002835662977.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA98CA17C9C0E6D8ECD5A9261B3F54E18AF2832968AB251FCFE4CA270BFC6A6)
 
 日志中会给出Shadow byte legend，这部分解释了每个shadow byte的含义，每个shadow byte代表8个字节。这些字节被用来表示内存状态，以帮助诊断内存错误。
 
 ```screen
 Shadow byte legend (one shadow byte represents 8 application bytes):
   Addressable:           00
-  Partially addressable: 01 02 03 04 05 06 07 
+  Partially addressable: 01 02 03 04 05 06 07
   Heap left redzone:       fa
   Freed heap region:       fd
   Stack left redzone:      f1
@@ -89,7 +89,7 @@ ASan对于UAF的检测依赖于隔离区。free()函数会将整个内存区域�
 * 若程序频繁分配和释放内存，建议合理设置quarantine\_size\_mb，在保证性能的同时提高检测精度。
 * 隔离区的存在可能会增加程序运行时的内存使用量，这是ASan在提升内存错误检测能力时的trade-off。
 
-更详细的内容可参考LLVM [AddressSanitizer](https://clang.llvm.org/docs/AddressSanitizer.html)。
+更详细的内容可参考LLVM [AddressSanitizer官方文档](https://clang.llvm.org/docs/AddressSanitizer.html)。
 
 ## HWASan检测原理
 
@@ -106,7 +106,7 @@ HWASan是Hardware-Assisted Address Sanitizer的简称，它是Clang LLVM提供�
 
 当分配的对象小于16字节时，多余的内存不会再分配给其它对象，此时shadow memory中保存的是对象所占内存的实际字节数，而tag值则保存在16字节的最后一个字节里面。
 
-常见的HWASan异常检测类型有stack-buffer-overflow/underflow，stack-use-after-return，heap-buffer-overflow等，详见[HWASan异常检测类型](bpta-stability-hwasan-detection.md#section207321025115510)。
+常见的HWASan异常检测类型有stack-buffer-overflow/underflow，stack-use-after-return，heap-buffer-overflow等，详见[HWASan异常检测类型](../doccenter-app-quality/bpta-stability-hwasan-detection.md#section207321025115510)。
 
 ### 功能介绍
 
@@ -130,9 +130,9 @@ HWASan的tag机制是其核心部分，利用处理器TopBitIgnore特性，它�
 * 指针的tag同步：指向该内存对象的指针也会被赋予相同的tag值。这样，当程序访问该内存对象时，指针的tag值与内存对象的tag值需要一致，否则会触发错误，上报hwasan日志。
 * shadow memory的tag存储：除了在指针中存储tag值，HWASan还会在shadow memory中为每个内存对象存储一个对应的tag值。shadow memory是HWASan用来记录内存对象tag值的辅助存储区域，通常每16字节的内存对应1字节的shadow memory。若分配的内存小于16字节（短颗粒内存（short granules）），shadow会做特殊处理。Shadow Memory存储实际有效长度，而Tag保存内存在该16字节区域的末字节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/HnB3XqAWRaOz0hQdbbbMEQ/zh-cn_image_0000002829206009.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C4DA7E951F2EAEE7453FEECD7AFD5314DF9C2C7541B53AB5344F062E7FCF58C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/t1xUjzSMSLWMSvZEawZCWA/zh-cn_image_0000002835942979.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2790B784334B7E5CE33FF3A2EEDD7AF72E9617DE67EB759E43C86DE29D6F385)
 
-更详细的内容可参考LLVM [Hardware-assisted AddressSanitizer Design Documentation](https://clang.llvm.org/docs/HardwareAssistedAddressSanitizerDesign.html)。
+更详细的内容可参考LLVM [Hardware-assisted AddressSanitizer官方文档](https://clang.llvm.org/docs/HardwareAssistedAddressSanitizerDesign.html)。
 
 ## MemDebug检测原理
 
@@ -168,11 +168,11 @@ GWP-ASan通过在内存分配路径（如 malloc、calloc、realloc）上设置�
 
 在初始化过程中，GWP-ASan会根据slots数量参数提前分配一个下图所示保护区；每个Guard Page页都被设置为不可读写权限，用于检测堆内存上下溢出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/rYO5ORMxT4WCuHmRwyLRHQ/zh-cn_image_0000002829206011.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C20BDE0338B0D3695FEA07EA2EF3660B96505B364A36AA5CCA048923FEFEB27 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/GnTz9HiQTnaHXq0cSvN1uQ/zh-cn_image_0000002807502986.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53C08C05A13AF62F31B2DBE6CBB60843CBCE5FD7FAF167946D98F4E7BBEBD71)
 
 之后，hook应用堆内存分配行为，每次分配堆内存时，随机决定目标内存是走GWP-ASan分配，还是走系统原生分配。如果走GWP-ASan分配，那么目标内存会被随机左对齐/右对齐分配在一个空闲的Slot上，同时记录分配内存的堆栈信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/zIqbz178SM-9fu9TAVniOw/zh-cn_image_0000002829206013.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=18C824DBA0024504902B91C80A517C67C1977705ACA0C7B0D73E3A70D4B5C069 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/XxJiMHKtTtSUCNv6g_Khgg/zh-cn_image_0000002807782978.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=5520A8D8D42395987151F1A0AC18BC7111DB5B31D8B82791B8087E39103C79B6)
 
 当释放内存时，会先判断目标内存是否在GWP-ASan受保护内存池上，如果是，那么释放这块内存和其所在的Slot，该Slot页设置为不可读写权限，同时记录释放内存的堆栈。Slot空闲后，可以重新被用于分配。堆栈信息记录在metadata中。
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-ligh
 title: 视频轻编辑开发实践
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 视频轻编辑开发实践
 category: best-practices
-scraped_at: 2026-12-08T14:48:46+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268be0bbc
+scraped_at: 2026-12-16T17:15:21+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:b249a5febe3fca21f3c05ef82232e4cd2189efd31e79dceb63e2ac5c8b592223
 ---
 
 ## 概述
@@ -28,13 +28,13 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 视频编辑预览是视频编辑的核心功能之一，允许用户在编辑过程中实时查看视频效果。用户可以通过拉起图库选择单个视频文件后进入编辑页，编辑页上方约70%区域为视频预览区，下方30%为编辑操作区。视频导入后自动播放，预览过程中支持播放、循环播放等操作，同时支持在视频上方叠加贴纸和文字等元素。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/6AshGCmuTVqtWiYApodezg/zh-cn_image_0000002800525918.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=423396CE71B60FF2B9962F88BBCC67847A40257BB1B18F6D869A2DA35867B580 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nQf4jhg3QJKbBU63fTILSQ/zh-cn_image_0000002807107908.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE803B5619A1D9BAB3ABF4AB2EFB466F4501405F4B19272D6BBE5C8866DAB6B3 "单击放大")
 
 ### 实现原理
 
 预览阶段采用解码直出+UI叠加的轻量方案，不经过IGLRenderEngine，与导出侧InSurface/OutSurface链路形成对照，从而在编辑过程中保持较低延迟。调用时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/iCC2dI4xR1eSCEupi6rX7w/zh-cn_image_0000002800525922.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5AFBD12C315B751C9E4308F1B69947AFD183B9DB2A457256A1F92E9F6F57A69 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/LxbPebvBT5m5VDCvqdbeLA/zh-cn_image_0000002835547635.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F2DCC19C82AAD44661484F3DC9B93F864485C2368B3E302F4ECE8962A01B8C2 "单击放大")
 
 ### 开发步骤
 
@@ -275,17 +275,17 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 用户点击按钮，显示文本输入面板，输入文字后点击添加按钮。文字显示在视频预览区上方，系统将文字渲染为图片，然后作为贴纸叠加到视频，支持单指移动、双指缩放与旋转，与贴纸共用手势逻辑。可叠加多段文字，按添加顺序决定层级。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0z8OOmOsQWmQ4qlNKp20_A/zh-cn_image_0000002829205731.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=44F0472473E0D812E5F31D7BB200FC73125760F031529F330CFE01E396F6D169 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/D0XwbU8wTEiu6CgJiJiRTg/zh-cn_image_0000002807107914.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8E7A074A5334FBB8194DC095016CAF1E175A58938D7501CC001DE29F7CAD080 "单击放大")
 
 ### 实现原理
 
 文字在预览与导出两端采用不同渲染路径、同一数据模型的策略：预览由ArkUI直接绘制，导出前将文字栅格化为PNG图像，复用贴纸/Image资产管线进入渲染引擎合成。调用时序（预览添加）图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/RcFdNZyiTPS503npUflaRA/zh-cn_image_0000002829205733.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7B3FC322725B50BBC09E007C56DC5BE748588424BEB2543ABB59899CB14CD88 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/x_p9FlZtR0CJQZuhxeA2nQ/zh-cn_image_0000002807107916.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=74308AAC3D78DC937164A584E9114CC63577F0C6CBD2A9E6F4D0703E70B4ECB6 "单击放大")
 
 导出合成的调用时序如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/IKWhmIZYSyWf_sV-YQxk9A/zh-cn_image_0000002800685886.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E72187A6CAE161F2281D1B0B9AFCB8D8D9CDEB7EC7B935030C786997B900213 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/cjdwSIpMSpa3IjQrElJB_A/zh-cn_image_0000002807107924.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A79445894491BEA8D21FE3B0596C0BB4C1CEAE16E6925B57D0E84BEB5F4C0B4 "单击放大")
 
 ### 开发步骤
 
@@ -480,17 +480,17 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 用户点击按钮，从图库选择单张图片作为贴纸叠加到视频上。贴纸支持单指拖动、双指缩放与旋转，用户可以添加多个贴纸，按添加顺序叠放层级。贴纸位置限制在视频可视区域内，可以删除不需要的贴纸。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/HAagZ5XsQem8JeG7kM5tGQ/zh-cn_image_0000002800525920.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=54BBED7B6963CC0512917553086E63927DB81683F1CE49EB12502BE046FB7DB8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/IaEmFwcLRjq8k4a9LYEDzw/zh-cn_image_0000002835547633.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEB18FC0BFA8237CD35105626ABB85D849C861F07AF0F2AD4155DDDDC0C67322 "单击放大")
 
 ### 实现原理
 
 图片与文字共用ImageAsset数据结构与NAPI接口，预览由Image组件叠加，导出由IGLRenderEngine + ImageManager在GPU侧合成。预览添加与手势的调用时序如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/okHY5FUmTkGlddLX9kTEvw/zh-cn_image_0000002800525928.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=0726EDFE61CE1C17FA8AFEBC9AEE67550E6B15797C168B7759BE77BD62702F9A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/cg-YU-TfSGG2RoiKDCEoUQ/zh-cn_image_0000002807107918.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAAD4ADBA4D68A1ECE261040261DB642CAC3B066CEA9C302070A1FDBCAD4E21 "单击放大")
 
 导出合成调用时序如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/vIVLOGR_SzeuJ8HVVLEayg/zh-cn_image_0000002800525924.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=06276711F0FF0208D4103D70DCCD0BDA68A4E9EBB5547122AAFCC9BE323530FA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/9PBk2pq0SQKyv7H1dptU3Q/zh-cn_image_0000002835547639.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C4D4C2722A37EE63CC96900365C395075FE72CD7D96867B36AEF39E4F29C53 "单击放大")
 
 色彩空间要求：
 
@@ -703,7 +703,7 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 在短视频编辑场景中，用户通常希望对视频的音频进行灵活控制：一方面可以选择保留或移除视频原声，另一方面可以叠加新的背景音乐。例如，为一段旅行视频配上轻快的配乐并关闭原声，或在保留环境音的同时叠加一段舒缓的背景音乐。用户可以从音频库选择音频文件，添加后会立即播放音乐。在导出时，音乐起点会与视频裁剪点对齐，音乐时长大于视频时长时进行裁剪，小于视频时长时循环填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/2PepoM2eSzmhundhbDGtCQ/zh-cn_image_0000002800525932.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=12995CAA46A3430BE55A4EF6F31CCA27413F263AEFACF8F2D7908F46AF622049 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/nS2Sh3-0QxKxy_oDniKWRg/zh-cn_image_0000002806948008.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A68304B34FB19E9B5FFC488781C009C1E18F90C331EBB21AD2C0EA328C5F1A "单击放大")
 
 ### 实现原理
 
@@ -732,11 +732,11 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 预览时序（原声控制 + 配乐叠加）如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/f_Jrz8LcRH2uOJGZa0t83w/zh-cn_image_0000002829205729.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D9EDD94FF24FE887AB961FAF2902F194F98CE610F055605C9B2BBD8420536DD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/tCnqY-A1SKa_aNNvnTU5Xg/zh-cn_image_0000002807107912.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D104AA83B379D1C3C44351AAC2BB1DDCF207F819087C22AFAC88F3559668111 "单击放大")
 
 导出时序（原声控制 + 配乐叠加）如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/FyKyoWzPTn6FRv2e6p7Syg/zh-cn_image_0000002829085791.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C756F142BA9F9A1721F4C63E0E2C955740F6CBDAFCEB7610F72807C5700C6FD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Avqj8S6wT7mlGs0I3I7WsQ/zh-cn_image_0000002835387665.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=25421BBBC4F359CB5D95C9AA6EF7530B3DBA335947EA6D53859E65DC1D8A9903 "单击放大")
 
 ### 开发步骤
 
@@ -1049,7 +1049,7 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 ### 开发步骤
 
-1. 获取视频分辨率信息，若旋转元数据为90°/270° 则先交换宽高。
+1. 获取视频分辨率信息，若旋转元数据为90°/270°则先交换宽高。
 
    ```cpp
    uint32_t inputWidth;
@@ -1270,7 +1270,7 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 视频裁剪功能允许用户通过拖动把手来裁剪视频的时长。拖动左把手设置视频从开头裁剪的长度，拖动右把手设置从尾部裁剪的长度。预览时视频从裁剪起点到裁剪终点循环播放，导出时视频从裁剪起点导出至裁剪终点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/O7elb0tWQ4GNh-VLpySe-g/zh-cn_image_0000002800685880.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC65F4D154D5FEA237A9EB07B150DF963AE376AEFDE7A74BFD43459C8FDE425 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/SsLdSnyFSFWPsmuqVh7yDA/zh-cn_image_0000002835547643.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A13D8961F2C2D1B13FF71F6A24A2730423325F30A833D21F67EC8AA35946B28 "单击放大")
 
 ### 实现原理
 
@@ -1400,7 +1400,7 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 视频编辑保存和导出功能是视频编辑器的最终输出环节。用户完成所有编辑操作后，点击"完成"按钮触发导出流程。界面显示半透明蒙层与进度条，暂停视频、原声与配乐播放，系统会将所有编辑效果（贴纸、文字、背景音乐、裁剪等）合成为一个新的视频文件，并保存到系统相册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/CgR50E__TE6SkT5Izuu-AA/zh-cn_image_0000002829085797.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF9BBFE3ABE9A119167459BA685035C3EA535E05A6FA7AB083E6BDED7FDC475C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/g4WsBRPcTb2gsk5NSbRDGA/zh-cn_image_0000002835547645.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=C71FBCCA571AB782CEBBDC9C6912AF52C55850DA46073CCEE5A42FE6B8B659AB "单击放大")
 
 ### 实现原理
 
@@ -1412,11 +1412,11 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 因此PrepareExportEngine中的配置顺序为：Render（Create + SetViewParams + SetOutSurface + SetInVideoFormat）→ Encoder（Init + GetVideoInputWindow）→ Decoder（SetVideoOutputWindow + Init + AddAudio + AddImage）。调用时序（用户触发导出）如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/7WmiIVEdRMK0Erkhd7filw/zh-cn_image_0000002829205727.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD6DE4EC4703C8028DA49CA11825AD1B79A67992F2BAD309809FF3B3BE217CC4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/9rQwQTUuQOKZ8rGQTIAo8w/zh-cn_image_0000002835387659.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=074144329B6071D84DB7614BB77AFC5EF2C417E6F44BE49976EEC2C39787A212 "单击放大")
 
 调用时序（引擎预配置PrepareExportEngine）如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/bhaMo4yBQxCRqRF1di5nhg/zh-cn_image_0000002829205743.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=710489A601B51919A60581E801A81B1F3F957DC0CAEE2E8CF4DE0C4FF99B3E99 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/d8uosRMZR4GJcJPVvW0RHA/zh-cn_image_0000002806948010.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABFA089917CAA66F9ADC77658379041B8BB87D159691637D9C9A70AF5F816D5B "单击放大")
 
 **启动顺序：** Render → Encoder → Decoder（与创建配置顺序不同，启动时先就绪下游再启动上游送帧）。
 
@@ -1436,7 +1436,7 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
 
 1. 点击导出按钮触发导出流程，并显示导出进度exportProgress。
 
-   ```typescript
+   ```screen
    Button($r('app.string.completed'))
      .width(80)
      .height(40)
@@ -1450,7 +1450,8 @@ content_hash: sha256:2a26ee832db9af84b7dc71c6f3e5f626c13f6839c603e511c7c11b5268b
      .onClick(() => {
        this.state.exportProgress = 0;
        this.state.isExporting = true;
-       this.outputFilePath = `${this.getUIContext()?.getHostContext()?.cacheDir}/merge_${new Date().getTime()}.mp4`;
+       this.outputFilePath =
+         `${this.getUIContext()?.getHostContext()?.cacheDir}/merge_${new Date().getTime()}.mp4`;
        sdk.Export(this.outputFilePath,
          (progress: number) => {
            this.state.isExporting = true;

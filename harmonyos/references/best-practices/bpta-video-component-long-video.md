@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-comp
 title: 基于Video组件播放长视频
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 基于Video播放视频系列开发实践 > 基于Video组件播放长视频
 category: best-practices
-scraped_at: 2026-12-08T14:48:42+08:00
+scraped_at: 2026-12-16T17:15:17+08:00
 doc_updated_at: 2026-08-26
-content_hash: sha256:41356e48996fdeaacc4ffe3977edfdff5c5fe8d8be72975728d77ceff65605da
+content_hash: sha256:c74a792a820630f4f00c8cfbd4e420f5a20b3c69604c71f8d8d441281488fccb
 ---
 
 ## 概述
@@ -33,7 +33,7 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 
 通过Video组件实现视频基础播放控制能力，包括播放视频、暂停播放等操作。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ORwkveqYTWS51rHsUxVxTA/zh-cn_image_0000002800685704.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC7671D010139D3ED4E33E0E8AB5091D19A8263DAE6C226B66D640E15C32E609 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/_9p4EHD5QnW98ayQBCrZKA/zh-cn_image_0000002835547511.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=89511CC63152033662239F53E0B41577117E26E9498109EC383C3C5ED7553001 "单击放大")
 
 ### 实现原理
 
@@ -41,7 +41,7 @@ Video组件可用于播放视频文件并控制其播放状态。本文针对市
 
 Video组件的接口和状态变化关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/T019tm9ES0qdiwZcdj9byA/zh-cn_image_0000002829085625.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=7132B2A93F01D2E1389D344527D6034DEDDFB7CE7D56C6CDD2A290B1DE94C10A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/GZm4gSa-SjuQeTWaIR9_eg/zh-cn_image_0000002835547503.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=C84A585255BBAC7E3ECD8F71DB58A8B32663CCDC3D2DAD7D89C3C70B459CCD63 "单击放大")
 
 ### 开发步骤
 
@@ -60,7 +60,7 @@ Video组件和Video控制器的基础使用请参考：[视频播放 (Video)](..
 
 长视频未播放时，显示视频资源的首帧画面或特定画面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3l2vZlBuRdauWp2dU6wxsg/zh-cn_image_0000002829085619.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD9C5FCBF943C78B191A29BD58FC1EC56728A4CDE617B8FA44FED8BD208D532 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/T8p4qLX8QZutM0BVdNKRbg/zh-cn_image_0000002807107788.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=70538E50C71A214F2EAAF18A2173F367D1174F0EB259D810287B6AB864145915 "单击放大")
 
 ### 实现原理
 
@@ -101,7 +101,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](../har
 
 播放视频时，可通过点击全屏图标按钮实现全屏播放，或通过旋转设备进行横竖屏切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/PSJepxt4Spi0jEFIv-87kQ/zh-cn_image_0000002800525762.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F571E54FF693EBF4FE67F96FE8C465207593FAB689055F86EF3E03E105D523B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_01dbzwzQA6s-ZDdK8483Q/zh-cn_image_0000002807107776.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D4909B3A500A1EB955643DF271ED1E1CD0B2688CCCB1DD74DBB97F694DA906 "单击放大")
 
 ### 实现原理
 
@@ -188,7 +188,7 @@ previewUri使用示例请参考：[示例1（视频播放基础用法）](../har
 
 通过点击或拖动自定义进度条，实现视频跳转至指定时间进行播放功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Akew08YNQC6D5naFQRIPnw/zh-cn_image_0000002829205561.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=8170037AE80E58C41C1319AB722B8E8FD5A882C0675F90A826FAC570B5AFF6C9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dilOREm5TJSE7DXnHbrbQA/zh-cn_image_0000002835387525.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD8BBE129FFFA5C1592AB995BA9A4846D0F222EA43695FF8676FDFD50B57E88 "单击放大")
 
 ### 实现原理
 
@@ -230,7 +230,7 @@ Video组件自带的控制栏由[controls](../harmonyos-references/ts-media-comp
 
 播放视频时，向下滑动视频列表，Video组件从页面消失后，视频以小窗口模式进行播放，同时用户可以进行其它操作，提升使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/hedOjGFHTUyVfM0fz0pcaw/zh-cn_image_0000002829205571.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=8059B76CD235F0206BD05F8ED5E5FBB58B98FB89E5C89954F784D96D1E308E52 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/zMjzzodFSQKBy0VB1Pu_8w/zh-cn_image_0000002835547505.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B2CB60B58FAD9446ED57187EE352C7FD4DF8FDBF1CF6F4200F467DE3E793E7E "单击放大")
 
 ### 实现原理
 
@@ -310,7 +310,7 @@ Video组件不支持视频以画中画模式播放，如需使用画中画模式
 
 视频横屏时，通过点击按钮选择预设播放速度，实现视频倍速（1.0、1.25、1.75或2.0速度）播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ikaupHLDToupDV2hZ3xWvg/zh-cn_image_0000002800685702.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA518AB25A1301BF5D72816744F11E4131D0834DC061897D7B63BDB1664AB89D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/3JA81yfxRcuUOHJMK8v8MA/zh-cn_image_0000002806947864.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=121B62294875351223CBF26BABE32374DEEDEC1F958E414161DE67A465D0F3E6 "单击放大")
 
 ### 实现原理
 
@@ -376,7 +376,7 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 视频横屏时，长按屏幕可实现2倍速播放，离手后视频恢复至默认1倍速播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/_VYz2wIwR_mYx_YgBV2ocQ/zh-cn_image_0000002829205565.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF9A1326741949D2F559CAB3751DD06B6017FD045FAA195C257F6E250CBB11E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/aVnH8hxjQhCi3ceqk6x0Yg/zh-cn_image_0000002807107784.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1ED1A5450705818E28141AEA627B7476EC65B05EA82417315DE3065BC777164 "单击放大")
 
 ### 实现原理
 
@@ -416,7 +416,7 @@ Video组件支持通过currentProgressRate参数（参考[VideoOptions对象说�
 
 视频播放结束后，立即重新开始播放，以实现无缝循环播放的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/7QN_Cl7uTySCFmWkFedrlQ/zh-cn_image_0000002800685708.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C0A520F9C0CDC19774D36A353C2A42B2B46EE02B8BE50098BE5726B648FE136 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/IeBDwkvxQ-iO-dX3iINOeg/zh-cn_image_0000002835387533.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=1447A0AFF654ACF91CF5807390015B6D93586021EA30639C9865041E24498447 "单击放大")
 
 ### 实现原理
 
@@ -445,7 +445,7 @@ Video({
 
 滑动调节音量是视频应用中的常见交互：在播放界面左侧上下滑动，即可快速调节音量，无需中断观看，从而提升用户的观看体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Jxi7tD7ESgWU7Sbw7P1tVg/zh-cn_image_0000002800525758.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC2D8583A39F0A9438E8977AE15596CFCCD80AA42749E6610BE078FB481F669D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/VsxkLoq0SUKy554t1ofS7Q/zh-cn_image_0000002806947872.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D4AB3B73636546BD24A52A6AF3FDF9AA9AAEC363D71AA19B332E83A8BD0F0FC "单击放大")
 
 ### 实现原理
 
@@ -499,7 +499,7 @@ Video({
 
 Video组件播放视频时，可以通过控制中心，实现视频的播放、暂停、切换视频、跳转播放、点击拉起应用等功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/DBDqyvaDQKyCQp1gyDxMSw/zh-cn_image_0000002800525764.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAE7295209287C470BEBE90497F59DE026176245C9D51D610E5AE72707C50A62 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/nfh1VBRiRY2AqcSBcBGBMg/zh-cn_image_0000002807107780.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B40416A6D3059BF95DA49C438F1C20C6488C71F0EC6439E04CE6C65232D41EB "单击放大")
 
 ### 实现原理
 

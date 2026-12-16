@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-back
 title: 基于长时任务与实况窗的视频后台导出方案
 breadcrumb: 最佳实践 > 场景创新 > 生产力 > 编创 > 基于长时任务与实况窗的视频后台导出方案
 category: best-practices
-scraped_at: 2026-12-08T14:48:39+08:00
+scraped_at: 2026-12-16T17:15:15+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:2ec89426f1aaf523b79223f07fe8fda8f222e9e608134f1d1dde338f319be44c
+content_hash: sha256:f7e13ffaadff287eee5140448bca248fa14c2f1a6f09f2dbab70cd222be346a5
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:2ec89426f1aaf523b79223f07fe8fda8f222e9e608134f1d1dde338f319
 
 下图展示了正常导出流程中各模块的完整交互：用户点击导出后，应用依次完成草稿持久化、实况窗创建、长时任务启动、C++ Native管线逐帧解码-合成-编码与进度回调，最终将视频写入系统相册并结束实况窗和后台任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nBdwFDdQTM2w3qw4MhrrFA/zh-cn_image_0000002829085663.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=45265AEAAF8B743FE1F12C49DDC06C2F04EC1181EBB4F26F9B87CEE545AC7084 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nPakPUeBTkmNN2QBHGwYWQ/zh-cn_image_0000002835547549.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B5B60FF769C5D014D82B124C9D2185A7F576C80B8A87EA19A8C1D1A76DC4B6 "单击放大")
 
 ## 视频导出与进度回调
 
@@ -38,7 +38,7 @@ content_hash: sha256:2ec89426f1aaf523b79223f07fe8fda8f222e9e608134f1d1dde338f319
 
 视频导出通过NativeExportUtil调用C++ Native模块，Native层内部使用[音视频编解码](../harmonyos-guides/audio-video-codec.md)完成视频解封装、硬件解码、OpenGL ES水印合成、硬件编码和封装的全流程。ArkTS层只需打开输入输出文件获取文件描述符，将水印参数和旋转角度传入，通过回调函数接收进度和完成通知。支持通过nativeexport.cancelExport()随时取消正在执行的导出任务。视频导出流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/qdRgR6vBSAmW9LvIa8hdKg/zh-cn_image_0000002800685748.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE1E9F65823B7CD3580D53566DBDAE5525B4FF8382892B60165E261EC5298EA6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hxfI7T3YTF2djFxpWYSigA/zh-cn_image_0000002806947914.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2DA4CDA13ED5287F11A05ED05E9F6188963231AAF6E9E774BB58BEE4611311 "单击放大")
 
 关键接口：
 
@@ -103,7 +103,7 @@ content_hash: sha256:2ec89426f1aaf523b79223f07fe8fda8f222e9e608134f1d1dde338f319
 
 [Background Tasks Kit（后台任务开发服务）](../harmonyos-guides/background-task-overview.md)提供了ContinuousTaskRequest机制，应用通过声明MODE\_SPECIAL\_SCENARIO\_PROCESSING模式和SUBMODE\_MEDIA\_PROCESS\_NORMAL\_NOTIFICATION子模式，向系统申请特殊场景的后台长时任务。该任务允许应用在后台持续运行，同时系统会在通知栏展示任务状态。后台任务管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bF6ulj_ARJGNOIPYBSjtlA/zh-cn_image_0000002829085665.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=3066B31AA092C6828D891A057C7ED8728614DC783297D2D9771E9A3C0E52AF22 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/I_HnxGaWTZ65rfZlyvLbdQ/zh-cn_image_0000002807107830.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2973D5FE051B265A02B86AE6D7A8D968340D8700BA91F9E3CA607FD40C03DE09 "单击放大")
 
 关键接口：
 
@@ -277,7 +277,7 @@ content_hash: sha256:2ec89426f1aaf523b79223f07fe8fda8f222e9e608134f1d1dde338f319
 
 实况窗的生命周期分为三个阶段：创建（startLiveView）、更新（updateLiveView）和结束（stopLiveView）。导出开始时创建实况窗并显示初始进度，Native管线每回调一次进度就更新实况窗内容，导出完成或失败时更新为最终状态并结束实况窗。实况窗管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-FI30khoS42blEKG68E8sQ/zh-cn_image_0000002800525802.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE980388CB72610267759FAA902DF875D10709D6FBDE1D7BF4CCFE34FF511146 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/3ouy5LyJQdCCxpQlyM7kww/zh-cn_image_0000002835387577.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=33CA9EB8590D3C3D16C136E771BFDE52CD4BCBD9E275438718091F7609B71892 "单击放大")
 
 关键接口：
 

@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: Node-API开发规范
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 稳定性编码规范 > Node-API开发规范
 category: best-practices
-scraped_at: 2026-10-29T08:03:28+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:4c9405c592e29ee6e6902aed8cedb87d1080b66fbf357bd2ae7b1ef0749d0da6
+scraped_at: 2026-12-16T17:15:29+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:e6423c610488e2c2746cf0dfcb45f3c1a49195e9fe211f89f351e79299eb4d8b
 ---
 
 ## 获取JS传入参数及其数量
 
-**【规则】**当传入napi\_get\_cb\_info的argv不为nullptr时，argv的长度必须大于等于传入argc声明的大小。
+**【规则】** 当传入napi\_get\_cb\_info的argv不为nullptr时，argv的长度必须大于等于传入argc声明的大小。
 
 当argv不为nullptr时，napi\_get\_cb\_info会根据argc声明的数量将JS实际传入的参数写入argv。如果argc小于或等于实际JS传入参数的数量，该接口仅会将声明的argc数量的参数写入argv；而当argc大于实际参数数量时，该接口会在argv的尾部填充undefined。
 
@@ -18,7 +18,7 @@ content_hash: sha256:4c9405c592e29ee6e6902aed8cedb87d1080b66fbf357bd2ae7b1ef0749
 
 ```screen
 static napi_value IncorrectDemo1(napi_env env, napi_callback_info info) {
-    // The `argc` is not properly initialized, resulting in an indeterminate random value, which may cause the length of `argv` to be less than the number declared by `argc`, leading to data overrun. 
+    // The `argc` is not properly initialized, resulting in an indeterminate random value, which may cause the length of `argv` to be less than the number declared by `argc`, leading to data overrun.
     size_t argc;
     napi_value argv[10] = {nullptr};
     napi_get_cb_info(env, info, &argc, argv, nullptr, nullptr);
@@ -26,7 +26,7 @@ static napi_value IncorrectDemo1(napi_env env, napi_callback_info info) {
 }
 
 static napi_value IncorrectDemo2(napi_env env, napi_callback_info info) {
-    // The number of declared argc exceeds the actual length initialized by argv, causing the napi_get_cb_info interface to write out-of-bounds data when writing to argv. 
+    // The number of declared argc exceeds the actual length initialized by argv, causing the napi_get_cb_info interface to write out-of-bounds data when writing to argv.
     size_t argc = 5;
     napi_value argv[3] = {nullptr};
     napi_get_cb_info(env, info, &argc, argv, nullptr, nullptr);
@@ -36,7 +36,7 @@ static napi_value IncorrectDemo2(napi_env env, napi_callback_info info) {
 
 **正确示例**
 
-```screen
+```cpp
 static napi_value GetArgvDemo1(napi_env env, napi_callback_info info) {
     size_t argc = 0;
     // Argv passes null ptr to obtain the true number of parameters passed in
@@ -68,7 +68,7 @@ static napi_value GetArgvDemo2(napi_env env, napi_callback_info info) {
 
 ## 生命周期管理
 
-**【规则】**合理使用napi\_open\_handle\_scope（打开句柄作用域）和napi\_close\_handle\_scope（关闭句柄作用域）管理napi\_value的生命周期，做到生命周期最小化，避免发生内存泄漏问题。
+**【规则】** 合理使用napi\_open\_handle\_scope（打开句柄作用域）和napi\_close\_handle\_scope（关闭句柄作用域）管理napi\_value的生命周期，做到生命周期最小化，避免发生内存泄漏问题。
 
 每个napi\_value属于特定的HandleScope（句柄作用域）。HandleScope通过napi\_open\_handle\_scope和napi\_close\_handle\_scope来建立和关闭。HandleScope关闭后，所属的napi\_value会自动释放。
 
@@ -97,16 +97,16 @@ static void OpenHandleScope(napi_env env, napi_callback_info info) {
 
 ## 上下文敏感
 
-**【规则】**多引擎实例场景下，禁止通过Node-API跨引擎实例访问JS对象。
+**【规则】** 多引擎实例场景下，禁止通过Node-API跨引擎实例访问JS对象。
 
 引擎实例是一个独立的运行环境。JS对象的创建和访问操作必须在同一个引擎实例中进行。如果在不同的引擎实例中操作同一个对象，可能会引发程序崩溃。引擎实例在接口中体现为napi\_env。
 
 **错误示例**：
 
 ```cpp
-// Thread 1 executes, creating a string object in env1 with the value "bar". 
+// Thread 1 executes, creating a string object in env1 with the value "bar".
 napi_create_string_utf8(env1, "bar", NAPI_AUTO_LENGTH, &string);
-// Thread 2 executes, creates an object in env2, and sets the aforementioned string object into the object. 
+// Thread 2 executes, creates an object in env2, and sets the aforementioned string object into the object.
 napi_status status = napi_create_object(env2, &object);
 if (status != napi_ok) {
     napi_throw_error(env, ...);
@@ -124,11 +124,11 @@ if (status != napi_ok) {
 
 ## 异常处理
 
-**【建议】**Node-API接口调用发生异常需要及时处理，不能遗漏异常到后续逻辑，否则程序可能发生不可预期行为。
+**【建议】** Node-API接口调用发生异常需要及时处理，不能遗漏异常到后续逻辑，否则程序可能发生不可预期行为。
 
 **正确示例**：
 
-```screen
+```cpp
 static void ErrorHandle(napi_env env, napi_callback_info info)
 {
     napi_value object;
@@ -158,7 +158,7 @@ static void ErrorHandle(napi_env env, napi_callback_info info)
 
 ## 异步任务
 
-**【规则】**当使用uv\_queue\_work（libuv提供的线程池任务接口）方法将任务抛到JS线程上面执行的时候，对JS线程的回调方法，一般情况下需要加上napi\_handle\_scope来管理回调方法创建的napi\_value的生命周期。
+**【规则】** 当使用uv\_queue\_work（libuv提供的线程池任务接口）方法将任务抛到JS线程上面执行的时候，对JS线程的回调方法，一般情况下需要加上napi\_handle\_scope来管理回调方法创建的napi\_value的生命周期。
 
 使用uv\_queue\_work方法，不会走Node-API框架，此时需要开发者自己合理使用napi\_handle\_scope来管理napi\_value的生命周期。
 
@@ -210,7 +210,7 @@ void callbackTest(CallbackContext* context)
 
 ## 对象绑定
 
-**【规则】**使用napi\_wrap（用于将ArkTS对象与Native侧对象进行绑定）接口，如果最后一个参数result传递不为nullptr，需要开发者在合适的时机调用napi\_remove\_wrap函数主动删除创建的napi\_ref。
+**【规则】** 使用napi\_wrap（用于将ArkTS对象与Native侧对象进行绑定）接口，如果最后一个参数result传递不为nullptr，需要开发者在合适的时机调用napi\_remove\_wrap函数主动删除创建的napi\_ref。
 
 napi\_wrap接口定义如下：
 
@@ -224,7 +224,7 @@ napi_wrap(napi_env env, napi_value js_object, void* native_object, napi_finalize
 
 **正确示例**：
 
-```screen
+```cpp
 void NapiWrapTest(napi_env env, napi_callback_info info) {
     napi_value jsobject, nativeObject;
     napi_finalize cb;
@@ -245,7 +245,7 @@ void NapiWrapTest(napi_env env, napi_callback_info info) {
 
 ## 高性能数组
 
-**【建议】**存储值类型数据时，使用ArrayBuffer代替JSArray来提高应用性能。
+**【建议】** 存储值类型数据时，使用ArrayBuffer代替JSArray来提高应用性能。
 
 使用JSArray作为容器储存数据，支持几乎所有的JS数据类型。
 
@@ -253,11 +253,11 @@ void NapiWrapTest(napi_env env, napi_callback_info info) {
 
 ArrayBuffer进行增改是直接对缓冲区进行更改，性能显著优于使用napi\_set\_element操作JSArray。
 
-在这种场景下，推荐使用napi\_create\_arraybuffer（在Native侧创建一个具有指定字节长度的ArkTS ArryBuffer对象）接口创建 ArrayBuffer 对象。
+在这种场景下，推荐使用napi\_create\_arraybuffer（在Native侧创建一个具有指定字节长度的ArkTS ArrayBuffer对象）接口创建 ArrayBuffer 对象。
 
 **示例：**
 
-```screen
+```cpp
 // The following code uses a regular JSArray as a container, but it only stores data of type int32.
 // But because it is a JS object, it can only be modified using the napi method, resulting in lower performance.
 static napi_value ArrayDemo(napi_env env, napi_callback_info info)
@@ -314,11 +314,11 @@ napi\_create\_arraybuffer等同于JS代码中的newArrayBuffer(size)，生成的
 
 ## 数据转换
 
-**【建议】**尽可能的减少数据转换次数，避免不必要的复制。
+**【建议】** 尽可能的减少数据转换次数，避免不必要的复制。
 
-* **减少数据转换次数：**频繁的数据转换可能导致性能下降，建议通过批量处理数据或使用更高效的数据结构来优化性能。
-* **避免不必要的数据复制：**数据转换时，使用Node-API提供的接口直接访问原始数据。
-* **使用缓存：**如果数据在多次转换中都会被使用到，可以考虑使用缓存来避免重复的数据转换，从而减少不必要的计算，提高性能。
+* **减少数据转换次数：** 频繁的数据转换可能导致性能下降，建议通过批量处理数据或使用更高效的数据结构来优化性能。
+* **避免不必要的数据复制：** 数据转换时，使用Node-API提供的接口直接访问原始数据。
+* **使用缓存：** 如果数据在多次转换中都会被使用到，可以考虑使用缓存来避免重复的数据转换，从而减少不必要的计算，提高性能。
 
 ## 模块注册与模块命名
 
@@ -347,15 +347,15 @@ static napi_module nativeModule = {
     .nm_version = 1,
     .nm_flags = 0,
     .nm_filename = nullptr,
-    // The function corresponding to nm_register_func was not marked as static. 
+    // The function corresponding to nm_register_func was not marked as static.
     .nm_register_func = Init,
-    // In the module implementation, if the.nm_modname field does not fully match the module name, it may cause module loading failures in multi-threaded scenarios. 
+    // In the module implementation, if the.nm_modname field does not fully match the module name, it may cause module loading failures in multi-threaded scenarios.
     .nm_modname = "entry",
     .nm_priv = nullptr,
     .reserved = { 0 },
 };
 
-// The entry function name for module registration is RegisterModule, which is prone to conflict with other modules. 
+// The entry function name for module registration is RegisterModule, which is prone to conflict with other modules.
 extern "C" __attribute__((constructor)) void RegisterModule()
 {
     napi_module_register(&nativeModule);
@@ -393,7 +393,7 @@ extern "C" __attribute__((constructor)) void RegisterNativerenderModule(void)
 
 ## 正确的使用napi\_create\_external系列接口创建的JS Object
 
-**【规则】**napi\_create\_external（用于创建一个ArkTS外部对象）系列接口创建的JS对象仅限当前线程使用。跨线程传递（如使用worker的post\_message）会导致应用崩溃。若需跨线程传递绑定有Native对象的JS对象，请使用napi\_coerce\_to\_native\_binding\_object接口。
+**【规则】** napi\_create\_external（用于创建一个ArkTS外部对象）系列接口创建的JS对象仅限当前线程使用。跨线程传递（如使用worker的post\_message）会导致应用崩溃。若需跨线程传递绑定有Native对象的JS对象，请使用napi\_coerce\_to\_native\_binding\_object接口。
 
 **错误示例**
 
@@ -413,7 +413,7 @@ static napi_value CreateMyExternal(napi_env env, napi_callback_info info) {
 // index.d.ts
 export const createMyExternal: () => Object;
 
-// Application Code 
+// Application Code
 import testNapi from 'libentry.so';
 import { worker } from '@kit.ArkTS';
 
@@ -427,14 +427,14 @@ const mWorker = new worker.ThreadWorker('../workers/Worker');
 }
 
 // Close the worker thread.
-// The application may crash at this step or during subsequent garbage collection by the engine. 
+// The application may crash at this step or during subsequent garbage collection by the engine.
 mWorker.terminate();
 // The implementation of Worker is a default template, omitted here.
 ```
 
 ## 防止重复释放获取的buffer
 
-**【规则】**使用napi\_get\_arraybuffer\_info等接口，参数data资源开发者不允许释放，data的生命周期受引擎管理。
+**【规则】** 使用napi\_get\_arraybuffer\_info等接口，参数data资源开发者不允许释放，data的生命周期受引擎管理。
 
 这里以napi\_get\_arraybuffer\_info为例，该接口定义如下：
 
@@ -468,7 +468,7 @@ delete arrayBufferPtr; // This step is prohibited. The lifecycle of the created 
 
 ## 其他
 
-**【建议】**合理使用napi\_object\_freeze和napi\_object\_seal来控制对象以及对象属性的可变性。
+**【建议】** 合理使用napi\_object\_freeze和napi\_object\_seal来控制对象以及对象属性的可变性。
 
 napi\_object\_freeze等同于Object.freeze，冻结后对象的所有属性均无法修改；napi\_object\_seal等同于Object.seal，密封后对象不可增删属性，但属性值仍可修改。两者的主要区别在于，freeze后属性值不可修改，而seal后属性值仍可修改。
 

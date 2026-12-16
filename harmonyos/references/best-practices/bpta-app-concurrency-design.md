@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-concur
 title: 应用并发设计
 breadcrumb: 最佳实践 > 应用架构 > 应用并发设计
 category: best-practices
-scraped_at: 2026-12-08T14:48:39+08:00
+scraped_at: 2026-12-16T17:15:16+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:76fc53a36a025e263fb16803f89bb5905f1fab1c5c7a7306bd37768752eda60d
+content_hash: sha256:057941df3afeb770113ba94328b625de3b67668846c5f794c1911f131d5485f5
 ---
 
 ## 概述
@@ -42,7 +42,7 @@ ArkTS是HarmonyOS APP的开发语言，它在保持TypeScript（简称TS）基�
 
 并发能力框架如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/NTK6x841TruRVG6cRemE3w/zh-cn_image_0000002800525994.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B2B3D659C6E10C724F86157E4315C51713BBD933495FEFD89D83F5AFFD779CC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/U2wu_ij2RdyWzQXjuwDsbw/zh-cn_image_0000002835387565.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBEBC3895942C0709D11756F287C0129161F74028BD1E0C86B728A0EF6299E14 "单击放大")
 
 * **主线程：**执行UI业务、不耗时操作、单次I/O任务，与其他ArkTS线程共享系统I/O线程池，不阻塞ArkTS线程。
 * **TaskPool****高并发任务池：**执行耗时任务，封装任务入口，统计模块负载，开发者无需管理线程生命周期。
@@ -56,21 +56,21 @@ ArkTS是HarmonyOS APP的开发语言，它在保持TypeScript（简称TS）基�
 
 ### 共享内存并发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/juEx90wmRxCXMAaEx_ilWA/zh-cn_image_0000002829085857.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A56FC6A3CECB62E702252B4F996BE913BF6E506F8A721E724BCBEED4DBC095 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/0XtYL1JQRjKAPrgx98he0g/zh-cn_image_0000002807107810.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1655607686691FD922056D377908FD77CCDA2EB0252AB2B8266BAACB8935775 "单击放大")
 
 共享内存模型采用线程和锁的并发机制，不同线程共享内存并通过锁保护临界区。对于包含I/O操作或锁的业务，为防止阻塞，需开启多个线程执行不同业务。线程情况如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/nKeUux8oRw2r7i_r0jrktQ/zh-cn_image_0000002829205803.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=3887413C26D76BF171E52465B3E5972EDDEB20507897212EEC7E58780907B0C8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/zvJY4qRbT5iv-qXNeobjNQ/zh-cn_image_0000002807107816.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=1444DECC3D51CD7FBAEE64BF150FDCA2259B81AB050D3186A66B0B5347C2A5E1 "单击放大")
 
 因此，应用经常存在几百个线程，增加调度开销和内存占用。
 
 ### ArkTS并发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/fv1-zg0LS1axDohfsPrXZw/zh-cn_image_0000002829205799.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=970DFB5CB7FFED64CF24E82EBE02924D26BC0484ED61AD8C8D34AFC041DFDBAF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Si_44r7eQdyT8wbRsv6wBA/zh-cn_image_0000002835387563.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=53C3B492F649084CBBC6CCE31C1CFB1587A4D81DABBED662902C5E88B2D4AE89 "单击放大")
 
 ArkTS采用内存隔离的线程模型，不同线程间通过消息通信，线程内无锁化运行。业务内部的I/O操作由系统分发到后台的I/O任务池，不阻塞ArkTS上层逻辑，线程情况如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/YP__zInTTrC9oisd2uxGuQ/zh-cn_image_0000002800685940.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E11C7B9E95F0EF62E810465308FE42E9CFB38EDE0D97CCC959E9B1938F06556 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/C6EWhMwzS3WDPYUEYyUskw/zh-cn_image_0000002806947900.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9FEA8A70953D75B2989ACF2654CBB9EF656DC29002F9F00297B73FE7C7BB52C "单击放大")
 
 异步I/O不阻塞ArkTS线程，TaskPool及I/O线程池由系统管理，提升能效。
 
@@ -860,7 +860,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤二：初始化完成后通知主线程，主线程导入并使用该单例对象。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/UFXLR_z2RJi6melriRQK9A/zh-cn_image_0000002800685938.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A5C581C3D081CDE817BCEBD7900F43DE5DC574A88FF124E5AC0CCE550D3417 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/0WWO65kRSA-57bR6AKZrQg/zh-cn_image_0000002807107808.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B07D839126541779EE8CE6D14C2E5CBE7037E3D89C8834D9720468100AB50B40 "单击放大")
 * **业务实现中的关键点**
   1. JS模块对象
 

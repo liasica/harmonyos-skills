@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-o
 title: JSVM OOM故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > JSVM OOM故障模式说明 > JSVM OOM故障模式概述
 category: best-practices
-scraped_at: 2026-10-16T07:06:52+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:385de96ecd1a5e1df9de875ba30f33bcd8ede771d3203fe5d905bbd26f0cc5f0
+scraped_at: 2026-12-16T17:15:28+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:8af3e7f7bf102135fa2f4b205cc9e50bc962301f0767ab19225b6d05398300fc
 ---
 
 HarmonyOS JSVM-API（详细参考：[JSVM-API简介](../harmonyos-guides/jsvm-introduction.md)）基于标准JS引擎提供了一套稳定的API，支持创建和销毁引擎、执行JS代码、JS与C++的交互等关键功能，可在应用运行期间直接执行动态加载的JS代码。此外，可将对性能和底层系统调用有较高要求的核心功能用C/C++实现，并将C++方法注册到JS侧，从而在JS代码中直接调用，以提高应用执行效率。
@@ -63,9 +63,9 @@ V8提供调整GC的参数与配置，可结合业务对内存或性能进行激�
 
 快照格式说明：
 
-**heapsnapshot格式：**业界标准的JS堆内存快照格式，可直接导入Chrome浏览器DevTools进行可视化分析。
+**heapsnapshot格式**：业界标准的JS堆内存快照格式，可直接导入Chrome浏览器DevTools进行可视化分析。
 
-**rawheap格式：**为解决heapsnapshot格式导出耗时较长的问题，鸿蒙推出了rawheap格式。可使用[js-rawheap-translator工具](../doccenter-capabilities/js-rawheap-translator.md)解析为heapsnapshot文件。
+**rawheap格式**：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙推出了rawheap格式。可使用[js-rawheap-translator工具](../doccenter-capabilities/js-rawheap-translator.md)解析为heapsnapshot文件。
 
 JSVM堆内存快照导出方法：
 

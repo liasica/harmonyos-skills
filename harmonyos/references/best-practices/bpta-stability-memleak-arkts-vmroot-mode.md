@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: VMRoot类型内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkTS内存泄漏故障模式说明 > VMRoot类型内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:52+08:00
-doc_updated_at: 2026-09-03
-content_hash: sha256:7f532480c2d953b07aa72b8b43252a051550faf902c301ceaec0e02700851f3b
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:d8dc11d5fca2490f5dc17f1f14e0427e4387b3f44446a0924b21efd05237a861
 ---
 
 ## 概述
@@ -43,7 +43,7 @@ content_hash: sha256:7f532480c2d953b07aa72b8b43252a051550faf902c301ceaec0e027008
 
 SourceTextModule在内存快照中的属性如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/mDFasKNcSASD6nib-MQ7Tw/zh-cn_image_0000002829085319.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2B13C2AA0FD3C5894B24B3C6D5D36B3B5E1E80AEE5C9E53288C0EC2031DA74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/X8PdjYRpSoGhODwID_dy2Q/zh-cn_image_0000002835662869.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEB6A64733E469A0CF96EE9FDB6E24F78D6B5A16A4FB65ABBAF86CDD825AB7D9)
 
 export导致泄漏的常见场景如下：
 
@@ -83,7 +83,7 @@ GlobalEnv或GlobalObject导致泄漏的常见场景：
 
 代码中ModuleHoldMain()函数申请300MB对象存放进数组baseArray，其中baseArray为export对象。前端按钮在单击后调用问题ModuleHoldMain()函数申请内存，然后申请300MB超大内存确保触发OOM崩溃。代码如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/JhQdlcMORUOB2bkpCUd6Iw/zh-cn_image_0000002800685400.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=78053A0F27F45E8F1EA2CF80A6796D04E3D7106E91B39654E0E48C5C7BDC1C0C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/UtyhM6ndTguQMtFebAEiFg/zh-cn_image_0000002835942871.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F3DCDE36698E10594DEDD8264D63008718BECA76DC9AAEF74CF23496E3279AB)
 
 **问题分析思路**
 
@@ -91,7 +91,7 @@ GlobalEnv或GlobalObject导致泄漏的常见场景：
 
 2. 参考[运维态内存快照获取方法](bpta-overview-of-arkts-memory-leaks-overview.md#section16548548153614)，获取OOM生成的rawheap快照文件，将快照导入到DevEco Studio查看。从快照文件发现NodeId为154217的JSArray对象存放在NodeId为49439的JSArray中，而该JSArray对象的根节点是SourceTextModule，SourceTextModule无法释放。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/NXS5iE1CTzWDdGRqSrgEGw/zh-cn_image_0000002800525446.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=50CD5B811E355B7FEBAB2F41AB053B3D4ED39FA6AC9603B334B0E6464226F3C3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/aOB8rkgOR1GyZs2zpEP2vg/zh-cn_image_0000002807502878.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=113D4E21410282EF54204758178FD271CE997F23DAD5143D7374D75A0E463304)
 
 3. 分析引用链，发现模块级对象NodeId为49439的JSArray没有重复创建，但是JSArray中存放的其他JSArray对象在重复创建，需要主动断开两者间的引用关系。
 
@@ -121,7 +121,7 @@ SourceTextModule持有export的baseArray数组无法自动释放，而该数组�
 
 代码中GlobalHoldMain()函数申请300MB对象存放进数组globalArray，其中globalArray挂载在globalThis上。前端按钮在单击后调用问题GlobalHoldMain()函数申请内存，然后申请300MB超大内存确保触发OOM崩溃。代码如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WNogWFW7QomSm3QE01-UJw/zh-cn_image_0000002800685402.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=16DE2E8FD9F5956536C8529B47894A1F6E4CAC65963827A798B1D4EE541CA119 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hG7nLxq_T96JjJxbpr71vQ/zh-cn_image_0000002807782870.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E835E64ECDBC53C17EB853A790351CF675C0F663D5667E1179E1885B457A884)
 
 **问题分析思路**
 
@@ -129,7 +129,7 @@ SourceTextModule持有export的baseArray数组无法自动释放，而该数组�
 
 2. 参考[运维态内存快照获取方法](bpta-overview-of-arkts-memory-leaks-overview.md#section16548548153614)，获取OOM生成的rawheap快照文件，将快照导入到DevEco Studio查看。在快照文件中发现有内存占用大的JSArray对象。该JSArray对象的根节点是GlobalObject，GlobalObject无法释放。从持有关系为globalArray可以看出该JSArray对象名称为globalArray。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/b64RwESWRtuvovKGo-PKxw/zh-cn_image_0000002829085317.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=7824955E43282A7C77A732483DA497356CB1384B1516A4D8A3AAA294EE974056)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/j3CJ95U8Q0yz1mWGmp6eyw/zh-cn_image_0000002835662871.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2EFDF71A75872AD6706C2C89BB2693A69A17DB94D529655EF61645C96322DBE)
 
 3. 查看引用链，发现全局对象NodeId为1969的JSArray没有重复创建，但是JSArray中存放的其他JSArray对象在重复创建，需要主动断开两者间的引用关系。
 

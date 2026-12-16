@@ -3,22 +3,22 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-t
 title: 应用主线程阻塞故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 应用冻屏故障模式说明 > 应用主线程阻塞故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:52+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:aaf5a177fb2536889c56e326ff68ff02f077023ea4eb978807c3fc468a4b00f8
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:95386812947b5a94198c63121e4af69a42bbde7f8c007af782433d34f422ea8f
 ---
 
 ## 概述
 
 本文旨在指导HarmonyOS应用开发者如何定位主线程阻塞类型的应用冻屏（AppFreeze）问题。通过分析应用冻屏故障日志中的主线程堆栈，将主线程阻塞类型的应用冻屏问题分为以下故障根因：
 
-* [等锁](bpta-app-main-thread-block.md#section138261239153915)
-* [同步Binder接口调用阻塞](bpta-app-main-thread-block.md#section715018255107)
-* [对端Binder线程满](bpta-app-main-thread-block.md#section46121838121717)
-* [同步耗时I/O操作](bpta-app-main-thread-block.md#section128357941815)
-* [触发长时间GC](bpta-app-main-thread-block.md#section192572721819)
-* [触发长时间抓取内存快照](bpta-app-main-thread-block.md#section763875871819)
-* [执行耗时操作](bpta-app-main-thread-block.md#section1137920772012)
+* [等锁](bpta-app-main-thread-block.md#等锁)
+* [同步Binder接口调用阻塞](bpta-app-main-thread-block.md#同步binder接口调用阻塞)
+* [对端Binder线程满](bpta-app-main-thread-block.md#对端binder线程满)
+* [同步耗时I/O操作](bpta-app-main-thread-block.md#同步耗时io操作)
+* [触发长时间GC](bpta-app-main-thread-block.md#触发长时间gc)
+* [触发长时间抓取内存快照](bpta-app-main-thread-block.md#触发长时间抓取内存快照)
+* [执行耗时操作](bpta-app-main-thread-block.md#执行耗时操作)
 
 **说明** 
 
@@ -88,7 +88,7 @@ ld-musl-aarch64.so.1
 
    证据1：主线程堆栈关键栈帧
 
-   ```screen
+   ```log
    Tid:18728, Name:pfreezeanalysis
    state=S, utime=55, stime=15, priority=-54, nice=-10, clk=100
    #00 pc 00000000001de3f0 /system/lib/ld-musl-aarch64.so.1(__timedwait_cp+156)(ede7850a729ebc7f50c03216608d9277)
@@ -104,14 +104,14 @@ ld-musl-aarch64.so.1
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/t8DB08KnQnu46H0VNJZ8_A/zh-cn_image_0000002800525950.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC7AA4F5431C467DB343DE3263D26B86CB74AC0AEAF603F87598772177096DC6 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/-ARZx3RrTmucHphrNVAEZQ/zh-cn_image_0000002807502848.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=2378F623CC19CA0F9F4D5FEA5D665E884A892E0F6C8E2E4AB458B97ABAD79C42)
 
    代码行指向pthread\_mutex\_lock(&g\_deadlockMutexSecond)，即等待锁g\_deadlockMutexSecond。继续分析g\_deadlockMutexSecond的持锁情况。
 3. 在代码中查找g\_deadlockMutexSecond，确认除TriggerDeadlockSync外，仅在DeadlockOtherThread中有使用。
 
    证据3：DeadlockOtherThread的实现代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/tTd_QTLbSECAUkh2ig7dTw/zh-cn_image_0000002829205757.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A133938E020F2073E349080289E8AB96A930DEF980D2B1C0DE065429C06D9B1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/RbX-ckBZTAWqSHI1_LBQqg/zh-cn_image_0000002807782840.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC3232BB960164FE83EECEF33B5632E175B565473FEF51D71CAB5DC0924C0845)
 
    DeadlockOtherThread是在主线程创建的子线程中调用的。子线程进入后先获取锁g\_deadlockMutexSecond，然后等待1s再获取锁g\_deadlockMutexFirst。创建子线程前主线程就已经获取g\_deadlockMutexFirst，创建子线程后主线程又去获取g\_deadlockMutexSecond。主线程和子线程发生死锁，主线程一直等锁阻塞。
 
@@ -127,7 +127,7 @@ ld-musl-aarch64.so.1
 
    证据1：主线程堆栈关键栈帧
 
-   ```screen
+   ```log
    Tid:30591, Name:pfreezeanalysis
    state=S, utime=21, stime=14, priority=-54, nice=-10, clk=100
    #00 pc 00000000001e3578 /system/lib/ld-musl-aarch64.so.1(pthread_join+136)(ede7850a729ebc7f50c03216608d9277)
@@ -142,14 +142,14 @@ ld-musl-aarch64.so.1
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/mBj1xsHkQyWpYQyI4U4tgw/zh-cn_image_0000002800525952.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE47C03537DE8DEC85D6A112CF5BD66D149A6054E7E7326A0C4C23FE2B041653 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zwFSNglKTFSTb6cXRTxKpQ/zh-cn_image_0000002835662841.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=42876DA7B36D961FB298283F1401D92AB5A27C84A5798F5E230D022F4253925E)
 
    代码行指向pthread\_join(t1, nullptr)，即等待子线程结束。继续分析子线程的实现。
 3. 查看t1和t2两个子线程的实现代码。
 
    证据3：两个子线程的实现代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ywEfIgfRSDWHn06cck3vhg/zh-cn_image_0000002829205759.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC62D7AAA15B6FF5406E3901057F795C6B3D9D6D7C6BDDF068A2D03388E45DCB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Nm8fb9TMRHG_9UzBtU38qA/zh-cn_image_0000002835942843.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C7CC642A7E8F975DE5925D6A91269F84CD1E2D09C9EB7EA2FB5277405F3D902)
 
    线程A进入后先获取锁g\_deadlockMutexFirst，然后等待1ms再获取锁g\_deadlockMutexSecond。线程B则反过来，先获取锁g\_deadlockMutexSecond再等待1ms获取锁g\_deadlockMutexFirst。这样两个子线程进入后都获取到了对方想要获取的锁，从而造成死锁。两个子线程都无法结束，导致主线程等待阻塞。
 
@@ -196,7 +196,7 @@ WriteBinder
 
    证据1：主线程堆栈关键栈帧
 
-   ```screen
+   ```log
    Tid:41777, Name:pfreezeanalysis
    state=S, utime=118, stime=49, priority=-14, nice=-10, clk=100
    #00 pc 0000000000197768 /system/lib/ld-musl-aarch64.so.1(ioctl+172)(8c2ca4e308a1de9ed1e6b4ccc14c7443)
@@ -220,7 +220,7 @@ WriteBinder
 
    证据2：BinderCatcher信息
 
-   ```screen
+   ```log
    41777:41777 to 784:801 code 1b wait:6.446522656 s frz_state:1,  ns:-1:-1 to -1:-1, debug:41777:41777 to 784:801, active_code:0, active_thread=0, pending_async_proc=0
    ```
 
@@ -229,7 +229,7 @@ WriteBinder
 
    证据3：对端进程IPC线程的堆栈关键栈帧
 
-   ```screen
+   ```log
    Tid:801, Name:OS_IPC_0_801
    state=S, utime=14, stime=9, priority=20, nice=0, clk=100
    #00 pc 0000000000197768 /system/lib/ld-musl-aarch64.so.1(ioctl+172)(8c2ca4e308a1de9ed1e6b4ccc14c7443)
@@ -287,7 +287,7 @@ WriteBinder
 
    证据1：主线程堆栈关键栈帧
 
-   ```screen
+   ```log
    Tid:17052, Name:pfreezeanalysis
    state=S, utime=203, stime=76, priority=-14, nice=-10, clk=100
    #00 pc 000000000019514c /system/lib/ld-musl-aarch64.so.1(ioctl+188)(9dcef83da65dee0250e2b6dbef45e66a)
@@ -311,7 +311,7 @@ WriteBinder
 
    证据2：BinderCatcher信息
 
-   ```screen
+   ```log
    17052:17052 to 772:0 code 1b wait:6.74904063 s frz_state:1,  ns:-1:-1 to -1:-1, debug:17052:17052 to 772:0, active_code:0, active_thread=0, pending_async_proc=0
    ```
 
@@ -367,7 +367,7 @@ ld-musl-aarch64.so.1
 
    证据：主线程堆栈关键栈帧
 
-   ```screen
+   ```log
    Tid:19502, Name:pfreezeanalysis
    state=R, utime=189, stime=635, priority=-14, nice=-10, clk=100
    #00 pc 00000000001ead94 /system/lib/ld-musl-aarch64.so.1(pread+76)(8c2ca4e308a1de9ed1e6b4ccc14c7443)
@@ -427,7 +427,7 @@ FullGC
 
    证据：主线程堆栈关键栈帧
 
-   ```screen
+   ```log
    Tid:22887, Name:pfreezeanalysis
    state=R, utime=628, stime=55, priority=-14, nice=-10, clk=100
    #00 pc 0000000000015890 /system/lib/libprocess.so(trap_handler+1232)
@@ -496,7 +496,7 @@ DumpHeapSnapshot
 
    证据：主线程堆栈关键栈帧
 
-   ```screen
+   ```log
    Tid:12892, Name:pfreezeanalysis
    state=R, utime=648, stime=86, priority=-14, nice=-10, clk=100
    #00 pc 0000000000a45b30 /system/lib64/platformsdk/libark_jsruntime.so(4025597d50430dc8ac5e5f0b44678df8)
@@ -541,12 +541,12 @@ DumpHeapSnapshot
 
 * at开头的栈帧，如下所示：
 
-  ```screen
+  ```log
   #13 at triggerBinderInterfaceBlockSync (entry|entry|1.0.0|src/main/ets/pages/page_second/page_third_appfreeze/appfreeze_threadblock.ts:147:43)
   ```
 * /data/storage目录下的共享库的栈帧，如下所示：
 
-  ```screen
+  ```log
   #01 pc 000000000007a638 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerLongTimeOp(napi_env__*, napi_callback_info__*)+44)(f9377ecb68078186ec50cb9740a6a4c259058746)
   ```
 
@@ -564,7 +564,7 @@ DumpHeapSnapshot
 
    证据1：主线程堆栈关键栈帧
 
-   ```screen
+   ```log
    Tid:23173, Name:pfreezeanalysis
    state=S, utime=61, stime=45, priority=-14, nice=-10, clk=100
    #00 pc 00000000001ebb00 /system/lib/ld-musl-aarch64.so.1(sleep+64)(8c2ca4e308a1de9ed1e6b4ccc14c7443)
@@ -579,7 +579,7 @@ DumpHeapSnapshot
 
    证据2：故障栈帧所在的代码
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/StQhLNKNRl2hBoZoiOBugg/zh-cn_image_0000002800685904.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D5D5D70017CF5C2D71E2D882835F47A405E6E777101244979B8FEAA27C290CC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ZAnDx8h2R-KRhryMpVUnhA/zh-cn_image_0000002807502850.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C9A9663B97D04CFFF8C69713BE3743372295A7FA21B6B1B30C49A9B3E68935B)
 
    TriggerLongTimeOp方法中的while循环耗时导致主线程阻塞。
 

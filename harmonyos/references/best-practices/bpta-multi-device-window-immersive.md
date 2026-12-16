@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 窗口沉浸式
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备窗口形态 > 窗口沉浸式
 category: best-practices
-scraped_at: 2026-12-08T14:48:42+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:01bf99599ce6a535f0c7f601071e82a83f45fd04a47520bba45a77e741cfcb72
+scraped_at: 2026-12-16T17:15:18+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:e70ae93d5a6af15faf4e1d1627ab131187e3a0d78073ef72c179dbfae20247fc
 ---
 
 ## 概述
@@ -16,7 +16,7 @@ content_hash: sha256:01bf99599ce6a535f0c7f601071e82a83f45fd04a47520bba45a77e741c
 * 布局扩展：充分利用屏幕可视区域，使页面内容延伸到状态栏和导航条区域（即“安全区”之外的避让区），获得更大的布局空间。
 * 沉浸体验：在游戏、视频等场景中隐藏系统元素，提供无干扰的全屏体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/cxDySRsOSt-TDeMJkZCoEw/zh-cn_image_0000002800685154.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=897D34E5320F5B68CADDE5A4F24C8BA6D5FB9CDCC9A4F526E6414D0DA095BF1C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Sdn3ygBoQPeGvwAEGUGXew/zh-cn_image_0000002835546775.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B05C54041F09810C37992EEF152AA492E6B3FE963BCF9044ADF054C957C584 "单击放大")
 
 本文将介绍沉浸式原理、实现方案，并提供常见沉浸式页面开发场景下适配问题的解决方案。
 
@@ -57,12 +57,12 @@ content_hash: sha256:01bf99599ce6a535f0c7f601071e82a83f45fd04a47520bba45a77e741c
   [background()](../harmonyos-references/ts-universal-attributes-background.md#background10)：背景颜色扩展至顶部状态栏及底部导航条区域。
 * 方案二：组件设置页面沉浸（组件级）
 
-  通过设置[ignoreLayoutSafeArea()](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#ignorelayoutsafearea20)并设置高度为LayoutPolicy.matchParent适应父组件，页面背景与布局均扩展至顶部状态栏和底部导航条。作为组件级的沉浸式方案，每个页面均需单独配置。当页面内容与避让区发生冲突时，需由开发者手动进行避让处理。
+  通过[ignoreLayoutSafeArea()](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#ignorelayoutsafearea20)将布局策略设置为[LayoutPolicy](../doccenter-references/api/ts-universal-attributes-size.md#layoutpolicy15).matchParent以适配父组件，页面背景与布局均扩展至顶部状态栏和底部导航条。作为组件级的沉浸式方案，每个页面均需单独配置。当页面内容与避让区发生冲突时，需由开发者手动进行避让处理。
 
   | 原始布局 | 组件设置页面沉浸 |
   | --- | --- |
   |  |  |
-* 方案三：安全区域拓展（组件级）
+* 方案三：安全区域扩展（组件级）
 
   设置组件的[expandSafeArea](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#expandsafearea)属性，将组件的安全区域延伸至状态栏或导航条区域，同时保持子组件在安全区内布局，无需额外避让处理。支持指定系统避让区域类型（[SafeAreaType](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#safeareatype)）和延伸方向（[SafeAreaEdge](../harmonyos-references/ts-universal-attributes-expand-safe-area.md#safeareaedge)），实现沉浸式的方案可参考[组件安全区方案](../harmonyos-guides/arkts-develop-apply-immersive-effects.md#组件安全区方案)。
 
@@ -108,13 +108,13 @@ content_hash: sha256:01bf99599ce6a535f0c7f601071e82a83f45fd04a47520bba45a77e741c
   | --- | --- |
   |  |  |
 * 使用[on('avoidAreaChange')](../harmonyos-references/arkts-apis-window-window.md#onavoidareachange9)动态监听避让区变化。
-  + 通过AvoidAreaType.TYPE\_SYSTEM获取状态栏区域信息。
+  + 通过[AvoidAreaType](../doccenter-references/api/arkts-apis-window-e.md#avoidareatype7).TYPE\_SYSTEM获取状态栏区域信息。
   + 通过AvoidAreaType.TYPE\_NAVIGATION\_INDICATOR获取底部导航条区域信息。
   + 通过AvoidAreaType.TYPE\_CUTOUT获取挖孔区信息。
 
 ### 自由窗口标题栏沉浸
 
-在PC设备及平板和Mate XTs设备的自由多窗模式下，开发者可以设置应用窗口的标题栏不可见，将应用页面扩展至原标题栏区域，实现窗口的沉浸式效果。组件沉浸式的策略不适用于自由窗口标题栏的沉浸，需要开发者单独适配。
+在电脑设备及平板和Mate XTs设备的自由多窗模式下，开发者可以设置应用窗口的标题栏不可见，将应用页面扩展至原标题栏区域，实现窗口的沉浸式效果。组件沉浸式的策略不适用于自由窗口标题栏的沉浸，需要开发者单独适配。
 
 自由窗口标题栏包含应用图标、应用名称和三个按钮（全屏/还原、最小化、关闭）。通过设置标题栏不可见，隐藏应用图标和应用名称，保留三键区，实现窗口的沉浸式效果。
 
@@ -124,7 +124,7 @@ content_hash: sha256:01bf99599ce6a535f0c7f601071e82a83f45fd04a47520bba45a77e741c
 * 使用[getTitleButtonRect()](../harmonyos-references/arkts-apis-window-window.md#gettitlebuttonrect11)获取窗口标题栏上的三键区位置和大小，用于不同场景下的页面布局避让。
 * 使用[on('windowTitleButtonRectChange')](../harmonyos-references/arkts-apis-window-window.md#onwindowtitlebuttonrectchange11)注册右上角三键大小变化监听。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/-EJIpE_ESba95sufqlJbCw/zh-cn_image_0000002829085077.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=02F73083587286141A21677F7F8D1C33481D0CD83FF81B3706AAC39DF711834F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/LIPVGJwsQY69d2y6XBxJsQ/zh-cn_image_0000002835546779.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FFC394B368766A591F8EC7747B0A1FD5C2E73BF2AD685669B77D184023C7775 "单击放大")
 
 ## 顶部或底部背景延伸案例
 
@@ -319,7 +319,7 @@ content_hash: sha256:01bf99599ce6a535f0c7f601071e82a83f45fd04a47520bba45a77e741c
 
 自由窗口模式下，需隐藏默认标题栏，保留关闭、最小化、最大化三键区，使页面延伸至原标题栏区域，实现窗口沉浸式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/PM8GtbrCR9mECsq-XrSlXQ/zh-cn_image_0000002829205023.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=0774EB6AB071E3B25F8B28BDE5B062DB04B3199DD3C26251E41FC8B5EB0CC0A1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/kVvqiywdQj6U46mbmHBn8g/zh-cn_image_0000002835386805.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=961DBD1430BDCD18779935695EDBD9053AB21EA78D4D62F7453421229AB00A88 "单击放大")
 
 ### 开发步骤
 

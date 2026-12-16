@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-d
 title: 应用接续数据迁移
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 跨端迁移 > 应用接续数据迁移
 category: best-practices
-scraped_at: 2026-12-08T14:48:38+08:00
+scraped_at: 2026-12-16T17:15:14+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:94c2eb5a30a41667858eaa1258be205f98c74940e2f3af1b6adac0ea07a654ae
+content_hash: sha256:7f3163c96ead999d3f970bb88aace85a3ec36c6d57a6795fe718c60349855691
 ---
 
 ## 概述
@@ -19,7 +19,7 @@ content_hash: sha256:94c2eb5a30a41667858eaa1258be205f98c74940e2f3af1b6adac0ea07a
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Qv4PRpPNQ9-HCdBJ2yX_hg/zh-cn_image_0000002829085809.png?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=020434D07470B762D3F7B1E7B03FF79E8E0BDAE444F9CE28D5A5E47083B794BA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Y7aTQikdSRqYolc7TIQNdQ/zh-cn_image_0000002806948016.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4EB536F95B97544267ECB5697BC7E488A89A627491B8686977FC8661C1C9010 "单击放大")
 
 实现原理见[运作机制](bpta-continue-cast.md#section1218874218264)。
 
@@ -27,7 +27,7 @@ content_hash: sha256:94c2eb5a30a41667858eaa1258be205f98c74940e2f3af1b6adac0ea07a
 
 接入应用接续需要[启用应用接续能力](bpta-continue-cast.md#section15192222815)、[配置应用启动模式类型](bpta-continue-cast.md#section10604645308)、[源端保存迁移数据](bpta-continue-cast.md#section634613594303)和[对端恢复数据](bpta-continue-cast.md#section12346113618453)，具体开发流程见[应用接续概述](bpta-continue-cast.md)，本文只关注在不同场景下迁移数据方案的选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/YUU2jkqOTTenuyeHREDgkg/zh-cn_image_0000002800525946.png?HW-CC-KV=V1&HW-CC-Date=20261208T064837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD1851D26AFE2C1D92821140675318D2D095015543D2014D688F1F19C8B28480)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/8hUAmohSRMe3P95ACF8P1w/zh-cn_image_0000002835387675.png?HW-CC-KV=V1&HW-CC-Date=20261216T091513Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B37ACB18E888827CC9123DBC76DED19F6D82E92C6C2BD4D50E4192EE52249B)
 
 ## 使用want.param数据迁移
 

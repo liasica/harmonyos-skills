@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-abckitts-i
 title: 基于AbcKitTS实现字节码插桩
 breadcrumb: 最佳实践 > 应用框架 > ArkTS语言 > 基于AbcKitTS实现字节码插桩
 category: best-practices
-scraped_at: 2026-12-08T14:48:40+08:00
+scraped_at: 2026-12-16T17:15:16+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:211c040c9445f3cecf890579730ab157732493045e6eee437604bc3a286137dc
+content_hash: sha256:36fb6ce11e7ef8779755e4d5b3775362db70c6209b022b75ba9c03012a3139fe
 ---
 
 ## 概述
@@ -71,7 +71,7 @@ IsaKit是AbcKitTS提供的核心指令操作工具，用于操作方法的Block�
 
 开发者要使用AbcKitTS对HarmonyOS工程进行插桩，需要完成两个步骤：**编写插桩代码**和**注册插件**。其中，插桩代码的编写会根据具体业务逻辑而有所不同，本文将在[场景示例](bpta-abckitts-implements-instrumentation.md#section21172491410)中根据不同业务场景详细介绍实现方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/wfa8GaMmRPOoVlwoHl4Ggw/zh-cn_image_0000002800525358.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=977760C27846E3233433EB0425FA1098590C63F320B13B1917C630DA56EE2B4B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/2HRRJfh8Q2a1rkMo6Nh3zg/zh-cn_image_0000002835546965.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=0280E26241EAC1648090469DE2DC36F276CA6C8067A9BF0E3B8B0B8063D9B409 "单击放大")
 
 ### 编写插桩代码
 

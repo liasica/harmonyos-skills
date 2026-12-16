@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-matext-gui
 title: 三折叠应用开发
 breadcrumb: 最佳实践 > 多设备体验进阶 > 手机 > 三折叠应用开发
 category: best-practices
-scraped_at: 2026-12-08T14:48:45+08:00
+scraped_at: 2026-12-16T17:15:20+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:dbc4f79ef8646ba968c72479eecd75e39948cf12cd1dbff90cca634798e44982
+content_hash: sha256:004fa0fcff015997325692f38c5180ddd9454c9a891897980c74831f8a86cc43
 ---
 
 ## 概述
@@ -139,25 +139,25 @@ Mate XTs的双屏态（M态）及Mate XT 2的RM态下，前置相机功能可用
 
 1. **智感握姿**：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，自适应调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/cMWE8RUSSd-kjEjbyjT8FA/zh-cn_image_0000002800525930.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD10F37B250DF7FC9BADEB38986B04FCC97437C37061E6CBE3786BF6F248D8F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/zkUVrfnhQWunb3xYmjFzew/zh-cn_image_0000002835547445.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=D44351D90EFB75E72BA9FE155B42907BEA4637949B8F7000BCDFAD964B5BC38E "单击放大")
 
    通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](../harmonyos-references/js-apis-awareness-motion.md#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
 2. **跟手弹框**：为了减少用户操作路径过长的情况，在双屏态和三屏态可通过跟手弹窗进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/xRubHfHCSNG1aJ4ND6-h3w/zh-cn_image_0000002800685916.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E1C4F1AEF20FF97D2C4DCC06942E49879DE6D08A2DC7B530887FD7CFEA3E59 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/4DkB6soDS-KRvuov9N6IVw/zh-cn_image_0000002835547419.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AFC9C6A763D29B9E0C051C6161AB6A1EF55EB80DBCD7424A41D15FC47F443DA "单击放大")
 
    构建UI布局时，可通过条件表达式判断：当横向断点为sm时，使用普通居中弹框；否则，使用跟手弹框[PopoverDialog](../harmonyos-references/ohos-arkui-advanced-dialog.md#popoverdialog14)，提升大屏设备的操作效率。
 3. **跟手半模态**：在单屏态，半模态窗口通常从屏幕底部弹出；在双屏态，建议窗口居中显示；而在三屏态，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
 
    使用[bindSheet](../harmonyos-references/ts-universal-attributes-sheet-transition.md#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType](../harmonyos-references/ts-universal-attributes-sheet-transition.md#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手弹窗。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/vDnMYeQfTmWqRohQHfngOw/zh-cn_image_0000002800525944.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=1251D6F9BC51F14B828C4D9A045B7679F9693832DD338B2BD8E9400D9E3A17E3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/k3WQwO4VTZWo8GX_9YcAaQ/zh-cn_image_0000002835387449.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=58995ACD0BCDF8EABCE433753806708A8B0F463E48F8047444CBB252EC8A2D5A "单击放大")
 
 ### 悬停态适配
 
 Mate XT系列在双屏态下可切换至悬停态。悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。悬停态的实现方案可参考[折叠屏悬停态](bpta-folded-hover.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/-boZyOPgRqS1xrBUG7g5nQ/zh-cn_image_0000002829205751.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD9A0E0E8E72776FAC88885C7CD056EB703982798DC00BCECB5A07A854185FC7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/GP62TmgeSsS9Pi7lLcaLTg/zh-cn_image_0000002835547429.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ED0D1B588383F0E8ADBB93003A2857B89AD2A1ABBE17A35D48F4D8C2A439EE4 "单击放大")
 
 **说明** 
 
@@ -171,13 +171,13 @@ Mate XT系列在双屏态下可切换至悬停态。悬停态支持设备平稳�
 
 三折叠设备具备单屏、双屏、三屏三种形态，借助[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)组件的[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性实现悬浮导航栏，可适配各类形态切换场景，充分释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](../harmonyos-references/ui-design-hdstabs.md#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](../harmonyos-references/ui-design-hdstabs.md#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，适配双屏态和三屏态的分区操作，同时保障单屏、双屏、三屏形态下交互逻辑统一，降低用户切换成本，有效提升操作效率与使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/nwQBm7_tQ-iVL5QKJbdRFw/zh-cn_image_0000002800685882.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4490D939150291165147ED53F26DAAC48B0B5DF4E713A604AFEDBA177F161AE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/X3JMCmHCQLmEs6t4MygkBA/zh-cn_image_0000002835387487.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2F27F29BB01D5D5F8BC1CFBC6961DD581F25D85F2FE98843884C73050AEB8EF "单击放大")
 
 ### 视频自适应沉浸
 
 三折叠设备具备单屏、双屏、三屏三种形态，为避免视频播放画面在形态切换时出现拉伸、裁剪、显示比例错乱等问题，可采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，充分利用大屏开阔视野，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](bpta-multi-device-screen-diff.md#section1452572513130)章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Q7iyyg5fQdaCqgWNRy1ODA/zh-cn_image_0000002829085827.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E24EFE8D8AC99FD5A639861590AC324751B3270FB6704E2933B85B661180E91 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/9vIKE1y2QPuHruhNuQ7KdQ/zh-cn_image_0000002835387481.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=8183E5E32B4687167EFC31C1C5A5EF20C6BB77E35933ECD7A126D1332C003F7E "单击放大")
 
 ### 手写笔适配
 
@@ -185,7 +185,7 @@ Mate XT系列在双屏态下可切换至悬停态。悬停态支持设备平稳�
 
 Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输，开盒即用，适用于全局批注、提笔速记及按键遥控等功能场景，实现流畅自然的书写与交互体验。系统提供的[Pen Kit](../harmonyos-guides/pen-introduction.md)能力，可助力开发者灵活接入手写套件、全局取色、一笔成形等接口，提升书写交互的扩展性与创作效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/cFGnLQQcSNKD2rQKTjcBVw/zh-cn_image_0000002829205753.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7EBE9E928F3EA796B1A0DD9D77954F0623EC1E0C5B1A63A325845E98E5DFD60 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/zL6jvr8cTeW8ZO9AtOID4A/zh-cn_image_0000002806947794.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DCC7F005F7105C72CB037731219D9C9C1BE2193D70437ACC15AF8D9B37E53E4 "单击放大")
 
 ### 键鼠适配
 
@@ -210,7 +210,7 @@ Mate XTs及Mate XT 2产品搭载手写笔，支持无感连接与低延迟传输
 
 [全景多窗](../harmonyos-guides/multi-window-intro.md#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。以Mate XTs产品为例，该产品三屏态横屏状态下拥有更大的显示视野，具备更强的信息展示与内容承载能力。可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/eTfKm6CCQ6enOWUrk4oobQ/zh-cn_image_0000002800685914.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=40BA7739D81AE239C0D569393B901521EF3E997C3B0B341BBC1097DE09681EAC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/JhZg1U0tQ6-hfzRwDTnaRw/zh-cn_image_0000002806947798.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DC6829A201CC6E8FD9AB5049A9670DDAC3555CFE61B46600BCE92399F5326A9 "单击放大")
 
 ## 设备常见适配问题
 

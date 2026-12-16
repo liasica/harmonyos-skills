@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-communica
 title: 多设备即时通讯界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备即时通讯界面
 category: best-practices
-scraped_at: 2026-12-08T14:48:44+08:00
+scraped_at: 2026-12-16T17:15:19+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:55400d230e0bff9a617affb28b012602e439fed9e736182d56acf0ef06fbecd4
+content_hash: sha256:eb85e26d8843f7378c98ba4d228f09ff87813b225039ff171516cc52800e8515
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:55400d230e0bff9a617affb28b012602e439fed9e736182d56acf0ef06f
 
 即时通讯应用的UX设计可参考社交通讯类多设备响应式设计指南的[社交通讯类](../design-guides/responsive-design-examples2-0000001793536901.md)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/TwHjkHA2TImATpbPz9dBZA/zh-cn_image_0000002800685736.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=9172399C3C67A4780804B4AD5ECC29FB33DC5CE9C3755EEF1D8912E6CE0F6074 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/YU5UNWzmSA25TiBCkuuVnw/zh-cn_image_0000002835547535.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BAAF72BCDB82A8DF31BA1876C95E8E45262EF67473377D5F319D8F0AA76485F "单击放大")
 
 ## 工程管理
 
@@ -186,7 +186,7 @@ content_hash: sha256:55400d230e0bff9a617affb28b012602e439fed9e736182d56acf0ef06f
 
 即时通讯应用消息页主要用于展示消息列表、消息详情，满足用户聊天需求。根据功能设计，将消息页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/zbuUnEpcSEisC3Alllj4SQ/zh-cn_image_0000002800525786.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F24CE5E293EDF3DA15A2D780A49E21E79C8418C3D0470602FE8A527E63FE9C4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/mrHCdjPkTaSVPrEkQ4KY-g/zh-cn_image_0000002835387567.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2FE33C0FEE7F6737DF1CE9B6F71B959FEF52036F3B87F74979E564E6DA1667B "单击放大")
 
 **界面开发**
 
@@ -204,7 +204,7 @@ content_hash: sha256:55400d230e0bff9a617affb28b012602e439fed9e736182d56acf0ef06f
 
 即时通讯应用通讯录页主要用于展示通讯录列表、联系人主页，满足查看联系人需求。根据功能设计，将通讯录页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/xE7lvXwfSpCM3yhTxPeZRg/zh-cn_image_0000002829205599.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD0A0842CB3E1A710398DBCA05142106B139F57424CCFBFDF24159A5C7111BCA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/SXV2tfuoRv2BxTNcGN4ALw/zh-cn_image_0000002835547547.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=71447F94249A87F267D01DEF5338E68DDA2CE154348D508E39AF2EB0FD5C678E "单击放大")
 
 **界面开发**
 
@@ -222,7 +222,7 @@ content_hash: sha256:55400d230e0bff9a617affb28b012602e439fed9e736182d56acf0ef06f
 
 即时通讯应用朋友圈页主要用于展示朋友圈列表，满足查看朋友动态分享的需求。根据功能设计，将朋友圈页相关内容划分为4个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/tWOIGlRCRSeLAGHfA5aE_Q/zh-cn_image_0000002800685740.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=808FE5CD28A4E7E1CEDFF8D2F3EA7028D0DE8BA9704BDD9E8D0807EF3F467DF1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4ANJzA56Th61tXMaEs4cNQ/zh-cn_image_0000002835547531.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=93A4FFBEE8409861EDB5EBE5C5824730432D83D2E476ADE0F2FF13BA7ECD1559 "单击放大")
 
 **界面开发**
 

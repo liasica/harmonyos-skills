@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-picture-a
 title: 多设备图片美化界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备图片美化界面
 category: best-practices
-scraped_at: 2026-12-08T14:48:44+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:810aaa300726e6cab3cb6a84741acf79072b5c56e64e5b5cd5e86992be542066
+scraped_at: 2026-12-16T17:15:19+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:9860c548381d7274f7e309452aa13ff1f5afaf057e324aa968b9ee39d17494e7
 ---
 
 ## 概述
 
 本文从当前常见的多设备应用场景中，选取图片美化应用作为典型案例，详细介绍“一多”在实际开发中的应用。
 
-图片美化应用的核心功能是用户交互，主要功能模块包含对话聊天、通讯录和社交圈等。开发者在开发“一多”应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
+片美化应用的实际功能模块，如照片浏览、照片编辑、滤镜等。开发者在开发“一多”应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
 
 应用当前已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
 
@@ -30,7 +30,7 @@ content_hash: sha256:810aaa300726e6cab3cb6a84741acf79072b5c56e64e5b5cd5e86992be5
 
 图片美化应用的UX设计可参考社交通讯类多设备响应式设计指南的[拍摄美化类](../design-guides/responsive-design-examples3-0000001746498074.md)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/nfJ-StPYQuqMAr96zV0Cqg/zh-cn_image_0000002829085691.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C1857424D3538E57E78009C5B946B911BC3CDE1EC24F3FED69CF287F4BA19A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/K-yMA5QESqO-jFkKhy6SRA/zh-cn_image_0000002806947932.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D867CCD45413E392CA7E02DED6746D64B3F08750AAD78DB446A31C95AA44044 "单击放大")
 
 ## 工程管理
 
@@ -130,7 +130,7 @@ content_hash: sha256:810aaa300726e6cab3cb6a84741acf79072b5c56e64e5b5cd5e86992be5
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 侧边导航栏 | 使用[HdsNavigation (导航根视图容器)](../harmonyos-references/ui-design-hdsnavigation.md)实现，通过窗口宽度与高宽比，控制窗口变化时，修改mode单双栏显示。 |
+| 1 | 侧边导航栏 | 使用[HdsNavigation (导航根视图容器)](../harmonyos-references/ui-design-hdsnavigation.md)实现，通过监听窗口宽度变化，动态修改mode单双栏显示。 |
 | 2 | 顶部标题栏 | 使用[HdsNavDestination (导航子页面容器)](../harmonyos-references/ui-design-hdsnavdestination.md)设置[titleBar](../harmonyos-references/ui-design-hdsnavigation.md#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。 |
 | 3 | 底部导航栏 | 使用[HdsTabs (底部页签)](../harmonyos-references/ui-design-hdstabs.md)实现，通过[barFloatingStyle](../harmonyos-references/ui-design-hdstabs.md#barfloatingstyle)属性设置页签悬浮样式。 |
 | 4 | 图片内容区 | 使用[Grid](../harmonyos-references/ts-container-grid.md)组件实现，通过[@Env：环境变量](../harmonyos-references/ts-env-system-property.md)修改不同断点下columnsTemplate，显示不同的列数，并设置图片的[aspectRatio](../harmonyos-references/ts-universal-attributes-layout-constraints.md#aspectratio)属性固定宽高比。 |
@@ -141,7 +141,7 @@ content_hash: sha256:810aaa300726e6cab3cb6a84741acf79072b5c56e64e5b5cd5e86992be5
 
 | 横向断点 | sm/md（横/纵断点） | sm | md | lg |
 | --- | --- | --- | --- | --- |
-| 消息页 |  |  |  |  |
+| 照片编辑页 |  |  |  |  |
 
 **界面开发**
 
@@ -158,7 +158,7 @@ content_hash: sha256:810aaa300726e6cab3cb6a84741acf79072b5c56e64e5b5cd5e86992be5
 
 在照片浏览页面，用户可通过双指缩放手势动态调整图片宫格布局的显示大小。双指向外张开时，宫格放大，每行图片数量减少；双指向内捏合时，宫格缩小，每行图片数量增多。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/AIejBUK0RfGi75O1IExnDQ/zh-cn_image_0000002800685780.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F44D7EBDE464A5302220CDD8ED04EC6F798C5DF34A73BED2845E54D4116CEC5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qeZ4PgciSwapf_6SW0MKGg/zh-cn_image_0000002835387595.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=E35D96B9D8B036F61178CF828962806982DBC73BB179D0DE939F52A235F780A3 "单击放大")
 
 使用[PinchGesture](../harmonyos-references/ts-basic-gestures-pinchgesture.md)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](bpta-multi-interaction.md#section182814229423)或[示例代码](multi-picture-app.md#section23671643329)。
 
@@ -182,7 +182,7 @@ content_hash: sha256:810aaa300726e6cab3cb6a84741acf79072b5c56e64e5b5cd5e86992be5
 
 图片美化应用的照片浏览页主要用于展示照片及分类导航，以满足用户查看不同相册照片的需求。根据功能设计，将照片浏览页相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/EjR43n1oS9iQBPmWbb1B-A/zh-cn_image_0000002829085699.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=D736AA30A55CE1DEC410B2734ECC534BA15F5082BAA9628618286FBA7CC72E6D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/FLxi_AGwTlWzWzq3V73Yvg/zh-cn_image_0000002806947938.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=77BFEE8D9F7B876D6A89E86AABAF5430C09D944E90E4FE0716FC62705B0E90EE "单击放大")
 
 **界面开发**
 
@@ -198,7 +198,7 @@ content_hash: sha256:810aaa300726e6cab3cb6a84741acf79072b5c56e64e5b5cd5e86992be5
 
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/mPimnGTdSOGFmj7XpGQNPQ/zh-cn_image_0000002829205635.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=9970B87EABEC8921B5AFC0CA1CF299D1F56D945EE6FAFF7C6851571A6A5CBE1F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/y2uvYN_5RL-0BfEG95wkzQ/zh-cn_image_0000002835547569.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=6455664A10D632F418C90D8F44291E2A8F6F59DECB2FE6C7A8B63FCDC3C6FAD0 "单击放大")
 
 **界面开发**
 

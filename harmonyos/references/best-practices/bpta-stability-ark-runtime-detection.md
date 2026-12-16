@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 方舟多线程检测
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 方舟类问题检测 > 方舟多线程检测
 category: best-practices
-scraped_at: 2026-12-08T14:48:51+08:00
-doc_updated_at: 2026-11-03
-content_hash: sha256:19192080a51752a203a6567b8c33e82d50607989e738fe94c8079d33ccca6f57
+scraped_at: 2026-12-16T17:15:25+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f4c57f6349ab168fd41b6c2f4ee6f34bd1d73013789ad5f76236ec74ed26d7d1
 ---
 
 ## 概述
 
 在JavaScript运行时环境中，多线程的安全问题是一个重要的考虑因素。由于JavaScript本身是单线程的，对JavaScript对象的任何操作都必须在创建该JavaScript线程的原始线程上进行。如果违反了这一规则，就会导致多线程安全问题。以下是关于如何判断和处理这些问题的一些详细说明。开启多线程检测会有较大性能损耗，请开发者按需开启。
 
-### 原理介绍
+## 原理介绍
 
 * 单线程执行
 
@@ -20,77 +20,76 @@ content_hash: sha256:19192080a51752a203a6567b8c33e82d50607989e738fe94c8079d33ccc
 * N-API（Node-API）接口
 
   N-API接口直接涉及到JavaScript对象的操作。绝大多数N-API接口（约95%）只能在创建这些对象的JavaScript线程上调用。
-
 * 多线程检测机制
 
   多线程检测机制会检测当前线程和正在使用的JavaScript虚拟机环境（vm/env）中的JavaScript线程ID是否一致。如果不一致，就表明虚拟机环境被跨线程使用，存在多线程安全问题。
 
-### 常见多线程安全问题
+## 常见多线程安全问题
 
 * 非JavaScript线程使用N-API接口
 
   非JavaScript线程尝试调用N-API接口，可能会导致未定义的行为或崩溃。
 
-  ```screen
-  // Index.ets
-  Text(this.message)
-    .fontSize($r('app.float.page_text_font_size'))
-    .fontWeight(FontWeight.Bold)
-    .onClick(() => {
-      testNapi.multiCheck();
-    })
-  ```
+```typescript
+// Index.ets
+Text(this.message)
+  .fontSize($r('app.float.page_text_font_size'))
+  .fontWeight(FontWeight.Bold)
+  .onClick(() => {
+    testNapi.multiCheck();
+  })
+```
 
-  ```screen
-  // napi_init.cpp
-  static napi_value MultiCheck(napi_env env, napi_callback_info info)
-  {
-      std::thread([](napi_env env) {
-          napi_value obj = nullptr;
-          napi_create_object(env, &obj);
-      }, env).join();
+```cpp
+// napi_init.cpp
+static napi_value MultiCheck(napi_env env, napi_callback_info info)
+{
+    std::thread([](napi_env env) {
+        napi_value obj = nullptr;
+        napi_create_object(env, &obj);
+    }, env).join();
 
-      return nullptr;
-  }
-  ```
+    return nullptr;
+}
+```
 
 * N-API接口使用其他线程的env
 
   一个线程尝试使用另一个线程创建的env（JavaScript环境），这也会导致多线程安全问题。
 
-  ```screen
-  // Index.ets
-  Text(this.message)
-    .fontSize($r('app.float.page_text_font_size'))
-    .fontWeight(FontWeight.Bold)
-    .onClick(() => {
-      testNapi.saveEnv();
-      const task = new taskpool.Task(createObject);
-      taskpool.execute(task);
-    })
-  ```
+```typescript
+// Index.ets
+Text(this.message)
+  .fontSize($r('app.float.page_text_font_size'))
+  .fontWeight(FontWeight.Bold)
+  .onClick(() => {
+    testNapi.saveEnv();
+    const task = new taskpool.Task(createObject);
+    taskpool.execute(task);
+  })
+```
 
-  ```screen
-  // napi_init.cpp
-  napi_env env_ = nullptr;
-  static napi_value SaveEnv(napi_env env, napi_callback_info info)
-  {
-      env_ = env;
-      return nullptr;
-  }
-  static napi_value CreateObject(napi_env env, napi_callback_info info)
-  {
-      napi_value obj = nullptr;
-      napi_create_object(env_, &obj);
-      return nullptr;
-  }
-  ```
+```cpp
+// napi_init.cpp
+napi_env env_ = nullptr;
+static napi_value SaveEnv(napi_env env, napi_callback_info info)
+{
+    env_ = env;
+    return nullptr;
+}
+static napi_value CreateObject(napi_env env, napi_callback_info info)
+{
+    napi_value obj = nullptr;
+    napi_create_object(env_, &obj);
+    return nullptr;
+}
+```
 
 **如何判断是否发生了多线程安全问题**
 
 如果在运行时遇到以下致命错误信息，这意味着已经发生了多线程安全问题：
 
-```screen
+```typescript
 Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 ```
 
@@ -100,11 +99,11 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 
 若未开启多线程检查开关，即使存在错误的多线程写法，运行时也不一定报错。
 
-### 使用约束
+## 使用约束
 
 方舟多线程检测通过命令行参数开启，点击桌面图标无效。
 
-### 开启方舟多线程检测
+## 开启方舟多线程检测
 
 可通过以下方式启用方舟多线程检测。
 
@@ -112,8 +111,7 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 
   点击**Run > Edit Configurations >** **Diagnostics**，勾选**Multi Thread Check**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/gAx-FcWGQsKLHuPOkfZ8sA/zh-cn_image_0000002800526456.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42BD1ACCAC39A18D01AFEF9129CB8D1886502D88F2326E371FB7B9D05282C61)
-
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/SAZzr72uTC62FObspRMOpw/zh-cn_image_0000002807502998.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D4202C777F5FA1610C0EC4B481649F83E5F12BBC9D2E03313BB7E269E888106)
 * **方式二**
 
   通过命令行开启。
@@ -121,17 +119,14 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
   ```screen
   hdc shell aa start -a {abilityName} -b {bundleName} -R
   ```
-* 方式三
 
-  通过调用[setMultithreadDetectionEnabled()](../harmonyos-references/js-apis-util.md#setmultithreadingdetectionenabled23)接口开启。
-
-### 使用方舟多线程检测
+## 使用方舟多线程检测
 
 1. 运行或调试当前应用。
 2. 当程序出现多线程安全问题时，会弹出Crash log信息，点击信息中的链接即可跳转至引起多线程安全问题的代码处。
 
-### 方舟异常检测码
+## 方舟异常检测码
 
 若fatal信息为Fatal: ecma\_vm cannot run in multi-thread! thread:20296 currentThread:19953，则发生了多线程安全问题，意为：当前线程号为19953，而使用的JavaScript线程是20296创建出来的，跨线程使用VM。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0V4aCsLhSPyEC7zb6ggxnQ/zh-cn_image_0000002829086323.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2EE7CAC34535954B30619555057987A1E25757539374352CD7F79BC2C6F4245)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Jwi1xSu5TTqRgmPonoaBPQ/zh-cn_image_0000002807782990.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=810709490863DA8467B8887FA64A7662DF36FF345D84213BFB6EC59B0C7679ED)

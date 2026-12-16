@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 地址越界故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 地址越界故障模式概述
 category: best-practices
-scraped_at: 2026-11-10T10:42:11+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:ddd26820c9a74701c3d240ab9c29ef20cfdfc826c4fff7ae5a5dc5304f40591c
+scraped_at: 2026-12-16T17:15:26+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:2308cdf412f6de41fa2abb9bfc90a98514ef5aab71e04c441a57fbbe535283f8
 ---
 
 ## 概述
@@ -17,7 +17,6 @@ content_hash: sha256:ddd26820c9a74701c3d240ab9c29ef20cfdfc826c4fff7ae5a5dc5304f4
 * [内存越界访问故障模式说明](bpta-stability-memory-overflow-fault-mode.md)：堆、栈内存对象均具有明确的有效地址范围。索引计算错误可能导致程序读写对象边界之外的地址，引发内存越界访问，造成数据异常或应用崩溃。开启HWASan、ASan或GWP-ASan检测能力后，可在越界访问时记录异常地址、访问大小和现场调用栈等信息。本文结合HWASan、ASan和GWP-ASan典型案例，介绍此类问题的日志特征与定位方法。
 * [内存释放后访问故障模式说明](bpta-stability-memory-uaf-fault-mode.md)：堆内存释放后或栈变量生命周期结束后，原有指针将失效，若程序继续通过失效指针读写内存，将导致内存释放后访问。此类问题可能表现为读取错误数据，导致业务异常；也可能破坏其他有效内存，使应用后续在其他位置崩溃，问题难以定位。开启HWASan、ASan或GWP-ASan检测能力后，可在访问失效内存时检测异常，并记录异常访问、内存分配和释放等调用栈。本文结合HWASan、ASan和GWP-ASan典型案例，介绍此类问题的日志特征与定位方法。
 * [内存重复释放故障模式说明](bpta-stability-memory-double-free-fault-mode.md)：释放同一块内存后，若程序再次通过原指针或其他别名指针释放该内存，将导致堆内存重复释放。此类问题可能破坏堆内存管理结构，造成应用立即崩溃或后续在其他程序位置随机异常，故障现场难以追溯。开启HWASan、ASan或GWP-ASan检测能力后，可在重复释放发生时检测异常，并记录内存分配、首次释放和重复释放等调用栈。本文结合HWASan、ASan和GWP-ASan典型案例，介绍此类问题的日志特征与定位方法。
-
 * [内存释放地址异常故障模式说明](bpta-stability-memory-invalid-free-fault-mode.md)：内存释放要求传入有效的堆内存对象起始地址，若传入的是偏移后的地址、未初始化指针、野指针或非堆内存地址等，将导致非法释放。此类问题可能直接在释放接口中触发崩溃，也可能破坏堆内存管理结构，随后在其他模块的内存分配或释放过程中暴露该问题，导致故障现场难以追溯。开启ASan或GWP-ASan检测能力后，可在非法释放时检测异常并记录现场调用栈。本文结合ASan和GWP-ASan典型案例，介绍此类问题的日志特征与定位方法。
 * [文件句柄非法关闭故障模式说明](bpta-stability-fd-invalid-close-fault-mode.md)：错误对象关闭文件句柄、重复关闭文件句柄，或混用文件描述符与FILE\*接口，都会引发文件句柄非法关闭。此类问题可能触发文件读写失败、误关其他资源或应用崩溃。开启fdsan检测能力后，系统可校验文件描述符的实际所有者与预期所有者，并记录相关信息。本文结合句柄重复释放等典型案例，介绍此类问题的日志特征与定位方法。
 * [未定义异常访问故障模式说明](bpta-stability-undefined-behavior-fault-mode.md)：程序在运行过程中若违反C/C++语言规范，例如除零运算、使用未对齐地址、数值转换溢出等，可能触发未定义行为。此类问题的执行结果不可预测，可能导致数据异常、功能异常或应用崩溃。开启UBSan检测能力后，可在运行阶段检测相关未定义行为，并记录异常类型、代码位置等信息。本文结合典型案例，介绍此类问题的日志特征与定位方法。
@@ -50,7 +49,7 @@ HarmonyOS提供多条路径获取故障日志，包括开发态和运维态，�
 
 ## 地址越界事件
 
-HarmonyOS通过HiAppEvent提供地址越界事件订阅能力。应用调用[hiAppEvent.addWatcher()](../doccenter-references/api/js-apis-hiviewdfx-hiappevent.md#hiappeventaddwatcher)接口订阅地址越界事件。当系统检测到相关异常时，会生成对应的事件信息和故障日志，并通过HiAppEvent将事件回调给应用。开发者可根据事件中的故障类型、日志路径等信息获取故障日志并分析问题。
+HarmonyOS通过HiAppEvent提供地址越界事件订阅能力。应用调用[hiAppEvent.addWatcher()](../harmonyos-references/js-apis-hiviewdfx-hiappevent.md#hiappeventaddwatcher)接口订阅地址越界事件。当系统检测到相关异常时，会生成对应的事件信息和故障日志，并通过HiAppEvent将事件回调给应用。开发者可根据事件中的故障类型、日志路径等信息获取故障日志并分析问题。
 
 地址越界事件字段详情请参考：[事件字段说明](../harmonyos-guides/hiappevent-watcher-address-sanitizer-events.md#事件字段说明)。
 

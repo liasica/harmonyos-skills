@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 栈内存过大导致内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > RSS内存泄漏故障模式说明 > 栈内存过大导致内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:53+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:d208290a700e7c9831c1d88838be0cbb20ea4a97448b1c520a00843560090e6b
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:cd48285ab2e32b391eb6999a1e5adbe0e1068ede1142a4f1ac9127e6d275249f
 ---
 
 ## 概述
@@ -25,7 +25,7 @@ content_hash: sha256:d208290a700e7c9831c1d88838be0cbb20ea4a97448b1c520a008435600
 
 ### 运维态问题分析思路
 
-开发者可以根据[基础日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section112542151112)对日志中的轻量化Smaps维测日志进行分析，如果Category类型中“stack”的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到栈内存泄漏问题。如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](bpta-stability-rssleak-fault-mode-overreview.md#section18531162841113)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)对调用栈进行分析并找到泄漏点。
+开发者可以根据[基础日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#基础日志分析方法)对日志中的轻量化Smaps维测日志进行分析，如果Category类型中“stack”的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到栈内存泄漏问题。如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志分析方法)对调用栈进行分析并找到泄漏点。
 
 **说明** 
 
@@ -33,7 +33,7 @@ content_hash: sha256:d208290a700e7c9831c1d88838be0cbb20ea4a97448b1c520a008435600
 
 ### 开发态问题分析思路
 
-如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section1663214591559)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位栈内存泄漏问题。
+如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#开发态问题分析方法)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位栈内存泄漏问题。
 
 ## 案例分析
 
@@ -61,23 +61,24 @@ content_hash: sha256:d208290a700e7c9831c1d88838be0cbb20ea4a97448b1c520a008435600
    ......
    ```
 3. 分析Smaps维测日志，并按照Category列进行聚类，对每种类型的Rss列、Swap列求和，得到每种内存类型的申请总量，经过排序发现stack类型的内存总量最大，因此可初步定界当前RSS内存泄漏故障为栈内存泄漏问题。
-4. 通过[内存栈日志获取方法](bpta-stability-rssleak-fault-mode-overreview.md#section18531162841113)拿到Profiler日志后，使用DevEco Studio中Profiler工具导入内存栈日志，而后按照[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)进一步分析泄漏点：
+4. 通过[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志获取方法)拿到Profiler日志后，使用DevEco Studio中Profiler工具导入内存栈日志，而后按照[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志分析方法)进一步分析泄漏点：
+
    1. 打开DevEco Studio中的Profiler组件，单击下图1处导入获取的内存栈日志。
    2. 单击选择System Resources下的Threads泳道，如下图2处。
    3. 单击下图3处Call Trees查看内存申请调用栈。
    4. 单击下图4处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
    5. 筛选出线程个数申请异常的线程及其调用栈，如下图5处框选的内容：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/hJ2IqafjSAGMW4m7dZ0lFw/zh-cn_image_0000002800525962.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B89AA062E337603125FD6B67E9DDB97BE9E866E04CCF7ADD39FDD833291065 "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/DeRoHSlOTSi_HSyuls0Djw/zh-cn_image_0000002807782908.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8C2004074C7988D990E6647F822324BC479B20BC4FB9C0ECA28B5B868D2BF85)
 5. 分析调用栈指向的代码段，发现应用循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ln_OYn6USdS-Bn7uVdbPGw/zh-cn_image_0000002800525958.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=444811F048CEA21DCCC6DDFFD170AA5D0E7A3E6741F8451713BBF2CB6AB05E16)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/DREprpmcQ56csJDZ2ID3zQ/zh-cn_image_0000002835662909.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=27FEC997A502FF4D44799E23B368A2BD7C175D4359EEC407154527D85471EA62)
 
 **开发态分析思路**
 
 对于开发态存在的问题，开发者大致能够推断出当前出现RSS内存泄漏的场景，可以按照以下步骤排查是否为线程栈泄漏问题并定位：
 
-1. 参考[开发态问题分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section1663214591559)，使用hidumper --mem-smaps pid命令获取指定进程的详细内存使用情况，如果输出的结果中存在大量Category列为stack类型的内存，可以判断应用发生了线程泄漏问题。
+1. 参考[开发态问题分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#开发态问题分析方法)，使用hidumper --mem-smaps pid命令获取指定进程的详细内存使用情况，如果输出的结果中存在大量Category列为stack类型的内存，可以判断应用发生了线程泄漏问题。
 
    ```screen
    # hidumper --mem-smaps 43709
@@ -108,10 +109,10 @@ content_hash: sha256:d208290a700e7c9831c1d88838be0cbb20ea4a97448b1c520a008435600
 3. 录制完成后，单击System Resources下的Threads泳道，发现线程数异常增长。
 4. 先单击下图1处Call Trees按钮，再单击下图2处筛选Created & Existing，找到异常的线程申请调用栈如下图3处框中所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/uaa8tnWpQrq77CSFRP4Pbw/zh-cn_image_0000002829085825.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B3CEDCDDE9A3B17E91E31CE07561D089D3DC6E98A27DBDF76C182B6672CF03 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Pe27F1oSQJKf74Z7unoDUA/zh-cn_image_0000002835942911.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=C82ECF7B0716CB672211ED3CD4F3CE422B9643B6AB1FB8F19ABE0A0A4B782439)
 5. 分析调用栈指向的代码段，发现应用正在循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/0cEdMCJbQ6GNZsfS4sW7tg/zh-cn_image_0000002829205767.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8AC2F369EE0E1FAE5D1B6F0F82B5A585001B11A636CF254BFA8F5962CA82C8E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/6Iw-Z6qKTrizPhf0jD-5xQ/zh-cn_image_0000002835662909.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC87D3770E134FD3F2434090B573621351317322ED14E05000D5CB6B11C4263)
 
 ## 修复建议
 

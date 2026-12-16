@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-sh
 title: 基于SoundPool播放短音频
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频播放系列开发实践 > 基于SoundPool播放短音频
 category: best-practices
-scraped_at: 2026-12-08T14:48:41+08:00
+scraped_at: 2026-12-16T17:15:17+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:5602db74a66d713407260172eea319cdbbb5c8cff967ca7a180f53b43f99189f
+content_hash: sha256:0d3e32bdc3d07d85c6a133c3f46032faba77b87983dc2067869955d30e253f3e
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ SoundPool提供短音频的播放能力，当需要播放一些急促简短的�
 
 本文是音频播放系列文章的第5篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/FZEK8m_eSaS1Lzj74nCWeA/zh-cn_image_0000002800686166.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=545A5059E7C1CA37310A673808F5A9BE89078078F50317D65E025A3F95513408 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/nnO5FAFPQb6uPLwZd7hfzA/zh-cn_image_0000002807108200.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=77EC98A8E4E0FC6B8163F8A6780C2FF2DBB5896D7DAC786C723B810F2996DAF4 "单击放大")
 
 ## 规格与限制
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-crash-moni
 title: 崩溃监测实践
 breadcrumb: 最佳实践 > 稳定性 > 稳定性运维 > 崩溃监测实践
 category: best-practices
-scraped_at: 2026-10-29T08:03:29+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:89a64d8664e61ae751fa25bf9d029c5a39e4db81cd7811927b5835d20ab4eda8
+scraped_at: 2026-12-16T17:15:29+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:dbda1c91ed6004ad2e8964b18d53bfd8e5d6ffb44de6b17a36c359e03c3d0225
 ---
 
 ## 概述
@@ -44,7 +44,7 @@ content_hash: sha256:89a64d8664e61ae751fa25bf9d029c5a39e4db81cd7811927b5835d20ab
 
 ## HiAppEvent简介
 
-HiAppEvent是一种系统层面的事件打点机制，为应用开发者提供故障信息、统计信息、安全信息和用户行为信息的记录功能，帮助开发者分析应用运行情况，支持访问数、用户活跃数量、操作习惯等关键因素的统计分析。
+HiAppEvent 是一种系统层面的事件打点机制，为应用开发者提供故障信息、统计信息、安全信息和用户行为信息的记录功能，帮助开发者分析应用运行情况，支持访问数、用户活跃数量、操作习惯等关键因素的统计分析。
 
 HiAppEvent的接口设计由系统决定回调时机。在回调执行时，开发者可以获取已订阅事件的结构化数据。
 
@@ -52,13 +52,13 @@ HiAppEvent的接口设计由系统决定回调时机。在回调执行时，开�
 
 应用在运行态，通常需要关注以下质量问题：
 
-1. APP\_CRASH应用崩溃事件
-2. APP\_FREEZE应用卡死事件
-3. RESOURCE\_OVERLIMIT应用资源泄露事件
-4. ADDRESS\_SANITIZER应用踩内存事件
-5. MAIN\_THREAD\_JANK应用主线程超时事件
+1. APP\_CRASH 应用崩溃事件
+2. APP\_FREEZE 应用卡死事件
+3. RESOURCE\_OVERLIMIT 应用资源泄露事件
+4. ADDRESS\_SANITIZER 应用踩内存事件
+5. MAIN\_THREAD\_JANK 应用主线程超时事件
 
-目前HiAppEvent在这些问题上都具备相应的事件记录能力，更多事件选型参考hiAppEvent.[event](../harmonyos-references/js-apis-hiviewdfx-hiappevent.md#event)。通过订阅相关事件，可以获取相应日志，进行问题定位分析。
+目前HiAppEvent在这些问题上都具备相应的事件记录能力，更多事件选型参考[hiAppEvent.event()](../harmonyos-references/js-apis-hiviewdfx-hiappevent.md#hiappeventevent)。通过订阅相关事件，可以获取相应日志，进行问题定位分析。
 
 本文重点介绍崩溃故障场景，具体是指在应用发生APP\_CRASH或APP\_FREEZE后，监听并处理相应的崩溃信息。
 
@@ -66,7 +66,7 @@ HiAppEvent的接口设计由系统决定回调时机。在回调执行时，开�
 
 ### 详细步骤
 
-HiAppEvent订阅崩溃事件的开发流程可分别参考[订阅崩溃事件（ArkTS）](../harmonyos-guides/hiappevent-watcher-crash-events-arkts.md)与[订阅崩溃事件（C/C++）](../harmonyos-guides/hiappevent-watcher-crash-events-ndk.md)。
+HiAppEvent订阅崩溃事件的开发流程可分别参考[订阅崩溃事件（ArkTS）](../harmonyos-guides/hiappevent-watcher-crash-events-arkts.md)与[订阅系统崩溃事件（C/C++）](../harmonyos-guides/hiappevent-watcher-crash-events-ndk.md)。
 
 ## 使用HarmonyOS开发者中心崩溃服务
 
@@ -83,7 +83,7 @@ HarmonyOS开发者中心崩溃服务的开发使用流程如下：
 **创建项目与应用**
 
 1. 需要[注册账号](../doccenter-getting-started/hdc-registration-0000002723008096.md)，并完成实名认证。
-2. 项目是HarmonyOS开发者中心资源的组织实体，开发者可以将一个应用的不同平台版本添加到同一个项目中。登录HarmonyOS开发者中心后，在”我的项目”中点击”添加项目”。可参考[创建项目](../app/agc-help-createproject-0000001100334664.md)。
+2. 项目是HarmonyOS开发者中心资源的组织实体，开发者可以将一个应用的不同平台版本添加到同一个项目中。登录HarmonyOS开发者中心后，在”我的项目”中点击”添加项目”。可参考[创建项目-操作步骤](../app/agc-help-createproject-0000001100334664.md#section1734611188612)。
 3. 要使用HarmonyOS开发者中心提供的各类服务，还需要创建应用，在已创建的项目页面中点击”添加应用”，注意应用包名要与DevEco Studio项目中包名一致。具体可参考[创建HarmonyOS应用/元服务](../app/agc-help-createharmonyapp-0000001945392297.md)。
 
 **开通崩溃服务**

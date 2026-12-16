@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-jsvm-oom-j
 title: JS对象长期被JS持有导致内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > JSVM OOM故障模式说明 > JS对象长期被JS持有导致内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:53+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:fba197f0f9782551b713a13765b40488af81228c944848c7e76dbb8af75a911b
+scraped_at: 2026-12-16T17:15:28+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:6789b28a14bd42c5a5aa71526a10f3afea25b2ecbe308db554525ea8db2b16fb
 ---
 
 JS引擎通过GC机制在JS代码执行结束后释放JS对象所占内存，若想在JS代码执行期间及时释放内存，需由开发者管理JS对象的生命周期。本文通过两种场景分析JS对象内存占用过高导致引擎OOM的问题，并利用堆快照文件展示此类情况的堆内存特征。
@@ -32,7 +32,7 @@ JS引擎通过GC机制在JS代码执行结束后释放JS对象所占内存，若
 
 以下为负向用例，用于说明创建过大的临时变量会造成堆内存泄漏。用例在foo()函数内创建了两个占用内存较大的临时对象，在foo()函数执行结束前，这两个对象所占用的内存都不会释放，导致堆内存使用量保持较高水平。
 
-```javascript
+```cpp
 const char *SRC_CALL_NATIVE_STACK = R"JS(
     function foo()
     {
@@ -99,21 +99,21 @@ heapMgmtTest()函数封装了OH\_JSVM\_TakeHeapSnapshot()的调用细节。首�
 
 ### 分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](bpta-overview-of-jsvm-oom-fault-modes.md#section08171224103515)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](bpta-overview-of-jsvm-oom-fault-modes.md#堆内存快照)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
 
 1. 打开Chrome浏览器，按F12打开DevTools。
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/JRi5dAFtTWiSt-9IJims5w/zh-cn_image_0000002829085835.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBB62C95FF39C384074EB8993E80E2104D042DC6314DC8029A7D7E407DC85EE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/3haQq4ACRHeTRS1GkL-SwQ/zh-cn_image_0000002807502894.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D09DEFB687AFFE9CF0B1B3E5E842B31CFD2FA88927784CF0B8817FE933810B1)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见100%的内存分布在Array对象中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YNkxLcGJQ4eXujNnTQO5tQ/zh-cn_image_0000002800685918.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=F76FFE9EB32383EFFA00D8C1B577FAED54DD1C009F78F9AA4DD7938777C614F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/KqhdAOvbQiqalqXp3hLaNA/zh-cn_image_0000002807782886.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43BD8C18C5BF40B2B2F4AEB1B67E15BE926969F7030FB73210E27A0AEFAFA54)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/pH2PEuvhTDqfIcR8J5YLLQ/zh-cn_image_0000002800685924.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D954A56F5F95D6B701304A665E39834359B44A276FD1C947F0F2CE020AB54DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vQBImm7fTlupHFWnhiWNaQ/zh-cn_image_0000002835662887.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=A76935B423135E74506C2CB1969D93950D6177C0077A10C8B6AE21120CDFDF3F)
 
 可见大量内存被Stack roots引用，表明当前内存分布主要集中在栈上局部变量。
 
@@ -127,7 +127,7 @@ heapMgmtTest()函数封装了OH\_JSVM\_TakeHeapSnapshot()的调用细节。首�
 
 以下为负向用例，用于说明微任务长时间引用临时对象会造成内存泄漏。该用例在longLivedClosure闭包函数内引用了foo()函数内创建的临时对象bigObject，并将longLivedClosure加入微任务队列。foo()函数执行结束后，longLivedClosure成为bigObject的唯一引用，在longLivedClosure执行完成前，bigObject所占内存不会释放，堆内存使用量将保持较高水平。
 
-```javascript
+```cpp
 const char *SRC_CALL_NATIVE_MICRO_TASK = R"JS(
     function foo()
     {
@@ -202,21 +202,21 @@ heapMgmtTest()函数封装了OH\_JSVM\_TakeHeapSnapshot()的调用细节。foo()
 
 ### 分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](bpta-overview-of-jsvm-oom-fault-modes.md#section08171224103515)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](bpta-overview-of-jsvm-oom-fault-modes.md#堆内存快照)章节中介绍，本节介绍通过Chrome浏览器DevTools分析Heap Snapshot文件的流程。
 
 1. 打开Chrome浏览器，按F12打开DevTools。
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vO8aQTn8QEOM1a9oRBW19A/zh-cn_image_0000002800525972.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=7621DA63748B8B7C96126CABAB91BE8251E652F6687DA05C16923985AADCA6F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CFroAGnjQzutxw7CC4N7FQ/zh-cn_image_0000002807502894.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=03D1060A797C39D1AE56B6A02C1D2127439383D8EC2361E7E30C2DB349C95617)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见98%的内存分布在bigObject对象中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/VFgV7bjxQqaJ7YqoNmFlig/zh-cn_image_0000002829085839.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2D38DBF3353A159A3D30C727DD5F77B277E4EFD255ECF31A77F1D20B7C984A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/l4XYAuexTLSmigUycg6ybw/zh-cn_image_0000002835942889.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C8B9068611394A99DC5A08578D647D819543752B486DE558F9A3297EE3E822)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/yHSLVWEVQCCDLF59BU2aWQ/zh-cn_image_0000002829205777.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B90AAD43A8B8C882D365620EB919678EAAA24636D16F8D59687635FA5A14DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/VXdG6szvQnmJWoSnd7NkKA/zh-cn_image_0000002807502896.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BAD83BDCD3E86BE722E7EE02C9943B35875A37898AF96D4D1051AC154EDA58F)
 
 可见大量内存被Micro tasks引用，表明当前内存分布集中在微任务所引用的变量。
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-half-modal
 title: 弹窗的响应式变化
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 弹窗的响应式变化
 category: best-practices
-scraped_at: 2026-12-08T14:48:43+08:00
-doc_updated_at: 2026-12-08
+scraped_at: 2026-12-16T17:15:18+08:00
+doc_updated_at: 2026-12-16
 content_hash: sha256:c88fbd4db25cbfbb869f4e4fe2330f217f5d04be5588f3ad10f752c5003b614c
 ---
 

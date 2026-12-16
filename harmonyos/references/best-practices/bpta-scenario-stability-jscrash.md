@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-s
 title: JS Crash类问题案例
 breadcrumb: 最佳实践 > 稳定性 > 稳定性案例 > 应用异常退出类问题案例 > JS Crash类问题案例
 category: best-practices
-scraped_at: 2026-12-08T14:48:56+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:5722c70b821c14f4580dc412320194e767113c7a54ebb75d1fcf2e815dfda1af
+scraped_at: 2026-12-16T17:15:30+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:556572b346246b534763ba21cc614bb6c0c3b6da3760b3efe5eebbc1bc472a6f
 ---
 
-本文将基于当前开发者所遇到的高频JS Crash故障进行案例介绍。开发者可阅读[应用崩溃类问题检测方法](bpta-stability-runtime-crash-detection.md)了解系统检测JS Crash问题的原理和机制，阅读[JS Crash类问题分析方法](bpta-stability-app-crash-js-way.md)了解分析JS Crash问题的一般步骤。
+本文将基于当前开发者所遇到的高频JS Crash故障进行案例介绍。开发者可阅读[应用崩溃问题检测方法](../doccenter-app-quality/bpta-stability-runtime-crash-detection.md)了解系统检测JS Crash问题的原理和机制，阅读[JS Crash类问题分析方法](bpta-stability-app-crash-js-way.md)了解分析JS Crash问题的一般步骤。
 
 ## Cannot read property xxx of undefined类案例
 
@@ -52,6 +52,7 @@ Cannot get SourceMap info, dump raw stack:
 ### 分析步骤
 
 1. 提取日志关键信息
+
    * 通过日志信息可以确定为Type Error类问题，由异常信息得知是在读取needRenderTranslate对象时报错，该对象为undefined。
    * 可以通过异常代码调用栈，获取错误产生位置。
    * Cannot get SourceMap info, dump raw stack信息表示该应用为release包安装，JS栈转换ETS行列号失败，可考虑使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)来解析行号。
@@ -59,7 +60,7 @@ Cannot get SourceMap info, dump raw stack:
 
    通过以上报错堆栈和报错信息，能够定位到具体代码示例如下：
 
-   ```screen
+   ```cpp
    // Update the attributes related to manual effects
    public updateGestureValue(screenWidth: number, recentScale: number,
      sceneContainerSessionList: SCBSceneContainerSession[]): void {
@@ -78,7 +79,7 @@ Cannot get SourceMap info, dump raw stack:
 
 上述分析已经明确为sceneContainerSessionList的成员变量needRenderTranslate在使用的过程中可能存在为undefined的情况。对于这类问题，增加保护性判断可直接规避。具体修改方法可以如下，在访问对象前增加“?”操作符进行判断保护。
 
-```screen
+```cpp
 // Update the attributes related to manual effects
 public updateGestureValue(screenWidth: number, recentScale: number,
   sceneContainerSessionList: SCBSceneContainerSession[]): void {
@@ -145,9 +146,9 @@ HiLog:
 
 通过以上报错堆栈和报错信息，能够定位到具体代码示例如下：
 
-```screen
+```typescript
 function b(a) {
-    a.trim();  // undefined is not callable;
+    a.trim(); // undefined is not callable;
 }
 
 export function c() {
@@ -162,7 +163,7 @@ export function c() {
 
 这个问题在于b(a)调用时传递的是数字123，但b函数中却试图调用字符串方法trim()，数字没有trim方法，所以传参前将其转换成字符串即可。
 
-```screen
+```typescript
 function b(a) {
     a.trim();
 }
@@ -190,7 +191,7 @@ taskpool执行任务失败，返回了序列化失败的异常信息。这是因
 由于taskpool执行任务失败不会产生JS Crash，所以只能观察hilog日志。而在taskpool序列化结果失败场景下，其会在hilog日志中抛出异常failed to serialize result。
 
 ```screen
-//在hilog日志中查找
+//Look it up in the hilog logs
 resultError task catch message:An exception occurred during serialization, taskpool: failed to serialize result.
 Serialize error: Serialize don't support object type: Function
 ```
@@ -453,7 +454,7 @@ throw new Error("TEST JS ERROR")
 
 通过DevEco Studio的FaultLog工具可收集到此类异常日志，其中JS异常栈信息可直接定位到抛异常的代码位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/K-LeIbh9RRiJu0VZd9yOwg/zh-cn_image_0000002829206055.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA90E1558C8B43C20B894BB7FA7B6767615E205DE65FEBFEF588BB5808B71DDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/2jVgxUbIRgmEPWh8MWHISw/zh-cn_image_0000002807502932.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EACFDA5886E04EBE853275899B446882CF94D87B7ACCF0151A8458F8C2030D5)
 
 这类问题可通过故障日志定位到具体的代码行，检视上下文来分析问题即可。
 
@@ -534,7 +535,7 @@ Process Memory(kB): 663416(Rss)
 Device Memory(kB): Total 11679260, Free 898896, Available 5358592
 Reason:OutOfMemoryError
 Error name:OutOfMemoryError
-Error message:OutOfMemory when trying to allocate 40 bytes function name: SharedHeap::AllocateOldOrHugeObject 
+Error message:OutOfMemory when trying to allocate 40 bytes function name: SharedHeap::AllocateOldOrHugeObject
 Stacktrace:
 Cannot get SourceMap info, dump raw stack:
     at testGenStringOOM entry (entry/src/main/ets/pages/Index.ts:39:15)
@@ -570,13 +571,13 @@ Cannot get SourceMap info, dump raw stack:
 
    在方舟虚拟机采用的是标记清除法回收内存，内存是通过维护一棵树来管理的，这颗树的根节点被称为GC Root，ArkTs对象只要被挂载到这颗树上则说明该对象存活。很多刚接触内存的同学可能会对GC Root产生误解，认为挂在GC Root上的对象是需要被回收的，而根节点之所以叫GC Root是因为标记清楚法在标记阶段，垃圾收集器从GC Root开始遍历。所有从GC Root可达的对象都会被标记为“存活”。在清除阶段，垃圾收集器会扫描内存中的所有对象。如果某个对象没有在标记阶段被标记为存活，那么该对象就是“垃圾”，可以被回收。垃圾收集器会释放这些未标记对象所占用的内存空间。每次GC都是从根节点开始，所以根节点被称为GC Root。该树的快照如图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/URYFwHrtQ_SHhIbi-Ah-Zg/zh-cn_image_0000002829206057.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC82B343AC1CDB1A26428B6265781A3DECCC0A61B49CA98348BBBF4609FF0B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/HaUXmkVGRNagM6jP1iRRbw/zh-cn_image_0000002807782924.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F8FB780156C0978B05903D396901DFE747AF477492E7F1CD29C48B174081CA1)
 
    ArkTs的对象是存在引用和被引用关系的，图中箭头指向的都是被引用对象，所有存活的对象都直接或间接被GC Root所引用，从GC Root到被引用对象的路径为该对象的引用链。因此，解决内存泄漏的关键就是在于将对象的引用链在合适的地方（结合业务判断）断开。
 
    * 如下图，distance为1的时候为js\_proxy，没有被具体的应用的jsobject对象持有，下面就介绍下这些对象如何分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/8P7q6sFOQJy_XH7pNESrkg/zh-cn_image_0000002800526246.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD87F5F85AF6043996C6B666FD48A68F76AE3B4C07121DE5D216369CB9EF3EDD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/EyxjEifcSfOM9YJP4xOncw/zh-cn_image_0000002835662925.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=39B6340FF6EBA29F7011E6B9623FE98E61A19426C7E2FE6741275BC1CEE4BCD3)
 
 **场景构造：**
 
@@ -638,15 +639,15 @@ static napi_value TestLeak(napi_env env, napi_callback_info info) {
 
 demo构造完成后，下面进行堆快照测试，在不点击前拍摄一个堆快照，点击7次后再拍摄一个堆快照，然后对比Snapshot1和Snapshot2看一下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/bJRUsmKiRk2rKBjeHMNoaQ/zh-cn_image_0000002800526248.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EE1EB0DA0FC6839E2D2DDABBD2A214367B832B75C4809D1FC4625EE9E5AD2B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/xrlA2hAHRimK9a3U0Wr0Qw/zh-cn_image_0000002835942927.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=B252652FCBC888BA4B0A62542A88487D7CD1D9D03880D1E4E7FDF9105F872927)
 
 在两个快照对比的结果中，我们可以看到Proxy的Delta（New/Delete）显示为7/0，这表示有7个对象被创建，但均未被释放。再进一步查看Proxy相关的属性，展开它的fields，可以看到它的target是一个叫testYY的function，它的handler是一个JSObject。通过这两个属性，就可以结合应用代码分析这个Proxy在哪创建的，在哪传入native的，再分析native的函数哪里存在内存泄漏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/GLryXbF7SwyHfzHWMAepBQ/zh-cn_image_0000002829206053.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C90852693799F60E7D0E8E25AC9C285962695BCE8BE45DDBE47684861CA9B1C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/X0QhRk-2TXemLsc8nII4GA/zh-cn_image_0000002807502934.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6DB81D644AF5ACE2823C71305E4B29CC3F98F69F0B6A7CFC4918A99BF55C65)
 
 下面查看testYY的引用链，testYY被Proxy持有，这与背景中的引用链相符，只是该引用链较长，未在testYY中调用其他方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Kv9GhQ4oQMG4KIisPLNT_Q/zh-cn_image_0000002800526250.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=13E03C36956B949C4886ADB457936546463B4BC394BD430C983AF624DF8DFEF9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/xbBUSl3mQWOyW30K22I0hw/zh-cn_image_0000002807782926.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA5A6639F6F4F97440C8C74024DF820D1565611B4A1B90259D1BEF445AA74A7)
 
 ### 建议与总结
 
@@ -744,7 +745,7 @@ struct Index {
 }
 ```
 
-```screen
+```cpp
 napi_value objValues;
 static napi_value Add(napi_env env, napi_callback_info info) {
     size_t argc = 2;
@@ -796,7 +797,7 @@ static napi_value GetValue(napi_env env, napi_callback_info info) { return objVa
 避免在NAPI中使用全局变量来存储napi\_value，改为napi\_ref来管理跨作用域的对象引用
 
 ```screen
-static napi_ref objvalues = nullptr; // 使用napi_ref来管理跨作用域的对象引用
+static napi_ref objvalues = nullptr; // Using napi_ref to manage object references across scopes
 ```
 
 ### 建议与总结
@@ -864,6 +865,7 @@ Stacktrace:
 ### 分析步骤
 
 1. 提取日志关键信息
+
    * 错误类型（如Unexpected xxx in JSON）
 
      Unexpected end Text in JSON：JSON字符串提前结束，通常是由于缺少}、]、"或键值对不完整导致的。
@@ -879,32 +881,32 @@ Stacktrace:
      ```
 2. 定位到具体代码
 
-   ```screen
+   ```typescript
    let str1 = "{\"name\":\"value\",\"age\""; // Unexpected end Text in JSON at position 15, e":"v*l*e","a*e"
    JSON.parse(str1)
    ```
 3. 根据JSON字符串片段和报错位置，还原原始报错点
 
    ```screen
-   JSON字符串片段1:
+   JSON string snippet 1:
    Unexpected end Text in JSON at position 15, e":"v*l*e","a*e"
                                                               ^ // position 15
-   原始JSON字符串1:
+   Original JSON String 1:
    {"name":"value","age"
-                       ^ // 报错点
-   JSON字符串片段2:
+                       ^ // Error point
+   JSON string snippet 2:
    Unexpected Number in JSON at position 10, {"v*l*e":0*2*}
                                                        ^ // position 10
-   原始JSON字符串2:
+   Original JSON String 2:
    {"value":0123}
-             ^ // 报错点
+             ^ // Error point
    ```
 
 ### 修复方法
 
 根据上述分析，明确错误类型和修复方式，并按照JSON规范修复报错字符串。
 
-```screen
+```typescript
 let str1 = "{\"name\":\"value\",\"age\":21}";
 JSON.parse(str1)
 ```

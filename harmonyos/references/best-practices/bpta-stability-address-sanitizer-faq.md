@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 适配常见问题
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 地址越界类问题检测 > 适配常见问题
 category: best-practices
-scraped_at: 2026-12-08T14:48:50+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:bc7f232aee20c0b682a8799b85781493471d3db28cc3453bc41529a5e4316e5e
+scraped_at: 2026-12-16T17:15:25+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f84b75ed318d48c7d52e51ae6ae638c1104693cd2bb10726bfdbe45311e1446f
 ---
 
 ## HWASan napi int64转换时存在精度丢失
@@ -22,20 +22,20 @@ HWASan使用了地址的高8位来存储Tag，用于检测踩内存问题。应�
 
 ## HWASan报告heap-buffer-overflow，发现栈难以定位且越界的size过大，如何解决？
 
-当HWASan上报类型为heap-buffer-overflow，分析overflow的堆栈后认为该堆栈踩内存概率比较小时，通常表现为size过大，基于日志和业务分析free和use对应的线程，查看该线程的ringbuffer打印。如下检查主线程为`use`的线程，日志中rb:(102300/102300)，表示ringbuffer设置为102300，且已满。
+当HWASan上报类型为heap-buffer-overflow，分析overflow的堆栈后认为该堆栈踩内存概率比较小时，通常表现为size过大，基于日志和业务分析free和use对应的线程，查看该线程的ringbuffer打印。如下检查主线程为use的线程，日志中rb:(102300/102300)，表示ringbuffer设置为102300，且已满。
 
 ```screen
 // T0:线程ID, stack:栈内存范围, sz:栈大小, tls:线程本地存储范围, rb:ringbuffer状态, records:记录数, tid:系统线程ID
 Thread: T0 0x005a00002000 stack: [0x007ed30ba000,0x007ed38b9000) sz: 8384512 tls: [0x0059d8b7df20,0x0059d8b7e738) rb:(102300/102300) records(2033100/o:0) tid: 668
 ```
 
-这种情况下可考虑对HWASan参数进行调参，调参方法可参考[配置参数](bpta-stability-hwasan-detection.md#section1496994494018)，设置heap\_history\_size\_main\_thread大于当前的个数（如上当前为102300）。
+这种情况下可考虑对HWASan 参数进行调参，调参方法可参考[HWASan参数配置](../doccenter-app-quality/bpta-stability-hwasan-detection.md#section1496994494018)，设置heap\_history\_size\_main\_thread大于当前的个数（如上当前为102300）。
 
 ## 使用BinXO对无源码动态库文件进行插桩时出现编译告警，该如何处理？
 
 开启HWASan后，使用BinXO对无源码C/C++动态库进行插桩时，编译日志中可能出现BinXO相关告警，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/zLCuYdMbTF-r6E1DQeEl3g/zh-cn_image_0000002800686144.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=91466A321172F4FEC477ABD230408D9C5CF618FA000E74E092647F8CC1F688F5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/JP6ONSq0TEWN5FMA4GjNpA/zh-cn_image_0000002835942977.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B03D80E5B25A680F470A490227450F7ED99F0EDAC1E2BD01A993ACE25032F8)
 
 此类告警不会直接阻塞编译。对于无法完成插桩的动态库，工具会自动跳过该文件，不影响其他符合条件的动态库继续插桩。具体告警说明如下：
 
@@ -56,42 +56,43 @@ Thread: T0 0x005a00002000 stack: [0x007ed30ba000,0x007ed38b9000) sz: 8384512 tls
 
 **判断是否带debug段**：llvm-readelf查看段表。
 
-```screen
+```bash
 llvm-readelf -SW libxxx.so | grep -E '\.debug|\.zdebug'
 ```
 
 Windows环境没有grep命令，可使用findstr替代（CMD和PowerShell均可用）：
 
-```screen
+```cmd
 llvm-readelf -SW libxxx.so | findstr debug
 ```
 
 有输出：带debug段，以libtest.so为例，命令输出如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/yPDBbftSQu-9HHn-0MOpnA/zh-cn_image_0000002800526198.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E90FE93747200FB3321E471611308B123661CFD2D4974074F5EA4BF09738B0E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/EnMZ6zCYQ-uvS-JATO9agQ/zh-cn_image_0000002807502984.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=B799124C9CF404BDA8E93247D714B6719014C2DEE9DD787C4B42DA0BA9D240B8)
 
 无输出：不带debug段，以libtest.so为例，命令无输出，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Q9y4Zlh3RsK8kuy6ynkQxA/zh-cn_image_0000002829206007.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ACAAB58C4B675C643622DEB77DA0A5238381ACECBA4BDBC926429ECB81BC131 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/LgIYexW7R6CuBw9ROo1oCQ/zh-cn_image_0000002807782976.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=35FA4955996FACB52986076B44C06FBFFEF514B107DE5747ABADB28B6BC9A1AC)
 
 **带debug段**：用llvm-strip清除debug段。
 
-```screen
+```bash
 # 备份原文件
 cp libxxx.so libxxx.so.bak
+
 # 清除debug段
 llvm-strip libxxx.so
 ```
 
 **strip后验证**：先确认debug段已删除。
 
-```screen
+```bash
 llvm-readelf -SW libxxx.so | grep -E '\.debug|\.zdebug'
 ```
 
 再确认文件大小。
 
-```screen
+```bash
 ls -lh libxxx.so
 ```
 

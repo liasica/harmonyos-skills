@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-reco
 title: 基于OHAudio录制PCM音频（C++）
 breadcrumb: 最佳实践 > 媒体 > 音频和视频 > 音频录制系列开发实践 > 基于OHAudio录制PCM音频（C++）
 category: best-practices
-scraped_at: 2026-12-08T14:48:41+08:00
+scraped_at: 2026-12-16T17:15:17+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:8b13f21251ef20573267311b4eed83652d7eaac14ca2c586cdc2d67526914ae2
+content_hash: sha256:8baaa1c651c25940c025bab074df1f28f2b64fa45a64678bdc79ad6f720ffde2
 ---
 
 ## 概述
@@ -14,7 +14,7 @@ content_hash: sha256:8b13f21251ef20573267311b4eed83652d7eaac14ca2c586cdc2d675269
 
 基于OHAudio录制PCM音频（C++）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/El0ynyL9S0W5MgTtCFWJPA/zh-cn_image_0000002829205229.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EEB6D762AF51B413868D401945DD39798579EBDEB1E3621AFF7C25E187A9413 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/PWd69s97S-SJN7scZjwmhA/zh-cn_image_0000002806947228.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4AE91ED03F100D239B3B35416C165F472CBEEEB39A29F1036DEEC90DCF34FCD "单击放大")
 
 本文的主要内容如下：
 
@@ -28,7 +28,7 @@ OH\_AudioCapturer仅支持PCM格式，同时支持设置低时延通路、静音
 
 **图1** OHAudio音频录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JWF9i2Y4RtClzmFNctYApQ/zh-cn_image_0000002800685368.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F9993BA5ADC37A7B4DE71D287ED556BE86100B37D0C4E3F89E62DE0FE738847 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lIQZ5WP0RaawD2o2ReU7aw/zh-cn_image_0000002835386885.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACBF7443D0B66F68BF57777013E908FF7D9EF883AEA3B2DCE08AAB2577BC404 "单击放大")
 
 ### 开发步骤
 

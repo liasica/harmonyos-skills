@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-community
 title: 多设备社区评论界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备社区评论界面
 category: best-practices
-scraped_at: 2026-12-08T14:48:43+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917d382a
+scraped_at: 2026-12-16T17:15:19+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:862c7fcd948018261304bf9cb088b6d6847287643e8481f4f9be230da79a913a
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917
 
 应用的UX设计可参考[社交通讯类](../design-guides/responsive-design-examples2-0000001793536901.md)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/pdOBgQVfTj-_I7vKMJfQZA/zh-cn_image_0000002829205641.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E160DE4E01A1B277E5C8CED2F935FC2DABA95433D240237DA55AE7FE3D91CE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/aXPJnmqUQFaPdXRPeZR-Pg/zh-cn_image_0000002806947662.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=33FF0C903ED3429DD4F1E6D2C1AE56FE472F1B30A357166F99C12CDF85CEF60D "单击放大")
 
 ## 工程管理
 
@@ -40,8 +40,8 @@ content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917
 
 多设备社区评论应用采用推荐的分层架构，将代码工程按products、features、common三个层级组织。各层级设计如下：
 
-* product层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
-* features层：包含两个核心业务模块——社交（social）和内容（content）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
+* products层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为“pc”的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过“一多”的[自适应布局](bpta-multi-device-adaptive-layout.md)和[响应式布局](bpta-multi-device-responsive-layout.md)进行适配，为此创建名为“default”的HAP包作为这些设备的应用入口。
+* features层：包含两个核心业务模块——社交模块（socialcommunity）和内容模块（contentcommunity）以及公共业务组件模块（commoncommunityui）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
 * common层：为实现代码复用并减少冗余，集中存放公共常量、日志工具类及窗口管理工具等基础能力，供其他模块统一调用。
 
 工程结构如下：
@@ -57,27 +57,18 @@ content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917
 │        │  └──view                           // feature公共业务组件
 │        └──resources                         // 公共资源
 ├──features                                   
-│  ├──commonui                                // product公共业务组件模块
+│  ├──commoncommunityui                       // products公共业务组件模块
 │  │  └──src/main
 │  │     ├──ets
-│  │     │  ├──view                           // product公共业务组件
-│  │     │  └──viewmodel                      // product公共视图模型
+│  │     │  ├──view                           // products公共业务组件
+│  │     │  └──viewmodel                      // products公共视图模型
 │  │     └──resources                         // 公共业务组件模块资源
-│  ├──contentcommunity                        // 内容社区模块
-│  │  └──src/main
-│  │     ├──ets
-│  │     │  ├──model                          // 帖子数据模型
-│  │     │  ├──view                           // 帖子组件
-│  │     │  └──viewmodel                      // 帖子视图模型
-│  │     └──resources                         // 帖子模块资源
-│  └──socialcommunity                         // 社交社区模块
+│  └──contentcommunity                        // 内容社区模块
 │     └──src/main
-│        ├──ets
-│        │  ├──model                          // 关注者/评论数据模型
 │        │  ├──view                           // 关注者/评论组件
 │        │  └──viewmodel                      // 关注者/评论视图模型
 │        └──resources                         // 社交模块资源
-├──product                                    
+├──products                                   
 │  ├──default                                 // 手机/平板设备
 │  │  └──src/main
 │  │     ├──ets
@@ -150,7 +141,7 @@ content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917
 
 ### 社交详情页
 
-社交详情页。根据功能设计，社交详情页相关内容划分为4个区域，效果图如下：
+根据功能设计，社交详情页相关内容划分为4个区域，效果图如下：
 
 | 横向断点 | sm | md | lg |
 | --- | --- | --- | --- |
@@ -169,7 +160,7 @@ content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917
 
 ### 图片详情页
 
-图片详情页。根据功能设计，图片详情页相关内容单独一个区域，效果图如下：
+根据功能设计，图片详情页相关内容单独一个区域，效果图如下：
 
 | 横向断点 | sm | md | lg |
 | --- | --- | --- | --- |
@@ -191,7 +182,7 @@ content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917
 
 社区评论应用首页作为业务入口，关注页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Cs22eYAiTqSlOHlqT_rSRA/zh-cn_image_0000002800685786.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=72700A27FC161289D97F77B798F43AA3835DE5BDB978321C4367948D3A00CDEB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/lIIox-cjSNWlfXtuaGvRog/zh-cn_image_0000002807107578.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA877DFC343AA42A3EE003A7D8668490EE77D036FCCD4AF9DCE912FFA4C90A1 "单击放大")
 
 **界面开发**
 
@@ -202,13 +193,13 @@ content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917
 | 1 | 顶部页签栏 | 同移动端[关注页](multi-community-app.md#section39686592025)对应区域的布局实现方案一致。 |
 | 2 | 全部关注 |
 | 3 | 社交内容列表 |
-| 4 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSidebar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
+| 4 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSideBar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
 
 ### 热点页
 
 热点页用于展示当前实时热点内容。根据功能设计，热点页相关内容划分为3个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/OxsAyDZ2T0CXDgov47Z7sg/zh-cn_image_0000002829205639.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=8362D6D6F87B20062969BC5A24A2D762FB51486CCCF41EE19248527C5CFF8DAD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/88P_D-ziQjS966hw1yYW8A/zh-cn_image_0000002835547291.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B49B40DCC3C7C0B0988A91B7BAB3AC0C5F7A0064E3675373CCA9A43AF3BC34A "单击放大")
 
 **界面开发**
 
@@ -218,13 +209,13 @@ content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917
 | --- | --- | --- |
 | 1 | 顶部页签栏 | 同移动端[热点页](multi-community-app.md#section58391300412)对应区域的布局实现方案一致。 |
 | 2 | 社交内容区+社区评论区 |
-| 3 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSidebar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
+| 3 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSideBar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
 
 ### 社交详情页
 
 根据功能设计，社交详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/SRpg2PjyTFWhHsppNGWDtA/zh-cn_image_0000002800525838.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=D01EF73BDD4A6AD040B3CA1E5332673F51B3C611909588D5BF1872E4A6060A71 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/9MdZw6hPQMCtrw3SLWCy6Q/zh-cn_image_0000002807107584.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EFC94DD82760D5E7C03046D9B8B227C7412CD844B2FE3B7D3F37BCD9A1AB8E8 "单击放大")
 
 **界面开发**
 
@@ -236,13 +227,13 @@ content_hash: sha256:be2a768dbf84ef415c273740e5c10a3b0cbeb4850a7fca31547cd615917
 | 2 | 社交内容区+图片展示区 |
 | 3 | 社交评论区 |
 | 4 | 底部互动栏 |
-| 5 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSidebar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
+| 5 | 电脑设备左侧导航栏 | 使用侧边栏容器[SideBarContainer](../harmonyos-references/ts-container-sidebarcontainer.md)实现。通过设置[showSideBar](../harmonyos-references/ts-container-sidebarcontainer.md#showsidebar)属性，确保侧边栏固定显示。 |
 
 ### 图片详情页
 
 图片详情页相关内容划分为1个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/uOfwOYrLSLWWFT7SgUFGYg/zh-cn_image_0000002800525832.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=298507E76873D1568B752D40BA6D44601C12B155CE23C9B645B57FA1737EB861 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4mDKMT_fTxilZ2NasdzTxw/zh-cn_image_0000002806947656.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=81D90F7B924E20E9CCCBB9FEA0D74BD5395EAF15FC09D93238E7C87BE1620EE8 "单击放大")
 
 **界面开发**
 

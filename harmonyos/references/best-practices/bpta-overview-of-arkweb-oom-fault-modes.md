@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-o
 title: ArkWeb V8 OOM故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkWeb OOM故障模式说明 > ArkWeb V8 OOM故障模式概述
 category: best-practices
-scraped_at: 2026-10-16T07:06:52+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:21a41af502dd4fbb281f19684a696b02310c0f97094680648c20e22ea2983a5c
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:b654e9a1de8906999d3de519cdb833717fa14f0838b5a6900a26358737495a27
 ---
 
 [ArkWeb（方舟Web）](../harmonyos-guides/arkweb.md)是HarmonyOS新一代Web组件内核，为开发者提供原生Web服务能力，旨在让Web内容成为鸿蒙应用的一部分，如同使用原生控件般自然、高效。ArkWeb是基于Chromium内核深度定制的鸿蒙原生Web容器，V8是其内部用于执行JavaScript代码的核心引擎之一。
@@ -62,9 +62,9 @@ V8提供了调整GC的参数与配置，可结合业务对内存/性能进行激
 
 快照格式说明：
 
-**heapsnapshot格式：**业界标准的JS堆内存快照格式，可直接导入Chrome浏览器DevTools进行可视化分析。
+**heapsnapshot格式**：业界标准的JS堆内存快照格式，可直接导入Chrome浏览器DevTools进行可视化分析。
 
-**rawheap格式：**为解决heapsnapshot格式导出耗时较长的问题，鸿蒙推出了rawheap格式。可使用[js-rawheap-translator工具](../doccenter-capabilities/js-rawheap-translator.md)解析为heapsnapshot文件。
+**rawheap格式**：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙推出了rawheap格式。可使用[js-rawheap-translator工具](../doccenter-capabilities/js-rawheap-translator.md)解析为heapsnapshot文件。
 
 ArkWeb堆内存快照导出方法：
 

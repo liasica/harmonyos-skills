@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-zhenlv
 title: 帧率问题分析
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 帧率问题分析
 category: best-practices
-scraped_at: 2026-12-08T14:48:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:419be1d3c0e826811051cd66e53e366b4ef85fe458eefc4f0cb22b5f84e17a50
+scraped_at: 2026-12-16T17:15:22+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:2753458a5b9d0a690b88fbc9bb23ee492a2f23563de86e9dbf077065d86f97ac
 ---
 
 《应用性能体检建议》中针对滑动帧率问题的指标有[应用或元服务内滑动操作响应快](../harmonyos-guides/performance-delay.md#section1767913186810)、[应用或元服务应用内滑动过程流畅](../harmonyos-guides/performance-frame-rate.md#section159268494256)，当前AppAnalyzer工具已支持（或等效支持）上述指标项。
@@ -18,7 +18,7 @@ HarmonyOS图形系统采用统一渲染模式，遵循流水线模式。90Hz刷�
 
 **图1** 90Hz刷新率渲染流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/RjD-GciYSxKP-QbS0iavIg/zh-cn_image_0000002829343279.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B491423D228F1696F702C0168E7E085E07B247F4295832D5A8744E80F30B6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/fejb83vXQPSfVAGdFcYE-w/zh-cn_image_0000002835942369.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=912E9DB3164C690F54A1AD366D2224215D7466572039DDF23563D7368BB732BF)
 
 在整个渲染流程中，应用侧首先响应屏幕点击等输入事件，处理后提交给Render Service。Render Service协调GPU等资源处理，最终将图像送到屏幕上显示。
 
@@ -30,7 +30,7 @@ HarmonyOS图形系统采用统一渲染模式，遵循流水线模式。90Hz刷�
 
 **图2** ArkUI渲染管线结构与Frame Insight性能打点
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/0PC-IIsZR2uiKrGeGJ48Gg/zh-cn_image_0000002829343309.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7F8D1AE5B45B9266044CB1C25A738E7C929F24ACAD6AC1F21A3E92A31C5126C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/x2PQSYoMQcePUiNDH9hofg/zh-cn_image_0000002835942399.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=611108766FBFB3E21E2A6148FDF3213EDF9C6BD8336B78F19DA5D56C67E3E9D6)
 
 * Animation：动画阶段，动画过程中会修改相应的FrameNode节点，触发脏区标记。在特定场景下，会执行用户侧ETS代码实现自定义动画。
 * Events：事件处理阶段，例如手势事件处理。手势处理过程中会修改FrameNode节点，触发脏区标记。在特定场景下，会执行用户侧ETS代码实现自定义事件。
@@ -44,11 +44,11 @@ HarmonyOS图形系统采用统一渲染模式，遵循流水线模式。90Hz刷�
 
 **图3** 应用卡顿导致丢帧的故障模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/sy1YDpk6TJG4W72Lt2yVSQ/zh-cn_image_0000002829303261.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A45938181D95501A7AEBBE3705FC8FA016973ABAC4555A5A4CEB96CC3094B03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/UJPwcMmQRCST3VgR6Kt05w/zh-cn_image_0000002807502406.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAAA67411B32D1C4950BC8BF2E689AB771D3416C0464914337628510F2EFFAA1)
 
 **图4** Render Service卡顿导致丢帧的故障模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/_swArO--QUWE-a87cyQFog/zh-cn_image_0000002800943380.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=304858E36314EFABC60B4EB2894DA76D1AED4AAB136974E7EBB8E2BCFDB9113C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/zlVi8W-tQR2P5sz1yhomIw/zh-cn_image_0000002807782398.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=279FE0C4AB70D397ABCCC32454A2191D33C491401AB64703DFB28E631D76E080)
 
 ## 丢帧问题思路分析
 
@@ -56,7 +56,7 @@ HarmonyOS图形系统采用统一渲染模式，遵循流水线模式。90Hz刷�
 
 **图5** 丢帧问题处理流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/6nXkxiTUTe2A5YRlcSDqTQ/zh-cn_image_0000002800783452.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BE46FEA286A65FE28786EAA7240B2A17E72DB240F2C59228711B1703773DDC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4uoLcXPoTaS_kaqL4GFrtQ/zh-cn_image_0000002835662399.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB2D195164F64076AED1469020F3CCA3EDD2EB39036403463D6C178FAF0E5EEC)
 
 从上图可以看到处理丢帧问题可以采用以下步骤：
 
@@ -72,7 +72,7 @@ HarmonyOS图形系统采用统一渲染模式，遵循流水线模式。90Hz刷�
 
 **图6** ”HMOS世界”首页长列表示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/mMXkWQWGRH-EALwA7I1Xjw/zh-cn_image_0000002829343311.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED740BBF6E461E3299D3EAF6FBCFFFC5B47753E59C570144D3DB2D2F6347826E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Nbkr0h8rSz20xy5LNaeoZw/zh-cn_image_0000002835942401.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D2C77EC2CE117F3ADDB73A8C463322208DD2EBB0D2E22C35A5A732A47A2A1B)
 
 ### 第1步：丢帧问题检测
 
@@ -84,19 +84,19 @@ HarmonyOS图形系统采用统一渲染模式，遵循流水线模式。90Hz刷�
 
 1. 在DevEco Studio中启动AppAnalyzer工具，详细请参考：[AppAnalyzer](bpta-performance-detection.md#appanalyzer)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/4a6c8hOkSguQ3DboWLj4FA/zh-cn_image_0000002829303263.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=F964897008D8BC2D51615F9CECE90D6EE6A86DA26F9F5F425628D8083C1FE11B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/NRYW7a76QtCrnBP9Ri4DYg/zh-cn_image_0000002807502408.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=6883A30373943A13856C7F344E5B47D1F8FB51DF0DBAF643223C9C8535813984)
 2. 执行滑动场景体检。选择场景化体检，然后点击“手动性能页面滑动体检”，工具会进行准备，自动编译、安装、运行当前工程，需要保持手机解锁状态。
 
    a. 当提示“准备完成，请操作手机至检测页面”等内容时，需要在手机应用中找到待检测的滑动页面，然后点击开始按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/5PtteQ3QRqOLcsobw-_wHQ/zh-cn_image_0000002800943382.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F303FA9878B04424410483EA8AFCF27781E46330F3F41FF884CA6994A34758F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/hHxWhWV_SIm4G1CTM6Je5Q/zh-cn_image_0000002807782400.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABAC41AD789E39FA7FC514582BA53C2CF1EF5249DEFDA85E74F651F2C8A2F2E0)
 
    b. 等待工具录制准备，当提示“体检中，请操作手机”时，在手机上的待检测页面执行滑动若干次。等待剩余时间结束或点击暂停按钮，再点击停止完成本次检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/zJI_c51yTZm6GUGjs8iCyg/zh-cn_image_0000002800783454.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=D68C03397378C0A6A61699AAA11EF52ED290973B0F81D64C48DD5DDFB54A7C8C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/D3aFaHtURJKKxH4_NzZYfw/zh-cn_image_0000002835662401.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F5818949DE91512C097515EDED3BFA2F3471110B97C120EF0B1C94DB5EE79CF)
 3. 生成性能体检报告。工具分析后，若检测未通过如下所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/R6_MWRGKS32S77pBP7C_lQ/zh-cn_image_0000002829343313.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6414A76EDD6B969C696C25E627B8B0EDE5DE9E96486AA92838019CCF3031099)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/y1dlaVetSDGNXAvKXadypw/zh-cn_image_0000002835942403.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3C1DC79EEC3B50161A8ADF62C2A581F325BE0562F8AEA0321D678BC614A2AE)
 
 **说明** 
 
@@ -116,23 +116,23 @@ UI线程方法耗时过长会导致滑动卡顿，工具会将耗时长的函数
 
 具体有以下三种情况：
 
-* 如果函数的单次调用耗时长（查看平均耗时），说明是函数本身耗时长，开发者自行优化函数，将函数放到子线程或者进行缓存，开发者可参考[其他主线程优化思路](bpta-time-optimization-of-the-main-thread.md#section4365993361)。
+* 如果函数的单次调用耗时长（查看平均耗时），说明是函数本身耗时长，开发者自行优化函数，将函数放到子线程或者进行缓存，开发者可参考[其他主线程优化思路](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#其他主线程优化思路)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Lc955jdGTqy_3tq2anTpeA/zh-cn_image_0000002829303265.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A64FC0D39B8394C10AD7A5520233B895A883F158582A902B5FB2FD43CB870BA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/AmblKgSzSTKsw29E0S6Piw/zh-cn_image_0000002807502410.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D906FDC287B9C357C9154B8F846B0672A60CA3F4224BED2289A9BB137EB1DF73)
 * 如果函数本身耗时不长，但是函数调用次数多（例如在高频回调里打日志等操作）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/-iqf6GlSRNyNSzAwzYiiGA/zh-cn_image_0000002800943384.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=05620D8EE1259DFE383B77A0F471FBD149F3B3B311BE3EF877A23EE852342F07)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/7J6_hBODSb2PRLcKW8he7Q/zh-cn_image_0000002807782402.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B988DA8C37DF269C4708E41ECAA2748F0F3D2C948B5618BF03676F542547A044)
 
-  确认函数是不是每次都要调用，能否通过一些全局或者缓存的方式降低调用次数，避免高频回调，开发者可参考[高频回调场景](bpta-time-optimization-of-the-main-thread.md#section10112623611)。
+  确认函数是不是每次都要调用，能否通过一些全局或者缓存的方式降低调用次数，避免高频回调，开发者可参考[高频回调场景](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#高频回调场景)。
 * 如果方法名aboutToBeDeleted调用次数过多，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Bx8gXxR6SauotFx9YtP4zw/zh-cn_image_0000002800783456.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC45067BCF3409ADC57632865A3FFDD088453D431F8974FF3AF0ECAE10BE083D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/GT4XhPzZRXKfwor1nTmtaQ/zh-cn_image_0000002835662403.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4D8928047987702011E93D2D877B3F83A0C7C8E986521478F18436C7322E0E)
 
   此时需要点击**总耗时**列的超链接，打开trace向前排查主线程是否有阻塞。如下图所示也是因为前面的主线程阻塞导致的，因为destroy只会发生在idle，如果主线程阻塞一直没有idle，就会积压；
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/9-JJWARmRqa8B5_lT9kw5Q/zh-cn_image_0000002829343315.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=007566F120605787071114EDB83D0D5ECCAB45D8C9AE1E50201C258C0FBB9651)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Il17OmWPT02EAJ2Xoop7Ag/zh-cn_image_0000002835942405.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=18F5CF57CC1A47D51898CB1F2A375B958083C7CC6D28FEA3AB52EBC34A34910C)
 
-  解决方案：可以采用并行化，或者缓存的方式来优化业务逻辑。开发者可参考[其他主线程优化思路](bpta-time-optimization-of-the-main-thread.md#section4365993361)。
+  解决方案：可以采用并行化，或者缓存的方式来优化业务逻辑。开发者可参考[其他主线程优化思路](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#其他主线程优化思路)。
 
   设置子线程优先级的方法有两种，具体可参考：[Priority](../harmonyos-references/js-apis-taskpool.md#priority)和[QoS开发指导](../harmonyos-guides/qos-guidelines.md)。
 
@@ -142,11 +142,11 @@ UI线程方法耗时过长会导致滑动卡顿，工具会将耗时长的函数
 
 在测试结果列表中，工具会明确标识出滑动等高频操作中存在创建行为的组件，这些组件可能存在优化空间，建议结合“[自定义组件复用开发实践](../doccenter-capabilities/arkts-component_reuse.md)”机制进行相应调整。组件的复用更新流程与常规状态管理更新方式保持一致，具体可参考[学习UI范式状态管理](../doccenter-capabilities/arkts-state-management.md)。各种复用问题的分析优化可参考[组件复用问题诊断分析](../doccenter-capabilities/arkts-diagnosis-component-reuse-issues.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/vAFydRU6T6ig4ApkSE5Xew/zh-cn_image_0000002829303267.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=783813522767895D04C1DB676CFB2CF088334996204452A3D34B273747E03004)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/UlPp891qQ5ezzg-WnzK4XA/zh-cn_image_0000002807502412.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B290AFD8C7A966134C0760131A2D8AD4082FD0486C23085412089B6C99049CA2)
 
 **问题3：图片纹理过大**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/kxfttQcLSRSO3Q5Nn7t93w/zh-cn_image_0000002800943386.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=98248FC829BB975F9FEEE150AEB7F9C5FF939B6D42BB473D0306773DC3819AF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/iWRutMf6QmKZmepolR8Zwg/zh-cn_image_0000002807782404.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D893D9D429B1CA0D912F6C441DC151261C9C595A1403EE2AB0CF0C52CC248849)
 
 开发者可以根据**图片组件所在源码文件**，以及**图片来源**中的路径信息，查找图片并修改；
 
@@ -164,7 +164,7 @@ UI线程方法耗时过长会导致滑动卡顿，工具会将耗时长的函数
 
 **超出尺寸占比**表示源图超过目标尺寸的程度。
 
-图片大纹理检测尺寸大于256\*256像素且超出组件尺寸10%的图片建议开发者优化，针对不同来源与种类的图片可以采取每行对应的优化建议进行修改。例如，针对IDE中存放的本地图片可参考[图片资源加载优化](bpta-texture-compression-improve-performance.md)，针对沙箱类型的图片可以设置Image组件的[autoResize属性](../harmonyos-references/ts-basic-components-image.md#autoresize)为true来让源图尺寸贴近组件尺寸，针对网络图片可以采取webp的压缩手段缩小图片体积，针对Gif图片可以降低每帧分辨率。
+图片大纹理检测尺寸大于256\*256像素且超出组件尺寸10%的图片建议开发者优化，针对不同来源与种类的图片可以采取每行对应的优化建议进行修改。例如，针对IDE中存放的本地图片可参考[图片资源加载优化](bpta-texture-compression-improve-performance.md)，针对沙箱类型的图片可以设置Image组件的[autoResize](../harmonyos-references/ts-basic-components-image.md#autoresize)为true来让源图尺寸贴近组件尺寸，针对网络图片可以采取webp的压缩手段缩小图片体积，针对Gif图片可以降低每帧分辨率。
 
 ### 第3步：验证优化效果
 
@@ -172,7 +172,7 @@ UI线程方法耗时过长会导致滑动卡顿，工具会将耗时长的函数
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Aj7_y9HqRZSkRMv4qURGMw/zh-cn_image_0000002800783458.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=08AAAADCF0BF68335C69C7357A9B1A6E3E561AB6A1AC658959C1C25E7D0754AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Q1eS2RbXQWi6LJIcb-iNKA/zh-cn_image_0000002835662405.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7975C7FF6623E8B993FBBE46F46897B7FF989F31C21191B54881C70B8F7C0545)
 
 如果问题仍未解决，可以根据建议，进一步分析Trace定位问题，然后选择优化方式。
 
@@ -184,17 +184,17 @@ UI线程方法耗时过长会导致滑动卡顿，工具会将耗时长的函数
 
 录制完成后，在时间轴上拖动鼠标选定要查看的时间段，例如2.5秒的时间区段。选中Frame主泳道，查看Statistics栏，可以发现应用在这个时间段内丢失了16帧，丢帧率为7%。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/O2vi_HDvRLeTssMssqcF-A/zh-cn_image_0000002829343317.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC4D30F8A176EA2529E838EE5F6122F7EB06DBA3E4471AE1B4752570681AE46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/p5RHfCB3RB2g717I6KBWTA/zh-cn_image_0000002835942407.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB3F04569F32CBAB1A0A78D4C869EF0FC976792F5AFCC06EFC8687B0525215EE)
 
 **认识卡顿帧**
 
 使用Frame Profiler录制了一段Trace。在时间轴上拖动鼠标选定要查看的时间段，选择了一个2.5秒的时间区段。选中Frame主泳道，查看下面的Statistics栏，发现应用在这个时间段内丢失了16帧，丢帧率为7%。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/RMZPdUQUQH2sWe51stBNkw/zh-cn_image_0000002829303269.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=1883B3F998F20A92C0123648F5FC3F7C62FA7FB0336F2277A32AA7060CB008E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/j0HDVlr6TCuNOskUl8CeDw/zh-cn_image_0000002807502414.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B8BAA6F6EE49F0C5660A844CEECC99CF740B263BC06B34C7329D8C39FA4E94A)
 
 丢帧问题可能出现在Render Service或App侧。上图中的丢帧主要出现在应用帧，针对这种现象，继续分析，放大右侧图表，选中超时帧查看详细数据。期望时间为8.3毫秒（当前设备为120赫兹），而实际处理时间为8.9毫秒。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/87hklo6aQx6V3_DK2fkE7A/zh-cn_image_0000002800943388.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DDB1EA6A5664A27ADA8C19C91AB88BEF051146797CBD7FBFF5000C8FC1EA118)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/3HBO8CnDT2u5AYursAD_lw/zh-cn_image_0000002807782406.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5263E255FCFBD8967E63E7003C0110C473757723F67999454F9208779A31AD)
 
 **说明** 
 
@@ -212,13 +212,13 @@ UI线程方法耗时过长会导致滑动卡顿，工具会将耗时长的函数
 
 **图7** 丢帧处应用主线程状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/MJicO1FLSEa1htTI2X3aDw/zh-cn_image_0000002800783460.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA3C2DE9627106DE527B314DC1B93EAAED6923B2D755F8B42E489C22D1BF32EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/qWc3OMRpQlGhg6zmFb4N0w/zh-cn_image_0000002835662407.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8303FD754E1AAA7A12C6A9926F6E09C1FAAF8749D050283E076EC6DAF56B638)
 
 查看关键任务是否在小核上以低频运行。从图8的CPU Slice和Frequency泳道中，可以看到丢帧处的应用线程和前面正常帧类似，主要运行在大核上（该设备0~3号CPU为小核，4~11号CPU为大核）。将鼠标悬停在Frequency泳道上，可以查看CPU的运行频率。
 
 **图8** 丢帧处应用主线程运行核
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/LhogeiQ-TISPEBQXAZiUow/zh-cn_image_0000002829343319.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=84C51B9D26C0AF15B840F4B4536ACA4F83A2D400F784606DA5AD0E4216D3171F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/R7Mjm-TvRTSjZijbyzMROw/zh-cn_image_0000002835942409.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B1F4F8ECA6600D9D8F178BE869476477B72ADCE7810643DF253D3FA9068AB04)
 
 通过分析，应用线程在CPU大核上正常运行，且频率正常。因此，可以排除系统异常。
 
@@ -243,33 +243,33 @@ UI线程方法耗时过长会导致滑动卡顿，工具会将耗时长的函数
 
 前面示例中的丢帧主要出现在应用侧。针对这种丢帧现象，继续分析。放大右侧图表，选中超时的帧（220#帧）查看详细数据。期望处理时间为8.3ms（当前设备为120Hz），而实际处理时间为8.9ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/_o1qFQnqS7mw7QZIshgn-w/zh-cn_image_0000002829303271.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDD8CC410C31DD1ACA4C36E487A286E92FA29DDADEFFB28BEFD5F05290DD04CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/fREb5oa_RFSfUBVXODWIxQ/zh-cn_image_0000002807502416.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=34E8708309A8C0BEB96B00D7AD9EE64283DB7E9E67AB81AD350C8422D81C74F0)
 
-接下来通过Trace查看每一帧的具体耗时，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/tJG3fnWUTM2HnzE_fpyShA/zh-cn_image_0000002800943390.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6BDC33A8AF4F9CEA8782B1593585F56090081F215AC5F276FDA40D609B44BCD)图标跳转到卡顿帧应用侧Trace详情，如下图所示。开发者，可以点击泳道信息区的收藏按钮，将应用帧处理的泳道收藏置顶，防止上下文信息丢失。
+接下来通过Trace查看每一帧的具体耗时，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/0FDr0JiaQUe9lDa9n1Z4FA/zh-cn_image_0000002807782408.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=A467F662794D50F15788A027EDD470655D144B97DFB06EE0089D4C2507E12B17)图标跳转到卡顿帧应用侧Trace详情，如下图所示。开发者，可以点击泳道信息区的收藏按钮，将应用帧处理的泳道收藏置顶，防止上下文信息丢失。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/CRm6aXBjRZSvIa4yrjGcDA/zh-cn_image_0000002800783462.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=167525D6E029B006273BF670A088FD4AF40691B3C085317CBF6FDAB38A9BF898)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/IhIIJ93uTc6huNYyvpWb0g/zh-cn_image_0000002835662409.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF6BB299B3449A7D36BC8957008B7DC3C2936BFBEFAE24B4CAA21EBCD7533BE)
 
 从上图可见，每个卡顿帧下均通过BuildLazyItem方法构建列表项，且耗时较长。可以推断，列表懒加载时，Item绘制时间较长是导致卡顿的主要原因。在ArkUI Component泳道上，直观可见自定义组件ArticleView的绘制频率高且耗时，频繁绘制组件可能影响应用的帧率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/DQDZywSLTtK8gdkM0YZngw/zh-cn_image_0000002829343321.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EC067DD2CAB0B42590F70CD310A7F175BAECCACED9747874B85004A1FEDF9B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/l7XVAxhgQ66sOocmSTWIXw/zh-cn_image_0000002835942411.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FAC058DE5723BAF139D1034A7A159F979EA86E0A847380FC466A92CF17D01F2)
 
 在Frame模板中，要查看ArkUI Component泳道，需在泳道录制前手动勾选，如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/H2wZ7XrERgaD1_z9hTbAng/zh-cn_image_0000002829303273.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF11CDBCA5F54F7DC18D6891F0C3355AB2DF35053C77D70C0C3C1249D5DCB5C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/pSnHScXUQ86HvvlJSDqI9w/zh-cn_image_0000002807502418.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFB947238423D24267E859045B9D8993565698AA3B49636FFCDF36D55672745F)
 
 **3 查看ArkTS函数调用栈信息，排查应用代码。**
 
 可以结合Frame Profiler工具，选择ArkTS Callstack泳道查看热点函数，方便地跳转到源码，定位绘制时间较长的自定义组件。如下图所示，可以看到自定义组件ArticleCardView的绘制频繁。下面以220#帧为例子，通过热点函数可以看到其中initialRenderView()和\_\_lazyForEachItemGenFunction()这两个方法比较耗时，占比分别达到52.7%和22.9%，其中绿色的”ArkTS”表示双击该行可以跳转到应用源码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/-ZnheMJwQiKB3noHUHh0uw/zh-cn_image_0000002800943392.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=85F36563087986DCFDD50258D1A5D237BA8C665C486E43B7EB5B54F29EAEA960)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/7l6QGR-nRmykkIy2MT5QJw/zh-cn_image_0000002807782410.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AADE20D66F69DF8A43B35339596CF0D7521BBFAEB59A1B4A0929ADA42146BBD6)
 
 以initialRenderView函数的耗时为例进行分析，展开函数后，可以看到主要耗时在列表项ListItem的子组件ArticleCardView的创建上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/IfI0Hu3cS0CxVVqWJzsISg/zh-cn_image_0000002800783464.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8732829FA8B8D7BE7628D1A38BECA2D69DEAFE2FAA65D9BFDDC162C045F7E26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/b_I3ad_cQRmfarNu-QVERg/zh-cn_image_0000002835662411.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=0556B6F9E2834D7C790B252346123E939DD5993444B428EF42BA285229F930F1)
 
 展开组件函数调用链进行详细分析，通过查看函数调用可以发现，使用了@Prop变量。@Prop装饰的变量会对父组件传入的状态值进行深拷贝，如果@Prop装饰器装饰的变量为复杂对象、类或其类型数组时，会增加状态创建时间并占用大量内存。双击跳转到源码，可以看到自定义组件ActionButtonView中确实使用了@Prop装饰器变量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/72zIBTq3QE-_ltZUb-BVLg/zh-cn_image_0000002829343323.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=73403C190A1A000E1338B2D8F8EA98130D29395B9D0BDD2FD2C667181C3D1DE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/6a3aPHyJTg-BvJOeDmosXQ/zh-cn_image_0000002835942413.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=62AAF42C061C3117FC06B76C0B59FADDE06827AD17AF968CD9F89A76EB024AFC)
 
 其它函数的详细调用和耗时情况在此不再一一列举。
 
@@ -392,7 +392,7 @@ struct AnimationDemo1 {
 
 使用Frame Profiler录制Trace，可以看到动画帧率为63fps，而当前设备支持120Hz的刷新率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ifo6f3kRTLmr1o587SqNFA/zh-cn_image_0000002829303275.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04FB5BBB1044A8528D4B39468AE43F6D62D8AF97EAD79AB8F7B0FAA912D1D54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/k-KBieaHRwiwfIKw2BQ1oA/zh-cn_image_0000002807502420.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B127D3B2648389EC476EA5B8394A0C07B613175ABFF766955E1D644ACB8844E)
 
 建议开发者使用系统属性动效API实现动效功能，下面以属性动画为例：
 
@@ -436,7 +436,7 @@ struct AnimationDemo2 {
 
 使用Frame Profiler录制优化后的Trace，动画帧率提升至116.9fps。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/cBQit-g5QmGlemvYvg26Bw/zh-cn_image_0000002800943394.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=053DE585892C410A23B5DB67A102B186A73C148BE726C1CCB0D7227143ED4DEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/upfn7QWDQdGqsCS5wUzdzw/zh-cn_image_0000002807782412.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=A759ECB11C780AAA2751566FB08852DE7AD93C3C88410313E8537E99FE27007F)
 
 ### 布局嵌套过深
 
@@ -510,13 +510,13 @@ struct ChildComponent {
 
 使用Frame Profiler进行录制，直接查看应用侧的Trace数据，具体分析步骤请参见前面的丢帧问题分析思路章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ut55Nm4bS1aWbw8txfnWYQ/zh-cn_image_0000002800783466.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD64CB77F1054B377BBF1EB915A620F4FBA6A319F2EA9EA534BF42D53A86B7F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/PmmqCIP6SXecD2F-eoN92A/zh-cn_image_0000002835662413.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F808620FFB55AE6C0D5DC9842D1BA41C912B8276186AC1A5FD4881E12F8E90E)
 
 结合卡顿帧对应时间段的Trace数据，定位到FlushLayoutTask耗时过长。其作用是重新测量和布局所有Item，Measure方法耗时较长。卡顿原因可能是布局处理逻辑复杂或低效。
 
 开发者可以使用ArkUI Inspector，在DevEco Studio上查看应用在真机上的UI显示效果。利用ArkUI Inspector工具，开发者可以快速定位布局问题或其他UI相关问题。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/dDAyKbLPS-WTqZ-mDSsEPQ/zh-cn_image_0000002829343325.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=C81E0FEFE097D69992DF71776F9D8DC131861E073F2003F4FFAB95018511543C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/qlz4YpGcTeWxMwLIFRe_2w/zh-cn_image_0000002835942415.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EA5CD5E3BF7CAE71AFB72B95BCDD40378CE6F2E7DE08DFC658DBCFFDCA9958C)
 
 可以直观看到Item的嵌套较深。接下来，减少不必要的嵌套以解决丢帧问题。示例代码如下：
 
@@ -542,7 +542,7 @@ struct ChildComponent {
 
 再次使用Frame Profiler进行录制，可以看到丢帧问题已经解决。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/GtZAWJRNThqCkjFNpNMngA/zh-cn_image_0000002829303277.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC926D71DFDC520301D0653BA5100DB3E64D88FA9EF1225D95285FD337F0DA8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/E-prmP4dQ5Ccf67syx4H-A/zh-cn_image_0000002807502422.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=848325AEFBAF3416E0456667E0555D3A8D5002B8F0DEA954A4A98B4A272CDE1A)
 
 ### 主线程中执行冗余和耗时操作
 

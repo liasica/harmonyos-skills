@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hadss_dial
 title: 基于DialogHub的通用弹窗
 breadcrumb: 最佳实践 > 布局与弹窗 > 基于DialogHub的通用弹窗
 category: best-practices
-scraped_at: 2026-12-08T14:48:40+08:00
+scraped_at: 2026-12-16T17:15:15+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:00e383aa2332716fa62b571cc8ad8ffbf48a0bf242d036498099d829ef2dc843
+content_hash: sha256:9a48a6e9ae27480d159bab3edda0a91327142fce1f3483e699f48b446ce0ea95
 ---
 
 ## 概述
@@ -195,7 +195,7 @@ DialogHub.getToast()
   .show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/NIHopjudRNidQYLQ4gZqPA/zh-cn_image_0000002800686382.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DAE50DCA15DB527C42523E9B808577C9FC8DC41E05BA8F53E56197956F09E9F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/bkiZZcR-TCO8-rcJVck0dw/zh-cn_image_0000002807108546.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB444CCF6B25C2D11A8A17A8126F16548FAB5E4FF3200A712DE34124AD9AFB0F "单击放大")
 
 ### 指定位置弹窗的非模态弹窗
 
@@ -224,7 +224,7 @@ this.specifiedLocationDialog = this.specifiedLocationDialog ?? DialogHub.getCust
 this.specifiedLocationDialog.show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/rJ64ciw9T--ZTXhoOuQv3g/zh-cn_image_0000002800526442.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=598F938BC6B2D6DB7F5CB98B7AA52750B077D40BE150DBAB906413482C672BD8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/sLT9XGAeSWmzf2zJ0_AHFg/zh-cn_image_0000002806948640.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2228D9911CD3425D9CBE6A38D31D26AACB63AFE0E757A5DA6C5217BADF4D98BB "单击放大")
 
 ### 会定时消失且带弹出动效的弹窗
 
@@ -268,7 +268,7 @@ this.specifiedLocationDialog.show();
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/0L5PXHf-TcaQFZa5yJCMEQ/zh-cn_image_0000002800526408.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A03B5972356654CA07B05B6352ED8177E86D503905EA65930D5A2C8C6E50206 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/X9hqufOlToKmqaM5nwATOw/zh-cn_image_0000002835388281.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B01BA579C8D43B49622A1B019729AFA4AE41C1F8F96C7155C69E3F7CF318E72 "单击放大")
 
 ### 会避让键盘的弹窗
 
@@ -299,7 +299,7 @@ if (forceFresh || this.avoidKeyboardDialog === null || this.avoidKeyboardDialog 
 this.avoidKeyboardDialog.show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/sunNtjNTR6igIFZIf8yn6Q/zh-cn_image_0000002829206223.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D592D7121A50C6187DEBBC1DCA0D5EA00B4BCC946C4EBD902F73DBB4DA745C7 "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/H1kzbw9_TsuNEXTArGR6_Q/zh-cn_image_0000002800686364.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2B555F13DCCBC51C3EE31E4A18BA995769D78D64C7A4F846E7E5B06A0C59C8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/7YJXka_KRY6hC-tRFBXGJA/zh-cn_image_0000002806948622.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C15F576664C6284268B5472808A0495E326DEEA6B7A43C04A778BC48548B5C5D "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/6zrYRj7qSqW7YzVOVUOgcw/zh-cn_image_0000002835388287.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3A98C8162D647DB8589526E58D2E9D326FCE68AC42F5608459BF79CBE5F2C0C "单击放大")
 
 ### 指向选定组件的带箭头弹窗
 
@@ -327,7 +327,7 @@ this.arrowPointingPopup = DialogHub.getPopup()
 this.arrowPointingPopup.show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/r__5dGy6SbuOnfpsHkwNVw/zh-cn_image_0000002800526410.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C99B1FC3D7045AF72A36A85AECE5E0179F30E6EC96F9B8C7DD09E19CF6BA41A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/XBIHMypSQZy36gPxOCfcsQ/zh-cn_image_0000002835388285.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=DED3275AE2B616425CB0D4864359A63B6E223D31E4B44DBF59D6D6CA413F69F7 "单击放大")
 
 ### 点击蒙层自动关闭的弹窗
 
@@ -341,7 +341,7 @@ this.maskCloseDialog = this.maskCloseDialog ?? DialogHub.getCustomDialog()
 this.maskCloseDialog.show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/7g_64UjtQ8qVGa8CA6uSpg/zh-cn_image_0000002829206255.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B483E5C2F6A7A7A9C677037CC414EDCE9A38C965D854983077F3143B612230 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/IRMY4bf_QGyix98jcCo3ww/zh-cn_image_0000002835388297.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2217F63F93C6D424FDE0D86384DAFAE31EDF773314E7A9C68671FF9BB544AB7C "单击放大")
 
 ### 可主动关闭的弹窗
 
@@ -370,7 +370,7 @@ this.activelyCloseDialog = this.activelyCloseDialog ?? DialogHub.getCustomDialog
 this.activelyCloseDialog.show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/wuaYjnPuSOuruXI8ITelNg/zh-cn_image_0000002829206259.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=9078219303F9EFC3B4C01E98F3E81CD664DD4EF1E56828000092A1DF163B66F1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/m8Tpx4fMRNWuGTj9VaY4XQ/zh-cn_image_0000002835388301.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=83DC7EF071C9CC8EAF175DFBC613F6718D4B2A28D54FE213798D35C0304DF2FA "单击放大")
 
 ### 能够动态调整高度的底部弹窗
 
@@ -415,7 +415,7 @@ sheet类型弹窗须调用setComponentTargetId(targetCompId)以实现页面级�
 
 当前示例主要面向直板机等窄屏场景使用。因此对于如电脑、三折叠展开态等屏幕宽度大于600vp的场景，会自动隐藏对应入口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/w8ygtmPOR1OfImjGGApw4Q/zh-cn_image_0000002829206239.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E5B42055501462CF06981EB362103B2651C2B61C3B299A2C7B2614C3CA8396 "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ywy7VjWZQzqO1hIhQ5Y6Qg/zh-cn_image_0000002800686390.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=84CFE478996B98F173145913103D5B0EF5327CACE4D470B62DD1B9C32AEE0C26 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vnWYOYifTriAUbVfaqPS7Q/zh-cn_image_0000002807108544.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D98BC1A32B14686203BEB038A4C9934638A9B52AFCDEB11C35979492CE8D2A0A "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Zd-K_hV2RQSGLWdEgKPN7g/zh-cn_image_0000002807108550.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=167099862A5027A01F137DF824A57195D03784276B632B8B70BA9AEA9A04409B "单击放大")
 
 ### 应用感知弹窗的打开、关闭
 
@@ -440,7 +440,7 @@ sheet类型弹窗须调用setComponentTargetId(targetCompId)以实现页面级�
   this.sensorDialog?.getStatus();
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/nEPkkgwMRa26pVnjPfjv9Q/zh-cn_image_0000002800686370.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C9B1A255DD27D6ED87F1572D6CF4CB7B2C39C73C101A150CE713190C1AB7294 "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/2O_DgnfNSqCDvW5zlbYiJQ/zh-cn_image_0000002829086275.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2B223A5437E38CD91B5DF2FEE8845F06B91B7219608770D2E41D501124C82E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/BW0BN6FtQuudbV9eAwUnPw/zh-cn_image_0000002807108542.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE754B9D72199A3EB2816145429CC6AD0E965263C6E8DBCC3E42FD25961909FB "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/8oEkHiwcQf2L-FAGWPLLqA/zh-cn_image_0000002806948620.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F85C7588B452898B4F7BB57771F6650D8272578D15854E610E8D4314EF34027 "单击放大")
 
 ## 弹窗与周边的交互
 
@@ -495,7 +495,7 @@ DialogHub.createCustomTemplate(CommonConstant.CUSTOM_TEMPLATE_SIMPLE)
   .setConfig({ dialogBehavior: { passThroughGesture: true, isModal: false } })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/4XtZPc7QTM-g9UW5nZ-TOg/zh-cn_image_0000002800526434.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C6493DBE854A6F5E06F830CAF8A98409B91969769A45F5D65171777F7D7E285 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/i9PkLHRDTMa6iQU0ym3rpg/zh-cn_image_0000002835548273.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5FA331DB34372F845712F0E0D620BEB51E2C9705D59C95233A2F2F8EAD13A32 "单击放大")
 
 ### 需要向页面返回数据的弹窗
 
@@ -523,7 +523,7 @@ this.returnDataDialog = DialogHub.getCustomDialog()
 this.returnDataDialog.show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/3nyvMc_pQDSEyegbt7m9fQ/zh-cn_image_0000002829206251.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE2CB2CD4A949B1EBE6F46B8C1E05CAE5AF3CD395CD50A5EBEAE40FD1E499E8F "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/sCtriv2nRmGu4CzgIc5hsA/zh-cn_image_0000002800526404.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=98B16B285D6A233D0C9E1A3E566CB545D381508791F546FABB0D5E29427A3427 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/tHUjEVGVQFSVOY4xHm233Q/zh-cn_image_0000002806948634.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D43B51CE7979E4BC68DC30871F8A69160C33F22EA2F08C503C1150F260A83E "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/-9MFCWBMRGWt75IoiMZrJw/zh-cn_image_0000002835388279.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5431B5E7BEA839D1F167D6D415BA669D3CCDF001296C3864D3B843BB9BD456D "单击放大")
 
 ### 父页面刷新正在展示的弹窗内容
 
@@ -553,7 +553,7 @@ this.intervalID = setInterval(() => {
 }, CommonConstant.Interval_20);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/0LF6IsvqQ7eM19n3lzsc3Q/zh-cn_image_0000002800526422.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D83A6A26389D626635B2901AC0B49FFE4F5360100F717145F791A99921E0898B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/UmJzbm7kQ_OvEaYwCfOutg/zh-cn_image_0000002835548269.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B07E998DF2A6D2E914C8B17AB8EC86611FD2E1C0AFED3EEF3506400DCEBA57A "单击放大")
 
 ### 页面需要感知当前页面是否存在弹窗
 
@@ -582,7 +582,7 @@ this.skipDialog?.updateConfig({
 this.skipDialog?.show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5-gIlRQXQCmyyTaLGp2FIw/zh-cn_image_0000002829086297.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B7D5AD7C462AD8891FE71709B8A7796E225A7FFBCBED934D62195010ED3BAF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/B0HJXuK3QhStensp5GxMyw/zh-cn_image_0000002835548271.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D2E5254E63C8133C16D3F4EB4FF65D234A3C6DB7316083FD3592AD00602689 "单击放大")
 
 ### 折叠屏展开态不同位置的弹窗
 
@@ -601,7 +601,7 @@ this.skipDialog?.updateConfig({
 this.skipDialog?.show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/7lFXKCubS6iT_y9m76lT7Q/zh-cn_image_0000002800526416.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4CA1EE03CFECDBBB66AD2A76BC0ED1A489FC29A77180D22A087214AB7A4DD7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/RGkOkskHRf-nEEGyYspdKQ/zh-cn_image_0000002835548267.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=35B9532AC038B8EE210F626DB298FDC54CE39E54825387AA0485478A36E2432A "单击放大")
 
 弹窗在右半屏：
 
@@ -616,7 +616,7 @@ this.skipDialog?.updateConfig({
 this.skipDialog?.show();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/hsqwtF8OQNC0xYo1oBPSAQ/zh-cn_image_0000002800686362.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEA768F2F02032CA467ED9DC0F55B785CEA8B02FEA241D73A8F167D72FA7CF38 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/GSHG5GZsRAWAs5V3DYl5hg/zh-cn_image_0000002806948624.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7019B6EE263B16F1C32F8FBF8F5886F25562B4B923A1FDFAB4A74C4B96307A9A "单击放大")
 
 ## 弹窗内容复用场景
 

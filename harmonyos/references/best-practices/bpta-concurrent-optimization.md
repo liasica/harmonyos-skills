@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-concurrent
 title: 并行化性能优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 并行化性能优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:0f70daeada7bb77a5e5e4b4a291d64b740b81f9447f9042ef972ba26fc44f00a
+scraped_at: 2026-12-16T17:15:23+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:b9b7cf19cf4d3a4116a16ef283a3fd073c712da40419b3d2649edf1e37ec2631
 ---
 
 ## 概述
@@ -32,13 +32,13 @@ content_hash: sha256:0f70daeada7bb77a5e5e4b4a291d64b740b81f9447f9042ef972ba26fc4
 
 某应用首页的业务逻辑如下图所示：首先从网络端获取数据，解析数据，生成数据类，随后与业务对象结合以渲染页面。上述业务逻辑均在主线程执行（耗时100ms+），由于主线程阻塞时间较长，导致出现丢帧现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/fAMMdOtQQDyDo6iAN3mteA/zh-cn_image_0000002800943448.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC639CAEFFC97D7388F63B1654EBE1BFF23AADF91B133AADB11DB1E97B530374)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/PxfPnVBVRjamcgP3vTRtwA/zh-cn_image_0000002835662471.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=72577DCD59EDE1A1C6109D3EA4E23921B2001D51F2B394F74A931110C7EBCFD4)
 
 ### 实现原理
 
 **逻辑迁移到子线程的改造**：上述业务逻辑中，网络库下载JSON字符串、解析及生成Model数据类这三个阶段均涉及数据操作，且无需在主线程中执行，因此可将上述业务逻辑迁移到子线程中。优化后整体流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XxNAXQw0TfOC4n_6z-OeBg/zh-cn_image_0000002800783520.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=1576555A7D20483B8971124CFDCD33EB45F94D96C7262136DF3FC50E56937B5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/VZnh6YGsQvSbYVJamKKb9g/zh-cn_image_0000002835942473.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=873F6473698F9FD15F34590014752A27AFD101227090E3D20F631FFF4C1D4FFF)
 
 **数据进行线程间共享改造**：业务逻辑迁移到子线程后，为避免跨线程通信导致的数据拷贝消耗，可基于Sendable思想，将通信数据改造成多线程间共享对象。由于UI逻辑无法在子线程中执行，实际操作中需将数据结构解耦，分离数据与UI。将数据抽取为Sendable类，剥离UI相关部分，从而在子线程中完成数据的请求、解析和生成。
 
@@ -48,7 +48,7 @@ content_hash: sha256:0f70daeada7bb77a5e5e4b4a291d64b740b81f9447f9042ef972ba26fc4
 
 应用业务逻辑为：首先生成LightArtDocument对象。该对象作为组件树的上下文，包含树结构和方法等信息。接着，通过LightArtDocument记录的节点和方法，递归生成树，即对LightArtUIComponent填充数据，形成数据模型。最后递归生成LightArtViewModel。因此，数据结构中存在互相持有及数据与UI耦合的情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/4alB8B5bQW2X5juXJHWi3w/zh-cn_image_0000002829343379.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB1896E7BBEF3D3B7CDEF074C28CDF431A8297FE1FB0DCE2C16A24197F7FBAE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/PU5wQbNdSPSCkQKxA6k7dA/zh-cn_image_0000002807502480.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8E617C550E252EB9638509604CC6C48BE50358DC3438C4B2DF067511FACF535)
 
 针对上述三大主要结构的整改，主要是将数据生成部分迁移至子线程，在子线程中完成数据下载与解析，并封装成Sendable数据，返回主线程后将数据组装到UI中进行渲染。
 
@@ -122,11 +122,11 @@ export class LightArtDataComponentType implements ISerializableType<LightArtData
 
 优化前，数据下载至解析生成Model数据类的耗时有130ms+。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/VU9tO3ahSDaimAHD2qgLjw/zh-cn_image_0000002829303331.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2427C0F4DA5C7D670C6258C70A25D5DB460B19574A9A2E61EC42C9DBAA32C63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/y6QbXvfBR22X24KDifYonA/zh-cn_image_0000002807782472.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=13521C31CB71197CB15A4B909F6154547F7B070287259CBBC7992CC94985F452)
 
 优化后，数据下载至解析生成Model数据类的操作已全部移至子线程执行，主线程耗时下降至40ms，共优化90ms+。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/5RlrFld0Ra6LNB7mUntOiQ/zh-cn_image_0000002800943450.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=44711904DAC9BAC0F9ED0628D1118FB14A2A0C95DA408937B17EBFCEE3723413)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/7OI_3gxlSuu1zjITeMooXA/zh-cn_image_0000002835662473.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B38D8404FF043D9D3E7CBBED71054BCB3D66E5B250D98BB6629DC3AB89FA58)
 
 **说明** 
 
@@ -146,7 +146,7 @@ export class LightArtDataComponentType implements ISerializableType<LightArtData
 1. 在子线程范围1进行改造：如果Network下发的数据为JSON格式，且网络库能够将数据以ArrayBuffer形式返回，则可以在此范围内进行改造。改造时，可使用ASON.[parse()](../harmonyos-references/arkts-apis-arkts-utils-ason.md#parse)将Network下发的字符串反序列化成可共享的JSON对象。还需对部分Model对象进行Sendable处理，使其能够在子线程中完成JSON对象到Model对象的转换。
 2. 在子线程范围2进行改造：在此改造范围内，网络请求需在子线程发起，因此网络请求所需的全局对象数据必须在子线程中可访问，这部分数据需进行相应的Sendable改造。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/anUGXF8kSWWbHxjFIsPzjw/zh-cn_image_0000002800783522.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BF49ABA3789450CC3A0D8937ABA88217A630A10D9FCDF3103BC7412B59D481C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/0ql8C7KaRnSGTTJXjiEsoQ/zh-cn_image_0000002835942475.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C1E53B7B45DF1312AAE038DCDE566C655C0E1351CBFA5D84EE0DDB5315092AC)
 
 其次，在改造过程中，应先尝试并行化改造，再考虑Sendable改造。仅在需要跨线程传递方法或传递较大对象时，才需进行Sendable改造。
 

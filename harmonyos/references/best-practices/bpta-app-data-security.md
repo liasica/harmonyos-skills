@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-data-s
 title: 应用数据安全
 breadcrumb: 最佳实践 > 安全设计 > 应用数据安全
 category: best-practices
-scraped_at: 2026-12-08T14:48:55+08:00
+scraped_at: 2026-12-16T17:15:30+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:9bdc0fde7f9e10dc717535ec4a6f4525d59a329231c7abece5992d605986ece9
+content_hash: sha256:afe98ddc5a95f78a5349c6f299c9627c5bf7267558d5cdb66034d8f41c45e86a
 ---
 
 ## 概述
@@ -35,7 +35,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 根据设备安全能力，如是否有TEE和安全存储芯片等，将设备安全等级分为SL1、SL2、SL3、SL4和SL5五个等级。例如，智能穿戴设备通常为低安全的SL1设备，手机和平板通常为高安全的设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NzOedIPjQE6WB0ajY5BkBQ/zh-cn_image_0000002829341879.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=80BA537AFE746A2B9FE3BC797AFD1C78546391896A0AA08D887DF076F243563F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/x1T7RlmFRBis19R0scZHLw/zh-cn_image_0000002835609689.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2E1F47E4E4ACACE0ACB6526701E528C7B730EE4DEBB7B3EBBCBA63B766DBD9A)
 
 设备从SL1到SL5分级，在完整性保护、加密及数据保护、权限及访问控制、可信执行环境和漏洞防利用这几个维度对应的安全能力要求逐渐提高。
 
@@ -64,7 +64,7 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 除了对数据进行内容分类，开发者还需遵守相关法律法规，例如通用数据保护条例（GDPR）和个人信息保护法，以保护用户隐私和数据安全。具体的数据分类图如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QnUf8tzzRba6iUpBLYfYLA/zh-cn_image_0000002800941952.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4ED07B5C093870A4B0F408804182B456ED18028173A46FDC976971FA318D036)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/S1vLo6C5QAWaK4xfk8hmJw/zh-cn_image_0000002835449715.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8DFB1779D8BFD518A8D12346E1E3AF14EDD52AB117DA2F56B35CFCAEF4AA7B4)
 
 按照个人数据分类分级规范要求，可将数据分为S1、S2、S3、S4四个安全等级。
 
@@ -159,7 +159,7 @@ getEl1Path(): void {
 
 **图1** 场景设计图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nufy2gvFTZinWlEeXwAC7w/zh-cn_image_0000002800782022.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E288E6CB0B2E0DEDDB9FDD644A24D510149BBD782CFFC63913CE6CD51231BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/vikUiSKeRISm7_E1GjK21w/zh-cn_image_0000002807329980.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C794098A09657017D8354592D6F125224D32CE65F13B0202E7CC4CA493D4968)
 
 ### 场景开发
 

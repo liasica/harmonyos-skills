@@ -3,36 +3,36 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: JS Crash故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > JS Crash故障模式说明
 category: best-practices
-scraped_at: 2026-12-01T17:27:14+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:dd6fdfafe99a8c6c05542824a6313ab2d48ac56c722c7b62105ea10c456b9547
+scraped_at: 2026-12-16T17:15:28+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f6ec21dd440669c68270e575988cef153cb59ba1ef873c679a1c4a89791a9bae
 ---
 
-JS Crash是指ArkTS应用在运行过程中，因未捕获的ArkTS异常导致应用进程意外终止的现象。例如，当应用试图读取未定义对象的属性“Cannot read property <property-name> of undefined”时，系统会抛出TypeError，若未捕获该异常，应用将直接闪退。开发者可通过阅读[JS Crash类问题分析方法](bpta-stability-app-crash-js-way.md)，了解分析JS Crash问题的一般步骤。如果需要了解更详细的崩溃检测机制，可查看[JS Crash（进程崩溃）检测](../harmonyos-guides/jscrash-guidelines.md)。本文结合典型案例，介绍JS Crash故障日志特征与定位方法。
+JS Crash是指ArkTS应用在运行过程中，因未捕获的ArkTS异常导致应用进程意外终止的现象。例如，当应用试图读取未定义对象的属性"Cannot read property <property-name> of undefined"时，系统会抛出TypeError，若未捕获该异常，应用将直接闪退。开发者可通过阅读[JS Crash类问题分析方法](bpta-stability-app-crash-js-way.md)，了解分析JS Crash问题的一般步骤。如果需要了解更详细的崩溃检测机制，可查看[JS Crash（进程崩溃）检测](../harmonyos-guides/jscrash-guidelines.md)。本文结合典型案例，介绍JS Crash故障日志特征与定位方法。
 
 本文将介绍以下案例：
 
-* [Cannot read property <property-name> of undefined类案例](bpta-stability-jscrash-fault-mode.md#section143542016132116)
-* [Cannot load property of null or undefined类案例](bpta-stability-jscrash-fault-mode.md#section814344319518)
-* [<value> is not callable类案例](bpta-stability-jscrash-fault-mode.md#section17035504418)
-* [Cannot convert a <from-type> value to a <to-type>类案例](bpta-stability-jscrash-fault-mode.md#section16621135011413)
-* [Can not get Prototype on non ECMA Object类案例](bpta-stability-jscrash-fault-mode.md#section1858882022411)
-* [Unexpected <text> in JSON类案例](bpta-stability-jscrash-fault-mode.md#section8855211175710)
-* [Stack overflow类案例](bpta-stability-jscrash-fault-mode.md#section182796482818)
-* [<name> is not initialized类案例](bpta-stability-jscrash-fault-mode.md#section141011033101310)
-* [class constructor cannot called without 'new'类案例](bpta-stability-jscrash-fault-mode.md#section123491526334)
-* [Obj is not a Valid object类案例](bpta-stability-jscrash-fault-mode.md#section193201335143619)
-* [The requested module does not provide an export name which imported by <imported-module>类案例](bpta-stability-jscrash-fault-mode.md#section032522144015)
+* [Cannot read property <property-name> of undefined类案例](bpta-stability-jscrash-fault-mode.md#cannot-read-property-property-name-of-undefined类案例)
+* [Cannot load property of null or undefined类案例](bpta-stability-jscrash-fault-mode.md#cannot-load-property-of-null-or-undefined类案例)
+* [<value> is not callable类案例](bpta-stability-jscrash-fault-mode.md#value-is-not-callable类案例)
+* [Cannot convert a <from-type> value to a <to-type>类案例](bpta-stability-jscrash-fault-mode.md#cannot-convert-a-from-type-value-to-a-to-type类案例)
+* [Can not get Prototype on non ECMA Object类案例](bpta-stability-jscrash-fault-mode.md#can-not-get-prototype-on-non-ecma-object类案例)
+* [Unexpected <text> in JSON类案例](bpta-stability-jscrash-fault-mode.md#unexpected-text-in-json类案例)
+* [Stack overflow类案例](bpta-stability-jscrash-fault-mode.md#stack-overflow类案例)
+* [<name> is not initialized类案例](bpta-stability-jscrash-fault-mode.md#name-is-not-initialized类案例)
+* [class constructor cannot called without 'new'类案例](bpta-stability-jscrash-fault-mode.md#class-constructor-cannot-called-without-new类案例)
+* [Obj is not a Valid object类案例](bpta-stability-jscrash-fault-mode.md#obj-is-not-a-valid-object类案例)
+* [The requested module <requested-module> does not provide an export name <export-name> which imported by <imported-module>类案例](bpta-stability-jscrash-fault-mode.md#the-requested-module-requested-module-does-not-provide-an-export-name-export-name-which-imported-by-imported-module类案例)
 
 ## Cannot read property <property-name> of undefined类案例
 
 ### 根因描述
 
-在HarmonyOS应用开发中，“Cannot read property <property-name> of undefined”是一种常见的运行时TypeError，在错误日志中表现为如下：
+在HarmonyOS应用开发中，"Cannot read property <property-name> of undefined"是一种常见的运行时TypeError，在错误日志中表现为如下：
 
 ```screen
 Error name:TypeError
-Error message:Cannot read property <property-name> of undefined
+Error message:Cannot read property \<property-name\> of undefined
 ```
 
 该错误表示代码试图从一个undefined或null的对象上访问其属性，常发生在以下场景：
@@ -54,9 +54,9 @@ Error message:Cannot read property <property-name> of undefined
 
 根据报错堆栈定位到具体的ArkTS/TS文件行号。
 
-**说明** 
+说明
 
-Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映射关系，堆栈信息仅显示混淆后的位置，无法溯源至原始代码行，会显示“Cannot get SourceMap info, dump raw stack”，需使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)工具解析。
+Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映射关系，堆栈信息仅显示混淆后的位置，无法溯源至原始代码行，会显示"Cannot get SourceMap info, dump raw stack"，需使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)工具解析。
 
 ### 关键字
 
@@ -69,7 +69,7 @@ ArkTS崩溃日志中的其他字段及含义，详见[日志规格](../harmonyos
 
 ### 案例分析
 
-**案例一****：ArkTS侧空值访问**
+**案例一：** **ArkTS侧空值访问**
 
 **问题日志**
 
@@ -122,12 +122,12 @@ public updateGestureValue(screenWidth: number, recentScale: number,
 
 1. 根据崩溃栈定位到RecentGesture.ts第51行，对应如下三元表达式中的属性访问：
 
-   在访问属性链sceneContainerSessionList[index].needRenderTranslate.translateY时，触发“Cannot read property 'needRenderTranslate' of undefined”异常。该错误的直接原因是sceneContainerSessionList[index]求值为undefined，即当前索引index在数组中没有指向任何有效对象。
+   在访问属性链sceneContainerSessionList[index].needRenderTranslate.translateY时，触发"Cannot read property 'needRenderTranslate' of undefined"异常。该错误的直接原因是sceneContainerSessionList[index]求值为undefined，即当前索引index在数组中没有指向任何有效对象。
 2. 检查数组边界保护条件。代码中仅判断了this.multiCardsNum>=1，但未校验this.multiCardsNum-1是否小于sceneContainerSessionList.length。若sceneContainerSessionList实际长度小于multiCardsNum，即使multiCardsNum>=1，访问[multiCardsNum-1]仍会得到undefined。最终分析出根因为sceneContainerSessionList数组中的元素或其needRenderTranslate属性可能为undefined。
 
 **修复方法**
 
-上述分析已经明确为sceneContainerSessionList的成员变量needRenderTranslate在使用的过程中可能存在为undefined的情况。对于这类问题，增加保护性判断可直接规避。具体修改方法可以如下，在访问对象前增加“?”操作符进行判断保护。
+上述分析已经明确为sceneContainerSessionList的成员变量needRenderTranslate在使用的过程中可能存在为undefined的情况。对于这类问题，增加保护性判断可直接规避。具体修改方法可以如下，在访问对象前增加"?"操作符进行判断保护。
 
 ```typescript
 // Update the attributes related to manual effects
@@ -143,9 +143,9 @@ public updateGestureValue(screenWidth: number, recentScale: number,
 }
 ```
 
-**案例二：****对象被混淆后导致报错**
+**案例二：** **对象被混淆后导致报错**
 
-在官方文档的混淆问题场景中，由于开启混淆导致“Cannot read property <property-name> of undefined”错误案例详见[典型报错案例及解决方案](../harmonyos-guides/source-obfuscation-questions.md#典型报错案例及解决方案)。
+在官方文档的混淆问题场景中，由于开启混淆导致"Cannot read property <property-name> of undefined"错误案例详见[典型报错案例及解决方案](../harmonyos-guides/source-obfuscation-questions.md#典型报错案例及解决方案)。
 
 ### 常见易错代码预防建议
 
@@ -194,9 +194,9 @@ Error message:Cannot load property of null or undefined
 
 根据报错堆栈定位到具体的ArkTS/TS文件行号。
 
-**说明** 
+说明
 
-Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映射关系，堆栈信息仅显示混淆后的位置，无法溯源至原始代码行，会显示“Cannot get SourceMap info, dump raw stack”，需使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)工具解析。
+Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映射关系，堆栈信息仅显示混淆后的位置，无法溯源至原始代码行，会显示"Cannot get SourceMap info, dump raw stack"，需使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)工具解析。
 
 ### 关键字
 
@@ -208,9 +208,9 @@ Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映�
 
 ### 案例分析
 
-案例一： 非空断言失效：访问null对象的属性
+**案例一：** **非空断言失效：访问null对象的属性**
 
-问题日志
+**问题日志**
 
 应用在执行某业务逻辑时崩溃。崩溃日志如下：
 
@@ -238,64 +238,65 @@ Cannot get SourceMap info, dump raw stack:
 
 对应代码位置：CannotLoadPropertyOfnNullOrUndefinedCase.ts第46行，loadPropertyDemo()方法中执行base!.value时，因宿主对象base被显式赋值为null且非空断言运行期失效导致崩溃。
 
-问题代码
+**问题代码**
 
-```screen
-// Access a property of a null object.
-public loadPropertyDemo(): void {
-  let base: PropertyBag | null = null;
-  // The non-null assertion is only used to pass the static type check.
-  // At runtime, base is still null, so accessing a property triggers the crash.
-  let value: number = base!.value; // Crash line: Cannot load property of null or undefined
-  // Keep the result in use so the compiler cannot optimize the access away.
-  this.message = `result: ${value}`;
-}
+```typescript
+  // Access a property of a null object.
+  public loadPropertyDemo(): void {
+    let base: PropertyBag | null = null;
+    // The non-null assertion is only used to pass the static type check.
+    // At runtime, base is still null, so accessing a property triggers the crash.
+    let value: number = base!.value; // Crash line: Cannot load property of null or undefined
+    // Keep the result in use so the compiler cannot optimize the access away.
+    this.message = `result: ${value}`;
+  }
 ```
 
-分析步骤
+**分析步骤**
 
 1. 根据崩溃栈定位到CannotLoadPropertyOfnNullOrUndefinedCase.ts第46行，对应如下属性访问表达式：
 
    在执行base!.value时，触发"Cannot load property of null or undefined"异常。该错误的直接原因是宿主对象base求值为null。
 2. 进一步分析非空断言：base被显式赋值为null，代码中的base!.value使用了非空断言（!）。非空断言只在编译期消除"可能为null"的类型告警，并不会改变运行期base的实际取值；运行期base仍为null，访问其value属性即抛出异常。最终分析出根因为宿主对象base被显式赋值为null，且非空断言掩盖了空值风险、代码在使用前未做真正的非空校验。
 
-修复方法
+**修复方法**
 
 上述分析已经明确为base在使用的过程中存在为null的情况。对于这类问题，在使用宿主对象前增加非空判断可直接规避。具体修改方法可以如下，在访问对象前校验宿主对象是否有效。
 
-```screen
-public loadPropertyDemo(): void {
-  let base: PropertyBag | null = getPropertyBag();
-  // Check that the host object is not null or undefined before accessing a property.
-  if (base) {
-    let value: number = base.value;
-    // Keep the result in use so the compiler cannot optimize the access away.
-    this.message = `result: ${value}`;
+```typescript
+  public loadPropertyDemo(): void {
+    let base: PropertyBag | null = getPropertyBag();
+    // Check that the host object is not null or undefined before accessing a property.
+    if (base) {
+      let value: number = base.value;
+      // Keep the result in use so the compiler cannot optimize the access away.
+      this.message = `result: ${value}`;
+    }
   }
-}
 ```
 
 ### 常见易错代码预防建议
 
 针对"Cannot load property of null or undefined"这一类运行时TypeError，其核心成因在于对值为null或undefined的宿主对象进行属性访问——本案例即loadPropertyDemo()中base被显式置null后仍执行base!.value。结合本案例代码，可从以下几个维度建立预防机制，从源头降低此类崩溃风险。
 
-一、变量声明即初始化，避免显式置空后遗忘校验
+**一、变量声明即初始化，避免显式置空后遗忘校验**
 
 本案例中base被显式赋值为null，同时通过base!.value中的非空断言骗过了静态类型检查，使"置空"与"访问"之间的校验约定被完全破坏：非空断言（!）只影响编译期，运行期base仍为null，属性访问照常崩溃。建议在声明变量时即赋予明确的初始值；对于确需置空的场景，应在置空处与访问处形成对称的校验约定，避免依赖!掩盖空值。
 
-```screen
+```typescript
 // Not recommended: explicitly set to null, then rely on `!` to access
 let base: PropertyBag | null = null;
 let value: number = base!.value; // compiles fine, but still crashes at runtime
+
 // Recommended: assign a valid initial value at declaration
 let base: PropertyBag = getPropertyBag();
 ```
 
-二、访问宿主对象前务必非空校验，将校验前置为习惯
+**二、访问宿主对象前务必非空校验，将校验前置为习惯**
 
 本案例的崩溃直接触发点是宿主对象base求值为null，修复方案正是在访问前增加if (base)保护。应把"先判空、再访问"固化为编码习惯，尤其是对函数返回值等运行时才确定值的宿主对象，禁止裸访问。
 
-```screen
+```typescript
 public loadPropertyDemo(): void {
   let base: PropertyBag | null = getPropertyBag();
   // Validate the host object for non-null before access
@@ -306,15 +307,17 @@ public loadPropertyDemo(): void {
 }
 ```
 
-三、动态属性键访问需警惕隐式转换与宿主空值双重风险
+**三、动态属性键访问需警惕隐式转换与宿主空值双重风险**
 
 除本案例的静态属性访问外，若使用数组、对象等非字符串类型作为属性键（如a = [1, 12]），访问时会隐式调用toString()转换为字符串"1,12"，存在双重隐患：一是宿主为null或undefined时，异常在属性键转换前即被抛出，且错误信息不回显具体属性名，定位难度更大；二是即使宿主非空，数组等复杂类型作键也会产生非预期的访问结果。建议对动态属性键访问统一加宿主非空保护，并显式将属性键转换为字符串，消除隐式转换的不确定性。
 
-```screen
+```typescript
 let base: PropertyBag | null = null;
 let a = [1, 12];
+
 // Not recommended: dynamic key + null host, raw access
 base[a]; // crash; the error message does not show the actual property name
+
 // Recommended: non-null check on host + explicit string key
 if (base) {
   let key = a.toString(); // Explicit conversion, "1,12"
@@ -322,28 +325,28 @@ if (base) {
 }
 ```
 
-四、善用可选链与空值合并，构建防御性访问表达式
+**四、善用可选链与空值合并，构建防御性访问表达式**
 
 对于宿主对象可能为空的属性访问（含动态属性键场景），可选链?.可在宿主对象为null或undefined时短路返回undefined，空值合并??则为其提供兜底默认值，二者配合可将崩溃转化为安全的默认值兜底，且代码更为简洁。
 
-```screen
+```typescript
 let base: PropertyBag | null = null;
 let a = [1, 12];
 // Optional chaining + nullish coalescing: safe access with a default value
 let value: number = base?.[a.toString()] ?? 0; // no crash; value is 0
 ```
 
-五、Release包保留堆栈映射能力，确保问题可溯源
+**五、Release包保留堆栈映射能力，确保问题可溯源**
 
 本案例的崩溃日志正因构建为Release包，显示"Cannot get SourceMap info, dump raw stack"，堆栈中仅有混淆后的方法名（loadPropertyDemo）而无源码行号映射；叠加该错误本身不回显属性名的特性，定位原始代码行的难度成倍增加。建议在问题排查阶段使用堆栈轨迹分析工具解析混淆栈，或在必要时保留SourceMap映射，确保TypeError发生后能快速溯源至具体代码位置，缩短问题定位周期。
 
-总结：本案例再次印证该类错误的本质是"对null宿主对象的属性访问"。预防的核心思路可归纳为四条规则：初始化前置（不写死 = null）、校验前置（访问前if (base)判空，不用!掩盖）、显式转换（数组等动态键先toString()）、防御性编码（?. + ??兜底），其中前两条直接对应本案例，后两条用于同类空值场景。将上述习惯融入日常编码与Code Review流程，可大幅降低此类TypeError的发生频次，提升HarmonyOS应用的运行时稳定性。
+总结：本案例再次印证该类错误的本质是"对null宿主对象的属性访问"。预防的核心思路可归纳为四条规则：初始化前置（不写死= null）、校验前置（访问前if (base)判空，不用!掩盖）、显式转换（数组等动态键先toString()）、防御性编码（?. + ??兜底），其中前两条直接对应本案例，后两条用于同类空值场景。将上述习惯融入日常编码与Code Review流程，可大幅降低此类TypeError的发生频次，提升HarmonyOS应用的运行时稳定性。
 
 ## <value> is not callable类案例
 
 ### 根因描述
 
-“<value> is not callable”错误表示应用代码试图将某个非函数类型的值当作函数调用。具体而言，<value>可能为undefined、null、数字、字符串、对象等，当在其后加上括号()进行调用时，引擎发现该值没有内部[[Call]]方法，于是抛出“TypeError: <value> is not callable”。常见根因包括：
+"<value> is not callable"错误表示应用代码试图将某个非函数类型的值当作函数调用。具体而言，<value>可能为undefined、null、数字、字符串、对象等，当在其后加上括号()进行调用时，引擎发现该值没有内部[[Call]]方法，于是抛出"TypeError: <value> is not callable"。常见根因包括：
 
 * 变量名与函数名混淆：误将变量名用作函数名，例如let result = myVariable()但myVariable()实际存储的是数字或对象。
 * 对象方法不存在或未正确引用：调用对象的方法时写错了方法名，或该方法因上下文丢失而变成undefined，例如this.method()但this.method()为undefined。
@@ -412,7 +415,7 @@ ArkTS崩溃日志中的关键字段及含义，可查看[日志规格](../harmon
 
 ### 案例分析
 
-**案例一****：number类型误调字符串方法**
+**案例一：** **number类型误调字符串方法**
 
 **问题日志**
 
@@ -461,7 +464,7 @@ export function c() {
 2. 查看该行：被调用为函数的是a.trim()，但实际是a.trim()整体，trim()预期为函数。
 3. 溯源a的值：a是b()函数的参数，在c中调用b(a)时传入a = 123，类型为number。
 4. 预期类型：trim()是字符串原型方法，期望a为字符串。
-5. 实际类型：typeof a === 'number'，数字没有trim()方法，因此a.trim()为undefined，对undefined加括号调用即报“trim is not callable”。
+5. 实际类型：typeof a === 'number'，数字没有trim()方法，因此a.trim()为undefined，对undefined加括号调用即报"trim is not callable"。
 6. 根因：参数类型传递错误，将数字传给了需要字符串的函数。
 
 **修复方法**
@@ -534,7 +537,7 @@ export function c1() {
 
 ### 根因描述
 
-“Cannot convert a UNDEFINED value to a JSObject”是ArkTS/JS运行时的类型转换错误，表示程序试图将一个undefined值转换为JSObject，但undefined本身不具备对象的属性和方法，无法完成转换操作。
+"Cannot convert a UNDEFINED value to a JSObject"是ArkTS/JS运行时的类型转换错误，表示程序试图将一个undefined值转换为JSObject，但undefined本身不具备对象的属性和方法，无法完成转换操作。
 
 从语言层面看，undefined在ArkTS中表示变量已声明但未赋值、属性不存在或函数没有返回值时的默认状态。而JSObject是一个具体的对象实例，undefined与其在类型上不匹配，故无法执行强制转换。值得注意的是，与标准JavaScript不同，ArkTS中对undefined和null的强制转换限制更为严格，默认情况下所有类型都是不可为空的，因此运行时一旦出现此类值传入了需要JSObject的上下文，便会抛出转换异常。
 
@@ -578,7 +581,7 @@ export function c1() {
 第七步：区分null与undefined处理路径
 
 * null通常表示明确的空对象引用，而undefined表示值缺失，两者在类型判断和转换行为上存在差异，应分别处理。
-* 建议：在需要接收空值的场景，优先使用null或可选属性标记（?），而非依赖undefined，以便更清晰地区分“空”与“未定义”。
+* 建议：在需要接收空值的场景，优先使用null或可选属性标记（?），而非依赖undefined，以便更清晰地区分"空"与"未定义"。
 
 第八步：检查类型断言的安全性
 
@@ -665,12 +668,12 @@ struct Index {
 1. 组件首次启动：aboutToAppear()生命周期函数被调用，其中通过setTimeout()设置了延迟1秒执行的任务（为userInfo赋值）。
 2. 同步渲染执行：组件的首次build()渲染是同步执行的，不会等待setTimeout()回调完成。此时userInfo仍保持初始值undefined。
 3. 渲染阶段调用函数：在build()过程中，getPropertyNames()方法被直接调用，并将当前userInfo作为参数传入Object.getOwnPropertyNames()。
-4. 异常抛出：Object.getOwnPropertyNames()要求参数为有效对象，接收到undefined后无法转换，运行时抛出异常：“Cannot convert a UNDEFINED value to a JSObject”。
+4. 异常抛出：Object.getOwnPropertyNames()要求参数为有效对象，接收到undefined后无法转换，运行时抛出异常："Cannot convert a UNDEFINED value to a JSObject"。
 5. 结果：由于异常发生在渲染阶段，组件构建失败，导致页面无法正常显示或后续逻辑中断。
 
 **修复方法**
 
-修复的核心思路是在调用Object.getOwnPropertyNames()前增加防御性检查，确保userInfo已有效初始化。具体实现为：在getPropertyNames()方法开头判断this.userInfo是否为undefined或null，若是则返回一个占位提示字符串（如Data not loaded），避免将无效值传入原生API，从而保证仅在数据存在时才获取属性名列表并拼接返回。这种处理不仅解决了崩溃问题，还提升了用户体验——在数据加载完成前显示友好提示，而非空白或报错。此外，若未来数据来源可能为其他假值（如空对象），也可按需扩展判断逻辑，但当前场景下针对undefined和null的检查已足够。
+修复的核心思路是在调用Object.getOwnPropertyNames()前增加防御性检查，确保userInfo已有效初始化。具体实现为：在getPropertyNames()方法开头判断this.userInfo是否为undefined或null，若是则返回一个占位提示字符串（如Data not loaded），避免将无效值传入原生API，从而保证仅在数据存在时才获取属性名列表并拼接返回。这种处理不仅解决了崩溃问题，还提升了用户体验------在数据加载完成前显示友好提示，而非空白或报错。此外，若未来数据来源可能为其他假值（如空对象），也可按需扩展判断逻辑，但当前场景下针对undefined和null的检查已足够。
 
 ```typescript
 getPropertyNames(): string {
@@ -684,15 +687,9 @@ getPropertyNames(): string {
 
 ### 常见易错代码预防建议
 
-* 始终检查对象参数的有效性：
-
-  在调用任何期望对象的内置方法（Object.keys()、Object.values()、Object.entries()、JSON.stringify()、Object.assign()等）之前，务必校验参数不是undefined或null。
-* 为可选属性提供默认值：
-
-  使用空对象作为后备，避免undefined传播。
-* 合理使用ArkTS和@State初始化：
-
-  声明@State变量时，若其类型为对象，尽量提供一个初始空对象{}而非undefined。
+* 始终检查对象参数的有效性： 在调用任何期望对象的内置方法（Object.keys()、Object.values()、Object.entries()、JSON.stringify()、Object.assign()等）之前，务必校验参数不是undefined或null。
+* 为可选属性提供默认值： 使用空对象作为后备，避免undefined传播。
+* 合理使用ArkTS和@State初始化： 声明@State变量时，若其类型为对象，尽量提供一个初始空对象{}而非undefined。
 
   若必须为undefined，则在所有使用处添加非空断言（!）或条件判断。
 
@@ -724,7 +721,7 @@ getPropertyNames(): string {
 
 * 向上追踪该变量的来源：
   + 若是函数返回值（如testNapi.getValue()），则需检查Native模块导出的GetValue()函数的返回逻辑。
-  + 若是从全局/静态变量读取，需追踪该全局变量在Native侧的赋值过程（例如在Add函数中创建的数组）。
+  + 若是从全局/静态变量读取，需追踪该全局变量在Native侧的赋值过程（例如在Add()函数中创建的数组）。
   + 注意该变量是否经过多层传递（如从异步回调、页面状态等），确认其初始赋值路径。
 
 第五步：判断预期类型
@@ -735,7 +732,7 @@ getPropertyNames(): string {
 第六步：排查跨语言调用（NAPI）参数传递与生命周期管理
 
 * 检查Native模块源码中的导出函数（如GetValue()），确认其返回的napi\_value是否直接使用了全局/静态变量存储，而未通过napi\_create\_reference()创建持久引用。
-* 追踪该全局变量的赋值来源（如Add中创建的数组），确认是否存在以下问题：
+* 追踪该全局变量的赋值来源（如Add()中创建的数组），确认是否存在以下问题：
   + 在异步操作或回调中传递了原始的napi\_value，但异步完成时该值已被垃圾回收。
   + 在多线程环境下共享napi\_value，而napi\_value并非线程安全。
   + napi\_handle\_scope使用不当，导致局部句柄在作用域关闭后引用计数减少，外部持有的值变为悬空指针。
@@ -835,10 +832,10 @@ static napi_value GetValue(napi_env env, napi_callback_info info) { return objVa
 **分析步骤**
 
 1. 根据崩溃栈定位到Index.ts第60行，对应testNapi.getvalue().length调用，结合[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)解析行号信息。
-2. 追踪objValues的赋值，发现Add函数将其赋值为一个新建数组。
-3. 查看Add函数，发现函数内实现是先打开HandleScope创建jsArray，然后关闭HandleScope，此时JsArray句柄对应的JavaScript对象引用计数减少，可能被垃圾回收，但全局变量objValues仍然保存着该句柄值（实际已悬空）。
-4. ArkTS侧在调用add()后立即调用ArkTools.hintGC()强制触发垃圾回收，垃圾回收器回收jsArray对象。此时objValues彻底成为悬空指针。
-5. 随后调用GetValue返回悬空指针，并在ArkTS侧访问其length属性，引擎尝试在已释放的对象上获取原型，抛出“Can not get Prototype on non ECMA Object”错误。
+2. 追踪objValues的赋值，发现Add()函数将其赋值为一个新建数组。
+3. 查看Add()函数，发现函数内实现是先打开HandleScope创建jsArray，然后关闭HandleScope，此时JsArray句柄对应的JavaScript对象引用计数减少，可能被垃圾回收，但全局变量objValues仍然保存着该句柄值（实际已悬空）。
+4. ArkTS侧在调用Add()后立即调用ArkTools.hintGC()强制触发垃圾回收，垃圾回收器回收jsArray对象。此时objValues彻底成为悬空指针。
+5. 随后调用GetValue返回悬空指针，并在ArkTS侧访问其length属性，引擎尝试在已释放的对象上获取原型，抛出"Can not get Prototype on non ECMA Object"错误。
 6. 最终得出结论：Native代码将仅在局部HandleScope内有效的napi\_value(jsArray)赋值给全局变量，而未使用napi\_ref持久化，垃圾回收对象后代码仍继续使用悬空指针，引发崩溃。
 
 **修复方法**
@@ -883,13 +880,13 @@ static napi_value GetValue(napi_env env, napi_callback_info info) {
    * 可定制静态检查工具（如Clang-Tidy、ESLint插件）扫描此类违规赋值，并提示使用napi\_ref。
    * 代码审查时重点关注HandleScope的闭合位置及全局napi\_value的使用。
 
-通过以上规范和实践，可有效避免因napi\_value生命周期管理不当引发的“Can not get Prototype on non ECMA Object”类崩溃问题。
+通过以上规范和实践，可有效避免因napi\_value生命周期管理不当引发的"Can not get Prototype on non ECMA Object"类崩溃问题。
 
 ## Unexpected <text> in JSON类案例
 
 ### 根因描述
 
-在HarmonyOS应用开发中，使用JSON.parse()解析字符串时，若传入的字符串不符合JSON规范，会抛出SyntaxError类型的运行时异常，错误信息通常以“Unexpected xxx in JSON”形式出现，在错误日志中通常表现为如下：
+在HarmonyOS应用开发中，使用JSON.parse()解析字符串时，若传入的字符串不符合JSON规范，会抛出SyntaxError类型的运行时异常，错误信息通常以"Unexpected xxx in JSON"形式出现，在错误日志中通常表现为如下：
 
 ```screen
 Error name:SyntaxError
@@ -900,15 +897,15 @@ Error message:Unexpected XXX Text in JSON at position XXX, XXX
 
 第一步：捕获异常并提取错误信息
 
-* 获取异常对象，提取错误消息（如“Unexpected end Text in JSON at position 15”）和位置编号（position值）。
+* 获取异常对象，提取错误消息（如"Unexpected end Text in JSON at position 15"）和位置编号（position值）。
 * 结合堆栈信息定位到执行JSON.parse()的具体代码行，确认传入的原始字符串内容。
 
 第二步：根据错误消息关键字判断违规类型
 
-* 若包含“Unexpected end”且位置在末尾附近，可能是对象/数组未闭合。
-* 若包含“Unexpected Number”且位置在数字处，可能数字格式异常（前导零或非法字符）。
-* 若包含“ParseLiteralTrue Fail”或“ParseLiteralFalse”，多数为布尔值拼写错误（如ture）。
-* 若包含“Unexpected Text”且位置在字符串值处，通常为字符串缺少结束引号。
+* 若包含"Unexpected end"且位置在末尾附近，可能是对象/数组未闭合。
+* 若包含"Unexpected Number"且位置在数字处，可能数字格式异常（前导零或非法字符）。
+* 若包含"ParseLiteralTrue Fail"或"ParseLiteralFalse"，多数为布尔值拼写错误（如ture）。
+* 若包含"Unexpected Text"且位置在字符串值处，通常为字符串缺少结束引号。
 * 若位置指向深层嵌套区域，需检查括号层级是否完整。
 
 第三步：对照常见原因采取修复措施
@@ -929,7 +926,7 @@ Error message:Unexpected XXX Text in JSON at position XXX, XXX
 * 使用在线验证器（如jsonlint）或本地try-catch包裹JSON.parse()进行测试。
 * 若业务允许，可在解析失败时给出友好提示，避免应用崩溃。同时可记录原始字符串，便于后续复现分析。
 
-**说明** 
+说明
 
 从**API version 24**开始，系统增强了错误日志：会输出匿名化的JSON字符串片段和错误位置（零基索引），以帮助开发者高效定位异常。但需注意，Worker和TaskPool目前尚不支持打印这些日志信息。
 
@@ -939,12 +936,12 @@ Error message:Unexpected XXX Text in JSON at position XXX, XXX
 
 * **截取范围**：以错误位置为中心，截取前后各15个字符；若任一侧不足15个字符，则按实际长度截取。
 * **结构字符保留**：以下字符保持原样，不做脱敏：{ } [ ] " : , \r \t \n 空格符。
-* **非结构字符脱敏**：其余字符按“保留一位、脱敏一位”的方式从左到右交替处理。首个非结构字符保留原文，后续第2、4、6……个非结构字符替换为\*。
+* **非结构字符脱敏**：其余字符按"保留一位、脱敏一位"的方式从左到右交替处理。首个非结构字符保留原文，后续第2、4、6......个非结构字符替换为\*。
 
 ### 关键字
 
 * 错误类型：SyntaxError（JSON解析错误，具体信息含Unexpected end/Unexpected Number/Unexpected Text等）。
-* 错误信息：如Unexpected end Text in JSON at position 15，包含位置编号及匿名化字符串片段（如e":"v\*l\*e","a\*e"）。
+* 错误信息：如Unexpected end Text in JSON at position 15，包含位置编号及匿名化字符串片段（如e":"vle","a\*e"）。
 * 含义解析：传入JSON.parse()的字符串不符合JSON语法规范，常见原因包括：对象/数组未闭合、字符串缺少结束引号、数字含前导零或非法字符、布尔值拼写错误等。
 * 堆栈信息作用：指明出错的文件名、行号、列号（如.ets:37:18），用于定位调用JSON.parse()的位置。
 * 定位方法：根据堆栈定位到调用行，获取原始字符串内容，结合错误信息中的位置编号检查对应字符，对照JSON规范修正格式。
@@ -953,7 +950,7 @@ ArkTS崩溃日志中的其他字段及含义，可查看[日志规格](../harmon
 
 ### 案例分析
 
-**案例一****：Unexpected end Text in JSON（JSON字符串提前结束）**
+**案例一：** **Unexpected end Text in JSON（JSON字符串提前结束）**
 
 **问题日志**
 
@@ -986,7 +983,7 @@ let str1 = "{\"name\":\"value\",\"age\":21}";
 JSON.parse(str1)
 ```
 
-**案例二****：Unexpected number in JSON（数字格式非法）**
+**案例二：** **对象被混淆后导致报错**
 
 **问题日志**
 
@@ -1007,8 +1004,8 @@ JSON.parse(str2)
 
 **分析步骤**
 
-1. 查看error message，报错信息为“Unexpected Number in JSON at position 10, {"v\*l\*e":0\*2\*}”，当前报错字符位置是10（从0开始计数）。
-2. 结合上述问题代码业务流程，可以将匿名化后的报错字符串 {"v\*l\*e":0\*2\*}还原为{"value":0123}。
+1. 查看error message，报错信息为"Unexpected Number in JSON at position 10, {"vle":02}"，当前报错字符位置是10（从0开始计数）。
+2. 结合上述问题代码业务流程，可以将匿名化后的报错字符串{"vle":02}还原为{"value":0123}。
 3. 从0开始数：{(0) "(1) v(2) a(3) l(4) u(5) e(6)" (7) : (8)空格(9)0(10)，找到报错位置10处的字符是0，即数字的开始位置。
 4. 根据JSON规范，数字不允许有前导零，除非数字本身是0（即0或0.xxx，但不能是01、0123等）。
 
@@ -1031,9 +1028,7 @@ JSON.parse(str2)
        // Provide downgrade processing or report exceptions.
    }
    ```
-2. 避免手写JSON字符串，使用对象+JSON.stringify()：
-
-   反例：
+2. 避免手写JSON字符串，使用对象+JSON.stringify()：反例：
 
    ```typescript
    let str = "{name: 'value'}";           // The key is not enclosed in double quotation marks, and the value is enclosed in single quotation marks.
@@ -1048,6 +1043,7 @@ JSON.parse(str2)
    let parsed = JSON.parse(str);
    ```
 3. 对外部数据（网络、文件、用户输入）进行预处理和校验：
+
    * 接收后端数据时，确认实际响应体内容。若后端返回非标准格式，需要先判断再解析。
    * 使用第三方JSON校验库进行快速验证（调试阶段）。
    * 当字符串可能被截断时，检查字符串长度或完整性标志。
@@ -1055,19 +1051,19 @@ JSON.parse(str2)
 
    | 需要转义的字符 | 正确写法 |
    | --- | --- |
-   | 双引号 " | \" |
-   | 反斜杠 \ | \\ |
+   | 双引号 | \" |
+   | 反斜杠 | \\ |
    | 换行符 | \n |
    | 回车符 | \r |
    | 制表符 | \t |
 
-总结：“Unexpected xxx in JSON”异常的根本原因是字符串不符合JSON规范。通过分析日志中的错误类型、位置、匿名片段和调用栈，可以快速定位到问题代码。预防核心在于“避免手写，多用JSON.stringify()；解析前加try-catch；对外部数据保持怀疑”。遵循上述指导，可显著降低此类崩溃的发生率。
+总结："Unexpected xxx in JSON"异常的根本原因是字符串不符合JSON规范。通过分析日志中的错误类型、位置、匿名片段和调用栈，可以快速定位到问题代码。预防核心在于"避免手写，多用JSON.stringify()；解析前加try-catch；对外部数据保持怀疑"。遵循上述指导，可显著降低此类崩溃的发生率。
 
 ## Stack overflow类案例
 
 ### 根因描述
 
-Stack Overflow（栈溢出）是指程序运行时，调用栈（Call Stack）所使用的内存空间超出了系统为该线程分配的栈容量上限，导致程序崩溃的异常现象。在ArkTS开发中，该异常通常表现为Error message：Stack overflow!
+Stack Overflow（栈溢出）是指程序运行时，调用栈（Call Stack）所使用的内存空间超出了系统为该线程分配的栈容量上限，导致程序崩溃的异常现象。在ArkTS开发中，该异常通常表现为Error message: Stack overflow!
 
 ### 问题分析思路
 
@@ -1135,24 +1131,25 @@ function factorial(n: number): number {
 
 ### 常见易错代码预防建议
 
-1. 递归函数要始终确认终止条件：递归缺少基准条件（base case），或基准条件永远无法满足，导致调用栈溢出。
-
-   预防措施：
+1. 递归函数要始终确认终止条件：递归缺少基准条件（base case），或基准条件永远无法满足，导致调用栈溢出。预防措施：
 
    * 编写递归前先明确：输入什么值时递归结束。
    * 使用if (n <= 1) return 1;等显式终止逻辑。
    * 对于可能过深的递归（如遍历大文件树），考虑改用迭代（循环 + 栈/队列）或尾递归优化（若环境支持）。
    * 添加递归深度计数器，超过阈值时抛出明确错误。
+2. 异步错误未捕获：async()函数内的await未包裹try-catch，或Promise未加.catch()，导致失败。预防措施：
+
+   * 顶层异步调用使用catch()或全局使用errorMessage。
 
 ## <name> is not initialized类案例
 
 ### 根因描述
 
-“<name> is not initialized”错误的根本原因是模块间循环依赖，导致变量在访问时尚未被初始化。ArkTS/ECMA规范采用深度优先顺序加载模块。若存在循环依赖（如A→B→A），加载器会先标记A为“加载中”，然后加载B，B依赖A时发现A状态为“加载中”，直接返回未完成的A模块。此时若B中的全局代码或静态块立即使用了A的导出变量，该变量尚未完成赋值，就会触发“ReferenceError: <name> is not initialized”。这类问题的本质是模块/类职责边界不清、耦合度过高，导致初始化顺序冲突。
+"<name> is not initialized"错误的根本原因是模块间循环依赖，导致变量在访问时尚未被初始化。ArkTS/ECMA规范采用深度优先顺序加载模块。若存在循环依赖（如A→B→A），加载器会先标记A为"加载中"，然后加载B，B依赖A时发现A状态为"加载中"，直接返回未完成的A模块。此时若B中的全局代码或静态块立即使用了A的导出变量，该变量尚未完成赋值，就会触发"ReferenceError: <name> is not initialized"。这类问题的本质是模块/类职责边界不清、耦合度过高，导致初始化顺序冲突。
 
 ### 问题分析思路
 
-遇到“<name> is not initialized”崩溃时，按以下步骤排查：
+遇到"<name> is not initialized"崩溃时，按以下步骤排查：
 
 1. **确认错误类型**
 
@@ -1166,7 +1163,7 @@ function factorial(n: number): number {
 
    开启后复现问题：
 
-   * 若仍报“<name> is not initialized”则确认存在循环依赖。
+   * 若仍报"<name> is not initialized"则确认存在循环依赖。
    * 若出现其他第一现场错误（如明确的循环依赖警告）则按实际错误修复。
 3. **定位循环链路**
 
@@ -1241,9 +1238,9 @@ export class Animal {
 
 **分析步骤**
 
-1. 开启循环依赖检测开关（hdc shell param set persist.ark.properties 0x2000105c）。运行应用，观察崩溃信息是否有发生变化，若仍报“<name>is not initialized”则存在循环依赖。
+1. 开启循环依赖检测开关（hdc shell param set persist.ark.properties 0x2000105c）。运行应用，观察崩溃信息是否有发生变化，若仍报"<name>is not initialized"则存在循环依赖。
 2. 由于XXXIsNotInitializedCase1导出的A依赖Animal（来自XXXIsNotInitializedCase），而后者在静态初始化时反向依赖前者的a，导致循环引用。依赖链为XXXIsNotInitializedCase1→XXXIsNotInitializedCase→XXXIsNotInitializedCase1，引发未初始化加载失败问题。
-3. 模块在首次被导入时，按深度优先顺序执行顶层代码。当遇到循环依赖时，引擎先开始加载XXXIsNotInitializedCase1，执行其顶层代码（包括导出a），但由于XXXIsNotInitializedCase1的导入会触发XXXIsNotInitializedCase的加载，此时a尚未完成赋值（XXXIsNotInitializedCase1的执行被挂起，等待XXXIsNotInitializedCase完成）。随后在加载XXXIsNotInitializedCase时，执行其顶层代码（包括Animal类的static块），而Case中的导入a会去读取XXXIsNotInitializedCase1的导出，但此时XXXIsNotInitializedCase1的a还未被赋值为“this is A”（因为XXXIsNotInitializedCase1的执行仍处于挂起状态），因此a的值为undefined（或未初始化标记），导致访问时报错。
+3. 模块在首次被导入时，按深度优先顺序执行顶层代码。当遇到循环依赖时，引擎先开始加载XXXIsNotInitializedCase1，执行其顶层代码（包括导出a），但由于XXXIsNotInitializedCase1的导入会触发XXXIsNotInitializedCase的加载，此时a尚未完成赋值（XXXIsNotInitializedCase1的执行被挂起，等待XXXIsNotInitializedCase完成）。随后在加载XXXIsNotInitializedCase时，执行其顶层代码（包括Animal类的static块），而Case中的导入a会去读取XXXIsNotInitializedCase1的导出，但此时XXXIsNotInitializedCase1的a还未被赋值为"this is A"（因为XXXIsNotInitializedCase1的执行仍处于挂起状态），因此a的值为undefined（或未初始化标记），导致访问时报错。
 
 **修复方法**
 
@@ -1288,24 +1285,24 @@ import { sharedData } from './C'
 import { sharedData } from './C'
 ```
 
-**建议二：****延迟加载（lazy import）**
+**建议二：延迟加载（lazy import）**
 
 将可能产生循环依赖的变量访问推迟到运行时，而非模块加载阶段，具体使用可参考[延迟加载（lazy import）](../harmonyos-guides/arkts-lazy-import.md)。
 
 **总结**
 
-“<name> is not initialized”本质是模块初始化顺序冲突，最佳解决路径为：
+"<name> is not initialized"本质是模块初始化顺序冲突，最佳解决路径为：
 
 1. 设计层面：消除循环依赖/提取公共模块/依赖注入。
 2. 编码层面：延迟初始化/避免静态块/顶层使用导入变量。
 3. 工具层面：ESLint循环检测/开发设备运行时开关。
-4. 验证层面：复现并确认无“<name> is not initialized”错误后关闭开关。
+4. 验证层面：复现并确认无"<name> is not initialized"错误后关闭开关。
 
 通过以上组合策略，可系统性地预防和解决该类异常问题。
 
-## **class constructor cannot called without 'new'类案例**
+## class constructor cannot called without 'new'类案例
 
-### **根因描述**
+### 根因描述
 
 在HarmonyOS应用开发中，"class constructor cannot called without 'new'"是一种运行时TypeError，在错误日志中表现为如下：
 
@@ -1321,7 +1318,7 @@ Error message:class constructor MyClass cannot be invoked without 'new'
 * 在工厂函数、回调或高阶函数中，将class引用作为可调用对象传递，被无new调用。
 * 动态调用场景下（如obj(args)），obj恰好指向一个class，运行时按普通函数调用触发。
 
-### **问题分析思路**
+### 问题分析思路
 
 第一步：提取日志关键信息
 
@@ -1332,13 +1329,13 @@ Error message:class constructor MyClass cannot be invoked without 'new'
 
 第二步：定位问题代码
 
-根据报错堆栈定位到具体的ArkTS/TS/JS文件行号，重点排查堆栈中涉及class调用的调用点，确认调用处是否缺失new关键字。
+根据报错堆栈定位到具体的ArkTS/TS/JS文件行号，重点排查堆栈中涉及class调用的调用点，确认调用处是否缺失**new**关键字。
 
-**说明** 
+说明
 
-Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映射关系，堆栈信息仅显示混淆后的位置，无法溯源至原始代码行，会显示“Cannot get SourceMap info, dump raw stack”，需使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)工具解析。
+Release构建的应用包安装后，JS异常栈缺少与源码行号的映射关系，堆栈信息仅显示混淆后的位置，无法溯源至原始代码行，会显示"Cannot get SourceMap info, dump raw stack"，需使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)工具解析。
 
-### **关键字**
+### 关键字
 
 * 错误类型：TypeError。
 * 错误信息：class constructor <ClassName> cannot be invoked without 'new'。
@@ -1346,7 +1343,7 @@ Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映�
 * 堆栈信息作用：记录函数调用路径，用于定位错误发生的具体位置（文件、行号、列号）并追踪调用链，了解错误如何逐步触发。
 * ArkTS崩溃日志中的其他字段及含义，详见[日志规格](../harmonyos-guides/jscrash-guidelines.md#日志规格)。
 
-### **案例分析**
+### 案例分析
 
 **案例一：** **.js文件中直接调用class构造函数缺少new**
 
@@ -1380,19 +1377,19 @@ Cannot get SourceMap info, dump raw stack:
 
 **问题代码**
 
-```screen
-class MyClass {
-  constructor(name) {
-    this.name = name;
+```typescript
+  class MyClass {
+    constructor(name) {
+      this.name = name;
+    }
   }
-}
-
-// Error: calling a class constructor without 'new'
-// Class constructors can only be invoked with the 'new' keyword.
-export function runClassConstructorCase() {
-  const obj = MyClass('Tom');
-  console.log(obj.name);
-}
+  
+  // Error: calling a class constructor without 'new'
+  // Class constructors can only be invoked with the 'new' keyword.
+  export function runClassConstructorCase() {
+    const obj = MyClass("Tom");
+    console.log(obj.name);
+  }
 ```
 
 **分析步骤**
@@ -1406,21 +1403,21 @@ export function runClassConstructorCase() {
 
 上述分析已经明确为MyClass调用处缺少new关键字。对于这类问题，在调用class构造函数时补上new即可。具体修改方法如下：
 
-```screen
-class MyClass {
-  constructor(name) {
-    this.name = name;
+```typescript
+  class MyClass {
+    constructor(name) {
+      this.name = name;
+    }
   }
-}
-
-// Fix: invoke the class constructor with the 'new' keyword
-export function runClassConstructorFix() {
-  const obj = new MyClass('Tom');
-  console.log(obj.name);
-}
+  
+  // Fixed: invoke the class constructor with the 'new' keyword
+  export function runClassConstructorCase() {
+    const obj = new MyClass("Tom");
+    console.log(obj.name);
+  }
 ```
 
-### **常见易错代码预防建议**
+### 常见易错代码预防建议
 
 针对"class constructor cannot called without 'new'"这一类运行时TypeError，其核心成因在于调用class构造函数时遗漏new关键字——本案例即runClassConstructorCase()中执行MyClass("Tom")时，将class MyClass当作普通函数直接调用。结合本案例代码，可从以下几个维度建立预防机制，从源头降低此类崩溃风险。
 
@@ -1428,10 +1425,11 @@ export function runClassConstructorFix() {
 
 本案例中的MyClass通过class关键字声明，只能通过new调用；而MyClass("Tom")将其当作普通函数调用，运行时按[[Call]]语义执行，class没有[[Call]]槽，立即抛出"Class constructor MyClass cannot be invoked without 'new'"。建议建立"class必new"的肌肉记忆，凡见到class声明的类型，实例化时一律配new，杜绝沿用function构造器可省略new的习惯。
 
-```screen
+```typescript
 // Not recommended: call a class constructor like a function, omitting 'new'
 class MyClass { constructor(name) { this.name = name; } }
 const obj = MyClass('Tom'); // runtime error: constructor requires 'new'
+
 // Recommended: always instantiate a class with 'new'
 const obj = new MyClass('Tom');
 ```
@@ -1440,10 +1438,11 @@ const obj = new MyClass('Tom');
 
 从function构造器重构为class语法是引入该错误的高频场景——function构造器原本可省略new调用，重构为class后这些调用处会全部失效。建议重构时全局检索原构造器名（如本案例的MyClass），逐一确认调用处是否已配new，避免遗漏导致运行时崩溃。
 
-```screen
+```typescript
 // Before: function constructor, 'new' is optional
 function MyClass(name) { this.name = name; }
 const obj = MyClass('Tom'); // works
+
 // After: class, must add 'new' at every call site
 class MyClass { constructor(name) { this.name = name; } }
 const obj = new MyClass('Tom'); // must use 'new'
@@ -1453,12 +1452,13 @@ const obj = new MyClass('Tom'); // must use 'new'
 
 对于频繁实例化或需统一管控创建逻辑的class（如本案例的MyClass），建议提供工厂方法（如静态create方法）封装new调用，调用方通过工厂方法获取实例，从语法层面消除遗漏new的可能。
 
-```screen
+```typescript
 class MyClass {
   constructor(name) { this.name = name; }
   // Factory method wraps the 'new' call
   static create(name) { return new MyClass(name); }
 }
+
 // Callers use the factory method and never touch 'new'
 const obj = MyClass.create('Tom');
 ```
@@ -1467,10 +1467,11 @@ const obj = MyClass.create('Tom');
 
 在动态调用场景（如target(args)、高阶函数传参、回调注入）中，若target可能指向一个class（如将MyClass引用作为可调用对象传递），按普通函数调用会触发该错误。建议动态调用前显式判断目标是否为class，或统一通过new调用，避免将class引用作为可调用对象直接传递。
 
-```screen
+```typescript
 // Not recommended: dynamic call, target may be a class
 function invoke(target, ...args) { return target(...args); }
 invoke(MyClass, 'Tom'); // error if MyClass is a class
+
 // Recommended: make the instantiation semantics explicit with 'new'
 function instantiate(target, ...args) { return new target(...args); }
 const obj = instantiate(MyClass, 'Tom');
@@ -1482,9 +1483,9 @@ const obj = instantiate(MyClass, 'Tom');
 
 总结：本案例再次印证该类错误的本质是"以普通函数调用语义调用class构造函数"。预防的核心思路可归纳为与案例对应的四条规则：语义对齐（class必new）、重构同步（function转class时逐处补new）、工厂封装（用create()收敛实例化）、动态校验（调用目标为class时统一new），再配合静态检查前移与Release包堆栈映射形成双重防线。将"class必new"的约定融入编码规范与Code Review流程，可从根本上消除此类TypeError，提升HarmonyOS应用的运行时稳定性。
 
-## **Obj is not a Valid object类案例**
+## Obj is not a Valid object类案例
 
-### **根因描述**
+### 根因描述
 
 在HarmonyOS应用开发中，"Obj is not a Valid object"是一种运行时错误，在错误日志中表现为如下：
 
@@ -1495,13 +1496,13 @@ Error message:Obj is not a Valid object
 
 该错误表示代码对未通过有效性校验的对象执行了操作（典型为对无效对象写入属性），运行时判定其为"非有效对象"并中止后续处理。常发生在以下场景：
 
-* 数组越界写入：对空数组或长度不足的数组直接按下标写入属性，越界取到的undefined并非有效 ECMA 对象（如users[count].account = value且count ≥ users.length）；本案例即属此类。
+* 数组越界写入：对空数组或长度不足的数组直接按下标写入属性，越界取到的undefined并非有效ECMA对象（如users[count].account = value且count ≥ users.length）；本案例即属此类。
 * 跨线程通信（TaskPool、Worker）时，传递的对象未声明为Sendable（@Sendable），跨线程传递阶段校验失败。
 * 调用NAPI接口时，传入的对象在native侧类型校验不通过，或对象内部结构不合法。
 * 序列化/反序列化时，对象包含不可序列化的成员（如函数、Symbol、循环引用等），导致对象被判为无效。
 * 对象已被释放或处于非法状态（如弱引用失效后仍被使用），访问时校验不通过。
 
-### **问题分析思路**
+### 问题分析思路
 
 第一步：提取日志关键信息
 
@@ -1514,11 +1515,11 @@ Error message:Obj is not a Valid object
 
 根据报错堆栈定位到具体的ArkTS/TS文件行号，重点排查堆栈中的属性写入语句（尤其是数组/集合的越界下标访问），以及跨线程传递、序列化、NAPI调用等会触发对象有效性校验的环节。
 
-**说明** 
+说明
 
-Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映射关系，堆栈信息仅显示混淆后的位置，无法溯源至原始代码行，会显示“Cannot get SourceMap info, dump raw stack”，需使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)工具解析。
+Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映射关系，堆栈信息仅显示混淆后的位置，无法溯源至原始代码行，会显示"Cannot get SourceMap info, dump raw stack"，需使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)工具解析。
 
-### **关键字**
+### 关键字
 
 * 错误类型：Error。
 * 错误信息：Obj is not a Valid object。
@@ -1526,7 +1527,7 @@ Release构建的应用包安装后，JS异常栈缺少与ETS源码行号的映�
 * 堆栈信息作用：记录函数调用路径，用于定位错误发生的具体位置（文件、行号、列号）并追踪调用链，了解错误如何逐步触发。
 * ArkTS崩溃日志中的其他字段及含义，详见[日志规格](../harmonyos-guides/jscrash-guidelines.md#日志规格)。
 
-### **案例分析**
+### 案例分析
 
 **案例一：** **登录表单向空数组越界下标写入属性**
 
@@ -1560,10 +1561,9 @@ Cannot get SourceMap info, dump raw stack:
 
 **问题代码**
 
-```screen
+```typescript
 export function runObjIsNotAValidObjectCase() {
-  // empty array
-  let users = [];
+  let users = [];   // empty array
   let count = 0;
   // Error: users[count] (users[0]) is undefined because of out-of-bounds access.
   // Writing a property on it fails the runtime object validity check and throws:
@@ -1573,13 +1573,13 @@ export function runObjIsNotAValidObjectCase() {
 }
 ```
 
-```screen
+```typescript
 // Trigger case: navigate to this page and tap the button, then
 // ObjIsNotAValidObjectCaseLogic.js writes a property on an invalid (undefined)
 // object, which throws "Obj is not a Valid object" at runtime
 // (see JSCrashCaseAnalyseObjIsNotAValidObjectCaseLogic in that file).
-import { runObjIsNotAValidObjectCase } from './ObjIsNotAValidObjectCaseLogic';
-
+import { runObjIsNotAValidObjectCase } from './ObjIsNotAValidObjectCaseLogic'
+ 
 @Entry
 @Component
 struct Index {
@@ -1599,9 +1599,9 @@ struct Index {
 **分析步骤**
 
 1. 根据崩溃日志中Error message字段确认错误类型为"Obj is not a Valid object"，定位到runObjIsNotAValidObjectCase。
-2. 根据堆栈定位到users[count].account = 'admin' 语句。
-3. 检查 users 的初始化与当前长度：users = [] 为空数组，count = 0，users[0]越界返回undefined。
-4. 确认对undefined写入属性是无效对象写入操作，运行时对象有效性校验失败，抛出"Obj is not a Valid object"。
+2. 根据堆栈定位到users[count].account = 'admin'语句。
+3. 检查users的初始化与当前长度：users = []为空数组，count = 0，users[0]越界返回undefined。
+4. 确认对undefined写入属性是无效对象写入操作，运行时对象有效性校验失败，抛出 "Obj is not a Valid object"。
 5. 最终分析出根因为：向空数组越界下标直接写入属性，未先确保对象有效。
 
 **修复方法**
@@ -1612,7 +1612,7 @@ struct Index {
 
 若数组/集合元素在写入前不存在，先通过push等API向数组末尾添加有效对象，再对其写入属性：
 
-```screen
+```typescript
 export function runObjIsNotAValidObjectFix() {
   let users = [];
   // Fix: push a valid object into the array first, then fill in its properties.
@@ -1623,13 +1623,13 @@ export function runObjIsNotAValidObjectFix() {
 }
 ```
 
-```screen
+```typescript
 // Fix case: navigate to this page and tap the button, then
 // ObjIsNotAValidObjectFixLogic.js pushes a valid object before writing its
 // properties, so it runs normally
 // (see JSCrashCaseAnalyseObjIsNotAValidObjectFixLogic in that file).
-import { runObjIsNotAValidObjectFix } from './ObjIsNotAValidObjectFixLogic';
-
+import { runObjIsNotAValidObjectFix } from './ObjIsNotAValidObjectFixLogic'
+ 
 @Entry
 @Component
 struct Index {
@@ -1652,17 +1652,18 @@ struct Index {
 * 若为数组下标访问：先校验count < users.length，再写入。
 * 若为接口/字典取值：先确认字段或键存在，再写入属性。
 
-### **常见易错代码预防建议**
+### 常见易错代码预防建议
 
-针对"Obj is not a Valid object"这一类运行时错误，本案例的触发路径十分典型：runObjIsNotAValidObjectCase()中声明users = []、count = 0，随后直接执行users[count].account = 'admin'——越界下标取值 undefined，对其写入属性即被运行时判定为"非有效对象"。结合本案例代码，可从以下几个维度建立预防机制，从源头降低此类崩溃风险。
+针对"Obj is not a Valid object"这一类运行时错误，本案例的触发路径十分典型：runObjIsNotAValidObjectCase()中声明sers = []、count = 0，随后直接执行users[count].account = 'admin'——越界下标取值undefined，对其写入属性即被运行时判定为"非有效对象"。结合本案例代码，可从以下几个维度建立预防机制，从源头降低此类崩溃风险。
 
 **一、写入属性前校验下标边界**
 
-本案例的根因即下标越界：users 为空数组，count = 0，users[count]实为users[0]，越界取值为undefined。对数组/集合按下标写入属性前，必须先校验count >= 0 && count < users.length，越界时转入"新增元素"分支，而不是直接写入。
+本案例的根因即下标越界：users为空数组，count = 0，users[count]实为users[0]，越界取值为undefined。对数组/集合按下标写入属性前，必须先校验count >= 0 && count < users.length，越界时转入"新增元素"分支，而不是直接写入。
 
-```screen
+```typescript
 // Not recommended: write a property by index without checking bounds
 users[count].account = 'admin'; // users[0] is undefined -> throws
+
 // Recommended: check the bounds before writing
 if (count >= 0 && count < users.length) {
   users[count].account = 'admin';
@@ -1673,9 +1674,9 @@ if (count >= 0 && count < users.length) {
 
 **二、先构造有效对象再写入属性**
 
-若业务意图是"新增一条记录"，应先构造完整对象并push到数组末尾，再按需修改其属性，而非"先按下标访问、再逐个补属性"。本案例的修复方法即采用该思路：users.push({ account: 'admin', password: '123456' }) 一步完成，写入目标一定是已存在的有效对象。
+若业务意图是"新增一条记录"，应先构造完整对象并push到数组末尾，再按需修改其属性，而非"先按下标访问、再逐个补属性"。本案例的修复方法即采用该思路：users.push({ account: 'admin', password: '123456' })一步完成，写入目标一定是已存在的有效对象。
 
-```screen
+```typescript
 // Recommended: push a fully constructed object first
 users.push({ account: 'admin', password: '123456' });
 // Then users[0] exists and writing to it is safe
@@ -1684,12 +1685,13 @@ users[0].account = 'admin';
 
 **三、区分越界读取与越界写入，写入前判空**
 
-越界读取会静默返回undefined（const u = users[0] 不会报错），越界写入才会抛错（users[0].account = ...）。因此不能因为"读取不报错"就认为后续写入安全。凡把可能为undefined的取值结果继续用于写入属性，都应先判空。
+越界读取会静默返回undefined（const u = users[0]不会报错），越界写入才会抛错（users[0].account = ...）。因此不能因为"读取不报错"就认为后续写入安全。凡把可能为undefined的取值结果继续用于写入属性，都应先判空。
 
-```screen
+```typescript
 // Not recommended: OOB read silently yields undefined, the write throws
 const user = users[count]; // undefined, no error
 user.account = 'admin';    // throws: Obj is not a Valid object
+
 // Recommended: guard before writing
 const user = users[count];
 if (user !== undefined && user !== null) {
@@ -1699,17 +1701,17 @@ if (user !== undefined && user !== null) {
 
 **四、其他同类场景的预防要点**
 
-本案例属于"越界写入undefined"，同族错误还可能来自其他对象有效性校验环节，处理原则一致——写入或使用前确认对象有效：跨线程（TaskPool/Worker）传递的对象需声明 @Sendable；调用 NAPI 接口前确认对象类型与必填字段完整；序列化前排除函数、Symbol、循环引用等不可序列化成员；弱引用deref()的返回值使用前必须判空。
+本案例属于"越界写入undefined"，同族错误还可能来自其他对象有效性校验环节，处理原则一致——写入或使用前确认对象有效：跨线程（TaskPool/Worker）传递的对象需声明@Sendable；调用NAPI接口前确认对象类型与必填字段完整；序列化前排除函数、Symbol、循环引用等不可序列化成员；弱引用deref()的返回值使用前必须判空。
 
 **五、Release包保留堆栈映射能力，确保问题可溯源**
 
 本案例崩溃日志显示"Cannot get SourceMap info, dump raw stack"，堆栈中仅有混淆后的方法名（runObjIsNotAValidObjectCase）和ObjIsNotAValidObjectCaseLogic.js:12的混淆位置，无源码行号映射。建议在问题排查阶段使用堆栈轨迹分析工具解析混淆栈，或在必要时保留SourceMap映射，确保错误发生后能快速溯源至具体代码位置，缩短问题定位周期。
 
-总结：本案例再次印证该类错误的本质是"对无效对象执行写入"。预防的核心思路可归纳为四条规则：边界前置（写入前校验 count < users.length）、构造前置（先 push 有效对象再写属性）、判空前置（区分越界读取与越界写入，写入前判空）、同类兜底（跨线程、NAPI、序列化、弱引用场景统一前置校验），再配合Release包堆栈映射保障可追溯性。将上述习惯融入日常编码与Code Review流程，可大幅降低此类错误的发生频次，提升HarmonyOS应用的运行时稳定性。
+总结：本案例再次印证该类错误的本质是"对无效对象执行写入"。预防的核心思路可归纳为四条规则：边界前置（写入前校验count < users.length）、构造前置（先push有效对象再写属性）、判空前置（区分越界读取与越界写入，写入前判空）、同类兜底（跨线程、NAPI、序列化、弱引用场景统一前置校验），再配合Release包堆栈映射保障可追溯性。将上述习惯融入日常编码与Code Review流程，可大幅降低此类错误的发生频次，提升HarmonyOS应用的运行时稳定性。
 
-## **The requested module does not provide an export name which imported by <imported-module>类案例**
+## The requested module <requested-module> does not provide an export name <export-name> which imported by <imported-module>类案例
 
-### **根因描述**
+### 根因描述
 
 在HarmonyOS应用开发中，"The requested module <requested-module> does not provide an export name <export-name> which imported by <imported-module>"是一种ES Module模块解析错误，在错误日志或运行时崩溃输出中表现为如下：
 
@@ -1718,16 +1720,16 @@ Error name:SyntaxError
 Error message:The requested module './utils/DateUtils' does not provide an export name 'DateUtils' which imported by 'ExportNameNotFound_Error/src/main/ets/pages/ExportNameNotFoundCaseLogic.js'
 ```
 
-该错误表示代码在通过import { yyy } from 'xxx' 具名导入时，被请求的模块xxx的导出表中不存在名为yyy的导出成员，模块系统在解析阶段拦截并抛出错误。与标准TypeScript/JavaScript的模块解析机制一致，ArkTS同样遵循ES Module规范：具名导入的标识符必须与目标模块的 export 声明逐一对应，不存在时直接报错。常发生在以下场景：
+该错误表示代码在通过import{ yyy } from 'xxx'具名导入时，被请求的模块xxx的导出表中不存在名为yyy的导出成员，模块系统在解析阶段拦截并抛出错误。与标准TypeScript/JavaScript的模块解析机制一致，ArkTS同样遵循ES Module规范：具名导入的标识符必须与目标模块的export声明逐一对应，不存在时直接报错。常发生在以下场景：
 
 * 模块重构后导出名称变更（类名/函数名/常量名重命名），但导入方未同步更新import语句。
 * 目标模块只有默认导出（export default），导入方却使用了具名导入（import { yyy } from）。
-* 导入名称存在拼写错误或大小写不匹配（如 DateUtils 与 Dateutil）。
+* 导入名称存在拼写错误或大小写不匹配（如DateUtils与Dateutil）。
 * 模块路径解析错误，实际加载到了另一个不含目标导出的模块文件。
 * 循环依赖场景下，一方模块在导入时另一方尚未完成导出初始化，导出表暂为空。
-* oh-package.json5/oh-package.json的条件导出（conditional exports）配置缺失目标平台分支，导致该平台下模块不提供对应导出。
+* oh-package.json5 / oh-package.json的条件导出（conditional exports）配置缺失目标平台分支，导致该平台下模块不提供对应导出。
 
-### **问题分析思路**
+### 问题分析思路
 
 第一步：提取日志关键信息
 
@@ -1738,19 +1740,19 @@ Error message:The requested module './utils/DateUtils' does not provide an expor
 
 第二步：定位问题代码
 
-根据报错堆栈或错误信息定位到具体的ArkTS/ETS文件行号，重点排查该文件中所有import { yyy } from 'xxx' 语句，确认目标模块xxx的导出表中是否存在名为yyy的导出。常见排查点：
+根据报错堆栈或错误信息定位到具体的ArkTS/ETS文件行号，重点排查该文件中所有import { yyy } from 'xxx'语句，确认目标模块xxx的导出表中是否存在名为yyy的导出。常见排查点：
 
-* 打开被请求模块xxx的源文件，检查是否存在export yyy声明（含 export function、export class、export const、export let、export { yyy } 等形式）。
+* 打开被请求模块xxx的源文件，检查是否存在export yyy声明（含export function、export class、export const、export let、export { yyy }等形式）。
 * 确认导出名称的拼写与大小写与import语句完全一致。
-* 确认目标模块是否使用export default，若是则导入方应使用默认导入而非具名导入。
+* 确认目标模块是否使用了export default，若是则导入方应使用默认导入而非具名导入。
 * 排查模块路径是否正确解析：相对路径基准是否为当前文件所在目录，别名路径（oh-package.json5中配置）是否指向预期文件。
 * 排查是否存在循环依赖：模块A导入模块B的导出，模块B又导入模块A的导出，导致某一方在解析时另一方导出表尚未填充。
 
-**说明** 
+说明
 
 Release构建的应用包安装后，JS异常栈缺少与源码行号的映射关系，堆栈信息仅显示混淆后的位置，无法溯源至原始代码行，会显示 "Cannot get SourceMap info, dump raw stack"，需使用[堆栈轨迹分析](../harmonyos-guides/ide-release-app-stack-analysis.md)工具解析。但本错误属于模块解析阶段错误，错误信息中已直接回显被请求模块路径xxx、缺失导出名yyy和导入方模块zzz，即使无SourceMap映射也可据此快速定位涉事import语句。
 
-### **关键字**
+### 关键字
 
 * 错误类型：SyntaxError（模块解析阶段）。
 * 错误信息：The requested module 'xxx' does not provide an export name 'yyy' which imported by 'zzz'。
@@ -1758,13 +1760,13 @@ Release构建的应用包安装后，JS异常栈缺少与源码行号的映射�
 * 堆栈信息作用：记录模块加载与调用路径，用于定位错误发生的具体位置（文件、行号）并追踪模块依赖链，了解导入是如何逐步触发的。
 * ArkTS崩溃日志中的其他字段及含义，详见[日志规格](../harmonyos-guides/jscrash-guidelines.md#日志规格)。
 
-### **案例分析**
+### 案例分析
 
 **案例一：** **模块重构后类名变更，导入方未同步更新**
 
 **问题日志**
 
-在入口应用中点击ExportNameNotFound\_Error按钮拉起独立模块，Ability启动并加载入口页pages/Index时，页面顶层静态导入的ExportNameNotFoundCaseLogic.js在模块实例化阶段解析失败，进程崩溃。崩溃日志如下
+在入口应用中点击ExportNameNotFound\_Error按钮拉起独立模块，Ability启动并加载入口页pages/Index时，页面顶层静态导入的ExportNameNotFoundCaseLogic.js在模块实例化阶段解析失败，进程崩溃。崩溃日志如下：
 
 ```screen
 Generated by HiviewDFX@OpenHarmony
@@ -1788,11 +1790,11 @@ Cannot get SourceMap info, dump raw stack:
     at __webpack_require__ (internal/modules/cjs/loader.js:xxx)
 ```
 
-对应代码位置：ExportNameNotFoundCaseLogic.js第23行，语句import { DateUtils } from '../utils/DateUtils' 中，被请求模块 ../utils/DateUtils的导出表内不存在名为DateUtils的导出，触发模块解析错误。该逻辑模块被入口页Index.ets顶层静态引用，Ability启动加载入口页时完成模块实例化，解析失败导致进程崩溃。
+对应代码位置：ExportNameNotFoundCaseLogic.js第23行，语句import { DateUtils } from '../utils/DateUtils'中，被请求模块../utils/DateUtils的导出表内不存在名为DateUtils的导出，触发模块解析错误。该逻辑模块被入口页Index.ets顶层静态引用，Ability启动加载入口页时完成模块实例化，解析失败导致进程崩溃。
 
 **问题代码**
 
-```screen
+```typescript
 // This page is the ability's entry page. Loading it forces evaluation of
 // ExportNameNotFoundCaseLogic.js, whose internal named import
 // `import { DateUtils } from '../utils/DateUtils'` fails during module
@@ -1804,7 +1806,7 @@ Cannot get SourceMap info, dump raw stack:
 //   The requested module '../utils/DateUtils' does not provide an export name
 //   'DateUtils' which imported by '.../ExportNameNotFoundCaseLogic.js'
 import { runExportNameNotFoundCase } from './ExportNameNotFoundCaseLogic';
-
+ 
 @Entry
 @Component
 struct Index {
@@ -1831,15 +1833,15 @@ struct Index {
 }
 ```
 
-```screen
+```typescript
 // The importer still uses the old class name DateUtils, which does not match the
 // refactored export name TimeUtils. This module is statically referenced by the
-// page Index.ets and loaded when the route is navigated to. The module system
-// fails to resolve the named import DateUtils at runtime and throws:
+// entry page Index.ets and evaluated when the ability loads its entry page. The
+// module system fails to resolve the named import DateUtils at runtime and throws:
 // The requested module '../utils/DateUtils' does not provide an export name
 // 'DateUtils' which imported by '.../ExportNameNotFoundCaseLogic.js'
 import { DateUtils } from '../utils/DateUtils';
-
+ 
 export function runExportNameNotFoundCase() {
   // Error: DateUtils.js no longer exports DateUtils, the export name is TimeUtils
   const str = DateUtils.format(new Date());
@@ -1849,24 +1851,30 @@ export function runExportNameNotFoundCase() {
 
 **分析步骤**
 
-1. 根据崩溃日志中Error message字段提取三元组：被请求模块 ../utils/DateUtils、缺失导出名 DateUtils、导入方模块ExportNameNotFound\_Error/src/main/ets/pages/ExportNameNotFoundCaseLogic.js。
+1. 根据崩溃日志中Error message字段提取三元组：被请求模块../utils/DateUtils、缺失导出名DateUtils、导入方模块ExportNameNotFound\_Error/src/main/ets/pages/ExportNameNotFoundCaseLogic.js。
 2. 根据堆栈定位到ExportNameNotFoundCaseLogic.js第23行，对应import { DateUtils } from '../utils/DateUtils'语句。
-3. 打开被请求模块DateUtils.js，检查其导出声明：该文件仅导出export class TimeUtils，导出表中不存在DateUtils。
+3. 打开被请求模块DateUtils.js，检查其导出声明：该文件仅导出export lass TimeUtils，导出表中不存在DateUtils。
 4. 进一步排查变更历史：该模块在近期重构中将类名由DateUtils重命名为TimeUtils，导出名称随之变更，但导入方ExportNameNotFoundCaseLogic.js的import语句未同步更新，仍引用旧名称DateUtils。
 5. 最终分析出根因为模块重构后导出名称变更，导入方未同步更新具名导入标识符，模块系统在解析阶段发现导出表中无匹配项，抛出SyntaxError。
 
-**说明** 
+**说明**
 
-本案例错误信息形式为 "The requested module 'xxx' does not provide an export name 'yyy' which imported by 'zzz'"，属于ES Module具名导入解析阶段错误，由模块系统在导出表查找失败时抛出SyntaxError。排查思路一致：先从错误信息中提取三元组（被请求模块、缺失导出名、导入方模块），再打开被请求模块确认导出表是否包含目标导出名。注意：ArkTS编译器会对.ets页面内的具名导入做静态校验（构建期即报错），因此本案例将错误导入置于.js逻辑模块中，使其在运行时模块加载阶段抛出，与崩溃日志中Module.eval的运行时表现一致。
+本案例错误信息形式为 "The requested module 'xxx' does not provide an export name 'yyy' which imported by 'zzz'"，属于ES Module具名导入解析阶段错误，由模块系统在导出表查找失败时抛出SyntaxError。排查思路一致：先从错误信息中提取三元组（被请求模块、缺失导出名、导入方模块），再打开被请求模块确认导出表是否包含目标导出名。注意：ArkTS编译器会对.ets页面内的具名导入做静态校验（构建期即报错），因此本案例将错误导入置于.js逻辑模块中，使其在**运行时模块加载阶段**抛出，与崩溃日志中Module.eval的运行时表现一致。
 
 **修复方法**
 
-```screen
+上述分析已经明确为导入名称与导出名称不匹配导致模块解析失败。对于这类问题，应根据实际意图选择正确的修复方式：
+
+**更新导入方，使具名导入名称与导出名称一致**
+
+若模块重构后导出名称变更为TimeUtils是预期行为，则将导入方的import语句及所有引用处同步更新为新名称。
+
+```typescript
 // Fix case: when navigating to this page, ExportNameNotFoundFixLogic.js is loaded.
 // The named import TimeUtils matches the export name, so the module resolves
 // normally and the page runs correctly (see JSCrashCaseAnalyseExportNameNotFoundFixLogic in that file).
 import { runExportNameNotFoundFix } from './ExportNameNotFoundFixLogic';
-
+ 
 @Entry
 @Component
 struct Index {
@@ -1883,47 +1891,43 @@ struct Index {
 }
 ```
 
-```screen
+```typescript
 // Fix: the import name matches the export name (TimeUtils), so the module
 // resolves normally.
 import { TimeUtils } from '../utils/DateUtils';
-
+ 
 export function runExportNameNotFoundFix() {
   const str = TimeUtils.format(new Date());
   console.log(str);
 }
 ```
 
-上述分析已经明确为导入名称与导出名称不匹配导致模块解析失败。对于这类问题，应根据实际意图选择正确的修复方式：
+### 常见易错代码预防建议
 
-**更新导入方，使具名导入名称与导出名称一致**
-
-若模块重构后导出名称变更为TimeUtils是预期行为，则将导入方的import语句及所有引用处同步更新为新名称。
-
-### **常见易错代码预防建议**
-
-针对 "The requested module 'xxx' does not provide an export name 'yyy' which imported by 'zzz'" 这一类模块导出错误，其核心成因在于具名导入的标识符在目标模块导出表中不存在。在HarmonyOS应用开发中，可从以下几个维度建立预防机制，从源头降低此类崩溃风险。
+针对"The requested module 'xxx' does not provide an export name 'yyy' which imported by 'zzz'" 这一类模块导出错误，其核心成因在于具名导入的标识符在目标模块导出表中不存在。在HarmonyOS应用开发中，可从以下几个维度建立预防机制，从源头降低此类崩溃风险。
 
 **一、重构导出名称时同步更新所有导入方**
 
 模块重构中重命名导出（类名、函数名、常量名）是触发该错误的高频场景。建议重构时使用IDE的"重命名符号"功能全局替换，而非手动修改单个文件，确保所有引用处同步更新。重构后执行全量编译验证，利用编译器在构建阶段拦截不匹配的导入。
 
-```screen
+```typescript
 // Not recommended: rename the export manually and miss some importers
 // utils.ets renames export class DateUtils to export class TimeUtils
 // but Index.ets still imports { DateUtils }, causing a compile/runtime error
+
 // Recommended: use the IDE's rename-symbol feature to replace globally, or run a full build after refactoring
 import { TimeUtils } from '../utils/DateUtils'
 ```
 
 **二、区分默认导出与具名导出，避免混用**
 
-目标模块使用export default时，导入方必须使用默认导入语法（import yyy from 或 import { default as yyy } from），不能使用具名导入（import { yyy } from）。反之，目标模块使用具名导出时，导入方不能使用默认导入。混用是触发该错误的常见原因。
+目标模块使用export default时，导入方必须使用默认导入语法（import yyy from或import { default as yyy } from），不能使用具名导入（import { yyy } from）。反之，目标模块使用具名导出时，导入方不能使用默认导入。混用是触发该错误的常见原因。
 
-```screen
+```typescript
 // Not recommended: the module only has a default export, but a named import is used
 // utils.ets: export default class DateUtils { ... }
 import { DateUtils } from '../utils/DateUtils'  // Error: no named export DateUtils
+
 // Recommended: use a default import for a default export
 import DateUtils from '../utils/DateUtils'
 // Or import default using the named form
@@ -1932,12 +1936,13 @@ import { default as DateUtils } from '../utils/DateUtils'
 
 **三、导入名称与导出名称严格对齐，注意大小写**
 
-ArkTS/JS的标识符区分大小写，DateUtils 与 dateUtils 是不同的导出名。导入名称的拼写与大小写必须与导出声明完全一致，否则模块解析阶段会因导出表中找不到匹配项而报错。
+ArkTS/JS的标识符区分大小写，DateUtils与dateUtils是不同的导出名。导入名称的拼写与大小写必须与导出声明完全一致，否则模块解析阶段会因导出表中找不到匹配项而报错。
 
-```screen
+```typescript
 // Not recommended: the import name casing does not match the export
 // utils.ets: export class DateUtils { ... }
 import { dateutils } from '../utils/DateUtils'  // Error: should be DateUtils
+
 // Recommended: match the casing exactly
 import { DateUtils } from '../utils/DateUtils'
 ```
@@ -1946,10 +1951,11 @@ import { DateUtils } from '../utils/DateUtils'
 
 模块A导入模块B的导出，模块B又导入模块A的导出，形成循环依赖时，某一方在解析阶段另一方导出表尚未填充，可能触发该错误或访问到undefined。建议通过提取公共模块打破循环，将共享逻辑下沉到独立的第三方模块中，由A和B分别依赖该公共模块，而非互相依赖。
 
-```screen
+```typescript
 // Not recommended: A and B import each other, forming a circular dependency
 // moduleA.ets: import { b } from './moduleB'; export const a = b + 1
 // moduleB.ets: import { a } from './moduleA'; export const b = a + 1
+
 // Recommended: extract a shared module to break the cycle
 // common.ets: export const base = 1
 // moduleA.ets: import { base } from './common'; export const a = base + 1
@@ -1960,9 +1966,10 @@ import { DateUtils } from '../utils/DateUtils'
 
 具名导入的模块路径必须正确解析到目标文件。相对路径的基准是当前文件所在目录，别名路径需在oh-package.json5中正确配置。路径错误会导致加载到另一个不含目标导出的模块文件，从而报错。建议使用IDE的路径自动补全功能，并在重构目录结构后全量编译验证路径有效性。
 
-```screen
+```typescript
 // Not recommended: wrong relative-path base, loads an unexpected file
 import { DateUtils } from './DateUtils'  // It is actually under pages/, so the path should be ../utils/DateUtils
+
 // Recommended: use IDE path completion, or configure an alias and import via it
 import { DateUtils } from '../utils/DateUtils'
 // Or use the alias configured in oh-package.json5
@@ -1973,7 +1980,7 @@ import { DateUtils } from '@app/utils/DateUtils'
 
 oh-package.json5/oh-package.json的conditional exports（条件导出）可按平台或环境指定不同的入口文件。若目标平台分支未配置或入口文件不含目标导出，则在该平台下运行时会报错。建议在新增导出后，检查所有条件分支的入口文件是否均提供该导出，或在共享入口中统一导出。
 
-```screen
+```json
 // Not recommended: the conditional export branch is missing the target export
 // oh-package.json5
 {
@@ -1985,6 +1992,7 @@ oh-package.json5/oh-package.json的conditional exports（条件导出）可按�
     }
   }
 }
+
 // Recommended: all branch entries export consistently, or aggregate via a shared entry
 {
   "main": "./src/main/ets/index.ets",
@@ -1998,6 +2006,6 @@ export { DateUtils } from './utils/DateUtils'
 
 **七、Release包保留堆栈映射能力，确保问题可溯源**
 
-Release构建的应用包中JS异常栈缺少与源码行号的映射关系，崩溃日志会显示 "Cannot get SourceMap info, dump raw stack"，导致无法定位原始代码行。但本错误的Error message已直接回显被请求模块路径、缺失导出名和导入方模块三元组，可据此快速定位。建议在问题排查阶段同时使用堆栈轨迹分析工具解析混淆栈，或在必要时保留SourceMap映射，确保错误发生后能快速溯源至具体代码位置，缩短问题定位周期。
+Release构建的应用包中JS异常栈缺少与源码行号的映射关系，崩溃日志会显示"Cannot get SourceMap info, dump raw stack"，导致无法定位原始代码行。但本错误的Error message已直接回显被请求模块路径、缺失导出名和导入方模块三元组，可据此快速定位。建议在问题排查阶段同时使用堆栈轨迹分析工具解析混淆栈，或在必要时保留SourceMap映射，确保错误发生后能快速溯源至具体代码位置，缩短问题定位周期。
 
 总结：该类错误的本质是"具名导入的标识符在目标模块导出表中不存在"，预防的核心思路是导出同步、导入对齐、依赖解环、路径校验与静态前置。将模块导入导出的一致性检查前移至编码与构建阶段，可大幅降低此类崩溃的发生率，提升HarmonyOS应用的模块健壮性。

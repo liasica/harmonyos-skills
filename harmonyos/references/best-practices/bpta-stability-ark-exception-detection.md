@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 使用方舟异常信息增强检测
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 方舟类问题检测 > 使用方舟异常信息增强检测
 category: best-practices
-scraped_at: 2026-12-08T14:48:51+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:417fc98a06dd52ca7a5645d6a6ee54c2b9f9557998d50ea956768562d5d36cd4
+scraped_at: 2026-12-16T17:15:25+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:2cd5f53b985df2f1d34dd4985c92d40b3fdd324323124636739bfcbe7ea0f74d
 ---
 
 ## 概述
@@ -20,8 +20,7 @@ content_hash: sha256:417fc98a06dd52ca7a5645d6a6ee54c2b9f9557998d50ea956768562d5d
 
   点击**Run > Edit Configurations >** **Diagnostics**，勾选**Enhanced Error Info**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-5f-SUG8SAaAp_P-UD_b8A/zh-cn_image_0000002829086095.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CADA4E8C0A347E05543EBA1C080B40710BC66936F66EB17E7486135D3D1137E)
-
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/cGy-UU71QcSGATC4NVkEfQ/zh-cn_image_0000002835662989.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=B70B3F99A3C224CE6948816208C3F6330256E2F325DB6BEC7A0C5B28A97B6FB6)
 * 方式二
 
   通过命令行开启。
@@ -35,4 +34,4 @@ content_hash: sha256:417fc98a06dd52ca7a5645d6a6ee54c2b9f9557998d50ea956768562d5d
 1. 运行或调试当前应用。
 2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/dn1fp37hRLOcqv2n0dF1ag/zh-cn_image_0000002800526230.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=5920DB52D67C43B5151794C86EAE32DC2FF193B4A3A2839BA8F1BF8306760E2E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/_jeMZiWmQ86a_3bREah3cQ/zh-cn_image_0000002835942991.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A7C08D12DC907DBCEA97C33D4F4040E7817C3AD94AB9856B47EF95848D416D0)

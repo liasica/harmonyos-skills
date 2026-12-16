@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-video-adap
 title: Web页面视频适配
 breadcrumb: 最佳实践 > 应用框架 > ArkWeb > Web页面视频适配
 category: best-practices
-scraped_at: 2026-12-08T14:48:40+08:00
+scraped_at: 2026-12-16T17:15:16+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:3d37531966d220df0297cab12c2f4b542c96f117a4bc81e1022d605cb7545a28
+content_hash: sha256:91e1166d80f52a44ab315a591b0e795bd8fe9a73ef3d85a5db9f5df94f6648b2
 ---
 
 ## 概述
@@ -24,12 +24,12 @@ content_hash: sha256:3d37531966d220df0297cab12c2f4b542c96f117a4bc81e1022d605cb75
 
 **图1** 默认情况下进入视频全屏播放效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/36O7BQYVR0KXE2CQsQrYug/zh-cn_image_0000002800685584.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C96402F6937525E243A3A3C89293E24392091FF859FEC666F18DE337DB0D80E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/gxtoM-EDTLi9atQUAED1PQ/zh-cn_image_0000002806947730.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC001A481D9AA20A809C2350C7501723D750F9C76F40BF4F99929CCBBFFBC5DC)
 
 ### 实现原理
 
 **图2** Web页面适配全屏播放视频流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/qW3tMRVTQYaJ6jq29AFkZg/zh-cn_image_0000002829205449.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBEF280C214D1A1E55AD5AA2183CD6113CF4A2B52507614959377F9C140AE28C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/UAWFeUt7TkyKG-dqh4aJ2w/zh-cn_image_0000002835387397.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E5B189995DC771E04886A80A524ED1F8B1CBD1F65554091DC47B5830D430E4 "单击放大")
 
 全屏播放视频首先需要Web页面做沉浸式展示，才能保证在进入全屏显示后，视频能够在非安全区展示。具体实现可以参考[开发应用沉浸式效果](../harmonyos-guides/arkts-develop-apply-immersive-effects.md)。
 
@@ -43,7 +43,7 @@ content_hash: sha256:3d37531966d220df0297cab12c2f4b542c96f117a4bc81e1022d605cb75
 * 若为使用Navigation加载的页面，则可在NavDestination的[onBackPressed()](../harmonyos-references/ts-basic-components-navdestination.md#onbackpressed10)回调中，同样通过调用[exitFullScreen()](../harmonyos-references/arkts-apis-webview-nativemediaplayerbridge.md#exitfullscreen12)退出全屏。
 
 **图3** Web页面适配全屏播放效果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/P0dH7YruSYCVhRFSBwaASg/zh-cn_image_0000002829085501.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6BC56714A3B322D6403085A6264DA6AAF9DDA2311102F57D95BBF3C06D73EE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/JqF4uHnUTRioQu5C3UidzQ/zh-cn_image_0000002835387393.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=463D4C4B922BA8B695FA550B5E64134608E73B2D790C167538B06A0607242795)
 
 ### 实现步骤
 
@@ -162,7 +162,7 @@ content_hash: sha256:3d37531966d220df0297cab12c2f4b542c96f117a4bc81e1022d605cb75
 长按复制视频链接经常被应用于社交分享的场景，用户在应用内看到感兴趣的视频内容希望分享给周边的人，通过长按希望分享的视频选中“复制视频链接地址”选项，可以帮助用户快捷准确地获取到视频的链接地址。
 
 **图4** 长按复制视频链接地址效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/umH9YDj2SP-zwxwMZSryDA/zh-cn_image_0000002800525634.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C2C5C167EF20BAE27139100BE19D2A40CBAA7283E36E839DECEDEE1410F6F67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/deyqHvr8TdOFBng0Oh6nTA/zh-cn_image_0000002807107644.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=733ABCCCA13432110A8966AA8E68B734B92DEBA0E3C36C4E851C0E88203998D8)
 
 ### 实现原理
 
@@ -327,7 +327,7 @@ content_hash: sha256:3d37531966d220df0297cab12c2f4b542c96f117a4bc81e1022d605cb75
 ### 实现原理
 
 **图5** 长按下载视频整体适配流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Wms7DwWKSTqy9t1V5eVb1Q/zh-cn_image_0000002800525640.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04B1667EF4CE11436F8E78C298C7557D2988768DDEB0A2BAA593E7D28DFB0F4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/OPmQkMUcQhGMyhWFss9HyA/zh-cn_image_0000002806947732.png?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9D06D4A5137CA791BDF32FA52002D6D07914DB4EFD0181E56ADB1347C85B45 "单击放大")
 
 长按视频区域后，可通过在[onContextMenuShow()](../harmonyos-references/arkts-basic-components-web-events.md#oncontextmenushow9)接口中事件参数的[getSourceUrl()](../harmonyos-references/arkts-basic-components-web-webcontextmenuparam.md#getsourceurl9)方法获取到视频链接地址。
 
@@ -341,7 +341,7 @@ content_hash: sha256:3d37531966d220df0297cab12c2f4b542c96f117a4bc81e1022d605cb75
 通过Web组件关联的WebviewController调用[startDownload()](../harmonyos-references/arkts-apis-webview-webviewcontroller.md#startdownload11)并传入视频链接地址触发下载。
 
 **图6** 长按下载视频效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/7U2bWPwiRD6YcoSTsRrAMA/zh-cn_image_0000002800525638.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF90936AC74EEF86EC2983DE6DC143CDBA8AE21CEA650DD6330168485036C3EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7IOhAqE6Tvm-_zpd161KSw/zh-cn_image_0000002807107650.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091516Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1219106793C3CC34A1E1F01E3A5CDC43469EDA50FD0ECCA103CE10A05F39F59)
 
 ### 开发步骤
 

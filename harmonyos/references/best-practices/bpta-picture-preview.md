@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-picture-pr
 title: 图片预览器
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 图片预览器
 category: best-practices
-scraped_at: 2026-12-08T14:48:46+08:00
+scraped_at: 2026-12-16T17:15:21+08:00
 doc_updated_at: 2026-12-01
-content_hash: sha256:58ba4d7e13c2ec1aba3adc729994981237eeabc0e610d19f756cb950789baea2
+content_hash: sha256:7d2e7ea3d0fe6fb23a5430c9cd5a4f95aa3e149ac4348f573f9b27d9b40d465f
 ---
 
 ## 概述
 
 图片预览器是常见的开发应用场景。在诸多日常使用的软件中，图片预览器都是提升用户体验的关键组件。它允许用户在上传、分享或编辑图片之前，先对图片进行预览，从而确保图片的质量和效果符合预期。 本文将深入探讨实现图片预览器过程中的几个复杂场景，具体包括：图片如何“跟手”，如何计算并合理限制图片的边界，以及如何解决[Swiper](../doccenter-references/api/ts-container-swiper.md)组件与滑动手势之间产生的冲突问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/cjhcNtZ2QACeuotDaiCANQ/zh-cn_image_0000002829086345.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EFC8779F443F8EC9E8E6C7C459F2441ACBAC8239A818270225CBA353C673DEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ax7jzZnnThSm2ICp9TgbhQ/zh-cn_image_0000002835388113.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F84F1027BD8A5033FFD3642D668AD25244F196D0DA23B4928F8ADD53F98AF9FD)
 
 ## 实现原理
 
@@ -37,11 +37,11 @@ content_hash: sha256:58ba4d7e13c2ec1aba3adc729994981237eeabc0e610d19f756cb950789
 
 在平移“跟手”中，无论用户的手指如何在屏幕上滑动，其触摸点相对于图片所保持的百分比位置始终保持不变。缩放“跟手”则是在用户手势缩放图片时，保持手势中心点相对屏幕坐标不变。同时，该中心点相对图片内容的百分比位置也保持不变。屏幕是蓝色区域，初始图片是橙色区域，放大后的图片是灰色区域，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/mCKLJtNDTuCtuSifWUMWzw/zh-cn_image_0000002800686422.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=598349C83B4083BA0F64702FE210102EC0A45AF0A7A2C3033D3E8B59D6220161)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/5IiY2ZSYRvGgLhI7w75edQ/zh-cn_image_0000002807108364.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BBF95B4C15603CE617486DE6CE29A26E56938555236DEDFB245BEE97761E01A)
 
 假定当前图片位置是<lastScale, offsetX, offsetY>，组件原始宽高为<w, h>，本次缩放图片的缩放值为scale，缩放的中心点百分比位置为<centerX, centerY>，偏移为<offX, offY>，计算终点位置设为<scale', offsetX', offsetY'>。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/XRnEpiy8QtumLtPzBTMcEw/zh-cn_image_0000002829086343.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF78D6E652D50973A93E185822DB59511F55D6BA15C03933FCB324050EF1688A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/PY4irfktSi2by1qH2UwujA/zh-cn_image_0000002835388115.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=992CB507BFC902C46A03E20CCB00479B04445291B6C3E49ABAD6F169E2952268)
 
 如上图所示，假定缩放时未发生偏移。蓝色表示交互开始时的组件，橙色表示交互后的组件。若缩放中心位于图片中心（图1），组件最终的offset保持不变；若缩放中心位于最左边缘（图3），放大过程中整个组件的中心向右偏移。由此可计算图片的最终位置。其中，图2、图3中的问号代表图片的偏移量，图中橙色圆点是图片缩放操作的中心点。在以下计算公式中，0.5表示图片中心点的百分比位置，即50% = 0.5。
 
@@ -63,7 +63,7 @@ content_hash: sha256:58ba4d7e13c2ec1aba3adc729994981237eeabc0e610d19f756cb950789
 
   缩放中心百分比位置<centerX , centerY>计算。橙色为手机屏幕，触摸点反馈的坐标(x,y)是相较屏幕左上角的（假设组件布满全屏），如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/jhqRpulFSfu4NSHEBmZh7Q/zh-cn_image_0000002829086341.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A12F09C16CD17616BB86DD169A331A29DD13FDF1C0CBB0C35A8F666179AE0A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/jox1xTKAThqPVz4n_jK-Bw/zh-cn_image_0000002806948454.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=575773B9EBA27FD2C3A2DDC02183E6D58DEEB93B379C17C08E85230D52FE3295)
 * centerX = ( x - imgX ) / imgWidth
 
   = ( 触摸点坐标x- X方向图片左上角的坐标）/ 图片的宽度
@@ -86,11 +86,11 @@ content_hash: sha256:58ba4d7e13c2ec1aba3adc729994981237eeabc0e610d19f756cb950789
 
 如下图，当X方向offset到达上界时图片上边缘x坐标等于0：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/U-uy5poMQ4Cvsq6FZBrDow/zh-cn_image_0000002800686428.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=707617535A40A9D3978C8526F46FE1143338449F63B8224448333579B7E7B3E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0wlSTcgUSnSrlEa4F7S8MA/zh-cn_image_0000002835548095.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=74E50146CC52A7FA55B58AE5F5D1690320302D0282FECAEBFDD27A07115998CD)
 
 到达下界时，图片右边缘与显示区域右边缘重合：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/ui2Ei6m2Tw-p88TAIIDrOQ/zh-cn_image_0000002800686430.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=E38192ADA0EDE2B7BAED984924FCD2ED6EA2BF51C4560F672B2E094DBB8205D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/b6qoRJ7pRE6N6rXJ9F5utQ/zh-cn_image_0000002806948456.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF84F58AA0FC16EC0C689902EC1FBF5B9516422383014E111EE4360291532FD)
 
 ```screen
 // Calculate the actual display size of the scaled image.
@@ -140,7 +140,7 @@ if (scaledImageHeight > this.componentHeight) {
 
 跟手技术细分为两大类别：平移“跟手”与缩放“跟手”，接下来，将对这两者进行讲解。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/bF49PmRkQVeI-LRFDvIlRQ/zh-cn_image_0000002829206285.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=16E23180D6D8B71D55D60F92E4DFC67564A5D0F3C0C412DAE4016164B5EB821E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/pnsurXg9ShulXcGDP6TfrQ/zh-cn_image_0000002806948452.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=673E1A16B1A8DE6A9D997356C4EB731F5ED3EF520BB55A1FA02094C6738EC380)
 
 1. 响应平移手势：使用[PanGesture()](../doccenter-references/api/ts-basic-gestures-pangesture.md)接口实现滑动手势控制，为了实现单指滑动效果，需将参数fingers设置为1，当图片拖动后，即可获取当前图片的偏移量，具体为event.offsetX与event.offsetY。
 
@@ -398,7 +398,7 @@ if (scaledImageHeight > this.componentHeight) {
 
    当图片滑动至左边界或右边界时，将this.isDisableSwipe设置为false；此时，Swiper组件将激活滑动切换功能，允许用户切换图片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/gHECd1R8RkO2VhfH0b_95A/zh-cn_image_0000002800686426.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D42B86CFE1EE80EA3307BD7B0C2DDAE11D4D40D3F729F892AFFA154624FCE86)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Rfn2mj6OR7Srcjk0DfLf9A/zh-cn_image_0000002835548097.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D8D0EE731A62D615FAA4C7D7F3220AB373962EA4E992F527BC7B66649C4005D)
 
    ```screen
    // Picture Boundary Restriction

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 窗口方向
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备窗口形态 > 窗口方向
 category: best-practices
-scraped_at: 2026-12-08T14:48:42+08:00
-doc_updated_at: 2026-11-24
-content_hash: sha256:6fb1273aea50645153a2b20194c054c7fcfbc77f78e3b4dfce8bcc04860305f1
+scraped_at: 2026-12-16T17:15:18+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:ac74652df2d1c12e03d798d67637ddd37d6ebf6889cb5f94242209bc3ce6a0bb
 ---
 
 ## 概述
@@ -35,7 +35,7 @@ content_hash: sha256:6fb1273aea50645153a2b20194c054c7fcfbc77f78e3b4dfce8bcc04860
 
 目前HarmonyOS系统中设备的显示方向有以下四种，对应真机实际状态如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/DjOnfpxtRvudsLRuCIfWhA/zh-cn_image_0000002829206169.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F0AE6A1F93EF311EB5C13319CC8CC9587E4406589C92D4374918CB9BD75FCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/HIFP38CHRDeEx3KFNiyMQg/zh-cn_image_0000002835547951.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E04B1DFC1C35D392D9E46E89D649384C03375CBCA12254857FB01BD8A36E1F7)
 
 **基本定义：**
 
@@ -189,7 +189,7 @@ content_hash: sha256:6fb1273aea50645153a2b20194c054c7fcfbc77f78e3b4dfce8bcc04860
 
 上述表格也可以抽象为如下的决策逻辑，如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/NAhpOeaJTpyd332w0Uw7Gw/zh-cn_image_0000002829086215.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=480D9229CFADB52436B2EC1729B60AA33D036A72DABB18C1421428B6DE77B95F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/wMVanXGtQrGs6c8_n_fcfA/zh-cn_image_0000002806948292.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5026AF4D56876D434726318C84EA46AF52D3B390507345AD168BE79790E9BE "单击放大")
 
 **说明** 
 
@@ -466,13 +466,13 @@ content_hash: sha256:6fb1273aea50645153a2b20194c054c7fcfbc77f78e3b4dfce8bcc04860
 
 以备忘录应用为例，当系统关闭旋转锁定后，应用页面会随手机旋转自动切换横竖屏；打开旋转锁定时，则不会发生旋转行为，此时需配置为AUTO\_ROTATION\_RESTRICTED。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/NwTPibjwS5qw-XXfjH9DXg/zh-cn_image_0000002829086225.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=9292DB55E1CEF4F9401302A263ED85AB4FF6822D28267CA378A42E1F68354002 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/nNLAC9YvTn24lUCjK4JTUA/zh-cn_image_0000002835387985.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=14A6412C2BB6B1430BE0EF0D65E8DEDD38E9DEA7A69204EC0CE55078B34624DF "单击放大")
 
 ### 窗口级配置
 
 它作用于整个应用窗口（window），定义该窗口的横竖屏旋转策略，并对基于Navigation组件和Router模块实现的路由跳转均生效。一旦配置，除非显式修改，否则对窗口内所有页面生效。
 
-1. 在onWindowStageCreate()中调用窗口提供的[setPreferredOrientation](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)方法即可设置整个应用窗口默认方向。
+1. 在onWindowStageCreate()中调用窗口提供的[setPreferredOrientation()](../harmonyos-references/arkts-apis-window-window.md#setpreferredorientation9)方法即可设置整个应用窗口默认方向。
 
 2. 如果应用内页面的窗口旋转策略不一致，则需要执行本步骤。在页面进入时（aboutToAppear），调用window.setPreferredOrientation()定义当前页面对应的窗口旋转策略；在页面退出时（aboutToDisappear），调用window.setPreferredOrientation()恢复即将展示页面对应的窗口旋转策略。
 
@@ -502,7 +502,7 @@ aboutToDisappear(): void {
 
 视频播窗横竖屏切换
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/9bjqAh8QTw6Np3APvsAgVg/zh-cn_image_0000002800686258.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1159364C8BF9230FB6470873D46944EF23A79E0C451A424B68640C58BC7436 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/jlqH9wfWQoqw4d2WEvbF1g/zh-cn_image_0000002835388005.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=F58EFDCD02927520260A3FD45981353BBEEF7520878F6166F0B724FFC6960412 "单击放大")
 
 ### 页面级配置
 
@@ -647,11 +647,11 @@ aboutToDisappear(): void {
 
 例如：视频或者游戏类应用在横屏模式下开启悬浮窗后，页面没有适配横屏，导致内容显示不全或者观看体验不好。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/lMkvdQxMQNigCnLehwMoVA/zh-cn_image_0000002800526332.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8CEBFD2099280705F8D822BB06E085FD64A92CECAC7715E7758489CE67B208 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/06jnAapNS6eBaFYCzHfCJA/zh-cn_image_0000002835547929.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=56CC038C495B152C96728A61F3EC750AC40A92EF2AD6E5A2EA5AD114373859C0 "单击放大")
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/AhOdwFyeS8WcE5xgzaWcfg/zh-cn_image_0000002829206131.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D93B50DE057F0F20C5F14BAF34872A52A0EDCBBC22E38A74BEF3002BCF3961F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/OkoL6xIOTq6OrFJH903ucw/zh-cn_image_0000002806948274.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=71E6D47F4E5A9A0740A3A6928A55F6066BFA463E75F6BC5101349C26FFA7729A "单击放大")
 
 ## 为多设备配置旋转策略
 
@@ -915,7 +915,7 @@ function ImageItem(imageSrc: ResourceStr) {
 
 下图展示了应用层、多设备工具模块与系统层之间的整体协作流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/OJHpkq19TFqthDe87c89hw/zh-cn_image_0000002829086185.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44BBB3CECD6B0643DFB02B16D3B3B6527008F01449E43F92789D54358A7B12D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/eUDn6NX5QEWaVPnghSvYew/zh-cn_image_0000002807108236.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=859687DFD56F03352EBB6B0798644CC44111ECB3C726305B62F05D3C85B34E42)
 
 **响应式规则引擎**（responsiverule目录模块）
 
@@ -1837,7 +1837,7 @@ export struct VideoDetail {
 
 rotation的取值有4种，分别对应下图所示的4个方向（以直板机为例）。如果需要更精准的角度信息，则需要配合设备sensor获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/uL3CpiugRrmgdO1FPph8lg/zh-cn_image_0000002829206161.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=07B3C5C6B0B11063417C375E4D2F18924EEB04E0AEE42EC459DAC04A1D90C9D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/y5z1_dUTQjuc5e9xUoFECQ/zh-cn_image_0000002806948324.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2923B99156B7F3A227DAC28FA813009FC49C9DE6BD669F246F2208C41BB0453 "单击放大")
 
 | 值 | 含义 |
 | --- | --- |
@@ -1855,14 +1855,14 @@ rotation的取值有4种，分别对应下图所示的4个方向（以直板机�
 
 ### display.Orientation与display.rotation的关系
 
-display.Orientation 为屏幕当前的朝向状态，display.rotation 为屏幕相对自然方向的物理旋转角度。display.Orientation 和 display.rotation 均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation 取值为 0° 时，display.Orientation 既可能为竖屏状态，也可能为反向横屏状态。
+display.Orientation为屏幕当前的朝向状态，display.rotation为屏幕相对自然方向的物理旋转角度。display.Orientation和 display.rotation均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation取值为0°时，display.Orientation既可能为竖屏状态，也可能为反向横屏状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/AlgnjOsYTpe8V2V6ZRnLhA/zh-cn_image_0000002800526302.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB388BA8789CCA01DA19BFD00C571FE933DE667D22B123C23F450A25D1B0922 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7YXTEwSNR76YOw9rqwL_zA/zh-cn_image_0000002807108258.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=736325F74DDC4B486E7C8D39D91042E0AFD7941098D7555CA78FBE97509E620F "单击放大")
 
 ### window.getLastWindow的方式获取窗口出现延迟
 
-1. 由于getLastWindow底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
-2. 使用windowStage.getMainWindowSync的同步方法获取窗口实例。
+1. 由于getLastWindow()底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
+2. 使用windowStage.getMainWindowSync()的同步方法获取窗口实例。
 
 ```screen
 aboutToAppear(): void {
@@ -1902,7 +1902,7 @@ aboutToDisappear(): void {
 2. 打开Log页面，依次在筛选框中选择“当前的连接设备”、“No filters”、“当前的调试应用”、“Debug”或“Info”，最后在关键字栏填写“SetRequestedOrientation”。
 3. 操作问题页面后，在日志中查看系统日志，找到应用包名一行的日志，lastReqOrientation表示应用最后的窗口旋转策略，target表示目标窗口旋转策略，后面的数字可参考下方对照表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/yoGh1RYbRvKL6OWg7Lu7VQ/zh-cn_image_0000002829206145.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DDB3D230890A13897F85E320D24F6AA4419C78C640C577031D45D7159DD6845)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nQni10a5R6anV0P-Y-OCVQ/zh-cn_image_0000002835387979.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E6B6F8AB052574A4CDBCDB1DFE4E0260C616D3E6348CC19CC8FE7F27C4E2E5)
 
 日志中查看窗口方向对照表
 

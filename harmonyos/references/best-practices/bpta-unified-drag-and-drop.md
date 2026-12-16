@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-unified-dr
 title: 统一拖拽
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 统一拖拽
 category: best-practices
-scraped_at: 2026-12-08T14:48:39+08:00
+scraped_at: 2026-12-16T17:15:14+08:00
 doc_updated_at: 2026-11-09
-content_hash: sha256:ab19a6b34043f511754e38428c28471a565b27f25e62df543f0ff6fa15365288
+content_hash: sha256:88585b0b461ef25cc8875980766cd097843e5012e155afb9fcea017dd7ae2431
 ---
 
 ## 概述
@@ -157,7 +157,7 @@ Column() {
 **运行效果**
 
 **图1** 拖拽图片增加水印  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/byJqgKnKRZK_Cap3tIoF3Q/zh-cn_image_0000002829206307.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=60EF92EDD5354FB851E55154FC566B2D0EF3E09AA50EF9291F6ACA71C06603BA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/qUXbMvqGQemPNAlPh9OLWg/zh-cn_image_0000002806948680.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC32E8F841238C9F776BA77993F57AA1E1650E08D49DAF82C9DD64E6C690DB1 "单击放大")
 
 **实现原理**
 
@@ -275,7 +275,7 @@ Column() {
 **运行效果**
 
 **图2** 自定义拖拽背板  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/rlPYSaIMRRip_I8JWMjA_g/zh-cn_image_0000002829206319.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=05DBFD95998205A4041E0D3094E96FD11A3C5DB570E972B684473CEF127C2DD6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/lqXtSYLjSg-zHlAFhR_8Gg/zh-cn_image_0000002806948670.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ABC6297EDE971FFA9CF650EBC39AA2906CC21C67CC4F7E777ECBE9DBE5FB3F7 "单击放大")
 
 **实现原理**
 
@@ -363,7 +363,7 @@ Column() {
 **运行效果**
 
 **图3** AI识别拖拽内容  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/lLa8XhuVQzuD0AhXDhrEpQ/zh-cn_image_0000002829086363.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2279B346D3A0632F37BEAA5A48D4F7A929C4B3F8F3B0C0DAB0FFC081AF57FF57 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/QsLQaWiwTx-BZbVVwMtBlA/zh-cn_image_0000002835388329.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC826068AAB13D2F24B1E6A4E7962A1F73C26140A6FA22C1670D10C006BE049D "单击放大")
 
 **实现原理**
 
@@ -509,7 +509,7 @@ Column() {
 **运行效果**
 
 **图4** 在线图片拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/8Yp4H88USdyv4tSpDrBueg/zh-cn_image_0000002829086371.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=6275ABE139DD0513E07870BDE8DB35ACDB461640FB7C93081CFFB4136C554AC0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/cy499eGsTf-0ZbdxmNBrqA/zh-cn_image_0000002806948674.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B73F6F0CA84BF2870E37CA83978907A3AEE5D9536F53C4DFA0E4E2D24472D28 "单击放大")
 
 **使用说明**
 
@@ -622,7 +622,7 @@ Column() {
 **运行效果**
 
 **图5** 本地视频拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/xsFiMyybTzSlDGOSVDXtBQ/zh-cn_image_0000002800686452.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DEDADA311A781AFEAAA8115CFB3DF1D59007EA6E270FC331FF26419BFC4CD65 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AlGnI0QNRQClL8h8B_UF2g/zh-cn_image_0000002835388331.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE2744DBBDCD3C70DB629F254E27FA1824BC6BA3A67A946403BB2B4A1C392861 "单击放大")
 
 **实现原理**
 
@@ -735,7 +735,7 @@ Column() {
 **运行效果如下所示**
 
 **图6** Text组件图文混排拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/p1iyw7MkSt6R-iJ1AYD5hg/zh-cn_image_0000002800526506.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B0B643EF1F2433279E80E3AD78216BBBE04365E94DD11E96958B1B47E036643 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_U875LG9Sy-Z1e05B0IzTQ/zh-cn_image_0000002835388337.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=5637D2C9158C8A9169B8BE16BF6F4DAFACDEFB3902BB23C0FF22CFDCA125BB1C "单击放大")
 
 **实现原理**
 
@@ -794,7 +794,7 @@ Column() {
 **运行效果展示**
 
 **图7** RichEditor组件图文混排拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/qOPCHv50TWilNjLXfWLpIw/zh-cn_image_0000002800526496.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=99308447BD23739FB77C0477A82FD72715DADABF7FFF99A9FA35BA85C8B6C71B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/etKLCJftQWCKliNcfYS51w/zh-cn_image_0000002807108584.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=06AE2288E30A5F6F59A0FA2A5B9F2768F3CBC6CF0A6AB0ED5050FACCA499A8E1 "单击放大")
 
 **实现原理**
 
@@ -878,7 +878,7 @@ async receiveDragData(event: DragEvent) {
 **运行效果如下所示**
 
 **图8** 多Entry图文混排拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/59aUDlfAQEy1qPJAr7VIIQ/zh-cn_image_0000002829206317.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=69703FA2E5C1CF4EAA7A418FA745892CC98F57A0D47C5BD22BDE4ABFF5640897 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XgBIuZjWS_irqRGka2R8xw/zh-cn_image_0000002806948678.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD6B07B213C39E37CE104F0B5D7EE3ACF683B361BEC3EF4EFA0524188299EFD "单击放大")
 
 **实现原理**
 
@@ -1122,7 +1122,7 @@ async receiveDragData(event: DragEvent) {
 **运行效果如下图所示**
 
 **图9** 分屏拖拽  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/v6nYULD_QyyJHTija258Ag/zh-cn_image_0000002829086369.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA693078BE37AA613D4AA36B1C9D2BBEA770137807413A546FD451E861D74092 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/d9IM7WYjR2ONXH09rlAwRg/zh-cn_image_0000002835388327.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=4664F521975EFF7EE363C73E9CEA6B5E835D332F04A132A013833B0525DF9BCC "单击放大")
 
 ## 跨设备拖拽
 
@@ -1135,7 +1135,7 @@ async receiveDragData(event: DragEvent) {
 **结果展示**
 
 **图10** 跨设备拖拽效果展示  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ETZJcE1MRHiAoeoWX3QblA/zh-cn_image_0000002829206321.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9FD7AE037CD9560A4200B48C9B92AC85FB26C65056D758F477F03B43F6D173 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-MrLgSjjTYyQyLyo8UmlZg/zh-cn_image_0000002835388339.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=218517FC01AFAD85CC894EE07E2B62F32BA0613C4AD3F91191867F5CB455097D "单击放大")
 
 ## 拖入小艺和中转站
 
@@ -1148,10 +1148,10 @@ async receiveDragData(event: DragEvent) {
 **运行效果如下图所示**
 
 **图11** 将数据拖入小艺  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Gx5TdrqgSwOVUAbkARccRA/zh-cn_image_0000002800526492.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1FFD5CB9820C8B2465639DE9F8FF49228E46AF76E1AA79771F5ECAED4918A64 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fTj8mjmCRAm7IJZcsmD1eg/zh-cn_image_0000002835388335.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=46546D8F779D74C4CDC574EBA82EA90D72E1EC1C2CD1B82E1A3CA0E8F8FBF1CD "单击放大")
 
 **图12** 将数据拖入中转站  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/G5rguer5Rm6TMS9oYV-8fA/zh-cn_image_0000002829086377.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F639C321863555F35999B6B79C9002C14A85045D7C6B407E08018B74EBB25F7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5-zYM1ivQASqv2ccIy0JOA/zh-cn_image_0000002835548307.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C05ED0C35CEE5E6C0D088405357CD3F29B844AEFAB1FD8074BE76656D4A71E "单击放大")
 
 ## 常见问题
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-live-form-
 title: 互动卡片
 breadcrumb: 最佳实践 > 技术创新 > 多窗 > 互动卡片
 category: best-practices
-scraped_at: 2026-12-08T14:48:39+08:00
+scraped_at: 2026-12-16T17:15:15+08:00
 doc_updated_at: 2026-11-24
-content_hash: sha256:49efd90a18e9785189f58482f3b0daaaf697b9f820065280b04ee0ae370334b6
+content_hash: sha256:193b8aef8cc575abb4ac329f496595d16a5f9c5ac8a63ecce8c35921e6edfca8
 ---
 
 ## 概述
@@ -41,7 +41,7 @@ content_hash: sha256:49efd90a18e9785189f58482f3b0daaaf697b9f820065280b04ee0ae370
 
 **效果预览**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EPvF9QTWQZif2VexElwkjA/zh-cn_image_0000002800686158.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7632413D232748CE5DCD5BEF6E61FACDD2196B646DFEA591479CDA4EA25EE23 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/r5QMOJp0RduPAwSqBmq-rg/zh-cn_image_0000002806948288.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=2733BFF7B17DAFEF05D09BF14E881E1D13EB4982263A5D9B21FAF379A916FE89 "单击放大")
 
 ### 快递卡片
 
@@ -55,7 +55,7 @@ content_hash: sha256:49efd90a18e9785189f58482f3b0daaaf697b9f820065280b04ee0ae370
 
 **效果预览**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/l1FCgQqlTISsX0xAStWWbw/zh-cn_image_0000002800686162.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BA94D23C22D06EBFD5B275E73AA2B339C23A8A5891BB71B020C401E7B3991F1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/00xTx0RkSSySQBIULnpyEw/zh-cn_image_0000002835547919.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A666D2EBA46EDEAB18C4C451EEE1AAD42C7B177C6608E5AB0E664451D680EBE "单击放大")
 
 ### 运动卡片
 
@@ -72,10 +72,10 @@ content_hash: sha256:49efd90a18e9785189f58482f3b0daaaf697b9f820065280b04ee0ae370
 
 * 开始运动
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/bPQtkfsMTHCbDmmVvflZ5A/zh-cn_image_0000002829086075.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F6DDD0C13FF280EF3A0B487AC53CE966C77CDF9829A43A56A609367E405BD1 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Ec6dMio2SriEbrapoF6cGg/zh-cn_image_0000002835387935.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=11D47F20617217105DE8E54F308FB616FC1C56F437AB097A01508F5354E43A8B "单击放大")
 * 结束运动
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/zWuE5sfwSCKD1Bn21UEeew/zh-cn_image_0000002829086077.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97ABA4D3DEBE93B7E10ED5504B24AD1B81AE833E25D7A6F9B9D6496686BBFE2 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/DwwmT6XBQ7mGsYvfeXz50A/zh-cn_image_0000002835547921.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2ED59520FD5B28772154C75D48D9D972D6B09A28534B8E532A72A96E33B449E "单击放大")
 
 ### 音乐卡片
 
@@ -92,10 +92,10 @@ content_hash: sha256:49efd90a18e9785189f58482f3b0daaaf697b9f820065280b04ee0ae370
 
 * 播放：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/DztdtjH5QbGOFnBeuvnMuw/zh-cn_image_0000002829206023.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDCECF070AE16203D3870F178067676D06AF5FD7FC604C3CEA1DA2805F65CCF2 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ms8zJvGfQ4WGJrXD3wljww/zh-cn_image_0000002807108188.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D83B7BB4179FA71546AC06961C04CA669A396D3A093D24C8FC889AFD15EFBA "单击放大")
 * 切歌：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/KHyNz_D4T_qrbgQu5SKN9A/zh-cn_image_0000002800526212.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=693EA13F9998BE749C1B09D994BA6D07F87B4DB278463A80666FE744FE0C0D5A "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/E8slOpDIS7uQ8M0Ceie6UA/zh-cn_image_0000002807108194.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=0861BCC812DCE93514FCD7A1C249E66099960701276AB90F5AAE03D02F96ECB2 "单击放大")
 
 ## 整体方案
 
@@ -175,7 +175,7 @@ content_hash: sha256:49efd90a18e9785189f58482f3b0daaaf697b9f820065280b04ee0ae370
 
 以快递卡片为例，演示完整的互动卡片开发流程。快递卡片需要实现点击触发出框动画、陀螺仪交互驱动憨憨移动、摇一摇激活等功能。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/qvqgg2mNS-uHF3EL9A17iw/zh-cn_image_0000002800686156.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F13FEF6828FD0C2981F7FBD7D536835FFC08601FFFA137AB0F54618E71FAFB9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/hjcphxMZSMycIZg9_LTmcA/zh-cn_image_0000002807108190.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2CFD2FA1C13E29111EAC99692D90B4A65644ACC6505F5C8B5F6F04255F5BA9E "单击放大")
 
 ### 实现原理
 

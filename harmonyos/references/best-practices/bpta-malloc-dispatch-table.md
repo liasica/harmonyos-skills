@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-malloc-dis
 title: 内存泄漏定制能力开放使用指导
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 资源泄漏类问题检测 > 内存泄漏类问题检测方法 > 内存泄漏定制能力开放使用指导
 category: best-practices
-scraped_at: 2026-12-08T14:48:51+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:041765cde1f2e227ce626cf434c909736f8b8823482e472565037c15b62bf1f3
+scraped_at: 2026-12-16T17:15:25+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f3c2c90b63f8e8b2ddfbc80aea24cdccfced95a325693b8c2a70b27b23babb39
 ---
 
 ## 概述
@@ -16,9 +16,9 @@ content_hash: sha256:041765cde1f2e227ce626cf434c909736f8b8823482e472565037c15b62
 
 本文将介绍以下内容：
 
-* [MallocDispatchTable简介](bpta-malloc-dispatch-table.md#section192072233251)
-* [MallocDispatchTable的Hook流程](bpta-malloc-dispatch-table.md#section18679163332511)
-* [场景案例](bpta-malloc-dispatch-table.md#section1893852252419)
+* [MallocDispatchTable简介](bpta-malloc-dispatch-table.md#mallocdispatchtable简介)
+* [MallocDispatchTable的Hook流程](bpta-malloc-dispatch-table.md#mallocdispatchtable的hook流程)
+* [场景案例](bpta-malloc-dispatch-table.md#场景案例)
 
 ## 实现原理
 
@@ -32,7 +32,7 @@ MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](..
 
 如下图示例，开发者可使用自定义函数替换标准库函数，应用程序调用标准库函数时实际上执行的是自定义的函数。通过MallocDispatchTable里的函数指针，调用标准库函数时可以重定向到自定义的函数。MallocDispatchTable的主要功能在于将标准库函数的实现和自定义函数进行解耦。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Q3D5hfFEQlmy4m4YYG-Vig/zh-cn_image_0000002800524954.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B4A359FB68189B95756224F5C59FA3337A6E419F5F882877CE81407DA0B8B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/rqzYUSMIRdGxvTyNbukqQA/zh-cn_image_0000002835662995.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=78644434795E9D958DFF8C9946DC5C49B60537D96589C3D95A5A805828AFB245)
 
 开发人员可使用提供的[OH\_HiDebug\_SetMallocDispatchTable()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_setmallocdispatchtable)接口设置libc标准库中使用的MallocDispatchTable；使用[OH\_HiDebug\_GetDefaultMallocDispatchTable()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_getdefaultmallocdispatchtable)接口获取libc中默认的MallocDispatchTable。
 
@@ -46,7 +46,7 @@ MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](..
 
 1. **添加头文件依赖。**
 
-   ```screen
+   ```cpp
    #include "hidebug/hidebug.h"
    #include "hidebug/hidebug_type.h"
    ```
@@ -109,7 +109,7 @@ MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](..
    在执行上述基础库mmap函数时，会自动重定向到先前定义的MyMmap函数，完成业务自定义功能。
 6. **停用自定义MallocDispatchTable。**
 
-   ```screen
+   ```cpp
    //release memory of self-defined MallocDispatchTable struct.
    HiDebug_MallocDispatch* original = (HiDebug_MallocDispatch*)OH_HiDebug_GetDefaultMallocDispatchTable();
    original->free(current);
@@ -120,7 +120,7 @@ MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](..
    调用[OH\_HiDebug\_RestoreMallocDispatchTable()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_restoremallocdispatchtable)接口可以恢复标准库默认的MallocDispatchTable。
 7. **CMakeLists.txt文件中添加如下依赖项。**
 
-   ```screen
+   ```txt
    # 新增动态库依赖libohhidebug.so和libhilog_ndk.z.so（日志输出）
    add_library(entry SHARED napi_init.cpp test_backtrace.cpp test_malloc_dispatch.cpp test_async_context.cpp)
    target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libohhidebug.so)
@@ -132,7 +132,7 @@ MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](..
 
 具体限制如下：
 
-1. 无法通过GWP-ASan功能进行内存越界检测。GWP-ASan的工作原理详见文档：[GWP-ASan检测原理](bpta-stability-address-sanitizer-principle.md#section555616291854)。
+1. 无法通过GWP-ASan功能进行内存越界检测。GWP-ASan的工作原理详见文档：[GWP-ASan检测原理](bpta-stability-address-sanitizer-principle.md#gwp-asan检测原理)。
 2. 无法通过使用[native hook插件](../harmonyos-guides/hiprofiler.md#native-hook插件)对该应用程序进行函数调用栈捕获。
 
 **警告** 

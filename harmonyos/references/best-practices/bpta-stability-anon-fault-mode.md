@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 匿名映射过大导致内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > RSS内存泄漏故障模式说明 > 匿名映射过大导致内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:52+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:a67d3da1980747152d5aca8aff698902e4c609b5d46f9783a1c36a5b954f0be2
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:41629c75117945b68c9dc977e34826ee1e3508225bf8cdaf2fa4e3fe90e2bad6
 ---
 
 ## 概述
@@ -30,11 +30,11 @@ prctl(PR_SET_VMA, PR_SET_VMA_ANON_NAME, addr, size, "MyDebugBuffer");
 
 ### 运维态问题分析思路
 
-开发者可以根据[基础日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section112542151112)对维测日志中的轻量化smaps维测信息进行分析，如果类型为AnonPage other的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到匿名映射过大导致的内存泄漏问题。如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](bpta-stability-rssleak-fault-mode-overreview.md#section18531162841113)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)对调用栈进行分析并找到泄漏点。
+开发者可以根据[基础日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#基础日志分析方法)对维测日志中的轻量化smaps维测信息进行分析，如果类型为AnonPage other的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到匿名映射过大导致的内存泄漏问题。如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志分析方法)对调用栈进行分析并找到泄漏点。
 
 ### 开发态问题分析思路
 
-如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section1663214591559)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位匿名页内存泄漏问题。
+如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#开发态问题分析方法)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位匿名页内存泄漏问题。
 
 ## 关键字
 
@@ -78,21 +78,23 @@ smaps维测关键字：LOGGER\_MEMCHECK\_SAMPLIFY\_SMAPS\_INFO。
   ......
   ```
 * 根据上述信息可初步定界当前RSS内存泄漏故障为其他类型匿名页内存申请过大。
-* 参考[内存栈日志获取方法](bpta-stability-rssleak-fault-mode-overreview.md#section18531162841113)获取内存调用栈后，可以按照[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)进行下一步分析：
+* 参考[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志获取方法)获取内存调用栈后，可以按照[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志分析方法)进行下一步分析：
+
   + 打开DevEco Studio中的Profiler组件，单击下图①处导入获取的内存栈日志。
   + 单击选择All Anonymous VM下的VM:others泳道，如下图②处。
   + 单击③处Call Trees查看内存申请调用栈。
   + 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
   + 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/jn4L1nVBTDW-WjwVC02JJQ/zh-cn_image_0000002829085295.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=A52CEB727F92E886E976A5A3B2BB85960412B1790E4BAAC9CECD2D7E465257ED "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/A_TEs1X9TCOqvtmLpA4a7w/zh-cn_image_0000002807782896.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CBE88A711218FC0AEFC4890FA2C77B316384FE874BEB8F8F6FBF024B6D6C8E0)
 * 分析内存栈指向的代码段，可以得出单次点击“mmap”按钮，会通过Native层MmapMemoryLeak()函数，申请一次超大匿名页内存且未释放：
+
   + ArkTS层函数如下图所示：响应按钮点击动作，调用Native层的MmapMemoryLeak()函数：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/D9isx5m1QUK9j9VJEA-p4Q/zh-cn_image_0000002829205237.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B25157DB003397333FCDE91CA576041E6E0CAEF8EB1A424333577F84CB9D462 "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/apZoaEL4RTOzOilUbVlSyA/zh-cn_image_0000002835662897.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEE1406DA467AD26515652838A70712C43634EBA0DBBB2E7E90FAF4FAE2AD89E)
   + Native层函数实现如下图所示：每次执行都会通过mmap()创建匿名页内存，并且退出前未释放：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/3JsYGccITZamjUH3f0lX6A/zh-cn_image_0000002800525424.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C2F51DCEEEEFEF49C6DC4E17DC4437A955575D4769D31E4D389701FCF46A4DA)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/L8_gGitzTM64rPgvjmyM_A/zh-cn_image_0000002835942899.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6892C6021FDFFBA8E50A869AAEF410D4C1B4C164EB140CA78A1CCCB3C2CFFDA)
 
 **开发态问题分析思路：**
 
@@ -100,17 +102,18 @@ smaps维测关键字：LOGGER\_MEMCHECK\_SAMPLIFY\_SMAPS\_INFO。
 
 * 完成录制后，在下图①处Memory的options按钮中选择下图②处AnonPage Other复选框，观察下图③处AnonPage Other内存增长趋势，发现AnonPage Other内存的增长趋势最明显：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/BUHUl92kQOWRsili6rrp0w/zh-cn_image_0000002800685378.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9235C836163E3137B82E85A850A3941B0A733128FE69679F0DC63A769CDF255 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/lbIBtHybSG-kxinlUwnteQ/zh-cn_image_0000002807502906.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE4416B3688ECA4B8FB221ED5785FE446E39E007342A0C860D2ADCD1D4DF2C36)
 * 选择①处ALL Anonymous VM中的VM:others泳道如②处，单击③处Call Trees查看内存申请调用栈，单击④处筛选Created & Existing可以找到内存增长点的内存申请调用栈，内存申请调用栈如下图⑤、⑥处框中所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/pkK_Z6ZuSEeuSb60qrLe_w/zh-cn_image_0000002800525428.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=010D8869FDBA826EBA286FD64B4D054DE59E83A2C042AFC788B5399D6D63D240 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/AjeCakpmQFyLf1ezoVdy0g/zh-cn_image_0000002807782898.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA2216C9BFF040B8F495D0FBB7B48FD0F8D98E8AD21746A7ABCCE50CE7202C1D)
 * 根据调用栈能够找到具体的代码行，通过分析代码功能，发现每次点击按钮“mmap”，ArkTS层会响应点击动作，并调用Native层的MmapMemoryLeak()函数去通过mmap申请500MB匿名页内存，连续点击多次按钮后，最终发生了RSS内存泄漏。
+
   + ArkTS层函数如下图所示，响应按钮点击动作，调用Native层的MmapMemoryLeak()函数：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/6cpJvGqYQ6ek7YGCVWsCFw/zh-cn_image_0000002800685376.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD9D58D58ECC7FA5709F046294910D6055F8AE11939BBE6319A11EA2B9978BE "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/KARGI_p2TeqlIPjMvy64oA/zh-cn_image_0000002835662897.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFF70ECF6F37C876817B58B04FBDD1817C768189585D2FAF3B82BBF7F3793D77)
   + Native层函数实现如下图所示，每次执行都会通过mmap()创建匿名页内存，并且退出前未释放：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/O0J2OEn_RIGCssAh_Zn3hA/zh-cn_image_0000002829085297.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=B68EE733F56E9B5CC8127BEA167F652B79961AF0161075D3C8FE1941EEA20277 "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/N_qy6qURT8ivmiZhTvZVsw/zh-cn_image_0000002835942899.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6EDDE29D652C6677110595E2AFF85EC0694E8520A1A2E41947687E32C62FC4)
 
 ### 预防建议
 

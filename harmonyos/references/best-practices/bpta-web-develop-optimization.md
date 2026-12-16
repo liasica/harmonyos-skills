@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develo
 title: Web加载性能优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > Web性能优化 > Web加载性能优化
 category: best-practices
-scraped_at: 2026-12-09T12:44:38+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:bf8cb6c821960d940095ae5f391209c5bb9f7d15b453bfe7ef7e38ca194d174b
+scraped_at: 2026-12-16T17:15:24+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:4f3e78b66f1104f5b80701d8b5cc081bf9233a5d69dc1e7e6cf6f716dc061c27
 ---
 
 ## 概述
@@ -41,7 +41,7 @@ Web页面加载流程包括网络连接、资源下载（包括等待网络资�
 
 **图1** Web页面加载流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/le81zi1cSBWkOGkJeFW2qA/zh-cn_image_0000002804870550.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E89EC8D3FA90373A7FD358D5A6582AA397147A5615AF1783BB89A168F3F37ECF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/QPtLnANHQjakdfVZSdEkpQ/zh-cn_image_0000002804870550.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B615F0DD992E40D9BD4465D140456BFEC0EDECBAA0D1C49D05B47FD1513BF4B7)
 
 \*\*由于所有的关键点都是建立在预处理的思路上，因此如果用户实际并未打开预处理的Web页面，将会造成额外的资源消耗。\*\*下表列出了各优化方法的具体效果、代价和适用场景对比。
 
@@ -70,7 +70,7 @@ Web页面加载流程包括网络连接、资源下载（包括等待网络资�
 
 **图2** 预启动Web渲染流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/7nMWQC2mSbCJFMV-xCpq0Q/zh-cn_image_0000002804710616.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FEAA7A1354874A50CD71D80BA1BF5BA0F8670AEDEEA56AA0223C087F8584B60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Wa5eqMSgSJ-dhHYskscSbQ/zh-cn_image_0000002804710616.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ABF622E09DF22D041F97D909E431C329449886679A7ACB1E303D4FFF77CB363)
 
 **说明** 
 
@@ -156,7 +156,7 @@ export struct Second {
 
 点击“加载测试页面”按钮，页面加载完成耗时82ms，具体如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/CI9t3OGPQnKHW1cUcmOK5Q/zh-cn_image_0000002833150361.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7F5EBF861D90331E004E0CCD7A86C0EC1B21ADD7C279225BACB2B806166975F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/6DISg8BNRzq4MtRJFC2ZMg/zh-cn_image_0000002833150361.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F49BAE6AE7B6899F3F4A042E5E58036544895EC88CF314F1D0D7BD49C443383D)
 
 【推荐用法】
 
@@ -374,7 +374,7 @@ export struct Second {
 
 点击“加载测试页面”按钮，页面加载完成耗时44ms，具体如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/f-RtBzexT92uCd7gNVkO1g/zh-cn_image_0000002833190347.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E5C6C5D081694E29D3D11808D0F804B93D472136481A12B0A408DC975AB936)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/-DCz8UFqSAiUbYo7ZeP2Vg/zh-cn_image_0000002833190347.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C9A4C7D09627B4AFD0B0BC6D0DE5F3E7305F178DB98F82C224CE8720DD7042)
 
 **说明** 
 
@@ -399,7 +399,7 @@ export struct Second {
 
 **图3** 预连接优化原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/2dic_K8oRUiqviU8v6kFbQ/zh-cn_image_0000002804870552.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=96463F3A412A35FF1FC8833F9CDFACC9FD346043118E696AF2F008BC8EAA6B6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/aq0xz2YqQJ-f7__hZWC0ew/zh-cn_image_0000002804870552.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=42B64F192A83FEB5EECC805C34A26D409A86BF19E07420BD102C5F8AFA193A34)
 
 **说明** 
 
@@ -497,7 +497,7 @@ struct WebComponent {
 
 **图4** 预下载优化原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7XnKvV6PSuqkf5AhDQ9Jzw/zh-cn_image_0000002804710618.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD61F1BFB7ACD9549F0D728CAFE75BC9AFBC3F81B1A3D45116077AF21F20741F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/0cdB1IcpQTat34SkoQgqQQ/zh-cn_image_0000002804710618.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F58519570B568857910D54385AEBACAC0137AB0E63CD3B55A3B2B24AC876408D)
 
 **说明** 
 
@@ -554,7 +554,7 @@ prefetchPage()会缓存下载的资源，缓存时效为5分钟。
 
 **图5** 预渲染优化原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/nyjn8UvkRBepeyyR9QNHQQ/zh-cn_image_0000002833150363.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=413063A510D5A7981B04B32AAC6EEA8AA8C9AEFC9043D914B157229D08137BAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/MLFLHylCRlanI_AeYbZG5Q/zh-cn_image_0000002833150363.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CF63DEC57CF35373F3286FC59C5EBBF4999D6876D81E58F399727E83D77CF16)
 
 **说明** 
 
@@ -1013,7 +1013,7 @@ struct Index {
 
 通过[@ohos.hiTraceMeter (性能打点)](../harmonyos-references/js-apis-hitracemeter.md)在Web页面加载前后添加性能打点，点击“加载页面”按钮，[查询自定义打点信息](../harmonyos-guides/ide-insight-session-time.md#section1977218292919)获取的Trace性能打点数据如下，getMessageData进程中的Duration为加载页面开始到结束的耗时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/JFW3W5zqTWCcE25YpyOM9g/zh-cn_image_0000002833190349.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7AF218EF02C551A3CAA6BD65BF1712E50D3BAA21923DAB92BEBECC05E0AE804)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/N3yu7vIXTIes8XTJcu_rLQ/zh-cn_image_0000002833190349.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A52B3F3B2ADB18ADF5CE22845659F697326E06558B32183A4E2127919198138)
 
 **说明** 
 
@@ -1082,7 +1082,7 @@ JavaScript的编译时间受文件大小和逻辑复杂度的影响。
 
 点击“加载页面”按钮，性能打点数据如下：getMessageData进程中的Duration表示加载页面从开始到结束的耗时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/WvyAUBLUSb-0PYkYS7xwqg/zh-cn_image_0000002804870554.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=464E1ECBDB9FD23DF7D34BF190AC6B4AD6348212EC2D8F9085F5BD014C764A3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/xfME3RN_RcmQ5hMB24cfUA/zh-cn_image_0000002804870554.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FC0B778B7396772980E4DC72C737A5BFAD84232EB0065EB0832099555BC1EC8)
 
 **说明** 
 
@@ -1109,11 +1109,11 @@ JavaScript的编译时间受文件大小和逻辑复杂度的影响。
 
 **图6** JS资源编译执行流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/r6FluRM-ThGfEbDKW8KvFw/zh-cn_image_0000002804710620.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F833ABDAE617B8A314D0970D3D465F6CC3F0673812EADFC75A4A354EEA31D256)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/j_5M_YHST8iMWnr0jAoIgw/zh-cn_image_0000002804710620.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DE60358CBF015EB5276B37EC89869AD6235E706A1460EF06103B2F064190EC1)
 
 **图7** 资源拦截替换后JS资源编译执行流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hK8msPg7Q2yFjlnVG3kQZA/zh-cn_image_0000002833150365.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B16F2FE67F422EEC234B3FC2E035760821F21E95A44E66EBFFB731F21CAE50C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/RnhKDCrPTG2SC6BtDRn6uA/zh-cn_image_0000002833150365.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0A3D6829EE5F5C620DA966383912B1D0F48E123E4657A48404F2927C4064908)
 
 Web组件默认支持HTTP协议和自定义协议的JavaScript生成字节码缓存。具体步骤如下：
 
@@ -1204,7 +1204,7 @@ ResponseData为JavaScript内容，ResponseDataID用于区分内容是否变更�
 
 打开应用后关闭，重复两次，然后查看第三次页面加载的耗时。性能打点数据如下：getMessageData进程中的Duration表示页面加载从开始到结束的耗时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/VUagyfKbSvyQXiESlH3VqA/zh-cn_image_0000002833190351.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=34CE7E4D7F5D56A6B7897D9EAD6C3F67D58F9E440AAB6B610A06ED08B781A744)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/3fnk8LxeTWKjvelVgRU7sA/zh-cn_image_0000002833190351.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=D379022ED00E9BBC3980D99AAB1F697181010BE31FAE4433F1B4542CECA712B7)
 
 【推荐用法】
 
@@ -1257,7 +1257,7 @@ struct Index {
 
 打开应用后关闭，重复两次，然后查看第三次页面加载的耗时。性能打点数据如下：getMessageData进程中的Duration表示页面加载从开始到结束的耗时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/rvzCekhCRjSw_AYzGkV8JA/zh-cn_image_0000002804870556.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=74D394BE58371651D3C1D05047BD3B4A7F3E37AD3F916B852BB41C6795D9EF85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/mAXz_co_QHCOfjWup3Z9Kg/zh-cn_image_0000002804870556.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=E54A93D685D3420501356D1C5AEA3D0B56693BE5D5690CB1495AE572D42E093D)
 
 案例二：调用ArkTS接口customizeSchemes()，在注册自定义协议的情况下，实现JavaScript生成字节码缓存，具体步骤如下：
 
@@ -1520,7 +1520,7 @@ struct Index {
 
 运行后数据如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/YzxqiKuXTWCqSNbiJ3vzkQ/zh-cn_image_0000002804710622.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=52AAC5077016116F0E18DE05FCA6DAFD50C7E81D7E399BC0CDB61E80154682CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/vDGBY_srQ9mPsjkT4MXvng/zh-cn_image_0000002804710622.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=73542A41EEA6482B1A18BF954A3F6883DE97617CA385E4F470DC832ED89D831A)
 
 **总结（以拦截替换HTTP协议的JavaScript生成字节码缓存场景性能数据举例）**
 
@@ -1585,7 +1585,7 @@ struct Index {
 
 性能打点数据如下，getMessageData进程中的Duration为加载页面开始到结束的耗时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/I-4oKs2RSk6JbxmP1cdibg/zh-cn_image_0000002833150367.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=76530771228F987300054B4705ADE5B722A7BABDD96C6839ACA18FE73C94C5C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/XvcB8BJfQOCYwaub-zn2ww/zh-cn_image_0000002833150367.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=97C9A2F67768CDC8DA9E9D0A5B19FD37162CAE78B4424250166FA1F9105D006E)
 
 案例二：使用资源免拦截注入加载Web页面，请参考以下步骤：
 
@@ -1696,7 +1696,7 @@ struct Index {
 
 性能打点数据如下：getMessageData进程中的Duration表示加载页面的总耗时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/_-lGH4aETCG27pI41_4mkA/zh-cn_image_0000002833190353.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC35DCF0A52B38E02BDD88BBF61EC995B6D0F3F080DB9379E5FE3D8D95A427A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/5Yc-67LzRC-oRnoqzbM1Gg/zh-cn_image_0000002833190353.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=64DE64C9414374FD0DC9AED8F1D71523F7E8137F88D0BA5B3ED9338F0FC9708A)
 
 **总结**
 
@@ -1781,7 +1781,7 @@ struct Index {
 
 资源替换耗时如图所示。getMessageData和someFunction的执行时间表示页面加载资源的耗时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/uMTBrY92Siul_1G-917Dow/zh-cn_image_0000002804870558.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EDA5E37264BA7E7C11533059C1FFA23B59E1A933766DEDDDDBB771C86141724)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_HZIUqi7R5Sci0ky08nnGQ/zh-cn_image_0000002804870558.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A309F7E12EAF330FF234CB9EC0BB72D8776E1C101B493000BFCE446F7119C6)
 
 案例二：使用ArrayBuffer格式的数据做拦截替换。
 
@@ -1912,7 +1912,7 @@ struct WebComponent {
 
 资源替换耗时如图所示。getMessageData和someFunction的执行时间表示页面加载资源的耗时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/2nxWJfUPSIiBSD0re8pQ8Q/zh-cn_image_0000002804710624.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BACA2CF61D7C4CB8685DFD41F5B5D9A13981E1273011EBD3B7120D28569CF101)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/jDJHOwKDRCGo8mBXKxXJQw/zh-cn_image_0000002804710624.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=68FCCBF7E518A26BA398F44794B55FD4F111EF0C5D83ACCFDF468F69826EBF8B)
 
 **总结**
 
@@ -1931,11 +1931,11 @@ struct WebComponent {
 
 应用使用ArkTS或C++语言混合开发，或应用架构接近小程序架构，自带C++环境，推荐使用ArkWeb在Native侧提供的ArkWeb\_ControllerAPI和ArkWeb\_ComponentAPI实现JSBridge功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/g5rKbVTMTjaxthBBHcuZQw/zh-cn_image_0000002833150369.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F9D12C04115BB487A34C8A4C5E5F08B197EC540AD4A5CBD6D414FB0A2CB5CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/XLe_xipZTQeIIMY2ZObRQQ/zh-cn_image_0000002833150369.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FAA616FA5BE59F667820468D34EC270AA0E36761AEED1302DC4496843132D8C)
 
 上图展示了小程序的一般架构，逻辑层使用自带的JavaScript运行时，现有C++环境通过Native接口直接与视图层（ArkWeb渲染器）通信，无需返回ArkTS环境调用JSBridge接口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ToioyA3vTVetsSF59bdsWA/zh-cn_image_0000002833190355.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2357FF6015ED885D8789EE89BFA6F274A292F43BE12D3C2B19B399FFA8D8603)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/gloIkLTVRb-qSwxwqoVb-Q/zh-cn_image_0000002833190355.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B1FBCE1684A8284CE31FB883757E377C4ADA81DBAB86F4C3AE288DF30DA5A22)
 
 Native JSBridge方案解决ArkTS环境的冗余切换，允许回调在非UI线程上报，避免UI阻塞。
 
@@ -2017,7 +2017,7 @@ struct WebComponent {
 
 点击runJavaScript按钮后，触发h5页面的htmlTest()方法，页面内容将变更为当前时间戳。如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/4YqDpkOFRMa_ybxhvNmNFQ/zh-cn_image_0000002804870562.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D0A3283B03E165930D6F01C6CF4CF2B2C8615749175E013D738882115416E53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/IuWrkOfLTKK-0cmdmO45Nw/zh-cn_image_0000002804870562.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F7096951459334E4D1D6C3B335880453CECE974EA15EF3B27535DEAB5DE740)
 
 经过多轮测试，从点击ArkTS侧的Button到触发H5侧的htmlTest()方法，耗时7到9毫秒。
 
@@ -2410,7 +2410,7 @@ runJS.html作为应用前端页面：
 
 点击“runJS hello”按钮后，触发H5页面的runJSRetStr()方法，页面内容更新为当前时间戳。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/bkg8agNIRKqPvR2cbZumEw/zh-cn_image_0000002804710626.png?HW-CC-KV=V1&HW-CC-Date=20261209T044437Z&HW-CC-Expire=31536000000&HW-CC-Sign=27CCB036D3EFEB695F158DF49838897AF8CE8B2309DC84869EF75172F38F31FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/sa05lrXHTdOf3DNk9XRH4w/zh-cn_image_0000002804710626.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=40CA38A88EDB4F24E701D2F6312D2FFF9C3C56DDC7590F94AB29076B60FF4BF2)
 
 经过多轮测试，从点击ArkTS侧的Button到触发H5侧的runJSRetStr()方法，耗时2到6毫秒。
 

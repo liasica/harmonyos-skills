@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-grid-based
 title: 基于ScrollComponents实现网格
 breadcrumb: 最佳实践 > 布局与弹窗 > 基于ScrollComponents实现网格
 category: best-practices
-scraped_at: 2026-12-08T14:48:40+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:38cade716d59705e3ca19ba4dd3c74ed16f8030b4c9d3af20b3bafe0c9dc43d4
+scraped_at: 2026-12-16T17:15:16+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:8bf683820ccf1a85f08b6962047eb8629a86d54a399d398b68568663c9440b17
 ---
 
 ## 概述
@@ -35,7 +35,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 如图1是RecyclerView整体流程图，当节点从可视区移除时，NodeAdapter会通知视图管理器将组件回收，经NodeFactory回收处理之后，组件最终被存入到组件复用池。当节点需要创建时，NodeAdapter通知视图管理器开始创建，NodeFactory会向复用池请求复用节点，获取到节点之后经过一系列更新组件、组件拼接之后返回，最后由NodeAdapter将节点添加到可视区。
 
 **图1** RecyclerView整体流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/VDMnxtrbS9Kn6WE07ZqR8A/zh-cn_image_0000002800525150.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED7CAABF8BC4B5713095F34F871AF17C532B6403E54F76016AD5D686B4B2F2F1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/1CAs7y9_TZaQ-VGsX-sS_w/zh-cn_image_0000002835386729.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=368794D980976B4F520FAC5D9D619334C16A04ECC0FC1F304BC082DFCBABB423 "单击放大")
 
 ### 开发流程
 
@@ -71,7 +71,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
    页面初始化时，开发者通过视图管理器的setViewStyle()接口，给视图设置对应的视图属性。
 
-   ```typescript
+   ```screen
    aboutToAppear(): void {
      this.gridViewManager.setViewStyle()
        .alignItems(GridItemAlignment.STRETCH);
@@ -88,15 +88,15 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
    2. 开发者通过自定义的视图管理器调用registerNodeItem()接口，注册item子节点模板，传入模板名称和节点构建函数。
 
       ```screen
-      import { GridManager, NodeItem, RecyclerView } from "@hadss/scroll_components";
-      import WordGridViewModel from "../viewModel/WordGridViewModel";
-      import WordViewModel from "../viewModel/WordViewModel";
+      import { GridManager, type NodeItem, RecyclerView } from '@hadss/scroll_components';
+      import WordGridViewModel from '../viewModel/WordGridViewModel';
+      import type WordViewModel from '../viewModel/WordViewModel';
       // ...
 
       @Component
       export default struct WordGridComponent {
-        gridViewManager: GridViewManager = new GridViewManager({ defaultNodeItem: 'word', context: this.getUIContext() });
-        viewModel: WordGridViewModel = new WordGridViewModel(this.gridViewManager);
+        public gridViewManager: GridViewManager = new GridViewManager({ defaultNodeItem: 'word', context: this.getUIContext() });
+        public viewModel: WordGridViewModel = new WordGridViewModel(this.gridViewManager);
 
         aboutToAppear(): void {
           // ...
@@ -105,26 +105,26 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
           this.viewModel.loadData();
         }
 
-        build() {
+        public build(): void {
           Column() {
             // place the grid in a column.
             RecyclerView({
               viewManager: this.gridViewManager
-            })
+            });
           }
-          .width('100%')
-        }
-      }
+          .width('100%');
+        };
+      };
       ```
 
       ```screen
       @Observed
       export default class WordGridViewModel {
-        @Track data: WordViewModel[] = [];
-        gridViewManager?: GridManager;
+        @Track public data: WordViewModel[] = [];
+        public gridViewManager?: GridManager;
         // ...
 
-        async loadData() {
+        public async loadData(): Promise<void> {
           // simulated request data.
           for (let index = 0; index < 15; index++) {
             let viewModel: WordViewModel = new WordViewModel();
@@ -189,12 +189,12 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
       如果复用的单元格组件结构基本相同，存在部分差异，差异的部分会复用失效。ScrollComponents提供了PartReuse来保证命中组件复用。
 
       **图2** 可拆分组件复用创建流程图  
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/VKjLt-UzRsqh1Vb6_5-TJg/zh-cn_image_0000002800685098.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9D7DD05ED2AC49AEA6FD03C47D38C52C234D938D4C9F3B7B357632C142D3AF "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2WgEdNsaQL6UdTd9EJ_tDA/zh-cn_image_0000002835386727.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=096DBBF3FDFDD115DBE5CAE029B20643F1F7F7D2E03931CBC1DFACF59FDAEBBB "单击放大")
 
       开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
 
       **图3** 日志效果图  
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/WZDjsracQb6kiXe6Lkzo8w/zh-cn_image_0000002829085011.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=9432CBDA985A1BA26CE8EDB3315B2F70C24D029FE0564DAE00D6B27E4FC0453B "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/IDqwYmRQTKWbB-Sc9hMGfQ/zh-cn_image_0000002806947074.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=40241E018C0A45C70C88FBFE95977B4EDC9D2BE10A300FB182D733B1AB9654C4 "单击放大")
 
       子组件1：
 
@@ -469,12 +469,12 @@ public aboutToAppear(): void {
 @Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长
 
 **图4** @Reusable测试结果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MOZlK9vNR-q4Rcf9uaGICQ/zh-cn_image_0000002829085017.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF008E79F075711FFAFC43C6CBEC6D9B835CC4AD2F76A6F009947664DF99A145 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BgPaBY8mQQOMZfil9lz-Sg/zh-cn_image_0000002806947076.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5149D99E020E9A0A9D1F467C859CE5DCD34FDED1085F903E5FF87D6D3C7EEB "单击放大")
 
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
 
 **图5** ScrollComponents测试结果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Zz2x4f0aQlqUciZvz1ox_w/zh-cn_image_0000002829204967.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=794A33D72FE2492D78596EF0172AEA4B64EF0C3F0591EE33ED4956C6CBBE448B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/aZgRWGJiTHaIWsMmPrsQZw/zh-cn_image_0000002806947078.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=169F3A7BA423C214006CE264ABCB34E744E037542D71E52915D4B07AE95F653B "单击放大")
 
 **表1**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-list-based
 title: 基于ScrollComponents实现长列表
 breadcrumb: 最佳实践 > 布局与弹窗 > 基于ScrollComponents实现长列表
 category: best-practices
-scraped_at: 2026-12-08T14:48:40+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b4866c14e0bca4be9e9e89d046db853d0a77afc813c756ffd1b74ace2a49ce81
+scraped_at: 2026-12-16T17:15:16+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:80109f365722bbc1b42a30673dcc114e29c6e2ce554439500312fd7e2dcb8402
 ---
 
 ## 概述
@@ -36,7 +36,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 如下图所示，当节点从可视区域移除时，NodeAdapter会通知视图管理器回收组件，经NodeFactory处理后，组件最终被存入复用池。当需要创建节点时，NodeAdapter通知视图管理器开始创建，NodeFactory会从复用池请求复用节点，获取节点后经过一系列更新和组件拼接，最后由NodeAdapter将节点添加到可视区域。
 
 **图1** RecyclerView整体流程图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/d-gYFZpGSDS8cf2ZxLMhrQ/zh-cn_image_0000002829205069.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D10878D33488524D7820E4ED98501B7AECB4303856A0FBE911D2294950727AAF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Aro5eQbXTQOtZxHHjYA6bQ/zh-cn_image_0000002835546803.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4CAC249BD2F2530625AB1213CE971318ECEA5DB6D065B402E50E793130DC13 "单击放大")
 
 ### 开发流程
 
@@ -102,7 +102,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
      });
    ```
 3. 设置数据源渲染组件
-   1. 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供基于懒加载的数据增删改查功能，开发者无需担心LazyForEach的使用限制，无需定义DataSource，引入即可使用。懒加载接口可参考：[基于NodeAdapter为视图管理器提供懒加载能力](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)。
+   1. 通过视图管理器的setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供基于懒加载的数据增删改查功能，开发者无需担心LazyForEach的使用限制，无需定义DataSource，引入即可使用。懒加载接口可参考：基于[LazyNodeAdapter 类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
    2. 通过视图管理器的registerNodeItem()方法注册item子节点模板时，需要传入模板名称和子节点的@Builder构造函数。
    3. ScrollComponents提供了视图占位组件RecyclerView，RecyclerView通过绑定视图容器实例即可渲染长列表。
 
@@ -217,7 +217,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
       当组件即将被销毁时，会从视图容器中移除并进入item复用池。当组件即将被创建时，会从item复用池中获取item节点。如果item节点与目标节点类型存在差异，会先将差异部分，即PartReuse中的组件回收到对应的组件复用池，然后从对应的组件复用池中取出目标组件所需的差异组件，并与item节点拼接，形成目标组件，再进入视图容器中。
 
       **图2** 可拆分组件复用创建流程图  
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/BbsRx_MtTFGVzKfI3Z-EGQ/zh-cn_image_0000002829085141.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E78565A192780F81D6472562D52678A8B86382995DFF35548A6BA41503D1D9 "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ZdbrPLHNSaWjmGQrPAeJ0Q/zh-cn_image_0000002806947180.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F44B44153F037FE020EFE17A456AB094AFDF7DC6565DEAE141359D27A0398BC "单击放大")
 
       ```screen
       import { ListManager, type NodeItem, PartReuse, RecyclerView, } from '@hadss/scroll_components';
@@ -302,7 +302,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
       开发者可以参考下图所示的日志打印内容，以检验是否成功复用，“generateItem reuse” 表示复用。
 
       **图3** 日志效果图  
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/mIzrXugpQYiZRLSMlzBASA/zh-cn_image_0000002800525246.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE1392AC27C378F18F657CD09A764EA2C357448E377868C963007390C53D1FCB "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/BTUoAHyoT_mbgz4B38Vi3g/zh-cn_image_0000002806947184.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D03F09778BA72841C09D3785591EFCBAEE38DE3DD9B1690EA9AD5D2AFB918EEE "单击放大")
 
       **说明** 
 
@@ -391,7 +391,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 在分组场景中，通常会设置Group的header和footer，用于展示组内统一的头部和尾部信息。
 
 **图4** 商品分类列表展示效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/9B7Ds1i6TyCrt0Ew3vNT_Q/zh-cn_image_0000002829085123.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B6339BFF514D898FE3B691F26D84BF9B2B6661CAC2B5BD239FC7157E325DD3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/0Lf-rI0EQW-kbJKozaPWFA/zh-cn_image_0000002807107090.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F6184916489000FAD031FF7EE579C0BA5BB7D0739B8CD6FC864C1E06E46F839 "单击放大")
 
 ### 开发步骤
 
@@ -587,7 +587,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 开发者可能需要在多个页面间复用List，例如在Tabs切换时。ScrollComponents提供了全局复用的能力。
 
 **图5** Tabs组件子页面跨页面复用效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/oGXqxlF4SQmT1TVSnEP-4w/zh-cn_image_0000002800685192.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=955F82081BE681891DAF606D80DCF7EA29C3FDFA35C74C3C662DBC33A254B9C8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/fyi_jKhcTYq-Q8zRAKa9QQ/zh-cn_image_0000002835386823.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=005E019362F42413AAE8AFB7361840FD06FD06CC8938FA73BF3AB34B2594B4AA "单击放大")
 
 ### 开发步骤
 
@@ -686,7 +686,7 @@ ScrollComponents三方库底层封装了NodeContainer+FrameNode，结合NodeAdap
 冷启动后首次打开长列表页面时，由于页面包含大量图片或视频等媒体资源，可能会出现白屏或白块，需要等待几秒内容才会逐渐加载出来。ScrollComponents库支持组件预创建，使用后可以在打开页面后立即看到文字和图片的骨架，从而减少卡顿。
 
 **图6** 加速首屏渲染效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/d8TNey9nQ3qobliIm-_5cw/zh-cn_image_0000002829205075.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A5C3AED7AEC91EE1132850E8442CEF07178B5B59F87126676A0215948AAA6E1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/QOqwe6ZmSkimBxwQTou76Q/zh-cn_image_0000002807107096.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=976036AA7E4B6FA42CCE4CBCA5668AE1C1597A060D9C7E34E12B731C9F9CF75B "单击放大")
 
 ### 开发步骤
 
@@ -721,12 +721,12 @@ aboutToAppear(): void {
 @Reusable：在网络请求期间，主线程有大段空闲时间，请求结束后首屏组件的绘帧耗时较长。
 
 **图7** @Reusable测试结果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mQrI5xbBRv2N7hhAFRjXXw/zh-cn_image_0000002829085117.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B9896C22AC0F0CCD91A81011754008C02EA27E9FD97D9AEFF0B490F878FD90 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/MEx4UdA5TTOQU4g0BWv0_A/zh-cn_image_0000002835386837.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A45473C36327ABD4ABBE149211843EA28D6BEE4F01457F96231EBC5BB4A2ECE "单击放大")
 
 在ScrollComponents中，网络请求期间主线程空闲时间较少，请求结束后首屏组件的绘帧耗时较短。
 
 **图8** ScrollComponents测试结果  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/jww7nPnAQyOkyGQ5hNg2Sg/zh-cn_image_0000002829205087.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=968BCA8D1CA0EBAD3B66C65203DCD7DD94AD018160A4855B150304625FE1E84F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/86eIffMuQSSyPcvZfNCAiA/zh-cn_image_0000002807107088.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1D4028D7137CBCAF44049AA97F38DFD580CDEA08D374B304D821B3351C7E12C "单击放大")
 
 **表1** ScrollComponents与@Reusable性能时延数据对比
 
@@ -744,7 +744,7 @@ aboutToAppear(): void {
 下拉刷新是提升用户体验的关键功能，它既要确保数据无缝加载，又要保持流畅的交互效果。建议采用懒加载方式刷新数据，以避免媒体资源加载导致的UI渲染阻塞。实现逻辑可参考[实现下拉刷新上拉加载更多](../harmonyos-references/ts-container-refresh.md#示例6实现下拉刷新上拉加载更多)。
 
 **图9** 下拉刷新效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/7zBrtvlTTNSs7yLoHYp0fw/zh-cn_image_0000002800685218.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=CACB6B283591A1884D81EC4EF0B0BF00982756FD1B9B5AF8441F4519317B0688 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/lU-e0LSbRsGncRcFJJzw2A/zh-cn_image_0000002835546799.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=084559A841028B17837E560FCFFA4779FD05E9CE7CA0C8F245776120AC13B740 "单击放大")
 
 ### 开发步骤
 
@@ -819,7 +819,7 @@ export class DifferentItemViewModel {
 在开发涉及大量数据的长列表页面时，需要通过分页请求来加载数据。结合ScrollComponents提供的懒加载功能，可以实现加载更多数据的效果。
 
 **图10** 上拉加载效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/RA8mJsmMRYKBZpRF63bfPA/zh-cn_image_0000002800685190.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=C546228C1C6A1ACCD0AF282CC9B1D123FB336CE0379F5FC384E5F0324952AF90 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Xqq5U9GNQq21aRFF9sPl9Q/zh-cn_image_0000002835546807.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E791631C7341954596C03CD13B9ECC41DC0BA1ACC3C654A7E651AAE2F1DA247 "单击放大")
 
 ### 开发步骤
 
@@ -928,7 +928,7 @@ export class DifferentItemViewModel {
 以下介绍具体的使用：
 
 **图11** 无限滑动效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1APt90ogSBaGYMBqci0Fqw/zh-cn_image_0000002829085129.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=C07994D443EE4D5D24962363E02743321937CE4F5EDB8A58AAB80D08CEEFC499 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/U4ov_jZXRtmmvylG5pTu5g/zh-cn_image_0000002835546811.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB3FABBED8BC404FD4B301B9B6440DFD0584C652471DC5712FCB67EE9A8DFBF5 "单击放大")
 
 ### 开发步骤
 
@@ -1052,7 +1052,7 @@ export class DifferentItemViewModel {
    @Component
    struct CombineItemListPage {
      // ...
-     initView() {
+     public initView(): void {
        this.myListManager.setViewStyle({ space: 10, scroller: this.scroller })
        // ...
          .onScrollIndex((start: number, end: number) => {
@@ -1064,7 +1064,7 @@ export class DifferentItemViewModel {
            if (end > 0) {
              this.myListManager.visibleAreaChanged(start, end);
            }
-         })
+         });
      }
      // ...
    }
@@ -1118,7 +1118,7 @@ export class DifferentItemViewModel {
 侧滑菜单在许多应用中十分常见。例如，在通讯类应用中，通常会为消息列表提供侧滑删除功能，即用户可以通过向左滑动列表中的某一项，然后点击删除按钮来删除消息。
 
 **图12** 侧滑删除效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/tmqM-xZwSTGwS_4wjTwsIw/zh-cn_image_0000002829085137.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B243112D2A79287A334BD6ED18D2FB9711F21C6F66C9F27FF3BAE67CBE1D66 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Iayx-ceHTRGjy6cjkzBDqg/zh-cn_image_0000002835386829.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=76CFAEC632B3E83C80698ADF7FE1B504B1F4BE1C51AC10992E55221FDC6A182D "单击放大")
 
 ### 开发步骤
 
@@ -1272,7 +1272,7 @@ export class DifferentItemViewModel {
 List组件作为整个首页长列表的容器，通过ListItem对不同模块进行视图界面的定制，常用于门户首页、商城首页等多类型视图展示的列表信息流场景。多类型列表项场景（List+ListHeaderView）参考：[多类型列表项场景](../doccenter-capabilities/arkts-common-list-flow.md#多类型列表项场景)。
 
 **图13** ListHeaderView滑动效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/re0BugaFSQW3jvm3yyBOuw/zh-cn_image_0000002829205081.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC013072AF833178B998A0D664041A1CD5462D3F9D1F7FD3BB6FC48AEF758B12 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/7XRaOwiORjOmkyu34-yOTA/zh-cn_image_0000002835546801.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=64B328E4B5A7ED591AD231AC3C00C9A601A4E66C4C581DA6F0C02DBD81E98CA8 "单击放大")
 
 ### 开发步骤
 
@@ -1348,7 +1348,7 @@ ScrollComponents中采用了FrameNode实现并自动管理数据源，可通过S
 Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长列表Tabs吸顶功能参考：[Tabs吸顶场景](../harmonyos-guides/arkts-common-list-flow.md#tabs吸顶场景)
 
 **图14** Tabs的TabBar吸顶效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/8AJbFIFZSJSQyDqrgvh3nw/zh-cn_image_0000002800525264.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=595BD33F30AF69D4DB98E090677F2A2D1BBA763FA25C2DEF3EEC2665BBA1634A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8-aovmO-R3unn8DiFcHy1w/zh-cn_image_0000002835386831.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA88C3B525E206E3A23779806422CB45FF1DAAA59D11BD31721252619DE9E5C2 "单击放大")
 
 ### 开发步骤
 
@@ -1467,7 +1467,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
 本案例实现商品分类选择页面列表头部分类吸顶效果，如下图所示。
 
 **图15** 分组布局组头吸顶效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/iyPw3I8HR_KsE_gXHWivWA/zh-cn_image_0000002829085139.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=11041AA1EB163B9CBAD7115063560A5D8F0A76BBB3F49119821668E145A17898 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/J-L6gbvGTKydiNU--ZRIMw/zh-cn_image_0000002835386839.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=41C18A7FA40672B63042C05E02DE89A11A7C67175DF3A50341D61611D0F82394 "单击放大")
 
 ### 开发步骤
 
@@ -1543,7 +1543,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
 本场景以商品分类列表页面为例，分别使用List组件展示左侧分类导航和右侧导航内容。进入页面后，点击左侧分类导航，右侧将展示对应的分类详情列表数据；滑动右侧列表内容时，列表标题将吸顶显示，同时左侧对应的导航内容高亮显示。
 
 **图16** 长列表二级联动效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/CvIi2bJBRrOCBMl6ZlD1uw/zh-cn_image_0000002800525266.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E579DFFF994D83586348669BF3B47B650B328339F6BE8E187B5F34E05C92F70 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Weli0Io7QsuIabt6o_jgGg/zh-cn_image_0000002806947186.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2956652A04AF9D174090BD29C402E8B350EF7F5C4DFA6ADC052FF19AF5FDE35 "单击放大")
 
 ### 开发步骤
 
@@ -1637,7 +1637,7 @@ Tabs嵌套List的吸顶效果，常用于新闻和资讯类应用的首页。长
 当设备在横屏和竖屏之间切换，或折叠屏在小屏、中屏和大屏状态之间切换时，长列表的显示列数将根据当前屏幕宽度进行调整，以展示更合适大小的Item。
 
 **图17** 动态切换列数效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Gzyw8W-eTlmT-8EMiLKseQ/zh-cn_image_0000002800685194.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D75723CF52BE703D092ECB08F26E607CC4596BC228663D4E03DA1382716721F2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/iXnGPot0R7e47CmQxZe2Hg/zh-cn_image_0000002807107092.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F583606EF19FB4A46614C29F813560C9C6FEF66AFFD266E7944C6D2F81786DE9 "单击放大")
 
 ### 开发步骤
 
@@ -1702,7 +1702,7 @@ struct SameItemListPage {
 通过设置[fadingEdge](../harmonyos-references/ts-container-scrollable-common.md#fadingedge14)属性来实现边缘渐隐效果，效果如图所示。
 
 **图18** 边缘渐隐效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/xmIYAtMgR2izV_PIlpR6og/zh-cn_image_0000002829205063.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E9F999A005492EF415CBF62D4C6D622DB448A174302F5869B5FC31FB501BBE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/GKZDTPTeTT-6lBvRuvnJOQ/zh-cn_image_0000002806947182.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=982580D8744255DDB5D86D1D72BFABA9BB75A5D122EC3453A41BB802757126B0 "单击放大")
 
 ### 开发步骤
 

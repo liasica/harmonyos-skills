@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: DMA内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > DMA内存泄漏故障模式说明 > DMA内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-08T14:48:53+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:dda37dd1465e3f7ee9eaa691462e8929921d9fc0de9b56f0d40c5c0e357cfdc4
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:3a96c619c0ea55e479303f6ac2d24427ae7dc93d70fc7fbfdcba0eab9516bc7e
 ---
 
 ## 概述
@@ -62,7 +62,7 @@ content_hash: sha256:dda37dd1465e3f7ee9eaa691462e8929921d9fc0de9b56f0d40c5c0e357
 
 ### 订阅资源泄漏事件
 
-开发者可通过订阅[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)感知应用的DMA内存泄漏问题，当泄漏类型为ion\_memory时，表明应用进程发生了DMA内存泄漏。开发者也可通过此事件的external\_log字段获取到DMA内存泄漏的维测日志路径，并根据[运维态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section10889164472315)对获取的维测日志进行分析。
+开发者可通过订阅[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)感知应用的DMA内存泄漏问题，当泄漏类型为ion\_memory时，表明应用进程发生了DMA内存泄漏。开发者也可通过此事件的external\_log字段获取到DMA内存泄漏的维测日志路径，并根据[运维态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#运维态问题分析方法)对获取的维测日志进行分析。
 
 以下为发生了DMA内存泄漏故障后，应用收到的资源泄漏事件回调示例：
 
@@ -95,7 +95,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 
 ## 日志规格与日志获取
 
-系统检测到应用发生DMA内存泄漏后，会通过[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)将抓取的故障日志发送给应用沙箱，开发者可以从故障事件的external\_log字段中提取出日志路径，并根据[运维态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section10889164472315)对获取的维测日志进行分析。
+系统检测到应用发生DMA内存泄漏后，会通过[资源泄漏事件](../harmonyos-guides/resource-leak-events.md)将抓取的故障日志发送给应用沙箱，开发者可以从故障事件的external\_log字段中提取出日志路径，并根据[运维态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#运维态问题分析方法)对获取的维测日志进行分析。
 
 ### 日志规格
 
@@ -106,11 +106,11 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 
 ### 内存栈日志获取方法
 
-DMA内存泄漏的运维态维测仅包含DMA内存基础维测日志，如果需要进一步定位至代码行，可以使用DevEco Studio获取内存栈日志：通过用户描述、资源泄漏事件中的页面切换信息或流水日志等信息推测故障复现路径，参考[开发态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section796854014215)使用DevEco Studio的Profiler调优功能抓取相关内存栈日志。
+DMA内存泄漏的运维态维测仅包含DMA内存基础维测日志，如果需要进一步定位至代码行，可以使用DevEco Studio获取内存栈日志：通过用户描述、资源泄漏事件中的页面切换信息或流水日志等信息推测故障复现路径，参考[开发态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#开发态问题分析方法)使用DevEco Studio的Profiler调优功能抓取相关内存栈日志。
 
 ## 运维态问题分析方法
 
-开发者可以结合故障日志，对DMA内存泄漏问题进行定界和定位。建议开发者先参考[DMA内存基础日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section170311436201)将问题定界到具体的组件和业务，再通过[内存栈日志获取方法](bpta-stability-dmaleak-fault-mode-overreview.md#section2689241446)抓取内存栈日志并参考[内存栈日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section94641340515)定位至内存泄漏点。
+开发者可以结合故障日志，对DMA内存泄漏问题进行定界和定位。建议开发者先参考[DMA内存基础日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#dma内存基础日志分析方法)将问题定界到具体的组件和业务，再通过[内存栈日志获取方法](bpta-stability-dmaleak-fault-mode-overreview.md#内存栈日志获取方法)抓取内存栈日志并参考[内存栈日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#内存栈日志分析方法)定位至内存泄漏点。
 
 ### DMA内存基础日志分析方法
 
@@ -120,21 +120,21 @@ DMA内存泄漏的运维态维测仅包含DMA内存基础维测日志，如果�
 LOGGER_MEMCHECK_PROC_INFO
 MM_DMABUF_INFO
 realtime:	2026/05/23 12:00:37
-Process 	pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	                                                                exp_name	buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage	
-xample.dfx_test	28812   	67      	130965504	7899    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	69      	130965504	5397    	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	71      	130965504	7900    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	73      	130965504	7901    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	76      	147456  	7902    	28812   	xample.dfx_test	srcImageSize-192x192-pixelMapSize-192x192-streamsize-5386-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	77      	131563520	5398    	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	80      	130965504	8829    	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	82      	130965504	12035   	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	84      	131563520	13450   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	85      	131563520	14508   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	87      	130965504	12037   	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	90      	131563520	13452   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	92      	131563520	14509   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-xample.dfx_test	28812   	96      	131563520	13453   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
+Process 	pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	                                                                exp_name	buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage
+xample.dfx_test	28812   	67      	130965504	7899    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	69      	130965504	5397    	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	71      	130965504	7900    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	73      	130965504	7901    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	76      	147456  	7902    	28812   	xample.dfx_test	srcImageSize-192x192-pixelMapSize-192x192-streamsize-5386-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	77      	131563520	5398    	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	80      	130965504	8829    	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	82      	130965504	12035   	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	84      	131563520	13450   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	85      	131563520	14508   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	87      	130965504	12037   	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	90      	131563520	13452   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	92      	131563520	14509   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+xample.dfx_test	28812   	96      	131563520	13453   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
 ......
 ************ endl ************
 ```
@@ -147,19 +147,19 @@ DMA内存维测中，一行代表申请的一个DMA内存的句柄，ino是dma\_
 
 | **组件/特性** | **内存名（buf\_name）** | **内存类型（leak\_type）** | **应用自定义方法** |
 | --- | --- | --- | --- |
-| [XComponent](../harmonyos-references/ts-basic-components-xcomponent.md) | / | xcomponent-type-id  注：type取s(surface)、t(texture)，id取xcomponent id  示例：  xcomponent-s-nodeId\_237  xcomponent-t-nodeId\_238 | [XComponent](../harmonyos-references/ts-basic-components-xcomponent.md#xcomponent10)自定义参数：  示例：在文件file1中，有页面page1，其中组件component1使用了XComponent   ```screen XComponent(value: {id: 'file1_page1_component1', type: XComponentType.SURFACE, libraryname?: 'libxx.so', controller?: ctrl}) ```   则leak\_type显示为xcomponent-s-file1\_page1\_component1 |
-| [Image](../harmonyos-references/ts-basic-components-image.md#image-1) | 宽x高-url  覆盖如下三种图片路径：  本地 file://data/xxx/xxxxxx/xxx.png  网络 https://xxxx/xxxxx.png  资源 resource://xxxxxxx.png  示例：  72x72-resource://xxx.webp  72x72-https://xxx.png | pixelmap | 使用Image组件的id自定义：  示例：在文件file1中，有页面page1，其中组件component1使用了Image   ```screen Image(pixelmapDesc).id('file1_page1_component1') ```   则buf\_name显示为id:file1\_page1\_component1。 |
-| Web（详见[ArkWeb简介](../harmonyos-guides/web-component-overview.md)） | / | web-type-组件id  注：type为surface和texture、组件id默认为内部的nodeid  示例：  web-surface-1  web-texture-2 | 使用Web组件的id自定义：  示例：在文件file1中，有页面page1，其中组件component1使用了Web   ```screen Web({ src: 'https://xxx/', controller: ctrl }).id('file1_page1_component1') ```   则buf\_name显示为web-surface-file1\_page1\_component1。 |
-| ImageSource（详见[图片解码](../harmonyos-guides/image-decoding-arts.md)） | 原图-宽x高-解码后-宽x高-原图文件大小[B]-原图图片类型  注：B代表单位-字节  示例：  srcImageSize-2160x2880-pixelMapSize-2160x2880-streamsize-761322-mimetype-webp  各字段含义解释：  srcImageSize-宽x高：原图分辨率 宽x高  pixelMapSize-宽x高：原图解码后的分辨率 宽x高  streamSize-文件大小：原图文件大小（单位：B）  mimetype-图片类型：原图图片类型（png/webp/jpg/...） | pixelmap | 使用ImageSource解码后的Pixelmap的Arkts接口（[setMemoryNameSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#setmemorynamesync13)）和Native接口（[OH\_PixelmapNative\_SetMemoryName()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_setmemoryname)）。  示例：  Arkts 在文件file1中，有页面page1，其中组件component1使用了ImageSource：   ```screen pixelmap.setMemoryNameSync('file1_page1_component1') ```   native 在文件file1中，有页面page1，其中组件component1使用了ImageSource：   ```screen char* name = "file1_page1_component1"; OH_PixelmapNative_SetMemoryName(pixelmap, name, strlen(name)); ```   则buf\_name显示为file1\_page1\_component1。 |
-| 视频编解码 | 宽x高-协议类型-实例id  注：宽x高是指视频的分辨率，协议类型取值hevc、avc、vvc，实例id为内部生成 | hw-video-编解码类型  注：硬件编解码，编解码类型取值encoder、decoder    sw-video-编解码类型  注：软件编解码，编解码类型取值encoder（手机不支持）、decoder | 暂不支持应用通过API自定义标签。 |
-| NativeImage（详见[NativeImage开发指导 (C/C++)](../harmonyos-guides/native-image-guidelines.md)） | / | external |
-| NativeBuffer（详见[NativeBuffer开发指导 (C/C++)](../harmonyos-guides/native-buffer-guidelines.md)） |
-| NativeWindow（详见[NativeWindow开发指导 (C/C++)](../harmonyos-guides/native-window-guidelines.md)） |
+| [XComponent](../harmonyos-references/ts-basic-components-xcomponent.md) | / | xcomponent-type-id  注：type取s(surface)、t(texture)，id取xcomponent id  示例：  xcomponent-s-nodeId\_237 xcomponent-t-nodeId\_238 | [XComponent](../harmonyos-references/ts-basic-components-xcomponent.md#xcomponent10)自定义参数：  示例：在文件file1中，有页面page1，其中组件component1使用了XComponent  screen XComponent(value: {id: 'file1\_page1\_component1', type: XComponentType.SURFACE, libraryname?: 'libxx.so', controller?: ctrl})  则leak\_type显示为xcomponent-s-file1\_page1\_component1。 |
+| [Image](../harmonyos-references/ts-basic-components-image.md#image-1) | 宽x高-url  覆盖如下三种图片路径：  本地 file://data/xxx/xxxxxx/xxx.png  网络 <https://xxxx/xxxxx.png>  资源 resource://xxxxxxx.png  示例：  72x72-resource://xxx.webp  72x72-<https://xxx.png> | pixelmap | 使用Image组件的id自定义：  示例：在文件file1中，有页面page1，其中组件component1使用了Image  screen Image(pixelmapDesc).id('file1\_page1\_component1')  则buf\_name显示为id:file1\_page1\_component1。 |
+| Web（详见[ArkWeb简介](../harmonyos-guides/web-component-overview.md)） | / | web-type-组件id  注：type为surface和texture、组件id默认为内部的nodeid  示例：  web-surface-1  web-texture-2 | 使用Web组件的id自定义：  示例：在文件file1中，有页面page1，其中组件component1使用了Web  screen Web({ src: 'https://xxx/', controller: ctrl }).id('file1\_page1\_component1')  则buf\_name显示为web-surface-file1\_page1\_component1。 |
+| ImageSource（详见[图片解码](../harmonyos-guides/image-decoding-arts.md)） | 原图-宽x高-解码后-宽x高-原图文件大小[B]-原图图片类型  注：B代表单位-字节  示例：  srcImageSize-2160x2880-pixelMapSize-2160x2880-streamsize-761322-mimetype-webp  各字段含义解释：  srcImageSize-宽x高：原图分辨率 宽x高  pixelMapSize-宽x高：原图解码后的分辨率 宽x高  streamSize-文件大小：原图文件大小（单位：B）  mimetype-图片类型：原图图片类型（png/webp/jpg/...） | pixelmap | 使用ImageSource解码后的Pixelmap的Arkts接口（[setMemoryNameSync()](https://developer.huawei.ditamap)）和Native接口（[OH\_PixelmapNative\_SetMemoryName()](https://developer.huawei.ditamap)）。  示例：  Arkts 在文件file1中，有页面page1，其中组件component1使用了ImageSource：  screen pixelmap.setMemoryNameSync('file1\_page1\_component1')  native 在文件file1中，有页面page1，其中组件component1使用了ImageSource：  screen char\* name = "file1\_page1\_component1"; OH\_PixelmapNative\_SetMemoryName(pixelmap, name, strlen(name));  则buf\_name显示为file1\_page1\_component1。 |
+| 视频编解码 | 宽x高-协议类型-实例id  注：宽x高是指视频的分辨率，协议类型取值hevc、avc、vvc，实例id为内部生成 | hw-video-编解码类型  注：硬件编解码，编解码类型取值encoder、decoder  sw-video-编解码类型  注：软件编解码，编解码类型取值encoder（手机不支持）、decoder | 暂不支持应用通过API自定义标签。 |
+| NativeImage（详见[NativeImage开发指导 (C/C++)](../harmonyos-guides/native-image-guidelines.md)） | / | external | 暂不支持应用通过API自定义标签。 |
+| NativeBuffer（详见[NativeBuffer开发指导 (C/C++)](../harmonyos-guides/native-buffer-guidelines.md)） | / | external | 暂不支持应用通过API自定义标签。 |
+| NativeWindow（详见[NativeWindow开发指导 (C/C++)](../harmonyos-guides/native-window-guidelines.md)） | / | external | 暂不支持应用通过API自定义标签。 |
 
 以一份DMA内存为例：
 
 ```screen
-Process 	      pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	                                                                exp_name	buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage	
+Process 	      pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	                                                                exp_name	buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage
 com.example.dfx_test  28812   	67      	130965504	7899    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
 ```
 
@@ -173,7 +173,7 @@ com.example.dfx_test  28812   	67      	130965504	7899    	28812   	xample.dfx_t
 
 ### 内存栈日志分析方法
 
-通过[内存栈日志获取方法](bpta-stability-dmaleak-fault-mode-overreview.md#section2689241446)获取到内存栈日志后，开发者可以将内存栈日志导入DevEco Studio中，分析其中可疑的内存调用栈，排查潜在的内存泄漏点。具体操作步骤如下：
+通过[内存栈日志获取方法](bpta-stability-dmaleak-fault-mode-overreview.md#内存栈日志获取方法)获取到内存栈日志后，开发者可以将内存栈日志导入DevEco Studio中，分析其中可疑的内存调用栈，排查潜在的内存泄漏点。具体操作步骤如下：
 
 1. 单击下图1处导入文件按钮导入内存栈日志。
 2. 单击All Anonymous VM下的VM:ION泳道查看DMA内存申请的调用栈，如下图2处。
@@ -182,7 +182,7 @@ com.example.dfx_test  28812   	67      	130965504	7899    	28812   	xample.dfx_t
 5. 找到异常申请的内存及其调用栈，如下图5、6处框选的内容。这里建议将Bytes从大到小排序，按照申请大小顺序排查内存调用栈，分析可疑的内存泄漏点。
 6. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ukXj3T6CRc6kRUjjfsqYcg/zh-cn_image_0000002800685960.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C275E2393E56CE3AC56DF10C6E16A81E8D3623DE5D4220B0E411E4B9982113 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/jdrq8z-PTGuimdamith0ig/zh-cn_image_0000002835662879.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A26C621815C65C7E6AB1186D4EA97486AE71776314876038762E65A061F2F2)
 
 ## 开发态问题分析方法
 
@@ -226,7 +226,7 @@ com.example.dfx_test  28812   	67      	130965504	7899    	28812   	xample.dfx_t
 
   Purgeable:
           PurgSum:0 kB
-          PurgPin:0 kB 
+          PurgPin:0 kB
 
   DMA:
               Dma:3534416 kB
@@ -258,12 +258,12 @@ hidumper命令行工具更多用于实时观察应用的内存占用和DMA内存
 
 开发者在调试过程中，如果遇到应用闪退或者后台冷启问题，可以在DevEco Studio中找到日志组件如下图1处，再选择应用终止如下图2处，单击3选择应用进程名，筛选出调试应用的历史退出原因，如果原因为“ResourceLeak(IonLeak)”如下图4所示，说明应用在调试过程中发生了DMA内存泄漏故障。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/PEsanhtKT7SYhMo008nozA/zh-cn_image_0000002829085875.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6805A401F41160ADAD837C0145A33254A47EFD6A2D95DC62005A4C7DEEBD09D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/T2qqZxVWQJG0NjL5J_JFcg/zh-cn_image_0000002835942881.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E6AF65571E4078C31CC5E8B95CF42BBE74F3017DC224C6740E95C9FBB11142)
 
 确认问题为DMA内存泄漏后，推荐开发者使用DevEco Studio的Profiler工具中的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。具体分析步骤如下：
 
 1. 启动录制前先在Allocation的配置页中执行如下图所示的准备工作：单击下图1处录制设置按钮，单击下图2处打开JS栈记录开关，单击下图3处打开异步回栈开关。由于NativeHeap的Malloc频率非常高，可以单击取消勾选4处的Malloc复选框，不抓取应用Malloc内存分配栈，减少对DMA内存分析的影响。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/zlq-zuAER7KnAfJCyjhJCQ/zh-cn_image_0000002800526008.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF71F18B0EF41A5C9D9409FD33786F829AA46057E96F5A21CFF5E98A28296368 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/a-1Y5re2QWizg_UxXaFIlg/zh-cn_image_0000002807502888.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E298C1033EEF3850FA9FF05004E7A5E8991435A151C996F102E22F0503314F2)
 2. 启动抓取后，可做正常的用户操作，遍历可疑的泄漏场景。
-3. 抓取完成后，结合[内存栈日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section94641340515)定位内存泄漏点。
+3. 抓取完成后，结合[内存栈日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#内存栈日志分析方法)定位内存泄漏点。

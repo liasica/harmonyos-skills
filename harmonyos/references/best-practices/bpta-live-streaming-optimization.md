@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-live-strea
 title: 弱网直播优化
 breadcrumb: 最佳实践 > 技术创新 > 通讯 > 弱网直播优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:39+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:18010c3331678671336f69f91f3034716c2520686734de0d62c69ac72df28ab3
+scraped_at: 2026-12-16T17:15:15+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:179989959e1330e43cd5faedabe1d330ddaf818b305d712a0c072e790c2cd9ea
 ---
 
 ## 概述
@@ -32,7 +32,7 @@ QUIC协议通过多路复用和拥塞控制等核心特性，在高并发、移�
 
 FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数据流、数据读写、关闭数据流等核心操作。整体流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/MvZJ54jUTcCv5qS4moUduw/zh-cn_image_0000002829086277.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D99014ADBD36D3F49C786AC271341F0A6414E4C44D20C07B9D418FAA71998844)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FhECCl3KT9qKrrJX0WGxJg/zh-cn_image_0000002835548031.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=69146897E64D35A958F90676862E9A6C2700B4E98DA010EDCC4CAD762538DF80)
 
 ## 实现流程
 
@@ -48,7 +48,7 @@ FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数�
 6. 使用[HMS\_Rcp\_QuicConnStreamSend](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconnstreamsend)()通过数据流发送数据。
 7. 传输完成之后使用[HMS\_Rcp\_QuicConnDestroy](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicconndestroy)()销毁连接对象，关闭所有流并释放连接资源；使用[HMS\_Rcp\_QuicDestroySession](../harmonyos-references/remote-communication-overview.md#hms_rcp_quicdestroysession)()销毁会话对象，释放全局资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/AEB5jTAaRZq3d93ggD-oFA/zh-cn_image_0000002800686360.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB2972218C16C7DCCE5F6FFA31C7659389DBC7DEDF221E6569B4230BF6D50E4C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/7GbTvneMTb2RvSpoGkHBVg/zh-cn_image_0000002835388055.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=35302434C9F30C5739B86DCCAD988AE79E30651E630B044813F40E82C5518349 "单击放大")
 
 ## FFmpeg支持QUIC传输
 
@@ -323,7 +323,7 @@ static int Http3Close(URLContext *h)
 
 ## ijkplayer层
 
-本节介绍 ijkplayer中对QUIC URL的支持配置，包括协议白名单配置和URL协议转换两部分。
+本节介绍ijkplayer中对QUIC URL的支持配置，包括协议白名单配置和URL协议转换两部分。
 
 ### 开发步骤
 

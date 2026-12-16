@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-performanc
 title: 开发态性能检测
 breadcrumb: 最佳实践 > 性能 > 性能检测 > 开发态性能检测
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4254e1685b0ec47aa03aafe0c53c1bb8225d4abf571e3891be1c2755cb24be19
+scraped_at: 2026-12-16T17:15:22+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:275a2de3d033e50d253d455262b28e4e6663f173c8059bc041b85b615fd2816f
 ---
 
 ## 简介
@@ -14,11 +14,11 @@ content_hash: sha256:4254e1685b0ec47aa03aafe0c53c1bb8225d4abf571e3891be1c2755cb2
 
 调优的过程通常包括现场复现、问题分析、确定解决方案和性能测试这几个关键步骤。现场复现是指在具体环境中复现问题，以便更好地分析和解决。问题分析阶段则是深入分析应用程序的性能瓶颈和问题根源，为后续优化提供指导。确定解决方案是根据问题分析的结果，制定具体的优化方案和措施。最后，性能测试是验证调优效果的关键步骤，通过对优化后的应用程序进行性能测试，评估改进效果。
 
-为了有效进行调优工作，需要借助一些常用的工具。例如，性能分析工具DevEco Profiler可以监测应用的性能指标、录制Trace记录，开发者可以通过分析Trace数据，发现代码中的性能瓶颈，进而优化性能。
+为了有效进行调优工作，需要借助一些常用的工具。例如，性能分析工具DevEco Profiler可以监测应用的性能指标、录制trace记录，开发者可以通过分析trace数据，发现代码中的性能瓶颈，进而优化性能。
 
 本文将介绍调优的方法和常用工具，帮助开发者更好地分析和解决应用程序中的性能问题，提升用户体验，实现应用程序的高效稳定运行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/E3crStxqRkuqu7W9zmDCEg/zh-cn_image_0000002800783602.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BE227E315E051C3273A470FD75270EB7DAA2A6B3D76491B2254474F83FDB797)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/VXGibfT8QNGc2WwkSqUSCQ/zh-cn_image_0000002835942555.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=D57A41157B53C96910C57098FF030E6BDC8E6CC6814CB7E08B34AA869CCFB415)
 
 性能调优贯穿于HarmonyOS应用开发的整个生命周期中，开发前有性能最佳实践和指南等赋能套件让开发者快速上手学习，开发过程中有性能工具开发套件覆盖应用开发各阶段，应用开发完成上架后有专业的性能测试工具检查测试应用性能指标。目前DevEco Studio主要集成了四种性能工具，在不同的开发阶段各有侧重，主要分为性能问题检测类工具和性能问题分析类工具。本文重点介绍使用**性能问题检测类工具**来检测应用性能问题。
 
@@ -34,7 +34,7 @@ content_hash: sha256:4254e1685b0ec47aa03aafe0c53c1bb8225d4abf571e3891be1c2755cb2
 
 在已打开的代码编辑器窗口单击右键点击Code Linter，或在工程管理窗口中鼠标选中单个或多个工程文件/目录，右键选择Code Linter > Full Linter执行代码全量检查。如图所示输入@performance，过滤性能检查结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/xevgvMCxSe6cIQtvZv552g/zh-cn_image_0000002829343461.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=443FED29FE226C055CBF09B3113FE966EC1FD75B240D5B010519DFDA9B1BC7D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8SNy3JKXSEyOHGEE_zMgnQ/zh-cn_image_0000002807502562.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0A0ED303ADCBC55C1A5933989D78674D7AD119173551ED6C178C625BA8AA35)
 
 详细使用指导见：
 
@@ -73,29 +73,29 @@ content_hash: sha256:4254e1685b0ec47aa03aafe0c53c1bb8225d4abf571e3891be1c2755cb2
 
 4、将编译模式Build Mode设置为release。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/YVjNmqxdQnOgL1YqD7PI7w/zh-cn_image_0000002829303413.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=45157027093425D2E33414CDB0EFCCF24BE0BE2E39FCC1B219C9B681F06F9FEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/5S08vIcoSS2yVkIqc7MVeA/zh-cn_image_0000002807782554.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=43555FC5A6EF59448426E355B1D218C5604C7FD086D2DE339ADDBF4A7590A37A)
 
 1. 点击菜单栏Tools，选择AppAnalyzer进入AppAnalyzer页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/aU5GjfiHQ0mbiIR0kqJgPA/zh-cn_image_0000002800943532.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=006CF498689C468C2C78B6060988BCDF735FA069ABFC235A6C52596A5F9497E3)
-2. 在AppAnalyzer页面，默认选择场景化体检。以页面间转场场景为例，点击"手动性能页面间转场体检"即可进入体检界面。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/GoeZCsimShG_h5Ssdr-WKQ/zh-cn_image_0000002835662555.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D1B7205D9F6AFB3077F3A89A43AC42456A0170F57C6207DA305DF5BFD3C1D59)
+2. 在AppAnalyzer页面，默认选择场景化体检。以页面间转场场景为例，点击“手动性能页面间转场体检”即可进入体检界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/mtFunRLtQ3my-XIv15kbGw/zh-cn_image_0000002800783604.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE9B91F1F0079E511BA6BC36464E6CA1CCF303F9F569AB2F4DBC7840A9DA7C74)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/r70LfCsQRrCIuDsA8IcPjw/zh-cn_image_0000002835942557.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3629FD8AF5733997C2C3D86BCD5FF274FCB9756E9243E8C40D6D73EE29499F7)
 3. 在准备体检时，开发者需要保持手机解锁状态，待被检测应用自动安装并运行后，即表示准备完成。然后操作手机至检测页面，点击开始按钮开始体检。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/q1EFw2DSTziGIog3VQhLag/zh-cn_image_0000002829343463.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACB19A97807DB322D926AB567419AFBA76DC50B1E0823D8EB1F9CF0C96D8BE57)
-4. 等待界面出现"体检中，请操作手机"时，开始操作手机，等待体检工具录制和分析。操作完成后，可以点击结束按钮结束体检。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/xjdFOkHOTPGCyDC6hCMvcA/zh-cn_image_0000002807502564.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8802CBE93097B1C6F81EAA69A1DF6D0FA5B65315C6D2197C263D277BF7FF082)
+4. 等待界面出现“体检中，请操作手机”时，开始操作手机，等待体检工具录制和分析。操作完成后，可以点击结束按钮结束体检。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/sB4CLpDsQyKyBAh3AKVKdA/zh-cn_image_0000002829303415.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC146B1ECC525C84982F3C119FAD6AE28132820B8F4B3508C708331F0DC077B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/cDMD9ajmQtyNBphTCzFO1g/zh-cn_image_0000002807782556.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=3148793803E62CB7D59AE8F304AD0F2EE6808BBAF9A3BD9191F737687D1EB556)
 5. 等待体检工具生成报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/6F0n8Wf-SFmkNfBH4e-o8g/zh-cn_image_0000002800943534.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=9011DC682E3D019E8D8CA2BB2D21D3536FFCA1A284819B9E6B23F2315996C96B)
-6. 查看检测结果报告，点击展开检测报告中的"页面间转场"，如果体检不为满分100，点击展开体检检测结果，若显示诊断异常（如下图中出现黄色、红色警告），则表示存在页面间转场的性能问题。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/UmLQwYwpQ-m6WSmmKV_5lg/zh-cn_image_0000002835662557.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=22E1381418D714483A3C9CDA8525C61963533756F5655DB22F33937B6144D0E1)
+6. 查看检测结果报告，点击展开检测报告中的“页面间转场”，如果体检不为满分100，点击展开体检检测结果，若显示诊断异常（如下图中出现黄色、红色警告），则表示存在页面间转场的性能问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/CcOBCYgKSEGJfw9jDD8kgg/zh-cn_image_0000002800783606.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1D6CB52FF041C7BA853A0955996D00ACC63F571FCF83A9DE0218ABBFE5DCCBA)
-7. 检测存在故障时，开发者可通过点击"可能故障原因"，查看详细测试结果及优化建议。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/AhMYBBTiR4e0N7-ymPNy0Q/zh-cn_image_0000002835942559.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C8D59FCDC1FA05E716FA24B141DFA7912979FA46E3A1C57E0DC6FBDC555BF5)
+7. 检测存在故障时，开发者可通过点击“可能故障原因”，查看详细测试结果及优化建议。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/i731sucnQCWlXrCt14UyFA/zh-cn_image_0000002829343465.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04F6510A6F948F6141AE86DB65F6E65A4AE6D9E4DB46537BAFF4E4A3DB62339)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-SYR5GOwTEKAxKyiha4-Yg/zh-cn_image_0000002807502566.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE2593968BCD23C0B9026A16018142FCB30725DF2CF965271B285B321B549AA)
 
 详细使用指导见：
 
@@ -111,7 +111,7 @@ content_hash: sha256:4254e1685b0ec47aa03aafe0c53c1bb8225d4abf571e3891be1c2755cb2
 
 **图1** Testing测试报告导入体检工具分析流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/zf7dwdmCSTmOWLB9OGDaJQ/zh-cn_image_0000002829303417.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7AEC9E222B38384B0C593C79C7FB98D687A1C94E4446665FE896FE15B67ED2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/FHpNuPKLR5CDy0NpyLw6uQ/zh-cn_image_0000002807782558.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=39029A1C73DBC9BC2941C3A3783ADC4624365FCEF958DC4E6B7124F83164CEDC)
 
 Testing测试报告导入体检工具分析的过程主要包括以下步骤。
 
@@ -119,32 +119,32 @@ Testing测试报告导入体检工具分析的过程主要包括以下步骤。
 
    使用DevEco Testing进行场景化性能测试，支持编写测试脚本和自定义测试场景对应用性能进行评估。具体使用方法和指导请见：[场景化性能测试](../harmonyos-guides-V13/perf-testing-V13.md#section12324184817324)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/wF2PNuJzQoWFNVHSNt1Mtw/zh-cn_image_0000002800943536.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=C06C8E4EB5D3592A84A97BC89E35C8180786B97BC7303269F7773F801E76C266)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/jxM4Fr0hRp2OJKOy1NCNcA/zh-cn_image_0000002835662559.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4A61BB9C884027779536E20A7A4AC9D90213A6F60E26727E0C8CA104CD4CCDA)
 
    **查看测试结果**
 
    根据DevEco Testing检测结果，查看是否存在页面间转场等场景不达标的问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/KNKdt4bATDiMcMjT2txFcg/zh-cn_image_0000002800783608.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73942A1E22EC27010C23102FB4C118A51265D80FF80F69D1AF10A08910B09FD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Y0C-x22QRImLZYnCTiMjuw/zh-cn_image_0000002835942561.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=08D9C8AB6F16CDB131F3DE87D6370E5A5081C5C8EAD021C49CE81AE97BC17966)
 
    **获取测试报告**
 
    点击导出IDE体检文件按钮，跳转至报告文件本地路径，获取DevEco Testing体检测试报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/IMFfA7sVRZyWb-3Xg5vKZA/zh-cn_image_0000002829343467.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=11362CA2D66FB7C5E17324B34893CC46AAC810FDD60033A0800266B08E1DE444)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/0PyJFr3yRseDOrRe9l5feQ/zh-cn_image_0000002807502568.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA686CC8AA84A823015BA8E7DE96D48E18C07E9AC86E59B7C2C69ACC01CDB0C)
 2. **体检报告导入AppAnalyzer**
 
-   通过DevEcoTesting发现问题后，为深入分析问题，可将获取的体检报告导入体检工具AppAnalyzer进行具体定位和优化。打开DevEcoStudio，点击AppAnalyzer图标进入AppAnalyzer页面，随后点击"体检历史"按钮，跳转至历史记录页面。
+   通过DevEco Testing发现问题后，为深入分析问题，可将获取的体检报告导入体检工具AppAnalyzer进行具体定位和优化。打开DevEco Studio，点击AppAnalyzer图标进入AppAnalyzer页面，随后点击“体检历史”按钮，跳转至历史记录页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/hon_ULgATgeKdWSwsKb4GQ/zh-cn_image_0000002829303419.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF2A5F0F779299C6B4E5EB34A6890FA35942D86DB1C225DB13ACC145A31E86A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/M9XysyoBQTCFOy5WUcFJMw/zh-cn_image_0000002807782560.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B982C543FC41A6BD01FA8571C812F21A199CCCB95D61E8AF1109E427D8F739)
 
-   点击"导入报告"，即可将Testing测试诊断出的体检文件导入体检工具进行解析。
+   点击“导入报告”，即可将Testing测试诊断出的体检文件导入体检工具进行解析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/ZVI81YXfQZ-ygs8DWSHqRQ/zh-cn_image_0000002800943538.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB952AF73F8ED808AB84584DFE8E8C8A35C04282DC7DE1D788E15A1C5454AE67)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/8oWGyCmKRR-WU20Bvglpgg/zh-cn_image_0000002835662561.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B958FCC9BAD182C1A885262E24896F512D6349BD5EFC99389EA9A58CE2CDA90)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/y46u9FcXTTq-GGYe3XYhDA/zh-cn_image_0000002800783610.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=752204165B757EC103BEEA9941B7198B1F020C3AE9638DC6A52E5E607C54ABA4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/CuUtlHTrTieWQx56-57vKQ/zh-cn_image_0000002835942563.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC1F9BC94C090797262A7C2E41718B48A8F3F097197D74DAEBAE3288CE50595)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Kg7cI9UsSQue94xJUXuMxA/zh-cn_image_0000002829343469.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CED899909A06D74AE0FBF96F9FB14A364ABAC69301E5AF7B52BC5A9E7ECAE70)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4WHsMkkOTr6DzKIaNNKnAw/zh-cn_image_0000002807502570.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E6998F23639F67948D9C18F84D6943E5F5BBD8BFDBEFB3E01E93EFA9EA7CD4F)
 
    **说明** 
 
@@ -174,7 +174,7 @@ Testing测试报告导入体检工具分析的过程主要包括以下步骤。
 | @performance/hp-arkui-load-on-demand | 丢帧-滑动丢帧 | warn | 建议使用[LazyForEach](bpta-best-practices-long-list.md#section69931513103314)。 |
 | @performance/hp-arkui-remove-container-without-property | 丢帧-通用丢帧 | suggestion | 建议尽量[布局优化指导](../doccenter-capabilities/arkts-layout-optimization-guidance.md)。 |
 | @performance/hp-performance-no-closures | 通用性能场景-ArkTs编程规范 | suggestion | 建议[函数内部变量尽量使用参数传递](bpta-arkts-high-performance.md#section493912404613)。 |
-| @performance/hp-arkui-avoid-empty-callback | 通用性能场景-ArkUI编程规范 | suggestion | [常见冗余操作](bpta-time-optimization-of-the-main-thread.md#section1193294163616)。 |
+| @performance/hp-arkui-avoid-empty-callback | 通用性能场景-ArkUI编程规范 | suggestion | [常见冗余操作](../doccenter-app-quality/bpta-time-optimization-of-the-main-thread.md#常见冗余操作)。 |
 | @performance/hp-arkui-no-state-var-access-in-loop | 丢帧-通用丢帧 | warn | [在for、while等循环逻辑中频繁读取状态变量导致性能下降](../doccenter-capabilities/arkts-state-management-faq-inner-component.md#在forwhile等循环逻辑中频繁读取状态变量导致性能下降)。 |
 | @performance/hp-arkui-use-local-var-to-replace-state-var | 丢帧-通用丢帧 | warn | 建议查看[状态管理常见问题](../doccenter-capabilities/arkts-state-management-faq.md)。 |
 | @performance/hp-arkui-use-row-column-to-replace-flex | 丢帧-通用丢帧 | suggestion | 建议[合理使用布局组件](../doccenter-capabilities/arkts-layout-optimization-guidance.md#合理使用布局组件)。 |
@@ -210,4 +210,4 @@ Testing测试报告导入体检工具分析的过程主要包括以下步骤。
 | @performance/constant-property-referencing-check-in-loops | 通用性能场景-ArkTs编程规范 | suggestion | 在循环如需频繁访问某个常量，且该属性引用常量在循环中不会改变，建议提[循环中常量提取，减少属性访问次数](../harmonyos-guides/arkts-high-performance-programming.md#循环中常量提取减少属性访问次数)。 |
 | @performance/hp-arkui-reduce-pangesture-distance | 响应时延-应用内点击响应时延 | suggestion | 建议[减小拖动识别距离](bpta-application-latency-optimization-cases.md#减小拖动识别距离)。 |
 
-动态运行工具规则请参阅[规则总览](../doccenter-deveco-studio/ide-app-analyzer-all-rules.md#section355112916333)。
+动态运行工具规则请参阅[规则总览](../doccenter-deveco-studio/ide-app-analyzer-all-rules.md)。

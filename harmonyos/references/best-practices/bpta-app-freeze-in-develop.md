@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-freeze
 title: 开发态快速定位AppFreeze冻屏
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 开发态稳定性分析 > 应用冻屏类问题分析 > 开发态快速定位AppFreeze冻屏
 category: best-practices
-scraped_at: 2026-12-08T14:48:54+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:e6846cd26c0e61f061700d725e585534a8d381dd57f317e446dad9eda910ddd0
+scraped_at: 2026-12-16T17:15:28+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:6f27ef7ad3c089ec95d4a919fdf3d46390b5c3c73733515d61d89855ad5670be
 ---
 
 ## 概述
@@ -24,6 +24,7 @@ content_hash: sha256:e6846cd26c0e61f061700d725e585534a8d381dd57f317e446dad9eda91
 ### THREAD\_BLOCK\_6S（应用主线程冻屏超时）
 
 * **触发条件**
+
   1. 如果主线程超过3秒未执行判活检测任务，系统会上报THREAD\_BLOCK\_3S警告事件，并抓取一次瞬时堆栈（Warning栈）。
   2. 如果主线程超过6秒仍未执行判活检测任务，系统则判定主线程已冻屏，上报THREAD\_BLOCK\_6S主线程冻屏事件，并抓取最终堆栈（Error栈）。
   3. 两个事件匹配后，系统会生成完整的应用冻屏日志，并通常会强制终止应用。
@@ -44,22 +45,22 @@ content_hash: sha256:e6846cd26c0e61f061700d725e585534a8d381dd57f317e446dad9eda91
 
 冻屏检测会生成故障日志，其中包含冻屏堆栈（3s Warning栈和6s Error栈）。
 
-1. **获取冻屏日志**
+**1.获取冻屏日志**
 
 通过DevEco Studio的底部FaultLog模块或触发冻屏现象时DevEco Studio右下提示框直接跳转至FaultLog。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/sSle_SzUSjmBzFHIsRuOcg/zh-cn_image_0000002800685256.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F66ED8AE314EB2C8488BD177341159579FED191C6BA079881D2996A87305C3C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/rXv3SK2oQI6SCo-mUL4V7g/zh-cn_image_0000002835942661.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A40EA05B7ECFC3074030D415BAC70C3CCF48060AD00653F04FF5598F4D46242)
 
-2. **查看信息分析故障类型**
+**2.查看信息分析故障类型**
 
 进入Fault Analysis页签查看Freeze type。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/M-qM4vLMQsalm3anuQY7ng/zh-cn_image_0000002800685264.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=49CB6DB1F98EA78C11DB1D7C92C3254F49795A93B4CABC96E1E569F58D2C7BF5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/IimDzxvNTFSYdvNmCYM1ow/zh-cn_image_0000002807502668.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEDC686719FCEB65241BB2890385A3E038ADAA1C990387719DA206F6894EC9CE)
 
 * THREAD\_BLOCK\_6S：应用主线程冻屏超时（前台6秒，后台21秒）。
 * APP\_INPUT\_BLOCK：用户输入响应超时。
 
-3. **分析主线程堆栈**
+**3. 分析主线程堆栈**
 
 查看Sampling Stack定位故障指向，根据场景不同会存在没有采样栈的情况，有采样栈时需要检查采样栈是否一致。
 
@@ -67,89 +68,89 @@ content_hash: sha256:e6846cd26c0e61f061700d725e585534a8d381dd57f317e446dad9eda91
 * 采样栈不一致：如果占比超30%采样栈相同则确认为主线程繁忙，分析30%以上的堆栈定位；没有超30%采样栈时建议结合APMS大数据分析。
 * 没有采样栈场景：查看3s/6s Compare页签对比3s和6s堆栈是否一致，一致时确认为主线程阻塞，分析3s/6s堆栈定位。不一致时说明主线程任务还在执行，无法确认卡死栈，需结合APMS大数据分析。
 
-4. **优化代码修复问题**
+**4.优化代码修复问题**
 
 结合指向的业务路径和系统负载信息，推断导致主线程繁忙或阻塞的业务代码逻辑并优化修复。
 
 冻屏问题的标准化排查流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/OTwbyzDiRUGAN8PUb-nk1A/zh-cn_image_0000002829085175.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5AE3C184716808971FF609F666D834E8CEA7137E8F73D65052F86F4682F5C58 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/L7Ge3-XNSW24kJoYkhokvw/zh-cn_image_0000002807782660.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9E38291492B6A492C29E0A17F7E2695980BC98B0F25028EC8B2DFB1EBD5475)
 
 ## 冻屏分析案例
 
 ### 案例背景
 
-开发者测试应用时（如点击按钮、滑动屏幕、按键），应用界面完全无反应，仿佛“冻结”了一般。持续等待约5秒后，系统终止应用进程或弹出“应用无响应”提示框。
+开发者测试应用时（如点击按钮、滑动屏幕、按键），应用界面完全无反应，仿佛"冻结"了一般。持续等待约5秒后，系统终止应用进程或弹出"应用无响应"提示框。
 
 ### 分析流程
 
-1. **配置获取App冻屏增强日志**
+**1. 配置获取App冻屏增强日志**
 
-   查看采样栈数据之前，需要在AppScope/app.json5文件中配置如下环境变量，获取App冻屏增强日志。
+查看采样栈数据之前，需要在AppScope/app.json5文件中配置如下环境变量，获取App冻屏增强日志。
 
-   ```screen
-   "appEnvironments": [
-     {
-       "name": "DFX_APPFREEZE_LOG_OPTIONS",
-       "value": "mainthread_sampling:enable"
-     }
-   ]
-   ```
-2. **查看FaultLog**
+```screen
+"appEnvironments": [
+  {
+    "name": "DFX_APPFREEZE_LOG_OPTIONS",
+    "value": "mainthread_sampling:enable"
+  }
+]
+```
 
-   打开FaultLog窗口，双击app冻屏日志，查看FaultLog头部的Event、Timestamp及Reason字段可以初步定位场景。
+**2. 查看FaultLog**
 
-   如下图所示：
+打开FaultLog窗口，双击app冻屏日志，查看FaultLog头部的Event、Timestamp及Reason字段可以初步定位场景。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/zhNv0hPbTkOsmkEDFe2FKQ/zh-cn_image_0000002829205117.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51C3D19FA3804739E9CF73AAB4F9E2AC7B200254188DE070E2907B99AD6E503 "单击放大")
-3. **查看****Fault Analysis**
+如下图所示：
 
-   Fault Info右侧会出现Fault Analysis页签，点击Fault Analysis页签，会展示结构化的日志信息。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fR6iR5rgTneoJ6iF6rVQgA/zh-cn_image_0000002835662661.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A6E473934FD3757EBAA65C89AC96B405E02FE36849DD5870674A15F2DE67E3E)
 
-   查看Freeze type确认场景为THREAD\_BLOCK\_6S（主线程卡死超时）。
+**3. 查看** **Fault Analysis**
 
-   如下图所示：
+Fault Info右侧会出现Fault Analysis页签，点击Fault Analysis页签，会展示结构化的日志信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XcCo9aq_QYuQD5QO_mUbog/zh-cn_image_0000002829085169.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=90A84C3041334EAD375D0DA1917C20E35E53DED0AFAD1AAC625AE55869F69CC8 "单击放大")
+查看Freeze type确认场景为THREAD\_BLOCK\_6S（主线程卡死超时）。
 
-   **对比3秒（Warning）和6秒（Error）的堆栈**
+如下图所示：
 
-   * 3秒和6秒的栈不一致：说明线程仍在执行业务代码，可能是任务过重导致主线程繁忙，需结合采样栈进一步确认。如下图所示：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/sTaytYcMR5yfiV7A38W7mA/zh-cn_image_0000002835942663.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A4DBE25D1B06348620AAA717A5FA41EFCDE0AE37A8AFA2E70378387CCAF676)
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/W8acqiFpQu2YaXO4Qde3ew/zh-cn_image_0000002800525302.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=D587F7B77C322EF397872BBCB39C477AB025FFD7B04129136F07D461D43FE290 "单击放大")
-4. **分析Sampling Stack**
+**对比3秒（Warning）和6秒（Error）的堆栈**
 
-   Sampling Stack页签展示应用堆栈（绿色标识）和系统堆栈（蓝色标识）。如下图所示：
+* 3秒和6秒的栈不一致：说明线程仍在执行业务代码，可能是任务过重导致主线程繁忙，需结合采样栈进一步确认。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/iUK_nnUITRu74R0UK6JR-Q/zh-cn_image_0000002800525310.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDB5ADC650B1C64EC565C546DAFDA36B2B1C70A3473E3E5CD64740D1EE4F625A "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pNzRnDjwQz61oCea7mdZsg/zh-cn_image_0000002807502670.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3DD9720BE164CB6EA833D560E02EB3BBE267408A8C3BA548BA34AFB0D68E63)
 
-   点击切换图表类型按钮，可切换到堆栈火焰图，并通过不同颜色标识堆栈类型。其中红色代表异常堆栈，图中异常堆栈指向业务Page，结合前面步骤3s/6s堆栈不一致的场景，此时需要定位Page中导致主线程繁忙的业务逻辑。如下图所示：
+**4. 分析Sampling Stack**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/whglik0lTAe6SP4uCdFHHQ/zh-cn_image_0000002800685250.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78A9C3D17516AD8E611DE9AB713419DDA6CFC238D7582B0CDA2807B8B8E14A7 "单击放大")
+Sampling Stack页签展示应用堆栈（绿色标识）和系统堆栈（蓝色标识）。如下图所示：
 
-   开发者检查对应业务代码后，可发现两处导致主线程繁忙的严重问题。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/QAvJup22QQ-NizxvTfCZVA/zh-cn_image_0000002807782662.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=E707D58B92E54F71E0F2E9C918D04E322060DC6C63827FEDCEF364D9F7C3EF23)
 
-   1. 这是一个空循环，在主线程上持续运行3秒**，**循环体内没有任何操作，纯粹占用CPU资源。在此期间，主线程完全阻塞，无法响应任何UI事件、触摸输入或渲染更新。
+点击切换图表类型按钮，可切换到堆栈火焰图，并通过不同颜色标识堆栈类型。其中红色代表异常堆栈，图中异常堆栈指向业务Page，结合前面步骤3s/6s堆栈不一致的场景，此时需要定位Page中导致主线程繁忙的业务逻辑。如下图所示：
 
-   2. 超大规模的同步I/O操作。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/YFtZTn9vRMms7mkR-a4rZQ/zh-cn_image_0000002835662663.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=3722AB7375DD9B1D291EC783FB2DBEC2D4E7B7681D111CBEE4DFB444F66110D3)
 
-   如下图所示：
+开发者检查对应业务代码后，可发现两处导致主线程繁忙的严重问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/HFtu9Ry7S-aSPSFv5qFiwA/zh-cn_image_0000002829085167.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC8668AA71B89B74CFA533841CF3FCF83D5131AD12E679BEB9B6769D90C819FC "单击放大")
+1. 这是一个空循环，在主线程上持续运行3秒\*\*，\*\*循环体内没有任何操作，纯粹占用CPU资源。在此期间，主线程完全阻塞，无法响应任何UI事件、触摸输入或渲染更新。
+2. 超大规模的同步I/O操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/vlDw3TUzT4qW19goe1KsWA/zh-cn_image_0000002829205111.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD1F19B2582E3F889E1E61324C6FF843760ACF2814DDE140D297689DF3540B45)
+如下图所示：
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/b1q4_bIGTbOWf-j9vdhMcg/zh-cn_image_0000002835942665.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=63A1CB8752A11BDEBC220B16F92115A84F6F1AF8A8388E09EDE9EC5895D4F178)
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/4DrzQtQlSCSLtyv1uLuUsA/zh-cn_image_0000002807502672.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3A29FEFFBAF61F019CCB94AED461A29B7819624CDB5252BAF4C8BC25C92BE86)
 
 ### 优化修复
 
 1. 移除忙等待循环。
-
 2. 使用异步API替代同步API。
-
 3. 根据实际需求设置合理的循环次数。
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/zwR7QEWfSLqPoTcnx_G_jw/zh-cn_image_0000002800525308.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=C81C45A340C3F8D086B0287E634797B1C0F1002A72AB8156AFF068B22A186F77 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/K4PXaIxsQ_e2nboADZ7dgw/zh-cn_image_0000002807782664.png?HW-CC-KV=V1&HW-CC-Date=20261216T091528Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6BFC78C5638F378A3440F168C3FDE873C220C7B7C69555F3151B60F8A842BB8)
 
 ## 常见修复建议
 

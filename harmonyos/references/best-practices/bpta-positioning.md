@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-positionin
 title: 位置定位
 breadcrumb: 最佳实践 > 应用服务 > 位置定位
 category: best-practices
-scraped_at: 2026-12-08T14:48:42+08:00
+scraped_at: 2026-12-16T17:15:18+08:00
 doc_updated_at: 2026-11-24
-content_hash: sha256:9707b42465a73983d8720b911d5fdae1dd8463aa7cd36cde81d8f6fbce26e6aa
+content_hash: sha256:fbc0e414bb5790f9827ee65822a6e6a1de963464d9adce91e9f81f11559c324a
 ---
 
 ## 概述
@@ -71,7 +71,7 @@ content_hash: sha256:9707b42465a73983d8720b911d5fdae1dd8463aa7cd36cde81d8f6fbce2
 5. 运行效果如下图所示
 
    **图1** 获取当前位置信息效果展示  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/UtfXpFogQPuk4NB9WcxsAw/zh-cn_image_0000002829085701.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=150E4F72744FC15C7BC8D96329B9110BDFAAAB22CF89A4C0E8011F138FC30BF7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/SIsz6BIWRV6gyUXVCabFHA/zh-cn_image_0000002835547389.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=F279D327B6904C8FC870F25C31C10AF02A88E2729635DF4AEB58F217AEC95CCE "单击放大")
 
 ## 实时位置定位
 
@@ -122,9 +122,9 @@ content_hash: sha256:9707b42465a73983d8720b911d5fdae1dd8463aa7cd36cde81d8f6fbce2
 6. 运行效果如下图所示
 
    **图2** 持续获取实时位置信息效果展示  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UT9Setx_S-SGIwz0TQHidQ/zh-cn_image_0000002800525840.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D1A58ED98675CDC2A2C3BD65790436BA95086A04B80F8154C8629C93D2344AD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/9xXnoAhsRgW7o7SNedH0MQ/zh-cn_image_0000002807107666.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=905527B806A3B739F84D47B557E8DC2CAE875BC3AC91BE3EE455F76034C3F7C8 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/aka6S7uvSxqlc-589_WJ6A/zh-cn_image_0000002800685788.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CDB5647D3AF9A5FC992236B94922605A35CCD994DCF96EFA572BF480379F8D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/GKnhKg5wQsW2BmC4-YaejA/zh-cn_image_0000002807107670.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AAD8CF90CA4DCE69059BCFAC5C2EDDBC50EF657DEC45DD71C6901B16F3E6569)
 
 ## 应用后台定位
 
@@ -268,9 +268,9 @@ content_hash: sha256:9707b42465a73983d8720b911d5fdae1dd8463aa7cd36cde81d8f6fbce2
 6. 运行效果如下图所示
 
 **图3** 在应用后台持续获取位置信息效果展示  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/rGlIKj_BQpe-kqWAZekwsA/zh-cn_image_0000002829205651.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1F5E234D429D1304178016D4BAEF19EB7EB19C757F0C42AA7704C7441A57ED "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/SHAdXOtERJ-QQK6UXuLFTQ/zh-cn_image_0000002835387415.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB24135645EAAF95F5FF1D6B925F20A431B45C173C2622E26C051FA8C82B00AB "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/T4Ac0pYFRTuKn1NbdK7QLQ/zh-cn_image_0000002829205649.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=51D3644F8398CB11B5895B06BF2EF5838D6FCACC1F54E34F456A23F599A19319)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/wXwScPNWQ9SObiCRnwBTBw/zh-cn_image_0000002806947752.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=27588C00D264B034EEAF42D7B02368F459FF40D97F252A7DBA027C96474216D6)
 
 ## 历史定位获取
 
@@ -310,7 +310,7 @@ content_hash: sha256:9707b42465a73983d8720b911d5fdae1dd8463aa7cd36cde81d8f6fbce2
 4. 运行效果如下图所示
 
    **图4** 获取缓存位置信息效果展示  
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/veiuQ6FRQTmfXOmimLiVvw/zh-cn_image_0000002800525842.png?HW-CC-KV=V1&HW-CC-Date=20261208T064841Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF1DD5072BCE19F8EE4B2009C7A22DF5307BF517FBBF650DB62F4DF3F754891 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/aGKsSOgkToOJ9sjblDaexw/zh-cn_image_0000002835547383.png?HW-CC-KV=V1&HW-CC-Date=20261216T091517Z&HW-CC-Expire=31536000000&HW-CC-Sign=A16EC9E98AC83BE9A846B6142D731CEB1495D728F13992A0383BDDFC03791177 "单击放大")
 
 ## 常见问题
 

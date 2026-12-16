@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-utilize-hw
 title: 高效利用HWC的低功耗设计
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 前台任务低功耗 > 高效利用HWC的低功耗设计
 category: best-practices
-scraped_at: 2026-12-08T14:48:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7ba352fba6d98a1bdd396c5e77e087382e255957c6a2e441f8c694578daa85fe
+scraped_at: 2026-12-16T17:15:24+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:91e05104a25b5f1d81be54d7e3adab952b01beb3a903e2d61e74652a2c3f0415
 ---
 
 ## 概述
@@ -63,7 +63,7 @@ content_hash: sha256:7ba352fba6d98a1bdd396c5e77e087382e255957c6a2e441f8c694578da
 
 下图介绍了图形渲染系统从应用界面内容到最终屏幕显示的工作流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Ry6e7jgYQASErePfTFQv9A/zh-cn_image_0000002829302169.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=D36B8BC001724DBE13304A83CEEA3C6CE3D3DC83C73EBE187146C815A4363A6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/fef3dxv0RrSkIFf9LW3c9A/zh-cn_image_0000002807782602.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E61054E638048A79251E2910580138337786BEEA88601F38F625707255000E0)
 
 * **RenderService (RS) ：** 系统渲染服务进程，接收来自于其他系统服务进程（如桌面进程）及用户进程（如应用）的自渲染图层及ArkUI控件绘制指令，进行统一的组合以及渲染控制。其渲染调用CPU/GPU等计算器件，能力灵活，兼容性强，但功耗和性能开销较大。
 * **Hardware Composer (HWC)：** HWC基于专用硬件构建，主要用于多图层叠加送显。接受RS绘制的图层和应用自渲染图层，将多个图层叠加后传递至屏幕。相对于GPU，HWC功耗和性能优势明显，但不具备复杂渲染能力。
@@ -123,7 +123,7 @@ RS进程将ArkUI控件统一绘制到UI图层。UI内容来自应用定义的Ark
 
 **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/in__HLEgTfOcuo9hFiljtA/zh-cn_image_0000002800942296.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=E39F09E841A8858E7CBD5878D0819A8F441D025FF95273C45D75ABB6F6060CC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/iCL6bagkSU2d0YRHRN-h9A/zh-cn_image_0000002835662603.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=C068CE05D9EF5CC4E98A41F8D2A81EA0E36539B8D4389BF3B50E62155CE07B4A)
 
 如上图，视频区域左上角的返回按钮控件带有模糊效果，需要进行视频图层采样，无法使能HWC叠加。可以通过移除控件的模糊效果或将其移动到非视频区域来使能HWC。
 
@@ -232,13 +232,13 @@ struct NormalVideo {
 
 去除模糊后的效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/3VViYq0YTZ2VaQJleTYU6w/zh-cn_image_0000002800782368.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE9242B7EF74AB4B62463932A72599839F22942AFEE077F7D34E3EE58C9BB30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/nzd_MH1lSnmUgUOE-Jx0Eg/zh-cn_image_0000002835942605.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=05DCAE266A2ABB48FD55993695E3BBAC53F9B6C1CFC45FA0F6DC7F2CCF475654)
 
 **功耗对比**
 
 同一界面下，测试视频区域上方控件去除模糊效果前后的CPU模块、GPU模块的功耗，以及设备总功耗。测试方式为视频播放30s，以3s为一个节点，取设备从6s运行到21s5个节点的平均功耗。最终，使用DevEco Studio的Profiler工具检测得到的数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/K3zIZiQrQ-eY9UmvwH2S5Q/zh-cn_image_0000002829342227.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD4F8C40247C7B8D903469A818E3DBFDD9677B0B62D867A4B62F088F808B3590)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bc7MhPpnSfysT4x2uBq8Ow/zh-cn_image_0000002807502612.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=707E5671A7D503AC7F7E07066D647A66DD4A06AE14C123A1743F68167C01CFEC)
 
 从测试数据可以看出：
 
@@ -251,7 +251,7 @@ struct NormalVideo {
 
 **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/RmFi4umfS4mzsd6_4BMJfw/zh-cn_image_0000002829302171.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=A82FE3F9661310435B06F5E66865DA543DE2FEC72C25BEE874680235105FF1B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/HblnSYZ4QNGTq6yguuqtCQ/zh-cn_image_0000002807782604.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4671ADA52A9FC17CCABEC4A4B750301CD762349D242FD772AD50257761751F2)
 
 在该场景下，底部TabBar区域使用模糊，且背景区域使用Web类组件或者Native XComponent组件导入自渲染内容，同样导致UI图层与自渲染内容无法使能HWC叠加。对此开发者可以通过去除TabBar区域的模糊视效或者裁剪组件区域避免Web内容与模糊控件相交两种方式进行修改，以达到使能HWC降低功耗的目的。
 
@@ -330,13 +330,13 @@ struct NormalWeb {
 
 去除模糊后的效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/WUnuEJv7R2ONZnhPfAhphg/zh-cn_image_0000002800942298.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=F97A1F62CF27C39F76EDD9DFCB018A6DEF81A92E66632F41D86065035D636B09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/QKZHTh2nQNylHlQcEMnYyg/zh-cn_image_0000002835662605.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=14EBF500FC09F0CF286172BBDD2431F380ECDBF484C984CB444E3DBE44F74F3B)
 
 **功耗对比**
 
 同一界面下，测试Web组件上方控件去除模糊效果前后的CPU模块、GPU模块的功耗，以及设备总功耗。测试方式为同样频率滑动界面30s，以3s为一个节点，取设备从6s运行到21s5个节点的平均功耗。最终，使用DevEco Studio的Profiler工具检测得到的数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Y4OtOxs7T-mAwCmvCvLD2A/zh-cn_image_0000002800782370.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=406BEAB3D90EC44A967E3E98B6C595632943D7D81BFC1C8CE38CC36F76D9E094)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/NE6KAt-UQXC73I5xq1QAfw/zh-cn_image_0000002835942607.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BBA8553F0F07ACE8142F14696F172AF798B3D4E883AE4C005A38954C62DA46D)
 
 从测试数据可以看出：
 
@@ -349,7 +349,7 @@ struct NormalWeb {
 
 **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/E6FbE-j0Q2G-U3AKs0EUjQ/zh-cn_image_0000002829342229.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=376D28585AE53B70757F24D96A2CEB9BE17BC8867D8D230FC6A94AB82A620854)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/1Fch1BxoSzilLqmtWrwutg/zh-cn_image_0000002807502614.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=F854F5A16444730A3FE16A6D79FD6BA3FAD8A931961A169DB1291D14B82C60E2)
 
 视频图层设置透明度后，可以透视底部UI控件，但需要GPU进行额外处理，无法使能HWC叠加。建议评估透明度设置的必要性，考虑调整视频图层为不透明。若必须设置透明度，可将UI控件置于视频图层上方或使用自绘制方式实现UI控件，以支持HWC。
 
@@ -437,13 +437,13 @@ struct OpaqueVideo {
 
 设置视频不透明后的效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/nCXrABgfQsOUeGKm05nnzQ/zh-cn_image_0000002829302173.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C58E6511FEC2147479E21D91912EC0D29E94464BB599BF793F60063A335C24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/HMOoFZyZTc2MIqEB9aSqOQ/zh-cn_image_0000002807782606.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=99E2203F3B82B4342D95BABA19F0391F5718A188AC6B98B4924EA9310F598FCA)
 
 **功耗对比**
 
 同一界面下，测试视频图层设置不透明前后的CPU模块、GPU模块的功耗，以及设备总功耗。测试方式为视频播放30s，以3s为一个节点，取设备从6s运行到21s5个节点的平均功耗。最终，使用DevEco Studio的Profiler工具检测得到的数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/bWmkrALWTseTYhM1Nn-h7w/zh-cn_image_0000002800942300.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=70122CA4B82FAE0127E8CD9B5E1AE2A9BFD0887763B33746033C6EE917095A67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/beSBJiVLTjq7D_gt4IpVaQ/zh-cn_image_0000002835662607.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AFEB04EA895BA08BF8C5BA6B53260FEC1F4C009F01936EE503600CECBE35568)
 
 从测试数据可以看出：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 稳定性概览
 breadcrumb: 最佳实践 > 稳定性 > 稳定性概览
 category: best-practices
-scraped_at: 2026-12-08T14:48:50+08:00
+scraped_at: 2026-12-16T17:15:25+08:00
 doc_updated_at: 2026-03-12
-content_hash: sha256:bea2537a6d953c98de39fd80ff55dcbfaf36d4a793c6bc04a837d9b6702b6df8
+content_hash: sha256:8e6982ae61ba47bc1c23b6bbbc14eee8296db780aefcda04bbead33f0c8d5062
 ---
 
 应用稳定性是影响用户体验的重要因素之一，常见的稳定性问题包括：崩溃、应用冻屏、内存泄漏、内存越界等。HarmonyOS提供了完善的稳定性治理框架，围绕着稳定性治理活动，HarmonyOS提供了丰富的工具，工具覆盖开发、调试、上线及运维全生命周期。
@@ -14,4 +14,4 @@ content_hash: sha256:bea2537a6d953c98de39fd80ff55dcbfaf36d4a793c6bc04a837d9b6702
 
 以下稳定性最佳实践，结合HarmonyOS生态实践要求，按照故障稳定性检测、稳定性分析、稳定性优化、稳定性案例、稳定性运维等内容，介绍HarmonyOS生态稳定性治理的完整方案。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/K3nP7aiFR9efL3cJpdzcHA/zh-cn_image_0000002829206293.png?HW-CC-KV=V1&HW-CC-Date=20261208T064850Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1C232B11C268BBCEC23B7497FE6CDF1ED89CF39549FC317864A8668C0849DC3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/8abWQqyaQSyHvHpO0wVtNw/zh-cn_image_0000002807782634.png?HW-CC-KV=V1&HW-CC-Date=20261216T091525Z&HW-CC-Expire=31536000000&HW-CC-Sign=65FB4BEE3BF8D34E5938F68AFB8B18DA1EB079BA435F83784AB9ABD52EEC16CE)

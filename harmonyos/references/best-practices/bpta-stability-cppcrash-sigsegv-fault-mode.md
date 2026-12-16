@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: SIGSEGV无效内存访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > CppCrash故障模式说明 > SIGSEGV无效内存访问故障模式说明
 category: best-practices
-scraped_at: 2026-10-29T08:03:26+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:e12e11767664fc758b795a1207e61e7ec53a4a83f2047b15f1c323d63cb89b58
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:3b4e3087b3aad9dcb0b84cf37248461e2743d08ee8f52716e805536de514ee1c
 ---
 
 ## SEGV\_MAPERR不存在的内存地址
@@ -20,10 +20,10 @@ SEGV\_MAPERR表示程序试图访问一个未映射到物理内存或虚拟内�
 
 问题分析的步骤如下：
 
-1. **确认类型：**根据Reason字段等信息初步确认故障的具体类型。
-2. **调用栈分析：**根据调用栈、寄存器等信息进一步确认问题原因，缩小分析范围。
-3. **代码分析：**查找对应调用栈的具体代码行，结合代码上下文，查找代码中的异常原因，并据此进行防范修改。
-4. **更多日志：**可以结合更多的流水日志等进行辅助定位，还原故障场景等。
+1. **确认类型：** 根据Reason字段等信息初步确认故障的具体类型。
+2. **调用栈分析：** 根据调用栈、寄存器等信息进一步确认问题原因，缩小分析范围。
+3. **代码分析：** 查找对应调用栈的具体代码行，结合代码上下文，查找代码中的异常原因，并据此进行防范修改。
+4. **更多日志：** 可以结合更多的流水日志等进行辅助定位，还原故障场景等。
 
 常见的几种问题类型如下：
 
@@ -31,65 +31,73 @@ SEGV\_MAPERR表示程序试图访问一个未映射到物理内存或虚拟内�
 
    这是最常见的原因。当指针值为NULL(0x0)或接近0的小地址时，尝试读取或写入该地址会触发此错误。
 
-   **示例：**详情参见下文案例一。
+   **示例：** 详情参见下文案例一。
 
    ```cpp
    int *ptr = nullptr;
    int value = *ptr; // crash: SEGV_MAPERR, fault addr 0x0
    ```
 
-   **特征：**在故障日志Reason字段中的故障地址通常为0x0、0x4、0x8等极小的值， 同时也会提示probably caused by NULL pointer dereference的字样。
+   **特征：** 在故障日志Reason字段中的故障地址通常为0x0、0x4、0x8等极小的值，同时也会提示probably caused by NULL pointer dereference的字样。
 2. **踩内存问题**。
 
    当发生踩内存问题，并且踩踏了指针指向的地址，当被踩踏后的指针指向了一个完全未映射（不存在）的内存区域，就会报SEGV\_MAPERR；如果指向的是一个已存在但权限不足或数据损坏的区域，可能会报其他错误（如SEGV\_ACCERR）或导致逻辑错误而非立即崩溃。
 
-   1. **野指针或使用已释放的内存（Use-After-Free）**。
+   a. **野指针或使用已释放的内存（Use-After-Free）**。
 
-      指针指向的内存已经被free或delete释放，或者对象已被销毁，但指针未被置空，后续再次访问该地址。
+   ```screen
+   指针指向的内存已经被free或delete释放，或者对象已被销毁，但指针未被置空，后续再次访问该地址。
 
-      **示例：**详情参见下文案例二。
+   **示例：** 详情参见下文案例二。
 
-      ```cpp
-       int tmp = 1;
-       int **p = new int*[10];
-       *p = &tmp;
-       delete [] p;
-       **p = 2;
-      ```
+   ```cpp
+    int tmp = 1;
+    int **p = new int*[10];
+    *p = &tmp;
+    delete [] p;
+    **p = 2;
+   ```
 
-      **特征：**最后访问的指针地址通常以6b开头。例如：x1:6b6b1e7f9352c001/x9:6b6b1e7f9352c001。
-   2. **数组越界（Out-of-Bounds Access）**。
+   **特征：** 最后访问的指针地址通常以6b开头。例如：x1:6b6b1e7f9352c001/x9:6b6b1e7f9352c001。
+   ```
 
-      访问数组时索引超出分配的范围，且越界后的地址落在了未分配的内存页中。
+   b. **数组越界（Out-of-Bounds Access）**。
 
-      **示例：**详情参见下文案例四。
+   ```screen
+   访问数组时索引超出分配的范围，且越界后的地址落在了未分配的内存页中。
 
-      ```cpp
-       char buff[1] = {0};
-       buff[1] = 'a';  // Array out-of-bounds access,may not cause a crash.
-       buff[100000000] = 'a';  // Accessing an array with an out-of-bounds index and an excessively large index will cause a crash.
-      ```
+   **示例：** 详情参见下文案例四。
 
-      **注意：**如果越界地址仍在合法堆栈或堆内存范围内，可能不会立即崩溃，或者表现为数据错误，此场景建议使用ASan检测内存错误；但如果越界极大，触及未映射页面，则报SEGV\_MAPERR。
-   3. **动态库被提前释放问题**。
+   ```cpp
+    char buff[1] = {0};
+    buff[1] = 'a';  // Array out-of-bounds access,may not cause a crash.
+    buff[100000000] = 'a';  // Accessing an array with an out-of-bounds index and an excessively large index will cause a crash.
+   ```
 
-      动态库提前被dlclose释放，释放后调用动态库内的函数，会导致函数指针指向无效地址，调用时触发SEGV\_MAPERR。这也是一类特殊的UAF（Use-After-Free）问题。
+   **注意：** 如果越界地址仍在合法堆栈或堆内存范围内，可能不会立即崩溃，或者表现为数据错误，此场景建议使用ASan检测内存错误；但如果越界极大，触及未映射页面，则报SEGV_MAPERR。
+   ```
 
-      **示例：**详情参见下文案例六。
+   c. **动态库被提前释放问题**。
 
-      ```cpp
-        void *handle = dlopen(path, RTLD_LAZY); // Loading dynamic libraries
-        Add func = (Add)dlsym(handle, "add"); // Find the symbol
-        dlclose(handle); // Release dynamic library
-        func(); // Calling a Function in a Dynamic Library After the Library Is Released
-      ```
+   ```screen
+   动态库提前被dlclose释放，释放后调用动态库内的函数，会导致函数指针指向无效地址，调用时触发SEGV_MAPERR。这也是一类特殊的UAF（Use-After-Free）问题。
 
-      **特征：**栈顶为Not mapped。栈顶指针不落在任何动态库的可执行段。
+   **示例：** 详情参见下文案例六。
+
+   ```cpp
+     void *handle = dlopen(path, RTLD_LAZY); // Loading dynamic libraries
+     Add func = (Add)dlsym(handle, "add"); // Find the symbol
+     dlclose(handle); // Release dynamic library
+     func(); // Calling a Function in a Dynamic Library After the Library Is Released
+   ```
+
+   **特征：** 栈顶为Not mapped。栈顶指针不落在任何动态库的可执行段。
+   ```
 3. **栈溢出**。
 
    递归过深或局部变量过大导致栈空间耗尽，访问了栈边界之外的未映射内存。
 
-   **示例：**详情参见下文案例五。
+   **示例：** 详情参见下文案例五。
 
    ```cpp
    static void RecursiveFunction(int depth)
@@ -102,12 +110,12 @@ SEGV\_MAPERR表示程序试图访问一个未映射到物理内存或虚拟内�
    }
    ```
 
-   **特征：**故障时操作的地址不在栈空间范围内，一般Reason字段中会有current thread stack low address = 0x000000xxxxxxxx, probably caused by stack-buffer-overflow的字样。递归调用导致的问题调用栈同样最多显示255层栈。
+   **特征：** 故障时操作的地址不在栈空间范围内，一般Reason字段中会有current thread stack low address = 0x000000xxxxxxxx, probably caused by stack-buffer-overflow的字样。递归调用导致的问题调用栈同样最多显示255层栈。
 4. **虚拟机多线程**。
 
    由于JavaScript本身是单线程的，对JS对象的任何操作都必须在创建该JS线程的原始线程上进行。如果违反了这一规则，就会导致多线程安全问题。
 
-   **示例：**详情参见下文案例七。
+   **示例：** 详情参见下文案例七。
 
    ```cpp
        callNativeFunc(); // Saving the JS object on the native side.
@@ -117,12 +125,12 @@ SEGV\_MAPERR表示程序试图访问一个未映射到物理内存或虚拟内�
        callNativeFunc(); // The saved JS object is used by other threads.
    ```
 
-   **特征：**栈顶是libark\_jsruntime.so、stub.an、libace\_napi.z.so等会操作JS对象的库。
+   **特征：** 栈顶是libark\_jsruntime.so、stub.an、libace\_napi.z.so等会操作JS对象的库。
 5. **STL库是非线程安全**。
 
    在多线程操作STL容器（如vector、map、set等）的场景中，由于STL容器是非线程安全的，当出现竞争时也会产生异常。
 
-   **示例：**详情参见下文案例三。
+   **示例：** 详情参见下文案例三。
 
    ```cpp
    std::vector<int> sharedVector = std::vector<int>();
@@ -138,12 +146,12 @@ SEGV\_MAPERR表示程序试图访问一个未映射到物理内存或虚拟内�
    std::thread writerThread2(task);
    ```
 
-   **特征：**栈顶是在进行容器操作。
+   **特征：** 栈顶是在进行容器操作。
 6. **栈不可信。**
 
    当栈上的LR寄存器被踩之后，当前函数退出，需要回到该函数被调用的位置继续向后执行时，读取栈上保存的LR寄存器，进行跳转。此时地址已经非法，触发崩溃。在此场景下，故障日志中的栈帧00和01之后的是不可信。00和01由于是读取的当前寄存器中PC和LR所以是可信的。
 
-   **示例：**详情参见下文案例八。
+   **示例：** 详情参见下文案例八。
 
    ```cpp
    void Func()
@@ -235,11 +243,13 @@ pstate:0000000080001000 esr:0000000000000001
 **开发建议**
 
 * 问题排查建议
+
   + 通过串联业务，查找指针的生命周期是否合理。
   + 查找是否有多个变量持有同一个裸指针，此场景可以使用shared\_ptr。
   + 排查是否会有多线程同时访问的风险，此场景需要对共享资源进行合理的加锁保护。
   + 上述手段无法排查时，可以使用ASan版本进行问题复现。
 * 编码建议
+
   + 指针在使用前进行有效性判断。
   + 避免使用裸指针。使用C++的RAII机制进行生命周期管理。
   + 裸指针禁止多个位置拷贝保存。
@@ -267,7 +277,7 @@ napi_value TriggerInvalidMemoryMAPERRUAF(napi_env env, napi_callback_info info)
 
 ```screen
 ...
-Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x006b1e7f9352c001 
+Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x006b1e7f9352c001
 Fault thread info:
 Tid:54719, Name:ppcrashanalysis
 #00 pc 00000000000f36a8 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerInvalidMemoryMAPERRUAF(napi_env__*, napi_callback_info__*)+108)(61595c468ddd8bf122407e3c291e4d1b07fbcacf)
@@ -306,7 +316,7 @@ pstate:0000000020001000 esr:006b1e7f9352c001
    通过查看汇编代码可以看到问题点在STR W8, [X9]，这里可以得出结论需要访问x9寄存器的指向的值。X9寄存器的值以6b开头，表明该内存已经被释放过。可以参考[内存问题引发的Crash故障](../harmonyos-guides/cppcrash-guidelines.md#内存问题引发的crash故障)对6b的解释。
 3. 代码分析。
 
-   参考[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)使用llvm-addr2line工具对00000000000f36a8偏移地址进行解析（本例中也可以使用DevEco Studio故障日志的直接跳转功能）可知，指向示例中的\*\*p = 2; 这也是印证了分析结论。
+   参考[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)使用llvm-addr2line工具对00000000000f36a8偏移地址进行解析（本例中也可以使用DevEco Studio故障日志的直接跳转功能）可知，指向示例中的“\*\*p = 2;”代码行，这也印证了分析结论。
 4. 更多日志。
 
    实际问题分析中，可以通过hilog日志串联业务流程，辅助分析指针的生命周期，查找不当释放的位置。
@@ -316,12 +326,14 @@ pstate:0000000020001000 esr:006b1e7f9352c001
 **开发建议**
 
 * 问题排查建议
+
   + 通过串联业务，查找指针的生命周期是否合理。
   + 排查是否有时序问题，指针已经被提前释放。
   + 查找是否有多个变量持有同一个裸指针。
   + 排查是否会有多线程同时访问的风险，此场景需要对共享资源进行合理的加锁保护。
   + 上述手段无法排查时，可以使用ASan版本进行问题复现。
 * 编码建议
+
   + 使C++的RAII机制进行生命周期的管理。
   + 手动管理的指针在内存释放后将指针手动赋值为nullptr。
   + 使用智能指针进行内存管理。
@@ -337,23 +349,23 @@ napi_value TriggerStlContainerRace(napi_env env, napi_callback_info info)
 {
     volatile bool stopThreads = false;
     std::vector<int> sharedVector = std::vector<int>();
-    
+
     std::thread writerThread1([&] {
         int counter = 0;
         while (!stopThreads) {
             sharedVector.push_back(counter++);
         }
     });
-    
+
     std::thread writerThread2([&] {
         int counter = 0;
         while (!stopThreads) {
             sharedVector.push_back(counter++);
         }
     });
-    
+
     sleep(5); // 5 : wait time
-    
+
     stopThreads = true;
     writerThread2.join();
     writerThread1.join();
@@ -366,7 +378,7 @@ napi_value TriggerStlContainerRace(napi_env env, napi_callback_info info)
 上述代码生成的SIGSEGV(SEGV\_MAPERR)故障日志节选如下。
 
 ```screen
-Reason:Signal:SIGSEGV(SEGV_MAPERR)@0xfffffffffffff9d0 
+Reason:Signal:SIGSEGV(SEGV_MAPERR)@0xfffffffffffff9d0
 Fault thread info:
 Tid:11840, Name:ppcrashanalysis
 #00 pc 0000000000145170 /system/lib/ld-musl-aarch64.so.1(memcpy+432)(b542f5b9ca34c1f117b06c04e67f8604)
@@ -427,9 +439,11 @@ Tid:11841, Name:ppcrashanalysis
 **开发建议**
 
 * 问题排查建议
+
   + 在实际问题分析中，由于触发问题时已经不是问题的第一现场，大概率抓不到另外一个线程也在操作vector的堆栈。此时使用ASan版本进行问题复现，依赖ASan版本抓栈进行问题定位。
   + 当栈顶是在操作STL容器时，对代码进行排查，看是否是由于并发访问导致。
 * 编码建议
+
   + STL容器都是非线程安全的，需要并发访问时，需要加锁保护，防止并发。
 
 **案例四：数组越界**
@@ -454,7 +468,7 @@ napi_value TriggerArrayOverflow(napi_env env, napi_callback_info info)
 
 ```screen
 ...
-Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x0000005b7ab10b50 
+Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x0000005b7ab10b50
 Fault thread info:
 Tid:38172, Name:ppcrashanalysis
 #00 pc 00000000000f34a8 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerArrayOverflow(napi_env__*, napi_callback_info__*)+56)(cfc15fd6462d53ec7e8602acf4618f454b5475bc)
@@ -550,32 +564,34 @@ Maps:
 **开发建议**
 
 * 问题排查建议
+
   + 排查索引是否发生越界访问
 * 编码建议
+
   + 在进行数组访问前需要进行边界检查
   + 使用C++的for循环时，需要特别注意删除等会操作迭代的操作。
 
     ```cpp
-        void Func()
+    void Func()
+    {
+        std::vector<int> c{0, 1, 2, 3, 4, 5, 6, 7, 8, 9};
+        // Positive example
+        for (std::vector<int>::iterator it = c.begin(); it != c.end();)
         {
-            std::vector<int> c{0, 1, 2, 3, 4, 5, 6, 7, 8, 9};
-            // Positive example
-            for (std::vector<int>::iterator it = c.begin(); it != c.end();)
-            {
-                if (*it % 2 == 0) {
-                    it = c.erase(it);
-                } else {
-                    ++it;
-                }
-            }
-            // counter example
-            for (std::vector<int>::iterator it = c.begin(); it != c.end(); ++it)
-            {
-                if (*it % 2 == 0) {
-                    it = c.erase(it);
-                }
+            if (*it % 2 == 0) {
+                it = c.erase(it);
+            } else {
+                ++it;
             }
         }
+        // counter example
+        for (std::vector<int>::iterator it = c.begin(); it != c.end(); ++it)
+        {
+            if (*it % 2 == 0) {
+                it = c.erase(it);
+            }
+        }
+    }
     ```
 
 **案例五：栈溢出**
@@ -704,9 +720,11 @@ Maps:
 **开发建议**
 
 * 问题排查建议
+
   + 排查业务进行递归调用是否合理。
   + 排查业务，一直进行大块的栈内存分配是否合理。
 * 编码建议
+
   + 避免不当的递归调用，设置合理的终止递归的条件。
   + 避免在函数中进行大块的栈内存分配，确实需要大内存可以使用堆内存。针对可复用的内存可以使用参数的引用传递进行共享。
   + 在信号处理函数中，栈空间比较小（典型值为24KB）。禁止在信号处理函数中使用超大栈内存；不建议代码实现过于复杂，避免函数层次嵌套过深。
@@ -764,7 +782,7 @@ napi_value CallMathAdd(napi_env env, napi_callback_info info)
 
 ```screen
 ...
-Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x0000007adc3817ac 
+Reason:Signal:SIGSEGV(SEGV_MAPERR)@0x0000007adc3817ac
 Fault thread info:
 Tid:27689, Name:ppcrashanalysis
 #00 pc 0000007adc3817ac Not mapped
@@ -832,9 +850,11 @@ Maps:
 **开发建议**
 
 * 问题排查建议
+
   + 排查业务对动态库的生命周期管理，禁止在动态库释放后调用库内的函数。
   + 排查是否有多线程在操作使用同一个动态库，并且有不当的动态库管理。
 * 编码建议
+
   + 注意动态库的生命周期管理，防止不当的释放，尤其需要注意多线程并发问题。
   + 可以考虑使用单例对动态库进行统一的管理和释放。
   + 动态库被打开后，不要对函数指针进行保存传递，如果需要保存、传递，一定需要保证动态库有效。
@@ -865,7 +885,7 @@ napi_value UseEnv(napi_env env, napi_callback_info info)
     if (napi_get_cb_info(global_env, info, &parameterCount, parameters, &thisVar, &data) != napi_ok) {
         return nullptr;
     }
-    
+
     napi_ref callbackRef = nullptr;
     if (napi_create_reference(global_env, parameters[0], 1, &callbackRef) != napi_ok) {
         return nullptr;
@@ -1004,10 +1024,10 @@ pstate:0000000080001000 esr:0000000092000007
    通过Reason字段分析，按照案例1的分析过程，这是一个空指针解引用问题。
 2. 调用栈分析。
 
-   通过对调用栈分析，栈顶是libark\_jsruntime.so、stub.an。这里怀疑是JS对象跨线程访问导致。具体可以参考[常见多线程安全问题](bpta-stability-ark-runtime-detection.md#section19357830121120)。
+   通过对调用栈分析，栈顶是libark\_jsruntime.so、stub.an。这里怀疑是JS对象跨线程访问导致。具体可以参考[常见多线程安全问题](bpta-stability-ark-runtime-detection.md#常见多线程安全问题)。
 3. 代码分析。
 
-   通过DevEco Studio的跳转功能查看业务代码，04帧是dfxNapi.create\_object中参数传递的回调函数，08帧是Native层使用napi\_call\_function进行JS侧函数调用。这里都是JS对象的操作。通过对代码进行分析发现，env被跨线程使用。通过[开启方舟多线程检测](bpta-stability-ark-runtime-detection.md#section7199344111510)进行问题复现，可以明确是由运行时上下文跨线程操作导致的问题。
+   通过DevEco Studio的跳转功能查看业务代码，04帧是dfxNapi.create\_object中参数传递的回调函数，08帧是Native层使用napi\_call\_function进行JS侧函数调用。这里都是JS对象的操作。通过对代码进行分析发现，env被跨线程使用。通过[开启方舟多线程检测](bpta-stability-ark-runtime-detection.md#开启方舟多线程检测)进行问题复现，可以明确是由运行时上下文跨线程操作导致的问题。
 4. 更多日志。
 
    结合流水日志分析故障场景，可用于复现问题。
@@ -1017,8 +1037,10 @@ pstate:0000000080001000 esr:0000000092000007
 **开发建议**
 
 * 问题排查建议
+
   + 当堆栈栈顶是libark\_jsruntime.so、stub.an等会操作Js对象的库时，可以考虑是由于运行时上下文跨线程操作导致的问题，开启多线程检测进行问题复现定位。
 * 编码建议
+
   + 检查JS对象在Native侧保存的必要性，是否会跨线程使用。应避免出现跨线程进行运行时访问的场景。
 
 **案例八：栈不可信**
@@ -1035,7 +1057,7 @@ napi_value TriggerLinkRegisterCorruption(napi_env env, napi_callback_info info)
     for (int i = 0; i < errLen; i++) {
         buff[i] = 0x41;
     }
-    
+
     return nullptr;
 }
 ```
@@ -1165,14 +1187,17 @@ pstate:0000000020001000 esr:0000000092000047
 **开发建议**
 
 * 问题排查建议
+
   + 02以及之后的栈帧都是不可信的，谨慎看待。
   + 遇到栈不可信的问题，排查故障函数是否有对栈上缓存的溢出操作。
 * 编码建议
+
   + 数组等内存的访问需要进行边界判断，禁止越界访问。
 
 ### 常见易错代码预防建议
 
 * 对所有外部数据进行合法性校验，常见典型场景有：
+
   + 作为数组索引：将不可信的数据作为数组索引，可能导致超出数组上限，从而造成非法内存访问。
   + 作为内存偏移地址：将不可信数据作为指针偏移访问内存，可能造成非法内存访问，并可以造成进一步的危害，如任意地址读写。
   + 作为内存分配的尺寸参数：使用0长度分配内存可能造成非法内存访问；未限制分配内存大小会造成过度资源消耗。
@@ -1207,7 +1232,7 @@ SIGSEGV是系统中进程访问无效内存时收到的信号。根据C++ siginf
 
 SEGV\_ACCERR的核心机制：
 
-CPU的MMU（Memory Management Unit）在进行地址转换时，会检查页表项（PTE）中的权限位（如R/W、U/S、XD/NX）。当程序试图访问没有权限的内存页时，MMU会触发页故障（Page Fault），操作系统捕获后向进程发送SIGSEGV并置si\_code = SEGV\_ACCERR。
+CPU的MMU（Memory Management Unit）在进行地址转换时，会检查页表项（PTE）中的权限位（如R/W、U/S、XD/NX）。当程序试图执行以下操作时，MMU会触发页故障（Page Fault），操作系统捕获后向进程发送SIGSEGV并置si\_code = SEGV\_ACCERR。
 
 关键区别：SEGV\_ACCERR表明地址是“存在”的，只是权限不足。这通常不是由空指针直接引起，而是由类型转换错误、常量区写入、代码段踩踏、安全机制被触发等更深层逻辑错误导致。
 
@@ -1215,18 +1240,18 @@ CPU的MMU（Memory Management Unit）在进行地址转换时，会检查页表�
 
 此类问题通常情况下，会有如下几种可能：
 
-1. 写只读内存：如修改text段、rodata段、字符串字面量、mmap时指定为PROT\_READ的区域。
+1. 写只读内存：如修改text段、rodata段、字符串字面量、调用mmap()函数时指定为PROT\_READ的区域。
 2. 执行不可执行内存：现代操作系统普遍开启NX（No-eXecute）或DEP（Data Execution Prevention）。若程序跳转至栈、堆或数据段等非可执行区域执行指令，触发此错误。
-3. 访问被内核保护的内存：如mprotect已将页面权限设为PROT\_NONE后继续访问。
-4. 对只读映射写入：如mmap一个文件时参数使用了MAP\_PRIVATE但修改了映射内容（触发写时复制前试图写只读页，虽然通常写时复制会处理，但如果页面本身映射为只读且没有写权限，第一次写也会触发保护）。
+3. 访问被内核保护的内存：如mprotect()函数已将页面权限设为PROT\_NONE后继续访问。
+4. 对只读映射写入：如调用mmap()函数映射一个文件时参数使用了MAP\_PRIVATE但修改了映射内容（触发写时复制前试图写只读页，虽然通常写时复制会处理，但如果页面本身映射为只读且没有写权限，第一次写也会触发保护）。
 5. 踩内存跑飞：如内存读写越界等异常导致的程序执行异常，通常产生随机的崩溃调用栈，进程崩溃时已非问题发生的第一现场，可以借助HWASan等检测工具辅助分析，具体分析方法请参见[地址越界类问题分析方法](bpta-stability-address-illegal-way.md)。
 
 问题分析的步骤如下：
 
-1. **确认类型：**首先确认崩溃信号是否为SIGSEGV，且si\_code是否为SEGV\_ACCERR，这直接指明了问题的性质。重点关注**访问出错的地址**（fault addr）和**导致崩溃的代码位置**（backtrace），这是定位问题的物理出发点。
-2. **调用栈分析：**找到异常内存访问的调用栈，根据栈帧崩溃文件名，转到业务代码栈帧去查看崩溃的函数。
-3. **代码分析：**参考[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)，使用llvm-addr2line工具结合调用栈文件和地址偏移，找到具体业务代码行。根据代码上下文，分析其中可能存在的逻辑问题，从崩溃点出发逆向分析数据从何而来，是否涉及mmap映射，对应的文件是否存在并发修改，如果是硬件问题，是否有系统日志支持。
-4. **更多日志：**结合崩溃日志文件中的其他信息，以及hilog日志，还原更多故障现场信息，进行定位。
+1. **确认类型：** 首先确认崩溃信号是否为SIGSEGV，且si\_code是否为SEGV\_ACCERR，这直接指明了问题的性质。重点关注**访问出错的地址**（fault addr）和**导致崩溃的代码位置**（backtrace），这是定位问题的物理出发点。
+2. **调用栈分析：** 找到异常内存访问的调用栈，根据栈帧崩溃文件名，转到业务代码栈帧去查看崩溃的函数。
+3. **代码分析：** 参考[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)，使用llvm-addr2line工具结合调用栈文件和地址偏移，找到具体业务代码行。根据代码上下文，分析其中可能存在的逻辑问题，从崩溃点出发逆向分析数据从何而来，是否涉及mmap()函数映射，对应的文件是否存在并发修改，如果是硬件问题，是否有系统日志支持。
+4. **更多日志：** 结合崩溃日志文件中的其他信息，以及hilog日志，还原更多故障现场信息，进行定位。
 
 ### 关键字
 
@@ -1276,7 +1301,7 @@ CPU的MMU（Memory Management Unit）在进行地址转换时，会检查页表�
    Process life time:8s
    Process Memory(kB): 189358(Rss)
    Device Memory(kB): Total 15833180, Free 2103052, Available 8339456
-   Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005a34709a6a 
+   Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005a34709a6a
    Fault thread info:
    Tid:8180, Name:ppcrashanalysis
    #00 pc 0000000000012c34 /data/storage/el1/bundle/libs/arm64/libentry.so(AccessString(napi_env__*, napi_callback_info__*)+56)(bd43f4c571612e25c0819eb45ff336341094211d)
@@ -1334,7 +1359,7 @@ CPU的MMU（Memory Management Unit）在进行地址转换时，会检查页表�
    {
        char *p = "hello";
        p[0] = 'H';  // -> access error
-       
+
        // Return null if no error is triggered
        napi_value result;
        napi_get_null(env, &result);
@@ -1359,7 +1384,7 @@ napi_value AccessStringFixed(napi_env env, napi_callback_info info)
 {
     char p[] = "hello";
     p[0] = 'H';
-    
+
     napi_value result;
     napi_get_null(env, &result);
     return result;
@@ -1406,7 +1431,7 @@ napi_value AccessStringFixed(napi_env env, napi_callback_info info)
    Process life time:8s
    Process Memory(kB): 186646(Rss)
    Device Memory(kB): Total 15833180, Free 2069204, Available 8473600
-   Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005a027f8000 
+   Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005a027f8000
    Fault thread info:
    Tid:16461, Name:ppcrashanalysis
    #00 pc 0000000000012fd8 /data/storage/el1/bundle/libs/arm64/libentry.so(WriteReadableMem(napi_env__*, napi_callback_info__*)+164)(84331389b629ef559552827ec6e4be2ede74e6b7)
@@ -1465,12 +1490,12 @@ napi_value AccessStringFixed(napi_env env, napi_callback_info info)
            napi_throw_error(env, nullptr, "Failed to allocate memory");
            return nullptr;
        }
-       
+
        int* invalidPtr = static_cast<int*>(ptr);
        *invalidPtr = 42;    // 42 : value invalid access
-       
+
        munmap(ptr, mapLen);
-       
+
        napi_value result;
        napi_get_null(env, &result);
        return result;
@@ -1478,7 +1503,7 @@ napi_value AccessStringFixed(napi_env env, napi_callback_info info)
    ```
 
    说明3：此处可以直接定位到具体访问的变量，排查该变量的地址是否合法。
-4. 排查访问地址的内存段创建时是否为可读。内存地址段底层均通过mmap函数创建，通过mmap函数调用传入的参数是否为PROT\_READ来判断。
+4. 排查访问地址的内存段创建时是否为可读。内存地址段底层均通过mmap()函数创建，通过mmap()函数调用传入的参数是否为PROT\_READ来判断。
 
 **问题结论与总结**
 
@@ -1486,7 +1511,7 @@ napi_value AccessStringFixed(napi_env env, napi_callback_info info)
 
 **修复建议**
 
-1. 封装mmap调用，权限参数与实际操作严格匹配；
+1. 封装mmap()调用，权限参数与实际操作严格匹配；
 2. 对映射进行写操作前，检查并确保PROT\_WRITE已设置。
 
 例如：
@@ -1502,12 +1527,12 @@ napi_value WriteReadableMemFixed(napi_env env, napi_callback_info info)
         napi_throw_error(env, nullptr, "Failed to allocate memory");
         return nullptr;
     }
-    
+
     int* invalidPtr = static_cast<int*>(ptr);
     *invalidPtr = 42;    // 42 : value invalid access
-    
+
     munmap(ptr, mapLen);
-    
+
     napi_value result;
     napi_get_null(env, &result);
     return result;
@@ -1556,7 +1581,7 @@ napi_value WriteReadableMemFixed(napi_env env, napi_callback_info info)
    Process life time:104s
    Process Memory(kB): 195088(Rss)
    Device Memory(kB): Total 15833180, Free 2234976, Available 8511488
-   Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005a21d9a000 
+   Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005a21d9a000
    Fault thread info:
    Tid:28938, Name:ppcrashanalysis
    #00 pc 0000000002900000 [anon:native_heap:jemalloc]
@@ -1584,7 +1609,7 @@ napi_value WriteReadableMemFixed(napi_env env, napi_callback_info info)
    ```
 
    说明1：如上故障日志Reason字段，可以看到崩溃类型为SIGSEGV(SEGV\_ACCERR)@0x0000005a21d9a000。后面便为访问出错的地址。
-2. 分析崩溃栈.
+2. 分析崩溃栈。
 
    证据2：
 
@@ -1620,11 +1645,11 @@ napi_value WriteReadableMemFixed(napi_env env, napi_callback_info info)
        if (memcpy_s(mem, mapLen, code, sizeof(code)) != EOK) {
            return nullptr;
        }
-       
+
        JitFunc add = (JitFunc)mem;
        int res = add(3, 4);   // -> Error occurred at location /no_think
        free(mem);
-       
+
        napi_value result;
        napi_get_null(env, &result);
        return result;
@@ -1640,19 +1665,19 @@ napi_value WriteReadableMemFixed(napi_env env, napi_callback_info info)
 
 **修复建议**
 
-使用mmap分配内存并显式指定执行权限，同时建议在写完代码后调用mprotect(mem, 4096, PROT\_READ | PROT\_EXEC)移除写权限，以遵循“写或执行不可同时”安全原则。
+使用mmap()分配内存并显式指定执行权限，同时建议在写完代码后调用mprotect(mem, 4096, PROT\_READ | PROT\_EXEC)移除写权限，以遵循“写或执行不可同时”安全原则。
 
 ```screen
 void* mem = mmap(NULL, 4096, PROT_READ| PROT_WRITE | PROT_EXEC, MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
 ```
 
-不过当前HarmonyOS应用开发不支持通过mmap设置可执行权限，不建议采用上述代码实现方式。
+不过当前HarmonyOS应用开发不支持通过mmap()设置可执行权限，不建议采用上述代码实现方式。
 
-**案例四：mprotect保护页访问触发崩溃**
+**案例四：mprotect()函数保护页访问触发崩溃**
 
 **问题现象**
 
-触发业务代码访问被mprotect保护的内存页，应用触发退出，并生成崩溃文件。
+触发业务代码访问被mprotect()函数保护的内存页，应用触发退出，并生成崩溃文件。
 
 **问题分析**
 
@@ -1688,7 +1713,7 @@ void* mem = mmap(NULL, 4096, PROT_READ| PROT_WRITE | PROT_EXEC, MAP_PRIVATE | MA
    Process life time:11s
    Process Memory(kB): 201474(Rss)
    Device Memory(kB): Total 15833180, Free 2205876, Available 8495104
-   Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005a027f8000 
+   Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005a027f8000
    Fault thread info:
    Tid:35302, Name:ppcrashanalysis
    #00 pc 00000000000134bc /data/storage/el1/bundle/libs/arm64/libentry.so(AccessProtectedPage(napi_env__*, napi_callback_info__*)+96)(9428eb29b7186a058870d949e1dc991ef96f4d75)
@@ -1744,7 +1769,7 @@ void* mem = mmap(NULL, 4096, PROT_READ| PROT_WRITE | PROT_EXEC, MAP_PRIVATE | MA
        char *p = (char *)mmap(nullptr, mapLen, PROT_READ | PROT_WRITE, MAP_PRIVATE | MAP_ANON, -1, 0);
        mprotect(p, mapLen, PROT_NONE);
        *p = 1;
-       
+
        napi_value result;
        napi_get_null(env, &result);
        return result;
@@ -1756,22 +1781,22 @@ void* mem = mmap(NULL, 4096, PROT_READ| PROT_WRITE | PROT_EXEC, MAP_PRIVATE | MA
 
 **问题结论与总结**
 
-本案例为程序在通过mprotect保护指定内存段不可被读写后，显式读写该地址区间导致触发SEGV\_ACCERR崩溃。
+本案例为程序在通过mprotect()函数保护指定内存段不可被读写后，显式读写该地址区间导致触发SEGV\_ACCERR崩溃。
 
 **修复建议**
 
-1、合理使用mprotect，调整业务调用顺序。
+1、合理使用mprotect()函数，调整业务调用顺序。
 
-2、结合业务评估mprotect保护的权限flag。
+2、结合业务评估mprotect()函数保护的权限flag。
 
-```screen
+```cpp
 napi_value AccessProtectedPageFixed(napi_env env, napi_callback_info info)
 {
     const uint32_t mapLen = 4096;
     char *p = (char *)mmap(nullptr, mapLen, PROT_READ | PROT_WRITE, MAP_PRIVATE | MAP_ANON, -1, 0);
     mprotect(p, mapLen, PROT_WRITE);
     *p = 1;
-    
+
     napi_value result;
     napi_get_null(env, &result);
     return result;
@@ -1780,12 +1805,11 @@ napi_value AccessProtectedPageFixed(napi_env env, napi_callback_info info)
 
 ### 常见易错代码预防建议
 
-|  |  |
+| 错误模式 | 预防措施 |
 | --- | --- |
-| **错误模式** | **预防措施** |
-| 修改字符串字面量 | 1. 用const char \*明确指针只读意图；2. 需要可写字符串时用char[]或std::string；3. 启用编译器警告-Wwrite-strings。 |
-| mmap权限不足 | 1. 封装mmap调用，权限参数与实际操作严格匹配；2. 对映射进行写操作前，检查并确保PROT\_WRITE已设置 |
-| 执行不可执行内存 | 1. 绝不将数据指针强转为函数指针并调用；2. 必须动态生成代码时，使用mmap和PROT\_EXEC并遵守“写时无执行，执行时无写”原则；3. 开启-fno-allow-store-data-races等安全编译选项。 |
-| 写时复制/只读映射写 | 1. 在mmap文件时，若打算修改内容，必须映射为MAP\_PRIVATE | PROT\_WRITE；2. 使用MAP\_SHARED时确保文件可写。 |
-| 内存被mprotect保护 | 1. 使用自定义内存分配器时，文档明确页面状态；2. 不要随意将页面权限设为PROT\_NONE后仍持有指针；3. 使用静态分析或运行时检查。 |
-| 通用编码建议 | 1. 开启-Wall -Wextra -Werror；2. 使用 HWASan定期检测；3. 代码检视重点关注指针强转和内存权限；4. 模块涉及裸内存操作时，用断言 (assert) 检查边界和权限（如检测地址是否在可写段内）；5. 对于复杂内存布局，使用mprotect设置“守护页”捕获越界（然后正确处理信号）。 |
+| 修改字符串字面量 | 1. 用const char \*明确指针只读意图；  2. 需要可写字符串时用char[]或std::string；  3. 启用编译器警告-Wwrite-strings。 |
+| mmap权限不足 | 1. 封装mmap()函数调用，权限参数与实际操作严格匹配；  2. 对映射进行写操作前，检查并确保PROT\_WRITE已设置。 |
+| 执行不可执行内存 | 1. 绝不将数据指针强转为函数指针并调用；  2. 必须动态生成代码时，使用mmap()函数和PROT\_EXEC并遵守“写时无执行，执行时无写”原则；  3. 开启-fno-allow-store-data-races等安全编译选项。 |
+| 写时复制/只读映射写 | 1. 在mmap()映射文件时，若打算修改内容，必须映射为MAP\_PRIVATE | PROT\_WRITE；  2. 使用MAP\_SHARED时确保文件可写。 |
+| 内存被mprotect()函数保护 | 1. 使用自定义内存分配器时，文档明确页面状态；  2. 不要随意将页面权限设为PROT\_NONE后仍持有指针；  3. 使用静态分析或运行时检查。 |
+| 通用编码建议 | 1. 开启-Wall -Wextra -Werror；  2. 使用 HWASan定期检测；  3. 代码检视重点关注指针强转和内存权限；  4. 模块涉及裸内存操作时，用断言 (assert) 检查边界和权限（如检测地址是否在可写段内）；  5. 对于复杂内存布局，使用mprotect()函数设置“守护页”捕获越界（然后正确处理信号）。 |

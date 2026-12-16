@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-app
 title: 性能体验设计
 breadcrumb: 最佳实践 > 性能 > 性能体验设计
 category: best-practices
-scraped_at: 2026-12-08T14:48:46+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9c153d5cdd948a8f08acf3861a6c8924bd1428c07cbefe005ad88157394e4e7f
+scraped_at: 2026-12-16T17:15:21+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:b87dafbf4e8db0425db4852c4457ce5c04c635ed93f23444c59e9112e179cbd4
 ---
 
 ## 概述
@@ -28,11 +28,11 @@ content_hash: sha256:9c153d5cdd948a8f08acf3861a6c8924bd1428c07cbefe005ad88157394
 4. 设计应用原型并进行用户测试。收集用户反馈，了解使用体验和问题，为后续优化提供依据。
 5. 用户反馈和改进：发布应用后，及时收集用户反馈，了解使用体验和遇到的问题，持续优化应用，以满足用户需求并提升满意度。
 
-通过这些设计流程，不仅能提高用户满意度和忠诚度，还能降低应用风险，提升用户好感，增强市场竞争力。接下来，将首先介绍用户感知的整体指标和测评方法，然后分别阐述交互流畅体验和视觉流畅体验的设计原则及评价指标。
+通过这些设计流程，不仅能提高用户满意度和忠诚度，还能降低应用风险、提升用户好感和增强市场竞争力。接下来，将首先介绍用户感知的整体指标和测评方法，然后分别阐述交互流畅体验和视觉流畅体验的设计原则及评价指标。
 
 **图1** 感知流畅性示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/84KKnwd_S4O3riD51IdIIw/zh-cn_image_0000002800783378.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B736BD452A4A9EA5E460CC1B28D443B53A196A481DF43E050D887BF52DB448B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/zu9Hed5AQFm8YnZIiaWuMQ/zh-cn_image_0000002835662325.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=883674D0D2DF4E34211CEF93BA83CA2230CDEE8B3A29D045C684B416A84B2766)
 
 ## 用户体验设计
 
@@ -77,15 +77,15 @@ content_hash: sha256:9c153d5cdd948a8f08acf3861a6c8924bd1428c07cbefe005ad88157394
 
 **说明** 
 
-表格名词解释：
+表格中名词解释：
 
 冷启动：应用启动时后台没有该应用的进程，系统通过重新创建一个新的进程分配给该应用的方式来启动。
 
-根据完成时延进行评测并优化，优化前后对比图如下所示。
+根据完成时延进行评测并优化，优化前后对比图如下所示：
 
 **图2** 应用启动优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/a7G_PiLBREqJu4SuAW8l3g/zh-cn_image_0000002829343237.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4652D1D50CA0459099A0CC0942799D04307F3D8648D479CF8E6A782C8090C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/cPdhZyqrQxGfMAgmLYJUVw/zh-cn_image_0000002835942325.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFEF7F354775A162922599F9EFDACFF6210B24AC54161C4D8112877DDBEBBD11)
 
 ## 交互流畅体验设计
 
@@ -131,7 +131,7 @@ content_hash: sha256:9c153d5cdd948a8f08acf3861a6c8924bd1428c07cbefe005ad88157394
 | 滑动响应时延 | 抛滑响应时延 | t响应时延≤80ms |
 | 滑动响应时延 | 拖滑响应时延 | t响应时延≤60ms |
 
-响应时延推荐测试的场景任务见表。
+响应时延推荐测试的场景任务如下表所示：
 
 **表4** 响应时延推荐测试任务
 
@@ -167,9 +167,9 @@ content_hash: sha256:9c153d5cdd948a8f08acf3861a6c8924bd1428c07cbefe005ad88157394
 设备界面感知流畅的客观指标主要包括：
 
 * 加载完成时延：指从页面加载开始到应用所有占位符加载完成所需要的时间。
-* 最大连续丢帧数：指从页面开始有响应变化到页面结束刷新的过程中，由于显示器画面刷新频率低于预设的画面帧率而未能正常呈现的最大连续帧数。一般而言，当连续值超过3时，用户可以明显感知到卡顿掉帧，数值越大卡顿时间越长。
+* 最大连续丢帧数：指从页面开始有响应变化到页面结束刷新的过程中，由于显示器画面刷新频率低于预设的画面帧率而未能正常呈现的最大连续帧数。一般而言，当连续值超过3帧时，用户可以明显感知到卡顿掉帧，数值越大卡顿时间越长。
 
-（1）加载完成时延反应的是新界面出现后，元素控件出现过程的长短，主要影响用户对触控交互及时性、连续性和愉悦性的评价。
+（1）加载完成时延反映新页面出现后，元素控件出现过程的长短，主要影响用户对触控交互及时性、连续性和愉悦性的评价。
 
 加载完成时延反映新页面出现后，元素控件显示所需的时间。这直接影响用户对触控交互及时性、连续性和愉悦性的评价。较长的加载完成时延会降低用户体验，用户可能因等待时间过长而感到不耐烦，甚至放弃使用应用。优化加载完成时延可提高用户满意度和留存率。具体加载完成时延的感知流畅性如下表所示：
 
@@ -179,7 +179,7 @@ content_hash: sha256:9c153d5cdd948a8f08acf3861a6c8924bd1428c07cbefe005ad88157394
 | --- | --- | --- |
 | 加载完成时延 | 启动加载完成时延 | t动效时长≤1100ms |
 
-加载完成时延指标推荐测试的场景任务见下表。
+加载完成时延指标推荐测试的场景任务如下表所示：
 
 **表6** 加载完成时延推荐测试任务
 
@@ -197,7 +197,7 @@ content_hash: sha256:9c153d5cdd948a8f08acf3861a6c8924bd1428c07cbefe005ad88157394
 | --- | --- | --- |
 | 最大连续丢帧数 | 页面上下滑动最大连续丢帧数 | 0帧 |
 
-最大连续丢帧数推荐测试场景任务如下表所示。
+最大连续丢帧数推荐测试场景任务如下表所示：
 
 **表8** 最大连续丢帧数推荐测试任务
 
@@ -205,11 +205,11 @@ content_hash: sha256:9c153d5cdd948a8f08acf3861a6c8924bd1428c07cbefe005ad88157394
 | --- | --- | --- | --- |
 | 最大连续丢帧数 | 上下滑动 | 冷启动、高速滑动 | 三方应用首页滑动 |
 
-根据最大连续丢帧数的评测指标进行优化，优化前后对比图如下所示。
+根据最大连续丢帧数的评测指标进行优化，优化前后对比图如下所示：
 
 **图3** 最大连续丢帧数优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/GuZSe6emSBCFk1gWhrvw-w/zh-cn_image_0000002829303189.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8483CF1F497AF3C3ED940BDA740DB57CA56C58895B22E5B0B6C6838982786D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/kEpkTvxpS4eOdu_4xIGt6A/zh-cn_image_0000002807502334.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CBD05B3B15F595F0B0850197D625EAC62785E031C9F079846BCE13541F6F707)
 
 ## 总结
 

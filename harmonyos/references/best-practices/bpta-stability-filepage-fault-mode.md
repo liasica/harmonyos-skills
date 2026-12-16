@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 文件映射过大导致内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > RSS内存泄漏故障模式说明 > 文件映射过大导致内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:53+08:00
-doc_updated_at: 2026-09-03
-content_hash: sha256:9d940cb55f18c4998eae4374f272d944a59e2c4665b1070a746270897f05c881
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f62b76ca8bbab86cf313fa983109769a411903e6d5ee68ee99c28bfe5e25dd76
 ---
 
 ## 概述
@@ -26,17 +26,17 @@ content_hash: sha256:9d940cb55f18c4998eae4374f272d944a59e2c4665b1070a746270897f0
 
 ### 运维态问题分析思路
 
-基于[基础日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section112542151112)，开发者可以将Smaps维测日志按照内存类别（Category）聚类并按照总内存占用排序，找到占用最高的内存类型：
+基于[基础日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#基础日志分析方法)，开发者可以将Smaps维测日志按照内存类别（Category）聚类并按照总内存占用排序，找到占用最高的内存类型：
 
 1. Category为.so，即文件映射-共享库过大。
 2. Category为.ttf，即文件映射-字体文件过大。
 3. Category为.hap，即文件映射-HAP包过大。
 
-如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](bpta-stability-rssleak-fault-mode-overreview.md#section18531162841113)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)对调用栈进行分析并找到泄漏点。
+如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志分析方法)对调用栈进行分析并找到泄漏点。
 
 ### 开发态问题分析思路
 
-如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section1663214591559)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位匿名页内存泄漏问题。
+如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#开发态问题分析方法)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位匿名页内存泄漏问题。
 
 ## 案例分析
 
@@ -74,24 +74,24 @@ content_hash: sha256:9d940cb55f18c4998eae4374f272d944a59e2c4665b1070a746270897f0
    ......
    ```
 4. 根据上述信息可初步定界当前RSS内存泄漏故障为文件映射-HAP包过大。
-5. 参考[内存栈日志获取方法](bpta-stability-rssleak-fault-mode-overreview.md#section18531162841113)获取内存栈日志后，将日志导入DevEco Studio，参考[内存栈日志分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section94641340515)选中All Anonymous VM泳道，按照Bytes从大到小排序找到异常申请的内存及其调用栈，如下图所示：
+5. 参考[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，参考[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#内存栈日志分析方法)选中All Anonymous VM泳道，按照Bytes从大到小排序找到异常申请的内存及其调用栈，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ADppJiLMR9C394GxvdSL_A/zh-cn_image_0000002800525882.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E617770C9B697C2DCCFA37BC9B9819606519E3F197DA7D99DA1F180C2FED7D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/8IPHc9rfQiG70HQ4xDc39A/zh-cn_image_0000002807502910.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=1688EA541AFAC1912B216F8DC109292BA2BCAAB04777E0FA48598973120D2516)
 6. 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/64zK0L1zSOCmu7VSd23mPw/zh-cn_image_0000002829085741.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A81AFE8F2CA350E38548F2DCDEEED2B2C61EF947ECEED69A322A889F065C4ED "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/kVo5Vpb3SmOIphUpj14LNQ/zh-cn_image_0000002807782902.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3896024FBC8468F3C4EB6426659CC7796790C3E47D23343C39A723A21215139)
 
 **开发态分析思路**
 
-在调试过程中，遇到应用闪退问题，可参考[开发态问题分析方法](bpta-stability-rssleak-fault-mode-overreview.md#section1663214591559)，在DevEco Studio中找到日志组件，如果原因为“RssThresholdKiller”，说明应用在调试过程中发生了RSS内存泄漏故障。开发者可以使用DevEco Studio中Profiler工具的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。具体分析步骤如下：
+在调试过程中，遇到应用闪退问题，可参考[开发态问题分析方法](../doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview.md#开发态问题分析方法)，在DevEco Studio中找到日志组件，如果原因为“RssThresholdKiller”，说明应用在调试过程中发生了RSS内存泄漏故障。开发者可以使用DevEco Studio中Profiler工具的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](../harmonyos-guides/ide-insight-session-allocations.md)。具体分析步骤如下：
 
 1. 启动录制后，遍历可疑的泄漏场景以复现RSS内存泄漏问题。
 2. 单击下图1处选择All Anonymous VM泳道，单击下图2处Call Trees查看内存申请调用栈，找到异常增长内存点及其申请调用栈如下图3处所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/CoErVufoToeMQV2ylyEang/zh-cn_image_0000002800685826.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BBF7FE20BFFB16F100F3C18B264202512BF80100A415A21E1F3F7B7D706660F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/MPl-PzfiSMOlzFTb-xZJCg/zh-cn_image_0000002835662903.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C4EE5723ADA0F2F56A5346663ED4EA1249E62230F5827D0DD432BC5896CCDA5)
 3. 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/M8akq6BJSqiVHLzhUJiMcg/zh-cn_image_0000002829085743.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=3842B4A1152C3215C66CE191D377E67EAC8A4DA89BC0C2E6A2A4F7B604CAF59B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-hmQ3n9CRHGxtuQS-xm1pA/zh-cn_image_0000002807782902.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA2C071B2A70087C6CD2DDCC2C361A748E59D412D526CD8B9F698EBB6F881580)
 
 **修复建议**
 

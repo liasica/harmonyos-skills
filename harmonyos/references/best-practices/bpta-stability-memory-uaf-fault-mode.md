@@ -3,21 +3,21 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 内存释放后访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 内存释放后访问故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:52+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab883d1
+scraped_at: 2026-12-16T17:15:26+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f493ad3481192a33a2cdec22c5d2945c214502fbd9777369882fa23e9c27a74b
 ---
 
 堆内存释放后或栈变量生命周期结束后，原有指针将失效，若程序继续通过失效指针读写内存，将导致内存释放后访问。此类问题可能表现为读取错误数据，导致业务异常；也可能破坏其他有效内存，使应用后续在其他位置崩溃，问题通常难以定位。开启检测能力后，可在访问失效内存时检测异常，并记录异常访问、内存分配和释放等调用栈。
 
 本文结合HWASan（Hardware-assisted AddressSanitizer）、ASan（AddressSanitizer）和GWP-ASan（GWP-ASan Will Provide Allocation SANity）典型案例，介绍内存释放后访问的日志特征与定位方法，具体包括：
 
-* [HWASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#section6313643164617)
-* [ASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#section9625174510509)
-* [GWP-ASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#section198186274546)
-* [HWASan局部变量在代码块返回后被访问](bpta-stability-memory-uaf-fault-mode.md#section96190175307)
-* [ASan局部变量在代码块返回后被访问](bpta-stability-memory-uaf-fault-mode.md#section152491045244)
-* [HWASan局部变量在函数返回后被访问](bpta-stability-memory-uaf-fault-mode.md#section183181832195814)
+* [HWASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#hwasan堆内存释放后访问)
+* [ASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#asan堆内存释放后访问)
+* [GWP-ASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#gwp-asan堆内存释放后访问)
+* [HWASan局部变量在代码块返回后被访问](bpta-stability-memory-uaf-fault-mode.md#hwasan局部变量在代码块返回后被访问)
+* [ASan局部变量在代码块返回后被访问](bpta-stability-memory-uaf-fault-mode.md#asan局部变量在代码块返回后被访问)
+* [HWASan局部变量在函数返回后被访问](bpta-stability-memory-uaf-fault-mode.md#hwasan局部变量在函数返回后被访问)
 
 ## HWASan堆内存释放后访问
 
@@ -30,15 +30,10 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 此类问题通常有以下几种可能：
 
 1. 释放后直接继续使用指针。
-
 2. 多个指针指向同一块内存，其中一个释放后另一个继续访问。
-
 3. 对象所有权不清晰导致提前释放。
-
 4. 异步回调中访问已经释放的对象。
-
 5. 引用计数或智能指针使用错误。
-
 6. 多线程竞争导致访问释放并发发生。
 
 问题分析步骤如下：
@@ -54,7 +49,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 
 ### 案例分析
 
-**案例一：**堆内存释放后直接访问
+**案例一**：堆内存释放后直接访问
 
 **问题现象**
 
@@ -121,7 +116,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1x_n2VdmQjCznS0EtKX5ZQ/zh-cn_image_0000002829205155.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D8DCCB9B4879BBC45D02C0787A4959B5FFAC8A4FFA4D745BF6E947ABFD660D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/0nK3BakESbG5KRRNWr_pjg/zh-cn_image_0000002835662831.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA0E03B6E5E43BB0E3A110E2BF2364E0A0E475D14E5F1BF2120F0E4875D70EC)
 
    1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过\*ptr读取堆内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -201,7 +196,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Qg9Rld0VR8iLIDZvB8y5uQ/zh-cn_image_0000002800685290.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D621D0A41FC2784D1E12A8CED0DE08902A464CF3C6D7FBB9D67781B2B6E918A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ATaxx4KoTbm-6GfpWJBJgQ/zh-cn_image_0000002835942833.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4DD9EC96B976BBD945CF4ED11ADFB7BC4B012497285B0E6FC0AB4BF2741AC66)
 
    1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -217,11 +212,8 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 此类释放后访问问题常见修复方案如下：
 
 1. 使用智能指针管理生命周期。
-
 2. 实现一个delete析构器来保证指针的重置。
-
 3. 访问前判断对象是否有效。
-
 4. 多线程访问加锁或引用计数保护。
 
 ## ASan堆内存释放后访问
@@ -232,7 +224,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 
 ### 问题分析思路
 
-此类问题的常见原因与[HWASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#section6313643164617)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于ASan，问题分析步骤如下：
+此类问题的常见原因与[HWASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#HWASan堆内存释放后访问)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于ASan，问题分析步骤如下：
 
 1. 查看ASan故障日志，确认故障类型。重点关注是否包含关键字heap-use-after-free，若存在则可确认是堆内存释放后访问。
 2. 分析报错栈、释放栈和分配栈，通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行。
@@ -279,7 +271,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
        #1 0x7b530579f4  (/data/storage/el1/bundle/libs/arm64/libentry.so+0x2579f4) (BuildId: 6e3d4674182d9620a90dd40754f2a4923bf00313)
        #2 0x7a33328070  (/system/lib64/platformsdk/libace_napi.z.so+0x68070) (BuildId: 1c8eca94c70551effe8255c9acf481a8)
 
-   SUMMARY: AddressSanitizer: heap-use-after-free (/data/storage/el1/bundle/libs/arm64/libentry.so+0x257adc) (BuildId: 6e3d4674182d9620a90dd40754f2a4923bf00313) 
+   SUMMARY: AddressSanitizer: heap-use-after-free (/data/storage/el1/bundle/libs/arm64/libentry.so+0x257adc) (BuildId: 6e3d4674182d9620a90dd40754f2a4923bf00313)
    Shadow bytes around the buggy address:
      0x001b90705410: fa fa fa fa fa fa fa fa fa fa fa fa fa fa 00 00
      0x001b90705420: fa fa 00 00 fa fa 00 00 fa fa 00 00 fa fa 00 00
@@ -294,7 +286,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
      0x001b907054b0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
    Shadow byte legend (one shadow byte represents 8 application bytes):
      Addressable:           00
-     Partially addressable: 01 02 03 04 05 06 07 
+     Partially addressable: 01 02 03 04 05 06 07
      Heap left redzone:       fa
      Freed heap region:       fd
      Stack left redzone:      f1
@@ -330,7 +322,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/3i2v-1IZTJCM4VtHmRoEIg/zh-cn_image_0000002800525342.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F2BCF564329CFFE4EE5D581804ED4B185F8B5842596674438EE78D028D53DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/q2NBInJvQBajscgdSGxWHw/zh-cn_image_0000002807502840.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3716E8326BDDDE1A37AB4400D9300B66C135F6C8D672619CCBDAFC6D581A622)
 
    1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过\*ptr读取堆内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -388,7 +380,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
        #1 0x7b877cfd70  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xcfd70) (BuildId: 2e4bb9e372cca4f8c8748dc4c7656a43eafb3547)
        #2 0x7a69ef010c  (/system/lib64/platformsdk/libace_napi.z.so+0x7010c) (BuildId: 226dc0ffc65e2899a5e810b4acb58e65)
 
-   SUMMARY: AddressSanitizer: heap-use-after-free (/data/storage/el1/bundle/libs/arm64/libentry.so+0xdab14) (BuildId: 2e4bb9e372cca4f8c8748dc4c7656a43eafb3547) 
+   SUMMARY: AddressSanitizer: heap-use-after-free (/data/storage/el1/bundle/libs/arm64/libentry.so+0xdab14) (BuildId: 2e4bb9e372cca4f8c8748dc4c7656a43eafb3547)
    Shadow bytes around the buggy address:
      0x001ba1e22c10: fd fd fd fd fa fa fa fa fd fd fd fd fd fd fd fd
      0x001ba1e22c20: fa fa fa fa fd fd fd fd fd fd fd fd fa fa fa fa
@@ -403,7 +395,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
      0x001ba1e22cb0: fa fa fa fa fd fd fd fd fd fd fd fd fa fa fa fa
    Shadow byte legend (one shadow byte represents 8 application bytes):
      Addressable:           00
-     Partially addressable: 01 02 03 04 05 06 07 
+     Partially addressable: 01 02 03 04 05 06 07
      Heap left redzone:       fa
      Freed heap region:       fd
      Stack left redzone:      f1
@@ -439,7 +431,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/MFG-icyCRgS2UMmWEOvbOA/zh-cn_image_0000002829085205.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=8786F14A78F6A29CCD1D1F2CF16A26D6963FD66E60578675688C064D33576523 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/HBVpoW1JSqauUpKJMUJiOw/zh-cn_image_0000002807782832.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EF46D95CF1B60E0B905CD9C96FE6E31657F50AB873C55A995E6EEDF99134C03)
 
    1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -464,22 +456,19 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 此类问题常见修复方案如下：
 
 1. 使用智能指针管理生命周期。
-
 2. 实现一个delete析构器来保证指针的重置。
-
 3. 访问前判断对象是否有效。
-
 4. 多线程访问加锁或引用计数保护。
 
 ## GWP-ASan堆内存释放后访问
 
 ### 根因描述
 
-堆内存释放后访问的本质是内存生命周期管理错误。堆内存已释放，但程序仍持有指向该内存的指针，并继续通过该指针进行读写。当应用[GWP-ASan使能](bpta-stability-gwpasan-detection.md#section2735718353)后，GWP-ASan会对部分堆内存分配进行采样，并将采样对象放入受保护的内存区域。当程序访问已经释放的采样对象时，GWP-ASan会报告Use After Free异常。
+堆内存释放后访问的本质是内存生命周期管理错误。堆内存已释放，但程序仍持有指向该内存的指针，并继续通过该指针进行读写。当应用[GWP-ASan使能](bpta-stability-gwpasan-detection.md#gwp-asan使能)后，GWP-ASan会对部分堆内存分配进行采样，并将采样对象放入受保护的内存区域。当程序访问已经释放的采样对象时，GWP-ASan会报告Use After Free异常。
 
 ### 问题分析思路
 
-此类问题的常见原因与[HWASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#section6313643164617)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于GWP-ASan，问题分析步骤如下：
+此类问题的常见原因与[HWASan堆内存释放后访问](bpta-stability-memory-uaf-fault-mode.md#HWASan堆内存释放后访问)一致，通常由内存生命周期管理不当导致，此处就不再赘述。对于GWP-ASan，问题分析步骤如下：
 
 1. 查看GWP-ASan故障日志，确认故障类型。重点关注是否包含关键字Use After Free，若存在则可确认是堆内存释放后访问。
 2. 分析报错栈、释放栈和分配栈，通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行。
@@ -537,7 +526,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cBgUWkIYTkmIsISCi7GErg/zh-cn_image_0000002800685292.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=8340C50335BC3252C32C104C65CD7DE67C0E98AD6295AFF6BC90501BCF876BCA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Z-LgLCPhQrSreubqcgIBpQ/zh-cn_image_0000002835662833.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=83750444A4208F3B3B1F27C4847D27FA40F3B29E245753403A947ABE145D7B26)
 
    1号位置对应分配栈，通过malloc(1024)申请1024字节堆内存；2号位置对应释放栈，通过free(ptr)释放该内存；3号位置对应报错栈，通过ptr[0] = 1再次访问已经释放的内存。
 3. 还原内存对象生命周期，确认问题根因。
@@ -594,7 +583,7 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/dBvzG7SiS7SBqjzcGTz02Q/zh-cn_image_0000002829205157.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0007B5BCD6FBA2A6120FE4539A901350A55BB9A81767ED989E53813CAFFFEB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/eDgXMhzHS-Cud_790PmqIA/zh-cn_image_0000002835942835.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43DACF816174B51DEB4E6677FC448C5DCA3AC5E9BF1860AE3E466FA68A82C38)
 
    1号位置通过new char[UAF\_ALLOC\_SIZE]申请50字节堆内存，2号位置提交异步任务，3号位置通过delete[]释放堆内存，4号位置对应报错栈，在异步回调中通过ctx->freed\_ptrs[i][0] = 42再次访问已经释放的内存。
 3. 分析报错栈、释放栈、分配栈，还原内存对象生命周期，确认问题根因。
@@ -610,11 +599,8 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 此类问题常见修复方案如下：
 
 1. 使用智能指针管理生命周期。
-
 2. 实现一个delete析构器来保证指针的重置。
-
 3. 访问前判断对象是否有效。
-
 4. 多线程访问加锁或引用计数保护。
 
 ## HWASan局部变量在代码块返回后被访问
@@ -628,20 +614,18 @@ content_hash: sha256:21fb5e35da942686aee9115215f7ba3e5c4ea2daf9e7f2c287b626d9fab
 此类问题通常有以下几种可能：
 
 1. 将代码块内对象的地址赋值给函数内地址对象，在代码块返回后，对保存的地址解引用。
-
 2. 将代码块内对象的地址赋值给全局地址对象，在代码块返回后，对保存的地址解引用。
-
 3. 将代码块内对象的地址赋值给堆中的地址对象，在代码块返回后，对保存的地址解引用。
 
-**说明** 
+   说明
 
-当前集成的Clang版本为15.0，默认未开启检测局部变量在代码块返回后被访问类型异常。
+   当前集成的Clang版本为15.0，默认未开启检测局部变量在代码块返回后被访问类型异常。
 
-本章节案例需要在应用的CMakeLists.txt中增加定义-mllvm -hwasan-use-after-scope，参考：
+   本章节案例需要在应用的CMakeLists.txt中增加定义-mllvm -hwasan-use-after-scope，参考：
 
-set(CMAKE\_CXX\_FLAGS "${CMAKE\_CXX\_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasan-use-after-scope")
+   set(CMAKE\_CXX\_FLAGS "${CMAKE\_CXX\_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasan-use-after-scope")
 
-set(CMAKE\_C\_FLAGS "${CMAKE\_C\_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasan-use-after-scope")
+   set(CMAKE\_C\_FLAGS "${CMAKE\_C\_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasan-use-after-scope")
 
 问题分析步骤如下：
 
@@ -714,7 +698,7 @@ set(CMAKE\_C\_FLAGS "${CMAKE\_C\_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasa
    本案例中，首先截取报错地址0x007f8600d250的后5位，得到栈内相对偏移0x0d250；随后在Previously allocated frames列表中自上而下比较各record中的高5位栈指针偏移，找到第一个大于目标偏移的记录。本案例匹配到0x0d3f0，对应record:0x0d3f005abe7301d0。解析该record对应的函数符号后，定位到TriggerStackUseAfterScope()，说明异常的栈对象在该函数中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/hID6FzxRR-idy4EI_1w1AQ/zh-cn_image_0000002800525344.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=5147FDD5D6EB4B51BEB5CF128B9643F61330F4BC8E757B20DD690B31946EC766 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BJWimrhbSpi9RaG8wtW3mg/zh-cn_image_0000002807502842.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC30E4DE5F90382DFF9C09C39CA9AED94F14A0A7305B85A437074D963E36A50)
 
    1. 定义函数内局部指针ptr。
    2. 在代码块中，定义局部数组local。
@@ -783,7 +767,7 @@ set(CMAKE\_C\_FLAGS "${CMAKE\_C\_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasa
    解析结果定位到napi\_init.cpp:378，对应stackUseAfterScope()函数的开栈位置，说明异常的栈对象在该函数中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/xuW2V50uSxO9-zzJ3r079A/zh-cn_image_0000002800525338.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=48DB148E691F7A8D9B0A4D1534D1DF90C05B47112E60EE7F877B457EBD5DEB50 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/oSXn3u98S66js0IYMak6ag/zh-cn_image_0000002807782834.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB9BEC4C9B990CA74B2B7DE43D2F4936F66CB32D5A10B1878809E3419E0179D)
 
    1. 定义全局指针gp。
    2. 在代码块中，定义局部数组x。
@@ -850,7 +834,7 @@ set(CMAKE\_C\_FLAGS "${CMAKE\_C\_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasa
    解析结果定位到napi\_init.cpp:378，对应stackUseAfterScope()函数的开栈位置，说明异常的栈对象在该函数中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/fDLPKu4yRO6Ke45h43zGjQ/zh-cn_image_0000002829085207.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3DD44F63A4EB9D66E01BB960B3F7628FCF37A23FC614C50E9987A31D69388C3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/YS2RWJcpT3S4HRtMrtsw_w/zh-cn_image_0000002835662835.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=96CC7A393A743096180AC2B9467A22136C2590F5CCD9B3563EE889A393B24AD7)
 
    1. 定义指针heapP，并通过new int[100]申请堆内存。
    2. 在代码块中，定义局部数组x。
@@ -873,7 +857,7 @@ set(CMAKE\_C\_FLAGS "${CMAKE\_C\_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasa
 
 ### 问题分析思路
 
-此类问题的常见原因和[HWASan局部变量在代码块返回后被访问](bpta-stability-memory-uaf-fault-mode.md#section96190175307)一致，不再赘述。对于ASan，问题分析步骤如下：
+此类问题的常见原因和[HWASan局部变量在代码块返回后被访问](bpta-stability-memory-uaf-fault-mode.md#HWASan局部变量在代码块返回后被访问)一致，不再赘述。对于ASan，问题分析步骤如下：
 
 1. 查看ASan故障日志，确认故障类型。重点关注是否包含关键字stack-use-after-scope，若存在则可确认属于局部变量在代码块返回后被访问。
 2. 分析报错栈，确认触发异常位置，并通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体代码行。
@@ -949,7 +933,7 @@ set(CMAKE\_C\_FLAGS "${CMAKE\_C\_FLAGS} -g -fno-omit-frame-pointer -mllvm -hwasa
    日志显示异常地址位于当前函数栈帧偏移32的位置，该位置对应局部数组local，其定义位置为XsanTest.cpp:157。由此可以确认本次异常访问的对象为local。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ZezWtcDQS6iBGz9naB49uQ/zh-cn_image_0000002800685294.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=971655475C7CB00FAE4187952FCB307477AE05325CA53E610EBAF06ABC1E34AE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/P7FcXly4SGCbnnWLSPrx5A/zh-cn_image_0000002835942837.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=D349177553A809234E2496CCAB9F85A3CDA9AEB518E473B131A9312719F80750)
 
    1. 定义函数内局部指针对象ptr。
    2. 在代码块中定义局部数组local。
@@ -975,7 +959,6 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
 此类问题通常有以下几种可能：
 
 1. 将函数内对象的地址赋值给全局地址对象，在函数返回后，对保存的地址解引用。
-
 2. 将函数内对象的地址赋值给堆中的地址对象，在函数返回后，对保存的地址解引用。
 
 问题分析步骤如下：
@@ -1048,7 +1031,7 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
    说明：踩写的内存地址0x007fa9b7e350，该栈对象在LeafFuncOfTriggerStackUseAfterReturn()中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/gkKbveNQQuymiNw1x4YfuA/zh-cn_image_0000002800685288.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B6F8035E613B2EC25CE577D66974ABF8E043F86B8E40A1FF48D0784CB68483C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/oNSAnBF2T_qgE53hEtOHJA/zh-cn_image_0000002807502844.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D149570DB6A06EC0115BD71F542A2039B58F8736D9B6E329F4BF2BDF22A692B)
 
    1. TriggerStackUseAfterReturn()调用LeafFuncOfTriggerStackUseAfterReturn()。
    2. LeafFuncOfTriggerStackUseAfterReturn()在函数栈中定义局部变量local\_buffer。
@@ -1118,7 +1101,7 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
    解析结果定位到FunctionThatEscapesLocalObject()的开栈位置，说明异常的栈对象在该函数中定义。
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/YFxNZbodT9mv20aB-OkNGQ/zh-cn_image_0000002800525340.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=89FC58F0ACE965DC566DDF458B2F05FDDACCA50F1E01949913283BCA695762B7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qYBXADMfTRevW-RqSptOmA/zh-cn_image_0000002807782836.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A17DF8061BE713F7CA55806A71083B18018F6568D41D851D7197DFDE765BB4F)
 
    1. 在StackUseAfterReturn()中定义局部指针ptr，并通过new int申请堆内存，使ptr初始指向该堆对象。
    2. 调用FunctionThatEscapesLocalObject()并传入ptr的地址，在函数内定义局部数组local。

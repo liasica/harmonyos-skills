@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-news-read
 title: 多设备新闻阅读界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备新闻阅读界面
 category: best-practices
-scraped_at: 2026-12-08T14:48:43+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:17521b1457ffdb76908f4071aa3c3bf7063e7e32710952faa092b2cc83e7a6ae
+scraped_at: 2026-12-16T17:15:19+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f5208c19152709df2048cf88d5c09a8e813dde6e967e55d512049e21b060c9ba
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:17521b1457ffdb76908f4071aa3c3bf7063e7e32710952faa092b2cc83e
 
 新闻阅读应用的UX设计可参考[新闻阅读类](../design-guides/responsive-design-examples4-0000001746657290.md)设计指南。应用在直板机上采用单列纵向布局，在折叠屏和平板上以双列栅格展示，在电脑上采用侧边栏加内容区的分栏布局。多设备新闻阅读界面在不同设备形态下的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/NWThBrhES0qxYxddJ6cdNA/zh-cn_image_0000002800686080.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9FEE625EC62EB34C492CE0918789FD22FB8003F949199237E683758CE412653 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/p9IxdI3_SpOJn-wH5BwxDw/zh-cn_image_0000002806948074.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=A87FAD0A74E6DBDE5F761B05928F66A658E9B1E3DF0F9267784C975A9D155AF2 "单击放大")
 
 ## 工程管理
 
@@ -164,7 +164,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端首页推荐页的页签栏展示在左侧，右侧承载内容区。效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZivDj78pTpW899xmIWF2VQ/zh-cn_image_0000002829205935.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=C598BCA811D7C1B37FC9C6D80FA1099DD38125C89D922AF07D5638E8659CF8B3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/wv0vkftoQ9qog00oQQgWPQ/zh-cn_image_0000002835547715.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EC00647847B6CF2C7E9935DC31D4DD3B0A50A95169C1B0B60E23AB3E5BA4FDB "单击放大")
 
 **界面开发**
 
@@ -172,7 +172,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 | 区域编号 | 简介 | 实现方案 |
 | --- | --- | --- |
-| 1 | 沉浸式标题栏 | 通过[window.setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullScreen9)让内容占据标题栏区域，[window.setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)隐藏默认装饰。页面由标准Navigation/NavDestination承载，标题栏置于NavDestination的title槽位并设置BarStyle.STACK沉浸模式。左侧展示应用图标和名称，右侧依次放置顶部页签、加号按钮和搜索框，同时避让三键区。 |
+| 1 | 沉浸式标题栏 | 通过[window.setWindowLayoutFullscreen()](../doccenter-references/api/arkts-apis-window-window.md#setwindowlayoutfullscreen9)让内容占据标题栏区域，[window.setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)隐藏默认装饰。页面由标准Navigation/NavDestination承载，标题栏置于NavDestination的title槽位并设置BarStyle.STACK沉浸模式。左侧展示应用图标和名称，右侧依次放置顶部页签、加号按钮和搜索框，同时避让三键区。 |
 | 2 | 左侧tab栏 | 左侧[Tabs](https://link.gitcode.com/?target=https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs&from=https://gitcode.com/zhangyuming27_0/BestPractice/blob/dev/zh_CN/multi-device-development/develop-once-deploy-everywhere/multi-device-interface-development/multi-device-interface-development-cases/multi-news-read.md#%25E6%2596%25B0%25E9%2597%25BB%25E8%25AF%25A6%25E6%2583%2585%25E9%25A1%25B5-1&lang=zh&theme=white)组件设置vertical(true)使页签栏竖向展示。 |
 | 3 | 内容区 | 与xl断点下的移动端布局一致，实现方案可参考移动端[首页推荐页](multi-news-read.md#section197614546219)。 |
 
@@ -180,7 +180,7 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端新闻详情页左侧为新闻内容、右侧展示评论区，底部嵌入工具栏。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-YW7KyLbQSO2fSg9F79DwA/zh-cn_image_0000002829085991.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D3049A314CB2EE27C9214BB3763E23D15CA8F0044ABF677914726EA9C711CD9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/lHWJEU4qTl-HrTOM2x2h4A/zh-cn_image_0000002835547707.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C3EF2E83C59826C361FFEB3DEEB3605A3B0E1ADF6E1C5EF82A3ECF0BE41D0BD "单击放大")
 
 **界面开发**
 

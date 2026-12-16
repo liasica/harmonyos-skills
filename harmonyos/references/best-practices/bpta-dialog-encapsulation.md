@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dialog-enc
 title: 弹窗组件封装
 breadcrumb: 最佳实践 > 行业场景解决方案 > 新闻阅读 > 弹窗组件封装
 category: best-practices
-scraped_at: 2026-12-08T14:48:44+08:00
+scraped_at: 2026-12-16T17:15:20+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:438cc8a45e69ba077bef7643ea5402565bc4cda1e2e486eaedc413e9bf0bdc79
+content_hash: sha256:d519d2eef6d740603a1bbdd9762145005e75151a1da96d1d85820d051587aa99
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:438cc8a45e69ba077bef7643ea5402565bc4cda1e2e486eaedc413e9bf0
 
 以使用方点击按钮后展示自定义弹窗场景为例，若需实现下图效果，基于promptAction封装弹窗工具类和使用步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/8bjq0UV4TvO8KRV6EPprtQ/zh-cn_image_0000002829205577.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AC65D8728CAF0E21BC71F3E94379E802FEE3F4203765E32222886E4D6A803ED "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/rj6gkI-QRmWAKflkPIo_Tg/zh-cn_image_0000002835547231.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=90021CCAF66FB6F0A6A71314CE7043B3B90418C4F01E4EEFA4606C104D723F2A "单击放大")
 
 1. 使用方通过全局@Builder封装弹窗结构。
 

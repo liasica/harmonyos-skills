@@ -3,19 +3,19 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 未定义异常访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 未定义异常访问故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:52+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987377ee
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:b3105d1f06cd71ae25ab68b0534dcc6563b9ced38cd9e8d7e96ece5a262e5dc6
 ---
 
 在程序运行过程中，部分操作虽然能够通过编译，但由于违反程序语言标准规定的行为约束，可能导致未定义行为。此类问题通常来源于程序对内存访问、数据运算以及类型转换规则的不正确使用。未定义行为发生后，程序执行结果不可预测，可能导致数据异常、程序崩溃或安全风险。[开启UBSan](../harmonyos-guides/ide-ubsan.md#section19738384313)（Undefined Behavior Sanitizer）检测能力后，系统可以在运行阶段对应用潜在的未定义行为进行检查，输出异常位置及具体原因，以辅助开发人员定位和修复问题。本文结合典型案例，介绍此类问题的日志特征与定位方法，具体包括：
 
-* [变量指针未对齐访问](bpta-stability-undefined-behavior-fault-mode.md#section170195312394)
-* [成员指针未对齐访问](bpta-stability-undefined-behavior-fault-mode.md#section22150364404)
-* [数据类型转换异常](bpta-stability-undefined-behavior-fault-mode.md#section6602194144013)
-* [整数溢出操作](bpta-stability-undefined-behavior-fault-mode.md#section1081712151410)
-* [浮点数转换溢出](bpta-stability-undefined-behavior-fault-mode.md#section1299819239416)
-* [除零操作](bpta-stability-undefined-behavior-fault-mode.md#section19102152994111)
+* [变量指针未对齐访问](bpta-stability-undefined-behavior-fault-mode.md#变量指针未对齐访问)
+* [成员指针未对齐访问](bpta-stability-undefined-behavior-fault-mode.md#成员指针未对齐访问)
+* [数据类型转换异常](bpta-stability-undefined-behavior-fault-mode.md#数据类型转换异常)
+* [整数溢出操作](bpta-stability-undefined-behavior-fault-mode.md#整数溢出操作)
+* [浮点数转换溢出](bpta-stability-undefined-behavior-fault-mode.md#浮点数转换溢出)
+* [除零操作](bpta-stability-undefined-behavior-fault-mode.md#除零操作)
 
 ## 变量指针未对齐访问
 
@@ -43,7 +43,7 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
 
 ### 案例分析
 
-**案例：**不同类型之间错误转换
+**案例**：不同类型之间错误转换
 
 **问题现象**
 
@@ -71,7 +71,7 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈获取详细代码位置。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Wj4KenrgRcCoyIhyo7elpw/zh-cn_image_0000002829205877.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=694FADD3242D13E9EA9BBDE800DAC553942D201C4991D54F792209824F8C3DCA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/dr3J-l4NRoOmrnKFWPoxWA/zh-cn_image_0000002835662837.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=A456864E5F464AED15F40B5C96719B2EA033C576C2EB844F1550BA535D937DA2)
 
    ubsanTest.cpp第75行代码触发异常，结合代码确认为执行\*pointer=42时触发的异常。对异常代码逐行解析如下：
 
@@ -115,7 +115,7 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
 
 ### 案例分析
 
-**案例：**结构体成员访问未对齐
+**案例**：结构体成员访问未对齐
 
 **问题现象**
 
@@ -132,18 +132,18 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
    D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:351:14: runtime error: member access within misaligned address 0x005b9f5fbca1 for type 'struct IllegalOperandA', which requires 8 byte alignment
    0x005b9f5fbca1: note: pointer points here
     03 00 00  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  70 4a 55 9f 5b 00 00 00  01 80 6a 9f 00
-                 ^ 
+                 ^
        #0 0x5b93d525dc  (/data/storage/el1/bundle/libs/arm64/libentry.so+0xa125dc) (BuildId: d0cdf7247670257d496b145c8cc6daf67dbe496f)
        #1 0x5a75c71c80  (/system/lib64/platformsdk/libace_napi.z.so+0x71c80) (BuildId: 450a6d44bdb4f26d59104e95c83ef40c)
        #2 0x7f493aeb98  (/system/lib64/module/arkcompiler/stub.an+0xe86b98)
        #3 0x7f49251818  (/system/lib64/module/arkcompiler/stub.an+0xd29818)
 
-   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:351:14 in 
+   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:351:14 in
    ==com.example.dfx_test==58600==Process memory map follows:
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/j1XIc7QYTiawGQipbl-6tg/zh-cn_image_0000002800686016.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB22C17A399EBD3B52ABB4E0F2FA30DE5DE5C565879160132A94F4423D696647 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jLrlMy21TfeQlDhHz_87Mw/zh-cn_image_0000002835942839.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EDF1FA058000E6860E1ADE82D3DCCCE5C1AD4E14B201F045F93529D1DF46304)
 
    ubsanTest.cpp第109行代码触发异常，结合代码确认为执行pointer->i32=7时触发的异常。对异常代码逐行解析如下：
 
@@ -189,7 +189,7 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
 
 ### 案例分析
 
-**案例：**非法类型转换导致的无效对象访问
+**案例**：非法类型转换导致的无效对象访问
 
 **问题现象**
 
@@ -213,12 +213,12 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
        #2 0x7e0883d8b8  (/system/lib64/module/arkcompiler/stub.an+0xe948b8)
        #3 0x7e07e2edc0  (/system/lib64/module/arkcompiler/stub.an+0x485dc0)
 
-   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:58:9 in 
+   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:58:9 in
    ==com.example.dfx_test==25400==Process memory map follows:
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/6HV0ks1CRcmlwKGINAN-ig/zh-cn_image_0000002829085937.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F3D5AB2F6542BA8E046EEC8B06A9DF6B187A5A0E1B1A72CAEE70407E978AFF0 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/-ayaOS8vT4W6KaaaGbiOzA/zh-cn_image_0000002807502846.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F9ED4D4FE72987D918F47D15EE02C780021164033A64912912516E9322326F)
 
    ubsanTest.cpp第58行代码触发异常，结合代码确认为执行res+=2时触发的异常。对异常代码逐行解析如下：
 
@@ -264,7 +264,7 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
 
 ### 案例分析
 
-**案例：**异常计算操作整数溢出，触发异常
+**案例**：异常计算操作整数溢出，触发异常
 
 **问题现象**
 
@@ -288,12 +288,12 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
        #2 0x7f80efb8b8  (/system/lib64/module/arkcompiler/stub.an+0xe948b8)
        #3 0x7f804ecdc0  (/system/lib64/module/arkcompiler/stub.an+0x485dc0)
 
-   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:48:24 in 
+   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:48:24 in
    ==com.example.dfx_test==33206==Process memory map follows:
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/3oH5MLRTS4Oe8xFaobv2EA/zh-cn_image_0000002829205873.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1F4D4712EF73F62BCCB709A9C5F62E2C1FA781A0B2597FE46E88C99C894C065)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pOU4cT7bSk256E_LMnVjxw/zh-cn_image_0000002807782838.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5CB85C3EB00BA034DCDB044F22B6F3E95C0BCCC4A9BAC9678150E1D14A3C0C3)
 
    ubsanTest.cpp第48行代码触发异常，结合代码确认为执行int32\_t result=a+b时触发的异常。对异常代码逐行解析如下：
 
@@ -334,7 +334,7 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
 
 ### 案例分析
 
-**案例：**浮点数转换溢出问题
+**案例**：浮点数转换溢出问题
 
 **问题现象**
 
@@ -358,12 +358,12 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
        #2 0x7e483ee8b8  (/system/lib64/module/arkcompiler/stub.an+0xe948b8)
        #3 0x7e479dfdc0  (/system/lib64/module/arkcompiler/stub.an+0x485dc0)
 
-   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30 in 
+   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:39:30 in
    ==com.example.dfx_test==43896==Process memory map follows:
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/INNqOdX6SoeTlbaXkY6Rbw/zh-cn_image_0000002800526064.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=93C890BA7EF74945D6041A7BC23C2103A02B0EFA611AECCAEC3343C225881745)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/4BRz980IThuMAMdy6Bf1vg/zh-cn_image_0000002835662839.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D4B5C347951E7CD1BAF912884197BE5EC23FA7077BFE897AE5D212E561109B)
 
    ubsanTest.cpp第39行代码触发异常，结合代码确认为执行int m=static\_cast<int>(n)时触发的异常。对异常代码逐行解析如下：
 
@@ -406,7 +406,7 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
 
 ### 案例分析
 
-**案例：**异常计算操作除零，循环条件错误，触发异常
+**案例**：异常计算操作除零，循环条件错误，触发异常
 
 **问题现象**
 
@@ -430,12 +430,12 @@ content_hash: sha256:1a5fbb50c5e16ef1ea97677a0d9b0fa627318c3d5f248fd940d74770987
        #2 0x7fae6ee8b8  (/system/lib64/module/arkcompiler/stub.an+0xe948b8)
        #3 0x7fadcdfdc0  (/system/lib64/module/arkcompiler/stub.an+0x485dc0)
 
-   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:17:13 in 
+   SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior D:/dfx_test/entry/src/main/cpp/common/xsan/ubsanTest.cpp:17:13 in
    ==com.example.dfx_test==24901==Process memory map follows:
    ```
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/kdzsicd2RRSOBp0nofkh2w/zh-cn_image_0000002829205879.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA3D79AD8F102CE47DE366D2E78FEAB6B3F09067A9A3500E3C1ADE13FB5F60B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/yvtWsyUsT2ep2x2gswjgtA/zh-cn_image_0000002835942841.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8BF9BFFE65C14BB686EC742BC55C32FC05BC56F14629354707C92E7B187D09)
 
    ubsanTest.cpp第17行代码触发异常，结合代码确认为执行sum/=i时触发的异常。对异常代码逐行解析如下：
 

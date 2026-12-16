@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-applicatio
 title: 应用时延优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 应用启动与响应优化 > 应用时延优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:8ecbf1f28251ed229816b9d83d8d63df0f3d6ebb94bdf61c6d6b0b0d5e5a3f40
+scraped_at: 2026-12-16T17:15:23+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:e96baa7a41cabb1eae29009a8cfdbcffbf4966dcdee56079d5973c1aa9104a8c
 ---
 
 ## 应用时延概述
@@ -16,11 +16,11 @@ content_hash: sha256:8ecbf1f28251ed229816b9d83d8d63df0f3d6ebb94bdf61c6d6b0b0d5e5
 
 **图1** 点击完成起止点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/P2O-f59gRkKXv10AcIzsMA/zh-cn_image_0000002800783512.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4797DA921539A65BBC570C87DE863C090BB3426705BF770B7A547B18E7FDA1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/6RlTze0IS1qQFygPlkpXyw/zh-cn_image_0000002835942465.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB49C643E8745234A73CB0B3ECE47BC2765EB38E1BE2881280ACE599924AFB0E)
 
 **图2** 页面转场过程解析
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WOpxtWHHSb6hPTtRcSC8PQ/zh-cn_image_0000002829343371.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=409508C29233D043EF19970608CEBD077F2FFA191AB714AB3154F0E6020A6D14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/TE6yVrqXQDGzn9cZglvtYw/zh-cn_image_0000002807502472.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0146C7253A7873BC1E5375D422C34023E6BFBA54C9C9C335B85B4D7EE5BC635)
 
 ## 常见时延问题优化方案
 
@@ -34,13 +34,13 @@ content_hash: sha256:8ecbf1f28251ed229816b9d83d8d63df0f3d6ebb94bdf61c6d6b0b0d5e5
 
 **图3** 留言箱列表界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7vFoNcnoTdOl2hnBL5TUXQ/zh-cn_image_0000002829303323.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=6865983447501D890E05EAA1A29A7A68F678F80840DF680B14B203187E063194)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/FDvuyoxiT3W3Az2tiH8aeQ/zh-cn_image_0000002807782464.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3EBAC950A3AADD35B8C2A3FE6B623C79CE87E2BF53402B163B76FDBCAC9A288)
 
 分解关系结构后，单个子项界面由6个构成元素组成，元素排列以线性风格为主，使用的组件包括Image、Badge和Text。
 
 **图4** 单个ListItem界面示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JQLpSBXYRpO_ZSSMSaUGOQ/zh-cn_image_0000002800943442.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D9A74E6CA78BB21813453EE35D8A8836E1A3846FBF3D1BD0AD9F551A94C304)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/3R_9f1lpTVyWDzaf7wNHQg/zh-cn_image_0000002835662465.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DBF52701F14678C86D6FF7E2C42755527639DD2BEC75B2CCF289D16D9D25498)
 
 **具体实现**
 
@@ -49,11 +49,11 @@ content_hash: sha256:8ecbf1f28251ed229816b9d83d8d63df0f3d6ebb94bdf61c6d6b0b0d5e5
 
 **图5** Flex布局下的界面层级关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/U4AWVGS2Ryal8Uatsevokg/zh-cn_image_0000002800783514.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=15CBEB820AC0453FD8AD03092A7AB0082E12C8B3D0C6DD9AF2AAC00337F5A2D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/NscgijQgQn2iaQHxZTMutA/zh-cn_image_0000002835942467.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=410E7F172B3676FD80861AADD058B4709A7AE72C2B784E9E77C2097167D1FCEA)
 
 **图6** 相对布局下的界面层级关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/h8IWiKxtT1ud0x40VXsdBA/zh-cn_image_0000002829343373.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C190B1E5DBC4B322F9A97E77C2571EB42A99DD38356B229201D570955200C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/DPmX7IRbTtanGagCwUCRdw/zh-cn_image_0000002807502474.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A92B5763AF904F36AE3C0A12ACB15AD08C5FDA9C3A797E768EB45AF561A0E28)
 
 **统计分析**
 
@@ -358,11 +358,11 @@ struct PanGestureExample {
 
 利用Profiler工具分析得到的trace图，重点关注两个trace标签：DispatchTouchEvent表示点击事件，PanGesture表示事件响应。追踪流程从应用侧的DispatchTouchEvent（type=0，表示手指接触屏幕）标签开始，到PanGesture（事件响应）的变化，整个过程耗时145.1毫秒。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/zveNuLKHRlav7_EBkYLn_Q/zh-cn_image_0000002829303325.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=894D3AAAB90EE0B4C9C74F372D4D3AE168349AF13797E85CF8AB95F4B2DD39AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4BLPGa-wRsywO9zo6WFCEg/zh-cn_image_0000002807782466.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=4241E7AC43BED39459AF2903C4B85F20595F19D6C72041575EA3D8082687E8B2)
 
 日志关注从应用接收TouchDown事件到pan识别的耗时，该过程耗时127ms。注：日志信息和trace图非同一时间获取，性能数据存在差异，提供的数值仅供参考。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/oTAZH1vhReC7bjYn0EFY-Q/zh-cn_image_0000002800943444.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=8789716CE075CE8B532A84380A6EA25D82F9C15B0F5BD3CE32ADBF96C8689796)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/FwIBhberTyCEeE42OPaJ7w/zh-cn_image_0000002835662467.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=994A76397DA7B71B44C0AB5DFDAD597A5C4F99E7B2B4C892056833FE4EC96130)
 
 针对该组件，其拖动手势识别距离可以调整到更合适的数值，这里优化后，指定触发拖动手势事件的最小拖动距离为4vp，代码如下：
 
@@ -375,11 +375,11 @@ Button('修改PanGesture触发条件')
 
 同样采用Profiler工具分析trace图，得到对应耗时38.4ms
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/p25r03SfTiO6Jk5i2XSUaQ/zh-cn_image_0000002800783516.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=299025E4381BB8E09188D3E50D5CB65B0E7DAC8EC8F7AD64635D819F6FF876C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/-VsblC6_TgyTP_R0lKaqoQ/zh-cn_image_0000002835942469.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEEC6A4CEF53A56AB874BF26C100E9D1653A17F4DE375112F6F671489AA8DB1C)
 
 对应日志过程耗时42ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/OtO61cVPSTSx-IRFmOEbbQ/zh-cn_image_0000002829343375.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B3BE887B6754B4FD3524DFE2990A63280D5A1DCEDCEFD1BAA6C1CF24A260BEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/71ODtAYiSjqI7mDZ-IOYBw/zh-cn_image_0000002807502476.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A1F91E5C009F5FEF7390EBC0F7D0D3E72258E8492EEF03853990CFF757693C)
 
 **性能比对**
 
@@ -404,7 +404,7 @@ Button('修改PanGesture触发条件')
 
 **图7** 场景实例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/aQVgGA3mSxGl8LT1mGGqPA/zh-cn_image_0000002829303327.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42B833A42D71B3568349D2109F2FE1F92BEED9B83C8AE8904E1E89938803003)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/YsU2DabqTvG8c4itgC6FTQ/zh-cn_image_0000002807782468.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9301F1A5AFC708BA479CA5515E2E96F78473FC69B62058F93BE0D3F7922E3030)
 
 **具体实现**
 
@@ -571,7 +571,7 @@ struct TabsPositiveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/yBdHczEMS7yGeHOq-pFOfQ/zh-cn_image_0000002800943446.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=A13F07CDBE2CEC214F460A657467D49FAFF236D5431C57DB967FF317B3B4ACCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Lu9XSlyYQc2X1B0sRETnCg/zh-cn_image_0000002835662469.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=87842F1B3029AADA06FB259831E6F4E17BA892FE92C005F85097BBB6A57E52AF)
 
 实验二：设置animationDuration为1000ms
 
@@ -602,7 +602,7 @@ struct TabsNegativeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/7Pg_HnX5SpqdH0TIO6dfOg/zh-cn_image_0000002800783518.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C7769F3ED667869DBA94C3E1066CCF34CDB5E0CEA70DDF30659634237B8BD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Anz666k7R6e1aw153wXXTQ/zh-cn_image_0000002835942471.png?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=612E5F932F8553D531FE2AC896936E3B97820CE0966A13542A5E9523DAAE6D3E)
 
 **表7** 运行效果图
 

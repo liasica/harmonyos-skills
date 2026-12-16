@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-aspect-imp
 title: 基于Aspect插件库实现切面编程
 breadcrumb: 最佳实践 > 应用框架 > ArkTS语言 > 基于Aspect插件库实现切面编程
 category: best-practices
-scraped_at: 2026-12-08T14:48:40+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:47d4fa967a532095029d44b873fa786a77e4543bc678edafb0e6b9aff9223869
+scraped_at: 2026-12-16T17:15:16+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:c750a2c7f940f669f89205ce4ca5c811a574e4b49f7021d2ab79dea2856b3f9a
 ---
 
 ## 概述
@@ -36,7 +36,7 @@ Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_run
 
 开发者要使用Aspect插件对HarmonyOS工程进行插桩，需要进行编写切面类和注册切面类两个步骤。其中切面类的编写会因场景不同而略有差异，本文将在[不同应用场景的切面类开发](bpta-aspect-implements-aop.md#section7558828115214)中详细介绍。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/EFdZL39gRlmvbHY78SHoMw/zh-cn_image_0000002800526044.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=912EA5B5BC4640A13062380A65383C01A53B002F870D3CA160D91A92B65F3239 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_mB2SQNnRZOu62w6zOpqVg/zh-cn_image_0000002806948122.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3724A1ADB676B28A07BBAA0E2FD7681476F0C753BEA5B7E7D625E861D1BFA1 "单击放大")
 
 ### 编写切面类
 
@@ -157,7 +157,7 @@ struct CompA {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/WYaKwrw5RF2OHSQ8ivv8Vw/zh-cn_image_0000002829205861.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6113A28D1444D0000AF43FBED2EF0526FF89A2AEACAC1A79CF32218BB42FA6D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/-V1U5sYRS9GEA43BlnbUIA/zh-cn_image_0000002807108038.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=28AFD1E4FBBACB266525F1C765C00E1E97991702DD73D0C975008973D91A0786 "单击放大")
 
 1. 定义类MyDefinitionAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyDefinitionAspect中定义方法addBefore()，使用@Before将其标记为前置插桩切面方法。
@@ -224,7 +224,7 @@ getLocation(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/OnbqYIP1RwSZ0mdvo-RiQA/zh-cn_image_0000002800685992.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=851F70C1EFA2FCEA29AA05E59034292A197910855EC01DD5471A71199F130C75 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/vWgtstClRDuO74LGutZgcA/zh-cn_image_0000002835387787.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1D4F6DD9FCE4C6CA25EA02089B9DEBBEBACA52F6A9C0C471B9CC0454A285263 "单击放大")
 
 1. 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyCallAspect中定义方法addBefore()，使用@Before将其标记为前置插桩切面方法。
@@ -294,7 +294,7 @@ getLocationAddress(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/XQ7tpi80QB-ppLOTm2xUdg/zh-cn_image_0000002829085903.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=95979413F5CEA50190C87CB0F199D21C6CAB043253D1EC3DB1B09CFA6FA74CF4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/0w2kh1I-ReixPNV_uG6jnA/zh-cn_image_0000002806948120.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=69EF53F76494D1098FBAF15FC1C2DF36C6358707B78A5B5CC69C0373619F398C "单击放大")
 
 1. 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyCallAspect中定义方法replaceGetLocation()，使用@Replace将其标记为替换插桩切面方法。
@@ -312,7 +312,7 @@ getLocationAddress(): void {
 
    代码如下：
 
-   ```typescript
+   ```screen
    @Replace({
      insertType: InsertType.CALL,
      scan: {
@@ -329,7 +329,7 @@ getLocationAddress(): void {
      | geoLocationManager.SingleLocationRequest): Promise<geoLocationManager.Location> {
      let logList: string[] = AppStorage.get<Array<string>>('logList') ?? [];
      logList.push(ResourceUtil.getFormatStringWithoutContext($r('app.string.card_location_replace'),
-       TimeUtil.getNowWithHMS(), 31.2304, 121.4737));
+       TimeUtil.getNowWithHMS(), MOCK_LATITUDE, MOCK_LONGITUDE));
      // Return sample data
      return Promise.resolve({
        longitude: 121.4737,
@@ -368,7 +368,7 @@ getLocation(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/S7uQmvS9Qna4GehEhIXWwQ/zh-cn_image_0000002829085911.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2E0B2CBE4FAF7DC288F9D012CFEE4A89A4498FD20CDC22614A116CA330F401A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/46H_hergQ8ed_YQUjtLqew/zh-cn_image_0000002835387789.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ACF0D98BF282EBA0552249B8D4C596CE68CA08E4C1034ABB9FD938CA221A7C9 "单击放大")
 
 1. 定义类MyCallbackAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyCallbackAspect中定义方法getAddress()，使用@Replace将其标记为替换插桩切面方法。
@@ -447,7 +447,7 @@ Button($r('app.string.event_onclick'))
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QTSQ1SwBTCqI1KG7QbZHOg/zh-cn_image_0000002829205859.png?HW-CC-KV=V1&HW-CC-Date=20261208T064840Z&HW-CC-Expire=31536000000&HW-CC-Sign=453B08AF9D46080E4FB20770E788CB7B05C407F02D87C4D8B601FD134E90CC1B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/HFslLtK6Qae1GQH592cZAw/zh-cn_image_0000002806948124.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C95121FC98B900D948964BCEAADF8AE681C0ED41BF6A6682C029E696422ECB74 "单击放大")
 
 1. 定义类MyEventCallbackAspect，添加装饰器@Aspect将其标记为切面类。
 2. 在切面类MyEventCallbackAspect中定义方法addBefore()，使用@Before将其标记为前置插桩切面方法，其中切面方法就是实际监听的业务代码。

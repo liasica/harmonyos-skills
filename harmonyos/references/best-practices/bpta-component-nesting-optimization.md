@@ -3,20 +3,20 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-component-
 title: 组件嵌套优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 组件嵌套优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:3db0cca49aa0108d61d8c10c2dfb60dc2f59e7a904694105ea858933c710b451
+scraped_at: 2026-12-16T17:15:22+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:7afcec090dbc9dc583e1af6a7c906e889c19aae2ddfd310925f0efb8e2ee950a
 ---
 
 本文通过原理概念、优化场景和实践数据对比三个角度，详细介绍了组件嵌套的优化，着重从优化场景角度为开发者阐明组件嵌套的优化场景以及优化策略。
 
 ## 原理概述
 
-本章节将从原理角度分析，通过ArkUI框架的执行流程，以及自定义组件的生命周期两个角度，来分析组件过度嵌套对性能的影响。
+本章节将通过ArkUI框架的执行流程，以及自定义组件的生命周期两个角度，来分析组件过度嵌套对性能的影响。
 
 ### ArkUI框架执行流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4ODS5KrhTtWuX99QuLEZpA/zh-cn_image_0000002829303345.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEFE873A3468352E333703E75816408E5D8ADBB0F2F5E4691B7EE64B5A8D12DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gRaMeXPiTDeGo_AFcKMDEw/zh-cn_image_0000002807782486.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA7FD3C14F5120D9DD752384524D955331930952AA850F5F617E5A1C6988816)
 
 如上图所示，可以看到ArkUI框架的执行顺序：
 
@@ -26,9 +26,9 @@ content_hash: sha256:3db0cca49aa0108d61d8c10c2dfb60dc2f59e7a904694105ea858933c71
 
 ### 自定义组件的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/a2zl0D9ISD2xl4UhN9Nd6g/zh-cn_image_0000002800943464.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFF8A8117DF94DB7D937FE08D4BFDE92D44A8B680AF41AC0A8FBAC51E3C97B16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/QK9Ni6RPSUyrjKWl8xCsnw/zh-cn_image_0000002835662487.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC91B6AD35170804895B5ACF794969E4A32F3AFF9D33E0BDC8D982D66A29724E)
 
-如上图所示，自定义组件创建完成之后，在build函数执行之前，将先执行aboutToAppear()生命周期回调函数。执行完build函数后，还会有一些事件监听函数，例如可以使用onPageShow监听页面显示事件，onPageHide函数可以监听页面隐藏事件。最终在自定义组件析构销毁前执行aboutToDisappear函数。
+如上图所示，自定义组件创建完成之后，在build()函数执行之前，将先执行aboutToAppear()生命周期回调函数。执行完build()函数后，还会有一些事件监听函数，例如可以使用onPageShow()监听页面显示事件，onPageHide()函数可以监听页面隐藏事件。最终在自定义组件析构销毁前执行aboutToDisappear()函数。
 
 具体的页面和自定义组件生命周期可以参考[自定义组件生命周期](../harmonyos-guides/arkts-page-custom-components-lifecycle.md)。
 
@@ -36,7 +36,7 @@ content_hash: sha256:3db0cca49aa0108d61d8c10c2dfb60dc2f59e7a904694105ea858933c71
 
 组件嵌套是指一个组件包含另一个或多个组件的情况，这种嵌套关系可以形成组件树的结构。从最外层组件的类型来看，可以分为自定义组件嵌套和原生组件嵌套。
 
-从ArkUI框架的执行流程上分析，布局时会采用递归遍历所有节点的方式进行组件位置和大小的计算。嵌套层级过深将带来更多的中间节点，在布局测算阶段下，额外的节点数将导致更多的计算过程，造成性能消耗。
+从ArkUI框架的执行流程上分析，布局时会采用递归遍历所有节点的方式进行组件位置和大小的计算。嵌套层级过深将带来更多的中间节点，在布局测算阶段，额外的节点数将导致更多的计算过程，造成性能消耗。
 
 从自定义组件的生命周期的角度上分析，如果自定义组件过度嵌套，则会有大量的生命周期函数需要执行，消耗性能。
 
@@ -54,13 +54,13 @@ content_hash: sha256:3db0cca49aa0108d61d8c10c2dfb60dc2f59e7a904694105ea858933c71
 
 自定义组件和自定义构建函数（@Builder）的主要区别如下：
 
-1. 自定义构建函数（@Builder）更轻量，其作为UI元素抽象的方法，实现和调用相较于自定义组件比较简洁。
+1. 自定义构建函数（@Builder）更轻量，其作为UI元素抽象的方法，实现和调用相较于自定义组件更为简洁。
 2. 在自定义组件中，可以定义成员函数/变量、自定义组件生命周期等。自定义构建函数（@Builder）不支持定义状态变量和自定义生命周期。
 3. 在自定义组件中，可直接通过状态变量的改变，来驱动UI的刷新。而自定义构建函数（@Builder）默认的按值参数传递方式不支持动态改变组件，当传递的参数为状态变量时，状态变量的改变不会引起@Builder方法内的UI刷新，要实现UI动态刷新需要按引用传递参数。
 4. 在自定义组件中要实现插槽功能，需要使用@Builder和@BuilderParam实现。具体实现可参考：[@BuilderParam装饰器：引用@Builder函数](../harmonyos-guides/arkts-builderparam.md)。
 5. 自定义构建函数（@Builder）中使用了自定义组件，那么该方法每次被调用时，对应的自定义组件均会重新创建。
 
-整体上，自定义组件在实际应用开发场景中更加通用、灵活。自定义构建函数（@Builder）由于不支持定义变量和生命周期等限制，在使用场景上灵活性受限，多用在插槽或系统提供的组件/方法里面属性传值类型为Builder类型场景中。
+整体上，自定义组件在实际应用开发场景中更加通用、灵活。自定义构建函数（@Builder）由于不支持定义变量和生命周期等限制，在使用场景上灵活性受限，因此主要应用于插槽或系统提供的组件/方法里面属性传值类型为Builder类型场景。
 
 根据上面自定义组件与自定义构建函数的区别可以看出，由于@Builder不涉及生命周期，在自定义组件大量嵌套的场景中，更加轻量级的@Builder在性能方面更加出色。
 
@@ -100,11 +100,11 @@ export function example1(){
 
 自定义组件自身为非渲染节点，仅是组件树和状态数据的组合，常规使用自定义组件时并不会产生多余的节点。但是给自定义组件添加属性后，会将自定义组件作为一个整体节点进行处理。对内部的组件树进行操作，如背景色绘制、圆角绘制等都会作用在该节点上。
 
-通过DevEco Studio内置ArkUI Inspector工具，查看组件树结构可以看到，相比使用@Builder方法，组件树多一个自定义组件节点，所以[优先使用@Builder方法代替自定义组件](bpta-ui-component-performance-optimization.md#优先使用builder方法代替自定义组件)减少了自定义组件节点数量。而给自定义组件添加属性，会在自定义组件外部会创建一个“\_\_Common\_\_”类型的节点，如下图所示。为了避免这类“\_\_Common\_\_”节点的创建，可以将自定义组件的属性移至内部，或者动态设置自定义组件的属性。减少自定义组件产生多余节点，可以使总节点数量降低，从而提升性能。
+通过DevEco Studio内置ArkUI Inspector工具，查看组件树结构可以看到，相比使用@Builder方法，组件树多一个自定义组件节点，所以[优先使用@Builder方法代替自定义组件](bpta-ui-component-performance-optimization.md#section18773182614502)减少了自定义组件节点数量。而给自定义组件添加属性，会在自定义组件外部创建一个“\_\_Common\_\_”类型的节点，如下图所示。为了避免这类“\_\_Common\_\_”节点的创建，可以将自定义组件的属性移至内部，或者动态设置自定义组件的属性。减少自定义组件产生多余节点，可以使总节点数量降低，从而提升性能。
 
 **图1** 自定义组件树变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/iLExK38qQOy1fICeA0TT9Q/zh-cn_image_0000002800783536.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FFE4F0BF79A0CC8959C0E153040E62E0673318112C6162B500729F9D74A7964)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/H747nJBOTMuoSbL-kedZ1A/zh-cn_image_0000002835942489.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D56E7F0C2B7DDE27FBA89CA3C8EEDC9BC65CF0B4F0878977C583DDFED5184D3E)
 
 **将自定义组件的属性移至内部**
 
@@ -193,7 +193,7 @@ class ColumnModifier implements AttributeModifier<ColumnAttribute> {
 
 ### 选择合适的布局组件
 
-复杂布局提供了场景化的能力，解决一种或者多种布局场景。但是在一些场景下，不恰当的使用这些高级组件，可能带来更多的性能消耗。
+复杂布局提供了场景化的能力，支持一种或者多种布局场景。但是在一些场景下，不恰当的使用这些高级组件，可能带来更多的性能消耗。
 
 优化策略：
 
@@ -256,7 +256,7 @@ export struct example2 {
 
 **图2** 使用组件属性代替嵌套组件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/0hwR0hUeQfG-buUo2WJvAQ/zh-cn_image_0000002829343395.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C094417CB5516ED3CE642EBDEC912C14DA02E14865A10C256F08C217633A449)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/g-sGscTtQEi2OpbYdUDPHw/zh-cn_image_0000002807502496.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBE90BD2CF44D633826A051082257F33A4962904F9FE426ABC878C95CE27E8ED)
 
 **使用overlay属性实现浮层**
 

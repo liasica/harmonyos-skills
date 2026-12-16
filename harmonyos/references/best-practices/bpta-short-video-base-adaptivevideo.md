@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-short-video-base-adaptivevideo
-title: 全屏短视频自适应缩放和沉浸
-breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 全屏短视频自适应缩放和沉浸
+title: 全屏短视频缩放和沉浸
+breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 全屏短视频缩放和沉浸
 category: best-practices
-scraped_at: 2026-12-08T14:48:45+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:5f1ef3553ce9dd070c510e7e5bba5561e7727077e8c0a6e23ebf3049abc9e8ea
+scraped_at: 2026-12-16T17:15:20+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:1f25dff9cbdbfe22d85ca827274c8f0ce502e19d582cef8266ef24a3628e9f23
 ---
 
 ## 概述
@@ -14,12 +14,12 @@ content_hash: sha256:5f1ef3553ce9dd070c510e7e5bba5561e7727077e8c0a6e23ebf3049abc
 
 对此，[多设备场景库](https://gitcode.com/HarmonyOS_Samples/MultiDeviceLibrary)提供了完整的适配方案，能够使短视频页面在遵循当前主流沉浸和旋转规则的同时，达到多端一致的观感体验，简化短视频页面开发。下文将介绍多设备场景库支持的短视频页面开发适配场景，主要内容如下：
 
-1. [短视频自适应沉浸](bpta-short-video-base-adaptivevideo.md#section2355143519245)：介绍短视频布局场景层、视频自适应层的规则逻辑。
-2. [短视频自适应旋转](bpta-short-video-base-adaptivevideo.md#section1689619568351)：介绍用户改变设备的持握方向时，短视频常规播放及横屏视频全屏播放两种场景的旋转策略。
-3. [开发步骤](bpta-short-video-base-adaptivevideo.md#section921165310471)：介绍开发者如何使用多设备场景库，实现短视频的多端自适应缩放和沉浸模式展示。
+1. [短视频沉浸](bpta-short-video-base-adaptivevideo.md#section2355143519245)：介绍短视频布局场景层、视频填充层的规则逻辑。
+2. [短视频旋转](bpta-short-video-base-adaptivevideo.md#section1689619568351)：介绍用户改变设备的持握方向时，短视频常规播放及横屏视频全屏播放两种场景的旋转策略。
+3. [开发步骤](bpta-short-video-base-adaptivevideo.md#section921165310471)：介绍开发者如何使用多设备场景库，实现短视频的多端缩放和沉浸模式展示。
 4. [示例代码](bpta-short-video-base-adaptivevideo.md#section1629315813517)：提供多设备场景库供开发者下载使用，可结合本文内容配合使用。
 
-## 短视频自适应沉浸
+## 短视频沉浸
 
 ### 场景描述
 
@@ -36,12 +36,12 @@ content_hash: sha256:5f1ef3553ce9dd070c510e7e5bba5561e7727077e8c0a6e23ebf3049abc
 
 ### 设计原则
 
-典型的短视频应用界面由视频区域、顶部状态栏、底部Tab栏、右侧操作栏等元素组成，视频内容通常为9:16竖屏格式。当前沉浸规则适用于所有宽高比的视频，特别对9:16区间（9:16.1 ~ 9:15.9）的视频进行了特殊的自适应与裁剪处理。
+典型的短视频应用界面由视频区域、顶部状态栏、底部Tab栏、右侧操作栏等元素组成，视频内容通常为9:16竖屏格式。当前沉浸规则适用于所有宽高比的视频，特别对9:16区间（9:16.1 ~ 9:15.9）的视频进行了特殊的裁剪处理。
 
 短视频沉浸式布局遵循以下两个原则：
 
 1. **9:16竖向视频优先上下沉浸**：对于标准9:16竖屏视频，尽可能让其上下方向延伸到屏幕边缘沉浸显示，最大化利用屏幕空间，避免上下留黑浪费显示区域。
-2. **视频裁剪率控制在13%以下**：在自适应填充过程中，保证画面裁切率不高于13%，保留视频主体内容，防止因过度裁切影响观看体验。
+2. **视频裁剪率控制在13%以下**：在填充过程中，保证画面裁切率不高于13%，保留视频主体内容，防止因过度裁切影响观看体验。
 
 **说明** 
 
@@ -52,7 +52,7 @@ content_hash: sha256:5f1ef3553ce9dd070c510e7e5bba5561e7727077e8c0a6e23ebf3049abc
 多设备场景库（multidevicelibrary）中综合考虑视频尺寸及页面容器尺寸等信息，根据沉浸规则计算沉浸式布局方案，并依此生成视频的尺寸与位置建议。在实现上拆分为两层计算：
 
 * 短视频布局场景层（AdaptiveShortVideoScene）：处理顶部状态栏、底部Tab栏的沉浸决策和视频区域计算。短视频场景下，页面通常包含顶部状态栏、底部Tab栏等UI元素，需要根据设备屏幕尺寸动态决定视频区域是否延伸到这些区域。
-* 视频自适应层（AdaptiveVideoSurface）：在视频渲染中，如何将一个任意宽高比的视频，适配到一个指定尺寸的显示区域内，是一个通用基础问题。无论是短视频、长视频还是视频通话，都需根据视频宽高比与区域宽高比的差异，决策缩放与裁剪策略。该问题不依赖于具体业务场景，因此可提炼为独立复用模块，供各视频场景统一调用。
+* 视频填充层（AdaptiveVideoSurface）：在视频渲染中，如何将一个任意宽高比的视频，适配到一个指定尺寸的显示区域内，是一个通用基础问题。无论是短视频、长视频还是视频通话，都需根据视频宽高比与区域宽高比的差异，决策缩放与裁剪策略。该问题不依赖于具体业务场景，因此可提炼为独立复用模块，供各视频场景统一调用。
 
 下文将分别介绍两层计算的具体规则。
 
@@ -76,17 +76,17 @@ content_hash: sha256:5f1ef3553ce9dd070c510e7e5bba5561e7727077e8c0a6e23ebf3049abc
 
 按照上述沉浸规则进行适配后，视频的沉浸效果图如下（红色部分为视频可用区域）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/3tJS3WXSReuAPL9s9uMSUg/zh-cn_image_0000002829086029.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=60BBBA0D2FC9810B69820D04430D18A539E5C545AC17CBD1B0F2CDF00586C0ED "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/rNYar9pPRbS7GDyM85TkqQ/zh-cn_image_0000002806948138.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=068C4D2CECD17B38AFF0ACDCC24DC7CA898F99D5BA7FDA6C3641EFF2B2C1A239 "单击放大")
 
-### 视频自适应层
+### 视频填充层
 
-布局场景层解决的是“视频区域应该多大”的问题，视频自适应层解决的是“在该区域内视频应该如何显示”的问题。当前视频自适应层支持以下几种填充模式：
+布局场景层解决的是“视频区域应该多大”的问题，视频填充层解决的是“在该区域内视频应该如何显示”的问题。当前视频填充层支持以下几种填充模式：
 
 | 填充模式 | 含义 | 说明 |
 | --- | --- | --- |
 | CONTAIN | 等比留黑 | 保持宽高比进行缩小或者放大，使得视频完全显示在显示边界内。该模式下，视频完整显示，不发生裁剪。 |
-| COVER | 铺满裁切 | 保持宽高比进行缩小或者放大，使得视频两边都大于或等于显示边界，超出部分自适应裁剪。 |
-| OVERSCAN | 微溢裁切 | 等比例缩放视频至视频可视区域宽高比为9:17.8，并居中显示在剩余区域，左右超出部分自适应裁剪。 |
+| COVER | 铺满裁切 | 保持宽高比进行缩小或者放大，使得视频两边都大于或等于显示边界，对超出部分进行裁剪。 |
+| OVERSCAN | 微溢裁切 | 等比例缩放视频至视频可视区域宽高比为9:17.8，并居中显示在剩余区域，对左右超出部分进行裁剪。 |
 
 **说明** 
 
@@ -104,17 +104,17 @@ OVERSCAN模式中采用了固定的宽度放大系数，使得视频在水平方
 
 **说明** 
 
-非9:16区间的视频，在自适应层不考虑可用区域宽高比，统一使用CONTAIN，优先保证视频内容完整。
+非9:16区间的视频，在填充层不考虑可用区域宽高比，统一使用CONTAIN，优先保证视频内容完整。
 
 视频宽高比处于9:16区间的短视频在不同可用宽高比区域的显示效果图如下（红色部分为视频显示区域，但超出可用区域即灰色区域时，会发生裁剪）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/5Ewl7zLYRmWqfj-6BQpDvQ/zh-cn_image_0000002829086037.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEBBA918163F83EC10A7CE19D2BD07848995CF8A646023FA02006E7AE8ACA1F3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ZPI6gQqjRVimfCqEsuQKtw/zh-cn_image_0000002806948130.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB85E064633C2AB9A845AAB3135C1637548DB35E88D5678D68EE1726A0921B6D "单击放大")
 
-## 短视频自适应旋转
+## 短视频旋转
 
 ### 场景描述
 
-短视频自适应旋转是指当用户改变设备的持握方向时，视频内容和页面布局能自动适应方向变化，实现画面无缝连续旋转播放。短视频在各类设备上的旋转效果如下表所示：
+短视频旋转是指当用户改变设备的持握方向时，视频内容和页面布局能自动适应方向变化，实现画面无缝连续旋转播放。短视频在各类设备上的旋转效果如下表所示：
 
 | 设备 | 竖屏 | 横屏 |
 | --- | --- | --- |
@@ -184,7 +184,7 @@ displayLongShortRatio：屏幕长边/屏幕短边。
      VideoSwiper(); // Video area laid out within the region resolved by the scene.
    }
    ```
-4. 接入自适应视频容器：AdaptiveVideoSurface。
+4. 接入视频容器：AdaptiveVideoSurface。
 
    将视频播放器作为AdaptiveVideoSurface的子内容进行渲染，并传入视频原始宽高。
 

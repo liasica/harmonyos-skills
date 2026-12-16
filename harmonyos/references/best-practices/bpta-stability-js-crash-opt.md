@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: JS Crash类问题优化建议
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 应用异常退出类问题优化建议 > JS Crash类问题优化建议
 category: best-practices
-scraped_at: 2026-10-16T07:06:54+08:00
-doc_updated_at: 2026-10-15
+scraped_at: 2026-12-16T17:15:29+08:00
+doc_updated_at: 2026-12-16
 content_hash: sha256:4f88975b3ab762e8e223b1b4e9e6e6386a87703cbe82a5dad540de8ba7a4b351
 ---
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-custom-hvi
 title: 定制hvigor插件
 breadcrumb: 最佳实践 > 编译构建 > 定制hvigor插件
 category: best-practices
-scraped_at: 2026-12-08T14:48:55+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:a7ac90300479ad16426b4de9929847a581bc8f2ffc54b3918cad5f2f4e4976d2
+scraped_at: 2026-12-16T17:15:29+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:da7dd47dbabf48f7d180324a3d5dea4e7e27fc5df641860a1875b4ee1eb77c78
 ---
 
 ## 概述
@@ -41,7 +41,7 @@ content_hash: sha256:a7ac90300479ad16426b4de9929847a581bc8f2ffc54b3918cad5f2f4e4
 
 定制hvigor插件，就是在编译构建的过程中插入开发者需要的自定义任务，将这些自定义任务抽象后封装成可复用的部分，通过输出plugin插件的目标形式，实现编译构建个性化逻辑的复用和共享分发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/23msu4YbSMyFJUt8slN0Bw/zh-cn_image_0000002829303929.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=69FC4C589536E6B7017F8ACE752D61E63C5D66EE7D5BE0BF822609CDC835B26D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/9vxWcMqwQn-TicKdGrkb4g/zh-cn_image_0000002807330230.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D887B946519628265F598119F59ACEF68FD0278A3D92424B503C02CBD715963)
 
 如上图所示，hvigor插件的工作原理：
 
@@ -165,4 +165,4 @@ hvigor主要提供了两种方式以实现插件的开发：
    ```
 5. 执行Build -> Make Module编译，编译产物的文件名被修改为“name-version-author.har”的组成形式，同时生成路径从default目录改到了target目录下。结果如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/TVCVDUuYRc-jslaatQmzmA/zh-cn_image_0000002800944072.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=4453F78F113DFB2618B76E13B0B3031D5C748945904EB9B99956911C9068761C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ccY4vSJVT7eMhg_kmsWEAA/zh-cn_image_0000002835449967.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C9A3FD0CABB8245593D8CFA4B50C9CC439C45B5F4E8E7C0BA96C67335C4839F)

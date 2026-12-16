@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hidebug-re
 title: HiDebug资源采集API使用指导
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 运行态稳定性检测 > 资源泄漏类问题检测方法 > HiDebug资源采集API使用指导
 category: best-practices
-scraped_at: 2026-10-29T08:03:25+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:121536a623c7eebed7a624c946e82fab4a3c16e75418756e98b1699eb0d0ab78
+scraped_at: 2026-12-16T17:15:26+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:be05a6830f056ee2490379b7f9be1bcf6e35e259c80d87b93b34cbe8db3feb62
 ---
 
 ## 概述
@@ -26,7 +26,7 @@ content_hash: sha256:121536a623c7eebed7a624c946e82fab4a3c16e75418756e98b1699eb0d
 
 为帮助开发人员快速定位进程内的资源泄漏问题，HarmonyOS提供了HiDebug资源采集能力（[OH\_HiDebug\_StartProfiler()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_startprofiler)）。开发者可调用OH\_HiDebug\_StartProfiler()/OH\_HiDebug\_StopProfiler()接口，针对指定资源类型启动采集，系统在采集窗口内记录资源分配的调用栈与统计信息，并将结果输出为.htrace文件。
 
-**注意** 
+注意
 
 受[采集规格约束](bpta-hidebug-resource-profiler.md#section32475212189)限制，本API不保证采集请求一定成功。调用本API会对当前应用进程及整机性能功耗产生影响，包括但不限于CPU、内存占用升高，丢帧卡顿、发热。集成时必须谨慎评估性能功耗开销，建立严格的条件触发策略（如仅在特定灰度范围内、应用资源超基线阈值时触发，并配置合理的采集参数以兼顾性能功耗平衡）后再决策是否开启。严禁在生产环境下盲目或高频次触发。
 
@@ -54,7 +54,7 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
 
 | 文件类型 | 介绍 |
 | --- | --- |
-| .htrace | 记录采集时间窗口内资源分配的调用栈与统计信息，包含分配频次、栈深度、归属线程等。  可导入DevEco Studio中Profiler工具，按调用栈分组统计，定位泄漏嫌疑点。 |
+| .htrace | 记录采集时间窗口内资源分配的调用栈与统计信息，包含分配频次、栈深度、归属线程等。 可导入DevEco Studio中Profiler工具，按调用栈分组统计，定位泄漏嫌疑点。 |
 
 ## 采集规格约束
 
@@ -64,9 +64,7 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
 
 整机级（所有应用共享）：每日最多采集4次，超出配额时返回HIDEBUG\_RES\_PROF\_DAILY\_QUOTA\_EXCEEDED。同一时刻最高支持4个不同应用并行采集，超出配额时返回HIDEBUG\_RES\_PROF\_PROCESS\_OVERLIMIT。
 
-应用级（单应用独享）：每日最多采集2次，超出配额时返回HIDEBUG\_RES\_PROF\_DAILY\_QUOTA\_EXCEEDED。同一时刻最高支持应用内2个进程并行采集，超出配额时返回HIDEBUG\_RES\_PROF\_PROCESS\_OVERLIMIT。
-
-**说明** 
+应用级（单应用独享）：每日最多采集2次，超出配额时返回HIDEBUG\_RES\_PROF\_DAILY\_QUOTA\_EXCEEDED。同一时刻最高支持应用内2个进程并行采集，超出配额时返回HIDEBUG\_RES\_PROF\_PROCESS\_OVERLIMIT。 说明
 
 * 多个应用进程并行采集会对整机性能产生较大影响，开发者须根据实际情况谨慎评估后使用。
 * 使用调试证书签名的应用放开此采集配额约束。
@@ -110,10 +108,7 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
    * 手动按需采集：在可疑业务函数执行前后调用OH\_HiDebug\_StartProfiler()/OH\_HiDebug\_StopProfiler()，采集该时间窗口内的资源分配数据。
 3. OH\_HiDebug\_StartProfiler()接口调用成功，系统资源采集接口会记录当前进程指定的资源分配数据；该接口如调用失败将返回错误码，参考[HiDebug\_ErrorCode](../harmonyos-references/capi-hidebug-type-h.md#hidebug_errorcode)。
 4. 采集结束（调用OH\_HiDebug\_StopProfiler()或maxDuration到期自动停止）后，系统生成.htrace文件并通过回调返回其沙箱路径。
-5. 将.htrace文件修改后缀为.txt后可导入DevEco Studio中Profiler工具，按调用栈分组分析，定位泄漏点。
-
-   **说明** 
-
+5. 将.htrace文件修改后缀为.txt后可导入DevEco Studio中Profiler工具，按调用栈分组分析，定位泄漏点。 说明
    * 系统提供三种触发采集的机制，开发者可任选其一。同一时刻仅支持单路采集，各路径间互斥。
    * 推荐阈值可参考：[阈值参考](bpta-hidebug-resource-profiler.md#section15277740135518)。
    * DevEco Studio中Profiler工具按调用栈分组分析方法参考：[内存分析介绍](../harmonyos-guides/ide-insight-session-allocations-memory.md)。
@@ -126,9 +121,7 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
 
 **开发步骤**
 
-1. 添加依赖。
-
-   Native侧在CMakeLists.txt中链接HiDebug NDK：
+1. 添加依赖。 Native侧在CMakeLists.txt中链接HiDebug NDK：
 
    ```cmake
    target_link_libraries(entry PUBLIC libace_napi.z.so libohhidebug.so)
@@ -140,9 +133,7 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
    import { hilog, hidebug } from '@kit.PerformanceAnalysisKit';
    import resourceProfiling from 'libentry.so';
    ```
-2. 接入资源采集接口。
-
-   ResourceProfilerManager是对OH\_HiDebug\_StartProfiler()/OH\_HiDebug\_StopProfiler()的单例封装，统一管理采集状态与回调，对外暴露采集接口与统一轮询接口。其公开接口签名如下：
+2. 接入资源采集接口。 ResourceProfilerManager是对OH\_HiDebug\_StartProfiler()/OH\_HiDebug\_StopProfiler()的单例封装，统一管理采集状态与回调，对外暴露采集接口与统一轮询接口。其公开接口签名如下：
 
    ```cpp
    class ResourceProfilerManager {
@@ -212,10 +203,8 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
    | sampleInterval | uint32\_t | 384 | 采样间隔（字节） |
    | statisticsInterval | uint32\_t | 10 | 统计间隔（秒） |
 
-   默认配置已在开发实践示例代码中内置，开发者亦可按场景自定义。完整实现（含轮询主循环、阈值检测、回调处理）参考[示例代码](https://gitcode.com/HarmonyOS_Samples/BestPracticeSnippets/tree/dev/ResourceLeakProfiling)。
-3. 启动统一轮询检测。
-
-   调用startUnifiedPolling即可启动C++后台线程，对FD/Thread/Native/GPU四类资源按各自周期轮询（Native每200s、其余每60s）；Native与GPU需连续2次超阈值、FD与Thread单次超阈值即自动触发采集，并通过回调返回结果文件路径：
+   默认配置已在开发实践示例代码中内置，开发者亦可按场景自定义。完整实现（含轮询主循环、阈值检测、回调处理）参考[基于HiDebug实现资源泄漏检测与采集](https://gitcode.com/HarmonyOS_Samples/BestPracticeSnippets/tree/master/ResourceLeakProfiling)。
+3. 启动统一轮询检测。 调用startUnifiedPolling即可启动C++后台线程，对FD/Thread/Native/GPU四类资源按各自周期轮询（Native每200s、其余每60s）；Native与GPU需连续2次超阈值、FD与Thread单次超阈值即自动触发采集，并通过回调返回结果文件路径：
 
    ```typescript
    resourceProfiling.startUnifiedPolling((path: string, type: number) => {
@@ -236,9 +225,7 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
    ```
 
    统一轮询内置阈值与触发策略：FD数量5000个、线程数700个、Native内存3GB、GPU内存2.3GB；Native每200s轮询且需连续2次超阈值、GPU每60s轮询且需连续2次超阈值、FD与Thread每60s轮询且单次超阈值即触发采集。
-4. ArkTS侧VM Heap检测。
-
-   Global Handle泄漏由ArkTS侧独立检测。通过[hidebug.getAppVMMemoryInfo()](../harmonyos-references/js-apis-hidebug.md#hidebuggetappvmmemoryinfo12)获取VM堆信息，当已使用占比超过70%时触发Global Handle采集：
+4. ArkTS侧VM Heap检测。 Global Handle泄漏由ArkTS侧独立检测。通过[hidebug.getAppVMMemoryInfo()](../harmonyos-references/js-apis-hidebug.md#hidebuggetappvmmemoryinfo12)获取VM堆信息，当已使用占比超过70%时触发Global Handle采集：
 
    ```typescript
    // VM heap memory detection threshold (70%)
@@ -272,9 +259,7 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
      }
    }
    ```
-5. 手动按需采集。
-
-   当能定位到可疑的业务函数时，可在其执行前后手动启停采集，精确覆盖该业务窗口内的资源分配：
+5. 手动按需采集。 当能定位到可疑的业务函数时，可在其执行前后手动启停采集，精确覆盖该业务窗口内的资源分配：
 
    ```cpp
    HiDebug_ErrorCode ResourceProfilerManager::StartProfiling(
@@ -324,16 +309,12 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
        return ret;
    }
    ```
-6. 文件导出。
-
-   采集完成后，回调中的result->filePath即为结果文件沙箱路径，格式如：/data/storage/el2/base/files/<类型>-<被采集应用进程名>-<进程号>-<时间戳>.htrace。
+6. 文件导出。 采集完成后，回调中的result->filePath即为结果文件沙箱路径，格式如：/data/storage/el2/base/files/<类型>-<被采集应用进程名>-<进程号>-<时间戳>.htrace。
 
    示例：/data/storage/el2/base/files/native-com.example.resourceleakprofilingdemo-33367-20260708\_113011.htrace。
 
    文件导出：参考[应用沙箱路径和真实物理路径的对应关系](../harmonyos-guides/app-sandbox-directory.md#应用沙箱路径和真实物理路径的对应关系)。
-7. 关闭检测。
-
-   抓取到所需维测数据后，停止轮询与定时检测：
+7. 关闭检测。 抓取到所需维测数据后，停止轮询与定时检测：
 
    ```typescript
    // Stop polling and VM detection when the page is destroyed
@@ -342,9 +323,7 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
    }
    resourceProfiling.stopUnifiedPolling();
    ```
-8. 分析生成的文件。
-
-   将.htrace文件修改后缀为.txt，导入DevEco Studio中Profiler工具。按调用栈分组统计，出现频次最高的调用栈即为泄漏嫌疑点，调用栈分析方法可参考[内存分析介绍](../harmonyos-guides/ide-insight-session-allocations-memory.md)。分析要点如下：
+8. 分析生成的文件。 将.htrace文件修改后缀为.txt，导入DevEco Studio中Profiler工具。按调用栈分组统计，出现频次最高的调用栈即为泄漏嫌疑点，调用栈分析方法可参考[内存分析介绍](../harmonyos-guides/ide-insight-session-allocations-memory.md)。分析要点如下：
 
    * 以调用栈为维度分组，关注高频出现的栈。
    * 同一栈反复出现，说明对应代码路径存在资源分配未释放。
@@ -354,12 +333,12 @@ OH\_HiDebug\_StartProfiler()支持以下资源类型：
 
 | **资源类型** | **触发采集条件 （推荐值）** | **检测间隔 （推荐值）** | **参考建议** |
 | --- | --- | --- | --- |
-| 文件描述符（FD） | 超过5000个 | 60s | * 开发者可通过读取/proc/self/fd\_num节点获取被采集应用的FD总数。 * 1个检测周期内（每60s），若发现应用的FD总数超过阈值，则认为可能存在FD泄漏，此时可调用资源分配栈采集接口采栈。 |
-| 线程 | 超过700个 | 60s | * 开发者可通过读取/proc/self/status节点的Threads字段获取被采集应用的线程总数。 * 1个检测周期内（每60s），发现线程总数超过阈值，则认为可能存在线程泄漏，此时可调用资源分配栈采集接口采栈。 |
-| Native内存（包含堆内存和映射区内存） | 超过3GB | 200s | * 开发者可通过读取/proc/self/status节点，将VmRss+VmSwap字段之和，作为被采集应用占用的Native内存总量。 注：应用Native内存超4GB，且整机内存压力过大时可能触发系统管控，建议超3GB或更小时就启动采集。 * 连续2个检测周期（每200s一个周期），Native内存均超过阈值，则认为可能存在Native内存泄漏，此时可调用资源分配栈采集接口采栈。 |
-| GPU内存 | 超过2.3GB | 60s | * 开发者可通过调用[OH\_HiDebug\_GetGraphicsMemory()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_getgraphicsmemory)获取被采集应用的GPU内存总量。 * 连续2个检测周期（每60s一个周期），GPU内存均超过阈值，则认为可能存在GPU内存泄漏，此时可调用资源分配栈采集接口采栈。 |
-| 全局句柄（Global Handle） | VM堆内存使用率超过70% | 60s | * 开发者可通过[hidebug.getAppVMMemoryInfo()](../harmonyos-references/js-apis-hidebug.md#hidebuggetappvmmemoryinfo12)获取VM堆信息，将已使用占比超过70%作为触发采集条件。 * 1个检测周期内（每60s），VM堆内存使用率超过70%，则认为可能存在Global Handle泄漏，此时可调用资源分配栈采集接口采栈。 |
+| 文件描述符（FD） | 超过5000个 | 60s | \* 开发者可通过读取/proc/self/fd\_num节点获取被采集应用的FD总数。 \* 1个检测周期内（每60s），若发现应用的FD总数超过阈值，则认为可能存在FD泄漏，此时可调用资源分配栈采集接口采栈。 |
+| 线程 | 超过700个 | 60s | \* 开发者可通过读取/proc/self/status节点的Threads字段获取被采集应用的线程总数。 \* 1个检测周期内（每60s），发现线程总数超过阈值，则认为可能存在线程泄漏，此时可调用资源分配栈采集接口采栈。 |
+| Native内存（包含堆内存和映射区内存） | 超过3GB | 200s | \* 开发者可通过读取/proc/self/status节点，将VmRss+VmSwap字段之和，作为被采集应用占用的Native内存总量。 注：应用Native内存超4GB，且整机内存压力过大时可能触发系统管控，建议超3GB或更小时就启动采集。 \* 连续2个检测周期（每200s一个周期），Native内存均超过阈值，则认为可能存在Native内存泄漏，此时可调用资源分配栈采集接口采栈。 |
+| GPU内存 | 超过2.3GB | 60s | \* 开发者可通过调用[OH\_HiDebug\_GetGraphicsMemory()](../harmonyos-references/capi-hidebug-h.md#oh_hidebug_getgraphicsmemory)获取被采集应用的GPU内存总量。 \* 连续2个检测周期（每60s一个周期），GPU内存均超过阈值，则认为可能存在GPU内存泄漏，此时可调用资源分配栈采集接口采栈。 |
+| 全局句柄（Global Handle） | VM堆内存使用率超过70% | 60s | \* 开发者可通过[hidebug.getAppVMMemoryInfo()](../harmonyos-references/js-apis-hidebug.md#hidebuggetappvmmemoryinfo12)获取VM堆信息，将已使用占比超过70%作为触发采集条件。 \* 1个检测周期内（每60s），VM堆内存使用率超过70%，则认为可能存在Global Handle泄漏，此时可调用资源分配栈采集接口采栈。 |
 
-**说明** 
+说明
 
 本推荐值基于12GB RAM设备。对于其他RAM大小的设备，请根据实际运行情况调整采集阈值。

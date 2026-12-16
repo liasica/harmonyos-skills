@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-video-app
 title: 多设备长视频界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备长视频界面
 category: best-practices
-scraped_at: 2026-12-08T14:48:43+08:00
+scraped_at: 2026-12-16T17:15:19+08:00
 doc_updated_at: 2026-09-20
-content_hash: sha256:934c6f30151db457c9d7e90a7034b60d134834279f6bf4261a3e4596366d6669
+content_hash: sha256:c4e96985afbaded13feb312c34cbbab388671bc09c295b0303973dc340733918
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:934c6f30151db457c9d7e90a7034b60d134834279f6bf4261a3e4596366
 
 长视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[长视频](../design-guides/responsive-design-examples1-0000001957369849.md#section10309114311327)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/lWYbMMrWTq2tDOZ9cA_Btw/zh-cn_image_0000002800685828.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=59AA758CC5D06EA265A82F2AB6B3D8C964AFAC85FE2EC497975FCB04F4BB4403 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xPSO1gAGTfeNT9P81OXQFg/zh-cn_image_0000002807107764.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DABD9E641EBAC1BABD3A286F2093B8FF6E516D1FA098A1048D85126B78E665A "单击放大")
 
 ## 工程管理
 
@@ -255,7 +255,7 @@ content_hash: sha256:934c6f30151db457c9d7e90a7034b60d134834279f6bf4261a3e4596366
 
   2. 悬停态页面布局：视频画面移至屏幕上半部分显示；屏幕中间设置为折叠屏折痕避让区；进度条及其他可操作组件统一排布在屏幕下半部分。效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/y3g808pnS7GOj4FT3qwo0w/zh-cn_image_0000002829205699.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC2D5A1F095BEE47A77F05F3496D6FB0F71E2A19DE6B437E8A7D39BF4BD82FFE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Px8MfbxYQQW-2jS_N4KX7w/zh-cn_image_0000002835387511.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=7646989AE9D3745BEBA945C5E76B4BD4F150A15D268BE8407AF67FB6A86EA926 "单击放大")
 
 **说明** 
 
@@ -288,7 +288,7 @@ content_hash: sha256:934c6f30151db457c9d7e90a7034b60d134834279f6bf4261a3e4596366
 
 电脑端推荐页与移动端功能定位一致，按照功能设计划分为6个区域，效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/WPzXaMkYRqiS-CQwbn2new/zh-cn_image_0000002800525870.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D135A34E86012C3AC07CBBA0A4C99F09BCC1557D8408A24F970C91FF758EDB7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/wrrUrrOyRQWl8WWPNRK5Bg/zh-cn_image_0000002806947772.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=06B66C93BB04E056E33AB9BC6EE7ED99BFFE63D020A96C5C88495094749BE8D3 "单击放大")
 
 **界面开发**
 
@@ -307,10 +307,10 @@ content_hash: sha256:934c6f30151db457c9d7e90a7034b60d134834279f6bf4261a3e4596366
 
 * 社区页签沉浸式设计
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/nA6R_AMsT8egFCApP4gXhA/zh-cn_image_0000002800685854.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=656899CAC49F4197C16C3F4EFDAC1B3104211EB97778EA6E04D919CEA292D601 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/NT8CAOvqQqWClsPcbKcFOw/zh-cn_image_0000002835547471.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=31DDD5D695167DD8DC71625CA6F741DE53223C33722C2F6E07B8465D57841919 "单击放大")
 * Banner图创新排版
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/C--NA4kdToWRWpOTV0KpIQ/zh-cn_image_0000002800525878.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D1015D305A614B316916350D6589A22249A01E5B8BEBD2D50B69D41B51EFB0 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/nXgdJ7RTRcOO1GzJ2HeKVw/zh-cn_image_0000002835547437.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=1420378C9F9B9354972BA9B5C5AC926745B57C4311AF84FBDEEE04B9B9FD73FA "单击放大")
 
 **交互开发**
 
@@ -357,7 +357,7 @@ content_hash: sha256:934c6f30151db457c9d7e90a7034b60d134834279f6bf4261a3e4596366
 
 边看边评页按照功能设计划分为5个区域，效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fwMzU4u0Q5SYT_LKSnSJcw/zh-cn_image_0000002800525866.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=761236DFE0EEFD52B5DF448E1CB197242AC2D0C714BDDCE24A8136472D75904B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/gad7nmfvRc6LC-0vw2Zfgw/zh-cn_image_0000002807107746.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED90E7A3B7D2E144F7D2618A96FFE1FDAC97376038E5DCD761E954DBE897DC5F "单击放大")
 
 **界面开发**
 
@@ -412,7 +412,7 @@ content_hash: sha256:934c6f30151db457c9d7e90a7034b60d134834279f6bf4261a3e4596366
 
 智慧屏端推荐页与移动端功能定位一致，按照功能设计划分为6个区域，效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hPp1JcDsSr6dypciuyEHgA/zh-cn_image_0000002800525910.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=7184C5932B16CFC4D54E62CA11FDE3B51488BDC1B83549912334A4184D113E06 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/3xi3ADE9TmCrTCoiT2Vygw/zh-cn_image_0000002806947848.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA86A6A766A810A22E6972741A01DCC92128144A53F1CA2F75E2A82B0B2538A2 "单击放大")
 
 **界面开发**
 

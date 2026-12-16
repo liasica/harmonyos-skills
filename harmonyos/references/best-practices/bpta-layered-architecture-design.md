@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-layered-ar
 title: 分层架构设计
 breadcrumb: 最佳实践 > 应用架构 > 分层架构设计
 category: best-practices
-scraped_at: 2026-12-08T14:48:39+08:00
+scraped_at: 2026-12-16T17:15:15+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:b3c75c3717f0094ab287ab0ad659c158fa1d69ac7de207b20a34b26a9e99e109
+content_hash: sha256:ed9e9b367cf94003ce4c1f8cc5a3b1a665650935267f36bf158dab7abe8c17c9
 ---
 
 HarmonyOS 应用的分层架构设计基于一套代码工程，支持华为手机、电脑等1+8全场景设备，实现了“一次开发，多端部署”的开发理念。
@@ -18,7 +18,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 **图1** 分层架构逻辑模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ssgKqBP6Q8eiu87k76aCew/zh-cn_image_0000002829343913.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=012FEDFACE7B1593C0A992096C3CA864F7B4F8AA2EB8179869F5B8F68F7C39F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/8dFREgeKQx-z4tDCvDRypw/zh-cn_image_0000002835449705.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB59B817A5C97825536EB5B2A94DB8B84F662F5C71A0A271C9C96D6740AEFA3)
 
 * **产品定制层**
 
@@ -51,7 +51,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 **图2** 分层架构开发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/7KoBQmKKQ9S_TYbWn_Z5og/zh-cn_image_0000002800944000.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=043C7573FA265A078AC74B372A94DBA6B7A466C632CFC49F39ACDEAB999AD57D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/jq9UsC4KR2uv-AAP2bu-oA/zh-cn_image_0000002807329970.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=118CD1E3A8B3475A0CDC05934C34DD186A6C4D57D7AB97E9731F93D442086BC8)
 
 * **产品定制层**
 
@@ -72,7 +72,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 **图3** 分层架构部署模型（不同设备的定制）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/a5IBqkdVQmeCGG_xoVL6TA/zh-cn_image_0000002800784054.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=9784E35939BC7549C0A46887084EA8A0725C2337F8157CBF65DE7BB82317412C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QNtnpmbyTBeVPBfD99eH2g/zh-cn_image_0000002807170024.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=B110E8596E84924AB779F07BC4ED40272DA8BEEA684481DC8A6E38FB18F00ADA)
 
 应用程序（.app文件）在流水线或应用市场上被解包为N个Entry类型的HAP和N个Feature类型的HAP，根据设备类型和使用场景部署到不同设备，实现多端统一用户体验。
 

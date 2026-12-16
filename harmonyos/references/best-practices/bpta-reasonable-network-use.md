@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable
 title: 网络资源合理使用
 breadcrumb: 最佳实践 > 功耗 > 应用功耗优化 > 后台任务低功耗 > 后台硬件资源合理使用 > 网络资源合理使用
 category: best-practices
-scraped_at: 2026-12-08T14:48:50+08:00
-doc_updated_at: 2026-12-08
+scraped_at: 2026-12-16T17:15:24+08:00
+doc_updated_at: 2026-12-16
 content_hash: sha256:3f14cb522252472bcb81bf6cab5d6f40c620af54a2de0742ac2e11db34da8f95
 ---
 

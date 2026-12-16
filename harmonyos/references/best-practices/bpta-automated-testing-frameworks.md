@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-automated-
 title: 自动化测试框架开发实践
 breadcrumb: 最佳实践 > 测试框架 > 自动化测试框架开发实践
 category: best-practices
-scraped_at: 2026-12-08T14:48:56+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b252f0a4f58fd33861535ac5e457a607659a43466db87aa0a53498dae84798a0
+scraped_at: 2026-12-16T17:15:30+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:0b9db62d68e7be2133675b33097aa5962d6a5a1d24c4ae2b1f3bf455bcea9c34
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:b252f0a4f58fd33861535ac5e457a607659a43466db87aa0a53498dae84
 
 本文介绍了单元测试框架和UI测试框架的实现。旨在帮助开发者了解和掌握自动化测试框架的开发流程与实现细节。关键步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/hKsCmp-6S9G_dXzNqPvCvA/zh-cn_image_0000002829344073.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=09F59418515B914773FF03AF3AA2960A7DFE70E88AFFB51BEBC5F6C92B7BBF4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8-e9d6bST_-mRmDthzwo_A/zh-cn_image_0000002807330238.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A94056E202AE8C024575494BE5F6FFC66E299EACAD4CC0FE3F2DB2DF7F2F9F)
 
 ## 场景案例
 
@@ -54,7 +54,7 @@ content_hash: sha256:b252f0a4f58fd33861535ac5e457a607659a43466db87aa0a53498dae84
 
   UI测试流程图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KGys3hkDSy-dotOMcvznVA/zh-cn_image_0000002829304017.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D67B3CA79C9354F99B81EEB9D629B3845EBE85C9FA636F9AD077AE20AA695D5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/nhJxylhOQtam3stYLdfHTQ/zh-cn_image_0000002835449975.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=11447C84713C3895D68998F94049AB4E447BBCBA89E8CC91BA2A0FC3AD5D4288)
 
 ### 开发步骤
 
@@ -76,14 +76,14 @@ content_hash: sha256:b252f0a4f58fd33861535ac5e457a607659a43466db87aa0a53498dae84
      ```
    * 方案二：在应用工程的[oh-package.json5](../harmonyos-guides/ide-oh-package-json5.md)文件的devDependencies中配置版本号，然后点击编辑器窗口上方的“Sync Now”同步工程，即可使用对应版本的框架功能。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/jDQiidCuSbmjgF1OSd_uiQ/zh-cn_image_0000002800944156.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0EC9E3529C9ADDF3010E1BADA2BA27CCEED544F0070D9A2D0210E5ACEEC066)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/vjEXowckR2q1OSKpF1F5yQ/zh-cn_image_0000002835609951.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8533063B7B8FDD6CB57DDA343910636EA7B5C5AFDBC2F0EAE5A8B531309187A)
 3. 新建测试脚本
 
    参考[创建ArkTS测试用例](../harmonyos-guides/ide-instrument-test.md#section36049271219)，导入所需的单元测试框架能力（[单元测试框架能力使用说明](../harmonyos-guides/unittest-guidelines.md#单元测试框架能力使用说明)）及其他测试脚本中依赖的接口，[编写单元测试脚本](../harmonyos-guides/unittest-guidelines.md#编写单元测试脚本)。
 
    启动被测试页面，检查设备显示的页面是否为预期页面。流程图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/F2W_g8_aTzqZG23D15xO3A/zh-cn_image_0000002800784212.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6C20605B94A943EE41D9B03B4F0E70F735C0E2AF8ECE405CBA2B43C2C92860F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yPG3u1qxSXq2bD6K1bY2iA/zh-cn_image_0000002807170310.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=C40D615ECCADFF85D0EF8A1FA342B02639AFE68B40335E88D449631F86B919A1)
 
    在自动化测试中，常用[基础流程能力](../harmonyos-guides/unittest-guidelines.md#基础流程能力)的it定义测试用例，其参数如下：
 
@@ -213,7 +213,7 @@ content_hash: sha256:b252f0a4f58fd33861535ac5e457a607659a43466db87aa0a53498dae84
 
      数据驱动需要使用Ability能力，可参考[自定义Ability和Resources](../harmonyos-guides/ide-instrument-test.md#section760061533)。文件内容示例可在[运行测试用例](../harmonyos-guides/ide-instrument-test.md#section14415226122419)后，在对应模块的build/{productName}/intermediates/src/ohosTest下查看。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/U9aTI-S0St6GkYwGWNsdpQ/zh-cn_image_0000002829344075.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBE79220A35326BF54161792E1AB3CC59F4B547C7E6C0984402721A8F163FEA4)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/g2mgKySsSTe-PvT35eEPLw/zh-cn_image_0000002807330240.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C179D06940C1DB6A7A870E55DB8C809BB6816A6BA8216CB16B62A330F7F883)
 
      定义Ability后需要在module.json5文件中补充配置字段mainElement、pages和abilities。关于字段的具体说明，请参考[module.json5配置文件](../harmonyos-guides/module-configuration-file.md)。
 
@@ -414,7 +414,7 @@ content_hash: sha256:b252f0a4f58fd33861535ac5e457a607659a43466db87aa0a53498dae84
 
 自动化测试实现效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zfeyKlWQSpWUtcqP4Hme7Q/zh-cn_image_0000002829304019.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=8281C44A34EACBC81972CFA6B25910779D5FF35CE0A4BAE58CE8C04CB6131E20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/VK1pHND6TRqJ-rHIW8Q9cg/zh-cn_image_0000002835449977.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFA079B18BB5E76F52885519F7B23A51D76F61CD1244228DD444475B78E60C25)
 
 ## 常见问题
 
@@ -424,7 +424,7 @@ content_hash: sha256:b252f0a4f58fd33861535ac5e457a607659a43466db87aa0a53498dae84
 
 使用[assertInstanceOf()](../harmonyos-guides/unittest-guidelines.md#断言能力)检验自定义数据类型，脚本运行时报错“Error in getFirstGridData, [object Object] is [object Object]not ItemData”。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/HyX0S6ryTeGjBbNVio54dw/zh-cn_image_0000002800944158.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D2EB07247901F2FFCCCF765AB7C593C1103F1ED2AD512C4E23E5D50D2638A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/B2KksutkQwy8dmxot1BwCA/zh-cn_image_0000002835609953.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8D50B63E59E703AE1FFB2DEE32C7B92AD3CB56722478EBF67BF8FF7125FFE0A)
 
 **可能原因**
 

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: C++编码规范
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 稳定性编码规范 > C++编码规范
 category: best-practices
-scraped_at: 2026-10-29T08:03:28+08:00
-doc_updated_at: 2026-10-28
+scraped_at: 2026-12-16T17:15:29+08:00
+doc_updated_at: 2026-12-16
 content_hash: sha256:c60710407364ea7a10c8bd4a02282e9adb2545fbf55f7a0d6241338e25c2d3e7
 ---
 

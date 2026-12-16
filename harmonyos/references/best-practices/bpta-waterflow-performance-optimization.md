@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-waterflow-
 title: 瀑布流加载丢帧优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 瀑布流加载丢帧优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:7a53e492392ae404e543ee18d79b26fc1dce90a4ec1402e5810f5aa41c8f0849
+scraped_at: 2026-12-16T17:15:23+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:c1c6e7b9086a157275e969e2e2f587a45f6afd2932ce12713bd421d9ba520691
 ---
 
 ## 概述
@@ -54,13 +54,13 @@ build() {
 
 示例代码使用LazyForEach进行数据懒加载，WaterFlow布局按需创建FlowItem组件，并在FlowItem滑出可视区域时回收，以降低内存占用。
 
-瀑布流的开发，也属于长列表加载的一种场景，其LazyForEach懒加载原理及性能分析可参考：[懒加载](bpta-best-practices-long-list.md#section182645364229)
+瀑布流的开发，也属于长列表加载的一种场景，其LazyForEach懒加载原理及性能分析可参考：[懒加载](../doccenter-app-quality/bpta-best-practices-long-list.md#懒加载)
 
 ## 缓存数据项
 
 通过设置cachedCount参数，可以指定LazyForEach懒加载组件的缓存数量。设置cachedCount后，除了屏幕内显示的Item组件外，还会预先缓存屏幕可视区外指定数量的数据。当一个屏幕的数据加载完成后，再次向下滑动时，会先加载上一次请求的数据，加载完成后，再加载本次请求的数据。
 
-详细原理及性能分析参考：[缓存列表项](bpta-best-practices-long-list.md#section11667144010222)
+详细原理及性能分析参考：[缓存列表项](../doccenter-app-quality/bpta-best-practices-long-list.md#缓存列表项)
 
 ## 组件复用
 
@@ -68,7 +68,7 @@ build() {
 
 @Reusable装饰器实现的组件复用仅限于父组件内。若要支持全局范围的组件复用，可以使用全局组件复用池的第三方库。
 
-组件复用详细原理及性能分析参考：[组件复用](bpta-best-practices-long-list.md#section36781044162218)
+组件复用详细原理及性能分析参考：[组件复用](../doccenter-app-quality/bpta-best-practices-long-list.md#组件复用)
 
 全局组件复用池三方库：[@hadss/nodepool(V1.0.1)](https://ohpm.openharmony.cn/#/cn/detail/@hadss%2Fnodepool)
 
@@ -85,7 +85,7 @@ build() {
 
 **瀑布流组件加载流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/m8lnrZZOSDaHdlXVrKPLJw/zh-cn_image_0000002829303377.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=5249982ADC919852331E7E0E0A663B28DD220D7422D2AE63161F51BA107EEAF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/3-0LAjtkTrqC4jKkspoxhA/zh-cn_image_0000002807782518.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=44A5C9CFBC8D671F61C60094D3F8DCCF6E45D78F1F064B507C19EAD799B491C1)
 
 示例如下：
 
@@ -135,7 +135,7 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
 
 **图1** 瀑布流页面卡片宽高计算逻辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/u37X-Nl5Sh6iEV9XcpeM_A/zh-cn_image_0000002800943496.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FF2444F979FB12B1D7AFA90D08293DC0123A4F00FF74F3FB4EE3F0190CE7631)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/NN8aZFvDRnGGKiECNOm_AA/zh-cn_image_0000002835662519.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADDF75CB63C8B918368692DAD348398B9421BBDA21802C0FEFACB8433202D54D)
 
 如上图所示，两列瀑布流卡片的宽度 = （屏幕宽度 - 2 \* 组件外边距（margin） - 瀑布流组件内边距（gap））/ 2。
 
@@ -162,7 +162,7 @@ getTitleHeight(title: string): number {
 
 **整体效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/U5XkadYtT9C0JhlKc2RWiQ/zh-cn_image_0000002800783568.png?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DC71175B11E3224E38F272C863230A2502C86262250ED4AC22B3ACE84C24555)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/S9XgZ1mbTNewxKLsPm-eFw/zh-cn_image_0000002835942521.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=2051EADDD82D8BF5C511FF2B04EC0A61D061CCFDB468E71DED9CCBB90D0A1F1A)
 
 下表为通过网络请求500条数据加载渲染，测试获得的数据（数据测试方式采用技术从左向右累加测试的）：
 
@@ -171,7 +171,7 @@ getTitleHeight(title: string): number {
 | 性能指标 | ForEach | LazyForEach | 缓存数据项 | 组件复用 | 固定宽高 |
 | --- | --- | --- | --- | --- | --- |
 | 首次渲染时间 | 1346ms | 756ms | 752ms | 760ms | 761ms |
-| 丢帧率 | 2.20% | 1.00% | 0.50% | 0.2% | 0.00% |
+| 丢帧率 | 2.20% | 1.00% | 0.50% | 0.20% | 0.00% |
 | 独占内存 | 485M | 122M | 136.6M | 106.8M | 103.3M |
 
 从测试结果可以看出，使用LazyForEach懒加载后，相关指标显著提升，尤其是在内存使用和首次渲染时间方面。其他优化方法可以进一步减少滑动过程中的丢帧率，从而优化交互体验。缓存数据项会影响首次渲染时间，因为缓存的数据未在首屏展示，但需要加载额外的数据，导致内存使用增加。由于UI组件的复用，内存使用显著减少。

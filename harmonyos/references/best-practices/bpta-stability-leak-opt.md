@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 资源泄漏类问题优化建议
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 资源泄漏类问题优化建议
 category: best-practices
-scraped_at: 2026-12-08T14:48:55+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:b392c6fbf59dd81e7b10c366971b5e436eef2ea5c9c6b82beb48dda91a7c0732
+scraped_at: 2026-12-16T17:15:29+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:49b76adbbfed6dc90e21484260ed3daeb94d2b84ebb2fafc93c0663f97c793ac
 ---
 
 ## 内存泄漏问题优化建议
@@ -14,7 +14,7 @@ content_hash: sha256:b392c6fbf59dd81e7b10c366971b5e436eef2ea5c9c6b82beb48dda91a7
 
 定时器未清理导致组件一直没有析构。
 
-```screen
+```typescript
 export default class test {
   private timer: number | null = null; // Correctly declare class property
 
@@ -29,10 +29,7 @@ export default class test {
   }
 
   onDestroy() {
-    if (this.timer !== null) {
-      clearInterval(this.timer); // Clear timer
-      this.timer = null;
-    }
+    // Timer not cleared, object cannot be decomposed
   }
 }
 ```
@@ -41,7 +38,7 @@ export default class test {
 
 使用定时器组件销毁时一定要调用clearTimeout或clearInterval，否则对象无法析构。
 
-```screen
+```typescript
 export default class test {
   private timer: number | null = null; // Correctly declare class property
 
@@ -68,7 +65,7 @@ export default class test {
 
 申请堆内存但是没有在异常分支进行释放。
 
-```screen
+```cpp
 static bool InjectNativeLeak1()
 {
     char* p = (char*)malloc(g_cmdLen + 1);
@@ -117,7 +114,7 @@ static bool InjectNativeLeak2()
 
 未释放的共享内存映射。
 
-```screen
+```cpp
 void processWithLeak1(int fd, size_t size) {
     void* ptr = mmap(nullptr, size, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     if (ptr == MAP_FAILED) {
@@ -134,7 +131,7 @@ void processWithLeak1(int fd, size_t size) {
 
 及时释放内存映射。
 
-```screen
+```cpp
 void processWithLeak2(int fd, size_t size) {
     void* ptr = mmap(nullptr, size, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     if (ptr == MAP_FAILED) {
@@ -150,23 +147,23 @@ void processWithLeak2(int fd, size_t size) {
 
 提供的API接口使用方法可参考：
 
-JS层API：**[setMemoryNameSync()](../harmonyos-references/arkts-apis-image-pixelmap.md#setmemorynamesync13)**
+JS层API： **[setMemoryNameSync()](https://developer.huawei.ditamap)**
 
-NATIVE层API：**[OH\_PixelmapNative\_SetMemoryName()](../harmonyos-references/capi-pixelmap-native-h.md#oh_pixelmapnative_setmemoryname)**
+NATIVE层API： **[OH\_PixelmapNative\_SetMemoryName()](https://developer.huawei.ditamap)**
 
 建议name按照窗口+组件+图片序号自定义，如果出现批量组件图片内存未释放，可快速定位。
 
-修改方法示例**：**
+修改方法示例 **：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/aedWLodASFyFU4eAmEQJlw/zh-cn_image_0000002829086387.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E11F106939AEB347455931BE763DE75E9EEB25ED85B13FB351926EB990F496B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/I5FA7_cOTpW8NKoHcbF-Nw/zh-cn_image_0000002807502952.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=D03DE2D34AE453DDD784C199E732D8040D3D040CEF54F1D8DDC1727F396F206C)
 
 ashmem日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/jlufsWKxRqOMyzVmT_QqzA/zh-cn_image_0000002800686468.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D01B96A6D8BE720D873D5C5260DB54FE8EDA193E7B88062E6C12C49F882693F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/crnUao4zSmOvvOz15fDFKA/zh-cn_image_0000002807782944.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4E11B476604F9B5779B7FA9854E8639EEF146E6BF71DC13046B1DA52ED849A6)
 
 ION日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/CpcHofKpTIOTkHJaAf9pcw/zh-cn_image_0000002829206331.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF79ADB43CACB846E13560E6C237EA711B8C82ADD166C54183C3FF206A88DAA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/REOr5hD4Rym5C1I1WB6Tbw/zh-cn_image_0000002835662945.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=939A39A1AFCD65D7143D96274FE5D4DDC7DA9E5F9450F9C731A1448E8C75CCAD)
 
 ## 句柄泄漏问题优化建议
 
@@ -183,10 +180,10 @@ void InjectContinuingFileFdLeak1(std::string path) {
     }
 
     if (!CheckStatus()) {
-        // 异常分支未关闭句柄
+        // Handle not closed in exception branch
         return;
     }
-    close(fd); // 正常业务流程关闭句柄
+    close(fd); // Close handle in normal business flow
 }
 ```
 
@@ -204,7 +201,7 @@ void InjectContinuingFileFdLeak2(std::string path) {
         close(fd);
         return;
     }
-    close(fd); // 正常业务流程关闭句柄
+    close(fd); // Close handle in normal business flow
 }
 ```
 
@@ -216,7 +213,7 @@ void InjectContinuingFileFdLeak2(std::string path) {
 
 ```cpp
 void riskyThreadFunction(int num) {
-    for (int i = 0; i < num; i++) { // 创建 Num 个线程
+    for (int i = 0; i < num; i++) { // Create num threads
         pthread_t thread;
         pthread_create(&thread, NULL, LeadThreadFn, NULL);
         // ...
@@ -234,7 +231,7 @@ void riskyThreadFunction(int num) {
 4. pthread\_create后需要调用pthread\_join或者pthread\_detach确保线程资源能回收掉。
 
 ```cpp
-class ThreadPool { // 线程池实现，支持线程生命周期管理和回收
+class ThreadPool { // Thread pool implementation, supports thread lifecycle management and recycling
 public:
     // ...
     static bool addTask(const Task& task) {
@@ -244,9 +241,9 @@ public:
 };
 
 void safeThreadFunction(int num) {
-    for (int i = 0; i < num; i++) { // 创建 Num 个线程
+    for (int i = 0; i < num; i++) { // Create Num threads
         Task task;
-        bool ret = ThreadPool::addTask(task); // 使用线程池管理线程
+        bool ret = ThreadPool::addTask(task); // Use thread pool to manage threads
         if (ret) {
             break;
         }

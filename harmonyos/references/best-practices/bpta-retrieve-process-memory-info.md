@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-retrieve-p
 title: 获取进程内存信息
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 分析内存占用问题 > 获取进程内存信息
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
+scraped_at: 2026-12-16T17:15:22+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:7def484a740b94294bc16a61d329efbb61ea42844bd7606079dc018bd85b0c95
+content_hash: sha256:bddb00ca79fb04da951b3ddd8bc613985120c72106224eea1b900d976f26ba6a
 ---
 
 ## 通过HiDumper查看内存信息
@@ -14,12 +14,12 @@ content_hash: sha256:7def484a740b94294bc16a61d329efbb61ea42844bd7606079dc018bd85
 
 1. 打开示例应用，运行 hdc shell "hidumper -s WindowManagerService -a '-a'"获取到当前应用的pid。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/hUaQ2-jiScydi743Yiv_Jw/zh-cn_image_0000002800783478.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=591BA147CB3F10F5E6E358A8B19305ACCD8B0EA255B6C76A4123AC61267CA458)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/T29z-rIGSzqZuwQldA5t0Q/zh-cn_image_0000002835942431.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=73BF6DF56D4B94B0817FF275264A7EDB2F318321A62653DED18F3F5BC548BF19)
 2. 输入 hdc shell "hidumper --mem [Pid]" ，并将命令中的 [Pid] 换成当前应用的Pid，就可以获取到示例应用的内存信息了
 
 一般情况下，开发者只需要关注PSS （Proportional Set Size，实际使用物理内存）Total一列的数据，即示例应用实际使用的物理内存。如下图所示，应用总共占用了26279KB的内存，主要包括ArkTS Heap（ArkTS堆内存）的4712KB以及Native Heap的13164KB。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/eJcjtFmPQ4mR12QfzRObMQ/zh-cn_image_0000002829343337.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F8A0A899A530E91F3C43281D4236EB187F612AE6891574B78E381EA65084396)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/lfDGZEyMSHqvwLnTls4QUg/zh-cn_image_0000002807502438.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D51261384E87528DEAEC6B35DAD77D0EF0533D12B3F14D2201C36D8276EBBA37)
 
 ## 通过代码获取应用内存信息
 

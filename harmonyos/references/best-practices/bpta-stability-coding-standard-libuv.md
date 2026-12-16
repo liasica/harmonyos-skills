@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: libuv使用规范及案例
 breadcrumb: 最佳实践 > 稳定性 > 稳定性优化 > 稳定性编码规范 > libuv使用规范及案例
 category: best-practices
-scraped_at: 2026-12-08T14:48:55+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:cbad994aa4d63ea68cfdd6aac0ae4ca8baa472b88aae8742c544c868efc2f92f
+scraped_at: 2026-12-16T17:15:29+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:92b917217bb6022b1be2ecc564e322bcfe641887b30c4004207a34eba244229b
 ---
 
 ## 前言
@@ -62,8 +62,10 @@ loop表示请求所在的事件循环，work\_cb表示执行在异步线程池�
 2. work\_cb被封装成一个函数uv\_\_queue\_work()，after\_work\_cb()被封装成uv\_\_queue\_done()。
 3. 异步线程池（ffrt）执行uv\_\_queue\_work()继而执行真正的work\_cb。
 4. 接下来，根据是否是主线程来分开处理。
-   1. 如果是主线程，将uv\_\_queue\_done()根据优先级不同插入到主线程的eventhandler任务队列上等待执行。
-   2. 如果是其他TS线程或是开发者创建的事件循环线程，则将uv\_\_queue\_done()放在wq队列上，并调用uv\_async\_send()触发fd等待事件循环处理wq队列。
+
+   a. 如果是主线程，将uv\_\_queue\_done()根据优先级不同插入到主线程的eventhandler任务队列上等待执行。
+
+   b. 如果是其他TS线程或是开发者创建的事件循环线程，则将uv\_\_queue\_done()放在wq队列上，并调用uv\_async\_send()触发fd等待事件循环处理wq队列。
 
 了解了uv\_queue\_work()的执行原理后，开发者可以按照下面几种情况使用该接口。
 
@@ -94,7 +96,7 @@ public:
     uv_work_t work; // This work stays in sync with the Context lifecycle
 }
 
-Context* context = new Context; // This context is a developer-defined object
+Context* context = new Context; // context is a developer-defined object
 context->work.data = (void*)context;
 uv_queue_work(loop, &context->work, [](uv_work_t*){
     Context *ctx = (Context*)work->data;
@@ -179,7 +181,7 @@ typedef struct uv_async_s uv_async_t;
 
 对于uv\_loop\_t的使用，不会出现严重问题。开发者在使用时，需在事件循环退出时正确释放事件循环中的资源，避免因事件循环无法退出导致资源泄露。如果开发者创建的事件循环不清楚上层业务如何使用，可以在退出时调用uv\_walk遍历事件循环上的Handles，并在回调中调用uv\_close将Handles从事件循环中移除。然后执行uv\_run，确保异步任务执行完毕。这样可以保证事件循环的正常退出，前提是此过程中没有其他业务向事件循环中添加任务。具体可参考[libuv中的事件循环](../harmonyos-references/libuv.md#libuv中的事件循环)。
 
-在使用libuv中的Handles时，确保在不使用时调用uv\_close，并且必须在事件循环所在的线程中调用，以避免多线程数据竞争问题。如果需要在多线程环境中操作Handles，可以参考。
+在使用libuv中的Handles时，确保在不使用时调用uv\_close，并且必须在事件循环所在的线程中调用，以避免多线程数据竞争问题。如果需要在多线程环境中操作Handles，可以参考[libuv timer使用规范](../doccenter-references/api/libuv.md#libuv-timer使用规范)。
 
 特别注意uv\_close的使用，它并不会同步从事件循环中移除handle。在说明uv\_close的运行逻辑之前，开发者需要了解几个背景知识：
 
@@ -217,12 +219,12 @@ Tid:44250, Name:crasher_cpp
 #03 pc 0000000000016710 /system/lib64/chipset-pub-sdk/libeventhandler.z.so(std:: __h::_ function::_ func<OHOS::AppExecFwk::EpollIoWaiter::HandleFileDescriptorEvent>)
 #04 pc 000000000001aOdO /system/lib64/chipset-pub-sdk/libeventhandler.z.so(OHOS::AppExecFwk::EventHandler::DistributeEvent)
 #05 pc 0000000000028418 /system/lib64/chipset-pub-sdk/libeventhandler.z.so(OHOS::AppExecFwk::(anonymous namespace)::EventRunnerImpl::ExecuteEventHandler)
-#06 pc 0000000000027cbc /system/lib64/chipset-pub-sdk/libeventhandler.z.so(OHOS::AppExecFwk::(anonymous namespace)::EventRunnerImpl::Run()+880) 
+#06 pc 0000000000027cbc /system/lib64/chipset-pub-sdk/libeventhandler.z.so(OHOS::AppExecFwk::(anonymous namespace)::EventRunnerImpl::Run()+880)
 #07 pc 000000000002a9d0 /system/lib64/chipset-pub-sdk/libeventhandler.z.so(OHOS::AppExecFwk::EventRunner::Run()+320)(a83d7f5ebf4fe67105b53501f28aa078)
 #08 pc 00000000000ba48c /system/lib64/platformsdk/libappkit_native.z.so(OHOS::AppExecFwk::MainThread::Start()+872)(8f59740ee20585693a5c2814e1e9f6dd)
 #09 pc 0000000000004ac4 /system/lib64/appspawn/appspawn/libappspawn_ace.z.so(RunChildProcessor(AppSpawnContent*, AppSpawnClient*)+216)
-#10 pc 0000000000008688 /system/bin/appspawn(AppSpawnChild+436)(8e25bd745a01ef608e0816fd1eabcce2)	
-#11 pc 0000000000008368 /system/bin/appspawn(AppSpawnProcessMsg+564)(8e25bd745a01ef608e0816fd1eabcce2)	
+#10 pc 0000000000008688 /system/bin/appspawn(AppSpawnChild+436)(8e25bd745a01ef608e0816fd1eabcce2)
+#11 pc 0000000000008368 /system/bin/appspawn(AppSpawnProcessMsg+564)(8e25bd745a01ef608e0816fd1eabcce2)
 #12 pc 000000000000ff28 /system/bin/appspawn(OnReceiveRequest+676)(8e25bd745a01ef608e0816fd1eabcce2)
 #13 pc 0000000000017af8 /system/lib64/chipset-pub-sdk/libbegetutil.z.so(HandleRecvMsg_+260)(fcd62c07eOd7d3c70d75c3c61180bc55)
 #14 pc 0000000000017618 /system/lib64/chipset-pub-sdk/libbegetutil.z.so(HandleStreamEvent_+168)(fcd62c07eOd7d3c70d75c3c61180bc55)
@@ -280,7 +282,7 @@ NapiTaskRunner::~NapiTaskRunner() {
 
 崩溃原因如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ECwFt7n1S_-jMDFFGsV8_Q/zh-cn_image_0000002800684942.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=C47ED7B5ACAAADBA7FD566B5CA42E451845C6A872341501A35DA25D62FEF146B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/4HKeqInpRpeo0Zr1mW7N4w/zh-cn_image_0000002807782958.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5F9FCF0A16CEB6E2E17168891975ABD9DBF457E0973BE6FC08753EC6FF39D2)
 
 解决方法：
 
@@ -370,15 +372,15 @@ Tid:13724, Name:crasher_cpp
 
 初次分配的调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LZies_vXTnqeI-IODTYqBQ/zh-cn_image_0000002800684946.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F8C0241EFC95EA56E72EF9098C741D4CBD56BD65F05D4C5DC9E57AC2D5B8E55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ZmOVLsZmTGiSaFDep2O9DQ/zh-cn_image_0000002835662959.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C6CEF56E79D0BF18CD8C6B5869198BAEF83CBF8C23F3C3784A320E4B985F594)
 
 第一次释放的调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/P08sarlzQqGgULto5lZNKA/zh-cn_image_0000002800684948.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=559242BC5195EF0C1D4602024C2E31A15195B88B236A8845A84C8BE0BFDBDC0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/TQjsP8gCQyynhJPLV5rm7w/zh-cn_image_0000002835942961.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9016FD231A88CBA8372D6CF1007EDB9D6F88CBF83F31B742AAC2E0053182BBE)
 
 经过相关开发者的反编译，定位到现场，代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/FHfEck3OQPakdScYGCL6lw/zh-cn_image_0000002800524984.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB2BEF49F3F5A66F49A71820B858AC4550DA2519549923910B8C2B638E28700E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/0RPEJNo8Qd-vDAs0Ydra7g/zh-cn_image_0000002807502968.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=20FE6ADB296B5775D74632278575B23CBB5F68BD4CDC25FCE2B1D27847E75C3F)
 
 问题结论：调用uv\_work\_t相关的函数时，内存的释放动作一定要放在after\_work\_cb里面。如果开发者没法控制好自定义对象的生命周期，就可以通过uv\_work\_t和自定义对象分开的方式，将uv\_work\_t的内存释放放在after\_work\_cb里，自定义对象的内存由开发者自行管理。
 
@@ -421,13 +423,13 @@ Tid:26268, Name:crasher_cpp
 
 首先，经过反编译，可以看到具体的代码行和汇编指令，如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/bEywRTMsQfCT-o12SptJ-Q/zh-cn_image_0000002800524988.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=C03917B34A97B45B80785EED9DFDCC1D98B369759E5527BAECEAE676DA51E71A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/PWF9b1MQQ6i498UY3WMCKg/zh-cn_image_0000002807782960.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=8714AE36A2F490F40FC2E270712406A4F0F38EA6595F3BF49E5982D792B149A7)
 
 上图红框中的汇编指令含义：
 
-**112fc****：**表示将x8寄存器的值加上十进制的32作为地址，然后将该地址的内容取出来放在w9寄存器中。（其实w9就是x9，一个是32位，一个是64位）**w9 = [x8+32]**
+**112fc：** 表示将x8寄存器的值加上十进制的32作为地址，然后将该地址的内容取出来放在w9寄存器中。（其实w9就是x9，一个是32位，一个是64位）**w9 = [x8+32]**
 
-**112f8****：**将x0寄存器的值减去十进制的24作为地址，将该地址的内容放在x8寄存器里头。**x8 = [x0 - 24]** 。 []表示取内容
+**112f8：** 将x0寄存器的值减去十进制的24作为地址，将该地址的内容放在x8寄存器里头。**x8 = [x0 - 24]** 。 []表示取内容
 
 再来解释一下上述两个寄存器存放的是什么内容。这里有个基本的知识，在C++函数中，x0寄存器往往对应着函数的第一个形参。所以x0寄存器放的就是形参w的地址。然后根据112f8这条指令，可以知道从x0对应的地址向前偏移24个字节就是x8寄存器的内容。x8表示的内容可由下面的结构体推测出来：
 
@@ -447,11 +449,11 @@ struct uv_work_s {
 
 after\_work\_cb是开发者传入的函数指针，通常在开发者编写的代码文件中定义，并最终编译到动态库（so）中。HarmonyOS上的crash文件包含当前应用进程映射的so文件的地址范围。因此，开发者可以通过after\_work\_cb的地址在crash文件中找到对应的so文件，并通过起始地址定位到具体代码行。检查x0寄存器是否仍然保留after\_work\_cb的信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/E1r0RkTITlmwJu2Mj0ovlg/zh-cn_image_0000002829204805.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C75120DBDDD45D7120618AEEE1AA365633211E4C7C7FE5B14A2E23EAAAE3F02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Ku8nj3K0QdetBt1f_dLwRA/zh-cn_image_0000002835662961.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E09C9EF171A14029786B04F927CF7F03CBE5141ED6EA8610F6FC6E9B00DD55E0)
 
 x0包含after\_work\_cb的地址。根据该地址确定其所在的so文件地址范围，再用该地址减去so文件的起始地址，即可得到其偏移地址。通过反编译可以找到具体的代码行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Kbt7-luCRtmpR26nYDvAcw/zh-cn_image_0000002829084859.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=75C2FA75CA3D949EA860B08837D0222D0053363FEDDE6800771FD2FDBCFEF825)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/pub72CE5R4uK8l3P7PTBVg/zh-cn_image_0000002835942963.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=492EC402B600ABB500DD2CDFC1902F77DC5431DC88C25796FC6A5FCB3E58DF1A)
 
 具体的代码：
 
@@ -486,7 +488,7 @@ void DataShareUvQueue::SyncCall(NapiVoidFunc func, NapiBoolFunc retFunc)
         LOG_ERROR("invalid work.");
         return;
     }
-    // Apply for a UvEntry and assign it towork->data
+    // Apply for a UvEntry and assign it to work->data
     work->data = new UvEntry {env_, std::move(func), false, false, {}, {}, std::move(retFunc)};
     if (work->data == nullptr) {
         delete work;
@@ -506,13 +508,13 @@ void DataShareUvQueue::SyncCall(NapiVoidFunc func, NapiBoolFunc retFunc)
             DataShareUvQueue::Purge(work);
             return;
         }
-        // Converting async to sync is actually fine as long as it's not on the same thread; it's just that the code ends up looking pretty ugly.
+        // Throwing an asynchronous task, everything is normal
         if (uvEntry->condition.wait_for(lock, std::chrono::seconds(WAIT_TIME), [uvEntry] { return uvEntry->done; })) {
             auto time = static_cast<uint64_t>(duration_cast<milliseconds>(
                 system_clock::now().time_since_epoch()).count());
             LOG_INFO("function ended successfully. times %{public}" PRIu64 ".", time);
         }
-        // This is where the problems start. Essentially, this deals with exceptions, meaning that when none of the tasks get executed, you need to call uv_cancel to cancel the task. Then you move on to Purge to perform the cleanup.
+        // This is where the problems start. Essentially, this deals with exceptions, meaning that when none of the tasks get executed, you need to call uv_cancel to cancel the task. Then you move on to Purge to perform the cleanup
         if (!uvEntry->done && uv_cancel((uv_req_t*)work) != napi_ok) {
             LOG_ERROR("uv_cancel failed.");
             uvEntry->purge = true;
@@ -550,7 +552,7 @@ Thread name:OS_FFRT
 #03 pc 0000000000064fe8 /system/lib64/ndk/libffrt.so(ffrt:CPUWorker::RunTask(ffrt_executor_task*, ffrt::CPUWorker*)+124)(2922cbbd7fc6ad47a9cdddf7480a607e)
 #04 pc 000000000006553c/system/lib64/ndk/libffrt.so(ffrt:CPUWorker:WorkerLooperDefault(ffrt::WorkerThread*)+588)(2922cbbd7fc6ad47a9cdddf7480a607e)
 #05 pc 0000000000064e84/system/lib64/ndk/libffrt.so(ffrt:CPUWorker:Dispatch(ffrt:CPUWorker*)+144)(2922cbbd7fc6ad47a9cdddf7480a607e)
-#06 pc 0000000000064ddc/system/lib64/ndk/libffrt.so(ffrt:CPUWorker:WrapDispatch(void*)+28)(2922cbbd7fc6ad47a9cdddf7480a607e)	
+#06 pc 0000000000064ddc/system/lib64/ndk/libffrt.so(ffrt:CPUWorker:WrapDispatch(void*)+28)(2922cbbd7fc6ad47a9cdddf7480a607e)
 #07 pc 00000000001bc964 /system/lib/ld-musl-aarch64.so.1(start+236)(9df691eca4c7c964a4d25c8af1c7a550)
 ```
 
@@ -558,20 +560,20 @@ Thread name:OS_FFRT
 
 由于该问题场景复现极其困难，只能依赖大数据复现，因此工具的作用并不大。最终只能排查代码，将前文伪代码写法2的代码全部分离，采用自定义对象与uv对象独立创建的形式，修改完毕后，该问题不再复现。修改如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3mKjgEvSQFicdylbs6Te-g/zh-cn_image_0000002829204801.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F9FC3DA392EA9C7F7B9B69B39DF6F748D33785B624ECA3782FA8849B65BD2C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/pf0eXOD2TBSucqBPuXAtRQ/zh-cn_image_0000002807502970.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=24858E7EB3885CA282E7886892BFF4750F00DA1E2C0F0A77C76D049745996BCF)
 
 问题结论：参考场景一，如果不确定自定义创建的对象与UV异步任务对象的生命周期管理是否同步，建议将两者分离开来，独立进行管理。
 
 ```screen
-Context* context = new Context;// context is a developer-defined object
+Context* context = new Context;//context is a developer-defined object
 uv_work_t* work = new uv_work_t;
 work->data = (void*)context;
 uv_queue_work(loop, work, [](uv_work_t*){
     Context *ctx = (Context*)work->data;
-    //business logic
+    // business logic
 }, [uv_work_t* work, int status] {
     Context *ctx = (Context*)work->data;
-    //business logic
+    // business logic
     delete ctx; // Whether to delete is up to the developer
     delete work;
 });
@@ -669,7 +671,7 @@ Tid:61139, Name:example.pdftest
 
 首先经过反编译，看一下卡死在哪一行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/EJ1XTnS1TU-R8R2HksB4DQ/zh-cn_image_0000002829204797.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=04ECC05DDCBD9253FDFC2ED3672ED58F6C69AE2F70C1B706D853B3FB385273F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/K9STEtI-TAefBacN4Ssn4A/zh-cn_image_0000002807782962.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=9305A8EB40693AF6B5EE2768C822DD0F4A446A6F4939EA7799B1437488C3C692)
 
 这段代码的逻辑是依次遍历loop上的队列，判断内部的pending是否已更改。如果已更改，则往下执行传入的回调函数。
 
@@ -680,19 +682,19 @@ Freeze发生在这个循环里，一直处于死循环。造成这种现象的�
 
 针对第一种情况，可能性较低。经过加日志验证，确实不是该原因导致的。对于第二种情况，通过GDB调试，模拟出卡死时链表的操作过程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aUAql6NWQhaQH0CxXHrtgQ/zh-cn_image_0000002829204809.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A6DDA762CCE1ED1B9058AE000CB7A88E1B5E7930604B21B2EEE1B1B270163F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ydTYO1zaSCCbwFuZuiLvtQ/zh-cn_image_0000002835662963.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C97AD05E754FEB92D5B6E650D4525D872FA3392E976DF4B89F2338EFD4683D8)
 
 该图显示，在卡死发生时，遍历loop上的async\_handles队列会将之前取出的节点重新挂载到当前队列上，导致死循环。这种现象可能是由于同一个句柄在两个事件循环中初始化，导致两个链表互相交织。为了验证这一推断，我们再次加日志复现，日志如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/45agwmJ_TRiyyBiAxbOmZQ/zh-cn_image_0000002829204803.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=788079B7159CC26F3E74544B2D4F69697EEA2DFB4105C5B2EA8A4B93AA49F8B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/w5ZNfCvKSWysVTGpNucZqQ/zh-cn_image_0000002835942965.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6491092DE8627C02856DE0E1B4801694FE9C134148697F192656911353124BF9)
 
 该日志证明了同一个句柄在主线程的loop和TaskPool的TaskWorker线程上进行了初始化。
 
 接下来查看该SDK下的so代码，代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/twPqQqQkTiyi_JCV8sJIjQ/zh-cn_image_0000002800524990.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CABA093AD490FEDC76FE8E4615E07F53F8EFBBBD1E8C7B68D38680333A9C448)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/pvyG8vz8QPiUNdgBZw9eaA/zh-cn_image_0000002807502972.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD34E458BCAD012E11E3FF9E7DE6B408058A0310556C7BADF994AE685DE0A62)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/k6XQxqYoTjm5xnteVm6Gng/zh-cn_image_0000002829084861.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=8997E0D057E139F6BCE91E29BF180E25732E8EBC3C66F6C777674C35AC9A024E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/M7UTiylmQ9ud_BZ9I0mETA/zh-cn_image_0000002807782964.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AB380F862E40B392C23030CBF59F85E7132196271261C66A4412204532B538C)
 
 该代码保存了一个普通的uv\_async\_t对象在静态对象中，但未进行call\_once处理，导致每次导入组件时都会初始化，从而造成同一个句柄在不同的事件循环中被多次初始化。
 
@@ -749,15 +751,15 @@ Tid:39304, Name:OS TaskManager
 
 **案例一、某应用退出账号，重新启动闪退（偶现）**
 
-问题描述：应用存在double close导致偶现崩溃。复现步骤为退出账号后点击应用，出现crash。崩溃栈与文章第一幅图中的崩溃栈一致，主要集中在worker线程或与taskpool相关的线程（TaskManager线程、TaskWorker线程）。
+问题描述：应用存在double close导致偶现崩溃。复现步骤为退出账号后点击应用，出现crash。崩溃栈与文章第一幅图中的崩溃栈一致，主要集中在Worker线程或与TaskPool相关的线程（TaskManager线程、TaskWorker线程）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/lCfQauapR3GJ3RZGW0CCvg/zh-cn_image_0000002800684944.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA3F1EF44D3B3A116B2793BAAF0D342222F547E66E63BA9FE2E579F7FE3012C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/lhyqaSCUR_Oiwv1lIAe_ug/zh-cn_image_0000002835662965.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=DED1002B83903E8886825120455C002C44CEEE33A859BDBD840C710F56DA18DE)
 
 问题分析：
 
 排查应用方代码，代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/RfLrHp21QheqBVlWz1ZPYA/zh-cn_image_0000002800684938.png?HW-CC-KV=V1&HW-CC-Date=20261208T064854Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA719C6F55398D30435E5207ED297E1F2AFE8EC2B20F1EEE8D5AC72B4F8FE16D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/tIsogVRrTsCJ2uZ-j3juWQ/zh-cn_image_0000002835942967.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=E100772BFE1AE2F4A748382CB36C91EDA3297B1C52A44A9AD13CF1BA4DE2F7BA)
 
 其中rawFileDescriptor是资源管理子系统通过rawFilePath获取的文件描述符的管理对象。
 

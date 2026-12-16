@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: LocalHandle类型内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkTS内存泄漏故障模式说明 > LocalHandle类型内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:52+08:00
-doc_updated_at: 2026-09-03
-content_hash: sha256:f1f737bb14e7bcebc3a35b17b592a3e3939caf1b3b81bd18a639194dfa5186b3
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:c662445466101981965a370dadbc76b782e9909363643271432e15a4b65d0249
 ---
 
 ## 概述
@@ -66,11 +66,11 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
 
 代码中前端按钮调用Native接口no\_open\_close\_handle\_scope()，该接口在UV异步任务后触发AfterWorkCallback()回调函数。在AfterWorkCallback()函数中存在300次循环，每次循环创建一个内存大小为1MB的string对象。LocalHandle持有创建的对象，但不添加napi\_open\_handle\_scope()/napi\_close\_handle\_scope()来管理生命周期，该字符串对象为LocalHandleRoot。示例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/NHE4KtkRS2KD1zkRuwcahA/zh-cn_image_0000002829205875.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D32C8C94ACF6675D53135D067A7F65F31B0BD1F5E2254481C3590D27CF7021C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/es9TXfi3TamB1Sm_K4qo1w/zh-cn_image_0000002807782866.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E36D377E808F806D77AFD8BB4D2218EEDB6404158C1E6DDEBC176BE19C624B0)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VvWdpK3NTsqtYOofqcZhzw/zh-cn_image_0000002800526070.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C67B80C249E40688568054F99DFF7863E1542D08C2B79B101C53DA587AE9D8C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/pMKj-COySx6ASWUW2R3xuQ/zh-cn_image_0000002835662867.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=C461211BF527C8AB717530D39F8ACF22EC86B84B1FD4B5F5689374999015298A)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KNsitsWeTlagBK672VU2PA/zh-cn_image_0000002800526068.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6A6733C06DED31A30A870E091CCE4D6605AB38E34301FA5B9A7249BEA82A76A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/mVUf6ZdwSi-B8NS38EH9Wg/zh-cn_image_0000002835942869.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB131BE4A43A53FBFF9B8F14314BAA0DBD9D3530DEC5A949E20A31777BD6BCA)
 
 **问题分析思路**
 
@@ -80,11 +80,11 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
 
 3. 参考[运维态内存泄漏分析方法](bpta-overview-of-arkts-memory-leaks-overview.md#section1289738624)，发现内存快照中有大量Distance为1的string对象，在内存快照中占用了最多的内存。查看string对象的根节点类型为LocalHandleRoot，说明是LocalHandle持有ArkTS对象导致泄漏。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/5Y33GAAQRDmY_NLv5yaRxw/zh-cn_image_0000002829085933.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=F662B6FC910284B7D6F721F8D1FE05DAF69A146DF1415D2833CED981D831E753 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/rIBobGdfQNy6fKXS5gAdVw/zh-cn_image_0000002807502876.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=86D0449B7D106DC96DC7F328D45062CAF1063FDCBB9513FED3088FBEC3C33649)
 
 4. 使用[Handle泄漏检测工具使用方法](bpta-overview-of-arkts-memory-leaks-overview.md#section1943877608)进行进一步分析，找到对应创建LocalHandle引用的调用栈。检测工具获取的调用栈如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/NJ3rCpl2RvmRdxEPYlNvuw/zh-cn_image_0000002800686020.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=A57AC1F6FFBC168FBF1BFC898BD433C781672663C6C8AF4981450B4744898858)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/4QLE9cSnThuPZBu8iERlgw/zh-cn_image_0000002807782868.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAF42A82509DFF92813CDBE7AEAED63D0F4508D3837D55093475A40774706B6)
 
 5. 分析调用栈可知泄漏对象创建路径，结合业务代码分析是否存在内存泄漏场景。查看该调用栈，发现开发者没有调用napi\_open\_handle\_scope()和napi\_close\_handle\_scope()合理管控napi\_value的生命周期导致内存泄漏。
 

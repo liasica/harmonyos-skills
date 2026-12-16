@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-add-waterm
 title: 水印添加
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 水印添加
 category: best-practices
-scraped_at: 2026-12-08T14:48:46+08:00
+scraped_at: 2026-12-16T17:15:21+08:00
 doc_updated_at: 2026-11-03
-content_hash: sha256:70a42c49f9c17b7ee61860ae434f939f55d61f3e5f4b4fb834626f999d8ae6af
+content_hash: sha256:8d93021dcdbd726b0d94f957d0f8995578cafe14ba866365a47b526ccd44ab1a
 ---
 
 ## 概述
@@ -28,7 +28,7 @@ content_hash: sha256:70a42c49f9c17b7ee61860ae434f939f55d61f3e5f4b4fb834626f999d8
 
 某个页面背景上添加水印文字，实现效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/8I8804yeQWKdYZrO5PVYrQ/zh-cn_image_0000002829205717.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=1729E2E3C61E8A65685213BAC70F561F6DD4E94BF4D8E92D04755C71C8BF2148 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Hs3M_I8_TmK10aNlOW7OSg/zh-cn_image_0000002835547629.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B458B6E83DE0874E17AD067F9D89988CA6A36167FBEE418A8E8B27137A2FA0 "单击放大")
 
 ### 实现原理
 
@@ -64,10 +64,10 @@ content_hash: sha256:70a42c49f9c17b7ee61860ae434f939f55d61f3e5f4b4fb834626f999d8
    2. 实现绘制水印draw()方法。绘制的起点默认为坐标轴的原点（画布的左上角），通过坐标轴的平移及旋转，实现在画布的不同位置、不同角度绘制水印。如果水印有一定旋转角度，想保证第一个水印能完整显示，需要对绘制的起点做平移，平移距离通过旋转角度及水印宽高计算。
       * 旋转角度大于0，由下图可知，水印沿x轴方向平移距离positionX = tan(θ) \* 水印高度，即绘制起点为(positionX, 0)。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bpNlqaDLRH6dBSYWE8aR-g/zh-cn_image_0000002800685862.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C1212D556065DE337B03206ABD3F27AAEE194FE18FEFB6070F23C0040A5F64 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6jk_YZMXRFaqlpk7ZZ0CZg/zh-cn_image_0000002807107906.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=611D7CAC61E98664BEA97D15462FB09A04FCCC75FD956EF2E4C9D841E5CAEB2C "单击放大")
       * 旋转角度小于0，由下图可知，水印沿y轴方向平移距离positionY = tan(θ) \* 水印宽度，即绘制起点为(0, positionY)。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/Mm8KO3FkSOaTuaAM3wVJ0w/zh-cn_image_0000002800525912.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E3B86A7C5D0DB33A4189484DA801D1681E6BDD779F14F199F66F0211D636B91 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NcuvNprQSZaC2mzrzl2Tcw/zh-cn_image_0000002807107904.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4BCA8E5EAB8A8D32C1266A55362637F2B2AEC079358686124903AC02D0647BE "单击放大")
 
       最终通过CanvasRenderingContext2D.[fillText()](../harmonyos-references/ts-components-canvas-common-method.md#filltext)方法进行水印文字的绘制。
 
@@ -152,7 +152,7 @@ content_hash: sha256:70a42c49f9c17b7ee61860ae434f939f55d61f3e5f4b4fb834626f999d8
 
 保存的图片、拍照生成的图片等场景，需要添加水印。实现效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/4XZfZ6TLTfqz9NsfRJwZIg/zh-cn_image_0000002800525908.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A26270D2A31C7DBCC91E0CBD5B9F58A33AD5E50EF7E1CE4F840919347D36E1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/C7Ez29EJSImte-bQaHrD3A/zh-cn_image_0000002806947988.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=01C60F0541215B2E2F3A863D3CD3268E6F1599E61ED8ED349A0A971C92F20AB1 "单击放大")
 
 ### 实现原理
 
@@ -284,7 +284,7 @@ content_hash: sha256:70a42c49f9c17b7ee61860ae434f939f55d61f3e5f4b4fb834626f999d8
 
 在PDF预览页面点击添加水印按钮，生成带水印的PDF文档，并显示在预览页面中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3ElYXWKWSqamXpxkCyzEqg/zh-cn_image_0000002829085775.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=0935B2327A63452764B6A890BD45360CA5A1C75BCA89A8ADFF43B4F522688D12 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/eFQXUMzHStK2X5Mdpyf3Cw/zh-cn_image_0000002835387651.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=32696E9B755959EEA743B50C8C3203C0FB7D0DEC29796DA30DD1DF61ADCA4D7F "单击放大")
 
 ### 实现原理
 

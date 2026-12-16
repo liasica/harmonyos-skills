@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-maleoon-gp
 title: 马良GPU渲染优化
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 界面渲染性能优化 > 马良GPU渲染优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:48+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b2892367161c90fdce0a177a3ee6cecf43877caa419ad7e6a5d59cbbd0235d64
+scraped_at: 2026-12-16T17:15:23+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f31ad346ff205bb216daded791d57465eadc1e376d0494c139321e5f1dd6e961
 ---
 
 ## 概述
@@ -17,7 +17,7 @@ content_hash: sha256:b2892367161c90fdce0a177a3ee6cecf43877caa419ad7e6a5d59cbbd02
 
 图形渲染的基本流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/n_xUNzQiSNu_Vb7fBnxacw/zh-cn_image_0000002829343407.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=44EDC6575B5C8065E1C354029A5B6754271E2CF39786F71E871EE1A9D6F7BF22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/o_t5hfqsT2mctoM4YWYusA/zh-cn_image_0000002807502508.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=62FD12B6CE8788306D49CC380922BBECF7BE4C979A75A89B194AC90FAB73D965)
 
 **说明** 
 
@@ -41,7 +41,7 @@ vkAllocateMemory为了避免分配的内存没有真正被渲染线程使用，�
 
 根据资源需求，选择最为匹配的内存类型进行内存分配，相同类型的memory按照用户实际需求一次分配大块size用于不同类型的资源（比如index buffer、vertex buffer及uniform buffer），可以提升内存申请的效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/5TOzdGcCRwOODF2R5d93DQ/zh-cn_image_0000002829303359.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB36BDFA6AD792805C51C0757E4E0224C3906B3BEE4AF43F07FF3FC48D4147EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/CJtdYh-fSY-zFpHa0LgvDg/zh-cn_image_0000002807782500.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBED1150FFB2B64FD9DC95A2D8049187CFE6532D927E0F523EDA96291E952D96)
 
 * vkFreeMemory一定要与vkAllocateMemory成对使用，避免内存泄漏。
 * 绑定的memory资源尽量分时复用。
@@ -951,7 +951,7 @@ vkCmdEndRenderPass()；
 
 Job的执行顺序如下图所示，可见graphics jobs之间存在较大空隙，compute和graphics jobs为串行执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/ZC05PwyHRCuzrDiRkNnRKQ/zh-cn_image_0000002800943478.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=69508843B123062FFFA91EE7CB99F3410C3A958904238B0ED823776519272420)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kva8PVlESIGA2yS6LnJzhw/zh-cn_image_0000002835662501.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=904CC404DF1A4292D575A949324946879BC0F2A1A8207B87E8AB107262E467BB)
 
 为了避免以上情况出现，compute执行时，尽量让可以并行的graphics任务与compute同时执行。API序列如下所示：
 
@@ -972,7 +972,7 @@ vkCmdEndRenderPass();
 
 Job的执行顺序如下图所示，此时compute和graphics jobs可以并发执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/zbSPtejAS0yUIvfzLWR41w/zh-cn_image_0000002800783550.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064848Z&HW-CC-Expire=31536000000&HW-CC-Sign=698FCBE3FE0B8D82E91F0F7CEDB00E0EA6213226CC86CE0F736BC5B6E0309B11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/DY44h-jaR8GpISoThumqig/zh-cn_image_0000002835942503.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4E5ED17E054BCD5D36DD271992F023BC82EF391C47DCC3FD5C4CD2CEB07296C)
 
 **【不推荐】**
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 文件句柄非法关闭故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 文件句柄非法关闭故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:51+08:00
-doc_updated_at: 2026-09-03
-content_hash: sha256:e187f6fdcc070c9598025512efd9eae09c4acd0df5eed8329471a0bd9d7dfe0e
+scraped_at: 2026-12-16T17:15:26+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f29d0a71e79fd506895fbb08150c5b5e1de230cf2f68b5cf669e85dead6db7bb
 ---
 
 ## 根因描述
@@ -20,7 +20,7 @@ content_hash: sha256:e187f6fdcc070c9598025512efd9eae09c4acd0df5eed8329471a0bd9d7
 
 问题分析步骤如下：
 
-1. **确认故障类型：**根据LastFatalMessage的内容，判断具体的错误类型。常见的LastFatalMessage类型及其含义如下：
+1. **确认故障类型**：根据LastFatalMessage的内容，判断具体的错误类型。常见的LastFatalMessage类型及其含义如下：
 
    | LastFatalMessage | 含义 | 常见原因 |
    | --- | --- | --- |
@@ -35,7 +35,7 @@ content_hash: sha256:e187f6fdcc070c9598025512efd9eae09c4acd0df5eed8329471a0bd9d7
    在多线程场景下，fdsan日志中的owner信息不一定对应fd最初的属主。例如线程A关闭fd后，系统可能立即将相同的fd编号分配给线程B，并绑定新的owner tag。此时线程A再次错误关闭该fd时，fdsan日志中显示的actual owner可能已经是线程B的owner tag。
 
    因此，不能仅根据日志中的owner信息直接判断责任方，还需要结合fd生命周期、调用栈以及其他模块对该fd的使用情况综合分析。
-2. **代码分析**：通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用），结合调用栈文件和地址偏移，定位到具体业务代码行。根据代码上下文，分析其中存在的逻辑问题，找到异常使用或者释放fd的原因，必要时沿栈帧多分析几层。
+2. **代码分析** ：通过llvm-addr2line工具（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用），结合调用栈文件和地址偏移，定位到具体业务代码行。根据代码上下文，分析其中存在的逻辑问题，找到异常使用或者释放fd的原因，必要时沿栈帧多分析几层。
 3. **更多日志**：结合崩溃日志文件中的其他信息还原故障现场。同时参考hilog（HarmonyOS 日志系统，用于采集系统及应用运行日志）和kmsg（kernel message，内核消息日志，用于记录内核侧运行信息）等日志，进行综合定位。
 
 ## 关键字
@@ -96,7 +96,7 @@ content_hash: sha256:e187f6fdcc070c9598025512efd9eae09c4acd0df5eed8329471a0bd9d7
 
    说明3：由于fd被double-close触发fdsan检测，代码如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xIa88JdrQWm-L2-nQSUSaw/zh-cn_image_0000002800684916.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=30703596A9E3D86DBEC059CDE23D3F3C233DEB47DECB5B18F4DD69AB134D8270)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/xsJXN3PWT4KL9vTqm-Vd8A/zh-cn_image_0000002835942819.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=4282831F4F14B90B07012F1A27C19C7AE97CFA60690131F1A072B9540D14BE1C)
 
 **问题结论与总结**
 

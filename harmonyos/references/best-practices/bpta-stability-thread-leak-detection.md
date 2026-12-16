@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 线程泄漏类问题检测方法
 breadcrumb: 最佳实践 > 稳定性 > 稳定性检测 > 开发态稳定性检测 > 资源泄漏类问题检测 > 线程泄漏类问题检测方法
 category: best-practices
-scraped_at: 2026-10-29T08:03:25+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:f726df2abb51547f710dcc13d91847fb9001fe1aed4653405212356d4eca7b37
+scraped_at: 2026-12-16T17:15:25+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:f51fec0e60961aa7c89de1792476e155966fd4199df3291da945abffe95ee7e1
 ---
 
 ## 概述
 
 线程泄漏是指程序在运行过程中，动态创建了线程，但没能正确释放或终止这些线程，导致线程数量持续增长。每个线程会占用一个线程栈，线程泄漏不仅会导致内存泄漏，而且如果线程持续占用CPU，还会导致CPU资源耗尽。
 
-在使用“pthread\_create“创建线程后，即使子线程能自行结束，也要使用pthread\_join或pthread\_detach来回收子线程的资源。
+在使用“pthread\_create”创建线程后，即使子线程能自行结束，也要使用pthread\_join或pthread\_detach来回收子线程的资源。
 
 ## 实现原理
 
@@ -26,8 +26,8 @@ content_hash: sha256:f726df2abb51547f710dcc13d91847fb9001fe1aed4653405212356d4ec
 
 如果不知道明确的复现步骤，可以尝试如下方法：
 
-1. 打开“开发者选项”，同时打开它下面的子开关“系统资源泄漏日志”；
-2. 在应用中调用HiDebug.setAppResourceLimit设置thread泄漏上限值，默认为700，如果想快速复现问题，建议设置成更小的值；
+1. 打开“开发者选项”，同时打开它下面的子开关“系统资源泄漏日志”。
+2. 在应用中调用HiDebug.setAppResourceLimit设置thread泄漏上限值，默认为700，如果想快速复现问题，建议设置成更小的值。
 3. 启动[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/)工具进行稳定性测试，开发者可以选择应用探索测试，如果检测到异常，从工具中能获取到异常日志。
 
    **说明** 

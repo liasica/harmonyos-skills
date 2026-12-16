@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-high-perfo
 title: 高性能Protobuf解析
 breadcrumb: 最佳实践 > 性能 > 性能场景优化案例 > 对象序列化性能优化 > 高性能Protobuf解析
 category: best-practices
-scraped_at: 2026-12-08T14:48:49+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:8b987eabe68d2ed997e2f715218b801c301cc250fc8c1449006800607b464966
+scraped_at: 2026-12-16T17:15:24+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:d47d2463dc2cd03e09be447336de7ed274e3503d0ff3f25fab037a525d4bb5e8
 ---
 
 ## 概述
@@ -121,7 +121,7 @@ TurboTransProtobuf在跨线程数据传输方面采用了以下优化策略：
 
 ### 开发步骤
 
-1. 配置[引入TurboTransProtobufPlugin和TurboTransProtobuf三方库。](bpta-high-performance-protobuf-parsing.md#li139972026192313)依赖后，确保在工程根目录下的hvigorfile.ts文件内将sendable属性设置为true：
+1. 配置引入TurboTransProtobufPlugin和TurboTransProtobuf三方库依赖后，确保在工程根目录下的hvigorfile.ts文件内将sendable属性设置为true：
 
    ```typescript
    import { turboTransProtobufPlugin } from '@hadss/turbo-trans-protobuf-plugin';

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/multi-short-vid
 title: 多设备短视频界面
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 多设备界面开发案例 > 多设备短视频界面
 category: best-practices
-scraped_at: 2026-12-08T14:48:44+08:00
-doc_updated_at: 2026-10-28
-content_hash: sha256:f18612b013fa8e8f69eb19ac917119d0f6b5ba04ce92ffccb49fbc0d015609fb
+scraped_at: 2026-12-16T17:15:19+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:937595d7b44c2506b0f160804f560977e6b5dbcdcaa92bc369053bffc1fb591b
 ---
 
 ## 概述
@@ -30,7 +30,7 @@ content_hash: sha256:f18612b013fa8e8f69eb19ac917119d0f6b5ba04ce92ffccb49fbc0d015
 
 短视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[短视频](../design-guides/responsive-design-examples1-0000001957369849.md#section286164710457)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/D3MaevjzSICLeaP_-1iLdQ/zh-cn_image_0000002829084897.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE8B5011DBCAAB68326F534CBCA7AE160A6E1134D7EFD9E4514E9CA26BDBD599 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Quc4QfaZSOugAsY-v1ZDIg/zh-cn_image_0000002835386553.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=A003D97DA576F0ED70BF19E362AC289A0EE211C849A73A5A4FC8499F9858749C "单击放大")
 
 ## 工程管理
 
@@ -195,7 +195,7 @@ content_hash: sha256:f18612b013fa8e8f69eb19ac917119d0f6b5ba04ce92ffccb49fbc0d015
   在HAP包的module.json5文件中[abilities标签](../harmonyos-guides/module-configuration-file.md#abilities标签)下配置orientation属性为follow\_desktop，详细信息参考窗口旋转中[其他方向类型](../harmonyos-guides/window-rotation.md#其他方向类型)的跟随桌面旋转模式。
 * 窗口沉浸式
 
-  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
+  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](bpta-multi-device-window-immersive.md)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](../harmonyos-references/arkts-apis-window-window.md#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避让以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](../harmonyos-references/arkts-apis-window-window.md#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
 
 ### 首页
 
@@ -266,7 +266,7 @@ content_hash: sha256:f18612b013fa8e8f69eb19ac917119d0f6b5ba04ce92ffccb49fbc0d015
 
 短视频应用首页主要为推荐精品短视频。根据功能设计，将应用首页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/DXJL6x-hRv6NrfdRXM2uWg/zh-cn_image_0000002829204831.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1464BB7BE287C9590386230610520477026521AF35DEDA9978DB520BCCEACC8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IGz5wg6VSOqWy6oiZkmv8w/zh-cn_image_0000002807106810.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=911EB905FF48A6B53D5C9783263036061E148FF5980FD8F2637BF641C0723881 "单击放大")
 
 **界面开发**
 
@@ -294,7 +294,7 @@ content_hash: sha256:f18612b013fa8e8f69eb19ac917119d0f6b5ba04ce92ffccb49fbc0d015
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/g0a0o993QSuYlmljKNexUg/zh-cn_image_0000002800684982.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D1906FB121F79A703ADAC87A83837441607FC2FA5EB22BC44C671863155AEB0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/v6mzjyudSzup2iJT83QhDg/zh-cn_image_0000002806946914.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E531477E635BC144B5B444B82EFEE1A69007267ED044CC4AA56B28801D95088 "单击放大")
 
 **界面开发**
 
@@ -319,7 +319,7 @@ content_hash: sha256:f18612b013fa8e8f69eb19ac917119d0f6b5ba04ce92ffccb49fbc0d015
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/hShN1U4TSYWs8Yn265lzqw/zh-cn_image_0000002800525018.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=724F86D812086633E71CB8FF75BAFDB14A11CBC2FDBB051DC44F97EF6C007790 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Eg_73MPJRKK4wzhtyHjCVg/zh-cn_image_0000002835386559.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B468D93FE7D92BB8233C6ADFEC106D7F6BD4CE0898EA15F24121E8574A808B3 "单击放大")
 
 **界面开发**
 

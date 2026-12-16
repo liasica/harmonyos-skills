@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distribute
 title: 跨设备剪贴板常见场景
 breadcrumb: 最佳实践 > 技术创新 > 全场景 > 多端协同 > 跨设备剪贴板常见场景
 category: best-practices
-scraped_at: 2026-12-08T14:48:38+08:00
-doc_updated_at: 2026-12-01
-content_hash: sha256:c2b24ea59870f95c421a905ca5825211d61259c8d2504453c7c4c19f3d8c7a6b
+scraped_at: 2026-12-16T17:15:14+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:6f04f02a7edc657ff32011039d4313e6f79aee4f1021f6ad425b40bf0fada6e2
 ---
 
 ## 概述
 
-剪贴板分为本地剪贴板和跨设备剪贴板，本地剪贴板提供设备内的内容复制粘贴，跨设备剪贴板提供跨设备的内容复制粘贴。跨设备剪贴板通过全场景协同能力同步剪贴板内容，实现手机、PC/2in1、平板等设备间的无缝数据互通。
+剪贴板分为本地剪贴板和跨设备剪贴板，本地剪贴板提供设备内的内容复制粘贴，跨设备剪贴板提供跨设备的内容复制粘贴。跨设备剪贴板通过全场景协同能力同步剪贴板内容，实现手机、电脑、平板等设备间的无缝数据互通。
 
 当用户拥有多台设备时，可以通过跨设备剪贴板的功能，在A设备的应用上复制一段内容，粘贴到B设备的应用中，高效地完成多设备间的内容共享，其核心价值在于提升多设备协作效率。
 
@@ -43,7 +43,7 @@ content_hash: sha256:c2b24ea59870f95c421a905ca5825211d61259c8d2504453c7c4c19f3d8
 
 用户在任意应用（如短信、浏览器等）中复制包含特定标识的文本（如活动口令、订单号或链接等），随后打开目标应用（如商城应用、服务应用），应用能自动识别复制文本中预设的关键字或编码。应用在校验关键字格式、时效性或用户权限通过后，弹窗或直接跳转至关联的活动页面、订单详情页或其他特定功能模块。例如用户复制短信中的活动链接，打开商城应用后自动跳转至促销活动页，无需手动搜索或点击多级菜单。
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/63/v3/ZGOsN8L_TfGewvcKw3rR_A/zh-cn_media_0000002829085025.mp4?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=161E427B1715AF74202B8653E88A1D103EAAE37AB50E1D83C755E1CE55EA654C)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/25/v3/yrRW0HJIQnK4PE5nS_yOwQ/zh-cn_media_0000002835546747.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A4F6328C9BBBCDED63B7795D208227EDD2FC70EEC9B224D042BD90000BB0D48)
 
 **构建****数据存入剪贴板**
 
@@ -119,7 +119,7 @@ checkPermissionGrant(): void {
 
 随着富文本数据接入不同设备，为了使复制的数据能够被更多的设备B识别，设备A需要将同一份数据的多种样式存入剪贴板中。如设备A图文混排的富文本数据可以按[纯文本类型（'text/plain'）](../harmonyos-references/js-apis-pasteboard.md#常量)、包含文字样式及图片的[HTML类型（'text/html'）](../harmonyos-references/js-apis-pasteboard.md#常量)、[纯图片类型（'pixelMap'）](../harmonyos-references/js-apis-pasteboard.md#常量)等多种类型存入剪贴板。设备B选择需要的类型读取对应类型的数据，然后实现粘贴操作。剪贴板支持的数据类型请参考[@ohos.pasteboard (剪贴板)](../harmonyos-references/js-apis-pasteboard.md#常量)。
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/9c/v3/PbaUNvERSC2sEw6TgYtrGw/zh-cn_media_0000002829085027.mp4?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=963A437188CAD71404C5DAA852442272A05BDE991E22016D803700643735D0DC)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/f9/v3/wDuojldiQ-yOhdVWpUn_KQ/zh-cn_media_0000002835386771.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=165914F7F2A7EF5DE7919FDCB1C07C0C643FFD374CDDCAE61F27FA3B9349DA25)
 
 **构建数据存入剪贴板**
 
@@ -253,7 +253,7 @@ try {
 
 允许文件粘贴时，通常需要使用进度条将抽象进程转化为可视化的动态变化，帮助用户快速了解当前进展。
 
-[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/f8/v3/10gfh3RFS_KGURIfXGVKBw/zh-cn_media_0000002829204971.mp4?HW-CC-KV=V1&HW-CC-Date=20261208T064838Z&HW-CC-Expire=31536000000&HW-CC-Sign=47AE90619585C634F7A36842731515B2CA7A0CA6F89AD1EB7694556E045A43DA)
+[视频](https://contentcenter-videovali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_300_3/db/v3/hetE8o_JRUiI1kTciKwOlQ/zh-cn_media_0000002806947116.mp4?HW-CC-KV=V1&HW-CC-Date=20261216T091514Z&HW-CC-Expire=31536000000&HW-CC-Sign=99D2E6BA2708A4D0B8C12B6CFF0B66CD32E824DCF4EE5D70A756953A44B58E4B)
 
 **构建****数据存入剪贴板**
 

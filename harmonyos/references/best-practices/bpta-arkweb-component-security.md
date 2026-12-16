@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-com
 title: ArkWeb组件安全开发
 breadcrumb: 最佳实践 > 应用安全 > ArkWeb组件安全开发
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9ba509e2c32789fa5a6a15f4e40944ed26bc7877df8a62116814a5d937d78eef
+scraped_at: 2026-12-16T17:15:21+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:2069c7804e3f1abe6a1e5b3b814f78edc2d5179659a4797fb8e8950e9955fc9a
 ---
 
 ## 概述
@@ -314,7 +314,7 @@ ArkWeb默认不允许跨域访问本地文件资源，除非使用[setPathAllowi
 
 **【风险说明】**
 
-若允许ArkWeb组件同时加HTTP和HTTPS的混合内容，则会引入中间人攻击风险。
+若允许ArkWeb组件同时加载HTTP和HTTPS的混合内容，则会引入中间人攻击风险。
 
 **【反例】**
 
@@ -549,24 +549,36 @@ struct WebComponent {
 **【反例】**
 
 ```typescript
-let url: string = this.controller.getUrl();
-if (url === 'https://www.huawei.com') {
-  hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
-  // do some native invoke
-} else {
-  hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+jsBridge(cmd: string) {
+  try {
+    let url: string = this.controller.getUrl();
+    if (url === 'https://www.huawei.com') {
+      hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
+      // do some native invoke
+    } else {
+      hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+    }
+  } catch (error) {
+    hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
+  }
 }
 ```
 
 **【正例】**
 
 ```typescript
-let url: string = this.controller.getLastJavascriptProxyCallingFrameUrl();
-if (url === 'https://www.huawei.com') {
-  hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
-  // do some native invoke
-} else {
-  hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+jsBridge(cmd: string) {
+  try {
+    let url: string = this.controller.getLastJavascriptProxyCallingFrameUrl();
+    if (url === 'https://www.huawei.com') {
+      hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
+      // do some native invoke
+    } else {
+      hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+    }
+  } catch (error) {
+    hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
+  }
 }
 ```
 
@@ -1108,11 +1120,11 @@ struct WebComponent {
 }
 ```
 
-### 应用通过postMessage接口向网页传送敏感数据时，务必指定接收该消息的URI
+### 应用通过postMessage()接口向网页传送敏感数据时，务必指定接收该消息的URI
 
 **【描述】**
 
-在使用[WebMessagePort](../harmonyos-references/arkts-apis-webview-webmessageport.md)和网页建立连接时，需要保证通信对端网页可信。
+在使用[Interface (WebMessagePort)](../harmonyos-references/arkts-apis-webview-webmessageport.md)和网页建立连接时，需要保证通信对端网页可信。
 
 **【风险说明】**
 

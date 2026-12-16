@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-memory-bas
 title: 内存基础知识
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 分析内存占用问题 > 内存基础知识
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4ce6d8a6e57a92178752c1f53170c42fe89ea5f891d75ceacaed26c1e5e5b8a0
+scraped_at: 2026-12-16T17:15:22+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:3dc34d1f6cb6d9bed61bb2d0990a88dea47fa1f413576ad0a5af5777beb77caa
 ---
 
 ## 基本概念
 
 **内存组成关系图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FLfn-MMtS1GbO8CPILeBLw/zh-cn_image_0000002829343331.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=E55097353CBED36928CA177FA2B7956F9821924B7AB2896DD3200FFB026AF27C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/jJaVZbNwTNW1ij26Ggv0cA/zh-cn_image_0000002807502432.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB23522A14536EF0E9B1DEC607FBB21F4A1574FB21EA83F8C8BDAF111F39D1D6)
 
 上图展示了内存基础的组成部分（RSS，PSS，VSS，物理内存，Swap）之间的关系,下表对内存各组成部分进行详细介绍。
 
@@ -25,8 +25,8 @@ content_hash: sha256:4ce6d8a6e57a92178752c1f53170c42fe89ea5f891d75ceacaed26c1e5e
 | Graph | Graph代表图形内存，即DMA内存 | - | - |
 | VMA（Virtual Memory Area） | 用来描述进程虚拟地址空间中一段连续、属性相同的虚拟内存区域的核心数据结构。 | 内核管理虚拟内存的基本单元，决定内存权限、共享、文件映射属性。 | VSS是所有VMA长度的简单加和，不考虑物理内存是否分配。操作系统一般都会对VMA的个数做限制，超过限制会导致无法创建新的虚拟地址映射。 |
 | Ashmem（Anonymous Shared Memory） | 具备压力感知回收机制的匿名共享内存缓冲区。 | 通过Pin/Unpin机制解决共享问题，处理多进程环境下内存溢出风险。 | - |
-| ION 内存 | 内存管理器，用于硬件间分配共享物理缓冲区。 | 基于文件描述符的缓冲区所有权流转机制，解决内存共享问题。 | - |
-| GPU 内存 | 图形处理单元内存。 | 负责支撑界面渲染、游戏模型、视频解码显示以及图像处理滤镜等。 | 在移动端UMA（统一内存架构）下，GPU内存本质是系统内存的一部分，由GPU驱动管理。 |
+| ION内存 | 内存管理器，用于硬件间分配共享物理缓冲区。 | 基于文件描述符的缓冲区所有权流转机制，解决内存共享问题。 | - |
+| GPU内存 | 图形处理单元内存。 | 负责支撑界面渲染、游戏模型、视频解码显示以及图像处理滤镜等。 | 在移动端UMA（统一内存架构）下，GPU内存本质是系统内存的一部分，由GPU驱动管理。 |
 | 交换分区（Swap） | 当物理内存不足时，系统会将一些不活跃的内存页移到硬盘上的交换区。 | 增加系统的可用内存，但访问速度较慢。 | - |
 | 共享脏页（Shared Dirty Page） | 已经被修改过的共享内存页。 | 与其他进程共享时，建议确保访问安全。 | - |
 | 私有脏页（Private Dirty Page） | 进程私有的并且已经被修改的内存区域。包括堆栈、已分配但尚未释放的堆内存等。 | 完全属于单个进程，不能与其他进程共享。 | - |
@@ -47,7 +47,7 @@ content_hash: sha256:4ce6d8a6e57a92178752c1f53170c42fe89ea5f891d75ceacaed26c1e5e
 
 **应用内存组成图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/7KjMX37lT8O5Bx2dkaBhAw/zh-cn_image_0000002829303283.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CE4C3C20479F932C055402200312A845FA364CDDB8418E61770AD8ADF370B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Z1VqnVn0RKmIeqnOWs2ZCQ/zh-cn_image_0000002807782424.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BD5D2B2A889D1A991743449FA4E4BFC61D22D925E80FF79AFFB27B43D8B4B96)
 
 上图展示了应用进程映射的虚拟内存空间基本的组成部分，下表对内存各组成部分进行详细介绍。
 
@@ -56,7 +56,7 @@ content_hash: sha256:4ce6d8a6e57a92178752c1f53170c42fe89ea5f891d75ceacaed26c1e5e
 | 栈（Stack） | 存放函数调用栈帧，包括局部变量、参数、返回地址等。 | 每次函数调用时自动分配，函数返回后自动释放。 | 增长方向：向低地址增长。  限制：默认大小有限（通常几MB），过深递归可能导致栈溢出。 |
 | mmap分配区域 | 用于文件映射、匿名映射、共享内存、大块内存分配等。 | 使用mmap系统调用时； 使用malloc分配大块内存（超过阈值）时； 使用shmget创建共享内存； 使用mmap映射文件内容到内存进行读写。 | 优点：灵活，支持按需加载、共享访问。 |
 | 共享库（Shared Libraries） | 加载动态链接库（如 libc.so，libpthread.so）。 | 程序启动时由动态链接器加载，程序运行时通过dlopen加载。 | 特点：多个进程可以共享同一份物理页（节省内存）。包含在mmap分配区域。 |
-| 堆（Heap） | 动态分配内存，用于malloc，calloc，new 等操作。 | 在运行过程中根据程序需求动态扩展。 | 增长方向： 向高地址增长。  管理方式： 通过brk和sbrk系统调用来调整堆顶。 |
+| 堆（Heap） | 动态分配内存，用于malloc，calloc，new等操作。 | 在运行过程中根据程序需求动态扩展。 | 增长方向： 向高地址增长。  管理方式： 通过brk和sbrk系统调用来调整堆顶。 |
 | Heap Alloc | 已被分配并正在使用的堆内存大小。 | 每当程序显式地请求内存（例如通过new关键字或类似的内存分配函数）并且成功获得所需内存时，即视为已分配内存的一部分。 | 直接反映了应用程序当前实际使用的堆内存量。 |
 | Heap Free | 已在堆中分配但尚未被使用的内存。 | 初始分配时，整个可用堆空间被视为“自由”的。随着程序运行，部分自由内存被占用，剩余未被使用的部分即为Heap Free。 | 这部分内存可供后续分配使用，但如果长时间未被利用，则可能造成浪费。 |
 | ArkTS Heap | 由ArkTS管理的堆内存。它主要用于存储对象实例、变量等动态数据。 | ArkTS代码分配的堆内存。 | - |

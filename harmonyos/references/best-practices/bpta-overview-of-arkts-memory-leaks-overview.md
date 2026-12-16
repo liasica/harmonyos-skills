@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-o
 title: ArkTS内存泄漏故障模式概述
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > ArkTS内存泄漏故障模式说明 > ArkTS内存泄漏故障模式概述
 category: best-practices
-scraped_at: 2026-12-08T14:48:52+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:9cd76f8882a2ea44604540c3e24c4202e8d2ca2dddd20d5310553520debfaed3
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:7697a9cbdce8aeed06d9b7961a9cde9fecfb1f94f09d41c2ebdb68d9dcf334d0
 ---
 
 ## 概述
@@ -33,6 +33,7 @@ ArkTS支持多种GC Root类型，通过分析Root类型可定位虚拟机无法�
 
 1. VMRoot类型：虚拟机创建的模块级根节点，主要包括SourceTextModule和GlobalEnv两类。此类根节点本身由虚拟机管理，无需开发者主动释放，但其所引用的对象需要通过断开引用链来释放。
 2. LocalHandleRoot/GlobalHandleRoot类型：Handle本质上是Native代码对ArkTS对象的强引用，可防止GC提前回收该ArkTS对象。仅在开发者代码涉及Native交互时才会出现。Handle分为局部引用（LocalHandle）和全局引用（GlobalHandle）：
+
    * LocalHandle（napi\_value）：在Native代码执行上下文中创建的、作用域较短的引用，通过napi\_handle\_scope管理其作用域。
    * GlobalHandle（napi\_ref）：开发者自行管理生命周期的强引用，生命周期持久。出现内存泄漏时，需重点检查应用是否通过对应接口及时释放napi\_ref。
 
@@ -62,17 +63,17 @@ ArkTS支持多种GC Root类型，通过分析Root类型可定位虚拟机无法�
 | 内存堆 | 内存空间 | 内存上限 |
 | --- | --- | --- |
 | 主线程LocalHeap | OldSpace+HugeSpace | 350MB左右 |
-| NonMovableSpace | 64MB左右 |
+| 主线程LocalHeap | NonMovableSpace | 64MB左右 |
 | 子线程LocalHeap | OldSpace+HugeSpace | 687MB左右 |
-| NonMovableSpace | 64MB左右 |
+| 子线程LocalHeap | NonMovableSpace | 64MB左右 |
 
 **SharedHeap**：触发OOM时，默认对触发OOM的线程对应的共享堆对象进行采样，进程级堆快照需要开发者按需设置。SharedHeap的Space内存上限如下表所示：
 
 | 内存堆 | 内存空间 | 内存上限 |
 | --- | --- | --- |
 | SharedHeap | SharedOldSpace | 350MB左右 |
-| SharedHugeSpace | 350MB左右 |
-| SharedNonMovableSpace | 64MB左右 |
+| SharedHeap | SharedHugeSpace | 350MB左右 |
+| SharedHeap | SharedNonMovableSpace | 64MB左右 |
 
 **说明** 
 
@@ -96,7 +97,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 由于SharedHeap溢出时，触发OOM的线程未必是泄漏最严重的线程，且线程级快照中的SharedHeap对象信息可能不完整，此类场景需抓取进程级快照。
 
-**进程级内存快照**：包含整个进程的所有ArkTS对象。导出进程级快照的方法参考[开发态内存快照获取方法](bpta-overview-of-arkts-memory-leaks-overview.md#section9836115155612)。
+**进程级内存快照**：包含整个进程的所有ArkTS对象。导出进程级快照的方法参考[开发态内存快照获取方法](bpta-overview-of-arkts-memory-leaks-overview.md#开发态内存快照获取方法)。
 
 ### 内存快照格式说明
 
@@ -108,7 +109,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 **1.应用OOM时获取**
 
-应用发生ArkTS内存OOM时，系统自动生成rawheap快照文件。开发态可通过hdc命令从设备获取，运维态参考[OOM故障事件订阅方式说明](bpta-overview-of-arkts-memory-leaks-overview.md#section844818101813)。
+应用发生ArkTS内存OOM时，系统自动生成rawheap快照文件。开发态可通过hdc命令从设备获取，运维态参考[OOM故障事件订阅方式说明](bpta-overview-of-arkts-memory-leaks-overview.md#oom故障事件订阅方式)。
 
 **2.通过DevEco Studio获取**
 
@@ -128,13 +129,13 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 开发者可调用[hidebug.dumpJsHeapData()](../harmonyos-references/js-apis-hidebug.md#hidebugdumpjsheapdata9)接口导出heapsnapshot文件，或调用[hidebug.dumpJsRawHeapData()](../harmonyos-references/js-apis-hidebug.md#hidebugdumpjsrawheapdata24)接口导出rawheap文件。
 
-**2.通过****jsLeakWatcher接口获取**
+**2.通过jsLeakWatcher接口获取**
 
 开发者可调用[@ohos.hiviewdfx.jsLeakWatcher (ArkTS泄漏检测)](../harmonyos-references/js-apis-jsleakwatcher.md)接口导出heapsnapshot或rawheap快照文件。
 
 **3.通过故障事件订阅获取**
 
-开发者可通过[OOM故障事件订阅方式](bpta-overview-of-arkts-memory-leaks-overview.md#section844818101813)获取崩溃日志或rawheap文件。
+开发者可通过[OOM故障事件订阅方式](bpta-overview-of-arkts-memory-leaks-overview.md#oom故障事件订阅方式)获取崩溃日志或rawheap文件。
 
 **4.进程级快照获取**
 
@@ -148,7 +149,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 ### 开发态内存泄漏分析方法
 
-1.**排查泄漏对象**：
+1. **排查泄漏对象**：
 
 在DevEco Studio中打开内存快照文件，按Retained size降序排列内存对象，优先关注占用较大的业务对象。可通过聚类功能确认主要泄漏对象。此外，可对同一应用进程在相同场景下抓取两次快照进行对比，精确定位内存变化。
 
@@ -158,9 +159,9 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 **内存快照如何查看GC Root类型**：
 
-在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](bpta-overview-of-arkts-memory-leaks-overview.md#section14558183832315)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
+在Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种[ArkTS根节点类型](bpta-overview-of-arkts-memory-leaks-overview.md#arkts根节点类型)。RootType虚拟节点仅代表Root节点类型，Root节点被何种RootType虚拟节点持有，即代表该Root类型。四种RootType虚拟节点中，LocalHandleRoot类型和GlobalHandleRoot类型在API24及之后版本的内存快照中可以查看，VMRoot和FrameRoot在API26及之后版本的内存快照中可以查看。四种RootType虚拟节点如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/qHh_298FTbm33dSm-RtY4w/zh-cn_image_0000002800525330.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=97583590078FBFE6AB3CF2D58708658FA61A5E1B47472D610D3E64CF6EF208F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/IIBXh-M6SUGZbPIaamsYWA/zh-cn_image_0000002835662861.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=91E54670071466B52140448849B43667E3CDE308F08A19FA76072731FB1AB1F0)
 
 3. **进一步确认泄漏根因或堆栈**：
 
@@ -177,19 +178,19 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 3. 单击3处设置录制配置项。
 4. 在设置中关闭统计模式，打开录制异步栈，选择如下图4所示LocalHandle/GlobalHandle。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/KLU4VqgAQU-BH5ue3eDO9Q/zh-cn_image_0000002829205141.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6DF396C113952458C20472F0BF8278DFC8A10C8420DE54BC7D01A5787D19F5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/wzWqPZNJRVq6KPswcWunpA/zh-cn_image_0000002835942863.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF03F6B12C7F87074DB148CC63BFA0567BC4189788849F1E7FCF1127DB28143)
 
 2. 开始录制Allocation会话，操作应用的泄漏场景。
 
 3. 操作应用后结束录制，Allocation录制结束后会同步抓取内存快照。Handle泄漏检测工具分析步骤如下：
 
 1. 单击下图1处查看ArkTS Snapshot泳道。
-2. 依据[开发态内存泄漏分析方法](bpta-overview-of-arkts-memory-leaks-overview.md#section12155162055917)分析内存快照的结果，单击泄漏对象的根节点如下图2处。
+2. 依据[开发态内存泄漏分析方法](bpta-overview-of-arkts-memory-leaks-overview.md#开发态内存泄漏分析方法)分析内存快照的结果，单击泄漏对象的根节点如下图2处。
 3. 单击下图3处Native List查看ArkTS对象内存申请调用栈。双击Native List中的调用栈可以跳转至4处对应的完整调用栈。
 4. 下图4处显示的Category代表调用栈类别，GlobalHandle会标注Native(G)，LocalHandle会标注Native(L)。
 5. 选中下图5处ArkTS Object List，可以看到该调用栈申请的ArkTS对象，单击对应的跳转按钮可以跳转回2处内存快照中对应的ArkTS对象。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/61RswGLWQ-mx08d26qP8-w/zh-cn_image_0000002800525328.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C08B8D65FBCEE26840EAEB7FB27EC4ABAD9B75193687106991A87E922853A93 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/RaYGQzy7S-Gkr6oowCDoZQ/zh-cn_image_0000002807502870.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=C56BA555159DA3D866F171E2B40204627D36DB7A001A0A4AA24E784F59AF3BD5)
 
 ## 运维态内存泄漏分析
 
@@ -204,7 +205,7 @@ Snapshot是方舟虚拟机在运行时完整导出虚拟机内存堆中ArkTS对�
 
 应用OOM时会产生崩溃日志，重点关注[日志规格](../harmonyos-guides/jscrash-guidelines.md#日志规格)中的几个关键字段。日志中Error name显示故障类型，OOM时显示OutOfMemoryError；Error message显示错误信息，里面会有导致崩溃的申请内存的大小，崩溃的堆类型等信息；Stacktrace表示导致崩溃的故障堆栈信息。崩溃日志示例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/3TgzAwqeRzmUmUKCWqvkmg/zh-cn_image_0000002829085199.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A761407F4987E2FB2509346FCAAF6D85A5A75C9858B0EB173E4408FCDA5874E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/KfD18QU9Rp6vB_RFjh0EDw/zh-cn_image_0000002807782862.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DE11FF7B2271927F03010A8009E41BA648D52BCAFB5F33FAE7F62DF5F527C30)
 
 **rawheap文件**
 

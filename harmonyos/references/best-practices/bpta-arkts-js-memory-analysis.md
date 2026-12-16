@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-js-m
 title: 分析ArkTS/JS内存
 breadcrumb: 最佳实践 > 性能 > 性能分析 > 分析内存占用问题 > 分析ArkTS/JS内存
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
+scraped_at: 2026-12-16T17:15:22+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:3b96ab044508a9f2a0a58053a094ca05adb5313ffb8d8ad088e93f7d3c1188e1
+content_hash: sha256:a84b1ddbcc51fa4c051a4a95613bf4e9a8044aab0c74af98a60af92204dfa211
 ---
 
 ## ArkTS/JS内存布局
@@ -14,7 +14,7 @@ content_hash: sha256:3b96ab044508a9f2a0a58053a094ca05adb5313ffb8d8ad088e93f7d3c1
 
 在多线程环境中，Local对象在各线程间是隔离的，每个线程拥有独立的线程虚拟机内存堆，而共享堆则供所有线程共同使用。为了提高内存管理的效率，线程虚拟机内存堆和共享堆的内存被划分为不同的内存空间（Space），具体划分如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/tW74C1DFSaOXDOTij1lHQA/zh-cn_image_0000002800943396.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC2E5C5E9ED11B3806A0296FB3B2BF3DF6176CF802413BB650B32C6A9F2750B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/dDCuyUq4ToCal3dVCK_Qhg/zh-cn_image_0000002807782414.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC8002283406945EF953BACEF791EF3DC33B64D6D4ABA8BF17233B07C665FFA)
 
 | space名称 | space介绍 |
 | --- | --- |
@@ -33,7 +33,7 @@ content_hash: sha256:3b96ab044508a9f2a0a58053a094ca05adb5313ffb8d8ad088e93f7d3c1
 
 **图1** **可达性树的快照**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/JaKfLkd7SDmXJkaAHH7_oQ/zh-cn_image_0000002800783468.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=51CDEF27491FD9E1AE819D96B123A1A1983AC798CF45CB6CF8165C45F0CB9C67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/O5EBBvOHTUe3jMtRaaE7MQ/zh-cn_image_0000002835662415.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3C5B2CAD4ECE6E98CFD8F97D56B0EA44FF4F019E87DAA05D5D013F6F5512B43)
 
 在ArkTS中，对象之间存在引用和被引用的关系。图1中的箭头指向的都是被引用的对象。所有存活的对象都直接或间接地被GC Root引用，从GC Root到被引用对象的路径构成了该对象的引用链。因此，分析内存占用的关键在于结合业务判断，在合适的位置断开对象的引用链，从而使垃圾收集器能够回收未挂载在树上的内存节点。
 
@@ -53,7 +53,7 @@ DevEco Studio中Profiler Snapshot模板支持采集堆内存快照和对比功�
 
 **图2** DevEco Studio中Snapshot模板录制流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/N2gxv1DkTJm3eRcL2ejFGA/zh-cn_image_0000002829343327.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=86899809BAE487EB347BABE3613B8FEFE6211B1929DF47EB086C0C65377288CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/3rZYo2llSPq7wmgH2kGekQ/zh-cn_image_0000002835942417.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A0913686BB275FA269088DF099F2E051E02A1D94595F7BEE2C0BAA7B6BB2230)
 
 内存占用分析整体步骤可以简单描述为:
 
@@ -63,7 +63,7 @@ DevEco Studio中Profiler Snapshot模板支持采集堆内存快照和对比功�
 
    **图3** snapshot comparison特定场景对象抓取
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/eexzIv5zQRyYO55wAfnpAw/zh-cn_image_0000002829303279.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DD27A3E0CC6110C74D20A186456C9091C92280C9D1EAD5BCAEB8E1B1670CEC0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/kpv_3t3jT9Gs7uf0jKJYNQ/zh-cn_image_0000002807502424.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FD44F052BAC848CF7A8A1D747D5F1619A05C8B476CED70F9156808A94CBCDAA)
 4. 对比两次快照找出应该被回收但没被回收的对象。有多个对象在比较视图都存在时，可以重复多次步骤3的操作，分别和未进行操作时对比，观察是否存在对象和操作次数相同，进一步缩小内存占用对象的范围；
 5. 分析引用链，通过distance递减1的方式向上找出内存占用根因对象，断开引用链；
 6. 重复步骤1-5复测。
@@ -72,7 +72,7 @@ DevEco Studio中Profiler Snapshot模板支持采集堆内存快照和对比功�
 
 **图4** **快照对比页面概览**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/txqwD4ghR5SartH4UfkIeg/zh-cn_image_0000002800943398.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FAA2A3B65DC16C7A51C1F06966953C048603EC224327AD154D9E4956DD1A897)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/NB53ynXkSHuE6rmgp8zaKQ/zh-cn_image_0000002807782416.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=8033B810DC6EFE49E7033A90A9BF67D66EA74A3428FDC66C81F4CC4C039EB7F5)
 
 在分析引用链时，应遵循distance递减1的原则来查找上层引用节点。当存在单一引用链时，逐级展开引用链即可找到距离根节点为1的节点，从而确定唯一的引用链。如果引用链较为复杂，Current节点同时被A、B、C、D四个节点引用，那么Current节点的references展开后会同时显示这四个节点。只有按照优先解决最短链路的原则，即distance递减1的原则来查找上层引用节点，才能确保找到一条完整的链路，否则可能会陷入循环引用等问题，导致无用功。
 
@@ -94,7 +94,7 @@ DevEco Studio中Profiler Snapshot模板支持采集堆内存快照和对比功�
 
 **图5** **snapshot分析流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/l1Yk0VpdSJe8s1tOlaQboA/zh-cn_image_0000002800783470.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B42CCA416337BA54743D0772584E15FEA80C1633D004FCDA0DCB75B6308614A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Jq65XKQjTUG26FTZ5Kgkzw/zh-cn_image_0000002835662417.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2D3B3A225A56B77937656061CF422798D1328633A36AE98F0F78392662628F)
 
 总结：内存占用无法释放的根本原因是JS对象被native C++侧直接或间接持有，导致GC无法回收。解决方法是断开这些持有关系。如果native C++侧直接持有的GC Root节点在不断重复创建，需要释放这些Root节点对象。如果Root节点对象只有一个（nodeId相同）或无法释放，则应选择断开引用链。
 

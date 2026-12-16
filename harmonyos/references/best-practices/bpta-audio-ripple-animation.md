@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-ripp
 title: 基于AudioRenderer和AudioCapturer实现音频波形动画
 breadcrumb: 最佳实践 > 行业场景解决方案 > 影音娱乐 > 基于AudioRenderer和AudioCapturer实现音频波形动画
 category: best-practices
-scraped_at: 2026-12-08T14:48:46+08:00
+scraped_at: 2026-12-16T17:15:21+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:feeb2f53ae58a8fb7df8992d802a43071c48fed9f253a38beb8633a8eb68f2f5
+content_hash: sha256:6ebe1588974449307554d223ddfcd12133ca9ea9d8747cec97302b975f515773
 ---
 
 ## 概述
 
 音频波形动画是音频数据的线性波形显示，其中，水平X轴用于衡量时间，垂直Y轴用于衡量振幅，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/E3ohMtiXR7ekoEUhUSt6xQ/zh-cn_image_0000002800684970.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=B86DDD802908081088ABB168F4B60BCB1BAF70FE9FEA81CFE3CCC8125E5134D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Sv-GkSG9SdSzhA74Y_nnWA/zh-cn_image_0000002835386567.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=46C0253925FC941EDB618C759E7774A3F695E7652E4C04708EFBD955C2644BDA "单击放大")
 
 由于音频波形可以清晰地显示振幅变化，因此非常适合于直观显示声音、音乐等的音量大小变化，常用于用户在录音或播放录音过程中实时展示音量大小的场景。
 
@@ -25,7 +25,7 @@ content_hash: sha256:feeb2f53ae58a8fb7df8992d802a43071c48fed9f253a38beb8633a8eb6
 
 dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示中，通常使用dBFS衡量数字音频中的信号强度。其计算公式如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ORNW-gvLTBi7Qa4jmMquyQ/zh-cn_formulaimage_0000002829204833.png?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=5866BCFC9F828CD2855C2ACD288D36F59C7746F7D1C7052E0383ECAFD50BCFC6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/nPQoFgrmSnOVaK3UUvTqPQ/zh-cn_formulaimage_0000002835546543.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=49F3A232A76E65322C4AFD84439145541114E7E1976A91704156161EE16ED3A1 "单击放大")
 
 其中，A表示当前采样点的振幅值（即该时刻音频数据的瞬时数值）。Amax表示在当前位深下，系统所能表示的最大振幅值。
 
@@ -37,7 +37,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 开发者在开发录音播放等场景时，为了体现当前播放音量的大小，需要实现音频播放波形，下面将介绍如何基于AudioRenderer实现音频播放波形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/3_a3msIeThOs833mxSRX2Q/zh-cn_image_0000002800525016.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBAF1428FC4970E71686B8909672A165E0CA734467612CD02224163D8EA4BF89 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/pPzqpQYqRvSK9TxoWYhymw/zh-cn_image_0000002835546535.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=05959C445C92F5055CC584EFB256A949D62100358A29DDCF1C5574B012602BCD "单击放大")
 
 ### 实现原理
 
@@ -125,7 +125,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 开发者在开发通讯软件的语音录制发送、音乐录制等场景时，为了体现当前录制音量的大小，需要实现音频录制波形。下面将介绍如何基于AudioCapturer实现音频录制波形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/gyxCR36cSi-TRmaNCRRu9w/zh-cn_image_0000002800684974.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064845Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE646D7EF073F04ACDFB5B522B5C9D8CBD3D8FEF7B1BF922EA0386D577890E1B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ti3LqgP9Q_OX12O5272Tog/zh-cn_image_0000002806946916.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=D791A1306CD20F77827EA5D7D3942B59457D048148B934AB7792BF9F86BE08DB "单击放大")
 
 ### 实现原理
 

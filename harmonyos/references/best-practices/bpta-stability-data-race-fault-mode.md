@@ -3,19 +3,19 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 数据竞争异常访问故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 地址越界故障模式说明 > 数据竞争异常访问故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:52+08:00
-doc_updated_at: 2026-11-09
-content_hash: sha256:b287d7b6f704fa117157193bc4550b1519e87ff459b23560b4bf0e698b1b0deb
+scraped_at: 2026-12-16T17:15:26+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:38604c07a46320104098fbad48746cf987f8407e972a6159c77f69f65247ab87
 ---
 
-多个线程在未正确同步的情况下同时访问共享资源，可能引发数据竞争和并发访问异常。多个线程对同一数据进行读写操作时，可能导致数据状态异常或程序运行结果不确定，严重时甚至引发应用崩溃。由于线程执行时序导致该问题通常具有偶现性，难以稳定复现。[使能TSan](bpta-stability-tsan-detection.md#section14181102916475)（ThreadSanitizer）后，可记录冲突访问线程及其调用栈。本文结合典型案例，展示此类问题的日志特征与定位方法，具体包括：
+多个线程在未正确同步的情况下同时访问共享资源，可能引发数据竞争和并发访问异常。多个线程对同一数据进行读写操作时，可能导致数据状态异常或程序运行结果不确定，严重时甚至引发应用崩溃。由于线程执行时序导致该问题通常具有偶现性，难以稳定复现。[使能TSan](bpta-stability-tsan-detection.md#使能tsan)（ThreadSanitizer）后，可记录冲突访问线程及其调用栈。本文结合典型案例，展示此类问题的日志特征与定位方法，具体包括：
 
-* [多线程内存读写冲突](bpta-stability-data-race-fault-mode.md#section897465273712)
-* [多线程C++对象读写冲突](bpta-stability-data-race-fault-mode.md#section11589111619382)
-* [多线程并发内存释放后使用](bpta-stability-data-race-fault-mode.md#section686213314382)
-* [信号处理非法修改errno](bpta-stability-data-race-fault-mode.md#section1827017116513)
-* [信号处理调用非信号安全函数](bpta-stability-data-race-fault-mode.md#section129181254165220)
-* [非法重复解锁](bpta-stability-data-race-fault-mode.md#section690519775319)
+* [多线程内存读写冲突](bpta-stability-data-race-fault-mode.md#多线程内存读写冲突)
+* [多线程C++对象读写冲突](bpta-stability-data-race-fault-mode.md#多线程c对象读写冲突)
+* [多线程并发内存释放后使用](bpta-stability-data-race-fault-mode.md#多线程并发内存释放后使用)
+* [信号处理非法修改errno](bpta-stability-data-race-fault-mode.md#信号处理非法修改errno)
+* [信号处理调用非信号安全函数](bpta-stability-data-race-fault-mode.md#信号处理调用非信号安全函数)
+* [非法重复解锁](bpta-stability-data-race-fault-mode.md#非法重复解锁)
 
 ## 多线程内存读写冲突
 
@@ -37,7 +37,7 @@ content_hash: sha256:b287d7b6f704fa117157193bc4550b1519e87ff459b23560b4bf0e698b1
 
 问题分析步骤如下：
 
-1. 查看TSan日志中的报错关键字data race，确认问题属于多线程数据竞争异常。结合Read/Write of size和Previous read/write of size字段，确认发生冲突的线程、访问地址、访问大小以及读写类型，判断属于“写-写”冲突还是“读-写”冲突。结合Location is字段辅助判断冲突地址对应的内存类型，例如全局变量或堆对象。
+1. 查看TSan日志中的报错关键字data race，确认问题属于多线程数据竞争异常。结合Read/Write of size和Previous read/write of size字段，确认发生冲突的线程、访问地址、访问大小以及读写类型，判断属于"写-写"冲突还是"读-写"冲突。结合Location is字段辅助判断冲突地址对应的内存类型，例如全局变量或堆对象。
 2. 分析各个线程的调用栈，并通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体代码行。结合解析出的代码，分析问题根因。
 
 ### 关键字
@@ -82,7 +82,7 @@ content_hash: sha256:b287d7b6f704fa117157193bc4550b1519e87ff459b23560b4bf0e698b1
    WARNING: ThreadSanitizer: data race (pid=44827)
    ```
 
-   证据2：Write of size和Previous write of size表明两个线程对同一地址发生“写-写”冲突，Location is global表明冲突地址属于全局变量。
+   证据2：Write of size和Previous write of size表明两个线程对同一地址发生"写-写"冲突，Location is global表明冲突地址属于全局变量。
 
    ```screen
    Write of size 4 at 0x0057149e83d0 by thread T56:
@@ -97,13 +97,13 @@ content_hash: sha256:b287d7b6f704fa117157193bc4550b1519e87ff459b23560b4bf0e698b1
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，分别对日志中线程T56和线程T58的调用栈帧（重点关注各线程调用栈中的 #0、#1 帧）地址信息进行符号解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/WH2ouQZ5QJmP0Hrwtc_M7w/zh-cn_image_0000002800685092.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=022D2A03ADB247475E1FEBDBEE0215D20A5B818D1A1406B160C85D30441DF26A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/HzokcLKXR8adYgV-X6Wytw/zh-cn_image_0000002835942815.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EFF4E94699968B89E9E7315AC73290C0FA262AA68D25B521A085A8EDA2A923E)
 
    a. 代码第143行：创建多个线程共享访问全局变量DataRaceGlobal。
 
    b. 代码第160行：执行DataRaceSet1()函数，通过字符指针修改该地址对应的内存内容，该操作本质上是对共享变量执行写操作。
 
-   c. 代码第161行：执行DataRaceSet2()函数，直接对共享变量进行赋值操作，同样属于对共享变量的写操作。因此两个线程对同一内存位置执行并发写操作，且访问过程不存在同步保护，导致数据访问顺序不确定，产生“写-写”数据竞争。
+   c. 代码第161行：执行DataRaceSet2()函数，直接对共享变量进行赋值操作，同样属于对共享变量的写操作。因此两个线程对同一内存位置执行并发写操作，且访问过程不存在同步保护，导致数据访问顺序不确定，产生"写-写"数据竞争。
 
 **问题结论与总结**
 
@@ -129,7 +129,7 @@ content_hash: sha256:b287d7b6f704fa117157193bc4550b1519e87ff459b23560b4bf0e698b1
 
 问题分析步骤如下：
 
-1. 查看TSan日志中的报错关键字data race，确认问题属于多线程数据竞争异常访问。重点关注以下字段Read/Write of size、Previous read/write of size，了解不同线程分别进行了什么操作，确认冲突类型，可能是“写-写”冲突、“读-写”冲突等。日志Location is后的字段可以确认竞争内存位置，是否访问同一内存地址，可能存在全局变量竞争、堆对象竞争、对象成员竞争等。
+1. 查看TSan日志中的报错关键字data race，确认问题属于多线程数据竞争异常访问。重点关注以下字段Read/Write of size、Previous read/write of size，了解不同线程分别进行了什么操作，确认冲突类型，可能是"写-写"冲突、"读-写"冲突等。日志Location is后的字段可以确认竞争内存位置，是否访问同一内存地址，可能存在全局变量竞争、堆对象竞争、对象成员竞争等。
 2. 分析报错栈，并通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体代码行。结合解析出的代码分析问题根因。重点分析C++对象模型相关问题。例如对象成员读写竞争、对象状态修改竞争、STL容器内部状态竞争、迭代器失效访问和对象生命周期竞争等。
 
 ### 关键字
@@ -138,7 +138,7 @@ content_hash: sha256:b287d7b6f704fa117157193bc4550b1519e87ff459b23560b4bf0e698b1
 
 ### 案例分析
 
-**案例一：**对象销毁与虚函数调用竞争
+**案例一**：对象销毁与虚函数调用竞争
 
 **问题现象**
 
@@ -182,7 +182,7 @@ content_hash: sha256:b287d7b6f704fa117157193bc4550b1519e87ff459b23560b4bf0e698b1
    WARNING: ThreadSanitizer: data race on vptr (ctor/dtor vs virtual call) (pid=44670)
    ```
 
-   证据2：Write of size和Previous read of size表明两个线程对同一地址发生“写-读”冲突；Location is确认内存冲突位置。
+   证据2：Write of size和Previous read of size表明两个线程对同一地址发生"写-读"冲突；Location is确认内存冲突位置。
 
    ```screen
    Write of size 8 at 0x00571340a350 by thread T52:
@@ -197,7 +197,7 @@ content_hash: sha256:b287d7b6f704fa117157193bc4550b1519e87ff459b23560b4bf0e698b1
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/9gpVQQ63TRyZuJJlCTO-og/zh-cn_image_0000002800525144.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=A855836B91691F3528626914CE7A77508D413960BC4AB3B5D044B03C85FB706F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/EYN5Cx1MQw-q02UtT28aAg/zh-cn_image_0000002807502822.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=0228E3851F69A8FB153E1B30094329381427B35B6883FBAC8C8031A07A1BB0C1)
 
    a. 代码第126行：线程1执行obj->F()，通过基类指针调用派生类虚函数。由于虚函数调用依赖对象内部的 vptr，需要读取对象内存中的虚函数表指针信息。
 
@@ -212,7 +212,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 1. 建议使用互斥锁保护对象生命周期。
 2. 确保销毁前所有线程已退出。
 
-**案例二：**vector并发push\_back()导致容器状态损坏
+**案例二**：vector并发push\_back()导致容器状态损坏
 
 **问题现象**
 
@@ -253,7 +253,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
    WARNING: ThreadSanitizer: data race (pid=55532)
    ```
 
-   证据2：Read of size和Previous write of size表明两个线程对同一地址发生“读-写”冲突；Location is确认内存冲突位置。
+   证据2：Read of size和Previous write of size表明两个线程对同一地址发生"读-写"冲突；Location is确认内存冲突位置。
 
    ```screen
    Read of size 8 at 0x00557d754628 by thread T68:
@@ -268,7 +268,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/8fDC7nCrRrCkeyODGySwNw/zh-cn_image_0000002829085009.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDE5E0A11201ED2D48C74BBBD31A324CA2D135882931E2A4F22187BB67BCDEF5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/PfUcAXTxQv22bSAIHIY1CQ/zh-cn_image_0000002807782814.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B6DB713B593802F928B3C43B1E1C1819A22AF13ECF98D1D7B5F5A6D8B27085)
 
    a. 代码第236行：线程1调用非线程安全容器std::vector的读写操作push\_back()。
 
@@ -283,7 +283,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 1. 使用互斥锁保护共享vector。
 2. 使用线程私有vector，最后统一合并。
 
-**案例三：**多线程容器修改导致迭代器失效访问
+**案例三**：多线程容器修改导致迭代器失效访问
 
 **问题现象**
 
@@ -324,7 +324,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
    WARNING: ThreadSanitizer: data race (pid=1037)
    ```
 
-   证据2：Write of size和Previous read of size表明两个线程对同一地址发生“写-读”冲突；Location is确认内存冲突位置。
+   证据2：Write of size和Previous read of size表明两个线程对同一地址发生"写-读"冲突；Location is确认内存冲突位置。
 
    ```screen
    Write of size 8 at 0x00557d757868 by thread T45:
@@ -339,7 +339,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/K-kB_syITbSQ8VKbmpOPVA/zh-cn_image_0000002829204959.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=F89252B745EAC6A34800EF995340E351043F6CF317011260072AF86836C20B63 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/_1NITXwKRZ6k4HBr4eZ9FA/zh-cn_image_0000002835662815.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC60EB3702D8C49248A0F8CDE2F3B7E94488289AD1128E54E41C4B140828145)
 
    a. 代码第279行：线程1依赖容器迭代器进行读取。
 
@@ -379,7 +379,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
 ### 案例分析
 
-**案例：**使用了已释放的内存
+**案例**：使用了已释放的内存
 
 **问题现象**
 
@@ -425,7 +425,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
    WARNING: ThreadSanitizer: heap-use-after-free (pid=56349)
    ```
 
-   证据2：Write of size和Previous write of size表明两个线程对同一地址发生“写-写”冲突；Location is global表明冲突地址属于全局变量。
+   证据2：Write of size和Previous write of size表明两个线程对同一地址发生"写-写"冲突；Location is global表明冲突地址属于全局变量。
 
    ```screen
    Write of size 4 at 0x005722327830 by main thread (mutexes: write M0):
@@ -440,7 +440,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/jZAibp7aSAaw4x-Sosi_sg/zh-cn_image_0000002800685094.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=75A03346167E1CB7E11767746267990F75792B78E0CE0DBCFDD1BB9055103B2C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/lBh-TTPWSbmJfCP8AaH0Hg/zh-cn_image_0000002835942817.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A096BEDAF2AD47262BBCBB272A7ED446AB7653FAB47B69B6D3CBF3D307E7E6)
 
    a. 代码第88行：Previous write of size 8栈顶位置。
 
@@ -480,7 +480,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
 ### 案例分析
 
-**案例：**信号处理函数中修改了errno变量
+**案例**：信号处理函数中修改了errno变量
 
 **问题现象**
 
@@ -501,7 +501,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
        #2 0x5714528b64  (/data/storage/el1/bundle/libs/arm64/libentry.so+0x3a8b60) (BuildId: 3870db3853cf3654709c6af3560552f12c8c49c6)
        #3 0x55e7931c84  (/system/lib64/platformsdk/libace_napi.z.so+0x71c80) (BuildId: 450a6d44bdb4f26d59104e95c83ef40c)
 
-   SUMMARY: ThreadSanitizer: signal handler spoils errno (/data/storage/el1/bundle/libs/arm64/libentry.so+0x3a8188) (BuildId: 3870db3853cf3654709c6af3560552f12c8c49c6) 
+   SUMMARY: ThreadSanitizer: signal handler spoils errno (/data/storage/el1/bundle/libs/arm64/libentry.so+0x3a8188) (BuildId: 3870db3853cf3654709c6af3560552f12c8c49c6)
    ==appspawn==25179==Process memory map follows:
    ```
 
@@ -514,7 +514,7 @@ obj->F()和delete obj并发执行时，一个线程可能在调用虚函数，�
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，对调用栈中的#0、#1和#2栈帧信息进行符号解析，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rrs1PLnSR12zwZDm_VoYsQ/zh-cn_image_0000002829204957.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=3694E2868412B824DDDA4465D636CCEAFC5640D06384019C5CEEDD4495040263)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/COFScIEWSVG1PDt3Wlr63g/zh-cn_image_0000002807502824.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E66E9792154CF4186794FBE82FF37032262FD6CDC5B7F5D4C9FD8EBE88C7BE8)
 
    第63行代码表示信号处理函数破坏主程序原本的errno状态，errno是用于保存最近一次系统调用或库函数失败原因的错误码。如果信号处理函数修改了errno，会覆盖主程序原本有效的错误信息。
 
@@ -552,7 +552,7 @@ MyHandler中errno = 1的赋值破坏了错误码errno的设计用途，导致被
 
 ### 案例分析
 
-**案例：**信号处理函数中调用了非信号安全的函数
+**案例**：信号处理函数中调用了非信号安全的函数
 
 **问题现象**
 
@@ -585,7 +585,7 @@ MyHandler中errno = 1的赋值破坏了错误码errno的设计用途，导致被
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析#1，定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/_OnPmWmURKazBJaXQBqkWQ/zh-cn_image_0000002829085015.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE269D4A8514A6FBAA500097994CF8BA4EBE8C1EDF1130CA8B9665DCAB211C49 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/tmln3FSwRVifCLFsoFSA4A/zh-cn_image_0000002807782816.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF6FCB76F1EFEB9D6F23D51DB34E4AF80523E1989C3BE914E4341DDE4E79D78E)
 
    a. 代码第56行：调用了malloc()函数。
 
@@ -626,7 +626,7 @@ MyHandler中errno = 1的赋值破坏了错误码errno的设计用途，导致被
 
 ### 案例分析
 
-**案例：**解锁一个已经解锁/自己不拥有的锁
+**案例**：解锁一个已经解锁/自己不拥有的锁
 
 **问题现象**
 
@@ -658,7 +658,7 @@ MyHandler中errno = 1的赋值破坏了错误码errno的设计用途，导致被
        #3 0x57134e88b4  (/data/storage/el1/bundle/libs/arm64/libentry.so+0x3a88b0) (BuildId: 5b10acd6634163d6c34262d172117b894406cd26)
        #4 0x55e8b71c84  (/system/lib64/platformsdk/libace_napi.z.so+0x71c80) (BuildId: 450a6d44bdb4f26d59104e95c83ef40c)
 
-   SUMMARY: ThreadSanitizer: unlock of an unlocked mutex (or by a wrong thread) (/system/lib64/libclang_rt.tsan.so+0x960d0) (BuildId: 076da34c4d416d0e2540bbbb3105ad76348edaae) 
+   SUMMARY: ThreadSanitizer: unlock of an unlocked mutex (or by a wrong thread) (/system/lib64/libclang_rt.tsan.so+0x960d0) (BuildId: 076da34c4d416d0e2540bbbb3105ad76348edaae)
    ==appspawn==47165==Process memory map follows:
    ```
 
@@ -671,7 +671,7 @@ MyHandler中errno = 1的赋值破坏了错误码errno的设计用途，导致被
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)中对于llvm-addr2line的使用）等解析工具，完成调用栈解析#1，#2定位到具体代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/oLImJue-QQ2mol8mC-Nc7w/zh-cn_image_0000002800685100.png?HW-CC-KV=V1&HW-CC-Date=20261208T064851Z&HW-CC-Expire=31536000000&HW-CC-Sign=40CC6A1C90671FDF9791F7EBC9BCCDFA8833077E2F85136F0CE9AAA333F3BA18 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/yTpFW32iQrmDLu2s4Hn_Cw/zh-cn_image_0000002835662817.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CF9DCC044265982CF15C207840C4EF7677542A73EEB44D7BBA9EAC7D05ED026)
 
    a. 代码第43行：执行第一次local\_lock.unlock()后，互斥锁已处于未锁定状态。
 

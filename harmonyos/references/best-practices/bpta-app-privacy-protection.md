@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-privac
 title: 应用隐私保护
 breadcrumb: 最佳实践 > 安全设计 > 应用隐私保护
 category: best-practices
-scraped_at: 2026-12-08T14:48:56+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:2733c3798c138019276f0b3654fb76c21bd39b5ed7c996e118ee967170e272cb
+scraped_at: 2026-12-16T17:15:30+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:6e4e593800d69b15f9f72846ccd631431aa3bc6cc20655059f0a4cc7e07b5942
 ---
 
 ## 概述
@@ -106,7 +106,7 @@ content_hash: sha256:2733c3798c138019276f0b3654fb76c21bd39b5ed7c996e118ee967170e
 
 **图1** 权限申请弹窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/iNGXDoiXSR2chSOlQp1jaw/zh-cn_image_0000002829301829.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1186038618ED597AB5A595AE1DFE5A7A2EFD7354AF3717EE098C07D180D1FED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/fbpawC_5Q_O0YMd4NrEpUw/zh-cn_image_0000002807170034.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=25A8EC3C3CCC3D0F6B9E24600A520C12ECB5322A983129079B254718DDEA1725)
 
 接下来介绍模糊位置申请的实现方法：
 
@@ -188,7 +188,7 @@ content_hash: sha256:2733c3798c138019276f0b3654fb76c21bd39b5ed7c996e118ee967170e
 
 用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API9版本之后引入了@ohos.file.picker，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XJMJTBEDQwiB4AA9oe6brA/zh-cn_image_0000002829341881.png?HW-CC-KV=V1&HW-CC-Date=20261208T064855Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C71FD75E4EC155A416159D21CEC5BEE8DB387C5CBACED6EED4F90477F45BC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/TSrx9ybbT3G1L2b633MQuw/zh-cn_image_0000002835609691.png?HW-CC-KV=V1&HW-CC-Date=20261216T091529Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFD7F96F91B412C8320888C4E760A3FED0B866F818C3F97B455E6B1CA58FC45A)
 
 示例代码如下：
 
@@ -281,7 +281,6 @@ accessManager.requestPermissionsFromUser(this.getUIContext().getHostContext(), [
       hilog.info(0x0000, '[AppPrivacyProtection]', 'request permissions denied');
       // ...
     }
-  })
   .catch((error: BusinessError) => {
     hilog.error(0x0000, '[AppPrivacyProtection]',
       `request permissions exception. errCode = ${error.code}, errMessage = ${error.message}.`);

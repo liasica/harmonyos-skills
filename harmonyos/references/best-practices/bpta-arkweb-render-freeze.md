@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-ren
 title: ArkWeb Render进程卡死故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 应用冻屏故障模式说明 > ArkWeb Render进程卡死故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:52+08:00
-doc_updated_at: 2026-08-26
-content_hash: sha256:46070a7bc04fdb2672cf12c80327fc149738b4be811f3f0906bdda593b0cd9c6
+scraped_at: 2026-12-16T17:15:26+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:9b55fd04af6243dab616a1c96a02d5894519b380903e163962e096ae0246b33c
 ---
 
 ## 概述
@@ -38,7 +38,7 @@ content_hash: sha256:46070a7bc04fdb2672cf12c80327fc149738b4be811f3f0906bdda593b0
 
 首先看AppFreeze日志，找到关键字Total size of Immediate/High/Low events，此时发现下发的任务过多。
 
-```screen
+```log
  Total size of Immediate events : 14392
  High priority event queue information:
  Total size of High events : 1
@@ -54,7 +54,7 @@ Main handler dump end time: 2026-02-04 11:29:31.124
 
 trace分析如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/EOJq_lWsSmqwxl0wJ8ORVg/zh-cn_image_0000002829204839.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=497785834C9ECC931C9FE71C5006486D40C8DB6E5FF308B5B77FC2D7B0A40EF4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UtGRT-ELQk6teO3-8SBJ5Q/zh-cn_image_0000002835942847.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0017DC8F748E9DEE9A6A36CCC977A7207914624202BB35E4CED590F6BE1B39)
 
 在业务代码中搜索任务名称，可确定抛出任务过多的位置，从而减少抛出此类任务的数量。
 
@@ -76,7 +76,7 @@ trace分析如下图所示：
 
 本案例通过构造一个可以触发耗时JS操作的应用来进行问题说明。案例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/9mwbkcFNR76oSWgmUUvEiA/zh-cn_image_0000002800525024.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=E391FF9617C72D5C8476C830662614151701E2F0A49DCEDFE3A466497466C7CE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qrnYn1esRS29MDvSiRnfmg/zh-cn_image_0000002807502854.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E79607F29DFDEDDC860844796754EC7C1ECD0CB309A734B6B0060B013D08150)
 
 **问题现象**
 
@@ -86,7 +86,7 @@ trace分析如下图所示：
 
 根据onRenderProcessNotResponding的回调函数，可以看到具体的JS堆栈。
 
-```screen
+```log
 05-27 16:17:58.866   24005-24005   A03D00/com.tes..._freeze/JSAPP  com.test.js_freeze    I     onRenderProcessNotResponding: [jsStack]= startInfiniteLoop (resource://rawfile/test.html:28:9)
                                                                                                executeHeavyJS (resource://rawfile/test.html:25:9)
                                                                                                <anonymous>:1:1, [process]=24151, [reason]=0、
@@ -94,7 +94,7 @@ trace分析如下图所示：
 
 查看对应的JS代码可知耗时代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Jrp6SmBxT2yG6CVRDv1T4w/zh-cn_image_0000002829204837.png?HW-CC-KV=V1&HW-CC-Date=20261208T064852Z&HW-CC-Expire=31536000000&HW-CC-Sign=6004A70BB149F177A8EB8D345AC2966C9D1449B15F14D7AD7539DBDDBFB42DA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/llbPJlWjSXmPlNW0a-FWDw/zh-cn_image_0000002807782846.png?HW-CC-KV=V1&HW-CC-Date=20261216T091526Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBAD08BA4DA1BDEBF45B6B294B9737FCCC41F4E700EB38CF463350831D746A7A)
 
 **排查建议**
 

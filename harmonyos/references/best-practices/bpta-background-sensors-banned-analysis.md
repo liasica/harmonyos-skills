@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-background
 title: 应用退后台禁止使用传感器问题分析
 breadcrumb: 最佳实践 > 功耗 > 应用功耗分析 > 应用退后台禁止使用传感器问题分析
 category: best-practices
-scraped_at: 2026-12-08T14:48:49+08:00
+scraped_at: 2026-12-16T17:15:24+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:d17ea5536a07b3f815c8aa73811533e157fa98dd8d7b9728420ba6c1e2f23e67
+content_hash: sha256:50112c5943a6043111656f1599f8fa31a49292cb461d505f90d688e29b60b333
 ---
 
 ## 应用退后台禁止使用传感器介绍
@@ -26,22 +26,22 @@ content_hash: sha256:d17ea5536a07b3f815c8aa73811533e157fa98dd8d7b9728420ba6c1e2f
 
    * 方法一：通过DevEco软件日志栏中实时过滤(搜索栏支持正则匹配搜索)：(bundleName).\*open the sensor|(bundleName).\*close the sensor
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BI4f-nwSSKCFhF8flmegHQ/zh-cn_image_0000002829302131.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=B603BBE9E4CB1AB873E7FF04EBD9563F2A927615CD68FDD9A69B734B420BAA55)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/IdklPETnT1OdxjI9Mi0Wjw/zh-cn_image_0000002807782564.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=C52D6D0A522BD973C1F67634A07346466492A242F616711D6E3643DBFA652965)
 
    * 方法二：本地使用命令行控制台实时过滤日志：hdc shell hilog | grep -i "(bundleName).\*open the sensor|(bundleName).\*close the sensor"
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Ps6fvGQZSKC-3qpFbZf0vw/zh-cn_image_0000002800942258.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B77903FB287A87919F1E18E04CE82BA363E62BFCA70ACC7B0D834B4185E392)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/WOpID1j4Q-W7AjKXWNK0kQ/zh-cn_image_0000002835662565.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=1019D1DDB74CE665B03B8B365A784ADC533732258C91750837C553D24F853441)
 3. 判断应用在后台是否存在长时任务
 
    * 过滤关键词：suspend\_manager.\*(bundleName)
 
      + 应用后台不存在长时任务
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/KPUWn_XHQ9SowHDdWUPBdA/zh-cn_image_0000002800782330.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F32843333C3EA86BDA8929F7B7D8C77F49151FFDF53D1205C79D302EFAC9CF7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/V9jQKUqVQb2s_5RMSOMVYg/zh-cn_image_0000002835942567.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5398E2AA31A07CB0908EAF484696B5B3A297728615FD102EA32E32D3BF505D5)
 
      + 应用后台存在长时任务
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/giKLNLz4To2LFE-OMvIzcw/zh-cn_image_0000002829342189.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=09AD9A863FFF2BB7D9076D614188600C9A3B32C5A9224344EABE9A2FD09B9691)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dhe3irfsTL69A4yCmKrhCw/zh-cn_image_0000002807502574.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3295FB264CD134EAB0CFDAAA42C5F6613E8BE1B4E8F2D9DE74036B70BEF15A)
 4. 如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源。
 
    * 优化建议：在应用退后台后主动调用sensor.off关闭传感器
@@ -88,7 +88,7 @@ content_hash: sha256:d17ea5536a07b3f815c8aa73811533e157fa98dd8d7b9728420ba6c1e2f
 
    * 过滤日志关键词：(bundleName).\*open the sensor|(bundleName).\*close the sensor
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Sb1FEEfvQPeVMOzN-B3RGw/zh-cn_image_0000002829302133.png?HW-CC-KV=V1&HW-CC-Date=20261208T064849Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C7C0DEF0951D9B6BE336201287786E710C6AD7AA694F3EEE903B92B01BD580C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/B9xGp5nbT06clhSYjHU5Qg/zh-cn_image_0000002807782566.png?HW-CC-KV=V1&HW-CC-Date=20261216T091524Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F80D1DE18CBD055CEE35FE4B2EE7F195E520A87C19A0DDFAD8F55B5F40DB194)
 3. 如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源。
 
    * 优化建议：在应用退后台后主动调用sensor.off关闭传感器

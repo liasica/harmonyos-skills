@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pptimized-
 title: 组件绘制优化
 breadcrumb: 最佳实践 > 性能 > 性能优化 > 组件绘制优化
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:4a62337a0a0bc33c61a8401c1bac27b780605468c5a3dab618f8b7a33e4d7f63
+scraped_at: 2026-12-16T17:15:22+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:2f994a102769d1d3a12dbc7a3482fe356d3d2077490d674e35b5ff595d057bf6
 ---
 
 应用启动性能与FrameNode树的节点数量及属性相关，建议采取以下UI组件优化方案：
@@ -14,13 +14,13 @@ content_hash: sha256:4a62337a0a0bc33c61a8401c1bac27b780605468c5a3dab618f8b7a33e4
 
 **图1** 自定义组件生命周期流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/2YX62P26TkqluchZVk3MwQ/zh-cn_image_0000002829343341.png?HW-CC-KV=V1&HW-CC-Date=20261208T064847Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD1564F17B05023FD53D40D0370D556CEA2DB5B74EEDD7DB5FF6A3DE517DA4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/c4Gom13TTwyyjPfTJLo_RQ/zh-cn_image_0000002807502442.png?HW-CC-KV=V1&HW-CC-Date=20261216T091522Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F56C33805549A67A74B047EE4627C36EF7E474A1C2EDEE62D7B8452F9155273)
 
-自定义组件生命周期如上图所示。创建完成后，在执行build函数前，将先调用aboutToAppear()生命周期回调函数。此时若执行耗时操作，将阻塞UI渲染，增加UI主线程负担。因此，应避免在自定义组件的生命周期内执行高耗时操作。具体原理可参考[自定义组件生命周期](../harmonyos-guides/arkts-page-custom-components-lifecycle.md)。具体优化案例请参阅[避免在自定义组件的生命周期内执行高耗时操作](../doccenter-app-quality/bpta-ui-component-performance-optimization.md#section18755173594714)。
+自定义组件生命周期如上图所示。创建完成后，在执行build函数前，将先调用aboutToAppear()生命周期回调函数。此时若执行耗时操作，将阻塞UI渲染，增加UI主线程负担。因此，应避免在自定义组件的生命周期内执行高耗时操作。具体原理可参考[自定义组件生命周期](../harmonyos-guides/arkts-page-custom-components-lifecycle.md)。具体优化案例请参阅[避免在自定义组件的生命周期内执行高耗时操作](../doccenter-app-quality/bpta-ui-component-performance-optimization.md#避免在自定义组件的生命周期内执行高耗时操作)。
 
 ## 按需注册组件属性
 
-在开发应用UI界面时，为每个组件设置属性，进行UI样式和行为逻辑处理。如果单个组件设置多个属性且该组件在应用中频繁使用，单个属性的设置将显著影响应用性能。具体优化案例请参阅[按需注册组件属性](../doccenter-app-quality/bpta-ui-component-performance-optimization.md#section14178121175019)。
+在开发应用UI界面时，为每个组件设置属性，进行UI样式和行为逻辑处理。如果单个组件设置多个属性且该组件在应用中频繁使用，单个属性的设置将显著影响应用性能。具体优化案例请参阅[按需注册组件属性](../doccenter-app-quality/bpta-ui-component-performance-optimization.md#按需注册组件属性)。
 
 ## 减少布局计算
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: SIGTRAP断点或陷阱异常故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > CppCrash故障模式说明 > SIGTRAP断点或陷阱异常故障模式说明
 category: best-practices
-scraped_at: 2026-10-16T07:06:50+08:00
-doc_updated_at: 2026-10-15
-content_hash: sha256:8e054041d2dd2a262217737a2d3d126bc139180d6022a83add98411d7fd49d4b
+scraped_at: 2026-12-16T17:15:26+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:d9b4f189b3763a1147e29bc18ec392fa14c1536d0b2a3e81717626c5fd2975e1
 ---
 
 ## TRAP\_BRKPT软件断点
@@ -19,24 +19,22 @@ TRAP\_BRKPT是SIGTRAP信号的一种类型，通常由软件断点指令触发�
 此类问题，通常情况下，会有如下几种可能：
 
 1. 模块内使用断言机制触发断言失败。
-
 2. 模块检测机制使用BRKPT信号检测异常，常见有jemalloc的Double Free检测和CFI后向检测机制。
 
 备注：CFI检测拦截也会使用此指令，如遇栈帧符号信息包含.cfi内容，按照CFI问题排查分析，CFI检查机制触发信号场景对照表：
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
 | 信号 | si\_code | 触发场景和机制 | 典型架构/实现 | 底层指令/异常 | 关键特征 |
-| SIGTRAP | TRAP\_BRKPT | 软件CFI校验失败 | ARM64(LLVM -fsanitize=cfi配置) | brk #0 | 编译器插入，内核按照断点信号处理 |
-| SIGILL | ILL\_ILLOPC | 软件CFI校验失败 | x86\_64/ARM64(udf配置) | ud2/udf #0 | CPU视为非法操作码 |
-| SIGILL | ILL\_ILLPACCFI | 硬件CFI后向校验失败 | ARM64 v8.3+ | RETAA/RETAB | 高版本内核专门扩展的si\_code |
+| --- | --- | --- | --- | --- | --- |
+| SIGTRAP | TRAP\_BRKPT | 软件CFI校验失败。 | ARM64（LLVM -fsanitize=cfi配置） | brk #0 | 编译器插入，内核按照断点信号处理。 |
+| SIGILL | ILL\_ILLOPC | 软件CFI校验失败。 | x86\_64/ARM64（udf配置） | ud2/udf #0 | CPU视为非法操作码。 |
+| SIGILL | ILL\_ILLPACCFI | 硬件CFI后向校验失败。 | ARM64 v8.3+ | RETAA/RETAB | 高版本内核专门扩展的si\_code。 |
 
 问题分析的步骤如下：
 
-1. **确认类型：**查看CppCrash日志中的Reason字段，确认信号为SIGTRAP(TRAP\_BRKPT)。
-2. **分析崩溃堆栈：**反编译首帧地址的汇编指令是否为BRK指令（arm64架构为BRK指令，arm32为BKPT指令，x86为INT3指令）。
-3. **定位代码位置：**参考[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)使用llvm-addr2line工具定位行号，结合代码走读分析，何处触发BRK指令。
-4. **确认BRK原因：**分析使用断言或者采用BRKPT触发信号的模块机制。
+1. **确认类型：** 查看CppCrash日志中的Reason字段，确认信号为SIGTRAP(TRAP\_BRKPT)。
+2. **分析崩溃堆栈：** 反编译首帧地址的汇编指令是否为BRK指令（arm64架构为BRK指令，arm32为BKPT指令，x86为INT3指令）。
+3. **定位代码位置：** 参考[C++堆栈解析流程](../harmonyos-guides/ide-exception-stack-parsing-principle.md#section1735713501344)使用llvm-addr2line工具定位行号，结合代码走读分析，何处触发BRK指令。
+4. **确认BRK原因：** 分析使用断言或者采用BRKPT触发信号的模块机制。
 
 ### 关键字
 
@@ -61,7 +59,7 @@ TRAP\_BRKPT是SIGTRAP信号的一种类型，通常由软件断点指令触发�
 
    DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
 
-   证据1: 确认信号为SIGTRAP(TRAP\_BRKPT)。
+   证据1：确认信号为SIGTRAP(TRAP\_BRKPT)。
 
    ```screen
    Pid:40974
@@ -135,7 +133,7 @@ TRAP\_BRKPT是SIGTRAP信号的一种类型，通常由软件断点指令触发�
 
    DevEco Studio成功连接手机时，可打开日志窗口找到FaultLog选项，点击即可查看崩溃日志。
 
-   证据1: 确认信号为SIGTRAP(TRAP\_BRKPT)。
+   证据1：确认信号为SIGTRAP(TRAP\_BRKPT)。
 
    ```screen
    Pid:41223
@@ -145,7 +143,7 @@ TRAP\_BRKPT是SIGTRAP信号的一种类型，通常由软件断点指令触发�
    Process life time:52s
    Process Memory(kB): 97828(Rss)
    Device Memory(kB): Total 11699072, Free 640984, Available 5668864
-   Reason:Signal:SIGTRAP(TRAP_BRKPT)@0x00000059fbb88908 
+   Reason:Signal:SIGTRAP(TRAP_BRKPT)@0x00000059fbb88908
    LastFatalMessage:This is an unexpected memory usage behavior.may double free
    Fault thread info:
    Tid:41223, Name:ppcrashanalysis
@@ -206,7 +204,7 @@ LastFatalMessage字段信息中已标明存在内存重复释放问题，后续�
 
 **修复建议**
 
-释放指针赋值为nullptr，增加重复释放校验, 删除重复释放。
+释放指针赋值为nullptr，增加重复释放校验，删除重复释放。
 
 ### 常见易错代码预防建议
 

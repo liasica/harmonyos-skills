@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-folded-hov
 title: 折叠屏悬停态
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备界面开发 > 特殊界面布局场景 > 折叠屏悬停态
 category: best-practices
-scraped_at: 2026-12-08T14:48:42+08:00
+scraped_at: 2026-12-16T17:15:18+08:00
 doc_updated_at: 2026-10-15
-content_hash: sha256:573ff508f2030926cf09032d4820b3b69c18ff51cd37400297e7b01eadc5c0f8
+content_hash: sha256:53d62fc63d26a07b52ef34697a042aafca8c7619d0274676650a6dd781481dda
 ---
 
 ## 概述
 
 折叠屏提供独特的手持操作体验“悬停态”，用户可以将设备半折后立在桌面上，实现免手持体验。悬停态适用于不需要频繁交互的任务，如视频通话、视频播放、拍照和听歌。进入悬停态时，中间弯折区域难以操作且显示内容会变形，建议页面内容进行折痕区避让适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/zvGxiNI-QkWBYeJuwXXaEQ/zh-cn_image_0000002829205775.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A7DBF41464B9865ACADCFA80B61DC0644D6A3FEA19BEEF1BA7B9F2154FFE1B9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/w3U3tSosSseoJvnqdQT9nA/zh-cn_image_0000002835547517.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B329A039EBACB412AD79F1030FC64272D03CDBCEB0AF1D907138518654FF76D "单击放大")
 
 本文提供折叠屏悬停态的三种实现方式，并根据其特点给出各自的适用场景。
 
@@ -32,7 +32,7 @@ content_hash: sha256:573ff508f2030926cf09032d4820b3b69c18ff51cd37400297e7b01eadc
 
 本文以视频播放类应用的全屏播放页面为例，介绍FolderStack的自定义悬停态实现。同时，以游戏界面为例，介绍FoldSplitContainer的悬停态实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/IsVha-LkQx-qsyj36-3Q-Q/zh-cn_image_0000002829205781.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBF6A5B6EA98C96E35747ABE676D0BA97B65CFB2081B62335384E40B5F633670)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/mksh2CUOQs6-FRZmmv-q2g/zh-cn_image_0000002806947878.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4F165744C065B3F6AD37915619D5D834810109E7D545396DC151BA3BC7E7DA)
 
 ## 使用FolderStack组件实现悬停态
 
@@ -63,7 +63,7 @@ FolderStack({ upperItems: ['upper'] }) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/QusWA9UFTsOcHTwCA9L3oA/zh-cn_image_0000002829085831.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=6165A86EE1CE6506F29C902AF7E17E0757A94AD15090A9C5931AF26C5F225AA9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/BEsZBGQcRPizF6q3IjBFBw/zh-cn_image_0000002807107794.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=BADF27A8F684AEB0DDDE1DCDE0BF45456C5A64F2CD4C4887E064BDAB24DC6CF2 "单击放大")
 
 ## 使用FoldSplitContainer组件实现悬停态
 
@@ -73,7 +73,7 @@ FolderStack({ upperItems: ['upper'] }) {
 
 FoldSplitContainer的primary和secondary参数分别设置二分栏的上下区域的布局，extra参数设置三分栏中侧栏区域的布局；通过LayoutOptions参数设置各区域分栏的比例。当设备进入悬停态时，FoldSplitContainer会自动避让折叠屏折痕区。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/thMb7842RFu92xMUk5L-Iw/zh-cn_image_0000002829085833.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=93C9A3F2247C0DDB523A48D08A8F027FA4D991AA02EAFB40A58431230CBA0A10 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/raIj7RCzQ1SxjALqZ58oHQ/zh-cn_image_0000002835547521.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CB94146CD45C6BA00EBC5EB485B198BB283DF20759D1B0BF932451B99749C1 "单击放大")
 
 ### 开发步骤
 
@@ -90,7 +90,7 @@ FoldSplitContainer({
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/lhq04FEsTimBVgAxZKaqig/zh-cn_image_0000002800525970.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=E234EC385CD95FC743C4A94735B9A7703BE16C035A00D6F70E46126BA92177F1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/mcvjSGFNTlKA1gckSE0cZA/zh-cn_image_0000002835547519.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B69C784001FC81B5B71513A0EBEAFE9A37CEE633B14BEA9A1613A290CC99E4 "单击放大")
 
 ## 自定义实现悬停态
 
@@ -212,7 +212,7 @@ FoldSplitContainer({
    ```
 
 **图1** 视频播放页悬停态效果图  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/WtLlba9tQ4qIN_xVYpbU2g/zh-cn_image_0000002800685922.png?HW-CC-KV=V1&HW-CC-Date=20261208T064842Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A6C5105B1574C9727CEEA2401BBCCA676E9F99E4AA7C0C3B864319B607771B3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/uLS8h2lZRsOywT5B-FT9kw/zh-cn_image_0000002807107800.png?HW-CC-KV=V1&HW-CC-Date=20261216T091518Z&HW-CC-Expire=31536000000&HW-CC-Sign=80BB3DC955E02CBB2A2B6E6EC9968D22BFC7AC05C59F129072E2A8088B13B210 "单击放大")
 
 ## 示例代码
 

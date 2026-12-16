@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-devi
 title: 相机硬件差异
 breadcrumb: 最佳实践 > 一次开发，多端部署 > 多设备功能开发 > 相机硬件差异
 category: best-practices
-scraped_at: 2026-12-08T14:48:43+08:00
+scraped_at: 2026-12-16T17:15:20+08:00
 doc_updated_at: 2026-09-15
-content_hash: sha256:45873e8603a0f8eaaf489027eef9b3be3f694ad1713c915ced27f1aa37b81616
+content_hash: sha256:6da890ce157a2da70f3ba4aeb39f7642e83bd7f77fb531d0525f28cfa62b2f5a
 ---
 
 ## 概述
@@ -190,10 +190,10 @@ content_hash: sha256:45873e8603a0f8eaaf489027eef9b3be3f694ad1713c915ced27f1aa37b
 
    * 在折叠态时CameraPosition为CAMERA\_POSITION\_FRONT，效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/haFYHcIVRdmTuM1OL3zVqQ/zh-cn_image_0000002829205189.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=E65233E7B041D7CA3381D8230E2783D6A632F188B659B78AFD3E5CB67A9D6D59 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/dsz_yYQuQU2bun4w9qWtgw/zh-cn_image_0000002835386947.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1845D4C380A6A275F22188D63A8E5DC55BE5D974F89F8089B7D59C90A4A6E1C "单击放大")
    * 在展开态时CameraPosition为CAMERA\_POSITION\_BACK，效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/XZwDt3tZR3qPPy042P8nCw/zh-cn_image_0000002829085251.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F357FDF75E156517738220C42E96FA2EB3D9AA89789E6036541006CB297F389 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/JTfv4LY1SRSkA52d1NTPTQ/zh-cn_image_0000002835546911.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=19873A7C6FAED23739A63799CF50C6E9BB1948703A460577C522461F50D07ED2 "单击放大")
 2. 其他需要重置预览流的场景需要开发者单独处理。折叠状态切换（例如双折叠的折叠态切换至半折叠态），会导致显示屏幕变化，需要重新选择相机设备。所以在[display.on('foldStatusChange')](../harmonyos-references/js-apis-display.md#displayonfoldstatuschange10)中判断变化前后的折叠状态，并根据变化前使用的相机位置，选择变化后使用前置相机或后置相机。
 
    ```screen
@@ -456,7 +456,7 @@ capture(): void {
 
 悬停态对应折叠状态为FOLD\_STATUS\_HALF\_FOLDED。在进入悬停态时，可以设计特殊的用户体验，UX效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/yvM6SF3RSfqyigeQCgmM5w/zh-cn_image_0000002829205195.png?HW-CC-KV=V1&HW-CC-Date=20261208T064843Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DCAE73B0946354279D6224DFCE7ECA4CB51343A42A6815A6BEA7223B80285FF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/xy8piLMcRv6OTGb4sq007A/zh-cn_image_0000002807107194.png?HW-CC-KV=V1&HW-CC-Date=20261216T091519Z&HW-CC-Expire=31536000000&HW-CC-Sign=322209C38D712E7B542B2F3AE2679B9C9E2A9267FECC1BBE861F8A2538A7BBD9 "单击放大")
 
 ### 开发步骤
 

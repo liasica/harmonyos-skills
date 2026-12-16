@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用DMA内存泄漏故障模式说明
 breadcrumb: 最佳实践 > 稳定性 > 稳定性分析 > 稳定性故障模式说明 > 内存泄漏故障模式说明 > DMA内存泄漏故障模式说明 > 应用DMA内存泄漏故障模式说明
 category: best-practices
-scraped_at: 2026-12-08T14:48:53+08:00
-doc_updated_at: 2026-09-03
-content_hash: sha256:229d614830e9165781f31086828eb0f2960846fcb1690a90345baf3a07072e38
+scraped_at: 2026-12-16T17:15:27+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:26399b18063ea200f133a2ebbdf81acee78c1b21776a8401dbeed185ca2c200b
 ---
 
 ## 概述
@@ -25,11 +25,11 @@ DMA内存资源通常与图像显示等业务有关，一些常见的DMA内存�
 
 ### 运维态问题分析思路
 
-开发者可以根据[运维态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section10889164472315)对日志中的DMA内存维测信息进行分析，定位至本次DMA内存泄漏的可疑业务或泄漏点。
+开发者可以根据[运维态问题分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section10889164472315)对日志中的DMA内存维测信息进行分析，定位至本次DMA内存泄漏的可疑业务或泄漏点。
 
 ### 开发态问题分析思路
 
-如果开发者定位后确认是应用DMA内存发生了泄漏，可以按照[开发态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section796854014215)使用DevEco Studio中Profiler工具的Allocation功能来监控应用的内存占用情况和内存占用分布并抓取内存分配栈，以定位DMA内存泄漏的泄漏点。
+如果开发者定位后确认是应用DMA内存发生了泄漏，可以按照[开发态问题分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section796854014215)使用DevEco Studio中Profiler工具的Allocation功能来监控应用的内存占用情况和内存占用分布并抓取内存分配栈，以定位DMA内存泄漏的泄漏点。
 
 ## 案例分析
 
@@ -50,42 +50,42 @@ DMA内存资源通常与图像显示等业务有关，一些常见的DMA内存�
    LOGGER_MEMCHECK_PROC_INFO
    MM_DMABUF_INFO
    realtime:	2026/05/23 12:00:37
-   Process 	pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	exp_name	buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage	
-   xample.dfx_test	28812   	67      	130965504	7899    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-   xample.dfx_test	28812   	69      	130965504	5397    	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-   xample.dfx_test	28812   	71      	130965504	7900    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-   xample.dfx_test	28812   	73      	130965504	7901    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-   xample.dfx_test	28812   	76      	147456  	7902    	28812   	xample.dfx_test	srcImageSize-192x192-pixelMapSize-192x192-streamsize-5386-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	  	
-   xample.dfx_test	28812   	90      	131563520	13452   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-   xample.dfx_test	28812   	92      	131563520	14509   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-   xample.dfx_test	28812   	96      	131563520	13453   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
+   Process 	    pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	                                                                    exp_name	        buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage
+   xample.dfx_test	28812   	67      	130965504	7899    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	    pixelmap	pixelmap	28812   	0       	0
+   xample.dfx_test	28812   	69      	130965504	5397    	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	    pixelmap	pixelmap	28812   	0       	0
+   xample.dfx_test	28812   	71      	130965504	7900    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	    pixelmap	pixelmap	28812   	0       	0
+   xample.dfx_test	28812   	73      	130965504	7901    	28812   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	    pixelmap	pixelmap	28812   	0       	0
+   xample.dfx_test	28812   	76      	147456  	7902    	28812   	xample.dfx_test	srcImageSize-192x192-pixelMapSize-192x192-streamsize-5386-mimetype-png	mm_heap_helpers	            pixelmap	pixelmap	28812   	0       	0
+   xample.dfx_test	28812   	90      	131563520	13452   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	    pixelmap	pixelmap	28812   	0       	0
+   xample.dfx_test	28812   	92      	131563520	14509   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	    pixelmap	pixelmap	28812   	0       	0
+   xample.dfx_test	28812   	96      	131563520	13453   	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers     pixelmap	pixelmap	28812   	0       	0
    ......
    ************ endl ************
    ```
 3. 排查发现当前内存维测中存在大量重复size为“130965504”和“131563520”的DMA内存，并且这些size的内存块共占用超过5GB，因此可以确定这些内存出现泄漏：
 
    ```screen
-   Process 	pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	exp_name	buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage	
-   xample.dfx_test	28812   	69      	130965504	5397    	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
-   xample.dfx_test	28812   	77      	131563520	5398    	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0       	
+   Process 	    pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	                                                                    exp_name	    buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage
+   xample.dfx_test	28812   	69      	130965504	5397    	37152   	xample.dfx_test	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-32188836-mimetype-png	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
+   xample.dfx_test	28812   	77      	131563520	5398    	1428    	allocator_host	srcImageSize-7008x4672-pixelMapSize-7008x4672-streamsize-3422437-mimetype-jpeg	mm_heap_helpers	pixelmap	pixelmap	28812   	0       	0
    ```
 4. 根据这些DMA内存的“buf\_name”和“leak\_type”可以确定为PixelMap出现了泄漏，根据规则对“buf\_name”进行匹配，可以确定是[使用ImageSource完成图片解码](../harmonyos-guides/image-decoding.md)功能时发生了泄漏。
-5. 仅通过DMA内存标签无法直接定位到具体泄漏点，因此推荐开发者通过[内存栈日志获取方法](bpta-stability-dmaleak-fault-mode-overreview.md#section2689241446)获取DMA内存栈日志后，将内存栈日志导入DevEco Studio参考[内存栈日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section94641340515)定位到DMA内存调用栈如下：
+5. 仅通过DMA内存标签无法直接定位到具体泄漏点，因此推荐开发者通过[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section2689241446)获取DMA内存栈日志后，将内存栈日志导入DevEco Studio参考[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section94641340515)定位到DMA内存调用栈如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Oza0XYOjTU6liWXAg9oT4g/zh-cn_image_0000002800525742.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7C900CDBCBC4A5106DE5C68770234A8B67AC9DFAAE2A2DC0EFFBE75684BF31 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/s5G--jt1TwmOLLTK-NHgjw/zh-cn_image_0000002807782876.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EBA339E8F874222925293B91F2D07362812342E2FC752DEDC6E4437AB8F6864)
 6. 结合代码分析，发现当前应用通过createImageSource()函数申请了超大DMA内存但是未释放，最终导致DMA内存泄漏问题。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/NqLJ_nC1RZiJeoLXAqHjiw/zh-cn_image_0000002800525740.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=F292A10C554B8D63D68ED81AD1B47801D22E37F4A3BD83B93B3D3732B7275B30 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/jcOHjnOlQ9uzoUx7sJfFMA/zh-cn_image_0000002835662877.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C67EB27B49E8B488A56D3BB410D0625FB234BF4DB31CC5430FBE230FF955A7D)
 
 **开发态问题分析：**
 
-对于开发态存在的问题，开发者大致能够推断出当前出现DMA内存泄漏的场景，那么可以参考[开发态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section796854014215)抓取DMA内存调用栈如下：
+对于开发态存在的问题，开发者大致能够推断出当前出现DMA内存泄漏的场景，那么可以参考[开发态问题分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section796854014215)抓取DMA内存调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/Yb9iReUIQzSj7evRFxfzlg/zh-cn_image_0000002829205549.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=51BE223F30A180CD05797CB9A8F6D37824F8A4E007B8FDAA5B3F6A42D91E30F7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/sAbXaQW8T8unkpBjfCV-Fw/zh-cn_image_0000002835942879.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6D7AEE58630277EEA2B4337FD63FB4E90721A7A7703571CB9B1F8C9BE9C3F16)
 
 结合代码分析，发现当前应用通过createImageSource()函数申请了超大DMA内存但是未释放，最终导致DMA内存泄漏问题。内存调用栈指向的代码段如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/HWiVAHF0TfyrsHE2usI7rA/zh-cn_image_0000002829085603.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=2613060B4907ECFBEEFD1C70F4A3052A289C0CA842193F1361B18EAC98FCDB93 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/H83BulOzQZupIESTKm7_7g/zh-cn_image_0000002835662877.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=62987E577BAC9BF32260A895CC8104B9D87B1088EF8F1FF121BDEE705430F94F)
 
 ### 案例二：ArkWeb组件使用不当导致内存泄漏
 
@@ -103,45 +103,45 @@ DMA内存资源通常与图像显示等业务有关，一些常见的DMA内存�
    LOGGER_MEMCHECK_PROC_INFO
    MM_DMABUF_INFO
    realtime:	2026/06/02 21:31:39
-   Process 	pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	exp_name	buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage	
-   xample.dfx_test	52223   	70      	101122048	24041   	51660   	allocator_host	NULL    	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0       	
-   xample.dfx_test	52223   	72      	101122048	22100   	51660   	allocator_host	NULL    	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0       	
-   xample.dfx_test	52223   	74      	101122048	23399   	51660   	allocator_host	NULL    	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0       	
-   xample.dfx_test	52223   	76      	101122048	23400   	51660   	allocator_host	52223   	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0       	
-   xample.dfx_test	52223   	551     	13418496	23460   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-391	1520    	0       	0       	
-   xample.dfx_test	52223   	561     	13418496	23461   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-356	1520    	0       	0       	
-   xample.dfx_test	52223   	563     	13418496	24098   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-365	1520    	0       	0       	
-   xample.dfx_test	52223   	573     	13418496	24103   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-392	1520    	0       	0       	
-   xample.dfx_test	52223   	575     	13418496	24104   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-390	1520    	0       	0       	
-   xample.dfx_test	52223   	579     	13418496	23464   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-383	1520    	0       	0       	
-   xample.dfx_test	52223   	595     	13418496	23465   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-401	1520    	0       	0       	
-   xample.dfx_test	52223   	597     	13418496	23466   	1301    	allocator_host	NULL    	mm_heap_helpers	last_buffer	web-surface-329	1520    	0       	0       	
+   Process 	    pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	exp_name	    buf_type	leak_type	                ahost-cpid	ahost-iova	ahost-usage
+   xample.dfx_test	52223   	70      	101122048	24041   	51660   	allocator_host	NULL    	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0
+   xample.dfx_test	52223   	72      	101122048	22100   	51660   	allocator_host	NULL    	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0
+   xample.dfx_test	52223   	74      	101122048	23399   	51660   	allocator_host	NULL    	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0
+   xample.dfx_test	52223   	76      	101122048	23400   	51660   	allocator_host	52223   	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0
+   xample.dfx_test	52223   	551     	13418496	23460   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-391	            1520    	0       	0
+   xample.dfx_test	52223   	561     	13418496	23461   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-356	            1520    	0       	0
+   xample.dfx_test	52223   	563     	13418496	24098   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-365	            1520    	0       	0
+   xample.dfx_test	52223   	573     	13418496	24103   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-392	            1520    	0       	0
+   xample.dfx_test	52223   	575     	13418496	24104   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-390	            1520    	0       	0
+   xample.dfx_test	52223   	579     	13418496	23464   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-383         	1520    	0       	0
+   xample.dfx_test	52223   	595     	13418496	23465   	1301    	allocator_host	52223   	mm_heap_helpers	last_buffer	web-surface-401	            1520    	0       	0
+   xample.dfx_test	52223   	597     	13418496	23466   	1301    	allocator_host	NULL    	mm_heap_helpers	last_buffer	web-surface-329	            1520    	0       	0
    ************ endl ************
    ```
 3. 排查发现当前内存维测中存在大量重复size为“101122048”和“13418496”的DMA内存，并且这些size的内存块共占用超过2.5GB，因此可以确定这些内存出现泄漏：
 
    ```screen
-   Process 	pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	exp_name	buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage	
-   xample.dfx_test	52223   	102     	101122048	5702    	51660   	allocator_host	NULL    	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0  	
-   xample.dfx_test	52223   	597     	13418496	23466   	1301    	allocator_host	NULL    	mm_heap_helpers	last_buffer	web-surface-329	1520    	0       	0    	
+   Process 	pid     	fd      	size_bytes	ino     	exp_pid 	exp_task_comm	buf_name	exp_name	buf_type	leak_type	ahost-cpid	ahost-iova	ahost-usage
+   xample.dfx_test	52223   	102     	101122048	5702    	51660   	allocator_host	NULL    	mm_heap_helpers	xcomponent	xcomponent-s-surfaceView	1520    	0       	0
+   xample.dfx_test	52223   	597     	13418496	23466   	1301    	allocator_host	NULL    	mm_heap_helpers	last_buffer	web-surface-329	1520    	0       	0
    ```
 4. 根据这些DMA内存的“buf\_name”和“leak\_type”与DMA命名规则进行匹配，确定是ArkWeb组件发生了泄漏。开发者后续可以通过排查使用ArkWeb组件的业务，找到DMA内存泄漏点。
-5. 通过[内存栈日志获取方法](bpta-stability-dmaleak-fault-mode-overreview.md#section2689241446)获取内存调用栈后，按照[内存栈日志分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section94641340515)找到可疑内存块及其调用栈如下图所示：
+5. 通过[内存栈日志获取方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section2689241446)获取内存调用栈后，按照[内存栈日志分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section94641340515)找到可疑内存块及其调用栈如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/L2W67PRmQIOdjTFwEHcYGQ/zh-cn_image_0000002829085605.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C670E09FBC60EB369A4FF661321D22DBC46F649DED8166F6766D2F9816B257 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/XHtbUOU7S96lI2vNc30Dhg/zh-cn_image_0000002807502886.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC4B896456260ABEEA104F577F2E2258A276161E9A6332ACD43CDE4A346E92CB)
 6. 结合代码分析，发现应用通过RequestBufferBySurfaceId()函数拿到JS层下发的ArkWeb组件相关的SurfaceId，并申请了5个尺寸为5000×5000的超大buffer并循环导入到Surface组件中进行渲染，最终导致应用整体DMA内存冲高无法回落。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/r0LGhAjuT0uvnYMchLuKvQ/zh-cn_image_0000002800685686.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3E9889901ACA9655C5CBBB1F506F58BBD30E316DE7EBC978B9594CC960EBDB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/QmW7EOBWSxecdz5Gw_yFaQ/zh-cn_image_0000002807782878.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F71D13278FC410A73060C02B935CB0A1E8C21857C0AF91D6B385B0BFD88C0B)
 
 **开发态问题分析：**
 
-对于开发态存在的问题，如果开发者大致能够推断出泄漏问题发生的场景，并且在问题复现过程中，发现当前allocation中DMA内存增长趋势最快，那么可以参考[开发态问题分析方法](bpta-stability-dmaleak-fault-mode-overreview.md#section796854014215)抓取DMA内存调用栈如下：
+对于开发态存在的问题，如果开发者大致能够推断出泄漏问题发生的场景，并且在问题复现过程中，发现当前allocation中DMA内存增长趋势最快，那么可以参考[开发态问题分析方法](../doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview.md#section796854014215)抓取DMA内存调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rNYX9gifT5S1fMpoueZs4Q/zh-cn_image_0000002829085607.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=6956A1F40E4AD0E210C7980B93D4BA35D62BDACA3F058706764E5A8E2E227DC5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ywkOojw3StG6JDY7dawnng/zh-cn_image_0000002807502886.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE0088197C1613A014F8D24F5A4D182CFC2685B3885E9625C060D485251ED3C)
 
 结合代码分析，发现应用通过RequestBufferBySurfaceId()函数拿到JS层下发的ArkWeb组件相关的SurfaceId，申请了5个尺寸为5000×5000的超大buffer并循环导入到Surface组件中进行渲染，最终导致应用整体DMA内存冲高无法回落。内存调用栈指向的代码段如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/NLhMZuT9ROOELCed2LW_cA/zh-cn_image_0000002800525736.png?HW-CC-KV=V1&HW-CC-Date=20261208T064853Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81ED8A0F40076F9F86D96694C655AC9779A8CA7FA883944B4CC1ACD73BAFDF0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Bq3QfzWJQ2a2UrOh5qY7wg/zh-cn_image_0000002807782878.png?HW-CC-KV=V1&HW-CC-Date=20261216T091527Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB7DFB42FC0B7C243F45DF7AF38BFCF1DF50638A3579D8655CA2D8A53681BB67)
 
 ## 修复建议
 

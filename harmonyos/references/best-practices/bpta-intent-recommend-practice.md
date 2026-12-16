@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-intent-rec
 title: 意图框架习惯推荐场景
 breadcrumb: 最佳实践 > AI使能 > 意图框架习惯推荐场景
 category: best-practices
-scraped_at: 2026-12-08T14:48:47+08:00
+scraped_at: 2026-12-16T17:15:21+08:00
 doc_updated_at: 2026-10-28
-content_hash: sha256:1f1c2394af7c4bf01064702554f6199222be128f3a133444ef47e70d9c06852e
+content_hash: sha256:013332bcbf634096daf4279885d8abc6b9f0b2dfc60731dcb5c7171aead221b1
 ---
 
 ## 概述
@@ -24,11 +24,11 @@ content_hash: sha256:1f1c2394af7c4bf01064702554f6199222be128f3a133444ef47e70d9c0
 
 以“音乐播放”为例，从意图注册、意图共享以及意图调用三大块介绍意图运行的开发过程。如果应用支持播放功能并且需要实现推荐播放接续，例如音乐、长视频以及课程的播放接续，可以参考本文。首先需要在设置中开启意图框架调试，如下图所示。确保意图框架调试开启且在界面成功展示设备支持测试应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/k_n1M2IRTnagvzkztQB3yA/zh-cn_image_0000002829204773.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CACEA46E63AA7F3A8BC1E40604C4F7CC44F6D20229C461CCD350B9F5C5C590B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/x8-tq1BeTj-6UWxXG6lWmw/zh-cn_image_0000002835546443.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=17938E4FCB60BAA27AC2F69171EF214DCF57FFD8FCEE891C8A2449793E7400E0 "单击放大")
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/vjP-kp9vSSqZlF2oSLJoVA/zh-cn_image_0000002800524958.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7AEC29323EB580DAB8BE14A381B4045231FDF8DCFBB6FCAD0592E83142037A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7aAhB3LJR727iHuIvApv7A/zh-cn_image_0000002806946820.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=70654026536195DF86B28C374957B1796A9586A73BBCA8E03CDB5158EB5C291D "单击放大")
 
 1. 在应用工程中新增PROJECT\_HOME/entry/src/main/resources/base/profile/insight\_intent.json文件注册意图，指定意图名称和所属垂域，并且指定一个意图调用逻辑入口。比如在本示例中将调用逻辑放在了EntryAbility下的InsightIntentExecutorImpl文件中。
 
@@ -181,7 +181,7 @@ content_hash: sha256:1f1c2394af7c4bf01064702554f6199222be128f3a133444ef47e70d9c0
    ```
 3. 调用[shareIntent()](../harmonyos-references/intents-arkts-api-insightintent.md#shareintent)接口将意图对象输入到HarmonyOS，用于学习用户的行为规律。成功共享后“小艺建议”会展示对应应用的音乐模板卡片。展示效果如图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/K1ifsRlsSV-sEw980aVJhw/zh-cn_image_0000002800524960.png?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0CC1874522D038928E7996E06005C43D74EB2B285AD59EC13B78645B41BD3E1 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ryyZgQMCRM-I1uGlhe6-Fg/zh-cn_image_0000002807106734.png?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C30FE166082408E86AB0AA5BF59F3C021B5F04FDFA59AA013471727C228985 "单击放大")
 
    ```typescript
    static async shareIntent(context: Context, input: string): Promise<string> {
@@ -302,7 +302,7 @@ content_hash: sha256:1f1c2394af7c4bf01064702554f6199222be128f3a133444ef47e70d9c0
 
    如果想删除掉意图，可以调用[deleteIntent()](../harmonyos-references/intents-arkts-api-insightintent.md#deleteintent)，在注册文件只有一个意图的情况下卡片入口会消失。运行效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/-PhY9ajlTDyqMs-mi0FiKA/zh-cn_image_0000002829204775.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064846Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C091F39962EE3EFCD33A6399697B544A7AA6867A1EBE6415233A068C49509B1 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-VmHaYEiQlOuRsfKWYUK_g/zh-cn_image_0000002835546445.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091521Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB0BBBAFDE0492F12EB14B9DF00A51AECBB346E9711B9BB8349EC687B44BF6B "单击放大")
 
 **说明** 
 

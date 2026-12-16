@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-
 title: 应用事件
 breadcrumb: 最佳实践 > 稳定性 > 稳定性运维 > 稳定性事件接入 > 应用事件
 category: best-practices
-scraped_at: 2026-12-08T14:48:56+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:addf37cdcbe0ce4bf9c990f00a0145b8e7a076a2a3363e6a99d872f61728f2e6
+scraped_at: 2026-12-16T17:15:30+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:0f585a8fcad2611e2659d798d8efc9819257ff78cf318ed4418c73c218b02a8e
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ HiAppEvent提供了事件订阅接口，用于本地获取应用事件。
 
 ### 接口说明
 
-API接口的具体使用说明（参数使用限制、具体取值范围等）请参考[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](../harmonyos-references/js-apis-hiviewdfx-hiappevent.md)。
+API接口的具体使用说明（参数使用限制、具体取值范围等）请参考[应用事件打点](../harmonyos-references/js-apis-hiviewdfx-hiappevent.md)。
 
 **订阅接口功能介绍：**
 
@@ -45,7 +45,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    ```screen
    import { hiAppEvent, hilog } from '@kit.PerformanceAnalysisKit';
    ```
-2. 编辑工程中的“entry > src > main > ets > entryability > EntryAbility.ets”文件，在onCreate()函数中添加对用户点击按钮事件的订阅，示例代码如下：
+2. 编辑工程中的“entry > src > main > ets > entryability > EntryAbility.ets” 文件，在onCreate()函数中添加对用户点击按钮事件的订阅，示例代码如下：
 
    ```ts
    hiAppEvent.addWatcher({
@@ -60,7 +60,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
        }
        hilog.info(0x0000, 'testTag', `HiAppEvent onTrigger: curRow=%{public}d, curSize=%{public}d`, curRow, curSize);
        let eventPkg: hiAppEvent.AppEventPackage | null = null;
-       let maxRetry = 10; 
+       let maxRetry = 10;
        while (maxRetry-- > 0 && (eventPkg = holder.takeNext()) != null){
          hilog.info(0x0000, 'testTag', `HiAppEvent eventPkg.packageId=%{public}d`, eventPkg.packageId);
          hilog.info(0x0000, 'testTag', `HiAppEvent eventPkg.row=%{public}d`, eventPkg.row);
@@ -72,18 +72,19 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
      }
    });
    ```
-3. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，导入依赖模块：
+3. 编辑工程中的“entry > src > main > ets > pages > Index.ets” 文件，导入依赖模块：
 
    ```screen
    import { BusinessError } from '@kit.BasicServicesKit';
    import { hiAppEvent, hilog } from '@kit.PerformanceAnalysisKit';
    ```
-4. 编辑工程中的“entry > src > main > ets > pages > Index.ets”文件，添加一个按钮并在其onClick()函数中进行事件打点，以记录按钮点击事件，示例代码如下：
+4. 编辑工程中的“entry > src > main > ets > pages > Index.ets” 文件，添加一个按钮并在其onClick()函数中进行事件打点，以记录按钮点击事件，示例代码如下：
 
    ```screen
    Button("writeTest").onClick(() => {
      let eventParams: Record<string, number> = { 'clickTime': 100 };
-     let eventInfo: hiAppEvent.AppEventInfo = {domain: "button",
+     let eventInfo: hiAppEvent.AppEventInfo = {
+       domain: "button",
        name: "click",
        eventType: hiAppEvent.EventType.BEHAVIOR,
        params: eventParams,
@@ -129,7 +130,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
 
 以实现对用户点击按钮行为的事件打点及订阅为例，说明开发步骤：
 
-1. 从三方开源库[JsonCpp](https://github.com/open-source-parsers/jsoncpp)代码仓下载源码的压缩包，并按照README的**Amalgamated source**中介绍的操作步骤得到jsoncpp.cpp、json.h和json-forwards.h三个文件。新建Native C++工程，并将jsoncpp导入到新建工程内，目录结构如下：
+1. 从[jsoncpp](https://github.com/open-source-parsers/jsoncpp)下载源码的压缩包，并按照README的**Amalgamated source**中介绍的操作步骤得到jsoncpp.cpp、json.h和json-forwards.h三个文件。新建Native C++工程，并将jsoncpp导入到新建工程内，目录结构如下：
 
    ```screen
    entry
@@ -155,9 +156,9 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
 2. 编辑“CMakeLists.txt”文件，添加源文件及动态库：
 
    ```screen
-   # The jsoncpp.cpp source file (used to parse the JSON character string in the subscription event) is added.
+   # 新增jsoncpp.cpp(解析订阅事件中的json字符串)源文件
    add_library(entry SHARED napi_init.cpp jsoncpp.cpp)
-   # Added the dynamic libraries libhiappevent_ndk.z.so and libhilog_ndk.z.so (for log output).
+   # 新增动态库依赖libhiappevent_ndk.z.so和libhilog_ndk.z.so(日志输出)
    target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhiappevent_ndk.z.so)
    ```
 3. 编辑“napi\_init.cpp”文件，导入依赖的文件，并定义LOG\_TAG：
@@ -172,6 +173,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    #define LOG_TAG "testTag"
    ```
 4. 订阅应用事件：
+
    * OnReceive()类型观察者：编辑“napi\_init.cpp”文件，定义OnReceive()类型观察者相关方法：
 
    ```screen

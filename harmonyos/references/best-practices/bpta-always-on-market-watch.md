@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-always-on-
 title: 全链路盯盘
 breadcrumb: 最佳实践 > 场景创新 > 生产力 > 金融 > 全链路盯盘
 category: best-practices
-scraped_at: 2026-12-08T14:48:39+08:00
+scraped_at: 2026-12-16T17:15:15+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:196d92535535b1093e0eef88a9ff568e6900ce2081bb2db555f8a7bfbe50bb7c
+content_hash: sha256:ea1fe0880b465a3ce926e584f927e1066c5a9354ee70c642e3b2f12c2f86b2b7
 ---
 
 ## 概述
@@ -19,7 +19,7 @@ content_hash: sha256:196d92535535b1093e0eef88a9ff568e6900ce2081bb2db555f8a7bfbe5
 
 全链路盯盘涉及多项系统能力的综合运用，各能力之间的协作关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/6H4PZgRRQYqMopujYdlO0Q/zh-cn_image_0000002829205467.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F555B15C0516BED1707C8313FCAFE19CBFC883D24088834FF32BFBBB6D224D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OmNRLmahRF22HTUq4pu28Q/zh-cn_image_0000002835547395.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A847609BEEC33EAE7D8991DEB9E3CE0FAA753CDF55876727D0EA09F42024A523 "单击放大")
 
 本文主要内容如下：
 
@@ -49,7 +49,7 @@ content_hash: sha256:196d92535535b1093e0eef88a9ff568e6900ce2081bb2db555f8a7bfbe5
 
 **闪控球**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/rbMQWmlFQMCJaaDi1y56bw/zh-cn_image_0000002829205475.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=C19D377C5663C57795A60F9CC71A5B3FF369988E71F9E67B1E1D77CD9F61356C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/7VP3V33XQuaxZn--HqQ1LA/zh-cn_image_0000002835547397.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2D240F5F56D1855ECAF455E63C88FA6068B1C62F30611A3ADA3CC5311D8FAD "单击放大")
 
 |  |  |  |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ content_hash: sha256:196d92535535b1093e0eef88a9ff568e6900ce2081bb2db555f8a7bfbe5
 
 桌面盯盘的初始化流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Fk04w3zsQjmS6I_-8Zumiw/zh-cn_image_0000002800685600.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=267F79B51A05AFF7B42094CF4423191640632A6AB04B827574EFBE22B507C9E2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/XIff2rraQf2r1h6HZBjnCw/zh-cn_image_0000002806947768.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=66234EF09BB3C5E7FAA5A9B2EA7F458BFA74616F5B2B013363F2E35D6BF3C5FD "单击放大")
 
 ### 开发步骤
 
@@ -350,7 +350,7 @@ async startFloatPanel() {
 
 **防窥保护**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/vn0LQi7sQiCqzMAFiVLyYw/zh-cn_image_0000002800525656.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D09A59AF4F5686469652F1F5230FDDDA7B994A657C39BD01C6E8F0B713B69D0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/vd_MQN0yR4W6WoJRWlEgsw/zh-cn_image_0000002806947748.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D153B20A93EBEB3E4C349C0E136EF598A32A7A47738855E12BD7EF844944EFC "单击放大")
 
 ### 实现原理
 
@@ -368,7 +368,7 @@ async startFloatPanel() {
 
 防窥保护的监听流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1uitVAeIRQSjaIFryWq_Cg/zh-cn_image_0000002829205469.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=79E7F952F356FB9447FC6EF14E8B948B83320217E844D028A76CC41CF470949F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/gO3S9xGtTHyplV1ujbNS7Q/zh-cn_image_0000002835387433.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=482A6443157D2177D6E1EDC8841E07F162F0E4F7604BE7204BDC382B3991EC1E "单击放大")
 
 ### 开发步骤
 
@@ -508,7 +508,7 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
 
 **锁屏卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/0Iu4XhahSzKv_p0FMeE3cw/zh-cn_image_0000002829205461.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=B009A42F52D3A1BEAF6E43885C9C13AFB47AC4D5EBF1C61E748F721DF82D8A38 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/p4q-wC3hQduwE8V3CpaMsA/zh-cn_image_0000002835547399.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=E513481BDD3191DD5BA7773588A9004A57ED66D34DA30F9E4B14F721D238B82A "单击放大")
 
 ### 实现原理
 
@@ -623,7 +623,7 @@ struct LockScreenCard {
 
 当设备插入充电器或开启“不充电可显示”开关，设备横屏锁屏并与桌面夹角45°至90°稳定摆放（折叠机需切换为外屏；同时折叠机支持帐篷模式显示），即可进入待机屏保界面。用户可在待机屏保编辑界面添加全链路盯盘卡片，在充电待机状态下持续查看股票行情。待机屏保盯盘功能效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Zy1HChyvTWymn0KKMSm3ng/zh-cn_image_0000002829205479.png?HW-CC-KV=V1&HW-CC-Date=20261208T064839Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB46A8A449B4EC8B1AD8EFA025A0EADE22B1702AB304091BE66237855059B1F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2LIUO-dcRFaeXiXXVaHoUw/zh-cn_image_0000002807107668.png?HW-CC-KV=V1&HW-CC-Date=20261216T091515Z&HW-CC-Expire=31536000000&HW-CC-Sign=11ACDB8664346F11481E14C8DA28E9BE8E04AD01B9432A8684415DB0D73ABC4B "单击放大")
 
 ### 实现原理
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reader-pag
 title: 阅读器翻页
 breadcrumb: 最佳实践 > 行业场景解决方案 > 新闻阅读 > 阅读器翻页
 category: best-practices
-scraped_at: 2026-12-08T14:48:45+08:00
-doc_updated_at: 2026-11-13
-content_hash: sha256:0e4d06f6cbc07acf2856edbb496eac17142bc981dbaea3550605df0fcc71a7cf
+scraped_at: 2026-12-16T17:15:20+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:93a0f09ccee1c7822b175f223d2e8b0f9ca1124444273626b30067dd7434d832
 ---
 
 ## 概述
@@ -24,7 +24,7 @@ content_hash: sha256:0e4d06f6cbc07acf2856edbb496eac17142bc981dbaea3550605df0fcc7
 
 上下翻页时，页面内容沿着垂直方向移动。当用户向上滑动时，当前页面内容向上滑出屏幕顶部，同时下一页内容从屏幕底部滑入；向下滑动则相反（当前页向下滑出，上一页从顶部滑入）。实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/kL0zrRJLTiuWWSA_0zFSnQ/zh-cn_image_0000002829085289.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5FB44D72FAAC9FEC69A9BB9963A25FEC116C65E0C8C101054D21CBA4BDEEA3A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/EpSRmlI8SQuYrmafz-0jJw/zh-cn_image_0000002806947416.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=072CD892D51524DE43E9B40A0438507F8E8E2C7B55D24E926AB57043E6C0A57D "单击放大")
 
 ### 实现原理
 
@@ -70,13 +70,13 @@ content_hash: sha256:0e4d06f6cbc07acf2856edbb496eac17142bc981dbaea3550605df0fcc7
 
 覆盖翻页效果模拟卡片切换，新页面（上一页）从屏幕的左侧水平滑入，完全覆盖当前页面。当前页支持从屏幕另一侧滑出，滑出时显示下层新页面。在整个过程中页面没有弯曲或折叠效果，页面作为一个整体平面进行移动。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/igDK7bZjRqipu_XEhJqhYA/zh-cn_image_0000002800685374.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=26F3B0D617A48C5A309ABAF33120196F8809313B571194FF6073E1EA911C15B7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/HYIljRXBQ7ekv9dPduPFeQ/zh-cn_image_0000002835547049.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4BF39DA01F56BF45BD9E12DB60FF36F0F9EC4F500BF5C9823F186E71FA9EBC2 "单击放大")
 
 ### 实现原理
 
 使用[Stack](../harmonyos-references/ts-container-stack.md)堆叠容器，存放1、2、3三个页面，借助图形变换的[translate](../harmonyos-references/ts-universal-attributes-transformation.md#translate)平移属性，将上层页面向左平移屏幕宽度移至窗口左侧。使用[PanGesture](../harmonyos-references/ts-basic-gestures-pangesture.md)滑动手势事件判断手势滑动方向及平移距离，依据滑动方向及平移距离，执行1页面向右平移滑入屏幕，或2页面向左平移滑出屏幕。滑动手势结束后通过[显式动画 (animateTo)](../harmonyos-references/ts-explicit-animation.md)完成页面平移至窗口边缘，并重新渲染1、2、3页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/noSDaTqrTgm7fx7UKBOlTA/zh-cn_image_0000002829205235.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=B17715A09D4268596EABCCB4D0EA193519BCB3482F9BFD5165B81F5ACE0B1E5F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/vzg764dGTuaZv_B7UGhoHw/zh-cn_image_0000002807107324.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AF91421E9A03403E9245ADBB392F98EE5503C78A19828A449F5E881F15727D8 "单击放大")
 
 ### 开发步骤
 
@@ -159,7 +159,7 @@ content_hash: sha256:0e4d06f6cbc07acf2856edbb496eac17142bc981dbaea3550605df0fcc7
 
 仿真翻页效果模拟真实纸质书的翻页体验。用户拖动页面的角落（右上角或右下角），被拖动的页面会随着手指的移动而卷曲、折叠。在翻动过程中，可以看到当前页的背面（为当前页的翻转显示效果）以及被翻页覆盖的下一页内容逐渐显露出来。翻页轨迹遵循贝塞尔曲线，并伴有阴影效果增强立体感。翻页效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Z_ALPex6Q_GRkHc9JbDdBw/zh-cn_image_0000002800685372.gif?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=78175AB2B57041B3E50735160ECCD226C2C98D0CAFAEF7C94FE39606BA8BD68A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/9u96T1mKQWWEBjz798-Cjw/zh-cn_image_0000002835387081.gif?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B1112D2B3483AAAF73AD3E5762A47E67B7D354B30479B798FB7071C8DE140AE "单击放大")
 
 ### 实现原理
 
@@ -169,7 +169,7 @@ content_hash: sha256:0e4d06f6cbc07acf2856edbb496eac17142bc981dbaea3550605df0fcc7
 
 1. 仿真翻页控制点。仿真翻页可以看作下图三个区域组合而成。要绘制出其中曲线及直线，需要计算出一组特定的坐标点（参考下图），计算公式详见开发步骤。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/skMYH0seTwywVA8R1gyujw/zh-cn_image_0000002829085291.png?HW-CC-KV=V1&HW-CC-Date=20261208T064844Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AC7E970E2E659D34A2DA8B77EE775CAE9C7774AB3DA6C6FDCCDB2B558411898 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/g4jYZFu8R4O8pz73s9mM3w/zh-cn_image_0000002807107326.png?HW-CC-KV=V1&HW-CC-Date=20261216T091520Z&HW-CC-Expire=31536000000&HW-CC-Sign=58F2333434BAFAF14C50F70F6961EE32E2DB4DB00E0B01343671337DB543814F "单击放大")
 2. 曲线绘制。为使用上述坐标点绘制出曲线，需要使用[@ohos.graphics.drawing (绘制模块)](../harmonyos-references/js-apis-graphics-drawing.md)的相关接口实现，如Path.[lineTo()](../harmonyos-references/arkts-apis-graphics-drawing-path.md#lineto)连接线段；Path.[quadTo()](../harmonyos-references/arkts-apis-graphics-drawing-path.md#quadto)实现二阶贝塞尔曲线；Canvas.[clipPath()](../harmonyos-references/arkts-apis-graphics-drawing-canvas.md#clippath12)实现对画布裁剪等。
 3. 内容绘制。仿真翻页绘制的内容来源于使用[@ohos.arkui.componentSnapshot (组件截图)](../harmonyos-references/js-apis-arkui-componentsnapshot.md)的[componentSnapshot.getSync()](../harmonyos-references/js-apis-arkui-componentsnapshot.md#componentsnapshotgetsync12)接口获取的组件截图pixelMap，然后使用[@ohos.graphics.drawing (绘制模块)](../harmonyos-references/js-apis-graphics-drawing.md)的Canvas.[drawPixelMapMesh()](../harmonyos-references/arkts-apis-graphics-drawing-canvas.md#drawpixelmapmesh12)实现绘制。
 4. 阴影效果渲染。主要使用了[@ohos.graphics.drawing (绘制模块)](../harmonyos-references/js-apis-graphics-drawing.md)的[Class (ShaderEffect)](../harmonyos-references/arkts-apis-graphics-drawing-shadereffect.md)着色器实现。通过为画刷设置着色器效果，并设置相关参数，完成了渐变阴影的绘制。
@@ -476,7 +476,7 @@ content_hash: sha256:0e4d06f6cbc07acf2856edbb496eac17142bc981dbaea3550605df0fcc7
       ```
    3. 绘制下一页上的阴影。使用上一步计算的相关数值，配置绘制阴影所需的着色器shaderEffect，使用canvas及画刷绘制阴影。
 
-      ```typescript
+      ```screen
       // entry/src/main/ets/viewmodel/PageNodeController.ets
       export class RectRenderNode extends RenderNode {
         // ...
@@ -506,7 +506,6 @@ content_hash: sha256:0e4d06f6cbc07acf2856edbb496eac17142bc981dbaea3550605df0fcc7
 
         // The distance from A to F.
         let aToF = Math.hypot((pointA.x - pointF.x), (pointA.y - pointF.y));
-        // The distance from A to F.
         let viewDiagonalLength = Math.hypot(viewWidth, viewHeight);
 
         let left: number = 0;
