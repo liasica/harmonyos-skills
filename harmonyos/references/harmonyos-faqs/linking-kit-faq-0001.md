@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/linking-kit-faq
 title: App Linking常见问题排查
 breadcrumb: FAQ > 应用服务开发 > 应用链接跳转服务（App Linking Kit） > 常见问题 > App Linking常见问题排查
 category: harmonyos-faqs
-scraped_at: 2026-12-14T17:05:07+08:00
-doc_updated_at: 2026-12-14
-content_hash: sha256:156bb4cd96e6295540ad339a59b32841e2cc3d23e12b71416f0c53a984901dbb
+scraped_at: 2026-12-17T09:27:41+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:bb8cc4b2b33f1f1057583c9b9052cd836acc68061e87bab6b639f4bcd62c635e
 ---
 
 **Q：开发者在HarmonyOS 开发者中心开通了App Linking服务，并且在域名服务器上配置了对应文件，HarmonyOS 开发者中心上面也显示发布成功，但是点击跳转失败，提示16000019，是什么原因呢？**
@@ -18,10 +18,6 @@ content_hash: sha256:156bb4cd96e6295540ad339a59b32841e2cc3d23e12b71416f0c53a9849
    * "uris"列表中必须包含"scheme"为"https"且"host"为域名地址的元素，可选属性包含"path"、"pathStartWith"和"pathRegex"，具体请参见"[uris标签说明](../harmonyos-guides/app-uri-config.md#uris标签说明)"；
    * "domainVerify"设置为true，表示开启域名校验开关。
 2. 检查应用中指定的目标应用HAP包是否安装成功。
-
-**Q：HarmonyOS是否支持从短信链接跳转到指定App？**
-
-**A**：可以设置一个链接，点击此链接，就能拉起目标应用。然后把此链接放进短信中，即可实现从短信链接跳转App。此链接可以使用App Linking实现。设置链接具体操作步骤可参考[使用App Linking实现应用间跳转](../harmonyos-guides/app-linking-startup.md)。
 
 **Q：已接入扫码直达服务，如何在应用的生命周期内获取到对应的码值信息？**
 

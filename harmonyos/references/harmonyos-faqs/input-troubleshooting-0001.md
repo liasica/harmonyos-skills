@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/input-troublesh
 title: 物理键盘输入异常分析
 breadcrumb: FAQ > 系统开发 > 基础功能 > 多模输入（Input） > 故障排查 > 物理键盘输入异常分析
 category: harmonyos-faqs
-scraped_at: 2026-12-05T10:29:18+08:00
-doc_updated_at: 2026-12-04
-content_hash: sha256:49d79c42eba1a1db04a5f7b9c916faa4741ddd25a5423b354217b7d926eac2a2
+scraped_at: 2026-12-17T09:27:25+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:b36ae7e4db522230d70a406ca6998ee952d23b4d05243e4eb1ad4c4b70f23312
 ---
 
 ## 问题现象
@@ -18,6 +18,14 @@ content_hash: sha256:49d79c42eba1a1db04a5f7b9c916faa4741ddd25a5423b354217b7d926e
 
 场景三：Web组件获焦后，键盘事件无法冒泡到父ArkUI组件。
 
+场景四：Web组件内网页的富文本编辑器中，物理键盘字符键输入异常，具体表现为：
+
+* 触发条件：无论输入法处于英文还是中文模式，按下物理键盘字符键（如Shift+2、字母键）。
+* 输入法拦截表现：按键被输入法以insertText方式拦截并直接插入文本上屏，网页无法接收到原始按键事件。
+* ArkWeb合成的keydown/keyup事件异常：event.key为非法NUL字符、event.code为空、event.shiftKey丢失修饰态、keyCode恒为229。
+* 双倍keyup：字母键和Backspace会触发双倍keyup。
+* 受影响功能：依赖标准keydown事件触发@、/、#等快捷键的Web编辑器功能失效。
+
 ## 背景知识
 
 * [键盘](../design-guides/hmi-keyboard-0000001928070488.md)：键盘是一种重要的生产力输入设备，优秀的键盘使用体验应允许用户快速准确输入文本，双手无需离开键盘即可在系统和应用内使用导航、访问所有的功能，以及保证无障碍体验，用户通常使用键盘快捷键一步直达某些功能。
@@ -26,7 +34,7 @@ content_hash: sha256:49d79c42eba1a1db04a5f7b9c916faa4741ddd25a5423b354217b7d926e
 * [Input Kit（多模输入服务）](../harmonyos-guides/input-kit.md)：为多种输入设备提供服务，如触控板、触摸屏、鼠标、键盘等。通过对这些输入设备上报驱动事件的归一化处理，确保不同输入设备与用户交互体验统一和流畅。相关API请参考[ArkTS API](../harmonyos-references/input-arkts.md)。
   1. [运作机制](../harmonyos-guides/input-overview.md#运作机制)：多模输入能力作为系统为应用提供的一种基础服务，通过处理上报的输入设备驱动事件，完成输入事件管理、接收、预处理、分发，通过inner SDK与JSkit上报应用，具体运行机制如下。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ha-9jyl1QyCaHVnTlReDvg/zh-cn_image_0000002800411844.png?HW-CC-KV=V1&HW-CC-Date=20261205T022918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5135D9E4F4C5D156CD8C01081362736BEBDB7C51D5A48FE082146528AB38B0FF "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/OVdjFkOMTn-fpE29r8AvGg/zh-cn_image_0000002800411844.png?HW-CC-KV=V1&HW-CC-Date=20261217T012725Z&HW-CC-Expire=31536000000&HW-CC-Sign=15DE6BCE203FED45301757D88F3E61C850BFD2C436D28B763F9E3CA4B88D92DE "单击放大")
   2. [输入设备开发指导](../harmonyos-guides/inputdevice-guidelines.md)：当用户需要输入文本时，输入法会根据当前是否插入了物理键盘来决定是否弹出虚拟键盘，开发者可以通过监听设备热插拔判断是否有物理键盘插入。
 
      **说明** 
@@ -37,9 +45,9 @@ content_hash: sha256:49d79c42eba1a1db04a5f7b9c916faa4741ddd25a5423b354217b7d926e
   2. [按键事件数据流](../harmonyos-guides/arkts-interaction-development-guide-keyboard.md#按键事件数据流)：按键事件由外设键盘等设备触发，经驱动和多模处理转换后发送给当前获焦的窗口，窗口获取到事件后，会尝试分发三次事件。三次分发的优先顺序如下，一旦事件被消费，则跳过后续分发流程。
      1. 首先分发给ArkUI框架用于触发获焦组件绑定的onKeyPreIme回调和页面快捷键。
      2. 再向输入法分发，输入法会消费按键用作输入。
-     3. 再次将事件发给ArkUI框架，用于响应[onKeyEventDispatch](../harmonyos-references/ts-universal-events-key.md#onkeyeventdispatch15)事件、获焦组件绑定的[onKeyEvent](../harmonyos-references/ts-universal-events-key.md#onkeyevent)回调以及走焦
+     3. 再次将事件发给ArkUI框架，用于响应[onKeyEventDispatch](../harmonyos-references/ts-universal-events-key.md#onkeyeventdispatch15)事件、获焦组件绑定的[onKeyEvent](../harmonyos-references/ts-universal-events-key.md#onkeyevent)回调以及走焦。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_mUqWr9nRfm43W9GU2jUJw/zh-cn_image_0000002800252324.png?HW-CC-KV=V1&HW-CC-Date=20261205T022918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6392EFADD6B0AB6DCFC469AA6BB511C80AFB1A0F856392E432852E73A2BD9C5 "点击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/lCE1RkgEQVi_npWzCLPG1g/zh-cn_image_0000002800252324.png?HW-CC-KV=V1&HW-CC-Date=20261217T012725Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3E6ECC9FF453573035039B197187D4B72636FB40C9F3F09259040AD46DD65A0 "单击放大")
 
         当某输入框组件获焦，且打开了输入法，此时大部分按键事件均会被输入法消费。
 
@@ -51,10 +59,13 @@ content_hash: sha256:49d79c42eba1a1db04a5f7b9c916faa4741ddd25a5423b354217b7d926e
      **说明** 
 
      当绑定方法的组件处于获焦状态下，外设键盘的按键事件会触发该方法，回调参数为[KeyEvent](../harmonyos-references/ts-universal-events-key.md#keyevent对象说明)，可由该参数得到当前按键事件的按键行为（[KeyType](../harmonyos-references/ts-appendix-enums.md#keytype)）、键码（[keyCode](../harmonyos-references/js-apis-keycode.md#keycode)）、按键英文名称（keyText）和事件来源设备类型（[KeySource](../harmonyos-references/ts-appendix-enums.md#keysource)）等信息。
+* [onInputmethodAttached](../harmonyos-references/arkts-basic-components-web-events.md#oninputmethodattached)：Web组件在网页绑定输入法成功时触发此回调，API Version 26新增。
+* [inputMethod.getController](../harmonyos-references/js-apis-inputmethod.md)：获取输入法客户端实例InputMethodController。
+* [updateAttribute](../harmonyos-references/js-apis-inputmethod.md#updateattribute10)：更新编辑框属性信息，其中consumeKeyEvents属性（API Version 26新增）用于表明编辑框是否具有完整处理字母、字符、功能等按键的能力。
 
 ## 问题定位
 
-* 检查组件是否获焦：查看组件类型，搜索其对应API属性对于焦点的设置以及聚焦是否正确，如[defaultFocus](../harmonyos-references/ts-universal-attributes-focus.md#defaultfocus9)和[requestFocus](../harmonyos-references/arkts-apis-uicontext-focuscontroller.md#requestfocus12)
+* 检查组件是否获焦：查看组件类型，搜索其对应API属性对于焦点的设置以及聚焦是否正确，如[defaultFocus](../harmonyos-references/ts-universal-attributes-focus.md#defaultfocus9)和[requestFocus](../harmonyos-references/arkts-apis-uicontext-focuscontroller.md#requestfocus12)。
 * 检查按键事件分发是否正确：
   1. 搜索onKeyPreIme，查看用于触发获焦组件绑定的onKeyPreIme回调和页面快捷键设置是否正确。
 
@@ -63,8 +74,8 @@ content_hash: sha256:49d79c42eba1a1db04a5f7b9c916faa4741ddd25a5423b354217b7d926e
      该回调的返回值为true时，视作该按键事件已被消费，后续的事件回调（[keyboardShortcut](../harmonyos-references/ts-universal-events-keyboardshortcut.md#keyboardshortcut)、输入法、onKeyEventDispatch和onKeyEvent）会被拦截，不再触发。
   2. 搜索keyboardShortcut，查看组件的自定义组合键设置是否正确。
   3. 搜索onKeyEventDispatch和onKeyEvent，查看用于响应onKeyEventDispatch事件和获焦组件绑定的onKeyEvent回调是否设置正确。
-
-     检查Web组件是否消费了键盘事件：Web组件获焦后若消费了键盘事件，事件不会传回给ArkUI父组件，需确认是否需要在父组件层面拦截处理。开发者可能会尝试使用onInterceptRequest拦截，但该接口用于Web内部资源请求拦截，而非系统按键事件拦截，因此无法解决此问题。
+* 检查Web组件是否消费了键盘事件：Web组件获焦后若消费了键盘事件，事件不会传回给ArkUI父组件，需确认是否需要在父组件层面拦截处理。开发者可能会尝试使用onInterceptRequest拦截，但该接口用于Web内部资源请求拦截，而非系统按键事件拦截，因此无法解决此问题。
+* 检查输入法是否拦截了按键事件：Web组件内网页编辑框绑定输入法后，按下物理键盘字符按键时，输入法会先消费键盘原始事件，将按键转换为文本直接插入编辑框上屏，网页元素无法接收到原始按键事件，快捷键流程未执行。输入法拦截事件并insertText是默认行为，需要通过consumeKeyEvents标识通知输入法框架才能取消拦截。
 
 ## 分析结论
 
@@ -79,6 +90,10 @@ content_hash: sha256:49d79c42eba1a1db04a5f7b9c916faa4741ddd25a5423b354217b7d926e
 **场景三**：
 
 Web组件获焦后消费了键盘事件，事件不会冒泡回传给ArkUI父组件，导致父组件无法响应键盘事件。
+
+**场景四**：
+
+输入法拦截按键事件并以insertText方式直接上屏是默认行为，网页编辑框未向输入法框架声明自身具有完整处理字母、字符、功能等按键的能力，字符按键被输入法消费，ArkWeb合成的keydown/keyup事件异常，导致依赖标准keydown事件的快捷键功能失效。
 
 ## 修改建议
 
@@ -141,3 +156,34 @@ struct Index {
 **场景三**：
 
 在父组件上使用[onKeyEventDispatch](../harmonyos-references/ts-universal-events-key.md#onkeyeventdispatch15)拦截键盘事件。onKeyEventDispatch在按键事件分发到获焦组件之前触发，可在父组件层面优先拦截并处理事件，无需依赖事件冒泡机制。
+
+**场景四**：
+
+输入法框架于API Version 26新增consumeKeyEvents属性配置，用于表明编辑框是否具有完整处理字母、字符、功能等按键的能力。Web组件在API Version 26新增[onInputmethodAttached](../harmonyos-references/arkts-basic-components-web-events.md#oninputmethodattached)接口，该接口在网页绑定输入法成功时触发此回调。在onInputmethodAttached回调中，通过[inputMethod.getController](../harmonyos-references/js-apis-inputmethod.md)获取输入法客户端实例，调用[updateAttribute](../harmonyos-references/js-apis-inputmethod.md#updateattribute10)接口将consumeKeyEvents设置为true，通知输入法框架该编辑框具有完整事件处理能力，取消输入法对按键事件的拦截：
+
+```ts
+import { webview } from '@kit.ArkWeb';
+import { inputMethod } from '@kit.IMEKit';
+
+@Entry
+@Component
+struct Index {
+  controller: webview.WebviewController = new webview.WebviewController();
+
+  build() {
+    Column() {
+      Web({ src: '', controller: this.controller })
+        .onInputmethodAttached(() => {
+          // 网页绑定输入法成功时触发此回调，通知输入法框架本编辑框具有完整按键处理能力
+          inputMethod.getController()
+            .updateAttribute({
+              consumeKeyEvents: true, // 关键：取消输入法对按键事件的拦截
+              // ...
+            })
+        })
+    }
+  }
+}
+```
+
+设置consumeKeyEvents为true后，输入法不再拦截字符按键事件，网页可以接收到正常的keydown/keyup事件，依赖键盘事件触发的@、/、#等快捷键功能恢复正常。

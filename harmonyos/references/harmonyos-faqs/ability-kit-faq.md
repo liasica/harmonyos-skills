@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq
 title: 常见问题
 breadcrumb: FAQ > 应用框架开发 > 程序框架 > 程序框架（Ability） > 常见问题
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:46:46+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:3008ae3c144ddc7ce904cf9c82b1341bf60d367f3d04d215667b6f4bd3eca865
+scraped_at: 2026-12-17T09:26:17+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:b8e975b19a934220cce0e687c904432efcb2bcf75b0445e8f66061b22da20900
 ---
 
 * **[Context功能使用常见问题](ability-kit-faq-0001.md)**
 * **[Context类型与关系常见问题](ability-kit-faq-0002.md)**
 * **[拉起浏览器应用常见问题](ability-kit-faq-0003.md)**
 * **[PC端应用关闭拦截与回调处理常见问题](ability-kit-faq-0004.md)**
-* **[Emitter与EventHub事件通信机制常见问题](ability-kit-faq-0005.md)**
+* **[事件通信使用与订阅注册常见问题](ability-kit-faq-0005.md)**
 * **[字体设置与效果常见问题](ability-kit-faq-0006.md)**
 * **[应用流转对账号有什么要求](ability-kit-faq-0007.md)**
 * **[UIAbility间数据传递方法常见问题](ability-kit-faq-0008.md)**

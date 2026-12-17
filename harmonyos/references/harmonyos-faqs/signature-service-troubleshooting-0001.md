@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/signature-servi
 title: 自动签名报错问题定位
 breadcrumb: FAQ > DevEco Studio > 签名服务 > 故障排查 > 自动签名报错问题定位
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:09:46+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:ec40b4b337539b4d1d2ef8083c16964b038d18499092bd693928b0c1c9b1f443
+scraped_at: 2026-12-17T09:27:51+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:25147c7ae23f131b9837f3462e0f8fbd66cd8dbbf7af942a363a13499b3faf37
 ---
 
 ## 签名配置名称超长或含特殊字符
@@ -68,17 +68,17 @@ content_hash: sha256:ec40b4b337539b4d1d2ef8083c16964b038d18499092bd693928b0c1c9b
 
 ### 定位过程
 
-检查自动化签名功能使用次数30天内是否超过150次。
+检查自动化签名功能使用次数30天内是否超过3000次。
 
 ### 分析结论
 
-HarmonyOS 开发者中心平台对自动化签名使用次数有限制，同一个开发者帐号，在最近30天使用自动化签名功能使用次数不能超过150次。
+HarmonyOS开发者中心平台对自动化签名使用次数有限制，同一个开发者帐号，在最近30天使用自动化签名功能使用次数不能超过3000次。
 
 ### 修改建议
 
 * 方案一：建议相同BundleName的应用，如果设备无变化，请使用同一套签名文件信息，不要反复进行重签名操作。
 * 方案二：更换其它开发者帐号进行登录，然后进行签名。
-* 方案三：HarmonyOS 开发者中心平台限制同一个帐号，在近30天使用自动化签名的次数不能超过150次。因此，可以等待一段时间后，重新使用该帐号进行签名。
+* 方案三：HarmonyOS开发者中心平台限制同一个帐号，在近30天使用自动化签名的次数不能超过3000次。因此，可以等待一段时间后，重新使用该帐号进行签名。
 
 ## material文件损坏导致签名失败
 
@@ -86,7 +86,7 @@ HarmonyOS 开发者中心平台对自动化签名使用次数有限制，同一�
 
 签名时在DevEco Studio的build-profile.json5文件中无法生成签名信息或出现如下报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/AMbkojadSKm00aAcMlgP5g/zh-cn_image_0000002770285108.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72E4368C9FC4B9638A16E665001D93353C71CCCCF59D888C3394BD7CE71507D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/VBt3zRiBSaGARcrHbwbCqQ/zh-cn_image_0000002837980761.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8CDBAB9DB52C497880F3E53EBF516BBD8BB927EAEBF2A6420DA14DE14EE10B0 "单击放大")
 
 ### 定位过程
 
@@ -116,16 +116,16 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 
 ### 分析结论
 
-报错根因是自动签名在生成签名证书时，需要与HarmonyOS 开发者中心平台进行数据交换，此时会对登录的账号进行数据校验和处理。当发现账号未实名认证、或者其他请求HarmonyOS 开发者中心平台数据失败的情况、以及HTTP代理未正确配置的情况都会导致这个报错。
+报错根因是自动签名在生成签名证书时，需要与HarmonyOS开发者中心平台进行数据交换，此时会对登录的账号进行数据校验和处理。当发现账号未实名认证、或者其他请求HarmonyOS开发者中心平台数据失败的情况、以及HTTP代理未正确配置的情况都会导致这个报错。
 
 ### 修改建议
 
 * 账号未实名认证：
 
-  如报错所示，当前登录的华为开发者账号需要实名认证才能在HarmonyOS 开发者中心平台中创建项目获取签名证书。[实名认证](../app/hdc-verification-introduction-0000002752607793.md)建议使用人脸认证、银行卡认证。
+  如报错所示，当前登录的华为开发者账号需要实名认证才能在HarmonyOS开发者中心平台中创建项目获取签名证书。[实名认证](../app/hdc-verification-introduction-0000002752607793.md)建议使用人脸认证、银行卡认证。
 * 网络环境无法下载p7b证书（无外网权限）：
 
-  自动签名就是手动签名的自动化。手动签名在下载p7b证书的步骤，需要用到外网权限，同理自动签名也需要。所以如果在确认账号已实名认证的签名前提下，通过手动在HarmonyOS 开发者中心平台上验证是否能够下载p7b来排查是否为外网权限问题。
+  自动签名就是手动签名的自动化。手动签名在下载p7b证书的步骤，需要用到外网权限，同理自动签名也需要。所以如果在确认账号已实名认证的签名前提下，通过手动在HarmonyOS开发者中心平台上验证是否能够下载p7b来排查是否为外网权限问题。
 * DevEco Studio设置中的HTTP代理选择的是自动检测代理设置：
 
   需设置为无代理模式或手工配置代理模式。
@@ -155,13 +155,13 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 1. 关闭自动签名弹窗；
 2. 右键点击电脑右下角时间，选择（调整日期、时间）；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ZRczyydhR1-gU8EXNjOTug/zh-cn_image_0000002799525267.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=1265CEC7439FA44712C2CFD941CEB496C9B02527F0276512D1BB4B91B933A7A8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/o4c5cq8VTZauqpNC7lRXmw/zh-cn_image_0000002837980815.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A164FEFCE5E1632E3B3584F6011C9C71FE97B1F3EBD1C4D5EAB6D741E8B2CA56 "单击放大")
 3. 点击立即同步；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/olTc4ymoSVuAnvt8qPV3qw/zh-cn_image_0000002770125392.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3A1D68D814CDEC42B7B63B76A53F743356DC9F7B57702ABF39E20F3871CC39E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/97b_oV8iR06WKMN3JbGtog/zh-cn_image_0000002837900827.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=280B4E8DA2586D591763D939352994BD01C99E1177601029DEE618220CF3A2B2 "单击放大")
 4. 同步完成后会有√。此操作需要电脑联网。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/u3M3m2pFRRmdyJwJ42gxOQ/zh-cn_image_0000002770125394.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=4634446396658D6FE4BFCC4397C8A949378051F479B914FF980C419B1D288E04)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/YbotqnvaTXaPrhoqR7IBpw/zh-cn_image_0000002837980825.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D230EB2B385E0523ED41967EABCDC3A5D85B2BCC0EE523ECC30CCD2FC81777)
 5. 重新自动签名即可。
 6. 使用Mac电脑开发时，如果以上方法仍未解决问题，需关闭自动同步时间，手动修改系统时间与北京时间一致，精确到秒。
 7. 如果重置时间后仍不能正确签名，有可能是因为VPN把系统时间覆盖了。请检查是否打开或打开过VPN。若有，请重置一下VPN或把VPN的节点设置到国内IP。
@@ -178,15 +178,15 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 
 ### 定位过程
 
-检查工程级build-profile.json5文件中的signingConfigs下的material字段中存放的自动签名文件；检查HarmonyOS 开发者中心平台上的调试证书是否达到了数量上限。
+检查工程级build-profile.json5文件中的signingConfigs下的material字段中存放的自动签名文件；检查HarmonyOS开发者中心平台上的调试证书是否达到了数量上限。
 
 ### 分析结论
 
-当前存放在.ohos/config文件下的自动签名达到了签名上限；或者是HarmonyOS 开发者中心平台上的调试证书数量达到了上限。
+当前存放在.ohos/config文件下的自动签名达到了签名上限；或者是HarmonyOS开发者中心平台上的调试证书数量达到了上限。
 
 ### 修改建议
 
-将.ohos下的config文件夹整个删除后，重新签名；若还是报错，就尝试删除一个HarmonyOS 开发者中心平台上的调试证书。
+将.ohos下的config文件夹整个删除后，重新签名；若还是报错，就尝试删除一个HarmonyOS开发者中心平台上的调试证书。
 
 ## 缺少jdk环境导致无法生成密钥
 
@@ -194,7 +194,7 @@ material文件损坏，删除签名文件所在地的material文件后重新签�
 
 自动签名失败，无法生成密钥：Error occurred while generating the key. Unable to generate the key.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/pB8WwakVQfuKtURghdI8Aw/zh-cn_image_0000002799525637.png?HW-CC-KV=V1&HW-CC-Date=20261202T160945Z&HW-CC-Expire=31536000000&HW-CC-Sign=14358775CD4854738746132B8585A7805206418B37C58D94474F20DF6CA8A873 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/msYEIr2IQy-kmLkKz5Q28w/zh-cn_image_0000002809740960.png?HW-CC-KV=V1&HW-CC-Date=20261217T012751Z&HW-CC-Expire=31536000000&HW-CC-Sign=584152BFBA9B3B4EEE61B10D7394E3E6AB9E42A0811B69FD33395B890299A009 "单击放大")
 
 ### 定位过程
 
@@ -242,16 +242,16 @@ Unable to create a configuration file due to a missing device. Please ensure the
 
 ### 定位过程
 
-检查IDE是否[识别调试设备](faqs-app-debugging-3.md)、[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/9249519184596237893)是否可以查询到设备信息。
+检查IDE是否[识别调试设备](faqs-app-debugging-3.md)、[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/9249519184596237893)是否可以查询到设备信息。
 
 ### 分析结论
 
-当前报错代表签名工具无法通过hdc查询到调试设备的udid并且在AGC上无法查询到设备信息，有多种可能会导致IDE[无法获取调试设备的udid](faqs-app-debugging-3.md)。
+当前报错代表签名工具无法通过hdc查询到调试设备的udid并且在HarmonyOS开发者中心上无法查询到设备信息，有多种可能会导致IDE[无法获取调试设备的udid](faqs-app-debugging-3.md)。
 
 ### 修改建议
 
 1. 执行hdc shell bm get --udid，确认下是否能够正确获取设备udid，若获取不到则重新刷设备镜像或更换设备。
-2. 确认[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/9249519184596237893)存在设备信息。
+2. 确认[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/9249519184596237893)存在设备信息。
 
 ## 签名材料校验失败文件损坏
 
@@ -260,11 +260,11 @@ Unable to create a configuration file due to a missing device. Please ensure the
 签名材料校验失败，报错信息如下：
 
 ```txt
-  > hvigor ERROR: Failed :entry:default@SignHap... 
+> hvigor ERROR: Failed :entry:default@SignHap... 
 
-  > hvigor ERROR: 00303242 Configuration Error
+> hvigor ERROR: 00303242 Configuration Error
 
-  Error Message: Signature material verification failed, as: Unsupported state or unable to authenticate data. At file: xxx
+Error Message: Signature material verification failed, as: Unsupported state or unable to authenticate data. At file: xxx
 ```
 
 ### 定位过程
@@ -286,11 +286,11 @@ Unable to create a configuration file due to a missing device. Please ensure the
 签名报错找不到压缩文件，报错信息如下：
 
 ```txt
-  > hvigor ERROR: Failed :MessageCenter:default@SignModuleRemoteHsp...
+> hvigor ERROR: Failed :MessageCenter:default@SignModuleRemoteHsp...
 
-  > hvigor ERROR: Tools execution failed.
+> hvigor ERROR: Tools execution failed.
 
-  xx-xx xx:xx:xx ERROR - hap-sign-tool: error: read zip file failed
+xx-xx xx:xx:xx ERROR - hap-sign-tool: error: read zip file failed
 ```
 
 ### 定位过程
@@ -298,15 +298,15 @@ Unable to create a configuration file due to a missing device. Please ensure the
 配置[hvigor-config.json5文件](../harmonyos-guides/ide-hvigor-set-options.md)，开启[日志debug](../harmonyos-guides/ide-hvigor-set-options.md#section85176471028)和[堆栈stacktrace信息](../harmonyos-guides/ide-hvigor-set-options.md#section76575554217)，获取日志如下：
 
 ```txt
-  > hvigor Finished :EF_WebView:default@PackageSharedHar... after 741 ms
+> hvigor Finished :EF_WebView:default@PackageSharedHar... after 741 ms
 
-  > hvigor DEBUG MessageCenter:Signhos_hap 12-17 14:46:44 INFO  - Start sign-app
+> hvigor DEBUG MessageCenter:Signhos_hap 12-17 14:46:44 INFO  - Start sign-app
 
-  > hvigor DEBUG MessageCenter:Signhos_hap 12-17 14:46:45 INFO  - certificate in profile: xxxx
+> hvigor DEBUG MessageCenter:Signhos_hap 12-17 14:46:45 INFO  - certificate in profile: xxxx
 
-  > hvigor DEBUG MessageCenter:Signhos_hap 12-17 14:46:45 INFO  - sign-app failed
+> hvigor DEBUG MessageCenter:Signhos_hap 12-17 14:46:45 INFO  - sign-app failed
 
-  > hvigor DEBUG MessageCenter:Signhos_hap ERROR: command = java -jar /Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/lib/hap-sign-tool.jar sign-app -mode localSign -keystoreFile xxx.p12 -keystorePwd *** -keyAlias xxx -keyPwd *** -signAlg SHA256withECDSA -profileFile xxx.p7b -appCertFile xxx.cer -inFile /xxx/build/cache/default/integrated_hsp/@xxx+xxx@1.3.6/@xxx
+> hvigor DEBUG MessageCenter:Signhos_hap ERROR: command = java -jar /Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/lib/hap-sign-tool.jar sign-app -mode localSign -keystoreFile xxx.p12 -keystorePwd *** -keyAlias xxx -keyPwd *** -signAlg SHA256withECDSA -profileFile xxx.p7b -appCertFile xxx.cer -inFile /xxx/build/cache/default/integrated_hsp/@xxx+xxx@1.3.6/@xxx
 +xxx.hsp -outFile /xxx/build/cache/default/remote_hsp/@xxx+xxx@1.3.6/@xxx+xxx-signed.hsp
 ```
 
@@ -327,9 +327,9 @@ Unable to create a configuration file due to a missing device. Please ensure the
 运行安装报错，无签名文件，报错信息如下：
 
 ```txt
-  Install Failed: error: failed to install bundle.
-  code:9568320
-  error: no signature file.
+Install Failed: error: failed to install bundle.
+code:9568320
+error: no signature file.
 ```
 
 ### 定位过程
@@ -351,11 +351,11 @@ Unable to create a configuration file due to a missing device. Please ensure the
 签名报错提示storePassword或keyPassword字段长度为偶数，报错信息如下：
 
 ```txt
-  > hvigor ERROR: Failed :entry:default@SignHap...
+> hvigor ERROR: Failed :entry:default@SignHap...
 
-  > hvigor ERROR: 00303117 Configuration Error
+> hvigor ERROR: 00303117 Configuration Error
 
-  Error Message: The length of the storePassword or keyPassword field in the signature configuration is an even number. At file: xxx
+Error Message: The length of the storePassword or keyPassword field in the signature configuration is an even number. At file: xxx
 ```
 
 ### 定位过程
@@ -380,11 +380,11 @@ Unable to create a configuration file due to a missing device. Please ensure the
 
 ### 定位过程
 
-检查devecocli signature generate命令的调用次数是否超过HarmonyOS 开发者中心自动签名数量限制（30天最多150次），相同BundleName的HAP是否重复申请签名。
+检查devecocli signature generate命令的调用次数是否超过HarmonyOS开发者中心自动签名数量限制（30天最多3000次），相同BundleName的HAP是否重复申请签名。
 
 ### 分析结论
 
-HarmonyOS 开发者中心对自动签名数量存在限制，30天最多150次。devecocli signature generate命令每次调用均计入该限制次数，批量签名大量HAP包时容易达到上限。
+HarmonyOS开发者中心对自动签名数量存在限制，30天最多3000次。devecocli signature generate命令每次调用均计入该限制次数，批量签名大量HAP包时容易达到上限。
 
 ### 修改建议
 
@@ -414,3 +414,25 @@ HarmonyOS PC上应用沙箱对Documents目录的写权限未授予或被回收�
 ### 修改建议
 
 打开HarmonyOS PC的设置＞隐私和安全＞文件和文件夹，配置IDE的可访问路径。
+
+## HBuilderX自动签名报Maximum call stack size exceeded
+
+### 问题现象
+
+Mac电脑上使用HBuilderX进行自动签名配置发布证书时，持续报错，报错信息如下：
+
+```txt
+Maximum call stack size exceeded
+```
+
+## 问题定位
+
+检查HBuilderX与DevEco Studio的版本组合。该报错在uni-app社区已有反馈，uni-app答复在HBuilderX 4.87版本修复，但根据[开发者社区反馈](https://developer.huawei.com/consumer/cn/forum/topic/0202203811216720039)，4.87版本仍存在该问题。
+
+## 分析结论
+
+HBuilderX的自动签名流程与DevEco Studio的版本冲突不兼容，导致配置发布证书时报Maximum call stack size exceeded。
+
+## 修改建议
+
+HBuilderX 4.x和DevEco Studio 6.0.x的某些版本存在冲突，建议将HBuilderX升级到5.34及以上版本，同时将DevEco Studio升级到最新版本，升级后重新进行自动签名。

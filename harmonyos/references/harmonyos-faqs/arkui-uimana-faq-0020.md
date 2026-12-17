@@ -3,14 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-fa
 title: ArkUI自定义弹窗交互与样式常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > ArkUI自定义弹窗交互与样式常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-27T10:50:46+08:00
-doc_updated_at: 2026-11-26
-content_hash: sha256:57f5c0a87f06255940ba7381269ebc63c716c14a2f0a615053a4197ad58a2f49
+scraped_at: 2026-12-17T09:26:51+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:663466668784c00d38e418e519b05a76c1bca4c02d83313f0e1a82f0f20e4622
 ---
 
-**Q：利用this.getUIContext().getPromptAction().openCustomDialog打开自定义弹窗，并且给dialog设置宽高100%依旧无法全屏，问题效果预览：**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/QaspJHyUT3Sq2wWpqQTY0g/zh-cn_image_0000002796198816.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=45D01C6C015248FE344AE36E656AA551532C398FB0C298EF5AAF02EE8ECEB0E1 "点击放大")
+**Q：利用this.getUIContext().getPromptAction().openCustomDialog打开自定义弹窗，并且给dialog设置宽高100%依旧无法全屏。**
 
 **A：**解决方法如下：
 
@@ -142,13 +140,7 @@ content_hash: sha256:57f5c0a87f06255940ba7381269ebc63c716c14a2f0a615053a4197ad58
    }
    ```
 
-   效果预览：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ytAJ1DA1QfOtLN1f7jqQfA/zh-cn_image_0000002824679057.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF1FD102403E9F96607B0EBF8C5CBB90EED0F8DFAC945B20130583A3C9DC71D "点击放大")
-
-**Q：如何给自定义弹窗使用CustomBuilder，实现下图的功能，且确认取消按钮需要一个带有倒计时的功能，倒计时结束后才能点击。**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jW-CQm9XT8GK5WSCp49aEQ/zh-cn_image_0000002824679067.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F840A888FB34894D864D2E1FFD9B61F1363D87922200FF3625236501BFAD7E "点击放大")
+**Q：如何给自定义弹窗使用CustomBuilder，且确认取消按钮需要一个带有倒计时的功能，倒计时结束后才能点击。**
 
 **A：**实现弹窗按钮计时禁用效果步骤如下：
 
@@ -301,10 +293,6 @@ struct Index {
 }
 ```
 
-实现效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Ur8-3BxdTO-PQFFkwnR1Ww/zh-cn_image_0000002824559475.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=13CA04D9CCF622C09D640441B1550A3828B8CF0C51BDC9D68927F82EE03F5211 "点击放大")
-
 **Q：当弹窗内容高度不确定时，如何实现动态高度、最大高度限制以及滚动体验？**
 
 **A：**实现方式如下：
@@ -416,15 +404,7 @@ struct customDialogScroll {
 }
 ```
 
-效果图：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Frjxi5qwRXe6PFi3fk_oJQ/zh-cn_image_0000002796039630.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7850B4E839462A36DE7A0C6498507B20BD2CFB7390B1D50B0475A49B1723C34 "点击放大")
-
 **Q：对于一个弹窗，如何使用非交互方式关闭，即支持使用代码关闭它，不是用户触摸屏幕操作关闭？**
-
-效果预览：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/8iZwmDM_Qk2euIUq9jnMIw/zh-cn_image_0000002796039634.png?HW-CC-KV=V1&HW-CC-Date=20261127T025045Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F4EFE9CCABAF05CB79EC144F54B6160F64892724A427324B75BDE891CB2802B "点击放大")
 
 **A：**在aboutToAppear生命周期中调用setInterval方法实现一个倒计时功能，在倒计时结束后调用[关闭弹窗](../harmonyos-references/ts-methods-custom-dialog-box.md#close)的方法并清理interval任务。
 

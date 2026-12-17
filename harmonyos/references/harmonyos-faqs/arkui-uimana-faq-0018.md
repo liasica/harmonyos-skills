@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-fa
 title: ArkUI页面路由常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > UI界面 > 常见问题 > ArkUI页面路由常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:08:35+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:3dfd6c1c3ee1d2a1dc2e151b6cdd91d6fcc81547da3c8bc96805e6579dfdf1b8
+scraped_at: 2026-12-17T09:26:51+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:912860840fbc9b43abeae9b3afcaf770f78655bf63f9f8989e7f7b7bcfc1c0e0
 ---
 
 **Q：HAP如何跳转到HAR模块页面？HAR模块内页面如何跳至HAP模块页面？**
@@ -383,10 +383,6 @@ A：对于router跳转到的页面需要使用Navigation作为根容器，才能
   }
   ```
 
-  效果如下：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/dyKrBZ2fTn6QqejParrpWA/zh-cn_image_0000002795328639.png?HW-CC-KV=V1&HW-CC-Date=20261202T160834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A167A0A3168F8CF9EC3847FAB1F3FA9B482C1FDB713A9D15373418EC4369E663 "点击放大")
-
 * 场景三：Navigation页面与router页面间的跳转为：入口页面->PageOne->pageTwo->RouterPage->PageThree。
 
   该混用场景常见于使用的三方SDK布局为router导航，且根容器不是Navigation。可以使用router的单例模式（[页面跳转](../harmonyos-guides/arkts-routing.md#页面跳转)的场景三）拉起Navigation首页，通过路由监听或者传参等方式控制Navigation首页跳转PageThree。
@@ -654,10 +650,6 @@ A：对于router跳转到的页面需要使用Navigation作为根容器，才能
     ]
   }
   ```
-
-  效果如下：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/bsexhOQyTYWB9-1JYK6jwA/zh-cn_image_0000002795485233.png?HW-CC-KV=V1&HW-CC-Date=20261202T160834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FE1C9D3C8126D39E4231111A76A2BFB99E4D1A6BDE62785ED64A56B5E425DA4 "点击放大")
 
 **Q：页面使用组件导航实现路由跳转，期望自定义一个半屏组件能够始终保持在所有页面的顶部。**
 
@@ -949,7 +941,7 @@ A：在业务体系庞大或复杂的情况下，会将业务拆分成多个子�
 
 新增工程项目后，此时存在一个entry类型的HAP包（作为拉起方），再新增一个feature类型的HAP（被拉起方）。参考不同类型[HAP](../harmonyos-guides/hap-package.md)的说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/AyvUEUg2STKtDoUt6jZSLg/zh-cn_image_0000002766086698.png?HW-CC-KV=V1&HW-CC-Date=20261202T160834Z&HW-CC-Expire=31536000000&HW-CC-Sign=08F9B5B06B2B386C85F5B96ACC8A9ABB855E2BA184E7790F7E141DB4CCA38163)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/g7I3xyDKRTOJ36VjgdO3BA/zh-cn_image_0000002766086698.png?HW-CC-KV=V1&HW-CC-Date=20261217T012650Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB6BDB39585E4A9D2604E5E6BC04AF561FE92CFD3E03F3CCD6CC79C997274499)
 
 1. 拉起方（entry模块）的示例代码如下，请根据实际的HAP信息更新want参数：
 
@@ -1064,7 +1056,7 @@ A：在业务体系庞大或复杂的情况下，会将业务拆分成多个子�
 3. 按照方案的描述修改被拉起方的UIAbility文件（示例中为TargetAbility.ets）的onNewWant方法（若UIAbility文件无此方法，则参照背景知识中介绍自行增加onNewWant即可）。
 4. 分别编译target模块和entry模块，再运行entry模块即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/75smI5xtR9m7z3hwfUD2-Q/zh-cn_image_0000002766086704.png?HW-CC-KV=V1&HW-CC-Date=20261202T160834Z&HW-CC-Expire=31536000000&HW-CC-Sign=93377F51D2607F7F60D3C19F94B9CE24C7B2E101EE81AC5309DD067DD9C5DF3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/M4g2DMgBQ0OLDqT1kDpldA/zh-cn_image_0000002766086704.png?HW-CC-KV=V1&HW-CC-Date=20261217T012650Z&HW-CC-Expire=31536000000&HW-CC-Sign=A26E99AE83E8B9DF787A891740A40CBC5CB1A1557BF0D50839DCFE4699255A03)
 
 **Q：热启动，如何每次启动都重新打开目标页面？**
 

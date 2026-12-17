@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ndk-development
 title: 如何通过AKI三方库实现ArkTS调用C/C++
 breadcrumb: FAQ > 应用框架开发 > NDK开发 > NDK开发 > 常见问题 > 如何通过AKI三方库实现ArkTS调用C/C++
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:4c4d1b4a8ef3768c8aebe82f3c62f8b6d9b3146928917556b06b69a86c308577
+scraped_at: 2026-12-17T09:26:24+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:ed259834a24a6b077c92fa8d58bc8aa1ccbac553ac0afcf33ab9e5f3eb5139b1
 ---
 
 **Q：如何通过AKI三方库实现ArkTS调用C/C++？**
@@ -23,7 +23,7 @@ content_hash: sha256:4c4d1b4a8ef3768c8aebe82f3c62f8b6d9b3146928917556b06b69a86c3
    ohpm install @ohos/aki
    ```
 
-   在CMakeLists.txt中添加依赖，假设编译的动态库名为libentry.so。
+   在CMakeLists.txt中添加依赖，假设编译的动态库名为libentry.so。添加依赖后点击右上角Sync Now同步工程。
 
    ```screen
    # ...
@@ -39,10 +39,6 @@ content_hash: sha256:4c4d1b4a8ef3768c8aebe82f3c62f8b6d9b3146928917556b06b69a86c3
    # 2. To link the binary dependencies & header file, you need to make sure that the target (e.g. entry) is the same as the target in the add_library() method
    target_link_libraries(entry PUBLIC Aki::libjsbind)
    ```
-
-   在右上角同步工程。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/QMbhx9GGQPmR65kCu1x7rg/zh-cn_image_0000002774068822.png?HW-CC-KV=V1&HW-CC-Date=20261112T233220Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D06B0CBC76DE8D726DA8511EB5FF56F2B28B4797C486F55F8E7BE4E5280607B "点击放大")
 2. 在napi\_init.cpp文件中定义业务，并将业务接口导出给ArkTS：
 
    ```cpp
@@ -115,6 +111,18 @@ content_hash: sha256:4c4d1b4a8ef3768c8aebe82f3c62f8b6d9b3146928917556b06b69a86c3
 | Promise支持 | 需手动创建napi\_create\_promise | aki::Promise一键返回Promise |
 | 异步/跨线程 | 需手动napi\_create\_async\_work | 内置AsyncWorker+TaskRunner跨线程调度 |
 | 线程安全函数 | 需手动napi\_create\_threadsafe\_function | 内置线程安全函数，解决多线程回调竞态 |
-| 与NAPI混用 | - | 支持与现有NAPI代码混用 |
+| 与NAPI混用 | — | 支持与现有NAPI代码混用 |
 | 底层控制力 | 可精细控制每一步 | 适中，底层仍是NAPI，复杂场景可回退NAPI |
 | 稳定性 | 系统级接口，长期稳定 | 三方库，需关注版本维护 |
+
+**Q：AKI库能否作为静态库打包进so库文件中提供给客户项目集成？如果客户项目中也使用了AKI，会不会有问题？**
+
+**A：**不建议将AKI作为静态库打包进so库，如果客户项目中也用到了AKI，会存在符号冲突。建议由客户项目通过ohpm install统一引入AKI三方库。
+
+**Q：使用AKI在C/C++侧调用@ohos.xxx等ArkTS系统API方法时，是如何依赖ArkTS运行时环境的？是否需要在外部创建运行时环境？**
+
+**A：**AKI底层依赖[napi\_env](../harmonyos-guides/napi-data-types-interfaces.md)，napi\_env与ArkTS/JS线程的上下文环境绑定，每一个napi\_env都持有独立的运行时上下文环境。不需要开发者自行创建运行时环境，通过import的方式被HAP进程加载即可。
+
+**Q：使用AKI的so库不被import进ArkTS中，而是被其他so库调用，此时AKI还能使用吗？**
+
+**A：**无法使用。AKI底层依赖napi\_env，被其他so库直接调用时没有napi\_env传入，必须由ArkTS侧import某个so触发初始化。

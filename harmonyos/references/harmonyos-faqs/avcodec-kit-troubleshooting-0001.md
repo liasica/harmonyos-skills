@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/avcodec-kit-tro
 title: 视频播放画面异常常见问题定位
 breadcrumb: FAQ > 媒体开发 > 音频和视频 > 音视频编解码（AVCodec） > 故障排查 > 视频播放画面异常常见问题定位
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-20
-content_hash: sha256:d28cbd98f152c38c2bb81394e0e10dae0b2bcf226eaf06f3d57bb2bfa35ef831
+scraped_at: 2026-12-17T09:27:34+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:a34a60c80e611710e84838f9a7de2a14bbc534140861c548fd2f7d3a51386cfe
 ---
 
 ## 视频播放花屏
@@ -14,11 +14,13 @@ content_hash: sha256:d28cbd98f152c38c2bb81394e0e10dae0b2bcf226eaf06f3d57bb2bfa35
 
 视频在播放过程中出现画面异常，表现为色彩失真、条纹、闪烁或马赛克等现象。
 
+对宽高不是64的整数倍（如2400x1800）的视频进行解码再编码时，画面会出现花屏和绿边，导致视频不能正常播放。
+
 ### 定位过程
 
 1. 视频播放花屏排查流程图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/0dqQ2PGCSpGqY6FifdXW2w/zh-cn_image_0000002765034374.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD724D1ABC4591D14C5BC16D8FB456790C4851BF348970794D402C9D6A08BCAD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/eViQwC6JQUq45SA_D878oQ/zh-cn_image_0000002836750017.png?HW-CC-KV=V1&HW-CC-Date=20261217T012734Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD09662DE7770B8C479FB2EFB4BC5ABC8F50EF54B755E6A42D4488D79A505192 "单击放大")
 2. 检查网络状况是否正常，hilog日志中搜索WifiFrameWork: SignalPoll，主要定位以下关键字。
 
    | 关键字 | 解释 |
@@ -42,17 +44,14 @@ content_hash: sha256:d28cbd98f152c38c2bb81394e0e10dae0b2bcf226eaf06f3d57bb2bfa35
      AVPlayerNapi: #61 0x149500 ctor
      HiTraceC: [a92ab2443194d86 0 0] HiTraceBegin name:PlayerImpl flag5:0x00.
      ```
-
-     ```txt
-     - 查看应用是否使用了编解码器，全局搜索OH_VideoEncoder_Create，查看创建编码器时的设置。
-     ```
+   * 查看应用是否使用了编解码器，全局搜索OH\_VideoEncoder\_Create，查看创建编码器时的设置。
 
      ```cpp
      int32_t VideoEncoder::Create(const std::string &videoCodecMime)
      {
-         encoder_ = OH_VideoEncoder_CreateByMime(videoCodecMime.c_str());
-         CHECK_AND_RETURN_RET_LOG(encoder_ != nullptr, AVCODEC_SAMPLE_ERR_ERROR, "Create failed");
-         return AVCODEC_SAMPLE_ERR_OK;
+     	encoder_ = OH_VideoEncoder_CreateByMime(videoCodecMime.c_str());
+     	CHECK_AND_RETURN_RET_LOG(encoder_ != nullptr, AVCODEC_SAMPLE_ERR_ERROR, "Create failed");
+     	return AVCODEC_SAMPLE_ERR_OK;
      }
      ```
    * 检查视频编码器有没有做stride和视频宽高不一致时的处理。
@@ -60,14 +59,16 @@ content_hash: sha256:d28cbd98f152c38c2bb81394e0e10dae0b2bcf226eaf06f3d57bb2bfa35
      ```cpp
      // widthStride:获取到的buffer数据的跨距。
      if (widthStride == width) {
-         // 处理文件流得到帧的长度，再将需要编码的数据写入到对应index的buffer中。 
-         int32_t frameSize = width * height * 3 / 2; 
-         // NV12像素格式下，每帧数据大小的计算公式。
-         inputFile->read(reinterpret_cast<char *>(OH_AVBuffer_GetAddr(bufferInfo->buffer)), frameSize); 
+     	// 处理文件流得到帧的长度，再将需要编码的数据写入到对应index的buffer中。 
+     	int32_t frameSize = width * height * 3 / 2; 
+     	// NV12像素格式下，每帧数据大小的计算公式。
+     	inputFile->read(reinterpret_cast<char *>(OH_AVBuffer_GetAddr(bufferInfo->buffer)), frameSize); 
      }else {
-         // 如果跨距不等于宽，需要开发者按照跨距进行偏移，具体可参考以下示例。
+     	// 如果跨距不等于宽，需要开发者按照跨距进行偏移，具体可参考以下示例。
      }
      ```
+
+若视频分辨率不是64的整数倍（如2400x1800），设备硬件编解码器要求内存按64或128字节对齐，解码输出Buffer的宽跨距会大于有效宽度、高跨距大于有效高度，每行有效像素之后的padding填充区包含脏数据（全零YUV数据对应RGB(0,235,0)即绿色）。若不经过拷贝、将解码输出Buffer直接送入编码器，不会引入花屏；但在Buffer模式下将解码输出数据拷贝到编码器输入Buffer时，若整块memcpy而不按跨距逐行拷贝，padding区域的脏数据会被当作有效像素编码，导致画面花屏（像素错位、条纹）和绿边。其他平台在大多数视频编解码场景中默认使用Surface模式，系统底层图形栈自动处理跨距对齐和padding，因此不需要做额外的跨距补齐。
 
 ### 分析结论
 
@@ -88,6 +89,20 @@ content_hash: sha256:d28cbd98f152c38c2bb81394e0e10dae0b2bcf226eaf06f3d57bb2bfa35
 * 若网络环境较差，建议用户选择网络较好的环境。
 * 若为视频资源本身的问题，建议更换视频资源。
 * 若视频编解码异常导致的视频花屏，建议参考[视频编码](../harmonyos-guides/video-encoding.md)和[视频解码](../harmonyos-guides/video-decoding.md)文档修改。
+* 若为视频宽高与跨距不一致导致的花屏和绿边，可参考以下方案处理：
+
+  方案一（Buffer模式，按跨距逐行拷贝）：
+
+  1. 在解码器首次输出回调中，通过[OH\_VideoDecoder\_GetOutputDescription](../harmonyos-references/capi-native-avcodec-videodecoder-h.md#oh_videodecoder_getoutputdescription)获取解码输出的有效宽高（OH\_MD\_KEY\_VIDEO\_PIC\_WIDTH / OH\_MD\_KEY\_VIDEO\_PIC\_HEIGHT）和跨距（OH\_MD\_KEY\_VIDEO\_STRIDE / OH\_MD\_KEY\_VIDEO\_SLICE\_HEIGHT）。
+  2. 在编码器首次输入回调中，通过[OH\_VideoEncoder\_GetInputDescription](../harmonyos-references/capi-native-avcodec-videoencoder-h.md)获取编码器输入的有效宽高和跨距。
+  3. 将解码输出数据拷贝到编码器输入Buffer时，逐行拷贝有效宽度的数据：每行只拷贝有效宽度，源指针按解码器跨距步进，目标指针按编码器跨距步进；Y平面和UV平面分别处理；跳过Y平面底部的padding行。
+  4. 将编码器输入Buffer的attr.size设置为跨距对齐后的实际数据大小（encStride \* encSliceHeight \* 3 / 2），而非width \* height \* 3 / 2。
+
+  方案二（Surface模式）：
+
+  如果业务不需要直接操作YUV数据（如不需要AI处理、滤镜等），改用Surface模式，解码器输出Surface直接连接编码器输入Surface，系统自动处理跨距对齐和padding，无需开发者关心。
+
+  具体方法可参考[视频编解码宽高、跨距与裁剪信息说明](../doccenter-capabilities/video-dimension-guide.md)和[基于Buffer模式进行视频转码](../doccenter-capabilities/video-transcoding-buffer.md)。
 
 ## Native音视频编解码常见错误
 

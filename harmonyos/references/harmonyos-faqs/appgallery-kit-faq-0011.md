@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/appgallery-kit-
 title: 企业内部应用发布常见问题
 breadcrumb: FAQ > 应用服务开发 > 应用市场服务（AppGallery Kit） > 常见问题 > 企业内部应用发布常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-14T17:05:08+08:00
-doc_updated_at: 2026-12-14
-content_hash: sha256:b8469aade8c2dac29898b676be4419ed7bdc351ec26290edd62f29cec1db46e7
+scraped_at: 2026-12-17T09:27:42+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:30e5fe3ee9b76dd5d4d11fa7a3c1e6e6aabaefb98db18ff927fe2f0fc20f5946
 ---
 
 **Q：应用只是给企业内部员工使用，应该如何操作？具体流程是怎样的？**
@@ -42,4 +42,4 @@ content_hash: sha256:b8469aade8c2dac29898b676be4419ed7bdc351ec26290edd62f29cec1d
 
 **Q：企业内部应用不想上架应用市场，希望以公司名义发布，应如何操作？**
 
-**A：**若需要以企业名义进行非公开发布，可先注册开发者账号并完成[企业开发者实名认证](../start/edrna-0000001062678489.md)，然后申请[非公开发布](../app/agc-help-non-public-release-0000002278016482.md)资格，再将应用提交非公开发布。
+**A：**若需要以企业名义进行非公开发布，可先注册开发者账号并完成[企业开发者实名认证](../doccenter-getting-started/hdc-edrna-0000002752527889.md)，然后申请[非公开发布](../app/agc-help-non-public-release-0000002278016482.md)资格，再将应用提交非公开发布。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-windmana-
 title: 应用无交互超时弹窗提示功能实现常见问题
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 窗口管理 > 常见问题 > 应用无交互超时弹窗提示功能实现常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-15T23:05:04+08:00
-doc_updated_at: 2026-12-15
-content_hash: sha256:0bea5100078b3317746b9eecc9ea0013e194bbe48fd891e6c3d9ec89ca790027
+scraped_at: 2026-12-17T09:26:47+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:e7001a723affb59e6dd562aaf1073f9f6206d0b267730451c8c6875fb76aa5dc
 ---
 
 **Q：超过一定时间没操作过应用，则弹出弹窗提示。如何实现？例如检测用户无操作达到指定时长后自动退出登录，需要一个全局的交互事件监听机制。**
@@ -385,7 +385,7 @@ content_hash: sha256:0bea5100078b3317746b9eecc9ea0013e194bbe48fd891e6c3d9ec89ca7
            .height(48)
            .backgroundColor('#00B578')
            .onClick(() => {
-             router.pushUrl({ url: 'pages/TestPage' });
+             this.getUIContext().getRouter().pushUrl({ url: 'pages/TestPage' });
            })
        }
        .width('100%')
@@ -397,7 +397,7 @@ content_hash: sha256:0bea5100078b3317746b9eecc9ea0013e194bbe48fd891e6c3d9ec89ca7
 3. TestPage.ets：通过@StorageLink绑定globalClickCount和lastActiveTime；每500ms定时器刷新倒计时显示；展示全局点击次数，验证跨页面空闲检测一致性。
 
    ```ts
-   import { router } from '@kit.ArkUI';
+   import { Router, UIContext } from '@kit.ArkUI';
 
    @Entry
    @Component
@@ -460,6 +460,8 @@ content_hash: sha256:0bea5100078b3317746b9eecc9ea0013e194bbe48fd891e6c3d9ec89ca7
            .height(48)
            .backgroundColor('#FF8800')
            .onClick(() => {
+             let uiContext: UIContext = this.getUIContext();
+             let router: Router = uiContext.getRouter();
              router.back();
            })
        }

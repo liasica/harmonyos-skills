@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/development-env
 title: ohpm命令行使用与环境变量配置常见问题
 breadcrumb: FAQ > DevEco Studio > 环境准备 > 常见问题 > ohpm命令行使用与环境变量配置常见问题
 category: harmonyos-faqs
-scraped_at: 2026-11-13T07:34:14+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:f48835ec439e80d817b95a5d42f091475ea9edb20da88b4defd219b59e753fed
+scraped_at: 2026-12-17T09:27:45+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:6a76f8a25de09d8df43d82bed1d1f3771a97f83c19208635a8c1ded9f33a0d98
 ---
 
 **Q：安装ohpm后，如果在命令行中无法直接使用ohpm，请检查环境变量配置是否正确？**
@@ -19,11 +19,9 @@ content_hash: sha256:f48835ec439e80d817b95a5d42f091475ea9edb20da88b4defd219b59e7
 ohpm 默认解压路径为：DevEco Studio 中默认安装位置：<DevEco Studio 安装目录>\tools\ohpm；命令行工具中默认安装位置：<Command Line Tools 安装目录>/command-line-tools/ohpm。
 
 1. 在Windows系统中，右键点击“此电脑”选择“属性”，进入“高级系统设置”，点击“环境变量”，在“系统变量”中找到“Path”，点击“编辑”，添加ohpm工具包解压后的bin目录。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/RQgLKnWpRFOXqqevjLXSaA/zh-cn_image_0000002772993938.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B83EAB9F7E549643AE5B83A5DBD86626E466198E9FF24A9589073E7A220E3A5 "点击放大")
 2. 添加变量后，重开命令行窗口，执行ohpm -v查看ohpm版本号，终端输出版本号信息（如1.0.0）即为成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ipnkxogXRDuQVqXsIOmf_Q/zh-cn_image_0000002802393747.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB857B6B5E9A3AAAC14EDB7398CF7F9A33FD12F6345618DE900B444BC6FB2F6A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/26O2lZgvTfC9briurgNE0Q/zh-cn_image_0000002802393747.png?HW-CC-KV=V1&HW-CC-Date=20261217T012745Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F2ED7F8A6D8D355E229306DB47F4D20B4B91845C69D534E4977345FE2F7CE7E)
 
 **Q：在Linux/Mac系统中，安装ohpm后，不能在命令行中使用ohpm，如何解决？**
 
@@ -51,7 +49,7 @@ ohpm 默认解压路径为：DevEco Studio 中默认安装位置：<DevEco Studi
    ohpm -v
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/h6aQ37ygTHGTk_Hg7AKr4Q/zh-cn_image_0000002802353669.png?HW-CC-KV=V1&HW-CC-Date=20261112T233142Z&HW-CC-Expire=31536000000&HW-CC-Sign=3715FB2C35D3BB8131E94C9B7B68369D7C5AAFFEAC8C365C6489F6A2717A589D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/REK__WQCS2mvFjMHxxT_eA/zh-cn_image_0000002802353669.png?HW-CC-KV=V1&HW-CC-Date=20261217T012745Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E6BD2D577ED03BD6F383837010D375A263F8E03E715FB607446E195BE845B6A)
 
 **Q：oh-package.json5文件中dependencies、devDependencies和dynamicDependencies的区别是什么？**
 

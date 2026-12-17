@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/basic-services-
 title: 文件下载分享全流程常见问题
 breadcrumb: FAQ > 系统开发 > 基础功能 > 基础服务（Basics Service） > 常见问题 > 文件下载分享全流程常见问题
 category: harmonyos-faqs
-scraped_at: 2026-12-03T00:09:14+08:00
-doc_updated_at: 2026-12-02
-content_hash: sha256:aae3d14fc8ad2d34b78bcb1992720f65ed22ee7f6b97a39c0d6cc6bce810b990
+scraped_at: 2026-12-17T09:27:24+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:4aab49e44cd3d48638bb113505148aa7292cb0c521e53d4baad65c47eda713b5
 ---
 
 **Q：对于文件下载并分享给三方，是应用开发过程中常见的一类场景，那么，如何实现文件下载并打开分享功能呢？**
 
 **A：**实现文件下载并打开分享功能可参考如下流程进行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/U4h1d4FCRJWesMNYKMMRsQ/zh-cn_image_0000002827236977.png?HW-CC-KV=V1&HW-CC-Date=20261202T160914Z&HW-CC-Expire=31536000000&HW-CC-Sign=675E776C8115390786F431DDD0E480EA346C76FAFCB1AC258E210524F39EB4B0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/N7BzAQG9QC6H_Ny1MXwK8w/zh-cn_image_0000002837992861.png?HW-CC-KV=V1&HW-CC-Date=20261217T012723Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CBB538C20639789D6B7622A318BFABA021B2BFB40300F74A63A30EC50166842 "单击放大")
 
 各步骤实现样例参考如下：
 
@@ -196,10 +196,6 @@ downLoad2Share() {
     }
   }
 ```
-
-实现效果：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/TiLg4FC6QpO9hhZ1Q-CzuQ/zh-cn_image_0000002798797172.png?HW-CC-KV=V1&HW-CC-Date=20261202T160914Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A2D33251750C5F7B8C1D2952EF2FAC33AB45D6F681E0886BDD47CF20C02D7FC "点击放大")
 
 **Q：文件下载到沙箱失败，报错Invoke downloadFile failed，code is 13400003。**
 

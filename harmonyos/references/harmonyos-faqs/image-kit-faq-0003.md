@@ -1,11 +1,11 @@
 ---
 url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/image-kit-faq-0003
-title: PixelMap图片处理与转换常见问题
-breadcrumb: FAQ > 媒体开发 > 拍照和图片 > 图片处理（Image） > 常见问题 > PixelMap图片处理与转换常见问题
+title: 图片数据转换裁剪与黑白处理常见问题
+breadcrumb: FAQ > 媒体开发 > 拍照和图片 > 图片处理（Image） > 常见问题 > 图片数据转换裁剪与黑白处理常见问题
 category: harmonyos-faqs
-scraped_at: 2026-10-15T07:15:35+08:00
-doc_updated_at: 2026-10-14
-content_hash: sha256:d2f457185f65c2d64f371f38affebb766f2e9849ebd564ea9c72fe1a664127aa
+scraped_at: 2026-12-17T09:27:29+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:d48d6bf0b8ef62e38080fa5d6b54f7ff0843e267301dbfafef3fb74c3172dda2
 ---
 
 **Q：如何实现PixelMap和base64的相互转换？**
@@ -92,3 +92,255 @@ export async function banner(pixelMap: PixelMap, width: number, height: number) 
   cropCommon(pixelMap, cropWidth, cropHeight, cropPosition);
 }
 ```
+
+**Q：对于深度BPP为1，或深度BPP为8的图片数据ArrayBuffer，应该如何转为图片显示？**
+
+**A：**使用图片数据创建PixelMap对象可使用[image.createPixelMap](../harmonyos-references/arkts-apis-image-f.md#imagecreatepixelmap8)，常用的深度BPP与图片像素的关系如下所示。
+
+| BPP | 说明 | 输出格式 |
+| --- | --- | --- |
+| 1 | 二值图（黑白图） | 每个像素用1位表示是黑色还是白色 |
+| 8 | 灰度图 | 灰度图像，每个像素用8位表示，可表示256种灰度。 |
+| 24 | RGB彩色图 | RGB 真彩色，每个像素用24位表示（8位红色+8位绿色+8位蓝色），可表示1677万种颜色，是目前最常见的图像格式之一。 |
+| 32 | ARGB彩色图 | RGB真彩色加上Alpha通道（透明度），每个像素用32位表示，可以实现半透明效果。 |
+
+将不同深度的图像数据转换为PixelMap，为了保证图片正常显示，需要确定图像数据宽度的准确性，将图像二进制数据ImageData保存在文件中并引用。参考如下。
+
+```ts
+import { image } from '@kit.ImageKit';
+import { buffer } from '@kit.ArkTS';
+import { imageData } from '../common/ImageData';
+
+function convertBitmapArrayToPixels(readBuffer: ArrayBuffer, width: number, height: number, bpp: number) {
+  let byteBuffer: Uint8Array = new Uint8Array(readBuffer);
+  let byteBufferTemp: Uint8Array = new Uint8Array(new ArrayBuffer(readBuffer.byteLength));
+  // 二值化黑白图，每个比特表示像素是黑色还是白色
+  if (bpp == 1) {
+    byteBufferTemp = new Uint8Array(new ArrayBuffer(byteBuffer.byteLength * 8 * 4));
+    for (let index = 0; index < byteBuffer.length; index++) {
+      for (let i = 0; i < 8; i++) {
+        let value: number = (byteBuffer[index] >> (7 - i)) & 0x00000001;
+        if (value == 1) {
+          byteBufferTemp[(index * 8 + i) * 4] = 255;
+          byteBufferTemp[(index * 8 + i) * 4 + 1] = 255;
+          byteBufferTemp[(index * 8 + i) * 4 + 2] = 255;
+          byteBufferTemp[(index * 8 + i) * 4 + 3] = 255;
+        } else {
+          byteBufferTemp[(index * 8 + i) * 4] = 0;
+          byteBufferTemp[(index * 8 + i) * 4 + 1] = 0;
+          byteBufferTemp[(index * 8 + i) * 4 + 2] = 0;
+          byteBufferTemp[(index * 8 + i) * 4 + 3] = 255;
+        }
+
+      }
+    }
+  }
+  // 灰度化灰度图，每个字节表示像素的灰度值
+  if (bpp == 8) {
+    byteBufferTemp = new Uint8Array(new ArrayBuffer(readBuffer.byteLength * 4));
+    for (let index = 0; index < byteBuffer.length; index++) {
+      let value = byteBuffer[index];
+      byteBufferTemp[index * 4] = value;
+      byteBufferTemp[index * 4 + 1] = value;
+      byteBufferTemp[index * 4 + 2] = value;
+      byteBufferTemp[index * 4 + 3] = 255;
+    }
+  }
+  // RGB彩色图，每三个字节表示像素的rgb颜色
+  if (bpp == 24) {
+    byteBufferTemp = new Uint8Array(new ArrayBuffer(4 * byteBuffer.byteLength / 3));
+    for (let i = 0; i < byteBuffer.length / 3; i++) {
+      byteBufferTemp[i * 4] = byteBuffer[i * 3];
+      byteBufferTemp[i * 4 + 1] = byteBuffer[i * 3 + 1];
+      byteBufferTemp[i * 4 + 2] = byteBuffer[i * 3 + 2];
+      byteBufferTemp[i * 4 + 3] = 255;
+    }
+  }
+  let color: ArrayBuffer = byteBufferTemp.buffer as ArrayBuffer;
+  let opts: image.InitializationOptions = { editable: true, pixelFormat: 3, size: { height: height, width: width } };
+  let pixelMapTemp: image.PixelMap = image.createPixelMapSync(color, opts);
+  return pixelMapTemp;
+}
+
+@Entry
+@Component
+struct BppPixelMapPage {
+  @State pixelMapTemp: image.PixelMap | undefined = undefined;
+
+  build() {
+    Column() {
+      Image(this.pixelMapTemp)
+        .objectFit(ImageFit.Contain)
+        .width('49%')
+        .height(240);
+      Button('读取图片')
+        .width(150)
+        .onClick(() => {
+          // 文章图片数据仅作为示例，需要保证传入图片的宽高属性准确，否则会导致崩溃
+          this.pixelMapTemp = convertBitmapArrayToPixels(buffer.from(imageData).buffer, 787, 1146, 8);
+        });
+    }
+    .height('100%')
+    .width('100%');
+  }
+}
+```
+
+加载显示不同深度的图片数据，可参考以下步骤：
+
+1. 获取图片二进制数据，并写入缓冲区。
+2. 根据深度（BPP）不同，采取对应的像素数据处理。
+3. 将处理完成的像素数据通过image.createPixelMap创建新的PixelMap实例并展示。需要注意的是，创建PixelMap需要确保图片宽高属性正确，当宽高属性错误时，会因为跨距问题导致图像出现斜条纹。
+
+**Q：图片处理过程中，某些场景需要将拍摄的图片进行黑白处理形成艺术性照片，如何将图片进行黑白处理、灰度处理、彩色处理？**
+
+**A：**图片处理步骤如下：
+
+1. 获取图片的像素数据（RGBA格式）。
+2. 遍历每个像素，根据需求修改RGB值。
+3. 将处理后的数据重新渲染为图片。
+
+对于灰度图像效果，也可以使用[图像效果](../harmonyos-references/ts-universal-attributes-image-effect.md)中的[grayscale](../harmonyos-references/ts-universal-attributes-image-effect.md#grayscale18)为组件添加灰度效果，示例如下。
+
+```ts
+import { image } from '@kit.ImageKit';
+import { common } from '@kit.AbilityKit';
+
+// 获取图片ArrayBuffer（示例函数）
+async function getImageArrayBuffer(context: common.Context): Promise<ArrayBuffer> {
+  // 这里以资源文件为例，实际可以是网络或沙箱路径
+  const resourceManager = context.resourceManager;
+  const imageData = await resourceManager.getMediaContent($r('app.media.example').id);
+  return imageData.buffer;
+}
+
+// 像素处理函数
+async function processImageData(context: common.Context, mode: 'gray' | 'bw'): Promise<image.PixelMap> {
+  // 1.获取原始ArrayBuffer
+  const arrayBuffer = await getImageArrayBuffer(context);
+
+  // 2.创建ImageSource
+  const imageSource = image.createImageSource(arrayBuffer);
+
+  // 3.创建解码选项
+  const decodingOptions: image.DecodingOptions = {
+    desiredSize: { width: 500, height: 500 } // 按需调整尺寸
+  };
+
+  // 4.解码获取PixelMap
+  const pixelMap = await imageSource.createPixelMap(decodingOptions);
+  const imageInfo = await pixelMap.getImageInfo();
+
+  // 5.读取像素数据
+  const buffer = new ArrayBuffer(1024000);
+  await pixelMap.readPixelsToBuffer(buffer);
+  const data = new Uint8Array(buffer);
+
+  // 6.处理像素数据
+  const processPixel = (() => {
+    switch (mode) {
+      case 'gray':
+        return (r: number, g: number, b: number) => {
+          const gray = 0.299 * r + 0.587 * g + 0.114 * b;
+          return [gray, gray, gray];
+        };
+      case 'bw':
+        return (r: number, g: number, b: number) => {
+          const gray = 0.299 * r + 0.587 * g + 0.114 * b;
+          const bw = gray > 128 ? 255 : 0;
+          return [bw, bw, bw];
+        };
+      default:
+        return (r: number, g: number, b: number) => [r, g, b];
+    }
+  })();
+
+  // 7.遍历并修改像素
+  for (let i = 0; i < data.length; i += 4) {
+    const r = data[i];
+    const g = data[i + 1];
+    const b = data[i + 2];
+
+    const result = processPixel(r, g, b);
+    const nr = result[0];
+    const ng = result[1];
+    const nb = result[2];
+
+    data[i] = nr; // R
+    data[i + 1] = ng; // G
+    data[i + 2] = nb; // B
+    // Alpha通道保持不变(data[i+3])
+  }
+
+  // 8.创建新PixelMap
+  return image.createPixelMap(data.buffer, {
+    size: { width: imageInfo.size.width, height: imageInfo.size.height },
+    pixelFormat: image.PixelMapFormat.RGBA_8888,
+    alphaType: image.AlphaType.PREMUL
+  });
+}
+
+// UI组件使用示例
+@Entry
+@Component
+struct ImageToGrayOrBlack {
+  @State grayImage: PixelMap | null = null;
+  @State bwImage: PixelMap | null = null;
+
+  aboutToAppear() {
+    let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
+
+    processImageData(context, 'gray').then((gray) => {
+      this.grayImage = gray;
+    });
+
+    processImageData(context, 'bw').then((bw) => {
+      this.bwImage = bw;
+    });
+  }
+
+  build() {
+    Column() {
+      // 彩色图片
+      Image($r('app.media.example'))
+        .width(200)
+        .height(200)
+        .margin(10);
+
+      // 灰度图片
+      Row() {
+        Image(this.grayImage)
+          .width(200)
+          .height(200)
+          .margin(10);
+        Image($r('app.media.example'))
+          .width(200)
+          .height(200)
+          .margin(10)
+          .grayscale(1);
+      };
+
+      // 黑白图片
+      Image(this.bwImage)
+        .width(200)
+        .height(200)
+        .margin(10);
+    };
+  }
+}
+```
+
+* 原始图片数据通常为RGBA格式，即每个像素由4个字节组成（红、绿、蓝、透明度）。
+* 灰度效果通常使用加权平均法（心理学公式）将RGB转换为灰度值：
+
+  ```ts
+  const gray = 0.299 * r + 0.587 * g + 0.114 * b;
+  return [gray, gray, gray];
+  ```
+* 黑白效果需要将灰度值与一个阈值比较，大于阈值则为白色（RGB值皆为255），小于等于阈值则为黑色（RGB值皆为0）。阈值可以取固定值（如128）或根据图片动态计算：
+
+  ```ts
+  const gray = 0.299 * r + 0.587 * g + 0.114 * b;
+  const bw = gray > 128 ? 255 : 0;
+  return [bw, bw, bw];
+  ```

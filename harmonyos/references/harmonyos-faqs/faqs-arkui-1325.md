@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1325
 title: 长列表数据刷新闪烁
 breadcrumb: FAQ > 应用框架开发 > UI框架 > 组件使用 > 长列表数据刷新闪烁
 category: harmonyos-faqs
-scraped_at: 2026-10-28T07:47:20+08:00
-doc_updated_at: 2026-10-27
-content_hash: sha256:bb2503ccd479b9b3efdfd23fc48fa2c6e681780fdebae79fe64154511e579101
+scraped_at: 2026-12-17T09:26:42+08:00
+doc_updated_at: 2026-12-16
+content_hash: sha256:b99969e1d710cbe4e582e0091174183026cb05c489a8a5883bf2123d34c625f2
 ---
 
 ## 问题现象
@@ -16,7 +16,7 @@ content_hash: sha256:bb2503ccd479b9b3efdfd23fc48fa2c6e681780fdebae79fe64154511e5
 
 * [LazyForEach](../harmonyos-guides/arkts-rendering-control-lazyforeach.md)为开发者提供了基于数据源渲染出一系列子组件的能力。具体而言，LazyForEach从数据源中按需迭代数据，并在每次迭代时创建相应组件。当在滚动容器中使用了LazyForEach，框架会根据滚动容器可视区域按需创建组件，当组件滑出可视区域外时，框架会销毁并回收组件以降低内存占用。
 * [@Observed装饰器和@ObjectLink装饰器](../harmonyos-guides/arkts-observed-and-objectlink.md)：@ObjectLink和@Observed类装饰器用于嵌套对象或数组的场景中进行双向数据同步。
-* 设置图片缓存：使用图像加载缓存库[ImageKnife](https://gitcode.com/openharmony-tpc/ImageKnife)设置图片缓存，或者配置LazyForEach懒加载的缓存最大容量和数量，如[缓存列表项](../best-practices/bpta-best-practices-long-list.md#section11667144010222)。
+* 设置图片缓存：使用图像加载缓存库[ImageKnife](https://gitcode.com/openharmony-tpc/ImageKnife)设置图片缓存，或者配置LazyForEach懒加载的缓存最大容量和数量，如[缓存列表项](../doccenter-app-quality/bpta-best-practices-long-list.md#缓存列表项)。
 * [@Reusable装饰器](../harmonyos-guides/arkts-reusable.md)：使用@Reusable装饰器时，表示该自定义组件可以复用。与[@Component](../harmonyos-guides/arkts-create-custom-components.md#component)装饰器结合使用，标记为@Reusable的自定义组件在从组件树中移除时，组件及其对应的JS对象将被放入复用缓存中。后续创建新自定义组件节点时，将复用缓存中的节点，从而节约组件重新创建的时间。
 
 ## 解决方案
@@ -38,7 +38,7 @@ content_hash: sha256:bb2503ccd479b9b3efdfd23fc48fa2c6e681780fdebae79fe64154511e5
 * **场景四**：数据量大时内存占用过大，渲染卡顿。
   + 原因：数据量极大，滑出可视区的数据不断重建，造成渲染卡顿、滑动丢帧。
   + 典型场景：长列表滚动卡顿，图片闪烁。
-  + 修改方式：启用组件复用与缓存，通过@Reusable装饰器标记可复用列表项组件，滑出可视区后存入复用池，减少重建开销，详细原理请见：[组件复用](../best-practices/bpta-best-practices-long-list.md#section36781044162218)；同时配置缓冲区，预加载可视区前后N个项，降低滑动时的白屏概率，详细原理请见：缓存列表项。在缓存列表项的基础上增加组件复用，参考[场景案例](../best-practices/bpta-best-practices-long-list.md#section19482174122811)。
+  + 修改方式：启用组件复用与缓存，通过@Reusable装饰器标记可复用列表项组件，滑出可视区后存入复用池，减少重建开销，详细原理请见：[组件复用](../doccenter-app-quality/bpta-best-practices-long-list.md#组件复用)；同时配置缓冲区，预加载可视区前后N个项，降低滑动时的白屏概率，详细原理请见：缓存列表项。在缓存列表项的基础上增加组件复用，参考[场景案例](../doccenter-app-quality/bpta-best-practices-long-list.md#场景案例-3)。
 
 ## 常见FAQ
 
