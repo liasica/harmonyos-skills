@@ -3,29 +3,29 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-debu
 title: 使用断点
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 使用断点
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:59:03+08:00
+scraped_at: 2026-12-18T07:27:46+08:00
 doc_updated_at: 2026-11-23
-content_hash: sha256:3bd23ebfce0136dc3ed331b184e6277ffb2b292be4528a39dec14be1d4503a38
+content_hash: sha256:307e93b3ea25ad11d57f8b6123dfb7566e1508de7aaac68fbe002d378c8d44f4
 ---
 
-点击编辑器左侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/D4v4xnmiT-iEnG0s4vQeOA/zh-cn_image_0000002827191047.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=F17004E8F6E2CB161ABCE9062ECE4DD79A36656BCA7A84EDD70871B53F1F72DD "单击放大")图标，打开断点管理界面进行断点管理。
+点击编辑器左侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/usCIeTOZRjSygtS5K-CxsQ/zh-cn_image_0000002810167064.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=183F926A0A5A33BA786E1CA91D90EE91C5CB5313E350A969EFCF748CBB74D845 "单击放大")图标，打开断点管理界面进行断点管理。
 
 * 勾选复选框，启用该断点。
 * 取消勾选复选框，禁用该断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/IIQcoNqzSJaRVLN7ECNU0Q/zh-cn_image_0000002827031089.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=467961F758D8AB263A26441029CEF0985798AF0EC092D92E16A89A47B0589F72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/DKnYX5HZRdK7gRLIQeVZng/zh-cn_image_0000002810327056.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D73D56437072D0FE7E9CB9D279D686E48D341FD979CE40483ACFF9EC5C13420B)
 
 ## 条件断点
 
 在编辑器行号侧边栏单击鼠标右键，选择**添加条件****断点**并在输入框中设置表达式作为条件，使程序运行到断点且满足设置的条件时才会中断进程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/EDKtt5VwRx-cJpjdNYZf_w/zh-cn_image_0000002798591206.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAA24293B90A2217632AEBAC0890B3261E922AF6EF312BB333324BDDF36E6B92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/HxeD8dalRhme0SkYInZHOQ/zh-cn_image_0000002838447005.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=559FB4C2B7B932E2C454D4D0C7B89D5F32EE68792D2EE109036445A5CAE6A42B)
 
 ## 日志断点
 
 在编辑器行号侧边栏单击鼠标右键，选择**添加记录点**设置日志断点，在输入框中添加表达式，可以使进程运行到断点时在console窗口打印相应日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/v7l13wQYRtedyiKgc0L9Qw/zh-cn_image_0000002827031093.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAE5EAE792784D3DAD0F8D644860B79284A74598152B4E815D173C0F43D10B2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Do_-365cTbSECZ1vLpDMhQ/zh-cn_image_0000002838446999.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=25FC6E5D7D81574E5EA787281AD58805ED38D415FB1B7336C9E92144B9BD6AB1)
 
 **说明** 
 
@@ -33,9 +33,9 @@ content_hash: sha256:3bd23ebfce0136dc3ed331b184e6277ffb2b292be4528a39dec14be1d45
 
 ## 临时断点
 
-临时断点允许开发者在光标停留处设置断点，点击调试器![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/wDQ_S2VhSVafB_W08xi1ag/zh-cn_image_0000002798751118.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=534B6D14CD9550C7DB2989A43AE4C983AC02E8192F0A74EFC1446154E8D257E3 "单击放大")图标，断点运行至光标停留处。该断点只生效一次，生效后该断点会被删除。
+临时断点允许开发者在光标停留处设置断点，点击调试器![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/LfmrsJWNTX2h4-teCXctgA/zh-cn_image_0000002810167066.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=85478CE2664B7CC4B069D8B1091D48EF7A528B6A0B5A46315DA9C4FD8D2608AC "单击放大")图标，断点运行至光标停留处。该断点只生效一次，生效后该断点会被删除。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/lAYZ4cJRRuGylwbjbIrWjA/zh-cn_image_0000002798751122.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=F221A2AC7C692CD1CDE45BD9E9CF8D74630378582C5BEA2D3FE66BA00532915D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/KA-Vl_6zT7KO7SQhuoODeg/zh-cn_image_0000002838366985.gif?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB2C7B79E571D773C079C7BDB4CE34507A1AAD1DA03DFD0AF2D0D898ADEF0369 "单击放大")
 
 ## 函数断点
 
@@ -43,7 +43,7 @@ content_hash: sha256:3bd23ebfce0136dc3ed331b184e6277ffb2b292be4528a39dec14be1d45
 
 在断点管理界面中点击“+”，在弹出窗口中填写函数名，添加函数断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MXgLaojfTp-1pAZwoQU4cA/zh-cn_image_0000002798591200.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=B344FDCA334738E86C9D6468141D8EB2AD158A47457868AACE0FD6B3F10F1851)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/QWC_GP4tSn-JTVhYbX8e2Q/zh-cn_image_0000002838366995.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=80216EA60253546A35A970AD9088FFFD904A845D8D2AA9E11FBE197D24EBF7FA)
 
 ## 异常断点
 
@@ -55,7 +55,7 @@ content_hash: sha256:3bd23ebfce0136dc3ed331b184e6277ffb2b292be4528a39dec14be1d45
 
 在断点管理界面中勾选**catch catch**和**catch throw**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Bwydy3zdSEanEj5yFpkxIw/zh-cn_image_0000002827191049.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA2B1D50CCA4FC399153A9382C03B91368003C0E598F9F90196D061A868D52AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/m8JfxTttQSKaJTqRpAxiCA/zh-cn_image_0000002838366991.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1AA3A8E0A94B1809CF4F037E0E69A7877791A19F1C6D08DF732015E39A71A12)
 
 ## 数据断点
 
@@ -63,11 +63,11 @@ content_hash: sha256:3bd23ebfce0136dc3ed331b184e6277ffb2b292be4528a39dec14be1d45
 
 在变量列表中对某一个变量右键，在菜单中选择添加数据断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/-zNbbjuQRNeHiwe5tGI2-w/zh-cn_image_0000002827191045.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EB093896CA8920FDD802468B09FC9B4F49307F49BD0DA16E934CA2133B36593)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4OdmUN4wRPiBU_DZOLoYUw/zh-cn_image_0000002810167072.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB90FD2B22A60E1A94EA6CF2C3954959ED4782C6B9F55396D9F1CB429A5EDCC0)
 
 在断点管理界面进行查看和禁用/启用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/LErljPvMRrm3xPDxHiNVOw/zh-cn_image_0000002798751120.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5EDF9C23C5D5852354CFABB690D526F0127DC43C053C5D09AE23B971F23DF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/VrnVVmiFR-6qYh0_JIn4dw/zh-cn_image_0000002810327052.png?HW-CC-KV=V1&HW-CC-Date=20261217T232746Z&HW-CC-Expire=31536000000&HW-CC-Sign=214A42072FD96CC5B444B27DD3FBDD6D1D77221B78D67C5A55AC798475D47359)
 
 **说明** 
 

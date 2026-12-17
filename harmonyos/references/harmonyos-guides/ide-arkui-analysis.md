@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkui-ana
 title: ArkUI分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 卡顿丢帧分析 > ArkUI分析
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:53+08:00
+scraped_at: 2026-12-18T07:27:38+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:3e4052f5dc58a9690690a03a2be144089e61882d7982e7fa4bdac8c4e969c103
+content_hash: sha256:f5f9c4f47ca165141bf06ee60ae921b50a7562dfb18d2375f5ce7469bdc803b5
 ---
 
 ## 功能介绍
@@ -29,13 +29,13 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 1. 在时间轴上拖拽鼠标选定要查看的时间段。
 2. **Summary**区域展示录制时段内自定义组件以及系统组件的绘制统计情况，包括绘制次数、总耗时、最小耗时、平均耗时、最大耗时、耗时标准差。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/m83DzMioTuOWuzygFg28BA/zh-cn_image_0000002821742519.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E87C4FACFCE45CD3C3EAA6A1B43BFE9258EC7D6FC091C1939D81A95520DD509 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/0AZiym0hRoanHm8xLy-MDg/zh-cn_image_0000002821742519.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A8876A2DD694EF90D139E1DA6FC1F1AF67F0662E53BCF93DCB0AAA188FB5823 "单击放大")
 3. **Details**详情区域可以查看按照时间线排序的组件详情，同时**More**区域展示以该组件为根节点的组件树信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/LVWtv70OT_CNZCS6jRrkqQ/zh-cn_image_0000002792862602.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23F0700BDBB9C91A35B32511038A20FB39EA3C34390243BD404B6E8AAA400AB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/73o7FaQBQyyaGoIGj2jfpg/zh-cn_image_0000002792862602.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=C323F2C8106C11EB81ECB7982102D5559721E5247558E4854BCDAA68A6621818 "单击放大")
 4. 点选ArkUI Component泳道中的条块，会打开**Slice Detail**区域，点击Slice Detail中的Name支持跳转至对应Process子泳道并选中trace信息，**More**区域展示以该组件为根节点的组件树信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/4mBfYRbBRjCU-Fd1CG5JKQ/zh-cn_image_0000002792862604.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=57BF3FB5E09E0B119E238FD80AF72D376654E4EB8DFF97292780AA70A6F1214B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/_uBEIpt3RMeOag1884J3Wg/zh-cn_image_0000002792862604.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AFC07A894A15C9D1A95771FB352BCDC480CC298D7DDCDB1CB21B85CFBDE539C "单击放大")
 
    **说明** 
 
@@ -46,13 +46,13 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 1. 点击**ArkUI State**泳道，可在下方数据区查看录制过程中发生的状态变量变化。
    * **Summary**区域可查看状态变量名称、变化次数、状态变量类型、所属组件和所属类。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/GHtI4zjASw6ioLyZpbeqEQ/zh-cn_image_0000002793022574.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5650069BCE4EE8478534EE5DA437A281938CB4535166A60659864F4CBB0EEAF "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Ij6XfCkGSVennB4VllFCBQ/zh-cn_image_0000002793022574.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFFC6CB90DB2205AAABE9820844B389D7BA3591783AAF314A52118729C21307B "单击放大")
    * **Current Value**区域以时间顺序展示状态变量变化，**Current Values**列展示变化后的值。选择**Current Value**中某一个数据，泳道区域将以虚线展示其时间位置，右侧**More**区域展示该状态变量影响的组件关联关系。打开页面下方的**Delivery Chain**开关，该状态变量影响的组件关联关系将以图形展示。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/hAJU5ijXTFewvL7Kp7vDoQ/zh-cn_image_0000002793022580.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=E41CC1286E658BA415558F4E580E8C6C596A99941EA74B77C8E10C9ED631BF8A "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yUM0wykmQWOD99KBMM7VSQ/zh-cn_image_0000002793022580.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D2E538841866424BA8E48D8C88D0FDA88A35A87FC1D80A9D6202DDEDC214276 "单击放大")
 2. 定位到可能造成卡顿的状态变量变化时间点，框选对应时间段，选择**ArkUI Component**泳道查看对应组件刷新时间。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/xzHgvFdHTgSvTAaXb1Rw1w/zh-cn_image_0000002821822515.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=475D53FFB929D3FE23806AF9FD7566E499E162D349DA9D934EE1E530605F34C5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/XkPGde5mTiOPd4IHukBg_w/zh-cn_image_0000002821822515.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8A924B8D5DE5EC23CF370CB9891428AC6AE2648A3318DF3EBD0810616634C6E "单击放大")
 
 **说明** 
 

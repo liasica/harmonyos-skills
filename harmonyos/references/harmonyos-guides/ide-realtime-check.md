@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-realtime-
 title: 代码实时检查及快速修复
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > 代码实时检查及快速修复
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:38+08:00
+scraped_at: 2026-12-18T07:27:26+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:ad2c587aa26cdb5c4c47b28cc796bceaa1efcda73209a43031bbbfa0b56163c8
+content_hash: sha256:4654b9e65c7e6ec1b8ba4339fb1f2f9f0be0d2d544c3347520e23b2a5b3438d1
 ---
 
 ## 实时检查
@@ -14,7 +14,7 @@ content_hash: sha256:ad2c587aa26cdb5c4c47b28cc796bceaa1efcda73209a43031bbbfa0b56
 
 对于ArkTS代码，从DevEco Studio 4.0 Release版本开始，当compileSdkVersion≥10时，编辑器代码实时检查支持ArkTS性能语法规范检查。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/hX2qW0gZSqC1ItbDZAxXag/zh-cn_image_0000002792863074.png?HW-CC-KV=V1&HW-CC-Date=20261215T145838Z&HW-CC-Expire=31536000000&HW-CC-Sign=00229EF6437B4C676046B73B138F624919AA9F8CF69E1EB261376315FB5F59DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/g8ycVA4qRoCM_I9Dv-gm8g/zh-cn_image_0000002792863074.png?HW-CC-KV=V1&HW-CC-Date=20261217T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAD8EED70B23A74DBA35BA1C0A92BC636FDC19F168F5C578494129AF4AF0E641)
 
 **说明** 
 
@@ -30,7 +30,7 @@ DevEco Studio支持代码快速修复能力，辅助开发者快速修复ArkTS�
 
 **快速修复：**将光标放在错误告警的位置，可在弹出的悬浮窗中查看问题描述和对应修复方式；单击**M****ore actions**可查看更多修复方法。或是在页面出现灯泡图标时，可点击图标并根据相应建议，实现代码快速修复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Z6nEm43PT4OdPjdi5lSUvw/zh-cn_image_0000002821742983.png?HW-CC-KV=V1&HW-CC-Date=20261215T145838Z&HW-CC-Expire=31536000000&HW-CC-Sign=86C9BBA9A592EF6376DC18CAFE458B30A194654DC3D5A5DE1D8B84FA38D54AF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/q4GqPJI8RWmziG_D37HwEw/zh-cn_image_0000002821742983.png?HW-CC-KV=V1&HW-CC-Date=20261217T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=4314524E25601EFF53053C67D2BE880AD20542FBD7AF3B84A560E3E46238CEAC)
 
 **C++快速修复使用演示**
 
@@ -38,7 +38,7 @@ DevEco Studio支持代码快速修复能力，辅助开发者快速修复ArkTS�
 
 * 光标悬浮在switch表达式的条件变量处，点击灯泡图标，在下拉菜单中选择**Create missing switch cases**，完成缺失的case条件补充。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/vK-YiJqETOSTiLRZT4nLfA/zh-cn_image_0000002821822987.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E688F060099F60D580ADDAD2004A7B439833DAD8C82B58F60B94AD1E3B99278C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/auQGtfrvSAyjq3KonPeNrA/zh-cn_image_0000002821822987.gif?HW-CC-KV=V1&HW-CC-Date=20261217T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD8830B918144CB55F327DF225AD3D13460CBEA43AC199DC44C5EE6C4F790C82)
 * 点击构造函数名称，左侧出现红色灯泡后，点击灯泡图标选择**Create new constructor 'xxx'**生成构造函数。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jLvceSJGTra2ferhPqrVcA/zh-cn_image_0000002793023036.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E631D994ED2AE51FF08429AD46A40001C4ECAA157CD5D35C85F31C14BBF309A1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/G3kI7ThBRMeVNQUj3VNlXg/zh-cn_image_0000002793023036.gif?HW-CC-KV=V1&HW-CC-Date=20261217T232725Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F561B9F39443529B2A8ACC8AADF8FA1FE91A6E0F8D9F2251C63DACA510EDBBA)

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-ge
 title: 实践说明
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 定制构建 > 获取自定义编译参数 > 实践说明
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:50+08:00
+scraped_at: 2026-12-18T07:27:36+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:dfb33dd90c5a85f966b7bc67933205ed6fb2da56e02539bd3dfbb418244dee8c
+content_hash: sha256:da7e56c2e09f8b7154c986630125bf4c202bedec88fe0f22de06f5e77e247610
 ---
 
 示例：配置工程级和模块级的自定义参数并通过切换product来展示不同的message。
@@ -212,28 +212,28 @@ struct Index {
 
 选中har模块后点击以下按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nO-htDu8Shqc7cNQ08NPUg/zh-cn_image_0000002792863622.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=D54B4B6AD5F45BE91DC16F83AA67A4C0267A15D24A3852D4A96E327880579D89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/jqlu8qcqQgqGAEECrbcyzw/zh-cn_image_0000002792863622.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF8CC4A045F11591B83AAA8CB0F5D0195D9C4E92F5A29E3D6D008DE78C0F2F51)
 
 default模式下初始化的message为defaultMessage。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ipWF3o4NSx-x99YD7uLphg/zh-cn_image_0000002821743531.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB4AF4FD4AA58B3EFD2107D5CED1C510D66E4E537AA17B7ED8E24975186260A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/G-rTn8_2TwWc96M5fl_uzA/zh-cn_image_0000002821743531.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6346918BA46D830387A66862C971DCB47EB2B48ACB6319F23CAF305DBD9EEDC)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/tmyaLG70T9yd-DDPdWnuDA/zh-cn_image_0000002821743529.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=56D8E97B4C17035C4116DCAF34A2CEB228FC9BA18B3E2A2047C3B1C1143229B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/d9ZncRzBTVuZAhn8_TNxGg/zh-cn_image_0000002821743529.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=00BFF0434D05EF90C061E14292BBF7234C07B52FD24DB3857398AB98363DDAC9)
 
 通过切换不同的product，可以使用不同的自定义参数来初始化message。
 
 切换product为mirror。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/cXLah8b_RluJYqrNlpO05A/zh-cn_image_0000002821823527.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A602BB8A7E7805C7EA05784FEDE0F69E61F17AE9AB99FF49B2DE1BDC17A95AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/qjlbLky3SI-hj7JhvoN0NQ/zh-cn_image_0000002821823527.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6BDE0E2BC9FC3B93B21D31181AE76C7AB998CCAFAB3D273B0AF7D1491094522)
 
 可以观察到初始化参数为mirrorMessage：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/c5aNeS_RQVeBQndklLWeEA/zh-cn_image_0000002821823539.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=656AAF319F8EFA86EF53A396BBBF4B5E7A907AC09CCE8D6AA8E357F76CF24DA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/GZRcr2ICREa-TN8u3tywwg/zh-cn_image_0000002821823539.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=27BEB2085F93BF17B53082592A61B9122690364121C088A6461EC71E335B7747)
 
 点击不同的Button，message会变为对应的自定义参数：
 
 **图1** 点击Button1  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/ZtNdVk3gSpqPBZhcGlLJYA/zh-cn_image_0000002793023594.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=525704D03AC5E5E4496AC37FC3C06EA266299D792B1D8996E651197CE0510F27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/sjPX8WEjQBqfp7qMU_Ff_w/zh-cn_image_0000002793023594.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA47327CE0F051207A6A33C5B944B99F17820CB5D771CB60F3803C86A9E02202)
 
 **图2** 点击Button2  
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/XWC6Q5FRS7S7_F6Jt0w_Zg/zh-cn_image_0000002792863618.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BA9247016181F46411C25AF79C7A36B4C6B3EA27B50D643CFDCEE7F780B0D31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/F0UM6AvrTP-HWQsRA_szfg/zh-cn_image_0000002792863618.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=7419F78233927755913FF5BD58BE4EF35DAD034E429066A23917231B7BF49874)

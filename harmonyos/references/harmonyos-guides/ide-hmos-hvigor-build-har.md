@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 构建HAR
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置构建流程 > 构建HAR
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:59:04+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:15a2aa3c712b4a5fd0b599d2aa3ef5a0cfea51ba64deb5e6d063d8720b03459a
+scraped_at: 2026-12-18T07:27:48+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:db5f2ecd4645c2032b251cceb8ae91ae571e2e1913737650a55af6fe339071be
 ---
 
 构建模式：鸿蒙电脑DevEco Studio默认提供debug和release两种构建模式，同时支持开发者自定义构建模式。
@@ -14,15 +14,15 @@ content_hash: sha256:15a2aa3c712b4a5fd0b599d2aa3ef5a0cfea51ba64deb5e6d063d8720b0
 
 DevEco Studio默认构建字节码HAR，用于提升发布产物的安全性。
 
-## 使用约束
+## 约束与限制
 
-HAR自身的构建不建议引用本地模块，可能导致其他模块依赖该HAR包时安装失败，如果安装失败，需要在工程级oh-package.json5中配置[overrides](ide-hmos-oh-package-json5.md#zh-cn_topic_0000001792256137_overrides)。
+HAR自身的构建不建议引用本地模块，可能导致其他模块依赖该HAR包时安装失败，如果安装失败，需要在工程级oh-package.json5中配置[overrides](ide-hmos-oh-package-json5.md#section112461629142313)。
 
 ## 创建模块
 
 1. 新建工程，工程创建完成后，新建“Static Library”模块。模块创建方法可参考[添加模块](ide-hmos-add-new-module.md)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/QbLaf3zESseMZvszKiLmwg/zh-cn_image_0000002827031067.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=060B249A1530E82B8F95B7BEF87EA0FA44C52912C99E1153300F9FDC8CFD42A9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Dd15xraQQhqxjwCC3PWCXQ/zh-cn_image_0000002810327012.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D85FF341275111C73AFD12A853F649CD6FB40A527A504FE9F025FDDCB3ED134 "单击放大")
 2. 编写代码。
 
    ```txt
@@ -83,7 +83,7 @@ HAR自身的构建不建议引用本地模块，可能导致其他模块依赖�
 * 对内存要求较高的场景，可以通过切换字节码HAR，降低内存的占用。
 * 通过ArkTS/TS/JS编写的HAR，且在依赖链条中处于较为底层的叶子节点，含有较少的源码依赖时，切换为字节码HAR会有较好的收益。
 
-### 约束条件
+### 约束与限制
 
 * 字节码HAR使用的依赖需要配置在本模块的oh-package.json5的dependencies或dynamicDependencies中，如果不配置，后续字节码HAR被集成时可能会出现运行时异常。如果出现异常，部分场景可通过在hvigor-config.json5中配置ohos.byteCodeHar.integratedOptimization后重新编译，具体请参考[编译行为差异说明](ide-hmos-hvigor-dependencies.md#section957371853712)。
 * 字节码HAR的oh-package.json5中配置的依赖名和依赖包的包名（即包内oh-package.json5中的name）需要保持一致。
@@ -126,9 +126,9 @@ HAR自身的构建不建议引用本地模块，可能导致其他模块依赖�
      }
    }
    ```
-3. 点击DevEco Studio界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/AbfWfB8ZSPiqm1Ir3GkDnA/zh-cn_image_0000002798591184.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=922B96F091E2231F92EC0801408B2978312D8C6427CF13C414206E04126D963D)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/RF2D0dTdQzm7_59HCta6bA/zh-cn_image_0000002827031069.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=9854DADA9FF6AD2BE3A652052E06487995F441ABE7F792357CF49A7946083CD9)，选择**Product配置** **> 构建模式**。
+3. 点击DevEco Studio界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/6R-5D92XR2aa31s8eaoj-A/zh-cn_image_0000002838366953.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=44A3C2EDC77EABE624D486DCD0C0D13FDDBCB1D6DBDFF1C484DF9ACE17BDDAFB)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/dSPzfNxIQAmmPwFOS8Bxmw/zh-cn_image_0000002838446959.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9024624F4F1F933FA9C1919B9B3152750D8EB78ECD5E5634DA9EE8BC5D0482D3)，选择**Product配置** **> 构建模式**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/BiCbX3hRQWuFUDayw4coeQ/zh-cn_image_0000002798591180.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0E6CB59C3138DF654EC3A079D7FC1DEE52CC908395D6EE2CF34699E0C12BBC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/wArpOenoSdOc6nc4D13Rgw/zh-cn_image_0000002838366947.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AE34D9266CF9B85281B937BF479620FA84DF3437813341E1C2F9B9FFC31CBE4)
 4. （可选）在构建模式为release时，为保护代码资产，建议开启混淆，在模块级build-profile.json5文件的release的buildOptionSet配置中，将obfuscation/ruleOptions下的enable字段设置为true。混淆相关能力和具体规则请参考[混淆加固](ide-hmos-build-obfuscation.md)。
 
    ```json5
@@ -188,15 +188,15 @@ HAR自身的构建不建议引用本地模块，可能导致其他模块依赖�
 
    若修改了HAR模块级oh-package.json5文件的version字段，请先执行**构建 > 清理项目**操作，再重新进行构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/DM7PDPQISN2rP-cSfXuv3Q/zh-cn_image_0000002827191029.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C635F84DECA0E4D37B2D0949CA412BDF342A7CFAE8A1759C62D2F46DBC074AC5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/MR3knrqMTaOGCgrrnYXvEQ/zh-cn_image_0000002838446967.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8871E0E2DC2F35B455FA7F43892832E80B0D09D3B57294ECE7EC36C796756EE4)
 
    构建完成后，build目录下生成HAR包产物。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2Ec_j3VPSqu94Bf469Pqhw/zh-cn_image_0000002827191011.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EEC2D709CD505E194E6202DAAAFF431CD36A9255EC7800203043C432EBF064)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/D1E7I_RBRlu3xt9o54m4kw/zh-cn_image_0000002838366935.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=09173C739572648FDDA4D44892A0A0D2EE4125B0F48FE3E7D7C9260F25F4EB5C)
 
    HAR包产物解压后，结构如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/cHhRLeXRRcKCu4SlY1zaYA/zh-cn_image_0000002798751100.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=E981CE79082DE542D7C45EA197B13C22044F896505F520B3540A8ACEB463A13A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/tFoHxJ46Tl-aQ3D7Yt90UA/zh-cn_image_0000002810167032.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=243E43E2C29217DA7EFC5AB670ABB6EC08ABEA8BEB44472B3BD6A81197946A65)
 
 ## 源码HAR
 
@@ -219,12 +219,12 @@ HAR自身的构建不建议引用本地模块，可能导致其他模块依赖�
      }
    }
    ```
-2. 点击DevEco Studio界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/JagEndeIQsW0N7SEICAXIg/zh-cn_image_0000002827191021.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABEED800A85E40212710F8D0EC44016CB2BAA93178E6B8DA02CEB663ADF4296)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/bK91ahi7RyCh1FK2D1lY5A/zh-cn_image_0000002798591186.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF2924DB6EF6C947778BA9E4A7C5387E058F7B6AC3E764867E8B5D6304DCF5B4)，选择**Product配置**，**构建模式**选择**debug**。
+2. 点击DevEco Studio界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/HtlnLUzvS_OlX5JaNCHAjA/zh-cn_image_0000002838366945.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C3860271E82C92DA7A53002AEE74FC6B1F8F0E4EA7C9D196A963515D9CE6AB)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/qZKTFn7NT5-4t5A8csK-yA/zh-cn_image_0000002810327022.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B90E63BB1B8C06304B1B94E71D739DD17AD16DA37E691B7EAF48D441410771)，选择**Product配置**，**构建模式**选择**debug**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/OA3-g1h_TLCFlq8oeAeXuQ/zh-cn_image_0000002827031071.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EDE891697DB56E2BB59701061623AAAC94AD33339E944EBDB8140E2AF6AE70F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/uwxVpCQDQr6i2TRrHkrdhQ/zh-cn_image_0000002838446965.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=70DCE6BA80070AEA143A33DD38D5575A2949E13A82F42C0798A4BDFF10410DDC)
 3. （可选）若部分工程源文件无需构建到HAR包中，可在模块目录下新建.ohpmignore文件，或者在模块目录下的.gitignore文件中，配置打包时要忽略的文件，.ohpmignore文件中支持正则表达式写法，.gitignore文件中支持glob语法。DevEco Studio构建时将过滤掉.ohpmignore或.gitignore文件中所包含的文件/文件夹。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/TMf9hxWcQnaPWbxnJFsi_g/zh-cn_image_0000002827191023.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=F58F6D83321DD540A6D0A60AF5C76EC4B490E59118A5DBE6D6909A44919FF685)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/OFoA9Me7S46ut0Et5B8QJA/zh-cn_image_0000002810327014.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E65EDE79EDFAB81562778EECB88F665FF07B73B649FFBF43CE8D089B05708214)
 4. （可选）如果开发者希望自定义打包到HAR产物中的文件，可在HAR模块的build-profile.json5文件中，配置include或exclude字段，支持glob语法。配置include或exclude字段后，.gitignore和.ohpmignore文件将不再生效。
 
    ```json5
@@ -248,15 +248,15 @@ HAR自身的构建不建议引用本地模块，可能导致其他模块依赖�
 
    若修改了HAR模块级oh-package.json5文件的version字段，请先执行**构建 > 清理项目**操作，再重新进行构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/UL9pjsjgQJ6uE0nunHE5rA/zh-cn_image_0000002798591172.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8436E4CCD0DF5F6A270BB4AFC53189E6C3B074A25758AAC69E6B62CCB30F8C1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/mVEPk9z3Rke_ZRmcSGlGqA/zh-cn_image_0000002810327004.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE74CBD1BBA89A6C98E1A522B4C348A50E0EE80C3685C0DEF6187BCC26826293)
 
    构建完成后，build目录下生成HAR包产物。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/r1yVmRmNT8aMcvhAzAQHyg/zh-cn_image_0000002798751094.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=F390CD92DE56822CA4C6324C27A4619D0F3D3FAB723E1B9CDD9FB0697E3B49A5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/RDUs09bQSfKJfyjRBsVM4A/zh-cn_image_0000002810327010.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C665CAC5761DEC9CA6EC82F9CBAC6735CA9349EAABC36CE274E72CB57E05461)
 
    HAR包产物解压后，结构如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/aiYc55E3Rg2pEnaWspGD_w/zh-cn_image_0000002827031073.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=498060E16244E57EAA1DCC7BA1823F3352E122F23819BCB1931A6F32A1FA04DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/2HyOcOx_Sbq-CBeZWtmWkA/zh-cn_image_0000002810167034.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=7836935FF88E2E18D4F1D515852015F57F9BCC8C165FFDAE1708B189427EAB97)
 
 ### 以release模式构建
 
@@ -275,9 +275,9 @@ DevEco Studio默认不开启混淆，以release模式构建时，构建产物和
      }
    }
    ```
-2. 点击DevEco Studio界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/e4EA5DjcSQ6x0EpmXCteTQ/zh-cn_image_0000002827191009.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9E157F0CADE0559B4E7108E60FB2E88F7150C7FC3080F4F8C08D4DD5069EEF)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/rKZC55lQRoyYSNSDhqBGpw/zh-cn_image_0000002798751092.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42A00F41FB96C1613FDF6FAD9ADB4A8C422A7390AA8A37FCC91C31A5B3A7D66)，选择**Product配置**，**构建模式**选择**release**。
+2. 点击DevEco Studio界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/vTqqe3ObTvCyJoLa6iPbBA/zh-cn_image_0000002838366933.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14D3D4C57612E7FAFFFC69A86CD7CABDD5EA6F4AD19AEF7B4A90DAE4C31C33A)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/CbCBGNPiRmie3f7rK4HIxA/zh-cn_image_0000002810327008.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=F58376016B52B5D82E880C76FD4717E88F8D09DF9FEE6BE812D70343A8CE1151)，选择**Product配置**，**构建模式**选择**release**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/sfRgu0UaRxiE59IVOawlHg/zh-cn_image_0000002798751086.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9185F1EACB098E635FC8C34F42776E1C57A80F83730D449D571328B1C6AE58)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/2f6VKpl3QKSZ09-NR4BLmA/zh-cn_image_0000002838446947.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED4C7F1F4B3B0794BE3E48E69D606CFEB986375F405B28C7FE448F36A051CC52)
 3. 在构建模式为release时，为保护代码资产，建议开启混淆，在模块级build-profile.json5文件的release的buildOptionSet配置中，将obfuscation/ruleOptions下的enable字段设置为true。混淆相关能力和具体规则请参考[混淆加固](ide-hmos-build-obfuscation.md)。
 
    ```json5
@@ -337,15 +337,15 @@ DevEco Studio默认不开启混淆，以release模式构建时，构建产物和
 
    若修改了HAR模块级oh-package.json5文件的version字段，请先执行**构建 > 清理项目**操作，再重新进行构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/_nEQY-ISSHWnrFdwtDODLg/zh-cn_image_0000002827191015.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA5F9CA003F96BD34E9EF04116C90BDC28872CE773BAB9201A8455435C42FD7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/NYMoBz__QgO2ca6WW5rIcg/zh-cn_image_0000002810167018.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BCD441B6484482F6F88FCC8422E12AD1FDB060615A69BE7A2C4B30480D9EDEB)
 
    构建完成后，build目录下生成HAR包产物。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PLHlPWhrQz6bGyeYQjCWKQ/zh-cn_image_0000002798751096.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA2E36A5E4CDAF58DD4CF6052B3103ACF31898FB989C2DF9E61EDDA0900F8D61)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1JMs10J7SPStz5XeErXytg/zh-cn_image_0000002810167026.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=730F89A122B20B84E5B76D999C29E5A8067139CA9914A03283A05E29C7914C5C)
 
    HAR包产物解压后，结构如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/YPuUeXMYQxen2cIMlutlBw/zh-cn_image_0000002798751084.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2949C52B2C822774ED7E0B2918CEAC6CB7EB17721589B8C4A438A0EBB409AF8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/7WVBSZ8rSc-jcN0yFdROLQ/zh-cn_image_0000002838446945.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AF80D9E998210AC821B1083959BEF116294BCF0EF361E9852C3180718FC8F4B)
 
 ## 多HAR合并打包
 
@@ -432,10 +432,84 @@ export { shop } from 'shop';
 
 将bundledAllDependencies配置为true（此时bundledDeclare也必须配置为true）编译，除了Index.d.ets会被bundle合并外，依赖的shop源代码文件也会被合并到live的modules.abc中，资源文件/so文件也会合并打包到live包中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/NlF6bEeDRxG791tZWtz6fA/zh-cn_image_0000002827191019.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C79A261C265792BC281ECEC833AA4E1A36EBE087DB56CAB40A0F9423B740EB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/7zAJGiJuTzWGYPYkkwb2aA/zh-cn_image_0000002838366943.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1134763A1B4A9D45AC999F0D39CBFACD4294F47B27390D85020E34EA3483D96)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/GHDvCyiOR1ulezinN3bqhw/zh-cn_image_0000002798591182.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A6730F9BF54539D3E19A27B34E6FAA9456589B8449EE220EE4906FB532481E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/HvuVkaqHSCypYST87aXGmA/zh-cn_image_0000002838446961.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=215123C559919C571FEC4E47C15B629A62CB983E1961136A7DCC96CC13CD8034)
 
 配置bundledAllDependencies为true后，HAR包的oh-package.json5中的dependencies也会被消除：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/5Cm_PJYOS16Ed4WQ_cwVQg/zh-cn_image_0000002827191017.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=176A7F5D36A712F75D52BAA68E1AEA49682D0912C87370C09C3F2A6246C03B31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/NuNzK_FYTcaaoOvZG6wyvw/zh-cn_image_0000002838366941.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=418EB70C443DE3099DA6976B4E277185C7600529C95F3467549516B524E377BA)
+
+## 字节码HAR定制修改部分源码的实践
+
+SDK使用方在使用SDK时，有时希望对SDK进行定制化开发，以满足自身业务诉求。针对该场景，DevEco Studio提供替换abc中部分文件的能力。SDK提供方提供SDK（字节码HAR包）和部分源码文件，SDK使用方修改源码文件后，编译时Hvigor会替换掉SDK中的同名文件。
+
+### 约束与限制
+
+SDK使用方修改源码文件时，需要遵循以下约束条件。
+
+**修改范围约束：**
+
+* 从提供方拷贝过来的文件名、资源名、方法名：支持新增，不支持修改、删除。
+* 不支持C++源码的修改替换。
+* 仅支持HAR的源码修改，不支持HAP和HSP的源码修改替换。
+
+**工程配置约束：**
+
+* hvigor-config.json5文件的properties下不能将ohos.compile.lib.entryfile配置为true。
+* 如果工程中存在其他模块引用了提供方SDK，则需要在工程级oh-package.json5文件中配置[overrides字段](ide-hmos-oh-package-json5.md#zh-cn_topic_0000001792256137_overrides)，改成本地依赖方式。
+* 不允许额外修改HAR模块的配置文件，包括oh-package.json5和module.json5。
+
+**其他：**
+
+* 使用该功能后，会遍历源码目录，将.d.ets和.d.ts文件打包到HAR产物中，请不要将重要信息存放在.d.ets和.d.ts文件中。
+
+### 操作步骤
+
+**SDK提供方：**提供SDK（即字节码HAR包），并提供待修改部分的源码文件。
+
+**SDK使用方：**
+
+新增HAR模块A，要求模块A的packageName（oh-package.json5的name字段）和moduleName（module.json5的name字段）与提供方的SDK相同，将模块A中的MainPage.ets源码文件删除，并拷贝提供方SDK中所有的声明文件、需要修改的源码文件、abc文件、和资源相关文件到模块A中，具体如下。
+
+1. 源码：
+   1. 声明文件：将src/main/ets目录拷贝到模块A中，保持原目录结构不变。
+
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/WXGXt6LwS0OhEICziPGMUQ/zh-cn_image_0000002838366949.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FFD9E4BB1B67F3F19E6454613DB19879F3372BDC7B3E02AD808D63BF3EEE534 "单击放大")
+   2. 需要修改的源码：按照提供方SDK中的目录层级增加需要修改的源码文件，保持和提供方目录结构一致。
+
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/H-34AVlsTJGWC9dn17hRqA/zh-cn_image_0000002838446951.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9581D2A239F549144CB7425D7CE144E13C341EF85900140FCD22B72E73379E91 "单击放大")
+2. 资源文件：
+
+   使用提供方SDK中的resources目录覆盖模块A中的resources目录。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/EQbWGWtiTkmRvy_W_UpSMg/zh-cn_image_0000002810327020.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=34784989BE97A1B81EF8943913DBBB97C096A47AF4AC15BAD2968ACC752F4569 "单击放大")
+3. 配置文件：
+   1. 将提供方SDK的依赖配置（oh-package.json5中的dependencies字段）拷贝到模块A的依赖配置中。
+
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/OpCCkFqjRdGV7s9bocIoAQ/zh-cn_image_0000002838366951.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D59573AE1BAF0B81FC67AE535060C6010B42722FAD9DD0BCB7C265D1C8728A7 "单击放大")
+   2. 如果需要修改ability的srcEntry文件，就需要将提供方SDK中module.json对应的ability字段拷贝到模块A的module.json5的abilities中，再对ability的srcEntry文件进行修改。
+
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/7ijr5scpQz6uvIdZLnuhAA/zh-cn_image_0000002838366955.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF85C4D33E4A9E94792AA803BD59EBA1BF1755F0B59836A1C4504EE43C1642D "单击放大")
+4. abc文件：
+
+   将提供方SDK中的modules.abc文件拷贝到模块A目录下，并在模块A的build-profile.json5文件中新增customizedOptions > basePackage字段，指定abc文件的相对路径。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/H732w8FbRKelpUffA9Eqyw/zh-cn_image_0000002838366937.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C16473A1EFE2312DF0F74EF901F8B380DC49841D13E237CDEA6AA5B03BF6B32 "单击放大")
+
+   ```json5
+   "buildOption": {
+       "packingOptions": {
+         "customizedOptions": {
+           "basePackage": "./basePackage/modules.abc"   // 相对路径
+         }
+       }
+     },
+   ```
+5. 混淆规则：
+
+   模块A的混淆规则需要继承提供方SDK中的混淆规则。建议提供方SDK关闭混淆，如开启，模块A需要配置以下保留选项。
+
+   1. 将MainPage和需要修改的文件名配置保留选项。
+   2. 中间自动生成的文件moduleInfo.ts及其父目录均需要配置保留选项。
+6. 修改代码后，选中模块A，点击**鼠标右键** **> 构建模块**，编译出修改后的字节码HAR。

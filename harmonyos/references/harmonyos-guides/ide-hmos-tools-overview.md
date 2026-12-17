@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-tool
 title: 工具概述
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 工具概述
 category: harmonyos-guides
-scraped_at: 2026-11-07T08:02:32+08:00
-doc_updated_at: 2026-11-06
-content_hash: sha256:c5ec5cd4b017d3dd3a82f69306815dc6aeb31d271caa0a338830f958e6b0b754
+scraped_at: 2026-12-18T07:27:41+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:807fcc52e2c6f93f0772a35d274b8f15174223bb65c1592a4f46bf297b7d1f83
 ---
 
 ## DevEco Studio集成开发环境
 
-华为鸿蒙电脑HUAWEI DevEco Studio（以下简称鸿蒙电脑DevEco Studio或DevEco Studio）是基于毕方技术平台构建的HarmonyOS应用集成开发环境，提供代码编辑、编译构建、代码调试、性能调优、多设备预览等能力，并集成Al Agent工具，帮助你高效开发HarmonyOS应用。
+华为鸿蒙电脑HUAWEI DevEco Studio（以下简称鸿蒙电脑DevEco Studio或DevEco Studio）是基于毕方技术平台构建的HarmonyOS应用集成开发环境，提供代码编辑、编译构建、代码调试、性能调优、多设备预览等能力，并集成AI Agent工具，帮助你高效开发HarmonyOS应用。
 
 * [代码编辑](ide-hmos-code-edit.md)：为ArkTS、JS和C/C++编程语言提供代码智能补全、代码重构等能力，帮助开发者高效编码。
 * [Hvigor](ide-hmos-hvigor.md)轻量级构建工具：支持源码、资源、构建流程的自定义，可以灵活构建差异化的多目标产物。提供Build Analyzer帮助分析构建性能，提升构建效率。
@@ -18,7 +18,7 @@ content_hash: sha256:c5ec5cd4b017d3dd3a82f69306815dc6aeb31d271caa0a338830f958e6b
 * [多设备预览](ide-hmos-previewer-overview.md)：提供手机（包括折叠屏）、平板等类型的多设备预览器，帮助开发者在多种HarmonyOS设备上调试应用，查看组件布局，提升开发效率。
 * [Profiler应用调优](ide-hmos-insight-description.md)：支持分析多种场景应用性能问题，包括内存泄漏、界面卡顿等。提供可视化泳道图帮助优化HarmonyOS应用性能。
 * 依赖管理：ohpm是DevEco Studio默认的包管理工具，可以使用ohpm安装、更新、删除和管理HAR、HSP或模块之间的依赖关系，帮助开发者简化了代码的共享、分发和依赖管理。
-* Al Agent：集成[DevEco Code](ide-deveco-code-overview.md)工具，覆盖代码生成、问题修复、编译构建、功能验证等开发旅程，通过自然语言快速开发HarmonyOS应用。
+* AI Agent：集成[DevEco Code](ide-deveco-code-overview.md)工具，覆盖代码生成、问题修复、编译构建、功能验证等开发旅程，通过自然语言快速开发HarmonyOS应用。
 
 ## 命令行开发
 
@@ -50,9 +50,9 @@ content_hash: sha256:c5ec5cd4b017d3dd3a82f69306815dc6aeb31d271caa0a338830f958e6b
 | 日志与故障分析 | 暂不支持堆栈跟踪分析、dump文件分析、App Killed日志查看。 |
 | 设备管理 | 设备投屏可以使用多屏协同能力。 |
 | 从DevEco Studio 26.0.0 Beta2版本开始，支持无线连接设备。 |
-| 性能调优 | 性能问题分析 | 暂不支持User Events用户交互事件。 |
-| 暂不支持Lost Frames泳道数据展示。 |
-| 资源泄漏问题分析 | 暂不支持ArkTS Callstack泳道数据展示。 |
+| 性能调优 | 性能问题分析 | 从DevEco Studio 26.0.1 Beta2版本开始，支持User Events用户交互事件。 |
+| 从DevEco Studio 26.0.1 Beta2版本开始，支持Lost Frames泳道数据展示。 |
+| 资源泄漏问题分析 | 从DevEco Studio 26.0.1 Beta2版本开始，支持ArkTS Callstack泳道数据展示。 |
 | 暂不支持ArkTS Allocation泳道数据展示。 |
 | 暂不支持All Heap & Anonymous VM泳道数据展示。 |
 | 暂不支持All Heap泳道数据展示。 |
@@ -69,4 +69,4 @@ content_hash: sha256:c5ec5cd4b017d3dd3a82f69306815dc6aeb31d271caa0a338830f958e6b
 
 ## 文档声明
 
-HUAWEI DevEco Studio使用指南配套DevEco Studio最新版本。如使用DevEco Studio其它版本，可能存在文档与产品功能界面、操作不一致的情况，请以实际功能界面为准。
+HUAWEI DevEco Studio使用指南配套DevEco Studio最新版本。如使用DevEco Studio其他版本，可能存在文档与产品功能界面、操作不一致的情况，请以实际功能界面为准。

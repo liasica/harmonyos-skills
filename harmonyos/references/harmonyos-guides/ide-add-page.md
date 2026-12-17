@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-add-page
 title: 添加Page
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 添加Page
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:36+08:00
+scraped_at: 2026-12-18T07:27:24+08:00
 doc_updated_at: 2026-04-30
-content_hash: sha256:15cf357aeb4225f76b6d95fefc76d5e0eb50ce25502791a2dc72a7c1f9d0a768
+content_hash: sha256:f5a121ecd27b80297af962791e30e0204e1d38a2eac69d1a964d6cbe9736ef9d
 ---
 
 在ArkTS语言的工程中，支持添加Page。Page是表示应用/元服务的一个页面。应用/元服务可以设计为多个功能页面，每个页面进行单独的文件管理，并通过路由API实现页面的调度管理，以实现应用内功能的解耦。ArkTS语言的工程添加Page后，会在pages文件夹下生成一个新的ets文件。
@@ -20,11 +20,11 @@ content_hash: sha256:15cf357aeb4225f76b6d95fefc76d5e0eb50ce25502791a2dc72a7c1f9d
    * Payment Page：创建一个支付页面，可以实现点击按钮唤起支付弹窗，当前仅支持在Phone和Car设备中使用；
    * Iap Page：IAP Kit场景化模板，支持快速创建应用内支付购买虚拟数字商品相关代码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/HhlUrmh2Tl6zZ83-1i34aA/zh-cn_image_0000002821823451.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD1CBE11E52FF060EFE19872AA2ACDAD05C268334578466E8BEDD3AB2BA8C250)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kR1VPVFtQKi_JNizEf3c8Q/zh-cn_image_0000002821823451.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A85FCB991A02A4DAE0A43FF9D018B0DEB20C7580FC58E9E01EF2EBC3F8D0FBD)
 
    **说明** 
 
    API 10工程中仅支持创建Page，展示基础的Hello World功能；如需使用场景化Page模板，请将工程切换为API 11及以上后进行开发。
 2. 输入Page name（由大小写字母、数字和下划线组成），单击**Finish**完成添加。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/fhGFbyUxTHG_75KoGopq7Q/zh-cn_image_0000002792863536.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1046C836E97A378C823A426F452F4108F4793D3D48F323287E6BA9B9D7012BE4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/i6OI2dOMQPiHtDFMibrwxQ/zh-cn_image_0000002792863536.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=114E22BF8E0135CF072AE09E0973398D0A6058FEB60651776F7EEDD5CEB167F9 "单击放大")

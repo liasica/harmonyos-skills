@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-har
 title: 开发静态共享包
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 工程创建 > 模块管理 > 开发发布与管理共享包 > 开发静态共享包
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:58+08:00
+scraped_at: 2026-12-18T07:27:41+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:65a3fc2afd604403e64d91dc6f4f6e0634c626be486584865d611f6fcd83b8fb
+content_hash: sha256:7c611a560d279bee7742f5ed1162d60258c5240e8dd34d3ef89b65693c80d071
 ---
 
 HAR（Harmony Archive）是静态共享包，可以包含代码、C++库、资源和配置文件。通过HAR可以实现多个模块或多个工程共享ArkUI组件、资源等相关代码。HAR不同于HAP，不能独立安装运行在设备上，只能作为应用模块的依赖项被引用。
 
 接下来，将简单介绍库模块的工程结构，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/p_lqTLI3R5mEHUB9Emt7rw/zh-cn_image_0000002827191241.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7172DAD48DF2F13674BD0346B375AF7901AB7E7D8237DD09646C917C22E8961 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/c9L5EmT5R1udIw9Dq_wOTw/zh-cn_image_0000002810327230.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=C08EDC90A0476B8F805B5E4D7EB4B924EF22CC27C399649FAB22852FDD8F27F2 "单击放大")
 
 相关字段的描述如下，其余字段与Entry或Feature模块相关字段相同，可参考[C++工程目录结构](ide-hmos-project-structure.md#section181711599584)。
 
@@ -31,17 +31,17 @@ HAR（Harmony Archive）是静态共享包，可以包含代码、C++库、资�
 1. 点击菜单栏选择**新建 > 模块**，在工程中添加模块。
 2. 在**新建模块**界面中，选择**Static Library。**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/0UGgzntsSvKwodDyRRgv9w/zh-cn_image_0000002827031289.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE53B9EF082118E109C62E50A9FEA199CFB17A8355DA840B93AA6097B047B39 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/IKlMdTh9SPmGMxPckzZI7A/zh-cn_image_0000002810327228.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=B24450E88E54CCF977F8A24822116459A47A12502B050B88DE9A90F516C0AA6F "单击放大")
 3. 在**模块信息**界面中，设置新添加的模块信息，设置完成后，单击**确认**完成创建。
    * **模块名**：新增模块的名称。
    * **设备类型**：支持的设备类型。
    * **Enable Native**：是否创建一个用于调用C++代码的模块，勾选表示创建，未勾选表示不创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/38BKAQvISC2N3RqCd-adhw/zh-cn_image_0000002798751312.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9ECB3CF503C99140723973E320FA0A4349C74252EE152B24B0BD54B910531A9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/RT1alHigSnK5vngQtCingg/zh-cn_image_0000002810167244.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C63BD8299952367DEE95A4C38883FC551E0452EB000791C773E7A39E2034D30 "单击放大")
 
    创建完成后，会在工程目录中生成库模块及相关文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/EiIAZnU3R5KyHT14OSPvRw/zh-cn_image_0000002827191239.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=273AEBCA0AAD29A6B9BAA7336F5E42B3724507DFD680665F4E411791BFDE9DF3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/WUQs6E1aTE68R3_P9s9LvQ/zh-cn_image_0000002810167246.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=300A78016EF2648C466EEB3C5AE1C2F6875FF1F6D1EB921111101DC0BFFF0C87 "单击放大")
 
 ## 编译HAR模块
 
@@ -49,11 +49,11 @@ HAR（Harmony Archive）是静态共享包，可以包含代码、C++库、资�
 
 HAR可用于工程其它模块的引用，或将HAR上传至ohpm仓库，供其他开发者下载使用。若部分源码文件不需要打包至HAR中，可通过[创建.ohpmignore文件](ide-hmos-hvigor-build-profile.md#section1744183710558)，配置打包时要忽略的文件/文件夹。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/kdoqmfN4SGKMYotmVD9ZRw/zh-cn_image_0000002798591396.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=43A137932E5CF895ECEC5D4A501A96F73CCDFF0B694639E187DEAF5DD4D142C9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ZJjSLLNVQ6WnfuNaS5DNuA/zh-cn_image_0000002838447167.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=98166D8F3587C7C174200098DC7AC212A4178E6B7E4D785CA8D7E9F0FAE726FF "单击放大")
 
 编译构建的HAR可在模块下的build目录下获取，包格式为\*.har。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/SxAUEgCHRiiOB44RPvWuYw/zh-cn_image_0000002827031291.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F21CC12485853956C0930C2077FFA178F47A8F0B47EA0B947C4D0A857C8857E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Fs8hNM32QE2mgq-sqikSoA/zh-cn_image_0000002810327226.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D067DE74215E8C3EC7AE1F66F4DA66C36811FA2511994CD4C2A383B2CC1CAC "单击放大")
 
 在编译构建HAR时，请注意以下事项：
 

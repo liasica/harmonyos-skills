@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 脚本错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 脚本错误码
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:38+08:00
-doc_updated_at: 2026-12-08
+scraped_at: 2026-12-18T07:27:49+08:00
+doc_updated_at: 2026-12-17
 content_hash: sha256:a25d32d3d6f7ef195bc3badc038b73c5d9ae0f1067609b701d743b4ae521abef
 ---
 

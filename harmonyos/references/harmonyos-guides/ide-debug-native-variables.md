@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-nat
 title: 检查变量
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 检查变量
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:46+08:00
+scraped_at: 2026-12-18T07:27:33+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:bf431a6fca78c65dc3ec0dd08e32533358a0565b208ca44e5d76c864a7bc57a2
+content_hash: sha256:48a1be76c7c7d8683edf94abd0c2eed6e3ebf4283fcc539df3740a98f55aa0f2
 ---
 
 调试时，在“Variables”页面查看变量，支持查看全局/静态变量、寄存器变量和局部变量。
@@ -20,27 +20,27 @@ content_hash: sha256:bf431a6fca78c65dc3ec0dd08e32533358a0565b208ca44e5d76c864a7b
 
 ## 变量监视
 
-在"Watches"列表中输入表达式，然后点击Add to Watches 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ul5lpAYpRhiB5aOQZRK7Pw/zh-cn_image_0000002821823885.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DAE361B81A3C9309F8925326EB57DAE140D0A5ADA354AFDDC3DE9C487C72EC)，或在某个变量右键菜单中的“Add to Watches”添加监视的表达式，在每次程序停住之后会计算表达式的值。
+在"Watches"列表中输入表达式，然后点击Add to Watches 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/jq1Ew1EtSliDHV0CtQvK8A/zh-cn_image_0000002821823885.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5E9DDE977EB3A11180D902C809CADACBC67EB63F924E3354954267B14B8BFB3)，或在某个变量右键菜单中的“Add to Watches”添加监视的表达式，在每次程序停住之后会计算表达式的值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/BmDJg_eLQKqxStkzMRYyXg/zh-cn_image_0000002793023940.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7EC9F919140F52993F35E9ADBB2C7840C04F1E95AE0BCE306F331D78CD6E3E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/ZELyu095TY2nNQDniqv43w/zh-cn_image_0000002793023940.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FC15DFDE3BBB44FD09C74BD146BB5AC6FDDF3EEBAE5E5DC4A25238962926836)
 
 ## 表达式求值
 
 通过点击“Evaluate Expression...”按钮，或Watches 页面中的输入行中，输入表达式进行计算。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/etpiom2TQXyotcjOa3_fZA/zh-cn_image_0000002821743879.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB716482F112466A987F6F942F3227BD464D1154BAF1F5D043A45B2E16BAABD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/gOiPXm6CTaK4FOl1WrQ8UQ/zh-cn_image_0000002821743879.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ABF43A0CB9FC0A1C06E7B8B57F3361CDEC2BF42BDB93991006E72BE6E00B069)
 
 ## 查看十六进制视图
 
 在“Variables”页面点击鼠标右键，弹出框中选择“Show As Hex Values”，此时页面中的整型变量会以十六进制进行展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/_bwA5T1ZT56Sqo2yrkAajw/zh-cn_image_0000002792863978.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A85F2FC869FF89B5FA5B87EB3E535ED2BD92C9BDB6600F43740253399AE21F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_vVzJq12TVitS0xOl5Ojww/zh-cn_image_0000002792863978.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA3DB512B78FE0FBC05A4C1EE3BE888E7FB3F671BF29517169BCC065E517BE9D)
 
 ## 查看函数返回值
 
 当使用“Step Out”从一个函数内步出后，变量列表中的“ReturnValues”会展示所步出函数的返回值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QEGIoAOBQ0u_sEqbOzEe1A/zh-cn_image_0000002793023936.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F3B25FDE032F0B5A578FC190A45504798BB6CE6AC6C0FF335F61701C0806E43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/_VnFKebyT_S_7e3M79YYzA/zh-cn_image_0000002793023936.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=67F2FF176D1EBB3C89FDBE0606916B6A935A2362431185290176EE161D1959B3)
 
 **说明** 
 
@@ -56,4 +56,4 @@ content_hash: sha256:bf431a6fca78c65dc3ec0dd08e32533358a0565b208ca44e5d76c864a7b
 
 * ...View：支持展开查看较长的字符串。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/ey6joUF4RKO9USYn0fw5rQ/zh-cn_image_0000002821743881.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDEBD826126E79460F7713937733CA62D776BB572D30045322B0BF9A7C55956D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/8JvHGQbZRUSLT8tXez7fTg/zh-cn_image_0000002821743881.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=F86CF9785A60E6127337AD20E8DCD9180D26367145E952C74F65D072888EB1E7)

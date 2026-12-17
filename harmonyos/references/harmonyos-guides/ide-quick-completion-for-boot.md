@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-quick-com
 title: 启动加载完成快
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 附录 > 体检规则 > 启动加载完成快
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:48+08:00
+scraped_at: 2026-12-18T07:27:35+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:302327230db82981a45207f590743b6c7e9ed2e40b8b8e5e10a37fc005251e23
+content_hash: sha256:cbca4c84b24bf8cf88c629fc8eee4eee342ba0ff5fb65536a06708a4137d4b74
 ---
 
 ## 规则详情
@@ -24,4 +24,4 @@ content_hash: sha256:302327230db82981a45207f590743b6c7e9ed2e40b8b8e5e10a37fc0052
 
 以首帧页面铺满屏幕作为开始时刻，冷启动完成时延等于应用首页加载完成耗时减去广告时间。若冷启动完成时延小于等于1100ms，则检测通过；若大于1100ms，小于等于6300ms，则检测告警；若大于6300ms，则检测失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Gq4YqNqYTv-LvthdbpO6MA/zh-cn_image_0000002793023962.png?HW-CC-KV=V1&HW-CC-Date=20261215T145848Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A30EAF9611D09BD5092680CE5DF0FF1C4F10C6F5264E078947B4D742CCB2AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/j_o7WO1DSPecpilfkypeLA/zh-cn_image_0000002793023962.png?HW-CC-KV=V1&HW-CC-Date=20261217T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F9D7FAC279582064E6C8B2F18CEBC9837422422C1B2FB252A6220EC013817B)

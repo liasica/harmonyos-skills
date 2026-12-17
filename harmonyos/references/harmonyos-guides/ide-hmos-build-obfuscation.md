@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-buil
 title: 混淆加固
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 混淆加固
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:59:05+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:08831a26aa18bfb09dea963aeac72d91ad41df342727b324f7a9e2a3d316b3e9
+scraped_at: 2026-12-18T07:27:48+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:2f8d7788ad02ffc733648c54153973ff693b1429bfdeaae3a9e1abbd99e88616
 ---
 
 鸿蒙电脑DevEco Studio默认关闭源码混淆功能。如果在模块级build-profile.json5配置文件中开启源码混淆，则混淆规则配置文件obfuscation-rules.txt中默认开启推荐的混淆规则，包含-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation、-enable-export-obfuscation四个混淆选项，开发者可进一步在obfuscation-rules.txt文件中选择开启的混淆选项，关于混淆选项的介绍请查看[ArkGuard混淆配置选项](source-obfuscation-rule-options.md)。
 
-## 使用约束
+## 约束与限制
 
-* 在[构建模式](ide-hmos-hvigor-compilation-options-customizing-guide.md#section192461528194916)为release模式时生效。
+* 在[构建模式](ide-hmos-hvigor-compilation-options-customizing-guide.md#section192461528194916)为release时生效。
 * 模块及模块依赖的HAR和HSP均未关闭混淆。
 
 ## 字段说明
@@ -40,7 +40,7 @@ content_hash: sha256:08831a26aa18bfb09dea963aeac72d91ad41df342727b324f7a9e2a3d31
 }
 ```
 
-开启混淆后，混淆规则配置文件obfuscation-rules.txt中默认开启推荐的混淆规则，包含-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation、-enable-export-obfuscation四项混淆项。
+开启混淆后，混淆规则配置文件obfuscation-rules.txt中默认开启推荐的混淆规则，包含-enable-property-obfuscation、-enable-toplevel-obfuscation、-enable-filename-obfuscation、-enable-export-obfuscation四个混淆项。
 
 **说明** 
 
@@ -78,7 +78,7 @@ content_hash: sha256:08831a26aa18bfb09dea963aeac72d91ad41df342727b324f7a9e2a3d31
 
    当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](source-obfuscation.md#混淆规则合并策略)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/QZdPEFh8QYCc6P8YGJsBjQ/zh-cn_image_0000002827031127.png?HW-CC-KV=V1&HW-CC-Date=20261215T145905Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC1AD5F7A1BE6047CFEBEB2B0753530206F9614EBCCAAB00E96F0672F7E387DA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/m3xnhakfRCuaGxWjL_q41w/zh-cn_image_0000002838367039.png?HW-CC-KV=V1&HW-CC-Date=20261217T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A9E487EB29F601AB9F0CE31081F83DDDFAFAC28E6FCB8B39DCF86EA16DD7CCD)
 
 ### HAR/HSP配置保留选项
 
@@ -113,4 +113,4 @@ content_hash: sha256:08831a26aa18bfb09dea963aeac72d91ad41df342727b324f7a9e2a3d31
 
    当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](source-obfuscation.md#混淆规则合并策略)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/bxaUJaabQKaT-EYMpQb2yA/zh-cn_image_0000002798751156.png?HW-CC-KV=V1&HW-CC-Date=20261215T145905Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD99F089260498A44C0718F548178E90F2710EBA5F41C83FD06D68DD9ACA196)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/c8ctFYahSl2jAJmD3cI1Fg/zh-cn_image_0000002838447051.png?HW-CC-KV=V1&HW-CC-Date=20261217T232748Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B2D87B62AAF9CBCF825ABB023F1952073517550BB1C4FBB3FF20F8DC1D13C63)

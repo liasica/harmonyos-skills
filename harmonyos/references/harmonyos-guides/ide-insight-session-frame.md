@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-s
 title: Frame分析
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 优化应用性能 > 卡顿丢帧分析 > Frame分析
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:53+08:00
+scraped_at: 2026-12-18T07:27:38+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:1ff6588872b8f55b3307b29bd1c8de980b3edb2596e4853f07b11edf03a6815f
+content_hash: sha256:08dca4e95f716b8097927aca43d4657ed983df596508820d6ac901f33f7668eb
 ---
 
 ## 功能介绍
@@ -35,18 +35,18 @@ Frame模板支持的泳道包括：Anomaly、User Events、Frame、ArkUI Compone
 * 一帧的绘制，一般需要由App侧提交渲染到Render Service侧，然后Render Service侧再提交给硬件进行合成渲染，因此App侧的帧和Render Service侧的帧存在关联的情况。并且可能多个APP侧的帧/同一APP侧的多个帧提交到同一个Render Service侧帧上，出现帧之间的一对多的关联情况。
 * 一帧绘制的期望耗时，与fps的大小有关，一般情况下fps为60，对应的Vsync周期为16.6ms，即App侧/Render Service侧的帧耗时，一般需要在16.6ms以内。App侧帧/Render Service侧帧判断卡顿的标准为帧的实际结束时间晚于帧的期望结束时间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/XrZ8Ky2aSB-lPiUEcDYBrw/zh-cn_image_0000002821822911.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=292F5BD3D4EC30E1DB896E97A1311BDD15506E7E39535C6B59CB754BED17740D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/0785mYk2QFOcFOT1ZAR-7A/zh-cn_image_0000002821822911.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D755CE9DEFB7E222D2973B7FBC97CBC44CAD6EAE8190DBCBB26203A7A8CD5F "单击放大")
 
 ## 查看指定时间段内所有进程的Frame数据统计信息
 
 1. 在时间轴上拖拽鼠标选定要查看的时间段。
 2. 框选**Frame**主泳道。窗口下方的**Statistics**区域以进程维度展示了选定时间段内的Frame相关信息，包括卡顿率、卡顿次数、最大连续卡顿次数、最大卡顿耗时、平均卡顿耗时以及平均正常耗时等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Qw4IZeoVSbCHkJhosrz8vg/zh-cn_image_0000002821742915.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=7703E5B73FA2E6F8C145A6C04773BCE317899AB27A16DAA4E78F5EE153F47A16 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/gVlJ-OSxQA2Kj5fxSxcyTQ/zh-cn_image_0000002821742915.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=5546A4A3F9083F2954194391F7D473F547609E004B72168BE2BAFB637297F66C "单击放大")
 3. 点击**Statistics**列表中任一进程的跳转按钮会跳转至**Frame List**，该区域展现该进程各帧的起始时间、总耗时、GPU耗时以及卡顿丢帧类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/D49fvTeFQKCiQRrlT2301w/zh-cn_image_0000002821822901.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA3354632F2DC8D292144036FC20FD348F95537E42B59C4DFEB5E354D84DBFE9 "单击放大")
-4. 点击Frame List中任意一帧，在右侧的**More**区域中会显示该帧更多关键信息。在获取该帧的预期起始时间、预期持续时间之外，您可以单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/uVvV6LVeR_y582h3Nn5djA/zh-cn_image_0000002793022960.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=95DEB65F811DD89E61498CE20397B7448773ABD97F04C790DF0EA2518D630BCD "单击放大")跳转至关联的切片。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/JEtXSpRzT-2Fw5Ok9HANog/zh-cn_image_0000002821822901.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF90F9108130CFB67215C42A5F97F399C82F693A208537087E0D665AC2D778B1 "单击放大")
+4. 点击Frame List中任意一帧，在右侧的**More**区域中会显示该帧更多关键信息。在获取该帧的预期起始时间、预期持续时间之外，您可以单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/vkMHHLU8ShCjPr1B8I01rA/zh-cn_image_0000002793022960.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=689F35AB7CA3C375C6CC7E4E38278713077BF50B7F1D32D83D22533AA3F04465 "单击放大")跳转至关联的切片。
 
 ## 查看指定时间段内指定进程的Frame数据统计信息
 
@@ -55,14 +55,14 @@ Frame模板支持的泳道包括：Anomaly、User Events、Frame、ArkUI Compone
 
    窗口下方的**Details**区域中会显示选定时间段内的RS帧统计信息列表，体现各帧的起始时间、总耗时、GPU耗时以及卡顿丢帧类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/_JM4-rjORP6UxikveSaDHA/zh-cn_image_0000002821742909.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB952589CB355FD1B3E7CF55A4EF8C6091C92BA6A1EE46E395B7CD255DB4A92 "单击放大")
-3. 单击列表中任意一帧，右侧的**More**区域中会显示该帧更多关键信息。在获取该帧的预期起始时间、预期持续时间之外，您可以单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/RXP45SPNSOOkkLKNsxYqnw/zh-cn_image_0000002792862976.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=272E18087EB4B86C73CF79BF0B4EA5F335BB6DD393E19E002B04A6BBCD957528 "单击放大")跳转至关联的切片。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/V6bwPlYDR7Ck_DjRTCUWQA/zh-cn_image_0000002821742909.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A1AA7A71B351DD6A868C23019105EEC17732E20ECC6811FF66E4DC51BE84B6 "单击放大")
+3. 单击列表中任意一帧，右侧的**More**区域中会显示该帧更多关键信息。在获取该帧的预期起始时间、预期持续时间之外，您可以单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/CenniQaxS76hzYXZsGq0uQ/zh-cn_image_0000002792862976.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=55210411B7855780D511BE4CB5C1D4B6C99740105F8F2E7903138D2292CA5077 "单击放大")跳转至关联的切片。
 
 ## 查看指定Frame信息
 
 展开**Frame**主泳道，选择带**App Frame**或带**RS Fram****e**标签的子泳道，该[泳道图区域](ide-profiler-data.md)上方是耗时最长的非UI函数，下方是UI主线程泳道。将鼠标悬浮在任意帧上，会冒泡显示该帧的Jank信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ZH-24a7STYWFmL98BSQM3g/zh-cn_image_0000002792862986.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A311FCC8375B0479451D965D971852243FF558AA666B936D6F441A26FB7F7F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/z27a0_9CRFSdUmoysD9hhQ/zh-cn_image_0000002792862986.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0A0ED4E87BB99B10F409A90FFF9B23290B33F9CFEF2D3839625B3D039664C28 "单击放大")
 
 窗口下方的**Frame**区域中会显示选定帧的关键信息，如VSync编号、开始时间、App应用侧持续时间、App应用侧业务逻辑耗时、Render Service侧持续时间、GPU持续时间、总持续时间、卡顿丢帧类型以及可能出现卡顿的原因等。在带**App Frame**标签的子泳道中，**Non UI**区域中会显示非UI耗时最大的函数，如开始时间、结束时间、持续时间，函数名等。
 
@@ -72,13 +72,13 @@ Frame模板支持的泳道包括：Anomaly、User Events、Frame、ArkUI Compone
 * 如果该帧是由于超出期望结束时间引起的，则显示两条线，对应期望开始时间（Expected Start）和期望结束时间（Expected End），用于关联分析同一时刻Trace或者函数采样信息。
 * 卡顿丢帧类型（Jank Type）：No Jank（不卡顿）、AppDeadlineMissed（App侧的卡顿）、RenderDeadlineMissed（Render Service侧的卡顿）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/VvU8LbQaSkiDx9a56zcQPA/zh-cn_image_0000002793022952.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1C7E6D798EEAF228912EC60838D83F89CD080B0BEE5F66C28FC6B80CDD00927 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/1VxEq0ToTTmYjEllezYcsA/zh-cn_image_0000002793022952.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCE12D4E4C5C661C3B019B8BD5363AC06C893445453E9357C6654D4D8836E5F5 "单击放大")
 
 ## 查看指定Frame页面布局信息
 
 从DevEco Studio 5.1.0 Release版本开始，支持查看最新录制的Session中指定的Frame页面布局信息。
 
-从DevEco Studio 6.1.0 Beta1版本开始，![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/cZpzLv0aRNOL6lc7jXDSCQ/zh-cn_image_0000002821742879.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=B475408E1D484643409E6B7B632A703E08E1A6139F9496245F164F74117F148E "单击放大")按钮中新增Frame Layout开关，开发者可自行设置开关状态。开关关闭时，不支持查看最新录制的Session中指定的Frame页面布局信息，默认关闭。
+从DevEco Studio 6.1.0 Beta1版本开始，![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/6v2FUPHFTvqVJu_C5d2HOw/zh-cn_image_0000002821742879.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F00C19116DBE374082E2E501F2F392EF8350FD962A965D10DF375343029E008 "单击放大")按钮中新增Frame Layout开关，开发者可自行设置开关状态。开关关闭时，不支持查看最新录制的Session中指定的Frame页面布局信息，默认关闭。
 
 暂不支持在Wearable设备上查看指定Frame页面布局信息。
 
@@ -88,23 +88,23 @@ Frame模板支持的泳道包括：Anomaly、User Events、Frame、ArkUI Compone
 
    单击Download Layout或 Open Layout前，应用进程需置于前台，才能正确回放全量渲染数据，获取arkli文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zT7P5iyjSeC0va6Ou3JyTg/zh-cn_image_0000002821822925.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=4494ABB901082CA019A6B467E10F6D1C258F5BA292D3155203A97B903F9E3904 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/sO9IP9cbS-itPWqKHqqFOg/zh-cn_image_0000002821822925.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECE1E486130A0A244EEF98662480F0C9C0BA487C58B033904E365A73FA68D21D "单击放大")
 2. 在ArkUI Inspector中可查看组件树和组件属性信息，当前支持BackgroundFilter、nodeGroup、nodeGroupReuseCache组件。
    * BackgroundFilter：背景滤波器。
    * nodeGroup：节点组类型，0表示非节点组节点，1表示被动画标记的节点组，2表示被UI标记的节点组，4表示被用户标记的节点组，8表示被前景滤波器标记的节点组。
    * nodeGroupReuseCache： 0表示在生成缓存或无需缓存，1表示在重用缓存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/WyAbDu8xQ0iW43YX85nIrA/zh-cn_image_0000002821742891.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82E89FFE41C366438ACC66A16ED8C6E0AE74D258E3B453D7205228387BE0282 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/BYnPj9lVQZSQ35KUQ0muQg/zh-cn_image_0000002821742891.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=C54F44C7BAFE08B32586A98568207524B3FDDFB372FB390D270B5A8DFD961F4D "单击放大")
 
 ## 查看帧率统计信息
 
 1. 展开**Frame**泳道，框选一段数据。
 2. 带**App Frame**和**RS Frame**标签的子泳道会出现FPS标记，展示当前框选范围内的帧率统计信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/5lWNYeLiTfaYzaeKMXscsg/zh-cn_image_0000002793022946.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F461F327C4EEE773495C5C01EFB69F17DCD44E57A36053D6F491C29C4DDA273 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/dXu05kzkTliEOVYT-pLifA/zh-cn_image_0000002793022946.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8CFDC64687902EA060D9BAABBD6975208BD19356E53A59667C399749CE46552 "单击放大")
 3. 在带**RS Frame**标签的子泳道中打开Only ArkWeb data开关，筛选过滤出包含ArkWeb帧的数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/LI67KS8uQoaEEkBXIydSjg/zh-cn_image_0000002821822903.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9AFB1E6DDBB93BF6D3F40055725B18FB1458F4FB3B230694017E85E144256EA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/i2TgESrYTeuIVfDRJ4DQUg/zh-cn_image_0000002821822903.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C71571325C0ED2A882D2AAA4C002AA097BBE44B1377E2C2B215C3224C653DD2 "单击放大")
 
 ## 查看动效详细信息
 
@@ -121,7 +121,7 @@ Frame模板支持的泳道包括：Anomaly、User Events、Frame、ArkUI Compone
 
 在[Launch模板](ide-insight-session-launch.md)中，点击Frame泳道，**Details**区展示启动动效的详情信息，**More**区域展示动效帧的Animation Data List信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/fihvIEa9Qiya2n1Xqk5ZqQ/zh-cn_image_0000002821742881.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A68F4C2718580A0625D9DA38222EF4DC5A3B08B7801B2046022C97F1C99EE37 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Y6JTlFp6S4WEX_5HC1jvRw/zh-cn_image_0000002821742881.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAADBA8C09EB5874B71936E7610995546EB31641067E4BA042477322EEE344D9 "单击放大")
 
 ## 查看组件动画信息
 
@@ -129,7 +129,7 @@ Frame模板支持的泳道包括：Anomaly、User Events、Frame、ArkUI Compone
 
 在**Details**区域，可以查看每个动画的详细信息，包括起止时间、帧率、动画曲线类型以及影响的组件属性等。单击列表中任意一动画，右侧的**More**区域中会显示该动画所影响的组件属性的具体变化过程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/xgSjPbLaQFGr0ot3nogjjQ/zh-cn_image_0000002792863002.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C7C3AAD29C6916F81F843535B5AC8DDBD415079933B9850B715E0A8B1A80E3A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/XqSsedLuRjSII1K05Pxn7g/zh-cn_image_0000002792863002.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DB172D6DEF013D88AE44C68AABF798A182D5761ACD1D19C27AC0E1331EC41BD "单击放大")
 
 ## 查看屏幕帧率动态变化场景下丢帧和卡顿信息
 
@@ -140,10 +140,10 @@ Frame泳道下新增Lost Frames和Hitch Time子泳道，用于识别和优化卡
 
 1. 创建Frame模板并录制会话，如存在卡顿和丢帧现象，会在**Lost Frames**和**Hitch Time**子泳道对应时间显示矩形图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zX4cxSLGS5yw7KAZFDecGw/zh-cn_image_0000002821742899.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=75322E3A8D5C988F688EAD2FBCF4779C963C78028648CBF4B99E60760F998543 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ZUFZIkWvR-KyoZHzLVm80A/zh-cn_image_0000002821742899.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8DF9604F163D8C059EA44B8531E1D19745167AB371E2A97826CBDF5427EAFDF "单击放大")
 2. 鼠标悬浮到泳道图区域某一时间点，提示信息会显示该点所属时间段内的丢帧数以及卡顿时间。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/nAGVk1iSR7GMIMUvgZX6NA/zh-cn_image_0000002821742877.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=658976F9C18519A0D003FE4B2E8F6A349660FC434CCBC90929C75DA19D21522E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/RA9r7U_MSzKj8NFl-K6qRw/zh-cn_image_0000002821742877.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=057DA694495593F3119BB18A067F056ADFDB1FB0DD1F1AB536AC1B07E4A96047 "单击放大")
 
 ## 查看组件帧率信息
 
@@ -154,21 +154,21 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync\_cb(t
 
   如下图所示，vsync2和vsync4中，vsync周期内的组件由于渲染耗时长，导致以下两个vsync周期挤掉下一个vsync周期的渲染时间，导致掉帧的情况产生。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/CyyHqLgYSIG7-dMMV7elCw/zh-cn_image_0000002792862978.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABFA28AA584FF21B0726C864ABF8ADF1FDE2779673767E763E670488DFD29BB0 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/W280EjiFRkuUeJurIAT-sA/zh-cn_image_0000002792862978.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2098389E502C92C3DA1855F24549FEB7F02D74878838AA5C7B0636B1E2C4CC1 "单击放大")
 
 1. 选择**Display Vsync**子泳道，在时间轴上拖拽鼠标选定要查看的时间段。
 2. 详情区显示当前时间段的屏幕刷新率，当前帧最大持续时间、最小持续时间、平均持续时间以及该时间段内平均帧数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/-XdxkIsrRrmhXSq9rcQ3vQ/zh-cn_image_0000002793022974.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=48EB2D9FF4CF8159B61B405C5AE603FB0A32DAF13C335451B3A805843B1F543A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/lLbBIp2ITuGf9V1IzUE8DA/zh-cn_image_0000002793022974.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=C067806EC5971043BDB9D83BA187D82C0EA2033267EF409B607EC82CC64A7D0C "单击放大")
 3. 选择**Display Vsync**子泳道，可以查看当前帧的耗时和帧率。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ONR79xb-TQ2bF2R8X9FSag/zh-cn_image_0000002792863014.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0831E1652A4B58B9B30D37E48B7F9FC350689872068E6048C929B497E08DFD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/wLZiZzpDSXmPafozP55VAg/zh-cn_image_0000002792863014.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D739C11737221D6767F6E140EC6009EFD4E05B9DD97FE59A2CC322465B3B0E18 "单击放大")
 4. 框选**DisplaySync\_cb****(tid)**子泳道，可以查看应用侧对应组件的帧率，渲染时间等信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/cwRF_Bq-Sz2VvygbDisaAw/zh-cn_image_0000002821742913.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=27C75A9EC577E98972C442D7D383A43DB8D67317FFE3914BF46EE5337406A434 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/muQa0yR_T3uaGB5eoa1C4g/zh-cn_image_0000002821742913.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0F5AF36CF9485C1303F9F128B800120BA62F6B34C381D9B3DA3CCCF3DCAFD2A "单击放大")
 5. 同时如果组件有可能的掉帧情况，**DisplaySync\_cb**子泳道显示对应的掉帧情况并标红展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/3iNDfJ5gQ8KouTK8-_hTAw/zh-cn_image_0000002821742885.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA68A2DB7222EC9B0D745BB87D67DB388B533C1B22CBE72EC7622AC49D48300 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/IxbxoQI7QSi0cVi8OcENTQ/zh-cn_image_0000002821742885.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D761A5E13D58A439BEB63D05281327760C782348F9364BC9EE1292034DEACFDF "单击放大")
 
 ## 查看解码过度耗时和超过阈值的序列化、反序列化操作
 
@@ -179,11 +179,11 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync\_cb(t
 1. 在时间轴上拖拽鼠标选定出现告警的时间段。当耗时超过VSync周期的50%时，将在**Anomaly**泳道中出现红色告警，提示“Image decoding has exceeded 50% of the VSync time”。
 2. 详情区给出录制时段内解码过度耗时的统计情况，包括类型，图片名，计数，总耗时，最小耗时、平均耗时、最大耗时，耗时标准差、 图源尺寸大小，目标尺寸大小等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/K25CY5WPRM2FrzyV-6-mfA/zh-cn_image_0000002792862994.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=F48CC94C3F0A42968A38CB305BA0A0B5349E0AA6DAC4C945BA67826EA57284F4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/0GatNVoGS2KEQpceRSBtdg/zh-cn_image_0000002792862994.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC8B557EE896A12CEDC6933945A01BB4A06C14B9206D182B19C71FB9E4DB711B "单击放大")
 3. 对于耗时超过阈值的序列化、反序列化操作，**Anomaly**泳道也会给出对应的耗时告警。其中可以通过泳道启动配置按钮配置检测阈值，默认配置阈值为8ms。
 4. 详情区给出录制时段内序列化、反序列化耗时情况统计信息，包括类型、计数、总耗时、最小耗时、平均耗时、最大耗时、耗时标准差等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/05d7bY4ITeWtptBE6me4Ng/zh-cn_image_0000002792862974.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE5D266AC7F5F3516BD83E92B0EDAEEDD2CB96E909DA861D85F630A33C04620C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/A_Lr8hjlRo6jSSwfSeUPeA/zh-cn_image_0000002792862974.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F770F21DDE515F36C791E45E3E7D6FBFB3D882CD2BC77B9B954ADBE43449D0D "单击放大")
 
    **说明** 
 
@@ -196,7 +196,7 @@ Frame泳道下新增两个子泳道，分别为Display Vsync与DisplaySync\_cb(t
 1. 选择**User Event****s**泳道，在时间轴上拖拽鼠标选定要查看的时间段。
 2. 详情区列表给出录制时间段内用户事件详情，包括用户事件ID、事件开始时间Input Time、应用开始处理时间Processing Start、应用处理耗时Duration和事件类型User Event Type。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/gfYHt1o4QymzWsvJaiz1og/zh-cn_image_0000002792862982.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=E97272815093F8685DFBB477500699F51C69B3B2981BD6F2322AD90A65F4390F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/liPKPx4PR3Wkf07_hTf-nQ/zh-cn_image_0000002792862982.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDDDD2D9960DB658A8E377D464D8F56FC7D71838CB34795E3ED0D1E0E5C6F1E5 "单击放大")
 3. 点选User Events泳道中的条块，**Slice Detail**区域展示该事件的详情信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/PXF8pWbyS0SPfK8wfu6Ekw/zh-cn_image_0000002821742923.png?HW-CC-KV=V1&HW-CC-Date=20261215T145852Z&HW-CC-Expire=31536000000&HW-CC-Sign=C50F1071FF1CCEE7800AA50829F719A81C219F29240D6247E4FCBD4DD2FEF405 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/7yoZFRcnR-emO2mQWa4nZA/zh-cn_image_0000002821742923.png?HW-CC-KV=V1&HW-CC-Date=20261217T232737Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F22E3A85A78BDA0C5CE43AD43E7FD78F1693CA3797B27A7CE59121B4CDDD4FA "单击放大")

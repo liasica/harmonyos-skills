@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-create-ne
 title: 创建一个新的工程
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 创建一个新的工程
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:35+08:00
+scraped_at: 2026-12-18T07:27:23+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:95a4f138dbfa8af2fedd5f5ec21d7c1d9a0a9cebe14f0d0c80cd043212e3e8be
+content_hash: sha256:35c67fd2bb57ccb230aecf901d825d696eb1e56e79bb2146b8bf850a2a726daa
 ---
 
 当您开始开发一个应用/元服务时，首先需要根据工程创建向导，创建一个新的工程，工具会自动生成对应的代码和资源模板。
@@ -29,7 +29,7 @@ DevEco Studio提供了基础的工程模板资源，不同模板支持的设备�
    * Atomic Service元服务工程暂不支持Native开发。
    * [CloudDev]Empty Ability模板：该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ekNgaccATm2SKEiDg17CeQ/zh-cn_image_0000002793023088.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=830C4E750054660E51EB19A2E19608E39024C14A4B178A89C87603B8A079A64C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/PZ8j8Ie_TROxuwBkO_bu4g/zh-cn_image_0000002793023088.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2E6C7F88FE8F25750144BCA65CB6883BBAB373AD0E0C146DD3B1C49D375F533)
 3. 在工程配置页面，需要根据向导配置工程的基本信息。
    * **Project name**：工程的名称，可以自定义，由大小写字母、数字和下划线组成，必须由大小写字母开头，长度为1~200个字符。
    * **Bundle name**：标识应用的包名，用于标识应用的唯一性。
@@ -53,7 +53,7 @@ DevEco Studio提供了基础的工程模板资源，不同模板支持的设备�
    * 从26.0.0版本开始，除[Lite]Empty Ability工程模板外，其余工程模板新增**View API version distribution**，点击可查看HarmonyOS设备各API版本使用量占比，其中Percentage为设备量占比，Cumulative Percentage为设备量累计占比。Compatible SDK默认显示设备量累计占比超过90%的最高的API版本。
    * 仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Mf2fmmJjRsCHDC78sas70A/zh-cn_image_0000002821925209.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B9DB566467D4114B139F7CC303B27CFEB764F64F46CB673522AC6148E6351A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/CQvFPm8kT6-l7KR_HXXHRA/zh-cn_image_0000002821925209.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=188DA2B434E2E13CD82E9DBA8BE8CB1A4A682BE5D8E1BE67E7115918A204BE43)
 4. 单击**Finish**，工具会自动生成示例代码和相关资源，等待工程创建完成。
 
 ## （可选）创建OpenHarmony工程
@@ -114,7 +114,7 @@ DevEco Studio提供了基础的工程模板资源，不同模板支持的设备�
    ```
 2. 单击Sync Now进行同步。在Sync Check弹窗中点击**Yes**，同意将module.json5/config.json文件中的phone切换为OpenHarmony支持的default类型，并删除在OpenHarmony不适用的其他设备类型，同步成功无其他报错则工程创建完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/eLhcE4Y0S3eZAOO-86ZVwA/zh-cn_image_0000002792863128.png?HW-CC-KV=V1&HW-CC-Date=20261215T145834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC660FB508BE6FEE42E09231BA290BE5B7B5019737986018C1F33FBBC41F9DE7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/vQbbfKD_TjS0cv4lABIMFQ/zh-cn_image_0000002792863128.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8033D2F28D2E4C35959783742746CD064BF02E958876ADAB19C23921F9B9939)
 
 **说明** 
 

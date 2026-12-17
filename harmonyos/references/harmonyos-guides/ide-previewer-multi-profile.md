@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-previewer
 title: 查看多端设备预览效果
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 界面预览 > 查看多端设备预览效果
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:45+08:00
+scraped_at: 2026-12-18T07:27:32+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:001caf12012d375f0b976ee5881adbdfc3c484219427f72d7c86100e9ef3de53
+content_hash: sha256:fd798b2902c558dfad1c14a97f1fa7ea26d8f70cce071ab15c185913a9367c8b
 ---
 
 DevEco Studio支持HarmonyOS分布式应用/元服务开发，同一个应用/元服务可以运行在多个设备上。在HarmonyOS分布式应用/元服务的开发阶段，因不同设备的屏幕分辨率、形状、大小等不同，开发者需要在不同的设备上查看应用/元服务的UI布局和交互效果，此时便可以使用多端设备预览器功能，方便开发者在应用/元服务开发过程中，随时查看不同设备上的界面显示效果。
@@ -28,8 +28,8 @@ DevEco Studio支持HarmonyOS分布式应用/元服务开发，同一个应用/�
 
    多端设备预览不支持动画的预览，如果需要查看动画在设备上的预览效果，请关闭Multi-profile preview功能后在单设备预览界面进行查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Bdv7cOuQQl20RLh_MSjwbw/zh-cn_image_0000002793023114.png?HW-CC-KV=V1&HW-CC-Date=20261215T145845Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFE43F074218ECC011BB314722852AF2E0ABA819DB18037DDCC8BCB1396FC654 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/QWl08oSvRWi-7hKrOcwsUw/zh-cn_image_0000002793023114.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D44CEC08B1BC9EC2AACD88BBD7AF8B251926EE23EDE733A1BE68FDCFDB0F8D "单击放大")
 
    多设备预览效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/qJ-lx3OARdOsyjvISRJEfw/zh-cn_image_0000002793023116.gif?HW-CC-KV=V1&HW-CC-Date=20261215T145845Z&HW-CC-Expire=31536000000&HW-CC-Sign=19B0C8A2065FBA5923B48B61648FC96D35152AF094F1E6F0370E03FD4DBDAFC9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/yefI_dEYShmMZsKpHJEr0g/zh-cn_image_0000002793023116.gif?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C60A8BF7EB650871CB2E68F970E23946C51F50B5F7BF37D9A8A40A20CB63330 "单击放大")

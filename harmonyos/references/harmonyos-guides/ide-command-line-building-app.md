@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-command-l
 title: 搭建流水线
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 搭建流水线
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:55+08:00
+scraped_at: 2026-12-18T07:27:40+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:d5a0da5608ed2ba932c9e30da80b94ff21cbc5a7459b78233d037f6f59216d44
+content_hash: sha256:2add4114b2c143cb3e1c2fe3d3f505bdd6252cbfe4ac65b975d5a143d6bc39b0
 ---
 
 除了使用DevEco Studio一键式构建应用/元服务外，还可以使用命令行工具来调用Hvigor任务进行构建。通过命令行的方式构建应用或元服务，可用于构建CI（Continuous Integration）流水线，按照计划时间自动化地构建HAP/APP、签名、安装运行等操作。
@@ -48,7 +48,7 @@ content_hash: sha256:d5a0da5608ed2ba932c9e30da80b94ff21cbc5a7459b78233d037f6f592
    java -version
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0wjIkrWaQmmabQOoJU56lw/zh-cn_image_0000002792862890.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD7809F8ED65C158CB500152FAE5B1D349E3826ADBFE8CD1473D82D59454A9FA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/rRWtQ_U5TQWIppcwwLuHhw/zh-cn_image_0000002792862890.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE565DEB66B8C97746ED9922984EB191E75FC0A4BD41F77ACD35374C8A2E7246)
 
 ### 获取命令行工具
 
@@ -59,7 +59,7 @@ content_hash: sha256:d5a0da5608ed2ba932c9e30da80b94ff21cbc5a7459b78233d037f6f592
    unzip commandline-tools-linux-x64-5.0.3.XXX.zip
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/iW-J0rxrQ_SY_tlDZ_sjQg/zh-cn_image_0000002793022854.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=E60A5286BD1CAAE0A15F827DEC5A57E1F101858A7BC557BFF6C5E7D45D9CCD31)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Xq821wlpQq63oT7HlHRHjg/zh-cn_image_0000002793022854.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B57E0C5C0390832683A66AC1C0428FE0AB54DF5F7BD9B7DD1953C8E3CC893C)
 3. 将解压后所在的路径定义为COMMANDLINE\_TOOL\_DIR，在后续配置Node、hdc、hvigor、ohpm工具环境变量时使用。例如解压在/opt路径下。
 
    ```bash
@@ -427,7 +427,7 @@ main
    ```
 2. 打开[命令行工具](ide-commandline-get.md)，在文件夹下执行npm install命令，会生成node\_modules文件夹。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/op-tyJ9aQg-8vaYmewIQvg/zh-cn_image_0000002821822797.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=49263BADD48F10006D5C67504931A2C9FF1DF4A3A445286DC8D6BB36D292B994)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/hNEcbXLwRliHLcl5hNI2gA/zh-cn_image_0000002821822797.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=3140E6359D1711DA8B163FB7489CAE980025CA99A57276B0D6E3076840DA3EAA)
 3. 26.0.0及以上版本：将node\_modules文件夹和package.json文件拷贝到无网络电脑的C:\Users\*用户名目录*\.hvigor\wrapper\tools\x.x.x下（若当前无该目录，请手动创建），其中x.x.x是步骤一的pnpm版本号。
 
    26.0.0以下版本：将node\_modules文件夹和package.json文件拷贝到无网络电脑的C:\Users\*用户名目录*\.hvigor\wrapper\tools\下（若当前无该目录，请手动创建）。
@@ -450,7 +450,7 @@ main
    ```
 2. 打开[命令行工具](ide-commandline-get.md)，在文件夹下执行npm install命令，会生成node\_modules文件夹。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/i-ZvIt6WRqyQ5NXaQCJx_Q/zh-cn_image_0000002821742797.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=417216490B96B273C3388AC2F5CF9954FAABC97DE4A1A787568EE20769B83AC9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Lt7iaI2iS6uQNF1Ki91q0Q/zh-cn_image_0000002821742797.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=E00CB4ADAD736AB7429757A98DFBB33B9A1A0BDC2DF7B4E244FE9DA8E8D2F8DD)
 3. 将node\_modules文件夹拷贝到无网络电脑的工程根目录下。
 
 ### 安装ohpm依赖插件

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-
 title: 模拟器错误码
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 使用模拟器运行应用 > 模拟器错误码
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:46+08:00
+scraped_at: 2026-12-18T07:27:33+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:8b2e99037d575c040822da49ede97f53155bebb6770d4c0c0602664d2fedc1d4
+content_hash: sha256:099c6801ed230185769ea7e06a771a70d5c01bc4a83a60febb8fabb71cb7a7c6
 ---
 
 当模拟器运行出现错误时，您可以向我们提交错误信息。在扩展菜单栏打开**Bug报告**界面：
@@ -15,7 +15,7 @@ content_hash: sha256:8b2e99037d575c040822da49ede97f53155bebb6770d4c0c0602664d2fe
 * 在日志文件内容中，可以查看收集的日志内容。
 * 在界面右下方勾选同意用户协议后，点击**保存并发送**按钮，即可将问题和Bug日志传递给我们。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/LkkUNfl5QT-fkQgzIGowIw/zh-cn_image_0000002821741987.png?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B1D11FBE1901D0C869AA451585C218161916342BC0F158A14AF7D8B59883460)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/n3bNyskrQlCqSUmvLKqS1g/zh-cn_image_0000002821741987.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CEB4762AAC84BDEC11035ECC9029561BE1F2310A48F450151A3CE6221AEFC09)
 
 ## 00801001 未开启Hyper-V
 
@@ -39,7 +39,7 @@ Hyper-V Not Enabled.
    * 如果不存在，说明系统未预装Hyper-V，请根据系统版本先安装Hyper-V。
    * 如果存在，勾选这三个功能，点击确定并重启电脑。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ZnvlUsVoSEqbd_xCgC6ePQ/zh-cn_image_0000002821821969.png?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C35E57F73F964F6E4C811B8E8703F749C08CD5ED26D0D2BA46A1EC2158E2D774)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/GxybVgKrRTOwmhqXvYOXHA/zh-cn_image_0000002821821969.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE1D1EB073EFD5D614D781285C6779618D534CCE22A603645E1DEEA548AD1572)
 3. 若勾选后启动模拟器仍然提示该错误，需要以管理员权限打开命令行窗口执行以下命令，并重启电脑。
 
    ```bash
@@ -47,7 +47,7 @@ Hyper-V Not Enabled.
    ```
 4. 如果按照上述步骤无法解决，打开**任务管理器->性能**，若显示虚拟化已禁用或未开启，则是BIOS中虚拟化没有开启，请根据计算机的主板型号，进入BIOS设置界面，并开启虚拟化功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/djng-wM4RBGf3KuqoAG2Ug/zh-cn_image_0000002821821997.png?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B9A9BED01CD638BFCFB85CA0DD2705848F604DBAA85BC3D2F560FF0C066A953)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/9CoCjvoNTq2YL2Ku60w1qg/zh-cn_image_0000002821821997.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=09E8530BDA4EE891B80DB2EF838C178455FA64FBCBEF734AACE2A1FA22DF62D6)
 
 更多关于Hyper-V安装请参考[在 Windows 上安装 Hyper-V](https://learn.microsoft.com/zh-cn/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V?f=255&MSPPError=-2147217396)和[Hyper-V 系统要求](https://learn.microsoft.com/zh-cn/windows-server/virtualization/hyper-v/host-hardware-requirements)。
 
@@ -124,10 +124,10 @@ Emulator failed to start due to insufficient memory.
 
 1. 首先打开**任务管理器>详细信息**，在列表表头右键**>选择列**，找到并勾选“**提交大小**”，点击“**提交大小**”列进行排序，关闭部分提交大小占用高的进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/j5hMCA_ZS6Ss-IHpsRNmfw/zh-cn_image_0000002792862078.png?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=957132AF8228F57AE6EB0495AF8EC0627A937DD12290124FA277826BF180B9C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/plKIZVimRp2AHPHnB7M74A/zh-cn_image_0000002792862078.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E8F979BF48A005ABE2404C89D50E5338EFB7962E38688DAAA1C5D66FAB7F9E)
 2. 打开**任务管理器>性能>内存**页面，确保已提交内存的剩余量大于模拟器设置的RAM大小。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/sKzgNMrRSvehHX_IGrUotg/zh-cn_image_0000002793022034.png?HW-CC-KV=V1&HW-CC-Date=20261215T145715Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D276A951A1F792FF85A3748A2597527318B5854211E0F9A7B7B446BC5DEF8E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/qjPROo9mQZuNDPaKANZFZw/zh-cn_image_0000002793022034.png?HW-CC-KV=V1&HW-CC-Date=20261217T232732Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F5EE26AB41127CED3A18D50EA115212DDD9E3A9F369319771F6332F6454467)
 
 ## 00801006 Windows系统版本过低
 

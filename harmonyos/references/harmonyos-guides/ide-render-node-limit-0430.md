@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-render-no
 title: 节点数超过500过多
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 开发自测试 > 应用与元服务体检 > 附录 > 体检规则 > 节点数超过500过多
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:48+08:00
+scraped_at: 2026-12-18T07:27:35+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:32195c69f94737338ab941f615a20b33331a99bfdc4ebcf6520630b64adb4029
+content_hash: sha256:8f9cc3c54518d4208987c6890b50881fdf6daf1af56df22ad2ad781a59162dfb
 ---
 
 如果使用DevEco Studio 6.0.1 Beta1以下版本，规则名称为：图形渲染服务处理节点数小于500。
@@ -41,7 +41,7 @@ content_hash: sha256:32195c69f94737338ab941f615a20b33331a99bfdc4ebcf6520630b64ad
 
   在泳道时序范围内，每一个RenderFrame为一帧，找到这一帧所有的ProcessedNodes字段，提取节点数累加求和（每一帧可能对应多个ProcessedNodes，所以需要累加求和），即每帧渲染的节点数 = Σ ProcessedNodes。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/bbuLIragQUiPAig5sR3s-Q/zh-cn_image_0000002821743669.png?HW-CC-KV=V1&HW-CC-Date=20261215T145848Z&HW-CC-Expire=31536000000&HW-CC-Sign=3061273B3FF9CA9069A4B00C7EFD1A1C4BD265668B973A5418F23935F19F94FF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Rxt2el-MRdWpuAfcfIEeeg/zh-cn_image_0000002821743669.png?HW-CC-KV=V1&HW-CC-Date=20261217T232734Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E8BA6C1F1E992169021552EF59A33E9ED2D0A587FAC2908396B47238887BDE)
 
 ## 计算逻辑
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-i
 title: 创建意图框架
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 创建意图框架
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:37+08:00
+scraped_at: 2026-12-18T07:27:24+08:00
 doc_updated_at: 2026-04-30
-content_hash: sha256:e61c0bf630472b68c7a4793cd452ca57b231ab21b2d6a76a57626c71410a775f
+content_hash: sha256:89ac0c56964a3197494285f7e76b5da134e97cd7db27814d8c019808389770f3
 ---
 
 DevEco Studio支持创建意图框架，帮助应用理解用户意图，并提供相应的服务和体验。
@@ -28,7 +28,7 @@ DevEco Studio支持创建意图框架，帮助应用理解用户意图，并提�
 
      PlayMusic和PlayMusicList不支持同时关闭，请至少开启一个意图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kD63ugEeS5y2SliHp6xoqA/zh-cn_image_0000002792863778.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6079279795323F992393CC49B6894A969F2577530BD207900332EF149F8B814D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/jkueSsjoSYOfo6Mc7HMH2A/zh-cn_image_0000002792863778.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E7B12815928FB4CA89A416684F4AF55DF91C06EFE29EEA0427A2ABC501097AD)
 2. 点击**Finish**，完成意图框架创建。此时将在**entry > src > main > ets > insightintents**目录下生成入口代码文件；在**entry > src > main > resource > base > profile**中，生成**i****nsight\_intent.json**文件，可在该文件查看当前意图框架配置的相关信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/tR10VRBESZ-KvbEz4x7wrA/zh-cn_image_0000002792863776.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6518AA8164D77A6C2B2B40CDFF39F58688EDFDEC4D43A3CE710B1338936DD3A9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/wc_-CkUhSIGPIUq6-n88Cg/zh-cn_image_0000002792863776.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A90FC3B03B791A7F8E9B7309624015145489A073A6C3D02D1AB419D509EBD25)

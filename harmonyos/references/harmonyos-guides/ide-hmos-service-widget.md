@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-serv
 title: 创建服务卡片
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 工程创建 > 模块管理 > 创建服务卡片
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:58+08:00
-doc_updated_at: 2026-11-06
-content_hash: sha256:0c29a24d6f469cbcddb8272832d2f7c5658514a1b05d51760588a22deebe5a0c
+scraped_at: 2026-12-18T07:27:42+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:1f25fbecc94318a90907f4c21e514ed7ee5a24c8b5889ab50d9a7726ec44431c
 ---
 
 ## 概述
@@ -20,7 +20,7 @@ content_hash: sha256:0c29a24d6f469cbcddb8272832d2f7c5658514a1b05d51760588a22deeb
 | Image With Information（图文卡片模板） | Phone、Tablet、2in1、Wearable、Car | ArkTS | 图文卡片模板主要在于展现图片和一定数量文本的搭配，在这种布局下，图片和文本属于同等重要的信息。在不同尺寸下，图片大小和文本数量会发生一定变化，用于凸显关键信息。 |
 | Immersive Information（沉浸图文卡片模板） | Phone、Tablet、2in1、Wearable、Car | ArkTS | 沉浸式卡片的装饰性较强，能够较好的提升卡片品质感并起到装饰桌面的作用，合理的去布局信息与背景图片之间的空间比例，可以提升用户的个性化使用体验。 |
 
-## 使用约束
+## 约束与限制
 
 * 每个module最多可以配置16张服务卡片。
 * 卡片不支持调试。
@@ -34,7 +34,7 @@ content_hash: sha256:0c29a24d6f469cbcddb8272832d2f7c5658514a1b05d51760588a22deeb
    **Static** **Widget**：静态服务卡片。**form\_config.json**文件中**isDynamic**参数配置为"false"。静态卡片内存占用较小，有助实现整机内存优化，可实现静态信息展示、刷新和点击跳转。
 2. 选择卡片模板，单击**确认**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/1sgLqgycTCO6fx_uZfktqA/zh-cn_image_0000002827030947.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=077EFA72A990D6061D80BB7CCDD2B34E7534882B69F3148B7DC9E9E575892ADA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/R15kSXH3RF2OEEbu_1kw4A/zh-cn_image_0000002838366857.png?HW-CC-KV=V1&HW-CC-Date=20261217T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=A62A37DD36BA57F49D6FC7F59D8D182A944C1AB546753D63F16F190944BBB2C9 "单击放大")
 3. 在界面中配置卡片的基本信息，包括：
    * **服务卡片名**：卡片的名称，在同一个应用中，卡片名称不能重复，且只能包含大小写字母、数字和下划线。
    * **显示名**：卡片预览面板上显示的卡片名称。
@@ -45,6 +45,6 @@ content_hash: sha256:0c29a24d6f469cbcddb8272832d2f7c5658514a1b05d51760588a22deeb
    * **Ability名称：**选择一个挂靠服务卡片的Form Ability，或者创建一个新的Form Ability。
    * **模块名：**卡片所属的模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Ir4bLNahSwW8ZkJXMImyTQ/zh-cn_image_0000002798750974.png?HW-CC-KV=V1&HW-CC-Date=20261215T145858Z&HW-CC-Expire=31536000000&HW-CC-Sign=937E8FF2F2F8486FF07EBC13BD1888C67CF38564C92DB539F05C23F6B35128E8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qZBL8hOdTdiygXml6741AA/zh-cn_image_0000002810166936.png?HW-CC-KV=V1&HW-CC-Date=20261217T232742Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FD57B59D87DCA1312ADA4ADA7931691247557FB9A820B2A87E5D1BC5770C19C "单击放大")
 4. 单击**确认**完成卡片的创建。创建完成后，工具会自动创建出服务卡片的布局文件，并在form\_config.json文件中写入服务卡片的属性字段，关于各字段的说明请参考[配置文件说明](arkts-ui-widget-configuration.md)。
 5. 卡片创建完成后，请根据开发指导，完成服务卡片的开发，详情请参考[服务卡片开发指南](arkts-ui-widget.md)。

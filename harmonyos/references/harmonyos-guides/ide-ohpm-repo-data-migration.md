@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: 数据迁移
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 附录 > 数据迁移
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:36+08:00
+scraped_at: 2026-12-18T07:27:24+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:08d4b2db686df5fc155a7f46ff301fc2cb8e55827d9af43f029cb00b659d643e
+content_hash: sha256:7d593b9750d0a255728cd402d22106235f588707434058b4a945540ceaec4423
 ---
 
 ohpm-repo**2.2.0**版本开始支持数据迁移功能。在ohpm-repo配置文件中，db是元数据存储的配置项，store是文件存储的配置项，db和store不能随意搭配，需要符合下面表格中的匹配规范。如果需要改变db和store的存储方式，需要进行数据迁移操作。
@@ -125,7 +125,7 @@ ohpm-repo**2.2.0**版本开始支持数据迁移功能。在ohpm-repo配置文�
 ohpm-repo install --config <配置文件路径>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ctNnqPbHRNK8qCZxZDBSrg/zh-cn_image_0000002793023666.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB05B778089D8B27D9E7257481ACDB262E92E062F41443F8195E305A738DC58A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/dAOcslyHSSmaL4bp-7YLxg/zh-cn_image_0000002793023666.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=9672EFA3352727479FD7574AEFCFE9D7175B8B8640B45235DA6046827780A846 "单击放大")
 
 根据提示信息刷新环境变量，然后重新启动ohpm-repo。
 
@@ -133,7 +133,7 @@ ohpm-repo install --config <配置文件路径>
 ohpm-repo start
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/QzcBLfnBQki7Rbfs5BHasA/zh-cn_image_0000002821743613.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0879A5567506ABBA02FBDE6E9A4E8F953012137B0742947307DE8F46A329BBEE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/9UxdZmYbSZmjjiynHfCJQA/zh-cn_image_0000002821743613.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=7069A23BC78D016E536C6D9DDC82C8E9A322F2F3C8A1F8096557DC6B97797E07 "单击放大")
 
 ## 使用迁移命令导入数据
 
@@ -172,7 +172,7 @@ ohpm-repo start
 
    数据导入成功后，可启动ohpm-repo服务并登录管理页验证。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/MA7zwZvJT5mhFWTLNdhujg/zh-cn_image_0000002821823613.png?HW-CC-KV=V1&HW-CC-Date=20261215T145836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F88422650A6213ED45C9F7737993E77BD435A07BD655EF34093AB25D2CD61F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/30UJSIkkSSmAOv72rauKyQ/zh-cn_image_0000002821823613.png?HW-CC-KV=V1&HW-CC-Date=20261217T232724Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC766123238EF2D7B1FC993F05969A458D6AFA75F721BB69FA4E9833BE1E10F "单击放大")
 3. 批量上传包到ohpm-repo配置的store目录。
 
    使用[batch\_publish](ide-ohpm-repo-batch-publish.md)命令，将批量下载生成的batch\_download\_xxx.zip中的包依次发布到ohpm-repo。

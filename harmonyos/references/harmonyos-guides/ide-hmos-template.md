@@ -3,14 +3,14 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-temp
 title: 工程模板介绍
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 工程创建 > 工程模板介绍
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:57+08:00
+scraped_at: 2026-12-18T07:27:41+08:00
 doc_updated_at: 2026-11-06
-content_hash: sha256:d42f0d5b0d318e1c055808e9b74f6158234e90dae03392fe10734f27f3e0ba6a
+content_hash: sha256:9a1aa4cf3d504fef4a32fb22fc9c456fb7de564d830684dec27855a089ff9279
 ---
 
 鸿蒙电脑DevEco Studio支持多种品类的应用和元服务开发，预置丰富的工程模板，可以根据工程向导轻松创建适应于各类设备的工程，并自动生成对应的代码和资源模板。同时，DevEco Studio还提供了多种编程语言供开发者进行应用/元服务开发，包括ArkTS和C/C++。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/HAkDtVeNQu2KTa2v_yegXg/zh-cn_image_0000002827031023.png?HW-CC-KV=V1&HW-CC-Date=20261215T145857Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C760CD7E8A6DBCA1B31550B1C5EBCB52EB238F5E40C9F2A17588551D46D4216 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/n-gjlp7vQEW0L2ago2n6-A/zh-cn_image_0000002838446957.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8EF75B8B6C2193F2863AB5A3376C952234CE6A9AAFE61507D17F10E92AAACAC "单击放大")
 
 应用工程支持的开发语言及模板说明如下表所示：
 

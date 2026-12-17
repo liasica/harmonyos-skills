@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 能力说明
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 定制构建 > 灵活定制编译选项 > 能力说明
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:59:04+08:00
+scraped_at: 2026-12-18T07:27:48+08:00
 doc_updated_at: 2026-12-08
-content_hash: sha256:120178873431112c1a0b76016104a77a7c349e0441d9ed8cba024e55f131fbc9
+content_hash: sha256:fc78c2bab5322b26983a53e6fb01fa021e5376107f80d002e1252404a29801e9
 ---
 
 Hvigor支持灵活定制构建模式，当您创建新工程时，鸿蒙电脑DevEco Studio会自动创建debug、release和test构建模式。test模式虽然没有出现在工程级build-profile.json5配置文件中，但是用测试框架开启测试时，会自动使用test构建模式。
@@ -14,9 +14,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，鸿蒙电脑De
 
 ### 界面设置
 
-DevEco Studio支持界面配置构建模式，点击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/7mBtISDkR5Cj0cCbSTClPA/zh-cn_image_0000002827191031.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7966BCC36E8DAE3FE35518A26FA91AD914C246B8E8539910FB41F51265FC9ED)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/nQax7GT9T4Waq7ruUXoMRA/zh-cn_image_0000002827031077.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F4E4C6FB9C96FCF14789136424109BFFBEE474CB0A93736EE9D53A39FCF394)，选择**Product配置**：
+DevEco Studio支持界面配置构建模式，点击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/s_9ZUj75T2qmtmYRE7InEQ/zh-cn_image_0000002810167060.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B986B56464DFD1A9E5ECBB6D323D23862E26DE1C7A160F8357575C9A57ADF44)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/UqgMIyGfT2GFkklRu-zprw/zh-cn_image_0000002810327048.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C517105A8182A9A9E8AEC1DA5860D8CB0E4563F0C8282CD327B34D62F3B4EE8E)，选择**Product配置**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/e9sYbe9vTCKvAdsvj5l7-w/zh-cn_image_0000002798591188.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF9B7EAAF1FA4644FCF779C937AC7C62E93BB17721D7372E58833CA378B4BB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/5DDBkG_-Tpuax9daOVdjqw/zh-cn_image_0000002810327046.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=14E0F18FB1367F0675C95A1902706916D908DFA9A5C16691BF810C3AE552830F)
 
 内置两个选项：debug和release。
 
@@ -93,4 +93,4 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/oBl78TA5Q12tnFT5Ue16mA/zh-cn_image_0000002798751104.png?HW-CC-KV=V1&HW-CC-Date=20261215T145904Z&HW-CC-Expire=31536000000&HW-CC-Sign=E383496057E3E4715017188A4352A99AA43A34D2D95E1A88E6B61FB76742CCA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/uQdWcu_RQMqoDBQ3jyiZPQ/zh-cn_image_0000002838366983.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6DAEEFED4B894C2E3F5E70A1DB295E8871773C504BB3CEB2E9E8C21A591306E)

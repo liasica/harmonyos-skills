@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-clangd
 title: 代码索引（clangd）
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码索引（clangd）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:45+08:00
+scraped_at: 2026-12-18T07:27:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:0a83f45d499125ae606e982ce3e09c178e280c59353d20b3e649c686df3c7752
+content_hash: sha256:fa211b6d9fb4b87c60466a419b46c8bb05204866926392cbcdff7ee1c686a35c
 ---
 
 在打开C/C++大工程时，代码索引耗时较长，且持续占用CPU和内存，开发者通常需要等待一段时间才能进入编码状态，影响开发效率。
@@ -22,8 +22,8 @@ content_hash: sha256:0a83f45d499125ae606e982ce3e09c178e280c59353d20b3e649c686df3
 
 点击菜单栏**File** **>** **Settings（macOS为DevEco Studio > Preferences/Settings）****>** **Advanced Settings** **>** **Clangd**，进行索引模式切换。切换索引模式后，需要重启DevEco Studio。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/i1D2Pc1CRR6BsE2KYDN2uw/zh-cn_image_0000002793022866.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B736FA67631F52BB94FA87D965081987D72E30B9FA3A57916A7ED83C1177964)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/KjceD4uESha9AhESttLOIg/zh-cn_image_0000002793022866.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D7037D2161651DC4A4C6ADFEF1E134B0C53423C9336E87B0C9922FE32D551FE)
 
 打开C/C++大工程时，DevEco Studio右下角会弹出提示，建议切换索引模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/5GmZ2ugYQtKkcKJDx3z5HA/zh-cn_image_0000002821742805.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD5055ABA905B04C7436F62D7ADC8804EA53444AB1000256C08D70017FFAD6FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/dBXsfsqGRvqH6WdCxtsVCg/zh-cn_image_0000002821742805.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=86C373C67CF7A30E7ABD9FA151EDFA8357D1FBCA544AA60F4766B05CD6EEAB23)

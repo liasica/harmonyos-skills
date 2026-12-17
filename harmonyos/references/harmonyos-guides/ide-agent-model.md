@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-agent-mod
 title: 模型（Model）配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 自定义智能体配置 > 模型（Model）配置
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:55+08:00
+scraped_at: 2026-12-18T07:27:40+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:9097c74951ce3488870bec56718d56c3cb992c87ebc5583339a0b9959b4ee8f3
+content_hash: sha256:ea8f89cc6a6791028f3b60684957428381a029ade9e9dba2f6f476e552d53ccc
 ---
 
 CodeGenie支持通过Gemini-API和OpenAI-API协议接入第三方模型，为自定义Agent提供多样化的模型选择。
@@ -18,10 +18,10 @@ CodeGenie支持通过Gemini-API和OpenAI-API协议接入第三方模型，为自
 
 ## 操作步骤
 
-1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qt6t_fhbSYWmoIGYah7ceg/zh-cn_image_0000002792863202.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3A846E07B0E89CDB9B1004DE2572E52D5B692C3B2583B5BB4CFCAB3CA3A5CF2 "单击放大")按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/oMaYPDJpRN-ApnnF3yywpQ/zh-cn_image_0000002792863214.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C98142A178A7CD52168979EE3418463DFBBEC4EDD84AEF6459E8C46FC5E254)按钮，选择**Model**，进入配置页面。
+1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fsHlmz2_QKiztCN2WxkFeg/zh-cn_image_0000002792863202.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D5EBE5223F4FC8AC5FBDCBE7B80B573D1143AB94BB57E7CE792E659844E4F69 "单击放大")按钮，或者点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/z39FKxYsSG-_gi7TRWyrjQ/zh-cn_image_0000002792863214.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D1E7FE7A4CEE7F0FE600232231A3BBDD8978C62D92CCCA00865934C4A763336)按钮，选择**Model**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/TNzK8RAjS9OpAvUQAAE5ig/zh-cn_image_0000002792863208.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=76BC4A9F894F89200F53562D0BD16DB84FFC81AD516140AF6A7FCE4C8C7AAC7E "单击放大")
-2. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/bIIiwAW6T8qaFB6gntNhzQ/zh-cn_image_0000002821743123.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=660A3C8C3600CBF4402656DC5E4CF8E034A1BDC46B4D378B825984F73074F5B4 "单击放大")按钮添加模型，当前支持通过Service Provider（服务提供商）和URL两种方式添加，推荐使用Service Provider方式。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Pu4nuLgBTdWo07z1fUgqng/zh-cn_image_0000002792863208.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EFC91D431F64D31BC86BBE58EBD3E1BB3DC777F9991C645FA588AB0F7BAE6E0 "单击放大")
+2. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/C6iPY89XQXO_xkDWKix_XA/zh-cn_image_0000002821743123.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B5ED4775DB774EB6821194EAD4B809B80D2305940CB7DF4E7D37BDFD4D9974 "单击放大")按钮添加模型，当前支持通过Service Provider（服务提供商）和URL两种方式添加，推荐使用Service Provider方式。
    * 通过服务提供商添加。CodeGenie已预置主流模型服务商的配置信息，填写API Key即可快速接入。
 
      填写**Name**、**Provider**、**API Key**、**Model**字段后，点击**Add**，校验成功后模型将被添加到列表中。
@@ -30,7 +30,7 @@ CodeGenie支持通过Gemini-API和OpenAI-API协议接入第三方模型，为自
      + **API Key**：模型的访问密钥，在提供商网站申请。
      + **Model**：模型的标识。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/U31ceOayQoqVECzIbL8OJA/zh-cn_image_0000002821743115.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFFE1191F2C401A7A55B4249EA81959C9FF83528B7D3CDAB43D55D746F92B953 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Ya7XRsDhSjOvkcaM4svQmA/zh-cn_image_0000002821743115.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD932E448EC8BB679194A31AB7678F0BD9B3E17A5CC93A0589395F3DEA6A539 "单击放大")
 
      不同Service Provider的API Key和支持的模型如下：
 
@@ -50,14 +50,14 @@ CodeGenie支持通过Gemini-API和OpenAI-API协议接入第三方模型，为自
      + **API Key**：模型的访问密钥，在提供商网站申请。
      + **Model**：模型的标识。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/C_IXwlYiRvCGW9eFeMAunA/zh-cn_image_0000002792863206.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=12F80CA72A3C9ACB16C13ED9FF63D7608D4F92C9D24D17A3FA3B764E5376CF69 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/uRdOCz7aQ1G-V3NmIagiLw/zh-cn_image_0000002792863206.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AFA8A43A4F9C4BD8E6FD098AA5F6074784BA5B19E4190FABDA19646828A2173 "单击放大")
 
      **说明** 
 
      配置说明、URL配置示例等内容请参考[通过URL添加模型](ide-agent-model.md#section1684210554158)。
 3. 在**All Models**下展示所有添加成功的模型，Built-in Models为内置模型，Custom Models为三方模型（自定义模型）。将鼠标悬浮在三方模型上会显示两个操作按钮：编辑、删除，方便开发者管理三方模型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rtNoCE2MS0uhsvduJDnqQA/zh-cn_image_0000002821743117.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B1EBC9B511DF5C51B4196370BC1679BB157571BDB364CC8CF1AC2C24CF132CD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Vy8DrWJxT2ufoGNkFQW7pw/zh-cn_image_0000002821743117.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A57386565D840D2E27E055597821548752F9948C20724C1C4D458314684AF4)
 
 ## 附录
 
@@ -81,8 +81,8 @@ CodeGenie支持通过Gemini-API和OpenAI-API协议接入第三方模型，为自
 
 * 添加本地Ollama部署的模型
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/P7pmgT5yR223_xGLNH74YQ/zh-cn_image_0000002792863210.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB1D42F6B51B6350F488F33239CD7BA9CB2DD73AA17AF81AF1CDCC55FE6F8EA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/cOvf9TPbQk6zXeQ2WTwJvQ/zh-cn_image_0000002792863210.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF31ACF6ECAD96EF17B0A4EBA988D50F49F72AC599DE64351901312C3247693B)
 
 * 添加DeepSeek模型（OpenAI协议）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/sLrpT6k7S9SlIaR6dkNslw/zh-cn_image_0000002821743121.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE59FC08AB470C9C5D842369EB61F73C1F56310888E16881C36588C9E5D2A90)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/UuP8WyIHQ7mP267wP5WBLQ/zh-cn_image_0000002821743121.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=A56913A00B91FE37A43DBCC0FF50387BB26D96534E3D74958B195A19E407396D)

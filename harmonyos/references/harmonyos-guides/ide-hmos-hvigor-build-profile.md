@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 模块级build-profile.json5文件
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置文件 > 模块级build-profile.json5文件
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:37+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:b04ad998739a11d2d67befdee78177b2ff5c90415c3a9ddeded025573430377a
+scraped_at: 2026-12-18T07:27:48+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:2cc268e0033270eae43de08b1287e97591f6d5ce59d3a4a5a0b889f654d74aca
 ---
 
 ## 配置文件结构
@@ -718,7 +718,7 @@ packingOptions是打包配置项，仅支持HAR模块。
 
 | 字段名称 | 类型 | 可选/必选 | 含义 |
 | --- | --- | --- | --- |
-| basePackage | 字符串 | 可选 | 指定需要定制的字节码HAR的abc文件的相对路径。配置后，编译时支持替换掉abc中的同名文件，以实现对字节码HAR的定制修改，具体使用方式请参考[三方SDK定制修改部分源码](../harmonyos-faqs/faqs-compiling-and-building-192.md)。 |
+| basePackage | 字符串 | 可选 | 指定需要定制的字节码HAR的abc文件的相对路径。配置后，编译时支持替换掉abc中的同名文件，以实现对字节码HAR的定制修改，具体使用方式请参考[字节码HAR定制修改部分源码的实践](ide-hmos-hvigor-build-har.md#section6668121013306)。 |
 
 packingOptions字段示例：
 

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 配置错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 配置错误码
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:39+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:8294234d50f1022c13e928d7f1bfc166e74b12deca90f11dfa7fb302659c9a49
+scraped_at: 2026-12-18T07:27:49+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:dfff1d585084375bccd85630807e88814d5fc322567155c4cde7223b61116eb3
 ---
 
 ## 00303002 找不到某个任务对应的模块
@@ -1410,6 +1410,25 @@ module.json5文件中找不到mainElement字段。
 
 确保元服务工程的module.json5中包含mainElement字段。
 
+## 00303095 installerMode不支持OpenHarmony工程
+
+**错误信息**
+
+installerMode is not supported when the runtimeOS of the product is OpenHarmony. At file: XXX.
+
+**错误描述**
+
+installerMode不支持OpenHarmony工程。
+
+**可能原因**
+
+product的runtimeOS配置为OpenHarmony，同时开启了buildOption.packOptions.installerMode。
+
+**处理步骤**
+
+1. 若需要构建本地安装应用包，将runtimeOS改为HarmonyOS。
+2. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
+
 ## 00303096 mock-config.json5文件中的路径无效
 
 **错误信息**
@@ -1427,6 +1446,27 @@ XXX is a invalid path. At file: YYY.
 **处理步骤**
 
 确保在mock-config.json5文件中配置的路径正确且存在。
+
+## 00303097 HAP/HSP模块的deviceTypes必须仅包含2in1
+
+**错误信息**
+
+When installerMode is set to true, the deviceTypes of each HAP/HSP module must be set to ["2in1"] only. Invalid modules: XXX.
+
+**错误描述**
+
+当installerMode为true时，该配置用于构建本地安装应用包，此时所有HAP/HSP模块的deviceTypes必须仅包含2in1，不允许包含其他设备类型。
+
+**可能原因**
+
+1. 模块的module.json5中，deviceTypes未包含2in1，或包含其他设备类型。
+2. 模块级build-profile.json5中，targets的config.deviceType未包含2in1，或包含其他设备类型。
+
+**处理步骤**
+
+1. 若需要构建本地安装应用包，参照XXX，将各模块module.json5的deviceTypes改为["2in1"]。
+2. 若需要构建本地安装应用包，将targets中的config.deviceType改为["2in1"]。
+3. 若不需要构建本地安装应用包，删除工程级build-profile.json5中product下的buildOption.packOptions.installerMode字段，或设置为false。
 
 ## 00303098 app.json5中configuration字段无效
 

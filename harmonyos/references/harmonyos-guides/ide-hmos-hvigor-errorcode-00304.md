@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 资源缺失错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 资源缺失错误码
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:38+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:db45347441e2af83959fb486c222f2db1e0eac2f29df99f2407982196d2a0a89
+scraped_at: 2026-12-18T07:27:49+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:17f64dcf2ed6a3cd77b981c25ca69a37d3cd3ad7dd6b65dce3ef0b93002cbb5b
 ---
 
 ## 00304001 启动框架配置文件不存在
@@ -862,7 +862,7 @@ parameterFile中的本地依赖不存在。
 
 **处理步骤**
 
-配置的依赖文件路径不存在，请检查:
+配置的依赖文件路径不存在，请检查：
 
 1. 本地依赖路径是否存在。
 2. 依赖文件路径是否区分大小写。

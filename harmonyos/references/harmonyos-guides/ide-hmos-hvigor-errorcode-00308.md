@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 操作异常错误码
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 构建报错排查 > 编译构建错误码 > 操作异常错误码
 category: harmonyos-guides
-scraped_at: 2026-10-09T08:15:36+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:2213305ba38dffe408773e89316655c5ff4b71f2398a756e53d0d3c0cf38b625
+scraped_at: 2026-12-18T07:27:49+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:101a3bd80884675863961f0960130ae9bbc0dca607bf4b31b2faaad01b430d59
 ---
 
 ## 00308001 删除文件失败
@@ -168,7 +168,7 @@ Failed to write File：XXX.
 
 **错误信息**
 
-Failed to write File：please check File Path：XXX.
+Failed to write File：please check File Path: XXX.
 
 **错误描述**
 

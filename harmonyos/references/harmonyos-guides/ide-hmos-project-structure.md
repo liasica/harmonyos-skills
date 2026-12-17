@@ -3,16 +3,16 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-proj
 title: 工程目录结构介绍
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 开发环境搭建 > 工程创建 > 工程目录结构介绍
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:57+08:00
+scraped_at: 2026-12-18T07:27:41+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:f89adb8ed2bbdc045f73831ad757c6edf0461608be58fbf86c7e327d06e62102
+content_hash: sha256:7f7d807f63f47d1ef37325f012eeea53c1fc3e191fdaede8298aa50c5c65103c
 ---
 
 ## ArkTS工程目录结构
 
 工程目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/TBAQpiCrSwKzg4EUAuY54g/zh-cn_image_0000002798751076.png?HW-CC-KV=V1&HW-CC-Date=20261215T145857Z&HW-CC-Expire=31536000000&HW-CC-Sign=B665F5E9E1192A0846D7255D2EF8A0E92D00B5688204AA652993B328865AD515)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/34cP3QlXQk--mbWH5yBzKA/zh-cn_image_0000002838366969.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=0588B4792192CCCD9C14680CB41D228E94E74DFBA5392906234DB7DFDBED95D0)
 
 * **AppScope > app.json5**：应用/元服务的全局配置信息。
 * **entry：**应用/元服务模块，编译构建生成一个HAP。
@@ -39,7 +39,7 @@ content_hash: sha256:f89adb8ed2bbdc045f73831ad757c6edf0461608be58fbf86c7e327d06e
 
 工程目录结构如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/xpI7iylsQ9--goz4uxdkJQ/zh-cn_image_0000002798591160.png?HW-CC-KV=V1&HW-CC-Date=20261215T145857Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB93E40C1C005B14FB8A43068BA1B2D40186D8ED7EAAA6AE833CCF527136437 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/KHw1e2psRW6QVqIiSOhGvA/zh-cn_image_0000002838446981.png?HW-CC-KV=V1&HW-CC-Date=20261217T232741Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C9DAA5CC25B571D7C3C16E25E2DA6F47E238E84DF840F815A42E97A5ADFA5D4)
 
 * **entry**：应用/元服务模块，编译构建生成一个HAP。
   + **src > main > cpp > types**：用于存放C++的API接口描述文件。

@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-database-
 title: 数据库调试
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 数据库调试
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:47+08:00
+scraped_at: 2026-12-18T07:27:33+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:e47a31804223a707f0584146d601002da53113742c324218e38cf13e4660eb7a
+content_hash: sha256:ca6a82f2626edacb711d3987a0634156b8d4eae854684973a446161a6664ef63
 ---
 
 从DevEco Studio 6.0.2 Beta1版本开始，新增Database Inspector，支持在DevEco Studio上执行SQL语句查看、修改应用数据库，无需将应用数据库先导出到本地，提升开发调试效率，当前支持SQLite和向量数据库。
@@ -35,11 +35,11 @@ content_hash: sha256:e47a31804223a707f0584146d601002da53113742c324218e38cf13e466
 
 1. 点击菜单栏**View > Tool Windows > Database Inspector**，打开Database Inspector。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Puu75qqbSWu4w6nw5_7Pkw/zh-cn_image_0000002821742973.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=2125BF77ECF1230D9B9D90C174BF06B6B37ADBA1CD5B9A72E2659F2577098DB7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/HGrQmSq7QQ-4-_MzCPnMtw/zh-cn_image_0000002821742973.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=57F0F24AF8AE971E88916CF068AB0B20DA68CFBEB8C057FF1335B5A9EDAE3150)
 
    Database Inspector打开后，页面各区域作用如下：①选择设备，②选择应用包名，③数据库和表信息展示，④SQL执行和数据查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/1TMM1ujXTGGvZ6GAuCb-HQ/zh-cn_image_0000002821742975.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=592CE864741E32FDA5A4749BA9168EDF8009834C101E03099689DE3D0FFC19C1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/31QcvSYaSKKapIPRLYy9sQ/zh-cn_image_0000002821742975.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C480460AD669DEEFBBDEA52DAC65633C3CE74C0B5ED020404B120D58208025)
 2. 从设备下拉列表中选择设备（设备需已连接）。
 3. 选择包名，点击右侧的**Connect to Databases**按钮，即可查看数据库相关信息。
 
@@ -47,12 +47,12 @@ content_hash: sha256:e47a31804223a707f0584146d601002da53113742c324218e38cf13e466
 
    设备系统版本低于API 22时，Database Inspector会将数据库下载到本地计算机，界面上显示的是本地计算机路径，设备系统为API 22及以上版本时，界面上显示的是设备上的数据库路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/QhLjPGFITGG-QSNtyGYOgw/zh-cn_image_0000002792863064.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=595EC9506DFC47E581270B2C3E728E34627D83C40372310B8323D0C38B468060)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/4eY7M2qsSNqQ7qfRwMAhIA/zh-cn_image_0000002792863064.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7590B11547B1F854151328250529B66D7B71920F43D751BFAEBD9E9DA5BA21B)
 4. 双击数据库表名，右侧区域展示表数据，默认按照20条/页展示。
 
    从26.0.0版本开始，支持可视化修改表中的数据（仅支持常规基础数据类型：字符串、数值、布尔等，不支持二进制数据类型）。双击单元格，输入数据后，按Enter键或点击其他区域提交。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/g9XAw-0VTdq75uGjdTHnEQ/zh-cn_image_0000002792863056.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ABBCF64E6281C7FD81DF2A9F601436D97A14FF9B83172FA88467197E88243BD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/YXC8isRZT7uDSjCNqn439A/zh-cn_image_0000002792863056.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=4222B00A88118E2928D5BD5F9497D87350DF844C7115C294BE6CAAC781EBF80F)
 5. 左侧区域点击**New Query**后，右侧会出现**SQL Editor**页签，根据需要选择数据库，并输入SQL后，点击**Execute**按钮即可查看或修改数据。
 
    修改数据后，点击SQL输入框下方的**Refresh Table**刷新页面上的数据。
@@ -62,4 +62,4 @@ content_hash: sha256:e47a31804223a707f0584146d601002da53113742c324218e38cf13e466
    * 通过SQL修改数据或应用更新数据后，数据展示页面不支持自动刷新，需要重新执行查询语句或者点击刷新按钮。
    * 数据展示页面不支持可视化修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/x1jdNaa2RJWCc1ZaU8xw6g/zh-cn_image_0000002821822975.png?HW-CC-KV=V1&HW-CC-Date=20261215T145703Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B3C39EFD578847FAA90D3B2EB6C419231CDEBA127D4D1EF35EFE761A62BD34F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/UGnu2JenT1uudq_QP0Ut6w/zh-cn_image_0000002821822975.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=155FD67846CA8DF5F3364AEFFCEED1A6A93B8A81191953B89EBC86DCC6826870)

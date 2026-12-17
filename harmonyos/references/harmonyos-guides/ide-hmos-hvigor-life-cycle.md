@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: 构建系统生命周期
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 概述 > 构建系统生命周期
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:59:03+08:00
+scraped_at: 2026-12-18T07:27:47+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:db564bbb749dc01a17d8fa0a0edc0a4fab06096e0ca7586809294662130dd778
+content_hash: sha256:0325aa7c1fba8b78d25fb519ca9993b9d8353710a38ee66684cb33323484e90a
 ---
 
 本文档对Hvigor编译构建系统结构及生命周期进行简要讲解，首先介绍Hvigor对工程结构模型的定义，随后介绍什么是任务（Task），最后会介绍Hvigor的构建生命周期以及它是如何依赖hvigor-ohos-plugin完成自动化编译构建流程的。
@@ -14,7 +14,7 @@ content_hash: sha256:db564bbb749dc01a17d8fa0a0edc0a4fab06096e0ca7586809294662130
 
 Hvigor将工程解析为一个树形结构，项目为树的根节点，项目中的每个模块为树的叶子节点，树最多为两层，模块中不能包含其他模块，在Hvigor的定义中统称项目或模块为一个node(节点)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/U5SpiCuKS4KnGhp9C_ta3A/zh-cn_image_0000002827030967.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF08E8E6C31D6CF7DC1F27A06E203719460FC544059DFC9FA77F6B321EA84FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/uvPs62X0SXmLSDCmtZMBbQ/zh-cn_image_0000002810166954.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A0F49DEBBC5C3E14441E8DA00C2F16D8135C7532E8455F30A62F70E5E99F55)
 
 在构建最开始的[初始化阶段](ide-hmos-hvigor-life-cycle.md#section19246144681710)，会通过[hvigorconfig.ts文件](ide-hmos-hvigor-life-cycle.md#section810245135914)以及工程级build-profile.json5文件中的配置来构造出一个树形结构存储项目的工程结构，工程级build-profile.json5文件和hvigorconfig.ts文件均可以[配置多模块](ide-hmos-hvigor-multi-module.md#section99251918477)。
 
@@ -31,7 +31,7 @@ Hvigor是基于任务对您的项目进行自动化构建的，任务（Task）�
 
 需要注意的一点是，任务是存在依赖关系的，Hvigor在执行任何任务之前会构建任务依赖图，所有任务会形成一个有向无环图（DAG），如下示例图，任务之间的依赖关系用箭头进行表示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/cnbKqWtJTaOzdsJlTb5WwA/zh-cn_image_0000002798591076.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=3376FA325A9668BEA72A1402B83F3A729548F3A8BB54B442316A38F7277B4889)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Z5HUeVkKSGaA5Xa0uZc69A/zh-cn_image_0000002838446887.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A711D8232E253CFE05EF5252DFB318A4E9DB82BAA26A38439BED5A8E93D471F)
 
 hvigor插件（hvigor-ohos-plugin）和hvigorfile.ts文件中的构建脚本都将通过任务依赖机制对任务依赖图做出影响。
 
@@ -47,7 +47,7 @@ Hvigor和hvigor-ohos-plugin的关系可以通过下图来说明，Hvigor接受�
 
 在Hvigor执行构建的过程中，hvigor-ohos-plugin会向Hvigor进行任务的注册，Hvigor会根据构建的[任务依赖图](ide-hmos-hvigor-life-cycle.md#section194191858161220)依次调用对应的插件来执行相应任务，在完成编译、打包、签名等一系列任务后，Hvigor也就正式完成了构建。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/iKO-OBGfQJiURs61dGZMMA/zh-cn_image_0000002798750996.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD2E8E974C2BE9E7129BE82AE65A2C246506BE1A81FC59D80F7FEA72C1278283)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/1fK8NI61Rnuy4UL0eVUbRg/zh-cn_image_0000002838366875.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=194332AE9E7877932076D217577E7A18734A655A04F827019285F59283E7A2C1)
 
 ## Hvigor生命周期
 
@@ -87,4 +87,4 @@ Hvigor和hvigor-ohos-plugin的关系可以通过下图来说明，Hvigor接受�
 
 在下图中所有绿色标记的线框为可以使用的hook点。每个hook点的使用方式请参考[基础构建能力](ide-hmos-hvigor-api.md)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/6liUyOe-Q_yQoSQMqeqoqA/zh-cn_image_0000002827190921.png?HW-CC-KV=V1&HW-CC-Date=20261215T145903Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A9E03C7B5BC13C28FB292A60E5AAFCB254E12427EFB12127120ABA71906AFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/r57xV3vCRyCTetkw2Z9KRw/zh-cn_image_0000002838366877.png?HW-CC-KV=V1&HW-CC-Date=20261217T232747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D61EB8F6FF8B2361C7CF53C172800F8E59B7E46EB9114F1E30179E89703CF77)

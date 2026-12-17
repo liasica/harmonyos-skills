@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo
 title: ohpm-repo export_userinfo
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > ohpm-repo私仓搭建工具 > 相关命令 > 数据迁移相关命令 > ohpm-repo export_userinfo
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:35+08:00
+scraped_at: 2026-12-18T07:27:24+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:a8ec43015f085cfe0538fe02e7ab9006fa81487e41c31eabf7ac948fd55a5212
+content_hash: sha256:01ddfe6d4e088bb3365b1c1625539bf0961278a4b5ed6df0c5a075a290fc7e60
 ---
 
 导出用户的DB数据。
@@ -41,7 +41,7 @@ ohpm-repo export_userinfo
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/oR0O0kWERWG2kJr51wsk0w/zh-cn_image_0000002792863628.png?HW-CC-KV=V1&HW-CC-Date=20261215T145835Z&HW-CC-Expire=31536000000&HW-CC-Sign=542AD1EEBCA2C65924CB28124F6001E30DE775AEAA08B4D34DBFF16E0E1C6BFB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/3nAYmmGxQlabav-TPfefbw/zh-cn_image_0000002792863628.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EEBFD26A8A07A174868F9CDE679C6FA9B8C76891B4CC97745342E67AB41A4FD "单击放大")
 
 ```screen
 PS D:\> ohpm-repo export_userinfo

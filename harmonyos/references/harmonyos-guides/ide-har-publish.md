@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-har-publi
 title: 发布共享包
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 开发环境搭建 > 工程创建 > 模块管理 > 开发发布和管理共享包 > 发布共享包
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:35+08:00
+scraped_at: 2026-12-18T07:27:23+08:00
 doc_updated_at: 2026-11-13
-content_hash: sha256:88bee4a1bebc2cff217d96ed04e03c8f5076652217718fcd4a1a12b11d7ae904
+content_hash: sha256:3cda166ea9d65fa1a4be00c3fba2d6b493e02967bae000312bb6f1f0d731a96d
 ---
 
 ## 发布HAR共享包
@@ -38,7 +38,7 @@ OpenHarmony三方库中心仓仅支持HAR共享包发布，不支持HSP共享包
    3. ohpm包管理器只支持加密密钥认证，请在生成公私钥时输入密码。
 4. 登录[OpenHarmony三方库中心仓](https://ohpm.openharmony.cn/#/cn/home)官网，单击主页右上角的**个人中心**，新增OHPM公钥，将公钥文件（mykey.pub）的内容粘贴到公钥输入框中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/0Ys0TjJESea-lJjwuR0nNw/zh-cn_image_0000002821742451.png?HW-CC-KV=V1&HW-CC-Date=20261215T145835Z&HW-CC-Expire=31536000000&HW-CC-Sign=420E8D354F64975EB7B9A5AEAC9862B6A06E628496E2A411ED2DFBCBFB43E159 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/o7EU6hIOSTyFuev_Gza48g/zh-cn_image_0000002821742451.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=775097F723E3B254C49508E29724530751D29497523C5AC2249E7934CE3B466B "单击放大")
 5. 打开命令行工具，将对应私钥文件路径配置到 .ohpmrc 文件中 key\_path 字段上，可执行以下命令进行配置：
 
    ```screen
@@ -59,14 +59,14 @@ OpenHarmony三方库中心仓仅支持HAR共享包发布，不支持HSP共享包
 
 如需在应用内共享HSP，需编译生成\*.tgz包后，将HSP共享包上传至私仓。
 
-1. 点击工具栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/t95Q7mfTR2iM7yTcC8oW7A/zh-cn_image_0000002792862542.png?HW-CC-KV=V1&HW-CC-Date=20261215T145835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AC69C8562D34D7FAC8A7319EB242EB43D8AF155FFC6785E002A48F20116C070)图标将编译模式切换成release模式。
+1. 点击工具栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-rbOk3ceQBGX6fwFaFSQtg/zh-cn_image_0000002792862542.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FC38CBB0EE93BDCE935E311D19408C82932FEE5EC4AB38BFC869EF72C3790F0)图标将编译模式切换成release模式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/3UxmDn56RL2xdh72fAs4aQ/zh-cn_image_0000002821822441.png?HW-CC-KV=V1&HW-CC-Date=20261215T145835Z&HW-CC-Expire=31536000000&HW-CC-Sign=00CD6BD66D5ECE43762D72ABBE48DB17612083B50AB192D6E078733392E90D87)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/iXjtZc-aTdOcPB47qO1C2A/zh-cn_image_0000002821822441.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCC2803E75AB1C5F8E210056186172A043CFB0BF93E68DA186AF7DBFAF5798CD)
 2. 选中HSP模块的根目录，点击**Build > Make Module ${libraryName}**启动构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/jabf0038S1-6yEopCas42g/zh-cn_image_0000002793022506.png?HW-CC-KV=V1&HW-CC-Date=20261215T145835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC54F79602BD71828D6A78BDCB1D4864E0BD233FFA09AF691E47CB2C7A3D8E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/GsDXYvjeQYyYSg7gtYBGQQ/zh-cn_image_0000002793022506.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0CFF31F32C9F926ED7B4D31FBCD49FC870F09E2865C63B28EE84F24C607BDEC)
 
    构建完成后，build目录下生成HSP包产物，其中.tgz用来上传至私仓。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/yqvhvgXWT2iuELiMuOML7w/zh-cn_image_0000002821742453.png?HW-CC-KV=V1&HW-CC-Date=20261215T145835Z&HW-CC-Expire=31536000000&HW-CC-Sign=77B5D40CD032C7E95DBAA2818E6F4343E03FD74585DCD5F54C88006E9DA3060D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XwBGtkFpSGC2eDsX75TpLA/zh-cn_image_0000002821742453.png?HW-CC-KV=V1&HW-CC-Date=20261217T232723Z&HW-CC-Expire=31536000000&HW-CC-Sign=1974228397527BEB3FBD3937CEC4703FB9E6B75F7BB7154E711072CA41462DEC)
 3. 将HSP共享包上传至私仓，具体参考[将三方库发布到 ohpm-repo](ide-ohpm-repo-quickstart.md#section1710514092415)。

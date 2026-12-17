@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvig
 title: hvigor-config.json5文件
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 构建应用 > 配置文件 > hvigor-config.json5文件
 category: harmonyos-guides
-scraped_at: 2026-12-09T12:39:37+08:00
-doc_updated_at: 2026-12-08
-content_hash: sha256:ee1ed7c347106a26822ebe6b021d5ff1487c017a987a21224e5d8c078f5dab11
+scraped_at: 2026-12-18T07:27:48+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:d48b06fd41586ed625ccbca3260159f6afd71f6512089fe11e0fbe3421cb7f36
 ---
 
 ## 配置文件结构
@@ -236,7 +236,7 @@ properties是额外配置参数。除了在hvigor-config.json5中配置propertie
 | ohos.arkCompile.emptyBundleName | 可选 | 布尔值 | ArkTS编译转换后的产物，bundleName字段是否为空值。   * true：bundleName字段的值是空值。 * false（默认值）：bundleName字段是应用实际的包名。   说明：  仅支持在EntryAbility中使用loadContentByName加载首页，同时使用Navigation导航进行页面跳转时设置为true，否则会导致应用闪退。 |
 | ohos.uiTransform.Optimization | 可选 | 布尔值 | 是否对ArkTS编译转换后的产物中的bundleName字段开启优化。   * true：开启，bundleName字段的值是变量。 * false（默认值）：不开启，bundleName字段是应用实际的包名。   说明：  该字段对字节码HAR不生效，字节码HAR产物的bundleName字段的值默认是变量。 |
 | ohos.har.excludeHspDependencies | 可选 | 布尔值 | 构建har包时，产物module.json中是否排除依赖的hsp，排除后，module.json中不包含dependencies字段。   * true：排除。 * false（默认值）：不排除。 |
-| ohos.processLib.optimization | 可选 | 布尔值 | 是否启用[ProcessLibs任务](ide-hmos-hvigor-task-process.md#li671313965913)性能优化，启用后可以减少ProcessLibs任务中so增量判定的耗时。   * true：启用。 * false（默认值）：不启用。 |
+| ohos.processLib.optimization | 可选 | 布尔值 | 是否启用[ProcessLibs任务](ide-hmos-hvigor-task-process.md#section185256319556)性能优化，启用后可以减少ProcessLibs任务中so增量判定的耗时。   * true：启用。 * false（默认值）：不启用。 |
 | ohos.obfuscationRules.optimization | 可选 | 布尔值 | release模式开启混淆时，是否优化三方依赖中混淆配置文件的收集方式，优化后可以减少收集耗时，加快编译速度。   * true：优化。 * false（默认值）：不优化。 |
 | hvigor.incremental.optimization | 可选 | 布尔值 | 是否开启任务增量判断优化，开启后可以减少编译时间。   * true（默认值）：开启，执行增量任务时，会缓存输入输出方法的结果，后续再次调用时会直接读取缓存结果，减少多次调用的开销。 * false：不开启，执行增量任务时，需要多次调用任务的输入输出方法。   开启后，如果用户在自定义任务的增量输入/输出判断中引用了全局变量，在任务执行时这些变量可能会改变，如果改变，会导致下一次构建时，相关任务增量判断失效，任务重新执行。 |
 | hvigor.task.schedule.optimization | 可选 | 布尔值 | 是否开启任务调度优化，开启后可以减少编译时间。   * true（默认值）：开启，通过优先执行CompileArkTs及其依赖的任务，能够尽早启动编译任务CompileArkTs，从而减少构建时间。 * false：不开启，任务调度时，待执行队列中的任务依次执行，增量构建的执行时间受到CompileArkTs任务开始执行时间的影响，CompileArkTs任务越晚执行，构建时间可能越长。 |

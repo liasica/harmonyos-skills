@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-list
 title: ohpm list
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm list
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:54+08:00
+scraped_at: 2026-12-18T07:27:39+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:fc1ef80a3b91b4ef743c17c1638fb1a89922a341da2078d9b17cd177df18e4af
+content_hash: sha256:2fa85577fbf56a28c8f4f93a9d26fa5c4f168569c777565bcd4975fcc02b975a
 ---
 
 列出已安装的三方库。
@@ -108,7 +108,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
   结果示例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/swH580vgRF20GcItu-8xAw/zh-cn_image_0000002793023886.png?HW-CC-KV=V1&HW-CC-Date=20261215T145854Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDC9834F9CCFD3028DD2DC836DA15E762FCF4BEFB1ECE51EF595FE4BB2986361 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/dZWhvmbsTHC7-CCk0kJE2w/zh-cn_image_0000002793023886.png?HW-CC-KV=V1&HW-CC-Date=20261217T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=742BA684DF601CA52159D3DD4A8C1457B17097DC87B412C70B5EBCED74006B32 "单击放大")
 * 查看当前项目安装的**某个**三方库的依赖关系
 
   执行以下命令：
@@ -119,7 +119,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
   结果示例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/N8-VddDOQTSUoBGcjcxgag/zh-cn_image_0000002792863930.png?HW-CC-KV=V1&HW-CC-Date=20261215T145854Z&HW-CC-Expire=31536000000&HW-CC-Sign=20972360B8D5F257A87020DB8245F44D0936E84A796743F8014F5F75D300A583)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/E4KgNJhKQ7mc-vi7iNWbsA/zh-cn_image_0000002792863930.png?HW-CC-KV=V1&HW-CC-Date=20261217T232739Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A35662E734CB951DA428195270083BC6046896B80AC6F5DF608E21223A096AC)
 * 查看当前项目所有module安装的**所有**三方库及依赖关系。
 
   执行以下命令：

@@ -3,8 +3,8 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-ohpm
 title: ohpm install
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm install
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:35:00+08:00
-doc_updated_at: 2026-11-27
+scraped_at: 2026-12-18T07:27:50+08:00
+doc_updated_at: 2026-12-17
 content_hash: sha256:bdadd1c7a4a1a277d81d9854f95430202147ae76014e9da6af8893e81b53bada
 ---
 

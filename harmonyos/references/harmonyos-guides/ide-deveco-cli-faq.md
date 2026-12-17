@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-cl
 title: DevEco CLI常见问题
 breadcrumb: 指南 > DevEco CLI > DevEco CLI常见问题
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:59:09+08:00
+scraped_at: 2026-12-18T07:27:51+08:00
 doc_updated_at: 2026-11-30
-content_hash: sha256:acb812f8b9b34f29d35af4a71024b2206671ff89623643e4a5948b5b63cc0ef2
+content_hash: sha256:78bddaad405c7c7402d592ccab7fca61d1675f5abc6539ba126814373b4623b3
 ---
 
 ## 在鸿蒙电脑执行DevEco CLI命令时，提示"Signal 5（core dumped）"
@@ -14,7 +14,7 @@ content_hash: sha256:acb812f8b9b34f29d35af4a71024b2206671ff89623643e4a5948b5b63c
 
 DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/QWABNNx4R9qOeUKGshLlLQ/zh-cn_image_0000002821822649.png?HW-CC-KV=V1&HW-CC-Date=20261215T145909Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD8175D09189C5DFB4355B2FAA9A12792B7D0D25A542F9645A214E864EB5D93C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/UJl3kz8jQs-o3uac-Q4Zqw/zh-cn_image_0000002821822649.png?HW-CC-KV=V1&HW-CC-Date=20261217T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=6310133639BB7979579E14D2DEBA0E3BF02BA47A227320FD814E69C51EC0B376 "单击放大")
 
 **可能原因**
 
@@ -30,7 +30,7 @@ DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
 执行安装命令或检验环境搭建等命令时，提示没有node权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/qDk769FcTGWnzZvt8SkqbA/zh-cn_image_0000002793022708.png?HW-CC-KV=V1&HW-CC-Date=20261215T145909Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8CCEF78CB600F4183DFAB63D326741BDB6573AD0FFAC9008695C9AA0152390A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/LFsry0tXQIq1l9LkYBZ5Qg/zh-cn_image_0000002793022708.png?HW-CC-KV=V1&HW-CC-Date=20261217T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2255437A38954BB14834405DE0BD8276D8154D08E53B3E75DFB399F342E3AE1)
 
 **可能原因**
 
@@ -50,7 +50,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 在鸿蒙电脑上执行npm install -g @deveco/deveco-cli@stable命令安装DevEco CLI时，有报错提示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/PYJHXCtUSo6bfmcjMiDjug/zh-cn_image_0000002793022710.png?HW-CC-KV=V1&HW-CC-Date=20261215T145909Z&HW-CC-Expire=31536000000&HW-CC-Sign=77A741E7581EF842360C6E7F7D6CDC0E87AD613333C381BD7DD4C3BBC552F8EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/di_ilruUR0iiKixdOhKgvA/zh-cn_image_0000002793022710.png?HW-CC-KV=V1&HW-CC-Date=20261217T232751Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EDB1BCDEC42EBD9DE0BA7B305AE3FC5E1E6AC5FFA1148390116ED9F339C070D)
 
 **可能原因**
 

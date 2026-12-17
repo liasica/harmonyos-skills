@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-memory
 title: 记忆（Memory）配置
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 使用AI智能辅助编程（不推荐） > 自定义智能体配置 > 记忆（Memory）配置
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:56+08:00
+scraped_at: 2026-12-18T07:27:40+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:327b4e4df1107387857022d3e59e7e40d69d457aac7648f9f02c545efcab6b2f
+content_hash: sha256:0554092a9637b8d04ddc2e28fa0d4d85d8f5f03bbd1314abdd177d66269e515e
 ---
 
 ## 功能介绍
@@ -27,12 +27,12 @@ content_hash: sha256:327b4e4df1107387857022d3e59e7e40d69d457aac7648f9f02c545efca
 
 ## 操作步骤
 
-1. 点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Q3mgODb1RAWyGCsUp-X8fg/zh-cn_image_0000002793022846.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=34BD2E3628078671107A3B0194549E1494D8E93827AA68657E945551D596FA87)按钮，选择**Memory**，进入配置页面。
+1. 点击界面右上方**Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-4ELeHj1Q8SllPy4drlTiw/zh-cn_image_0000002793022846.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=15D79402F31D35EC06802B46EE3A07E8DCD3F47EEE00B574779FC1615C741A68)按钮，选择**Memory**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/aTbT8SrqRP2IODCMhInqEg/zh-cn_image_0000002821822789.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=864A6EC38F7C2852305F3C9EA39E318E9A7E390A74CE89E86728CA101226BECE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/PQ1cho_sSA2S2RDr48Aihg/zh-cn_image_0000002821822789.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=512CB8EB6066AD1A7E2C97FCB4FC3B05983003D7092DCEC99ED1DEBC18DAF2D4)
 2. 点击Memory后开关，开启和关闭记忆。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/vC_0Jj1yTnCDTabL3DcFhw/zh-cn_image_0000002821822793.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F5CFCCA6B7C859CAEFEFF93C2F9460B418BC859D815872EA0C030289BC397A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/STmqHoNSTkalsNIsLMW-jQ/zh-cn_image_0000002821822793.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C2427DDA923C39657ADA1E01A2EED9664CA324D5D6380A5A050007EAEC1A8C8 "单击放大")
 3. 在**Memory List**（记忆列表）下展示所有记忆，包括**Global**（记录用户相关信息）、**Project**（记录项目相关信息）。将鼠标悬浮在记忆上会显示具体信息，以及出现编辑、删除按钮，方便开发者管理记忆。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/pn3N_wXqQz6Mm4DIYFXPrQ/zh-cn_image_0000002821742783.png?HW-CC-KV=V1&HW-CC-Date=20261215T145855Z&HW-CC-Expire=31536000000&HW-CC-Sign=519D8BC49B4BF1115FF5499C4143B5589CF0C80780F5D50EED5FBC6339ED3DC6 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/dafHKo_zTzGe9nwvvd6C_w/zh-cn_image_0000002821742783.png?HW-CC-KV=V1&HW-CC-Date=20261217T232740Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECEAE2391E31A54F40A13A0EDB74331231D261B6310CC7F0CB4CBFC90E239E42 "单击放大")

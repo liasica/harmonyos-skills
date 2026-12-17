@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-ohpm
 title: ohpm info
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 命令行工具 > 三方依赖管理工具（ohpm） > 常用命令 > ohpm info
 category: harmonyos-guides
-scraped_at: 2026-11-28T10:34:59+08:00
-doc_updated_at: 2026-11-27
-content_hash: sha256:bd18b8c2b6e3a70a190c197bee4d777eaaaea29a593d31c4dd89e74fd3e1388c
+scraped_at: 2026-12-18T07:27:50+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:fb606b9d4ee365e9bd06e37b59565e463058d8a9d23d72aeb94029ee967033c1
 ---
 
 查询指定三方库的具体信息。
@@ -43,7 +43,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ### fetch\_timeout
 
 * 默认值：60000
-* 类型： number
+* 类型：number
 * 别名：ft
 
 可以在 info 命令后面配置 --ft <number> 或者 --fetch\_timeout <number> 参数，用以设置操作的超时时间，如果没有指定，默认超时时间为60000ms。
@@ -51,7 +51,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ### strict\_ssl
 
 * 默认值：true
-* 类型： boolean
+* 类型：boolean
 
 可以在 info 命令后面配置 --strict\_ssl true 参数，校验 https 证书；配置 --strict\_ssl false 参数，不校验https证书。
 
@@ -94,7 +94,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 * tags：查看三方库的tag列表。
 * versions：查看三方库版本列表，查询结果按照发布时间升序排列，以列表形式进行分页展示。可通过Options中[pageNum](ide-hmos-ohpm-info.md#section12987141924519)和[pageSize](ide-hmos-ohpm-info.md#section7425335114510)设置页码和每页数量，命令配置为versions --pageNum <number> --pageSize <number>。
 * license：查看三方库的许可证。
-* author：查看三方库的作者， 包括name 字段、 email 、url字段。
+* author：查看三方库的作者， 包括name字段、 email 、url字段。
 * repository：查看三方库的源码地址。
 * dist：查看三方库的完整性字符串和.har包/.tgz包的下载地址。
 * latest：查看三方库最新发布的版本。

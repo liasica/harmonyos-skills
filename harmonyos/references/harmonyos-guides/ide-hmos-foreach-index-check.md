@@ -3,12 +3,12 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-fore
 title: "@performance/foreach-index-check"
 breadcrumb: 指南 > DevEco Studio（鸿蒙电脑版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Linter代码检查规则 > 性能规则@performance > @performance/foreach-index-check
 category: harmonyos-guides
-scraped_at: 2026-10-09T08:15:31+08:00
-doc_updated_at: 2026-10-08
-content_hash: sha256:a96ff00b8235b3a5f9ac42b4da1fce526b76938f601aa442fdf80ca54e271537
+scraped_at: 2026-12-18T07:27:44+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:98736320c6c05d1ff0737684ef1a0c6d46eb6eb19d8de98f5656897be6d0d3d4
 ---
 
-使用Foreach组件时，不建议在keyGenerator中使用index作为返回值或者返回值的一部分，可能会导致性能问题。
+使用ForEach组件时，不建议在keyGenerator中使用index作为返回值或者返回值的一部分，可能会导致性能问题。
 
 [滑动丢帧场景](arkts-rendering-control-foreach.md#渲染性能降低)下，建议优先修改。
 

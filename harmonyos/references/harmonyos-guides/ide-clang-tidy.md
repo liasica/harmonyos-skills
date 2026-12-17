@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-clang-tid
 title: Clang-Tidy代码检查（C/C++）
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Clang-Tidy代码检查（C/C++）
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:45+08:00
+scraped_at: 2026-12-18T07:27:32+08:00
 doc_updated_at: 2026-11-11
-content_hash: sha256:e4f85b8a0a290a7e16bdae9d83f96469cf9ef71de7c5d113e1c516a094a86253
+content_hash: sha256:b00d5739740f3e19f2da75fbdcea8cf5bb191c4207b7e49b9d15f19e0620d137
 ---
 
 DevEco Studio支持通过内置的Clang-Tidy和自定义的Clang-Tidy对C/C++代码进行静态检查，以及支持配置检查规则，帮助开发者快速发现C++编码的问题。
@@ -18,19 +18,19 @@ DevEco Studio支持通过内置的Clang-Tidy和自定义的Clang-Tidy对C/C++代
 
 1. 在菜单栏进入**File > Settings...**（macOS系统为**DevEco Studio > Preferences/Settings...**）> **Languages & Frameworks** > **C/C++**，勾选**Use clang-tidy via clangd to enable the following checks**选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/R0JQ5VHFT-mHFWXfy__qLQ/zh-cn_image_0000002821823173.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EF0629614F6CBAF6FA6419F7F38B1B780728AB76C37FF733B64D8E72DEA9299)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/--vaUCD9T927HgaOf9mVjw/zh-cn_image_0000002821823173.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=5240C791F725C73D4B1E51E6FD1C5B961D369006EF540EB8F04EDBEEA2E2A299)
 2. 在选项下方添加检查规则，多条规则用英文逗号隔开，检查规则具体请参考[Clang-Tidy Checks网站](https://releases.llvm.org/19.1.0/tools/clang/tools/extra/docs/clang-tidy/checks/list.html)。
 
-   添加检查规则时，可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/glH3Gm_hSN6WqkB1kErv9g/zh-cn_image_0000002793023226.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=30E8B88331C15583C409CA772F8EC5DC22470B948E638B92618517E5242A38AE)按钮展开规则填写框，在不同行添加规则。添加完成后点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/1bVZefWiS6KFMnOHc_stfg/zh-cn_image_0000002792863270.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=654B65E5AEDD242719CCA17738773C57D06EDFC2185C417F2A91698785FA0C3D)按钮，多条规则会自动用英文逗号隔开。
+   添加检查规则时，可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/AItDdOdXToCv6NVb1j6Nbg/zh-cn_image_0000002793023226.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F0619E6F23B3AB051CBDEC0E7AEF95185D72A01E5FBCF3A09FB9D326813382)按钮展开规则填写框，在不同行添加规则。添加完成后点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/4wzhTvBnQPq_U7m40PW-AQ/zh-cn_image_0000002792863270.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E852FCA93C41850D7A84DAF74A597D35D9F380CE63427CC7ED877B821C818FD)按钮，多条规则会自动用英文逗号隔开。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qY1RIBgEQROHpAEb2fQIKw/zh-cn_image_0000002792863274.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=975D687510898CFE4388F0353A0CC1EC10AEB64A2CD1BDEBD06BF07E6DE58C68)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/S7IltVUaSbSDv_znFCI54A/zh-cn_image_0000002792863274.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=468591387BEFF6BC4EC9B1854C0FCA2F9E216C33BE84CAAC1E237FC0E7B7822D)
 
 ### 方式二：在 .clang-tidy文件中配置
 
 1. 在工程根目录中或在编辑器中搜索找到并打开 .clang-tidy文件。
 2. 在**Checks**字段中添加检查规则，多条规则使用英文逗号隔开，检查规则具体请参考[Clang-Tidy Checks网站](https://releases.llvm.org/19.1.0/tools/clang/tools/extra/docs/clang-tidy/checks/list.html)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/FjGJjWG3QYe4m2o-lCY7yA/zh-cn_image_0000002821743183.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB3F86B8DD5471E4B1C1138A978C08A0119DE645E81CC3CB03BDE9AEAE79EF82)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/aRH3xbaoTsO_txgV2Owdpg/zh-cn_image_0000002821743183.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5A8662F12F35905BE77A1D147D84D8D9DF3E95FED352E4BFC25755EB277D0A)
 
 ### 方式三：在Inspection-checks中配置
 
@@ -38,12 +38,12 @@ DevEco Studio支持通过内置的Clang-Tidy和自定义的Clang-Tidy对C/C++代
    * 在工程目录顶部或工程目录中任意文件，单击鼠标右键选择**Inspect Code**...。
    * 在菜单栏点击**Code >** **Inspect Code**...。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/50gmkv3oTL-Di6_5ze_e3Q/zh-cn_image_0000002793023228.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF5FD60B6DE76C0378C4F27B35CFAAD6F6EDAC59DE9E96BAAC11E1C2FF2C143)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ECmc8hWySAuOHjuGRp7Ikw/zh-cn_image_0000002793023228.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=3118D7F4EB6769434F2A21EEE9AB7923E1D091A90D503DC7184CF5231E782FAF)
 2. 点击**Configure...** **> CPP > clang-tidy**，在**checks**中添加检查规则，多条规则使用英文逗号隔开，检查规则具体请参考[Clang-Tidy Checks网站](https://releases.llvm.org/19.1.0/tools/clang/tools/extra/docs/clang-tidy/checks/list.html)。
 
-   添加检查规则时，可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/zMaRKyLAQeeLqrFIGsYPKw/zh-cn_image_0000002792863268.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=00F24145BD3302BC38F3C6EBA399F9AAC3D7FB7EC7AAD9876DB926F38882A6D3)按钮展开规则填写框，在不同行添加规则。添加完成后点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/UPR_iawmT5qteK2pW_Bkug/zh-cn_image_0000002793023238.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6DC9D8CDC01BF9E3D4CFA5029C1F984F98201A82950E7D3B4C5D6F4BB4D56A)按钮，多条规则会自动用英文逗号隔开。
+   添加检查规则时，可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/LdptldI5RtOiR7L9oUyOcg/zh-cn_image_0000002792863268.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B71F293F314C92A640CBA254FDD3FF0C86DFD87806C5B6A9B77F87AB30184FC1)按钮展开规则填写框，在不同行添加规则。添加完成后点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/hXrVv3AXSGWK0eSQiZjeBQ/zh-cn_image_0000002793023238.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=405DDF9BEA38EF14DD4D959853FC79C299E8531DC2F0549BBAB07D61D8FB6CED)按钮，多条规则会自动用英文逗号隔开。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/YlGRCXu-SFiAbsHNh6_s6Q/zh-cn_image_0000002821743179.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=2381D88AEDD48E1EF4BED6F34C727158C32AE52B39A63739EC1A000DFE87173C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ObegAbv7QGOQ2e5Ue_PRxg/zh-cn_image_0000002821743179.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C18D48678D04A5A8B7030BC4AA7C079EFFCAC4731BC290267BA02EDED84DE08)
 
 ## 通过内置Clang-Tidy检查代码
 
@@ -55,7 +55,7 @@ DevEco Studio支持通过内置的Clang-Tidy和自定义的Clang-Tidy对C/C++代
 
 若勾选了**live update****（show in “Current File”）**，自动实时检查时，[Clang-Tidy Checks](ide-clang-tidy.md#section386618116187)、[.clang-tidy文件](ide-clang-tidy.md#section158716295189)和[Inspection-checks中](ide-clang-tidy.md#section841663417181)配置的规则均生效；若不勾选**live update****（show in “Current File”）**，自动实时检查时，[Clang-Tidy Checks](ide-clang-tidy.md#section386618116187)和 [.clang-tidy文件](ide-clang-tidy.md#section158716295189)中配置的规则生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/kNFsV7k4TrahXW9dFRL5nA/zh-cn_image_0000002792863260.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C274F7CA9914EF6810B95ACFD472C0050F49AA51DDF620020EB084E95EF1FA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/i24zwIvzQBOnWdJppCSEjg/zh-cn_image_0000002792863260.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF457955D109AFE5CA3C6DAFB1BB36D70E45F770BE45DB5382640158AEF4E65B)
 
 **操作步骤**
 
@@ -73,13 +73,13 @@ DevEco Studio支持通过内置的Clang-Tidy和自定义的Clang-Tidy对C/C++代
    * 在工程目录顶部或工程目录中任意文件，单击鼠标右键选择**Inspect Code**...。
    * 在菜单栏点击**Code >** **Inspect Code**...。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/2VwOUTJQQIafCWcBNR4nFg/zh-cn_image_0000002821743177.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=D00A3DD1446F2BD7F9C49A2517DD12BE1A741BB4BD480FC0642EAB67CC201B59)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/gULH4-rXS0u0KUQdvOx-gQ/zh-cn_image_0000002821743177.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BCA63942406F19F290C52A5F07879834358BC01CCFCBE33BC081E6E40F0B216)
 2. 指定检查范围，如整个工程、某个模块或者具体文件，单击**Analyze**按钮执行代码检查。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/RgnCd_xMQQ61NSSZtsgS6Q/zh-cn_image_0000002821743169.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E301DF0B2A18D7FE4324BFC6578DE77B9171B4B7DB263DBA43FAE279910DA02)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/x7wRjS0ZTWiR0L9zuZETcQ/zh-cn_image_0000002821743169.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D9DB2A8AA8F9EB605C104473852E7E31041B913E0911CDD69FDE5AD776DE7E)
 3. 检查完成后在界面左下方可查看告警文件和告警信息，点击告警信息可跳转至具体代码位置，开发者可在界面右下方代码区和上方代码区编辑修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/CQF_4UWzSEiJ4uZ_-wSptg/zh-cn_image_0000002792863272.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6982E3F60B7AAD263538511740E73027ACE02EBFDB584ECCA306AA3C912EE92)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/9as8-xMlR4-H2A5K3BIvQA/zh-cn_image_0000002792863272.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFF73213CA8ED971F6661AC7AB3E85320CE9AC80185F7F08BC79C2468C7AC07A)
 
 ## 通过自定义Clang-Tidy检查代码
 
@@ -94,7 +94,7 @@ DevEco Studio支持通过内置的Clang-Tidy和自定义的Clang-Tidy对C/C++代
 
 1. 在菜单栏进入**File > Settings...**（macOS系统为**DevEco Studio > Preferences/Settings...**）> **Languages & Frameworks** > **C/C++**，勾选**Use external Clang-Tidy instead of the built-in one**，添加clang-tidy.exe程序文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/ivuA_DjAQfm9OAQgrKl_CQ/zh-cn_image_0000002821743181.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD46D59ECBB6F19352E95F9FF63D114F39DBC1FD1D292A70843E306589ECD33)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/pppYBRogT_6euBenbrRNFg/zh-cn_image_0000002821743181.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2324C6C3B1ABC2A4F63285ECA62FA3C907B64CC81E370D6E67C5924BEBABF0D8)
 
    **说明** 
 
@@ -103,4 +103,4 @@ DevEco Studio支持通过内置的Clang-Tidy和自定义的Clang-Tidy对C/C++代
    * 进入clang-tidy界面，若勾选**Prefer .clang-tidy files over IDE settings**， [.clang-tidy文件中配置的规则](ide-clang-tidy.md#section158716295189)生效；若不勾选**Prefer .clang-tidy files over IDE settings**，[Inspection-checks中配置的规则](ide-clang-tidy.md#section841663417181)生效。
    * 若勾选**live update（show in “Current File”）**，会开启自动实时检查；若不勾选，需要手动检查，手动检查操作具体请参考[内置Clang-Tidy的手动检查](ide-clang-tidy.md#section1395112325376)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/I6J0FyIBRRqavzwHeD2DTA/zh-cn_image_0000002821823175.png?HW-CC-KV=V1&HW-CC-Date=20261215T145844Z&HW-CC-Expire=31536000000&HW-CC-Sign=D98AC723B3C0EE78E0E53C8D10F50323A9472ECD7B2F0A8FF010906395FE456A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/3Bp7Kw_tQh2xX9Onw1oosQ/zh-cn_image_0000002821823175.png?HW-CC-KV=V1&HW-CC-Date=20261217T232731Z&HW-CC-Expire=31536000000&HW-CC-Sign=5672EFBB4FA9AAF67A1E1FCEF01BB9F9554C68DE92344320D5EB3213D7BE547D)

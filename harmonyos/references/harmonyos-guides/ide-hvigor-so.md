@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-so
 title: 预构建库快速链接
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 构建应用 > 配置构建流程 > 预构建库快速链接
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:49+08:00
+scraped_at: 2026-12-18T07:27:35+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:49be65279f41f9da2aaf8db6ef1a8f171be6eee2ff302029c530934d4ecc792c
+content_hash: sha256:98a1435784cddd120f376ce2352d1f0b413dd8d15e6d84df91afa35ea2a1144c
 ---
 
 在工程中使用依赖模块时，如果希望使用依赖模块中native相关的so库与接口文件（.h/.hpp），Hvigor提供了快速链接功能。
@@ -40,7 +40,7 @@ content_hash: sha256:49be65279f41f9da2aaf8db6ef1a8f171be6eee2ff302029c530934d4ec
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/zp-a5GnOTLKeDDHg7CEJCg/zh-cn_image_0000002792863076.png?HW-CC-KV=V1&HW-CC-Date=20261215T145849Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA0618ED19EAEDACEB280E6099CBB7109D4218E71CD2567E05DE0EEA6B0E1CE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7u4HXn20Q1eulXVxYkc2NA/zh-cn_image_0000002792863076.png?HW-CC-KV=V1&HW-CC-Date=20261217T232735Z&HW-CC-Expire=31536000000&HW-CC-Sign=86524855D3F5B060C73A30811183825D8E473E7E495A56F9E57F418A2833B593)
 
 在工程的CMakeLists.txt脚本中声明链接：
 

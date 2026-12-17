@@ -3,9 +3,9 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-suggest-u
 title: "@performance/suggest-use-socket-in-async-thread"
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 代码编辑 > 代码检查 > Code Linter代码检查规则 > 性能规则@performance > @performance/suggest-use-socket-in-async-thread
 category: harmonyos-guides
-scraped_at: 2026-11-12T09:52:58+08:00
-doc_updated_at: 2026-11-11
-content_hash: sha256:5e90abff7c2caa99241f81488e0346f7bb8eafaad84fcc6f53b3f3d2cf4bde4d
+scraped_at: 2026-12-18T07:27:29+08:00
+doc_updated_at: 2026-12-17
+content_hash: sha256:87ecd5b8e0d5bcb6db241185903208f5701aecaf7e1c55967d6526279e559003
 ---
 
 使用Socket连接时，建议在异步线程或子线程中进行，在UI主线程进行耗时过长影响性能。
@@ -89,6 +89,7 @@ struct SocketBadExample {
 ## 规则集
 
 ```screen
+plugin:@performance/recommended
 plugin:@performance/all
 ```
 

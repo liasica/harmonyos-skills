@@ -3,18 +3,18 @@ url: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-nat
 title: 堆栈可视化
 breadcrumb: 指南 > DevEco Studio（Windows/macOS版） > 编写与调试应用 > 应用调试 > 代码调试 > Native代码调试 > 堆栈可视化
 category: harmonyos-guides
-scraped_at: 2026-12-15T22:58:46+08:00
+scraped_at: 2026-12-18T07:27:33+08:00
 doc_updated_at: 2026-10-08
-content_hash: sha256:53380a5ad5d3f86cb2d2248e342a104bc238d2b21a2ec6fe001839b7f8ffc7ee
+content_hash: sha256:5dc24dc761ba550bf6e852b823eb076e38c91b88efe3a01f01e67310dc6992f5
 ---
 
-在native调试窗口中，点击**Layout Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/XLMHgmkLQmeEx0HFcUh3iw/zh-cn_image_0000002821823051.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE5CCCEC9AD1442ECF84B3460502C7108D39CE6CF8DB1CBB95AADD81FA25849)，勾选**Parallel Stacks**，打开并行栈视图。
+在native调试窗口中，点击**Layout Settings**![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/CJWeSjCoTuOu3Njkay6YDw/zh-cn_image_0000002821823051.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4897331C9C9FFB133AF1C02366A253F2067622850CC9FAF4968514A55676A7B)，勾选**Parallel Stacks**，打开并行栈视图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/RtQtQ7jySOKeJ7a2tEgfrQ/zh-cn_image_0000002821743049.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DB6CA96488266B11505731CC546F366C44E312ECCB764380CE3867F99C0E9D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/jve6dtmoTqSV1XG4SCN03A/zh-cn_image_0000002821743049.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B39CCE9BBB711CB5B558C4889B4102BF567F8E6FA7AE7F19795F18785181A5)
 
 在程序停下时，并行栈视图可以同时展示多个线程的调用栈信息，合并重复调用栈，帮助您更好地理解程序的并发执行情况，以及发现潜在的多线程问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/X7DJ_RLMQSaTT3YmniNpJw/zh-cn_image_0000002821823047.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=9026B24DC0DD1EDE6B98B83505F09F32CF0508E17DD2958241D35D473E7B4FCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/VafyjmU3SB6_aU8IctwOLg/zh-cn_image_0000002821823047.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC9CBBF21D50962E55F5FACC971B6ACBA4CC02E4EAA4951B83F74F42115165A)
 
 ## 调用栈跳转
 
@@ -24,4 +24,4 @@ content_hash: sha256:53380a5ad5d3f86cb2d2248e342a104bc238d2b21a2ec6fe001839b7f8f
 
 在多个线程合并的位置处悬停鼠标，可以显示这些线程的具体信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/eSsk8SlaQNaK2mO8zNgTaQ/zh-cn_image_0000002793023100.png?HW-CC-KV=V1&HW-CC-Date=20261215T145846Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C00426DC90135EF413F83A95B591BC410D168EA1EE8EA089F025B3C634F0977)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/cRzOKE9jTsaWtgdDHtOCzQ/zh-cn_image_0000002793023100.png?HW-CC-KV=V1&HW-CC-Date=20261217T232733Z&HW-CC-Expire=31536000000&HW-CC-Sign=37CAC97A819684C906FB213E54AC155A2BDC2D3667E20EEF19F0E3D0118BACD4)
